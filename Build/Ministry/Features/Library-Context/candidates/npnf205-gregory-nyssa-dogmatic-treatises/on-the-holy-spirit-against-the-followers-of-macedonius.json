@@ -63,13 +63,13 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "The volume prints the work among Gregory of Nyssa's dogmatic treatises; its editors name the Vatican manuscript of Cardinal Mai's 1833 edition as the only text available.",
+   "statement": "The volume prints the work among Gregory of Nyssa's dogmatic treatises, and its editor's note takes Gregory as the writer.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2576,
-     "words": "For the treatise Against Macedonius, the only text available is that of"
+     "line": 28761,
+     "words": "There can be little doubt, however, that Gregory, in the"
     },
     {
      "line": 27920,
@@ -82,7 +82,7 @@
    "field": "date",
    "statement": "The volume's date table, based on Heyns and Rupp, puts this work in 377.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 387,
@@ -97,7 +97,7 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The editor notes say the end of the treatise is not found in Mai's text. The printed work stops during an argument about kneeling and asking in worship.",
+   "statement": "The editors say the end of the treatise is not found in Mai's text. The printed work stops during an argument about kneeling and asking in worship.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -161,16 +161,76 @@
      "words": "William Moore, M.A.,"
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors say the only text available to them was Cardinal Mai's 1833 edition, taken from a Vatican manuscript. They suggest the missing end may be in a manuscript at Florence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2576,
+     "words": "For the treatise Against Macedonius, the only text available is that of"
+    },
+    {
+     "line": 2579,
+     "words": "Perhaps it is in the ms. of Florence"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The writer says that foolish charges might deserve no answer, but he fears that silence would let error prevail over the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27924,
+     "words": "It may indeed be undignified to give any answer at all"
+    },
+    {
+     "line": 27927,
+     "words": "But there is a danger lest through our silence error may prevail"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor thinks Gregory here defends words already in a creed, \"Lord and giver of Life\" and what follows, but says his claim to have added them himself cannot be proved.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 28761,
+     "words": "There can be little doubt, however, that Gregory, in the"
+    },
+    {
+     "line": 28767,
+     "words": "have himself added these final clauses cannot be substantiated"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A note quotes Newman: it is uncertain whether the Macedonians openly denied the Spirit's divinity, but they saw the Spirit as separate from the one Godhead.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 28879,
+     "words": "Whether or not the Macedonians explicitly denied the Divinity"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
    "looked_in": "the treatise, lines 27916-28140 and 28560-28712, and the editors' note 1221"
-  },
-  {
-   "field": "occasion",
-   "looked_in": "the opening, lines 27924-27970, and note 1221"
   },
   {
    "field": "place",
@@ -272,7 +332,7 @@
    "speaker": "Gregory of Nyssa",
    "questions": [
     "C2.S4",
-    "C7.S1"
+    "C4.S5"
    ],
    "establishes": "Argues from baptism: the water gives nothing of itself, the Spirit gives life, and the grace comes from the Father through the Son.",
    "limit": "An argument about the Spirit's rank, not a description of how the rite was performed."
@@ -292,7 +352,8 @@
    "speaker": "Gregory of Nyssa; some questions voice the opponent",
    "questions": [
     "C2.S4",
-    "C7.S3"
+    "C7.S3",
+    "C7.S4"
    ],
    "establishes": "Argues that the Spirit's worship goes with the Son's, and explains worship as the bowing and pleading people use before rulers, carried over to God.",
    "limit": "The editor says the treatise's end is lacking, so the argument breaks off."

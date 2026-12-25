@@ -196,7 +196,7 @@
    "field": "uncertainty",
    "statement": "The editor reports that some critics have thought Gregory's doctrine open to a charge of tritheism. The editor judges him acquitted of any personal bias towards it.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2245,
@@ -228,13 +228,30 @@
      "words": "the difference in respect of cause"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The volume's notes choose between Greek texts. They often follow Oehler against the Paris edition of 1615, and once a reading they think the translator Sifanus had.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29792,
+     "words": "Reading tous me dieremenous, as Sifanus seems to have read"
+    },
+    {
+     "line": 29796,
+     "words": "Reading with Oehler metabibazein"
+    },
+    {
+     "line": 29802,
+     "words": "Reading with Oehler sunetheias for the ousias of the Paris Edit"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "transmission",
-   "looked_in": "the treatise and its footnotes, lines 29315-29841, and the manuscript list near line 2660"
-  },
   {
    "field": "place",
    "looked_in": "the treatise, lines 29315-29784, and the date table, lines 366-450"

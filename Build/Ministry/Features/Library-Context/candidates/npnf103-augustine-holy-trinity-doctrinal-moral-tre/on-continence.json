@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The introduction gives no year. It says the Manichees are attacked in the manner of Augustine's early works.",
+   "statement": "The introduction offers only a hint of date: the Manichees are attacked here in the manner of Augustine's early works.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -165,13 +165,51 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Continence here is wider than sexual restraint. It rules desire of soul as well as body, including strife, envy and hatred.",
+   "statement": "Continence here is wider than sexual restraint. It rules desire of soul as well as body, and Augustine counts enmities, strifes and hatreds among the soul's desires.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 32185,
      "words": "limit it to restraining the lusts of the body"
+    },
+    {
+     "line": 32190,
+     "words": "drunkennesses; hard enmities, strifes, emulations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Augustine sets out to prove that continence is God's gift, citing Wisdom, a saying of Jesus and Paul, and ends by giving God the glory for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31070,
+     "words": "we say and prove that Continence is the gift of God"
+    },
+    {
+     "line": 32336,
+     "words": "let us give the glory unto Him"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Against the idea of two opposed natures, he holds that spirit and flesh are both good. Their conflict comes from a fault that will be healed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31693,
+     "words": "both the Spirit is a good, and the flesh a good"
+    },
+    {
+     "line": 31756,
+     "words": "but the fault, whereby the flesh lusteth against"
     }
    ]
   }
@@ -209,7 +247,7 @@
   {
    "id": "p2",
    "label": "Law and grace in the war with desire",
-   "ref": "sections 7-9",
+   "ref": "sections 7-8",
    "lines": [
     31274,
     31341
@@ -223,7 +261,7 @@
     "C4.S1"
    ],
    "establishes": "Augustine says the law alone forbids but cannot give strength, while grace gives through the Holy Spirit what the law commands.",
-   "limit": "His reading of Paul, briefly stated here. It does not treat predestination or how grace and choice fit together."
+   "limit": "His reading of Paul, briefly stated and bent to the theme of resisting desire. It is not a full account of grace and human choice."
   },
   {
    "id": "p3",
@@ -244,7 +282,7 @@
     "C13.S1"
    ],
    "establishes": "Augustine says even good fighters are wounded and pray daily for forgiveness; blaming stars, the devil or an evil substance is no substitute for true confession.",
-   "limit": "His exhortation and polemic. The views on fate and the devil are reported in order to be rejected."
+   "limit": "His exhortation and polemic. The confession meant is to God, in daily prayer. The views on fate and the devil are reported in order to be rejected."
   },
   {
    "id": "p4",
@@ -305,7 +343,7 @@
     "C2.S7"
    ],
    "establishes": "Augustine says the division in human nature is a punishment following the first sin, and that evil is not a substance but a wound.",
-   "limit": "A compact statement of one theologian's view. It says nothing here about infants."
+   "limit": "A compact statement of one theologian's view of human nature as a whole. A reader asking about the guilt of infants needs another work."
   },
   {
    "id": "p7",
@@ -324,7 +362,7 @@
     "C8.S2",
     "C11.S7"
    ],
-   "establishes": "Augustine tells wives to be subject and husbands to love their wives as their own bodies, comparing three unions in which one rules and one serves.",
+   "establishes": "Augustine, quoting Paul, tells wives to be subject and husbands to love their wives as their own bodies. He compares three unions in which one leads and cares, and the other serves.",
    "limit": "Used to argue that flesh is good. It is teaching about order, not evidence of how marriages were lived."
   },
   {

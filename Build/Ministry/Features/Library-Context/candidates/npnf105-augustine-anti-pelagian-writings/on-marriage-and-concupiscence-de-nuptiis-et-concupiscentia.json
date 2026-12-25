@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Book II answers sentences that someone had culled from Julian's four books against Book I and sent to Valerius, who passed them on.",
+   "statement": "Book II answers sentences that someone had culled from Julian's four-book reply to Book I and sent to Valerius, who passed them on.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -123,7 +123,7 @@
    "id": "c8",
    "field": "caution",
    "statement": "Julian's words reach the reader through an unknown excerptor. A letter of Augustine's, quoted before Book II, says that person rearranged them considerably.",
-   "basis": "editor",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -140,7 +140,7 @@
    "id": "c9",
    "field": "relationship",
    "statement": "A passage from Augustine's Unfinished Work, quoted before Book II, says Julian replied to the second book with eight books.",
-   "basis": "editor",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -201,6 +201,53 @@
     {
      "line": 702,
      "words": "New York, September, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He holds that the human being is God's work, and that without sin marriage would still have existed but the desire that causes shame would not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12432,
+     "words": "so man is the work of God, from whencesoever born"
+    },
+    {
+     "line": 12432,
+     "words": "if man had not previously sinned; while as to marriage"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Warfield, introducing the volume in 1887, calls Book I stained with the ascetic ideas common in its day.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1499,
+     "words": "with the prevalent ascetic notions of the day"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine defends using state power to frighten his opponent, calling it love and not cruelty. An editor's note links the passage to the emperor Honorius's penalties against the Pelagians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13329,
+     "words": "by the help of her sons who possess any authority in the State"
+    },
+    {
+     "line": 13327,
+     "words": "Imperial edicts which Honorius issued"
     }
    ]
   }
@@ -304,10 +351,9 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C8.S5",
-    "C8.S4"
+    "C8.S5"
    ],
-   "establishes": "Intercourse for children is sinless, for pleasure alone a pardonable sin; preventing birth, abortion and abandoning infants he condemns as cruelty.",
+   "establishes": "Intercourse for children is sinless; with one's spouse for pleasure alone it is a pardonable sin. Preventing birth, killing the unborn and abandoning infants he condemns as criminal and cruel.",
    "limit": "Moral teaching from one bishop; that he denounces these practices does not show how common they were."
   },
   {
@@ -347,7 +393,7 @@
    "speaker": "Augustine",
    "questions": [
     "C4.S5",
-    "C4.S1",
+    "C4.S4",
     "C7.S5"
    ],
    "establishes": "Baptism is given once; sins committed afterwards are still forgiven, with the Lord's Prayer as daily cleansing, and the church is not yet spotless.",

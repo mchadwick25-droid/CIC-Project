@@ -10,7 +10,7 @@
   37431,
   40855
  ],
- "in_brief": "A fierce account of the persecution of Athanasius's party from 335 to 357, aimed at the emperor Constantius. It quotes letters and protests, and calls him a forerunner of Antichrist. The 1891 edition takes it as Athanasius's, written in hiding about 358, though that has been questioned.",
+ "in_brief": "A fierce account of the persecution of Athanasius and his allies from 335 into the later 350s, aimed at the emperor Constantius. It reproduces letters and protests, and paints him as a precursor of Antichrist. The 1891 editor takes it as Athanasius's, written in hiding in 358, though that has been questioned.",
  "claims": [
   {
    "id": "c1",
@@ -87,13 +87,21 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "A polemical history, in the editor's words in effect a fierce anonymous pamphlet against Constantius.",
+   "statement": "A polemical history of events from 335 into the later 350s. The editor calls it in effect a fierce anonymous pamphlet against Constantius, who is painted as a precursor of Antichrist.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 37519,
      "words": "The tract before us is in effect a fierce"
+    },
+    {
+     "line": 37532,
+     "words": "of heresy, a precursor of Antichrist"
+    },
+    {
+     "line": 37632,
+     "words": "V.–VII.) with much more fulness"
     }
    ]
   },
@@ -117,7 +125,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Letters to Serapion and to monks speak of accounts Athanasius wrote for them. The editor says one cannot be sure this History is the historical part referred to, though many think so.",
+   "statement": "Letters to Serapion and to monks speak of accounts Athanasius wrote for them. The editor says one cannot be sure this History is the historical part, though this was generally thought highly probable.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -134,7 +142,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It is wholly hostile to Constantius and the Arians. The editor warns that speeches put into their mouths represent what was assumed in their minds, not their reported words.",
+   "statement": "It is hostile to Constantius and the Arians. The editor warns that speeches put into their mouths represent what was assumed to be in their minds, not their reported words.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,6 +265,44 @@
      "words": "The letter to Serapion on the death of Arius"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor's notes say copyists moved Hosius's letter here from the end of the work. They find its style unlike Athanasius's, except one phrase, and ask whether he translated it from Latin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39248,
+     "words": "answer in such terms as these"
+    },
+    {
+     "line": 39249,
+     "words": "Transferred by copyists hither"
+    },
+    {
+     "line": 39343,
+     "words": "It is remarkable, this letter having so much"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Athanasius asserts that church fathers never sought an emperor's consent for councils' judgements. The editor calls this, given fourth-century history, a rhetorical exaggeration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39606,
+     "words": "the Fathers never sought the consent of the Emperor"
+    },
+    {
+     "line": 39608,
+     "words": "may well be taken as a statement of what ought to be"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -303,7 +349,7 @@
     "C6.S7"
    ],
    "establishes": "He calls forcing belief the Devil's way, unlike the Saviour's gentleness, and reports western bishops warning the emperor not to mix Roman sovereignty with the church.",
-   "limit": "Written by the party then under pressure. The emperor's quoted saying may represent what the editor calls assumed thoughts."
+   "limit": "Written by the party then under pressure. The editor counts the emperor's quoted reply among words that show what was assumed to be in his mind, not a report."
   },
   {
    "id": "p3",
@@ -343,7 +389,7 @@
     "C6.S3"
    ],
    "establishes": "He argues that councils never sought imperial consent, and that emperor and heretics now work together, using bishops' authority to banish opponents.",
-   "limit": "A claim about the past made in a quarrel, with his opponent's emperor in view; it is not a neutral history of councils."
+   "limit": "A claim about the past made in the heat of a quarrel. The editor calls it a rhetorical exaggeration: better read as what ought to be than as a history of councils."
   },
   {
    "id": "p5",
@@ -381,8 +427,8 @@
     "C9.S5",
     "C10.S6"
    ],
-   "establishes": "He names many bishops and presbyters exiled in Egypt, reports deaths and attacks on virgins and monks, and accuses Arians of making rich, unbaptised men bishops for gold.",
-   "limit": "A partisan account close to the events. The charges of bribery and profligacy come from the losing side."
+   "establishes": "He names many bishops and presbyters exiled in Egypt, reports deaths and attacks on virgins and monks, and accuses Arians of making bishops of unbaptised heathen youths and of men who paid gold.",
+   "limit": "A partisan account close to the events. The charges of bribery and profligacy come from the injured side."
   },
   {
    "id": "p7",
@@ -398,9 +444,10 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C3.S8"
+    "C3.S8",
+    "C9.S3"
    ],
-   "establishes": "He applies Daniel's vision to Constantius, pointing to war on the saints, three overthrown rivals and changed church custom.",
+   "establishes": "He applies Daniel's vision to Constantius, pointing to war on the saints, three kings overthrown and church customs changed, and calls him the image of Antichrist.",
    "limit": "Polemical application of prophecy to a living ruler. It sets out no timetable for the end of the world."
   },
   {
@@ -417,10 +464,9 @@
    },
    "speaker": "The Catholic people of Alexandria, in a public protest",
    "questions": [
-    "C9.S5",
-    "C9.S1"
+    "C9.S5"
    ],
-   "establishes": "They say soldiers broke into their vigil by night, killing virgins and others, and that their bishop urged prayer and disappeared. They declare readiness for martyrdom if ordered, and want no other bishop.",
+   "establishes": "They say soldiers broke into their vigil by night, killing virgins and others, and that their bishop urged prayer, was seized, and disappeared. They declare readiness for martyrdom if ordered, and want no other bishop.",
    "limit": "A protest by supporters, aimed at the emperor and officials; it is appended to the History and speaks for them, not its author."
   }
  ]

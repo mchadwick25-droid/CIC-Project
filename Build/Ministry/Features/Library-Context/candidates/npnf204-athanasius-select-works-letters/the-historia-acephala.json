@@ -10,12 +10,12 @@
   61026,
   61979
  ],
- "in_brief": "An unnamed annalist's dated record of Athanasius's exiles, returns and the struggle for the Alexandrian churches, down to his death and successors. It survives in an imperfect Latin copy, and the 1892 editor corrects several figures.",
+ "in_brief": "An unnamed annalist's dated record of Athanasius's exiles and returns at Alexandria, written from an anti-Arian side. Its earlier part is lost. It survives in an imperfect Latin copy, and the 1892 editor corrects several figures.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The editor calls the writer simply the annalist and gives no name. He says the man is no historian or stylist but understood what he was doing.",
+   "statement": "The editor calls the writer simply \"the annalist\". He says the man was no historian or stylist, but as an annalist understood what he was doing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1892 editor says the annalist wrote under Theophilus, bishop of Alexandria from 385, so he may rank as a contemporary of Athanasius.",
+   "statement": "The 1892 editor says the annalist wrote under Theophilus, bishop of Alexandria from 385, and may rank as a contemporary of Athanasius. Elsewhere he calls the work probably earlier than 390.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 61057,
@@ -47,6 +47,10 @@
     {
      "line": 61976,
      "words": "After him Theophilus from"
+    },
+    {
+     "line": 1228,
+     "words": "probably earlier than 390"
     }
    ]
   },
@@ -87,7 +91,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "The writer sides with Athanasius: he calls the opposing teaching the Arian heresy and calls Paul of Constantinople most blessed.",
+   "statement": "The writer opposes the Arians: he writes of sowing \"the Arian heresy\" and calls Paul of Constantinople \"most blessed\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -121,7 +125,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Scipio Maffei brought it to light in 1738 from a Latin parchment manuscript at Verona; the editor calls that Latin text very imperfect.",
+   "statement": "Scipio Maffei brought it to light in 1738 from a Latin parchment manuscript at Verona. The editor calls it a fragment, says its earlier part is lost, and finds the Latin text very imperfect.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -132,34 +136,38 @@
     {
      "line": 61042,
      "words": "The Latin text"
+    },
+    {
+     "line": 9311,
+     "words": "the loss of the earlier part of the"
     }
    ]
   },
   {
    "id": "c8",
    "field": "edition",
-   "statement": "The translation was made from Gallandi's edition. The editor has corrected corrupt figures and names from the writer's own later references, and says conjecture was really needed in only one passage.",
+   "statement": "The translation follows Gallandi's edition. The editor corrects corrupt figures and names, mostly from the writer's own later references, and supplies in brackets words he thinks dropped out, such as the first exile's length.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 61039,
-     "words": "also in 1769 by"
+     "line": 61040,
+     "words": "from which edition (the reprint"
     },
     {
      "line": 61183,
      "words": "I would add that the same obvious principle of"
     },
     {
-     "line": 61192,
-     "words": "In one passage alone"
+     "line": 61919,
+     "words": "he abode at Treveri in Gaul"
     }
    ]
   },
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The editor finds it independent of the Festal Index, and gives the greatest weight to points where the two agree.",
+   "statement": "The editor finds it independent of the Festal Index, probably the earlier of the two, and gives the greatest weight to points where they agree.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -170,6 +178,10 @@
     {
      "line": 61535,
      "words": "they agree, therefore, their evidence has the greatest"
+    },
+    {
+     "line": 9210,
+     "words": "being apparently the earlier"
     }
    ]
   },
@@ -215,24 +227,58 @@
      "words": "In fact, the one just ground on which we"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The surviving text is Latin. In one place the editor explains an odd Latin word in the quoted Anomoean statement by a Greek one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61042,
+     "words": "The Latin text"
+    },
+    {
+     "line": 61815,
+     "words": "without beginning"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The held texts differ on Athanasius's death: this chronicle's date is 3 May 373, the Festal Index's 2 May. The editor thinks 2 May doubtless right, but suggests he may have died that night.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 61937,
+     "words": "on Pachon viii he falls"
+    },
+    {
+     "line": 61517,
+     "words": "our annalist gives May 3"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
-   "looked_in": "introduction, lines 61030-61556, and the chronicle, lines 61561-61977; no readers were found named there"
+   "looked_in": "introduction, lines 61030-61556, and the chronicle, lines 61561-61977"
   },
   {
    "field": "occasion",
-   "looked_in": "introduction, lines 61030-61556, and the chronicle, lines 61561-61977; no reason for writing was found stated"
+   "looked_in": "introduction, lines 61030-61556, and the chronicle, lines 61561-61977"
   },
   {
    "field": "place",
-   "looked_in": "introduction, lines 61030-61556; no place of writing was found stated"
+   "looked_in": "introduction, lines 61030-61556"
   },
   {
    "field": "language",
-   "looked_in": "introduction, lines 61035-61055, and Prolegomena notice, lines 1225-1234; a Latin manuscript is described, and no original language was found stated"
+   "looked_in": "the original language of the chronicle: introduction, lines 61035-61055, and Prolegomena notice, lines 1225-1234"
   }
  ],
  "passages": [
@@ -250,11 +296,10 @@
    },
    "speaker": "The annalist",
    "questions": [
-    "C9.S5",
-    "C6.S7"
+    "C6.S8"
    ],
-   "establishes": "He records Constantius's officials pressing Athanasius to leave, then soldiers breaking into the church of Theonas in 356, and Athanasius escaping.",
-   "limit": "A dated entry by a writer on Athanasius's side; dates and figures in it have been corrected by the editor."
+   "establishes": "He records an imperial letter forbidding Athanasius to come to court, a notary's pressure on him to leave Alexandria, and soldiers breaking into the church of Theonas by night in 356. Athanasius escaped.",
+   "limit": "A dated account by an anti-Arian writer. The editor corrects a name and a figure in it."
   },
   {
    "id": "p2",
@@ -287,10 +332,10 @@
    },
    "speaker": "The annalist",
    "questions": [
-    "C6.S7"
+    "C6.S8"
    ],
-   "establishes": "He records Julian's order letting exiled bishops return, Athanasius entering his church, and within the year an edict sending him out again.",
-   "limit": "A bare record of official orders and dates, from a writer on Athanasius's side."
+   "establishes": "He records Julian's orders restoring property to the temples and letting exiled bishops return. Athanasius entered his church, and eight months later an edict sent him out again.",
+   "limit": "A short record of official orders and dates by an anti-Arian writer; a few words are missing from the text."
   },
   {
    "id": "p4",
@@ -306,14 +351,14 @@
    },
    "speaker": "The annalist",
    "questions": [
-    "C6.S7"
+    "C6.S8"
    ],
    "establishes": "He records a 365 decree expelling returned bishops, a Christian crowd arguing it did not cover Athanasius, his secret withdrawal, and an imperial order restoring him.",
-   "limit": "The legal argument is the crowd's as the annalist reports it, favourable to Athanasius."
+   "limit": "The argument is the crowd's, as an anti-Arian annalist reports it."
   },
   {
    "id": "p5",
-   "label": "Lucius tries to enter the city",
+   "label": "Lucius slips into the city and is sent away",
    "ref": "§18",
    "lines": [
     61940,
@@ -344,8 +389,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "He records that five days before his death Athanasius ordained Peter, an older presbyter, as bishop, and names the successors Timothy and Theophilus.",
-   "limit": "One case of succession at Alexandria; it does not describe any election."
+   "establishes": "He records that five days before his death Athanasius ordained Peter, \"one of the ancient presbyters\", as bishop, and names Timothy and Theophilus as the next successors.",
+   "limit": "One case at Alexandria, told in a few lines."
   }
  ]
 }

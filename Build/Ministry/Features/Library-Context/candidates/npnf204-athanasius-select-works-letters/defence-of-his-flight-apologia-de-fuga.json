@@ -46,10 +46,14 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "From Leontius's death and events of May 357, the editor argues it cannot be placed much after the summer or autumn of 357.",
+   "statement": "The editor places it after events of late May 357 and not much after the death of Leontius, which he puts in the summer, or October at the latest, of that year.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 36363,
+     "words": "late enough to satisfy the references"
+    },
     {
      "line": 36383,
      "words": "Leontius must therefore have died in the summer"
@@ -157,13 +161,18 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The editor says the tract has long been admired and is quoted at length by the church historians Socrates and Theodoret.",
+   "statement": "The editor says the church historians Socrates and Theodoret quote it largely. Socrates, also held, gives passages from it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 36440,
      "words": "largely by Socrates (ii. 28, iii. 8) and by Theodoret"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 10634,
+     "words": "a few passages from which"
     }
    ]
   },
@@ -198,6 +207,23 @@
     {
      "line": 36425,
      "words": "his conduct in retreating"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An editor's note says section 6 seems to bring George to Alexandria in the Lent right after the soldiers' attack. It points to a chronicle that has his party arrive eight months before him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36634,
+     "words": "appears to put the arrival of George in the Lent"
+    },
+    {
+     "line": 36638,
+     "words": "eight months before George arrived in person"
     }
    ]
   }
@@ -263,7 +289,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "He argues that Christ withdrew and hid before the appointed time and gave himself up when it came, showing he had truly become man.",
+   "establishes": "He argues that Christ hid and fled like us, showing he had truly become man, and gave himself up only when the appointed time came.",
    "limit": "A theological reading of the Gospels in a personal defence."
   },
   {
@@ -321,7 +347,7 @@
     "C9.S5"
    ],
    "establishes": "He says neither the saints nor the Lord taught anyone to persecute: the Lord commanded flight, and persecution is the devil's device.",
-   "limit": "Aimed at his own pursuers. It is not a statement about every use of force in the church."
+   "limit": "Said of his own pursuers, in his own defence. It should not be stretched to every use of force by church or ruler."
   },
   {
    "id": "p7",

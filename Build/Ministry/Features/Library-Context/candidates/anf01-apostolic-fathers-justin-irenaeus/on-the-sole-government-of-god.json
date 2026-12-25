@@ -62,8 +62,8 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 24288,
-     "words": "which is the production of a later writer"
+     "line": 24285,
+     "words": "It is not to be identified with the extant work"
     },
     {
      "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
@@ -224,16 +224,80 @@
      "words": "Translated by the Rev. G. Reith, M.A."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Maran reports that others thought this a different work from the one Eusebius describes, or the same work with its scripture section lost. He rejects any loss.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11417,
+     "words": "plerique alii secuti sunt"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11420,
+     "words": "totam periisse"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11427,
+     "words": "nec illius integritatem in dubium venire patitur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Otto says Robert Stephanus first published almost all of Justin's reputed works at Paris in 1551, from the manuscript Paris 450, and that this text was among them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1285,
+     "words": "Omnia fere illius Patris quae feruntur Opera"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1289,
+     "words": "De monarchia praebet"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Verses given here to Orpheus and to Sophocles are also quoted, in nearly the same words, in the Hortatory Address to the Greeks, another work under Justin's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27689,
+     "words": "for Sophocles also thus describes"
+    },
+    {
+     "line": 27722,
+     "words": "Even Orpheus, too"
+    },
+    {
+     "line": 26342,
+     "words": "remind you what Orpheus"
+    },
+    {
+     "line": 26543,
+     "words": "hear even Sophocles"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the 1885 introductory note, lines 13750-13933; the treatise, lines 27588-28346; Otto's 1879 preface, lines 180-232"
-  },
-  {
-   "field": "transmission",
-   "looked_in": "the treatise and its notes; Otto's 1879 preface was only searched for the manuscripts of this work, not read through"
   }
  ],
  "passages": [
@@ -293,7 +357,7 @@
    "questions": [
     "C11.S2"
    ],
-   "establishes": "He urges readers to hold to the one God, to use the free will placed in them, and not to copy the passions told of the gods.",
+   "establishes": "He urges readers to hold to the one God, use the free will placed in them, refuse gods who share human passions, and remember that they must give account to the Judge.",
    "limit": "A short closing exhortation; free will is mentioned in passing and not argued."
   }
  ]

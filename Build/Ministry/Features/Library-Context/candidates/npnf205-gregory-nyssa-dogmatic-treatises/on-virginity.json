@@ -66,13 +66,17 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The author states his aim: to create in readers a passion for the life of excellence, with virginity as a necessary door to that holier life.",
+   "statement": "The author aims to create in readers a passion for the life of excellence, with virginity as a door to it. He says he writes at the wish of someone he must obey.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 30141,
      "words": "The object of this treatise is to create in its readers a passion"
+    },
+    {
+     "line": 30312,
+     "words": "the wish of him who has assigned us this task"
     }
    ]
   },
@@ -107,6 +111,10 @@
     {
      "line": 32603,
      "words": "to search out a fitting guide"
+    },
+    {
+     "line": 30650,
+     "words": "he is outside our band of novices"
     }
    ]
   },
@@ -151,7 +159,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The author points to a godly bishop, unnamed, as the living master of this life. The editor identifies him as Basil.",
+   "statement": "The author points to a godly bishop, unnamed, as the living master of this life. The editor takes him to be Basil, noting that some have suggested Gregory Thaumaturgus.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -211,6 +219,10 @@
      "words": "show that patristic Greek could rise to the level"
     },
     {
+     "line": 30192,
+     "words": "perispasmon. The allusion must be to 1 Cor. vii. 35"
+    },
+    {
      "line": 30141,
      "words": "The object of this treatise"
     }
@@ -219,7 +231,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The volume, printed in New York in 1892, gives translations by William Moore and Henry Austin Wilson. The lines read do not say which translated this treatise.",
+   "statement": "The volume, printed in 1892, gives translations by William Moore and Henry Austin Wilson. For treatises without a named newer text, it relied on the 1638 Paris edition and Migne.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -234,23 +246,65 @@
     {
      "line": 107,
      "words": "Henry Austin Wilson, M.A."
+    },
+    {
+     "line": 2620,
+     "words": "For the other Treatises and Letters the text of the Paris Edition"
     }
    ]
   },
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The volume says the Paris editors used Livineius' edition of this treatise, which rested on Vatican, Cologne and Paris manuscripts.",
+   "statement": "The edition says the Paris editors used Livineius' 1574 edition of this treatise, based on Vatican and Cologne manuscripts, and corrected it from two others, Morell's and the Royal.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2652,
-     "words": "The Vatican. For the treatise On Virginity"
+     "line": 31414,
+     "words": "Claude Morell, used Livineius' edition (1574) of this treatise"
     },
     {
-     "line": 2659,
-     "words": "Livineius' Edition, based on (7) and (8)"
+     "line": 2655,
+     "words": "8. Bricman's (Cologne). For the treatise On Virginity"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The edition's own details pull apart. It dates the treatise 368, yet takes the living bishop praised in it to be Basil, whose election as bishop it puts in 370.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "368. On Virginity."
+    },
+    {
+     "line": 30196,
+     "words": "Basil; rather than Gregory Thaumaturgus"
+    },
+    {
+     "line": 705,
+     "words": "Eusebius, a.d. 370, to succeed him in the See"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The prolegomena say this treatise presents human generation as a result of the Fall, in harsh contradiction to the Great Catechism, and explain it by the works' different purposes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1321,
+     "words": "There could not be a harsher contradiction"
+    },
+    {
+     "line": 1327,
+     "words": "represents generation as a consequence of the Fall"
     }
    ]
   }
@@ -331,8 +385,27 @@
     "C4.S2",
     "C4.S3"
    ],
-   "establishes": "Teaches that evil arose from free choice, not God's making; the divine image is soiled but can be cleared; marriage is left first on the way back.",
-   "limit": "Gregory's account within an argument for virginity; it is not a creed or a church ruling."
+   "establishes": "Teaches that evil arose from free choice, though man was deceived, and not from God; the divine image is soiled but can be cleared; marriage is left first on the way back.",
+   "limit": "Gregory's account within an argument for virginity; it is not a creed or a church ruling. It tells of a shared loss of Paradise; do not read inherited guilt into it."
+  },
+  {
+   "id": "p8",
+   "label": "Rising from visible beauty to the sight of God",
+   "ref": "Ch. 11",
+   "lines": [
+    31261,
+    31397
+   ],
+   "anchor": {
+    "line": 31378,
+    "words": "visible. The visual eye, purged from its blinding humour"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Teaches that the soul can climb from visible beauty to God, the source of all beauty, and that a cleansed soul gains the power of seeing God. Real virginity has this as its goal.",
+   "limit": "One author's teaching, in largely philosophical language, on what a purified soul may reach; it is not a report of a particular vision. He says it is hard for most people."
   },
   {
    "id": "p5",
@@ -390,7 +463,7 @@
     "C8.S5"
    ],
    "establishes": "Urges beginners to learn from an experienced master, and reports ascetics who fasted to death or lived with women while claiming celibacy.",
-   "limit": "The author's report and judgement of others; the groups are not heard in their own words."
+   "limit": "The author's report and judgement of others, made to support his advice; it does not show how common such cases were."
   }
  ]
 }

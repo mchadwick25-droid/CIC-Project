@@ -10,7 +10,7 @@
   3805,
   4842
  ],
- "in_brief": "Tertullian's two books to his wife. The first urges her not to remarry if he dies first. The second says that if she does, she must marry a Christian, and describes what a pagan husband would hinder and what a shared faith makes possible.",
+ "in_brief": "Tertullian's two books to his wife. The first urges her not to remarry if he dies first. The second says a believer who does remarry must marry a Christian, and sets a pagan husband's hindrances against the happiness of a shared faith.",
  "claims": [
   {
    "id": "c1",
@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Neander and Kaye, as tabled in volume 3, place both books among Tertullian's writings before he turned Montanist; Kaye marks that group as probable.",
+   "statement": "Neander and Kaye, as tabled in volume 3, place both books before Tertullian turned Montanist; Kaye marks that group as probable. Harnack in 1904 agrees, and says they cannot be dated more closely.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -63,6 +63,16 @@
      "file": "anf03_tertullian.xml",
      "line": 1095,
      "words": "I. Pre-Montanist (probably)."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 15334,
+     "words": "noch nicht Montanist gewesen ist"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 15340,
+     "words": "sich die Schrift nicht datieren"
     }
    ]
   },
@@ -103,7 +113,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "He wrote the second book after a certain woman had recently left the Church's bounds by marrying a pagan, as others had before.",
+   "statement": "He wrote the second book after a certain woman had recently taken her marriage outside the Church by marrying a pagan, as others had before.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -120,7 +130,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a work of moral counsel in two books, argued from scripture, from pagan practice and from Roman law on slaves.",
+   "statement": "It is a work of moral counsel in two books, argued from scripture, from pagan practice and from pagan rules about slaves.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -240,6 +250,61 @@
      "words": "So Oehler reads,"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The first book urges her to stay unmarried after his death. The second treats marrying 'in the Lord', that is, to a Christian, as a command for any believer who remarries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3845,
+     "words": "The precept, therefore, which I give you is"
+    },
+    {
+     "line": 4376,
+     "words": "but touching marrying"
+    },
+    {
+     "line": 4458,
+     "words": "he has added,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The second book works by contrast: what a pagan husband would hinder, then the happiness of two believers married to each other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4574,
+     "words": "having at her side a servant of the devil"
+    },
+    {
+     "line": 4806,
+     "words": "enough fully to tell the happiness of that marriage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A note in this edition says Tertullian outlived his wife, although the books prepare her for his dying first.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3814,
+     "words": "Tertullian survived his wife"
+    },
+    {
+     "line": 3828,
+     "words": "shall be called before you"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -326,11 +391,11 @@
     "C8.S4"
    ],
    "establishes": "He limits 1 Corinthians 7 to marriages made before conversion, insists that 'only in the Lord' means only to a Christian, and calls mixed marriage fornication.",
-   "limit": "One side of a live disagreement: he answers others who read Paul as allowing such marriages."
+   "limit": "One side of a disagreement. He supposes that women who marry pagans, or their advisers, lean on Paul's words, and answers that reading; their own case is not heard here."
   },
   {
    "id": "p5",
-   "label": "A Christian wife's week in a pagan house",
+   "label": "What a pagan husband would hinder or notice",
    "ref": "Book II, chs. 4-6",
    "lines": [
     4568,
@@ -349,7 +414,7 @@
     "C10.S4",
     "C11.S2"
    ],
-   "establishes": "In listing what a husband would hinder, he names fasts, visiting poorer brethren, the all-night Easter rite, the Lord's Supper, prisons, night prayer and bread taken before food.",
+   "establishes": "In listing what a pagan husband would hinder or suspect, he names fasts, visiting poorer brethren, the all-night Easter rite, the Lord's Supper, prison visits, night prayer and bread taken before food.",
    "limit": "A hostile portrait of the pagan husband, drawn to deter. The practices are mentioned in passing, not explained."
   },
   {

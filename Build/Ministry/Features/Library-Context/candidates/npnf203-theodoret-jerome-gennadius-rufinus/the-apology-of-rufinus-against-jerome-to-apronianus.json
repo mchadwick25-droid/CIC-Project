@@ -32,43 +32,55 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The nineteenth-century edition heads the work as written at Aquileia in AD 400.",
+   "statement": "The nineteenth-century edition dates the work to AD 400, written at Aquileia; its note on Jerome's reply says the end of that year.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 46237,
      "words": "Written at Aquileia"
+    },
+    {
+     "line": 50897,
+     "words": "written at Aquileia at the end of 400 had become known to"
     }
    ]
   },
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "Rufinus says Apronianus had copied and forwarded to him the document sent from the East to Pammachius, and this answer arises from it.",
+   "statement": "Rufinus says Apronianus forwarded him the document sent from the East to Pammachius. He had meant to keep silent, but replies lest silence seem to admit the accusation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 46470,
      "words": "I have read the document sent from the East"
+    },
+    {
+     "line": 46507,
+     "words": "lest by keeping silence I should seem to acknowledge the accusation"
     }
    ]
   },
   {
    "id": "c4",
-   "field": "occasion",
-   "statement": "He says he had meant to keep silent but must reply, because many may be upset and silence would seem to admit the accusation.",
+   "field": "uncertainty",
+   "statement": "Rufinus charges that opponents put false words into his translation of Origen, and that one read them out at Milan. He reports the answer that the Greek said so.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 46503,
-     "words": "Nevertheless, a necessity, as it were, is laid upon me to reply"
+     "line": 47229,
+     "words": "it, but by falsifying the words"
     },
     {
-     "line": 46507,
-     "words": "lest by keeping silence I should seem to acknowledge the accusation"
+     "line": 47334,
+     "words": "recited at Milan one of these sentences"
+    },
+    {
+     "line": 47362,
+     "words": "convicted of having falsified this passage, answered me that it was so"
     }
    ]
   },
@@ -147,13 +159,21 @@
   {
    "id": "c9",
    "field": "genre",
-   "statement": "It is a defence that counter-attacks. The first book turns charges of doctrinal error back on Jerome; the second answers his other accusations.",
+   "statement": "It is a defence that counter-attacks. Rufinus states his faith, defends translating Origen, turns the charges of doctrinal error back on Jerome, then in Book II answers other accusations.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 48887,
      "words": "In the first book of my Apology I have dealt with the accusations of dogmatic error"
+    },
+    {
+     "line": 50628,
+     "words": "without him; I therefore set forth my belief"
+    },
+    {
+     "line": 50632,
+     "words": "I next revealed"
     }
    ]
   },
@@ -194,7 +214,7 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "Rufinus builds much of his case on quotations, from his own prefaces and from Jerome's writings, especially the commentary on Ephesians.",
+   "statement": "Rufinus quotes his own prefaces and Jerome's writings, above all the Ephesians commentary, to argue that Jerome himself wrote what he now blames in Origen.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -205,6 +225,10 @@
     {
      "line": 50650,
      "words": "I shewed from those very Commentaries of his"
+    },
+    {
+     "line": 50654,
+     "words": "has himself written"
     }
    ]
   },
@@ -313,7 +337,7 @@
     "line": 46618,
     "words": "particular pronoun at the place where it delivers the resurrection"
    },
-   "speaker": "Rufinus, stating his own faith and quoting Jerome once",
+   "speaker": "Rufinus, stating his own faith and quoting Jerome in places to answer him",
    "questions": [
     "C3.S6"
    ],
@@ -335,7 +359,7 @@
    "speaker": "Rufinus, quoting his own earlier prefaces",
    "questions": [],
    "establishes": "Macarius pressed him to translate. He says he dropped or changed passages he judged falsified, and added only Origen's own words from elsewhere.",
-   "limit": "His defence of his method. The claim that heretics had altered Origen's books is his, and was disputed."
+   "limit": "His defence of his method. The claim that heretics had altered Origen's books is his, and was disputed. In Book II, ch. 46 he says he occasionally removed, altered or added a few words."
   },
   {
    "id": "p4",
@@ -354,13 +378,13 @@
     "C3.S3"
    ],
    "establishes": "Rufinus argues from quoted passages that Jerome had taught that all, even the fallen angel, would be restored.",
-   "limit": "An opponent's selection. The long speech near the end is Rufinus's invention, not Jerome's words.",
+   "limit": "An opponent's selection. The quoted commentary also calls it heresy that all will be restored to one condition, that of angels. The long speech near the end is Rufinus's invention, not Jerome's words.",
    "read_with": "Jerome's Apology, Book I, in the same volume"
   },
   {
    "id": "p5",
    "label": "Rufinus weighs belief in a final restoration",
-   "ref": "Book II, ch. 9 (second numbering)",
+   "ref": "Book II, the second ch. 9",
    "lines": [
     49315,
     49344
@@ -374,12 +398,12 @@
     "C3.S3"
    ],
    "establishes": "Rufinus says a view of final restoration after long punishment, held to defend God's justice, seems to him to contain little impiety.",
-   "limit": "He speaks of views he attributes to Jerome and leaves their truth to God. It is not a profession of them."
+   "limit": "He speaks of views he attributes to Jerome and Origen and leaves their truth to God. It is not a profession of them."
   },
   {
    "id": "p6",
    "label": "Jerome's dream, his oath and pagan books",
-   "ref": "Book II, ch. 6-8 (second numbering)",
+   "ref": "Book II, ch. 6-10 and the second ch. 8",
    "lines": [
     49076,
     49313
@@ -414,7 +438,7 @@
     "C5.S3b"
    ],
    "establishes": "Rufinus defends the Greek version of the Seventy as apostolic and objects that Jerome removed Susanna and the hymn of the three children.",
-   "limit": "One side of the dispute. His account of the apostles handing down the books is argument, not independent evidence."
+   "limit": "One side of the dispute. His account of the apostles handing down the books is argument. He mocks Jerome's Jewish teacher as 'Barabbas'; the speech near the end is his wording, not Jerome's."
   }
  ]
 }

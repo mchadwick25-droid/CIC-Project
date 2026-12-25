@@ -10,12 +10,12 @@
   33740,
   33903
  ],
- "in_brief": "A letter answering a friend's question about visiting the holy places in Jerusalem. Gregory says the Gospel does not command it, warns of moral dangers, especially where men and women travel together, and says God comes to people wherever they are. He explains why he himself went.",
+ "in_brief": "A letter answering a friend's question. Gregory says the Gospel does not command a journey to see the holy places at Jerusalem, warns that it endangers the morals of the strict life, and says God comes to the fitting soul anywhere. He writes as one who has been there.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume prints it as Gregory's. Its editor says Bellarmine suspected it and Gretser disputed it, while Tillemont and Baronius accepted it.",
+   "statement": "The volume prints it as Gregory's. Its editor says Bellarmine suspected it and Gretser disputed it, Tillemont and Baronius accepted it, and attempts to deny it were in vain.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 33880,
      "words": "and even against its genuineness"
+    },
+    {
+     "line": 856,
+     "words": "but in vain, to deny its authenticity"
     }
    ]
   },
@@ -66,10 +70,14 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Gregory writes because some who have taken up the monastic and hermit life have made seeing the Jerusalem sites part of their devotion.",
+   "statement": "Gregory is answering a question in a friend's letter. He takes up the case of some in the monastic and hermit life who make seeing the Jerusalem sites part of their devotion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 33744,
+     "words": "you ask me a question in your letter"
+    },
     {
      "line": 33755,
      "words": "some amongst those who have entered upon the monastic and"
@@ -113,13 +121,17 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The editor reports that the letter was edited in Greek and Latin in 1551, and again in 1607 with a French translation.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The editor records a printing in Greek and Latin in 1551, and his notes give Greek words behind the English, which indicates that the letter was written in Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 33871,
      "words": "After having been edited by Morel in Greek and Latin,"
+    },
+    {
+     "line": 33892,
+     "words": "he euschemosune"
     }
    ]
   },
@@ -227,6 +239,27 @@
      "words": "God will come to thee, if the chambers of thy soul"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Against Gretser, the editor says the librarian Casaubon had vouched that the letter was in the Royal manuscript at Paris. He also lists manuscripts at Vienna, Florence and Leyden.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33886,
+     "words": "Librarian, no less a person than I. Casaubon"
+    },
+    {
+     "line": 2666,
+     "words": "On Pilgrimages: ms. Cæsareus (Vienna)"
+    },
+    {
+     "line": 2671,
+     "words": "ms. Leyden (not older than fifteenth century)"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -267,7 +300,6 @@
    },
    "speaker": "Gregory",
    "questions": [
-    "C8.S2",
     "C12.S3"
    ],
    "establishes": "Gregory warns that travel breaks the separation of men and women that the contemplative life needs, and that eastern inns and cities expose travellers to vice.",
@@ -295,7 +327,7 @@
    "label": "Why Gregory went himself",
    "ref": "middle",
    "lines": [
-    33817,
+    33815,
     33842
    ],
    "anchor": {

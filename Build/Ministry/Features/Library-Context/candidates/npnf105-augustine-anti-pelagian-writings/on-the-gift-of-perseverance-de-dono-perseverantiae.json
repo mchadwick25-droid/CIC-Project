@@ -15,13 +15,17 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Augustine of Hippo wrote it.",
-   "basis": "editor",
+   "statement": "Augustine of Hippo wrote it. In it he speaks of 'the books of my Confessions'.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 21657,
      "words": "by aurelius augustin, bishop of hippo"
+    },
+    {
+     "line": 22529,
+     "words": "the books of my Confessions"
     }
    ]
   },
@@ -205,7 +209,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Augustine says he has grown in what he wrote, is revising his works, and wants no one to follow him where they see he has erred.",
+   "statement": "Augustine says his writing has progressed, that he is revising his works, and that no one should follow him except where they see he has not erred.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -261,6 +265,36 @@
      "words": "THE TRANSLATION REVISED, AND AN INTRODUCTION PREFIXED"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The edition's note says many manuscripts call it On the Benefit of Perseverance, and that probably neither title is original. Prosper cites it simply as part of On the Predestination of the Saints.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21653,
+     "words": "In some editions and in many"
+    },
+    {
+     "line": 21653,
+     "words": "Probably neither title is authentic"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The 1887 introduction thinks it probable, not certain, that this Hilary is the man who had written to Augustine from Sicily.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "not certain that this is the same Hilary"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -306,7 +340,7 @@
     "C4.S4",
     "C7.S3"
    ],
-   "establishes": "He reads the petitions of the Lord's Prayer as requests to persevere, following Cyprian, including the plea for daily bread understood of daily eucharist.",
+   "establishes": "He reads the first four petitions of the Lord's Prayer as requests to persevere, following Cyprian, whose words on daily bread speak of receiving the Eucharist daily.",
    "limit": "One reading of the prayer, drawn from Cyprian, who wrote earlier. It does not show how all churches prayed or how often they communicated."
   },
   {
@@ -326,7 +360,7 @@
     "C3.S7",
     "C4.S3"
    ],
-   "establishes": "He rejects judging infants by deeds they would have done, and holds that unbaptised infants go to eternal death by a just but hidden judgment.",
+   "establishes": "He rejects judging infants by deeds they would have done. He holds that whether an infant is baptised in time rests with God, and that those not reborn go to eternal death.",
    "limit": "A severe position held by Augustine in controversy, including against some who reject Pelagius. It is his teaching, not a report of what grieving parents were told."
   },
   {
@@ -401,7 +435,7 @@
     "line": 22532,
     "words": "nearly came to a quarrel with him who had mentioned them"
    },
-   "speaker": "Augustine",
+   "speaker": "Augustine, first quoting an objection from Hilary's letter",
    "questions": [],
    "establishes": "He says works written before the Pelagians appeared already taught unearned grace, and tells how Pelagius objected to a line from the Confessions.",
    "limit": "Augustine defending his own consistency. The incident at Rome reaches us here through his telling."

@@ -11,7 +11,7 @@
   23112,
   24035
  ],
- "in_brief": "A Greek homily under Hippolytus's name against the followers of Noetus of Smyrna, who said Christ is the Father himself and that the Father suffered. It tells how presbyters expelled Noetus, then argues from Scripture that Father and Son are two persons but one God.",
+ "in_brief": "A Greek homily under Hippolytus's name against the followers of Noetus of Smyrna, who said Christ is the Father himself and that the Father suffered. It tells how presbyters expelled Noetus, then argues from Scripture for one God, with Father and Son as two persons and the Spirit third.",
  "claims": [
   {
    "id": "c1",
@@ -40,8 +40,8 @@
    "anchors": [
     {
      "file": "hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858.txt",
-     "line": 9,
-     "words": "The homily Against the heresy of one Noetus begins"
+     "line": 3180,
+     "words": "Ὁμιλίω Ἱππολύτου"
     },
     {
      "line": 23246,
@@ -103,13 +103,18 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "The editors' notes reckon from Epiphanius a date about 245 for Noetus, yet the introductory notice puts Hippolytus's death about 235-39.",
+   "statement": "Noetus's date is disputed. A note reckons about 245 from Epiphanius; Duchesne, 1907, puts his hearing at Smyrna around the time of Commodus. The introduction puts Hippolytus's death about 235-39.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 23137,
      "words": "in the year 375, that would make the date of Noetus about 245"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 3466,
+     "words": "Vers le temps de l'empereur Commode"
     },
     {
      "line": 874,
@@ -137,13 +142,13 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The author takes Scripture as the sole source for knowing God, and also appeals to the tradition of the apostles.",
+   "statement": "The author says God is known from the Scriptures and from no other source, and also appeals to the tradition of the apostles.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 23531,
-     "words": "9. There is, brethren, one God, the"
+     "words": "knowledge of whom we gain from the Holy Scriptures, and from no other"
     },
     {
      "line": 23928,
@@ -235,13 +240,51 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The opening words, 'Some others' and 'another doctrine', suggest it may have followed a discussion of other teachings.",
-   "basis": "inference",
+   "statement": "An editor's note infers from the words 'all these mighty heresies' that the treatise was the closing part of a book against heresies. The opening, 'Some others', also reads like a continuation.",
+   "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
+     "line": 23527,
+     "words": "it is apparent also that this treatise"
+    },
+    {
      "line": 23116,
      "words": "Some others are secretly introducing"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "An editor's note says part of the last section agrees almost word for word with a passage Gelasius cites from a work of Hippolytus on heresies.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23953,
+     "words": "agrees almost word for word with what is"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The author says the Word, before taking flesh, was perfect Word but not yet perfect Son. Read this on its own terms; the notes read him through later creeds.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 23833,
+     "words": "For neither was the Word, prior to"
+    },
+    {
+     "line": 23841,
+     "words": "yet perfect Son, although He was"
+    },
+    {
+     "line": 23758,
+     "words": "Christian doctrine, Maranus remarks, could not be set forth more"
     }
    ]
   }
@@ -256,7 +299,7 @@
   {
    "id": "p1",
    "label": "The presbyters examine and expel Noetus",
-   "ref": "sections 1",
+   "ref": "section 1",
    "lines": [
     23116,
     23175
@@ -270,7 +313,7 @@
     "C6.S5",
     "C6.S3"
    ],
-   "establishes": "Presbyters twice summon Noetus before the church; he asks what evil there is in glorifying Christ; they state their faith and expel him, and he founds a school.",
+   "establishes": "Presbyters twice summon Noetus. He first denies the teaching, later asks what evil there is in glorifying Christ. They state their faith and expel him, and he founds a school.",
    "limit": "An opponent's brief account of one case; Noetus's side appears only as Hippolytus reports it."
   },
   {
@@ -329,7 +372,7 @@
     "C5.S1d"
    ],
    "establishes": "God is learned only from Scripture. Before creation nothing existed beside him; he begot the Word, another beside him yet not a second God, as light from light.",
-   "limit": "His remark on Scripture concerns knowing God; later in the same work he also appeals to the apostles' tradition."
+   "limit": "Section 9 concerns knowing God and learning to practise piety; later in the same work he also appeals to the apostles' tradition."
   },
   {
    "id": "p5",

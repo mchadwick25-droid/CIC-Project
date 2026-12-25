@@ -10,7 +10,7 @@
   40258,
   41410
  ],
- "in_brief": "A Latin life of Cyprian, bishop of Carthage, centred on his conversion, leadership, exile and death. The writer says he shared the exile and admires Cyprian without reserve. The name Pontius comes from Jerome; Hartel calls the attribution the common one.",
+ "in_brief": "A Latin life of Cyprian, bishop of Carthage, that praises his conversion, leadership, exile and death. The writer says he shared the exile and admires Cyprian without reserve. The name Pontius comes from Jerome. Harnack accepted it and dated the work to 259; Reitzenstein denied that the writer was an eyewitness.",
  "claims": [
   {
    "id": "c1",
@@ -28,9 +28,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Harnack knows no manuscript that names Pontius; the name comes from Jerome, whose report Harnack sees no reason to doubt.",
+   "statement": "Harnack knows no manuscript that names Pontius as author; the name comes from Jerome, whose report Harnack sees no reason to doubt.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
@@ -93,8 +93,8 @@
      "words": "maiores nostri plebeiis et"
     },
     {
-     "line": 40275,
-     "words": "qui nondum nati fuimus peruenirent"
+     "line": 40308,
+     "words": "tanti sacerdotis et tanti martyris passio praeteriretur"
     }
    ]
   },
@@ -106,8 +106,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 40268,
-     "words": "sed ut ad"
+     "line": 40269,
+     "words": "posteros quoque nostros"
     },
     {
      "line": 40316,
@@ -214,9 +214,9 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "Harnack finds that, besides the Bible, the writer demonstrably used the hearing records of 257 and 258 and drew on the Acts of Perpetua.",
+   "statement": "Harnack says the writer used the 257 hearing record, the 258 sentence and the Acts of Perpetua, but not the full Proconsular Acts. Delehaye (1921) thinks he probably knew those.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
@@ -225,8 +225,13 @@
     },
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
-     "line": 5291,
-     "words": "die Acta Perpetuae et Felicitatis"
+     "line": 1830,
+     "words": "Pontius die Acta proconsularia, wie sie uns vorliegen, nicht"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 4251,
+     "words": "semble plus probable qu'il les a connus"
     }
    ]
   },
@@ -238,12 +243,59 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 40260,
-     "words": "Pontio diacono iiiilgo adscripta"
+     "line": 41409,
+     "words": "multum ac nimis multum de gloria eius exulto"
     },
     {
      "line": 40277,
      "words": "Incipit Cecili Cypriani antestis dei T"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Bardenhewer reports Reitzenstein's 1913 view that an unknown rhetorician, not an eyewitness pupil, wrote it. Delehaye (1921) finds that solution extreme and accepts the name Pontius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 407,
+     "words": "soll  die  Vita  nicht  das  Werk  eines  Schülers"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3908,
+     "words": "Rien ne s'oppose à ce que nous"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 4267,
+     "words": "cette solution extrême n'est guère satisfaisante"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Harnack notes that most manuscripts break off in chapter 15, where the Proconsular Acts take over. Hartel marks the same break in his manuscripts T and t.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 293,
+     "words": "daß die meisten Handschriften"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 295,
+     "words": "weil hier die Acta proconsularia eintreten"
+    },
+    {
+     "line": 41286,
+     "words": "Explicit de uita Cecilii Cypriani antistitis"
     }
    ]
   }
@@ -311,7 +363,7 @@
     "C9.S2",
     "C9.S1"
    ],
-   "establishes": "The writer argues that Cyprian's withdrawal was God's command, not fear, so that he could care for the fallen, the penitent and the divided.",
+   "establishes": "Cyprian was proscribed, and crowds often called for him to face a lion. The writer argues that his withdrawal was God's command, not fear, so that he could care for the fallen and divided.",
    "limit": "A defence, showing that the withdrawal needed one; it gives the friendly side only."
   },
   {

@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "The pieces are numbered as ninety-three canons, followed by an unnumbered summary of a letter to the Nicopolitans.",
+   "statement": "The pieces are numbered as ninety-three canons, followed by an unnumbered summary of a letter to the Nicopolitans that Percival reports from Tilius's and Beveridge's editions.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -41,8 +41,8 @@
      "words": "Canon XCIII."
     },
     {
-     "line": 43982,
-     "words": "inserted an epistle of St. Basil the"
+     "line": 43980,
+     "words": "There is also in Tilius and Bishop Beveridge"
     }
    ]
   },
@@ -78,7 +78,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "A fuller held translation says the first letter replies to several questions of Amphilochius about the canons and some passages of Scripture.",
+   "statement": "The first letter answers questions. The editor of Basil's letters in the same series says it replies to several from Amphilochius, about the canons and some passages of Scripture.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -105,14 +105,19 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The editor of Basil's letters in the same series dates the first letter to the end of 374, following Maran, and the third to 375.",
+   "statement": "The editor of Basil's letters in the same series reports Maran's date for the first letter, the end of 374, and places the second and third in 375.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf208_basil-letters-select-works.xml",
      "line": 34743,
      "words": "Maran dates it at the end of 374."
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 36136,
+     "words": "Placed in 375"
     },
     {
      "file": "npnf208_basil-letters-select-works.xml",
@@ -161,6 +166,14 @@
     {
      "line": 43420,
      "words": "translated in Volume VIII. of the Second Series"
+    },
+    {
+     "line": 43548,
+     "words": "This is found translated in the same volume last"
+    },
+    {
+     "line": 43722,
+     "words": "Found in lib. cit., p. 255"
     },
     {
      "file": "npnf208_basil-letters-select-works.xml",
@@ -216,7 +229,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Not everything numbered is a disciplinary ruling: the edition says Canons XV and XVI are explanations of Scripture that the commentators do not count as canons.",
+   "statement": "Not everything numbered is a disciplinary ruling: the edition says Canons XV and XVI explain Scripture, and that neither Balsamon nor Aristenus regards them as canons.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -263,13 +276,35 @@
      "words": "says, that both have the same efficacy"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Canon II of the Council in Trullo, printed earlier in the volume, names Basil's canons among those it seals.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26746,
+     "words": "of Basil, Archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The text printed here is English. Percival says his captions to all these non-conciliar canons follow the Greek text in Beveridge's Synodicon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43103,
+     "words": "the captions to all these non-conciliar canons the Greek text of"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "language",
-   "looked_in": "headings, endnotes and the pieces at lines 43410-43989; no statement of Basil's original language found there"
-  },
   {
    "field": "transmission",
    "looked_in": "endnotes at lines 43410-43989 and the prefatory note at 42328-42350; manuscript history not traced"
@@ -290,11 +325,11 @@
    },
    "speaker": "Basil, as summarised by Johnson",
    "questions": [
-    "C6.S5",
-    "C7.S1"
+    "C6.S5"
    ],
    "establishes": "Basil distinguishes heresy from schism and weighs when baptism from outside the church is accepted, with custom differing by region.",
-   "limit": "One bishop's ruling in a condensed summary; the full letter in volume eight should be read for exact wording."
+   "limit": "One bishop's ruling in a condensed summary; the full letter in volume eight should be read for exact wording.",
+   "read_with": "Canon XLVII, lines 43696-43707, where Basil says of Encratites and Novatians, \"We re-baptize them all\", though Rome forbids it."
   },
   {
    "id": "p2",
@@ -314,7 +349,7 @@
     "C8.S4"
    ],
    "establishes": "Basil assigns penance for abortion and repeated marriage, sorts wilful from unintended killing, and notes that custom treats husbands and wives unequally.",
-   "limit": "One bishop's penalties, summarised; they show a rule, not how often it was broken or enforced."
+   "limit": "One bishop's penalties, summarised; they show a rule, not how often it was broken or enforced. The full letter adds that treatment after abortion should depend on repentance, not on time alone."
   },
   {
    "id": "p3",
@@ -332,8 +367,8 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Basil reports that the fathers did not count killing in war as murder, yet advises three years without communion.",
-   "limit": "Advice from one bishop; the full letter words it more tentatively, and it does not show army or church practice."
+   "establishes": "Basil reports that the fathers did not count killing in war as murder, yet advises three years without communion. Canon XI sets eleven years' penance for involuntary killing.",
+   "limit": "Advice from one bishop. The full letter in volume eight words it more tentatively, and an editor's note there says this canon was little regarded."
   },
   {
    "id": "p4",
@@ -349,9 +384,9 @@
    },
    "speaker": "Basil, as summarised by Johnson",
    "questions": [
-    "C8.S5"
+    "C8.S1"
    ],
-   "establishes": "Basil wants professed virgins treated severely if they marry, admitted only after about sixteen or seventeen, and monks asked for an explicit profession.",
+   "establishes": "Basil wants professed virgins who marry treated as adulterers, girls admitted only past sixteen or seventeen and by their own wish, and monks asked for an explicit profession.",
    "limit": "One bishop's rules on vows; the women's own views are not given in these lines."
   },
   {
@@ -372,7 +407,8 @@
     "C8.S4"
    ],
    "establishes": "Basil rules that unions by slaves without masters' consent, or children without fathers', are fornication until consented to.",
-   "limit": "A legal ruling from one bishop; it gives no voice to the enslaved people or children concerned."
+   "limit": "A legal ruling from one bishop; it gives no voice to the enslaved people or children concerned.",
+   "read_with": "Canon XLIX, lines 43711-43712: a slave forced by her master is innocent."
   },
   {
    "id": "p6",

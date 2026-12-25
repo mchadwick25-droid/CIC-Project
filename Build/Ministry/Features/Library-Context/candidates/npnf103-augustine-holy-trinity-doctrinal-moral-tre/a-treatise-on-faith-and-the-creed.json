@@ -10,7 +10,7 @@
   26842,
   28131
  ],
- "in_brief": "Augustine's exposition of the Creed, first given when he was a presbyter before the African bishops at Hippo, then made into a book. It takes the clauses one by one and answers heretical readings, with most room for the Trinity and the resurrection of the body.",
+ "in_brief": "Augustine's exposition of the Creed, first given when he was a presbyter before the African bishops at Hippo, then made into a book. It takes the clauses one by one and guards them against heretical readings. The editor says the relations of the three Persons get the fullest treatment.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "The editor of this volume and Hefele's 1876 history of the councils both date the discourse to 393, the year of the council at Hippo Regius.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 26877,
@@ -183,7 +183,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The numbered list of creed articles in the preliminaries is an added note by the American editor, gathered from the book; Augustine's text is not set out that way.",
+   "statement": "The numbered creed in the preliminaries is an added note by the American editor, who gathered it from this book. That it was current in North Africa late in the fourth century is his statement.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -249,7 +249,7 @@
    "speaker": "Augustine",
    "questions": [
     "C5.S1e",
-    "C7.S1"
+    "C6.S3"
    ],
    "establishes": "The Creed is memorized by the faithful as a short summary for beginners; fuller explanation guards it against heretics but does not replace it.",
    "limit": "One presbyter's account, given before bishops in North Africa, of how a creed was used."
@@ -310,8 +310,8 @@
     "C2.S4",
     "C2.S3"
    ],
-   "establishes": "He sets out the view that the Spirit is the shared love or Godhead, with its scriptural grounds, notes objections, and holds the faith firm either way.",
-   "limit": "The love theory is reported as other people's; these lines do not show him adopting it here."
+   "establishes": "He sets out the view that the Spirit is the shared love or Godhead, with its scriptural grounds, answers one objection to it, and holds the faith firm whether or not it is true.",
+   "limit": "The view is reported as other people's; he defends it against an objection but leaves its truth open here."
   },
   {
    "id": "p5",
@@ -325,7 +325,7 @@
     "line": 27403,
     "words": "are to be abhorred who deny that our Lord Jesus Christ had in Mary"
    },
-   "speaker": "Augustine, against those the footnotes identify as Manichaeans",
+   "speaker": "Augustine, against heretics; the footnotes identify some of them as Manichaeans",
    "questions": [
     "C1.S2",
     "C11.S7"

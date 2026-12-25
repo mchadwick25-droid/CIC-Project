@@ -10,7 +10,7 @@
   19982,
   23937
  ],
- "in_brief": "A short handbook Augustine wrote late in life for Laurentius, who had asked for answers to questions about the Christian faith. It teaches through the Creed, the Lord's Prayer and love, covering evil, sin, grace, forgiveness, the dead and the last judgment.",
+ "in_brief": "A handbook Augustine wrote late in life for Laurentius, who had asked for answers to questions about the Christian faith. It treats faith through the Creed, hope through the Lord's Prayer, and love, with faith by far the longest part. He says a handbook is not the place to defend the teaching fully against opponents.",
  "claims": [
   {
    "id": "c1",
@@ -178,13 +178,22 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The notice says the Latin original stands in the sixth volume of the Benedictine edition, so this text is a translation.",
+   "statement": "The notice says the Latin original stands in the sixth volume of the Benedictine edition. This text is an English translation; Bruder's 1838 Latin reprint of the Benedictine text is also held.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 20041,
      "words": "The original is in the sixth volume"
+    },
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 1,
+     "words": "Enchiridion ad Laurentium"
+    },
+    {
+     "line": 19992,
+     "words": "Translated by Professor J. F. Shaw"
     }
    ]
   },
@@ -208,10 +217,14 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "On whether some believers pass through a purifying fire after death, he says only that it is not impossible and may be left doubtful.",
+   "statement": "On whether some believers pass through a purifying fire after death, he says it is not impossible, and may be inquired into and either settled or left doubtful.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 22301,
+     "words": "And it is not impossible that"
+    },
     {
      "line": 22305,
      "words": "purgatorial fire, and in proportion"
@@ -243,7 +256,7 @@
     "C2.S7"
    ],
    "establishes": "All that exists was made good by the Trinity; evil is a loss of good, not a thing of its own, and God permits it only to bring good from it.",
-   "limit": "A philosophical account by one teacher; these chapters do not yet say where the first evil will came from."
+   "limit": "A philosophical account by one teacher. He takes up where evil will first came from in chapters 15 and 23."
   },
   {
    "id": "p2",
@@ -262,7 +275,7 @@
     "C4.S2"
    ],
    "establishes": "All Adam's descendants are tainted with original sin and under condemnation; restoration would not have been owed and comes from God's mercy.",
-   "limit": "His late, anti-Pelagian teaching as stated in a handbook, not the view of all Christians."
+   "limit": "His own late teaching, put briefly in a handbook. The editor says the book refutes the Pelagians, among others, without naming them."
   },
   {
    "id": "p3",
@@ -321,8 +334,8 @@
     "C10.S2",
     "C4.S7"
    ],
-   "establishes": "Alms do not license continued sin; mercy of many kinds counts as alms, and forgiving from the heart is the greatest of them.",
-   "limit": "His teaching to one layman; it shows what was urged, not what was practised."
+   "establishes": "Alms help win pardon for past sins, but only if life changes, and never buy leave to sin. Many acts of mercy count as alms; forgiving from the heart is the greatest.",
+   "limit": "His teaching to Laurentius; it shows what was urged, not what was practised."
   },
   {
    "id": "p6",
@@ -341,7 +354,7 @@
     "C4.S3"
    ],
    "establishes": "God's choice does not rest on foreseen works; the redeemed are saved by mercy and the rest condemned justly, and the creature cannot answer back.",
-   "limit": "His reading of Romans 9; hard teaching from one writer, who answers objections with Paul's words."
+   "limit": "One writer's reading of Romans 9. He meets the objection that this is unfair with Paul's words and his own argument from Adam's sin."
   },
   {
    "id": "p7",

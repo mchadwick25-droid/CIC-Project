@@ -15,13 +15,18 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume gives this work as Sulpitius Severus's. Its writer speaks in the first person as the author of a condensed history in two short books.",
-   "basis": "editor",
+   "statement": "The volume gives this work as Sulpitius Severus's, and Gennadius in the fifth century says Severus wrote a Chronicle. The writer speaks in the first person of his two short books.",
+   "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 6919,
      "words": "The Sacred History Of Sulpitius Severus."
+    },
+    {
+     "line": 42545,
+     "words": "He composed also a",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     },
     {
      "line": 6943,
@@ -206,6 +211,58 @@
      "words": "indignity, that a secular ruler should be judge"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He deliberately passes over what the Gospels and Acts contain, saying that his condensed work might detract from the dignity of the events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10590,
+     "words": "do not venture to touch on"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Latin text is unsure in places. Notes call one sentence on the exiled bishops utterly confused, and report opposite readings of whether the Ariminum statements called the Son equal to the Father.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11103,
+     "words": "utter confusion"
+    },
+    {
+     "line": 11360,
+     "words": "pronounced equal to the Father"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Gennadius says Severus was led astray by the Pelagians in old age. The volume's introduction sees no ground for the charge and calls him a strenuous upholder of catholic doctrine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42555,
+     "words": "In his old age, he was led",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 377,
+     "words": "incurred the charge of heresy"
+    },
+    {
+     "line": 381,
+     "words": "most strenuous upholder"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,7 +307,8 @@
    "questions": [
     "C9.S1",
     "C9.S3",
-    "C9.S2"
+    "C9.S2",
+    "C3.S8"
    ],
    "establishes": "He counts persecutions up to Diocletian's, says martyrdom was then eagerly sought, and dates lasting peace from Constantine, expecting only Antichrist's persecution still to come.",
    "limit": "His scheme of numbered persecutions and his outlook at the time of writing; the count and the eagerness are his claims."
@@ -289,7 +347,8 @@
    "speaker": "Sulpitius",
    "questions": [
     "C2.S5",
-    "C6.S7"
+    "C6.S7",
+    "C6.S3"
    ],
    "establishes": "The emperor orders some four hundred Western bishops held until they agree; worn down and misled, the last holdouts accept a formula with a hidden weakness.",
    "limit": "Told from the Nicene side. Motives and trickery ascribed to the Arians are the writer's judgments."
@@ -312,9 +371,28 @@
     "C6.S5",
     "C6.S7"
    ],
-   "establishes": "Bishops bring the case before secular power; Martin objects; Priscillian and others are executed, and the movement grows, honouring him as a martyr.",
-   "limit": "The writer condemns both Priscillian and his chief accuser. The charges against Priscillian come from a hostile account.",
+   "establishes": "Priscillian appeals to the emperor to avoid judgment by bishops. Two bishops press the accusation; Martin objects. Priscillian and others are executed, and the movement grows, honouring him as a martyr.",
+   "limit": "The writer dislikes both Priscillian and his accusers. The charges, and the statement that Priscillian did not deny them, come from a hostile account.",
    "read_with": "Book II, ch. 46-48"
+  },
+  {
+   "id": "p6",
+   "label": "Jerusalem's fall read as punishment of the Jews",
+   "ref": "Book II, ch. 30",
+   "lines": [
+    10690,
+    10748
+   ],
+   "anchor": {
+    "line": 10742,
+    "words": "have been punished on no other account than for the impious hands"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He tells of the siege, famine and destruction of the temple, says Titus wished to end both religions, and claims the Jews' exile punishes them for Christ's death.",
+   "limit": "A Christian writer's hostile reading, more than three centuries later. It shows what he taught about Jews, not why Jerusalem fell. The casualty figures are reported ones."
   }
  ]
 }

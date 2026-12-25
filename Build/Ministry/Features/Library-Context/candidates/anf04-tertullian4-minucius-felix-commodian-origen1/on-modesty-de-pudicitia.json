@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-modesty-de-pudicitia",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On Modesty (Tertullian against pardon for adultery)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-modesty-de-pudicitia"
+ ],
+ "work_lines": [
+  7125,
+  9713
+ ],
+ "in_brief": "Tertullian attacks an edict that promises pardon to repentant adulterers and fornicators. Writing as a supporter of the New Prophecy, he holds that such sins after baptism cannot be remitted by the church's leaders. He answers his opponents' texts one by one.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 edition prints this as Tertullian's; the writer says he once shared the views of those he now attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7207,
+     "words": "a count in my indictment against the Psychics"
+    },
+    {
+     "line": 7209,
+     "words": "which I myself formerly maintained with them"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note in the 1885 edition says it was written not before 208, and probably very much later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7131,
+     "words": "Written not earlier than a.d. 208"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It answers an edict, which the writer quotes, remitting the sins of adultery and fornication to those who have done the required repentance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7178,
+     "words": "I hear that there has even been an edict set forth"
+    },
+    {
+     "line": 7187,
+     "words": "I remit, to such as have discharged"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The writer calls its issuer 'bishop of bishops' without a name. The editorial notes suggest Victor or his successor Zephyrinus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7180,
+     "words": "applied to Victor (or his successor)"
+    },
+    {
+     "line": 7183,
+     "words": "Zephyrinus (de Genoude): Zephyrinus or (his predecessor) Victor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer directs his case against those he calls Psychics, and often turns to address a leader of theirs directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7208,
+     "words": "against the Psychics"
+    },
+    {
+     "line": 8300,
+     "words": "Why, do you yourself, when introducing into the church"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a polemical treatise that states opposing arguments from Scripture and answers them in turn.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7280,
+     "words": "is ‘good,’ and ‘most good,’"
+    },
+    {
+     "line": 8992,
+     "words": "will pertain to the interdiction of all immodesty"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes for the New Prophecy: he quotes the Paraclete, speaking through new prophets, saying the Church can forgive sins, but 'I will not do it', lest others sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9470,
+     "words": "I) who have the Paraclete Himself in the persons of the new prophets"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He divides sins into those that can be remitted and those that cannot, and argues that adultery and fornication after baptism belong to the second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7368,
+     "words": "some will be remissible, some irremissible"
+    },
+    {
+     "line": 7389,
+     "words": "with regard to the position of adultery and fornication"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He rejects the Shepherd of Hermas, which his opponents favour, saying even their councils judged it apocryphal and false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8142,
+     "words": "judged by every council of Churches (even of your own)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He cites the letter to the Hebrews as an epistle under the name of Barnabas, a companion of the apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9324,
+     "words": "For there is extant withal an Epistle to the Hebrews"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The church practice and arguments he attacks reach us here through their opponent, so his account of their motives should be weighed with care.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7208,
+     "words": "indictment against the Psychics"
+    },
+    {
+     "line": 7303,
+     "words": "wherewith they flatter God and pander to themselves"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The writer weighs the Latin words adulterium and stuprum, so the work translated here was written in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7445,
+     "words": "Besides, if I shall say"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall in volume 4 of the Ante-Nicene Fathers, with notes and prefaces arranged by A. Cleveland Coxe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "Chronologically arranged, with brief notes and prefaces"
+    },
+    {
+     "line": 7135,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the opening, closing and cited chapters and notes within lines 7125-9713"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The edict and why he attacks it",
+   "ref": "ch. 1",
+   "lines": [
+    7139,
+    7273
+   ],
+   "anchor": {
+    "line": 7187,
+    "words": "I remit, to such as have discharged"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C6.S1"
+   ],
+   "establishes": "He quotes the edict of pardon, attacks it as staining the church, admits his change of mind, and says his side excommunicates the twice married.",
+   "limit": "Sharp irony from an opponent. The notes read the titles he gives the issuer as irony."
+  },
+  {
+   "id": "p2",
+   "label": "Sins that can and cannot be remitted",
+   "ref": "chs. 2-3",
+   "lines": [
+    7277,
+    7432
+   ],
+   "anchor": {
+    "line": 7368,
+    "words": "some will be remissible, some irremissible"
+   },
+   "speaker": "Tertullian, quoting opponents",
+   "questions": [
+    "C4.S8",
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "He sets the opponents' texts on mercy against God's severity, cites the sin unto death, and says repentance for irremissible sin is still not useless.",
+   "limit": "His classification in a controversy. The opponents' objections are given as he reports them."
+  },
+  {
+   "id": "p3",
+   "label": "The penitent brought before the church",
+   "ref": "ch. 13",
+   "lines": [
+    8266,
+    8333
+   ],
+   "anchor": {
+    "line": 8302,
+    "words": "lead into the midst and prostrate him"
+   },
+   "speaker": "Tertullian, addressing an opposing leader",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He describes a penitent in haircloth and ashes, prostrate before widows and elders, pleading for tears, while the leader urges mercy.",
+   "limit": "Told to mock the opposing leader and to argue about Paul. It is still a vivid picture of public penance as he presents it."
+  },
+  {
+   "id": "p4",
+   "label": "The lost sheep and the lapsed believer",
+   "ref": "ch. 7",
+   "lines": [
+    7768,
+    7826
+   ],
+   "anchor": {
+    "line": 7775,
+    "words": "arts of curiosity"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He allows that a believer who lapses into games, pagan feasts, evasive denial or blasphemy can be sought back, but not an adulterer or fornicator.",
+   "limit": "His reading of the parable against opponents. The line he draws is his own."
+  },
+  {
+   "id": "p5",
+   "label": "Hebrews, the Shepherd and no second repentance",
+   "ref": "ch. 20",
+   "lines": [
+    9313,
+    9350
+   ],
+   "anchor": {
+    "line": 9324,
+    "words": "For there is extant withal an Epistle to the Hebrews"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1a",
+    "C4.S5"
+   ],
+   "establishes": "He quotes Hebrews, under Barnabas's name, against a second repentance for adultery and fornication, and says Barnabas's epistle is more widely received than the Shepherd.",
+   "limit": "His attribution and ranking of books, given to support his case."
+  },
+  {
+   "id": "p6",
+   "label": "Peter, the keys and who may forgive",
+   "ref": "ch. 21",
+   "lines": [
+    9419,
+    9547
+   ],
+   "anchor": {
+    "line": 9485,
+    "words": "If, because the Lord has said to Peter"
+   },
+   "speaker": "Tertullian, quoting opponents",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "He argues the promise to Peter was personal, and that forgiving belongs to the Church of the Spirit through spiritual people, not to a body of bishops.",
+   "limit": "A dissident argument against a claim he reports from the other side. It does not show how widely that claim was held."
+  },
+  {
+   "id": "p7",
+   "label": "Pardon sought from imprisoned confessors",
+   "ref": "ch. 22",
+   "lines": [
+    9551,
+    9658
+   ],
+   "anchor": {
+    "line": 9555,
+    "words": "upon martyrs withal"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "He attacks the practice of adulterers and fornicators seeking peace from people in prison for the faith, and denies that a martyr's suffering covers another's sin.",
+   "limit": "An opponent's hostile and lurid account of the practice. The behaviour he alleges in prisons is not independently shown here."
+  },
+  {
+   "id": "p8",
+   "label": "Lighter and greater sins after baptism",
+   "ref": "ch. 18",
+   "lines": [
+    9070,
+    9113
+   ],
+   "anchor": {
+    "line": 9110,
+    "words": "species of repentance after believing"
+   },
+   "speaker": "Tertullian, quoting opponents",
+   "questions": [
+    "C7.S5",
+    "C4.S5"
+   ],
+   "establishes": "He holds that after believing, lighter sins may be pardoned by the bishop, but greater and irremissible ones only by God.",
+   "limit": "One writer's distinction. It does not list every sin in each class."
+  }
+ ]
+}

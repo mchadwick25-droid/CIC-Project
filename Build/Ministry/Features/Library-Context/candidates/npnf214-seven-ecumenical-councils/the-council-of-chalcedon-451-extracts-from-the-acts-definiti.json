@@ -11,7 +11,7 @@
   18936,
   22840
  ],
- "in_brief": "Extracts from the record of the council held at Chalcedon in 451: debates, the deposing of Dioscorus, a Definition of Christ in two natures, and canons. The one on Constantinople's rank drew Roman protest.",
+ "in_brief": "Extracts from the record of the council held at Chalcedon in 451: debates, the deposing of Dioscorus, a Definition of Christ in two natures, and canons. Leo of Rome accepted the doctrine but rejected the canon on Constantinople's rank.",
  "claims": [
   {
    "id": "c1",
@@ -242,6 +242,44 @@
      "words": "the deductions of the Eagle of Meaux, the famous Bossuet"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor reports that Leo accepted the council's doctrinal decrees but rejected Canon XXVIII, on Constantinople's rank, declaring it invalid in a letter to the Empress.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22402,
+     "words": "contrary to the Nicene decree, in union with your faithful piety"
+    },
+    {
+     "line": 22411,
+     "words": "announced his acceptance of the doctrinal decrees of Chalcedon"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Thirty canons are printed, but many old collections stop at Canon XXVII. Hefele says the last two are extracts from the minutes, added later, and not proper canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22207,
+     "words": "In many old collections this is the last canon of this"
+    },
+    {
+     "line": 22487,
+     "words": "This so-called canon is nothing but a verbal copy"
+    },
+    {
+     "line": 22551,
+     "words": "This paragraph, like the previous one, is not a proper"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -302,11 +340,10 @@
    "speaker": "Bishops, Roman legates and the synod's written sentence",
    "questions": [
     "C6.S2",
-    "C6.S5",
-    "C6.S1"
+    "C6.S3"
    ],
    "establishes": "Bishops acclaim Leo's letter; some ask for delay; Dioscorus, summoned three times, is deposed, the sentence naming his disregard of canons and disobedience.",
-   "limit": "The victors' record of the deposition. Parts are bracketed summaries."
+   "limit": "The record of the council that deposed him, with parts given only as bracketed summaries. The sentence's stated grounds are disregard of the canons, disobedience to the synod, and other crimes."
   },
   {
    "id": "p4",
@@ -325,7 +362,7 @@
     "C6.S3",
     "C6.S7"
    ],
-   "establishes": "Legates and judges press for Leo's teaching; a threatened new council in the West, and a committee, lead to a revised definition of faith.",
+   "establishes": "Legates demand Leo's letter be followed; most bishops defend the drafted definition even against a threatened council in the West. Judges press Leo against Dioscorus, and a committee then reports a definition.",
    "limit": "The middle of the debate is the editor's summary, not the recorded words."
   },
   {
@@ -344,7 +381,6 @@
    "questions": [
     "C2.S5",
     "C1.S2",
-    "C1.S6",
     "C6.S3"
    ],
    "establishes": "Christ is perfect in Godhead and manhood, consubstantial with the Father and with us, acknowledged in two natures united in one Person.",
@@ -387,7 +423,7 @@
     "C6.S2"
    ],
    "establishes": "New Rome receives equal privileges with old Rome, ranking next after it, and ordains metropolitans of Pontus, Asia and Thrace.",
-   "limit": "The canon grounds rank in the city's imperial standing. The Roman legates objected to it the next session."
+   "limit": "The canon grounds rank in the city's imperial standing. The Roman legates objected the next day, and the edition says many old collections leave this canon out."
   },
   {
    "id": "p8",
@@ -401,12 +437,12 @@
     "line": 22623,
     "words": "Lucentius, the most reverend bishop and legate of the"
    },
-   "speaker": "Legates, judges, Aetius and bishops, then editorial notes",
+   "speaker": "Legates, judges, Aetius and bishops, with editorial notes in the middle",
    "questions": [
     "C6.S2"
    ],
    "establishes": "Legates call the decree forced and uncanonical; signers say they signed willingly; the judges keep first honour for Rome and confirm Constantinople's rights.",
-   "limit": "The notes after the speeches are modern argument about papal supremacy, not the council's words."
+   "limit": "Greek and Latin records differ in places, including the legates' charge of force. The notes partway through are modern argument over which text of Nicaea's sixth canon was accepted, not the council's words."
   }
  ]
 }

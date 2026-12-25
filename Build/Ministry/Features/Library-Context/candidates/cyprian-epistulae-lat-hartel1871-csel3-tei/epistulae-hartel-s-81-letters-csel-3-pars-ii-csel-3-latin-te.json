@@ -11,7 +11,7 @@
   105,
   17437
  ],
- "in_brief": "Eighty-one Latin letters by Cyprian, with colleagues and correspondents, in Hartel's numbering. They deal with persecution, the fallen, rival bishops, baptism, worship and aid. They are undated, mostly give Cyprian's side, and older scholarship says the collection grew gradually.",
+ "in_brief": "Eighty-one Latin letters by Cyprian, his colleagues and correspondents, in Hartel's numbering. They deal with persecution, the fallen, rival bishops, baptism, the Lord's cup and ransoming captives. They carry no dates and mostly give Cyprian's side. Von Soden argued in 1904 that the collection grew gradually.",
  "claims": [
   {
    "id": "c1",
@@ -62,7 +62,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Von Soden notes that the surviving letters carry no dates, so their time order has to be worked out from their contents.",
+   "statement": "Von Soden notes that the surviving letters carry no dates. He still holds that, on the whole, their order in time is settled.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -70,15 +70,20 @@
      "line": 1899,
      "words": "uns erhaltenen Briefe nicht datiert sind",
      "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 1957,
+     "words": "Im großen und ganzen steht die Chronologie der Briefe fest",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "Benson puts the start of Cyprian's office between mid-248 and April 249. Letter 80 reports the death of Xystus of Rome, which Benson dates 6 August 258.",
+   "statement": "Benson puts the start of Cyprian's office between June 248 and April 249. Letter 80 dates the death of Xystus of Rome to 6 August; Benson gives the year 258.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 4288,
@@ -135,13 +140,17 @@
     {
      "line": 12497,
      "words": "PLEBIBVS CONSISTENTIBVS AD LEGIONEM ET ASTVRICAE"
+    },
+    {
+     "line": 5216,
+     "words": "MOVSI ET MAXIMO PRESBVTERIS ET CETERIS CONFESSORIBVS"
     }
    ]
   },
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Many letters meet pressing matters: persecution, what to do with those who fell, Novatian's rival claim against Cornelius, and whether heretics' converts need baptism.",
+   "statement": "Many letters meet pressing matters: persecution, those who fell, Novatian's rivalry with Cornelius, baptising people who come from heretical groups, the Lord's cup, and ransoming captives.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -156,6 +165,18 @@
     {
      "line": 13909,
      "words": "de his qui apud haereticos et"
+    },
+    {
+     "line": 17288,
+     "words": "rescripsisse Valerianum ad senatum"
+    },
+    {
+     "line": 11456,
+     "words": "calice dominico aquam solam offerendam putauerunt"
+    },
+    {
+     "line": 10893,
+     "words": "misimus autem sestertia centum"
     }
    ]
   },
@@ -200,9 +221,9 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The text is Latin. At least Firmilian's letter (75) is judged by von Soden to show signs of translation from Greek in its genuine parts.",
+   "statement": "The text is Latin. Benson and von Soden both find signs of translation from Greek in Firmilian's letter (75), but disagree whether that letter was later reworked.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 12938,
@@ -213,6 +234,16 @@
      "line": 12940,
      "words": "der Übersetzung aus dem Griechischen",
      "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 22966,
+     "words": "The  diction  is  manifestly  that  of  a  translation  from  Greek",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 22972,
+     "words": "as  insertions  either  cannot  be  detached  from  the  context",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     },
     {
      "line": 6,
@@ -259,7 +290,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Von Soden reports that almost no manuscript holds all the letters and their selection and order differ, so the collection grew gradually rather than being issued by Cyprian.",
+   "statement": "Von Soden reports that only one late manuscript holds all the letters, and selection and order vary. He concludes the collection grew gradually, not issued by Cyprian or soon after his death.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -283,7 +314,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Letters are missing. Von Soden, following Harnack, lists lost letters and documents that can be traced from the surviving ones, some by Cyprian himself.",
+   "statement": "Some of the correspondence is lost. Von Soden, following Harnack, lists letters and documents that can be traced from the surviving ones, some by Cyprian himself.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -315,6 +346,24 @@
      "words": "emissae numero tredecim, quas ad uos transmisi"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Letter numbers differ between editions. Firmilian's letter is 75 here but 74 in the English ANF volume, which notes the Oxford number, 75, beside it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15924,
+     "words": "Epistula LXXV"
+    },
+    {
+     "line": 39425,
+     "words": "Epistle LXXIV. Oxford",
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -325,7 +374,7 @@
    "ref": "Ep. 21-22",
    "lines": [
     3066,
-    3342
+    3355
    ],
    "anchor": {
     "line": 3122,
@@ -338,29 +387,28 @@
     "C13.S5",
     "C9.S1"
    ],
-   "establishes": "Celerinus mourns fallen sisters and asks confessors to forgive them; Lucian tells of hunger in prison and of grants of peace, to follow a hearing before the bishop and confession.",
-   "limit": "Two private letters between confessors. Their view of martyrs' power to grant peace was contested; the Latin is rough in places."
+   "establishes": "Celerinus asks confessors to forgive women who fell, one of whom he says paid to avoid sacrificing. Lucian describes prison hunger and grants of peace, to follow a hearing before the bishop and confession.",
+   "limit": "Two letters between confessors. In Letter 20 Cyprian objects to such grants made without examining each case. The Latin is rough and damaged in places."
   },
   {
    "id": "p2",
    "label": "Certificate holders and sacrificers are not alike",
    "ref": "Ep. 55.13-18",
    "lines": [
-    7839,
-    7996
+    7811,
+    8031
    ],
    "anchor": {
     "line": 7979,
     "words": "examinatis causis singulorum libellaticos interim admitti"
    },
-   "speaker": "Cyprian to Antonianus, a bishop",
+   "speaker": "Cyprian to Antonianus, a fellow bishop",
    "questions": [
     "C9.S2",
     "C4.S4",
-    "C7.S5",
-    "C14.S7"
+    "C7.S5"
    ],
-   "establishes": "Cases differ: some bought certificates without sacrificing. After examining each, certificate holders are admitted for now; those who sacrificed are helped at death.",
+   "establishes": "Cases differ: some obtained certificates without sacrificing. After each case is examined, certificate holders are admitted for now; those who sacrificed are helped at death. God may still correct the bishops' judgement.",
    "limit": "Cyprian's defence of a middle policy, and of his own change, to a colleague who had wavered toward Novatian."
   },
   {
@@ -369,18 +417,18 @@
    "ref": "Ep. 62",
    "lines": [
     10802,
-    10896
+    10931
    ],
    "anchor": {
     "line": 10893,
     "words": "misimus autem sestertia centum"
    },
-   "speaker": "Cyprian to eight Numidian bishops",
+   "speaker": "Cyprian to eight named brothers; von Soden says the letter went to Numidia",
    "questions": [
     "C10.S4",
     "C10.S2"
    ],
-   "establishes": "Members held by barbarians are Christ captive and must be redeemed; clergy and people gave a hundred thousand sesterces for this.",
+   "establishes": "Captive members are to be seen as Christ and ransomed from the barbarians. Clergy and people gave a hundred thousand sesterces, and visiting bishops added smaller sums.",
    "limit": "One appeal and one collection, told by the sender; it does not say how many were freed."
   },
   {
@@ -395,7 +443,7 @@
     "line": 11420,
     "words": "tantum quis offerat, sanguis Christi incipit esse sine nobis"
    },
-   "speaker": "Cyprian to Caecilius, a bishop",
+   "speaker": "Cyprian to Caecilius",
    "questions": [
     "C7.S2"
    ],
@@ -429,7 +477,7 @@
    "ref": "Ep. 67.3-5",
    "lines": [
     12577,
-    12683
+    12717
    ],
    "anchor": {
     "line": 12592,
@@ -438,10 +486,11 @@
    "speaker": "Cyprian and many bishops to Spanish congregations",
    "questions": [
     "C6.S1",
-    "C6.S8"
+    "C6.S8",
+    "C6.S2"
    ],
-   "establishes": "The people must separate from a sinful bishop, having power to choose worthy bishops or refuse unworthy ones; bishops are chosen with neighbouring bishops, in the people's presence.",
-   "limit": "An African council's ruling on a Spanish case in which one deposed bishop had appealed to Stephen of Rome."
+   "establishes": "The people must leave a sinful bishop, and may choose or refuse. Bishops are chosen with neighbouring bishops, in the people's presence. Stephen of Rome, misled, cannot undo a rightful ordination.",
+   "limit": "An African council's ruling on a Spanish case, giving its own account of how Stephen was misled."
   },
   {
    "id": "p7",
@@ -480,7 +529,7 @@
     "C9.S1"
    ],
    "establishes": "Messengers from Rome report penalties graded by rank for clergy, senators, knights, women and imperial staff, and that Xystus was put to death.",
-   "limit": "A summary of reports before the governors' copy had arrived; it is news as it reached Carthage."
+   "limit": "A summary of reports before the emperor's letter to the governors had arrived; it is news as it reached Cyprian."
   }
  ]
 }

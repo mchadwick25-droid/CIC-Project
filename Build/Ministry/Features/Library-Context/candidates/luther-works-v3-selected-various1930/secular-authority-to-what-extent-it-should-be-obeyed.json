@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The dedication is dated New Year's Day 1523; the editor says the treatise did not appear until March 1523.",
+   "statement": "The dedication says New Year's Day 1523. The editor takes this to mean Christmas, 25 December 1522, and says the treatise appeared only in March 1523.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 11887,
      "words": "Wittenberg, New Year’s Day,"
+    },
+    {
+     "line": 11741,
+     "words": "By New Year Luther undoubtedly means Christmas"
     },
     {
      "line": 11744,
@@ -79,7 +83,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Luther says many, above all the duke, asked him to write, because people were perplexed by Christ's words on not resisting evil.",
+   "statement": "Luther says many people, and above all the duke's wishes, moved him to write, because people were perplexed by Christ's words on not resisting evil.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -157,44 +161,93 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 11701,
+     "words": "tian Nobility"
+    },
+    {
      "line": 11728,
      "words": "rate and distinct spheres of Church and State. It was necessary to"
+    },
+    {
+     "line": 11901,
+     "words": "Formerly I addressed a booklet to the German nobility"
     }
    ]
   },
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The English is from the Philadelphia Edition, volume three, introduced by Schindel, and translated from Clemen's German text.",
+   "statement": "The English is from the Philadelphia Edition, volume three, with an introduction signed by Schindel; the translation follows the text given in Clemen.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 11787,
      "words": "This translation is based on the text as given in Clemen."
+    },
+    {
+     "line": 11790,
+     "words": "SCHINDEL, ALLENTOWN, PA."
     }
    ]
   },
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The editor's claim that it gave the world a new theory of the State is his own judgment, not something the treatise itself shows.",
-   "basis": "inference",
+   "statement": "The editor credits the treatise with a new theory of the State and the first ethical defence of government. This is his own admiring judgment.",
+   "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 11770,
+     "words": "the first ethical defence of government over against the current Roman"
+    },
     {
      "line": 11772,
      "words": "the world a new theory of the State"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther argues that the sword is God's ordinance, that a Christian may bear it for a neighbour's sake, and that rulers have power over life and goods but not over souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12052,
+     "words": "sword and secular law be used for the punishment of the"
+    },
+    {
+     "line": 12667,
+     "words": "yours, you govern yourself by the Gospel and suffer"
+    },
+    {
+     "line": 13472,
+     "words": "For, as was said, the soul is not under Cesar’s power"
+    }
+   ]
+  },
+  {
+   "id": "c14",
    "field": "language",
-   "looked_in": "editor's introduction, lines 11674-11793, and the dedication"
+   "statement": "The work appears to have been written in German: the edition's notes explain words Luther uses, such as Maulaffen, from the German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13601,
+     "words": "Luther says, Maulaffen, jackanapes."
+    },
+    {
+     "line": 12454,
+     "words": "is a literal translation of the"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -221,7 +274,7 @@
    "ref": "Part I, sections V and VI",
    "lines": [
     12485,
-    12895
+    12900
    ],
    "anchor": {
     "line": 12667,
@@ -350,7 +403,7 @@
     "C9.S4"
    ],
    "establishes": "Luther forbids war against an overlord, allows defence against equals, inferiors or foreigners after offering peace, and says subjects must not follow a prince into known wrong.",
-   "limit": "His advice to a Christian prince; where subjects cannot know the right, he says they may obey."
+   "limit": "His advice to a Christian prince. Where subjects cannot know the right, he says they may obey; in a just defence he calls killing and pillaging the enemy a Christian act."
   }
  ]
 }

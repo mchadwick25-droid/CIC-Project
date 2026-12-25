@@ -15,10 +15,15 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1892 edition gives the dialogue as Jerome's; both speakers' words are part of his composition.",
-   "basis": "editor",
+   "statement": "The dialogue is Jerome's: he lists a controversy of a Luciferian and Orthodoxus among his own works, and the 1892 edition gives it as his.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 41791,
+     "words": "Controversy of",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
     {
      "line": 31405,
      "words": "The Dialogue Against the Luciferians."
@@ -79,7 +84,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "Orthodoxus argues the case Jerome favours and the Luciferian gives way at the end, so the opponent's voice is Jerome's construction of it.",
+   "statement": "Orthodoxus argues the case Jerome favours. The Luciferian yields about midway, at section 14, and then mostly asks questions as a learner.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -90,6 +95,10 @@
     {
      "line": 31416,
      "words": "with Lucifer’s narrower views, as he shows plainly in this"
+    },
+    {
+     "line": 32275,
+     "words": "But will you be so good as to fully explain to me"
     }
    ]
   },
@@ -126,13 +135,13 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Speeches under the Luciferian's name are put there by the author to be answered; do not quote them as Jerome's view or as a Luciferian document.",
+   "statement": "Speeches under the Luciferian's name are Jerome's composition, put there to be answered. Do not quote them as Jerome's own view or as a Luciferian document.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 31602,
-     "words": "Does any one receive a penitent heathen?"
+     "line": 31583,
+     "words": "it is clear that your church which welcomes"
     },
     {
      "line": 31546,
@@ -190,16 +199,80 @@
      "words": "The allusion is"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The dialogue was written in Latin: the notes explain Latin words behind the English, such as sacerdotium for the office of bishop.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31980,
+     "words": "often used by Jerome in a special sense"
+    },
+    {
+     "line": 32295,
+     "words": "Principium, the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "How far the Luciferians were a separate body is unsettled. The editor doubts that they formed an organisation, but notes that Ambrose and Augustine speak of Lucifer as fallen into schism.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31456,
+     "words": "It hardly appears to have been formed into a separate"
+    },
+    {
+     "line": 31458,
+     "words": "both Ambrose and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Late in the debate the target becomes Hilary, a deacon who rejected even those baptised by Arians. Lucifer himself is criticised for separating, but called saintly and a good shepherd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32556,
+     "words": "What are we to say about"
+    },
+    {
+     "line": 32533,
+     "words": "of that saintly man Lucifer"
+    },
+    {
+     "line": 32536,
+     "words": "separated off a few"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The editor says Jerome's remark on Jewish heretics, in a list of early heresies, reproduces Pseudo-Tertullian almost exactly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32688,
+     "words": "reproduces almost exactly the remark of Pseudo-Tertullian"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
    "looked_in": "the dialogue and the editor's introduction, lines 31403-32892"
-  },
-  {
-   "field": "language",
-   "looked_in": "the dialogue, its notes and the editor's introduction, lines 31403-32892"
   }
  ],
  "passages": [
@@ -217,10 +290,9 @@
    },
    "speaker": "Orthodoxus and Helladius the Luciferian",
    "questions": [
-    "C6.S5",
-    "C6.S1"
+    "C6.S5"
    ],
-   "establishes": "Argues that whoever receives a penitent layman from the Arians should receive a penitent bishop too, and so bring back his people.",
+   "establishes": "Orthodoxus argues that whoever receives a penitent layman from the Arians should receive a penitent bishop too, and so bring back his people.",
    "limit": "One side of a written debate; the Luciferian lines state the objection only as the author frames it."
   },
   {
@@ -240,18 +312,18 @@
     "C7.S1",
     "C7.S4",
     "C7.S8",
-    "C4.S5",
-    "C6.S1"
+    "C6.S1",
+    "C6.S4"
    ],
-   "establishes": "Names customs held without Scripture, such as triple immersion; says presbyters and deacons baptise with a bishop's licence, and laymen may in necessity.",
-   "limit": "The list of customs is the opponent's speech; the account of bishops is Orthodoxus's argument, not a church rule."
+   "establishes": "The Luciferian lists customs kept by tradition, such as triple immersion. Orthodoxus says presbyters and deacons baptise only with the bishop's licence, though laymen may in necessity.",
+   "limit": "The list of customs is the opponent's speech, though Orthodoxus accepts the laying on of hands as church practice. The account of bishops is Orthodoxus's argument."
   },
   {
    "id": "p3",
    "label": "How rare real faith is, even in prayer",
    "ref": "§15",
    "lines": [
-    32223,
+    32222,
     32269
    ],
    "anchor": {
@@ -304,8 +376,9 @@
     "C2.S5",
     "C6.S3"
    ],
-   "establishes": "Says Nicaea received leading Arians, and a later synod at Alexandria admitted penitents but not the authors of the heresy.",
-   "limit": "Used as precedent by one side; its sketch of Nicaea is argument, not the council's record."
+   "establishes": "Says Nicaea received eight Arian bishops, and a later synod at Alexandria admitted penitents, except the heresy's authors, holding that those received had not been heretics.",
+   "limit": "One side's precedent, not the councils' own record. The editor's introduction says Alexandria pardoned actual Arians who recanted but gave them no church office.",
+   "read_with": "The editor's introduction, lines 31444-31451"
   },
   {
    "id": "p6",
@@ -342,16 +415,16 @@
    "speaker": "Orthodoxus, quoting Cyprian",
    "questions": [
     "C6.S2",
-    "C4.S5",
-    "C6.S3"
+    "C6.S3",
+    "C6.S5"
    ],
-   "establishes": "Tells of Cyprian's synod against Stephen over heretical baptism and quotes Cyprian leaving each bishop free to decide for himself.",
-   "limit": "The quotations are chosen to support reconciliation; the outcome is told from that side."
+   "establishes": "Says Cyprian's synod against Stephen failed and its bishops returned to the old custom, then quotes Cyprian leaving each bishop free to decide for himself.",
+   "limit": "Told by a speaker who rejects rebaptism, with quotations chosen to show Cyprian kept communion. The editor's note says the Council of Arles later decided against Cyprian."
   },
   {
    "id": "p8",
    "label": "Remain in the Church founded by the Apostles",
-   "ref": "§§27–28",
+   "ref": "§28",
    "lines": [
     32857,
     32882

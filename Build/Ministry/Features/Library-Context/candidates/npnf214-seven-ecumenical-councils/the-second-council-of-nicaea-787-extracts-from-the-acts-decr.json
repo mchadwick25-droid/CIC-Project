@@ -10,7 +10,7 @@
   37853,
   42287
  ],
- "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, the canons and the synod's letter. The iconoclast case survives here inside its refutation. Percival's introduction and essays argue for the council's standing.",
+ "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, the canons and the synod's letter. The iconoclast case appears here as it was read out beside its refutation. Percival's introduction and essays argue for the council's standing.",
  "claims": [
   {
    "id": "c1",
@@ -92,7 +92,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The council speaks against the image-breakers, calling their definition blasphemy and those who attacked images priests in name only.",
+   "statement": "The council speaks against the image-breakers. Its decree calls certain of them priests in name only, and its secretary Leo calls their definition blasphemy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -109,7 +109,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "The iconoclast definition of 754 comes down in these pages because it was read out in Session VI alongside a point-by-point refutation.",
+   "statement": "The iconoclast definition of 754 was read out in Session VI, one speaker giving its words and another the council's answer.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -225,6 +225,48 @@
      "words": "passage from Epiphanius and to one inserted into the writings of"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Percival says Charlemagne's realm did not accept the council. The Caroline Books opposed it, and Hefele holds that Frankfort (794) did too; Binius disputed that about Frankfort.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41586,
+     "words": "except the realm of Charlemagne"
+    },
+    {
+     "line": 41619,
+     "words": "there were written what we call the"
+    },
+    {
+     "line": 42074,
+     "words": "against the Second Ecumenical Council of Nice"
+    },
+    {
+     "line": 42091,
+     "words": "But two things make me dissent from their"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Percival reports Neale's complaint that the acts lack critical knowledge and credit spurious passages to the Fathers. He finds that neither surprising nor disgraceful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37928,
+     "words": "that the acts display a painful lack of critical knowledge"
+    },
+    {
+     "line": 37929,
+     "words": "several spurious passages are attributed to the Fathers"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -305,8 +347,7 @@
    },
    "speaker": "Basil, bishop of Ancyra",
    "questions": [
-    "C13.S5",
-    "C7.S4"
+    "C13.S5"
    ],
    "establishes": "Basil asks to be received back, confesses that he venerates relics and images, asks the saints' intercession and anathematizes those who call images idols.",
    "limit": "A recantation made before the council that received him. It shows the form required, not necessarily his private mind."
@@ -349,7 +390,7 @@
     "C6.S7"
    ],
    "establishes": "Elections of bishops, presbyters or deacons made by princes are void; bishops choose a bishop, with the metropolitan confirming.",
-   "limit": "A rule of what should be. It does not report how appointments were actually made."
+   "limit": "A rule of what should be. It does not report how appointments were actually made. Van Espen, in the notes, applies it to forced intrusion, not to nomination by Catholic princes."
   },
   {
    "id": "p7",
@@ -368,7 +409,7 @@
     "C10.S6",
     "C6.S8"
    ],
-   "establishes": "No bishop may invent pretexts to exact gold or gifts from those under him, or suspend clergy or close churches to force payment.",
+   "establishes": "No bishop may invent pretexts to exact gold or gifts from those under him, or suspend clergy or close churches for gain or out of personal feeling.",
    "limit": "A prohibition, which implies a concern but does not show how common the abuse was."
   },
   {

@@ -10,7 +10,7 @@
   42432,
   46153
  ],
- "in_brief": "Jerome's three-book dialogue, dated by the edition to 417, in which Atticus answers Critobulus on whether people can live without sin. It covers grace, free will, baptism and judgment. Both speakers are Jerome's creations.",
+ "in_brief": "Jerome's three-book dialogue, dated 417 by its introduction and 416 elsewhere in the same edition, in which Atticus answers Critobulus on whether people can live without sin. Jerome says he uses the two names to voice his own side and his opponents'.",
  "claims": [
   {
    "id": "c1",
@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition says it was written in 417, within three years of Jerome's death, and calls it the last of his controversial works.",
+   "statement": "The edition disagrees with itself: the introduction says 417, within three years of Jerome's death; its table of works says 416. The introduction calls it the last of his controversial works.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 42444,
      "words": "having been written in the year 417, within three"
+    },
+    {
+     "line": 1872,
+     "words": "Dialogue with a Pelagian, Bethlehem, 416"
     }
    ]
   },
@@ -58,10 +62,14 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a dialogue in three books. Jerome says he gives the two sides the invented names Atticus and Critobulus, to express his own views and his opponents'.",
+   "statement": "It is a dialogue in three books. Jerome says he uses the names Atticus and Critobulus to express his own side's views and his opponents'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 42571,
+     "words": "now endeavouring to hammer out, I shall adhere to the method of"
+    },
     {
      "line": 42636,
      "words": "have made use of the names of Atticus and Critobulus in order to"
@@ -88,7 +96,7 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "Critobulus is Jerome's own construction. His speeches are not Pelagius's words, even where the dialogue cites headings from a book by Pelagius.",
+   "statement": "Critobulus speaks lines Jerome wrote for him. Keep these apart from the chapter headings Atticus quotes, which the editor says come from a work of Pelagius.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -97,8 +105,8 @@
      "words": "have made use of the names of Atticus and Critobulus in order to"
     },
     {
-     "line": 43759,
-     "words": "followers may know what an inspired genius you are"
+     "line": 42461,
+     "words": "He quotes a work of Pelagius, though giving only the headings"
     }
    ]
   },
@@ -152,7 +160,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The edition says Pelagius's supporters later attacked and burned the Bethlehem monasteries, and that Jerome escaped by taking refuge in a tower.",
+   "statement": "The introduction says the dialogue appears to have stirred strong hostility: Pelagius's supporters attacked and burned the Bethlehem monasteries, and Jerome escaped by taking refuge in a tower.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -204,14 +212,35 @@
      "words": "The first draught of the translation was prepared by my"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
    "field": "place",
-   "looked_in": "introduction and prologue, lines 42432-42660"
+   "statement": "The edition's table of Jerome's works places the dialogue at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1872,
+     "words": "Dialogue with a Pelagian, Bethlehem, 416"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "An editor's note says that in Book I, chapter 29, Jerome seems to drop the dialogue form, speak in his own person and address Pelagius directly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43914,
+     "words": "here to speak in his own person and to address Pelagius directly"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -230,7 +259,7 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "Critobulus says a person can be without sin if he chooses, with grace presupposed. Atticus asks whether grace is given once at creation or needed in every act.",
+   "establishes": "Critobulus says a person can be without sin if he chooses, with God's grace presupposed. Asked whether grace is given once at creation or needed in each act, he affirms both.",
    "limit": "Both voices are written by Jerome. It sets out the dispute as he frames it, not Pelagius's own account."
   },
   {
@@ -292,8 +321,8 @@
     "C4.S5",
     "C5.S1c"
    ],
-   "establishes": "Atticus says baptism forgives past sins but does not keep a person righteous; that takes effort and God's mercy. He quotes a Gospel according to the Hebrews.",
-   "limit": "One side of a staged debate. His concession that the newly baptised are sinless is tied to grace, not human ability."
+   "establishes": "Atticus says baptism forgives past sins but does not keep a person righteous; that takes effort and, above all, God's mercy. He quotes a Gospel according to the Hebrews, still used by the Nazarenes.",
+   "limit": "One side of a staged debate. Atticus grants that the newly baptised are free from sin, but credits God's grace, not human ability."
   },
   {
    "id": "p5",
@@ -330,10 +359,11 @@
    "speaker": "Atticus",
    "questions": [
     "C7.S3",
+    "C7.S2",
     "C4.S4"
    ],
-   "establishes": "Atticus says believers say the Lord's Prayer daily at the sacrifice of Christ's body, and that even the just baptised ask forgiveness because they fear human frailty.",
-   "limit": "A preacher-like argument against claims of sinlessness. It is incidental evidence for the prayer's use at the eucharist, from Jerome's side."
+   "establishes": "Atticus says believers say the Lord's Prayer daily at the sacrifice of Christ's body, and that people fresh from the font ask forgiveness at their first communion because they fear human frailty.",
+   "limit": "An argument against claims of sinlessness. Its evidence for the prayer's use at the eucharist is incidental, and comes from Jerome's side."
   },
   {
    "id": "p7",
@@ -353,7 +383,7 @@
     "C4.S5",
     "C7.S1"
    ],
-   "establishes": "Atticus holds infants are baptised for forgiveness of the sin bound on them from Adam, quoting Cyprian and pointing to Augustine; his opponent objects they cannot sin.",
+   "establishes": "Atticus holds that infants are baptised for forgiveness, being released from the chain of Adam's sin. He quotes Cyprian and points to Augustine. Critobulus objects that infants cannot sin.",
    "limit": "Jerome's side of a live dispute. The opponent's alternative, baptism for entry to the kingdom, is reported by Atticus."
   }
  ]

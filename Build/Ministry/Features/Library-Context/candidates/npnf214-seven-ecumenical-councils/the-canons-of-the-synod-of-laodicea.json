@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "The work is a series of short numbered rules, presented as church definitions, on matters such as communion, ordination, worship, baptism, fasting and conduct.",
+   "statement": "The work is a series of short numbered rules, presented as church definitions, on matters such as communion, clergy, worship, baptism, Lent, and dealings with heretics and Jews.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -81,6 +81,18 @@
     {
      "line": 10554,
      "words": "It is right, according to the"
+    },
+    {
+     "line": 12697,
+     "words": "for baptism are not"
+    },
+    {
+     "line": 12414,
+     "words": "No one shall join in prayers"
+    },
+    {
+     "line": 12550,
+     "words": "It is not lawful to receive"
     }
    ]
   },
@@ -223,6 +235,23 @@
      "words": "whether it is not an interpolation"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor notes that Canon VII contradicts the council held at Carthage under Cyprian, yet the Council in Trullo accepted both. He infers that such canons were received as a block, not in every detail.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10743,
+     "words": "doctrinal and disciplinary, are in contrariety"
+    },
+    {
+     "line": 10754,
+     "words": "that they were received in block"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -329,7 +358,7 @@
     "C13.S4",
     "C13.S6"
    ],
-   "establishes": "Prayer with heretics and going after their martyrs are barred; invoking angels in assemblies is called idolatry; clergy may not practise magic or make amulets.",
+   "establishes": "Prayer with heretics and turning to their martyrs are barred; leaving the church to invoke angels is called covert idolatry; clergy may not practise magic or make amulets, and wearers are cast out.",
    "limit": "The canons condemn these practices without describing them fully. The notes dispute what the angel rule meant, including a variant Latin reading."
   },
   {
@@ -348,7 +377,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "No new candidates after the second week of Lent; candidates recite the Creed; the sick who recover learn it; the baptized are anointed with chrism.",
+   "establishes": "No new candidates after the second week of Lent; candidates recite the Creed; those baptized while sick must learn it on recovering; the baptized are anointed with chrism.",
    "limit": "Rules of this synod. Identifying the anointing with confirmation is the view of later commentators, not the canon's wording."
   },
   {

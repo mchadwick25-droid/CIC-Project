@@ -91,17 +91,21 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "Sermon 323's printed text notes, in the third person, the people shouting from Saint Stephen's memorial as Augustine spoke; sermon 324 completes the interrupted discourse.",
-   "basis": "text",
+   "statement": "The editors found no manuscript of sermons 320 to 324, on healings through Saint Stephen. They say Vlimmerius first printed them; his collection of Augustine's sermons came out in 1564.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 101691,
-     "words": "populus de memoria"
+     "line": 101432,
+     "words": "sermonem hunc et quatuor proxime sequentes"
     },
     {
-     "line": 101716,
-     "words": "Debet a nobis hesternus sermo compleri"
+     "line": 101433,
+     "words": "primum vulgatos, non vidimus in"
+    },
+    {
+     "line": 893,
+     "words": "Volumen sermonum de Diversis Joaunis"
     }
    ]
   },
@@ -282,7 +286,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The scan is from two-column pages and is often misread: headings, numbers and words are garbled, and footnotes sit among the text. Check quotations against page images.",
+   "statement": "The scan is from two-column pages and is often misread: headings, numbers and words are garbled, footnotes sit among the text, and in places two columns run together. Check quotations against page images.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -291,8 +295,12 @@
      "words": "SERMO CCXU *. (o)"
     },
     {
-     "line": 104290,
+     "line": 104293,
      "words": "SERMO CCCXL * (a). Iu dic ordiaatiouis"
+    },
+    {
+     "line": 87602,
+     "words": "est panis corpus ejus? cl calix, vel quod habet calix"
     }
    ]
   }
@@ -321,7 +329,7 @@
     "C8.S4",
     "C8.S2"
    ],
-   "establishes": "He forbids husbands sex with others, including their own slave women, and rejects the double standard that shames a chaste man.",
+   "establishes": "He forbids husbands sex with others, including their own slave women, and rejects the custom that shames a chaste man. A wife should not follow her husband in wrongdoing.",
    "limit": "One preacher's rebuke; its complaint implies many men did otherwise. He also calls the woman weaker and more closely guarded."
   },
   {
@@ -342,8 +350,8 @@
     "C6.S5",
     "C4.S1"
    ],
-   "establishes": "Two councils' findings went to the Apostolic See and replies came back; he declares the case finished and asks hearers to refute objectors and bring the resistant to him.",
-   "limit": "His account of one dispute at that moment. It does not set out in general what authority Rome had."
+   "establishes": "Two councils' word went to the Apostolic See, he says, and replies came back. He calls the case finished, wishes the error were too, and asks hearers to bring the resistant to him.",
+   "limit": "His account of one dispute, not a general statement of Rome's authority. The editors name the councils of Carthage and Milevis and Pope Innocent's replies of 417. Some text is displaced to lines 51444-51451."
   },
   {
    "id": "p3",
@@ -383,15 +391,15 @@
     "C7.S2"
    ],
    "establishes": "He calls the bread Christ's body and the cup his blood, says one thing is seen and another understood, and tells them they are what they receive.",
-   "limit": "A short address to new members. Its footnotes say Fulgentius quoted it whole and the editors checked it against him."
+   "limit": "A short address to new members. Its footnotes say Fulgentius quoted it whole and the editors checked it against him. From line 87602 the scan runs two columns together."
   },
   {
    "id": "p5",
    "label": "Why infants are baptised, against the Pelagians",
-   "ref": "Sermon 294, nn. 1-6",
+   "ref": "Sermon 294, nn. 1-7",
    "lines": [
     93796,
-    94044
+    94083
    ],
    "anchor": {
     "line": 93858,
@@ -403,8 +411,8 @@
     "C7.S1",
     "C3.S7"
    ],
-   "establishes": "Both sides baptise infants, he says, but disagree why. He holds that without baptism they have no salvation and rejects any middle place.",
-   "limit": "Argument in a live dispute. The other side is known here only through him; the imagined speaker near the end is not his view."
+   "establishes": "Both sides baptise infants, he says, but disagree why. He holds that unbaptised infants go to eternal fire, with no middle place, and admits he finds no adequate reason but yields to divine authority.",
+   "limit": "Argument in a live dispute. The other side is known here through him; the imagined speaker in sections 5 to 7 is not his view. From line 93909 the scan runs two columns together."
   },
   {
    "id": "p6",
@@ -422,7 +430,7 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Only lawful authority may punish; private killing is murder even of the condemned. Christians must restrain their households, and he describes pleading with officials for them.",
+   "establishes": "Only lawful authority may punish; private killing is murder even of the condemned. Christians must restrain their households, and he describes pleading with officials on his people's behalf.",
    "limit": "Preached after one outbreak. The editors' footnote says the man, ill-deserving of the people, died by popular fury, not lawful power."
   },
   {
@@ -434,7 +442,7 @@
     101708
    ],
    "anchor": {
-    "line": 101473,
+    "line": 101479,
     "words": "Exemplar libelli a Paulo"
    },
    "speaker": "First Paulus's written statement read aloud (sermon 322), then Augustine",
@@ -443,7 +451,7 @@
     "C13.S5"
    ],
    "establishes": "Paulus tells of a mother's curse, his trembling and his cure; Augustine draws lessons and the crowd shouts when the sister is healed.",
-   "limit": "Testimony gathered and published within the church that honoured the shrine; it shows how a cure was reported and received, not independent proof."
+   "limit": "Testimony gathered and published within the church that honoured the shrine; it shows how a cure was reported and received, not independent proof. The editors found no manuscript of these sermons."
   },
   {
    "id": "p8",

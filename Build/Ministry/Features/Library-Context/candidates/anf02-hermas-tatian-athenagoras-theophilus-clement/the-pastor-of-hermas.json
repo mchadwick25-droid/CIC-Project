@@ -10,7 +10,7 @@
   230,
   5508
  ],
- "in_brief": "A long book of visions, commandments and parables told by a man named Hermas, set around Rome and calling Christians to repent. Who wrote it and when are disputed in the volume itself. It shows what one writer urged, not how all believers lived.",
+ "in_brief": "A book of visions, commandments and parables told by a man named Hermas, set at Rome and calling Christians to repent while there is time. Who wrote it and when are disputed in the volume itself. Some early writers treated it as inspired; Tertullian rejected it.",
  "claims": [
   {
    "id": "c1",
@@ -147,7 +147,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The American editor reads the work as a mild answer to Montanism, which the work does not name; this is his interpretation.",
+   "statement": "The American editor reads the work as a mild answer to Montanism, though he grants that Montanism is not named in it. This is his interpretation.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -173,8 +173,12 @@
      "words": "Book First.—Visions."
     },
     {
-     "line": 5165,
-     "words": "After I had fully written down this book, that"
+     "line": 1736,
+     "words": "Book Second.—Commandments."
+    },
+    {
+     "line": 2826,
+     "words": "Book Third.—Similitudes."
     }
    ]
   },
@@ -249,13 +253,21 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "The translator says Irenaeus quotes it as Scripture, Clement and Origen speak of it as inspired, and Tertullian rejects it.",
+   "statement": "The translator says Irenaeus quotes it as Scripture, Clement and Origen speak of it as inspired, and Tertullian rejects it. Eusebius, he says, reports both dispute about it and public reading in churches.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 517,
      "words": "that it was really inspired."
+    },
+    {
+     "line": 525,
+     "words": "inspiration of the book, some opposing its claims, and others maintaining"
+    },
+    {
+     "line": 529,
+     "words": "For this latter reason it was read publicly,"
     },
     {
      "line": 532,
@@ -305,7 +317,7 @@
   },
   {
    "id": "p2",
-   "label": "Stones of the tower: leaders, martyrs and the rich",
+   "label": "Stones of the tower: leaders, sufferers and the rich",
    "ref": "Vision Third, ch. 5-6",
    "lines": [
     1217,
@@ -320,7 +332,7 @@
     "C6.S1",
     "C10.S1"
    ],
-   "establishes": "The fitted stones are apostles, bishops, teachers and deacons who lived in godly purity; others are sufferers, the faithful and penitents. Rich believers are unfit until their riches are cut down.",
+   "establishes": "The fitted stones are apostles, bishops, teachers and deacons who lived in purity; others suffered for the Lord. Rejected sinners may yet repent. Rich believers are unfit until their riches are cut down.",
    "limit": "Allegory in a vision. It lists kinds of members, not a church's organisation."
   },
   {
@@ -339,7 +351,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "A husband must leave an unrepentant adulterous wife without remarrying and take her back if she repents; man and woman are to be treated alike.",
+   "establishes": "A husband who knows his wife persists in adultery must put her away and stay unmarried, and must take her back if she repents; man and woman are to be treated alike.",
    "limit": "One book's rule. It says repentance for God's servants is only one, and the footnotes show the manuscripts vary."
   },
   {
@@ -359,7 +371,7 @@
     "C4.S4",
     "C4.S5"
    ],
-   "establishes": "The teaching that baptism gives the only remission is called sound, yet the Lord has allowed those already called one further repentance.",
+   "establishes": "The teaching that there is no repentance beyond baptism is called sound. Yet those called before these days are given one further repentance, which is not extended to those who believe now or later.",
    "limit": "The book's own position, set beside a stricter one that it reports. A footnote says some words appear only in one manuscript."
   },
   {

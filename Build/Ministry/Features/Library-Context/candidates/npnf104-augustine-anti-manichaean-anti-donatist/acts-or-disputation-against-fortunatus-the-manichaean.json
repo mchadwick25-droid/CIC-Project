@@ -11,7 +11,7 @@
   3181,
   3581
  ],
- "in_brief": "A record of a two-day public debate at Hippo in 392 between the presbyter Augustine and Fortunatus, a Manichaean presbyter. They argue about God, the soul and where evil comes from. Both men speak in turn, but Augustine is the one who had the record made into a book.",
+ "in_brief": "A record of a two-day public debate at Hippo in 392 between Augustine, then a presbyter, and Fortunatus, a Manichaean presbyter. They argue about God, the soul and where evil comes from. Both men speak in turn, but Augustine is the one who had the record made into a book.",
  "claims": [
   {
    "id": "c1",
@@ -39,10 +39,15 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The speeches are Augustine's and Fortunatus's. Augustine says he took care to have the record put into a book.",
+   "statement": "The speeches are those of Augustine, then a presbyter, and Fortunatus, a Manichaean presbyter. Augustine says he took care to have the record put into a book.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 5991,
+     "words": "Eodem tempore presbyterii mei contra Fortunatum"
+    },
     {
      "file": "augustine_retractationes-lat_knoll-csel36.txt",
      "line": 6003,
@@ -62,7 +67,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The record dates the first day to 5 September in the consulship of Arcadius and Rufinus; the NPNF preface gives 28 and 29 August 392.",
+   "statement": "The English gives 5 September. Augustine's quoted Latin opening counts from the Kalends of September (the scan is damaged), and two editors give 28 August 392.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -71,8 +76,18 @@
      "words": "On the fifth of September, the most renowned men Arcadius Augustus"
     },
     {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6068,
+     "words": "KAL. SEFTE3IBRIS ARCADIO"
+    },
+    {
      "line": 1292,
      "words": "The first was held on the 28th and 29th of August, 392"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 5259,
+     "words": "Hippo Regius on August 28, 392"
     }
    ]
   },
@@ -141,10 +156,14 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Fortunatus speaks for the Manichaeans in his own turns, professing a God nothing can harm, a Saviour sent by him, and two substances.",
+   "statement": "They dispute where evil comes from. Fortunatus speaks for the Manichaeans in his own turns, professing a God nothing can harm, a Saviour sent by him, and two substances.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3215,
+     "words": "The subject is the origin of evil."
+    },
     {
      "line": 3249,
      "words": "And our profession is this very thing"
@@ -171,7 +190,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The translator warns that Fortunatus may not use Christian language in its ordinary sense, though Manichaeans in the West stood closer to Christianity than Mani had.",
+   "statement": "The translator doubts that Fortunatus used Christian language in its ordinary sense, though he says western Manichaeans stood closer to Christianity than Mani and his first followers.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -227,6 +246,42 @@
     {
      "line": 3200,
      "words": "albert h. newman, d.d., ll.d.,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Augustine later explains his words here that there is no sin unless one sins by one's own will. He meant sin that is not also a penalty for sin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6055,
+     "words": "non esse, si non propria uoluntate peccatur"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6056,
+     "words": "quod non est etiam poena peccati"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The volume's preface notes that Fortunatus wanted to discuss Manichaean conduct and that Augustine would not make good the charges, and urges caution over such charges elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1297,
+     "words": "the refusal of Augustin to make good the charges"
+    },
+    {
+     "line": 1299,
+     "words": "This cannot but make us cautious in receiving the statements"
     }
    ]
   }
@@ -313,12 +368,13 @@
     "C4.S3",
     "C4.S2"
    ],
-   "establishes": "The first man willed freely; his descendants were plunged into necessity. Habit binds the will until God's grace breathes love into us and sets us free.",
-   "limit": "Augustine's argument in a debate in 392. It should not be read as the full form of anything he taught later."
+   "establishes": "The first man willed freely; after his sin his descendants fell into necessity. We still choose freely before a habit forms, Augustine says, but habit then binds us until God's grace sets us free.",
+   "limit": "Augustine's argument in a debate in 392. It should not be read as the full form of anything he taught later.",
+   "read_with": "Augustine's later correction, Retractations on this work (claim c14)"
   },
   {
    "id": "p5",
-   "label": "The question Fortunatus could not answer",
+   "label": "The question that ended the debate",
    "ref": "Second day, sections 33-37",
    "lines": [
     3555,
@@ -333,7 +389,7 @@
     "C11.S7",
     "C2.S7"
    ],
-   "establishes": "Pressed on why an unharmable God sent souls into evil, Fortunatus says he will take the question to his superiors. Augustine says this question turned him from Manichaeism.",
+   "establishes": "Asked why an unharmable God sent souls into evil, Fortunatus answers, to limit the contrary nature, then runs out of replies and may consult his superiors. Augustine says this question turned him from Manichaeism.",
    "limit": "The end as this record gives it. That Fortunatus was beaten is the reading of Augustine, Possidius and the translator; Fortunatus reserves his profession."
   }
  ]

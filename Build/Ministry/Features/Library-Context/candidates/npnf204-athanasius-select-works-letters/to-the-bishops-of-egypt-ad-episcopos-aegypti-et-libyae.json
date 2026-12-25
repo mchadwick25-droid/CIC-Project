@@ -33,21 +33,25 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1892 editor dates it about Easter 356. He reports that Baronius and others inferred 361 from section 22, and rejects that.",
+   "statement": "The editor, whose preface is dated 1891, dates it about Easter 356. He reports that Baronius and others inferred 361 from section 22, and rejects that.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 33618,
-     "words": "Athanasius when he wrote, in fact he mentions it as only beginning"
+     "line": 33619,
+     "words": "This points to about the Easter of 356"
     },
     {
-     "line": 33621,
-     "words": "It has indeed been"
+     "line": 33622,
+     "words": "inferred (by Baronius and others)"
     },
     {
      "line": 33624,
      "words": "was certainly written before the arrival of George"
+    },
+    {
+     "line": 1065,
+     "words": "The University, Durham, 1891"
     }
    ]
   },
@@ -173,10 +177,14 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The list of Arius's opinions in section 12 is given by his opponent, as the reasons Bishop Alexander expelled him. Read it as that side's statement of them.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Section 12's list of Arius's opinions is written out by an opponent. Athanasius asks pardon for repeating such words and says he does so to convict the heretics.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 34174,
+     "words": "But here first I ask for pardon"
+    },
     {
      "line": 34187,
      "words": "Now the Bishop Alexander of blessed memory cast"
@@ -203,20 +211,24 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editor says many manuscripts, and editions before 1698, counted this tract as the first of the Orations against the Arians.",
+   "statement": "The editor says many manuscripts, and editions before 1698, counted this tract as the first of the Orations against the Arians. He calls this an error.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 33664,
      "words": "It may be added that in many mss."
+    },
+    {
+     "line": 33666,
+     "words": "For a discussion of"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "It was written in Greek. This is an English translation, and the editor's notes give Greek words lying behind it.",
+   "statement": "This is an English translation from Greek. The editor's notes quote Greek words that lie behind it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -246,6 +258,27 @@
      "words": "A great part of the volume, including the bulk of"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Section 22 says the Meletians became schismatics fifty-five years before, and the Arians were pronounced heretics thirty-six years before. The editor takes the second as Alexander's condemnation of Arius, not Nicaea.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34682,
+     "words": "The former became schismatics five and fifty"
+    },
+    {
+     "line": 34683,
+     "words": "it is thirty-six years since the latter were pronounced"
+    },
+    {
+     "line": 33625,
+     "words": "it is the first condemnation of Arius by Alexander"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -271,8 +304,8 @@
    "questions": [
     "C5.S1d"
    ],
-   "establishes": "Athanasius says heretics quote Scripture to deceive the simple, and calls Scripture most sufficient for those who want to know more.",
-   "limit": "A polemical remark inside a warning letter. Elsewhere in the same letter he also urges holding to the Nicene confession."
+   "establishes": "Athanasius says heresies quote Scripture's words while rejecting part of it or its meaning, to deceive the simple. He calls Scripture most sufficient and sends those wanting to know more to it.",
+   "limit": "A polemical remark inside a warning letter, which also charges Jews with not believing Moses. Elsewhere in the letter he urges holding to the Nicene confession."
   },
   {
    "id": "p2",
@@ -349,7 +382,8 @@
     "C6.S5"
    ],
    "establishes": "Athanasius says Arius swore falsely before Constantine and died suddenly, and reads the death as Christ's own rejection of the heresy.",
-   "limit": "A hostile account used as argument. The death is told to prove a point against living opponents, not as a neutral report."
+   "limit": "A hostile account used as argument against living opponents. In his letter to Serapion Athanasius says he was not at Constantinople and had the story from the presbyter Macarius.",
+   "read_with": "Athanasius's Letter 54, to Serapion on the death of Arius, same volume, lines 70006-70130"
   },
   {
    "id": "p6",
@@ -387,8 +421,8 @@
     "C9.S5",
     "C9.S3"
    ],
-   "establishes": "He says that through this Arian and Meletian alliance churches were seized and clergy banished, and expects the Emperor Constantius to stop it once he hears.",
-   "limit": "His account of opponents' conduct. The hope in Constantius is what he says at this date; the editor notes he later attacks him bitterly."
+   "establishes": "He says the opponents have had churches seized and bishops and presbyters banished, helped by the Meletians, and expects the emperor to stop it once he hears.",
+   "limit": "His account of opponents' conduct. The editor names the emperor as Constantius and says that two years later Athanasius gave up hope of him and attacked him bitterly."
   }
  ]
 }

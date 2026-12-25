@@ -58,7 +58,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor and translator Gibson dates publication to 430, before the Council of Ephesus, since Nestorius is treated throughout as still bishop of Constantinople.",
+   "statement": "Gibson, the translator, dates publication to 430, before the Council of Ephesus, since Nestorius is treated throughout as still bishop. He thinks it came before Augustine's death that August.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -173,7 +173,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "The English is by Edgar C. S. Gibson in the Nicene and Post-Nicene Fathers, second series, volume 11; his notes follow Petschenig's Latin edition.",
+   "statement": "Gibson's English, Nicene and Post-Nicene Fathers, second series, volume 11, was made before Petschenig's edition of this work appeared. It was then compared with Petschenig's text, and the notes give the chief differences.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -182,8 +182,12 @@
      "words": "Rev. Edgar C. S. Gibson, M.A.,"
     },
     {
-     "line": 16171,
-     "words": "existence. The following are those of which Petschenig made use for his"
+     "line": 16335,
+     "words": "translation it has been used throughout the Conferences. The volume"
+    },
+    {
+     "line": 16337,
+     "words": "appeared too late for the translation to be made from it"
     }
    ]
   },
@@ -203,7 +207,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Book VII gathers statements from earlier writers, among them Hilary, Ambrose, Jerome, Rufinus, Augustine, Gregory, Athanasius and John Chrysostom.",
+   "statement": "Book VII gathers statements from other Christian writers, among them Hilary, Ambrose, Jerome, Rufinus, Augustine, Gregory of Nazianzus, Athanasius and John Chrysostom.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -275,26 +279,34 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Gennadius, as quoted in Gibson's note, says Cassian wrote these seven books at Leo's request and that they ended his literary work and life.",
+   "statement": "Gennadius, as quoted in Gibson's note, says Cassian wrote these seven books at Leo's request, and so ended his literary work, and his life, at Marseilles.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 48491,
      "words": "request of Leo, then archdeacon of Rome and afterwards Bishop, he wrote"
+    },
+    {
+     "line": 48493,
+     "words": "brought to a close his literary labours at Marseilles, as well as his"
     }
    ]
   },
   {
    "id": "c16",
-   "field": "place",
-   "statement": "Gennadius, as quoted in Gibson's note, links the writing of these books with Marseilles, where Cassian ended his work and his life.",
-   "basis": "other_source",
-   "confidence": "Documented",
+   "field": "caution",
+   "statement": "Not every quotation can be traced. Gibson could not find one passage given as Ambrose's, or the one given as John Chrysostom's, in their surviving writings.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 48493,
-     "words": "brought to a close his literary labours at Marseilles, as well as his"
+     "line": 54805,
+     "words": "These words are"
+    },
+    {
+     "line": 55084,
+     "words": "The passage has"
     }
    ]
   }
@@ -355,8 +367,8 @@
     "C6.S5",
     "C1.S2"
    ],
-   "establishes": "A teacher in Gaul publicly withdraws his error and confesses one person, God and man from birth, in two natures without mixture.",
-   "limit": "One case of correction and recantation, told by a participant who holds it up as a model. Only extracts of the letter are given."
+   "establishes": "A monk who had championed the error in Gaul publicly withdraws it, in letters to Gaul as well as in Africa, and confesses one person, God and man from birth, in two natures without mixture.",
+   "limit": "One case of correction, told by a participant who holds it up as a model. Only extracts of the letter are given, and Gibson thinks Augustine perhaps drew it up."
   },
   {
    "id": "p4",
@@ -375,7 +387,7 @@
     "C1.S2"
    ],
    "establishes": "From the angels' words in the Gospels, Cassian argues that the child born was God, so Mary is Theotocos, not only mother of Christ.",
-   "limit": "One side's scriptural argument in the controversy; the opponent's reply is not given here."
+   "limit": "One side's scriptural argument. The opponent's claims appear only as Cassian words them."
   },
   {
    "id": "p5",
@@ -395,7 +407,7 @@
     "C6.S3"
    ],
    "establishes": "Cassian quotes the creed of Antioch in which he says Nestorius was baptized, and argues it gathers all Scripture into short form and carries divine and apostolic authority.",
-   "limit": "Cassian's account of the creed's origin and authority; he quotes the text only in part, ending with \"etc.\""
+   "limit": "Cassian's account of the creed's origin and authority. Gibson says this creed carries phrases added from Nicaea, and that Cassian's explanation of the word \"symbol\" rests on a confusion of two Greek words."
   },
   {
    "id": "p6",
@@ -411,8 +423,7 @@
    },
    "speaker": "Cassian, addressing Nestorius",
    "questions": [
-    "C6.S5",
-    "C6.S1"
+    "C6.S5"
    ],
    "establishes": "Cassian says one who denies the creed he once confessed is an apostate and may not teach, stand at the altar or hold the bishop's seat.",
    "limit": "A polemical demand by an opponent, not a ruling of any council; it was written while Nestorius was still in office."

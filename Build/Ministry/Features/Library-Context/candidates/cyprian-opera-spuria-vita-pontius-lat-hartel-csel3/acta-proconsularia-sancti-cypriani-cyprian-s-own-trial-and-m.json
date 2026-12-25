@@ -10,7 +10,7 @@
   41413,
   41626
  ],
- "in_brief": "A short Latin account of Cyprian's hearing before the proconsul Paternus, his exile to Curubis, his arrest, his sentence under Galerius Maximus and his beheading. Much of it is question and answer, joined by narrative friendly to Cyprian. Hartel's notes show that the manuscripts differ.",
+ "in_brief": "A short Latin account of Cyprian's hearing before the proconsul Paternus, his exile to Curubis, his arrest, his sentence under Galerius Maximus and his beheading. Much of it is question and answer, joined by narrative friendly to Cyprian. Monceaux thinks a cleric joined three earlier pieces. Manuscripts differ, and Hartel's text has been criticised.",
  "claims": [
   {
    "id": "c1",
@@ -93,7 +93,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Harnack holds that the collection as we read it is very old, and that it was put together very soon after the events.",
+   "statement": "Harnack calls the collection as we read it very old, and says it must have been put together very soon after the events.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -104,8 +104,8 @@
     },
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
-     "line": 379,
-     "words": "Man wird daher nicht"
+     "line": 1847,
+     "words": "Obgleich die Redaction auch sehr bald nach den Ereignissen"
     }
    ]
   },
@@ -159,8 +159,8 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "Hartel prints the acts after the Life of Cyprian in his 1871 volume, with variant readings below the text.",
-   "basis": "text",
+   "statement": "Hartel prints it after the Life of Cyprian in 1871. Monceaux says the title is a modern one, and that manuscripts generally call the whole account the Passion of Cyprian.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -168,25 +168,35 @@
      "words": "ACTA PEOCONSVLARIA"
     },
     {
-     "line": 41536,
-     "words": "uir clarissimus add. EM"
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10444,
+     "words": "le titre adopté par les éditeurs"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10447,
+     "words": "la relation est généralement appelée"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Hartel's notes report that some manuscripts differ widely here, for instance leaving out parts of the second hearing.",
+   "statement": "Hartel's notes show two manuscripts, E and M, that begin with Cyprian's return from Curubis, stop at the sentence, and leave out parts of the second hearing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 41441,
+     "words": "Incipit passio eiusdem"
+    },
     {
      "line": 41559,
      "words": "14 tu es . . . Z. 16 dixit om. EM"
     },
     {
-     "line": 41561,
-     "words": "21 consultatio om. EM"
+     "line": 41615,
+     "words": "animaducrti placet EXPLICIT"
     }
    ]
   },
@@ -212,9 +222,9 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Harnack reports Monceaux's finding that the Life's author did not know these acts as we have them, only the first hearing's report and the sentence's wording.",
+   "statement": "Harnack accepts Monceaux's view that the Life's author knew only the first hearing's report and the sentence, not these acts as we have them. Delehaye (1921) thinks he probably knew them.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
@@ -225,6 +235,11 @@
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
      "line": 1832,
      "words": "den Wortlaut des im zweiten Verhör gefällten"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 4251,
+     "words": "semble plus probable qu'il les a connus"
     }
    ]
   },
@@ -244,13 +259,66 @@
      "words": "Tusco et Iksso consulibus"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Monceaux (1902) argues that a cleric joined three separate pieces: the first hearing, the arrest and second hearing, and a notice of the execution. He says it was usually treated as a single document.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10437,
+     "words": "On considère ordinairement celte relation comme"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10457,
+     "words": "ces prétendus Actes proconsulaires se composent"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10683,
+     "words": "clerc se charge de composer cette relation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Monceaux believes the church of Carthage wanted a connected account to read to the faithful each year on Cyprian's anniversary.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10681,
+     "words": "Garthage veut avoir un récit d'ensemble"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Delehaye (1921) says Reitzenstein, after comparing many neglected manuscripts, had shown Hartel's edition to be faulty and its manuscript base inadequate.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3442,
+     "words": "d'une fois reproduits en ces derniers temps"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3443,
+     "words": "Combien elle est défectueuse"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "audience",
-   "looked_in": "the acts, lines 41413-41626, and Harnack lines 255-385"
-  },
   {
    "field": "place",
    "looked_in": "the acts, lines 41413-41626, for where the account was put together"
@@ -295,7 +363,7 @@
     "C9.S1"
    ],
    "establishes": "Cyprian returns from Curubis, waits in his gardens, is taken by officers, and the Christian people gather outside the house where he is held.",
-   "limit": "A narrator friendly to Cyprian; it describes these events in Carthage and says nothing general about how arrests were made."
+   "limit": "A narrator friendly to Cyprian, describing one arrest; it says nothing general about how arrests were made."
   },
   {
    "id": "p3",
@@ -311,8 +379,7 @@
    },
    "speaker": "The proconsul Galerius Maximus and Cyprian, as reported",
    "questions": [
-    "C9.S1",
-    "C9.S3"
+    "C9.S1"
    ],
    "establishes": "The proconsul says Cyprian gathered a wicked conspiracy and made himself an enemy of the Roman gods, and sentences him to die by the sword.",
    "limit": "The charges are the judge's words as this account gives them; some manuscripts lack parts of the hearing."

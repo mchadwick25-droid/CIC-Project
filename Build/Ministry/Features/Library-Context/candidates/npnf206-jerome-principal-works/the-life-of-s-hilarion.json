@@ -232,6 +232,19 @@
      "words": "Vita S. Hilarionis"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The volume's editor suggests Jerome may have meant the Life as a contribution to the church history he planned but never wrote.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30094,
+     "words": "foundation. It may possibly have been"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -314,7 +327,7 @@
     "C7.S5",
     "C8.S5"
    ],
-   "establishes": "Jerome lists ever stricter food rules, their damage to eyes and body, the oil then added, and renewed severity in old age.",
+   "establishes": "Jerome lists changing and severe food rules, the damage to Hilarion's eyes and body, the oil then added, and renewed severity in old age.",
    "limit": "One exceptional ascetic's practice as Jerome reports it, held up for admiration; not ordinary Christian fasting."
   },
   {
@@ -353,7 +366,7 @@
     "C13.S6",
     "C13.S2"
    ],
-   "establishes": "Hilarion counters a rival's magician with blessed water, and drives out a demon bound to a girl by buried charms, refusing to search for them first.",
+   "establishes": "Hilarion counters a rival's magician with water in his own drinking cup, and drives out a demon bound to a girl by buried charms, refusing to search for them first.",
    "limit": "Stories told to show Christ's power over magic. The demon's speech is part of the narrative."
   },
   {
@@ -372,7 +385,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Jerome says that after Julian's accession Gaza asked for Hilarion and Hesychius to be put to death, and a search was proclaimed.",
+   "establishes": "Jerome says that, with Hilarion gone and his monastery destroyed, Gaza asked Julian after his accession to put him and Hesychius to death; a search was proclaimed.",
    "limit": "A brief notice about one city and two men within a saint's life; it needs other evidence before wider use."
   },
   {
@@ -392,7 +405,7 @@
     "C13.S5",
     "C12.S5"
    ],
-   "establishes": "Hilarion asks for immediate burial; Hesychius later carries the body to Majuma; Palestine and Cyprus then contend, one for the body, the other for the spirit, with miracles claimed at both.",
+   "establishes": "Hilarion asks for immediate burial; Hesychius later steals the body and carries it to Majuma; Palestine and Cyprus then contend, one for the body, the other for the spirit, with miracles claimed at both.",
    "limit": "Jerome's report of veneration at two sites. The miracles are his claim."
   }
  ]

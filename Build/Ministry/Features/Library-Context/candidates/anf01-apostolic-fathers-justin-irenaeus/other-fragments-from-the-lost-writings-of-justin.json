@@ -10,7 +10,7 @@
   28864,
   29199
  ],
- "in_brief": "Short pieces gathered under Justin's name from later writers and manuscripts. Some are quoted by Irenaeus; others come from much later collections. They touch on God, the devil, the fall, the incarnation and moral life. Their value differs from piece to piece.",
+ "in_brief": "Short pieces gathered under Justin's name from later writers and from manuscripts. Irenaeus quotes two of them. They touch on God, the devil, the fall, the incarnation and moral life. Editors doubt some of them, so each piece must be weighed separately.",
  "claims": [
   {
    "id": "c1",
@@ -82,22 +82,27 @@
   {
    "id": "c4",
    "field": "caution",
-   "statement": "A footnote says it is doubtful whether the words of the last fragment are really Justin's, or, if they are, from which of his Apologies they come.",
+   "statement": "Editors doubt single pieces. A footnote here calls it doubtful whether the last fragment's words are Justin's. Otto, in 1879, finds the piece from Leontius doubtful, since its argument hardly sounds like Justin.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 29185,
      "words": "It is doubtful if these words are really Justin’s"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 24180,
+     "words": "tum mihi quidem dubium videtur"
     }
    ]
   },
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "Irenaeus quotes Justin's book against Marcion, and the same saying stands here as the second fragment.",
+   "statement": "Irenaeus quotes Justin's book against Marcion, and that saying stands here as the second fragment. Otto takes the quotation as running to the end of the paragraph, not only its first sentence.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 44907,
@@ -106,13 +111,18 @@
     {
      "line": 28894,
      "words": "against Marcion, that he would not have believed"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 23667,
+     "words": "longius autem videtur Iustini locus protendi"
     }
    ]
   },
   {
    "id": "c6",
    "field": "date",
-   "statement": "Tatian and Irenaeus already cite Justin for some pieces. Those taken from later collections and manuscripts are much weaker evidence of when the words arose.",
+   "statement": "Tatian and Irenaeus already cite Justin for some pieces. For pieces known only from other collections or manuscripts, the early citation is missing, so their date rests on weaker evidence.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -172,6 +182,75 @@
      "words": "Translated by the Rev. A. Roberts, D.D."
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The translators' introduction counts these fragments among disputed works that it calls early, the latest of them probably written no later than the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13904,
+     "words": "And other Fragments"
+    },
+    {
+     "line": 13906,
+     "words": "but one opinion as to their earliness. The latest of them, in all probability, was not written later"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "The subjects are mixed: God and Marcion, the devil, sacrifices in Leviticus read as signs of Christ, the fall and incarnation, the days of creation, and mastery of the passions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28894,
+     "words": "against Marcion, that he would not have believed"
+    },
+    {
+     "line": 28910,
+     "words": "Satan never ventured to blaspheme God"
+    },
+    {
+     "line": 29009,
+     "words": "By the two birds"
+    },
+    {
+     "line": 29053,
+     "words": "Corruption then becoming inherent in nature"
+    },
+    {
+     "line": 29121,
+     "words": "Justin the martyr and philosopher, who, commenting"
+    },
+    {
+     "line": 29162,
+     "words": "To yield and give way to our passions is the lowest"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Otto says writers such as John of Antioch, who report the saying about the devil, give its sense rather than Justin's exact words.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 23795,
+     "words": "magis sententiam quam ipsa Iustini verba"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 23797,
+     "words": "Ioannes, patriarcha Antiochenus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -201,12 +280,12 @@
     "line": 28894,
     "words": "would not have believed the Lord Himself"
    },
-   "speaker": "Justin, as quoted by Irenaeus, with Irenaeus's continuation",
+   "speaker": "Justin, as quoted by Irenaeus",
    "questions": [
     "C11.S7"
    ],
-   "establishes": "Justin is quoted as saying he would not believe even the Lord had he announced a God other than the Maker; the lines then confess the Son.",
-   "limit": "A quotation inside Irenaeus's book. Where Justin's words end and Irenaeus's begin is not marked here.",
+   "establishes": "Justin is quoted as saying he would not have believed even the Lord, had he announced a God other than the Maker; the lines then confess the Son who came from that God.",
+   "limit": "A quotation inside Irenaeus's book. Eusebius repeats only the first sentence; the Irenaeus translation in this volume, and Otto, give Justin the whole.",
    "read_with": "Irenaeus, Against Heresies 4.6, in this volume."
   },
   {
@@ -227,7 +306,7 @@
     "C3.S3"
    ],
    "establishes": "Two versions of one idea: the devil learned his sentence of eternal fire from Christ, and then turned to blaspheming and plotting against the faithful.",
-   "limit": "A reported saying in two later forms. It asserts the devil's condemnation without debating whether punishment could ever end."
+   "limit": "A reported saying in two later forms. It asserts the devil's condemnation to eternal fire and does not take up whether that could end."
   },
   {
    "id": "p3",
@@ -246,7 +325,7 @@
     "C4.S2"
    ],
    "establishes": "This piece says that after the first man's turn to transgression corruption became inherent in human nature, so the Word took a body to destroy it.",
-   "limit": "Known here only as cited in a work against the Eutychians. It speaks of inherited corruption, not of inherited guilt."
+   "limit": "Known here as cited in a work against the Eutychians, and doubted by Otto. It speaks of natural corruption and death; it is not a statement about inherited guilt."
   }
  ]
 }

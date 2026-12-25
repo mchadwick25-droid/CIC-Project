@@ -36,9 +36,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The fuller edition's editor dates the letter to Amun before 354, the Festal Letter to 367, and the letter to Rufinianus soon after 362.",
+   "statement": "The fuller edition dates the letter to Amun before 354 and the Festal Letter to 367. Its editor thinks the letter to Rufinianus was probably written not long after 362.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf204_athanasius-select-works-letters.xml",
@@ -135,7 +135,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The fuller edition says the Festal passage survives in the original Greek, and a Greek text of the letter to Amun is held.",
+   "statement": "The Festal passage survives in the original Greek, the fuller edition says. Greek texts of the letters to Amun and Rufinianus are held in Migne's volume 26.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -148,6 +148,11 @@
      "file": "athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
      "line": 93450,
      "words": "Πάντα μὲν καλὰ χαὶ χαθαρὰ τὰ τοῦ Θεοῦ ποιήματα"
+    },
+    {
+     "file": "athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+     "line": 94263,
+     "words": "Σὺ μὲν τὰ υἱῷ"
     }
    ]
   },
@@ -232,6 +237,80 @@
      "file": "npnf204_athanasius-select-works-letters.xml",
      "line": 68797,
      "words": "of the New Testament. These are, the four Gospels"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The fuller letter to Amun answers thoughts of uncleanness that were troubling ascetics, which Athanasius blames on the devil. He asks Amun to strengthen those under him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 69232,
+     "words": "trouble those who are of simpler mind"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 69314,
+     "words": "Scriptures. Strengthen then, father, the flocks"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "In the fuller text Rufinianus had asked what had been decided about those drawn away by necessity but not corrupted by error.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 70198,
+     "words": "you ask me about those"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The fuller edition's editor says that who Rufinianus was, and where his see lay, are uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 70168,
+     "words": "The personality and see of Rufinianus are"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Festal summary is loose. It lists Jeremiah \"with the Epistle of Baruch\", where the fuller text has Baruch, Lamentations and the epistle; and it turns a borrowing from Luke's preface into history.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43367,
+     "words": "Jeremiah together with the Epistle of"
+    },
+    {
+     "line": 43358,
+     "words": "was rife even as early as when St. Luke wrote his gospel"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 68792,
+     "words": "one book, then Jeremiah with Baruch, Lamentations, and"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 68764,
+     "words": "the pattern of Luke the"
     }
    ]
   }

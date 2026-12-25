@@ -10,12 +10,12 @@
   53,
   4658
  ],
- "in_brief": "Thirty-six hymns under Luther's name, in German with singable English, plus his prefaces on why and what to sing. Several rework older hymns. The English is made for singing and can soften the sense, so check the German. The editor, Bacon, adds history and testimony about the hymns.",
+ "in_brief": "Thirty-six hymns under Luther's name, in German with English made for singing, plus his prefaces on why and what to sing. Several rework older hymns. The English can shift the sense, so check the German, which has slips of its own. Bacon, the editor, adds history and testimony; a 1932 edition disagrees with some of his dates.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The book gives thirty-six hymns under Luther's name, but several rework older material, for example an ancient German Christmas stanza and a first stanza to which Luther added others.",
+   "statement": "The book gives thirty-six hymns under Luther's name. Several rework older material: two headings say the first stanza is ancient German and Luther added the others.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -57,32 +57,29 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Bacon traces the hymns' order through hymn-books, among them Wittenberg and Erfurt in 1524, Walter's in 1525, the German Mass of 1526, and Klug's of 1535 and 1543.",
+   "statement": "Bacon follows the hymns through hymn-books from 1524 to 1543, beginning with eight songs published at Wittenberg. The 1932 editor reports that German scholars judge that first book South German, not a Wittenberg printing.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 687,
      "words": "published at Wittenberg in 1524, and contained _eight_ hymns"
     },
     {
-     "line": 699,
-     "words": "not found in print until the _Enchiridion_"
-    },
-    {
-     "line": 704,
-     "words": "In the hymn-book published in 1525 by the composer"
-    },
-    {
      "line": 710,
      "words": "successive editions of Joseph Klug's hymn-book"
+    },
+    {
+     "file": "luther_works-v6-selected_various1932.txt",
+     "line": 13242,
+     "words": "style of this title definitely establishes the fact that it was not"
     }
    ]
   },
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "On \"Ein' feste Burg\" the text disagrees: a quoted writer, Heine, says Luther composed it going to Worms; Bacon dates it 1529 and explains the popular story from a parallel saying.",
+   "statement": "Texts disagree on when \"Ein' feste Burg\" was written. Heine, quoted here, says on the way to Worms; Bacon says 1529; the 1932 Philadelphia edition gives 1527-1528.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -97,6 +94,11 @@
     {
      "line": 861,
      "words": "time of its composition was in the year 1529"
+    },
+    {
+     "file": "luther_works-v6-selected_various1932.txt",
+     "line": 14495,
+     "words": "Title: The 46 Psalm. 1527-1528"
     }
    ]
   },
@@ -158,7 +160,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The hymns are printed in German, and several are drawn from Latin hymns, such as \"Veni, Redemptor, gentium\" and \"A solis ortus cardine\".",
+   "statement": "The hymns are printed in German with English verse; Luther's prose prefaces are given in English. Several hymns are drawn from Latin ones, such as \"Veni, Redemptor, gentium\" and \"A solis ortus cardine\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -169,13 +171,17 @@
     {
      "line": 2088,
      "words": "_From the Hymn \"A solis ortus cardine.\"_"
+    },
+    {
+     "line": 896,
+     "words": "That it is good, and pleasing to God, for us to sing"
     }
    ]
   },
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The English had to fit beside the German and under the music. Bacon says this often forced him to depart from earlier translators, and sometimes to write a new version.",
+   "statement": "The English had to fit under the music, so Bacon mostly gave up following any translation exactly. In hymn XI the German says Christ bore God's wrath; the English says our transgression's wound.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -186,16 +192,7 @@
     {
      "line": 830,
      "words": "have found myself compelled, in most cases, to give up the"
-    }
-   ]
-  },
-  {
-   "id": "c10",
-   "field": "caution",
-   "statement": "Check doctrine against the German. In hymn XI the German says Christ bore God's wrath for us; the English says he bore our transgression's wound.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 2526,
      "words": "Trug fuer uns Gottes Zorn"
@@ -207,9 +204,36 @@
    ]
   },
   {
+   "id": "c10",
+   "field": "date",
+   "statement": "Two prefaces are dated differently elsewhere. Bacon puts the first under a book of 1525 and the third under Klug's of 1543; the 1932 Philadelphia edition puts them under 1524 and 1529.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 893,
+     "words": "volgend durch Peter schoeffern getruckt, im jar_ m. d. xxv."
+    },
+    {
+     "line": 1061,
+     "words": "To the Hymn-book printed at Wittenberg by Joseph Klug, 1543."
+    },
+    {
+     "file": "luther_works-v6-selected_various1932.txt",
+     "line": 13418,
+     "words": "Wittemberg 1524"
+    },
+    {
+     "file": "luther_works-v6-selected_various1932.txt",
+     "line": 13280,
+     "words": "In 1529 Luther prepared the second hymn book and wrote"
+    }
+   ]
+  },
+  {
    "id": "c11",
    "field": "perspective",
-   "statement": "The voice is that of Luther's reforming side and is sharply against Rome: one preface rejects \"popish horrors\", and a children's song asks God to restrain Pope and Turk.",
+   "statement": "The voice is Luther's reforming side, sharply against Rome: one preface rejects \"popish horrors\" at funerals, and one hymn's title calls the Pope and the Turks arch-enemies of Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -218,15 +242,15 @@
      "words": "Accordingly have we, in our churches, abolished, done"
     },
     {
-     "line": 4375,
-     "words": "Restrain the murderous Pope and Turk"
+     "line": 480,
+     "words": "A children's song, to be sung against the two arch-enemies"
     }
    ]
   },
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "In 1543 Luther complains that others kept altering the hymns as they were reprinted. He says he revised the book and set their own hymns apart, with names attached.",
+   "statement": "In the third preface Luther complains that others keep altering the hymns as they are reprinted. He says he has revised the book and set \"our own hymns\" apart, with names attached.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -243,9 +267,9 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "This file is a plain-text transcription made for Project Wittenberg. It has visible errors: hymn XIV's German reads \"kein Blut\" where the English has \"my blood\".",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "This file is a plain-text conversion made for Project Wittenberg, and its German needs care: hymn XIV prints \"kein Blut\" (\"no blood\") where the English has \"my blood\".",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 4660,
@@ -285,13 +309,17 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Bacon says the printed tunes were set to the hymns in Luther's lifetime, some being older. The harmonies come from later arrangers, mostly older masters, some from the nineteenth century.",
+   "statement": "Bacon says the tunes were set to the hymns in Luther's lifetime. Some are older; he sees no good reason to doubt that many are Luther's own. The harmonies come from other, mostly later, hands.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 715,
      "words": "The TUNES which are here printed with the hymns of Luther"
+    },
+    {
+     "line": 724,
+     "words": "himself, there seems no good reason to doubt"
     },
     {
      "line": 835,
@@ -309,18 +337,22 @@
   },
   {
    "id": "c16",
-   "field": "uncertainty",
-   "statement": "The contents page reports, as something \"said\", that Luther wrote the Christmas song \"Vom Himmel hoch\" for his little son Hans.",
-   "basis": "editor",
+   "field": "caution",
+   "statement": "Hymn XXXIII's English asks God to restrain \"the murderous Pope and Turk\". The German printed below it has only \"deine Feinde\" (\"your enemies\"), though the contents page names both.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 423,
-     "words": "\"A Children's Christmas Song of the little child Jesus"
+     "line": 4375,
+     "words": "Restrain the murderous Pope and Turk"
     },
     {
-     "line": 425,
-     "words": "from the second chapter of Luke, by Dr. Martin Luther.\" Said"
+     "line": 4391,
+     "words": "Und steure deine Feinde Mord"
+    },
+    {
+     "line": 481,
+     "words": "of Christ and his Holy Church, the Pope and the Turks"
     }
    ]
   }
@@ -339,7 +371,7 @@
   {
    "id": "p1",
    "label": "Why sing: Luther's first hymn-book preface",
-   "ref": "First Preface (1525)",
+   "ref": "First Preface (Bacon's heading: 1525)",
    "lines": [
     890,
     938
@@ -354,7 +386,8 @@
     "C8.S7"
    ],
    "establishes": "Luther grounds singing in scripture and church practice, wants the gospel spread by song and the young taught, and rejects the idea that the gospel should end the arts.",
-   "limit": "One reformer's aims for a hymn-book; it does not show how congregations actually sang."
+   "limit": "One reformer's aims for a hymn-book; it does not show how congregations actually sang. The 1932 Philadelphia edition prints this preface under 1524.",
+   "read_with": "Another English version: luther_works-v6-selected_various1932.txt, lines 13410-13470"
   },
   {
    "id": "p2",
@@ -375,7 +408,8 @@
     "C12.S5"
    ],
    "establishes": "Luther calls death a sleep, says their churches ended masses for the dead and purgatory, and describes singing comfort at graves while keeping old melodies with new words.",
-   "limit": "A polemical account of his own side's practice and of Catholic rites; how widely it was followed is not shown."
+   "limit": "A polemical account of his own side's practice and of Catholic rites; how widely it was followed is not shown.",
+   "read_with": "Another English version: luther_works-v6-selected_various1932.txt, from line 13550"
   },
   {
    "id": "p3",
@@ -429,13 +463,13 @@
     "line": 1749,
     "words": "1. By help of God I fain would tell"
    },
-   "speaker": "Luther's ballad, taking the side of the two burnt men",
+   "speaker": "The ballad's voice, Luther's, taking the side of the two burnt men",
    "questions": [
-    "C9.S1",
+    "C9.S5",
     "C9.S2"
    ],
    "establishes": "A ballad praising two young men burnt at Brussels as true martyrs, mocking their adversaries and denying the report that they recanted.",
-   "limit": "Partisan verse against Louvain theologians, written from one side; not an independent record of the trial or deaths."
+   "limit": "Partisan verse against the \"Sophists of Louvain\"; not an independent record of the trial or deaths. The heading says 1522; the editor corrects it to 1 July 1523."
   },
   {
    "id": "p6",
@@ -454,7 +488,7 @@
     "C7.S2"
    ],
    "establishes": "Christ's flesh is eaten and blood drunk in bread and wine; the unworthy are warned, and the sin-burdened who believe and confess are welcomed.",
-   "limit": "The heading calls it improved from a hymn of John Huss. It is singing, not a doctrinal definition."
+   "limit": "The heading calls it improved from a hymn of John Huss. It is singing, not a doctrinal definition. The German of stanza 2 has a slip, \"kein Blut\"."
   },
   {
    "id": "p7",

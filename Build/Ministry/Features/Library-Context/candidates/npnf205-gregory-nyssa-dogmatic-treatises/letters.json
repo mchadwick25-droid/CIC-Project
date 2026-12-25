@@ -17,7 +17,7 @@
    "field": "authorship",
    "statement": "The volume prints these eighteen letters as Gregory of Nyssa's; its notes speak of him as their writer.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 46857,
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "audience",
-   "statement": "Recipients differ letter by letter, among them Eusebius, the city of Sebasteia, the teacher Libanius, a church at Nicomedia, three women and Flavian.",
+   "statement": "Recipients differ letter by letter, among them Eusebius, the city of Sebasteia, Libanius, the church at Nicomedia, three women and Flavian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -61,7 +61,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "They range widely: a festival gift, a defence of belief, a testimonial, invitations, a description of an estate, building instructions and a complaint about an insult.",
+   "statement": "They range widely: a festival gift, a defence of belief, a journey home, a testimonial, an estate described, advice on electing a bishop, building instructions and a complaint about an insult.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -70,12 +70,20 @@
      "words": "is the letter itself, in which there is"
     },
     {
+     "line": 47104,
+     "words": "The Lord, as was meet and right, brought us safe through"
+    },
+    {
      "line": 47222,
      "words": "Letter V.--A Testimonial."
     },
     {
+     "line": 47749,
+     "words": "glorify God. To this end it is well, I think, to look out for high"
+    },
+    {
      "line": 48189,
-     "words": "The form of the chapel is a cross"
+     "words": "endeavour to explain the whole structure by a verbal description. The"
     },
     {
      "line": 48834,
@@ -86,24 +94,28 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The letters come from different times. The editor places Letter XII about 383 and Letter XVIII perhaps as late as 393.",
+   "statement": "The letters come from different times. The volume's chronology, based on Heyns and Rupp, spreads those it dates from 360 (Letters X, XI and XV) to 393 (the letter to Flavian).",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 47665,
-     "words": "Therefore we can place the date about 383, some months after Gregory's"
+     "line": 387,
+     "words": "(Based on Heyns and Rupp.)"
     },
     {
-     "line": 48847,
-     "words": "The date of this letter is probably as late as 393."
+     "line": 391,
+     "words": "360. Letters x. xi. xv."
+    },
+    {
+     "line": 439,
+     "words": "393. Letter to Flavian."
     }
    ]
   },
   {
    "id": "c5",
    "field": "date",
-   "statement": "Letter XIII's date is uncertain: Zacagni and Page link its dispute to one dated 400 or 401, while the editor sees no evidence that Gregory lived so long.",
+   "statement": "Letter XIII's date is disputed. The volume's table puts it in 386; Zacagni and Page link its dispute to one placed in 400 or 401, when the editor has no evidence that Gregory still lived.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -114,6 +126,10 @@
     {
      "line": 47871,
      "words": "evidence that Gregory's life was prolonged so far."
+    },
+    {
+     "line": 435,
+     "words": "386. Letter xiii."
     }
    ]
   },
@@ -137,7 +153,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The quarrel letters give the writer's own side. Letter XVIII is his account of a visit to Helladius, who he says slighted him and was angry over injuries.",
+   "statement": "The quarrel letters give the writer's own side. Letter XVIII is his account of a visit to Helladius, who, he says, slighted him and claimed to have suffered many injuries from him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -154,8 +170,8 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "In Letter X the writer tells Libanius that Basil was Libanius's disciple and his own \"father and teacher\", though he enjoyed his brother's company only briefly.",
-   "basis": "text",
+   "statement": "In Letter X the writer calls Basil the addressee's disciple but his own \"father and teacher\". The editor thinks the addressee was probably the pagan orator Libanius, whose name one manuscript gives.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -163,8 +179,12 @@
      "words": "Basil, who was your disciple, but my"
     },
     {
-     "line": 47493,
-     "words": "enjoyed my brother's society only for a short time"
+     "line": 47513,
+     "words": "Socrates, H. E. iv. 26: it was probably Libanius; rather than"
+    },
+    {
+     "line": 47517,
+     "words": "pagan. The Cod. Medic. has Libanius' name as a title to both Letters."
     }
    ]
   },
@@ -248,16 +268,50 @@
      "words": "prologizontas. But prolochizontas would suit the context better;"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor says Caraccioli printed the letters to Adelphius and Amphilochius from the Medicean manuscript in 1731, and that Letter XVII was published at Paris in 1606.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2590,
+     "words": "For the Letter to Adelphius, and that (on Church Architecture) to"
+    },
+    {
+     "line": 48519,
+     "words": "This Letter was published, Paris 1606, by R. Stephens"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "On the quarrel with Helladius, the volume's introduction says the account comes entirely from Gregory himself and Gregory Nazianzen, and that there were possibly faults on both sides.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 886,
+     "words": "The connexion led to a misunderstanding. As to the"
+    },
+    {
+     "line": 889,
+     "words": "from his great namesake. Possibly there were faults on both sides."
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Why Christmas and Easter fall when they do",
+   "label": "Why the midwinter feast and Easter fall when they do",
    "ref": "Letter I, to Eusebius",
    "lines": [
-    46864,
+    46866,
     46939
    ],
    "anchor": {
@@ -268,7 +322,7 @@
    "questions": [
     "C7.S6"
    ],
-   "establishes": "Reads the season of each feast as a sign: the light grows from midwinter, and at the equal days of Easter the life of light is to prevail.",
+   "establishes": "Reads the season of each feast as a sign. Christ appears in flesh when the nights begin to shorten; at Easter's equal days and full moon, the life of light is to prevail.",
    "limit": "A festive letter offering one writer's symbolic reading of the calendar, not a history of how the dates were fixed."
   },
   {
@@ -307,7 +361,7 @@
    "questions": [
     "C12.S3"
    ],
-   "establishes": "Describes travel by mule carriage through a storm, crowds from riverside villages, and virgins with wax torches leading into the church.",
+   "establishes": "Describes travel by mule carriage between heavy showers, crowds from riverside villages, and a choir of virgins with wax torches filing into the church.",
    "limit": "One journey and one town's welcome, told by the person welcomed."
   },
   {
@@ -347,7 +401,7 @@
     "C7.S4",
     "C10.S6"
    ],
-   "establishes": "Asks for masons and gives the plan of a cross-shaped, octagon-centred chapel, with workers' pay, scarce timber and the writer's lack of money.",
+   "establishes": "Asks for masons and describes a cross-shaped chapel with an octagon at its centre. He discusses workmen's pay, scarce timber and his own poverty.",
    "limit": "A practical request about one building, partly in jest; it does not say how churches were funded generally."
   },
   {
@@ -367,7 +421,7 @@
     "C11.S1",
     "C6.S8"
    ],
-   "establishes": "After visiting the holy places, grieves at rival altars, defends his teaching on Christ, and calls hatred of God's enemies lawful, naming Jews, idolaters and Arians among them.",
+   "establishes": "After visiting the holy places, grieves at rival altars and defends his teaching on Christ. He calls all who share humanity neighbours, yet calls hatred of God's enemies lawful, naming Jews, idolaters and Arians.",
    "limit": "Sharp controversial writing by one bishop; its words about Jews and opponents are his own polemic.",
    "read_with": "p2"
   },
@@ -388,7 +442,7 @@
     "C6.S8",
     "C14.S6"
    ],
-   "establishes": "Recounts being left waiting, met with silence and sent away hungry by Helladius, and argues their rank is equal and no canon allows such treatment.",
+   "establishes": "Recounts being left waiting, met with silence and sent off without a meal by Helladius. He argues that their rank is equal and that no canon could sanction such an insult.",
    "limit": "One party's account of a quarrel, written to win support; Helladius's side is given only as the writer reports it."
   }
  ]

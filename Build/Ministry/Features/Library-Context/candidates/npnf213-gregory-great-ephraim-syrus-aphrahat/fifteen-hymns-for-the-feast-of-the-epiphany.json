@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "Verse hymns with responses; one is headed Hymn of the Baptized, and others set out dialogue, such as that between Christ and John at the Jordan.",
+   "statement": "Verse hymns, most with a response. One is headed Hymn of the Baptized. Others set out dialogue: Christ and John at the Jordan, and Mary and the Magi.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -145,13 +145,17 @@
     {
      "line": 21386,
      "words": "Resist My Will thou canst not"
+    },
+    {
+     "line": 21718,
+     "words": "The Watcher, therefore, of whom thou"
     }
    ]
   },
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The voice is a churchman's within a community with priests and teachers: one stanza asks its prayers for the speaker as its servant, and blesses author, teacher and priest.",
+   "statement": "The voice belongs to a community with teachers and priests: one stanza calls the speaker its servant, asks its prayers for his pardon, and prays for author, teacher and priest.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -211,6 +215,23 @@
      "words": "are the fountains of its rays"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The hymns explain the rite as they praise it: the third calls the anointing Christ's secret seal, and the sixth says the priest blots out offences in the water.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20319,
+     "words": "Christ and chrism are conjoined"
+    },
+    {
+     "line": 20680,
+     "words": "The priest blots out"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -265,7 +286,7 @@
    "ref": "Hymn VIII, stanzas 9 to 11",
    "lines": [
     20918,
-    20940
+    20939
    ],
    "anchor": {
     "line": 20930,
@@ -333,7 +354,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "The newly baptized in shining garments are told they have Adam's lost glory, the Spirit's armour and the fruit in their mouths, and must beware the Evil One.",
+   "establishes": "The newly baptized, in shining garments, are told they have put on the glory of Adam's house and the Spirit's armour, and taste the fruit Adam did not; they must beware the Evil One.",
    "limit": "Festal praise; it shows how the rite was celebrated in song rather than how every candidate experienced it."
   }
  ]

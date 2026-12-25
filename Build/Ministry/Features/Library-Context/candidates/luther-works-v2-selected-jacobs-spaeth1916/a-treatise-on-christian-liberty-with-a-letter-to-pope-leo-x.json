@@ -10,7 +10,7 @@
   11013,
   13024
  ],
- "in_brief": "Luther's 1520 treatise says a Christian is free from all and servant of all: faith alone justifies, and good works flow to the neighbour. A covering letter to Pope Leo X attacks the Roman Curia but denies attacking Leo himself. Lambert's translation is from the Latin.",
+ "in_brief": "Luther's 1520 treatise says a Christian is free lord of all and servant of all: faith alone justifies, and good works follow from it. A covering letter to Pope Leo X attacks the Roman Curia but denies attacking Leo himself. Lambert's translation is from the Latin.",
  "claims": [
   {
    "id": "c1",
@@ -30,6 +30,10 @@
     {
      "line": 11191,
      "words": "W. A. LAMBERT."
+    },
+    {
+     "line": 66,
+     "words": "Translation (W. A. Lambert)"
     }
    ]
   },
@@ -104,7 +108,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "An open statement of Christian living in brief, built on two paired propositions: the Christian is free lord of all, and dutiful servant of all.",
+   "statement": "A short treatise: Luther's letter calls it the whole of Christian living in brief form. It is built on two paired propositions: the Christian is free lord of all, and dutiful servant of all.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -125,6 +129,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 11461,
+     "words": "whatever wrong was done was the fault of"
+    },
     {
      "line": 11430,
      "words": "all the blame is\nCajetan's"
@@ -198,6 +206,14 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 4,
+     "words": "Notes, Volume II"
+    },
+    {
+     "line": 8,
+     "words": "Philadelphia: A. J. Holman Company, 1916"
+    },
+    {
      "line": 11187,
      "words": "Unfortunately, neither of these was accessible"
     },
@@ -266,12 +282,29 @@
      "words": "easts the test of"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor says the publisher had already issued the letter to the pope separately in German, so the German edition of the treatise carried a new dedication to Hieronymus Mulphordt of Zwickau.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11174,
+     "words": "The publisher, seeing his opportunity"
+    },
+    {
+     "line": 11177,
+     "words": "Hieronymus Mulphordt (Muhlpfort), of Zwickau"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "Only the letter's Wittenberg signature was found; no separate statement of where the treatise was written, in the introduction, lines 11019-11195, and the end of the work, lines 12940-13024"
+   "looked_in": "where the treatise itself was written, as distinct from the letter signed at Wittenberg: introduction, lines 11019-11195, and the end of the work, lines 12940-13024"
   }
  ],
  "passages": [

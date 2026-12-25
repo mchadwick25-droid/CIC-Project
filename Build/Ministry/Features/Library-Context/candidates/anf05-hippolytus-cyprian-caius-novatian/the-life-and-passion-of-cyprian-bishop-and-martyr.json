@@ -82,24 +82,39 @@
   },
   {
    "id": "c5",
-   "field": "date",
-   "statement": "The work was written after Cyprian's martyrdom, which it narrates to its end.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "field": "transmission",
+   "statement": "Harnack in 1913 counted twenty-three manuscripts. He says most of them break off in chapter 15, where the proconsular Acts of the martyrdom take over.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 28277,
-     "words": "His passion being thus accomplished"
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 264,
+     "words": "23 Handschriften"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 293,
+     "words": "die meisten Handschriften"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 295,
+     "words": "weil hier die Acta proconsularia eintreten"
     }
    ]
   },
   {
    "id": "c6",
    "field": "date",
-   "statement": "Harnack argued for A.D. 259, within a year of the martyrdom, and called this the prevailing view of his day.",
+   "statement": "The work was written after the martyrdom it narrates. Harnack argued for A.D. 259, hardly more than a year later, and called this the prevailing view of his day.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 28277,
+     "words": "His passion being thus accomplished"
+    },
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
      "line": 380,
@@ -166,14 +181,19 @@
   {
    "id": "c10",
    "field": "genre",
-   "statement": "Harnack calls it the first Christian biography.",
+   "statement": "Harnack calls it the first Christian biography. Bardenhewer in 1914 calls it less a biography than a eulogy meant to edify, but trusts its historical statements.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
      "line": 391,
      "words": "erste christliche Biographie wohl den Anspruch erheben kann"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 213,
+     "words": "Biographie als vielmehr ein Panegyrikus"
     }
    ]
   },

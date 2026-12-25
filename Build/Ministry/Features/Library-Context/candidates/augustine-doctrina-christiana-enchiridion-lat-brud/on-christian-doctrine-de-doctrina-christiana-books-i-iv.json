@@ -34,7 +34,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1838 editor dates the start to about 397, shortly after Augustine became bishop, and says it was broken off in Book III, chapter 25, and left unfinished.",
+   "statement": "The 1838 editor dates the start to about 397, soon after Augustine became bishop, and says it broke off at Book III, chapter 25. An older English edition also gives 397.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -49,6 +49,11 @@
     {
      "line": 121,
      "words": "ad cap. 25. libri IH. perduxisset"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 48168,
+     "words": "three books were written"
     }
    ]
   },
@@ -90,7 +95,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The preface answers critics in advance, including some who held that understanding obscure passages is a divine gift that needs no rules.",
+   "statement": "The preface answers expected critics in advance, including those who will say that rules are needless because obscure passages are opened by a divine gift.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -175,7 +180,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The work is written in Latin for Latin readers, and urges them to learn Greek and Hebrew to settle differences among Latin translations.",
+   "statement": "The work is written in Latin for Latin readers. It says they need Greek and Hebrew too, so that they can go back to the originals when Latin translations differ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -192,7 +197,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Bruder's 1838 Tauchnitz printing follows the Benedictine text, compared with Erasmus and Calixtus. His preface says the Tauchnitz series does not issue critical editions.",
+   "statement": "Bruder's 1838 Tauchnitz printing follows the Benedictine text, compared with other editions, chiefly Erasmus and Calixtus. His preface says the Tauchnitz series does not issue critical editions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -209,7 +214,7 @@
   {
    "id": "c12",
    "field": "date",
-   "statement": "A note in this edition reckons Book IV to about 426, since Augustine says some eight or more years have passed since he preached at Caesarea in Mauretania.",
+   "statement": "A note in this edition reckons Book IV to about 426, eight years or so after a journey to Mauretania it places in 418. The preface's own figure is unclear in the scan.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -220,6 +225,10 @@
     {
      "line": 8660,
      "words": "Ex iioc locn ndparet"
+    },
+    {
+     "line": 129,
+     "words": "et sic totum absolvit"
     },
     {
      "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
@@ -242,6 +251,37 @@
     {
      "line": 8668,
      "words": "ad p e rsuasion cm, finis autem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Augustine later revisited three points in Book II: who wrote the Wisdom of Solomon, the name Old Testament, and a slip of memory about Ambrose on Plato and Jeremiah.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9321,
+     "words": "postea didici et omnino probabilius conperi non esse hunc"
+    },
+    {
+     "line": 1591,
+     "words": "auctore libri, quem plures vocant Sapientiam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1838 editor says the unfinished work was already in circulation, since Augustine refers readers to it in his books against Faustus, written about 400.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "quarc etiam in libris contra Faustum"
     }
    ]
   }
@@ -286,10 +326,9 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C5.S2a",
-    "C5.S2b"
+    "C5.S2a"
    ],
-   "establishes": "Scripture's aim is love of God and neighbour. A reading that builds love but misses the writer's meaning is not deadly error, yet should be corrected.",
+   "establishes": "Scripture's aim is love of God and neighbour. A reading that builds love but misses the writer's meaning is no deadly error, yet should be corrected. Many, he adds, live by faith without books.",
    "limit": "Augustine's own principle for readers and teachers; it does not license ignoring what the writer meant."
   },
   {
@@ -306,10 +345,11 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C5.S1a"
+    "C5.S1a",
+    "C5.S1b"
    ],
-   "establishes": "He ranks books by how many and how weighty the catholic churches receiving them are, then lists forty-four Old Testament books and the New Testament books.",
-   "limit": "One bishop's list and method; he later corrected remarks about Wisdom's author and the phrase Old Testament."
+   "establishes": "He ranks books by how many catholic churches receive them and how weighty those churches are, then lists forty-four Old Testament books and the New Testament books.",
+   "limit": "One bishop's list and method, not an account of how the canon was settled. He later corrected his remark on Wisdom's author and qualified the name Old Testament."
   },
   {
    "id": "p4",
@@ -327,8 +367,8 @@
    "questions": [
     "C5.S3b"
    ],
-   "establishes": "He reports countless Latin translators, prefers the Itala among Latin versions, and gives the Septuagint authority even where Hebrew copies differ.",
-   "limit": "His judgement about texts he knew; the story of the seventy translators' agreement he gives as report."
+   "establishes": "He reports countless Latin translators and some plain mistranslations, prefers the Itala among Latin versions, and gives the Septuagint authority even where Hebrew copies differ.",
+   "limit": "His judgement about texts he knew. The story of the seventy translators' agreement he gives as report. The 1838 editor's note shows that what he meant by Itala was debated."
   },
   {
    "id": "p5",
@@ -367,8 +407,8 @@
     "C5.S2b",
     "C5.S7a"
    ],
-   "establishes": "What cannot be referred literally to good conduct or true faith is figurative. Customs differ by time and place, and old practices are not to be copied now.",
-   "limit": "Augustine's rule; he also defends some acts of the patriarchs, such as having several wives, as literal and blameless then."
+   "establishes": "What cannot be referred literally to good conduct or true faith is figurative. Harsh words and deeds of God or his saints serve to destroy selfish desire. Some old customs are not for now.",
+   "limit": "Augustine's rule, not a survey of readers. Some harsh sayings he takes literally, and he defends the patriarchs' many wives as blameless in their time."
   },
   {
    "id": "p7",
@@ -391,22 +431,22 @@
   },
   {
    "id": "p8",
-   "label": "Preaching sermons others wrote, and praying first",
-   "ref": "Book IV, chs. 29-30",
+   "label": "One passage, more than one true meaning",
+   "ref": "Book III, chs. 27-28",
    "lines": [
-    8867,
-    8950
+    5975,
+    6017
    ],
    "anchor": {
-    "line": 8870,
-    "words": "Sunt sane quidam, qui"
+    "line": 5975,
+    "words": "Quando autem ex eisdem scripturae"
    },
    "speaker": "Augustine",
    "questions": [
-    "C7.S4"
+    "C5.S2b"
    ],
-   "establishes": "A preacher who speaks well but cannot compose may memorise and deliver another's sound sermon without wrong; every speaker should pray before speaking.",
-   "limit": "Advice from one author on preachers; it does not show how widely borrowed sermons were used."
+   "establishes": "When the same words yield two or more meanings, he sees no danger if other places in scripture show each to be true. The Spirit, he says, foresaw and provided for this.",
+   "limit": "Augustine's rule for obscure passages. The reader must still try to reach the author's intention, and he calls relying on reasoning without scripture's support a dangerous habit."
   }
  ]
 }

@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Coxe supposes an Alexandrian Jew of Trajan's and Hadrian's time, perhaps a layman also named Barnabas, and thinks it more probably anonymous writing later credited to the apostle.",
+   "statement": "Coxe reports the supposed writer as an Alexandrian Jew of Trajan's and Hadrian's time, a layman possibly also named Barnabas. He thinks it more probable that an anonymous letter was later credited to the apostle.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -172,7 +172,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The translators say a whole Greek text is now recovered from the Codex Sinaiticus, very corrupt in places; before that the first four and a half chapters survived only in Latin.",
+   "statement": "The translators say a whole Greek text is now recovered from the Codex Sinaiticus, very corrupt in many places; before that the first four and a half chapters survived only in Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -264,6 +264,44 @@
      "words": "It is to be observed that this writer sometimes speaks"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Coxe supposes a revived Judaizing among Jewish Christians prompted it. Hilgenfeld, as the translators quote him, sees a Gentile Christian guarding or winning back Christians of his own class from a Judaic form.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11766,
+     "words": "and accordingly the old"
+    },
+    {
+     "line": 11768,
+     "words": "If such was the occasion"
+    },
+    {
+     "line": 11881,
+     "words": "a Gentile Christian of the school of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "It quotes \"Many are called, but few are chosen\" with the words \"it is written\". A note calls this the first such citation of a New Testament book in the Fathers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12161,
+     "words": "as it is written"
+    },
+    {
+     "line": 12164,
+     "words": "this is the first example"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -287,8 +325,8 @@
     "C4.S4",
     "C3.S8"
    ],
-   "establishes": "Sets true fasting as justice and mercy, rejects a shared covenant with Jews, urges meeting together, and warns that the called may still be cast out.",
-   "limit": "One writer's polemic and warning. His reading of the covenant is an argument against others, not an agreed position."
+   "establishes": "Sets true fasting as justice and mercy, denies Jews a share in the covenant, urges meeting together, and warns that the end is near and the called may still be cast out.",
+   "limit": "One writer's polemic, not an agreed position. The line on a covenant \"both theirs and ours\" follows the Latin; the Greek reads differently."
   },
   {
    "id": "p2",
@@ -296,7 +334,7 @@
    "ref": "ch. 5",
    "lines": [
     12172,
-    12239
+    12240
    ],
    "anchor": {
     "line": 12176,
@@ -323,7 +361,8 @@
    },
    "speaker": "The writer, interpreting Moses",
    "questions": [
-    "C5.S2",
+    "C5.S2b",
+    "C5.S2d",
     "C11.S1"
    ],
    "establishes": "Reads circumcision as of ears and heart, and forbidden animals as kinds of bad people to avoid; says the Jews took them literally.",
@@ -347,7 +386,7 @@
     "C5.S2c"
    ],
    "establishes": "Finds baptism and cross in prophetic texts; says believers go down into the water full of sins and come up bearing fruit.",
-   "limit": "A figurative reading of Old Testament texts; it gives no account of how baptism was administered."
+   "limit": "One writer's figurative reading of Old Testament texts, not a description of a baptism service."
   },
   {
    "id": "p5",
@@ -404,8 +443,7 @@
    },
    "speaker": "The writer, on the temple",
    "questions": [
-    "C11.S1",
-    "C2.S4"
+    "C11.S1"
    ],
    "establishes": "Says hope in the building was vain, speaks of its destruction by enemies, and says God now dwells in forgiven believers.",
    "limit": "Polemical about Jewish worship. The sentence on rebuilding is obscure, and the notes record a manuscript variant nearby."

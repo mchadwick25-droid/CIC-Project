@@ -10,7 +10,7 @@
   68961,
   71634
  ],
- "in_brief": "Athanasius's surviving personal letters to churches, monks, clergy and an emperor, spanning the 340s to about 371. They show a bishop advising, pleading and attacking. Some items in the group are not by him, two come through a poor Latin version, and his language against opponents and Jews is harsh.",
+ "in_brief": "Athanasius's surviving personal letters to churches, monks, clergy and an emperor, from 343-4 to about 372. They show a bishop advising, pleading and attacking. Some items in the group are not by him, some letters are known only in Latin, and his language against opponents and Jews is harsh.",
  "claims": [
   {
    "id": "c1",
@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor orders them by time as nearly as he can, noting some doubt. They include a letter of 343-4 and one of about 371.",
+   "statement": "The editor orders them by time as nearly as he can, noting some doubt. They run from a letter of 343-4 to two that seem to date from the winter of 371 to 372.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -66,8 +66,12 @@
      "words": "arranged as nearly as possible in strict chronological order"
     },
     {
-     "line": 71315,
-     "words": "Written about 371"
+     "line": 68983,
+     "words": "to the Mareotis from Sardica"
+    },
+    {
+     "line": 71466,
+     "words": "of this and the following letter, which seem to date"
     }
    ]
   },
@@ -81,6 +85,10 @@
     {
      "line": 68986,
      "words": "Athanasius to the"
+    },
+    {
+     "line": 69073,
+     "words": "Athanasius to all the"
     },
     {
      "line": 69967,
@@ -103,6 +111,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 69241,
+     "words": "distracting ascetics from their customary"
+    },
     {
      "line": 69355,
      "words": "I am at a loss how to"
@@ -154,7 +166,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "Letters 46 and 47 are given from a very poor Latin version of a Greek original, the editor says, sometimes without sense.",
+   "statement": "Letters 46 and 47 come through a very bad Latin version of a Greek original, the editor says, sometimes without sense. Letters 50 and 51 also exist only in Latin, probably translated from Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -165,13 +177,17 @@
     {
      "line": 68983,
      "words": "rendering by an unskilful hand from Greek"
+    },
+    {
+     "line": 69631,
+     "words": "present letters exist only in Latin"
     }
    ]
   },
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Robertson says Hefele doubts that letters 46 and 47 are genuine; he rejects the doubt, pointing to the list of signatures.",
+   "statement": "Robertson reports that Hefele doubts letters 46 and 47 are genuine, and that Bright doubts the two to Lucifer, 50 and 51. He rejects both doubts.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -182,13 +198,17 @@
     {
      "line": 68977,
      "words": "The list of signatures"
+    },
+    {
+     "line": 69635,
+     "words": "expresses a doubt as to the"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The second letter to monks was first printed in Latin; its Greek original was found later by Montfaucon.",
+   "statement": "The second letter to monks was first printed in Latin; Montfaucon found its Greek later. Its first part also survives as an inscription in an Egyptian tomb that monks had used.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -199,6 +219,10 @@
     {
      "line": 69928,
      "words": "The latter was discovered by Montfaucon"
+    },
+    {
+     "line": 69953,
+     "words": "contemporary inscription"
     }
    ]
   },
@@ -265,6 +289,36 @@
      "words": "Spurious letters"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The letter to Epictetus, number 59, was much quoted in disputes about Christ over the next eighty years, including by the Councils of Ephesus and Chalcedon, the editor says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70647,
+     "words": "It was much quoted in the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Letter 47 puts a self-accusing speech in the mouths of Athanasius's opponents. The editor's note reports a scholar's warning that such satirical speeches are not a record of what was actually said.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69112,
+     "words": "So Theodore, Narcissus, and Ursacius, with their friends said"
+    },
+    {
+     "line": 69115,
+     "words": "of these satirical"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -308,9 +362,10 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C6.S1"
+    "C6.S1",
+    "C6.S6"
    ],
-   "establishes": "Urges an elected monk to leave hiding and serve: a bishop owes his people teaching, and monks have served as bishops before him.",
+   "establishes": "Urges an elected monk to leave hiding and serve: a bishop owes his people teaching, and monks have served as bishops before him. Notes in passing that some bishops are fathers and many never married.",
    "limit": "One side of an urgent appeal to one man; Dracontius's own reasons are reported only by Athanasius."
   },
   {
@@ -390,7 +445,7 @@
     "C6.S7"
    ],
    "establishes": "Tells the emperor to hold the Nicene faith, says churches in many lands assent to it, and insists the Spirit is not a creature.",
-   "limit": "A partisan appeal to a new emperor. The list of agreeing churches is Athanasius's claim."
+   "limit": "A partisan appeal to a new emperor. The list of agreeing churches is Athanasius's claim, and the editor calls his phrase \"the whole world\" an exaggeration."
   },
   {
    "id": "p7",

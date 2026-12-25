@@ -10,7 +10,7 @@
   42351,
   43095
  ],
- "in_brief": "Eighty-five short rules that speak in the apostles' name, mostly on clergy and discipline, ending with a list of sacred books. The editor denies the apostles compiled them. Held discussions disagree on their date and sources. The East upheld them; the West's reception was mixed.",
+ "in_brief": "Eighty-five short rules that speak in the apostles' name, mostly on clergy and discipline, ending with a list of sacred books. The editor denies the apostles compiled them. Held discussions disagree on their date and sources, and on what the Council in Trullo settled about them. The West's reception was mixed.",
  "claims": [
   {
    "id": "c1",
@@ -38,7 +38,7 @@
    "field": "authorship",
    "statement": "The volume's editor rejects that the apostles compiled this collection, though he thinks much of its matter may go back to them or their first successors.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 42354,
@@ -142,34 +142,38 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The introduction says the Council in Trullo, which the Greek Church counts ecumenical, settled the authenticity of the eighty-five canons for the East.",
+   "statement": "Hefele, quoted here, says the Council in Trullo decided the eighty-five canons' authenticity for the East. The volume's editor disagrees: he says it settled their number, not their authorship.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 42421,
-     "words": "regarded as ecumenical by the Greek Church"
+     "line": 42422,
+     "words": "the authenticity of the"
     },
     {
-     "line": 42423,
-     "words": "eighty-five canons was decided in the East"
+     "line": 42415,
+     "words": "opinion that there is not contained in the Quinisext"
+    },
+    {
+     "line": 26804,
+     "words": "was the number not the authorship of the canons"
     }
    ]
   },
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "In the West, Dionysius Exiguus translated fifty. They were doubted and called apocryphal by some, yet the fifty gradually gained the force of law.",
+   "statement": "Hefele, quoted here, says Pope Hormisdas declared the canons apocryphal, yet the fifty mentioned by Dionysius Exiguus came to be received in the West and gradually gained the force of law.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 42456,
-     "words": "these canons, and particularly the"
+     "line": 42454,
+     "words": "Pope Hormisdas had already explicitly declared"
     },
     {
-     "line": 42466,
-     "words": "Gratian also, in his decree, borrowed"
+     "line": 42456,
+     "words": "these canons, and particularly the"
     },
     {
      "line": 42467,
@@ -252,6 +256,23 @@
      "words": "The text of this canon"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Hefele, quoted here, reports that Beveridge took the canons as rulings of second- and third-century synods, while Daillé thought them the work of a forger of the fifth and sixth centuries.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42478,
+     "words": "Beveridge considered"
+    },
+    {
+     "line": 42481,
+     "words": "regarded it as the work of a"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -267,10 +288,10 @@
  "passages": [
   {
    "id": "p1",
-   "label": "Present but not receiving communion",
-   "ref": "Canons VIII-IX",
+   "label": "Clergy wives, the date of Easter, and missing communion",
+   "ref": "Canons V-IX",
    "lines": [
-    42643,
+    42632,
     42653
    ],
    "anchor": {
@@ -279,10 +300,12 @@
    },
    "speaker": "The canons, in the apostles' name",
    "questions": [
-    "C7.S2"
+    "C7.S2",
+    "C6.S6",
+    "C7.S6"
    ],
-   "establishes": "Clergy who do not share the offering must say why; faithful who hear the Scriptures but leave before the prayers and Communion are to be excommunicated.",
-   "limit": "A rule shows what was demanded. That it had to be demanded suggests some did otherwise, but not how many."
+   "establishes": "Clergy may not put away wives under pretence of religion, or keep Easter before the equinox with the Jews. Clergy not sharing the offering must explain; faithful who leave before Communion are excommunicated.",
+   "limit": "Rules show what was demanded, not how many obeyed. Other canons here bar twice-married men from clergy and let only readers and singers marry after admission."
   },
   {
    "id": "p2",
@@ -339,8 +362,7 @@
    },
    "speaker": "The canons, in the apostles' name",
    "questions": [
-    "C7.S1",
-    "C6.S5"
+    "C7.S1"
    ],
    "establishes": "Accepting heretics' baptism means removal; rightly given baptism must not be repeated; baptism takes the Trinity's names and three immersions.",
    "limit": "Rules of one collection. Other rulings in this volume accept the baptism of some heretics."

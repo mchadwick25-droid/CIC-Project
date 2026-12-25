@@ -10,7 +10,7 @@
   56448,
   58570
  ],
- "in_brief": "Rufinus explains his church's creed clause by clause, at the request of a bishop, Laurentius. He follows the wording used at baptism in Aquileia and notes where Rome and the Eastern churches differ. He also lists the books of scripture and answers pagan and heretical objections.",
+ "in_brief": "Rufinus explains his church's creed clause by clause, at the request of a bishop, Laurentius. He follows the wording he received at his baptism in Aquileia and notes where the creeds of Rome and the Eastern churches differ. He also lists the books of scripture and answers pagan mockery.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The introductory note says the exact date cannot be fixed, and places the work late in Rufinus' time at Aquileia, judging by its easy Latin style.",
+   "statement": "The introductory note says the exact date cannot be fixed. From the easy Latin style it thinks Rufinus most probably wrote in the later years of his stay at Aquileia.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -71,12 +71,16 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 56618,
-     "words": "for I well know that it is a matter of no little peril"
+     "line": 56614,
+     "words": "faithful Bishop"
     },
     {
-     "line": 56620,
-     "words": "require me, by Christ’s sacraments"
+     "line": 56619,
+     "words": "But, since in your letter you"
+    },
+    {
+     "line": 56622,
+     "words": "concerning the Faith, in accordance with the traditional and natural"
     }
    ]
   },
@@ -215,7 +219,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "To defend the virgin birth Rufinus appeals to the phoenix and to bees. The introductory note singles out the phoenix argument as an exception to the work's usefulness.",
+   "statement": "Rufinus answers pagan mockery of the virgin birth by appealing to the phoenix and to bees. The introductory note names the phoenix argument among the few passages it finds unreasonable or no longer useful.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -224,23 +228,73 @@
      "words": "reasonable; and, with the exception of a very few passages, such as the"
     },
     {
+     "line": 57140,
+     "words": "But the Pagans are wont to ridicule us"
+    },
+    {
      "line": 57149,
      "words": "virgin to conceive, when it is well known that the Eastern bird"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "place",
-   "looked_in": "the introductory note and preface, lines 56457-56652, and the Prolegomena, lines 44440-44465"
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Rufinus notes that \"He descended into Hell\" is in neither the Roman nor the Eastern creeds. He thinks the clause seems to be implied by \"He was buried\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57401,
+     "words": "is not added in the Creed of the"
+    },
+    {
+     "line": 57402,
+     "words": "neither is it in that of the Oriental Churches"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The edition's notes say Rufinus evidently had the creed lectures of Cyril of Jerusalem in view, here and repeatedly elsewhere.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 56890,
+     "words": "Rufinus evidently had St."
+    },
+    {
+     "line": 56891,
+     "words": "exposition in view here as repeatedly"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The work also lists the books of the Old and New Testaments, and names other books which the Fathers would have read in church but not used to confirm doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58097,
+     "words": "seems proper in this place to enumerate"
+    },
+    {
+     "line": 58143,
+     "words": "they would have read in the Churches, but not appealed to for the"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
    "label": "How the Creed began and why it is called a Symbol",
-   "ref": "Sections 2 (the origin of the Creed)",
+   "ref": "Section 2 (the origin of the Creed)",
    "lines": [
     56657,
     56715
@@ -274,7 +328,7 @@
    ],
    "establishes": "Churches worded this article differently. Rufinus says Rome added nothing, and suggests why, including its public recitation of the Creed before baptism.",
    "limit": "The reasons for Rome are his own supposition (\"as I suppose\"); what he says of other places is what he understands.",
-   "read_with": "Lines 56909-56930 on the added words \"Invisible and Impassible\"."
+   "read_with": "Lines 56779-56785 on the Eastern \"one God\", 56909-56925 on \"Invisible and Impassible\", and 57400-57404 on the descent into hell."
   },
   {
    "id": "p3",
@@ -319,7 +373,7 @@
    "label": "The books of the Old and New Testament",
    "ref": "Sections 36-38",
    "lines": [
-    58096,
+    58091,
     58153
    ],
    "anchor": {
@@ -332,7 +386,7 @@
     "C5.S1a"
    ],
    "establishes": "He lists the canonical books, then books called \"Ecclesiastical\", read in churches but not used to confirm doctrine, then \"Apocrypha\", not read in church.",
-   "limit": "The list is what Rufinus says he learned from the Fathers' tradition. It is one church teacher's witness, not proof that all churches agreed."
+   "limit": "The list is what Rufinus says he learned from the Fathers' tradition. It is one church teacher's witness, not proof that all churches agreed. An editor's note on The Two Ways is modern."
   },
   {
    "id": "p6",
@@ -390,7 +444,8 @@
     "C3.S6"
    ],
    "establishes": "Seeds and metal ores show God can regather each person's own body. Aquileia adds \"this\", and the speaker signs the forehead while saying it.",
-   "limit": "Rufinus' defence and his church's custom as he describes it. It does not show what was done elsewhere."
+   "limit": "Rufinus' defence and his church's custom as he describes it. It does not show what was done elsewhere.",
+   "read_with": "Lines 58452-58476, where the bodies of sinners also rise, to undergo punishment without end."
   }
  ]
 }

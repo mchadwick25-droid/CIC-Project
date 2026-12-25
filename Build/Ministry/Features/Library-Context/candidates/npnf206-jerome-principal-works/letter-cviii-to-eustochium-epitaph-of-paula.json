@@ -96,17 +96,21 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "It is a devoted friend's account. Jerome swears he does not flatter, and calls on Jesus to witness that he tells the truth about her.",
+   "statement": "It is a devoted companion's account. Jerome calls on God, Jesus and the saints to witness that he does not flatter Paula but tells the truth about her.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 20854,
+     "words": "I call Jesus and his saints, yes and the particular"
+    },
     {
      "line": 21415,
      "words": "and in setting forth this I call"
     },
     {
-     "line": 21813,
-     "words": "The careful reader may say that my words are an"
+     "line": 21814,
+     "words": "I call that Jesus whom she served"
     }
    ]
   },
@@ -160,26 +164,43 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "Fremantle discusses Jerome as a writer of notably pure Latin, so the English here is a translation of a Latin author.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Jerome wrote it in Latin: the edition's notes to this letter quote his Latin wording beside the English.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 2083,
-     "words": "His Latinity is"
+     "line": 22006,
+     "words": "Vetus et novum"
+    },
+    {
+     "line": 21964,
+     "words": "Globos stoicorum"
     }
    ]
   },
   {
    "id": "c11",
-   "field": "edition",
-   "statement": "The edition's headnote calls it one of Jerome's longest letters and summarises it: Paula's birth and conversion, journey to the East, life at Bethlehem, and death.",
+   "field": "genre",
+   "statement": "The edition's headnote calls it one of Jerome's longest letters and summarises it: Paula's birth and conversion, journey to the East, daily life and studies at Bethlehem, death and burial.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 20796,
      "words": "This, one of the longest of Jerome"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Fremantle's preface says G. Lewis and W. G. Martley drafted the volume's translation and added most notes, and that he revised every part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
     }
    ]
   }
@@ -205,10 +226,9 @@
    },
    "speaker": "Jerome",
    "questions": [
-    "C12.S6",
-    "C8.S5"
+    "C12.S6"
    ],
-   "establishes": "Paula sailed for the East leaving children on the shore, one still small; Jerome praises her love of God as overcoming a mother's love, while saying her heart was torn.",
+   "establishes": "Paula sailed for the East with Eustochium, leaving other children on the shore, one still small. Jerome praises her love of God as overcoming a mother's love, while saying her heart was torn.",
    "limit": "An admirer's telling that presents the parting as victory. The children's own view is not given beyond their gestures."
   },
   {
@@ -225,8 +245,7 @@
    },
    "speaker": "Jerome",
    "questions": [
-    "C13.S5",
-    "C7.S4"
+    "C13.S5"
    ],
    "establishes": "Paula refused official lodging for a humble cell, prostrated herself before the Cross, kissed the tomb's stone and was shown the scourging column and the place of Pentecost.",
    "limit": "One pilgrim's devotion as Jerome describes it. The identifications of sites are what was shown to her."
@@ -248,7 +267,7 @@
     "C13.S2",
     "C13.S5"
    ],
-   "establishes": "At Sebaste, by the tombs of Elisha, Obadiah and John the Baptist, Paula saw people possessed, crying out and contorted, and wept and prayed for them.",
+   "establishes": "At Sebaste, by the tombs of Elisha, Obadiah and John the Baptist, Jerome says Paula saw demons screaming under torture, men howling like beasts and women hanging head downward. She wept and prayed for them.",
    "limit": "A wonder reported by Jerome in praise of Paula. It shows what such a writer expected at saints' tombs."
   },
   {
@@ -266,10 +285,11 @@
    "speaker": "Jerome, quoting Paula",
    "questions": [
     "C10.S2",
+    "C4.S7",
     "C8.S5"
    ],
-   "establishes": "Paula slept on the hard ground, wept over small faults, and borrowed at interest to give alms. Jerome says he rebuked her; she kept on and left Eustochium in heavy debt.",
-   "limit": "One wealthy woman's practice, which her own teacher thought excessive. It is not a rule for ordinary believers."
+   "establishes": "Paula slept on hard ground, wept over small faults, and borrowed at interest to give alms. Jerome reproved her, though he now says he was wrong. She died leaving Eustochium deep in debt.",
+   "limit": "One wealthy woman's practice, told by an admirer. Even he had urged her to be more careful, so it is not evidence of a rule for ordinary believers."
   },
   {
    "id": "p5",
@@ -290,7 +310,7 @@
     "C10.S7",
     "C12.S1"
    ],
-   "establishes": "Three companies of women of differing rank worked apart and prayed together, recited the psalter at set hours, learned scripture daily, dressed alike, owned nothing and faced discipline.",
+   "establishes": "Three companies of women of differing rank worked and ate apart but prayed together, recited the psalter at set hours, learned scripture daily, dressed alike, owned nothing beyond food and clothing, and faced discipline.",
    "limit": "One community's order, described by an admirer. It is not a description of all monasteries or of women's lives generally."
   },
   {
@@ -305,12 +325,12 @@
     "line": 21894,
     "words": "from your premises. If the woman shall not rise again as a woman nor"
    },
-   "speaker": "Jerome, reporting a teacher he calls a heretic",
+   "speaker": "Jerome, reporting his debate with a man he calls a heretic",
    "questions": [
     "C3.S6"
    ],
-   "establishes": "A man asks Paula about infants, resurrection ages and sexes; Jerome argues the same body and sex rise, without marriage, and leaves the infant question to God's judgments.",
-   "limit": "Jerome's account of his own debate, with the opponent's replies as he gives them. The man is not named."
+   "establishes": "A man questions Paula about infants, ages and sexes at the resurrection. Jerome argues that the same body and sex rise, without marriage. On infants he answers only that God's judgments are unsearchable.",
+   "limit": "Jerome's account of his own debate, with the opponent's questions and replies as he gives them."
   },
   {
    "id": "p7",
@@ -327,10 +347,10 @@
    "speaker": "Jerome",
    "questions": [
     "C8.S1",
-    "C5.S6b"
+    "C5.S2b"
    ],
    "establishes": "Paula knew scripture by heart, sought its spiritual meaning, pressed Jerome with questions and learned Hebrew well enough to chant the psalms in it.",
-   "limit": "A highly educated, high-born woman; it does not show what other women could read. It is Jerome's praise of his pupil."
+   "limit": "A high-born woman with a scholar for a teacher; it does not show what other women could read. It is Jerome's praise of his pupil."
   },
   {
    "id": "p8",
@@ -350,7 +370,7 @@
     "C7.S7"
    ],
    "establishes": "Paula died repeating psalms and signing her lips with the cross. Bishops carried her, psalms were sung in several languages, and widows and the poor showed the garments she gave.",
-   "limit": "An eyewitness's account of one celebrated funeral, shaped as a holy death. It is not the ordinary burial of the poor."
+   "limit": "Jerome was there, but he shapes it as a holy death: he says no weeping followed, then that the mourners shed tears. One celebrated funeral, not an ordinary burial."
   }
  ]
 }

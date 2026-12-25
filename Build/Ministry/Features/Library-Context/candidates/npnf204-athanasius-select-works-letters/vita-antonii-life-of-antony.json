@@ -24,8 +24,8 @@
      "words": "the question being still in dispute"
     },
     {
-     "line": 30448,
-     "words": "evidence for the"
+     "line": 30447,
+     "words": "are many of the difficulties which surround the question, the external"
     },
     {
      "line": 31150,
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor's heading dates it between 356 and 362. He reports that the historian Gwatkin puts it in the generation after Athanasius.",
+   "statement": "The editor's heading dates it between 356 and 362, resting mainly on section 82. He says it cannot be later than Athanasius's lifetime, against Gwatkin, who puts it in the next generation.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -45,7 +45,15 @@
      "words": "Written between 356"
     },
     {
-     "line": 30528,
+     "line": 30981,
+     "words": "The date of the"
+    },
+    {
+     "line": 30599,
+     "words": "it is impossible to"
+    },
+    {
+     "line": 30529,
      "words": "by Mr. Gwatkin"
     }
    ]
@@ -257,6 +265,44 @@
      "words": "it awoke in Augustine"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor leaves open who the foreign monks were. If they lived in the West, he sees a serious difficulty, since monasticism seems to have come there later; they may have belonged to the East.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30691,
+     "words": "Who were the"
+    },
+    {
+     "line": 30705,
+     "words": "we have a serious difficulty"
+    },
+    {
+     "line": 30710,
+     "words": "the point must be left uncertain"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor finds a genuine difficulty in section 86, on the general Balacius: Athanasius's Arian History tells the story differently, with Antony's letter sent to Gregory instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30731,
+     "words": "The narrative about Duke Balacius"
+    },
+    {
+     "line": 33372,
+     "words": "the letter is sent not to Balacius but to Gregory"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -277,7 +323,7 @@
    "questions": [
     "C10.S1"
    ],
-   "establishes": "Hearing the word to the rich man read in church, Antony gives away land and goods, then learns ascetic practice from others near his village.",
+   "establishes": "Hearing the word to the rich man read in church, Antony gives away his land and goods, places his sister with virgins, and learns ascetic practice from others near his village.",
    "limit": "A model life told for imitation. It shows one man's response to the text, not a rule the writer states for all."
   },
   {
@@ -294,9 +340,10 @@
    },
    "speaker": "The writer, narrating, with Antony's words reported",
    "questions": [
-    "C13.S2"
+    "C13.S2",
+    "C14.S2"
    ],
-   "establishes": "The story of demons beating Antony and taking beast shapes, his mocking answer, and a light and voice from above that relieve him.",
+   "establishes": "The story of demons beating Antony and taking beast shapes, and his mocking answer. A light ends his pain, and a voice says it was there but waited to see his fight.",
    "limit": "Hagiographic narrative. It shows how the writer presents demonic attack; it is not independent evidence of events."
   },
   {
@@ -332,12 +379,11 @@
    },
    "speaker": "Antony, as reported by the writer; then the writer",
    "questions": [
-    "C7.S5",
     "C14.S1",
     "C2.S6"
    ],
    "establishes": "Antony tells monks to examine and record their deeds and thoughts; he prays for the sick, does not complain when unheard, and gives God the credit for healing.",
-   "limit": "Counsel to monks and visitors as this life reports it; the words are not a transcript."
+   "limit": "Counsel to monks and visitors as this life reports it; the words are not a transcript. The writing down is a private safeguard, as though one were going to tell others."
   },
   {
    "id": "p5",
@@ -375,8 +421,8 @@
     "C11.S3",
     "C11.S2"
    ],
-   "establishes": "Set speeches defend the cross and faith against philosophical argument and the old gods, with the unlettered Antony confounding learned visitors.",
-   "limit": "The editor warns that a biographer mixes his own thought into such speeches. The opponents' views are given only as the story frames them."
+   "establishes": "Set speeches defend the cross and faith against philosophical argument and the old gods. The unlettered Antony leaves learned visitors at a loss, then heals people troubled by demons before them.",
+   "limit": "The editor finds such reasoning from an unlettered man startling, though not impossible, and warns that biographers mix in their own thought. The opponents' views are given only as the story frames them."
   },
   {
    "id": "p7",
@@ -395,7 +441,7 @@
     "C9.S3"
    ],
    "establishes": "Antony makes little of imperial letters; urged by the monks, he answers, asking the emperors to remember the judgment, show mercy and care for justice and the poor.",
-   "limit": "The letters themselves are not given here. It is the writer's picture of how a holy man should meet rulers."
+   "limit": "The emperors' letters are not quoted. The editor notes that Eusebius is silent about Constantine's letter to Antony. It is the writer's picture of a holy man meeting rulers."
   },
   {
    "id": "p8",

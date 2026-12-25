@@ -11,7 +11,7 @@
   45605,
   46323
  ],
- "in_brief": "Cyprian answers Demetrianus, who blamed Christians for war, plague, famine and drought. He replies that the world is old and near its end, that God is angry at those who refuse him and persecute his servants, and urges his opponents to repent while they live.",
+ "in_brief": "Cyprian answers Demetrianus, who blamed Christians for war, plague, famine and drought. He replies that the world is old and near its end, and that God is angry because Demetrianus and others do not worship him. Speaking as one of a persecuted people, he urges his opponents to repent while they live.",
  "claims": [
   {
    "id": "c1",
@@ -34,13 +34,23 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume's note says it was written in 252.",
+   "statement": "The volume's note gives 252. Koch, 1926, reports Harnack's date of late 251 or early 252, and argues for a later one, after the persecution under Gallus.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 45608,
      "words": "[Written a.d"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7487,
+     "words": "mit einiger Wahrscheinlichkeit auf das Ende des Jahres 251"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7724,
+     "words": "Für eine spätere Abfassung der Schrift ad Demetr."
     }
    ]
   },
@@ -90,7 +100,7 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "The printed summary calls Demetrianus proconsul of Africa. Benson, 1897, reports that Pearson had exposed that older view; Benson calls him an aged magistrate.",
+   "statement": "The printed summary calls Demetrianus proconsul of Africa. Benson, 1897, calls that an older statement exposed by Pearson, and calls him an aged magistrate. Benson adds that Rettberg thought him fictitious, and disagrees.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -107,6 +117,11 @@
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
      "line": 15480,
      "words": "utterances  of  an  aged  magistrate,  Demetrian."
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15771,
+     "words": "to be a fictitious personage"
     }
    ]
   },
@@ -118,8 +133,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 45671,
-     "words": "fitting that I should be silent any longer"
+     "line": 45675,
+     "words": "I reply, therefore, as well to you, Demetrianus, as to others"
     },
     {
      "line": 46285,
@@ -130,7 +145,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The editor and Koch say it draws on Tertullian's Apology and To Scapula and on the Octavius of Minucius Felix.",
+   "statement": "The printed summary and Koch say it draws on Tertullian's Apology and To Scapula and on the Octavius of Minucius Felix.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -165,7 +180,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The author's argument that the world has grown old and is near its end frames his whole account of the disasters.",
+   "statement": "Two arguments frame his account of the disasters: the world has grown old and is near its end, and God is angry because his opponents do not worship him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -176,6 +191,10 @@
     {
      "line": 46225,
      "words": "and since now the end of the world is at hand"
+    },
+    {
+     "line": 45747,
+     "words": "because your gods are not worshipped by us, but because God is"
     }
    ]
   },
@@ -213,6 +232,25 @@
      "file": "cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
      "line": 9,
      "words": "Primary original in a machine-corrected TEI"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Lactantius faulted this work: Demetrianus should have been answered with arguments and reason, not Scripture, which he thought false. Benson says Jerome echoed this, and defends Cyprian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 4573,
+     "words": "he ought to have been refuted not by the testimonies of Scripture"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15740,
+     "words": "has echoed a criticism of Lactantius that Cyprian"
     }
    ]
   }
@@ -261,7 +299,7 @@
     "C8.S3"
    ],
    "establishes": "A master demands obedience from a fellow human born and dying as he does, and beats and starves him, while refusing to obey God.",
-   "limit": "A rebuke used to shame a pagan master; these lines do not say that owning slaves is wrong."
+   "limit": "A rebuke used to shame a pagan master into acknowledging God; its point is that comparison, not a judgment on slavery itself."
   },
   {
    "id": "p3",
@@ -303,7 +341,7 @@
   },
   {
    "id": "p5",
-   "label": "Gods that confess themselves demons when adjured",
+   "label": "Gods driven out and exposed when Christians adjure them",
    "ref": "section 15",
    "lines": [
     46010,
@@ -317,7 +355,7 @@
    "questions": [
     "C13.S2"
    ],
-   "establishes": "He invites Demetrianus to watch Christians adjure the gods, who then leave possessed bodies, groaning and confessing what they are.",
+   "establishes": "He invites Demetrianus to watch the gods adjured by Christians: driven from possessed bodies, groaning, they confess the coming judgment and betray what they are.",
    "limit": "A claim put forward as proof to an opponent; it describes no particular exorcism."
   },
   {

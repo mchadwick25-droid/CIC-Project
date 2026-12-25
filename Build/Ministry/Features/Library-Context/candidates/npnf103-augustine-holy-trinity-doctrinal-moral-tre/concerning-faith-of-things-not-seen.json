@@ -52,7 +52,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The preface, drawing on the Benedictine edition, says it seems to have been written after 399, because of what section 10 says about idols.",
+   "statement": "The preface, drawing on the Benedictine edition, says it seems to have been written after 399, the year Honorius made laws against idols, because of what section 10 says about them.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -97,7 +97,7 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "The argument is framed against doubters, but the close turns to hearers addressed as beloved, who have the faith or have newly begun to have it.",
+   "statement": "The argument is framed against doubters, but the close turns to those addressed as beloved, who have the faith or have newly begun to have it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -157,10 +157,14 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is the English text in volume III of the Nicene and Post-Nicene Fathers, edited by Philip Schaff, with footnotes on readings and references.",
+   "statement": "This is the Rev. C. L. Cornish's English translation, in volume III of the Nicene and Post-Nicene Fathers, edited by Philip Schaff, with footnotes on readings and references.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 606,
+     "words": "Translated by the Rev. C. L."
+    },
     {
      "line": 417,
      "words": "EDITED BY PHILIP SCHAFF"
@@ -267,7 +271,7 @@
    "label": "The Jews as keepers of the prophecies",
    "ref": "Section 9",
    "lines": [
-    28565,
+    28558,
     28612
    ],
    "anchor": {
@@ -299,7 +303,7 @@
     "C1.S2"
    ],
    "establishes": "Idols abandoned, a crucified man's unlearned disciples preaching, and endurance unto death are offered as reasons to believe; he asks how the Crucified could prevail had he not been God.",
-   "limit": "A persuasive summary made after the Church had grown large, not a history of how individuals were converted."
+   "limit": "A persuasive summary made after the Church had grown large, not a history of how individuals were converted. It mentions broken images and overthrown temples without saying who did this."
   },
   {
    "id": "p5",

@@ -10,7 +10,7 @@
   46225,
   46853
  ],
- "in_brief": "A festival sermon to a crowded church of baptized and unbaptized. It explains how water and the Spirit give new birth, why there are three immersions, how Old Testament scenes foreshadowed baptism, and insists that the baptized must show a changed life.",
+ "in_brief": "A festival sermon to a crowded church of initiated and uninitiated. It explains how water and the Spirit give new birth, why there are three immersions, how Old Testament scenes foreshadowed baptism, and insists that the baptized must show a changed life.",
  "claims": [
   {
    "id": "c1",
@@ -160,10 +160,18 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The editor warns that the illustration of three ransomers is not to be pressed into three Gods: it may illustrate only moral obligation.",
+   "statement": "After the example of three ransomers, Gregory says he is not strictly explaining the Faith. The editor offers two readings: he leaves that subject aside, or the example must not suggest three Gods.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 46453,
+     "words": "present is not to render a strict account of the Faith"
+    },
+    {
+     "line": 46776,
+     "words": "The meaning of this clause may be, either"
+    },
     {
      "line": 46779,
      "words": "not to be so pressed as to imply tritheism"
@@ -172,7 +180,7 @@
   },
   {
    "id": "c11",
-   "field": "relationship",
+   "field": "uncertainty",
    "statement": "The editor takes the remark on the wood of the Cross as probably an early reference to miracles worked through pieces of it.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
@@ -201,6 +209,19 @@
     {
      "line": 46632,
      "words": "the change in your ways that should follow it"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The preacher says Christ was born, as it were, a few days ago and is baptized today. This suggests his birth had lately been remembered too.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46282,
+     "words": "Christ, then, was born as it were a few days ago"
     }
    ]
   }
@@ -233,8 +254,8 @@
     "C4.S5",
     "C4.S2"
    ],
-   "establishes": "Baptism cleanses from sin and gives a new birth; the Spirit, not the water itself, frees, while water serves to express cleansing.",
-   "limit": "Festival preaching. The editor cautions about reading the infant comparison as a teaching on original sin."
+   "establishes": "Baptism cleanses from sin and gives a new birth. The gift comes from God's command and the Spirit, not from the water, which serves to express the cleansing.",
+   "limit": "Festival preaching. The editor says the comparison with a new-born child, taken strictly, seems to deny original sin, though perhaps it was not so meant."
   },
   {
    "id": "p2",
@@ -332,11 +353,29 @@
    },
    "speaker": "Gregory",
    "questions": [
-    "C13.S1",
-    "C4.S1"
+    "C13.S1"
    ],
    "establishes": "After adoption the devil tempts more fiercely; the baptized answer that they have died with Christ to sin and promised to despise torment and pleasure.",
    "limit": "Pastoral encouragement in a sermon; the words put in the newly baptized person's mouth are the preacher's model."
+  },
+  {
+   "id": "p7",
+   "label": "The feast of Christ's baptism, days after his birth",
+   "ref": "early part",
+   "lines": [
+    46255,
+    46296
+   ],
+   "anchor": {
+    "line": 46282,
+    "words": "Christ, then, was born as it were a few days ago"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "On this feast the initiated and uninitiated gather, and the preacher speaks of Christ as born a few days ago and baptized by John today.",
+   "limit": "A passing remark in one sermon. It gives no calendar date; the editor's note, not the preacher, names the feast Epiphany."
   }
  ]
 }

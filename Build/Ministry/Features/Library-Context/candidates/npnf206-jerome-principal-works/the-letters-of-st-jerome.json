@@ -10,12 +10,12 @@
   3459,
   29722
  ],
- "in_brief": "A large body of letters to and from Jerome, in English with the editor's headnotes, some given only as summaries. It covers ascetic life, scripture, church office, grief and controversy. Three letters at the end are not Jerome's.",
+ "in_brief": "A large body of letters, mostly Jerome's, in English with the editor's headnotes; some appear only as summaries. They range over ascetic life, scripture, church office, grief and controversy. The editor says two near the end are not Jerome's work and the last belongs to Procopius of Gaza.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Most letters here are Jerome's, but the collection also prints letters by others, including letters to him from Damasus, Epiphanius, Augustine and Theophilus.",
+   "statement": "Most letters here are Jerome's, but others are printed too: letters to him from Damasus, Epiphanius, Augustine and Theophilus, and some neither by him nor to him, such as Augustine's to Optatus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -34,6 +34,10 @@
     {
      "line": 19587,
      "words": "From Theophilus to Jerome"
+    },
+    {
+     "line": 28665,
+     "words": "From Augustine to Optatus."
     }
    ]
   },
@@ -120,13 +124,13 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "The addressees vary widely: a pope, a young presbyter, a Roman mother asking how to raise her daughter, a soldier, and many others.",
+   "statement": "The addressees vary widely: a pope, a presbyter, a Roman mother asking how to raise her daughter, a soldier, and many others.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5004,
-     "words": "illustrates Jerome’s attitude towards the see"
+     "line": 5002,
+     "words": "XV. To Pope Damasus."
     },
     {
      "line": 11135,
@@ -213,10 +217,14 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "Jerome writes combatively. The editor points to his satirical portraits of Onasus, Rufinus and Vigilantius.",
+   "statement": "The editor finds the letters very personal, bringing Jerome and his circle to life, and notes their satirical portraits of Onasus and Rufinus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2091,
+     "words": "His letters gain their special charm"
+    },
     {
      "line": 2104,
      "words": "satirical description of Onasus"
@@ -226,13 +234,21 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This English selection leaves out the exegetical letters and, for separate printing elsewhere, letters to Augustine; letters of Theophilus are summarised.",
+   "statement": "This is Fremantle's English selection, with a preface dated 1892. He leaves out the exegetical letters and those to Augustine, and summarises the encyclicals and letters of Theophilus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    },
+    {
      "line": 2032,
      "words": "Of the Letters, which, excepting the Vulgate"
+    },
+    {
+     "line": 2035,
+     "words": "omissions are (1) the exegetical letters"
     }
    ]
   },
@@ -256,7 +272,7 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "The letters were written in Latin. A Latin edition of Letters 1 to 70 (Hilberg, 1910) is also held.",
+   "statement": "Jerome wrote in Latin, but the letter of Epiphanius to John was Greek and Jerome put it into Latin. A Latin edition of Letters 1 to 70 (Hilberg, 1910) is also held.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -265,9 +281,30 @@
      "words": "the great Latin church-writer"
     },
     {
+     "line": 10627,
+     "words": "Originally written in Greek, the letter was"
+    },
+    {
      "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
      "line": 49,
      "words": "EPISTVLAE I-LXX."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor says Jerome's works were on the whole well preserved, with few variations for so many manuscripts. The Letters were first printed at Rome in 1470.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1897,
+     "words": "on the whole, well preserved, owing to"
+    },
+    {
+     "line": 1899,
+     "words": "of the Letters and a few of the Treatises appeared in Rome in 1470"
     }
    ]
   }
@@ -291,7 +328,7 @@
     "C6.S2",
     "C2.S3"
    ],
-   "establishes": "From the desert he appeals to the chair of Peter about rival claimants at Antioch and whether to speak of three hypostases.",
+   "establishes": "From the desert he appeals to the chair of Peter, which he calls the rock on which the church is built. He asks whom to join at Antioch and whether to speak of three hypostases.",
    "limit": "One petitioner's view in one dispute, about 376 or 377 by the editor's date. It is not Rome's answer."
   },
   {
@@ -309,6 +346,7 @@
    "speaker": "Jerome, to Paula; he voices Christ and Blesilla, and reports a crowd",
    "questions": [
     "C12.S5",
+    "C14.S1",
     "C14.S2",
     "C8.S5"
    ],
@@ -317,7 +355,7 @@
   },
   {
    "id": "p3",
-   "label": "Rules of life for a young clergyman",
+   "label": "Rules of life for a clergyman",
    "ref": "Letter LII, to Nepotian",
    "lines": [
     11132,
@@ -351,6 +389,7 @@
    "speaker": "Jerome, to Paulinus",
    "questions": [
     "C5.S2a",
+    "C5.S2b",
     "C5.S2c"
    ],
    "establishes": "He insists scripture needs a teacher, attacks self-appointed interpreters, then surveys the books of both Testaments, reading hidden meanings about Christ and the church.",
@@ -359,7 +398,7 @@
   {
    "id": "p5",
    "label": "Fabiola's penance and her hospital",
-   "ref": "Letter LXXVII",
+   "ref": "Letter LXXVII, 1-6",
    "lines": [
     17329,
     17584
@@ -380,7 +419,7 @@
   {
    "id": "p6",
    "label": "How to bring up a girl vowed to virginity",
-   "ref": "Letter CVII, to Laeta",
+   "ref": "Letter CVII, to Laeta, 1-5",
    "lines": [
     20265,
     20495
@@ -429,10 +468,12 @@
    },
    "speaker": "Jerome, to Evangelus",
    "questions": [
-    "C6.S1"
+    "C6.S1",
+    "C6.S2"
    ],
-   "establishes": "Against ranking deacons above presbyters, he argues from scripture that presbyter and bishop were one, and that one was later set over the rest.",
-   "limit": "One presbyter's argument, of unknown date, in a quarrel over rank; his account of early history is not independent evidence."
+   "establishes": "Against ranking deacons above presbyters, he argues from scripture that presbyter and bishop were one, and that one was later set over the rest. A bishop's dignity is the same at Rome as anywhere.",
+   "limit": "One presbyter's argument, of unknown date, in a quarrel over rank; his account of early history is not independent evidence.",
+   "read_with": "Letter XV, where Jerome appeals to Rome's authority"
   }
  ]
 }

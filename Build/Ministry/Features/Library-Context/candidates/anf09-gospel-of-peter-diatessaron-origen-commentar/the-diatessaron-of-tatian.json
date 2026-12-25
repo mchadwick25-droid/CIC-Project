@@ -10,12 +10,12 @@
   2100,
   10443
  ],
- "in_brief": "Tatian's weaving of the four gospels into one story, long read in Syriac churches. No Syriac copy was known to the 1896 editor; this English comes from a later Arabic version. Use it for the harmony's shape, not Tatian's exact words.",
+ "in_brief": "Tatian's weaving of the four gospels into one story, long read in Syriac churches. Its translator, writing in 1895, knew of no Syriac copy; this English comes from a later Arabic version. Use it for the harmony's shape, not Tatian's exact words.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A single gospel narrative woven from the four gospels. In its surviving form the 1896 editor finds it draws on all four and very little else.",
+   "statement": "A single gospel narrative woven from the four gospels. In its surviving form its translator finds it draws on all four and very little else.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -70,9 +70,9 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The 1896 preface places the harmony in the second century. The introduction puts its probable issue after Tatian left Rome, following Justin's death.",
+   "statement": "The volume's preface places the harmony in the second century. The introduction puts its probable issue after Tatian left Rome, following Justin's death.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 352,
@@ -127,7 +127,7 @@
    "field": "transmission",
    "statement": "The Borgian manuscript says Abu'l Faraj ibn-at-Tayyib made the Arabic translation. The editor calls it a late witness that most probably preserves a genuine tradition.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 1658,
@@ -295,9 +295,8 @@
     "line": 1914,
     "words": "A few years earlier Rabbula, Bishop of Edessa"
    },
-   "speaker": "The 1896 editor, quoting Theodoret, Rabbula and others",
+   "speaker": "Hope W. Hogg, introducing, quoting Theodoret, Rabbula and others",
    "questions": [
-    "C5.S1c",
     "C1.S7"
    ],
    "establishes": "It was long read in Syriac churches as the gospel; Rabbula ordered the separate gospels read, and Theodoret found over two hundred copies.",
@@ -321,7 +320,7 @@
     "C1.S2",
     "C1.S7"
    ],
-   "establishes": "In this form the harmony opens with John's prologue on the Word, then passes to Luke's account of Zacharias.",
+   "establishes": "In this form the harmony opens with John's first verses on the Word, then passes to Luke's account of Zacharias.",
    "limit": "An Arabic-derived text. Other witnesses and the manuscripts differ about the opening, so it is not certain how Tatian began."
   },
   {

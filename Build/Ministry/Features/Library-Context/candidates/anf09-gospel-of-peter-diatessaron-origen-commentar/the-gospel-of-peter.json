@@ -10,7 +10,7 @@
   624,
   788
  ],
- "in_brief": "A broken piece of a passion and resurrection story told in Peter's name, found in Egypt. A bishop of Antioch around 200 judged it partly unsound. It lays blame for the death on the Jews and Herod, so read it with care.",
+ "in_brief": "A broken piece of a passion and resurrection story told in Peter's name, found in Egypt. A bishop of Antioch, Serapion, wrote a work refuting it. It lays blame on the Jews, so read it with care.",
  "claims": [
   {
    "id": "c1",
@@ -72,7 +72,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor reports disagreement: Harnack assigns the work to the first quarter of the second century; Armitage Robinson and others place it later.",
+   "statement": "Rutherfurd reports disagreement: Harnack assigns the work to the first quarter of the second century; Armitage Robinson and others place it later.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -127,7 +127,7 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "The 1896 editor says the passion story follows the main lines of the canonical gospels, with important variations, and is much fuller between burial and resurrection.",
+   "statement": "Rutherfurd, introducing it, says the passion story follows the main lines of the canonical gospels, with important variations, and is much fuller between burial and resurrection.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -144,7 +144,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "The 1896 editor says it is still doubtful whether the author used sources other than the canonical gospels.",
+   "statement": "Rutherfurd says it is still doubtful whether the author used sources other than the canonical gospels.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -191,7 +191,7 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "The editor says the work blames the Jews and clears Pilate, in what he calls a later and more exaggerated form of a tendency he sees in John.",
+   "statement": "Rutherfurd says the work blames the Jews and clears Pilate, in what he calls a later and more exaggerated form of a tendency he sees in John.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -208,7 +208,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The 1896 editor finds features open to a Docetic reading. An earlier Eusebius editor, writing before the fragment appeared, saw no reason to conclude it taught that.",
+   "statement": "Rutherfurd finds features open to a Docetic reading. An earlier Eusebius editor, writing before the fragment appeared, saw no reason to conclude it taught that.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -290,7 +290,7 @@
     "line": 470,
     "words": "a Gospel of Peter was in use in the church of Rhossus"
    },
-   "speaker": "The 1896 editor, quoting Serapion from Eusebius",
+   "speaker": "Andrew Rutherfurd, introducing, quoting Serapion from Eusebius",
    "questions": [
     "C5.S1c",
     "C1.S7"
@@ -321,11 +321,11 @@
   },
   {
    "id": "p3",
-   "label": "The guard, the opened tomb and the rising",
-   "ref": "Sections 8-11",
+   "label": "The guard, the rising and the empty tomb",
+   "ref": "Sections 8-14",
    "lines": [
     706,
-    756
+    786
    ],
    "anchor": {
     "line": 726,
@@ -333,30 +333,10 @@
    },
    "speaker": "The narrator, writing as Peter",
    "questions": [
-    "C1.S4",
-    "C5.S1c"
-   ],
-   "establishes": "It describes the resurrection itself: soldiers and elders see figures leave the tomb, a cross following, and a voice from the heavens.",
-   "limit": "One writing's picture, not an eyewitness report we can check. It goes well beyond what the four gospels narrate at this point."
-  },
-  {
-   "id": "p4",
-   "label": "The women, the young man, and the disciples' grief",
-   "ref": "Sections 12-14",
-   "lines": [
-    757,
-    786
-   ],
-   "anchor": {
-    "line": 771,
-    "words": "And they went and found the tomb opened"
-   },
-   "speaker": "The narrator, writing as Peter",
-   "questions": [
     "C1.S4"
    ],
-   "establishes": "Women find the tomb open and are told he is risen and gone; they flee. The disciples grieve and go home, and the text breaks off.",
-   "limit": "The fragment stops mid-sentence, so it does not show how the story ended or whether an appearance followed."
+   "establishes": "Soldiers and elders see figures leave the tomb with a cross following; women are later told he is risen; the disciples grieve and go home.",
+   "limit": "One writing's picture, going well beyond the four gospels. The fragment breaks off mid-sentence, so its ending is unknown."
   }
  ]
 }

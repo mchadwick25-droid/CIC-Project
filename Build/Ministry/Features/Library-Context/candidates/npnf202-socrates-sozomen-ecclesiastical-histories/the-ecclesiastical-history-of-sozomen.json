@@ -11,7 +11,7 @@
   21633,
   45399
  ],
- "in_brief": "A nine-book Greek church history by Sozomen, an advocate with family roots near Gaza, dedicated to the emperor Theodosius. It covers councils and emperors, monks and Persian martyrs. The reviser of this translation judges that it drew on Socrates and is unfinished.",
+ "in_brief": "A nine-book Greek church history by Sozomen, an advocate with family roots near Gaza, dedicated to the emperor Theodosius. It takes in religion among Persians and barbarians, and the founders of monasticism. The reviser of this translation judges that it leans on Socrates, contains numerous errors and is unfinished.",
  "claims": [
   {
    "id": "c1",
@@ -46,7 +46,7 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "The editors disagree on his birth. Hartranft places it between 370 and 380; the memoir printed with the text says about the beginning of the fifth century.",
+   "statement": "The two introductions disagree on his birth. Hartranft guesses between 370 and 380; the memoir printed with the text says about the beginning of the fifth century.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -84,7 +84,7 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "Sozomen proposed to reach the seventeenth consulship of Theodosius, 439. Hartranft judges the work unfinished, running continuously only to Honorius's death in 423.",
+   "statement": "Sozomen proposed to reach the seventeenth consulship of Theodosius, 439. Hartranft judges the work unfinished: its continuous story stops with Honorius's death in 423 and Valentinian III's accession in 425.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -122,7 +122,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "He dedicates the history to the emperor Theodosius and asks him to examine it and correct it by adding or removing.",
+   "statement": "He dedicates the history to the emperor Theodosius and asks him to correct it by adding or removing. Hartranft thinks he wrote chiefly for Christians, to instruct ordinary believers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -133,6 +133,10 @@
     {
      "line": 26184,
      "words": "facts and purify it by thy labors, out of thy accurate knowledge,"
+    },
+    {
+     "line": 23798,
+     "words": "moreover designed his record, not for the more learned classes"
     }
    ]
   },
@@ -237,17 +241,17 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Hartranft warns that vague phrases such as 'it is said' often leave no way to judge his sources, and grants critics some justice for this.",
+   "statement": "Hartranft calls the errors numerous, blaming a weak chronology and blind copying, especially of Socrates. He adds that vague phrases such as 'it is said' often hide the sources.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 24586,
-     "words": "One has no assurance of either the method or the"
+     "line": 24922,
+     "words": "The errors are numerous, as already suggested by"
     },
     {
-     "line": 24589,
-     "words": "general worth, and it must be conceded with some degree of justice"
+     "line": 24586,
+     "words": "One has no assurance of either the method or the"
     }
    ]
   },
@@ -321,12 +325,13 @@
    "speaker": "Sozomen, surveying customs, partly from what he had seen",
    "questions": [
     "C7.S6",
+    "C7.S8",
     "C7.S4",
     "C7.S5",
-    "C6.S1"
+    "C5.S1a"
    ],
    "establishes": "He reports agreement to differ over the Passover date, and varied practice in bishops, deacons, preaching, fasting before Easter, times of assembly and books read.",
-   "limit": "A survey partly from observation and partly from report. The 1890 notes correct some details, including which bishop of Rome dealt with Polycarp."
+   "limit": "A survey partly from observation and partly from report. The editor's notes correct some details, including which bishop of Rome dealt with Polycarp."
   },
   {
    "id": "p3",
@@ -334,7 +339,7 @@
    "ref": "Book II, chs. 9-10",
    "lines": [
     28869,
-    28999
+    29023
    ],
    "anchor": {
     "line": 28896,
@@ -346,7 +351,7 @@
     "C9.S2"
    ],
    "establishes": "He tells of heavy taxes, the killing of clergy, a eunuch who repents of worshiping the sun and dies, and Symeon's execution after a hundred others.",
-   "limit": "A Greek writer's account from outside Persia; an 1890 note supposes an early translation of Persian acts. It blames Jews along with the magi."
+   "limit": "A Greek writer's account from outside Persia; an editor's note supposes an early translation of Persian acts. It blames Jews along with the magi."
   },
   {
    "id": "p4",
@@ -405,7 +410,7 @@
     "C9.S4"
    ],
    "establishes": "In this account Ambrose refuses the emperor entry; Theodosius confesses, does penance, and enacts a thirty-day delay before death sentences are carried out.",
-   "limit": "Told by an eastern writer decades later. The speech is as he reports it; an 1890 note says the law is not extant."
+   "limit": "Told by an eastern writer decades later. The speech is as he reports it; an editor's note says the law is not extant."
   },
   {
    "id": "p7",
@@ -433,7 +438,7 @@
    "ref": "Book V, ch. 16",
    "lines": [
     36406,
-    36515
+    36548
    ],
    "anchor": {
     "line": 36459,
@@ -441,10 +446,9 @@
    },
    "speaker": "The emperor Julian, in a letter Sozomen quotes, after Sozomen's introduction",
    "questions": [
-    "C10.S4",
-    "C11.S2"
+    "C10.S4"
    ],
-   "establishes": "Julian attributes Christianity's growth to kindness to strangers, care for the dead and seeming gravity of life, and tells a pagan high priest to set up hostels and share out supplies.",
+   "establishes": "Julian attributes Christianity's growth to kindness to strangers, care for the dead and a seriousness of life he calls delusive. He tells a pagan high priest to set up hostels and share out supplies.",
    "limit": "An opponent's view, meant to stir pagans to compete; 'Atheism' and 'Galileans' are his words for Christianity and Christians."
   }
  ]

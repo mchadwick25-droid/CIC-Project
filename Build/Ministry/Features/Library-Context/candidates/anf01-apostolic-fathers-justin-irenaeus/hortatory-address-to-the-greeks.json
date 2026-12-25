@@ -11,7 +11,7 @@
   25571,
   27587
  ],
- "in_brief": "A Christian urges Greeks to leave their inherited religion. Their poets and philosophers disagree, he argues, while Moses and the prophets are older and agree. It has come down under Justin's name. Whether Justin wrote it is disputed, and several editors in the held texts say he did not.",
+ "in_brief": "A Christian urges Greeks to leave their inherited religion. Their poets and philosophers disagree, he argues, while Moses and the prophets are older and agree. It has come down under Justin's name. Several editors in the held texts say he did not write it, and they differ widely on its date.",
  "claims": [
   {
    "id": "c1",
@@ -43,7 +43,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "An 1890 note on Eusebius calls it a later writer's work, while reporting that Otto and Semisch had defended it. Maran, reprinted in 1872, also counted it as genuine.",
+   "statement": "An 1890 note on Eusebius calls it a later writer's work. Maran, reprinted in 1872, counts it as genuine, and takes it to be the Refutation that Eusebius lists among Justin's books.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -53,14 +53,14 @@
      "words": "are to be regarded as the productions of later writers"
     },
     {
-     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 24275,
-     "words": "Otto defends them both, and Semisch defends the latter"
-    },
-    {
      "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
      "line": 11179,
      "words": "fuisse et in germanissimis lustini scriptis numerandam multis"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11185,
+     "words": "eam quae Elenchus sive Confutatio inscribebatur"
     }
    ]
   },
@@ -144,7 +144,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "He builds his case on quotations from Homer, Plato, Aristotle, Diodorus, verses under the names of Orpheus, the Sibyl and Sophocles, and on the Old Testament.",
+   "statement": "He builds his case on Homer, Plato, Aristotle and Diodorus, on verses under the names of Orpheus, the Sibyl and Sophocles, and on the Old Testament.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -229,18 +229,86 @@
      "words": "This work is not supposed to be Justin’s by modern critics"
     }
    ]
-  }
- ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "the 1885 introductory note, lines 13750-13933; the address, lines 25571-27587; Otto's 1879 preface, lines 180-232"
   },
   {
+   "id": "c14",
    "field": "transmission",
-   "looked_in": "the 1885 introductory note; Otto's 1879 list of manuscripts and editions was only searched, not read through"
+   "statement": "Harnack, in 1904, says the many manuscripts all give the work to Justin, yet it cannot be his. The scholar who defended it most fully in 1840 later withdrew, he adds.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8770,
+     "words": "in  zahlreichen  Handschriften"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8773,
+     "words": "obgleich  die  gesamte  Überlieferung  sie  ihm"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8803,
+     "words": "selbst  diesen  Ver such  nachträglich  für  vergeblich  erklärt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Harnack dates it between 221 and 302, more likely late in that span, because he finds it using Julius Africanus. He reports that Gaul placed it before 221.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8904,
+     "words": "in  der  Zeit  vor  221  verfaßt  worden  ist"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9065,
+     "words": "hat  zweifellos  den  Africanus  ausgeschrieben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9115,
+     "words": "innerhalb  der  80  Jahre  (221—302)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Maran holds that Justin wrote it at Rome, early in Antoninus's reign. Harnack rules out Egypt, Rome and Italy, and points to Greece proper or Asia Minor.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11269,
+     "words": "nem scriptam fuisse primis Antonini annis"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11299,
+     "words": "Romae scriptum est hoc opus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9142,
+     "words": "Ägypten  durch  c.  13,  Rom  und  Italien  durch  c.  37  ausgeschlossen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9144,
+     "words": "im  eigentlichen  Griechenland"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -256,8 +324,7 @@
    },
    "speaker": "The writer, to Greeks",
    "questions": [
-    "C11.S2",
-    "C11.S3"
+    "C11.S6"
    ],
    "establishes": "The writer asks Greeks to test what their fathers handed down, and to compare teachers on both sides by who they were and when they lived.",
    "limit": "One Christian apologist's plan of argument, under a disputed name. It states his aim, not how Greeks answered."
@@ -279,7 +346,7 @@
     "C5.S3"
    ],
    "establishes": "This writer says the Spirit played on righteous men like a harp or lyre, so that they taught in harmony about God, creation, the soul and judgment.",
-   "limit": "One writer's account of inspiration, set against the philosophers' quarrels. It does not take up particular difficulties in the texts."
+   "limit": "One writer's account of inspiration, set against the philosophers' quarrels. He asserts the harmony here and does not work through hard cases."
   },
   {
    "id": "p3",
@@ -295,6 +362,7 @@
    },
    "speaker": "The writer",
    "questions": [
+    "C5.S3",
     "C5.S6",
     "C11.S1"
    ],
@@ -375,10 +443,11 @@
    },
    "speaker": "The writer, to Greeks",
    "questions": [
-    "C11.S2"
+    "C11.S6",
+    "C3.S7"
    ],
-   "establishes": "He asks Greeks to give up their forefathers' error without shame and read the prophets, not demanding polished style, since religion lies in works, not words.",
-   "limit": "A persuader's appeal. It does not record whether anyone took it up."
+   "establishes": "He asks Greeks to give up their forefathers' error and read the prophets for eternal life, not polished style. Their forefathers, he thinks it likely, are now repenting too late in Hades.",
+   "limit": "A persuader's appeal. The words about the forefathers are his guess, used to press the living; they are not a worked-out teaching."
   },
   {
    "id": "p8",

@@ -114,7 +114,7 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "Jerome says he heard the story from Malchus himself at Maronia near Antioch, on land of his friend Bishop Evagrius.",
+   "statement": "Jerome says he heard the story from Malchus himself at Maronia, some thirty miles east of Antioch, a hamlet that had come to his friend Bishop Evagrius.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -148,7 +148,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The escape turns on a lioness that kills both pursuers and spares the fugitives; the narrator himself asks who would ever believe it.",
+   "statement": "The escape turns on a lioness that kills both pursuers and spares the fugitives; Malchus himself asks who would ever believe it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -275,7 +275,7 @@
     "C8.S3"
    ],
    "establishes": "Raiders seize travellers and divide them; Malchus tends his master's sheep and finds in solitude a monk's life of prayer and psalms.",
-   "limit": "A single narrative with a moral aim. Its picture of the captors is hostile and not an independent description."
+   "limit": "A single narrative with a moral aim. Its picture of the captors is an outsider's, not an independent description."
   },
   {
    "id": "p4",

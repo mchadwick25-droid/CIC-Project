@@ -93,7 +93,7 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "He says that in Italy certain disputations of the Bishop of Milan, whom an editor's note names as Ambrose, moved him to look again at the Old Testament.",
+   "statement": "He says that in Italy certain disputations of the Bishop of Milan, whom an editor's note names as Ambrose, had almost moved him to want to inquire into the Old Testament.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -102,8 +102,8 @@
      "words": "certain disputations of"
     },
     {
-     "line": 29561,
-     "words": "to enquire into many things concerning the Old"
+     "line": 29560,
+     "words": "had almost moved me to desire"
     },
     {
      "line": 29559,
@@ -131,7 +131,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He writes as a Catholic against the group he left, and says at the end that he has not yet begun to refute the Manichees, only to remove a false idea of Christians.",
+   "statement": "He writes as a Catholic against the group he left. In this book, he says, he has not yet begun to refute the Manichees, only tried to remove a false idea of Christians.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -161,7 +161,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The notes quote Augustine's later Retractations, which qualify several statements here; for one, he says his words on miracles did not mean that none happen now.",
+   "statement": "The notes quote Augustine's later Retractations, which qualify several statements here. For one, he says his words on miracles meant that not so great ones happen now, not that none do.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -309,7 +309,7 @@
    "questions": [
     "C14.S4"
    ],
-   "establishes": "He tells of doubting that truth could be found, praying with tears, being moved by the Bishop of Milan and deciding to be a catechumen until he knew.",
+   "establishes": "He tells of doubting that truth could be found, praying with tears, being almost moved by the Bishop of Milan's disputations, and deciding to be a catechumen until he found what he wished.",
    "limit": "His own telling, shaped to invite Honoratus to do likewise."
   },
   {
@@ -357,7 +357,7 @@
     30316
    ],
    "anchor": {
-    "line": 30299,
+    "line": 30294,
     "words": "Why, say you, do not those things take place now?"
    },
    "speaker": "Augustine",
@@ -385,7 +385,7 @@
     "C6.S4"
    ],
    "establishes": "He points to the Church's spread among many nations, its austere lives, martyrs, miracles and succession of bishops as reasons to trust its teaching.",
-   "limit": "A Catholic's case for his own church, in polemic; the description of its virtues is his, and he says few live them well."
+   "limit": "A Catholic's case for his own church, in polemic. He says few live these virtues well. The editor's note takes 'apostolic chair' to mean the apostolic office in general."
   }
  ]
 }

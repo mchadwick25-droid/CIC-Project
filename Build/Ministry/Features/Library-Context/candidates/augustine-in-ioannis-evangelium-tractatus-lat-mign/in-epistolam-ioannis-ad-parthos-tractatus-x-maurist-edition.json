@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-in-ioannis-evangelium-tractatus-lat-mign/in-epistolam-ioannis-ad-parthos-tractatus-x-maurist-edition",
+ "file": "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+ "title": "Augustine's ten sermons on the First Letter of John (Latin, Maurist text reissued by Migne)",
+ "row_ids": [
+  "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2--in-epistolam-ioannis-ad-parthos-tractatus-x-maurist-edition"
+ ],
+ "work_lines": [
+  46777,
+  53037
+ ],
+ "in_brief": "Ten Latin sermons on John's first letter, begun during the Easter festival days. Love is their great theme, and they often turn against the Donatists. The exposition stops before the letter ends. This is the old Maurist text in a rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as Augustine's ten tractates on John's letter; the Maurists say all their manuscripts give it to him, and Possidius's list records ten sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46777,
+     "words": "S. AURELII AUGUSTINI"
+    },
+    {
+     "line": 46882,
+     "words": "At in Possidii Indiculo"
+    },
+    {
+     "line": 46884,
+     "words": "In omnibus Mss. tribuuntur Augustino"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Maurists date the sermons to about 416, when Easter fell on 2 April; the 1888 editor says about the same time as the Gospel sermons or shortly after.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46861,
+     "words": "Scripti circiter Christi annum 416"
+    },
+    {
+     "line": 46872,
+     "words": "Pascha autem in 2 Aprilis"
+    },
+    {
+     "line": 412,
+     "words": "were preached about the same time",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The Maurists connect the complaint about two altars in this city with the Donatist altar that still stood at Hippo.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4318,
+     "words": "schismaticum eorum altare stabat"
+    },
+    {
+     "line": 4320,
+     "words": "duo allaria?"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says the fixed Easter readings interrupted his course on John's Gospel, so he chose this letter, which could be finished in seven or eight days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46832,
+     "words": "Evangelium secundum"
+    },
+    {
+     "line": 46842,
+     "words": "istis septem vel oclo diebus"
+    },
+    {
+     "line": 46843,
+     "words": "occurrit mihi Epistola beati Joannis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are sermons on the letter, passage by passage; manuscripts call them tractates, sermons or homilies, some adding the title On Love.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46885,
+     "words": "in paucioribus Tractalus"
+    },
+    {
+     "line": 46886,
+     "words": "titulo, De Charitate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He speaks to a congregation, calling them your holiness and brothers, and recalls their usual course of Gospel readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46832,
+     "words": "Memiuit Sanctitas vestra"
+    },
+    {
+     "line": 48735,
+     "words": "gnum sacramentum, fratres"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He presses the case against the Donatists: they divided the Church, and it is spread over the whole world, not confined to their part.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48516,
+     "words": "facti suntDonatistae"
+    },
+    {
+     "line": 53000,
+     "words": "quiadivisistisEcclesiara"
+    },
+    {
+     "line": 52853,
+     "words": "ponit in Africa fines charitatis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Love is the theme Augustine names as he begins: the letter, he says, speaks of it in nearly everything.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46848,
+     "words": "maxime Charitas"
+    },
+    {
+     "line": 46849,
+     "words": "Loculusestmulta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are in Latin; the 1888 editor says Augustine followed an old Latin version of the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46832,
+     "words": "Evangelium secundum"
+    },
+    {
+     "line": 13678,
+     "words": "He followed the old Itala",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the pre-critical Maurist text as reissued by Migne, printed in 1902, in uncorrected scan text with letters misread about one word in ten.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "reissue of Migne's Patrologia Latina"
+    },
+    {
+     "line": 9,
+     "words": "about one word in ten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The exposition is incomplete: the Maurists say the work ends here in every manuscript, and the 1888 editor says the last eighteen verses have no surviving exposition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53037,
+     "words": "Hic desinit Tractatus in omnibus codicibus"
+    },
+    {
+     "line": 13678,
+     "words": "the exposition of the last 18 verses not being extant",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The sermons interrupt the Gospel series, which Augustine says he had paused and not abandoned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46837,
+     "words": "ordoillequemsusceperamus"
+    },
+    {
+     "line": 46838,
+     "words": "paululum inlermissusest, non amissus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Why the title says 'to the Parthians' is unsettled. The 1888 editor says Augustine nowhere explains it and reports several conjectures.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46783,
+     "words": "JOANNIS AD PARTHOS"
+    },
+    {
+     "line": 13706,
+     "words": "Tractates nor in any other of his extant works explains",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Those who went out: antichrists and the Donatists",
+   "ref": "Tractate III, 4-7",
+   "lines": [
+    48341,
+    48545
+   ],
+   "anchor": {
+    "line": 48525,
+    "words": "in hac civitate duo altaria"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C6.S4",
+    "C6.S5"
+   ],
+   "establishes": "He reads 'they went out from us' of those who leave the Church's unity, allows that some antichrists are still inside, and asks why there are two altars and divided households in the city.",
+   "limit": "His side of a live schism; the Donatists speak only as he voices them."
+  },
+  {
+   "id": "p2",
+   "label": "The teacher is within",
+   "ref": "Tractate III, 13",
+   "lines": [
+    48724,
+    48790
+   ],
+   "anchor": {
+    "line": 48737,
+    "words": "magister intus est"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "Spoken words only strike the ears; unless the Spirit's anointing teaches within, hearers go away untaught, though outward teaching remains a help.",
+   "limit": "Augustine's reading of one verse on anointing; it does not dismiss preaching."
+  },
+  {
+   "id": "p3",
+   "label": "Baptised but without love",
+   "ref": "Tractate V, 6-7",
+   "lines": [
+    49551,
+    49623
+   ],
+   "anchor": {
+    "line": 49561,
+    "words": "seddesertorvagatur"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "A baptised person has a great sacrament, yet must have love to be born of God; without it he carries the mark like a deserter.",
+   "limit": "One bishop's teaching on baptism and love; the image of the deserter's mark is his own argument."
+  },
+  {
+   "id": "p4",
+   "label": "Love, and do what you will",
+   "ref": "Tractate VII, 7-8",
+   "lines": [
+    50745,
+    50830
+   ],
+   "anchor": {
+    "line": 50824,
+    "words": "Dilige, etquod visfac"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Deeds are told apart by their root in love: love may strike to correct and wickedness may flatter, so he commands love and then do what you will.",
+   "limit": "Said within an argument about motive, including stern discipline; the saying should not be quoted without that setting."
+  },
+  {
+   "id": "p5",
+   "label": "Two fears of God",
+   "ref": "Tractate IX, 5-6",
+   "lines": [
+    51989,
+    52076
+   ],
+   "anchor": {
+    "line": 52052,
+    "words": "Non potestmelius explanari"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Fear of hell starts a person toward love and then leaves; a pure fear of losing God remains, like a faithful wife's fear that her husband will go.",
+   "limit": "A sermon illustration drawn from marriage; it reflects the preacher's own comparison."
+  },
+  {
+   "id": "p6",
+   "label": "Christ's body across the world, and who persecutes",
+   "ref": "Tractate X, 8-10",
+   "lines": [
+    52829,
+    53036
+   ],
+   "anchor": {
+    "line": 52999,
+    "words": "Vos fecistis, o"
+   },
+   "speaker": "Augustine, voicing and answering Donatists",
+   "questions": [
+    "C6.S4",
+    "C9.S5"
+   ],
+   "establishes": "Loving Christ means loving his members worldwide; to the Donatist plea of persecution he answers that they divided the Church and compares pressure on them to Hagar's discipline.",
+   "limit": "A Catholic bishop's justification of pressure on opponents; their complaint is known here only through him."
+  }
+ ]
+}

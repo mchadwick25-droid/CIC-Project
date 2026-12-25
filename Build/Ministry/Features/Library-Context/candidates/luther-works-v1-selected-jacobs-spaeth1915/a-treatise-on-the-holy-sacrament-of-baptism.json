@@ -168,23 +168,31 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Luther says the sacrament of penance, of which he has already spoken, rests on baptism and renews it.",
-   "basis": "text",
+   "statement": "Luther says the sacrament of penance, of which he has already spoken, rests on baptism and renews it. The edition's note identifies his treatise on penance, published just before in 1519.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2586,
      "words": "For the sacrament of\npenance also"
+    },
+    {
+     "line": 2835,
+     "words": "Luther here refers to his _Treatise on the Sacrament of"
     }
    ]
   },
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "He draws chiefly on scripture, and quotes Augustine that sin is forgiven in baptism, not as absent but as not counted.",
+   "statement": "He argues from scripture, and quotes Augustine that sin is forgiven in baptism, not as absent but as not counted.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2285,
+     "words": "calls baptism a \"washing of regeneration,\""
+    },
     {
      "line": 2471,
      "words": "There is a fine sentence of St. Augustine"
@@ -194,9 +202,9 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The introduction cites Luther's later writings on faith and Anabaptism and his Large Catechism; those views should not be read back into this treatise.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The introduction fills out Luther's view from his later writings against rebaptism, his Large Catechism and a sermon; those quotations are not part of this treatise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2119,
@@ -224,12 +232,71 @@
      "words": "The treatise is found in _Weimar Ed._"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Luther treats three things: the sign, being put into the water and drawn out; its meaning, dying to sin and rising new; and faith, which trusts God's covenant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2271,
+     "words": "this Holy Sacrament we must have regard to three things"
+    },
+    {
+     "line": 2281,
+     "words": "The significance of baptism is a blessed dying unto sin"
+    },
+    {
+     "line": 2414,
+     "words": "God allies Himself"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Luther says here that full plunging is what should be done. Jacobs calls this a choice between non-essentials, quoting Luther a year later: \"not that I think it necessary\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2253,
+     "words": "former is what should be done"
+    },
+    {
+     "line": 1997,
+     "words": "matter of choice between non-essentials"
+    },
+    {
+     "line": 1999,
+     "words": "not\nthat I think it necessary"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The introduction's dates for related works need checking: it dates the treatise on rebaptism 1538 in one place, and places the same controversy in 1528 in another.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1974,
+     "words": "_Von der Wiedertaufe_ (1538)"
+    },
+    {
+     "line": 2114,
+     "words": "A few years later (1528), the\nAnabaptist reaction"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "introduction and treatise, lines 1961-2810; only the editor's signature names a place"
+   "looked_in": "where Luther wrote it: introduction and treatise, lines 1961-2810"
   },
   {
    "field": "transmission",
@@ -254,8 +321,9 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "Luther wants infants wholly plunged, though he notes pouring is common in many places; the sign means dying to sin and a new birth.",
-   "limit": "His stated preference and reasoning in 1519. His word derivation of Taufe is his own claim."
+   "establishes": "Luther says a child, or whoever is baptised, should be sunk wholly in the water, though he notes pouring is common in many places; the sign means dying to sin and a new birth.",
+   "limit": "His stated view and reasoning in 1519; the next year he wrote that immersion was not necessary. His derivation of the word Taufe is his own claim.",
+   "read_with": "The introduction, lines 1995-2020, on Luther and immersion"
   },
   {
    "id": "p2",
@@ -334,7 +402,7 @@
     "C4.S4",
     "C7.S5"
    ],
-   "establishes": "Falling into sin sends a person back to baptism, not to self-made satisfactions; absolution renews baptism's promise, and faith receives it.",
+   "establishes": "Falling into sin sends a person back to baptism, not to \"satisfaction\" by their own works; absolution renews baptism's promise, and faith receives it.",
    "limit": "His answer to the penitential teaching he opposes, which is described here only by him."
   },
   {
@@ -354,7 +422,7 @@
     "C14.S1"
    ],
    "establishes": "Since baptism aims at killing sin, suffering and death become useful to it; marriage, clergy and rule are places to learn this.",
-   "limit": "A theological reading of suffering for the baptised; it does not explain where suffering comes from."
+   "limit": "A theological reading of suffering for the baptised: it gives suffering a use, and is not a general answer to why God allows it."
   },
   {
    "id": "p7",
@@ -370,11 +438,10 @@
    },
    "speaker": "Martin Luther",
    "questions": [
-    "C8.S5",
-    "C4.S5"
+    "C8.S5"
    ],
    "establishes": "No vow is greater than baptism's; marriage, chastity and church office are different roads to its goal, the spiritual estate meant for more suffering.",
-   "limit": "He still calls the spiritual order higher in exercise if it is as it ought to be; this is his 1519 view."
+   "limit": "His 1519 view. He still ranks callings: the spiritual estate, if it is as it ought to be, exercises a person more than marriage, and the office of bishop or priest is higher again."
   },
   {
    "id": "p8",
@@ -393,7 +460,7 @@
     "C4.S4"
    ],
    "establishes": "The baptised should be joyful and thankful, yet must not sin on purpose counting on baptism, lest faith fail when it is needed.",
-   "limit": "A warning from one preacher; he leaves the outcome for the presumptuous to God's judgment."
+   "limit": "A warning from one teacher; he leaves the outcome for the presumptuous to God's judgment."
   }
  ]
 }

@@ -10,7 +10,7 @@
   15922,
   16718
  ],
- "in_brief": "A long Latin letter in which Firmilian of Cappadocia backs Cyprian against Stephen of Rome over baptising people who come from heretical groups. It is a sharp, one-sided reply, which older scholars judge to carry marks of translation from Greek.",
+ "in_brief": "A long Latin letter in which Firmilian of Cappadocia backs Cyprian against Stephen of Rome over baptising people who come from heretical groups. It is sharp and one-sided. Two older scholars judge it a translation from Greek, and disagree whether it was later reworked.",
  "claims": [
   {
    "id": "c1",
@@ -72,14 +72,19 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Benson dates it to the winter of 256. The letter itself says the reply was made while the messenger was eager to return and winter was pressing.",
+   "statement": "Benson dates it to the winter of 256; the English edition's heading also gives 256. The letter itself says winter was pressing and the messenger was eager to return.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 22172,
      "words": "the  winter  of  a.d.  256",
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 39424,
+     "words": "Against the Letter of Stephen. A.D. 256",
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
     },
     {
      "line": 16051,
@@ -94,7 +99,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Firmilian places a persecution in his province about twenty-two years earlier, after the emperor Alexander; Benson notes a strict count would give early 257.",
+   "statement": "Firmilian places a persecution in his province about twenty-two years earlier, after the emperor Alexander. Benson says a strict count would give early 257, but thinks late 256 near enough.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -109,6 +114,11 @@
     {
      "line": 22188,
      "words": "letter  at  the  beginning  of  A.D.  257",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 22189,
+     "words": "the  end  of  256",
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     }
    ]
@@ -168,13 +178,18 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The held text is Latin. Benson and von Soden find in it marks of translation from Greek; Benson calls the version contemporary.",
+   "statement": "The held text is Latin. Benson judges it a translation from Greek made at the time; von Soden finds signs of translation in the parts he counts genuine.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 22408,
      "words": "His  Letter,  extant  in  a  contemporary  Latin  version  of  his",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 22966,
+     "words": "The  diction  is  manifestly  that  of  a  translation  from  Greek",
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     },
     {
@@ -240,8 +255,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9,
-     "words": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt (the vendored scan"
+     "line": 8,
+     "words": "machine-corrected transcription of the printed edition"
     },
     {
      "line": 3,
@@ -285,6 +300,44 @@
     {
      "line": 16084,
      "words": "Eos autem qui Romae sunt non ea in omnibus obseruare"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Latin may owe something to Cyprian. Benson thinks it was translated under his hand or eye; von Soden suspects he edited it himself or had it edited.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22968,
+     "words": "translated  under  Cyprian's  hand  or  eye",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 1854,
+     "words": "warum sollte sie nicht von ihm selbst oder in",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Cyprian's own letter to Firmilian, which this one answers, is lost, according to von Soden; he thinks much of it is preserved in this reply.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1801,
+     "words": "Fehlen des in ep. 75 beantworteten Schreibens Cyprians",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 1810,
+     "words": "das Schreiben zum großen Teil in",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
     }
    ]
   }
@@ -334,7 +387,7 @@
     "C7.S6",
     "C6.S4"
    ],
-   "establishes": "He argues that Rome does not keep everything as first handed down, since Easter days and other practices differ from Jerusalem's, yet such differences never broke the church's peace.",
+   "establishes": "He argues that Rome does not keep everything as first handed down, since Easter days and other practices differ from Jerusalem's. Such differences, he says, had not broken the church's peace until Stephen did so.",
    "limit": "A polemical argument against Rome's appeal to the apostles; it does not describe the practices in detail."
   },
   {
@@ -357,7 +410,7 @@
     "C13.S2",
     "C8.S2"
    ],
-   "establishes": "After earthquakes and a local persecution, a woman claimed to prophesy and led many; an exorcist opposed the spirit in her; she had also offered eucharist and baptised in the usual words.",
+   "establishes": "He says that during a local persecution a woman claimed to prophesy and deceived many, clergy among them. An exorcist opposed the spirit in her. She celebrated a eucharist and baptised in the usual words.",
    "limit": "Told some twenty-two years later, by a hostile witness, to argue about baptism; he ascribes her acts to a demon. Her own account is absent here."
   },
   {
@@ -387,7 +440,7 @@
    "ref": "Ep. 75.16-17",
    "lines": [
     16411,
-    16465
+    16479
    ],
    "anchor": {
     "line": 16447,
@@ -395,7 +448,8 @@
    },
    "speaker": "Firmilian against Stephen",
    "questions": [
-    "C6.S2"
+    "C6.S2",
+    "C6.S4"
    ],
    "establishes": "He says Stephen glories in holding Peter's succession, and argues that power to forgive was given to the apostles, the churches they founded and the bishops who succeeded them.",
    "limit": "Stephen's claim is known here only through a sharp opponent; the passage does not give Rome's case in its own words."

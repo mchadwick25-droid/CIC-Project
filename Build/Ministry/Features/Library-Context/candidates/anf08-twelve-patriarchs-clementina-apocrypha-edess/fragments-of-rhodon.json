@@ -94,7 +94,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "These are excerpts from a polemical work against Marcion's teaching, including an account of a debate with Apelles.",
+   "statement": "These are excerpts from a polemical work against Marcion's teaching: a report of his followers' disagreements over first principles, and a debate with the old Apelles.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -106,13 +106,17 @@
     {
      "line": 71844,
      "words": "For the old man Apelles entered into conversation"
+    },
+    {
+     "line": 71839,
+     "words": "recourse to rash assertion, and declared the existence of two first"
     }
    ]
   },
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Rhodon writes as an opponent. He calls Marcion's followers a herd, calls Marcion the Pontic wolf, and says he laughed at Apelles and rebuked him.",
+   "statement": "Rhodon writes as an opponent: he calls Marcion's followers a herd and Marcion the Pontic wolf, and says he laughed at Apelles for failing to prove his teaching.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

@@ -151,10 +151,14 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "These canons go back to a Greek text: Johnson, quoted in a note on canon XI, discusses the state of the Greek.",
+   "statement": "These canons go back to a Greek text: Percival takes the captions of such canons from Beveridge's Greek, and Johnson, quoted at canon XI, discusses the Greek.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 43103,
+     "words": "the Greek text of"
+    },
     {
      "line": 43214,
      "words": "“The truth is, there is occasion for a critic"
@@ -222,6 +226,24 @@
      "words": "Wednesday is to be fasted"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The summary leaves out examples. Percival's note says canon XIII contains a legend, refuted by Jerome, about John the Baptist's escape from Herod; the fuller version prints it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43221,
+     "words": "This canon contains"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 27599,
+     "words": "Zacharias between the temple and the altar"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -254,7 +276,7 @@
     "C7.S5",
     "C8.S3"
    ],
-   "establishes": "Penance varies with torture, prison, free surrender, trickery and compulsion. Slaves forced to sacrifice for masters receive one year, the masters three.",
+   "establishes": "Penance varies with torture, prison, falling without either, trickery and compulsion. Slaves forced to sacrifice receive one year, their masters three. Those who recovered and endured torments return at once.",
    "limit": "One Alexandrian bishop's rules, as summarised. The wording is condensed; check the fuller version before quoting."
   },
   {
@@ -274,7 +296,7 @@
     "C9.S2",
     "C6.S8"
    ],
-   "establishes": "Clergy who sought persecution and fell lose sacred office. Prayer for some fallen is allowed, payment commended, flight not blamed. Some whose hands were forced count as confessors.",
+   "establishes": "Clergy who ran into persecution and fell may not serve again, even after recovering. Prayer for some fallen is allowed, payment commended, flight not blamed. Some whose hands were forced count as confessors.",
    "limit": "Summarised rules, with one passage Johnson thought corrupt. They show what was ruled, not how widely it was followed."
   },
   {

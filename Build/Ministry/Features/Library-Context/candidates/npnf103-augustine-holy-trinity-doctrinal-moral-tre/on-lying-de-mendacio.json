@@ -29,7 +29,7 @@
    "id": "c2",
    "field": "date",
    "statement": "The Retractations extract comes from the last chapter of Book I. The edition's note says that book holds the works Augustine wrote before he was bishop.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -187,7 +187,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Long stretches voice the case for and against lying, including 'they say' arguments. A line from the middle may not be Augustine's verdict.",
+   "statement": "Long stretches weigh the case for and against lying. Section 15 ends by saying one who lies to avoid defilement does not sin, which the conclusion overturns.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -198,6 +198,48 @@
     {
      "line": 37601,
      "words": "Thus has the question been on both sides considered"
+    },
+    {
+     "line": 37760,
+     "words": "Whoever therefore,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "His conclusion is that scripture means we must never lie at all. Yet the eight kinds of lie he lists differ in gravity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38752,
+     "words": "that we must never at all tell a lie"
+    },
+    {
+     "line": 38795,
+     "words": "however, a man sins less when he tells"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine rejects readers who say Paul pretended to keep Jewish rites, or lied in Galatians about Peter. On the first point an editor's note cites a letter of Jerome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37333,
+     "words": "For it was not, as some suppose"
+    },
+    {
+     "line": 37333,
+     "words": "S. Jerome Ep. inter"
+    },
+    {
+     "line": 38811,
+     "words": "they pronounce to have been used by the Apostle Paul"
     }
    ]
   }
@@ -293,11 +335,9 @@
     "words": "Firmus by name, and even more firm"
    },
    "speaker": "Augustine, with an objector's replies",
-   "questions": [
-    "C9.S2"
-   ],
+   "questions": [],
    "establishes": "Augustine praises Firmus of Thagaste, who under torture would neither lie nor give up a man he hid, and then won that man's pardon.",
-   "limit": "One story Augustine tells to commend conduct, under an emperor he says was not yet Christian. The text gives no date."
+   "limit": "One story Augustine tells to commend conduct. He places it under an emperor who was not yet Christian; the man sought is described only as taking refuge with him."
   },
   {
    "id": "p6",

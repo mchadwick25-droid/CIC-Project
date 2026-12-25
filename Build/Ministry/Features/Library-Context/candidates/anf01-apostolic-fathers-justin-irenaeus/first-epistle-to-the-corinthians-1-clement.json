@@ -86,10 +86,14 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "It answers a sedition at Corinth: the writers say the Corinthians removed some well-behaved men from a ministry they had fulfilled blamelessly.",
+   "statement": "Corinth had consulted Rome. The reply deals above all with a sedition there: the writers say the Corinthians removed some well-behaved men from a ministry they had fulfilled blamelessly.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 528,
+     "words": "which you consulted us;"
+    },
     {
      "line": 531,
      "words": "and especially to that"
@@ -151,7 +155,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "ANF volume 1 prints Roberts and Donaldson's translation in chapters I–LIX. It leaves out the newly recovered portions.",
+   "statement": "ANF volume 1 prints Roberts and Donaldson's translation in chapters I–LIX, without the newly recovered portions. Its closing chapters LVIII and LIX are numbered LXIV and LXV in volume 9.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -162,6 +166,15 @@
     {
      "line": 395,
      "words": "The plan of this publication does not permit the"
+    },
+    {
+     "line": 2391,
+     "words": "Chapter LIX.—The Corinthians are"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 17661,
+     "words": "LXV.—The Corinthians are Exhorted"
     }
    ]
   },
@@ -270,6 +283,28 @@
     {
      "line": 1346,
      "words": "This fable respecting the phœnix is mentioned by"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Which Clement is meant is not certain, the original editors say. They think he was probably Paul's fellow worker named in Philippians 4:3, as Eusebius holds.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "Who the Clement was to whom these writings are"
+    },
+    {
+     "line": 443,
+     "words": "positive certainty cannot be reached on the subject"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16637,
+     "words": "Philippians informs us that this Clement was his fellow-worker"
     }
    ]
   }
@@ -400,8 +435,8 @@
     2109
    ],
    "anchor": {
-    "line": 2106,
-    "words": "perfect; without love nothing is well-pleasing to God"
+    "line": 2107,
+    "words": "Lord taken us to Himself. On account of the Love he bore us"
    },
    "speaker": "The church of Rome",
    "questions": [

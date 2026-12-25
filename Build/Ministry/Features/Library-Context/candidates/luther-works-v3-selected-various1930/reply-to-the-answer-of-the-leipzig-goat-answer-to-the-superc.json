@@ -10,7 +10,7 @@
   14929,
   20624
  ],
- "in_brief": "Two sharp polemics by Luther against Jerome Emser, the second ending with a reply to Thomas Murner. Luther defends his words at Leipzig, then argues for one plain sense of Scripture, the priesthood of all Christians and a church not bound to any place. Opponents appear mainly through Luther's quotations.",
+ "in_brief": "Two sharp polemics by Luther against Jerome Emser, the second ending with a reply to Thomas Murner. Luther defends his words at Leipzig, then argues for one plain sense of Scripture, the priesthood of all Christians and a church not bound to any place. Opponents are heard mainly through his restatements and the editor's notes.",
  "claims": [
   {
    "id": "c1",
@@ -32,10 +32,14 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor says Luther's Answer to Emser's main book was in print by the end of March 1521.",
+   "statement": "Both writings carry the year 1521. The editor says Luther's Answer to Emser's main book was in print by the end of March.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 14943,
+     "words": "REPLY TO THE ANSWER OF THE LEIPZIG GOAT 1521"
+    },
     {
      "line": 14577,
      "words": "prepared a reply which was in print by the end of March"
@@ -92,7 +96,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "Both are controversial writings that take up an opponent's claims and answer them, the second with sections such as the letter and the spirit.",
+   "statement": "Both are controversial writings that answer an opponent claim by claim. The Answer argues from Scripture for one plain sense, the priesthood of all believers and a church bound to no place.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -101,8 +105,16 @@
      "words": "First, he wants to show what kind of bird I"
     },
     {
-     "line": 17755,
-     "words": "The Letter and the Spirit"
+     "line": 17956,
+     "words": "The Holy Spirit is the plainest writer and speaker in"
+    },
+    {
+     "line": 16741,
+     "words": "Ordination does not make a priest, but a servant of priests."
+    },
+    {
+     "line": 20376,
+     "words": "My conclusion is, therefore, that the Christian Church"
     }
    ]
   },
@@ -126,7 +138,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "On letter and spirit Luther points his opponent to Augustine's De Spiritu et Litera as the best earlier teacher.",
+   "statement": "On letter and spirit Luther promises Emser better instruction than any earlier teacher gave, except Augustine in his De Spiritu et Litera.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -139,7 +151,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "These are A. Steimle's introduction and the English of the Philadelphia Edition, volume three.",
+   "statement": "The English is that of the Philadelphia Edition, volume three, with an introduction signed by A. Steimle.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -159,13 +171,72 @@
     {
      "line": 14824,
      "words": "Luther erred in ascribing this book to Emser."
+    },
+    {
+     "line": 16717,
+     "words": "Luther insisted that Thomas Rhadinus, who had attacked Luther in a Latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Both appear to have been written in German: Luther writes 'as we say in German', and the edition's notes explain his German words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15916,
+     "words": "or, as we say in German, a good cause"
+    },
+    {
+     "line": 19669,
+     "words": "literally an iron-eater"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The Answer speaks directly to Emser, and its closing section to the friar Thomas Murner of Strassburg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15850,
+     "words": "Lo and behold, Goat Emser, are you the man with the"
+    },
+    {
+     "line": 20268,
+     "words": "Scripture, Murner; Murner, Scripture!"
+    },
+    {
+     "line": 14612,
+     "words": "In an appendix to this treatise Luther also replies to the attacks of another"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor says Luther does not answer every attack in Emser's book, and takes up only two points from two of Murner's treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14582,
+     "words": "In this reply Luther does not trouble to defend himself against all the"
+    },
+    {
+     "line": 14620,
+     "words": "Luther takes up only two points"
     }
    ]
   }
  ],
  "gaps": [
   {
-   "field": "language",
+   "field": "place",
    "looked_in": "editor's introduction, lines 14438-14685, and the openings of both treatises"
   }
  ],
@@ -192,7 +263,7 @@
    "label": "Why the word of God brings strife",
    "ref": "Reply",
    "lines": [
-    15594,
+    15574,
     15706
    ],
    "anchor": {
@@ -210,7 +281,7 @@
    "ref": "Answer: The Letter and the Spirit",
    "lines": [
     17755,
-    18054
+    18118
    ],
    "anchor": {
     "line": 17956,
@@ -221,13 +292,13 @@
     "C5.S2a",
     "C5.S2b"
    ],
-   "establishes": "Luther rejects a life-giving hidden sense beside a killing literal one, and holds that the Spirit's words have one simple sense, while allowing figures of speech.",
+   "establishes": "Luther rejects a life-giving secret sense set against a killing literal one. The Spirit's words have one simple sense; he allows figures of speech, and hidden meanings only when Scripture proves them.",
    "limit": "His case in this quarrel; Emser's view is as Luther states it, and Luther admits he once held it."
   },
   {
    "id": "p4",
    "label": "All Christians are priests",
-   "ref": "Answer",
+   "ref": "Answer: Emser's Long Spear",
    "lines": [
     16700,
     16853
@@ -249,7 +320,7 @@
    "ref": "Answer",
    "lines": [
     17624,
-    17695
+    17708
    ],
    "anchor": {
     "line": 17635,
@@ -261,7 +332,8 @@
     "C9.S5"
    ],
    "establishes": "Luther says he does not approve of burning heretics or killing any Christian, and that his talk of bloodshed only showed what papists would deserve.",
-   "limit": "His defence of his own earlier words; he still says Emser and the pope would deserve death if heretics deserve burning."
+   "limit": "His defence of his own earlier words. He still says Emser and the pope would deserve death if heretics do, and wants Roman courtiers stopped by force.",
+   "read_with": "The 1520 words about blood, quoted by an editor at lines 10490-10496 of this file"
   },
   {
    "id": "p6",
@@ -279,7 +351,7 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "Luther defends advising a weak but honest priest with a partner and child to marry her, citing 1 Timothy against forbidding marriage.",
+   "establishes": "Luther defends advising a weak but honest priest with a woman and child to marry her, citing 1 Timothy against forbidding marriage.",
    "limit": "His advice and argument; he says it was not meant for priests who keep harlots."
   },
   {
@@ -288,7 +360,7 @@
    "ref": "Reply to Murner",
    "lines": [
     20272,
-    20445
+    20437
    ],
    "anchor": {
     "line": 20376,

@@ -10,7 +10,7 @@
   40656,
   42625
  ],
- "in_brief": "Augustine, asked by bishop Aurelius of Carthage, argues from Paul that able-bodied monks must work with their hands. He answers monks who lived on believers' gifts and cited the birds and lilies, and ends by appealing to them, also over long hair.",
+ "in_brief": "Augustine, asked by bishop Aurelius of Carthage, argues from Paul that monks who are able should work with their hands. He answers monks who lived on believers' gifts and cited the birds and lilies, allows exceptions, and closes with a pastoral appeal, also over long hair.",
  "claims": [
   {
    "id": "c1",
@@ -30,7 +30,7 @@
    "field": "date",
    "statement": "An editor's note says the Retractations list this work next after On the Good of Marriage, which belongs to the year 401.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 40695,
@@ -156,7 +156,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The non-working monks are heard only through Augustine, who reports their arguments in order to correct them and speaks sharply of them.",
+   "statement": "The non-working monks, who cited the Gospel's birds and lilies, are heard here only through Augustine. He reports their arguments in order to correct them and speaks sharply of them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -180,6 +180,48 @@
     {
      "line": 41362,
      "words": "Suppose I do not know; nevertheless that he did bodily work"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The rule has exceptions. Augustine allows support for gospel preachers and altar ministers, for the truly infirm, and for formerly wealthy monks not brought up to labour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41832,
+     "words": "For if they be evangelists, I confess, they have it"
+    },
+    {
+     "line": 41779,
+     "words": "He, namely, who shows a true infirmity"
+    },
+    {
+     "line": 41843,
+     "words": "then must we both believe their"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Augustine does not treat all long-haired monks alike. He attacks some as traders in a show of holiness, but says he reveres certain others and only begs them to stop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42461,
+     "words": "respect for certain long-haired brethren"
+    },
+    {
+     "line": 42470,
+     "words": "hawking about a venal"
+    },
+    {
+     "line": 42605,
+     "words": "we not reprove, but ask and solemnly beseech"
     }
    ]
   }
@@ -246,7 +288,6 @@
    "speaker": "Augustine, quoting the monks' excuse",
    "questions": [
     "C7.S3",
-    "C7.S4",
     "C10.S7"
    ],
    "establishes": "Augustine says monks can sing and meditate while working, should have set times for learning, and should obey what they read.",
@@ -269,7 +310,7 @@
     "C8.S3",
     "C10.S7"
    ],
-   "establishes": "Augustine says slaves, freed persons, peasants and craftsmen join monasteries, that refusing them is a grave sin, and that some join doubtfully.",
+   "establishes": "Augustine says people from slavery, freed persons, peasants and craftsmen join monasteries. Refusing them is a grave sin, so they are admitted even when their motives are unclear.",
    "limit": "One bishop's account, with a sharp judgement on those who will not work. It gives no numbers."
   },
   {
@@ -290,7 +331,7 @@
     "C10.S7",
     "C10.S1"
    ],
-   "establishes": "Augustine says those who gave up wealth may be supported or given lighter tasks, while the majority, who lived by labour before, must work.",
+   "establishes": "Augustine says those who gave up wealth do better to work too, but are owed support and may be given lighter tasks. The majority, who lived by labour before, must work or not eat.",
    "limit": "The rule he argues for. It assumes monastic property is held in common; practice may have differed."
   },
   {
@@ -309,7 +350,7 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "Augustine complains of hypocrites dressed as monks who wander the provinces, some selling martyrs' remains, and damage the name of monks in Africa.",
+   "establishes": "Augustine complains of hypocrites dressed as monks who wander the provinces, some selling limbs of martyrs, 'if indeed of martyrs', and bring the name of monks into disrepute.",
    "limit": "A complaint in a polemical appeal. It shows such charges and his concern, not how common the abuse was."
   },
   {

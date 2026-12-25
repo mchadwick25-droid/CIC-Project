@@ -126,13 +126,17 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Augustine later says he named no opponents at first, and even praised Pelagius in the third book, hoping reserve would win them back.",
+   "statement": "Augustine later says he hoped reserve would win his opponents back, so he named none, except Pelagius, with praise, in the third book. Once confirmed in heresy, he adds, Pelagius defended the refuted statements.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2170,
      "words": "I thought it right not to mention any of their names"
+    },
+    {
+     "line": 2171,
+     "words": "he defended them with most persistent animosity"
     }
    ]
   },
@@ -159,6 +163,10 @@
     {
      "line": 4760,
      "words": "On the Baptism of Little Children"
+    },
+    {
+     "line": 4783,
+     "words": "the holy Jerome, who is in our own day renowned"
     },
     {
      "line": 4844,
@@ -228,7 +236,7 @@
   },
   {
    "id": "c15",
-   "field": "genre",
+   "field": "perspective",
    "statement": "The second book asks whether a person can live without sin: Augustine grants that it is possible by God's grace and free will, but believes nobody does.",
    "basis": "text",
    "confidence": "Documented",
@@ -240,6 +248,23 @@
     {
      "line": 3664,
      "words": "I believe there is not"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Augustine later marked one line in Book II for more careful study. It says some people, at the last day, will be spared the actual suffering of death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2172,
+     "words": "passage of my second book I used these words"
+    },
+    {
+     "line": 2175,
+     "words": "reserving the passage for a more careful consideration"
     }
    ]
   }
@@ -376,7 +401,7 @@
    "ref": "Book III, ch. 2-6",
    "lines": [
     4638,
-    4700
+    4701
    ],
    "anchor": {
     "line": 4640,
@@ -387,7 +412,7 @@
     "C4.S2"
    ],
    "establishes": "Arguments against inherited sin, including that it would be unjust to charge one person with another's sin, as Augustine found them in Pelagius's notes.",
-   "limit": "Augustine says Pelagius put these in others' mouths. Do not treat them as Pelagius's stated belief. His replies are interwoven.",
+   "limit": "Augustine says here that Pelagius put these in others' mouths and may not hold them; his later review says Pelagius came to defend them. Augustine's replies are interwoven.",
    "read_with": "Book III, ch. 1"
   },
   {
@@ -407,8 +432,8 @@
     "C4.S2",
     "C7.S1"
    ],
-   "establishes": "Augustine copies Cyprian's report that a council refused to delay infant baptism to the eighth day, and draws from it an ancient belief in inherited sin.",
-   "limit": "The question before that council was timing. Augustine says it did not then define original sin; the inference is his."
+   "establishes": "Cyprian reports a council refusing to delay infant baptism to the eighth day. He says a newborn has no sin except the contagion of death from Adam. Augustine reads this as original sin.",
+   "limit": "Cyprian reaches us in Augustine's extracts. The question before that council was timing; Augustine says inherited guilt was not then defined, because nobody disputed it. That explanation is his."
   }
  ]
 }

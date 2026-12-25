@@ -61,14 +61,18 @@
   },
   {
    "id": "c4",
-   "field": "date",
-   "statement": "The editor thinks hymns XXXV-XLII apparently belong to Ephraim's later years at Edessa, under the emperor Valens.",
-   "basis": "editor",
+   "field": "uncertainty",
+   "statement": "The editor thinks hymns XXXV-XLII apparently belong to Ephraim's later years at Edessa, under Valens. He calls them \"not included here\", yet this volume prints them, so his hymn numbers may be a slip.",
+   "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 12892,
      "words": "first division.  Hymns XXXV.–XLII. (not included here)"
+    },
+    {
+     "line": 12883,
+     "words": "the second division, two series—one of 8 hymns"
     }
    ]
   },
@@ -161,7 +165,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This volume prints 46 of an original 77 hymns. J. T. S. Stopford translated the first twenty-one from Bickell's text of 1866; the editor revised the translations.",
+   "statement": "This volume prints 46 of an original 77 hymns, from Bickell's 1866 text. The preface credits the first twenty-one to J. T. S. Stopford; the title page names him for all. The editor revised them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -176,6 +180,14 @@
     {
      "line": 10482,
      "words": "I have carefully revised and in parts rewritten"
+    },
+    {
+     "line": 13705,
+     "words": "Translated By"
+    },
+    {
+     "line": 12866,
+     "words": "the text as first printed by Dr. Bickell"
     }
    ]
   },
@@ -208,13 +220,26 @@
      "words": "An attempt is here made to represent by means of dashes"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Hymn LXVII is harshly anti-Jewish. Its Death says the People crucified Jesus and calls them hateful and defiled. This needs care before it is repeated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17399,
+     "words": "It was not Death indeed that"
+    },
+    {
+     "line": 17427,
+     "words": "the heralds of their doings"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "edition",
-   "looked_in": "editor's preface, lines 10430-10520, and title page, lines 13701-13720, for who translated hymns XXXV onward"
-  },
   {
    "field": "place",
    "looked_in": "editor's dating section, lines 12890-12969: no place is stated for where hymns I-XXI were composed beyond their concern with Nisibis"
@@ -238,7 +263,7 @@
     "C7.S3"
    ],
    "establishes": "A prayer that compares the walled city to Noah's ark and asks God for deliverance in its third danger.",
-   "limit": "Poetry written for worship in a crisis; the city's voice is a figure, not a report of events."
+   "limit": "A poem with a sung refrain, voiced in a crisis; the city's voice is a figure, not a report of events."
   },
   {
    "id": "p2",
@@ -273,8 +298,7 @@
    },
    "speaker": "Ephraim",
    "questions": [
-    "C13.S5",
-    "C6.S1"
+    "C13.S5"
    ],
    "establishes": "Three bishops are praised in turn; the first, buried within Nisibis, is called fruit that preserved the city and a wall around it.",
    "limit": "Praise in verse from a disciple of these bishops; it shows devotion to a buried bishop, not a rite of prayer at his grave."
@@ -293,7 +317,6 @@
    },
    "speaker": "Ephraim, addressing Abraham",
    "questions": [
-    "C10.S6",
     "C12.S5",
     "C9.S3",
     "C6.S8"
@@ -303,11 +326,11 @@
   },
   {
    "id": "p5",
-   "label": "Christ and Death's boast",
-   "ref": "Hymn XXXVI, stanzas 1-5",
+   "label": "Death's boast and Christ's answer",
+   "ref": "Hymn XXXVI, stanzas 1-11",
    "lines": [
     15813,
-    15852
+    15894
    ],
    "anchor": {
     "line": 15814,
@@ -317,12 +340,12 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "Christ's wounds answer Adam's act; Death then boasts that no one can take a captive out of his hold.",
-   "limit": "A dramatic poem: Death's lines are a character's speech, voiced to be overturned."
+   "establishes": "Christ's wounds answer Adam's act. Death boasts that none escapes him but Enoch and Elijah, and asks for a pledge of resurrection; Christ's voice then bursts the graves.",
+   "limit": "A dramatic poem: Death's lines are a character's speech, overturned in stanza 11."
   },
   {
    "id": "p6",
-   "label": "The Evil One on habit and anger",
+   "label": "The Evil One on habit, sloth and anger",
    "ref": "Hymn XLI, stanzas 1-8",
    "lines": [
     16362,
@@ -336,7 +359,7 @@
    "questions": [
     "C13.S1"
    ],
-   "establishes": "The poet has Satan describe working through sloth, unrooted childhood faults, anger, envy and slowly formed habit.",
+   "establishes": "The poet has Satan tell how he binds people by sloth, by childhood faults left unrooted and by slowly formed habit. He adds that people curse him while their own anger grinds them daily.",
    "limit": "A character's speech in a hymn; it teaches moral vigilance and is not a report of experiences."
   },
   {
@@ -357,6 +380,25 @@
    ],
    "establishes": "Man and Death argue over the just; at the end Death confesses that the dead will have life and hears the coming trumpet.",
    "limit": "A sung dialogue; the speakers are personifications."
+  },
+  {
+   "id": "p8",
+   "label": "Death accuses the People",
+   "ref": "Hymn LXVII",
+   "lines": [
+    17394,
+    17435
+   ],
+   "anchor": {
+    "line": 17399,
+    "words": "It was not Death indeed that"
+   },
+   "speaker": "Death as a character; the poet closes",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Death argues that he is less hateful than the People, whom he blames for crucifying Jesus and killing the just, and speaks of them with contempt.",
+   "limit": "A character's speech in a hymn. It shows hostile Christian teaching about Jews, not how Jews lived or acted."
   }
  ]
 }

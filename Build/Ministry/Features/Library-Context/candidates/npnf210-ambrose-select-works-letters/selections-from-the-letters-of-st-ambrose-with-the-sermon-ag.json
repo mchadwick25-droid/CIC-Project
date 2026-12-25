@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "caution",
-   "statement": "Not everything here is Ambrose's. The Memorial of Symmachus, a pagan prefect's plea for the Altar of Victory, is printed between Letters 17 and 18.",
+   "statement": "Not everything here is Ambrose's. The pagan prefect Symmachus's plea for the Altar of Victory is printed between Letters 17 and 18, and the edition's own summaries head the letters and sermon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -51,23 +51,39 @@
     {
      "line": 40374,
      "words": "Prefect of the city, and other heathen"
+    },
+    {
+     "line": 41437,
+     "words": "St. Ambrose relates to his sister the events"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "caution",
-   "statement": "The short summaries at the head of the letters and sermon speak of Ambrose from outside. They are the edition's English summaries, not his words.",
-   "basis": "editor",
+   "field": "occasion",
+   "statement": "Letter 57 explains to Eugenius why Ambrose left; 61 and 62 ask Theodosius to spare the beaten side; 63 urges Vercellae, long without a bishop, to agree on one.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 41437,
-     "words": "St. Ambrose relates to his sister the events"
+     "line": 44261,
+     "words": "The cause of my departure was the fear of the"
     },
     {
-     "line": 41839,
-     "words": "St. Ambrose excuses himself"
+     "line": 44497,
+     "words": "Pardon especially those who have not offended"
+    },
+    {
+     "line": 44532,
+     "words": "a memorial on behalf of those who have fled to the"
+    },
+    {
+     "line": 44572,
+     "words": "I am spent with grief that the Church of God"
+    },
+    {
+     "line": 44594,
+     "words": "manifest a sign of your moderation and concord"
     }
    ]
   },
@@ -99,8 +115,8 @@
      "words": "to the Church of Vercell"
     },
     {
-     "line": 42096,
-     "words": "are unusually disturbed"
+     "line": 42489,
+     "words": "These matters, my brethren, I would discuss"
     }
    ]
   },
@@ -215,7 +231,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "Letter 40 protests an order that a bishop rebuild a burnt synagogue; 41 tells how Ambrose held back the offering; 51 was written after the Thessalonica massacre.",
+   "statement": "Letter 40 protests an order that a bishop rebuild a burnt synagogue; 41 tells how Ambrose held back the offering until Theodosius gave his promise; 51 followed the killings at Thessalonica.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -410,7 +426,7 @@
     "C11.S2"
    ],
    "establishes": "Ambrose tells the emperor that in religion he must look to God, that Christian senators would be forced to a pagan altar, and that bishops will resist a grant.",
-   "limit": "One bishop's pressure on a young emperor in one dispute. It gives his side; Symmachus's Memorial gives the other.",
+   "limit": "One bishop's pressure on a young emperor in one dispute. He says a few heathens misuse the Senate's name; Symmachus, in his Memorial, claims to speak for it.",
    "read_with": "The Memorial of Symmachus, which follows this letter"
   },
   {
@@ -437,9 +453,9 @@
   {
    "id": "p3",
    "label": "Bishops, not laymen or emperors, judge matters of faith",
-   "ref": "Letter 21, sections 2-7",
+   "ref": "Letter 21, sections 1-7",
    "lines": [
-    41860,
+    41850,
     41933
    ],
    "anchor": {
@@ -452,7 +468,7 @@
     "C6.S7"
    ],
    "establishes": "He refuses a hearing before the emperor and lay judges, cites Valentinian I's refusal to judge bishops, and says the people may hear and choose in church.",
-   "limit": "A bishop's argument for refusing one summons. Its account of the earlier emperor serves his case.",
+   "limit": "A bishop's argument for refusing one summons. Its account of the earlier emperor serves his case, and the translator notes that the law he cites is not extant.",
    "read_with": "The Sermon Against Auxentius"
   },
   {
@@ -479,7 +495,7 @@
   {
    "id": "p5",
    "label": "Finding the bodies of Gervasius and Protasius",
-   "ref": "Letter 22, sections 1-19",
+   "ref": "Letter 22, sections 1-18",
    "lines": [
     42710,
     42988
@@ -495,14 +511,14 @@
     "C13.S2"
    ],
    "establishes": "He reports the discovery, the move to the Ambrosian basilica, evil spirits crying out, healings including a blind butcher named Severus, and Arian denial.",
-   "limit": "Ambrose's own report and preaching, meant to argue against Arians. The healings are as he tells them."
+   "limit": "Ambrose's own report and preaching, meant to argue against Arians. The healings are as he tells them; the translator adds that Augustine, then in Milan, supports the blind man's cure."
   },
   {
    "id": "p6",
    "label": "Protesting the order to rebuild a synagogue",
-   "ref": "Letter 40, sections 8-15",
+   "ref": "Letter 40, sections 6-15",
    "lines": [
-    43189,
+    43163,
     43304
    ],
    "anchor": {

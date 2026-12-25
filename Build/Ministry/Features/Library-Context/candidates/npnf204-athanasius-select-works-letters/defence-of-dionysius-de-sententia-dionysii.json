@@ -11,7 +11,7 @@
   29164,
   30410
  ],
- "in_brief": "Athanasius answers a claim by Arians that Dionysius, a third-century bishop of Alexandria, agreed with them. He explains why Dionysius wrote against Sabellius and quotes his later defence at length. The editor thinks the appeal to Dionysius had good ground at first sight.",
+ "in_brief": "Athanasius answers a claim by Arians that Dionysius, a third-century bishop of Alexandria, agreed with them. He explains why Dionysius wrote against Sabellius and quotes his later defence at length. The editor thinks Athanasius had the right to claim Dionysius, though the Arians had good ground at first sight.",
  "claims": [
   {
    "id": "c1",
@@ -33,17 +33,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor places it at about the same time as De Decretis, early in Constantius's sole reign, and says the tract gives no more decisive sign of date.",
+   "statement": "The editor sets it at about the same time as De Decretis, early in Constantius's sole reign. The volume's list of works gives 352, with a question mark.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 29184,
-     "words": "the tract furnishes no more decisive"
-    },
-    {
      "line": 29208,
      "words": "Accordingly we find Athanasius at about the"
+    },
+    {
+     "line": 7298,
+     "words": "De Sententia Dionysii"
     }
    ]
   },
@@ -187,17 +187,17 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The held text is English. The editor's introduction quotes the Greek wording of the disputed phrases.",
+   "statement": "The held text is English. The preface speaks of the Greek behind the volume's translations, and the notes quote Greek words from this letter.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 29245,
-     "words": "He had been charged with maintaining that the"
+     "line": 926,
+     "words": "nothing in patristic Greek"
     },
     {
-     "line": 29260,
-     "words": "admits the propriety of the ὁμοούσιον"
+     "line": 29557,
+     "words": "by the occasion and the person"
     }
    ]
   },
@@ -230,6 +230,23 @@
      "words": "Dionysius while assenting to this word"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor notes that sections 23 and 24 speak of Arius as if still alive. He still dates the letter later, because the dispute it treats began a decade after Arius's death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5820,
+     "words": "Arius is spoken of in a way consistent with his"
+    },
+    {
+     "line": 5822,
+     "words": "begins a decade after Arius"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -257,11 +274,10 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C2.S3",
     "C6.S5"
    ],
-   "establishes": "He says some Libyan bishops followed Sabellius, that Dionysius wrote of the Saviour's human nature to show it was the Son who became man, and that he wrote with that aim.",
-   "limit": "A defender's reading, a century later. The editor disputes that the human nature explains all the wording."
+   "establishes": "He says some Libyan bishops followed Sabellius. When messengers failed to turn them, Dionysius wrote of the Saviour's human nature, to show that the Son and not the Father became man.",
+   "limit": "A defender's reading, a century later. The editor finds the appeal to Christ's human nature scarcely tenable."
   },
   {
    "id": "p2",

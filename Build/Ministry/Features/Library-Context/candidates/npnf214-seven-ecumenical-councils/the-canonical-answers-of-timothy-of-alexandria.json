@@ -141,13 +141,88 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "A note attributed to Van Espen elsewhere in the volume cites the ninth answer to explain why heretics were kept out of the church's prayers.",
+   "statement": "A note printed under Van Espen's name, on a Laodicea canon that keeps heretics out of church, cites the ninth answer as an example of the same rule.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10700,
      "words": "when Timothy, Archbishop of Alexandria, was consulted"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "A Greek text of the eighteen questions and answers is held in an 1886 printing of the Pedalion, with a later commentary in Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 56698,
+     "words": "Κανόνες Τιμοθέου, τοῦ ἁγιωτάτου"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 56705,
+     "words": "Ἐὰν παιδίον κατηχούμενον ὡς ἐτῶν ἑπτὰ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The English shortens the fourteenth answer. The Greek tells the cleric to inquire carefully, because a suicide's relations often lie about his state of mind to obtain the offering.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 57179,
+     "words": "Ὑπὲρ αὐτοῦ διακρῖναι ὁ Κληρικὸς ὀφείλει"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 57180,
+     "words": "καταψεύδονται"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In the fifteenth answer the Greek is less sure of itself than the English: adultery enters the matter, and he has no answer to give about it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 57250,
+     "words": "περὶ τούτου τί ἀποχρίνασθαι οὐκ ἔχω"
+    },
+    {
+     "line": 44181,
+     "words": "I can only say it would be adultery"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Greek is plainer on two answers: someone who swallows water by accident may communicate, and hearers who fail to act should blame themselves, which is part of salvation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 57272,
+     "words": "Ναί. Ἐπεὶ εὑρὼν ὁ σατανᾶς"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 57338,
+     "words": "δὲ σωτηρίας ἐστὶ καὶ τὸ μέμφεσθαι ἑαυτούς"
     }
    ]
   }
@@ -164,10 +239,6 @@
   {
    "field": "occasion",
    "looked_in": "the answers and their heading, lines 44104-44200; the Trullo canon 2 list, lines 26735-26760"
-  },
-  {
-   "field": "language",
-   "looked_in": "the answers and their notes, lines 44104-44200; the editor's list of Beveridge's contents, lines 1040-1085"
   }
  ],
  "passages": [
@@ -189,7 +260,7 @@
     "C7.S2",
     "C13.S2"
    ],
-   "establishes": "A catechumen who ate of the offering unknowingly is to be baptized; possession delays baptism and limits communion.",
+   "establishes": "A catechumen who ate of the offering unknowingly is to be baptized; a possessed catechumen is baptized only at the hour of death; a possessed communicant may communicate at certain times.",
    "limit": "Short rulings under one Alexandrian bishop's name, in an English epitome; they give little reasoning."
   },
   {
@@ -210,7 +281,7 @@
     "C7.S5",
     "C8.S5"
    ],
-   "establishes": "Marital relations, menstruation and childbed affect communion, baptism or fasting; heretics may attend the offering only if promising repentance.",
+   "establishes": "Marital relations, menstruation and childbed affect communion, baptism or fasting; heretics may be present at the offering only if they promise to repent and renounce their heresy.",
    "limit": "One bishop's rulings on particular cases; they show what was advised, not what every church or household did."
   },
   {
@@ -228,11 +299,10 @@
    "speaker": "The answers under Timothy's name, to questions put to him",
    "questions": [
     "C3.S7",
-    "C8.S4",
-    "C4.S2"
+    "C8.S4"
    ],
    "establishes": "No offering for a suicide unless clearly distracted; remarriage while a wife is possessed is adultery; sins are reckoned according to understanding.",
-   "limit": "Brief answers to single cases; the age of ten is offered as one example of differing capacity."
+   "limit": "Brief answers to single cases; the age of ten is one example of differing capacity. The Greek answers on suicide and the possessed wife are fuller and more cautious than this English."
   }
  ]
 }

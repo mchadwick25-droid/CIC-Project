@@ -10,7 +10,7 @@
   9332,
   21762
  ],
- "in_brief": "Ninety-seven sermons by Augustine on Gospel texts, in English translation. Hearers often wrote them down. Some address candidates for baptism, one was preached at Carthage, and several argue against Donatists, Pelagians or Arians.",
+ "in_brief": "Ninety-seven sermons by Augustine on Gospel texts, in English translation. Hearers are said to have often taken them down. Some address candidates for baptism, at least one was preached at Carthage, and several argue against Donatists, Pelagians or Arians.",
  "claims": [
   {
    "id": "c1",
@@ -101,13 +101,21 @@
     {
      "line": 17971,
      "words": "The Holy Gospel which we heard just now"
+    },
+    {
+     "line": 11441,
+     "words": "In the lesson of the Holy Gospel the Lord hath exhorted us"
+    },
+    {
+     "line": 11587,
+     "words": "We have heard, as the Gospel was being read"
     }
    ]
   },
   {
    "id": "c7",
    "field": "place",
-   "statement": "Headings place one sermon at Carthage in the Restituta and others at the table of St. Cyprian.",
+   "statement": "Headings place one sermon at Carthage in the Restituta, another in the basilica Restituta, and two at the table of St. Cyprian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -118,19 +126,31 @@
     {
      "line": 17969,
      "words": "Delivered at the Table of St. Cyprian"
+    },
+    {
+     "line": 17743,
+     "words": "Delivered in the basilica Restituta"
+    },
+    {
+     "line": 19865,
+     "words": "Delivered at the Table of the Martyr St. Cyprian"
     }
    ]
   },
   {
    "id": "c8",
    "field": "date",
-   "statement": "Sermon LV speaks of Goths having taken Rome, so that sermon at least was preached after the city was taken.",
+   "statement": "Sermon LV speaks of Goths having taken Rome, so it was preached after that. An edition note dates Alaric's capture of the city to 410.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 17259,
      "words": "and they took Rome"
+    },
+    {
+     "line": 17257,
+     "words": "four years before the taking of Rome by Alaric, 410"
     }
    ]
   },
@@ -148,6 +168,10 @@
     {
      "line": 19863,
      "words": "Against the Pelagians"
+    },
+    {
+     "line": 18227,
+     "words": "Against the Arians"
     }
    ]
   },
@@ -167,13 +191,17 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The translation was made from the Latin text of the Benedictine editors.",
+   "statement": "This is an English translation, made from the text of the Benedictine editors. Its notes give Latin words from the original.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 9375,
      "words": "the text used is that of the Benedictines"
+    },
+    {
+     "line": 9409,
+     "words": "Ipsos venatores venatus est ad salutem"
     }
    ]
   },
@@ -208,6 +236,27 @@
     {
      "line": 9363,
      "words": "stood connected with a cold rationalism, and with heresy"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Sermon LXXXI says two councils had written to the apostolic see about the Pelagian question and replies had come. The edition's note identifies these as Pope Innocent's rescripts of 417.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20024,
+     "words": "For already have two"
+    },
+    {
+     "line": 20027,
+     "words": "councils on this question been sent to the Apostolic see"
+    },
+    {
+     "line": 20026,
+     "words": "And the rescripts of the Roman Pontiff"
     }
    ]
   }
@@ -335,8 +384,7 @@
    },
    "speaker": "Augustine, answering Donatist claims",
    "questions": [
-    "C6.S8",
-    "C4.S5"
+    "C6.S8"
    ],
    "establishes": "The Holy Spirit, not human merit, forgives through the Church, so the believer may trust even when a minister does not live as he preaches.",
    "limit": "The Donatist voice is Augustine's rendering of it; the sermon answers one disputed question."
@@ -360,6 +408,25 @@
    ],
    "establishes": "Covetousness, not wealth itself, is condemned; the rich should share, treat the poor as equals and give what is needful. The poor urge Augustine to speak for them.",
    "limit": "A preacher's exhortation; he notes his hearers applaud and asks for deeds."
+  },
+  {
+   "id": "p8",
+   "label": "\"Compel them to come in\" applied to heretics",
+   "ref": "Sermon LXII, section 8",
+   "lines": [
+    17837,
+    17857
+   ],
+   "anchor": {
+    "line": 17857,
+    "words": "Let compulsion be found outside, the will arise within"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Augustine reads the parable's hedges as the divisions heretics make. He rejects their wish to come only of their own will: compulsion outside, he says, lets the will arise within.",
+   "limit": "One preacher's use of a parable. It is the edition's note, not the sermon's words here, that links it to imperial laws against the Donatists."
   }
  ]
 }

@@ -10,7 +10,7 @@
   715,
   1365
  ],
- "in_brief": "Palladius' short histories of monks and holy women, written for Lausus, in a Syriac version that Budge put into English. It mixes what Palladius says he saw with what others told him and some written sources. Compare it with the Greek-based English before quoting it as Palladius' own wording.",
+ "in_brief": "Palladius' short histories of monks and holy women, written for Lausus, in a Syriac version that Budge put into English. It mixes what Palladius says he saw with what others told him and some written sources. Budge defends it against scholars who had called it fiction.",
  "claims": [
   {
    "id": "c1",
@@ -62,13 +62,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Budge dates the composition of the Paradise to 420.",
+   "statement": "Budge dates the Paradise to 420, adding the twenty years as bishop given in the text to an ordination he places in 400.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 101,
      "words": "composed by Palladius in the year 420"
+    },
+    {
+     "line": 95,
+     "words": "as he was ordained Bishop in 400, he produced his work in 420"
     }
    ]
   },
@@ -122,13 +126,17 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "Palladius says he belonged, as it were, to Olympias' household, and that he journeyed to Rome on behalf of the bishop John.",
+   "statement": "Palladius says he belonged to the followers of Evagrius, tells of acting with \"the following of the blessed Origen\", and journeyed to Rome on behalf of the bishop John.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1181,
-     "words": "I was, as it were, a member of her household"
+     "line": 1215,
+     "words": "I also belonged unto those who were the followers of Evagrius"
+    },
+    {
+     "line": 1213,
+     "words": "the members of the following of the blessed Origen"
     },
     {
      "line": 1171,
@@ -139,7 +147,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The text gives monastic life to age thirty-three, twenty years as bishop, and totals fifty-six; a printed note says the numbers are mistaken.",
+   "statement": "The Syriac's numbers do not add up: monastic life until thirty-three, bishop for twenty years, fifty-six in all. In Clarke's Greek-based English, thirty-three counts his years among the brethren instead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -150,6 +158,11 @@
     {
      "line": 803,
      "words": "There is some mistake in the numbers here given"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 185,
+     "words": "my thirty-third year in the society of the brethren"
     }
    ]
   },
@@ -178,24 +191,28 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Budge says the Syriac is Anan-Isho's arrangement; he quotes Thomas of Marga that its first part held histories by Palladius and Jerome.",
+   "statement": "Budge translates Anan-Isho's Syriac arrangement, made probably early in the seventh century. He worked from a copy of a Mosul manuscript that he judged probably thirteenth or fourteenth century.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 105,
-     "words": "namely, those which we owe to Rabban"
+     "line": 45,
+     "words": "probably early in the seventh century"
     },
     {
-     "line": 119,
-     "words": "composed by Palladius and Hieronymus"
+     "line": 43,
+     "words": "written probably in the thirteenth or fourteenth century"
+    },
+    {
+     "line": 105,
+     "words": "namely, those which we owe to Rabban"
     }
    ]
   },
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The copied text carries variant matter, including a second version of the two Macarii and a passage marked as another manuscript's.",
+   "statement": "Some matter is doubled. A second version of the two Macarii is said to come from another manuscript, and in this file Paul the Simple's chapter appears twice. Chapter numbers are also irregular.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -203,36 +220,6 @@
      "line": 937,
      "words": "another manuscript I have found a different version"
     },
-    {
-     "line": 1343,
-     "words": "In another manuscript the following is written"
-    }
-   ]
-  },
-  {
-   "id": "c13",
-   "field": "edition",
-   "statement": "Budge's 1907 popular edition revises his privately printed 1904 translation; the held file has Book I only.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 47,
-     "words": "I therefore revised my translation, which had appeared in 1904"
-    },
-    {
-     "line": 1365,
-     "words": "Here endeth the first Book of the histories"
-    }
-   ]
-  },
-  {
-   "id": "c14",
-   "field": "caution",
-   "statement": "In this held copy the chapter on Paul the Simple is printed twice, and chapter numbers are irregular. Cite chapters by title as well.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
     {
      "line": 989,
      "words": "Chapter xix. Of the Blessed Man Paul the Simple"
@@ -244,6 +231,44 @@
     {
      "line": 1051,
      "words": "Chapter xxiij: Of a certain Woman who fell and repented"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Budge's 1907 popular edition revises his privately printed 1904 translation, using further manuscripts. Of the Paradise's two books, the held file prints only the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "I therefore revised my translation, which had appeared in 1904"
+    },
+    {
+     "line": 45,
+     "words": "being printed for private circulation only"
+    },
+    {
+     "line": 1365,
+     "words": "Here endeth the first Book of the histories"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Budge reports in 1907 that some scholars had called the work a pious fraud or denied that Palladius existed. Citing Butler, he answers that Palladius did exist and the book has a historical framework.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "it was neither more nor less than a work of fiction"
+    },
+    {
+     "line": 575,
+     "words": "his book Paradise rests on a historical framework"
     }
    ]
   },
@@ -267,7 +292,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The portrait of Hieronymus, whom Budge identifies as Saint Jerome, is hostile: it rests on Possidonius' report and Palladius' own opinion.",
+   "statement": "The portrait of Hieronymus, whom Budge identifies as Saint Jerome, is hostile. It rests on Possidonius' report and Palladius' own opinion, and Clarke notes that the dislike was mutual.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -282,6 +307,11 @@
     {
      "line": 83,
      "words": "he became acquainted with St. Jerome"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 1119,
+     "words": "unfavourable opinion of Jerome was reciprocated"
     }
    ]
   }
@@ -345,20 +375,20 @@
    "label": "Potamiaena dies rather than submit to her master",
    "ref": "Book I, ch. iij",
    "lines": [
-    833,
+    831,
     837
    ],
    "anchor": {
     "line": 835,
     "words": "I am the handmaiden of Christ"
    },
-   "speaker": "Narrator, with words of Potamiaena, her master and the prefect",
+   "speaker": "Palladius, retelling Isidore's story, which Isidore had from Anthony; with words of Potamiaena, her master and the prefect",
    "questions": [
     "C8.S3",
     "C9.S1"
    ],
-   "establishes": "A Christian serving-woman resists her master, who denounces her to a prefect; she refuses under torture and dies in boiling pitch.",
-   "limit": "A martyr story told briefly and in praise. The bracketed note on her mother and Septimius Severus is editorial."
+   "establishes": "A Christian serving-woman resists her master, who denounces her to a prefect; she refuses under torture and dies lowered slowly into a cauldron of boiling pitch.",
+   "limit": "A martyr story at third hand, told in praise. The bracketed note on her mother and Septimius Severus is editorial; Clarke's Greek-based English places her under Maximianus instead."
   },
   {
    "id": "p4",
@@ -399,7 +429,7 @@
     "C13.S3"
    ],
    "establishes": "Pride leads Valens to despise the Eucharist and worship a devil posing as Christ; the fathers chain him for a year and heal him through humble work.",
-   "limit": "A warning tale about pride. The restraint described is what these monks did in one case."
+   "limit": "A warning tale about pride, told partly from what others related about Valens. The restraint described is what these monks did in one case."
   },
   {
    "id": "p6",
@@ -418,8 +448,8 @@
     "C8.S1",
     "C14.S5"
    ],
-   "establishes": "Two nuns drown themselves after a false accusation; another, mocked and struck by her sisters, is revealed to Piterius as holier than he.",
-   "limit": "Women's lives as told by a man. The stories show praised humility and real cruelty in one Tabennesi nunnery."
+   "establishes": "A nun falsely accused drowns herself, and then her accuser does too. Another, mocked and struck by her sisters, is made known to Piterius by an angel as better than he in ascetic practice.",
+   "limit": "Women's lives as told by a man, about one nunnery at Tabenna. The stories show praised humility and real cruelty side by side."
   },
   {
    "id": "p7",
@@ -439,7 +469,7 @@
     "C8.S4",
     "C10.S2"
    ],
-   "establishes": "Married young, she asks for a life of purity, her husband joins her, and she gives vast sums away, frees those servants who wished it, and sells estates.",
+   "establishes": "Forced into marriage at about twelve and later bereaved of two sons, she persuades her husband to a life of purity. She gives vast sums away, frees servants who wished it, and sells estates.",
    "limit": "Praise by a writer who says her husband's community helped him. The huge figures are his, unchecked here."
   },
   {
@@ -458,8 +488,8 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Thais leaves prostitution, burns her earnings, lives about three years enclosed saying one short prayer, and is shown in vision a crowned couch in heaven.",
-   "limit": "A penitent's story with severe measures set by one holy man. It is not a general church rule."
+   "establishes": "Thais leaves prostitution, burns her earnings and lives about three years enclosed. Paul sees a crowned couch meant for her. Bessarion credits her forgiveness to her resolve to give herself to Christ, not her repentance.",
+   "limit": "A penitent's story with severe measures set by one holy man, not a general church rule. Budge notes that Greek versions name the monk as Paphnutius or Serapion, not Bessarion."
   }
  ]
 }

@@ -10,22 +10,23 @@
   59855,
   60192
  ],
- "in_brief": "Three short groups printed under Caius's name: extracts from his dialogue with the Montanist Proclus, extracts from an anonymous work against Artemon's followers, and the Muratorian list of New Testament books. The last two are only doubtfully linked to him.",
+ "in_brief": "Three short groups printed under Caius's name: extracts from his dialogue with the Montanist Proclus, extracts from an anonymous work against Artemon's heresy, and the Muratorian fragment on which writings the church receives. The last two are only doubtfully linked to him.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The edition's introduction, following Eusebius, presents the dialogue with Proclus as the work of Caius, a churchman of Zephyrinus's time.",
-   "basis": "editor",
-   "confidence": "Widely Accepted",
+   "statement": "Eusebius reports a dialogue of Caius, a very learned man, with Proclus, held at Rome under Zephyrinus. The edition's introduction follows him.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 59799,
-     "words": "Eusebius states that Caius"
+     "line": 35452,
+     "words": "dialogue of Caius",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
      "line": 59805,
-     "words": "mentions that a dialogue of his was extant"
+     "words": "mentions that a dialogue of his"
     }
    ]
   },
@@ -49,7 +50,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The note on the Muratorian fragment says Muratori ascribed it to Caius and Bunsen to Hegesippus, but there is no clue to its authorship.",
+   "statement": "The Muratorian note says Muratori ascribed the fragment to Caius and Bunsen to Hegesippus, but there is no clue to its author. Eusebius's later editor calls the ascription to Caius wrong.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -60,16 +61,7 @@
     {
      "line": 60062,
      "words": "there is no clue whatever to the authorship"
-    }
-   ]
-  },
-  {
-   "id": "c4",
-   "field": "authorship",
-   "statement": "Eusebius's later editor says the Muratorian fragment was wrongly ascribed to Caius by its discoverer.",
-   "basis": "other_source",
-   "confidence": "Contested",
-   "anchors": [
+    },
     {
      "line": 14006,
      "words": "wrongly ascribed to Caius by its discoverer",
@@ -78,15 +70,38 @@
    ]
   },
   {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The edition calls Caius a presbyter of Rome. Eusebius's later editor says this rests on a very slender foundation, since Photius, some six hundred years later, is the first to mention it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59737,
+     "words": "Caius, Presbyter of Rome."
+    },
+    {
+     "line": 13976,
+     "words": "slender foundation, as Photius lived some six hundred years after",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
    "id": "c5",
    "field": "date",
-   "statement": "The introduction places Caius under bishop Zephyrinus of Rome and gives 180 to 217 as his years.",
+   "statement": "The introduction puts 180 to 217 beside Caius's name and places him under Zephyrinus. Eusebius's later editor puts his debate with Proclus at the beginning of the third century.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 59740,
      "words": "180–217.] During the episcopate of Zephyrinus"
+    },
+    {
+     "line": 13968,
+     "words": "at the beginning",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -178,7 +193,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Eusebius reports that the dialogue with Proclus was held at Rome and rebuked his opponents for setting forth new scriptures, counting thirteen letters of Paul without Hebrews.",
+   "statement": "Eusebius says that in the dialogue Caius rebuked his opponents for setting forth new scriptures, and counted thirteen letters of Paul, leaving out Hebrews.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -197,7 +212,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "A later editor reports a theory that Caius and Hippolytus were one person, calling it plausible but unproven, a bare hypothesis.",
+   "statement": "A later editor reports a theory that Caius and Hippolytus were one person. He calls it plausible and beyond disproof, but no more than a bare hypothesis.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -271,6 +286,24 @@
      "words": "Here follows, from the Edinburgh series"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The introduction speaks of Caius's \"supposed rejection\" of the Apocalypse. Eusebius's later editor says that common opinion rests on the Cerinthus passage, which by no means implies it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59760,
+     "words": "supposed rejection of the Apocalypse"
+    },
+    {
+     "line": 18815,
+     "words": "It is a commonly accepted opinion founded upon this passage that",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -322,7 +355,7 @@
     "C5.S5"
    ],
    "establishes": "Caius attacks Cerinthus for revelations ascribed to a great apostle that promise an earthly kingdom of fleshly pleasures and a thousand years of marriage feasts.",
-   "limit": "A hostile account. The fragment does not name a book, so it does not by itself show what Caius thought of John's Apocalypse."
+   "limit": "A hostile account. Whether it shows that Caius rejected John's Apocalypse is disputed; Eusebius's later editor says it does not."
   },
   {
    "id": "p3",
@@ -400,11 +433,11 @@
    "speaker": "Unknown author of the Muratorian fragment",
    "questions": [
     "C5.S1a",
-    "C5.S1c",
-    "C5.S5"
+    "C1.S7",
+    "C5.S3c"
    ],
-   "establishes": "It lists Gospels, Acts, Paul's letters and others, rejects forged and sectarian writings, receives John's and Peter's apocalypses, and allows Hermas to be read but not publicly.",
-   "limit": "A damaged, much-emended fragment; its opening is lost. Some amongst us, it says, will not have Peter's apocalypse read in church."
+   "establishes": "It names Luke and John as third and fourth Gospels, lists Acts and Paul's letters, rejects forged and sectarian writings, receives John's and Peter's apocalypses, and keeps Hermas from public reading.",
+   "limit": "One unknown writer's list, damaged and much emended; its opening is lost. It adds that some among them will not have Peter's apocalypse read in church."
   }
  ]
 }

@@ -66,10 +66,15 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "A nearby later entry, on a letter of Donatus, speaks of 'the same time of my presbyterate', suggesting this work also belongs to his years as a presbyter.",
+   "statement": "Entries before and after it in the Retractations speak of 'the same time' of his presbyterate, suggesting this work also belongs to his years as a presbyter.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 5998,
+     "words": "Eodem tempore presbyterii mei contra Fortunatum"
+    },
     {
      "file": "augustine_retractationes-lat_knoll-csel36.txt",
      "line": 6901,
@@ -228,16 +233,35 @@
      "words": "His knowledge of Greek was only superficial"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Augustine later calls the meaning of fornication as grounds for divorce a very obscure question. He tells readers not to treat this work's discussion as enough.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6601,
+     "words": "nec uolo in re tanta tamque ad digerendum difficili"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6659,
+     "words": "utrum etiam propter hanc liceat dimittere uxorem"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
-   "looked_in": "title and opening of Book I, lines 729-830; Retractations entry, lines 6363-6400"
+   "looked_in": "title and opening of Book I, lines 729-830; Retractations entry, lines 6363-6810"
   },
   {
    "field": "occasion",
-   "looked_in": "opening of Book I, lines 765-830; Retractations entry, lines 6363-6400"
+   "looked_in": "opening of Book I, lines 765-830; Retractations entry, lines 6363-6810"
   }
  ],
  "passages": [
@@ -314,7 +338,7 @@
    "questions": [
     "C8.S3"
    ],
-   "establishes": "He says a Christian ought not to possess a slave as one owns a horse or money, and doubts such a slave should be given up like a garment.",
+   "establishes": "He says a Christian ought not to possess a slave as one owns a horse or money. He doubts giving one up like a garment when his present master trains him better.",
    "limit": "A brief aside on Matthew 5:40; it imagines the slave staying with a master who trains him toward the fear of God."
   },
   {
@@ -371,8 +395,8 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "All sins committed against us are to be forgiven, including those of enemies who have not asked pardon; money debts count only as such sins.",
-   "limit": "His reading of the fifth petition; it concerns the heart's forgiveness and leaves correction to the earlier discussion."
+   "establishes": "All sins committed against us are to be forgiven, including those of enemies who have not asked pardon. A refused money debt is included, because refusing to pay when able is also a sin.",
+   "limit": "His reading of the fifth petition. He still allows quiet, gentle efforts to recover money, and leaves revenge to his earlier discussion."
   },
   {
    "id": "p8",

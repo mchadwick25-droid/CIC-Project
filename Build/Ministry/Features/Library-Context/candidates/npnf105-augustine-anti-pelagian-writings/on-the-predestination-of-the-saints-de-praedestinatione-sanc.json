@@ -98,7 +98,7 @@
    "field": "uncertainty",
    "statement": "Warfield thinks this Hilary is probably the man who had written to Augustine from Sicily, but says that is not certain.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1684,
@@ -139,7 +139,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Augustine does not treat these people as Pelagians outright: he says they accept inherited sin and that grace comes before human will.",
+   "statement": "Augustine distinguishes these people from the Pelagians: they accept inherited sin and grace going before human will. Yet he says their view of faith's beginning keeps an opinion Pelagius himself had to condemn.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -150,6 +150,10 @@
     {
      "line": 20841,
      "words": "abundantly distinguish them from the error of the Pelagians"
+    },
+    {
+     "line": 20852,
+     "words": "no departure from that opinion which Pelagius himself was constrained to condemn"
     }
    ]
   },
@@ -167,6 +171,10 @@
     {
      "line": 20822,
      "words": "To What Extent the Massilians"
+    },
+    {
+     "line": 685,
+     "words": "The headings to the chapters have been added to"
     }
    ]
   },
@@ -205,19 +213,27 @@
     {
      "line": 20975,
      "words": "the martyr Cyprian was also desirous"
+    },
+    {
+     "line": 20954,
+     "words": "in the first book of the two which I"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "The contents give the Latin title De Praedestinatione Sanctorum; we take Latin as the original language of this translated work.",
+   "statement": "The contents give the Latin title De Praedestinatione Sanctorum, and Warfield says the translation was compared with the Latin; we take Latin as the original language.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 664,
      "words": "De Prædestinatione Sanctorum"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
     }
    ]
   },
@@ -306,7 +322,7 @@
    "ref": "Chapters 17-19",
    "lines": [
     21159,
-    21192
+    21206
    ],
    "anchor": {
     "line": 21162,
@@ -317,7 +333,7 @@
     "C4.S6",
     "C11.S5"
    ],
-   "establishes": "Augustine quotes his earlier answer that Christ was preached where some would believe, then says worthiness itself comes from divine grace or predestination.",
+   "establishes": "Augustine quotes his earlier answer: Christ was preached where he foreknew some would believe, and other nations may have had believers before. He now adds that worthiness comes from divine grace or predestination.",
    "limit": "The quoted answer was written earlier and, as he says, left the question of grace aside. Read it with his gloss."
   },
   {

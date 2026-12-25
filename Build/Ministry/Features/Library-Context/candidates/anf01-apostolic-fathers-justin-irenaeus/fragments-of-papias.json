@@ -107,7 +107,7 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "Not every line is Papias. Square brackets often hold the quoting writer's framing, and a note calls the link of fragment V to Papias a mere guess.",
+   "statement": "Not every line is Papias. Brackets often hold the quoting writer's framing, a note calls V's link to Papias a mere guess, and VIII and IX only refer to him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -122,6 +122,14 @@
     {
      "line": 13544,
      "words": "[Testimony is borne to these things in writing by Papias"
+    },
+    {
+     "line": 13705,
+     "words": "rather reference, is taken from Anastasius Sinaita"
+    },
+    {
+     "line": 13695,
+     "words": "regard to the inspiration of the book (Revelation)"
     }
    ]
   },
@@ -145,7 +153,7 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Dates differ. The American editor heads him A.D. 70–155. McGiffert puts birth near 70, death before 150, the books not long before mid-century.",
+   "statement": "The American editor heads him A.D. 70–155. McGiffert puts his birth near 70 and death before 150, and says his work is commonly dated about mid-century, probably nearer 130 than 150.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -155,8 +163,8 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 19704,
-     "words": "cannot have been written very long before the middle of the second"
+     "line": 20332,
+     "words": "middle of the second century, probably nearer 130 than 150"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -307,6 +315,29 @@
      "words": "add, that he has bracketed all his own notes"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The ANF notes cite Eusebius for the praise of Papias as most learned. McGiffert says most of the best manuscripts lack those words and calls them an interpolation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13409,
+     "words": "Papias as a man most learned in all things"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19723,
+     "words": "The large majority of the best"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19726,
+     "words": "regarded as an interpolation, intended perhaps to offset"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -330,11 +361,11 @@
    },
    "speaker": "Papias, introduced by Eusebius's bracketed framing",
    "questions": [
-    "C16.S1",
-    "C1.S5"
+    "C1.S5",
+    "C5.S1e"
    ],
    "establishes": "Papias describes asking followers of the elders what named disciples had said, and what Aristion and the presbyter John were saying.",
-   "limit": "The bracketed opening is Eusebius, not Papias. It is one man's account of method, known through a later quotation."
+   "limit": "The bracketed opening is Eusebius, not Papias. It is one man's account of his method, known through a later quotation. McGiffert takes 'books' to mean written interpretations, not the Gospels."
   },
   {
    "id": "p2",
@@ -350,8 +381,7 @@
    },
    "speaker": "Elders, reporting John's account of the Lord, as quoted by Irenaeus",
    "questions": [
-    "C3.S8",
-    "C5.S5"
+    "C3.S8"
    ],
    "establishes": "A saying of immense fruitfulness and peace among animals, credited to the Lord through elders who saw John, linked in the same passage to Isaiah's wolf and lamb.",
    "limit": "A report at several removes. The American editor dismisses such hearsay as evidence, and McGiffert calls the parable evidently apocryphal."
@@ -392,7 +422,7 @@
     "C13.S3",
     "C3.S8"
    ],
-   "establishes": "Eusebius reports Papias telling of a raising from the dead and a harmless poison, and expecting a millennium after the resurrection.",
+   "establishes": "Eusebius reports Papias telling of a dead man raised and of Justus unharmed by a deadly poison, and expecting a millennium after the resurrection, with Christ reigning on earth.",
    "limit": "Summary by Eusebius, not Papias's words. He calls some of the material more fabulous in nature."
   },
   {
@@ -413,7 +443,7 @@
     "C1.S5",
     "C5.S3c"
    ],
-   "establishes": "Mark wrote Peter's teaching accurately but not in order; Matthew put the Lord's oracles together in Hebrew.",
+   "establishes": "Mark, Peter's interpreter, wrote down accurately what he remembered, but not in exact order. Matthew put the Lord's oracles together in Hebrew, and each interpreted them as best he could.",
    "limit": "One early report. The presbyter is named for the Mark saying; McGiffert says the Matthew sentence cannot be assigned to him."
   },
   {

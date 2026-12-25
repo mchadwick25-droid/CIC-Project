@@ -46,7 +46,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Harnack (1904) found no time markers in it and placed it after the works on the lapsed and on unity, following the order in Pontius's Life.",
+   "statement": "Harnack (1904) found no time markers in it and placed it after the works on the lapsed and on unity, following Pontius's Life. Bardenhewer (1914) suggested late 251 or early 252.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -54,6 +54,11 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 20643,
      "words": "De  dominica  oratione.  Zeitspuren  fehlen."
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1191,
+     "words": "mag  sie  Ende  251  oder  Anfang"
     }
    ]
   },
@@ -90,9 +95,9 @@
   {
    "id": "c6",
    "field": "dependency",
-   "statement": "The editor says Cyprian imitates Tertullian's book On Prayer in the division of the work and follows him through the seven clauses.",
+   "statement": "The editor's summary says Cyprian imitates Tertullian's book On Prayer in the division of the work and follows him through the seven clauses. Bardenhewer also finds Tertullian's work diligently used.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 44628,
@@ -101,6 +106,11 @@
     {
      "line": 44632,
      "words": "And, Still Treading in the Footsteps of Tertullian"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1216,
+     "words": "fleißig  benutzt"
     }
    ]
   },
@@ -183,16 +193,61 @@
      "words": "would have it to be understood that we say"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Bardenhewer (1914) says no particular circumstances of the time prompted the work.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1189,
+     "words": "sondere Zeitumstände  veranlaßt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Bardenhewer reports that Hilary, commenting on Matthew, passed over the Lord's Prayer because Cyprian had already explained it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1218,
+     "words": "Hilarius  glaubte  der  Notwendigkeit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text speaks of receiving the Eucharist daily. The American editor's notes qualify this, suggesting it belonged to times of persecution and that the petition is not tied to daily reception.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45099,
+     "words": "Eucharist for the food of salvation, may not"
+    },
+    {
+     "line": 45097,
+     "words": "[Probably in times of persecution. See Freeman,"
+    },
+    {
+     "line": 45119,
+     "words": "[Not tied to actual daily reception, however."
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the treatise, lines 44621-45604"
-  },
-  {
-   "field": "occasion",
-   "looked_in": "the treatise and its headnotes, lines 44621-44800, and Pontius's Life, lines 27880-27900"
   }
  ],
  "passages": [
@@ -270,8 +325,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "He reads the daily bread as Christ and as food, speaks of receiving the Eucharist daily, and fears that grave sin may keep someone from communion.",
-   "limit": "The writer's own wording about those he addresses. It does not show how widely or in what setting daily communion was practised."
+   "establishes": "He reads the daily bread both spiritually, as Christ, and literally, speaks of receiving the Eucharist daily, and fears that grave sin may keep someone from communion.",
+   "limit": "The writer's own wording about those he addresses. It does not show how widely or in what setting daily communion was practised; the American editor thought it probably belonged to times of persecution."
   },
   {
    "id": "p5",
@@ -305,7 +360,7 @@
    "speaker": "Cyprian, as the edition ascribes",
    "questions": [
     "C13.S1",
-    "C2.S7"
+    "C14.S1"
    ],
    "establishes": "The adversary can do nothing unless God permits it; power is given to evil as punishment for sin or to prove the faithful.",
    "limit": "It concerns temptation and the devil's power; it does not explain where evil first came from."

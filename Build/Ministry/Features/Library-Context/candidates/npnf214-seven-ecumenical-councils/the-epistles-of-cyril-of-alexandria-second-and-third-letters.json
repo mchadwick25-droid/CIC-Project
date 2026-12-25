@@ -11,12 +11,12 @@
   15684,
   19603
  ],
- "in_brief": "Cyril argues that God the Word himself became man, so Mary is called Mother of God, and demands that Nestorius agree. The third letter ends in twelve anathemas. The later letter to John of Antioch records a peace and quotes a confession from John's side. These are Cyril's side of the quarrel.",
+ "in_brief": "Cyril argues that God the Word himself became man, so Mary is called Mother of God, and demands that Nestorius agree. The third letter ends in twelve anathemas. The later letter to John of Antioch records a peace and quotes a confession brought from John's side. These are Cyril's side of the quarrel.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The first letter here is from Cyril to Nestorius; the third is from Cyril and the synod assembled in Alexandria; the last is from Cyril to John of Antioch.",
+   "statement": "The letter printed first is from Cyril to Nestorius; the one with the anathemas is from Cyril and the synod assembled in Alexandria; the last is from Cyril to John of Antioch.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -56,7 +56,7 @@
    "field": "date",
    "statement": "A note in the companion volume on Theodoret says Cyril probably wrote the third letter on 3 November 430.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 32939,
@@ -70,7 +70,7 @@
    "field": "date",
    "statement": "The editor of the Theodoret volume dates the formal theological peace between John of Antioch and Cyril to 433.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 4410,
@@ -150,10 +150,14 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The acts do not record that the third letter and its anathemas were approved at Ephesus. Percival, following Tillemont, argues they were discussed; Pusey says the letter was approved.",
+   "statement": "Percival says the acts do not state that the third letter was read, though his own extract prints its opening as read. Petavius and Pusey say the letter was approved there.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 15858,
+     "words": "The letter was read which begins thus"
+    },
     {
      "line": 458,
      "words": "approved. The Council in the account sent by them to the",
@@ -166,13 +170,17 @@
     {
      "line": 15930,
      "words": "founded that the Synod certainly discussed the anathemas of Cyril in"
+    },
+    {
+     "line": 15937,
+     "words": "letter was received and approved by the Ephesine Council there can be"
     }
    ]
   },
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "At Chalcedon the letter to Nestorius beginning as the first one here does, and the letter to John, were called for as already confirmed.",
+   "statement": "At Chalcedon the archdeacon Aetius called two letters of Cyril already confirmed, then read them: the letter to Nestorius printed first here, and the letter to John.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -234,20 +242,46 @@
      "words": "Found in Labbe and Cossart,"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Petavius reports that the words quoting 'The Word was made flesh' in the first anathema stand in Dionysius's Greek copy but are lacking in the ordinary ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16325,
+     "words": "In this anathematism certain words are found in the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Percival notes that the letter to John of Antioch is often called 'the Ephesine Creed'. It is printed among the acts of Chalcedon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19423,
+     "words": "This is the letter which is often styled"
+    },
+    {
+     "line": 19409,
+     "words": "Likewise the same Archdeacon"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "The three letters, lines 15684-16288 and 19418-19603, were read for a place of writing; only the synod in Alexandria, named in the third, was found."
+   "looked_in": "where Cyril wrote the first and last letters: lines 15684-15804 and 19418-19603"
   },
   {
    "field": "date",
-   "looked_in": "The second letter's text and heading, lines 15684-15804, give no date."
-  },
-  {
-   "field": "transmission",
-   "looked_in": "Percival's headings for the letters; Pusey's preface lists manuscripts but its OCR was not collated."
+   "looked_in": "a date for the letter printed first: its heading and text, lines 15684-15804"
   }
  ],
  "passages": [
@@ -323,10 +357,9 @@
    },
    "speaker": "Cyril; then Nestorius; then Petavius's note",
    "questions": [
-    "C1.S2",
-    "C6.S5"
+    "C1.S2"
    ],
-   "establishes": "The two positions side by side: Cyril requires calling the Virgin Mother of God; Nestorius rejects that unless explained as God with us.",
+   "establishes": "The two positions side by side: Cyril requires calling the Virgin Mother of God; Nestorius condemns calling her mother of God the Word rather than mother of Emmanuel.",
    "limit": "Each condemns the other's wording; the note under them argues for Cyril."
   },
   {
@@ -343,8 +376,7 @@
    },
    "speaker": "Cyril; then Nestorius",
    "questions": [
-    "C1.S2",
-    "C1.S3"
+    "C1.S2"
    ],
    "establishes": "Cyril requires saying the Word suffered and died in the flesh; Nestorius condemns ascribing sufferings to the Word without distinguishing the natures.",
    "limit": "Short formulas in controversy; neither side's reasons are given in these lines."
@@ -366,15 +398,15 @@
     "C1.S2",
     "C6.S3"
    ],
-   "establishes": "Both sides could accept Christ as perfect God and perfect man, a union of two natures unmixed, and Mary as Mother of God.",
-   "limit": "The quoted words came from John's bishops; Cyril's welcome of them is his own reading."
+   "establishes": "Cyril accepts as his own faith a confession of Christ as perfect God and perfect man, an unmixed union of two natures, and Mary as Mother of God.",
+   "limit": "Cyril reports, on Paul's word, that John and his bishops prepared the quoted text; the agreement is told here by Cyril."
   },
   {
    "id": "p7",
    "label": "Cyril answers charges of mixture and keeps the Nicene words",
    "ref": "Letter to John of Antioch",
    "lines": [
-    19546,
+    19543,
     19589
    ],
    "anchor": {
@@ -387,7 +419,7 @@
     "C2.S5"
    ],
    "establishes": "Cyril denies any mixing or change in the Word and says not one word or syllable of the Nicene creed may be altered.",
-   "limit": "Cyril defending himself after the peace against people who said he taught mixture."
+   "limit": "Cyril defending himself after the peace against gossip that he taught a mixture."
   }
  ]
 }

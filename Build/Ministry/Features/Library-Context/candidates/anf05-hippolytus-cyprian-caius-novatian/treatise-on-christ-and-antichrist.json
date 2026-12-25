@@ -10,7 +10,7 @@
   21088,
   22689
  ],
- "in_brief": "A short treatise for a brother named Theophilus, gathering scripture on who Antichrist will be, what he will do and how Christ will end his rule. It reads Daniel and Revelation about Rome, persecution and the last judgment.",
+ "in_brief": "A short scripture exposition for a brother named Theophilus on Antichrist, printed among the works of Hippolytus. It reads Daniel and Revelation together, takes Rome as the kingdom now ruling, and offers only guesses at the name behind 666. Its words about Jews are harsh Christian polemic.",
  "claims": [
   {
    "id": "c1",
@@ -34,13 +34,23 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The introduction to Hippolytus in this volume gives his dates as A.D. 170 to 236.",
-   "basis": "editor",
+   "statement": "This volume gives Hippolytus's dates as A.D. 170 to 236. Harnack, in 1904, thought the treatise was probably issued about 202 or somewhat later.",
+   "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 580,
      "words": "a.d. 170–236."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 11586,
+     "words": "Als Hippolyt De antichristo und den Daniel-Kommentar schrieb"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 11589,
+     "words": "jene Schriften Hippolyts wahrscheinlich um das J. 202"
     }
    ]
   },
@@ -141,13 +151,17 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is the English of the Ante-Nicene Fathers, volume 5. The section of Hippolytus's extant works is translated by S. D. F. Salmond.",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 5. The section of Hippolytus's extant works is translated by S. D. F. Salmond; a note to the title cites Gallandi's edition of 1765.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 16863,
      "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 21092,
+     "words": "Gallandi, Bibl. vet. Patr"
     }
    ]
   },
@@ -180,7 +194,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The names offered for 666 are guesses. The writer says he cannot explain the name exactly and that Latinus should not be given out as certain.",
+   "statement": "The names offered for 666 are guesses. The writer says he cannot explain the name exactly, and that Latinus should be neither given out as certain nor ignored as a possibility.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -197,19 +211,27 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The treatise speaks harshly of Jews, calling them haters of God and betrayers of the truth. This is a Christian writer's polemic.",
+   "statement": "The treatise calls Jews enemies of the truth and haters of God, and expects Antichrist to spring from the tribe of Dan and gather them to himself. This is a Christian writer's polemic.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 22405,
      "words": "enemies and betrayers of the truth, and were found to be"
+    },
+    {
+     "line": 21418,
+     "words": "so Antichrist is to spring from the"
+    },
+    {
+     "line": 22316,
+     "words": "For he will call together all the people to himself"
     }
    ]
   },
   {
    "id": "c14",
-   "field": "relationship",
+   "field": "dependency",
    "statement": "It quotes Daniel, Revelation and other scripture at length and treats the prophets as moved by the Word to foretell the future.",
    "basis": "text",
    "confidence": "Documented",
@@ -221,6 +243,44 @@
     {
      "line": 21571,
      "words": "Now if we set Daniel’s own visions"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The writer twice quotes an unnamed prophet about Antichrist gathering his forces. A note suggests the words may come from an apocryphal book, so not every quotation can be found in the Bible.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21449,
+     "words": "And another prophet says"
+    },
+    {
+     "line": 21456,
+     "words": "Perhaps from an apocryphal book, as also below in ch. liv"
+    },
+    {
+     "line": 22320,
+     "words": "as the prophet says"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A different discourse on the end of the world and Antichrist, also under Hippolytus's name, stands in this volume's appendix of dubious and spurious pieces. The two should not be confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25330,
+     "words": "Containing Dubious and Spurious"
+    },
+    {
+     "line": 25337,
+     "words": "by the most blessed Hippolytus"
     }
    ]
   }
@@ -268,7 +328,7 @@
     "C1.S3",
     "C1.S2"
    ],
-   "establishes": "God seeks all, rich and poor, male and female; the Word took flesh from the Virgin to save perishing humanity through the cross.",
+   "establishes": "The Word disdains no one, rich or poor, barbarian or eunuch, female or male, and desires to save all; he took flesh from the Virgin to save perishing humanity through the cross.",
    "limit": "A short preface to the subject, in one writer's images of weaving; not a full treatment of salvation."
   },
   {
@@ -307,7 +367,7 @@
     "C3.S8",
     "C9.S3"
    ],
-   "establishes": "The image and beasts of Daniel are Babylon, Persians, Greeks and Romans, with ten kingdoms and Antichrist still to come, then Christ.",
+   "establishes": "He reads the image and beasts of Daniel as Babylonians, Persians and Medes, Greeks and Romans, with ten kingdoms and Antichrist still to come, and Christ as the stone that brings judgment.",
    "limit": "One Christian's reading of Daniel under Roman rule; it shows how he placed Rome, not how all Christians did."
   },
   {
@@ -346,7 +406,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "The writer says Jerusalem and the people rejected Christ and will help Antichrist persecute Christians.",
+   "establishes": "The writer blames the Jewish people for killing the prophets and crucifying the Saviour, and says they will turn to Antichrist for vengeance on Christians.",
    "limit": "Hostile Christian polemic read out of prophecy; it is no evidence of what Jews did or believed."
   },
   {
@@ -388,7 +448,7 @@
     "C3.S8"
    ],
    "establishes": "Christ will come with conflagration and judgment, the righteous rise to the kingdom, and the wicked go into everlasting fire.",
-   "limit": "Mostly a chain of quotations arranged by the writer; no date for the end is given in these lines."
+   "limit": "Mostly a chain of quotations chosen and arranged by the writer to strengthen one reader's hope. It shows his expectation, not a doctrine agreed by all."
   }
  ]
 }

@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The Edinburgh translator says some first gave it to Tertullian or Cyprian, but it is now assigned to Novatian on Jerome's testimony.",
+   "statement": "The Edinburgh translator says some first gave it to Tertullian or Cyprian, but it is now assigned to Novatian on Jerome's testimony. Jerome lists a work of his on the food of the Jews.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,23 +26,39 @@
     {
      "line": 60408,
      "words": "but now assigned to Novatian on the testimony of"
+    },
+    {
+     "line": 40894,
+     "words": "On the food of the Jews",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "The translator dates it to the Decian persecution, about 250. The American editor says it seems to have been composed then.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The translator dates it to the Decian persecution, about 250. Harnack (1904) holds that Novatian wrote it as a schismatic bishop, so after spring 251, probably driven out by a later persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 60409,
      "words": "It was written during the time of the Decian persecution"
     },
     {
-     "line": 60322,
-     "words": "been composed during the Decian persecution"
+     "line": 22504,
+     "words": "von  Novatian  als  schismatischem",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 22520,
+     "words": "Also  nach  dem  Frühjahr  251",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 22522,
+     "words": "Ob  diese  Verfolgung  die  des  Gallus",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -117,13 +133,25 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a letter that argues a point of teaching and ends with exhortation and a short praise of God.",
+   "statement": "It is a letter arguing that Jewish food laws were spiritual lessons ended by Christ. It then warns against luxury and food offered to idols, and closes in praise of God.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 63775,
      "words": "blindness is confuted in this present epistle"
+    },
+    {
+     "line": 64064,
+     "words": "that all those things are returned to their original blessedness"
+    },
+    {
+     "line": 64135,
+     "words": "But from the fact that liberty of meats is granted"
+    },
+    {
+     "line": 64193,
+     "words": "But it must be very greatly guarded against"
     },
     {
      "line": 64210,
@@ -181,13 +209,17 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The chapter summaries headed \"Argument\" speak of Novatian in the third person, so they are best read as an editor's summaries, not the letter's words.",
+   "statement": "The chapter summaries headed \"Argument\" speak of Novatian in the third person, so they read as an editor's, not the letter's. The setting in the Decian persecution comes from one of them.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 63727,
      "words": "Novatian, a Roman Presbyter, During His"
+    },
+    {
+     "line": 63728,
+     "words": "Retirement at the Time of the Decian Persecution"
     }
    ]
   },
@@ -211,7 +243,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is Robert Ernest Wallis's English translation in Ante-Nicene Fathers volume 5. A note marks one sentence as barely intelligible.",
+   "statement": "This is Robert Ernest Wallis's English translation in Ante-Nicene Fathers volume 5. A note calls one sentence of it very unintelligible.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -222,6 +254,25 @@
     {
      "line": 63847,
      "words": "This sentence is very unintelligible"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Harnack (1904) says it came down to us under Tertullian's name. Fausset (1909) knows one manuscript, at St Petersburg, also under that name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22500,
+     "words": "Unter  Tertullians  Namen  haben  sich  De  trinitate",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 801,
+     "words": "exists  in  one   MS  in  the  Imperial  Library",
+     "file": "novatian_de-trinitate-lat_fausset1909.txt"
     }
    ]
   }
@@ -291,8 +342,28 @@
     "C5.S2b",
     "C5.S2d"
    ],
-   "establishes": "Each forbidden animal stands for a human vice; chewing the cud and split hoofs picture taking in God's commands and walking rightly.",
+   "establishes": "Forbidden animals picture human vices; chewing the cud and split hoofs picture taking in God's commands and walking rightly. The animals themselves are clean, being made by God.",
    "limit": "One author's figurative reading. It ranks believers above Jews, heretics and Gentiles in sharp terms."
+  },
+  {
+   "id": "p7",
+   "label": "A second reason for the food laws: teaching restraint",
+   "ref": "ch. 4",
+   "lines": [
+    63999,
+    64029
+   ],
+   "anchor": {
+    "line": 64007,
+    "words": "unclean, not as being condemned in themselves"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Foods were also withheld, he says, to curb the people's intemperance and keep them serving one God, since they had preferred Egypt's meats to manna.",
+   "limit": "A Christian writer's hostile explanation of Israel's law; it does not show how Jews understood it."
   },
   {
    "id": "p4",

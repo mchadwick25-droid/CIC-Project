@@ -10,7 +10,7 @@
   15093,
   18628
  ],
- "in_brief": "Clement of Alexandria urges Greeks to leave idols, mysteries and ancestral custom for the Word, Christ. He mocks pagan myth and images, finds some truth in Plato and the poets, and appeals to Scripture. The older notice places it before his other great works.",
+ "in_brief": "Clement of Alexandria urges Greeks to leave idols, mysteries and ancestral custom for the Word, Christ. He mocks pagan myths and images, finds some truth in Plato and the poets, and appeals to Scripture. Editors held here date it before the Instructor.",
  "claims": [
   {
    "id": "c1",
@@ -32,21 +32,27 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The older notice says the Exhortation was written shortly before the Instructor, which shortly preceded the Miscellanies, whose first part it dates about 194.",
+   "statement": "The older notice puts it shortly before the Instructor and Miscellanies, whose first part it dates about 194. Westcott dated it about 190; Harnack, in 1904, between 180 and 190.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 14993,
-     "words": "of the Pædagogus preceded by a short time that of the"
+     "line": 14983,
+     "words": "the first part of it was given"
     },
     {
      "line": 14995,
-     "words": "and the Cohortatio was written a short time"
+     "words": "was written a short time"
     },
     {
-     "line": 14983,
-     "words": "the first part of it was given"
+     "line": 34002,
+     "words": "and hence Westcott",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 30359,
+     "words": "zwischen  180  und  190",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -104,10 +110,14 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "The older notice gives the work's title in Greek, which points to a Greek original.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The work is in Greek: the translator's notes discuss its Greek wording, and the older notice gives its Greek title.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 15148,
+     "words": "The Greek is"
+    },
     {
      "line": 14886,
      "words": "His three great works, The Exhortation"
@@ -117,7 +127,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Clement writes as a Christian insider, using 'we' for those who know God and 'you' for the Greeks he urges.",
+   "statement": "Clement writes as a Christian insider, using 'we' for God's children and 'you' for the Greeks he urges.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -126,21 +136,31 @@
      "words": "are first-born sons, who are reared by God"
     },
     {
-     "line": 17890,
-     "words": "have faith in"
+     "line": 15449,
+     "words": "gods of yours, whose are the mystic rites"
     }
    ]
   },
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "The older notice sees the Exhortation, Instructor and Miscellanies as parts of one whole, centred on the Word who draws, trains and leads to knowledge.",
+   "statement": "The older notice treats the Exhortation, Instructor and Miscellanies as parts of one whole. Harnack quotes Hort and Mayor's 1902 view that this was written as an independent work.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15006,
      "words": "three compositions are really parts of one whole"
+    },
+    {
+     "line": 1060,
+     "words": "Hort  u.  Mayor",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 1061,
+     "words": "was  written  as  an  independent  work",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -211,14 +231,43 @@
      "words": "prophetess, then, be the"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "place",
-   "looked_in": "Clement's introductory note, lines 14713-15086, and chapters I and XII, for where this work was written"
+   "statement": "The older notice says Clement's three great works could hardly have been written except near the library of Alexandria, because of their many quotations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15002,
+     "words": "could only have been composed near an extensive"
+    },
+    {
+     "line": 15003,
+     "words": "hardly anywhere but in the vicinity of the famous library of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The older notice warns that Clement quotes Scripture from the Greek Septuagint, often inaccurately from memory, sometimes from a different text or blending passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15062,
+     "words": "quotations from Scripture are made from"
+    },
+    {
+     "line": 15063,
+     "words": "often inaccurately from memory"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -266,7 +315,7 @@
    "ref": "Ch. VI",
    "lines": [
     17068,
-    17142
+    17170
    ],
    "anchor": {
     "line": 17087,
@@ -276,8 +325,8 @@
    "questions": [
     "C11.S3"
    ],
-   "establishes": "Clement rejects myth and star worship but says a divine effluence leads thinking people, reluctantly, to confess one God, and draws on Plato.",
-   "limit": "One author's generous view of philosophy; other Christians of his time were harsher."
+   "establishes": "Clement rejects myth and star worship but says a divine effluence in all people brings thinkers, reluctantly, to confess one God. He praises Plato, who he says learned this from the Hebrews.",
+   "limit": "One author's view. His respect is for hints of truth, which he credits to God and the Hebrews, not to philosophy itself."
   },
   {
    "id": "p4",
@@ -285,7 +334,7 @@
    "ref": "Ch. X",
    "lines": [
     17728,
-    17796
+    17798
    ],
    "anchor": {
     "line": 17730,
@@ -304,7 +353,7 @@
    "label": "A free gift, with warning and invitation",
    "ref": "Ch. X",
    "lines": [
-    17825,
+    17820,
     17875
    ],
    "anchor": {
@@ -325,7 +374,7 @@
    "label": "Believe, all people; the laws of God's people",
    "ref": "Ch. X",
    "lines": [
-    18140,
+    18139,
     18195
    ],
    "anchor": {
@@ -336,8 +385,8 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "Clement calls slaves and all humanity to believe in the God of all and lists the commands of those who join God's people.",
-   "limit": "His summary for hearers not yet members; the call to slaves says nothing about ending slavery."
+   "establishes": "Clement calls slaves and all humanity to believe in the one who is man and God, who suffered and died, and lists the commands for those who join God's people.",
+   "limit": "His summary for hearers not yet members. Slaves are addressed as people called to believe; their legal state is not the subject."
   },
   {
    "id": "p7",
@@ -357,7 +406,7 @@
     "C1.S3"
    ],
    "establishes": "Clement tells of the first man, free as a child, falling through pleasure, and the Lord taking flesh, defeating the serpent and death.",
-   "limit": "A brief, figurative account; he calls the serpent an allegory of pleasure and says nothing here about inherited guilt."
+   "limit": "A brief, figurative account in a sermon-like appeal. He reads the serpent as pleasure and speaks of man 'fettered to sins', without a worked-out theory."
   },
   {
    "id": "p8",

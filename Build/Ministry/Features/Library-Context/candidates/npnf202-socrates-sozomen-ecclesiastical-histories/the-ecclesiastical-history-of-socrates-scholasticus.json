@@ -18,7 +18,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Socrates Scholasticus wrote it. The 1890 editor says he was born in Constantinople and always remained a resident there.",
+   "statement": "Socrates Scholasticus wrote it. The editor, A. C. Zenos, says he was born in Constantinople and always remained a resident there.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -153,7 +153,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The editor lists among his written sources Eusebius, Rufinus, Athanasius, Athanasius, and Sabinus's collection of council records, which Socrates faults as unfair.",
+   "statement": "The editor lists among his written sources Eusebius, Rufinus, Athanasius, Epiphanius and Sabinus's collection of council records, which Socrates faults as unfair.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -172,6 +172,10 @@
     {
      "line": 1392,
      "words": "Athanasius’ Apolog.,"
+    },
+    {
+     "line": 1384,
+     "words": "Epiphanius’ Ancoratus"
     }
    ]
   },
@@ -191,7 +195,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "Whether Socrates belonged to the Novatian church is disputed. Some writers held he did; Valesius and most later ones credit his impartiality; the editor suggests indifference to fine distinctions and intellectual sympathy.",
+   "statement": "Whether Socrates was ever a Novatian is disputed. Baronius held he was; Harnack, that he had been earlier; Valesius credits his impartiality; the editor, indifference to fine distinctions and intellectual sympathy.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -202,6 +206,10 @@
     {
      "line": 1034,
      "words": "On the other hand, Valesius, followed by most of the"
+    },
+    {
+     "line": 1056,
+     "words": "which these two series of considerations point, some have assumed that"
     },
     {
      "line": 1068,
@@ -233,7 +241,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The editor says the history is limited to the East and that Socrates is generally ignorant of Western church affairs.",
+   "statement": "The editor says the history is limited to the East, mentioning the West only where the two meet, and that Socrates is generally ignorant of Western church affairs.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -367,7 +375,7 @@
   },
   {
    "id": "p3",
-   "label": "The creed of Constantinople and its ban on 'ousia'",
+   "label": "The Acacian creed at Constantinople and its ban on 'ousia'",
    "ref": "Book II, ch. 41",
    "lines": [
     9485,
@@ -400,8 +408,8 @@
    "questions": [
     "C11.S3"
    ],
-   "establishes": "Against Julian's ban and its effects, Socrates argues that Scripture does not forbid Greek study, that it arms Christians against opponents, and that good is to be kept wherever found.",
-   "limit": "His own argument, a generation and more after Julian. He answers possible objectors, so he did not treat the point as beyond question."
+   "establishes": "Answering an objector who thinks pagan philosophy harmful, Socrates argues that Scripture does not forbid Greek study, that it arms Christians against opponents, and that good is to be kept wherever found.",
+   "limit": "His own argument, written some seventy-five years after Julian. He answers possible objectors, so he did not treat the point as beyond question."
   },
   {
    "id": "p5",
@@ -409,7 +417,7 @@
    "ref": "Book V, ch. 22",
    "lines": [
     16141,
-    16325
+    16324
    ],
    "anchor": {
     "line": 16216,
@@ -428,7 +436,7 @@
    "label": "How fasts, worship and discipline differed between churches",
    "ref": "Book V, ch. 22",
    "lines": [
-    16325,
+    16324,
     16540
    ],
    "anchor": {
@@ -442,7 +450,7 @@
     "C6.S6"
    ],
    "establishes": "He reports varying Lenten fasts, times of assembly and Eucharist, preaching customs, clergy marriage practice and rules on discipline and second marriage in different places.",
-   "limit": "A survey from reading and report; the 1890 notes query some details, especially about Rome. It is evidence for variety, not a complete catalogue."
+   "limit": "A survey of what he had learned, with sources mostly unstated; the editor's notes query some details, especially about Rome. He says himself that a complete catalogue would be impossible."
   },
   {
    "id": "p7",
@@ -456,13 +464,13 @@
     "line": 19558,
     "words": "fell a victim to the political jealousy which at that time prevailed"
    },
-   "speaker": "Socrates, narrating from Constantinople",
+   "speaker": "Socrates, narrating",
    "questions": [
     "C9.S5",
     "C11.S1"
    ],
    "establishes": "He tells of a Jewish night attack, Cyril driving out the Jews, monks assaulting the prefect, and Christians murdering Hypatia, which he condemns as far from Christianity.",
-   "limit": "One historian's account, with hostile remarks about Jews in the telling. He says the murder brought disgrace on Cyril and the Alexandrian church."
+   "limit": "One historian's account, with hostile remarks about Jews in the telling. He says the murder brought disgrace on Cyril and the Alexandrian church; the editor's note reports that historians differ over Cyril's responsibility."
   },
   {
    "id": "p8",
@@ -470,7 +478,7 @@
    "ref": "Book IV, ch. 23",
    "lines": [
     13378,
-    13520
+    13521
    ],
    "anchor": {
     "line": 13449,
@@ -481,7 +489,7 @@
     "C8.S5"
    ],
    "establishes": "He tells how Ammoun and his bride agreed to live in continence, how others followed to Nitria and Scetis, and records sayings on fasting, restraint and humility.",
-   "limit": "Admiring stories gathered later, introduced partly with 'it is said' and including wonders. They show how this life was remembered and praised."
+   "limit": "Admiring stories, introduced partly with 'it is said' and including wonders. The editor says the chapter draws copiously on Palladius, and calls Socrates's trust in miracle stories a blemish."
   }
  ]
 }

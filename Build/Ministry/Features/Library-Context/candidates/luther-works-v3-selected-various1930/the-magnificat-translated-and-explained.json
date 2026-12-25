@@ -10,7 +10,7 @@
   6281,
   10440
  ],
- "in_brief": "Luther explains Mary's hymn in Luke for the young Duke John Frederick of Saxony, around 1520 to 1521. He reads it as showing that God lifts the lowly and brings down the proud, and draws lessons on faith, honouring Mary, and ruling.",
+ "in_brief": "Luther explains Mary's hymn in Luke for the young Duke John Frederick of Saxony, in a work issued in 1521. He reads it as showing that God lifts the lowly and brings down the proud, and draws lessons on faith, honouring Mary, and ruling.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The dedication is dated Wittenberg, March 1521; the scan reads \"to March\", and the 1930 introduction gives the 10th. The introduction says the work appeared in two instalments, finished by late summer 1521.",
+   "statement": "The dedication is dated Wittenberg, March 1521; the scan reads \"to March\", and the introduction gives the 10th. It says the work came in two instalments, complete around the end of August 1521.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "The 1930 introduction says Luther was summoned to Worms partway through, and finished the exposition at the Wartburg, sending the rest to Spalatin by June 10.",
+   "statement": "The introduction says Luther was summoned to Worms partway through, and finished the exposition at the Wartburg, sending the rest to Spalatin by June 10.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -132,6 +132,10 @@
     {
      "line": 6746,
      "words": "God is a Lord whose work consists but in this"
+    },
+    {
+     "line": 6763,
+     "words": "His eyes look only into the depths"
     }
    ]
   },
@@ -172,7 +176,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The work keeps some Marian appeal: Luther asks that Mary procure him wisdom, calls her without sin, and says we should call upon her, so that for her sake God may grant what we request.",
+   "statement": "The work keeps some appeal to Mary: Luther asks that she procure him wisdom, calls her without sin, and says we should call upon her, though she gives nothing and God gives all.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -187,16 +191,24 @@
     {
      "line": 8629,
      "words": "We ought to call upon her"
+    },
+    {
+     "line": 8549,
+     "words": "make her a goddess, who could grant gifts or render aid"
     }
    ]
   },
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The 1930 introduction reports that the Roman Catholic biographer Grisar called the work polemical and as misrepresenting the Catholic position, and asks readers to judge for themselves.",
+   "statement": "Steinhaeuser's introduction reports that the Roman Catholic biographer Grisar, then recent, called the work polemical and a misrepresentation of the Catholic position. Steinhaeuser disputes this and asks readers to judge.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 6465,
+     "words": "in the recent Roman Catholic life of Luther by Hartmann Grisar"
+    },
     {
      "line": 6468,
      "words": "a polemical not a devotional writing"
@@ -210,7 +222,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Luther calls most Jews hardened and says they failed under the law, yet urges Christians not to treat them unkindly, since some among them will believe in Christ.",
+   "statement": "Luther calls most Jews hardened and says they turned the advantage of the law into a disadvantage, yet urges Christians not to treat them unkindly, since there are future Christians among them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -221,13 +233,17 @@
     {
      "line": 10269,
      "words": "not to treat the Jews in so unkindly a spirit"
+    },
+    {
+     "line": 10236,
+     "words": "But they turned this advantage into a"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "Luther wrote it in German; the 1930 introduction values it for the study of his German style, and notes that Lonicer made a Latin translation in 1525.",
+   "statement": "Luther wrote it in German; the introduction values it for the study of his German style, and notes that Lonicer made a Latin translation in 1525.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -244,7 +260,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This is A. T. W. Steinhaeuser's English translation in the 1930 Philadelphia Edition. He omits Solomon's prayer, which Luther appended, and does not mark Luther's varying renderings of the verses.",
+   "statement": "This is A. T. W. Steinhaeuser's English translation in the 1930 Philadelphia Edition. He omits Solomon's prayer, which Luther appended, and, with one or two exceptions, does not mark Luther's varying renderings of the verses.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -255,6 +271,10 @@
     {
      "line": 6444,
      "words": "omitted to translate the prayer of Solomon"
+    },
+    {
+     "line": 6446,
+     "words": "There are one or two places, however"
     }
    ]
   },
@@ -272,6 +292,27 @@
     {
      "line": 7134,
      "words": "greater length in the Good Works"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Steinhaeuser's introduction treats Luther's calling Mary sinless and invoking her aid as isolated relics of older views, and calls the work a classical discussion of her place in \"the Protestant system\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6387,
+     "words": "it contains relics of older views"
+    },
+    {
+     "line": 6388,
+     "words": "classical discussion of the place which the"
+    },
+    {
+     "line": 6391,
+     "words": "these are isolated instances"
     }
    ]
   }
@@ -319,22 +360,22 @@
   },
   {
    "id": "p3",
-   "label": "Praising God for himself, not for gifts",
+   "label": "Loving God for himself, not for gifts or reward",
    "ref": "On \"my spirit hath rejoiced in God my Saviour\"",
    "lines": [
     7364,
-    7514
+    7579
    ],
    "anchor": {
     "line": 7392,
     "words": "love and praise God for Himself alone"
    },
-   "speaker": "Luther, retelling a woman's vision",
+   "speaker": "Luther, including a story of a woman's vision",
    "questions": [
     "C4.S1",
     "C2.S6"
    ],
-   "establishes": "Mary rejoices in God though she neither saw nor felt salvation; believers should love God's goodness alike when they feel it and when they do not.",
+   "establishes": "Luther says Mary trusted God as Saviour without seeing or feeling it. God's goodness should be loved whether felt or not, and since God saves without merit of works, good works should seek no reward.",
    "limit": "The vision of three virgins is a story Luther tells as illustration, not a documented event."
   },
   {
@@ -342,8 +383,8 @@
    "label": "How to honour Mary",
    "ref": "On \"all generations shall call me blessed\"",
    "lines": [
-    8154,
-    8334
+    8166,
+    8330
    ],
    "anchor": {
     "line": 8182,
@@ -354,9 +395,9 @@
     "C7.S7",
     "C13.S5"
    ],
-   "establishes": "Honour Mary by praising God's grace to her as an example of it; Luther warns that coming to her for help as if divine leads to idolatry.",
-   "limit": "Luther's view. Elsewhere in the work he still says to call upon her.",
-   "read_with": "c10"
+   "establishes": "Honour Mary by praising God's grace to her, as an example of it, and come through her to God. Luther fears that people who come to her for help as if divine commit idolatry.",
+   "limit": "Luther's view, and only part of it: later (line 8629) he says we ought to call upon her, so that for her sake God may grant what we ask.",
+   "read_with": "Lines 8536-8633, on what Mary can and cannot give"
   },
   {
    "id": "p5",
@@ -393,8 +434,8 @@
    "questions": [
     "C10.S1"
    ],
-   "establishes": "Riches and rank do not bar anyone whose heart does not cling to them; the hungry are those who willingly suffer want, especially for God's sake.",
-   "limit": "Luther's interpretation of Mary's words, not a rule about property."
+   "establishes": "Riches do not bar anyone whose heart does not cling to them; the hungry are those who willingly suffer want. Luther also rebukes trusting in goods laid up, and says the verse terrifies the rich.",
+   "limit": "Luther's interpretation of Mary's words, not a detailed rule about property."
   },
   {
    "id": "p7",

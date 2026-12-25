@@ -16,30 +16,49 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "It is printed as Cyprian's. Pontius, his deacon, asks in his life of Cyprian who else would have taught penitence to the lapsed.",
+   "statement": "It is printed as Cyprian's. Pontius, his deacon, speaks of him teaching penitence to the lapsed. Cyprian himself told confessors at Rome he had sent them a tract with censure and medicine for the lapsed.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 27887,
+     "line": 27888,
      "words": "Who was there to teach penitence to the lapsed"
     },
     {
-     "line": 27661,
-     "words": "By Pontius the Deacon."
+     "line": 33376,
+     "words": "if you will read the tracts"
+    },
+    {
+     "line": 33379,
+     "words": "neither wanting for the lapsed, censure which"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition dates it to 251.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The edition dates it to 251. Later scholars agree on 251 but differ on whether Cyprian wrote it after returning to Carthage (Bardenhewer, 1914) or still in hiding (Harnack, 1904; Koch, 1926).",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43607,
      "words": "[Written a.d"
+    },
+    {
+     "line": 945,
+     "words": "noch in der ersten Hälfte des Jahres 251",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt"
+    },
+    {
+     "line": 20613,
+     "words": "bereits in der allerletzten Zeit des",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 4707,
+     "words": "noch vor seiner Rückkehr verfaßt haben",
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
     }
    ]
   },
@@ -101,13 +120,29 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a pastoral treatise that moves from thanksgiving to lament, rebuke, warning stories and a call to repent. A note says Cyprian had promised to write it once peace came.",
+   "statement": "A pastoral treatise: thanksgiving, grief over those who sacrificed or took certificates, warning stories, and a call to confession, long repentance and good works. A note says Cyprian had promised it once peace came.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 43609,
      "words": "Cyprian had frequently promised, that as soon as peace should be"
+    },
+    {
+     "line": 43800,
+     "words": "the greatest number of the brethren betrayed their"
+    },
+    {
+     "line": 44359,
+     "words": "their hands with abominable sacrifices"
+    },
+    {
+     "line": 44419,
+     "words": "each one should confess his own sin"
+    },
+    {
+     "line": 44557,
+     "words": "To a deep wound let there not be wanting a long and"
     }
    ]
   },
@@ -150,7 +185,7 @@
    "field": "caution",
    "statement": "This is one side of a live dispute. Those who readmitted the fallen, and the fallen themselves, speak only as the writer puts their words.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 43963,
@@ -186,17 +221,22 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The editor's summary says the end warns against the Novatians. The closing chapters themselves attack those who promise the fallen a false safety and take away repentance.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The editor's summary says the end warns against the Novatians. Harnack (1904) links the work to the schism of Felicissimus instead. The closing chapters attack those who promise a false safety.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43633,
      "words": "He Warns His Readers to Avoid the Novatians"
     },
     {
-     "line": 44544,
-     "words": "But they who take away repentance for a"
+     "line": 20615,
+     "words": "unter  dem  Eindruck  des  Schisma  des  Felicissimus",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 44545,
+     "words": "the rashness of some a false safety"
     }
    ]
   },
@@ -241,17 +281,18 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "The notes quote Latin words behind the English, which points to a Latin original.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "It was written in Latin. A Latin text, transcribed from Hartel's 1868 edition, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 109,
+     "words": "Pax ecce, dilectissimi fratres",
+     "file": "cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt"
+    },
     {
      "line": 43805,
      "words": "“Christi sacramentum.”"
-    },
-    {
-     "line": 44519,
-     "words": "“transpunctionis.”"
     }
    ]
   },
@@ -269,6 +310,27 @@
     {
      "line": 43679,
      "words": "read, with very uncertain authority"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The American note on ch. 27 ties the certificates to confessors pleading for the fallen. The chapter itself describes people who obeyed the edict and declared as their own what another had done.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44361,
+     "words": "[The kindly but unwise interposition of the confessors"
+    },
+    {
+     "line": 44364,
+     "words": "He says that he has done what another has actually"
+    },
+    {
+     "line": 44368,
+     "words": "in that he has obeyed his edict"
     }
    ]
   }
@@ -326,7 +388,7 @@
    "ref": "ch. 7-12",
    "lines": [
     43792,
-    43944
+    43962
    ],
    "anchor": {
     "line": 43800,
@@ -379,7 +441,8 @@
     "C13.S5"
    ],
    "establishes": "Hasty communion harms the fallen; confessors' requests cannot override the Gospel, though martyrs' merits will count with the Judge on judgment day.",
-   "limit": "One side of a dispute over authority; those granting peace are answered, not heard in their own words."
+   "limit": "One side of a dispute over authority; those granting peace are answered, not heard in their own words.",
+   "read_with": "Ch. 29 (lines 44419-44423), which speaks of remission made by the priests, and ch. 36, where God may count what martyrs or priests have done"
   },
   {
    "id": "p6",
@@ -387,7 +450,7 @@
    "ref": "ch. 24-26",
    "lines": [
     44254,
-    44343
+    44356
    ],
    "anchor": {
     "line": 44272,
@@ -418,8 +481,8 @@
     "C4.S4",
     "C7.S5"
    ],
-   "establishes": "Taking a certificate is also denial, though a lesser one; even those who only thought of it should confess to the priests.",
-   "limit": "A bishop's teaching on degrees of fault; it asks for confession while the sinner still lives."
+   "establishes": "Taking a certificate is also denial, though a lesser fault; people who only thought of it are praised for confessing even that to the priests.",
+   "limit": "A bishop's teaching on degrees of fault. The American note here seems to confuse these certificates with the confessors' letters."
   },
   {
    "id": "p8",

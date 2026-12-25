@@ -15,13 +15,23 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume prints this as a work of Clement of Alexandria on the salvation of the rich man.",
-   "basis": "editor",
+   "statement": "The volume prints this as a work of Clement of Alexandria. Eusebius and Jerome also list a work of this title among his books.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 56130,
      "words": "Clemens Alexandrinus on the Salvation"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 34014,
+     "words": "another with the title What Rich"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40259,
+     "words": "What rich man is saved"
     }
    ]
   },
@@ -131,26 +141,40 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "He leaves a loftier meaning of the camel to be learned in an \"Exposition of first Principles and of Theology\".",
-   "basis": "text",
+   "statement": "He leaves a loftier meaning of the camel to an \"Exposition of first Principles and of Theology\". The introductory notice lists On First Principles among works known only from Clement's own mentions.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 56870,
      "words": "to be learned in the"
+    },
+    {
+     "line": 15048,
+     "words": "The following are the names of treatises which Clement"
     }
    ]
   },
   {
    "id": "c10",
-   "field": "genre",
-   "statement": "Near the end he tells a story of the apostle John and a young robber, calling it no mere tale but a narrative handed down in memory.",
-   "basis": "text",
+   "field": "transmission",
+   "statement": "Near the end he tells of the apostle John and a young robber, as a narrative handed down and no mere tale. Eusebius quotes it; his annotator says no one else records it.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 57248,
      "words": "which is not a tale but a narrative"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 17120,
+     "words": "Take and read the account which runs as follows"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 17128,
+     "words": "for no one else records it"
     }
    ]
   },
@@ -174,7 +198,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "William Wilson translated it for the Ante-Nicene Fathers; a note says the translator drew largely on Charles Segaar's edition of 1816.",
+   "statement": "This is William Wilson's English translation, printed in volume 2 of the Ante-Nicene Fathers. A note says he drew largely on Charles Segaar's edition of 1816.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -236,6 +260,25 @@
     {
      "line": 57173,
      "words": "the doors are open, and the thrice-glad"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Poschmann (1928) reads the \"man of God\" in chapter 41 as a spiritual guide of a kind long known in the East, and keeps this apart from formal church penance.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "poschmann_abendlaendische-kirchenbusse-deu_1928.txt",
+     "line": 11793,
+     "words": "Im Morgenlande war diese Art"
+    },
+    {
+     "file": "poschmann_abendlaendische-kirchenbusse-deu_1928.txt",
+     "line": 11795,
+     "words": "Alexandrien betrachtet sie"
     }
    ]
   }
@@ -300,17 +343,18 @@
    },
    "speaker": "Clement, with imagined speeches by a father and by Christ",
    "questions": [
-    "C12.S6"
+    "C12.S6",
+    "C1.S3"
    ],
-   "establishes": "The saying about hating family does not teach hatred; if a relative hinders faith, the believer should not agree with him but break the bond.",
-   "limit": "The speeches of a father and of the Saviour are Clement's imagined court case, not reports of real words."
+   "establishes": "The saying about hating family does not teach hatred; if a relative hinders faith, the believer should break the bond. Christ is pictured saying he fought Death and paid the death the believer owed.",
+   "limit": "The father and the Saviour speak in Clement's imagined court case. The Saviour's speech weaves in words of Scripture but is Clement's own composition."
   },
   {
    "id": "p4",
    "label": "Give without testing who deserves it",
    "ref": "ch. 31-35",
    "lines": [
-    56995,
+    56972,
     57095
    ],
    "anchor": {
@@ -324,7 +368,7 @@
     "C10.S4"
    ],
    "establishes": "The rich should seek out those to help without judging worthiness; such giving buys an eternal dwelling, and those helped pray and care for the giver.",
-   "limit": "Counsel to the rich about giving to God's disciples. The trade language is the author's own and sits within his appeal to love."
+   "limit": "Counsel to the rich about giving to God's disciples. Chapter 31 speaks of seeking those who deserve kindness, chapter 33 of not judging who does. The trade language is Clement's own."
   },
   {
    "id": "p5",
@@ -384,7 +428,7 @@
     "C7.S5"
    ],
    "establishes": "He urges the rich to choose a man of God as trainer, to hear his plain rebukes and have him pray for them.",
-   "limit": "Advice to the rich in this tract. It does not name an office or describe a fixed rite."
+   "limit": "Advice to the rich in this tract. The guide is called a man of God, trainer and governor; whether he held a church office, and whether this was a set practice, needs other evidence."
   },
   {
    "id": "p8",
@@ -401,6 +445,7 @@
    "speaker": "Clement narrating, with words given to John and others",
    "questions": [
     "C4.S4",
+    "C4.S5",
     "C14.S7"
    ],
    "establishes": "A baptised youth turns bandit captain; the aged apostle pursues him, offers his own life, and restores him to the church through repentance, prayer and fasting.",

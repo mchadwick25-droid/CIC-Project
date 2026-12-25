@@ -74,9 +74,9 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Tatian complains that Christians are hated and abused without examination, and says their women are slandered; the speech answers this.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Tatian complains that Christians are abused without examination and their women slandered. Goodspeed, in 1914, says he wrote to justify his conversion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 6913,
@@ -85,6 +85,16 @@
     {
      "line": 7229,
      "words": "are not ashamed to slander"
+    },
+    {
+     "line": 13376,
+     "words": "Die Rede an die Griechen",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 13377,
+     "words": "um seinen Ubertritt zum Christentum",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
     }
    ]
   },
@@ -108,17 +118,23 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The American editor gives Tatian's dates as A.D. 110-172; the older introductory notice says he flourished about the middle of the second century.",
+   "statement": "The older notice says only that Tatian flourished about the mid-second century. An 1890 note dates the speech about 152; Goodspeed, in 1914, gives 152 to 155.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 5527,
-     "words": "a.d. 110–172.] It was my first intention"
-    },
-    {
      "line": 5635,
      "words": "that he flourished about the middle of the second"
+    },
+    {
+     "line": 26215,
+     "words": "already in middle life at the time when he wrote it",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 13364,
+     "words": "Bald darnach (152",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
     }
    ]
   },
@@ -146,17 +162,18 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The notes quote Greek words from Tatian's text, which points to a Greek original behind this English.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The speech was written in Greek. Otto's 1851 edition, held separately, prints the Greek with a Latin translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 6462,
-     "words": "A diseased affection ("
+     "line": 6,
+     "words": "Language: grc (mixed: Greek text",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
     },
     {
-     "line": 5626,
-     "words": "that Tatian deserves critical editing, in the original"
+     "line": 11307,
+     "words": "Greek of Tatian, Theophilus, and Athenagoras"
     }
    ]
   },
@@ -184,7 +201,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The older notice calls this Tatian's only surviving work; the American editor says his many other works have perished.",
+   "statement": "The older notice calls this Tatian's only surviving work. A later volume of the series prints his gospel harmony from Arabic; Goodspeed calls the speech his only work preserved whole in Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -193,8 +210,14 @@
      "words": "The only extant work of Tatian is his"
     },
     {
-     "line": 5554,
-     "words": "His works, which were very numerous, have perished"
+     "line": 382,
+     "words": "of Tatian is here for the first",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 13378,
+     "words": "tigen. Unter den Schriften Tatians ist sie allein",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
     }
    ]
   },
@@ -217,10 +240,10 @@
   },
   {
    "id": "c12",
-   "field": "caution",
-   "statement": "The older notice says Tatian fell into Gnostic ideas after Justin's death and founded the Encratites. That is later report about him, so read the speech's own words first.",
+   "field": "uncertainty",
+   "statement": "The older notice says Tatian turned to Gnostic ideas after Justin's death and founded the Encratites. An 1890 note argues from Irenaeus that the sect already existed.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5649,
@@ -229,6 +252,11 @@
     {
      "line": 5650,
      "words": "the Gnostic heresy, and founded an ascetic sect"
+    },
+    {
+     "line": 26312,
+     "words": "that they were not founded by Tatian",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -244,18 +272,66 @@
      "words": "of the modern doctrine of the Latin churches"
     }
    ]
-  }
- ],
- "gaps": [
-  {
-   "field": "date",
-   "looked_in": "introductory note, lines 5527-5670, and chapters XXIX-XXXV for when the speech itself was written"
   },
   {
+   "id": "c14",
    "field": "place",
-   "looked_in": "introductory note, lines 5527-5670, and chapters XXXV and XLII for where it was composed"
+   "statement": "Goodspeed thinks the speech was written in Greece, not Rome. The 1890 note follows Harnack, who placed it in the East.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13364,
+     "words": "aber nicht in Rom, sondern allem",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 26227,
+     "words": "soon afterward left for the",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Eusebius quotes the Crescens passage with different words, leaving out the plot against Tatian. An 1890 note judges Tatian's own manuscripts nearer the original.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23888,
+     "words": "The difference between the two texts consists",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24004,
+     "words": "undoubtedly nearer the original form at this point",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Goodspeed says the useful manuscripts are copies of a book made in 914 for Arethas, whose pages with this speech are now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13380,
+     "words": "schriften, in welchen sie uns erhalten ist, sind Abschriften",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 13382,
+     "words": "Teil der Arethas-Handschrift",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -295,7 +371,7 @@
     "C2.S3",
     "C3.S6"
    ],
-   "establishes": "Tatian explains the Logos coming from the Father like fire from a torch, matter as made by God, and a once-for-all resurrection of bodies with God as judge.",
+   "establishes": "Tatian calls the Logos the Father's 'first-begotten work', coming forth like fire lit from a torch; matter is made by God; bodies rise once for all, with God as judge.",
    "limit": "One second-century writer's account, in his own terms, long before later creeds; do not read later Trinity wording into it."
   },
   {
@@ -334,7 +410,7 @@
    "questions": [
     "C3.S4"
    ],
-   "establishes": "Tatian says the ignorant soul dies with the body, then rises to 'death by punishment in immortality'; the soul that knows God does not die.",
+   "establishes": "Tatian says the ignorant soul dies with the body, then rises to 'death by punishment in immortality'; the soul that knows God does not die, though dissolved for a time.",
    "limit": "Tatian's own theory; the wording combines death and unending punishment, so it should not be read simply as annihilation."
   },
   {
@@ -354,8 +430,8 @@
     "C13.S2",
     "C13.S6"
    ],
-   "establishes": "Tatian rejects amulets, says demons use roots and remedies to make people trust them, and urges trusting God's power over matter.",
-   "limit": "One author's polemic about healing; other Christians may have judged medicine differently, and the passage does not describe church practice.",
+   "establishes": "Tatian says amulets cannot cure madness, calls medicine an invention of the same kind, says demons work through roots, and urges trusting God's power instead.",
+   "limit": "One author's polemic about healing. It shows his judgment, not what Christians in general did when sick.",
    "read_with": "Ch. XX opening, where he grants healing by drugs but says to give God the credit."
   },
   {
@@ -391,6 +467,7 @@
    },
    "speaker": "Tatian, of himself",
    "questions": [
+    "C6.S9",
     "C11.S2"
    ],
    "establishes": "Tatian says that after examining pagan rites he met ancient 'barbaric writings' and believed because of their plain style, foretelling, precepts and one God.",
@@ -415,7 +492,7 @@
     "C10.S7"
    ],
    "establishes": "Tatian says rich and poor, old women and youths are taught freely, and that the women who pursue this philosophy are chaste and wise.",
-   "limit": "A man's defence of Christian women against mockery; no woman speaks, and it says nothing here about women holding office.",
+   "limit": "A man's defence of Christian women against mockery; no woman speaks. The point is their learning and character, not church office.",
    "read_with": "Ignore the long bracketed editorial note, which is not Tatian."
   }
  ]

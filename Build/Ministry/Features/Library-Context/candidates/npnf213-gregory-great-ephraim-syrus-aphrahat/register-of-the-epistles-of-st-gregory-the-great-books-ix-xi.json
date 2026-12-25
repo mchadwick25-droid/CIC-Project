@@ -11,12 +11,12 @@
   826,
   10409
  ],
- "in_brief": "A selection in English from Books IX to XIV of Gregory's letters as bishop of Rome, to bishops, rulers, monks and officials. A few letters are by other people, and the editor doubts some. They show his government and his claims for Rome.",
+ "in_brief": "A selection in English from Books IX to XIV of Gregory's letters as bishop of Rome, to bishops, rulers, abbots and officials. A few letters are by other people, and the editor doubts some. They show his government and his claims for Rome.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Most are letters in Gregory's name, but the collection also prints letters by others, such as one headed as from Columbanus and one from King Reccared.",
+   "statement": "Most are letters in Gregory's name, but the collection also prints letters by others, such as those headed as from Columbanus and from Rechared (Reccared), King of the Goths.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -234,6 +234,23 @@
      "words": "not been fully informed of the cruelties"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor reports that three letters giving privileges to Queen Brunechild's foundations at Autun are disputed, as forged or altered, and that the Benedictine editors defend them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9126,
+     "words": "The genuineness, or at any rate the freedom from"
+    },
+    {
+     "line": 9133,
+     "words": "Queen Brunechild at Augustodunum"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -252,11 +269,10 @@
    },
    "speaker": "Gregory, to Serenus",
    "questions": [
-    "C2.S8",
     "C7.S4"
    ],
    "establishes": "Gregory praises Serenus for forbidding adoration of images but blames him for breaking them, since pictures let those who cannot read learn the story.",
-   "limit": "A bishop of Rome's ruling to one bishop, written from reports; Serenus is heard here only through Gregory."
+   "limit": "A bishop of Rome's ruling to one bishop, about pictures of saints. Serenus is heard here only through Gregory."
   },
   {
    "id": "p2",
@@ -296,7 +312,7 @@
     "C7.S2"
    ],
    "establishes": "Gregory defends changes at mass, including the Lord's Prayer straight after the canon, denies copying Constantinople, and appeals to older and apostolic custom.",
-   "limit": "His account of custom, including what the apostles did; the editor says its source and value cannot be ascertained."
+   "limit": "His account of custom, not a full order of service. The editor says the source and value of what he reports of the apostles cannot be ascertained."
   },
   {
    "id": "p4",
@@ -353,7 +369,7 @@
     "C6.S2",
     "C6.S1"
    ],
-   "establishes": "Gregory forbids them to accept the Constantinople bishop's title ecumenical, saying it would mean they are not bishops, and that nothing a synod passes has force without the Apostolic See.",
+   "establishes": "Gregory urges them never to accept the title ecumenical used by Constantinople's bishop, saying it would mean they are not bishops, and that nothing a synod passes has force without the Apostolic See.",
    "limit": "One party's case in a dispute; he also links the title to the nearness of the world's end."
   },
   {

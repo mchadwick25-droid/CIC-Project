@@ -10,7 +10,7 @@
   28735,
   38385
  ],
- "in_brief": "A collection of letters around Theodoret, bishop of Cyrus: comfort, feast greetings, pleas for his district, and defence in the quarrel over Christ. Some pieces are by other people or by groups, and at least one is disputed.",
+ "in_brief": "A collection of letters around Theodoret, bishop of Cyrus: consolation, feast-day greetings, commendations, and his defence in the quarrel over Christ. Some pieces are by other people or by groups, and at least one is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "caution",
-   "statement": "Check each heading before quoting: the numbering also covers Pope Leo's reply and reports sent by the Eastern bishops as a body. A letter of Cyril appears as a heading.",
+   "statement": "Check each heading before quoting. The numbering also covers reports sent by the Eastern bishops as a body. Entries for Pope Leo's reply and a letter of Cyril are here little more than headings.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -282,6 +282,23 @@
      "words": "comprises only one"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor's notes suggest February 431 for Letter CL, to John of Antioch, and autumn 450 for the last letter, to Abundius of Como.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36079,
+     "words": "This letter may be dated in February 431"
+    },
+    {
+     "line": 38307,
+     "words": "This letter may be dated from Nicerte in the autumn of 450"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -318,11 +335,9 @@
     "words": "the thrice wretched decurions"
    },
    "speaker": "Theodoret, to a prefect",
-   "questions": [
-    "C10.S4"
-   ],
+   "questions": [],
    "establishes": "A bishop asks an official to uphold a tax assessment, describing heavy land taxes, deserted farms and flight in his district.",
-   "limit": "An advocate's letter for his own district, against an accuser. Its figures and picture are his case."
+   "limit": "An advocate's letter for his own district, against an accuser he says belongs to the clergy. Its figures and picture are his case."
   },
   {
    "id": "p3",
@@ -383,7 +398,7 @@
    ],
    "establishes": "He praises Rome's standing and the tombs of Peter and Paul, says he was condemned unheard, and asks whether he must accept the deposition.",
    "limit": "A deposed bishop seeking help, in courteous terms. The editor warns against reading later claims for Rome into it.",
-   "read_with": "Read the editor's note on the date and on Rome at the head of the letter."
+   "read_with": "Read the editor's notes at the head and end of the letter, on its date and on what the appeal to Rome means."
   }
  ]
 }

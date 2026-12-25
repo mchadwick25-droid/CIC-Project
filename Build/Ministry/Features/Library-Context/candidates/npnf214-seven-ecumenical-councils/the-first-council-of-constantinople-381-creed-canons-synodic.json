@@ -11,7 +11,7 @@
   13201,
   15307
  ],
- "in_brief": "The creed and canons linked to the bishops whom Theodosius called to Constantinople in 381, their letter to him, and a letter of 382 to Western bishops. They condemn several teachings and order church boundaries and rank. The editor notes that some canons are later and the creed's origin is disputed.",
+ "in_brief": "The creed and canons linked to the bishops whom Theodosius called to Constantinople in 381, their letter to him, and a letter of 382 to Western bishops. They condemn several teachings and order church boundaries and rank. The volume reports that scholars place some canons later and dispute the creed's origin.",
  "claims": [
   {
    "id": "c1",
@@ -93,10 +93,14 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Percival stresses that this was a gathering of 150 bishops, with no Western diocese present either in person or by representative.",
+   "statement": "Percival stresses that this was not meant as an ecumenical synod: it was a local gathering of 150 bishops, with no Western diocese present in person or by representative.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 13244,
+     "words": "1. It was not intended to be an Ecumenical Synod"
+    },
     {
      "line": 13246,
      "words": "2. It was a local gathering of only one hundred"
@@ -144,7 +148,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Percival reports dispute over the creed: Tillemont and Hefele hold an existing creed was adopted; Hort and Harnack question that this council set it forth or accepted it.",
+   "statement": "Percival reports dispute over the creed. Tillemont and Hefele think an existing creed was adopted; Hort denies the council set one forth, though it may have approved this one; Harnack denies it accepted it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -155,6 +159,10 @@
     {
      "line": 13305,
      "words": "proposition that the First Council of Constantinople never set forth"
+    },
+    {
+     "line": 13311,
+     "words": "we may well believe that they"
     },
     {
      "line": 13331,
@@ -246,7 +254,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Percival reports that the see of Rome did not receive the third canon at first, nor for long afterwards.",
+   "statement": "Percival prints a note from Gratian's Decretum saying that the see of Rome did not receive the third canon at first, nor for long afterwards.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -255,12 +263,25 @@
      "words": "See of Rome did not at first nor for long years afterwards"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The letter of 382 is found in Theodoret's church history. Percival warns readers against inaccurate translations of its doctrinal parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15160,
+     "words": "Found in Theod.,"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "Lines 13201-15307 name Constantinople but were not searched for where in the city the bishops met."
+   "looked_in": "where in the city the bishops met: the introduction, both letters and the canons' headings, lines 13238-13340, 13867-13967 and 15155-15307"
   }
  ],
  "passages": [
@@ -340,7 +361,7 @@
     "C6.S2"
    ],
    "establishes": "The bishop of Constantinople was given the prerogative of honour after the bishop of Rome, because Constantinople is New Rome.",
-   "limit": "An Eastern council's ruling, which Percival says Rome long did not receive."
+   "limit": "An Eastern council's ruling. Notes that Percival quotes say Rome long did not accept it."
   },
   {
    "id": "p5",
@@ -378,7 +399,7 @@
     "C7.S1",
     "C6.S5"
    ],
-   "establishes": "Some were received by written renunciation and anointing; others, such as Eunomians and Montanists, were treated as pagans, instructed, exorcised and baptised.",
+   "establishes": "Some were received by written renunciation and anointing; others, such as Eunomians and Montanists, were received as heathen, then exorcised, instructed and baptised.",
    "limit": "Hefele and Beveridge judge it no decree of this council but an extract from a later Constantinople letter."
   },
   {
@@ -400,7 +421,7 @@
     "C2.S5"
    ],
    "establishes": "The writers recall exile, violence and death under Arian power, then confess one Godhead and substance in three perfect persons.",
-   "limit": "The sufferers' own account of their opponents, written to win Western understanding."
+   "limit": "The sufferers' own account of their opponents, sent to Western bishops with the reasons most of them could not travel to Rome."
   },
   {
    "id": "p8",
@@ -418,8 +439,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Nectarius was ordained before council and emperor, with clergy and city assenting; Flavian by provincial and eastern bishops, with the church's consent.",
-   "limit": "The writers are defending these appointments to Western bishops."
+   "establishes": "Nectarius was ordained before council and emperor, with clergy and city assenting; Flavian by provincial and eastern bishops, with the church's consent; Cyril of Jerusalem earlier, by his province's bishops.",
+   "limit": "The writers ask Western bishops to welcome these appointments as canonical. Percival says Rome condemned the council's part in continuing the schism at Antioch."
   }
  ]
 }

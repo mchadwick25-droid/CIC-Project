@@ -32,13 +32,23 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The introductory notice places it about the year 400, because Augustine reviews it in his Retractations alongside other works he had in hand then.",
+   "statement": "The introductory notice places it about the year 400, from its place in his Retractations. J. P. Christopher (1926) reports the Benedictine date of about 400 but, with Wundt, prefers about 405.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 23973,
      "words": "The composition so described in the"
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 1229,
+     "words": "Wundt, however, disagrees with the Benedictine"
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 7544,
+     "words": "When Augustine wrote this treatise (circa 405"
     }
    ]
   },
@@ -199,6 +209,23 @@
      "words": "An earlier and closer English Version"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine later corrected one line of the first sample address: where he wrote that God knows how to deal with \"souls\" that leave him, \"spirits\" would be better, since he meant angels.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23968,
+     "words": "it would be more appropriate to say"
+    },
+    {
+     "line": 25780,
+     "words": "For God knoweth how to dispose of souls"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -242,7 +269,7 @@
     "C7.S1",
     "C13.S3"
    ],
-   "establishes": "Find out why the person comes; answer even false motives gently; turn talk of dreams and miracles to scripture; then narrate from creation to the present church, with love as its aim.",
+   "establishes": "Learn why the person comes; accept a good stated motive and gently correct a wrong one; turn talk of dreams and miracles to scripture; then narrate from creation to the present church, aiming at love.",
    "limit": "Prescribed practice for catechists, not a record of how it was carried out."
   },
   {
@@ -343,7 +370,7 @@
     "C5.S2b"
    ],
    "establishes": "An inquirer who believes is signed and receives a sacrament, explained as a visible sign; he is to take hard scripture passages figuratively toward love of God and neighbour.",
-   "limit": "The text speaks of \"the sacrament\"; an edition footnote, following others, takes it to be blessed salt."
+   "limit": "The author's advice to one deacon; the rite itself is left to \"the custom of the Church\". The text speaks of \"the sacrament\"; an edition footnote takes it to be blessed salt."
   }
  ]
 }

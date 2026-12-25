@@ -10,7 +10,7 @@
   50416,
   56266
  ],
- "in_brief": "A handbook of scripture quotations under headings, written in Cyprian's name for Quirinus. The first book argues that Christians have replaced the Jews, the second that Christ came as foretold, and the third collects rules for Christian conduct.",
+ "in_brief": "A handbook of scripture quotations under numbered headings, written in Cyprian's name for Quirinus. The first book argues that Christians have replaced the Jews, the second that Christ came as foretold. The third, a separate piece with its own preface, collects rules for Christian conduct. Its text varies between editions.",
  "claims": [
   {
    "id": "c1",
@@ -32,30 +32,56 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "A note in this edition dates the work to A.D. 248.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "This volume dates the work to A.D. 248, before Cyprian became a bishop. Harnack, in 1904, thought no exact date provable, only that a time before 250 was likelier.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 50421,
      "words": "Addressed to Quirinus, and dated a.d."
-    }
-   ]
-  },
-  {
-   "id": "c3",
-   "field": "date",
-   "statement": "The volume's introduction to Cyprian says he wrote the three books of Testimonies before he became a bishop.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
-   "anchors": [
+    },
     {
      "line": 27551,
      "words": "Before being advanced to the episcopate, Cyprian"
     },
     {
-     "line": 27554,
-     "words": "three books of Testimonies"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20710,
+     "words": "können nicht genauer datiert werden"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20713,
+     "words": "Allein dies ist ganz unerweislich"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20724,
+     "words": "die Sammlung sei wahrscheinlicher vor jenem Jahre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Bardenhewer, in 1914, reports that Glaue doubted the third book was Cyprian's, mainly because its preface passes over the first two. Bardenhewer himself defends it as an independent work by Cyprian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1709,
+     "words": "Zur Echtheit von Cyprians drittem Buch der Testimonia"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1711,
+     "words": "hauptsächlich dadurch irre machen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1712,
+     "words": "Aber ein Rückweis auf die zwei ersten Bücher"
     }
    ]
   },
@@ -79,7 +105,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Quirinus asked for teaching from scripture. For the third book he asked for a short course of sacred reading, so he need not face many large volumes.",
+   "statement": "Quirinus asked for teaching from scripture. For the third book he asked for a short course of sacred reading, so that long or numerous volumes might not weary him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -94,6 +120,10 @@
     {
      "line": 52841,
      "words": "seeking for a succinct course of"
+    },
+    {
+     "line": 52842,
+     "words": "might not be wearied with long or numerous volumes"
     }
    ]
   },
@@ -164,10 +194,15 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The original was most likely Latin. The translators' notes quote Latin words from the text behind their English.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The original is Latin. Hartel's critical Latin text of 1868 is also held, and the translators' notes here quote Latin words behind their English.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "file": "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei.txt",
+     "line": 112,
+     "words": "Obtemperandum fuit, fili carissime"
+    },
     {
      "line": 51304,
      "words": "I will whiten “Exalbabo.”"
@@ -198,13 +233,17 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The notes report readings that differ between editions. For instance, some words quoted from Matthew on swearing are lacking in the Oxford text.",
+   "statement": "Copies and editions differ. The notes say some words quoted from Matthew on swearing are lacking in the Oxford text, and that one manuscript stops within the last testimony but one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 53815,
      "words": "passages are wanting in the Oxford text"
+    },
+    {
+     "line": 56237,
+     "words": "one codex, from this point all the rest is wanting"
     }
    ]
   },
@@ -228,13 +267,69 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The quotations should be checked with care: a note warns of a singular confusion in the reading of one from 2 Corinthians.",
-   "basis": "editor",
+   "statement": "Check single quotations against another edition. Bardenhewer says the third book has suffered some larger insertions, and a note here finds the reading of one quotation from 2 Corinthians confused.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 50702,
      "words": "singular confusion in the reading of this quotation"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1699,
+     "words": "einigen größeren Interpolationen, welche dieses dritte Buch erfahren hat"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Jerome and Augustine both name Cyprian as the author of the work to Quirinus and cite headings from its third book. Both say Pelagius claimed to follow it in a work of his own.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 17990,
+     "words": "what Cypria had done to Quirinus"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 18089,
+     "words": "in his treatise addressed to Quirinus"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 44006,
+     "words": "he professes to imitate, or rather complete the work of the blessed"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 44012,
+     "words": "the fifty-fourth heading of the third book"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The first preface speaks of only two books; the third has its own preface and turns to conduct. Bardenhewer therefore says the title Against the Jews does not fit it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50443,
+     "words": "I have comprised in my undertaking two books of"
+    },
+    {
+     "line": 52851,
+     "words": "I have collected certain"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1657,
+     "words": "Das dritte Buch ist eine neue Schrift, auf welche der"
     }
    ]
   }
@@ -252,7 +347,7 @@
    "ref": "Book I, heads",
    "lines": [
     50475,
-    50537
+    50533
    ],
    "anchor": {
     "line": 50530,
@@ -263,8 +358,8 @@
     "C11.S1",
     "C5.S2d"
    ],
-   "establishes": "The twenty-four propositions of Book I, ending that Jews could be pardoned only through Christ's baptism and by passing into the Church.",
-   "limit": "One Christian teacher's polemic in summary headings; it reports nothing of what Jews themselves held."
+   "establishes": "The twenty-four propositions of Book I: the Jews turned from God, law, temple and priesthood are replaced, and Jews can be pardoned only through Christ's baptism and entry into the Church.",
+   "limit": "One Christian teacher's polemic in summary headings. It shows what he taught about Jews, not what Jews themselves held."
   },
   {
    "id": "p2",
@@ -291,7 +386,7 @@
    "label": "Scripture on good works and alms",
    "ref": "Book III, testimony 1",
    "lines": [
-    53095,
+    53097,
     53326
    ],
    "anchor": {
@@ -303,8 +398,8 @@
     "C4.S7",
     "C10.S2"
    ],
-   "establishes": "The collected texts include that alms purge or extinguish sin and that giving to the poor is giving to the Lord.",
-   "limit": "Quotations gathered for one learner; the heading and choice are the writer's, without his own commentary here."
+   "establishes": "The collected texts include that sins are purged by alms-giving and faith, that alms-giving extinguishes sin, and that whoever pities the poor lends to the Lord.",
+   "limit": "Quotations gathered for one learner. The writer's own voice is only in the heading, the choice of texts and brief linking remarks."
   },
   {
    "id": "p4",
@@ -324,8 +419,8 @@
     "C4.S4",
     "C4.S8"
    ],
-   "establishes": "Headings state that the unbaptised cannot enter God's kingdom, that baptism must bear fruit, can be lost, and that sin against the Holy Ghost is not forgiven.",
-   "limit": "Short headings with proof texts; the words naming the Holy Ghost in heading 28 do not appear in the list of heads."
+   "establishes": "Headings state that the unbaptised cannot reach God's kingdom, that baptism and Eucharist count for little without deeds, that the baptised can lose grace, and that the Church cannot remit sin against God.",
+   "limit": "Short headings with proof texts. In heading 28 \"i.e., the Holy Ghost\" is an added gloss: Hartel's Latin heading has only \"against God\", though the Gospel texts quoted name the Holy Ghost."
   },
   {
    "id": "p5",
@@ -344,7 +439,7 @@
     "C8.S2"
    ],
    "establishes": "The writer lays down that a woman should be silent in church, citing 1 Corinthians and 1 Timothy.",
-   "limit": "A rule stated by one writer through quotation; it shows nothing of what women did or thought."
+   "limit": "A rule stated by one writer through quotation. It is evidence of teaching, not of what women did or thought. The bracketed remark is an editor's."
   },
   {
    "id": "p6",

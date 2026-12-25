@@ -11,7 +11,7 @@
   26384,
   29163
  ],
- "in_brief": "Athanasius answers a correspondent who asked what the Council of Nicaea had done, after opponents objected to words not found in scripture. He tells how those words came in, argues they carry scripture's sense, and cites earlier teachers. The editor probably places it between 351 and 355.",
+ "in_brief": "Athanasius answers a correspondent who asked what the Council of Nicaea had done, after opponents objected to words not found in scripture. He tells how those words came in, argues they carry scripture's sense, and cites earlier teachers. The editor thinks it was probably written between 351 and 355.",
  "claims": [
   {
    "id": "c1",
@@ -33,13 +33,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor reasons from the text that it was probably written under Constantius's sole rule, between 351 and the end of 355.",
+   "statement": "The editor reasons from the text that it was probably written under Constantius's sole rule, between 351 and the end of 355. The volume's list gives 352, with a question mark.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 26403,
      "words": "probably place the tract under the sole reign"
+    },
+    {
+     "line": 7297,
+     "words": "De Decretis Concilii"
     }
    ]
   },
@@ -170,7 +174,7 @@
     },
     {
      "line": 1065,
-     "words": "The University, Durham,"
+     "words": "The University, Durham, 1891."
     }
    ]
   },
@@ -233,6 +237,40 @@
      "words": "though in my former letter written to thee,"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The letter of Eusebius that the writer appended is not printed here. The editor moved it to an earlier place in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26426,
+     "words": "Lastly he appends, in proof"
+    },
+    {
+     "line": 26428,
+     "words": "we have inserted above"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The writer warns that some of what Origen wrote was inquiry and exercise, and should not be taken as Origen's own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28651,
+     "words": "For what he has written as if"
+    },
+    {
+     "line": 28652,
+     "words": "that let no one take as expressive of"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -289,7 +327,7 @@
   {
    "id": "p3",
    "label": "Two senses of the word son",
-   "ref": "Chapter III, sections 6-7",
+   "ref": "Chapter III, section 6",
    "lines": [
     26917,
     26997

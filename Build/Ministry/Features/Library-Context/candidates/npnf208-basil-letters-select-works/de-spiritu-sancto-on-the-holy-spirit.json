@@ -266,6 +266,44 @@
      "words": "of the passages may peradventure be viewed with suspicion"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Chapter XXVII gives unwritten custom great weight. The editor's note says Basil is nonetheless strong on the supremacy of Scripture, and quotes other works under his name to show it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13927,
+     "words": "have the same force"
+    },
+    {
+     "line": 13774,
+     "words": "St. Basil is, however, strong on the supremacy of"
+    },
+    {
+     "line": 13777,
+     "words": "the things which are not written seek not"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor quotes Johnston, who says Syriac paraphrases of the whole book take the evidence for it back to about a hundred years from the date Basil wrote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13759,
+     "words": "The later discovery of the Syriac Paraphrases of"
+    },
+    {
+     "line": 13760,
+     "words": "pushes back this argument to about one hundred"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -327,7 +365,6 @@
    },
    "speaker": "Basil, against those he calls pneumatomachi",
    "questions": [
-    "C2.S3",
     "C4.S5"
    ],
    "establishes": "Basil holds that baptism in Father, Son and Spirit cannot be divided, and that faith and baptism are inseparable ways of salvation.",
@@ -429,8 +466,7 @@
    },
    "speaker": "Basil",
    "questions": [
-    "C6.S8",
-    "C6.S5"
+    "C6.S8"
    ],
    "establishes": "Basil likens the church to fleets fighting in a storm, with rivalry, place-seeking, banished teachers and mutual hatred after the Arian split.",
    "limit": "A vivid rhetorical picture by a party to the conflict, not a measured survey of the churches."

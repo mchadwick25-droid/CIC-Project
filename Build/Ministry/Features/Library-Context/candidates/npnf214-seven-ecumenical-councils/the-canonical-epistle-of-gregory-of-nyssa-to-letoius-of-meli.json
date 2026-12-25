@@ -28,10 +28,14 @@
   {
    "id": "c2",
    "field": "audience",
-   "statement": "A note in another volume of this series calls Letoius the successor of Otreius as bishop of Melitene.",
+   "statement": "The letter is addressed to Letoius, bishop of Melitene. A note in another volume of this series calls him the successor of Otreius there.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 43994,
+     "words": "Bishop of Nyssa, to St. Leto"
+    },
     {
      "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
      "line": 48012,
@@ -127,7 +131,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "A Greek text of the letter is printed in Migne's volume 45, beside a Latin translation.",
+   "statement": "A Greek text of the letter is printed in Migne's volume 45, beside a Latin translation whose scan is too damaged to read. The Pedalion of 1886 also prints the Greek.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -135,6 +139,11 @@
      "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
      "line": 15408,
      "words": "ΠΡῸΣ ΤῸΝ ΕΝ ΑΓΙΟΙ͂Σ ΛΗΤΟΙΟΝ ΕΠΙΣΚΟΠΟΝ ΜΕΛΙΤΙΝΗ͂Σ."
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 55780,
+     "words": "πρὸς Λητόον Ἐπίσκοπον Μελιτίνης"
     }
    ]
   },
@@ -204,6 +213,38 @@
      "words": "ἀρκεῖν ἡγούμεθα τῷ δημοτίῳ τῆς διδασχαλίας λόγῳ"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In the Greek ending Gregory asks Letoius for his prayers, as owed by a grateful son to the one who begot him in God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 16430,
+     "words": "ὡς εὐγνώμων υἱὸς, τῷ κατὰ Θεόν σε γεννήσαντι"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Canon IV's English speaks only of \"unlawful lusts\". The Greek names intercourse with animals and between males, and doubles the penance for these as for adultery.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44019,
+     "words": "unlawful lusts"
+    },
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 15913,
+     "words": "ζωοφθορίᾳ τε καὶ τῇ χατὰ τοὺς ἄῤῥενας λύσσῃ"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -227,7 +268,7 @@
     "C7.S5",
     "C13.S6"
    ],
-   "establishes": "Penitents return at Easter; willing apostates wait until death, those forced by torture do fornication's penance, and consulting diviners is judged by motive.",
+   "establishes": "Penitents are brought to communion at Easter; willing apostates wait until the hour of death; those forced by torture do fornication's penance; those consulting diviners are judged by motive.",
    "limit": "One bishop's canons to another, in a short English summary; it shows rules proposed, not how they were applied."
   },
   {
@@ -267,7 +308,7 @@
     "C10.S5",
     "C7.S5"
    ],
-   "establishes": "Usury and oppression are forbidden by Scripture though earlier fathers set no penance; a confessing pilferer must amend and give to the poor.",
+   "establishes": "Usury and oppression are forbidden by Scripture though earlier fathers set no penance for them; a confessing pilferer must amend and give to the poor; robbing corpses carries the penance for fornication.",
    "limit": "Gregory's view, briefly reported; the Greek letter leaves such greed to public teaching rather than a set penance."
   }
  ]

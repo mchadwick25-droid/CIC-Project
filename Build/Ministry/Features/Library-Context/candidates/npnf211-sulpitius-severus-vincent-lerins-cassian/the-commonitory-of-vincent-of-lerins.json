@@ -279,6 +279,23 @@
      "words": "Note on Section 85, Page 156."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The author cites Pope Celestine's letter to Gaul as condemning novelty. The translator says his handling of it, turning the charge back on Augustine's followers, is commonly thought, with reason, to show a Semipelagian leaning.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14616,
+     "words": "in like manner and to the same effect. For in the Epistle which he"
+    },
+    {
+     "line": 14887,
+     "words": "The manner in which Vincentius deals with this"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -298,10 +315,11 @@
    "speaker": "The author as Peregrinus",
    "questions": [
     "C6.S4",
-    "C5.S1"
+    "C5.S1d",
+    "C5.S2b"
    ],
    "establishes": "The complete canon needs the Church's interpretation because readers disagree; the test is universality, antiquity and consent, with general councils preferred over a few.",
-   "limit": "One writer's proposed rule, stated at the height of a controversy. It presumes one can identify the whole Church and its agreement."
+   "limit": "One writer's rule, which he says holy and learned men gave him when he asked. It presumes one can identify the whole Church and its agreement."
   },
   {
    "id": "p2",
@@ -317,11 +335,11 @@
    },
    "speaker": "The author",
    "questions": [
-    "C4.S5",
-    "C6.S2"
+    "C6.S2",
+    "C6.S3"
    ],
    "establishes": "The author praises Pope Stephen for refusing rebaptism and holding to what was handed down, against Agrippinus and an African council; Cyprian he still counts blessed.",
-   "limit": "A later writer's use of an old quarrel to prove his rule; it is not a contemporary record of it."
+   "limit": "A later writer's use of an old quarrel to prove his rule, not a record from the time. The translator's note says a council at Arles in 314 settled the matter."
   },
   {
    "id": "p3",
@@ -341,7 +359,7 @@
     "C6.S3"
    ],
    "establishes": "Teaching may grow like a child into an adult, becoming clearer and fuller, but may not change in kind; councils only set down more clearly what was already received.",
-   "limit": "A theory of development by one author; whether a given change counts as growth or novelty is the point he must still argue case by case."
+   "limit": "One author's account of growth in doctrine. It gives pictures and a principle, and leaves open who judges whether a given change is growth or novelty."
   },
   {
    "id": "p4",
@@ -355,12 +373,11 @@
     "line": 14164,
     "words": "[69.] But what do they say?"
    },
-   "speaker": "The author, with heretics' words imagined in his mouth",
+   "speaker": "The author, who also voices what heretics say",
    "questions": [
-    "C6.S5",
-    "C5.S2"
+    "C5.S1d"
    ],
-   "establishes": "Heretics cite Scripture at length, as the devil did with Christ, and some promise their own group a special grace without effort.",
+   "establishes": "Heretics cite Scripture at length, as the devil did with Christ, and promise that those in their own group have a special grace without effort.",
    "limit": "Polemic. The words put into heretics' mouths are the author's; the translator reads the last part as aimed at Augustine's followers."
   },
   {
@@ -377,8 +394,9 @@
    },
    "speaker": "The author",
    "questions": [
-    "C5.S2",
-    "C6.S4"
+    "C5.S2b",
+    "C6.S4",
+    "C6.S3"
    ],
    "establishes": "Follow universal councils, then the agreement of approved teachers who died in the faith; one teacher's view against all is a private opinion, even a martyr's or bishop's.",
    "limit": "Limited by the author to new heresies and to the rule of faith, not every small question; old heresies are to be handled by Scripture or councils."
@@ -399,8 +417,8 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "The author praises Origen's gifts, learning and reputation at length and presents his fall as the Church's greatest trial: follow the Church, not a brilliant teacher.",
-   "limit": "A verdict from long after Origen, written to make a point about authority; it is not an account of Origen's own teaching."
+   "establishes": "The author praises Origen's gifts, learning and fame, then calls him the Church's greatest trial of this kind: keep to the Church, not to a brilliant teacher. He grants that Origen's books were corrupted.",
+   "limit": "A verdict from long after Origen, written to make a point about authority. The translator says the account of Origen is taken from Jerome."
   },
   {
    "id": "p7",
@@ -418,8 +436,8 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "The bishops decided the Nestorius case by reading statements of respected earlier Fathers from east, west, south and north, rather than relying on their own judgement.",
-   "limit": "The author's picture of the council, chosen to illustrate his rule; he condemns Nestorius and sides with Cyril."
+   "establishes": "The bishops at Ephesus had statements of respected earlier Fathers from east, west, south and north read out, and judged Nestorius by them.",
+   "limit": "The author's picture of the council, chosen to illustrate his rule; he condemns Nestorius and sides with Cyril. The translator notes that twelve Fathers were read, not ten, and that most were fairly recent."
   }
  ]
 }

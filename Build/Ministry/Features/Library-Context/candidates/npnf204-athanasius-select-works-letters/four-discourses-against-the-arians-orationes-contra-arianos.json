@@ -11,22 +11,22 @@
   40856,
   55951
  ],
- "in_brief": "A long Greek treatise by Athanasius arguing from Scripture that the Son is eternal and truly God, against Arian teaching. It quotes Arius in order to answer him. The 1892 editor dates it about 356 to 360 and sets the fourth part somewhat apart.",
+ "in_brief": "A long Greek treatise by Athanasius arguing from Scripture that the Son is eternal and truly God, against Arian teaching. It quotes Arius in order to attack him. The 1892 editor dates it about 356 to 360 and sets the fourth part somewhat apart.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The edition gives the four Discourses to Athanasius and treats them as his full refutation of the Arian teaching.",
+   "statement": "The edition gives the four Discourses to Athanasius and treats them as his comprehensive refutation of Arian teaching.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 40891,
-     "words": "Athanasius pointedly avoids the famous"
+     "line": 40876,
+     "words": "Athanasius upon the composition of a more comprehensive refutation"
     },
     {
      "line": 40933,
-     "words": "writings of Athanasius from the de Incarnatione"
+     "words": "writings of Athanasius from the"
     }
    ]
   },
@@ -198,10 +198,14 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The fourth Discourse stands apart: antiquity does not quote it with the other three, and its link to them is debated. The editor thinks its main target is Marcellus's teaching.",
+   "statement": "The editor counts four Discourses as one work, yet sets the fourth apart: antiquity does not quote it with the others, and its link to them is unclear. He thinks its target is Marcellus's system.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 40956,
+     "words": "relation of the fourth Discourse to the others is by no means clear"
+    },
     {
      "line": 54498,
      "words": "stands on a footing of its own"
@@ -266,6 +270,23 @@
      "words": "These are portions of Arius"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Newman's note says Athanasius here seems to impute ignorance to Christ as man, and that the church received a different view only after his day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52987,
+     "words": "However, this view of the sacred subject was received by the"
+    },
+    {
+     "line": 52989,
+     "words": "seem to impute ignorance to our"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -309,12 +330,12 @@
    },
    "speaker": "Athanasius",
    "questions": [
+    "C1.S2",
     "C2.S5",
-    "C6.S7",
     "C6.S5"
    ],
    "establishes": "He argues the Arian teaching is not from the fathers or Scripture, sets out his own confession of the Son, and charges that Arians rely on friends and on Constantius.",
-   "limit": "A partisan charge about opponents' motives and backing; it does not give their answer."
+   "limit": "One side of the dispute. The Arian teaching, and the Arians' motives and backing, are given in an opponent's words."
   },
   {
    "id": "p3",
@@ -333,12 +354,12 @@
     "C7.S1",
     "C2.S3"
    ],
-   "establishes": "He argues from baptism in the name of Father, Son and Spirit that the Son cannot be a creature, and calls Arian baptism empty.",
+   "establishes": "He argues from baptism in the name of Father, Son and Spirit that the Son cannot be a creature. He calls Arian baptism empty, and says teaching and right faith come before baptism.",
    "limit": "One bishop's argument in controversy. The passage also speaks harshly of Jews."
   },
   {
    "id": "p4",
-   "label": "Why the Word had to become human and be God",
+   "label": "Why the one who saves must be truly God and truly human",
    "ref": "Discourse II, §§68-70",
    "lines": [
     49616,
@@ -354,7 +375,7 @@
     "C1.S2"
    ],
    "establishes": "He argues that a creature could not have freed humanity from death and sin or joined it to God; the Son took flesh so that humanity might be deified.",
-   "limit": "His theological argument against the Arians, answering an objection that God could simply have spoken."
+   "limit": "His theological argument against the Arians. To the objection that God could simply have spoken, he answers with what was best for humanity, not what was possible for God."
   },
   {
    "id": "p5",
@@ -391,11 +412,10 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
    "establishes": "Answering Arian use of Mark 13:32, he holds that the Son knows the day as Word and spoke of not knowing it as man.",
-   "limit": "One writer's answer to opponents, within that controversy."
+   "limit": "One writer's answer to opponents, within that controversy. Newman's note says the later church held a different view of Christ's human knowledge."
   }
  ]
 }

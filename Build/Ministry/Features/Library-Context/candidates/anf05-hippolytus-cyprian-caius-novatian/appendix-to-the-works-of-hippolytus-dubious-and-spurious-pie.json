@@ -10,7 +10,7 @@
   25323,
   27357
  ],
- "in_brief": "An appendix of pieces carrying Hippolytus's name that the edition calls dubious or spurious. It holds a long discourse on the end of the world, lists of the apostles and of the seventy, and two sets of church canons.",
+ "in_brief": "An appendix of pieces carrying Hippolytus's name that the edition calls dubious or spurious. It holds a long discourse on the end of the world, lists of the apostles and of the seventy, and two sets of church canons. Harnack in 1904 dates the discourse a few centuries after Hippolytus.",
  "claims": [
   {
    "id": "c1",
@@ -136,6 +136,10 @@
     {
      "line": 25406,
      "words": "ye friends of Christ, shall I begin?"
+    },
+    {
+     "line": 25422,
+     "words": "You see, beloved"
     }
    ]
   },
@@ -162,14 +166,25 @@
   },
   {
    "id": "c9",
-   "field": "transmission",
-   "statement": "A note says the Ethiopian canon headings were first published in French by Wanslebius in 1677, then in Latin by Ludolfus and in English by Whiston.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Harnack in 1904 calls the Canons of Hippolytus, as they stand, an Egyptian church order with many rules later than Nicaea. He still thinks real rules of Hippolytus lie behind such collections.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 27004,
-     "words": "These were first published in French by Jo. Michael Wanslebius"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 28355,
+     "words": "ist eine ägyptische Kirchenordnung"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 28357,
+     "words": "vornicänisch sein kann"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 28654,
+     "words": "machen es überaus wahrscheinlich"
     }
    ]
   },
@@ -193,7 +208,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Notes printed with the Ethiopian headings point, heading by heading, to places in the Apostolic Constitutions that treat the same matters.",
+   "statement": "Notes printed with most of the Ethiopian headings point to places in the Apostolic Constitutions that treat the same matters. A few are marked as wanting there.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -204,6 +219,10 @@
     {
      "line": 27014,
      "words": "lib. vi. ch. 11, etc."
+    },
+    {
+     "line": 27047,
+     "words": "princes shall occupy in the temple"
     }
    ]
   },
@@ -274,12 +293,36 @@
      "words": "Appendix to the"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Harnack counts the discourse and the list of the twelve as spurious. He puts the discourse a few centuries after Hippolytus, built on his Antichrist treatise and on Ephraem.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14321,
+     "words": "notabelsten unechten Schriften Hippolyts"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14325,
+     "words": "ein paar Jahrhunderte nach Hippolyt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14330,
+     "words": "undenkbar, daß bereits 100 Jahre vor"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a date of writing for any of the pieces: headings and notes, lines 25325-25366, 26885-26895, 27001-27012 and 27135-27140"
+   "looked_in": "a year for any of the pieces: headings and notes, lines 25325-25366, 26885-26895, 27001-27012 and 27135-27140, and Harnack 1904, lines 14298-14336 and 28344-28698"
   }
  ],
  "passages": [
@@ -299,7 +342,7 @@
    "questions": [
     "C3.S8"
    ],
-   "establishes": "He foretells broken families, cruel masters, overturned churches, false teachers, wolfish shepherds and grasping rich, then disasters in nature, with warnings not to be deceived.",
+   "establishes": "He foretells broken families, cruel masters, overturned churches, false prophets, wolfish shepherds and hard-hearted rich, then disasters in nature, with warnings not to be deceived.",
    "limit": "A prediction of the last days in a piece the edition calls doubtful. It is not a report of conditions in any known church."
   },
   {
@@ -394,9 +437,9 @@
     "line": 26814,
     "words": "Peter preached the Gospel in Pontus"
    },
-   "speaker": "An unnamed list under Hippolytus's name",
+   "speaker": "An unnamed compiler, under Hippolytus's name",
    "questions": [],
-   "establishes": "Short entries give each apostle's mission field, manner of death and burial place, with Matthias and Paul added.",
+   "establishes": "Short entries say where most of the apostles preached, how they died and where they were buried, with Matthias and Paul added.",
    "limit": "Traditions of uncertain age in a piece classed as doubtful. A note here reports a different tradition about Bartholomew's death."
   },
   {
@@ -413,9 +456,10 @@
    },
    "speaker": "A set of canons written in Hippolytus's name",
    "questions": [
-    "C6.S1"
+    "C6.S1",
+    "C6.S5"
    ],
-   "establishes": "The first canon confesses an equal Trinity and cuts off dissenters; the second requires election by all the people, who declare they want him, then pray.",
+   "establishes": "The first canon confesses an equal Trinity, separates those who disagree and leaves them to God's judgement. The second requires election by all the people, who declare they want him, then pray.",
    "limit": "Rules wrongly ascribed to Hippolytus, as the heading says. They state what should happen, at a date these pages do not give."
   },
   {
@@ -435,7 +479,8 @@
     "C9.S4"
    ],
    "establishes": "Thirty-eight headings on clergy, converts, forbidden work, arms, marriage, fasting, care of the sick, communion and daily prayer, including that Christians should not bear arms.",
-   "limit": "Titles only, with no rulings argued. They should not be read as third-century Roman practice."
+   "limit": "Titles only, with no rulings argued, and no date given with them. The Alexandrian set differs: its canon 14 lets a Christian become a soldier only by order.",
+   "read_with": "Alexandrian canons 13 and 14, lines 27197-27200"
   }
  ]
 }

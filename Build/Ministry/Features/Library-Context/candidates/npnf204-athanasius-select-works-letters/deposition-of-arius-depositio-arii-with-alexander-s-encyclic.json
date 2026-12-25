@@ -11,7 +11,7 @@
   18899,
   19481
  ],
- "in_brief": "Alexander of Alexandria asks his clergy to agree to the removal of Arius and his companions. He then sends a circular to bishops everywhere, sets out their teaching, answers it from scripture, and asks readers not to receive them. The editor thinks Athanasius may have drafted the circular.",
+ "in_brief": "Alexander of Alexandria asks his clergy to agree to the removal of Arius and his companions, and to a circular he has written to bishops everywhere. The circular sets out their teaching, answers it from scripture, and asks readers not to receive them. The editor thinks Athanasius may have drafted the circular.",
  "claims": [
   {
    "id": "c1",
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The editor says Newman's case that Athanasius, then Alexander's secretary, drafted the circular may fairly be said to hold the field, and dismisses one scholar's counter-arguments as trivial.",
+   "statement": "The editor says Newman's case that Athanasius, then Alexander's secretary, drafted the circular may fairly be said to hold the field. He rejects the objections of two other scholars, Kölling and Gwatkin.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 18932,
      "words": "while the counter-arguments of Kölling"
+    },
+    {
+     "line": 18933,
+     "words": "misses the points"
     },
     {
      "line": 18935,
@@ -207,7 +211,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The editor says Athanasius signs fourth among the Alexandrian deacons, and calls the letter's scriptural argument the germ of the later anti-Arian treatises.",
+   "statement": "The editor says Athanasius signs fourth among the Alexandrian deacons. The list has a second deacon of that name lower down.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -216,8 +220,12 @@
      "words": "deacons (Athanasius signs fourth)"
     },
     {
-     "line": 18963,
-     "words": "Epistle is the germ of the polemic"
+     "line": 19348,
+     "words": "Athanasius, Deacon"
+    },
+    {
+     "line": 19360,
+     "words": "Athanasius Vid. Presbyters"
     }
    ]
   },
@@ -233,13 +241,40 @@
      "words": "letter I addressed to Arius and his fellows"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor calls the letter's scriptural argument the germ of the case developed in Athanasius's later anti-Arian treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18963,
+     "words": "Epistle is the germ of the polemic"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The circular also survives in the church history of Socrates, held here in another English translation. The editor adds that the documents stand in the Benedictine edition of Athanasius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 2133,
+     "words": "The Epistle of Alexander Bishop of Alexandria"
+    },
+    {
+     "line": 18914,
+     "words": "They are included in the Benedictine edition"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "transmission",
-   "looked_in": "introduction, lines 18908-18964, and the longer introduction, lines 1760-1790"
-  },
   {
    "field": "place",
    "looked_in": "introduction, lines 18908-18964, and the opening address, lines 18975-18998"
@@ -263,7 +298,7 @@
     "C6.S3"
    ],
    "establishes": "Alexander gathers city clergy and sends for those of the Mareotis, asking them to agree to the circular and the deposition. Some presbyters and deacons have joined Arius.",
-   "limit": "One bishop's request to his own clergy. It does not show what lay believers were asked."
+   "limit": "One bishop's request to his own clergy. These lines concern presbyters and deacons, so they do not settle what lay believers were asked."
   },
   {
    "id": "p2",
@@ -322,7 +357,7 @@
     "C6.S5"
    ],
    "establishes": "The writers say those concerned have been excommunicated and anathematized, express grief at it, and ask others not to receive them or heed Eusebius.",
-   "limit": "What Alexandria asked of other churches. It does not show how they answered."
+   "limit": "What Alexandria asked of other churches. The historian Socrates says some bishops agreed with the letter and others did the reverse."
   }
  ]
 }

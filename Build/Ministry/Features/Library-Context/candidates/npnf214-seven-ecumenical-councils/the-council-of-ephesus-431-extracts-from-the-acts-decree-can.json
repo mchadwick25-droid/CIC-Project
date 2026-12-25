@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume dates the council 431. Hefele, quoted in a note section, puts the first session on 22 June and John of Antioch's arrival on 26 or 27 June.",
+   "statement": "The volume dates the council 431. A note printed before an extract from Hefele puts the first session on 22 June and John of Antioch's arrival on 26 or 27 June.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -165,13 +165,17 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Percival's volume, its preface dated 1899, mostly reuses other scholars' translations of the texts and follows, usually, the Latin and Greek collection of Labbe and Cossart.",
+   "statement": "Percival's volume, its preface dated 1899, generally reuses established scholars' translations, though much is newly translated. It usually follows the texts in Labbe and Cossart's collection of the councils.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 430,
      "words": "and as a general rule even the translation"
+    },
+    {
+     "line": 440,
+     "words": "A very considerable portion, however, of the matter found"
     },
     {
      "line": 453,
@@ -220,7 +224,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The canons say John's party numbered a little more than thirty, as does the letter to Celestine; Hefele gives forty-three, John included.",
+   "statement": "The canons' covering letter says John's party numbered a little more than thirty; the letter to Celestine supposes thirty; Hefele gives forty-three, John included.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -254,14 +258,35 @@
      "words": "pointed out, they did not theologically agree with the heresy of"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "relationship",
-   "looked_in": "The acts extracts, canons and editor's notes, lines 15308-18935, were not searched for links beyond the people named in the claims."
+   "statement": "The letter to Celestine says the council upheld his decisions against the Pelagians, naming Celestius, Pelagius, Julian and others, and held them deposed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18752,
+     "words": "inclined to like errors, we also deemed it right"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Percival says Celestine's letter was written in Latin, but he does not know whether the Latin text now printed is the original or a translation back from the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17397,
+     "words": "This letter we know was"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -301,7 +326,7 @@
     "C6.S5"
    ],
    "establishes": "The stated grounds: Nestorius ignored the summons and held impious doctrine; canons and Celestine's letter compelled the sentence of exclusion.",
-   "limit": "The judges' own wording; it does not set out Nestorius's defence."
+   "limit": "The judges' own wording; it does not set out Nestorius's defence. Percival defends the rendering 'compelled' against a softer one in the English edition of Hefele."
   },
   {
    "id": "p3",
@@ -341,7 +366,7 @@
     "C6.S3"
    ],
    "establishes": "The council deposed those who withdrew and stripped any metropolitan who joined them of authority over his province's bishops.",
-   "limit": "One of two rival meetings speaking about the other; the other had declared Cyril and Memnon deposed."
+   "limit": "One of two rival meetings speaking about the other; by Hefele's account the other had declared Cyril and Memnon deposed."
   },
   {
    "id": "p5",
@@ -374,12 +399,12 @@
     "line": 17630,
     "words": "There is no doubt, and in fact it has been known in all"
    },
-   "speaker": "Philip and Arcadius, legates of Pope Celestine",
+   "speaker": "Philip, presbyter and legate of Pope Celestine; then Arcadius, bishop and legate",
    "questions": [
     "C6.S2"
    ],
    "establishes": "Philip states that Peter received the keys and lives and judges in his successors, and that Celestine holds his place.",
-   "limit": "A Roman legate's claim, recorded in the acts; the lines do not show each bishop's view of it."
+   "limit": "A Roman legate's claim, recorded in the acts; the lines do not show each bishop's view of it. Percival suspects some anachronism in this legate's remarks."
   },
   {
    "id": "p7",
@@ -416,7 +441,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Those suspected could keep rank or communion by written anathema; those refusing were cast out; convicted persons could not rule monasteries.",
+   "establishes": "Messalians and those suspected could keep rank or communion by written anathema; those refusing were cast out; convicted persons could not rule monasteries; their book was anathematised.",
    "limit": "Condemners' view of the group, preserved in Latin; it says little about what the Messalians themselves taught."
   }
  ]

@@ -79,13 +79,17 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a treatise in numbered sections that teaches what good works are, working through the Ten Commandments with faith as the chief work.",
+   "statement": "It is a treatise in numbered sections. Good works are those God has commanded, faith is the chief of them and makes the rest good, and this is worked out commandment by commandment.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 6817,
      "words": "We ought first to know that there are no good works"
+    },
+    {
+     "line": 6841,
+     "words": "all good works must be done and receive from\nit"
     },
     {
      "line": 7459,
@@ -158,6 +162,10 @@
     {
      "line": 6364,
      "words": "_Tessaradecas\nconolatoria_"
+    },
+    {
+     "line": 10437,
+     "words": "The _Tessaradecas consolatoria_, printed in the present"
     }
    ]
   },
@@ -177,10 +185,14 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The contents page gives both introduction and translation to A. T. W. Steinhaeuser, but the introduction printed here is signed M. Reu.",
+   "statement": "In this 1915 Philadelphia volume the contents page gives both introduction and translation to A. T. W. Steinhaeuser, but the introduction printed here is signed M. Reu.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 10,
+     "words": "Print Basis: Philadelphia: A. J. Holman Company, 1915"
+    },
     {
      "line": 63,
      "words": "Introduction (A. T. W. Steinhaeuser)\n    Translation (A. T. W. Steinhaeuser)\nTREATISE ON THE NEW"
@@ -194,7 +206,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The held text dates the dedication \"March 39th\", an impossible date that is probably a scanning or printing fault; check it before citing a day.",
+   "statement": "The held text dates the dedication from Wittenberg \"March 39th\", an impossible date that is probably a scanning or printing fault; check it before citing a day.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -208,8 +220,8 @@
    "id": "c13",
    "field": "caution",
    "statement": "The introduction is warmly admiring, calling the work's principle a return to New Testament teaching; that is a 1915 Lutheran judgment, not a finding of the text.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 6632,
@@ -223,14 +235,14 @@
   },
   {
    "id": "c14",
-   "field": "place",
-   "statement": "The dedicatory letter is sent from Wittenberg.",
-   "basis": "text",
+   "field": "caution",
+   "statement": "Section numbers start again at each commandment from the Third onward, so a reference must name the commandment as well as the number.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6811,
-     "words": "From Wittenberg, March 39th"
+     "line": 6418,
+     "words": "a new numeration of sections begins with the"
     }
    ]
   },
@@ -254,9 +266,35 @@
      "words": "So St Bernard[27] instructs"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The introduction says the Third and Fourth Commandments fill nearly half the work: worship, prayer, fasting and rest, then duties to parents, church, rulers and masters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6523,
+     "words": "The argument on the Third and Fourth Commandments claims nearly"
+    },
+    {
+     "line": 6532,
+     "words": "Luther discusses the Fourth Commandment as fully"
+    },
+    {
+     "line": 9768,
+     "words": "obedience of\nservants and workmen"
+    }
+   ]
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the treatise itself was written, beyond the dedication's Wittenberg: introduction and dedication, lines 6237-6811"
+  }
+ ],
  "passages": [
   {
    "id": "p1",
@@ -295,7 +333,7 @@
     "C4.S4"
    ],
    "establishes": "He ranks trusting God's favour amid suffering above active works, and trusting it when conscience feels condemned as the highest faith.",
-   "limit": "A teacher's counsel; he says few experience the highest stage. It does not explain why God allows suffering."
+   "limit": "A teacher's counsel to believers; he says few experience the highest stage. It says God in mercy appoints such sufferings, but it is not a full answer to why God allows them."
   },
   {
    "id": "p3",
@@ -344,7 +382,7 @@
    "ref": "Third Commandment, sections XI and XII",
    "lines": [
     8484,
-    8537
+    8566
    ],
    "anchor": {
     "line": 8487,
@@ -355,7 +393,7 @@
     "C7.S3",
     "C7.S4"
    ],
-   "establishes": "He wants the whole congregation praying together for all people, friend and foe, and says only a trace of the ancient practice survives after the sermon.",
+   "establishes": "He wants the whole congregation praying together for all people, friend and foe, calls this the church's greatest power, and says only a trace of the ancient practice survives at the end of the sermon.",
    "limit": "What he wished for, set against his complaint about current custom; his claim about ancient practice is brief and unargued."
   },
   {
@@ -375,7 +413,7 @@
     "C7.S6",
     "C7.S5"
    ],
-   "establishes": "The Sabbath is now Sunday; bodily rest serves hearing God's word; fasting is only for subduing the flesh and must not harm health.",
+   "establishes": "The Sabbath is now Sunday. Bodily rest is no longer God's command; the church ordains it so people can hear God's word. Fasting is only for subduing the flesh, never harming health.",
    "limit": "Luther's position in 1520, including his wish that saints' festivals move to Sunday; not a description of actual practice."
   },
   {
@@ -393,9 +431,10 @@
    "speaker": "Martin Luther",
    "questions": [
     "C6.S2",
-    "C6.S8"
+    "C6.S8",
+    "C6.S3"
    ],
-   "establishes": "He orders obedience to the church except against the first three Commandments, attacks neglect and Roman traffic in offices, and asks lay rulers to open reform.",
+   "establishes": "He orders obedience to the church except against the first three Commandments, attacks neglect and Roman traffic in offices, calls general councils useless, and asks lay rulers to open reform.",
    "limit": "Sharp polemic from one side in 1520; it is evidence of his charges, not proof of each abuse."
   },
   {
@@ -416,7 +455,8 @@
     "C8.S2"
    ],
    "establishes": "He teaches servants and wives to obey and masters and husbands to be considerate, but says obedience ends where rulers command against God, as in an unrighteous war.",
-   "limit": "Household and civic advice of one preacher; the wife is treated only briefly. Servants here are servants and workmen."
+   "limit": "Household and civic advice of one preacher; the wife is treated only briefly. Servants here are servants and workmen.",
+   "read_with": "Fourth Commandment, sections XII and XIII (lines 9556-9620): unjust temporal rule is still to be obeyed unless it compels wrongdoing"
   }
  ]
 }

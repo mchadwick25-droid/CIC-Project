@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-gaudentium-donatistarum-episcopum-libri-ii",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Against Gaudentius, Donatist bishop of Thamugadi (two books, Latin)",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-gaudentium-donatistarum-episcopum-libri-ii"
+ ],
+ "work_lines": [
+  73262,
+  78602
+ ],
+ "in_brief": "Augustine's two Latin books answering Gaudentius, a Donatist bishop who threatened to burn himself and followers in their church rather than give way to imperial law. Augustine quotes him passage by passage and replies, defending state pressure for unity.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine later says he first answered Gaudentius's two letters in one book, then, when Gaudentius replied to him, wrote again, making two books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78594,
+     "words": "ambas uno libro redargui"
+    },
+    {
+     "line": 78600,
+     "words": "hi nostri ad illum duo libri essent"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Dulcitius, a tribune carrying out imperial orders against Donatists, urged Gaudentius to unity and against self-burning; Gaudentius wrote two letters back, which Dulcitius sent to Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73577,
+     "words": "incendere minaretur, uiro spectabili tribuno et notario Dulcitio"
+    },
+    {
+     "line": 78592,
+     "words": "diligentiusque respondens"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a point-by-point reply: Augustine sets out the words of each letter and then an answer under the headings 'words of the letter' and 'reply'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73586,
+     "words": "refutare, ut etiam qui sunt ingenio tardiores"
+    },
+    {
+     "line": 73618,
+     "words": "dixit', sed 'uerba epistulae'"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "He chose those headings because Petilian had accused him of lying when he wrote 'Petilian said, Augustine replied' as if they had debated face to face.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73591,
+     "words": "Petilianus dixit, quando"
+    },
+    {
+     "line": 73593,
+     "words": "mihi, tamquam mentitus fuerim, calumniatus est"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The reply is shaped so that even slower readers will not doubt that every point has been answered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73586,
+     "words": "ut etiam qui sunt ingenio tardiores ad omnia me"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Both the Latin editor's preface and the 1887 English series date the work to about 420.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60806,
+     "words": "Circiter annum 420 Gaudentius, episcopus Donatistaium"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10571,
+     "words": "in the work <i>Contra Gaudentium Donatistarum Episcopum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine writes as a defender of the imperial laws; Gaudentius's voice survives only as quoted within the answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73578,
+     "words": "cui piissimus imperator leges suas exsequendas cura perficiendae"
+    },
+    {
+     "line": 73587,
+     "words": "nam prius uerba eius ponam, deinde"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Augustine says Gaudentius was one of the seven chosen to defend the Donatist side at the conference at Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78584,
+     "words": "unum illorum septem, quos"
+    },
+    {
+     "line": 73674,
+     "words": "sex aliis adiunctum etiam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor knows only one surviving manuscript, of the twelfth century; it lacks much of book one, from chapter 20 to chapter 36, supplied from printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60831,
+     "words": "Huius operis unus superest codex Musei Britannici"
+    },
+    {
+     "line": 60836,
+     "words": "pars libri primi a cap. 20, 22"
+    },
+    {
+     "line": 60838,
+     "words": "melior enim est quam textus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is Petschenig's Latin edition (CSEL 53, 1910) as raw, uncorrected scan text with the apparatus mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "Vol. LIII (Pars III, MDCCCCX, title page at file"
+    },
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR of a dense Latin critical"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held scan repeats long stretches of pages in this work, so the same chapter can be found twice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73273,
+     "words": "LIBER PRIMUS."
+    },
+    {
+     "line": 73572,
+     "words": "LIBER PRIMUS."
+    },
+    {
+     "line": 74251,
+     "words": "XVIIII. 20. Uerba epistulae: Per opificem"
+    },
+    {
+     "line": 74731,
+     "words": "XVIIII. 20. Uerba epistulae: Per opificem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    },
+    {
+     "line": 73262,
+     "words": "CONTRA GAVDENTIVM DONATI"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both openings, the close, the later review and the editor's preface, lines 60800-60850, 73262-73640 and 78530-78602"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The threat of self-burning and the method of reply",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    73575,
+    73610
+   ],
+   "anchor": {
+    "line": 73577,
+    "words": "incendere minaretur, uiro spectabili tribuno et notario Dulcitio"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Gaudentius threatened to burn himself in his church with followers; Augustine explains the two letters and how he will quote and answer them.",
+   "limit": "The situation as Augustine tells it, calling Gaudentius's companions ruined people."
+  },
+  {
+   "id": "p2",
+   "label": "Flee to another city, or stay and burn",
+   "ref": "Book I, ch. 18-19",
+   "lines": [
+    74178,
+    74250
+   ],
+   "anchor": {
+    "line": 74206,
+    "words": "ciuitate, fugite in aliam? nempe hoc est quod paulo"
+   },
+   "speaker": "Augustine answering Gaudentius",
+   "questions": [
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "Augustine argues that Christ told the persecuted to flee to another city, so Gaudentius's claim of having nowhere to go shows he is not Christ's hearer.",
+   "limit": "Augustine's argument against Gaudentius. It rests on his view that Catholic pressure is correction, not persecution of Christ's people."
+  },
+  {
+   "id": "p3",
+   "label": "Free will and the power of rulers",
+   "ref": "Book I, ch. 19",
+   "lines": [
+    74731,
+    74885
+   ],
+   "anchor": {
+    "line": 74734,
+    "words": "hominem ut deo simihm libero dimisit arbitrio"
+   },
+   "speaker": "Gaudentius quoted, then Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Gaudentius says God gave free will, which no human command should take away. Augustine answers that free will never meant wrongdoing should go unpunished by rulers.",
+   "limit": "A short quotation from Gaudentius inside Augustine's long answer, which defends religious coercion."
+  },
+  {
+   "id": "p4",
+   "label": "The example of Razias",
+   "ref": "Book I, ch. 31",
+   "lines": [
+    75702,
+    75862
+   ],
+   "anchor": {
+    "line": 75704,
+    "words": "quam imitandum se inuenisse gloriantur"
+   },
+   "speaker": "Augustine about the Donatist appeal to the books of Maccabees",
+   "questions": [
+    "C9.S2",
+    "C5.S1a"
+   ],
+   "establishes": "Augustine rejects Razias, who took his own life, as a model: Scripture relates the death without praising it. The Jews, he says, do not hold Maccabees like the Law, but the church receives it.",
+   "limit": "One side's reading, answering a Donatist example. This stretch is missing from the one manuscript, so the text rests on printed editions."
+  },
+  {
+   "id": "p5",
+   "label": "Fishermen or soldiers, prophets or kings",
+   "ref": "Book I, chs. 34-35",
+   "lines": [
+    76093,
+    76150
+   ],
+   "anchor": {
+    "line": 76097,
+    "words": "insimuindam fidem piscatores, non milites misit"
+   },
+   "speaker": "Gaudentius quoted, then Augustine",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Gaudentius says Christ sent fishermen, not soldiers. Augustine answers that Christian kings rightly serve God by restraining those who attack the church, acting through soldiers.",
+   "limit": "Augustine's defence of state force, in a stretch resting on printed editions rather than the one manuscript."
+  },
+  {
+   "id": "p6",
+   "label": "What 'catholic' means, from Cyprian",
+   "ref": "Book II, chs. 2-3",
+   "lines": [
+    77192,
+    77300
+   ],
+   "anchor": {
+    "line": 77205,
+    "words": "per orbem totum radios suos porrigit"
+   },
+   "speaker": "Augustine, quoting Cyprian against Gaudentius",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Augustine says Cyprian's church spreads light and branches through the whole world, that this is what catholic means, and so Gaudentius's witness speaks against him.",
+   "limit": "One side's reading of Cyprian, whom Gaudentius had cited for himself."
+  }
+ ]
+}

@@ -107,6 +107,10 @@
     {
      "line": 8679,
      "words": "let us carefully attend to the passages which he whom we are answering has produced"
+    },
+    {
+     "line": 8586,
+     "words": "The Sixteenth Breviate."
     }
    ]
   },
@@ -215,6 +219,27 @@
      "words": "New York, September, 1887."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Augustine's own position is that sin can be avoided only if God's grace heals our corrupted nature, and that full righteousness comes only when love is complete, after this life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8357,
+     "words": "sin can be avoided, if our corrupted nature be healed by"
+    },
+    {
+     "line": 8441,
+     "words": "Full righteousness, therefore, will only then be reached"
+    },
+    {
+     "line": 8606,
+     "words": "It is after this life, indeed, that the reward of perfection is bestowed"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -258,8 +283,7 @@
    },
    "speaker": "Augustine, after quoting the ninth argument",
    "questions": [
-    "C4.S3",
-    "C4.S2"
+    "C4.S3"
    ],
    "establishes": "Sin came by free choice; a penal corruption followed, and freedom turned into necessity, from which the Liberator frees believers.",
    "limit": "A compressed statement of Augustine's view; it does not here set out how the corruption passes to children."

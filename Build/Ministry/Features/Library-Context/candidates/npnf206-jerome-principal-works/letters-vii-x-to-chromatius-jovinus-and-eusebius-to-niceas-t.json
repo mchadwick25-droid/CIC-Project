@@ -82,7 +82,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Three letters answer or ask for letters from friends far away; the fourth asks Paul to lend books and sends him a Life of Paul the hermit.",
+   "statement": "Three letters answer or ask for letters from friends far away; the fourth asks Paul for books and sends him what the editor identifies as Jerome's Life of Paul the hermit.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -107,7 +107,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "These are personal letters, with affection, complaint and banter, scripture and classical quotations, and in Letter VII family requests and criticism of Lupicinus, whom the editor identifies as bishop of Stridon.",
+   "statement": "These are personal letters, with affection, complaint, banter, scripture and classical quotations. Letter VII also seeks support for his sister and criticises Lupicinus, whom the editor identifies as bishop of Stridon.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -122,16 +122,24 @@
     {
      "line": 4271,
      "words": "Lupicinus held the see of"
+    },
+    {
+     "line": 4254,
+     "words": "must have the advice and the encouragement of all"
     }
    ]
   },
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Writing from the desert, Jerome presents himself as a sinner far behind his friends, above all behind the newly baptised Bonosus.",
+   "statement": "In Letter VII Jerome presents himself as a sinner still far behind Bonosus, who the friends' letter said had been baptised.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 4201,
+     "words": "You tell me that Bonosus, like a true son of the"
+    },
     {
      "line": 4211,
      "words": "As for me who am still"
@@ -139,13 +147,17 @@
     {
      "line": 4214,
      "words": "serpent’s head, whilst I am still as food to the same serpent"
+    },
+    {
+     "line": 4209,
+     "words": "The allusion in the text is to the"
     }
    ]
   },
   {
    "id": "c7",
    "field": "relationship",
-   "statement": "The editor places these correspondents in an Aquileian circle of 370 to 373 that was not a monastery and had no rule.",
+   "statement": "The editor places Chromatius, Eusebius, Jovinus, Chrysogonus and Niceas in a circle around Jerome at Aquileia in 370–73. It was not a monastery and had no common rule.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -162,13 +174,17 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "Jerome wrote in Latin: he says the friends' letter is the only thing around him that speaks Latin.",
+   "statement": "Jerome wrote in Latin: he says the friends' letter alone speaks Latin where he is, and the editor explains a Latin wordplay in Letter X.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 4175,
      "words": "to me; it alone of those here speaks Latin."
+    },
+    {
+     "line": 4443,
+     "words": "A play on words"
     }
    ]
   },
@@ -224,6 +240,23 @@
     {
      "line": 4257,
      "words": "was at this time used as a name of respect"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "Letter VII is written from the desert between the Syrians and the Saracens. The editor puts Jerome in the desert of Chalcis, east of Antioch, from 374 to 379.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4164,
+     "words": "When the reverend Evagrius transmitted it to me in the"
+    },
+    {
+     "line": 1072,
+     "words": "Jerome spent the next"
     }
    ]
   }
@@ -302,7 +335,7 @@
     "C12.S3"
    ],
    "establishes": "Praises Paul of Concordia's health in his hundredth year and asks for Fortunatian's commentaries, Aurelius Victor's history and Novatian's letters.",
-   "limit": "It shows what one scholar asked to borrow from one old man's shelves, not what Christians generally read."
+   "limit": "One scholar's request to one old man, not what Christians generally read. He calls Novatian's letters poison, wanted so that Cyprian's antidote may be enjoyed the more."
   }
  ]
 }

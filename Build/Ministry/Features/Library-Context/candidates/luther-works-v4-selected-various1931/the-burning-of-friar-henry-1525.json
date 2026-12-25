@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "dependency",
-   "statement": "The 1931 introduction says Luther relied on a letter from Jacob Propst and other information. A footnote names Pastor Freest of Bremen among the witnesses.",
+   "statement": "The 1931 introduction says Luther relied on Jacob Propst's letter and other information. A footnote names a Bremen pastor as a witness; the scan prints \"Freest\", but the page it cites introduces Propst.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -75,8 +75,8 @@
      "words": "to all beloved and elect friends of God in Christ"
     },
     {
-     "line": 8698,
-     "words": "trustworthy and upright witnesses"
+     "line": 8699,
+     "words": "martyrdom of your evangelist, the blessed Friar Henry"
     }
    ]
   },
@@ -302,11 +302,11 @@
     "line": 9198,
     "words": "For ever since its adoption by the"
    },
-   "speaker": "The narrative, reporting the pastor, Henry and Meldorf parish",
+   "speaker": "The narrator, reporting the regents' letter, Henry's reply and the parish's decision",
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Regents order Henry expelled; the pastor and parish answer that each parish may appoint and dismiss its preacher, and vote to keep him.",
+   "establishes": "Regents order Henry expelled. The narrator says old custom lets each parish appoint and dismiss its preacher; the parish, angry at the order, decides unanimously to keep and protect him.",
    "limit": "A claim about Dithmarschen's custom as Henry's side states it. It is one province's usage, not a general rule."
   },
   {
@@ -342,11 +342,12 @@
    },
    "speaker": "The narrative of Henry's supporters",
    "questions": [
+    "C6.S5",
     "C9.S1",
     "C9.S3"
    ],
    "establishes": "About five hundred peasants seize Henry at night; he is condemned without a hearing, prays for forgiveness for his killers, and dies after prolonged violence.",
-   "limit": "A martyr account of one killing, shaped to honour the dead. Its details rest on witnesses it does not name here, and Propst's letter differs in places."
+   "limit": "A martyr account of one killing, shaped to honour the dead. It rests on witnesses Luther trusted, and the notes say Propst's letter differs in places."
   }
  ]
 }

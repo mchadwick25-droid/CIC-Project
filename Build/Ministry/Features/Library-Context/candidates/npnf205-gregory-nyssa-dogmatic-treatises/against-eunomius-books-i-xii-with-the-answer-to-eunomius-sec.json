@@ -11,7 +11,7 @@
   2765,
   27916
  ],
- "in_brief": "A very long reply to Eunomius on whether the Son and Spirit share the Father's nature. After his brother Basil's death, Gregory defends Basil and sets out his own teaching on the Trinity and on what people can know of God. It is sharp controversy: the opponent is heard through passages chosen, and sometimes reworded, in order to answer him.",
+ "in_brief": "A very long reply to Eunomius, who called the Son created. After his brother Basil's death, Gregory defends Basil against abuse, refutes Eunomius's arguments and sets out his own side's teaching. It is sharp controversy: Eunomius is quoted in order to be answered, and in one place Gregory says he has altered the wording.",
  "claims": [
   {
    "id": "c1",
@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "Gregory says that when Basil died he inherited the controversy, and that Eunomius had spent much of his effort abusing Basil.",
+   "statement": "Gregory says that when Basil died he inherited the controversy, and that Eunomius had spent most of his energy on written abuse of Basil.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -54,9 +54,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor's chronology dates Books I-XII to 382-3 and the Answer to Eunomius' Second Book to 384.",
+   "statement": "The volume's chronology, based on Heyns and Rupp, dates Books I-XII to 382-3 and the Answer to Eunomius' Second Book to 384.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 427,
@@ -71,19 +71,23 @@
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "The editor says the books answer Eunomius's \"Apology for the Apology\", itself a reply to Basil's Refutation of Eunomius.",
+   "statement": "The editor says the twelve books answer Eunomius's \"Apologia Apologiae\", itself a reply to Basil's Refutation, and that Gregory answered a further pamphlet later, in the Answer to the Second Book.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2830,
      "words": "Eunomius' pamphlet, Apologia Apologiæ,' itself a reply to Basil's"
+    },
+    {
+     "line": 2832,
+     "words": "during the composition of Gregory's 12 Books: and was afterwards"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "transmission",
+   "field": "occasion",
    "statement": "Gregory says the lender of Eunomius's volume took it back, so in seventeen days he could not prepare an answer to both attacks.",
    "basis": "text",
    "confidence": "Documented",
@@ -182,20 +186,28 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Numbering varies: some manuscripts call the last part an answer to Eunomius's second essay, the Paris editions count it as a twelfth book B.",
+   "statement": "Numbering varies. The Munich and Venice manuscripts call the last part an answer to Eunomius's second essay. The 1615 Paris edition heads it Essay XII; the 1638 edition numbers the preceding book XII.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 27196,
      "words": "This Book is entitled in the Munich and Venice mss."
+    },
+    {
+     "line": 27198,
+     "words": "Editions as \"Essay XII."
+    },
+    {
+     "line": 27202,
+     "words": "Book preceding this, i.e. Book XII., is named as such by the Paris"
     }
    ]
   },
   {
    "id": "c12",
    "field": "edition",
-   "statement": "The translation, in the volume by William Moore and Henry Austin Wilson, follows F. Oehler's Greek text for the books against Eunomius.",
+   "statement": "The translation, in the volume by William Moore and Henry Austin Wilson, almost entirely follows F. Oehler's 1865 Greek text for the books against Eunomius.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -238,6 +250,40 @@
      "words": "both these heretical pamphlets"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Gregory puts the point at issue as whether the Father begat the Son from his essence or made him as something external. He says the church teaches that the Son is essentially God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14511,
+     "words": "This was the very point at issue in the controversy, whether the"
+    },
+    {
+     "line": 14520,
+     "words": "teaches this in plain language, that the Only-begotten is essentially"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor says the first Paris edition of 1615 lacked Book I, and that Oehler, using manuscripts of one family, filled more than fifty gaps in the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2510,
+     "words": "The 1st Book was not in the 1st Paris Edition in two volumes (1615);"
+    },
+    {
+     "line": 2539,
+     "words": "family:\" and from them he has been able to supply more than 50 lacun"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -253,7 +299,7 @@
    "ref": "Book I, §22",
    "lines": [
     5168,
-    5250
+    5248
    ],
    "anchor": {
     "line": 5168,
@@ -292,7 +338,7 @@
    "ref": "Book II, §§1-2",
    "lines": [
     8734,
-    8935
+    8906
    ],
    "anchor": {
     "line": 8734,
@@ -301,7 +347,7 @@
    "speaker": "Gregory, as the volume attributes it",
    "questions": [
     "C2.S3",
-    "C2.S5"
+    "C1.S2"
    ],
    "establishes": "Argues that the Lord's baptismal names Father, Son and Holy Spirit are the rule of faith, against calling the Son a creature.",
    "limit": "His side's case against Eunomian wording; the opponents' view appears only as he describes it."
@@ -311,8 +357,8 @@
    "label": "Tradition handed down",
    "ref": "Book IV, §6",
    "lines": [
-    14525,
-    14556
+    14509,
+    14557
    ],
    "anchor": {
     "line": 14545,
@@ -342,15 +388,15 @@
     "C2.S6"
    ],
    "establishes": "Asks how anyone who cannot explain an ant can claim to grasp God's essence; God's many names describe his dealings with us, and faith is what lies within reach.",
-   "limit": "The opening quotations are Eunomius's words, given in order to be answered."
+   "limit": "The words set in quotation marks as his opponent's are Eunomius's, given in order to be answered. It is one side of a dispute over whether God's essence can be known."
   },
   {
    "id": "p6",
    "label": "Who made the words in Genesis",
    "ref": "Answer to Eunomius' Second Book",
    "lines": [
-    24170,
-    24325
+    24167,
+    24296
    ],
    "anchor": {
     "line": 24179,
@@ -358,7 +404,7 @@
    },
    "speaker": "Gregory, as the volume attributes it",
    "questions": [
-    "C5.S2",
+    "C5.S2b",
     "C5.S4"
    ],
    "establishes": "Argues that God made things and people made their names, that God did not speak Hebrew before creation, and that Moses used his own language.",

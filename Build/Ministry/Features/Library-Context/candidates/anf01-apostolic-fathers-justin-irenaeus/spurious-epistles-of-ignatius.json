@@ -10,7 +10,7 @@
   9612,
   11324
  ],
- "in_brief": "Letters in Ignatius's name, with two written to him as from others, printed apart from his seven. The editors judge them later forgeries. They teach about Christ, church order, households and fasting, so they show a later writer's concerns, not Ignatius's own.",
+ "in_brief": "Letters in Ignatius's name, with two written to him as from others, printed apart from his seven. The translators judge them forgeries, because they allude to heresies and church offices later than his time. They show later writers' concerns, not Ignatius's own.",
  "claims": [
   {
    "id": "c1",
@@ -166,7 +166,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "Within the letters, the writer poses as a prisoner travelling to Rome, warning churches against false teaching. This setting is the letters' own claim.",
+   "statement": "In several of the letters the writer poses as a prisoner on the way to Rome, warning churches against false teaching. This setting is the letters' own claim.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -208,13 +208,18 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The Hero letter has Ignatius hand the church of Antioch to Hero. Eusebius's translator notes that Heros succeeded Ignatius there and that a spurious letter is addressed to him.",
+   "statement": "The Hero letter has Ignatius hand the church of Antioch to Hero. Eusebius says Heros succeeded Ignatius; his translator finds no trustworthy information about Heros and calls this letter spurious.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10382,
      "words": "I hand over to thee"
+    },
+    {
+     "line": 20101,
+     "words": "But he was",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
      "line": 20106,
@@ -269,6 +274,36 @@
      "words": "that the Lord is a mere man, he"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The three letters found only in Latin were first printed at Paris in 1495. The translators say Vedelius, in 1623, first made the now accepted division between genuine and spurious letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9549,
+     "words": "The letters first published under his"
+    },
+    {
+     "line": 9560,
+     "words": "Vedelius of Geneva first"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A bracketed note on the letter to the Virgin observes that it calls Mary Christ-bearing, not God-bearing, and says this suggests a Nestorian forgery.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11283,
+     "words": "Mary is here called"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -279,7 +314,7 @@
    "ref": "Tarsians, chs. 2-6",
    "lines": [
     9653,
-    9774
+    9775
    ],
    "anchor": {
     "line": 9683,
@@ -329,7 +364,7 @@
     "C7.S5",
     "C11.S1"
    ],
-   "establishes": "Urges keeping festivals and the forty days, fasting on fourth and sixth days, not fasting Sunday or Sabbath (the paschal Sabbath excepted), and not sharing Passover with Jews.",
+   "establishes": "Urges keeping festivals and the forty days, and fasting on fourth and sixth days after Passion week. Forbids fasting on the Lord's Day or Sabbath (the paschal Sabbath excepted), and sharing Passover with Jews.",
    "limit": "One writer's rules, given in a forged letter with harsh language about Jews. It does not show what all churches did."
   },
   {

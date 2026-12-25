@@ -189,10 +189,14 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Writing to John after the reconciliation, Theodoret welcomes an Egyptian letter as entirely opposed to the Twelve Chapters, against which he says they had still been waging war.",
+   "statement": "A letter to John headed as Theodoret's, which an editor's note thinks came from a synod, welcomes an Egyptian letter as entirely opposed to the Twelve Chapters. The writers had been waging war on them.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 37924,
+     "words": "appears to be that of the Euphratensian"
+    },
     {
      "line": 37943,
      "words": "we have carefully examined its purport"
@@ -206,8 +210,8 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Theodoret says he set each anathema down with its reply. This edition prints all twelve anathemas first and the twelve replies after them.",
-   "basis": "text",
+   "statement": "In his covering letter Theodoret says he set each anathema down with its reply. This edition prints all twelve anathemas first and the twelve replies after them.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -223,14 +227,35 @@
      "words": "But all we who follow the words"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor says formal peace came in 433, when John of Antioch and Cyril accepted, slightly changed, a formula Theodoret had drawn up at Ephesus two years before.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4410,
+     "words": "by Theodoret on behalf of the eastern church in 431. In 433 formal"
+    }
+   ]
+  },
+  {
+   "id": "c14",
    "field": "transmission",
-   "looked_in": "the headings and source notes, lines 4605-4706, the editions list, lines 4554-4602, and Letter CL, lines 36078-36150, for how the text reached the printed editions"
+   "statement": "The editor says the manuscript authority for Theodoret's works in general is strong. The main printed editions rest on manuscripts in Augsburg, Florence, Rome and Naples.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4585,
+     "words": "authority for the works of Theodoret is strong"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -265,11 +290,10 @@
    },
    "speaker": "Theodoret, replying to Cyril",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
-   "establishes": "God the Word was not changed into flesh but took it. Theodoret keeps the title Mother of God because of the union, and confesses one Christ, both God and man.",
-   "limit": "His own case against Cyril, whose meaning he reports as an opponent. One printed sentence about the titles of Mary reads awkwardly; check it before quoting."
+   "establishes": "God the Word was not changed into flesh but took it. Theodoret keeps the title Mother of God because of the union, rejects union \"according to hypostasis\", and confesses one Christ, God and man.",
+   "limit": "His own case against Cyril, whose meaning he reports as an opponent. The sentence on Mary's titles, as printed, denies \"mother of man\" and then gives that title a use; check it before quoting."
   },
   {
    "id": "p3",
@@ -285,8 +309,7 @@
    },
    "speaker": "Theodoret, replying to Cyril's fourth anathema",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
    "establishes": "He assigns Christ's fear, ignorance and prayer for the cup to pass to the form of the servant, not to God the Word, to avoid Arius's conclusion.",
    "limit": "One Antiochene theologian's solution in controversy. It answers the fourth anathema and is not a settlement."
@@ -305,11 +328,10 @@
    },
    "speaker": "Theodoret, replying to Cyril",
    "questions": [
-    "C1.S3",
-    "C1.S6"
+    "C1.S3"
    ],
    "establishes": "He holds that the assumed human nature was made high priest and suffered, while the divine Word, which cannot suffer, dwelt with it and made the sufferings its own.",
-   "limit": "Theodoret's view against Cyril, argued from Scripture. The reply to XI also makes charges about Cyril's hidden meaning."
+   "limit": "Theodoret's view against Cyril, argued from Scripture. He writes that \"it was not the Christ who suffered\"; the editor's note takes \"Christ\" here as the eternal Word. The reply to XI imputes hidden views."
   }
  ]
 }

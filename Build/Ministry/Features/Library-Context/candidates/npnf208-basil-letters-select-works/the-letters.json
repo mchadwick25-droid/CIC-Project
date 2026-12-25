@@ -10,7 +10,7 @@
   22098,
   46106
  ],
- "in_brief": "Some 366 letters in the Basil collection, on church quarrels, doctrine, discipline, ascetic life, consolation and business. Some were written to him by others, and some are doubtful or spurious. Check the sender and the note before quoting any letter as Basil's.",
+ "in_brief": "Letters ascribed to Basil, 366 by the traditional count, on church quarrels, doctrine, discipline, ascetic life, consolation and business. Some were written to him by others, some are doubtful or spurious, and this volume prints only part of the last group. Check the sender and the note before quoting any letter as Basil's.",
  "claims": [
   {
    "id": "c1",
@@ -37,8 +37,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 25957,
-     "words": "piety, but your clothing is really impudence and everywhere you slander"
+     "line": 25941,
+     "words": "Julian to Basil"
     },
     {
      "line": 45328,
@@ -53,6 +53,10 @@
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 25938,
+     "words": "which is exceedingly doubtful"
+    },
     {
      "line": 25981,
      "words": "argument against the genuineness of this letter is the silence of"
@@ -70,7 +74,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor orders them in three groups: Letters 1-46 before Basil became bishop, 47-291 as bishop, and 292-366 undated, some doubtful or spurious.",
+   "statement": "The editor gives three groups: Letters 1-46 before Basil became bishop, 47-291 as bishop, and 292-366 undated, some doubtful or spurious. He prints only a selection of the last group.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -85,6 +89,10 @@
     {
      "line": 22116,
      "words": "those which have no note of time"
+    },
+    {
+     "line": 44692,
+     "words": "Of these I include such as seem most"
     }
    ]
   },
@@ -261,6 +269,44 @@
      "words": "Of the inadequacy of the notes to illustrate the"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor says the letters between Basil and Apollinarius (361-364) are condemned as certainly spurious, partly because Basil says he wrote to him only once.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46002,
+     "words": "are condemned as indubitably spurious"
+    },
+    {
+     "line": 46004,
+     "words": "asseveration that he had never written but once to Apollinarius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Letter 38, on the terms for God's being and persons, is also found among Gregory of Nyssa's works. The Benedictine editors judged its style Basil's, and it was cited as his at Chalcedon.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25401,
+     "words": "letter is included as among the works of Gregory of Nyssa"
+    },
+    {
+     "line": 25403,
+     "words": "Stylus Basilii"
+    },
+    {
+     "line": 25405,
+     "words": "referred to at Chalcedon as Basil"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -288,7 +334,7 @@
     "C12.S4",
     "C12.S5"
    ],
-   "establishes": "Basil acknowledges her grief, says the death came by God's will, offers the Maccabee mother and the passing of all things, urges care for her husband, and prays.",
+   "establishes": "Basil acknowledges her grief and blames an evil demon, yet says the death came by God's will. He offers the Maccabee mother and the passing of all things, urges care for her husband, and prays.",
    "limit": "One letter of condolence in a learned style to a particular woman; it does not show what she or others found comforting."
   },
   {
@@ -326,7 +372,7 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "Basil says he built a church with bishop's and officers' housing, and a hospice for travellers and the sick, with doctors, transport and escort.",
+   "establishes": "Basil defends building a church with housing for the bishop and officers, and a hospice for travellers and the sick, with doctors, transport and escort. He says material is already being provided.",
    "limit": "A defence against accusers, written to an official; it states what was built and planned, not how it worked."
   },
   {
@@ -349,7 +395,7 @@
     "C9.S4",
     "C7.S5"
    ],
-   "establishes": "Abortion counts as murder; custom treats husbands and wives unequally, and a beaten wife should not separate; the Fathers did not count war killing as murder, though three years without communion may be advised.",
+   "establishes": "Abortion counts as murder, with a ten-year term; a beaten wife should endure rather than separate; the Fathers did not count killing in war as murder, though three years without communion may be advised.",
    "limit": "Rules from one bishop, mixing inherited custom and his opinion. Several are hard on women; not safe as advice to anyone at risk."
   },
   {
@@ -406,6 +452,7 @@
    },
    "speaker": "Basil, against Eustathius of Sebasteia",
    "questions": [
+    "C6.S9",
     "C16.S5"
    ],
    "establishes": "He tells of youth spent on worldly learning, awakening to the Gospel, admiring ascetics abroad, and holding the faith received from his mother and grandmother.",
@@ -425,7 +472,6 @@
    },
    "speaker": "Basil, to the bishops of Italy and Gaul",
    "questions": [
-    "C6.S5",
     "C9.S5"
    ],
    "establishes": "He says those keeping the Fathers' traditions are exiled and condemned without proof, churches are shut, and opponents' sacraments and care bind the people.",

@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-litteras-petiliani-libri-tres",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Against the Letters of Petilian (three books, Latin)",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-litteras-petiliani-libri-tres"
+ ],
+ "work_lines": [
+  24749,
+  36695
+ ],
+ "in_brief": "Augustine's three Latin books answering Petilian, the Donatist bishop of Cirta, on baptism, the true church and persecution. Much of Petilian's letter is quoted to be answered. The third book replies to a sharp second letter attacking Augustine himself.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine later says he wrote three volumes answering letters that the Donatist Petilian had written against the Catholic church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36673,
+     "words": "inruit causa respondendi litteris Petiliani"
+    },
+    {
+     "line": 36675,
+     "words": "potui, et scripsi in hanc rem tria uolumina"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Brothers in the church at Constantina brought Augustine a letter that Petilian was said to have written to his presbyters; Augustine at first doubted it was his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24787,
+     "words": "Constantiniensi Absentio praesente et collega meo"
+    },
+    {
+     "line": 24794,
+     "words": "ut nollem credere illius hominis esse litteras"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The first book answers only the part of the letter he had. It reached Petilian, who replied angrily, so Augustine added a third book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36677,
+     "words": "tota in nostras manus uenerat, sed prior parua pars eius"
+    },
+    {
+     "line": 36685,
+     "words": "anum et iratus respondere conatus est in me potius dicens"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Book two sets Petilian's words under his name and Augustine's replies under his own, as though notaries had taken down a face-to-face debate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25796,
+     "words": "sermonibus in praesentia disseramus"
+    },
+    {
+     "line": 25798,
+     "words": "mine, tamquam, cum ageremus, a notariis excepta sint"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first book is a letter to the beloved brethren under Augustine's pastoral care, though he later counted it among the books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24762,
+     "words": "Dilectissiniis fratribus ad nostrae dispensationis ouram per-"
+    },
+    {
+     "line": 36679,
+     "words": "ad nostros, sed ideo inter libros habetur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The held editors differ slightly: Petschenig judges 401 to 403 likely; the 1887 English series gives about 400, 401, and 401 or 402 for the three books.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24295,
+     "words": "intra annos 401"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10278,
+     "words": "He replied with one book to so much as he had received"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10279,
+     "words": "so that he composed the second book"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Augustine's side of the quarrel. Petilian's words survive here as passages Augustine chose to quote and answer, amid sharp charges from both men.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25796,
+     "words": "sermonibus in praesentia disseramus"
+    },
+    {
+     "line": 36682,
+     "words": "scilicet eius sub eius nomine prius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Petilian accused him of dropping words from a quotation. Augustine answers that the copy given to him lacked them and may have been faulty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34475,
+     "words": "sed in codice qui mihi datus erat non inueneram"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A Donatist grammarian, Cresconius, wrote against Augustine's first reply to Petilian; Augustine answered him in four further books.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10996,
+     "words": "nostras tunc uenerant, epistulae Petiliani redargui"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10997,
+     "words": "esse respondendum et hoc ipsum scripsit ad me"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10998,
+     "words": "eius libris quattuor respondi"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10987,
+     "words": "Donatista Cresconius cum in-"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor knows of three surviving manuscripts, of the eleventh and twelfth centuries, and warns that even the oldest is often corrupt and interpolated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24297,
+     "words": "hodie tres tantum"
+    },
+    {
+     "line": 24320,
+     "words": "dignus, cum haud raro aeque atque PQ corruptus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is Petschenig's Latin edition (CSEL 52, 1909) as raw, uncorrected scan text with the apparatus mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "Vol. LI (Pars I, 1908), Vol. LII (Pars II, 1909)"
+    },
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR of a dense Latin critical"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held scan repeats some stretches of pages in this work; for example, one exchange about the apostolic chair appears twice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28898,
+     "words": "Si cathedram uobis miseii tiiu-"
+    },
+    {
+     "line": 29196,
+     "words": "Si cathedram uobis miseri utn-"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "An English translation, Answer to the Letters of Petilian, the Donatist, is held in the Nicene and Post-Nicene Fathers series.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 15299,
+     "words": "three BOOKS OF AUGUSTIN,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    },
+    {
+     "line": 24749,
+     "words": "CONTRA LITTERAS PETILIANI"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the openings of books one to three, the editor's preface and the later review, lines 24250-24340, 24749-24900, 33387-33450 and 36640-36695"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Petilian's letter reached Augustine, and its first charge",
+   "ref": "Book I, chs. 1-3",
+   "lines": [
+    24771,
+    24900
+   ],
+   "anchor": {
+    "line": 24820,
+    "words": "Hoc ergo ille primum in epistula sua posuit"
+   },
+   "speaker": "Augustine, quoting Petilian",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Petilian holds that the giver's conscience is what cleanses; Augustine asks how a receiver is cleansed if the giver is secretly stained.",
+   "limit": "The opening of one side's answer. Augustine then had only part of Petilian's letter."
+  },
+  {
+   "id": "p2",
+   "label": "The chairs of Rome and Jerusalem",
+   "ref": "Book II, ch. 51",
+   "lines": [
+    29200,
+    29260
+   ],
+   "anchor": {
+    "line": 29230,
+    "words": "ecclesiae Romanae in qua Petrus sedit et in qua hodie Ana-"
+   },
+   "speaker": "Petilian briefly, then Augustine at length",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "Even if bad men were everywhere, Augustine says, that would not harm the chair of Rome, where Peter sat and Anastasius sits, or of Jerusalem, of James and now John.",
+   "limit": "A reply to Petilian calling the Catholic chair a chair of pestilence. It names both Rome and Jerusalem and does not rank them."
+  },
+  {
+   "id": "p3",
+   "label": "Can anyone be forced to faith",
+   "ref": "Book II, chs. 80-83",
+   "lines": [
+    30555,
+    30800
+   ],
+   "anchor": {
+    "line": 30735,
+    "words": "dus inuitus; sed per seueritatem, immo et per misericordiam dei"
+   },
+   "speaker": "Petilian and Augustine in turn",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Petilian says Christ compelled no one. Augustine answers that no one should be forced to faith unwillingly, but faithlessness is often chastised, and laws restrain the bad will.",
+   "limit": "Augustine's position at this date in his dispute, justifying measures against the Donatists; Petilian's words reach us as quoted."
+  },
+  {
+   "id": "p4",
+   "label": "Killing, coercion and who is innocent",
+   "ref": "Book II, chs. 93-96",
+   "lines": [
+    31995,
+    32127
+   ],
+   "anchor": {
+    "line": 32016,
+    "words": "Nec inuitos attrahimus nec occi-"
+   },
+   "speaker": "Petilian and Augustine in turn",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Accused of killings, Augustine denies that Catholics kill or order it, says they act from love even against people's will, and points to Donatist bands now armed with swords.",
+   "limit": "A charge and a denial by opposed parties; neither settles what happened."
+  },
+  {
+   "id": "p5",
+   "label": "What Petilian said against Augustine",
+   "ref": "Book III, chs. 16-18",
+   "lines": [
+    34165,
+    34250
+   ],
+   "anchor": {
+    "line": 34230,
+    "words": "ftiisse Manicheorum uel falsus uel fallens mirabili temeritate"
+   },
+   "speaker": "Augustine listing Petilian's personal attacks",
+   "questions": [],
+   "establishes": "Petilian attacked him over the Manichees, his letters' headings, gifts of blessed bread and an angry letter by the bishop who later ordained him; Augustine rejects these charges.",
+   "limit": "Known through Augustine's indignant summary. It is evidence of what was alleged, not that it was true."
+  },
+  {
+   "id": "p6",
+   "label": "Augustine answers on his own past",
+   "ref": "Book III, ch. 25",
+   "lines": [
+    34575,
+    34612
+   ],
+   "anchor": {
+    "line": 34589,
+    "words": "tanto conuentu conspectuque hominum pro mea tunc rhetorica"
+   },
+   "speaker": "Augustine about himself",
+   "questions": [],
+   "establishes": "Against a story that a proconsul's sentence drove him from Africa, he says he reached Milan before Bauto's consulship, taught rhetoric there, and returned after the tyrant Maximus died.",
+   "limit": "His own defence, offered with witnesses he says he could call."
+  }
+ ]
+}

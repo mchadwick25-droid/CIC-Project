@@ -45,13 +45,17 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Budge says he translates the Syriac version owed to Anan-Isho, a Mesopotamian monk of the later sixth and earlier seventh century.",
+   "statement": "Budge translates the Syriac version arranged by Anan-Isho, a Mesopotamian monk, probably early in the seventh century.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 105,
      "words": "who flourished in Northern Mesopotamia in the latter half of the sixth"
+    },
+    {
+     "line": 45,
+     "words": "probably early in the seventh century"
     }
    ]
   },
@@ -191,6 +195,10 @@
     {
      "line": 1291,
      "words": "held in his hand a roll"
+    },
+    {
+     "line": 1295,
+     "words": "a vine grew up out of his tongue"
     }
    ]
   },
@@ -209,6 +217,23 @@
      "file": "palladius_lausiac-history_clarke1918.txt",
      "line": 471,
      "words": "We know you to be a man of God"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Budge reports in 1907 that some scholars had called the whole Paradise a pious fraud. Citing Butler, he answers that it has a historical framework.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "it was neither more nor less than a work of fiction"
+    },
+    {
+     "line": 575,
+     "words": "his book Paradise rests on a historical framework"
     }
    ]
   }
@@ -262,7 +287,7 @@
     "C10.S4",
     "C10.S1"
    ],
-   "establishes": "Ephraim rebukes those hoarding grain, is trusted with their money, sets up three hundred beds, tends the starving until plenty returns, and dies a month later.",
+   "establishes": "Ephraim rebukes those hoarding grain, is trusted with their money, and sets up three hundred beds, some for the burial of those dying. He tends the starving until plenty returns, and dies a month later.",
    "limit": "One holy man's action in one Edessan famine, told briefly as praise. It gives no date for the famine."
   },
   {

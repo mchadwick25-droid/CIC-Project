@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The note at its end says modern critics consider it not improbably by another author. McGiffert treats it as a later writer's, though Otto defends it.",
+   "statement": "An end note says modern critics think another author not improbable. McGiffert gives it to a later writer and says Otto defends it; Otto's own 1879 edition judges it not Justin's.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -49,6 +49,11 @@
      "line": 24276,
      "words": "defends them both, and Semisch defends the latter",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 212,
+     "words": "quos libros equidem Iustino iustis de causis",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
     }
    ]
   },
@@ -72,9 +77,9 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "McGiffert says this extant work is not to be identified with the work against the Greeks that Eusebius lists among Justin's writings.",
+   "statement": "McGiffert says this extant work is not one of the two works against the Greeks that Eusebius lists among Justin's writings, though he reports that Otto defends it.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 24270,
@@ -84,6 +89,11 @@
     {
      "line": 24275,
      "words": "and are not to be identified with the two mentioned here",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24275,
+     "words": "although Otto",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
@@ -202,6 +212,49 @@
      "words": "your gods are convicted of intemperance"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A Syriac piece under the name of Ambrose, \"a chief man of Greece\", has much in common with it. A note in ANF volume 8 holds that neither is the original, which was Greek.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 69469,
+     "words": "has much in common with the",
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+    },
+    {
+     "line": 69474,
+     "words": "That neither of",
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+    },
+    {
+     "line": 69480,
+     "words": "which Ambrose, a chief man of",
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Otto lists a Syriac translation of it in a British Museum manuscript that he dates to the seventh century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1060,
+     "words": "syriaca Orationis ad",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 1064,
+     "words": "culo exaratus septimo",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -260,7 +313,7 @@
    },
    "speaker": "The writer, appealing to Greeks",
    "questions": [],
-   "establishes": "Invites Greeks to the Word, who wants a pure soul and holy deeds, not strength or rank, and who drives passions from the soul.",
+   "establishes": "Invites Greeks to the Word, who wants a pure soul and holy deeds, not strength, beauty or high birth. The Word drives out passions and makes mortals immortal, \"mortals gods\".",
    "limit": "Hortatory rhetoric ending a short appeal; it is not a full account of salvation or of Christian life."
   }
  ]

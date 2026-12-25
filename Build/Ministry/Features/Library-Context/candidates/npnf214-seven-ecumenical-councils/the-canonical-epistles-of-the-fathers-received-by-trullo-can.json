@@ -10,7 +10,7 @@
   43097,
   44376
  ],
- "in_brief": "Percival's appendix gathers rulings by named Eastern fathers that the Council in Trullo approved, from Dionysius of Alexandria to Gennadius of Constantinople. They treat the lapsed, penance, baptism, communion, ordination and the books of Scripture. Many are condensed summaries, not full translations.",
+ "in_brief": "Percival's appendix gathers rulings by named church fathers that the Council in Trullo approved, from Dionysius of Alexandria to Gennadius of Constantinople. They treat the lapsed, penance, baptism, communion, ordination and the books of Scripture. Many are condensed summaries, not full translations.",
  "claims": [
   {
    "id": "c1",
@@ -47,7 +47,7 @@
    "field": "date",
    "statement": "The volume's introduction to Trullo, quoting Fleury, places that council in the year 692.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 26385,
@@ -75,13 +75,18 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The pieces come from different periods: Johnson's dates, as reported, include about 240 for Gregory Thaumaturgus and about 412 for Cyril.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The pieces come from different periods, and dates differ. Johnson puts Gregory Thaumaturgus's letter about 240; another held edition says 258 or 262. Johnson puts Cyril's first letter about 412.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43245,
      "words": "was about the year of grace 240"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1990,
+     "words": "[Written a.d. 258 or 262.]"
     },
     {
      "line": 44316,
@@ -118,8 +123,8 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Several Athanasius and Basil items refer readers to full translations in other volumes of the same series.",
-   "basis": "text",
+   "statement": "Several Athanasius and Basil items refer readers to full translations in the same series. Fuller translations of Dionysius, Gregory Thaumaturgus and Peter are held in the Ante-Nicene Fathers, volume six.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -129,6 +134,21 @@
     {
      "line": 43420,
      "words": "translated in Volume VIII. of the Second Series"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9497,
+     "words": "Epistle to Bishop Basilides"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1985,
+     "words": "Canonical Epistle"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 26599,
+     "words": "The Canons of the Blessed Peter"
     }
    ]
   },
@@ -182,17 +202,25 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "These are church leaders' directions and advice about what discipline and belief should be; they do not by themselves show what people actually did.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The voices differ. Dionysius offers opinions and asks for a reply, Basil speaks of making a canon, Timothy answers set questions, and Gennadius writes with a synod.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 43241,
-     "words": "The Canonical Epistle of St. Gregory"
+     "line": 43150,
+     "words": "I have given opinion on the points about which you have"
     },
     {
      "line": 43551,
      "words": "I made a canon, that they at Antioch"
+    },
+    {
+     "line": 44106,
+     "words": "The Canonical Answers of Timothy the"
+    },
+    {
+     "line": 44361,
+     "words": "To the most beloved of God, fellow-minister, Gennadius"
     }
    ]
   },
@@ -220,13 +248,60 @@
      "words": "what books have been"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Percival replaced Johnson's text for Athanasius's list, Gregory Theologus, Amphilochius and Gennadius with his own summaries or translations, mostly made from Beveridge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43334,
+     "words": "epitome is so unsatisfactory that I"
+    },
+    {
+     "line": 44056,
+     "words": "Not being satisfied with"
+    },
+    {
+     "line": 44079,
+     "words": "I have substituted my own Epitome"
+    },
+    {
+     "line": 44358,
+     "words": "In this I have not"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Percival notes that the Greeks speak of the canons of Thirteen Holy Fathers, counting Cyprian's canon; he placed that one elsewhere because it was really synodal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44352,
+     "words": "The Greeks speak of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The text printed here is English. Percival says his captions to all these non-conciliar canons follow the Greek text in Beveridge's Synodicon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43103,
+     "words": "the captions to all these non-conciliar canons the Greek text of"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "language",
-   "looked_in": "prefatory note and headings at lines 42288-42350 and endnotes in 43097-44376; original language of each piece not stated as a whole"
-  },
   {
    "field": "audience",
    "looked_in": "prefatory note at 42328-42350 and headings in 43097-44376; recipients differ by piece and no single audience is stated"
@@ -275,7 +350,8 @@
     "C7.S5"
    ],
    "establishes": "Gregory does not blame captives for eating with raiders, or raped women unless previously lewd; looters and collaborators face exclusion and penance.",
-   "limit": "A regional ruling in summary; Johnson thought the last canon, on penance stations, was added by another hand."
+   "limit": "A regional ruling in summary. Johnson thought the last canon, on penance stations, was added by another hand, and the editor of a fuller held translation agrees.",
+   "read_with": "The fuller translation in volume six of the Ante-Nicene Fathers."
   },
   {
    "id": "p3",
@@ -293,7 +369,7 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "Athanasius lists the books he holds canonical and names others approved for reading by newcomers, apart from heretics' apocrypha.",
+   "establishes": "Athanasius lists the books he holds canonical, names others, Esther among them, approved for reading by newcomers, and forbids the apocrypha of heretics.",
    "limit": "One bishop's list; Percival abridges the New Testament list, and other approved lists in this collection differ."
   },
   {
@@ -332,7 +408,7 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "Both lists leave Esther out of the Old Testament; Amphilochius says some add it, and that most call Revelation spurious.",
+   "establishes": "Both lists leave Esther out of the Old Testament, and Gregory's does not name Revelation. Amphilochius says some add Esther, and that most call Revelation spurious.",
    "limit": "The book names are replaced by Percival's bracketed summaries; the lists are two authors' views."
   },
   {
@@ -351,7 +427,8 @@
    "questions": [
     "C7.S2",
     "C7.S1",
-    "C3.S7"
+    "C3.S7",
+    "C8.S5"
    ],
    "establishes": "Timothy answers practical cases on baptizing, communicating, marital abstinence, fasting, suicide and the age at which sins are counted.",
    "limit": "One bishop's short answers to particular questions; they do not show how widely they applied."

@@ -10,7 +10,7 @@
   57670,
   59615
  ],
- "in_brief": "Four Latin pieces printed with Cyprian's works but of doubtful authorship: against the heathen shows, in praise of martyrdom, on chastity, and on repentance. Scholars disagreed about them, and their text is less reliable than that of the genuine works.",
+ "in_brief": "Four Latin pieces printed with Cyprian's works but of doubtful authorship: against the heathen shows, in praise of martyrdom, on chastity, and on repentance. By 1914 scholars were giving the first and third to Novatian, though not all agreed. The text is less reliable than that of the genuine works.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "On the chastity treatise, the translator reports scholars on both sides. He says Trombelli, who first published the Exhortation to Repentance in 1751, thought it genuine.",
+   "statement": "On the chastity treatise, the translator names Bellarmin and Pamelius for Cyprian, Erasmus and Tillemont against. He says Trombelli, who first published the Exhortation to Repentance in 1751, thought it genuine.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -83,13 +83,17 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "On the Public Shows is a letter of admonition, the chastity piece an address, and the Exhortation to Repentance mainly a chain of scripture quotations.",
+   "statement": "On the Public Shows is a letter of admonition, the Glory of Martyrdom a speech in praise, the chastity piece an address sent by letter, and the Exhortation to Repentance mainly a chain of quotations.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 57770,
      "words": "it seemed good in a few words not"
+    },
+    {
+     "line": 58712,
+     "words": "weigh this in your minds, and from my address"
     },
     {
      "line": 59278,
@@ -219,13 +223,98 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is the Ante-Nicene Fathers, volume 5, where the four pieces follow a translator's introduction under the heading of doubtful treatises.",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 5, whose Cyprian section is translated by Ernest Wallis. The four pieces follow a translator's introduction under a heading of questionable authority.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 57675,
      "words": "Translator’s Introduction"
+    },
+    {
+     "line": 57671,
+     "words": "Treatises Attributed to Cyprian on Questionable Authority"
+    },
+    {
+     "line": 27378,
+     "words": "Translated by the Rev. Ernest Wallis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Harnack in 1904 assigned the Public Shows and the chastity treatise to Novatian, and Bardenhewer in 1914 thought this well supported. Monceaux, Harnack reports, preferred an African cleric of Cyprian's circle.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22702,
+     "words": "Wir dürfen De spect. und De bono pudic. als novatianische Schriften"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22698,
+     "words": "denkt an einen afrikanischen Kleriker aus der Umgebung Cyprians"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2832,
+     "words": "die Ansprüche Novatians zu einem hohen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2876,
+     "words": "zu Gunsten Novatians"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "On the Glory of Martyrdom, Harnack argued for Novatian. Bardenhewer rejected both him and Cyprian as its author, judging the piece far too poorly written for either.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22767,
+     "words": "Schrift De laude martyrii, mit der zusammen unsere Predigt in"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2656,
+     "words": "Von der Autorschaft Cyprians"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2668,
+     "words": "Harnacks Versuch, Novatian"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The Exhortation to Repentance has no firm date. Wunderer placed it in the late fourth or early fifth century from its Bible text; Harnack and Bardenhewer thought the evidence too weak to be sure.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3312,
+     "words": "und mit Rücksicht hierauf setzte Wunderer den"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3314,
+     "words": "Aber irgend welche Sicherheit kommt dieser Schlußfolgerung nicht zu"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 21861,
+     "words": "Indessen läßt sich Bestimmteres nicht sagen"
     }
    ]
   }
@@ -255,7 +344,7 @@
     "C11.S2",
     "C7.S2"
    ],
-   "establishes": "Every show is bound up with idols; some Christians defend attending from scripture, and some go straight from the Lord's table still carrying the Eucharist.",
+   "establishes": "The writer holds that every show is bound up with idols. He says some Christians defend attending from scripture, and that one may go straight from the Lord's table still carrying the Eucharist.",
    "limit": "A preacher's rebuke of some believers; it shows that some went, not how many."
   },
   {
@@ -282,7 +371,7 @@
    "label": "Onlookers moved by a martyr's endurance",
    "ref": "On the Glory of Martyrdom, 15",
    "lines": [
-    58447,
+    58441,
     58476
    ],
    "anchor": {
@@ -294,7 +383,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "The writer says he knows from bystanders that a tortured Christian's steadfastness puzzled them, one they believed had a wife and children.",
+   "establishes": "The writer says he knows from bystanders that a tortured Christian's steadfastness puzzled them. One said he believed the man had a wife and children, yet did not give way.",
    "limit": "Speeches reported second-hand in highly rhetorical prose; the writer's authorship and date are uncertain."
   },
   {
@@ -315,7 +404,7 @@
     "C3.S6"
    ],
    "establishes": "Gehenna is pictured with fire, darkness and graded torments, against a blessed place of unbroken summer where martyrs have high praise.",
-   "limit": "Vivid exhortation by one writer to face death; the imagery is rhetorical and not a settled teaching."
+   "limit": "Vivid exhortation by one writer to face death. The imagery is rhetorical, and shows how he pictured the two ends, not what all Christians taught."
   },
   {
    "id": "p5",
@@ -354,7 +443,7 @@
     "C8.S4"
    ],
    "establishes": "Chastity ranks first in virgins, then the continent, then the married; a wife may not be put away except for adultery.",
-   "limit": "One bishop's teaching; the praise of virginity is rhetorical and speaks to the ideal."
+   "limit": "The teaching of one writer who speaks as a bishop but whose name is disputed. The praise of virginity is rhetorical and speaks to the ideal."
   },
   {
    "id": "p7",
@@ -391,8 +480,9 @@
    "questions": [
     "C4.S4"
    ],
-   "establishes": "A heading states that every sin may be forgiven one who turns to God wholeheartedly, then supports it from the prophets.",
-   "limit": "Almost wholly quotation, often from the Greek Old Testament; the compiler gives no procedure for penance in these lines."
+   "establishes": "A heading states that every sin may be forgiven one who turns to God wholeheartedly; quotations from a psalm, Isaiah and Jeremiah are then set out to support it.",
+   "limit": "Almost wholly quotation, often marked as from the Greek Old Testament. The view is seen in the heading and the choice of texts; compiler and date are uncertain.",
+   "read_with": "Cyprian, Testimonies III.28, whose heading says the Church cannot remit sin against God"
   }
  ]
 }

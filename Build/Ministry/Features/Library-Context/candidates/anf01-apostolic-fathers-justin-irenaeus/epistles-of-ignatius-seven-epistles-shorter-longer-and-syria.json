@@ -57,10 +57,14 @@
   {
    "id": "c3",
    "field": "edition",
-   "statement": "Greek survives in a shorter and a longer form; scholars the editors report mostly took the shorter as genuine.",
+   "statement": "Of the seven letters Eusebius acknowledges, two Greek forms survive, a shorter and a longer. The editors report that scholars mostly took the shorter as genuine.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 4509,
+     "words": "acknowledged by Eusebius"
+    },
     {
      "line": 4509,
      "words": "Greek recensions, a shorter and a longer"
@@ -146,7 +150,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "The series prints eight other letters under Ignatius's name, which the original editors call spurious by critics' universal opinion. They are outside these seven.",
+   "statement": "The same volume prints eight other letters under Ignatius's name, which the original editors say critics universally judge spurious. They are outside these seven.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -289,6 +293,10 @@
     {
      "line": 8972,
      "words": "is [also called] Theophorus, to Polycarp, bishop of Smyrna"
+    },
+    {
+     "line": 5852,
+     "words": "mentioned, beheld the whole multitude of you in faith and love, I exhort"
     }
    ]
   }
@@ -334,7 +342,7 @@
     "C6.S1"
    ],
    "establishes": "Opponents abstain from the Eucharist, denying it is Christ's flesh; a proper eucharist is the bishop's or his delegate's, with no baptism or love-feast without him.",
-   "limit": "His demand to one church amid a split, not a report that all churches were ordered this way."
+   "limit": "His demand to one church amid a split, not a report that all churches were ordered this way. The words on the Eucharist as Christ's flesh stand in the shorter form of chapter 7."
   },
   {
    "id": "p3",
@@ -342,7 +350,7 @@
    "ref": "Ephesians 18–20",
    "lines": [
     5441,
-    5553
+    5571
    ],
    "anchor": {
     "line": 5460,
@@ -353,8 +361,8 @@
     "C1.S2",
     "C7.S2"
    ],
-   "establishes": "Calls Jesus Christ our God, conceived by Mary of David's seed, and calls the one broken bread the medicine of immortality.",
-   "limit": "Dense, poetic language; the second paragraphs are the longer form and word the points differently."
+   "establishes": "In the shorter form he calls Jesus Christ our God, conceived by Mary of David's seed. Both forms call the one broken bread the medicine of immortality.",
+   "limit": "Dense, poetic language. The longer form words the points differently: here Christ is the Son of God, begotten before time began. Chapter 20 is printed twice, once for each form."
   },
   {
    "id": "p4",
@@ -373,8 +381,8 @@
     "C7.S6",
     "C11.S1"
    ],
-   "establishes": "Urges living by the Lord's Day rather than the Sabbath, and calls it absurd to profess Christ and to Judaize.",
-   "limit": "One side of a dispute, sharply put. It does not let those he opposes explain their practice."
+   "establishes": "In the shorter form, people of the ancient order now live by the Lord's Day, no longer the Sabbath. Both forms call it absurd to profess Christ and hold to Judaism.",
+   "limit": "One side of a dispute, sharply put. The longer form instead urges a spiritual Sabbath followed by the Lord's Day. Chapter 11 says he knows of none at Magnesia in this error."
   },
   {
    "id": "p5",
@@ -393,7 +401,7 @@
     "C9.S2"
    ],
    "establishes": "He begs the Romans not to intervene, wishing to be ground by the beasts and so attain to God.",
-   "limit": "A condemned prisoner's own plea about his own death; not teaching that others should seek martyrdom."
+   "limit": "A condemned prisoner's own plea about his own death: one man's longing, not evidence of how Christians in general faced martyrdom."
   },
   {
    "id": "p6",
@@ -426,12 +434,12 @@
     "line": 7762,
     "words": "If I do not find it in the"
    },
-   "speaker": "Ignatius, quoting opponents",
+   "speaker": "Ignatius, reporting an argument with some people",
    "questions": [
     "C5.S1d"
    ],
-   "establishes": "Some would not believe the gospel unless found in the ancient Scriptures; he answers that Christ, his cross and resurrection, stand in their place.",
-   "limit": "Brief, compressed report of an argument; the opponents' words come through him, and the exchange is hard to follow."
+   "establishes": "Some would not believe the gospel unless they found it in the ancient Scriptures. He answers that Christ, his cross, death and resurrection are to him in place of all that is ancient.",
+   "limit": "His own brief report of the exchange. The translators call the meaning very doubtful: the longer form has 'archives', not 'ancient Scriptures'."
   },
   {
    "id": "p8",

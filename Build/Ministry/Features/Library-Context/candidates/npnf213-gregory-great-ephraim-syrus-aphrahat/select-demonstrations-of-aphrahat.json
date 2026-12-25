@@ -249,6 +249,40 @@
      "words": "because the Jews pride themselves"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The eight discourses printed here are on faith, wars, monks, the resurrection of the dead, pastors, Christ the Son of God, persecution, and death and the latter times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13681,
+     "words": "eight have been selected"
+    },
+    {
+     "line": 13686,
+     "words": "Of Death and the Latter Times"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor says these discourses leave aside the great doctrinal disputes of their day, and judges the one on Christ painfully inadequate for its theme. That is his 1898 verdict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13426,
+     "words": "is probably due the notable absence from these"
+    },
+    {
+     "line": 13688,
+     "words": "painfully inadequate in the treatment"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -361,7 +395,7 @@
    "ref": "Demonstration XVII, sections 1-6",
    "lines": [
     27097,
-    27200
+    27206
    ],
    "anchor": {
     "line": 27112,
@@ -391,7 +425,7 @@
     "C9.S2"
    ],
    "establishes": "He offers Jesus and the persecuted righteous as comfort to those persecuted now, recalls Diocletian's persecution in the West, and says many are slain in his own days.",
-   "limit": "A contemporary's brief notice within a consoling discourse; it gives no numbers or places for his own region."
+   "limit": "A contemporary's brief notice within a consoling discourse; these lines give neither numbers nor places for the sufferings of his own days."
   },
   {
    "id": "p8",

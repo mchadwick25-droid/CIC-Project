@@ -10,7 +10,7 @@
   64961,
   66030
  ],
- "in_brief": "An unnamed writer argues that people baptised in heresy in the name of Jesus should not be washed again. A bishop's laying on of hands is enough. He answers an opponent directly. The notice printed with it thinks the writer was probably a bishop of Cyprian's time. It reports another attribution too.",
+ "in_brief": "An unnamed writer argues that people baptised in heresy in the name of Jesus should not be washed again. A bishop's laying on of hands is enough. He answers an opponent directly. The notice printed with it thinks the writer was probably a bishop of Cyprian's time. His name and home are disputed.",
  "claims": [
   {
    "id": "c1",
@@ -162,18 +162,25 @@
   },
   {
    "id": "c9",
-   "field": "relationship",
-   "statement": "A translator's note points to letters of Cyprian and of Firmilian, printed earlier in the volume, on the same baptism question.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "place",
+   "statement": "Where he wrote is disputed. In 1904 Harnack looks first to Africa. He reports Ernst's case for Mauretania and Schüler's for an Italian bishop.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 65999,
-     "words": "Letters of Cyprian to"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22257,
+     "words": "Ernst will nachgewiesen haben"
     },
     {
-     "line": 66006,
-     "words": "to Cyprian against the"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22258,
+     "words": "Schüler denkt an"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22260,
+     "words": "An Afrika (s. Cypr. ep. 73)"
     }
    ]
   },
@@ -197,10 +204,20 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "A note in this edition says the writer quotes a Latin form of a verse in 1 John, not the Greek one. The text held here is English.",
-   "basis": "editor",
+   "statement": "Benson calls the author's speech African and sets him in the Latin-speaking church. A note here says he quotes a Latin form of 1 John. The text held here is English.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23452,
+     "words": "His speech is"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23457,
+     "words": "the Latin-speaking church"
+    },
     {
      "line": 65976,
      "words": "the Latin formula, and not that"
@@ -275,6 +292,30 @@
      "words": "Rigaut first printed it in 1648"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Harnack in 1904 thinks the treatise probably is by an Ursinus, though a bishop of Cyprian's day, whom Gennadius dated about 150 years too late.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22242,
+     "words": "zwischen Stephanus und Cyprian an und stammt wahrscheinlich"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22244,
+     "words": "150 Jahre zu spät"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22254,
+     "words": "die Schrift selbst zeigt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -316,7 +357,7 @@
     "C4.S5",
     "C7.S1"
    ],
-   "establishes": "He argues that laying on of hands can complete an earlier baptism, since many die without it yet count as believers, and the Spirit has come without water.",
+   "establishes": "He argues that laying on of hands can complete an earlier baptism. Many die baptised but without the laying on of hands, yet count as believers, and the Spirit has come without water.",
    "limit": "His argument from Acts for one practice. The opponent's position is known here only as he reports or imagines it."
   },
   {
@@ -412,7 +453,7 @@
    "speaker": "The unnamed writer, reporting opponents",
    "questions": [],
    "establishes": "Some claim a perfect baptism in which fire appears on the water. He calls it a deceit, rejects the book called The Preaching of Paul, and reads the fire as the Spirit.",
-   "limit": "Hostile report of a group he does not name. It is not their own account of what they did or meant."
+   "limit": "Hostile report of a group he traces to Simon Magus. It is not their own account of what they did or meant."
   }
  ]
 }

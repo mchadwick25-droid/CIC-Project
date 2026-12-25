@@ -110,7 +110,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The pieces are an extract from a letter against the New Prophecy and one from a work on the Gospel of Peter.",
+   "statement": "One extract, from a letter, calls the New Prophecy a lying confederacy rejected by the brotherhood; the other comes from a work on the Gospel of Peter.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -121,6 +121,10 @@
     {
      "line": 72706,
      "words": "From the Book Concerning the Gospel of"
+    },
+    {
+     "line": 72699,
+     "words": "That ye may see also that"
     }
    ]
   },

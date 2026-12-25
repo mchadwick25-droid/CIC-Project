@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-recognitions-of-clement",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Recognitions of Clement",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-recognitions-of-clement",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-recognitions-of-clement-2"
+ ],
+ "work_lines": [
+  6154,
+  20910
+ ],
+ "in_brief": "A long religious novel in ten books, told as Clement of Rome's own story: his search for truth, Peter's teaching and contests with Simon the magician, and his lost family's reunion. It survives in Rufinus's Latin. Its author is unknown and its date and origins are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The translator calls it a philosophical and theological romance whose writer seems not to have meant his statements as fact, putting his beliefs into disciples' mouths.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6166,
+     "words": "Clement is a kind of philosophical and theological romance."
+    },
+    {
+     "line": 6167,
+     "words": "seems to have had no intention of presenting his"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The book speaks as Clement in the first person, a Roman troubled by questions about death and the soul who becomes Peter's companion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6412,
+     "words": "who was born in the city of Rome"
+    },
+    {
+     "line": 6885,
+     "words": "and so clearly who that Prophet was"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator says no conclusion has been reached about the author, and that most acknowledge there is no possibility of discovering who it was.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6237,
+     "words": "No conclusion has"
+    },
+    {
+     "line": 6241,
+     "words": "But most acknowledge that"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Dates proposed run from the first century to the fourth or later. The translator puts the work as it stands in the first half of the third century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6244,
+     "words": "It has been attributed to the first, second, third, and"
+    },
+    {
+     "line": 6247,
+     "words": "would be somewhere in the first half of the third century"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The translator says nothing is known of where it was written; Rome, Asia Minor and Eastern Syria have each been proposed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6268,
+     "words": "Nothing is known of the place in which the"
+    },
+    {
+     "line": 6270,
+     "words": "supposed Rome, some Asia Minor, and recently Uhlhorn"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Greek is lost. The work survives in the Latin translation of Rufinus of Aquileia, who says he translated carefully.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6279,
+     "words": "The Greek of the Recognitions is"
+    },
+    {
+     "line": 6281,
+     "words": "by Rufinus of Aquileia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Rufinus says he knew two Greek forms of the work and left out some passages on the Unbegotten and Begotten God as beyond his understanding.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6337,
+     "words": "are two editions in Greek of this work of Clement"
+    },
+    {
+     "line": 6352,
+     "words": "some dissertations concerning the Unbegotten God and the Begotten"
+    },
+    {
+     "line": 6360,
+     "words": "I have chosen to reserve for"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Rufinus, as quoted by Jerome, held that some passages state Eunomius' doctrine about the Son and were likely put in by heretics.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 53595,
+     "words": "doctrine of Eunomius is brought in such a way"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 53608,
+     "words": "introduced under the names of holy men views"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It contains a large extract from a work on fate by a disciple of Bardesanes; some think Bardesanes' circle borrowed from it, others that the passage was inserted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6253,
+     "words": "large extract from the work De Fato"
+    },
+    {
+     "line": 6258,
+     "words": "towards the middle of the third century, or even"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "It is closely parallel to the Clementine Homilies. Scholars differ on which came first, or whether both expand an older work now lost.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6213,
+     "words": "Recognitions is, whether the Recognitions or the"
+    },
+    {
+     "line": 6218,
+     "words": "Others think that both books are expansions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The American editor lists as seemingly established that this whole literature is Jewish-Christian or Ebionite in origin, less clearly so here than in the Homilies.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6025,
+     "words": "The entire literature is of"
+    },
+    {
+     "line": 6031,
+     "words": "not so clearly marked in the Recognitions"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The unnamed enemy who attacks James is named as Saul in a manuscript's marginal note; the editor reads the episode as a slur on Paul.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8416,
+     "words": "some one of our enemies"
+    },
+    {
+     "line": 8461,
+     "words": "There is an evident attempt to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Whether Simon stands for Paul is disputed: Riddle reports Baur's view and doubts it; McGiffert says the writer of the Recognitions never thought of it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6124,
+     "words": "How far the anti-Pauline tendency is carried"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 11399,
+     "words": "never to have occurred to the writer of the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Within the story, Clement writes for James, the Lord's brother, to whom Peter must send yearly accounts. This is the book's frame, not proof of its readers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6890,
+     "words": "concerning the true Prophet, and sent it to you from"
+    },
+    {
+     "line": 6396,
+     "words": "how Clement, writing to James the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "An introduction by Rev. Thomas Smith presents the English; an editor calls the best Latin editions unsatisfactory in text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6161,
+     "words": "[By the Translator, Rev. Thomas Smith"
+    },
+    {
+     "line": 6285,
+     "words": "The best editions of the Recognitions are"
+    },
+    {
+     "line": 6287,
+     "words": "but the text is not in a satisfactory"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "translator's and American introductions, lines 5976-6288, and Rufinus's preface, lines 6297-6398; Rufinus says why he translated it, not why it was composed"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the same introductions and preface, for the Greek work's real readers"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sacrifice gives way to baptism; the true Prophet comes",
+   "ref": "Book I, chapters 36-43",
+   "lines": [
+    7502,
+    7672
+   ],
+   "anchor": {
+    "line": 7584,
+    "words": "He instituted baptism by water"
+   },
+   "speaker": "Peter, telling Clement what had happened",
+   "questions": [
+    "C4.S5",
+    "C11.S1"
+   ],
+   "establishes": "Moses is said to have allowed sacrifice for a time; the true Prophet replaces it with baptism, and those who refuse face exile.",
+   "limit": "Peter's speech inside a novel; it shows one view of sacrifice, baptism and the Jews, not Jewish belief itself."
+  },
+  {
+   "id": "p2",
+   "label": "James debates in the temple and is attacked",
+   "ref": "Book I, chapters 66-71",
+   "lines": [
+    8297,
+    8469
+   ],
+   "anchor": {
+    "line": 8393,
+    "words": "he added this also:  That unless a man be baptized"
+   },
+   "speaker": "Peter narrating, with Gamaliel, Caiaphas, James and an enemy speaking",
+   "questions": [
+    "C11.S1",
+    "C4.S5",
+    "C6.S1"
+   ],
+   "establishes": "James argues from the law and prophets that Jesus is the Christ with two comings; an enemy then stirs violence and throws him down.",
+   "limit": "A story about James, not an eyewitness record. The attacker is identified with Paul only by a manuscript note and editor."
+  },
+  {
+   "id": "p3",
+   "label": "Angels of the nations and the one true God",
+   "ref": "Book II, chapters 42-43",
+   "lines": [
+    9848,
+    9910
+   ],
+   "anchor": {
+    "line": 9861,
+    "words": "For every nation has an angel"
+   },
+   "speaker": "Peter, disputing with Simon",
+   "questions": [
+    "C13.S4",
+    "C2.S2"
+   ],
+   "establishes": "Nations have angel princes who may be called gods, while only the Creator, the God of the Jews, is truly God.",
+   "limit": "One argument against Simon's many gods; an editor judges its angel teaching Ebionitic."
+  },
+  {
+   "id": "p4",
+   "label": "Free will, evil and judgment",
+   "ref": "Book III, chapters 21-26",
+   "lines": [
+    11026,
+    11203
+   ],
+   "anchor": {
+    "line": 11083,
+    "words": "I say, therefore, that man is under his"
+   },
+   "speaker": "Peter and Simon, the magician, disputing",
+   "questions": [
+    "C4.S3",
+    "C2.S7",
+    "C3.S1"
+   ],
+   "establishes": "Peter holds that humans choose freely, that goodness without liberty is not goodness, and that the wicked suffer eternal fire.",
+   "limit": "Peter's side of a staged debate, answering fate; it is the author's argument, not a general church ruling."
+  },
+  {
+   "id": "p5",
+   "label": "Zacchaeus made bishop, and the call to baptism",
+   "ref": "Book III, chapters 66-67",
+   "lines": [
+    12302,
+    12356
+   ],
+   "anchor": {
+    "line": 12316,
+    "words": "prayed that he might blamelessly discharge the duty"
+   },
+   "speaker": "Peter, with the narrator Clement",
+   "questions": [
+    "C6.S1",
+    "C7.S1"
+   ],
+   "establishes": "Peter ordains a bishop, twelve presbyters and four deacons with duties for each, and requires fasting before a baptism given with anointing in flowing water.",
+   "limit": "A picture of order as this author imagines Peter making it; it may reflect his own time rather than Peter's."
+  },
+  {
+   "id": "p6",
+   "label": "How demons gain and lose power",
+   "ref": "Book IV, chapters 15-18",
+   "lines": [
+    13006,
+    13092
+   ],
+   "anchor": {
+    "line": 13026,
+    "words": "demons are desirous of occupying the"
+   },
+   "speaker": "Peter, teaching",
+   "questions": [
+    "C13.S2",
+    "C13.S1"
+   ],
+   "establishes": "Demons enter people through excess and sin; faith, prayer and moderation drive them out in proportion to the believer's faith.",
+   "limit": "A teaching within the romance. It links possession with conduct, which should not be read as this world's general medicine."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism, good works and chastity",
+   "ref": "Book VI, chapters 8-14",
+   "lines": [
+    14806,
+    14997
+   ],
+   "anchor": {
+    "line": 14828,
+    "words": "ordered every one who worships Him to be sealed by baptism"
+   },
+   "speaker": "Peter, teaching the crowd",
+   "questions": [
+    "C4.S5",
+    "C4.S1",
+    "C8.S5"
+   ],
+   "establishes": "Baptism is required even of the righteous, must be followed by good works, and marital intercourse is for begetting children.",
+   "limit": "One author's strict teaching, placed on Peter's lips; it does not by itself show what all churches required."
+  },
+  {
+   "id": "p8",
+   "label": "Customs of nations against the power of the stars",
+   "ref": "Book IX, chapters 24-29",
+   "lines": [
+    18449,
+    18606
+   ],
+   "anchor": {
+    "line": 18489,
+    "words": "that the fear of the laws bears sway in every country"
+   },
+   "speaker": "Clement, answering the old man",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Laws and customs differ among nations and are changed by choice, so the stars do not compel; the Gospel is changing customs.",
+   "limit": "The translator says the book borrows from a work on fate; its second-hand reports of peoples serve an argument and are not reliable description."
+  }
+ ]
+}

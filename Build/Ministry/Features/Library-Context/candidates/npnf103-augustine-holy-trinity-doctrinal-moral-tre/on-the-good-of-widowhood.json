@@ -161,10 +161,14 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "He warns against spreading talk, which he calls hostile to Christ's grace, that free will alone, without God's help, can keep what God commands.",
+   "statement": "He tells Juliana to credit her love of continence to God's gift, and warns against talk, hostile to Christ's grace, that free will alone, without God's help, can keep God's commands.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 36496,
+     "words": "soever love of pious continence you feel to be in you, you ascribe"
+    },
     {
      "line": 36545,
      "words": "hostile to the grace of Christ"
@@ -174,7 +178,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The note reports an objection: a Carthage council of 398 excommunicated consecrated widows who remarried, while this work defends their marriages as valid. The note thinks the two are not wholly irreconcilable.",
+   "statement": "The note, abridged from the Benedictine edition, reports an objection: a Carthage council of 398 excommunicated consecrated widows who remarried, while this work defends such marriages as valid. It finds the two not wholly irreconcilable.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -185,6 +189,10 @@
     {
      "line": 35791,
      "words": "are not wholly irreconcileable"
+    },
+    {
+     "line": 35795,
+     "words": "Abridged from the"
     }
    ]
   },
@@ -232,6 +240,27 @@
     {
      "line": 35783,
      "words": "that against Pelagianism"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Augustine says he had written to Juliana's aged mother a letter on prayer, which a note identifies as Letter 150 to Proba, and points her daughter to his book on Holy Virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36956,
+     "words": "I should write unto your Mother now"
+    },
+    {
+     "line": 36957,
+     "words": "Ep. 150 , ad Probam"
+    },
+    {
+     "line": 36965,
+     "words": "she hath a large book on Holy Virginity"
     }
    ]
   }

@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The letter was once generally ascribed to Justin Martyr, and Otto printed it among Justin's works. The translators say critics mostly now agree it is not Justin's.",
+   "statement": "The letter was once generally ascribed to Justin Martyr, and Otto printed it with Justin's works. The translators say critics mostly agree it is not his; in 1879 Otto himself said so.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -43,15 +43,20 @@
     {
      "line": 2492,
      "words": "other writer than Justin. Accordingly, critics are now for the most part"
+    },
+    {
+     "line": 2522,
+     "words": "qui omnes eam Iustino recte abiudicant",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The volume's American editor puts it about AD 130. The translators say its author lived not later than the early second century, chiefly because it calls Christianity new.",
+   "statement": "The volume's American editor puts it about AD 130. The translators say its author lived no later than the beginning of the second century, chiefly because it calls Christianity new.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2450,
@@ -142,7 +147,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "In chapter 11 the writer calls himself a disciple of the Apostles and a teacher of the Gentiles. The translators strongly suspect the last two chapters are spurious.",
+   "statement": "In chapter 11 the writer calls himself a disciple of the Apostles and a teacher of the Gentiles. The translators report great suspicion that the last two chapters are spurious.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -183,7 +188,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The text has gaps, including a considerable one in chapter 7. The translators say readings are in many places defective and obscure.",
+   "statement": "The text has gaps, including a considerable one in chapter 7. The translators say readings in not a few passages are very defective and obscure.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -264,7 +269,7 @@
   {
    "id": "c14",
    "field": "dependency",
-   "statement": "The letter draws on Christian scripture. Its last chapter quotes \"the Apostle\" that knowledge puffs up but love builds up, and reads the trees of Paradise.",
+   "statement": "Chapter 12, whose place in the letter is doubted, quotes \"the Apostle\" that knowledge puffs up but love builds up, and draws a lesson from the trees of Paradise.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -275,6 +280,54 @@
     {
      "line": 3077,
      "words": "declares, “Knowledge puffeth up, but love"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "In 1879 Otto listed scholars' widely differing dates, from about 110 through the third century to the fourth or fifth, and even later. He himself had earlier assigned it to 133-135.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2521,
+     "words": "De tempore Epistulae ad D. mirum quantum inter se",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 2525,
+     "words": "eam scriptam esse existimat intra annos 110",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 2536,
+     "words": "133—135, quibus bellum gerebatur iudaicum, ego Epistulam",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 2574,
+     "words": "quarto quintove saeculo",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "In 1893 the editors of Aristides listed close parallels between his Apology and this letter, and suggested that a lost work, the Preaching of Peter, lies behind both.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5490,
+     "words": "Next let us turn to the Epistle to Diognetus",
+     "file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt"
+    },
+    {
+     "line": 5637,
+     "words": "Here again then we are guided to the hypothesis",
+     "file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt"
     }
    ]
   }
@@ -343,7 +396,7 @@
     "C9.S1"
    ],
    "establishes": "Christians share local dress, food and speech, live as sojourners, do not destroy their offspring, keep no common bed, and are persecuted.",
-   "limit": "An apologist's ideal portrait for an inquirer. It states how Christians are to be seen, and does not measure how all behaved."
+   "limit": "An apologist's ideal portrait for an inquirer; it does not measure how all behaved. In \"not a common bed\" the word \"bed\" is an editor's correction, and Otto read the line differently."
   },
   {
    "id": "p4",
@@ -421,7 +474,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "Speaks of the tradition of the Apostles preserved, boundaries set by the fathers, and knowledge joined with life in Paradise.",
+   "establishes": "Speaks of the tradition of the Apostles preserved and boundaries set by the fathers, and teaches that knowledge and life must go together.",
    "limit": "The translators and Harnack question whether these chapters belong to the letter. Do not quote them as the same writer's voice without saying so."
   }
  ]

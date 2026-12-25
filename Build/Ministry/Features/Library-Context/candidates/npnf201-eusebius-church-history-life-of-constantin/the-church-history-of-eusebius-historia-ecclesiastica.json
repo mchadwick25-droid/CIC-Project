@@ -13,7 +13,7 @@
   6864,
   51330
  ],
- "in_brief": "Eusebius of Caesarea's history of the church from Jesus to Constantine's victory, in ten books. It quotes many older documents at length. He chooses what to leave out, judges heretics from outside, and his translator warns that his dates are often confused.",
+ "in_brief": "Eusebius of Caesarea's history of the church in ten books, closing with praise of the victorious Constantine. It preserves many older documents. He chooses what to leave out, and his translator says he knew heretics only at second hand and is often careless about dates.",
  "claims": [
   {
    "id": "c1",
@@ -35,7 +35,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "McGiffert places the finished ten books about 324, at widest late 323 to early 325, from what the ending mentions and does not mention.",
+   "statement": "McGiffert places the finished ten books about 324, at widest late 323 to early 325. The last book praises Constantine after Licinius's defeat and does not refer to the Council of Nicaea.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -46,6 +46,10 @@
     {
      "line": 4571,
      "words": "323 and the early part of 325"
+    },
+    {
+     "line": 4553,
+     "words": "a eulogy of Constantine and his son Crispus"
     }
    ]
   },
@@ -69,7 +73,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Eusebius sets out to record apostolic successions, church leaders and teachers, heretics, the misfortunes of the Jews, pagan attacks, and the martyrs.",
+   "statement": "Eusebius sets out to record apostolic successions, church leaders and teachers, heretics, pagan attacks, the martyrs, and the misfortunes of the Jews, which he blames on their plots against Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -80,6 +84,10 @@
     {
      "line": 6887,
      "words": "It is my purpose also to give"
+    },
+    {
+     "line": 6894,
+     "words": "recount the misfortunes"
     }
    ]
   },
@@ -120,20 +128,24 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "From Book VIII he writes of his own times; he says he saw churches thrown down and Scriptures burned with his own eyes.",
+   "statement": "Book VIII turns to events of his own times; he says he saw churches thrown down and Scriptures burned with his own eyes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 43432,
      "words": "these things were fulfilled in us, when we saw with our own eyes"
+    },
+    {
+     "line": 43292,
+     "words": "we think it proper in this eighth book"
     }
    ]
   },
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Eusebius says he will not record the clergy's quarrels or name those shaken by persecution, only what may be useful to ourselves and to posterity.",
+   "statement": "Eusebius says he will not record the clergy's quarrels or name those shaken by persecution, only what may be useful, though the chapter before condemns the bishops' strife in general terms.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -144,6 +156,10 @@
     {
      "line": 43448,
      "words": "Hence we shall not mention"
+    },
+    {
+     "line": 43400,
+     "words": "were excited to conflicts with one another"
     }
    ]
   },
@@ -152,7 +168,7 @@
    "field": "dependency",
    "statement": "McGiffert says many early figures and many fragments are known only because this History quotes or preserves them.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 4682,
@@ -210,7 +226,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "His honesty is disputed. McGiffert says Gibbon's low estimate is widely accepted but unjust, while admitting Eusebius dwells more on the Church's glory than its shame.",
+   "statement": "His honesty was disputed. McGiffert says Gibbon's low estimate is accepted in many quarters but unjust, while admitting Eusebius wrote with an apologetic purpose and dwells more on the Church's glory than its shame.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -221,6 +237,10 @@
     {
      "line": 4859,
      "words": "does dwell with greater fullness upon the virtues"
+    },
+    {
+     "line": 4638,
+     "words": "the apologetic purpose"
     }
    ]
   },
@@ -320,8 +340,8 @@
     "C1.S5",
     "C1.S7"
    ],
-   "establishes": "Papias says he questioned followers of the elders about the apostles' words; a presbyter's report says Mark, Peter's interpreter, wrote what he remembered accurately, though not in order.",
-   "limit": "Fragments chosen and interpreted by Eusebius, who thinks Papias of limited understanding and reads a second John into his words."
+   "establishes": "Papias says he questioned the elders' followers about what the Lord's disciples said. A presbyter reports that Mark, Peter's interpreter, wrote accurately, though not in order; Papias says Matthew wrote in Hebrew.",
+   "limit": "Fragments chosen and interpreted by Eusebius, who thinks Papias of limited understanding and argues that he names two different Johns."
   },
   {
    "id": "p3",
@@ -384,7 +404,7 @@
     "C7.S1"
    ],
    "establishes": "A synod rejects Novatus's refusal to restore the fallen. Cornelius counts Rome's clergy and over fifteen hundred widows and needy, and holds Novatus's sickbed baptism against his ordination.",
-   "limit": "A bitterly hostile account of a rival. McGiffert urges rejecting its picture of his motives. The numbers are Cornelius's own."
+   "limit": "A bitterly hostile account of a rival. McGiffert, who identifies this Novatus with Novatian, urges rejecting it. The numbers are Cornelius's own."
   },
   {
    "id": "p6",
@@ -425,7 +445,7 @@
     "C10.S6"
    ],
    "establishes": "The letter alleges false teaching, ill-gotten wealth, pomp and suspect dealings with women; Paul is excommunicated and replaced. Eusebius adds that Aurelian gave the building to those the bishops of Italy and Rome should name.",
-   "limit": "His accusers' letter, given in extracts. Charges about his life are their claims; Paul's own answer is not printed here."
+   "limit": "His accusers' letter, given in extracts, so charges about his life are their claims. McGiffert says Eusebius is mistaken in dating the council to Aurelian's reign."
   },
   {
    "id": "p8",
@@ -439,7 +459,7 @@
     "line": 50280,
     "words": "4. When I, Constantine Augustus,"
    },
-   "speaker": "A decree of Constantine and Licinius, in Eusebius's translation as McGiffert renders it",
+   "speaker": "Constantine and Licinius, in a decree Eusebius gives translated from Latin",
    "questions": [
     "C9.S3"
    ],

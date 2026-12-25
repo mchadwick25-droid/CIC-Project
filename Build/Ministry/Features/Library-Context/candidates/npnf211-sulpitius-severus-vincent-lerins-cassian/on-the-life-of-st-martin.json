@@ -10,7 +10,7 @@
   497,
   1979
  ],
- "in_brief": "Sulpitius Severus, Martin's admiring disciple, tells of Martin of Tours as soldier, monk and bishop, with many miracles. He says he questioned Martin and his companions. The book was written before news of Martin's death, and the translator thought its wonders very hard to judge.",
+ "in_brief": "Sulpitius Severus, a devoted admirer, tells the life of Martin of Tours before and after he became a bishop, with many miracles. He says he questioned Martin and his companions. The book was written before news of Martin's death, and the translator thought its wonders very hard to judge.",
  "claims": [
   {
    "id": "c1",
@@ -184,7 +184,7 @@
   {
    "id": "c10",
    "field": "date",
-   "statement": "The book already reports that the emperor Maximus was slain at Aquileia, so it was finished after that event.",
+   "statement": "The book reports that the emperor Maximus was taken and slain at Aquileia, about a year after his first success against Valentinian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -214,7 +214,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "English translation with notes by Alexander Roberts in the Nicene and Post-Nicene Fathers, second series, volume 11, using the editions of Sigonius, Hornius, Vorstius and Halm.",
+   "statement": "English with notes by Alexander Roberts, Nicene and Post-Nicene Fathers, second series, volume 11, from the editions of Sigonius, Hornius, Vorstius and Halm. Halm's 1866 Latin edition is also held, as uncorrected scan text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -225,13 +225,18 @@
     {
      "line": 405,
      "words": "have had constantly before us the editions of Sigonius"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 1,
+     "words": "recensuit et commentario critico instruxit Carolus Halm"
     }
    ]
   },
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "In Sulpitius's Dialogues, Postumianus says Paulinus first took the book to Rome and that he found it read in Carthage, Alexandria and Egypt.",
+   "statement": "In Sulpitius's own Dialogues, Postumianus says Paulinus first took the book to Rome, and that he found it already known in Carthage, Alexandria and Egypt.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -275,6 +280,30 @@
      "words": "than bishops! Here, however, it is not necessary to name any one,"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Halm finds two manuscript families that differ greatly, the text being altered as it was much read and copied. He prefers a seventh-century Verona manuscript, copied from a book written in 519.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 314,
+     "words": "culorum inueniantur. sed quo frequentius iectitata et"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 316,
+     "words": "exstiteruntque duae codicum familiae"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 325,
+     "words": "adseruatur. is ipse quidem saeculo VII post Chr"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -305,7 +334,7 @@
     "C10.S4"
    ],
    "establishes": "As a soldier and catechumen, Martin gives half his cloak to a freezing man, dreams of Christ wearing it, is baptized, and stays in the army for a time.",
-   "limit": "A disciple's story told as a model; the dream is part of it. It shows the ideal of giving held up to readers."
+   "limit": "An admirer's story told as a model; the dream is part of it. It shows the ideal of giving held up to readers."
   },
   {
    "id": "p2",
@@ -342,7 +371,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Martin is drawn to Tours by a trick; crowds back him for bishop, while some bishops object to his looks, clothes and hair; a psalm verse is taken as God's sign.",
+   "establishes": "Drawn to Tours by a trick, Martin is backed for bishop by crowds. A few, some of them bishops, object to his looks, clothes and hair; a psalm verse is taken as God's sign.",
    "limit": "One election as his admirer tells it, hostile to the objectors. It shows popular voice and summoned bishops both involved."
   },
   {
@@ -400,7 +429,7 @@
    "questions": [
     "C9.S3"
    ],
-   "establishes": "Martin refuses at first to dine with a usurper, later attends, and passes the cup to his presbyter rather than to the emperor; other bishops are faulted for flattery.",
+   "establishes": "Martin at first refuses to dine with a ruler who had taken one emperor's throne and another's life. He later attends, and passes the cup to his presbyter, not back to the emperor.",
    "limit": "Partisan contrast between Martin and other bishops. The warning of Maximus's fall is reported after the event."
   },
   {
@@ -439,8 +468,8 @@
    "questions": [
     "C16.S1"
    ],
-   "establishes": "Sulpitius visited Martin, questioned him and those who knew him, was received warmly, and heard him urge readers toward Paulinus's example of selling all.",
-   "limit": "The author's own account of his sources, given to meet doubters. It cannot by itself confirm any particular story."
+   "establishes": "Sulpitius visited Martin, questioned him and those who knew him, and was received warmly. Martin urged him to give up worldly burdens and to imitate Paulinus, who had sold his great possessions.",
+   "limit": "The author's own account of his sources. The doubters he answers here doubt Martin's gifts of mind and speech. It cannot by itself confirm any particular story."
   }
  ]
 }

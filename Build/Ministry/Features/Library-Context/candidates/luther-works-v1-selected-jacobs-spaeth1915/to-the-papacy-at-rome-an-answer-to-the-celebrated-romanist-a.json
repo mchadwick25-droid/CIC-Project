@@ -10,7 +10,7 @@
   12211,
   15003
  ],
- "in_brief": "Luther's 1520 answer, for lay readers, to a Leipzig friar who held that the papacy rules by divine right. He argues that the true Church is a spiritual assembly of believers with Christ as its only head. The book is sharp, mocking polemic, and calls its opponent many names.",
+ "in_brief": "Luther's 1520 answer, in German for lay readers, to a Leipzig friar who had defended the papacy. The question is whether the pope's power is of divine or human origin. Luther argues that the true Church is a spiritual assembly of believers with Christ as its only head. The book is scornful polemic, one side of a quarrel.",
  "claims": [
   {
    "id": "c1",
@@ -207,17 +207,64 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "Luther does not ask readers to resist the pope, but would call him Antichrist if he forced a bodily, visible faith. This is stated as a condition.",
+   "statement": "Luther does not want anyone to resist the pope, but to endure his authority as people would endure the Turk's. He would call him Antichrist if he claimed what the Romanists claim for him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14575,
-     "words": "desire that any one should resist the pope, but rather bow"
+     "line": 14574,
+     "words": "therefore I do not"
     },
     {
-     "line": 14601,
-     "words": "that--which may God forbid!--I would say right out that he is"
+     "line": 14577,
+     "words": "just as if the Turk ruled over us"
+    },
+    {
+     "line": 14600,
+     "words": "thing, and can be seen by any one. If the pope came to"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Yet Luther would be glad if kings, princes and nobles drove Rome's agents out of the country and kept appointments to church offices out of their hands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14609,
+     "words": "Moreover, I would be truly glad if kings, princes, and all the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Luther states the question as whether the papacy's power is of divine or human origin, and whether Christians whose bishops lack Rome's confirmation may be called heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12786,
+     "words": "This then is the question: Whether the papacy at Rome, possessing"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Luther argues that the Church is the assembly of all believers in Christ on earth, a spiritual unity, and that even on earth it has no other head than Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13091,
+     "words": "is this, that the Church[23] is called the assembly of all the"
+    },
+    {
+     "line": 13205,
+     "words": "that for Christendom there is no other head, even upon earth"
     }
    ]
   }
@@ -240,7 +287,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "The Church is all believers in Christ, one in faith though far apart; outward unity with Rome neither makes a Christian nor makes a heretic.",
+   "establishes": "The Church is all believers in Christ on earth, one in faith though far apart. Being in outward unity with Rome does not make a Christian, and being outside it does not make a heretic.",
    "limit": "Luther's argument against an opponent; its comparison of opponents to Jews is polemical abuse."
   },
   {
@@ -378,7 +425,7 @@
     "C5.S1d"
    ],
    "establishes": "He will endure the pope's authority if no new articles of faith are imposed and every decree is tested by Scripture.",
-   "limit": "His stance in mid-1520 as stated here, under explicit conditions."
+   "limit": "His stance in mid-1520, under explicit conditions. He calls the pope's power a work of God's wrathful providence, to be borne as if the Turk ruled."
   }
  ]
 }

@@ -242,6 +242,52 @@
      "words": "cleared of the very great crimes charged against him"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Cyril of Alexandria and Atticus of Constantinople sent copies of the Nicene decrees. The later letter to Celestine says the rules Rome had quoted were not found in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37306,
+     "words": "to send to you, with our compliments"
+    },
+    {
+     "line": 37342,
+     "words": "I have sent to you the canons in full"
+    },
+    {
+     "line": 37461,
+     "words": "as being contained in the Nicene Council, we can find"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Its subjects include the conduct of clergy, the books read as Scripture, dealings with Donatists, and infant baptism and grace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32626,
+     "words": "It seems good that a bishop, a presbyter, and a"
+    },
+    {
+     "line": 33260,
+     "words": "that besides the Canonical"
+    },
+    {
+     "line": 34590,
+     "words": "That persons baptized when children by the Donatists"
+    },
+    {
+     "line": 36501,
+     "words": "That the grace of God not only gives remission of sins"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -258,7 +304,7 @@
     "line": 32420,
     "words": "I remember that when we examined the Greek copies"
    },
-   "speaker": "Aurelius, Faustinus of Rome, Alypius, Augustine and others, as recorded",
+   "speaker": "Aurelius, the Roman legate Faustinus, Alypius, Augustine and others, as recorded",
    "questions": [
     "C6.S2",
     "C6.S3"
@@ -283,7 +329,7 @@
     "C6.S6"
    ],
    "establishes": "The bishops require those who serve the altar to be continent, and Faustinus's wording says they should abstain from their wives.",
-   "limit": "An African rule, traced to a council of 387 or 390. Johnson reads it as limited to times around the Eucharist."
+   "limit": "An African rule, which the edition traces to a council of 387 or 390. Johnson, following old Greek commentators, limits it to times around the Eucharist; the editor adds a cross-reference to weigh against this."
   },
   {
    "id": "p3",
@@ -317,7 +363,7 @@
     "line": 34593,
     "words": "was decreed, as your unanimity remembers"
    },
-   "speaker": "A speaker at an earlier African council, proposing a decree",
+   "speaker": "Apparently Aurelius of Carthage, whose opening speech to the council runs on into this canon",
    "questions": [
     "C6.S5",
     "C7.S1"
@@ -377,14 +423,14 @@
     "line": 36453,
     "words": "Likewise it seemed good that"
    },
-   "speaker": "The African bishops",
+   "speaker": "The African bishops in council",
    "questions": [
     "C4.S2",
     "C4.S1",
     "C3.S7"
    ],
-   "establishes": "They condemn denial of original sin in infants and teach that grace helps people to do good; all must truly confess sin.",
-   "limit": "African doctrine stated as anathemas. The paragraph on unbaptized infants is missing from the Greek and Dionysius."
+   "establishes": "They condemn denying original sin in infants, and teach that without grace no one can fulfil God's commands and that all truly have sin. A bracketed paragraph denies unbaptized infants a happy place.",
+   "limit": "African doctrine stated as anathemas, traced by the edition to a council of 418. The bracketed paragraph on unbaptized infants is missing from the Greek and Dionysius."
   },
   {
    "id": "p8",
@@ -403,7 +449,7 @@
     "C6.S2"
    ],
    "establishes": "After the Apiarius case the bishops ask Rome not readily to hear appeals from Africa, arguing from Nicaea that cases be settled where they arise.",
-   "limit": "One side's letter in a live dispute, with harsh charges against Apiarius. It does not record Rome's answer."
+   "limit": "Africa's side of a live dispute, with harsh charges against Apiarius. Rome's position is known here only through what the letter says of it."
   }
  ]
 }

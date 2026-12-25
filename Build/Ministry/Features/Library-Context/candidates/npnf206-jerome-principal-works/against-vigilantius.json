@@ -10,7 +10,7 @@
   39844,
   40425
  ],
- "in_brief": "Jerome's sharp reply, which the edition dates to 406, to Vigilantius, who objected to honouring relics, night vigils, sending alms to Jerusalem and high praise of celibacy. It is heavy with insult, and the opponent is heard only through Jerome.",
+ "in_brief": "Jerome's sharp reply to Vigilantius, dated 406 by its introduction and 409 by another note in the edition. Vigilantius objected to honouring relics, night vigils, sending alms to Jerusalem and high praise of virginity. The work is heavy with insult, and Vigilantius is heard only through Jerome.",
  "claims": [
   {
    "id": "c1",
@@ -28,9 +28,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition dates the work of Vigilantius, and Jerome's answer to it, to 406. Its table of Jerome's works also gives Bethlehem, 406.",
+   "statement": "The edition's introduction and table of works date it to 406, but its introduction to Against Jovinianus gives 409 as the date of this work.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 39873,
@@ -39,6 +39,10 @@
     {
      "line": 1865,
      "words": "against Jovinian, Bethlehem, 393; against Vigilantius,"
+    },
+    {
+     "line": 33904,
+     "words": "that he had died before 409, the date of that work"
     }
    ]
   },
@@ -126,7 +130,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "The work is full of insult: Jerome renames his opponent Dormitantius and mocks him as a tavern-keeper. The edition reports the judgment that it has less reason and more abuse than anything else Jerome wrote.",
+   "statement": "The work is full of insult: Jerome renames his opponent Dormitantius and mocks him as a tavern-keeper. The introduction agrees that it has less reason and more abuse than anything else Jerome wrote.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -135,8 +139,12 @@
      "words": "been truly said that this treatise has less of reason"
     },
     {
-     "line": 39907,
-     "words": "animated by an unclean spirit, to fight against the Spirit"
+     "line": 39906,
+     "words": "or, more correctly, Dormitantius"
+    },
+    {
+     "line": 39919,
+     "words": "And now this tavern-keeper of Calagurris"
     }
    ]
   },
@@ -173,13 +181,17 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "In his earlier letter to Riparius, Jerome complains that the bishop of the diocese where Vigilantius is said to be presbyter goes along with his preaching. The edition's note says probably Exuperius of Toulouse.",
+   "statement": "Jerome's earlier letter to Riparius complains that the bishop where Vigilantius is said to be presbyter goes along with his preaching. The introduction names Exsuperius of Toulouse; the letter's note says \"probably\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 22301,
      "words": "in whose diocese he is said to be"
+    },
+    {
+     "line": 39887,
+     "words": "The bishop of the diocese, Exsuperius of Toulouse, was"
     }
    ]
   },
@@ -208,13 +220,30 @@
      "words": "The first draught of the translation was prepared by my"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The introduction lists what Vigilantius opposed: reverence for relics and prayers to the dead; vigils, tapers and alleged miracles; sending alms to Jerusalem and the monks' vow of poverty; and exaggerated esteem for virginity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39877,
+     "words": "The points against which he"
+    },
+    {
+     "line": 39883,
+     "words": "the sending of alms to Jerusalem, which, Vigilantius urged"
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Married clergy: bishops who will ordain only married men",
+   "label": "Married clergy: bishops who will ordain only married deacons",
    "ref": "Against Vigilantius 2",
    "lines": [
     39936,
@@ -228,7 +257,7 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "Jerome says bishops reported to side with Vigilantius ordain only married men, while churches of the East, Egypt and the Apostolic See accept virgins, the continent, or husbands who give up marital relations.",
+   "establishes": "Jerome says bishops reported to side with Vigilantius ordain only married men as deacons, while churches of the East, Egypt and the Apostolic See accept virgins, the continent, or husbands who give up marital relations.",
    "limit": "A hostile account by one side. It shows Jerome's claim about practice in various churches, not a survey of them or the bishops' own reasons."
   },
   {
@@ -268,7 +297,7 @@
     "C3.S5",
     "C5.S1a"
    ],
-   "establishes": "Jerome argues that apostles and martyrs are with Christ and can intercede more than before. He rejects a book of Esdras his opponent cites as one the Church does not receive.",
+   "establishes": "Jerome argues that apostles and martyrs are with Christ and can pray for others more than before. He dismisses a book of Esdras cited against this, unread, because the Church does not receive it.",
    "limit": "Jerome's argument against a reported position. It concerns the prayers of saints for others and should not be read as a general account of prayers for the dead."
   },
   {
@@ -367,7 +396,7 @@
     "C8.S5"
    ],
    "establishes": "Jerome says a monk's work is to mourn, not to teach, and that he withdraws from women and cities because he knows his weakness and would rather flee than risk falling.",
-   "limit": "One monk's ideal stated in controversy. The objections he voices are put in his opponent's mouth, partly by Jerome himself."
+   "limit": "One monk's ideal stated in controversy. The objections he answers are in words Jerome gives his opponent."
   }
  ]
 }

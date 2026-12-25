@@ -10,7 +10,7 @@
   4995,
   6810
  ],
- "in_brief": "Augustine's Latin treatise to Marcellinus, dated by its editors to 412. A puzzle about whether anyone can be sinless leads him to argue that law alone condemns, and that the Holy Spirit's gift of love enables a good life without removing free will.",
+ "in_brief": "Augustine's Latin treatise to Marcellinus, dated by its editors to 412. Asked how a sinless life can be possible if no one but Christ has lived one, he argues that law without the Spirit kills, and that the Holy Spirit gives love of the good without removing free will.",
  "claims": [
   {
    "id": "c1",
@@ -32,8 +32,8 @@
   {
    "id": "c2",
    "field": "audience",
-   "statement": "It is addressed to Marcellinus, whom Augustine calls his beloved son. An editor's note calls him the Tribune Marcellinus.",
-   "basis": "editor",
+   "statement": "It is addressed to Marcellinus, a tribune according to the editor's note. Augustine also has in mind others, opposed to his view, for whose sake Marcellinus wished him to write.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -43,19 +43,29 @@
     {
      "line": 5017,
      "words": "The Tribune Marcellinus with whose name are connected"
+    },
+    {
+     "line": 6619,
+     "words": "for whose sake you wished me to write"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "audience",
-   "statement": "Augustine also has in mind others, for whose sake Marcellinus wished him to write and who held views against his own.",
-   "basis": "text",
+   "field": "dependency",
+   "statement": "Augustine later says he explained \"the letter kills\" otherwise in On the Usefulness of Believing, and much better here; yet that other sense, against taking the old laws literally, is not to be rejected.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6619,
-     "words": "for whose sake you wished me to write"
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 4966,
+     "words": "nihil autem salubrius quam spiritu reuelari"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 5010,
+     "words": "sed aliter exposui uerba ista apostoli Pauli"
     }
    ]
   },
@@ -79,7 +89,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editors date it to late 412. One note reasons from its place in Augustine's Retractations and from Marcellinus's death in 413.",
+   "statement": "The editors date it to late 412. One note reasons from its place in Augustine's Retractations, after the books on sin and baptism, and says Marcellinus was killed in September 413.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -90,13 +100,17 @@
     {
      "line": 1986,
      "words": "scriptus sub finem anni 412"
+    },
+    {
+     "line": 5018,
+     "words": "who was killed in the month or September of the following year"
     }
    ]
   },
   {
    "id": "c6",
    "field": "genre",
-   "statement": "A single book that Augustine calls a letter. It argues from Paul's words, \"the letter killeth,\" rather than expounding the whole Epistle to the Romans.",
+   "statement": "A single book, which this translation also has Augustine call a letter. He says he is not expounding Romans but drawing mainly on its authority to show that God helps people towards righteousness.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -113,34 +127,42 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Augustine argues one side: against those who hold that the will can reach righteousness without God's help, he says the Holy Spirit must give love of the good.",
+   "statement": "Augustine argues one side. By his report, opponents who are pressed say God helps by giving free will and commandments; he answers that the Holy Spirit must also give love of the good.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5097,
-     "words": "without God’s help, the mere power of the human will in itself"
+     "line": 5098,
+     "words": "they allege that such attainments are not made without God’s help"
     },
     {
      "line": 5105,
      "words": "We, however, on our side affirm that the human will is so divinely aided"
+    },
+    {
+     "line": 5283,
+     "words": "we do praise God as the Author of our righteousness"
     }
    ]
   },
   {
    "id": "c8",
    "field": "caution",
-   "statement": "His opponents speak here through Augustine's report and reply, as in the \"say they\" passages; read these as his account of their case.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "An editor's note says Augustine here did not yet think it necessary to resist firmly those who said some people live without sin; after Carthage's canons of 418 he warned against it.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 5283,
-     "words": "we do praise God as the Author of our righteousness"
+     "line": 5091,
+     "words": "no great error is made, and certainly not a dangerous one"
     },
     {
-     "line": 5098,
-     "words": "they allege that such attainments are not made without God’s help"
+     "line": 8293,
+     "words": "does not yet think it necessary stoutly to resist"
+    },
+    {
+     "line": 8294,
+     "words": "he cautions people against the opinion as a pernicious error"
     }
    ]
   },
@@ -171,6 +193,10 @@
     {
      "line": 5734,
      "words": "that testimony which was given by the prophet on this subject"
+    },
+    {
+     "line": 5446,
+     "words": "but only mainly on its authority"
     }
    ]
   },
@@ -194,13 +220,17 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "Augustine wrote it in Latin; the English is a translation checked against the Latin.",
+   "statement": "Augustine wrote it in Latin. The English was made from the Benedictine Latin edition and later compared with the Latin again by the American editor.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1986,
      "words": "De Spiritu et littera ad eumdem"
+    },
+    {
+     "line": 2089,
+     "words": "This translation has been made from the (Antwerp) Benedictine edition"
     },
     {
      "line": 682,
@@ -236,13 +266,18 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The extract from the Retractations is garbled in this copy at \"justifies the servances of the Jews\"; words seem to be missing. Check another copy before quoting it.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The English extract from the Retractations has lost words at \"justifies the servances of the Jews\". The held Latin reads that grace justifies the ungodly, then starts a new sentence about Jewish observances.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 5024,
      "words": "which justifies the servances of the Jews"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11879,
+     "words": "contra inimicos gratiae dei, qua iustibcatur inpius"
     }
    ]
   },
@@ -306,7 +341,7 @@
     "C5.S2b"
    ],
    "establishes": "Law without the Spirit kills. Augustine reads Paul's saying as more than a warning against taking figures of speech literally, though that sense stands.",
-   "limit": "Augustine's own reading, argued against opponents. It is not evidence of how all Christians then read the verse."
+   "limit": "Augustine's own reading, argued against opponents whose case chapter 4 reports in his words. It is not evidence of how all Christians then read the verse."
   },
   {
    "id": "p2",
@@ -381,8 +416,9 @@
     "C4.S6",
     "C3.S7"
    ],
-   "establishes": "He reads \"by nature\" as nature repaired by grace; even on another reading, unbelievers' good works cannot win eternal life, though perhaps a milder punishment.",
-   "limit": "Augustine weighs two readings of Romans 2; the milder punishment is put as a 'perhaps'."
+   "establishes": "He reads \"by nature\" as nature repaired by grace. Even on a reading he credits to others, unbelievers' good works cannot win eternal life, though perhaps a milder punishment.",
+   "limit": "Augustine weighs two readings of Romans 2 and says his main point stands on either; the milder punishment is put as a 'perhaps'.",
+   "read_with": "Chapters 43-46 and 49, lines 6005-6121 and 6188-6218."
   },
   {
    "id": "p6",
@@ -421,8 +457,8 @@
     "C4.S3",
     "C4.S1"
    ],
-   "establishes": "God works the willing to believe through outward and inward persuasion, while consent or refusal belongs to the person's own will.",
-   "limit": "His position in 412. He leaves open why one is persuaded and another is not."
+   "establishes": "Augustine argues that God works the will to believe, by outward preaching and by inward promptings no one controls, while consenting or refusing belongs to the person's own will.",
+   "limit": "His position in this treatise. Why one person is persuaded and another is not he calls a profound mystery."
   },
   {
    "id": "p8",
@@ -438,8 +474,8 @@
    },
    "speaker": "Augustine",
    "questions": [],
-   "establishes": "An incomplete righteousness is possible in this life, but no one living is wholly free from sin, and all need forgiveness.",
-   "limit": "Augustine says \"to my mind\". Chapter 66 adds that God is still able to bring such perfection about.",
+   "establishes": "A lesser righteousness, which refuses consent to unlawful desire, may in a sense be called free from sin; yet no one living is wholly free from all sin, and all need forgiveness.",
+   "limit": "Augustine says \"to my mind\". Chapter 66 adds that God could still bring perfection about. An editor's note says the Benedictine editor doubted the placing of the bracketed lines.",
    "read_with": "Chapter 66, lines 6779-6810."
   }
  ]

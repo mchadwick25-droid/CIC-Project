@@ -10,7 +10,7 @@
   48783,
   49304
  ],
- "in_brief": "A short treatise of Cyprian warning Christians against jealousy and envy. It traces envy to the devil, gives examples from scripture, links it to hatred and schism, and urges love of those once envied. It is moral exhortation, read here in English with an editor's notes.",
+ "in_brief": "A treatise of Cyprian warning Christians against jealousy and envy. It traces envy to the devil, gives examples from scripture, makes it a root of heresy and schism, and calls the envious to love those they hated. It is moral exhortation, read here in English with an editor's notes.",
  "claims": [
   {
    "id": "c1",
@@ -88,7 +88,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a pastoral exhortation in the first and second person, building its case from scripture examples and sayings and ending with remedies.",
+   "statement": "It is a pastoral exhortation in the first and second person, building its case from scripture and ending with remedies and a call to love those once hated.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -99,6 +99,10 @@
     {
      "line": 49220,
      "words": "16. The mind must be strengthened, beloved"
+    },
+    {
+     "line": 49269,
+     "words": "those whom you previously had hated"
     }
    ]
   },
@@ -195,6 +199,19 @@
      "words": "For a similar reason, the general form of"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer traces envy to the devil, who he says fell through jealousy of man made in God's image and robbed man of immortality.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48872,
+     "words": "when he beheld man made in the"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -268,7 +285,7 @@
     "C14.S5",
     "C4.S1"
    ],
-   "establishes": "Cyprian calls it mockery to bear Christ's name without walking his way, and says neither faith, alms nor martyrdom avails without charity.",
+   "establishes": "Cyprian calls it mockery to bear Christ's name without walking in his way, and cites Paul that faith, alms and even martyrdom avail nothing without charity.",
    "limit": "Exhortation aimed at jealousy among Christians. It states what Cyprian taught, not how his congregation behaved."
   },
   {
@@ -285,7 +302,7 @@
    },
    "speaker": "The treatise's writer, Cyprian",
    "questions": [],
-   "establishes": "Cyprian prescribes scripture reading, the Lord's thoughts, constant prayer and persevering labour, says peace has crowns too, and tells the envious to love those they hated.",
+   "establishes": "Cyprian prescribes scripture reading, the Lord's thoughts, constant prayer and persevering labour, says peace has its crowns too, and tells the envious to love those they hated.",
    "limit": "Pastoral advice; it does not show how far anyone followed it."
   }
  ]

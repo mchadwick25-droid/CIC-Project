@@ -15,14 +15,14 @@
   165,
   1363
  ],
- "in_brief": "Palladius, a bishop who had lived among Egyptian monks, wrote these short lives of holy men and women for the court official Lausus, about 419-420 on the translator's reckoning. Some he saw himself; others he heard about. He admires ascetics, takes sides, and tells wonders. This is Clarke's 1918 English.",
+ "in_brief": "Palladius, a bishop who had lived among Egyptian monks, wrote these short lives of holy men and women for the court official Lausus, about 419-420 on the translator's reckoning. Some he saw himself; others he heard about. He belonged to Evagrius' circle and judged Jerome harshly. The translator doubts some of the details. This is Clarke's 1918 English.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The covering letter is headed as written by Palladius the bishop. The writer speaks in the first person of his journeys and of meeting many holy people.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The covering letter is headed as written by Palladius the bishop, and he tells of his own journeys. The 1921 translator of the Dialogue on Chrysostom identifies him as Palladius, Bishop of Helenopolis.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 179,
@@ -31,23 +31,33 @@
     {
      "line": 187,
      "words": "have been in contact with many of the saints"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 775,
+     "words": "Palladius, Bishop of Helenopolis (Drepanum, in"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "He says he writes in his thirty-third year among the brethren, the twentieth of his episcopate and the fifty-sixth of his life. The translator takes this as 419-420.",
+   "statement": "He supposes he is in his thirty-third year among the brethren, the twentieth of his episcopate and the fifty-sixth of his life. Clarke takes this as 419-420; Budge gives 420.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 185,
-     "words": "the twentieth year of my episcopate, and the fifty-sixth"
+     "words": "it was, I suppose, my thirty-third year in the society of the brethren"
     },
     {
      "line": 657,
      "words": "13. 4 I.e. 419-420."
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 101,
+     "words": "THE book Paradise was composed by Palladius in the year 420"
     }
    ]
   },
@@ -88,7 +98,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "A collection of short lives and anecdotes about ascetics, told to benefit the reader, drawn both from people Palladius saw and from reports he had heard.",
+   "statement": "A collection of short lives and anecdotes about ascetics, told for the reader's benefit, from people Palladius saw and from reports he had heard. It includes some whose pride he holds up as a warning.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -97,8 +107,12 @@
      "words": "both those whom I had seen and those about whom I had heard"
     },
     {
-     "line": 187,
-     "words": "not to glorify them, but to benefit their readers"
+     "line": 185,
+     "words": "to publish this book in narrative form for your benefit"
+    },
+    {
+     "line": 219,
+     "words": "those also whose life has been characterized by pride"
     }
    ]
   },
@@ -181,8 +195,8 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The held file is Clarke's 1918 translation (SPCK and Macmillan), with footnotes moved to the end. One note cites an Introduction, but the file opens with Palladius' own introductory pieces.",
-   "basis": "text",
+   "statement": "The held file is Clarke's 1918 translation (SPCK and Macmillan), with footnotes moved to the end. Another held file gives Budge's 1907 English of a Syriac version, edited probably early in the seventh century.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -194,25 +208,26 @@
      "words": "[Footnotes renumbered and moved to the end]"
     },
     {
-     "line": 1029,
-     "words": "See Introduction, p. 23"
-    },
-    {
-     "line": 165,
-     "words": "INTRODUCTORY PIECES"
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 45,
+     "words": "the famous Redaction of the Book of Paradise which was made by"
     }
    ]
   },
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Clarke reports that the Preface is considered spurious by Butler, and that some manuscripts leave out the chapter on Evagrius because of his link with Origen's teaching.",
+   "statement": "Clarke reports that Butler considers the Preface spurious; he calls the letter to Lausus genuine. He adds that some manuscripts omit the Evagrius chapter because of the Origenist leaning of Evagrius' works.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 633,
      "words": "Butler prints this Preface, but considers it spurious"
+    },
+    {
+     "line": 643,
+     "words": "A genuine letter sent by Palladius with his book"
     },
     {
      "line": 1149,
@@ -223,7 +238,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Some passages, including the one on Paula in chapter XLI, stand in square brackets. Clarke says these translate Butler's Greek where it is a critical reconstruction.",
+   "statement": "Some passages stand in square brackets. At chapter XLI, on Paula, Clarke says they translate Butler's critical reconstruction of the Greek; in chapter XXXII he calls them apparently genuine, though some manuscripts omit them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -234,13 +249,17 @@
     {
      "line": 1189,
      "words": "Passages enclosed in square brackets are translations of Butler's Greek text"
+    },
+    {
+     "line": 1065,
+     "words": "The passages in square brackets are apparently genuine"
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Not every detail holds as history, on the translator's showing: he calls the story of Athanasius hiding six years with a virgin unhistorical, and says Potamiaena's date must be mistaken.",
+   "statement": "Clarke questions some stories as history: he calls the account of Athanasius hiding six years with a virgin unhistorical as it stands, and says Palladius or his source mistook Potamiaena's date.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,7 +276,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The translator notes that Palladius' version of Pachomius' rule is disputed: Ladeuze rates it below the Lives, while Butler calls it probably the most authentic summary.",
+   "statement": "Clarke notes a dispute over Palladius' version of Pachomius' rule: Ladeuze rates the Rule in its various forms below the Lives, while Butler calls Palladius' version probably the most authentic summary.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -268,6 +287,42 @@
     {
      "line": 1049,
      "words": "probably the most authentic epitome"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Budge, in 1907, reports that some scholars had called the work a pious fraud or denied that Palladius existed. Citing Butler, he answers that Palladius did exist and the book has a historical framework.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 575,
+     "words": "it was neither more nor less than a work of fiction"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 575,
+     "words": "his book Paradise rests on a historical framework"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The last chapter praises an unnamed brother who has been with the writer since youth. Clarke reads this as a transparent device by which Palladius speaks about himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "the brother who has been with me from youth until this day"
+    },
+    {
+     "line": 1359,
+     "words": "A transparent device by which Palladius speaks about himself"
     }
    ]
   }
@@ -332,7 +387,7 @@
     "line": 231,
     "words": "Let us then do well by sleeping in future each of us separately"
    },
-   "speaker": "Palladius, repeating what Arsisius used to say",
+   "speaker": "Palladius, repeating what Arsisius used to say and citing Athanasius at the end",
    "questions": [
     "C8.S4",
     "C8.S5"
@@ -352,14 +407,15 @@
     "line": 401,
     "words": "Thou shalt allow each man to eat and drink according to his strength"
    },
-   "speaker": "Palladius, quoting a rule said to be given by an angel",
+   "speaker": "Palladius, giving a rule he says an angel delivered, then his own account of the monasteries",
    "questions": [
     "C12.S1",
     "C7.S3",
-    "C10.S4"
+    "C10.S4",
+    "C12.S3"
    ],
    "establishes": "Food and work fitted to strength, fixed numbers of prayers, three years' probation, many trades, and surplus supplying women's houses and prisons.",
-   "limit": "Palladius' version of the rule; the translator's notes record dispute over its accuracy and correct some figures.",
+   "limit": "Palladius' version of the rule. The translator's notes record dispute over its accuracy, correct some details, and say some manuscripts omit the bracketed lines.",
    "read_with": "Clarke's notes on this chapter"
   },
   {
@@ -380,8 +436,8 @@
     "C7.S2",
     "C8.S1"
    ],
-   "establishes": "After two sisters took their lives, a priest refused the offering for both and barred accomplices from Communion. A despised sister is honoured by an anchorite.",
-   "limit": "Stories told by a man about a women's house; the women do not write. It does not show a general church rule."
+   "establishes": "After two sisters took their lives, a priest refused the offering for both and barred the accomplices from Communion for seven years. A despised sister is honoured by an anchorite.",
+   "limit": "Stories told by a man about a women's house, not the women's own account. One priest's decision does not show a general church rule."
   },
   {
    "id": "p6",
@@ -421,7 +477,7 @@
     "C8.S5",
     "C10.S2"
    ],
-   "establishes": "Married at thirteen, she gave up marriage after losing two sons, gave away wealth and freed 8000 slaves; the rest, he says, preferred to serve her brother.",
+   "establishes": "Married at thirteen, she gave up marriage after losing two sons, gave away wealth and freed 8000 slaves. The rest, he says, preferred her brother, who took them for three coins.",
    "limit": "An admiring account by a man her household had hosted. The figures are his, and the slaves' own views are not heard directly."
   },
   {

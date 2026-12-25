@@ -200,6 +200,19 @@
      "words": "Henry Austin Wilson, M.A.,"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor's note reports, from the Benedictine edition of Basil, that a marginal note in one manuscript gives this letter to Gregory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29246,
+     "words": "The Benedictine edition of S. Basil notes that in one ms. a"
+    }
+   ]
   }
  ],
  "gaps": [

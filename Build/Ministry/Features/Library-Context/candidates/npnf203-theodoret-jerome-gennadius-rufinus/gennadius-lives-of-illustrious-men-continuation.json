@@ -12,12 +12,12 @@
   41825,
   43978
  ],
- "in_brief": "Gennadius, a presbyter of Marseilles, adds short notices of church writers to Jerome's catalogue. He lists their books, often judges their teaching, and sometimes says whether he has read a work. Some closing chapters are bracketed or doubted by the translator.",
+ "in_brief": "Gennadius adds short notices of church writers to Jerome's catalogue. He lists their books, often judges their teaching, and sometimes says whether he has read a work. The translator doubts or brackets some closing chapters, among them the one that calls Gennadius a presbyter of Marseilles.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The list is headed as the authors Gennadius added after Jerome's death. The translator notes that the words about Jerome's death are in few manuscripts only.",
+   "statement": "The opening list is headed as the authors Gennadius added after Jerome's death. The translator notes that this is in a few manuscripts only.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -28,26 +28,34 @@
     {
      "line": 41833,
      "words": "Gennadius added, after the Death of the Blessed Jerome."
+    },
+    {
+     "line": 41833,
+     "words": "This is in a"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "The translator says most of the work, probably chapters 1 to 90, was composed about 480, with the rest added within a few years by Gennadius or others.",
+   "statement": "The translator says the bulk of the work, probably chapters 1 to 90, was composed about 480. The rest was added perhaps within a few years, by Gennadius or more probably by two other hands.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 38483,
      "words": "were by Gennadius, has grounds. The bulk of the work at least was"
+    },
+    {
+     "line": 38485,
+     "words": "added perhaps within a few years by Gennadius or more probably two"
     }
    ]
   },
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "The introduction reports rival datings, about 430 or 492 to 495. It favours the earlier because Timotheus Aelurus, dead in 477, is treated as living, which sits uneasily with its \"about 480\".",
+   "statement": "The introduction reports rival datings, \"about 430\" or 492 to 495. It finds the case for the earlier almost conclusive, because Timotheus Aelurus, who died in 477, is spoken of as living.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -109,6 +117,10 @@
     {
      "line": 43281,
      "words": "written in an unaffected style. I have read his Familiar"
+    },
+    {
+     "line": 43459,
+     "words": "I translated by request of the"
     },
     {
      "line": 43664,
@@ -208,13 +220,17 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The introduction rejects the paragraph about Gennadius himself, the last chapter, as by a later hand. Do not cite it as his own word without that warning.",
+   "statement": "The last chapter, where \"I Gennadius\" is a presbyter of Marseilles and lists his own books, is rejected by the introduction as by a later hand. Do not cite it without that warning.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 38478,
      "words": "477 as still living. This compels the rejection of the paragraph on"
+    },
+    {
+     "line": 43968,
+     "words": "a presbyter of"
     }
    ]
   },
@@ -236,6 +252,27 @@
     {
      "line": 43457,
      "words": "church was refuted and overthrown at the Council of Chalcedon."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The printed date \"about 430\" cannot fit the work as it stands. Its notices speak of a book against the council of Chalcedon and of a death in the reign of Zeno.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38474,
+     "words": "was written about 430 according to some"
+    },
+    {
+     "line": 43455,
+     "words": "city, and the synod of Chalcedon, and all the Western bishops were"
+    },
+    {
+     "line": 43814,
+     "words": "in the reign"
     }
    ]
   }
@@ -357,8 +394,8 @@
    },
    "speaker": "Gennadius",
    "questions": [],
-   "establishes": "Cassian founded monasteries at Marseilles, wrote from experience on monks' practice and the eight sins, and wrote against Nestorius.",
-   "limit": "A warm notice from a writer in the same city. It lists titles more than it explains teaching."
+   "establishes": "Cassian, a presbyter at Marseilles, founded two monasteries, one for men and one for women. He wrote from experience on monks' practice and the eight principal sins, and wrote seven books against Nestorius.",
+   "limit": "A warm notice by an admirer. It lists titles more than it explains teaching."
   },
   {
    "id": "p7",
@@ -395,7 +432,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Catholic writers in Africa encouraged an exile to endure, answered Arian bishops, and, under King Huneric, set out the faith and urged their people to hold it.",
+   "establishes": "Honoratus urged an exile to endure for Christ. Cerealis answered an Arian bishop from scripture. Eugenius, under King Huneric, wrote out the catholic faith and from exile urged his people to keep it.",
    "limit": "These chapters are bracketed as absent from many manuscripts. They give one side of the conflict with the Arians."
   }
  ]

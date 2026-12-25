@@ -80,7 +80,7 @@
    "id": "c5",
    "field": "relationship",
    "statement": "It follows a longer treatise already sent to them, which he urges them to reread. The editor identifies the earlier one as On Grace and Free Will.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -88,8 +88,8 @@
      "words": "all that I have already transmitted to you"
     },
     {
-     "line": 650,
-     "words": "Two Letters from Augustin to Valentinus and the Monks of Adrumetum"
+     "line": 19851,
+     "words": "Treatise on Grace and Free Will"
     }
    ]
   },
@@ -147,13 +147,17 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "In On the Gift of Perseverance Augustine later refers back to this treatise.",
+   "statement": "In On the Gift of Perseverance Augustine says he had never, or almost never, stated so plainly before this treatise that lasting to the end is God's gift.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 22552,
      "words": "Of Rebuke and Grace"
+    },
+    {
+     "line": 22555,
+     "words": "never before or almost never so expressly"
     }
    ]
   },
@@ -207,6 +211,40 @@
      "words": "which you defend, not in accordance with God"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Augustine writes that grace moves the weak human will 'invincibly'. The edition's note says the best manuscripts read this, while some editions print 'inseparably' out of doctrinal interest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20568,
+     "words": "unchangeably and invincibly"
+    },
+    {
+     "line": 20570,
+     "words": "the reading of the best"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The 1887 introduction says the trouble at Adrumetum began when Augustine's letter to Sixtus was read there and some monks said it destroyed free will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1606,
+     "words": "At the monastery, the letter created great disturbance"
+    },
+    {
+     "line": 1607,
+     "words": "declared that free will was destroyed by it"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -254,7 +292,7 @@
     "C4.S3"
    ],
    "establishes": "Against the plea to be prayed for and not rebuked, he says teachers command, rebuke and pray; rebuke rightly given can move a person to repent, if God grants it.",
-   "limit": "The objection is worded by Augustine. The passage shows his reasoning about discipline, not how any community practised it."
+   "limit": "The objection is worded by Augustine. An editor's note calls the objector a Pelagian, but the report came from within the monastery. It shows his reasoning, not any community's practice."
   },
   {
    "id": "p3",
@@ -367,11 +405,9 @@
     "words": "than which there is no greater punishment in the Church"
    },
    "speaker": "Augustine",
-   "questions": [
-    "C7.S5"
-   ],
-   "establishes": "Leaders should rebuke with love by the size of the fault; a bishop's condemnation is the heaviest penalty, yet no one is to be despaired of before death.",
-   "limit": "A bishop's counsel on how discipline should be used. It does not record particular cases."
+   "questions": [],
+   "establishes": "Leaders should rebuke with love by the size of the fault. A bishop's condemnation is the heaviest penalty; it separates the sick sheep, yet no one is to be despaired of before death.",
+   "limit": "A bishop's counsel on discipline, not a record of cases. The text says 'condemnation'; that this means excommunication is the edition's suggestion."
   }
  ]
 }

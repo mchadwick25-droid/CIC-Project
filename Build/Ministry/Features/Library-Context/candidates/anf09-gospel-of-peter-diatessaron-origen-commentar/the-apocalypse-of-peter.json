@@ -10,7 +10,7 @@
   10459,
   10920
  ],
- "in_brief": "An early Christian writing in Peter's name, surviving as a broken fragment and a few quotations. Jesus shows the disciples the righteous in a bright country, and then sinners punished according to their sins. Its editor says it was widely read, then rejected from the canon.",
+ "in_brief": "An early Christian writing in Peter's name, surviving as a broken fragment and a few quotations. Jesus shows the disciples the righteous in a bright country, and the narrator then sees sinners punished according to their sins. Its editor says it was widely read, then rejected from the canon.",
  "claims": [
   {
    "id": "c1",
@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "The editor reports that Clement of Alexandria commented on it, that Eusebius called it spurious, and that Sozomen knew it read yearly in certain Palestinian churches.",
+   "statement": "The editor reports that Clement of Alexandria gave a short account of it, that Eusebius called it spurious, and that Sozomen knew it read yearly in certain Palestinian churches.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -238,7 +238,7 @@
    "ref": "Introduction, 1-10",
    "lines": [
     10488,
-    10580
+    10589
    ],
    "anchor": {
     "line": 10504,
@@ -250,7 +250,7 @@
     "C16.S4"
    ],
    "establishes": "The editor gathers early witnesses: some received or quoted the book, others counted it disputed or spurious.",
-   "limit": "An 1890s editor's summary of other writers; check each witness in its own text before quoting it."
+   "limit": "The ANF editor's summary of other writers; check each witness in its own text before quoting it."
   },
   {
    "id": "p2",

@@ -92,13 +92,17 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The preface says these three hold everything a Christian needs to know, so briefly and plainly that no one can plead it is too long or too hard to remember.",
-   "basis": "text",
+   "statement": "The editor sets it against Luther's preaching on these texts since he began at Wittenberg, and says abuses of the confessional were often on his mind in early 1520.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13184,
-     "words": "these three contain fully and completely everything"
+     "line": 13061,
+     "words": "From the beginning of his ministry at Wittenberg, Luther had preached"
+    },
+    {
+     "line": 13071,
+     "words": "same period the mind of Luther was frequently occupied with the abuses"
     }
    ]
   },
@@ -156,7 +160,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The editor says Luther republished it in 1522 as the Betbuchlein, with slight changes and many additions, and that the book later grew much larger.",
+   "statement": "The editor says Luther republished it in 1522 as the Betbuchlein, with a few slight changes and a number of additions, and that the book later grew much larger.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -182,17 +186,21 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The text keeps practices later Protestant readers may not expect: it prays for souls in purgatory and names hearing mass as a way to prepare for God.",
+   "statement": "It keeps much older church practice: it prays for souls in purgatory, lists hearing mass as a fulfilment of the third commandment, and counts breaking fast days as sin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14250,
-     "words": "poor souls in purgatory, especially N. and N."
+     "line": 14249,
+     "words": "Have mercy also upon all"
     },
     {
      "line": 13643,
      "words": "To prepare oneself for God and to seek His grace"
+    },
+    {
+     "line": 13456,
+     "words": "He who does not keep the commandments of the Christian Church with"
     }
    ]
   },
@@ -223,6 +231,36 @@
     {
      "line": 13098,
      "words": "clouded at times, we fear, by the new language"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The preface claims that these three hold everything in the Scriptures and everything a Christian needs to know, put so briefly that no one can complain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13185,
+     "words": "these three contain fully and completely everything that is in the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Luther divides the Creed into three parts, for Father, Son and Holy Ghost. The editor says this replaced the traditional twelve articles and marks an epoch in such teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13740,
+     "words": "The Creed is divided into three parts"
+    },
+    {
+     "line": 13095,
+     "words": "The division of the Creed into three articles"
     }
    ]
   }
@@ -268,8 +306,7 @@
    },
    "speaker": "Luther, listing sins",
    "questions": [
-    "C13.S6",
-    "C14.S1"
+    "C13.S6"
    ],
    "establishes": "He counts sorcery, charms, divining and lucky days as sins, and blaming misfortune on the devil rather than accepting it from God.",
    "limit": "A confession checklist: it shows what Luther condemned, and suggests such practices were known, not how common they were."
@@ -291,7 +328,7 @@
     "C4.S1"
    ],
    "establishes": "Love alone fulfils the commandments; no one by human strength leads a good life, so the power to keep them must be sought next.",
-   "limit": "One step in an argument that goes on to the Creed; read alone it can sound like despair or like works-teaching."
+   "limit": "One step in an argument. These lines say what the commandments ask; Luther then turns to the Creed for the power to keep them."
   },
   {
    "id": "p4",
@@ -391,7 +428,7 @@
     "C3.S5"
    ],
    "establishes": "Forgiving debtors comes first; one rests on mercy, not merits, and prays for the despairing and for souls in purgatory.",
-   "limit": "Shows Luther still praying for souls in purgatory in this work; it gives no teaching about what purgatory is."
+   "limit": "A prayer, not an explanation of purgatory. It shows Luther still praying for souls there in this work."
   }
  ]
 }

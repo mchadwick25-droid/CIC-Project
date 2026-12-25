@@ -10,7 +10,7 @@
   43239,
   43300
  ],
- "in_brief": "A summary of the canonical letter of Gregory, bishop of Neocaesarea, on Christians' conduct during a barbarian invasion: captives who ate with invaders, plunderers, informers and finders of goods. A last canon on stages of penance is judged a later addition. A fuller translation is held elsewhere.",
+ "in_brief": "A summary of the canonical letter of Gregory, bishop of Neocaesarea, on Christians' conduct during a barbarian invasion: captives who ate with invaders, plunderers, informers and finders of goods. The held editors judge the last canon, on stages of penance, a later addition. A fuller translation is held elsewhere.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Johnson, quoted in this volume, dates it about 240 under Gallienus; the other held translation's editor says 258 or 262.",
+   "statement": "The held editors disagree. Johnson says about 240, under Gallienus; the other translation's editor says 258 or 262, and dates Gallienus's reign 259 to 267; the Pedalion reports 263.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -45,6 +45,11 @@
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 2260,
      "words": "the days of Gallienus"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49059,
+     "words": "ταύτην ἔγραψε τὴν κανονικὴν ἐπιστολὴν ἐν ἔτει 263"
     }
    ]
   },
@@ -69,7 +74,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The letter answers wrongs committed during a barbarian incursion, including eating the captors' food, plundering fellow Christians and helping the invaders.",
+   "statement": "The letter answers questions left by a barbarian incursion: captives who ate the invaders' food, whom it excuses, and Christians who plundered their brethren or helped the invaders.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,7 +95,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "The fuller translation says Gregory has sent Euphrosynus, a brother and comrade, to show the recipient which accusations to accept and whom to exclude from prayers.",
+   "statement": "The fuller translation says Gregory has sent Euphrosynus, a brother and comrade in old age, to teach the recipients against whom to accept accusations and whom to exclude from prayers.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -121,9 +126,9 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "Canon XI, on the stations of penitents, is judged not Gregory's: Johnson calls it another hand's addition and the other translation's editor agrees.",
+   "statement": "Canon XI, on the stations of penitents, is judged not Gregory's by Johnson, by the other translation's editor and by the Pedalion's commentator.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 43297,
@@ -133,6 +138,11 @@
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 2256,
      "words": "all but the eleventh canon. It is addressed to an anonymous"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49662,
+     "words": "ὁ Κανὼν οὗτος νὰ μὴ φαίνεται νὰ ἦναι γνήσιος"
     }
    ]
   },
@@ -170,10 +180,15 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The other held translation gives in its notes the Greek words behind some terms, such as those for the stages of penance.",
-   "basis": "editor",
+   "statement": "The original is Greek. The Pedalion of 1886 prints a Greek text, and the other held translation gives some of the Greek words in its notes.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49081,
+     "words": "Οὐ τὰ βρώματα ἡμᾶς βαρεῖ"
+    },
     {
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 2230,
@@ -216,6 +231,30 @@
      "words": "hearers, till holy men assembled together do agree in common upon what"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The Pedalion's commentator gives reasons for doubting Canon XI: it quotes the later Basil word for word, Zonaras ignores it, and some manuscripts call it a scholion. Balsamon treats it as the saint's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49663,
+     "words": "εἶναι παρμένον αὐτολεξεὶ ἀπὸ τὸν"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49665,
+     "words": "χειρογράφοις ἐπιγράφετα"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1993,
+     "words": "saint has defined shortly five several positions for the penitent; but"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -236,7 +275,7 @@
    "questions": [
     "C11.S2"
    ],
-   "establishes": "Food eaten in captivity is not treated as idol food; assaulted women are not guilty of fornication unless their earlier life was lewd.",
+   "establishes": "Food eaten in captivity is not treated as idol food, especially as the invaders are reported not to sacrifice to idols; assaulted women are not guilty of fornication unless their earlier life was lewd.",
    "limit": "A summary of one bishop's ruling for a particular invasion; the fuller translation gives his scriptural reasons."
   },
   {
@@ -276,7 +315,7 @@
     "C4.S4",
     "C7.S4"
    ],
-   "establishes": "Those who helped the invaders are barred even from hearing; restitution and confession bring lighter penance; the last canon places each penitent group.",
+   "establishes": "Those who helped the invaders are barred even from hearing until holy men meet and decide; restitution and confession bring lighter penance; the last canon places each penitent group.",
    "limit": "Canon XI is judged not Gregory's, so it should not be quoted as his; Canon VIII loses its subject in this epitome."
   }
  ]

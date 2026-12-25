@@ -10,32 +10,43 @@
   78,
   18616
  ],
- "in_brief": "Hartel's 1871 appendix gathers treatises, prayers, an Easter reckoning, letters and poems that carry Cyprian's name. He treats them as not genuine. They differ in date and outlook, one even arguing against Cyprian, so each must be weighed separately. The preface gives his judgments.",
+ "in_brief": "Hartel's 1871 appendix gathers treatises, prayers, an Easter reckoning, letters and poems that carry Cyprian's name. He treats them as not genuine. They differ in date and outlook, one even arguing against Cyprian, so each must be weighed separately. By 1914 scholars still disputed who wrote several of them.",
  "claims": [
   {
    "id": "c1",
-   "field": "genre",
-   "statement": "Hartel prints these as an appendix of writings that bear the name of Caecilius Cyprian.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "authorship",
+   "statement": "On the Singleness of the Clergy: Bardenhewer (1914) finds it highly probable, following Morin and Harnack, that a Donatist bishop at Rome named Macrobius (363-375) wrote it; another scholar argued for Novatian.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 79,
-     "words": "SCRIPTOKVM QVAE"
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3286,
+     "words": "De  singularitate  clericorum"
     },
     {
-     "line": 81,
-     "words": "CAECILI CYPRIANI"
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3291,
+     "words": "als  Eigentum  des  Makrobius"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3295,
+     "words": "die  Schrift  für  Novatian"
     }
    ]
   },
   {
    "id": "c2",
    "field": "genre",
-   "statement": "The appendix includes treatises, two prayers, an Easter computation, letters and poems.",
+   "statement": "Hartel prints these as writings that bear Cyprian's name. They include treatises, two prayers, an Easter computation, letters and poems.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 81,
+     "words": "CAECILI CYPRIANI"
+    },
     {
      "line": 155,
      "words": "I. DE SPECTACVLIS"
@@ -95,26 +106,41 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "Hartel describes On Rebaptism as a work against Cyprian by a friend of Stephen.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "Hartel calls On Rebaptism a work against Cyprian by a friend of Stephen. Bardenhewer (1914) reports dispute over whether it came before or after the council of September 256, and from Africa or Italy.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 39019,
      "words": "libellus contra Cyprianum a Stephani"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3177,
+     "words": "Entstanden  ist  die  Schrift  nach  Ernst"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3208,
+     "words": "gelebt,  sondern  in  Italien"
     }
    ]
   },
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "Hartel takes To Novatian as written by a bishop siding with Cyprian against Stephen, shortly after the Decian persecution.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "Hartel takes To Novatian as by a bishop on Cyprian's side, soon after the Decian persecution. Bardenhewer (1914) reports sharply conflicting views of its author and rejects Cyprian, Cornelius and Sixtus.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 38945,
      "words": "episcopo cum Cypriano aduersus Stephanum"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2940,
+     "words": "sehr  widersprechende  Ansichten"
     }
    ]
   },
@@ -150,9 +176,9 @@
   },
   {
    "id": "c9",
-   "field": "authorship",
-   "statement": "On the Twelve Abuses circulates under Cyprian, Augustine, Origen and others; Hartel finds no marks of antiquity in it.",
-   "basis": "editor",
+   "field": "date",
+   "statement": "On the Twelve Abuses circulates under Cyprian, Augustine, Origen and others. Hartel finds no marks of antiquity in it; Bardenhewer cites Hellmann, who places it in seventh-century Ireland.",
+   "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
@@ -162,15 +188,20 @@
     {
      "line": 39103,
      "words": "nullas antiquitatis"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3331,
+     "words": "zweiten  Hälfte  des  7."
     }
    ]
   },
   {
    "id": "c10",
    "field": "date",
-   "statement": "On the Double Martyrdom speaks of Diocletian and the Turks, so is not Cyprian's; Hartel thinks others may rightly have suspected Erasmus of forging it.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "On the Double Martyrdom mentions Diocletian and the Turks, so it is not Cyprian's. Hartel shared the suspicion that Erasmus forged it; Bardenhewer (1914) says Lezius had proved it.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 39122,
@@ -179,6 +210,11 @@
     {
      "line": 39125,
      "words": "subiectorem esse sint suspicati"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3347,
+     "words": "Lezius  hat  endgültig  nachgewiesen"
     }
    ]
   },
@@ -202,13 +238,28 @@
   {
    "id": "c12",
    "field": "date",
-   "statement": "Hartel judges On the Praise of Martyrdom to have been written in Cyprian's own time.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "Hartel places On the Praise of Martyrdom in Cyprian's own time. Bardenhewer rules out Cyprian as author and says Harnack's case for Novatian won no support, though Harnack renewed it.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 38931,
      "words": "Cypriani aetate conscriptum"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2656,
+     "words": "Von  der  Autorschaft  Cyprians"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2669,
+     "words": "konnte  keinen  Beifall  finden"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2688,
+     "words": "von  neuem  für  Novatian  eingetreten"
     }
    ]
   },
@@ -227,18 +278,25 @@
   },
   {
    "id": "c14",
-   "field": "edition",
-   "statement": "He says earlier printings were so corrupt that much could not be understood, and he corrected the texts from very old manuscripts.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "On Dice-Players: Harnack once claimed it for Pope Victor, then dropped the idea. Bardenhewer (1914) finds broad agreement only that a bishop wrote it and that he was not Cyprian.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 38878,
-     "words": "reliqua quae recepi cum in editionibus"
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2991,
+     "words": "sondern  die  1888  von  Harnack"
     },
     {
-     "line": 38881,
-     "words": "exemplaria maximam partem adhuc ignorata"
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3011,
+     "words": "Harnack  selbst  hat  Viktor  fallen  gelassen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3017,
+     "words": "Übereinstimmung  herrscht  aber  auch  heute  nur"
     }
    ]
   },
@@ -256,6 +314,35 @@
     {
      "line": 39287,
      "words": "suut Cypriani opera suppositicia"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "On the Spectacles is now generally denied to Cyprian, Bardenhewer says (1914); he finds Novatian highly probable for it and for On the Good of Modesty. Monceaux prefers a cleric of Cyprian's school.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2825,
+     "words": "In  neuerer  Zeit  pflegt  die  Schrift  denn"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2832,
+     "words": "hat  Dem  ml  er  die  Ansprüche  Novatians"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2851,
+     "words": "probablement"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2875,
+     "words": "sprechen  die  aus  dem  Text  selbst"
     }
    ]
   }
@@ -281,7 +368,7 @@
    "ref": "On the Spectacles 1-4",
    "lines": [
     155,
-    328
+    372
    ],
    "anchor": {
     "line": 204,
@@ -351,7 +438,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "The writer claims an inherited apostolic office with power to bind and loose, and says bishops answer for tolerating wrongdoing.",
+   "establishes": "The writer claims for his office apostolic leadership, the Lord's deputy seat and power to bind and loose, and fears that bishops who neglect wrongdoing will answer to the Lord.",
    "limit": "One unnamed author's claim for his office, in difficult Latin from a damaged tradition."
   },
   {
@@ -376,10 +463,10 @@
   {
    "id": "p6",
    "label": "A harsh reproach of Israel",
-   "ref": "Against the Jews 4",
+   "ref": "Against the Jews 3-5",
    "lines": [
     7440,
-    7560
+    7611
    ],
    "anchor": {
     "line": 7547,

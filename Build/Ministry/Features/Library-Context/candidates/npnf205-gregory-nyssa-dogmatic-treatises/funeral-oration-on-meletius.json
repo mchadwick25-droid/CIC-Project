@@ -10,13 +10,13 @@
   45711,
   46224
  ],
- "in_brief": "A speech of mourning for Meletius, bishop of Antioch, whose body is about to be carried home. It grieves a lost guide in a time of conflict over doctrine, then turns to comfort: the dead man now intercedes before God. The volume's editors give it as Gregory of Nyssa's, delivered at Constantinople in 381.",
+ "in_brief": "A speech of mourning for Meletius, bishop of Antioch, whose body is about to be carried home. It grieves a lost guide in a time of conflict over doctrine, then turns to comfort: the dead man now intercedes before God. The volume prints it as Gregory of Nyssa's, and its editors date it to 381 in Constantinople.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume prints this oration among Gregory of Nyssa's works, and its chronology and introduction say Gregory preached it.",
-   "basis": "editor",
+   "statement": "The volume prints this oration as Gregory of Nyssa's. The church historian Socrates also says Basil's brother Gregory gave Meletius's funeral oration at Constantinople.",
+   "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
     {
@@ -24,8 +24,14 @@
      "words": "further that he preached the funeral oration, which has"
     },
     {
-     "line": 425,
-     "words": "381. Gregory present at the Second Council. Oration on Meletius."
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13996,
+     "words": "He also pronounced at Constantinople the funeral oration of"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 15235,
+     "words": "Gregory, the brother of Basil, pronounced a funeral oration"
     }
    ]
   },
@@ -34,11 +40,15 @@
    "field": "date",
    "statement": "The editor's note says Meletius died in 381 at Constantinople, where he had gone to attend the second ecumenical council.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 46005,
      "words": "Meletius, Bishop of Antioch, died at Constantinople, whither he"
+    },
+    {
+     "line": 425,
+     "words": "381. Gregory present at the Second Council. Oration on Meletius."
     }
    ]
   },
@@ -130,8 +140,8 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "An editor's footnote calls Paulinus and Demophilus two Arians. The next note describes Antioch's Catholics as divided between Meletius and Paulinus, so the first label needs checking.",
-   "basis": "inference",
+   "statement": "An editor's footnote calls Paulinus an Arian. The next note counts him with Antioch's divided Catholics, and Socrates says the later split there was not over faith. Treat the label with caution.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -141,6 +151,11 @@
     {
      "line": 46113,
      "words": "Even the Catholics of Antioch had been divided, between Meletius and"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 15240,
+     "words": "Antiochian church was divided into rival factions, not grounded on any"
     }
    ]
   },
@@ -186,6 +201,23 @@
      "words": "S. Gregory has misapplied both this passage from Ps. civ. 15"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The speaker turns from lament to comfort: the dead bishop has entered the holy place, sees God face to face, and intercedes for the living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45952,
+     "words": "Our Bridegroom has not been taken from us"
+    },
+    {
+     "line": 45958,
+     "words": "longer through a glass darkly does he intercede with God"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -217,7 +249,7 @@
    "ref": "Funeral Oration on Meletius (close)",
    "lines": [
     45973,
-    46003
+    46002
    ],
    "anchor": {
     "line": 45973,

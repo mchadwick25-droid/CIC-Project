@@ -10,7 +10,7 @@
   18645,
   27249
  ],
- "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, from food and clothing to marriage and church. It gives one teacher's ideals and rebukes, not a survey of what Christians actually did.",
+ "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, such as dress, food, drink and sleep. Clement writes as a stern and often caustic moralist. Much of one chapter is left in Latin in this edition.",
  "claims": [
   {
    "id": "c1",
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "The work calls itself practical rather than theoretical: its aim is to improve the soul and train it to a virtuous life, not mainly to teach doctrine.",
+   "statement": "The opening calls the Instructor practical, not theoretical: his aim is to improve the soul and train it to a virtuous life, while explaining doctrine is left to the word that teaches.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The editor describes a book on the Instructor's person and methods, followed by two books of rules for the Christian's life in its relations and circumstances.",
+   "statement": "The editor describes one book on the Instructor's person and methods, then two books of rules for the Christian's life, down to details of dress, eating, drinking, bathing and sleeping.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -107,6 +107,10 @@
     {
      "line": 14919,
      "words": "The second and third books lay down rules"
+    },
+    {
+     "line": 14921,
+     "words": "entering most minutely into the details of dress,"
     }
    ]
   },
@@ -220,6 +224,40 @@
      "words": "We subjoin the following literal"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The translator says the text of Clement's works is in a poor state and greatly needs correction, and that obvious corruptions remain even in Migne's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15079,
+     "words": "to the translator; and one of the chief is the state of the text, which"
+    },
+    {
+     "line": 15082,
+     "words": "hands, collected together in Migne’s edition; where, however,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor says Clement exposes the vice and luxury around him sternly and often with caustic wit. He values these disclosures as evidence for the period, but they are a moralist's rebukes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14932,
+     "words": "The disclosures"
+    },
+    {
+     "line": 14933,
+     "words": "which Clement, with solemn sternness, and often with caustic wit, makes"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -326,7 +364,7 @@
     "C7.S2",
     "C12.S1"
    ],
-   "establishes": "Clement speaks of a twofold blood of the Lord, of wine mixed with water, and of the mixture called Eucharist that sanctifies body and soul; he commends abstaining and keeping the young from wine.",
+   "establishes": "Clement speaks of a twofold blood of the Lord and of a mixture of water and Word called Eucharist, which sanctifies those who share it by faith. He would keep the young from wine.",
    "limit": "His interpretation is dense and allusive; it does not settle later questions about real presence. The bracketed notes glossing it are the editor's."
   },
   {

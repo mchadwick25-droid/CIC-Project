@@ -41,8 +41,8 @@
      "words": "Sent to Anastasius, Bishop of"
     },
     {
-     "line": 45940,
-     "words": "certain persons, in the course of a controversy"
+     "line": 45941,
+     "words": "your Holiness’ jurisdiction on matters"
     }
    ]
   },
@@ -147,7 +147,7 @@
   {
    "id": "c9",
    "field": "place",
-   "statement": "Rufinus says he has just returned to his family after nearly thirty years and is too weak from the journey to come to Rome.",
+   "statement": "Rufinus says he has just returned to his family after nearly thirty years and is too weak to travel again. The editor places him at Aquileia.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -158,6 +158,10 @@
     {
      "line": 45957,
      "words": "The labour also of my"
+    },
+    {
+     "line": 45903,
+     "words": "suppose him to have done, from Aquileia"
     }
    ]
   },
@@ -198,13 +202,13 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "Jerome, mocking the letter's wording, quotes its Latin and suggests Rufinus was translating a Greek term.",
+   "statement": "The letter was written in Latin: the editor quotes Rufinus's word \"parentes\", and Jerome mocks the Latin phrase he used about the eternal fire.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 52969,
-     "words": "had tried to translate himself"
+     "line": 45950,
+     "words": "Rufinus uses the word"
     },
     {
      "line": 52972,
@@ -226,6 +230,23 @@
     {
      "line": 695,
      "words": "the Life and Works of Rufinus by the Hon. and Rev."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Rufinus says heretics had him imprisoned and exiled at Alexandria for his faith. Jerome calls this an open falsehood and asks for the records.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45966,
+     "words": "sojourning in the church of Alexandria"
+    },
+    {
+     "line": 52843,
+     "words": "I blush for this open"
     }
    ]
   }
@@ -255,8 +276,8 @@
     "C3.S6",
     "C3.S3"
    ],
-   "establishes": "He confesses one Trinity, a real incarnation, the rising of this very flesh without loss of any part, judgment by deeds, and eternal fire for the devil.",
-   "limit": "A statement made under accusation, to clear himself of charges. Jerome argues that it leaves the real questions unanswered."
+   "establishes": "He confesses one Trinity, a real incarnation, the rising of this very flesh without loss of any part, judgment by deeds, and eternal fire for the devil and those who do his works.",
+   "limit": "A statement made under accusation, to clear himself of charges. Jerome argues that it leaves the real questions unanswered, and disputes the imprisonment Rufinus mentions."
   },
   {
    "id": "p2",

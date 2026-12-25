@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The held editors give different indications: the general preface puts them about 416 or later, or shortly afterwards; another introduction in the series gives 417.",
+   "statement": "The held editors differ slightly. The general preface puts the Gospel homilies about 416 or later, and these about the same time or shortly afterwards; another introduction in the series gives 417.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -135,7 +135,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "The exposition breaks off: the editor says the rest of Homily X is missing from all manuscripts and that Augustine seems not to have completed the whole letter.",
+   "statement": "The exposition breaks off. The editor says the rest of Homily X is missing from all manuscripts, and that Augustine seems not to have finished the whole letter.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -177,11 +177,15 @@
   },
   {
    "id": "c11",
-   "field": "edition",
-   "statement": "The introduction says the homilies give a nearly complete text of the epistle and that Augustine followed an old Latin version of the New Testament.",
+   "field": "transmission",
+   "statement": "The introduction says the homilies give a nearly complete text of the letter, lacking the exposition of its last eighteen verses, and that Augustine followed an old Latin version.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 13678,
+     "words": "the exposition of the last 18 verses not being extant"
+    },
     {
      "line": 13678,
      "words": "He followed the old Itala"
@@ -191,7 +195,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The title addresses the letter \"to the Parthians\". The editor says Augustine's manuscripts agree on it and that Possidius lists the work so, and Augustine nowhere explains it.",
+   "statement": "The title addresses the letter \"to the Parthians\". The editor says Augustine's manuscripts agree on it and he nowhere explains it; the general preface calls it a mistake.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -200,8 +204,12 @@
      "words": "the manuscript copies of St. Augustin all agree"
     },
     {
-     "line": 13705,
-     "words": "the Indiculus of Posidius"
+     "line": 13706,
+     "words": "explains or comments upon this peculiar address"
+    },
+    {
+     "line": 411,
+     "words": "is a mistake which is found also in some"
     }
    ]
   },
@@ -219,6 +227,40 @@
     {
      "line": 13742,
      "words": "we may in discoursing upon his Epistle not go from his side"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This 1888 text is the Oxford Library translation, slightly revised, with added notes and an introduction. The general preface places the Latin in the third volume of the Benedictine edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "was slightly revised and edited with additional notes and an introduction"
+    },
+    {
+     "line": 414,
+     "words": "They are also included in the third volume of the Benedictine edition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Homily VII reads John's words as \"Love is God\". The editors note that the Greek says \"God is love\" and cannot be turned round in that way.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15477,
+     "words": "Augustin here expounds it"
+    },
+    {
+     "line": 13687,
+     "words": "not considering that in the Greek such propositions"
     }
    ]
   }
@@ -268,7 +310,7 @@
     "C6.S5",
     "C14.S7"
    ],
-   "establishes": "He calls all who leave the church's unity antichrists, applies this to Donatists, then widens it to anyone who denies Christ by deeds.",
+   "establishes": "He calls all who leave the church's unity antichrists, applies this to Donatists, then widens it to anyone who denies Christ by deeds. Those who go out and return, he says, are not antichrists.",
    "limit": "A partisan sermon in a live dispute; the other side appears only as the preacher reports it.",
    "read_with": "p8"
   },
@@ -289,7 +331,7 @@
     "C4.S5"
    ],
    "establishes": "Baptism is a great and holy sacrament, yet without love it does not show a person born of God; love alone marks God's children.",
-   "limit": "A sermon's argument with the quarrel over unity behind it; he still calls baptism a great and holy sacrament."
+   "limit": "One sermon's argument about how God's children are known. He does not deny such a person has the sacrament: he calls him a marked soldier who has deserted."
   },
   {
    "id": "p4",
@@ -346,7 +388,7 @@
     "C2.S2"
    ],
    "establishes": "He explains how love is from God and is God, then argues that intention distinguishes deeds: a father's beating and a kidnapper's caress.",
-   "limit": "The famous saying belongs to this argument about discipline done out of love; it should not be quoted apart from it."
+   "limit": "In this passage the saying belongs to an argument about discipline done out of love. \"Love is God\" follows his Latin reading; the editor notes the Greek differs."
   },
   {
    "id": "p7",

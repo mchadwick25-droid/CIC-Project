@@ -15,17 +15,18 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Jerome writes in the first person to Eustochium; the 1892 edition gives the letter as his.",
-   "basis": "editor",
+   "statement": "Jerome writes in the first person to Eustochium, and lists a book to her on keeping virginity among his own works.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5420,
-     "words": "XXII. To Eustochium."
+     "line": 5473,
+     "words": "I write to you thus, Lady Eustochium"
     },
     {
-     "line": 5422,
-     "words": "Perhaps the most famous of all the letters. In it Jerome"
+     "line": 41797,
+     "words": "On maintaining virginity",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     }
    ]
   },
@@ -79,7 +80,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a long letter of advice on living as a virgin, with rules of conduct, scripture, personal recollection, satire and an account of Egyptian monks.",
+   "statement": "It is a long letter of advice on living as a virgin, with rules of conduct, scripture, memories of his desert temptations and a dream, satire, and an account of Egyptian monks.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -90,6 +91,10 @@
     {
      "line": 5426,
      "words": "vivid picture of Roman society as it then was"
+    },
+    {
+     "line": 5614,
+     "words": "How often, when I was living in the desert"
     }
    ]
   },
@@ -203,6 +208,10 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
+     "line": 6463,
+     "words": "when I was on my way to Jerusalem"
+    },
+    {
      "line": 1060,
      "words": "illness belongs his anti-Ciceronian dream"
     },
@@ -232,6 +241,44 @@
      "words": "Having then rid ourselves of these as of so many"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "About thirty years later Jerome wrote that this work had offended a great many, because everyone applied its attack on vices to himself. That sits uneasily with his earlier claim about marriage.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27535,
+     "words": "It is about thirty years since I published a treatise"
+    },
+    {
+     "line": 27539,
+     "words": "gave offence to a great many"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor compares Jerome's letter to Demetrias of 414, which gives similar rules in a milder tone, with less severe asceticism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26643,
+     "words": "are in substance similar to those"
+    },
+    {
+     "line": 26645,
+     "words": "however milder and less fanatical"
+    },
+    {
+     "line": 26649,
+     "words": "(Migne’s Patr. Lat. xxx. ed.). The date"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -253,7 +300,7 @@
     "C8.S5"
    ],
    "establishes": "Jerome recalls fasting in the desert yet burning with desire, weeping at Jesus' feet, and at times feeling himself among angels.",
-   "limit": "His own later recollection, told to urge a young woman to caution; not a report of how desert monks in general lived."
+   "limit": "His own later recollection, told to urge a young woman to caution. It says little of other hermits, beyond a remark on their cold water and uncooked food."
   },
   {
    "id": "p2",
@@ -288,8 +335,7 @@
    },
    "speaker": "Jerome, answering an imagined objector",
    "questions": [
-    "C8.S5",
-    "C8.S4"
+    "C8.S5"
    ],
    "establishes": "Virginity is placed above wedlock as the life of paradise; marriage is honoured for producing virgins; the Old Testament's praise of children is treated as belonging to an earlier age.",
    "limit": "One ascetic writer's argument, made to a consecrated virgin; a reader should not take it as the view of all Christians then."
@@ -350,7 +396,7 @@
     "C10.S1"
    ],
    "establishes": "Warns against keeping property and tells how monastic elders buried a dead monk's hundred coins with him.",
-   "limit": "A story Jerome relays as recent; the judgement belongs to monks who had renounced property, and he uses it to teach a virgin."
+   "limit": "A story Jerome relays as recent. The ruling concerned a monk among monks, and some there had proposed the poor, the church or his relatives instead."
   },
   {
    "id": "p7",

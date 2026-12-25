@@ -119,7 +119,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "Percival says suspicion has arisen about the Acts: the manuscripts vary considerably, and a copy at Constantinople was tampered with before the next council.",
+   "statement": "Percival reports suspicion about the Acts: the manuscripts vary, and two shown at the next council held forged additions. He takes the rest to be substantially accurate.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -130,6 +130,10 @@
     {
      "line": 23008,
      "words": "kept in the patriarchal archives at Constantinople had been tampered"
+    },
+    {
+     "line": 23036,
+     "words": "accuracy of the rest of the acts have been established"
     }
    ]
   },
@@ -183,9 +187,9 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The council struck Vigilius's name from the diptychs on the Emperor's direction, while professing to keep unity with the see of Rome.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "In the Paris manuscript the synod accepts the Emperor's order to drop Vigilius's name from the diptychs, yet keeps unity with Rome's see. The Ballerini thought the Emperor's letter spurious; Hefele did not.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 23275,
@@ -194,13 +198,17 @@
     {
      "line": 23286,
      "words": "Let us preserve unity to"
+    },
+    {
+     "line": 23296,
+     "words": "The Ballerini consider this letter of the"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "The note to Vigilius's letter says it survives in a manuscript published with a Latin translation and a Greek text.",
+   "statement": "Vigilius's letter was first published by Peter de Marca from a Paris manuscript with a Latin translation. Percival says a Greek text is printed beside it in Labbe and Cossart.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -224,6 +232,44 @@
     {
      "line": 24515,
      "words": "The council however was not received in all parts of the West"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Bossuet, quoted here, says Vigilius condemned the Three Chapters in 548, withdrew that ruling, declined to attend the council, and issued a Constitutum sparing the three men's names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22952,
+     "words": "April, 548, issues his"
+    },
+    {
+     "line": 22961,
+     "words": "Constantinople he publishes his"
+    },
+    {
+     "line": 22968,
+     "words": "in which he disapproved of what Theodore"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The fifteen anathemas against Origen were found by Peter Lambeck in the seventeenth century. Their Vienna manuscript heading names the fifth synod, but Hefele and others distrust it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24007,
+     "words": "Peter Lambeck, the Librarian of Vienna"
+    },
+    {
+     "line": 24015,
+     "words": "this caption as untrustworthy"
     }
    ]
   }
@@ -285,12 +331,11 @@
    },
    "speaker": "The bishops of the council",
    "questions": [
-    "C2.S5",
     "C6.S3",
     "C6.S5"
    ],
    "establishes": "The bishops affirm the four earlier synods and anathematize Theodore with his writings, certain writings of Theodoret, the letter ascribed to Ibas, and their defenders.",
-   "limit": "The closing part of a long sentence. It states the judgment; it does not let the condemned answer."
+   "limit": "The closing part of a long sentence. It gives the judges' own account of the writings they condemn."
   },
   {
    "id": "p4",
@@ -371,6 +416,25 @@
    ],
    "establishes": "Vigilius says further study changed his judgment, condemns the Three Chapters and annuls what he or others had said in their defence.",
    "limit": "Doubts about its genuineness are reported, though generally not shared. It gives his stated reasons, not the pressures on him."
+  },
+  {
+   "id": "p8",
+   "label": "Why disputes of faith need a common decision",
+   "ref": "Sentence of the Synod",
+   "lines": [
+    23342,
+    23400
+   ],
+   "anchor": {
+    "line": 23374,
+    "words": "Nor is there any other way in which the truth can be"
+   },
+   "speaker": "The bishops of the council",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The bishops argue from the apostles' meeting and the four councils that truth in disputes of faith is made plain only by common discussion.",
+   "limit": "The council's defence of acting without Vigilius. It is their principle, stated in their own cause."
   }
  ]
 }

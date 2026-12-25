@@ -10,7 +10,7 @@
   21583,
   26383
  ],
- "in_brief": "A dossier of council letters, imperial letters, petitions and statements, joined by Athanasius's own narrative, to prove him innocent of charges brought by his opponents. It shows acquittals first, then the earlier evidence. Its many documents speak in other voices; the selection and framing are his.",
+ "in_brief": "A dossier of council letters, imperial letters and signed statements, joined by Athanasius's own narrative, to prove him innocent of charges brought by his opponents. It shows acquittals first, then the earlier evidence. Its many documents speak in other voices; the selection and framing are his.",
  "claims": [
   {
    "id": "c1",
@@ -172,7 +172,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The opening counts over three hundred bishops behind the Sardican verdict. The editor reports over 280 signatures, most added later while the letter circulated.",
+   "statement": "The opening counts over three hundred bishops behind the Sardican verdict. The editor reports over 280 signatures, most added while the letter circulated, and reckons 97 bishops present at the council.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -183,13 +183,17 @@
     {
      "line": 21700,
      "words": "The signatures follow of over 280 bishops"
+    },
+    {
+     "line": 26278,
+     "words": "We thus get 97 in all"
     }
    ]
   },
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The edition's notes report that Gibbon doubted the recantation of Ursacius and Valens, from the differing tone of their two letters; he also gives Newman's answer.",
+   "statement": "Gibbon doubted that Ursacius and Valens recanted, because their two letters differ in tone. The editor suggests they feared Constans, sought the Roman bishop's favour, and yielded to Athanasius only what they must.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -198,8 +202,8 @@
      "words": "doubts the fact of this recantation on"
     },
     {
-     "line": 24706,
-     "words": "Newman explains that they treat Julius as"
+     "line": 24708,
+     "words": "Fear of Constans, and the desire to secure themselves"
     }
    ]
   },
@@ -257,6 +261,40 @@
      "words": "noted that while in the first part the documents follow"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Athanasius's election was disputed. His opponents said six or seven bishops chose him in secret; the Egyptian bishops deny it. A note reports that later historians tell still other versions.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22190,
+     "words": "six or seven Bishops elected him"
+    },
+    {
+     "line": 22208,
+     "words": "And that he was"
+    },
+    {
+     "line": 22171,
+     "words": "Philostorgius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The introduction quotes Montfaucon's judgement that this is the most authentic source for the history of the church in the first half of the fourth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21593,
+     "words": "is the most authentic source of"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -278,12 +316,12 @@
     "line": 22193,
     "words": "Now that the whole multitude and all the people of the"
    },
-   "speaker": "The bishops of Egypt, in their council letter",
+   "speaker": "The bishops of Egypt and Libya, in their council letter",
    "questions": [
     "C6.S1"
    ],
    "establishes": "Answering a charge of a secret election, they say the people clamoured for Athanasius for days and nights, and that a majority of bishops elected him publicly.",
-   "limit": "His electors defending their own act against a rival account, which they quote."
+   "limit": "His electors defending their own act against a rival account, which they quote. The edition's note records later writers who tell the election differently."
   },
   {
    "id": "p2",
@@ -359,7 +397,7 @@
    },
    "speaker": "Ursacius and Valens, in letters Athanasius quotes",
    "questions": [],
-   "establishes": "They call the reports against Athanasius falsehoods, seek communion with him and anathematise Arius. Athanasius insists they were not compelled.",
+   "establishes": "They call the reports against Athanasius falsehoods, seek communion with him and anathematise Arius and his supporters. Athanasius insists they were not compelled.",
    "limit": "The editor's note records an old doubt about this retraction, and his introduction says Valens and Ursacius later relapsed."
   },
   {

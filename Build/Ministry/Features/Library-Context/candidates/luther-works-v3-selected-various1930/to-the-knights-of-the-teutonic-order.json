@@ -32,10 +32,14 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "It is dated 1523. Older collected editions give March 28; Lambert's introduction follows Kawerau in thinking it unlikely before the last month of 1523, perhaps December 12.",
+   "statement": "The heading gives 1523, though the original prints are undated. Older collected editions give March 28; Lambert's introduction follows Kawerau in thinking it unlikely before the year's last month, perhaps December 12.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 20876,
+     "words": "UPON THEM THE TRUE CHASTITY OF WEDLOCK 1523"
+    },
     {
      "line": 20776,
      "words": "older collected editions of Luther’s works date"
@@ -43,6 +47,10 @@
     {
      "line": 20778,
      "words": "the treatise was written before the last month of 1523"
+    },
+    {
+     "line": 20779,
+     "words": "The original prints are undated"
     }
    ]
   },
@@ -83,7 +91,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Luther says he hopes the order will set an example for other orders by giving up vowed celibacy first, leading to less unchastity and more fruit of the Gospel.",
+   "statement": "Luther says he hopes the order can set an example for other orders by being first to give up vowed celibacy, which might lead to less unchastity and more fruit of the Gospel.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -168,10 +176,14 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Luther says keeping a prostitute is a smaller sin than marrying only on a council's authority while knowing God allows it, since that puts men above God.",
+   "statement": "Luther calls fornication a great sin, yet says keeping a prostitute is a smaller one than marrying only on a council's authority while knowing God allows it, since that puts men above God.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 21327,
+     "words": "Fornication or unchastity is indeed a great sin"
+    },
     {
      "line": 21369,
      "words": "how much nearer to God’s mercy"
@@ -232,7 +244,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This is the English translation with introduction by W. A. Lambert, in volume three of the 1930 Philadelphia Edition.",
+   "statement": "This is W. A. Lambert's English translation, with his introduction, in volume three of the Philadelphia Edition, copyright 1930. The introduction speaks of \"the present war\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -243,6 +255,40 @@
     {
      "line": 64,
      "words": "THE PHILADELPHIA EDITION"
+    },
+    {
+     "line": 20813,
+     "words": "presumably active during the present war"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Luther allows councils to decide temporal matters or what is not yet clearly set forth. Where God's word is plain, he says, believers should act on it without waiting for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21264,
+     "words": "may make decisions and pass decrees in matters that are"
+    },
+    {
+     "line": 21266,
+     "words": "But when we can plainly see what is God’s Word and will"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Lambert reports Kawerau's suggestion that the treatise was a \"feeler\", meant to test the attitude of the knights and the Prussian bishops and prepare them for coming events.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20774,
+     "words": "as Kawerau suggests, to be a “feeler"
     }
    ]
   }
@@ -262,10 +308,8 @@
     "words": "advise you to give up your unchaste chastity and to marry"
    },
    "speaker": "Luther",
-   "questions": [
-    "C6.S6"
-   ],
-   "establishes": "Luther urges the knights to marry and gives worldly reasons: their wealth can support households, they would be less suspected by subjects, and they need not fear attack.",
+   "questions": [],
+   "establishes": "Luther urges the knights to marry and gives worldly reasons: the order's wealth can be shared out to support them, their subjects would distrust them less, and they need not fear attack.",
    "limit": "Luther says himself these are human considerations; his theological case follows."
   },
   {
@@ -294,7 +338,7 @@
    "ref": "Answer to opponents' arguments",
    "lines": [
     21126,
-    21325
+    21281
    ],
    "anchor": {
     "line": 21142,
@@ -345,7 +389,7 @@
     "C6.S6",
     "C8.S5"
    ],
-   "establishes": "An impossible vow against God's word need not be kept, and no one should wait for others to marry first, though slandered for it.",
+   "establishes": "An impossible vow against God's word is no vow and must not be kept, Luther says; and no one should wait for others to marry first, even if slandered for it.",
    "limit": "Exhortation to knights and clergy; it shows Luther's argument, not what they did."
   }
  ]

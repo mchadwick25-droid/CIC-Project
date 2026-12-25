@@ -22,7 +22,7 @@
    "anchors": [
     {
      "line": 18527,
-     "words": "or “Polymorphus”"
+     "words": "of the Blessed Theodoretus, Bishop of"
     },
     {
      "line": 18567,
@@ -157,6 +157,10 @@
      "words": "Testimony of the holy Ignatius,"
     },
     {
+     "line": 23282,
+     "words": "Testimony of Irenæus,"
+    },
+    {
      "line": 21007,
      "words": "adduce one of your own beautiful heresy"
     }
@@ -191,7 +195,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is Blomfield Jackson's English translation with notes in the Nicene and Post-Nicene Fathers, made from the text in Migne's Patrologia; his preface is dated 1892.",
+   "statement": "This is Blomfield Jackson's English translation with notes in the Nicene and Post-Nicene Fathers, made from the text in Migne's Patrologia.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -202,6 +206,27 @@
     {
      "line": 744,
      "words": "The rev. Blomfield Jackson,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Theodoret explains Eranistes as \"Beggar\", one fed by many people's charity. The editor thinks he rather meant a picker-up of scraps of heresy from different quarters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18617,
+     "words": "man who is fed by the charity of many we commonly call"
+    },
+    {
+     "line": 18522,
+     "words": "The idea of"
+    },
+    {
+     "line": 18523,
+     "words": "Theodoretus seems rather that his worse character is a picker up of"
     }
    ]
   }
@@ -262,9 +287,7 @@
     "words": "Scripture on the contrary knows only one, not two souls"
    },
    "speaker": "Orthodoxos, against Apollinarius",
-   "questions": [
-    "C1.S6"
-   ],
+   "questions": [],
    "establishes": "The Word took body and reasonable soul, a complete human nature, so as to renew the divine image lost by the whole first man.",
    "limit": "Theodoret's case against Apollinarius as he reports him. It is not Apollinarius speaking for himself."
   },
@@ -324,7 +347,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "Orthodoxos treats the Fathers as successors of the apostles whom it is wrong to revile, then quotes Apollinarius to show even he denied the Word changed.",
+   "establishes": "Eranistes finds the Fathers in harmony yet notes real differences. Orthodoxos calls them successors of the apostles, wrong to revile, then quotes Apollinarius to show even he denied the Word changed.",
    "limit": "How one side used authority in this quarrel. The quotations are as Theodoret presents them."
   },
   {
@@ -340,7 +363,9 @@
     "words": "Incarnate Son of the living God."
    },
    "speaker": "Orthodoxos and Eranistes",
-   "questions": [],
+   "questions": [
+    "C1.S2"
+   ],
    "establishes": "Orthodoxos holds that the incarnate Son suffered, yet the passion is not to be applied to the godhead, since what is immortal by nature does not die.",
    "limit": "The opening of a long argument, not its whole answer. It states one side of a live quarrel."
   },
@@ -349,19 +374,19 @@
    "label": "Reading the creed: the divine nature does not suffer",
    "ref": "Dialogue III",
    "lines": [
-    27041,
+    27021,
     27104
    ],
    "anchor": {
     "line": 27081,
     "words": "The acknowledgment on the part of the most excellent Fathers that the"
    },
-   "speaker": "Orthodoxos",
+   "speaker": "Orthodoxos, answering Eranistes",
    "questions": [
     "C6.S3"
    ],
-   "establishes": "He reads the Nicene wording to assign godhead phrases to the Godhead and the passion to the flesh, citing its closing curse on calling the Son changeable.",
-   "limit": "Theodoret's interpretation of the creed. His opponents' reading of it is not given in their own words."
+   "establishes": "Eranistes objects that the Nicene creed says the Only-begotten himself suffered. Orthodoxos applies its godhead phrases to the Godhead and the passion to the flesh, citing its closing curse on calling the Son changeable.",
+   "limit": "Theodoret's interpretation of the creed. The objection too is his writing, put in his opponent's mouth."
   }
  ]
 }

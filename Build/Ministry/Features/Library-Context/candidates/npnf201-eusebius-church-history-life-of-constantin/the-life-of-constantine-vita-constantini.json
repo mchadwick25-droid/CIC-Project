@@ -143,7 +143,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "The work reproduces letters and edicts. Richardson estimates such documents at more than a quarter of the whole, and counts them among its chief value.",
+   "statement": "The work reproduces letters and edicts. Richardson puts such documents at more than a quarter of the whole at the lowest estimate, and counts them among what survives the severest criticism.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -207,7 +207,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "Eusebius wrote the Life in Greek, as the title of an older English translation listed by Richardson states.",
+   "statement": "Eusebius wrote the Life in Greek, in four books, as the title of an older English translation listed by Richardson states.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -246,6 +246,23 @@
      "words": "original translator, which though somewhat inflated"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Richardson accepts some supposed divine sign, but says the vision story met doubters from the beginning, that Lactantius reports a dream, and that no inscription can have been clearly seen by all.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 61208,
+     "words": "This very circumstantial account has met with doubters"
+    },
+    {
+     "line": 61221,
+     "words": "The lack of contemporary evidence"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -270,18 +287,17 @@
    "speaker": "Eusebius, reporting what he says Constantine told him",
    "questions": [
     "C9.S3",
-    "C13.S3",
-    "C6.S7"
+    "C13.S3"
    ],
    "establishes": "Before attacking Maxentius, Constantine seeks a god to help him. He says he saw a cross of light and then Christ in a dream, had the standard made, and took Christian teachers.",
-   "limit": "Told after the emperor's death, on Constantine's sworn word given long after the event. Eusebius says that from anyone else it might have been hard to believe."
+   "limit": "Written after the emperor's death, on Constantine's sworn word given long after the event. Eusebius says that from anyone else it might have been hard to believe. Richardson notes that Lactantius describes a dream."
   },
   {
    "id": "p2",
    "label": "Constantine's letter to Alexander and Arius",
    "ref": "II.64-72",
    "lines": [
-    63798,
+    63784,
     64031
    ],
    "anchor": {
@@ -323,7 +339,7 @@
    "label": "The letter on keeping Easter apart from the Jews",
    "ref": "III.17-20",
    "lines": [
-    64580,
+    64577,
     64716
    ],
    "anchor": {
@@ -356,7 +372,7 @@
     "C11.S2"
    ],
    "establishes": "Temple doors and roofs are removed, images stripped and displayed for mockery, shrines at Aphaca and Aegae destroyed by soldiers, and a church built at Heliopolis.",
-   "limit": "A celebrating account of selected actions. It does not show how many temples were affected or how local people as a whole responded."
+   "limit": "A celebrating account of selected actions. The report that worshippers converted or came to laugh at their gods is Eusebius's own, from the winning side."
   },
   {
    "id": "p6",
@@ -375,7 +391,7 @@
     "C9.S5",
     "C6.S5"
    ],
-   "establishes": "Named groups are forbidden to meet, even privately, their houses of prayer given to the catholic Church or confiscated. Eusebius reports searches for books and many entering the Church, some feigning.",
+   "establishes": "Named groups are forbidden to meet, even privately; their houses of prayer go to the catholic Church, other meeting places to the state. Eusebius reports book searches and many entering the Church, some feigning.",
    "limit": "The law is the emperor's; the claim that no heretical body remained anywhere is Eusebius's praise and should not be taken as fact."
   },
   {
@@ -395,7 +411,7 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "Constantine calls himself a bishop ordained by God over what is external to the Church; Eusebius links this to laws against sacrifice, divination and gladiatorial combat.",
+   "establishes": "Constantine calls himself a bishop ordained by God over what is external to the Church. Eusebius links this to laws against sacrifice, divination and gladiators, and one ordering the extermination of the Nile's priesthood.",
    "limit": "One remark made while entertaining bishops. Its exact scope is not explained; the link to the laws is Eusebius's."
   },
   {
@@ -415,7 +431,7 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "Falling ill, he receives the laying on of hands, asks bishops near Nicomedia for baptism, is baptised, and puts off the purple for white.",
+   "establishes": "Falling ill, he seeks cleansing from past sins, receives the laying on of hands, asks bishops near Nicomedia for baptism, is baptised, and puts off the purple for white.",
    "limit": "An admiring author's edifying account of an emperor's deathbed baptism, not evidence of common practice."
   }
  ]

@@ -11,7 +11,7 @@
   5467,
   7595
  ],
- "in_brief": "Sixteen court records, council papers and official letters about the African quarrel over Caecilian, printed in English after Optatus's books. They come by different routes, some are damaged, and the translator argues the Catholic side.",
+ "in_brief": "Sixteen court records, council papers and official letters about the African quarrel over Caecilian, printed in English after Optatus's books. They come by different routes, some are damaged, and scholars have questioned parts of them. The translator argues the Catholic side.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The documents are by many hands: court scribes, Constantine or his secretaries, bishops gathered at Arles, two praetorian prefects and the proconsul Anulinus.",
+   "statement": "The documents are by many hands: court records kept by officials, letters in Constantine's name, a letter from bishops gathered at Arles, one from two prefects and one from the proconsul Anulinus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -122,7 +122,7 @@
    "anchors": [
     {
      "line": 5535,
-     "words": "the seniors of the Christian people of the Catholic Law"
+     "words": "against Caecilian and Felix"
     },
     {
      "line": 6198,
@@ -154,7 +154,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "The translator takes the proconsul's report and the letter to Probianus from Augustine, and notes that Eusebius preserves the letters to Miltiades and, about church property and clergy, to Anulinus.",
+   "statement": "The translator takes the proconsul's report from Augustine, who also gives the letter to Probianus. He says Eusebius preserves the letter to Miltiades and those to Anulinus on church property and clergy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -229,7 +229,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "These are courts', emperor's, officials' and bishops' documents, offered by Optatus to support his case. Constantine's words against the schismatics are one side's official voice.",
+   "statement": "These are courts', emperor's, officials' and bishops' documents, and Optatus offered records of this kind to support his case. Constantine's words against the schismatics are one side's official voice.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -284,13 +284,17 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "These are English translations from Latin; the notes discuss the Latin readings of the manuscript.",
+   "statement": "The pieces are given in English. The notes discuss Latin readings for most, but quote Greek for the letter to Miltiades, which Eusebius preserves.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 7400,
      "words": "translation of a sentence twenty lines long in the Latin"
+    },
+    {
+     "line": 7574,
+     "words": "κολλήγων αὐτοῦ."
     }
    ]
   },
@@ -312,6 +316,47 @@
     {
      "line": 7376,
      "words": "Footnotes have been moved to the end and renumbered"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A 1917 note says half of the appendix Optatus attached to his books has been lost. Another says the acts of the two bishops sent to Carthage, which he cites from it, are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "Half of this appendix has unfortunately been lost"
+    },
+    {
+     "line": 741,
+     "words": "These Acts have unfortunately been lost"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Ziwsa in 1893 printed ten documents, the first ten here, from one manuscript. He found sure traces of interpolation and transposition, and called the question of deliberate falsification still undecided.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 608,
+     "words": "testimoniorum exempla quaedam in uno codice Colbertiuo"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 643,
+     "words": "interpolationum et transpositionum uestigia adeo certa"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 645,
+     "words": "quae lis quoniam adhuc sub iudice est"
     }
    ]
   }
@@ -339,7 +384,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Caecilianus recalls scriptures burnt under the emperor's decree; Ingentius, racked and threatened, admits adding to Caecilianus's letter; the proconsul declares Felix clear.",
+   "establishes": "Caecilianus recalls seeing scriptures burnt in other towns under the emperor's decree. Ingentius, racked and threatened, admits adding to Caecilianus's letter. The proconsul declares Felix clear.",
    "limit": "A Roman court on one charge against one bishop, in a damaged record. Caecilianus here is a town magistrate, not the bishop."
   },
   {
@@ -382,7 +427,7 @@
     "C14.S6"
    ],
    "establishes": "Bishops' letters urge a quiet settlement. Witnesses tell of a disputed election, payment to be made presbyter, and Lucilla's money that the people never received.",
-   "limit": "Testimony in one hostile hearing against a Donatist bishop. The judgement is wanting and the record breaks off."
+   "limit": "Testimony in one hearing against a Donatist bishop, with his accuser prompting. The judge declares the accuser's statements shown true partway through, but the record breaks off before any final judgement."
   },
   {
    "id": "p4",
@@ -401,7 +446,7 @@
     "C9.S2",
     "C6.S8"
    ],
-   "establishes": "Bishops are charged with handing over scriptures, one also with killing; Secundus is warned of a schism and leaves the matter to God.",
+   "establishes": "Several bishops are charged with handing over scriptures, and one with killing his sister's sons. Secundus, accused in turn and warned of a schism, leaves the matter to God.",
    "limit": "Translated from Augustine's quotation, a Catholic disputant's copy. The translator says it is almost, not quite, entire."
   },
   {

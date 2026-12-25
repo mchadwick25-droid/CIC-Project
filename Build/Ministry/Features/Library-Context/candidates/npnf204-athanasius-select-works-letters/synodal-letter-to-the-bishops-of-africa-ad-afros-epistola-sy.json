@@ -16,7 +16,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letter speaks as \"we\" and says it is written not only by its senders but by all the bishops of Egypt and the Libyas, some ninety, who happened to be assembled.",
+   "statement": "The letter speaks as \"we\" and claims to come from all the bishops of Egypt and the Libyas, some ninety. They had met together, and they sign for any who are absent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -27,6 +27,10 @@
     {
      "line": 60908,
      "words": "since we happened to be assembled, we wrote"
+    },
+    {
+     "line": 60907,
+     "words": "ninety in number. For we all are of one mind in this, and we always"
     }
    ]
   },
@@ -194,17 +198,17 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The editor treats Athanasius as a Greek writer, and notes that section 4 argues from the meaning of the Greek words ousia and hypostasis.",
+   "statement": "The letter was written in Greek: the editor's notes cite Greek manuscripts, and he says section 4 turns on the Greek words ousia and hypostasis.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7712,
-     "words": "with all the feebleness of the Greek"
-    },
-    {
      "line": 60471,
      "words": "Letter is that of"
+    },
+    {
+     "line": 60867,
+     "words": "superfluous, as well as any"
     }
    ]
   },
@@ -249,17 +253,21 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Its figures and history of the councils, such as who was deposed at Ariminum and how, come from one party. The editor notes that Eudoxius, named among those at Ariminum, was not there.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The editor questions details about Ariminum. Eudoxius was at Seleucia instead, and the orthodox majority must have been far more than the letter's \"nearly 200\", though Gwatkin leaned towards accepting that figure.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "line": 60597,
-     "words": "Ursacius and"
-    },
     {
      "line": 60598,
      "words": "Eudoxius was at Seleucia, not at Ariminum"
+    },
+    {
+     "line": 60605,
+     "words": "were some 400 in all, so that the orthodox"
+    },
+    {
+     "line": 60606,
+     "words": "more than 200 (see de Syn. 8, 33). But Gwatkin"
     }
    ]
   }
@@ -267,7 +275,7 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "the letter, lines 60496-60972, and the editor's introduction, lines 60407-60491; the place where the bishops assembled is not named in what was read there"
+   "looked_in": "the letter, lines 60496-60972, and the editor's introduction, lines 60407-60491, for where the bishops assembled"
   }
  ],
  "passages": [
@@ -329,8 +337,8 @@
     "C6.S3",
     "C6.S7"
    ],
-   "establishes": "They say most bishops at Ariminum stood by Nicaea and deposed Ursacius, Valens and others, who then went to Constantius and had their accusers insulted and threatened to force changes on them.",
-   "limit": "One side's account of a disputed council; it speaks to the emperor's part only as these writers saw it."
+   "establishes": "They say nearly 200 bishops at Ariminum held to Nicaea alone, and Ursacius, Valens and others were deposed. These went to Constantius and had their accusers insulted and threatened, to force them to tolerate changes.",
+   "limit": "One side's account of a disputed council, and the emperor's part only as these writers saw it. The editor corrects or questions some details."
   },
   {
    "id": "p4",
@@ -346,8 +354,7 @@
    },
    "speaker": "The bishops of Egypt and Libya",
    "questions": [
-    "C2.S5",
-    "C2.S3"
+    "C2.S5"
    ],
    "establishes": "They say the Nicene bishops first wanted Scripture's own words, found their opponents reading those words their own way, and so wrote \"of the Essence\" and \"coessential\".",
    "limit": "A defender's account of the debate; the opponents' private words are reported by their adversaries."

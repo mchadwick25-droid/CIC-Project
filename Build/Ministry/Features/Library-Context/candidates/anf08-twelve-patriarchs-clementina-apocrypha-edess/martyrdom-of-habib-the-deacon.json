@@ -32,10 +32,18 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "It is a martyrdom account: arrest, question-and-answer before the governor, sentence, death by fire and burial, with a closing colophon.",
+   "statement": "This martyrdom account tells of Habib, a village deacon near Edessa: his self-surrender, questioning before the governor, sentence, death by fire and burial, then a colophon.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 65009,
+     "words": "the village of Telzeha, and I have been made a deacon."
+    },
+    {
+     "line": 64953,
+     "words": "own accord, and without the compulsion of any one"
+    },
     {
      "line": 65005,
      "words": "And he began to question him thus"

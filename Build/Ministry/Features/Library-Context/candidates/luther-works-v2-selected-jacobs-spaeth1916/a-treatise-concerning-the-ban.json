@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1916 volume prints this as Luther's treatise; its introduction presents it as his own pastoral and personal answer on excommunication.",
+   "statement": "The 1916 volume prints this as Luther's treatise; its introduction traces it to his own preaching at Wittenberg and his pastoral concern for his people.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -164,10 +164,14 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Editor's footnotes say a statement in section 14 was condemned in the papal bull, as was Luther's statement that burning heretics is against the Holy Spirit's will.",
+   "statement": "Editor's footnotes say the papal bull condemned the statement that Christians should be taught to love the ban rather than fear it, and also Luther's statement against burning heretics.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1464,
+     "words": "14. It were indeed better if Christians were taught to love the ban"
+    },
     {
      "line": 1748,
      "words": "This statement also was condemned in the papal bull."
@@ -232,6 +236,61 @@
      "words": "PHILADELPHIA"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Luther argues that no ban can touch a believer's inner fellowship with Christ. It takes away only outward fellowship, and should seek only the correction of the person banned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1168,
+     "words": "This fellowship no ban"
+    },
+    {
+     "line": 1252,
+     "words": "since the ban is and can be nothing else than exclusion"
+    },
+    {
+     "line": 1222,
+     "words": "From all these sayings we learn how the ban is to be used."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The introduction gives two dates for the earlier Latin work: it tells of a sermon of spring 1518 published that August, then calls it a treatise of 1515.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1092,
+     "words": "The inception of our treatise is to be found in a sermon preached in"
+    },
+    {
+     "line": 1106,
+     "words": "Rome, under the title _De Virtute Excommunicationis_"
+    },
+    {
+     "line": 1107,
+     "words": "an elaboration in popular form of this Latin treatise of 1515"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held text has dropped letters that can hide the sense, such as 'reuse to bear it', where 'refuse' seems meant.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1556,
+     "words": "it imposes, or reuse to bear it at least with humility"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -276,7 +335,7 @@
    "speaker": "Luther",
    "questions": [
     "C7.S2",
-    "C6.S5"
+    "C6.S8"
    ],
    "establishes": "Scripture's ban aims at correcting a sinner as a brother; one may be banned yet inwardly secure, and those who ban for gain endanger themselves.",
    "limit": "His reading of Matthew 18 and Paul, with complaint against officials; the complaints are his."
@@ -298,8 +357,8 @@
     "C6.S8",
     "C14.S6"
    ],
-   "establishes": "He grants that any ban is to be borne, but says an unjust one harms those who lay it, who should fear more.",
-   "limit": "Addressed partly to prelates; it counsels enduring, and offers no remedy a wronged person could enforce."
+   "establishes": "He grants that any ban is to be feared and borne, but says an unjust one harms only those who lay it, and that they are always in the greater danger.",
+   "limit": "Addressed partly to prelates. It counsels bearing the ban for the sake of Christ's commandment; the picture of the prelates is Luther's."
   },
   {
    "id": "p4",
@@ -357,7 +416,8 @@
    "speaker": "Luther",
    "questions": [
     "C7.S4",
-    "C7.S2"
+    "C7.S2",
+    "C10.S6"
    ],
    "establishes": "He objects to banning people for small debts, and says no one under a ban may be kept from hearing the Gospel and sermon.",
    "limit": "A complaint and a rule he argues for; the passage shows what he says was done, not how often."

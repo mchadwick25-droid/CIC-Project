@@ -62,13 +62,17 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The work answers people it calls heretics, who say the Son is created or once was not, and who say the same of the Holy Spirit.",
+   "statement": "The work answers people it calls heretics and blasphemers, who say that the Son is created or once was not, and that the Holy Spirit too is created.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 29857,
      "words": "denies His Godhead."
+    },
+    {
+     "line": 29863,
+     "words": "as the heretics say, the Only-begotten God is not of the nature"
     },
     {
      "line": 29961,
@@ -143,32 +147,40 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The editor's notes show that printed editions of the Greek differ: a clause about creation's servitude is omitted in the Paris editions.",
+   "statement": "The volume's notes show that printed Greek editions differ. They often follow Oehler, and report that a clause on creation's servitude is missing from the Paris editions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 30030,
      "words": "This clause is omitted in the Paris editions."
+    },
+    {
+     "line": 30032,
+     "words": "Reading geneseos with Oehler"
     }
    ]
   },
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The editor says a point raised in Gregory's work against Eunomius is also dealt with in this treatise.",
+   "statement": "The editor says a point in Gregory's work against Eunomius, on the names given to the Son for his dealings with us, is also dealt with in this treatise.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 19828,
      "words": "This point has been already discussed by S. Gregory in the second"
+    },
+    {
+     "line": 19780,
+     "words": "gracious dealings with us"
     }
    ]
   },
   {
    "id": "c11",
-   "field": "genre",
+   "field": "relationship",
    "statement": "Among the texts it answers are Proverbs' 'the Lord created me', which it refers to Christ's humanity, and a prophet's words on creating a spirit.",
    "basis": "text",
    "confidence": "Documented",

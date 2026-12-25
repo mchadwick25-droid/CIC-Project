@@ -10,7 +10,7 @@
   39424,
   40102
  ],
- "in_brief": "Firmilian, bishop of Caesarea in Cappadocia, answers a letter from Cyprian and backs him against Stephen of Rome on baptising those who come from heresy. The language is fierce. Benson in 1897 reads the Latin as a translation from Greek.",
+ "in_brief": "Firmilian, bishop of Caesarea in Cappadocia, answers a letter from Cyprian and backs him against Stephen of Rome on baptising those who come from heresy. The language is fierce. Benson in 1897 reads the Latin as a translation from Greek. Whether parts were added later has been disputed.",
  "claims": [
   {
    "id": "c1",
@@ -32,17 +32,22 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's heading dates the letter to 256. The writer says he replied while the messenger was in haste and winter was pressing.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The edition's heading dates the letter to 256. Benson agrees, placing the reply before that winter. The writer himself says winter was pressing.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 39430,
      "words": "Against the Letter of Stephen. a.d. 256."
     },
     {
-     "line": 39549,
-     "words": "5. But since that messenger sent by you was in"
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22172,
+     "words": "the winter of a.d. 256"
+    },
+    {
+     "line": 39550,
+     "words": "the winter season was pressing"
     }
    ]
   },
@@ -195,9 +200,9 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Its genuineness had been questioned before 1897; Benson reviews the objections and holds it authentic.",
+   "statement": "Several writers before 1897 denied that the letter is genuine. Benson answers them, and Harnack in 1904 says its genuineness is now generally accepted.",
    "basis": "other_source",
-   "confidence": "Contested",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
@@ -208,13 +213,18 @@
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
      "line": 22977,
      "words": "No literary document bears clearer stamp"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20308,
+     "words": "Seine Echtheit ist jetzt allgemein anerkannt"
     }
    ]
   },
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The edition's summary says it argues as Cyprian's previous letter does but with more vehemence than becomes a bishop.",
+   "statement": "The edition's summary says the letter argues just as Cyprian's previous one does, but with a little more vehemence and harshness than becomes a bishop.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -242,6 +252,51 @@
     {
      "line": 39426,
      "words": "ed.: Ep. lxxv."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Ritschl argued that Cyprian or his party added parts to the letter. Benson rejects this. Harnack finds it mostly refuted but says insertions remain possible, though not provable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22745,
+     "words": "Ritschl has undertaken to dissect"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20310,
+     "words": "M. E. hat Ernst"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20339,
+     "words": "Der Brief kann interpoliert sein"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Bracketed notes in this printing use the letter to argue against later papal claims. They are modern comment, not Firmilian's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39493,
+     "words": "Note the ignorance of these Oriental bishops"
+    },
+    {
+     "line": 39587,
+     "words": "Peter and Paul could not be quoted, then"
+    },
+    {
+     "line": 39875,
+     "words": "Stephen abolishes the Rock"
     }
    ]
   }
@@ -288,10 +343,10 @@
    "speaker": "Firmilian",
    "questions": [
     "C6.S2",
-    "C7.S6",
-    "C6.S4"
+    "C6.S4",
+    "C7.S8"
    ],
-   "establishes": "He denies that the apostles passed down Stephen's rule, notes that Rome differs from Jerusalem on Easter and more, and blames Stephen for breaking peace over it.",
+   "establishes": "He denies that the apostles passed down Stephen's rule. Rome and Jerusalem, he notes, differ on Easter and other rites without breaking peace, as Stephen now does over heretics' baptism.",
    "limit": "A hostile reading of Rome's claim by an opponent. Stephen's own letter is not here."
   },
   {
@@ -330,10 +385,11 @@
    "questions": [
     "C2.S4",
     "C8.S2",
-    "C9.S1"
+    "C9.S1",
+    "C13.S2"
    ],
    "establishes": "After earthquakes and a local persecution, a woman claiming to prophesy baptised and celebrated the Eucharist with the usual words; an exorcist opposed her as demon-driven.",
-   "limit": "Told to prove that correct words do not make baptism. It is her opponents' account; she does not speak."
+   "limit": "Told to prove that correct words do not make baptism. It is her opponents' account; what she claimed is known here only through them."
   },
   {
    "id": "p5",
@@ -407,11 +463,11 @@
     "line": 40021,
     "words": "he is really the schismatic who has made himself an apostate"
    },
-   "speaker": "Firmilian, addressing Stephen",
+   "speaker": "Firmilian, addressing Stephen and then speaking of him",
    "questions": [
     "C6.S2"
    ],
-   "establishes": "He says Stephen has cut himself off by breaking with many churches, and even told his people not to give the African envoys shelter.",
+   "establishes": "He says Stephen has cut himself off by breaking with many churches, and even ordered that no one take the visiting African bishops into his house.",
    "limit": "A heated charge in an open quarrel; Stephen's side of these events is not given."
   }
  ]

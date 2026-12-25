@@ -10,7 +10,7 @@
   434,
   1954
  ],
- "in_brief": "Luther's 1517 propositions for academic debate on indulgences, with his letter to the archbishop of Mainz and two 1518 letters, to Staupitz and Pope Leo X. The theses question what indulgence preachers promise. They do not yet reject the pope; several defend what Luther takes to be the pope's intention.",
+ "in_brief": "Luther's 1517 propositions for academic debate on indulgences, with his letter to the archbishop of Mainz and two 1518 letters, to Staupitz and Pope Leo X. The theses challenge what the indulgence preachers promise. They do not reject the pope; several defend what Luther takes to be his mind.",
  "claims": [
   {
    "id": "c1",
@@ -139,8 +139,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 475,
-     "words": "Saints was chosen, not that the crowds who would frequent the"
+     "line": 476,
+     "words": "next day's festival might read them, for they were written in"
     }
    ]
   },
@@ -228,6 +228,61 @@
      "words": "73. But he who guards against the lust and license"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Several theses defend what Luther takes to be the pope's mind: that he does not rank pardons with works of mercy, and would hate the preachers' exactions if he knew of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1309,
+     "words": "42. Christians are to be taught that the pope does not intend the"
+    },
+    {
+     "line": 1338,
+     "words": "50. Christians are to be taught that if the pope knew the"
+    },
+    {
+     "line": 1502,
+     "words": "91. If, therefore, pardons were preached according to the spirit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1915 introduction says the theses do not dispute the Sacrament of Penance or the pope's right to forgive sins, and admit some virtue in indulgences, within limits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "them; the validity of the Sacrament of Penance is not disputed"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1915 introduction says the theses were nailed to the Castle Church door in Wittenberg at mid-day, the customary place for such notices, and that Luther did not at first have them printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "the University,[2] and Luther did not even have them printed at"
+    },
+    {
+     "line": 468,
+     "words": "posted on the door of the Church of All Saints--called the"
+    },
+    {
+     "line": 474,
+     "words": "but mid-day[3] when the Theses were nailed up, and the Eve of All"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -249,7 +304,7 @@
     "C4.S7"
    ],
    "establishes": "Luther reports beliefs that indulgences make salvation sure and free souls, asks the archbishop to do away with the preachers' instruction, and says works of love are better.",
-   "limit": "Luther says he has not heard the preachers himself; his report concerns impressions people drew, and he treats the archbishop as perhaps unaware."
+   "limit": "Luther says he has not heard the preachers himself; he reports impressions people drew. He supposes the Instruction was issued without the archbishop's knowledge."
   },
   {
    "id": "p2",
@@ -309,7 +364,7 @@
     "C4.S7"
    ],
    "establishes": "Luther denies the treasure is temporal goods or the merits of Christ and saints, names the keys, and calls the Gospel the true treasure.",
-   "limit": "Brief debate propositions, some ironic; one edition's text, not a full treatment of the doctrine."
+   "limit": "Brief propositions put forward for debate, not a full treatment of the doctrine."
   },
   {
    "id": "p5",
@@ -347,7 +402,7 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Luther says Staupitz taught that true penitence begins with love of God; the Greek word then showed him it means a change of heart, not an outward act.",
+   "establishes": "Luther says Staupitz taught that true penitence begins with love of righteousness and of God. The Greek word then showed him that it means a change of heart, not an outward act.",
    "limit": "A 1518 account written after controversy broke out, to defend the Disputation; the word history is Luther's."
   },
   {

@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The heading in this edition says the work was written about the beginning of 417, and Holmes's preface lists it at the start of that year.",
+   "statement": "The edition dates the work to about the beginning of 417. The printed preface rests this on supposing that Augustine published it immediately after receiving the synod's record.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 1992,
      "words": "scriptus sub initium anni 417"
+    },
+    {
+     "line": 9448,
+     "words": "supposing it to have been published immediately after"
     }
    ]
   },
@@ -90,6 +94,10 @@
     {
      "line": 9486,
      "words": "His answers, indeed, they not without reason approved"
+    },
+    {
+     "line": 10484,
+     "words": "after the older heresies, there has been just now introduced"
     }
    ]
   },
@@ -120,6 +128,10 @@
     {
      "line": 10501,
      "words": "while yet without hesitation condemning the heresy"
+    },
+    {
+     "line": 9863,
+     "words": "ignorant of his being a heretic, they acquitted him as a catholic"
     }
    ]
   },
@@ -177,21 +189,21 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "Augustine says Pelagius answered in Greek and the judges did not know the Latin of his book; this work itself carries a Latin title.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The work has a Latin title, and Warfield says the translation was compared with the Latin; we take Latin as its original language. The synod itself heard Pelagius answer in Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
-    {
-     "line": 9518,
-     "words": "which was spoken in Greek"
-    },
-    {
-     "line": 9503,
-     "words": "as they were ignorant of the Latin language"
-    },
     {
      "line": 1992,
      "words": "De gestis Pelagii ad Aurelium episcopum"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    },
+    {
+     "line": 9518,
+     "words": "which was spoken in Greek"
     }
    ]
   },
@@ -237,6 +249,44 @@
      "words": "sundry writings have found their way into Spain under my name"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The printed preface places the synod at Diospolis, also called Lydda, in December 415. It follows an earlier hearing under John of Jerusalem, about 30 July, of which no regular record was kept.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9431,
+     "words": "The second trial took place afterwards at Diospolis"
+    },
+    {
+     "line": 9428,
+     "words": "no regular record was kept of the proceedings"
+    },
+    {
+     "line": 9437,
+     "words": "held at the approach of Christmas"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Two accounts of the trial circulated. Augustine complains that Pelagius's own paper left out his anathema on several opinions, which the synod's record contains, and so hid that they had been condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10440,
+     "words": "In his paper, however, he refused to anathematize these same opinions"
+    },
+    {
+     "line": 10443,
+     "words": "to pass off this paper in all directions as an abridgment"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -255,8 +305,7 @@
    },
    "speaker": "Augustine, quoting the synod and Pelagius",
    "questions": [
-    "C6.S5",
-    "C4.S1"
+    "C6.S5"
    ],
    "establishes": "The synod accepted Pelagius's spoken explanation that knowing the law helps against sin. Augustine says the Greek-speaking judges heard through an interpreter and did not examine his book.",
    "limit": "Why the judges accepted the answer is Augustine's explanation. The exchange is quoted from a record he had and we read through him."
@@ -283,9 +332,9 @@
   {
    "id": "p3",
    "label": "Opinions anathematized at the synod",
-   "ref": "Chapters 24-25",
+   "ref": "Chapters 23-25",
    "lines": [
-    9897,
+    9880,
     9919
    ],
    "anchor": {
@@ -298,7 +347,7 @@
     "C6.S5"
    ],
    "establishes": "Pelagius anathematized opinions put to him, and Augustine lists those he counts condemned, including that unbaptized infants have eternal life and Adam's sin harmed only himself.",
-   "limit": "The list and the reading that all were condemned are Augustine's. Pelagius said the opinions were not his own."
+   "limit": "The list and the reading that all were condemned are Augustine's. Pelagius said most were not his own opinions; he explained, rather than disowned, two about living without sin."
   },
   {
    "id": "p4",
@@ -337,7 +386,8 @@
     "C4.S1"
    ],
    "establishes": "Against Pelagius's answer that God gives graces to those proved worthy, Augustine argues that what is owed to the worthy is no longer grace.",
-   "limit": "Augustine's argument from Paul. He reports that the synod had approved Pelagius's answer."
+   "limit": "Augustine's argument from Paul. He reports that the synod had approved Pelagius's answer.",
+   "read_with": "Chapter 32, for the charge, the answer and the synod's ruling"
   },
   {
    "id": "p6",
@@ -392,7 +442,7 @@
    },
    "speaker": "Augustine, reporting what is said",
    "questions": [],
-   "establishes": "Augustine passes on reports that followers of Pelagius attacked monks and nuns in Jerome's care, and leaves punishment to the local bishops.",
+   "establishes": "Augustine passes on reports that followers of Pelagius beat monks and nuns in Jerome's care, killed his deacon and burnt his monastic houses. He leaves punishment to the local bishops.",
    "limit": "Hearsay, as his words 'are said' show. It does not establish who did it or that Pelagius approved."
   }
  ]

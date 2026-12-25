@@ -33,7 +33,7 @@
    "field": "date",
    "statement": "Schaff's introduction says Augustine composed the Confessions about the year 397, ten years after his conversion.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2008,
@@ -44,7 +44,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is written as a prayer addressed to God, with others invited to listen. Augustine asks fellow believers to pray for him when they read what he is.",
+   "statement": "It is written as a prayer addressed to God, with others allowed to hear. Augustine will show himself to those who wish to pray for him when they learn what holds him back.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -100,7 +100,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Augustine says he is confessing what he now is as well as what he was. The narrative is his later view of his earlier life.",
+   "statement": "In Book X Augustine turns from what he was to what he now is. We conclude that the earlier books tell his past as he saw it when he wrote.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -126,13 +126,17 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The translator worked from the Benedictine text and cites Latin editions, so we conclude that this English renders a work Augustine wrote in Latin.",
+   "statement": "The translator followed the Benedictine text, a note of his weighs a Latin reading in the manuscripts, and Schaff's introduction lists Latin editions. We conclude the work was written in Latin.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 3726,
      "words": "made. The text of the Benedictine edition has been followed"
+    },
+    {
+     "line": 13198,
+     "words": "not to do what I willed, and willed to do what thou willedst"
     },
     {
      "line": 1933,
@@ -224,6 +228,23 @@
      "words": "And in the Thirteenth Book"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Augustine says confessions of past sins can stir a hearer not to sleep in despair. He adds that various people wished to know what he was at the time of writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14688,
+     "words": "when they are read and heard, stir up the heart"
+    },
+    {
+     "line": 14701,
+     "words": "divers people desire to know"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -290,7 +311,7 @@
     "C5.S2b"
    ],
    "establishes": "Augustine came to hear Ambrose's style, but the matter reached him too. Figurative explanation of Old Testament passages showed him the Catholic faith could be defended.",
-   "limit": "Augustine says that at this stage he did not yet hold the Catholic way to be true; he decided only to remain a catechumen."
+   "limit": "Augustine says that at this stage he did not yet hold the Catholic way to be proved. He resolved to leave the Manichees and be a catechumen until something certain appeared."
   },
   {
    "id": "p4",
@@ -306,10 +327,10 @@
    },
    "speaker": "Augustine, narrating and praying",
    "questions": [
-    "C4.S1"
+    "C2.S6"
    ],
    "establishes": "In tears, he hears a child's voice chanting \"Take up and read\", reads Romans 13:13-14, and his doubt leaves him. Alypius joins him, and they tell Monica.",
-   "limit": "One man's conversion as he later told it to God; it is not presented here as a pattern every believer must follow."
+   "limit": "One man's conversion as he later told it to God. That the child's words were a command from Heaven is how he took them."
   },
   {
    "id": "p5",
@@ -329,7 +350,7 @@
     "C13.S5"
    ],
    "establishes": "Augustine is baptized with Alypius and Adeodatus. He recalls singing begun while the people guarded Ambrose against Justina, and healings when two martyrs' bodies were moved.",
-   "limit": "Augustine's account from the Catholic side; he names Justina's motive as heresy. He writes that he had passed these events over until now."
+   "limit": "Augustine's account from the Catholic side; he names Justina's motive as heresy. He writes that he had passed these events over until now. The translator's note calls such miracles supposed."
   },
   {
    "id": "p6",
@@ -387,7 +408,7 @@
     "C5.S2b"
    ],
    "establishes": "Augustine argues that interpreters should not quarrel over which true meaning Moses intended; one text may bear several true senses, held with love of God and neighbour.",
-   "limit": "His argument about obscure places in Genesis, against those who claim theirs is the only meaning; it does not say every reading is true."
+   "limit": "His argument about obscure words in Genesis, against those who claim theirs is the only meaning. He excepts the \"carnal\" readings he has rejected."
   }
  ]
 }

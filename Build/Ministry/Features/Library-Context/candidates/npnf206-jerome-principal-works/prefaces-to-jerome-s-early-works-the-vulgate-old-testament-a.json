@@ -47,13 +47,18 @@
     {
      "line": 46221,
      "words": "It has long been the practice of learned men to"
+    },
+    {
+     "line": 41809,
+     "words": "I translated the New Testament from the Greek",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor dates them across many years: the Chronicle translation to 381–82, the Gospels preface to 383, Old Testament translation to about 391–404, and the last commentary, on Jeremiah, to after 418.",
+   "statement": "The editor dates them across many years: the Chronicle translation to 381–82, the Gospels preface to 383, Old Testament translation to about 391–404, and the last commentary, on Jeremiah, to 419.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -144,6 +149,14 @@
     {
      "line": 47073,
      "words": "standard of the cross on my brow, and am zealous to recover what is"
+    },
+    {
+     "line": 46652,
+     "words": "why not go back to the original Greek"
+    },
+    {
+     "line": 47064,
+     "words": "for we have some slight"
     }
    ]
   },
@@ -201,7 +214,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The prefaces attack critics and opponents, including Rufinus, Jovinian and Pelagius, in harsh personal language; they give Jerome's side of these quarrels.",
+   "statement": "The prefaces attack critics in harsh personal language. Jovinian is named; the editor identifies Rufinus and Pelagius behind other insults. They give Jerome's side of these quarrels.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -231,6 +244,40 @@
      "words": "stops short at chapter xxxii., was therefore written in"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor says the Gospels were revised at Damasus's request and with his sanction, but the Old Testament was translated at friends' request or on Jerome's own judgement, without church sanction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46604,
+     "words": "The work was undertaken at the request and under the"
+    },
+    {
+     "line": 46735,
+     "words": "This version was not undertaken with ecclesiastical"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor's own dates do not always agree: he gives the Isaiah commentary as 408–410 in his list, and as 404–410 in his note on it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47455,
+     "words": "Isaiah. a.d. 408–410"
+    },
+    {
+     "line": 47839,
+     "words": "It was written in the years 404–410"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -254,7 +301,7 @@
     "C6.S2"
    ],
    "establishes": "Jerome describes many differing Latin copies, fears being called a forger, and says he revised the Gospels from early Greek manuscripts, changing only where the meaning differed.",
-   "limit": "His own account of method, addressed to the bishop of Rome who asked for the work; it concerns the Gospels only."
+   "limit": "His own account of method, addressed to Damasus, whom he calls the supreme bishop. The revision promised here covers the four Gospels."
   },
   {
    "id": "p2",
@@ -309,10 +356,11 @@
    "speaker": "Jerome, reporting also a Jewish teacher's mockery",
    "questions": [
     "C5.S1",
+    "C5.S3",
     "C5.S6"
    ],
    "establishes": "Explains his struggle with the language, and why Susanna, the hymn of the three youths and Bel and the Dragon are put in a marked appendix.",
-   "limit": "The mockery of Susanna is a teacher's view that Jerome reports and leaves the reader to judge."
+   "limit": "The mockery is a Jewish teacher's. Jerome leaves the verdict to the reader, yet in his own voice he speaks of the \"fables\" of Bel and the Dragon."
   },
   {
    "id": "p5",
@@ -328,7 +376,8 @@
    },
    "speaker": "Jerome",
    "questions": [
-    "C1.S7"
+    "C1.S7",
+    "C5.S3"
    ],
    "establishes": "Gives the four evangelists in order, with Matthew writing in Hebrew, Mark relating Peter's preaching, Luke what he had heard, and John writing against early heresies.",
    "limit": "Jerome's statement of the tradition known to him around 398; it is not evidence from the Gospel writers' own time."
@@ -350,7 +399,8 @@
     "C8.S2"
    ],
    "establishes": "Praises Marcella for constant questions on Scripture and for weighing answers by reason, not authority; he says she rose above her sex.",
-   "limit": "A man's praise, not her own words; calling her superior to her sex shows his assumption about women too."
+   "limit": "A man's praise, not her own words. The editor's heading names Albina, but these lines describe her daughter Marcella.",
+   "read_with": "The editor's note on the Zephaniah preface, lines 48193-48197, where Jerome defends writing for women"
   },
   {
    "id": "p7",
@@ -387,8 +437,8 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "Jerome tells of his shock at the siege, of former nobles arriving poor, of crowds the monastery is relieving, and of dictating by night.",
-   "limit": "An eyewitness to the refugees at Bethlehem, not to the sack itself; written with strong rhetoric."
+   "establishes": "Jerome tells of his shock at the siege, of former nobles arriving poor, and of a monastery so busy with crowds of refugees that he dictates by night.",
+   "limit": "He saw the refugees at Bethlehem, not the sack itself. In Book III he says they cannot relieve the sufferers; in Book VII they are relieving crowds."
   }
  ]
 }

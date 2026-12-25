@@ -295,7 +295,7 @@
     "C9.S2"
    ],
    "establishes": "Martyrs are remembered with hymns, praise and a bloodless thanksgiving sacrifice by assembled worshipers, and many give modest meals for the needy and those driven from home.",
-   "limit": "It describes practice as the speaker commends it; it does not say where or how widely it was observed."
+   "limit": "The practice as this speaker commends it, in a speech of persuasion; it is not a survey of what churches did."
   },
   {
    "id": "p3",
@@ -311,11 +311,10 @@
    },
    "speaker": "The speaker of the oration, presented as Constantine",
    "questions": [
-    "C1.S1",
-    "C9.S4"
+    "C1.S1"
    ],
    "establishes": "Christ visited the sick and poor, taught patience and sharing wealth, and forbade retaliation and the sword: better to suffer wrong than do it.",
-   "limit": "A summary of Christ's teaching in one speech. It does not address soldiers or public office."
+   "limit": "A summary of Christ's teaching in one speech. The words on the sword are drawn from the rebuke to a companion at Jesus's arrest, not from a discussion of soldiers."
   },
   {
    "id": "p4",
@@ -373,7 +372,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Decius, Valerian, Aurelian and Diocletian are said to have met miserable ends for persecuting; the speaker claims to have seen lightning strike Diocletian's palace and speaks of great bloodshed.",
+   "establishes": "Decius, Valerian and Aurelian are said to have met miserable ends for persecuting, and Diocletian to have lived in dread of lightning. The speaker claims to have witnessed the fire at Nicomedia.",
    "limit": "A providential reading of recent history by a ruler on the winning side, not a neutral account of those reigns."
   }
  ]

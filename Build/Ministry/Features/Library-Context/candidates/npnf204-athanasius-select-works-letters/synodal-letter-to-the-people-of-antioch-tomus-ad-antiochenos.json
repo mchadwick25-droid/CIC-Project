@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "It is addressed to five bishops, Eusebius, Lucifer, Asterius, Kymatius and Anatolius, who are asked to settle matters and have it read in public at Antioch.",
+   "statement": "Headed to the people of Antioch, it is addressed to five bishops: Eusebius, Lucifer, Asterius, Kymatius and Anatolius. Eusebius and Asterius also stand among the senders. They are to read it publicly.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -64,6 +64,14 @@
     {
      "line": 60160,
      "words": "read this in public where you"
+    },
+    {
+     "line": 59897,
+     "words": "Synodal Letter to the People of Antioch"
+    },
+    {
+     "line": 60184,
+     "words": "with him in Alexandria, viz.: Eusebius, Asterius"
     }
    ]
   },
@@ -117,7 +125,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "It speaks for the party of Nicaea and Athanasius, asking for condemnation of Arianism, Sabellius, Paul of Samosata, Valentinus, Basilides and the Manichees.",
+   "statement": "It speaks for the party of Nicaea. It asks for condemnation of the Arian heresy and of Sabellius, Paul of Samosata, \"Valentinian\" (Valentinus), Basilides and the Manichees.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -128,6 +136,10 @@
     {
      "line": 59998,
      "words": "But let the impiety of Sabellius and of Paul of Samosata also be"
+    },
+    {
+     "line": 60086,
+     "words": "Sabellius, and Paul of Samosata, as impious men, and Valentinus"
     }
    ]
   },
@@ -236,14 +248,43 @@
      "words": "The story itself is given at second-hand"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "place",
-   "looked_in": "the letter, lines 59896-60259, and introduction, lines 59732-59891; the senders say they are in Alexandria, which claim c1 covers, but no further place of writing was noted"
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor notes that the Tome treats the reunion as the larger body under Meletius returning to Paulinus's smaller one, when the right course was the reverse. He suggests this was to please uncompromising members.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59802,
+     "words": "Clearly the right course was"
+    },
+    {
+     "line": 59805,
+     "words": "deference to the more uncompromising spirits, the union is treated"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "It tells the recipients to stop the reading of a paper said to be a creed from the council of Sardica, saying that council refused to draft any creed beyond Nicaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60021,
+     "words": "And prohibit even the reading or publication of"
+    },
+    {
+     "line": 60029,
+     "words": "was indignant, and decreed that no statement of faith should be"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -262,8 +303,8 @@
     "C6.S5",
     "C2.S5"
    ],
-   "establishes": "Those coming from the Arians are to be welcomed if they condemn Arianism, confess the Nicene faith and deny that the Spirit is a creature, with no further conditions.",
-   "limit": "Terms proposed by one council for one divided city; the lines do not show whether they were carried out."
+   "establishes": "Those leaving the Arians are welcome if they condemn Arianism, confess the Nicene faith and condemn calling the Spirit a creature. All are also to condemn Sabellius, Paul of Samosata and others.",
+   "limit": "Terms proposed by one council for one divided city. They are instructions, not a report of what followed."
   },
   {
    "id": "p2",
@@ -319,7 +360,7 @@
    },
    "speaker": "The council, urging the five bishops",
    "questions": [
-    "C6.S3"
+    "C6.S8"
    ],
    "establishes": "The council asks the recipients to accept those who explain their language soundly, to stop disputing phrases, and to put peace with sound faith first.",
    "limit": "Peace is offered only to those who confess and explain as asked; those who refuse are still to be rebuked."
@@ -340,8 +381,8 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "The letter is to be read where the people assemble, those seeking peace reunited there, and worship then held where all the laity think best.",
-   "limit": "An instruction for one occasion at Antioch; it shows a stated role for the laity in choosing the place only."
+   "establishes": "The bishops are to read the letter where they usually assemble and reunite there those who want peace. Worship is then to be held where all the laity think best.",
+   "limit": "An instruction for one occasion at Antioch. The say it gives the laity concerns the place of worship."
   },
   {
    "id": "p6",

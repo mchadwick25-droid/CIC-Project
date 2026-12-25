@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-testament-of-abraham",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Testament of Abraham (two versions)",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-testament-of-abraham"
+ ],
+ "work_lines": [
+  13068,
+  14145
+ ],
+ "in_brief": "A story of Abraham refusing death, seeing the world and the judgment of souls, and at last dying. It is printed in a longer and a shorter version that differ in order. The introduction dates the original to the second century and the present form much later.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative of Abraham's last days: God sends Michael to announce his death, Abraham delays, is taken to see the world and the judgment, and then dies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13185,
+     "words": "Go down, chief-captain"
+    },
+    {
+     "line": 13438,
+     "words": "And the archangel Michael"
+    },
+    {
+     "line": 13815,
+     "words": "the archangel Michael came with a multitude of angels"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "There are two Greek versions, longer and shorter. No manuscript is older than the thirteenth century; there are also Roumanian, Slavonic, Ethiopic and Arabic versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13094,
+     "words": "None of the manuscripts are older than the"
+    },
+    {
+     "line": 13098,
+     "words": "There are also versions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "W. A. Craigie translated it. The Greek of both versions was first published by M. R. James in 1892, and both are printed here entire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13089,
+     "words": "Greek text of both the"
+    },
+    {
+     "line": 13079,
+     "words": "W. A. Craigie"
+    },
+    {
+     "line": 13137,
+     "words": "it has been judged best to give"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "James, as the introduction quotes him, holds that it was written in the second century, holds older legends, and took its present form perhaps in the ninth or tenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13107,
+     "words": "that it was written in the second"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The introduction names no author. It calls the tone perhaps rather Jewish, but assigns it most probably to a Jewish Christian because of New Testament phrases.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13142,
+     "words": "The tone of the work is perhaps rather Jewish"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The longer version ends by calling its hearers to imitate Abraham's hospitality, with praise to Father, Son and Holy Ghost, in a passage printed in brackets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13828,
+     "words": "And let us, too, my beloved"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "That closing exhortation addresses 'my beloved brethren', so the longer version as printed was used for Christian hearers or readers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13828,
+     "words": "And let us, too, my beloved"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The translation is made from Greek texts. The introduction says the shorter version may keep more of the original language.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13089,
+     "words": "Greek text of both the"
+    },
+    {
+     "line": 13117,
+     "words": "The shorter recension may preserve"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Neither version is a true copy of the original. The shorter moves sections and, unlike the longer, has the doubtful soul condemned rather than saved by Abraham's intercession.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13115,
+     "words": "Neither of the two versions can be supposed"
+    },
+    {
+     "line": 13128,
+     "words": "the doubtful soul being there condemned"
+    },
+    {
+     "line": 14078,
+     "words": "gave her over to the tormentors"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor of the Greek thinks the shorter version may have been influenced by the Apocalypse of Paul.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13129,
+     "words": "may have been influenced by the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "How well it was known in ancient times is doubtful; it may be the book called 'Abraham' in early lists of apocryphal works.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13101,
+     "words": "is doubtful how far it was well known"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "Its features seem to the introduction to point to Egypt as its birthplace, for example the weighing of souls and recording angels.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13110,
+     "words": "also “seem to point"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the introduction, lines 13083-13167, and the opening and close of both versions"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abraham curses sinners and God stops him",
+   "ref": "Version I, ch. 10",
+   "lines": [
+    13438,
+    13471
+   ],
+   "anchor": {
+    "line": 13466,
+    "words": "and has no pity"
+   },
+   "speaker": "Narrator; Abraham, Michael and a voice from heaven",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Abraham calls destruction on wrongdoers; a voice from heaven says God does not wish to destroy any but waits for the sinner to turn and live.",
+   "limit": "A story's portrait of God and Abraham, from an apocryphal work of uncertain date and origin."
+  },
+  {
+   "id": "p2",
+   "label": "The narrow and broad gates, and Adam weeping",
+   "ref": "Version I, ch. 11",
+   "lines": [
+    13472,
+    13506
+   ],
+   "anchor": {
+    "line": 13503,
+    "words": "for they are many that are lost"
+   },
+   "speaker": "Narrator and Michael",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "Adam rejoices over the few entering by the narrow gate and weeps over the many lost; scarcely one in seven thousand is saved.",
+   "limit": "Words of an angel within a story; not a church's teaching."
+  },
+  {
+   "id": "p3",
+   "label": "Abel judges, souls are weighed and tried by fire",
+   "ref": "Version I, chs. 12-13",
+   "lines": [
+    13507,
+    13574
+   ],
+   "anchor": {
+    "line": 13564,
+    "words": "he weighs the righteousnesses and sins"
+   },
+   "speaker": "Narrator and Michael",
+   "questions": [
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "Soon after death a soul is judged by Abel with records, a balance and testing fire; later judgments by Israel's tribes and by God are foretold.",
+   "limit": "A narrative picture with three tribunals, peculiar to this work's own telling."
+  },
+  {
+   "id": "p4",
+   "label": "Abraham's prayer saves a soul left in the middle",
+   "ref": "Version I, ch. 14",
+   "lines": [
+    13575,
+    13609
+   ],
+   "anchor": {
+    "line": 13590,
+    "words": "saved by thy righteous"
+   },
+   "speaker": "Abraham, Michael and a voice from heaven",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A soul whose good and bad deeds are equal is saved after Abraham and Michael pray; Abraham then repents of the curses he spoke.",
+   "limit": "Story of a patriarch's prayer. It is not a church's rule about prayer for the dead."
+  },
+  {
+   "id": "p5",
+   "label": "Death comes fair to the righteous and fierce to sinners",
+   "ref": "Version I, chs. 16-17",
+   "lines": [
+    13647,
+    13726
+   ],
+   "anchor": {
+    "line": 13700,
+    "words": "in beauty and great peace and"
+   },
+   "speaker": "God, Death, Abraham and the narrator",
+   "questions": [],
+   "establishes": "Death puts on beauty to approach Abraham and says that to sinners it comes corrupt, fierce and bitter.",
+   "limit": "An imaginative personification, not an account of how people died."
+  },
+  {
+   "id": "p6",
+   "label": "The soul carried up and the closing exhortation",
+   "ref": "Version I, ch. 20",
+   "lines": [
+    13794,
+    13832
+   ],
+   "anchor": {
+    "line": 13815,
+    "words": "the archangel Michael came with a multitude of angels"
+   },
+   "speaker": "Narrator, God's voice and a closing exhortation",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Angels take Abraham's soul up; God orders it into Paradise, a place without grief; the hearers are urged to imitate his hospitality.",
+   "limit": "The closing exhortation is printed in brackets and speaks in a Christian voice unlike most of the story."
+  },
+  {
+   "id": "p7",
+   "label": "A woman's soul judged from the record",
+   "ref": "Version II, chs. 9-10",
+   "lines": [
+    14035,
+    14079
+   ],
+   "anchor": {
+    "line": 14077,
+    "words": "all the sins that I did in the world I forgot"
+   },
+   "speaker": "Narrator, Michael, the judge and the woman's soul",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "In the shorter version a woman's soul is convicted from a book of murder and other sins and handed to the tormentors.",
+   "limit": "The shorter version only, and its order is disturbed; do not merge it with the longer version's outcome."
+  }
+ ]
+}

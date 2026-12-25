@@ -11,7 +11,7 @@
   22,
   5466
  ],
- "in_brief": "Optatus, a Catholic bishop in Africa, answers the Donatist Parmenian on who began the schism, where the Church is, the use of force and baptism. It is one side's case. Six books came first; Ziwsa held the seventh was added later, though critics disputed it.",
+ "in_brief": "Optatus, a Catholic bishop in Africa, answers the Donatist Parmenian on who began the schism, where the Church is, the use of force and baptism. It is one side's case, and his accuracy has been disputed. Jerome knew six books; Ziwsa held that Optatus added the seventh later, though some critics denied it was his.",
  "claims": [
   {
    "id": "c1",
@@ -55,7 +55,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "The work speaks directly to Parmenian as \"brother\", and opens by addressing \"most honoured brethren\", all who are Christians.",
+   "statement": "The work speaks directly to Parmenian as \"brother\". It opens with the words \"most honoured brethren\" and speaks of \"us all, who are Christians\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -123,14 +123,19 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Jerome says Optatus wrote under the emperors Valentinian and Valens. The 1917 notes date a first edition about 370 and a later one naming Siricius, pope from 383.",
+   "statement": "Jerome puts the work under Valentinian and Valens. Ziwsa suggests publication between 375 and 385. The 1917 notes give a first edition about 370 and a second naming Siricius, pope from 383.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 41475,
      "words": "during the reign"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 309,
+     "words": "intra annos 375"
     },
     {
      "line": 1425,
@@ -175,7 +180,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Here Book VII's chapters six and seven stand at the end of Book III. The online text also marks passages whose genuineness the printed notes question.",
+   "statement": "Here Book VII's chapters six and seven stand at the end of Book III. Three longer passages are printed apart as \"Pseudo-Optatus\", and the notes call three others probably spurious.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -184,8 +189,8 @@
      "words": "These two chapters are given both by Ziwsa and Du Pin"
     },
     {
-     "line": 5029,
-     "words": "The positions of A, B, and C have been indicated"
+     "line": 4961,
+     "words": "Pseudo-Optatus, Passage A"
     },
     {
      "line": 5463,
@@ -226,7 +231,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "The English version was printed in London in 1917. This online copy moves and renumbers the footnotes, and its text does not name a translator.",
+   "statement": "The English version was printed in London in 1917. The file's header credits O.R. Vassall-Phillips on outside grounds only. This online copy moves and renumbers the footnotes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -286,6 +291,24 @@
      "words": "great authority and handbook of St. Augustine"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Optatus's reliability was disputed. Ziwsa reports that Seeck attacked his good faith and Duchesne defended it; the 1917 notes say he was mistaken about the date of a letter of Constantine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 632,
+     "words": "qui et Optati fidei"
+    },
+    {
+     "line": 7126,
+     "words": "he was mistaken as to its date"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -312,7 +335,7 @@
     "C6.S1",
     "C13.S5"
    ],
-   "establishes": "Optatus says Lucilla, rebuked for kissing a martyr's bone, joined others against Caecilian, chosen by the whole people's vote, and that Majorinus was consecrated against him.",
+   "establishes": "Optatus says Lucilla, rebuked for kissing the bone of a supposed martyr, joined others against Caecilian, chosen by the whole people's vote, and that Majorinus was consecrated against him.",
    "limit": "A hostile Catholic account of the other party's beginning, written decades later. Motives, bribes and insults are as Optatus tells them."
   },
   {
@@ -333,7 +356,7 @@
     "C6.S3"
    ],
    "establishes": "Optatus quotes the Donatist bishops asking Constantine for judges from Gaul, then reports bishops meeting at Rome who cleared Caecilian, and the emperor's anger at Donatus's appeal.",
-   "limit": "Documents as Optatus quotes and frames them. He turns the Donatists' own petition against their objection to dealing with kings."
+   "limit": "Documents as Optatus quotes and frames them, to turn the Donatists' own petition against them. The 1917 notes question the petition's words about Donatus, and place Constantine's angry reply later, after the Council of Arles."
   },
   {
    "id": "p3",
@@ -353,7 +376,7 @@
     "C6.S4"
    ],
    "establishes": "Optatus argues the Church cannot be confined to part of Africa, says Peter first held the bishop's chair at Rome, and lists its bishops down to Siricius.",
-   "limit": "One African Catholic's argument in a live dispute. The list of bishops is as this translation gives it, including a later addition of Siricius."
+   "limit": "One African Catholic's argument in a live dispute. The 1917 notes call the list of bishops incomplete and in one place inaccurate, and say Siricius was added in a second edition."
   },
   {
    "id": "p4",
@@ -402,7 +425,7 @@
    "ref": "Book V, ch. 1-4",
    "lines": [
     3511,
-    3605
+    3661
    ],
    "anchor": {
     "line": 3565,
@@ -434,7 +457,7 @@
     "C7.S4",
     "C8.S1"
    ],
-   "establishes": "Optatus describes wooden altars covered with linen, calls the altar the seat of Christ's Body and Blood, and says consecrated virgins wore veils as signs of their profession.",
+   "establishes": "Optatus accuses Donatists of breaking altars and selling chalices. He describes wooden altars covered with linen, the seat of Christ's Body and Blood, and says consecrated virgins wore veils as signs of their profession.",
    "limit": "Accusations by an opponent; the acts alleged are not proved here. The virgins do not speak for themselves."
   },
   {
@@ -453,9 +476,10 @@
    "questions": [
     "C14.S5",
     "C4.S4",
-    "C9.S2"
+    "C9.S2",
+    "C6.S2"
    ],
-   "establishes": "Optatus says sons do not bear their fathers' guilt, good and bad stay together until judgement, and Peter, who denied Christ, was kept for unity's sake.",
+   "establishes": "Optatus says Christians do not bear their fathers' guilt; good and bad stay together until judgement. Peter, who denied Christ, was kept for unity's sake and alone received the keys, to share.",
    "limit": "From a seventh book whose standing was disputed. The marks in braces show places where manuscripts carry extra passages."
   }
  ]

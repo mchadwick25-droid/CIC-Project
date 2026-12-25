@@ -37,8 +37,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3609,
-     "words": "ESTABLISHED AND PROVED FROM SCRIPTURE"
+     "line": 80,
+     "words": "FROM SCRIPTURE (1523)"
+    },
+    {
+     "line": 3631,
+     "words": "On January 25 of the following year"
     },
     {
      "line": 3637,
@@ -83,13 +87,17 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a treatise that sets out its case from Scripture passages and answers objections put in an imagined opponent's mouth.",
+   "statement": "It is a two-part treatise from Scripture: Christian hearers may judge all teaching, and a congregation may call and dismiss its teachers. It answers objections put in an opponent's mouth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3609,
-     "words": "ESTABLISHED AND PROVED FROM SCRIPTURE"
+     "line": 3726,
+     "words": "ALL TEACHING AND TO CALL, APPOINT, AND"
+    },
+    {
+     "line": 3878,
+     "words": "All teachers should and must"
     },
     {
      "line": 4002,
@@ -214,9 +222,9 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The 1931 editor holds that Luther never gave up this ideal of congregational choice, though circumstances later compelled him to accept state rule.",
+   "statement": "The 1931 editor holds that Luther never gave up this ideal of Congregationalism, though circumstances later compelled him to content himself with state rule.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 3689,
@@ -225,6 +233,23 @@
     {
      "line": 3690,
      "words": "which he never gave up, though later he was"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The introduction says Luther follows a similar line of reasoning in his De instituendis ministris, of autumn 1523.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3706,
+     "words": "A line of reasoning"
+    },
+    {
+     "line": 3708,
+     "words": "instituendis ministris (fall of 1523)"
     }
    ]
   }
@@ -318,7 +343,7 @@
    "label": "Preaching is the highest office",
    "ref": "Conclusion",
    "lines": [
-    4230,
+    4213,
     4252
    ],
    "anchor": {
@@ -330,7 +355,7 @@
     "C6.S1"
    ],
    "establishes": "Whoever holds the office of preaching holds the highest office, may baptize, say mass and care for souls, or leave the lesser tasks to others.",
-   "limit": "Luther's ranking of ministries in 1523, set against bishops he calls make-believe. The note on the whole treatise's polemic applies."
+   "limit": "Luther's own ranking of ministries, set against bishops he calls make-believe. It states his view of the office, not how churches then divided the work."
   }
  ]
 }

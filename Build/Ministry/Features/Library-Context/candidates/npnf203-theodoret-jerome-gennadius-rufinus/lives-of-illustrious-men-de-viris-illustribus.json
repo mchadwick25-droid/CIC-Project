@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "The introduction here says Jerome wrote at Bethlehem in \"492\". That does not fit Jerome's own fourteenth year of Theodosius; do not cite the figure.",
+   "statement": "The introduction and a note here date the work to \"492\". The volume's own note has Jerome dying in 420, so the figure cannot stand; do not cite it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -59,8 +59,12 @@
      "words": "The work of Jerome was"
     },
     {
-     "line": 41789,
-     "words": "fourteenth of the Emperor Theodosius"
+     "line": 38784,
+     "words": "Fourteenth year of the Emperor Theodosius."
+    },
+    {
+     "line": 41785,
+     "words": "Born 331, died 420"
     }
    ]
   },
@@ -195,10 +199,14 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The work was not first written in Greek: the translator reports an early Greek translation of it by Sophronius.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Jerome wrote the work in Latin: a note speaks of \"the Latin of Jerome\", and the translator reports an early Greek translation by Sophronius.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 39806,
+     "words": "the Latin of Jerome"
+    },
     {
      "line": 38638,
      "words": "Jerome’s work into Greek was made by Sophronius"
@@ -311,7 +319,7 @@
     "C6.S2"
    ],
    "establishes": "He gives Peter twenty-five years at Rome, reports doubts about Second Peter, rejects other books under Peter's name, and tells James's death.",
-   "limit": "A late fourth-century account of first-century figures, drawing on earlier writers. It shows what Jerome reported, not independent evidence."
+   "limit": "A late fourth-century account of first-century figures, drawing on earlier writers. It shows what Jerome reported, not independent evidence. The translator calls Peter's meeting with Simon Magus at Rome a later legend."
   },
   {
    "id": "p3",
@@ -365,12 +373,12 @@
     "line": 39809,
     "words": "Syria even unto Rome I fight with wild beasts"
    },
-   "speaker": "Jerome, quoting Ignatius's letter to the Romans",
+   "speaker": "Jerome, giving words of Ignatius's letter to the Romans as he took them from Eusebius",
    "questions": [
     "C9.S2"
    ],
    "establishes": "Ignatius writes that he hopes the beasts will be ready for him and that he may attain Christ.",
-   "limit": "A quotation chosen by Jerome from one bishop's letter. It shows one man's desire, not a general rule."
+   "limit": "The translator says the quotation is taken bodily from Eusebius, and cites Lightfoot's view that Jerome never saw Ignatius's letters. It shows one man's desire, not a general rule."
   },
   {
    "id": "p6",

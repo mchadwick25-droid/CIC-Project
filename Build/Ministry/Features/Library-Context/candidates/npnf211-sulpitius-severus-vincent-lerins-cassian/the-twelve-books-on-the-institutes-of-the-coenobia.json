@@ -10,29 +10,29 @@
   16391,
   25862
  ],
- "in_brief": "Cassian's handbook for a new monastery in Gaul, written at Castor's request. It describes customs he learned among Eastern monks, especially in Egypt, then treats eight principal faults and their remedies. He adapts and commends; he is not a neutral reporter. This English version omits Book VI.",
+ "in_brief": "Cassian's handbook for a new monastery in Gaul, written at Castor's request. It sets out monastic customs of Egypt and Palestine, then treats eight principal faults and their remedies. He holds these customs up as the standard and softens what seems too hard for Gaul. The translator says he knew the Thebaid only by hearsay. This English version omits Book VI.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The translator names John Cassian as author. In his preface the writer says he lived among Eastern monks from earliest youth and has been away for many years.",
+   "statement": "The translator names John Cassian as author, and says he wrote the Institutes at Marseilles after settling there.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15510,
-     "words": "At Marseilles, then, Cassian settled; and here it"
+     "line": 14916,
+     "words": "The Works of John Cassian."
     },
     {
-     "line": 16454,
-     "words": "because that which we either tried to do or learnt or saw when from our"
+     "line": 15510,
+     "words": "At Marseilles, then, Cassian settled; and here it"
     }
    ]
   },
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "Castor, addressed as Pope, asked him to set out the monastic customs seen in Egypt and Palestine, for a province that then had no monasteries.",
+   "statement": "Castor, whom the translator identifies as Bishop of Apta Julia, asked him to set out monastic customs seen in Egypt and Palestine, for a province then without monasteries.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 16443,
      "words": "and you charge me to declare, although with inexpert"
+    },
+    {
+     "line": 16436,
+     "words": "request this work was written, was Bishop of Apta Julia"
     }
    ]
   },
@@ -66,7 +70,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The translator dates it between 419 and 426, because it is dedicated to Castor, who he says died in 426.",
+   "statement": "The translator dates it between 419 and 426, arguing from its dedication to Castor, who he says died in 426.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -78,14 +82,18 @@
   },
   {
    "id": "c5",
-   "field": "place",
-   "statement": "The translator says Cassian settled at Marseilles and wrote the Institutes there.",
+   "field": "caution",
+   "statement": "The translator says that when Cassian speaks of the Thebaid and its monasteries, it is from hearsay and not personal knowledge. Book IV draws partly on the Thebaid monastery of Tabenna.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15510,
-     "words": "At Marseilles, then, Cassian settled; and here it"
+     "line": 15384,
+     "words": "penetrated, as, when he speaks of the Thebaid and the monasteries"
+    },
+    {
+     "line": 18531,
+     "words": "some from that of the monks of Tabenna"
     }
    ]
   },
@@ -113,10 +121,14 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "He writes as a participant passing on what he received from elders, and admits that after many years away he can scarcely retain it all.",
+   "statement": "He writes as one who lived among these monks from earliest youth, passing on what he received from elders. He admits that after many years away he can scarcely retain it all.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 16454,
+     "words": "because that which we either tried to do or learnt or saw when from our"
+    },
     {
      "line": 16456,
      "words": "this we can scarcely retain in its"
@@ -230,13 +242,17 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The translator reports that none of the oldest manuscripts contain the complete work, and that it was often treated as two treatises, Books I-IV and V-XII.",
+   "statement": "The translator says Cassian's works were often expurgated and copyists changed the text in many manuscripts to protect orthodoxy. The Institutes often passed as two treatises, Books I-IV and V-XII.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16067,
-     "words": "very numerous. But none of the oldest mss."
+     "line": 15989,
+     "words": "anxious to avoid propagating their errors. Hence they were often"
+    },
+    {
+     "line": 15991,
+     "words": "text has suffered considerably from the changes made by copyists in the"
     },
     {
      "line": 16068,
@@ -294,7 +310,7 @@
     "C7.S3",
     "C7.S8"
    ],
-   "establishes": "Cassian says early monks, taught their way of life by Mark, debated how many psalms to sing until an angel sang twelve and vanished. Two Bible lessons were added.",
+   "establishes": "Cassian says early monks, taught their way of life by Mark, debated how many psalms to sing until a singer finished twelve and vanished; they took him for an angel. Two optional lessons were added.",
    "limit": "A founding story told long afterwards to commend one rule; it is evidence of what Cassian presents as tradition, not of what happened in Mark's time."
   },
   {
@@ -314,8 +330,8 @@
     "C7.S3",
     "C7.S4"
    ],
-   "establishes": "Silence, standing with outstretched hands, a brief prostration, short frequent prayers, and psalms divided into parts so they are sung with understanding.",
-   "limit": "Cassian's idealised account of Egyptian monastic services, set against faults he sees in Gaul; it does not describe ordinary congregations."
+   "establishes": "One voice sings while the rest keep silent; they stand to pray with outspread hands, prostrate themselves briefly, pray often and shortly, and divide psalms into parts for the sake of understanding.",
+   "limit": "Cassian's admiring account of Egyptian monastic services, set against faults he sees in the country where he writes; it does not describe ordinary congregations."
   },
   {
    "id": "p3",
@@ -333,8 +349,8 @@
    "questions": [
     "C12.S6"
    ],
-   "establishes": "A candidate waits ten days or more outside the doors amid insults, gives up money and clothes, and serves a year at the guest house before joining.",
-   "limit": "A rule for monks as Cassian presents it for imitation; it is not about becoming a Christian, and his account blends Egyptian and Tabennesiote rules."
+   "establishes": "A candidate waits ten days or more outside the doors amid insults, gives up money and clothes, and serves a year with the guests before joining the rest of the brethren.",
+   "limit": "A rule for monks, not about becoming a Christian. Cassian blends Egyptian and Tabennesiote rules; the translator says he knew the Thebaid by hearsay and stands alone in giving a full year."
   },
   {
    "id": "p4",
@@ -412,7 +428,7 @@
     "C10.S4",
     "C10.S7"
    ],
-   "establishes": "Egyptian monks lived by their own work, fed visitors, and sent food to famine districts in Libya and to prisoners; Cassian blames Western idleness.",
+   "establishes": "Cassian says Egyptian monks lived by their own work, fed visitors, and sent food to famine districts in Libya and to prisoners. He blames idleness for the lack of such large monasteries in the West.",
    "limit": "Cassian's praise, used to rebuke monks in the West; the scale of the gifts rests on his word here."
   },
   {
@@ -432,8 +448,8 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "Perfection cannot be gained without effort, yet effort alone never gains it; even the striving needs God's help, who also turns the free will.",
-   "limit": "Argued against pride in a monastic setting; the translator judged ch. 14 perilously near semi-Pelagianism, a verdict belonging to later controversy.",
+   "establishes": "Perfection cannot be gained without effort, yet effort alone never gains it. Grace is given only to those who labour, yet even the striving needs God's help, and God turns the free will towards virtue.",
+   "limit": "Argued against pride in a monastic setting, as the elders' opinion. The translator judged ch. 14 perilously near semi-Pelagianism; that is his verdict, not Cassian's own description.",
    "read_with": "Book XII, chs. 9-12."
   }
  ]

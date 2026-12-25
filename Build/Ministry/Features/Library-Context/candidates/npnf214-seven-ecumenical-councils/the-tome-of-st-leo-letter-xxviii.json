@@ -10,7 +10,7 @@
   19633,
   19987
  ],
- "in_brief": "Leo's letter of June 449 to Flavian of Constantinople argues against Eutyches that Christ is one person in two natures, truly God and truly human. It is printed here within the Acts of Chalcedon, in Bright's translation; the bishops acclaimed it, and the council's Definition received it.",
+ "in_brief": "Leo's letter of June 449 to Flavian of Constantinople argues against Eutyches that the one Christ is truly God and truly man, each nature keeping its own character. It is printed here within the Acts of Chalcedon, in Bright's translation. Bishops there acclaimed it, though some raised objections before its final acceptance; the council's Definition received it. Opponents of that council condemned it.",
  "claims": [
   {
    "id": "c1",
@@ -76,7 +76,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The NPNF editor of Leo's letters recounts that a local synod under Flavian at Constantinople, meeting from November 448, condemned and deposed Eutyches.",
+   "statement": "The NPNF editor of Leo's letters recounts that a local synod held at Constantinople under Flavian in November 448 condemned and deposed Eutyches.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -108,23 +108,36 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "This is Leo's case against Eutyches; Eutyches speaks here through Leo's quotation and summary of him, not in a defence of his own.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The letter is Leo's case against Eutyches: the one Christ is truly God and truly man, each nature keeping its own character. Eutyches' view reaches us here in Leo's report of it.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 19937,
-     "words": "But when Eutyches, on being questioned in your examination of him, answered"
+     "line": 19763,
+     "words": "For each of the natures retains its proper"
+    },
+    {
+     "line": 19804,
+     "words": "he is one and the same, truly Son of God, and"
+    },
+    {
+     "line": 19938,
+     "words": "But when Eutyches, on"
     }
    ]
   },
   {
    "id": "c8",
    "field": "language",
-   "statement": "The notes to the other held translation quote the letter's original wording in Latin.",
+   "statement": "The letter's original wording is Latin: notes to the library's other translation, printed as Letter XXVIII among Leo's letters, quote it in Latin.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 5101,
+     "words": "XXVIII.</span></p>"
+    },
     {
      "file": "npnf212_leo-great-gregory-great.xml",
      "line": 5107,
@@ -147,20 +160,14 @@
   },
   {
    "id": "c10",
-   "field": "edition",
-   "statement": "The library also holds it as Letter XXVIII among Leo's letters, in another translation divided into headed chapters, with notes.",
-   "basis": "other_source",
+   "field": "relationship",
+   "statement": "Percival, this volume's editor, stresses that the council would not accept the letter without first examining whether it was orthodox.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "file": "npnf212_leo-great-gregory-great.xml",
-     "line": 5101,
-     "words": "XXVIII.</span></p>"
-    },
-    {
-     "file": "npnf212_leo-great-gregory-great.xml",
-     "line": 5106,
-     "words": "Eutyches has been driven into his"
+     "line": 862,
+     "words": "the Eutychian matter as settled by Rome"
     }
    ]
   },
@@ -180,7 +187,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "After the reading the bishops at Chalcedon cried out that this was the faith of the fathers and apostles, and that Peter had spoken through Leo.",
+   "statement": "After the reading, the record says, the bishops at Chalcedon cried out that this was the faith of the fathers and apostles, and that Peter had spoken through Leo.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -213,28 +220,38 @@
   },
   {
    "id": "c14",
-   "field": "dependency",
-   "statement": "The NPNF editor of Leo notes that wording in his third Christmas sermon (Sermon XXIII) occurs again in chapter 3 of the Tome.",
-   "basis": "editor",
+   "field": "uncertainty",
+   "statement": "The letter stayed disputed. Zachariah's chronicle, hostile to it, says Dioscorus and Timothy censured many of its headings, and gives a petition in which bishops of Asia condemn it with Chalcedon's decrees.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "file": "npnf212_leo-great-gregory-great.xml",
-     "line": 14979,
-     "words": "From here to end of"
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 1253,
+     "words": "the letter called the Tome, in which there are many"
+    },
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 5453,
+     "words": "matised and we do anathematise the Tome of Leo and the"
     }
    ]
   },
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Bossuet, quoted by the editor, reports that some bishops at Chalcedon said a few words seemed to divide the person of Christ, before being satisfied.",
+   "statement": "Acceptance was not immediate. The NPNF editor of Leo says bishops of Palestine and Illyria objected that the twofold nature was overstated, and final acceptance waited some days.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19053,
-     "words": "some few words stood in their way, which seemed to point at"
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 757,
+     "words": "But objections being raised by the bishops of Palestine and Illyria"
+    },
+    {
+     "line": 20008,
+     "words": "Some explanations were asked by the Illyrian bishops"
     }
    ]
   },
@@ -289,12 +306,11 @@
     19741
    ],
    "anchor": {
-    "line": 19725,
-    "words": "Mother’s body. Possibly his reason for thinking"
+    "line": 19737,
+    "words": "but it was from a body"
    },
    "speaker": "Leo, answering a view he attributes to Eutyches",
    "questions": [
-    "C1.S6",
     "C5.S2c",
     "C1.S2"
    ],
@@ -340,7 +356,7 @@
     "C6.S2"
    ],
    "establishes": "Peter confessed one who is both Son of God and Christ, drawing solidity from the original Rock; the handled, wounded risen body shows both natures remain.",
-   "limit": "One bishop's reading of the Gospel scenes; these lines speak of Peter, and applying them to Rome's bishop is a further step."
+   "limit": "One bishop's reading of the Gospel scenes; these lines speak of Peter, and applying them to Rome's bishop is a further step. The other held translation reads \"chief corner-stone\" where Bright has \"original Rock\"."
   },
   {
    "id": "p5",
@@ -348,7 +364,7 @@
    "ref": "pp. 257-258",
    "lines": [
     19890,
-    19936
+    19938
    ],
    "anchor": {
     "line": 19915,
@@ -356,11 +372,10 @@
    },
    "speaker": "Leo, writing to Flavian",
    "questions": [
-    "C1.S6",
     "C1.S3"
    ],
    "establishes": "To deny Christ's true flesh is to deny his suffering; blood and water from his side refresh the Church with a washing and a cup.",
-   "limit": "Argument aimed at Eutyches; its scripture quotations follow the wording of this translation, not necessarily any modern Bible.",
+   "limit": "Argument aimed at Eutyches. Its scripture wording is Leo's: a note to the other translation says \"dissolveth Jesus\" appears to be an exclusively Western reading.",
    "read_with": "p4"
   },
   {
@@ -368,7 +383,7 @@
    "label": "Judgment on Eutyches, and mercy if he recants",
    "ref": "Ending, p. 258",
    "lines": [
-    19937,
+    19938,
     19983
    ],
    "anchor": {
@@ -379,8 +394,8 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Leo rejects Eutyches' formula, upholds his condemnation, asks that mercy meet a full written and spoken retraction, and names his representatives.",
-   "limit": "Written while Leo still hoped for Eutyches' recantation; it shows one Roman bishop's instruction, not what was then carried out."
+   "establishes": "Leo rejects Eutyches' formula and is astonished the judges let it pass unrebuked. He calls the condemnation deserved, says mercy would be right if Eutyches fully retracts, and names his representatives.",
+   "limit": "Leo's instruction while he still hoped Eutyches would recant, not a record of what followed. The other translation's editor doubts the words \"of the title of St. Clement\", absent from the Greek version."
   }
  ]
 }

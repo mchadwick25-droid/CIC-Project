@@ -10,7 +10,7 @@
   10441,
   11651
  ],
- "in_brief": "Luther warns ordinary Christians against armed revolt against the clergy. He argues that God will bring down the papacy through preaching, not violence, and that rulers, not crowds, may act. He also asks followers not to call themselves Lutherans and to treat simple believers gently.",
+ "in_brief": "Luther warns ordinary Christians against armed revolt against the clergy. He argues that Christ's word will expose the papacy and Christ's coming destroy it, and that rulers, not crowds, may act by force. He also asks people to call themselves Christians, not Lutherans, and to treat simple believers gently.",
  "claims": [
   {
    "id": "c1",
@@ -58,7 +58,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "It greets all Christians who read or hear it, and the editor says Luther addresses the common people.",
+   "statement": "It greets all Christians who read or hear it. The editor says Luther addresses the people and appeals to Christians everywhere.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The editor thinks rumours of disturbances in Wittenberg on 3 December 1521 reached Luther and prompted the work.",
+   "statement": "The editor thinks rumours of the disturbances in Wittenberg on 3 December 1521 reached Luther on his way there from the Wartburg and prompted the work.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -105,7 +105,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a pamphlet of exhortation that gives numbered reasons against revolt and then advice on how to spread the gospel.",
+   "statement": "It is a pamphlet of exhortation. It gives four numbered reasons against revolt, then advice on spreading the gospel, including gentleness with simple believers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -116,6 +116,10 @@
     {
      "line": 10935,
      "words": "I. As has been said, there will be no real violence."
+    },
+    {
+     "line": 11487,
+     "words": "you must not bully and startle"
     }
    ]
   },
@@ -139,13 +143,17 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The editor gives the places where the German text is printed.",
+   "statement": "The work was written in German; the editor lists where the German text is printed, and his notes quote its German wording.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10622,
      "words": "The German text isfoundin Clemen"
+    },
+    {
+     "line": 11232,
+     "words": "Mein Wort, the message contained in the words"
     }
    ]
   },
@@ -164,13 +172,21 @@
   },
   {
    "id": "c11",
-   "field": "dependency",
-   "statement": "The editor suggests a popular pamphlet, Neukarsthans by Hutten, may lie behind the rumours that troubled Luther.",
+   "field": "relationship",
+   "statement": "The editor links the text to the pamphlet Karsthans, which he thinks it refers to. He suggests the more revolutionary Neukarsthans, by Hutten, may lie behind the rumours that troubled Luther.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 10606,
+     "line": 10680,
+     "words": "“the man with the hoe,” hence the peasant"
+    },
+    {
+     "line": 10596,
+     "words": "another Karsthans, less cautiously written"
+    },
+    {
+     "line": 10605,
      "words": "It is not at all impossible that"
     }
    ]
@@ -189,6 +205,27 @@
     {
      "line": 10524,
      "words": "But in January, 1521, he wrote to Spalatin"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther holds that Christ's word will expose the pope and Christ's coming destroy him, while use of force belongs to the constituted authorities, not the common man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10811,
+     "words": "These texts teach us how both the pope"
+    },
+    {
+     "line": 10857,
+     "words": "Christ will by His coming completely destroy the pope"
+    },
+    {
+     "line": 10919,
+     "words": "authority cannot be regarded as rebellion"
     }
    ]
   }
@@ -246,7 +283,7 @@
    "speaker": "Luther",
    "questions": [],
    "establishes": "If rulers will not act, Christians should confess sin, pray and spread the gospel; Luther says words have already hurt the papacy more than arms.",
-   "limit": "His own estimate of his preaching's effect; the editor notes he claims no private inspiration for his words."
+   "limit": "His own estimate of his preaching's effect. The editor notes that he claims no form of inspiration, only to declare the truth of the gospel."
   },
   {
    "id": "p4",
@@ -261,7 +298,9 @@
     "words": "First of all, I ask that men make no reference to my"
    },
    "speaker": "Luther",
-   "questions": [],
+   "questions": [
+    "C6.S4"
+   ],
    "establishes": "Luther rebukes rash followers and asks that no one take a party name from him, since Christ alone is master.",
    "limit": "His wish in this text; it does not show how followers were actually named."
   },

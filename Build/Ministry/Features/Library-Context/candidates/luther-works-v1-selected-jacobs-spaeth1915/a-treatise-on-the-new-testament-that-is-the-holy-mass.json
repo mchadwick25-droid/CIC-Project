@@ -10,7 +10,7 @@
   10629,
   12210
  ],
- "in_brief": "Luther's 1520 treatise on the Lord's Supper. The mass is Christ's last testament, promising forgiveness and sealed with his body and blood, and is received by faith. It is not a work or sacrifice offered to God, and every believer is a priest.",
+ "in_brief": "Luther's 1520 treatise on the Lord's Supper. The mass is Christ's last testament, promising forgiveness, sealed with his body and blood, and received by faith. It is not a good work or a sacrifice, except as believers offer themselves through Christ, and every believer is a priest.",
  "claims": [
   {
    "id": "c1",
@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Luther argues that the mass is Christ's testament and sacrament, received by faith, and not a good work or a sacrifice offered to God.",
+   "statement": "Luther argues that the mass is Christ's last testament, promising forgiveness of sins and eternal life, sealed with his body and blood under bread and wine, and received by faith.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -139,8 +139,12 @@
      "words": "the mass is nothing else than a testament and sacrament"
     },
     {
-     "line": 11549,
-     "words": "the mass dare not and cannot be called or be a\nsacrifice"
+     "line": 11155,
+     "words": "I promise and bequeath thee forgiveness of all thy"
+    },
+    {
+     "line": 11189,
+     "words": "this is His own true body and\nblood under the bread and wine"
     }
    ]
   },
@@ -215,26 +219,68 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "Neve reports that the sections run to number 40 with section 32 omitted.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The numbering needs care. Sections run to 40 with 32 omitted, following the Weimar and Erlangen editions, and the held text prints 39 where 29 evidently belongs.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 10672,
      "words": "ending with number 40,\nbut section 32 is omitted"
+    },
+    {
+     "line": 12194,
+     "words": "The translators have followed the numbering of the text in"
+    },
+    {
+     "line": 11767,
+     "words": "[Sidenote: Masses for the Dead]\n\n39. It has become"
     }
    ]
   },
   {
    "id": "c14",
-   "field": "edition",
-   "statement": "The held text numbers the section on masses for the dead 39, between 28 and 30; cite it by heading, since 29 was evidently meant.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "field": "transmission",
+   "statement": "Neve lists early printings from Wittenberg, Nuremberg and Basel, among them a 1520 Wittenberg edition revised by Luther himself.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 11767,
-     "words": "[Sidenote: Masses for the Dead]\n\n39. It has become"
+     "line": 10838,
+     "words": "As the earliest prints, the following may be mentioned"
+    },
+    {
+     "line": 10847,
+     "words": "edition of 1520, revised by Luther"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He denies that the mass is a good work or a sacrifice, yet allows the word \"sacrifice\" if it means that believers offer themselves, their prayer and praise through Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11549,
+     "words": "the mass dare not and cannot be called or be a\nsacrifice"
+    },
+    {
+     "line": 11674,
+     "words": "permissible, yea, profitable, to call the mass a sacrifice"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He says all Christians who have this faith are priests, men and women, young and old, masters and servants, learned and unlearned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11753,
+     "words": "Therefore all Christians\nare priests; the men, priests, the women, priestesses"
     }
    ]
   }
@@ -242,11 +288,7 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "introduction and treatise, lines 10636-12110"
-  },
-  {
-   "field": "transmission",
-   "looked_in": "introduction, lines 10636-10900, beyond the early printings listed in its first footnote"
+   "looked_in": "where Luther wrote it: introduction and treatise, lines 10636-12110"
   }
  ],
  "passages": [
@@ -268,7 +310,7 @@
     "C7.S8"
    ],
    "establishes": "Christ and the apostles celebrated with thanksgiving and the sacrament only; vestments, singing and differing Roman and Greek forms were added later.",
-   "limit": "Luther's account of early practice, offered in argument and without evidence here; he does not demand that all additions be discarded."
+   "limit": "Luther's account of early practice, given to support an argument, not a documented history; he does not demand that all additions be discarded."
   },
   {
    "id": "p2",
@@ -327,7 +369,8 @@
     "C7.S2"
    ],
    "establishes": "Luther says the words of institution are kept from lay people, wants them spoken aloud in German, and ranks them above the bread and wine.",
-   "limit": "His complaint about practice as he knew it. The claim that one might be saved without the sacrament is his."
+   "limit": "His complaint about practice as he knew it. The claim that one might be saved without the sacrament is his.",
+   "read_with": "Section 34, on the cup withheld from lay people (lines 11929-11955)"
   },
   {
    "id": "p5",
@@ -367,7 +410,7 @@
     "C8.S2"
    ],
    "establishes": "The sacrifice left in the mass is prayer, praise and self-offering through Christ, which every believer, woman or man, makes as a priest.",
-   "limit": "A spiritual priesthood of faith; these lines do not say women may hold church office or preside."
+   "limit": "A priesthood of faith, set out in an argument about the mass; it is not a rule about who may hold church office or preside."
   },
   {
    "id": "p7",

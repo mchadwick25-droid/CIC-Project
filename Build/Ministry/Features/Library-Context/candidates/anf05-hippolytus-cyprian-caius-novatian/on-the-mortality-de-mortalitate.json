@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The American edition's note gives A.D. 252, citing Eusebius's Chronicle for the pestilence and for this treatise.",
+   "statement": "A headnote gives A.D. 252 and quotes Eusebius's Chronicle, which names this treatise as a witness to the pestilence.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -107,13 +107,18 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The writer calls it a discourse drawn from the Lord's lessons, meant to restrain slackness; in substance it is a pastoral exhortation and consolation.",
-   "basis": "inference",
+   "statement": "The writer calls it a discourse drawn from the Lord's lessons, meant to restrain slackness. Bardenhewer (1914) counts it among Cyprian's pastoral letters.",
+   "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 46708,
      "words": "strength, and with a discourse gathered from the Lord’s lessons"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1288,
+     "words": "Hirtenbriefe  fort"
     }
    ]
   },
@@ -213,6 +218,19 @@
      "words": "The Deacon Pontius in a Few Words Unfolds"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "It calls the plague a scourge to \"Jews and Gentiles, and enemies of Christ\" but a departure to salvation for God's servants. This is the writer's interpretation, hostile to outsiders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47026,
+     "words": "mortality, as it is a plague to Jews and Gentiles"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -299,8 +317,8 @@
     "C12.S4",
     "C10.S4"
    ],
-   "establishes": "The plague, he says, tests whether the healthy tend the sick, relatives love kin, masters pity servants and doctors stay with patients.",
-   "limit": "It says what the plague examines. It does not report what Christians actually did."
+   "establishes": "He calls the plague a deliverance for believers and a punishment for unbelievers. It tests, he says, whether the healthy tend the sick, relatives love kin, masters pity servants and doctors stay with patients.",
+   "limit": "It says what the plague examines, not what Christians actually did. Its words on Jews and Gentiles are one-sided."
   },
   {
    "id": "p5",

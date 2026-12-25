@@ -10,7 +10,7 @@
   40428,
   42430
  ],
- "in_brief": "Jerome attacks his own bishop, John of Jerusalem, during the quarrel over Origen's teaching. He says John's defence dodged most of the charges Epiphanius raised. The piece is fierce, one-sided and breaks off; the volume's introduction says it was probably never published.",
+ "in_brief": "Jerome attacks his own bishop, John of Jerusalem, during the quarrel over Origen's teaching. He says John's defence touched only three of the eight charges against him. The piece is fierce and one-sided. The volume's introduction says it was broken off and almost certainly not published in Jerome's lifetime.",
  "claims": [
   {
    "id": "c1",
@@ -45,8 +45,8 @@
      "words": "And first, before I translate and insert in this book"
     },
     {
-     "line": 41395,
-     "words": "that relating to the resurrection of the flesh and of the body"
+     "line": 41396,
+     "words": "here, my reader, I would admonish you"
     }
    ]
   },
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "The introduction says Epiphanius then ordained Jerome's brother against his will. John tried to make that ordination the issue; Jerome insisted it was doctrine.",
+   "statement": "The introduction says Epiphanius then ordained Jerome's brother Paulinian against his will. John tried to make that ordination the issue; Jerome insisted the issue was John's doctrine.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -94,13 +94,17 @@
     {
      "line": 40536,
      "words": "tries to make out (10) that the question between him and Epiphanius"
+    },
+    {
+     "line": 40555,
+     "words": "make peace (39). The ordination of Paulinianus, on which John lays"
     }
    ]
   },
   {
    "id": "c6",
    "field": "date",
-   "statement": "The date is disputed. The introduction gives 398 or 399 and also 397 or 398, weighs signs for different years, and notes that Vallarsi places it in 399.",
+   "statement": "The date is disputed. The 1892 introduction first gives 398 or 399, then argues for about 397. Vallarsi, editor of the Latin text, prefers 399 or 400 and reports guesses from 393 to 406.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -109,23 +113,24 @@
      "words": "The letter against John of Jerusalem was written about"
     },
     {
-     "line": 40462,
-     "words": "letter written to Pammachius at Rome, in 397 or 398"
-    },
-    {
      "line": 40469,
      "words": "The date of this treatise is the subject of controversy"
     },
     {
-     "line": 40507,
-     "words": "kept unpublished because the situation had changed. Vallarsi places it"
+     "line": 40478,
+     "words": "All these statements point to the year 397"
+    },
+    {
+     "line": 27450,
+     "words": "citius anno 393, qui serius 406, affigunt",
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
     }
    ]
   },
   {
    "id": "c7",
    "field": "caution",
-   "statement": "The introduction's printed conclusion reads \"the end of 386 or the beginning of 387\", which does not fit its own argument; read that sentence with care.",
+   "statement": "The introduction's printed conclusion reads \"the end of 386 or the beginning of 387\". Its own argument, from events of 394 to 397, points ten years later, so this looks like a misprint.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -142,20 +147,25 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The introduction says the letter was abruptly broken off and that it is almost certain it was never published in Jerome's lifetime.",
+   "statement": "The introduction says Jerome broke the letter off and almost certainly never published it in his lifetime. The editor of the Latin text thinks a very small closing part may instead have been lost.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 40463,
      "words": "abruptly broken off, and it is almost certain that it was never"
+    },
+    {
+     "line": 27447,
+     "words": "bile sit opinari, temporum",
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
     }
    ]
   },
   {
    "id": "c9",
    "field": "genre",
-   "statement": "It is a polemical letter-treatise that takes John's defence piece by piece and tests it against eight heads of charge about teachings in Origen's On First Principles.",
+   "statement": "It is a polemical letter-treatise. It takes John's defence piece by piece and tests it against eight heads of charge, which Jerome connects with Origen's On First Principles.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -166,6 +176,10 @@
     {
      "line": 40804,
      "words": "The questions relate to the passages in the"
+    },
+    {
+     "line": 40785,
+     "words": "shall presently show, under eight heads. You touch only three"
     }
    ]
   },
@@ -202,13 +216,18 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "Jerome wrote in Latin, here put into English. The translator's preface calls Jerome a great Latin church-writer.",
-   "basis": "editor",
+   "statement": "Jerome wrote in Latin, here put into English. He says John's own letter, which he quotes, was in Greek. The Latin text is also held in the Library.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 524,
-     "words": "altogether an unworthy presentment of the great Latin church-writer"
+     "line": 42303,
+     "words": "the Greek is the same. Meanwhile I rejoice"
+    },
+    {
+     "line": 27490,
+     "words": "AD PAMMACHIUM",
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
     }
    ]
   },
@@ -249,6 +268,40 @@
      "words": "rendered into Latin by Jerome"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Two sentences in sections 5 and 6 are scrambled in the held English file. Words about \"the remaining five\" charges, cut from section 6, stand in the middle of section 5. Check the Latin there.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40759,
+     "words": "your own incontestably marked by deceit and slipperiness"
+    },
+    {
+     "line": 40799,
+     "words": "your replies are"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Jerome's Letter LXXXII to Theophilus covers the same quarrel. The introduction thinks it was written at the same time as this treatise, and the note on that letter tells readers to compare them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40510,
+     "words": "earlier. It should be added that the letter of Jerome (LXXXII.) to"
+    },
+    {
+     "line": 18499,
+     "words": "adducing the example of Hilary of Poitiers. This letter should be"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -267,10 +320,10 @@
    },
    "speaker": "Jerome, quoting Origen's book and Epiphanius's letter",
    "questions": [
-    "C6.S5"
+    "C3.S3"
    ],
-   "establishes": "Jerome lists eight positions from Origen's On First Principles that John was asked to answer, and quotes Epiphanius begging John to forsake Origen.",
-   "limit": "Jerome's summary of Origen, made to convict John. It is not Origen's own text or John's admission."
+   "establishes": "Jerome lists eight positions he attributes to Origen, among them that the devil and demons will at last repent and reign with the saints. He quotes Epiphanius begging John to forsake Origen's heresy.",
+   "limit": "Jerome's summary of Origen, made to convict John. It is not Origen's own account of his teaching, nor John's admission."
   },
   {
    "id": "p2",
@@ -286,11 +339,11 @@
    },
    "speaker": "Jerome, quoting John's letter and Epiphanius",
    "questions": [
-    "C6.S8",
-    "C6.S5"
+    "C6.S8"
    ],
    "establishes": "Jerome, saying he was there, tells how John preached against the Anthropomorphites with Epiphanius in view, and Epiphanius answered by adding Origen.",
-   "limit": "A hostile eyewitness account, told to shame John. John's side appears only in the fragments Jerome quotes."
+   "limit": "A hostile eyewitness account, told to shame John. John's side appears only in fragments Jerome quotes.",
+   "read_with": "Section 14, where Jerome quotes John's claim that Epiphanius praised his preaching as the Catholic faith."
   },
   {
    "id": "p3",
@@ -306,8 +359,8 @@
    },
    "speaker": "Jerome",
    "questions": [],
-   "establishes": "Jerome presses John on the origin of souls and says the Church teaches that God makes souls daily, against souls sinking into bodies.",
-   "limit": "Jerome states his view as the Church's teaching; the introduction calls his pronouncement rash."
+   "establishes": "Jerome presses John on where souls come from. He says the Church teaches that God makes souls daily, and sets this against souls bred from souls or sinking from heaven into bodies.",
+   "limit": "Jerome states his view as the Church's teaching, yet adds \"Suppose I am wrong\". The volume's introduction calls his pronouncement rash."
   },
   {
    "id": "p4",
@@ -325,7 +378,7 @@
    "questions": [
     "C3.S6"
    ],
-   "establishes": "Jerome quotes Origen as rejecting both a fleshly and a phantom resurrection, and holding that a seed in the body yields a spiritual, not identical, body.",
+   "establishes": "Jerome quotes Origen as rejecting both a fleshly and a phantom resurrection. Each person's own body rises, Origen says, from a seed-like principle within it, but as a spiritual body, not the same flesh.",
    "limit": "Quoted by an opponent to expose it. Do not take these lines as Jerome's view, or as John's words."
   },
   {
@@ -344,7 +397,7 @@
    "questions": [
     "C3.S6"
    ],
-   "establishes": "Jerome argues from Paul, Enoch, Elijah and Job that the same flesh rises glorified, and that sex remains without its functions.",
+   "establishes": "Jerome argues from Paul, Enoch, Elijah and Job that the same flesh rises, made glorious, and that people rise male and female, though without marriage.",
    "limit": "Jerome's position in a live dispute, argued against what he says John holds."
   },
   {
@@ -361,12 +414,30 @@
    },
    "speaker": "Jerome, quoting John's letter",
    "questions": [
-    "C7.S1",
     "C6.S8"
    ],
-   "establishes": "Jerome says John forbade his presbyters at Bethlehem to baptize the monks' candidates at Easter, so they were sent to Diospolis, and that the quarrel is over faith.",
+   "establishes": "Jerome says John forbade his presbyters at Bethlehem to baptize the monks' candidates at Easter, so they were sent to Diospolis. He charges John with splitting the Church and says the quarrel is over faith.",
    "limit": "Jerome's grievances against his bishop, told by the injured party. They show how sharp the breach was, from one side.",
    "read_with": "Section 40, where Jerome quotes John's complaint about the ordination."
+  },
+  {
+   "id": "p7",
+   "label": "Which bishop should have heard John's case?",
+   "ref": "section 37",
+   "lines": [
+    42099,
+    42174
+   ],
+   "anchor": {
+    "line": 42130,
+    "words": "answer my question, What has Palestine to do with the bishop of"
+   },
+   "speaker": "Jerome, quoting John's letter to Theophilus and a letter by Isidore",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Jerome says John should have appealed to Caesarea, his metropolitan, or to Antioch, not to Alexandria. He cites the canons of Nicaea for this and calls the envoy Isidore a partisan.",
+   "limit": "Jerome's reading of the canons, qualified by \"unless I am deceived\" and used against an opponent. It shows how one party argued, not how the case was settled."
   }
  ]
 }

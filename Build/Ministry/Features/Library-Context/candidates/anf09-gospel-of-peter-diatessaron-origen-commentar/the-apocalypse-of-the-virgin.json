@@ -10,7 +10,7 @@
   12271,
   12735
  ],
- "in_brief": "Mary is shown the punishments of the dead by the archangel Michael, then pleads with God for sinful Christians until those punished are granted a yearly rest at Pentecost. Its editor reports a ninth-century date, conjectured, and calls it a late compilation.",
+ "in_brief": "Mary is shown the punishments of the dead by the archangel Michael, then pleads with God for sinful Christians until those punished are granted rest at Pentecost. Its editor reports a ninth-century date, conjectured, and calls it a late compilation.",
  "claims": [
   {
    "id": "c1",
@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "The introduction says its plea for the lost is shared with the Testament of Abraham, the Apocalypse of Paul, 4 Esdras, Baruch, Esdras and Sedrach.",
+   "statement": "The introduction says its plea for the lost is shared with the Testament of Abraham, the Apocalypse of Paul, 4 Esdras and the Apocalypses of Baruch, Esdras and Sedrach.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -237,7 +237,7 @@
     "C3.S2",
     "C11.S1"
    ],
-   "establishes": "A black river holds Jews, unbaptised refusers, adulterers, poisoners and killers; the fire is called everlasting, and those cast into darkness are forgotten.",
+   "establishes": "A black river holds Jews, those who refused baptism, adulterers, poisoners and killers; the fire is called everlasting, and those cast into darkness are forgotten.",
    "limit": "Hostile anti-Jewish content in one late apocryphal work; never to be given as the church's general voice."
   },
   {

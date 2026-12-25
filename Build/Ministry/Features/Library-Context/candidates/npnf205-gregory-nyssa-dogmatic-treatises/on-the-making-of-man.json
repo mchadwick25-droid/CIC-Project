@@ -68,7 +68,7 @@
    "field": "date",
    "statement": "The volume's date table, based on Heyns and Rupp, puts it in 380.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 387,
@@ -181,6 +181,23 @@
      "words": "that the glory of the teacher may not seem to be"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Chapter numbers differ between copies. From chapter 15 on, the notes give another number, one higher, and other titles from an Oxford manuscript of the Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35620,
+     "words": "Otherwise chap. xvi. The Bodleian ms. of the Latin version gives"
+    },
+    {
+     "line": 37419,
+     "words": "Otherwise Chap. xxx."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -246,11 +263,11 @@
    },
    "speaker": "Gregory of Nyssa",
    "questions": [
-    "C3.S3",
-    "C2.S7"
+    "C3.S3"
    ],
    "establishes": "Argues that evil is bounded, so changeable human nature will at last turn back to the good and Paradise will be restored.",
-   "limit": "A philosophical argument about human nature as a whole, not a statement about any one person's fate."
+   "limit": "A philosophical argument about human nature as a whole. The next chapter still urges readers to take care not to be cast out from what they hope for.",
+   "read_with": "Chapter 22, on why the resurrection is delayed."
   },
   {
    "id": "p4",
@@ -270,6 +287,25 @@
    ],
    "establishes": "Rejects both souls living before their bodies and souls made after bodies; soul and body begin together. Refutes rebirth into other creatures.",
    "limit": "The views in the early sections are ones he reports in order to reject."
+  },
+  {
+   "id": "p5",
+   "label": "Can a scattered body be raised?",
+   "ref": "On the Making of Man, chs. 26-27",
+   "lines": [
+    36969,
+    37107
+   ],
+   "anchor": {
+    "line": 37010,
+    "words": "XXVII. That it is possible, when the human body is dissolved into the"
+   },
+   "speaker": "Gregory of Nyssa, answering objectors",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Answers those who point to bodies burnt or eaten: nothing leaves the world God holds, and the soul knows its own elements by the form stamped on them, as by a seal.",
+   "limit": "An argument that resurrection is possible and likely, built on comparisons such as herds, seals, quicksilver and seeds. It rests on his view of the body's elements."
   }
  ]
 }

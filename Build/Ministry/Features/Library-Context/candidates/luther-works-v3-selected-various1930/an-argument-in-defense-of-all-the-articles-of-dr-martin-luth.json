@@ -10,7 +10,7 @@
   148,
   6278
  ],
- "in_brief": "Luther answers the papal bull article by article, arguing from Scripture for the teachings it condemned: faith and the sacraments, sin after baptism, free will, purgatory, the papacy and more. It is his own polemical defence, in a German version he made while his Latin one was in press.",
+ "in_brief": "Luther answers the papal bull Exsurge Domine article by article, arguing from Scripture for teachings it condemned, among them those on faith and the sacraments, sin after baptism, free will, purgatory and the papacy. It is his own polemical defence, in a German version he began while his Latin one was in press.",
  "claims": [
   {
    "id": "c1",
@@ -54,7 +54,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The work answers the papal bull Exsurge Domine, which recites forty-one errors found in Luther's writings and calls on him to recant within sixty days.",
+   "statement": "The work answers the papal bull Exsurge Domine, a warning rather than an excommunication, which condemns forty-one points from Luther's writings as errors and calls on him to recant within sixty days.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -71,7 +71,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a polemical defence that takes the condemned articles one at a time, after a preface answering charges against Luther himself.",
+   "statement": "It is a polemical defence. After a preface answering charges against Luther himself, it works through the condemned articles, on faith and sacraments, sin after baptism, papacy, free will, purgatory and more.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -82,6 +82,26 @@
     {
      "line": 701,
      "words": "Therefore, the pope and his great following"
+    },
+    {
+     "line": 832,
+     "words": "faith in the sacraments"
+    },
+    {
+     "line": 1187,
+     "words": "THE SECOND ARTICLE"
+    },
+    {
+     "line": 4345,
+     "words": "ment vicar of Christ over all the churches"
+    },
+    {
+     "line": 5813,
+     "words": "THE THIRTY-SIXTH ARTICLE"
+    },
+    {
+     "line": 6004,
+     "words": "I have never yet denied that there is a purgatory"
     }
    ]
   },
@@ -93,8 +113,8 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 5514,
-     "words": "The very best good work is a venial sin according to"
+     "line": 5522,
+     "words": "Woe to thee, Antichrist!"
     },
     {
      "line": 6221,
@@ -105,13 +125,17 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The editor gives the work a German title and calls it Luther's German version of his Latin Assertio, smoother and simpler than the Latin.",
+   "statement": "The work is Luther's German version of his Latin Assertio, begun while the Latin was in press; the editor quotes it as smoother and simpler than the Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 317,
-     "words": "plete work, which had come from the press"
+     "line": 311,
+     "words": "was still in press Luther began the preparation"
+    },
+    {
+     "line": 318,
+     "words": "smoother and simpler"
     },
     {
      "line": 176,
@@ -203,6 +227,36 @@
      "words": "Bigs heresy. to hold that ithe"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The condemned points come from Luther's earlier writings. The editor traces thirteen of the forty-one to his 1518 explanation of the Ninety-five Theses, and notes give a source article by article.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "out of which 13 of the 41 articles condemned in the bull of 1520 are taken"
+    },
+    {
+     "line": 2102,
+     "words": "Sermon on Indulgence and Grace"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Not every article is defended with equal force. On three about souls in purgatory Luther says he spoke only in an academic way and offers opinions without definite proof.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6171,
+     "words": "These three articles I have discussed only in an academic"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,7 +304,7 @@
     "C4.S5"
    ],
    "establishes": "Luther argues that sacraments need repentance and firm faith; faith in the sacrament, not the bare rite, gives life and righteousness.",
-   "limit": "His case against opponents' teaching as he reports it; their view is not given in their own words."
+   "limit": "His case against opponents' teaching; their view is given only as he reports it."
   },
   {
    "id": "p3",
@@ -258,7 +312,7 @@
    "ref": "The Second Article",
    "lines": [
     1187,
-    1345
+    1344
    ],
    "anchor": {
     "line": 1196,
@@ -309,7 +363,7 @@
     "C4.S1"
    ],
    "establishes": "Luther says a righteous person sins in every good work and should rely wholly on God's mercy.",
-   "limit": "His deliberately sharpened statement, answering condemnation; read the retraction wording as irony."
+   "limit": "His deliberately sharpened statement, answering condemnation. When he says he must retract the article, he restates it more strongly."
   },
   {
    "id": "p6",
@@ -368,7 +422,7 @@
     "C5.S1a"
    ],
    "establishes": "In 1521 Luther still holds that there is a purgatory but says Scripture cannot prove it, and denies that 2 Maccabees is Holy Scripture.",
-   "limit": "A stage in his thought at this date; do not present it as his or later Lutherans' settled view."
+   "limit": "His position in this 1521 work. He says he cannot force others to agree, and that those who do not believe in purgatory are not heretics for that."
   }
  ]
 }

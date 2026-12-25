@@ -41,10 +41,14 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "Jerome writes that he has seen, and still sees, monks in the desert between Syria and the Saracens' country.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The headnote places the writing in the Syrian desert, citing chapter 6, where Jerome says he still sees monks in the desert between Syria and the Saracens' country.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 29737,
+     "words": "during Jerome’s stay in the desert of Syria"
+    },
     {
      "line": 29830,
      "words": "that I have seen and still see in that part of the desert"
@@ -54,17 +58,17 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "Jerome sent the Life to Paul of Concordia, a very old man, with a letter asking to borrow books.",
-   "basis": "text",
+   "statement": "Jerome sent the Life to Paul of Concordia, a very old man, with a letter asking him for books.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4476,
+     "line": 4477,
      "words": "have sent to you, that is to say, to Paul the aged"
     },
     {
-     "line": 4393,
-     "words": "lend him some commentaries"
+     "line": 4466,
+     "words": "mean the commentaries of Fortunatian"
     }
    ]
   },
@@ -72,7 +76,7 @@
    "id": "c5",
    "field": "audience",
    "statement": "In that letter Jerome says he took great pains to bring his language down to the level of simpler readers.",
-   "basis": "text",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -162,7 +166,7 @@
    "id": "c11",
    "field": "uncertainty",
    "statement": "In his later Life of Hilarion, Jerome says some had disparaged Paul's life and thought Paul, being always out of sight, never existed.",
-   "basis": "text",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -265,7 +269,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Jerome describes slow tortures under Decius and Valerian: one man exposed to flies, another bound and sexually assaulted, who bit off his tongue.",
+   "establishes": "Jerome describes slow tortures under Decius and Valerian: one man exposed to flies, another bound and sexually assaulted, who bit off the end of his tongue.",
    "limit": "Unnamed victims, told long after the events to show the enemy's cruelty. It is not evidence for how common such treatment was."
   },
   {

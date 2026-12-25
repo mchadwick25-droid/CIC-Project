@@ -62,26 +62,26 @@
   {
    "id": "c4",
    "field": "place",
-   "statement": "It met at Constantinople, in the domed hall of the palace called Trullus, which gave the council its name.",
+   "statement": "It met at Constantinople, under the dome of the palace called Trullus, which gave the council its name.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 26398,
      "words": "dome of the palace called in Latin Trullus"
     },
     {
-     "line": 28312,
-     "words": "150 Fathers assembled at the God-protected and imperial city"
+     "line": 26647,
+     "words": "assembled in this imperial city"
     }
    ]
   },
   {
    "id": "c5",
    "field": "genre",
-   "statement": "Apart from accepting the earlier councils' doctrine in the first canon, the collection is disciplinary, in 102 canons.",
+   "statement": "Michaud, quoted by the editor, calls it exclusively disciplinary apart from accepting earlier councils' doctrine. Its 102 canons cover such matters as clergy, monks, worship, fasting, marriage and penance.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 26540,
@@ -90,6 +90,18 @@
     {
      "line": 26405,
      "words": "thenceforth for the whole Church, and it was distributed into 102"
+    },
+    {
+     "line": 28468,
+     "words": "those who choose the monastic life"
+    },
+    {
+     "line": 27470,
+     "words": "down as a rule of the Roman Church that those"
+    },
+    {
+     "line": 30352,
+     "words": "medicine suitable for the disease, lest if he"
     }
    ]
   },
@@ -109,23 +121,31 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The council rules from the East's side: it orders the Roman church to stop fasting on Lenten Saturdays.",
+   "statement": "The council corrects other churches by its own custom: it orders the Roman church to stop fasting on Lenten Saturdays and forbids Lenten eggs and cheese eaten in Armenia and elsewhere.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 29018,
      "words": "it seemed good to the holy synod that also in the Church"
+    },
+    {
+     "line": 29049,
+     "words": "the regions of Armenia and in other places certain people eat eggs"
     }
    ]
   },
   {
    "id": "c8",
    "field": "language",
-   "statement": "The English is translated from a Greek text: at canon LXIX the translation gives the Greek term in brackets.",
+   "statement": "The canons stand in Greek behind this English: the translation prints a Greek word in canon I and notes at canon LXIX what the Greek reads.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 26625,
+     "words": "( οἰκονωμίας ) was perfected in thought only"
+    },
     {
      "line": 29416,
      "words": "to enter the sanctuary (Holy Altar, Gk.)"
@@ -182,7 +202,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editor says the Seventh Ecumenical Council ascribed these canons to the Sixth and recognised them in its own first canon.",
+   "statement": "Hefele, quoted by the editor, says the Seventh Ecumenical Council ascribed these canons to the Sixth and recognised them in its first canon, which the Holy See never ratified.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -219,6 +239,36 @@
     {
      "line": 26446,
      "words": "It is not quite certain whether any of the Patriarchs"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The printed text of canon XCV on receiving heretics is disputed. The editor translates the usual text but quotes Hefele, who calls it undoubtedly false and prefers Beveridge's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30145,
+     "words": "The text I have translated is that ordinarily given"
+    },
+    {
+     "line": 30149,
+     "words": "This text is undoubtedly false"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Canon XIII cites a Carthage council for clergy abstaining from wives at set times. Fleury, quoted in the notes, says this misunderstands the African decree, which required abstaining altogether.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27513,
+     "words": "What is said in this canon, that the council of Carthage"
     }
    ]
   }
@@ -262,7 +312,7 @@
     "C6.S6"
    ],
    "establishes": "Bishops must no longer live with wives; presbyters, deacons and subdeacons keep lawful marriages, abstaining around their service. Rome's rule is named and set aside.",
-   "limit": "An Eastern council's position in 691/692, stated against Roman practice and some African and Libyan bishops' conduct."
+   "limit": "An Eastern council's position in 691/692, stated against Roman practice and some African and Libyan bishops' conduct. Fleury, in the notes, says it misreads the Carthage canon it cites."
   },
   {
    "id": "p3",
@@ -358,8 +408,8 @@
     "C7.S1",
     "C6.S5"
    ],
-   "establishes": "Some are anointed, Paulianists rebaptised, others received like pagans through instruction and baptism, others by written renunciation.",
-   "limit": "Procedure for converts from named groups; the labels are the council's own, applied to opponents."
+   "establishes": "Some are anointed after renouncing heresy; Paulianists are rebaptised; others are received like pagans, through instruction and baptism. As printed, Manichaeans, Valentinians and Marcionites give written renunciations.",
+   "limit": "Procedure for named groups, under the council's own labels for opponents. Hefele, quoted below the canon, calls the last paragraph's text false and thinks Manichaeans and similar groups were baptised."
   },
   {
    "id": "p8",

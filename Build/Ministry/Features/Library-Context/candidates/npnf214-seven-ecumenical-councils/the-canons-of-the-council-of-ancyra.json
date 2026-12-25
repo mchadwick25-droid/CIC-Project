@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "Disciplinary canons: each rules on a case or class of person, mostly fixing penance, loss of office or readmission.",
+   "statement": "Twenty-five disciplinary canons on the lapsed, clergy, marriage, sex, killing and divination. Most fix penance, loss of office or readmission.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -86,6 +86,14 @@
     {
      "line": 7562,
      "words": "If the wife of anyone has"
+    },
+    {
+     "line": 7678,
+     "words": "They who practice divination,"
+    },
+    {
+     "line": 7703,
+     "words": "who had betrothed a maiden"
     }
    ]
   },
@@ -195,7 +203,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Some readings are disputed or hard: the second part of canon XIII and the Greek text of canon XIV.",
+   "statement": "Some readings are disputed or hard: the second part of canon XIII and the Greek of canon XIV. In canon XXIV \"of the heathen\" is the translator's chosen reading.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -206,6 +214,10 @@
     {
      "line": 7275,
      "words": "There is a serious dispute about the reading"
+    },
+    {
+     "line": 7691,
+     "words": "accordingly translate “of the heathen.”"
     }
    ]
   },
@@ -241,9 +253,9 @@
    "questions": [
     "C9.S2",
     "C4.S4",
-    "C6.S1"
+    "C6.S8"
    ],
-   "establishes": "Presbyters and deacons who sacrificed but sincerely returned keep rank, not functions. Those forced while professing Christ are guiltless; such laymen, if upright, may be ordained.",
+   "establishes": "Presbyters and deacons who sacrificed but sincerely returned keep rank, not functions. Those forced while professing Christ and showing grief are guiltless; such laymen, if upright, may be ordained.",
    "limit": "One council's rule. The notes beneath are by later writers, and canon III's Greek is called obscure."
   },
   {
@@ -265,7 +277,7 @@
     "C4.S4",
     "C11.S2"
    ],
-   "establishes": "Penance differs by cheerfulness or weeping, own food, threats, repeated sacrifice, and forcing others. Danger of death allows earlier, limited reception.",
+   "establishes": "Penance differs by cheerfulness or weeping, bringing one's own food, yielding to threats, repeated sacrifice, and forcing others. For those who yielded to threats, danger of death allows earlier, limited reception.",
    "limit": "What the council ordered, not a record of how many lapsed or how penances were carried out."
   },
   {
@@ -285,7 +297,7 @@
     "C6.S6",
     "C8.S4"
    ],
-   "establishes": "A deacon who declared at ordination he must marry may do so and serve; one who was silent loses the office. Abducted betrothed girls return.",
+   "establishes": "A deacon who declared at ordination he must marry may do so and serve; one who was silent loses the office. Betrothed girls carried off are restored to their betrothed, even if violated.",
    "limit": "Rules of this council. A later commentator, quoted elsewhere in the volume, says Trullo's sixth canon annulled the deacon rule."
   },
   {
@@ -305,8 +317,8 @@
     "C8.S5",
     "C8.S4"
    ],
-   "establishes": "Broken virginity vows are treated as second marriage; adultery carries seven years. For abortion an earlier exclusion until death is reduced to ten years.",
-   "limit": "Penance rules with interpretive disputes in the notes, notably on who canon XX punishes."
+   "establishes": "Those who break professed virginity do the penance of the twice-married; adultery carries seven years. For women who destroy what they conceived in fornication, or make abortion drugs, exclusion until death becomes ten years.",
+   "limit": "One council's penance rules. The excursus on second marriages between canons XIX and XX is the editor's, and the notes dispute whom canon XX punishes."
   },
   {
    "id": "p5",
@@ -325,7 +337,7 @@
     "C13.S6"
    ],
    "establishes": "Wilful killers do penance until death; involuntary killing carries five years, divination and sorcery five; a seduction ending in suicide brings ten.",
-   "limit": "Penalties of one council; a note observes that penance for killing varied between churches."
+   "limit": "Penalties of one council; a note observes that penance for killing varied between churches. In canon XXIV \"of the heathen\" rests on the translator's chosen reading."
   }
  ]
 }

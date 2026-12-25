@@ -20,6 +20,10 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
+     "line": 60258,
+     "words": "Novatian, a Roman Presbyter"
+    },
+    {
      "line": 60400,
      "words": "by some to Tertullian, by others to Cyprian; but now on all hands"
     },
@@ -62,7 +66,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The held editors disagree. One report gives about 257; the 1919 translator says probably well before 250; the 1909 editor follows most writers: before the schism of 251.",
+   "statement": "The held editors disagree. Cave, cited here, gives about 257; the 1919 translator says probably well before 250; the 1909 editor reports the usual view: before Novatian's schism of 251.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -143,8 +147,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 61229,
-     "words": "That Jesus Christ is the Son of God and Truly Man, as Opposed"
+     "line": 61274,
+     "words": "could have done nothing real, if he himself was a phantasm"
     },
     {
      "line": 61317,
@@ -176,7 +180,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "He calls the Son God yet second to the Father, obedient, with a beginning as born, though before all time. Read this on its own terms, not through later creeds.",
+   "statement": "He calls the Son God yet second to the Father, obedient, and having a beginning in being born, though before all time. Read this on its own terms, not through later creeds.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -191,6 +195,14 @@
     {
      "line": 63578,
      "words": "a beginning in that He is born"
+    },
+    {
+     "line": 63590,
+     "words": "God, causing a person second to the Father"
+    },
+    {
+     "line": 63625,
+     "words": "obeys all His Father’s commands"
     }
    ]
   },
@@ -259,8 +271,59 @@
     },
     {
      "file": "novatian_treatise-on-the-trinity_moore1919.txt",
-     "line": 7,
-     "words": "Extracted unaltered: the item's own djvu.txt is reproduced whole"
+     "line": 2,
+     "words": "Novatian; translated by Herbert Moore"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1909 editor says the word 'Trinity' stands in the title but nowhere in the text, and that Novatian never calls the Holy Spirit 'third person' or 'God'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 958,
+     "words": "this term occurs nowhere in"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 970,
+     "words": "Unquestionably Novatian never speaks of Him"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Edinburgh translator warns that much of what is known of Novatian and his dispute with Cornelius comes only from his enemies.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60361,
+     "words": "the facts of the controversy and much of our information in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1909 editor says pages were displaced in an early manuscript, so old editions number and order the middle chapters differently; Welchman restored the order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 979,
+     "words": "strange dislocation of pages occurred"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 990,
+     "words": "Welchman's (who restored the right order)"
     }
    ]
   }
@@ -351,7 +414,7 @@
     "C3.S6"
    ],
    "establishes": "He rejects a phantom Christ: the Word took our flesh, bled, and rose in the same body, giving the pattern of our resurrection.",
-   "limit": "Polemic against opponents he does not name here; their views appear only as he states them."
+   "limit": "Polemic against opponents he describes as rejecting the Old Testament's authority; their views appear only as he states them."
   },
   {
    "id": "p5",
@@ -386,9 +449,10 @@
    },
    "speaker": "Novatian, against those who say Christ is the Father",
    "questions": [
-    "C2.S3"
+    "C2.S3",
+    "C1.S2"
    ],
-   "establishes": "He marshals sayings showing the Son sent by and obeying the Father, and reads 'I and the Father are one' as agreement and love between two persons.",
+   "establishes": "He marshals sayings, among them 'greater than I', showing the Son sent by and obeying the Father, and reads 'I and the Father are one' as agreement and love between two persons.",
    "limit": "His side of the controversy. The opponents' case is given only as far as he answers it."
   },
   {
@@ -428,7 +492,7 @@
     "C1.S2"
    ],
    "establishes": "The Son is God, born of the Father, obeys him and returns all to him; having his source in the one unbegotten Father, he does not make a second God.",
-   "limit": "One third-century Latin writer's solution, with disputed date; its wording is not that of the later councils and should not be read as theirs."
+   "limit": "One third-century Latin writer's solution, and its date is disputed. Its wording is his own and should not be read as that of later councils."
   }
  ]
 }

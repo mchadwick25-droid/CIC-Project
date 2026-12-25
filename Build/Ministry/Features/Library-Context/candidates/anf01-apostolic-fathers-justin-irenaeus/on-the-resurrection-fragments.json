@@ -10,7 +10,7 @@
   28347,
   28863
  ],
- "in_brief": "A defence of the resurrection of the flesh. It answers people who say the body cannot or should not be raised, from God's power, from philosophers and from Christ's own rising. Under Justin's name, its authorship is disputed, and the held texts differ on how complete it is.",
+ "in_brief": "A defence of the resurrection of the flesh. It answers people who say the body cannot or should not be raised, arguing from God's power, from the philosophers and from Christ's own rising. It stands under Justin's name, but its authorship is disputed, and the held texts differ on how complete it is.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Otto's 1879 edition judges that this treatise should be denied to Justin, for good reasons and above all for the difference of style.",
+   "statement": "Otto's 1879 edition judges that it should be denied to Justin, above all for its style. Maran, reprinted in 1872, would not count it among Justin's genuine works known in Eusebius's day.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -40,6 +40,11 @@
      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
      "line": 212,
      "words": "maximeque ob stili differentiam censeo abiudicandos"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11697,
+     "words": "nec librum De resurrectione"
     }
    ]
   },
@@ -78,7 +83,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The author writes because an adversary is drawing believers away, and he thinks it necessary to take up arms on behalf of the weak.",
+   "statement": "The author writes because an adversary keeps trying to lead believers astray and to stop others believing, and he thinks it necessary to do battle on behalf of the weak.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +130,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The author holds that the flesh was made in God's image, that a human being is soul and body together, and that both are saved.",
+   "statement": "The author holds that the flesh was made in God's image, that a human being is soul and body together, and that God calls both to life and resurrection.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -176,7 +181,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "The author draws on the Gospels, Genesis and the Psalms, and also on the teaching of Plato, Epicurus and the Stoics about matter.",
+   "statement": "The author argues from the making of the first man, from Plato, Epicurus and the Stoics on matter, and from Christ's rising in the flesh, quoting Gospels, Genesis and Psalms.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -187,6 +192,14 @@
     {
      "line": 28589,
      "words": "And Plato says that all things are made from matter by God"
+    },
+    {
+     "line": 28545,
+     "words": "first in the creation of the first man"
+    },
+    {
+     "line": 28778,
+     "words": "Why did He rise in the flesh"
     }
    ]
   },
@@ -203,15 +216,15 @@
      "words": "illum graece cum latina versione typis deseribendum"
     },
     {
-     "line": 28561,
-     "words": "drawn from the laws by which the world is governed"
+     "line": 28554,
+     "words": "“without” or “outside,” to which reference is"
     }
    ]
   },
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is Marcus Dods's English translation in the Ante-Nicene Fathers, with footnotes that include proposed readings of the Greek.",
+   "statement": "This is Marcus Dods's English translation in the Ante-Nicene Fathers, with footnotes on the Greek, among them a different reading proposed by Migne.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -222,6 +235,38 @@
     {
      "line": 28734,
      "words": "Migne proposes to read here"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some of the people he answers call themselves believers: he says they profess belief in words but prove unbelieving by their works. He is not arguing only with pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28525,
+     "words": "professing as they do in word that they are believers"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Otto bases his text on a manuscript of about the tenth century, Coislin 276, once kept at the monastery of Saint Athanasius on Mount Athos.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1784,
+     "words": "Is codex, numerum 276 gerens"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1824,
+     "words": "sed Coislinianum"
     }
    ]
   }
@@ -266,8 +311,7 @@
    },
    "speaker": "The author, reporting opponents",
    "questions": [
-    "C3.S6",
-    "C1.S6"
+    "C3.S6"
    ],
    "establishes": "The author reports that opponents call raising the flesh impossible and unwelcome, and that some say Jesus only appeared to have flesh.",
    "limit": "The opponents' case in their critic's words. They are not named here, and their own writings are not quoted.",
@@ -288,10 +332,11 @@
    "speaker": "The author",
    "questions": [
     "C3.S6",
-    "C8.S5"
+    "C8.S5",
+    "C1.S6"
    ],
-   "establishes": "He argues that raised members need not function as now, points to those who live as virgins, and argues from Christ's healings that the lame or blind will rise whole.",
-   "limit": "One author's reasoning about marriage, sex and the risen body. Its remarks on lawless desire are brief and serve the argument about resurrection."
+   "establishes": "He argues that raised bodies will be whole but need not function as now. He points to barren women, lifelong virgins, and Christ, who ate and drank but remained without sexual relations.",
+   "limit": "One author's reasoning, in a disputed work. His words on desire and marriage are compressed, and a footnote has to explain what he means about marriage."
   },
   {
    "id": "p4",

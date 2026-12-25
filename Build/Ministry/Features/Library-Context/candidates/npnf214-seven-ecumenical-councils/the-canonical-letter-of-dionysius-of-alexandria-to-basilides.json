@@ -71,7 +71,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The edition reports that Johnson puts the letter at about the year 247.",
+   "statement": "The edition reports that Johnson says Dionysius wrote in about the year 247.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -128,7 +128,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Canon II differs: the summary bars menstruating women from churches; the fuller translation speaks of the holy table and holy of holies and calls prayer blameless.",
+   "statement": "Canon II differs. The summary bars menstruating women from churches; the fuller translation calls that question superfluous, expects them to keep from the holy table, and calls prayer blameless.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -138,8 +138,18 @@
     },
     {
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9719,
+     "words": "The question touching women in the time of their"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 9731,
      "words": "are exercises altogether blameless."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9722,
+     "words": "do not think that, if they are believing and pious women"
     }
    ]
   },
@@ -189,14 +199,41 @@
      "words": "They who have had involuntary nocturnal pollutions"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Eusebius calls Basilides bishop of the parishes in Pentapolis. His editor identifies him as the man this canonical epistle addresses.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 41717,
+     "words": "Moreover, in a letter to"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 41723,
+     "words": "A canonical epistle addressed to him by Dionysius is still extant"
+    }
+   ]
+  },
+  {
+   "id": "c14",
    "field": "language",
-   "looked_in": "the letter and notes at lines 43097-43157; no statement of the original language found there"
+   "statement": "The text printed here is English. Percival says his captions to all these non-conciliar canons follow the Greek text in Beveridge's Synodicon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43103,
+     "words": "the captions to all these non-conciliar canons the Greek text of"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -216,7 +253,8 @@
     "C7.S5"
    ],
    "establishes": "The hour of the Resurrection is not certain from the Gospels, so fasting practice before Easter varies and those who fasted six days may stop after midnight.",
-   "limit": "A condensed summary of one bishop's opinion; the fuller translation gives his reasoning."
+   "limit": "A condensed summary of one bishop's opinion; the fuller translation gives his reasoning.",
+   "read_with": "The fuller translation in volume six of the Ante-Nicene Fathers, Canon I, which reports Rome and Basilides's own region ending the fast at different hours."
   },
   {
    "id": "p2",
@@ -232,10 +270,9 @@
    },
    "speaker": "Dionysius, as summarised by Johnson, with Balsamon's comment",
    "questions": [
-    "C7.S2",
-    "C8.S2"
+    "C7.S2"
    ],
-   "establishes": "The canon keeps menstruating women from the Holy Table and the churches; the note gives the commentator Balsamon's explanation.",
+   "establishes": "As summarised, the canon keeps menstruating women from the Holy Table and the churches, and tells them to pray elsewhere; the note gives Balsamon's explanation.",
    "limit": "The summary's ban on entering churches differs from the fuller translation; the note is Balsamon's, not Dionysius's."
   },
   {
@@ -256,7 +293,7 @@
     "C8.S5"
    ],
    "establishes": "Those who are aged and able to contain judge abstinence for themselves, and those with night emissions use their own discretion about communion.",
-   "limit": "The closing quotation shows Dionysius offering opinion for Basilides to weigh, not a command."
+   "limit": "Dionysius offers opinion for Basilides to weigh, not a command. Percival says the Canon III summary gives the meaning as Greek commentators understood it."
   }
  ]
 }

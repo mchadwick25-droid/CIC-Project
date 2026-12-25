@@ -10,7 +10,7 @@
   20691,
   21055
  ],
- "in_brief": "A short tract by Athanasius answering the Arian use of 'all things were delivered to me'. He reads the saying of the Incarnation and the restoring of humanity. The editor says it predates 342 and that Athanasius later read the verse differently.",
+ "in_brief": "A short tract by Athanasius answering the Arian use of 'all things were delivered to me'. He refers the saying to the Incarnation and the restoring of humanity. The editor says it predates 342 and that Athanasius later read the verse differently.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "The editor says it was written while Eusebius of Nicomedia was alive, as its first sentence shows, and so no later than the summer of 342.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 20702,
@@ -151,17 +151,21 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "The argument turns on John 16:15, that all the Father has is the Son's, read alongside the saying in Luke and Matthew.",
+   "statement": "After referring Luke's saying to the Incarnation, the tract argues from John 16:15, that all the Father has is the Son's, to show the Son's unity with the Father.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 20936,
-     "words": "seeing that the Saviour said"
-    },
-    {
      "line": 20886,
      "words": "in John, ‘All things whatsoever"
+    },
+    {
+     "line": 20889,
+     "words": "But when He desires to declare His unity"
+    },
+    {
+     "line": 20936,
+     "words": "seeing that the Saviour said"
     }
    ]
   },
@@ -213,6 +217,23 @@
     {
      "line": 20760,
      "words": "But this point will furnish all the clearer an"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor warns that two things here differ from Athanasius's mature writing: the dramatic scene in which the Son offers to be sent, and the phrase 'three subsistences'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20808,
+     "words": "dramatic representation of the Mission of the Son"
+    },
+    {
+     "line": 21043,
+     "words": "language of Athan. himself in his later"
     }
    ]
   }
@@ -287,7 +308,7 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "He rejects a reading that ranks the three utterances of Holy as descending degrees, and takes them to show three perfect subsistences and one essence.",
+   "establishes": "He rejects a reading that ranks the three utterances of Holy as descending degrees. He says the threefold Holy shows three perfect subsistences, and the word Lord one essence.",
    "limit": "A controversial reply; the opposing explanation is known here only from his rejection of it."
   }
  ]

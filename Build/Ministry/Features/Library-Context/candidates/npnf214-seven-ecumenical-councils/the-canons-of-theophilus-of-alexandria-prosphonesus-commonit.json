@@ -72,7 +72,7 @@
    "field": "date",
    "statement": "A note reports that Johnson dates the ruling on the Epiphany fast to about AD 385.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 44206,
@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The rulings give orders on particular cases and named people, sometimes leaving a matter to local custom or further hearing.",
+   "statement": "The rulings give an archbishop's orders on particular cases and named people, and on ordinations, church goods and penance, sometimes leaving a matter to local custom or further hearing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -132,6 +132,14 @@
     {
      "line": 44272,
      "words": "One, Hierax, had delated a clergyman"
+    },
+    {
+     "line": 44276,
+     "words": "be created, by the consent of all"
+    },
+    {
+     "line": 44299,
+     "words": "unwilling to make satisfaction"
     }
    ]
   },
@@ -190,7 +198,7 @@
     "C7.S6",
     "C7.S5"
    ],
-   "establishes": "He has people break the fast with a few dates to honour the Lord's day, then eat no more until the three o'clock evening assembly.",
+   "establishes": "He has people eat a few dates to honour the Lord's day and show dislike of heresy, then eat no more until the three o'clock assembly, so the fast is not wholly neglected.",
    "limit": "One archbishop's ruling on one calendar clash, in an abridged form."
   },
   {
@@ -233,7 +241,7 @@
     "C7.S5",
     "C8.S4"
    ],
-   "establishes": "Leftover offerings are not for catechumens; widows, poor and travellers are not to be troubled; penance and restoration are ruled on; upright Novatian clergy may be ordained.",
+   "establishes": "Leftover offerings go to clergy and communicants; a steward manages church goods; widows, poor and travellers are not to be disturbed; an unlawful marriage, a barred woman and Novatian clergy are ruled on.",
    "limit": "Orders on particular local cases, known here in summary. They show what was ordered, not what was done."
   }
  ]

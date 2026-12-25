@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "These 124 tractates are Augustine's expositions of John's Gospel, delivered to his people; the general preface says his sermons were taken down by scribes and slightly revised by him.",
+   "statement": "These 124 tractates are Augustine's expositions of John's Gospel, and he names himself in Tractate VI. The general preface says his homilies were taken down by scribes and slightly revised by him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,13 +26,17 @@
     {
      "line": 397,
      "words": "taken down by scribes and slightly revised"
+    },
+    {
+     "line": 1561,
+     "words": "those houses of theirs are not Augustin"
     }
    ]
   },
   {
    "id": "c2",
-   "field": "uncertainty",
-   "statement": "A title in copies used by the Benedictine editors, quoted in a note, says he preached these to the people and afterwards dictated them word for word from scribes' record.",
+   "field": "transmission",
+   "statement": "A title in three copies used by the Benedictine editors says he first spoke these to the people, and afterwards dictated them word for word from what scribes took down.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -45,20 +49,25 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The 1888 general preface says Augustine delivered them to his flock at Hippo about 416 or later.",
+   "statement": "The 1888 general preface says Augustine delivered them to his flock at Hippo about 416 or later. A companion volume's introduction gives 416 and 417.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 406,
      "words": "delivered them to his flock at Hippo about"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2556,
+     "words": "Homilies on the Gospel of John (416 and 417)"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "Tractate 120 speaks of the revealing of Stephen's body; an editor's note dates that discovery to late 415, so this tractate at least is presumably later.",
+   "statement": "Tractate 120 speaks of the revealing of Stephen's body. A note says those who trust the presbyter Lucian put that late in 415; if so, this tractate is later.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -105,13 +114,17 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "A mixed congregation that could hold people drawn to amulets and diviners; the preacher says he finds such things daily among Christians.",
+   "statement": "A mixed gathering. The preacher says many cannot yet rise to spiritual understanding, while others understand the reading even before he explains it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1656,
-     "words": "Daily do I find these things"
+     "line": 503,
+     "words": "there must of necessity be among you many natural men"
+    },
+    {
+     "line": 504,
+     "words": "even understand it before it is explained"
     }
    ]
   },
@@ -165,7 +178,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The translation was published by T. & T. Clark, Edinburgh, 1873; the general preface places the Latin text in volume three of the Benedictine edition.",
+   "statement": "This 1888 volume reprints a translation published by T. & T. Clark, Edinburgh, in 1873. Gibb was asked to revise it but did not think it necessary.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -174,8 +187,8 @@
      "words": "published by T. & T. Clark, Edinburgh, 1873"
     },
     {
-     "line": 406,
-     "words": "The Latin text is in the third Tome of the Benedictine edition"
+     "line": 407,
+     "words": "Dr. Gibb was requested to revise it, but did not deem it necessary"
     }
    ]
   },
@@ -235,7 +248,7 @@
     "C12.S4"
    ],
    "establishes": "He tells Christians not to turn to diviners or charms in sickness, and complains that he finds this daily and has not yet persuaded them to hope in God.",
-   "limit": "A preacher's rebuke; it shows that some of his hearers did this, not how many."
+   "limit": "A preacher's rebuke. It shows some Christians did this, not how many. In section 12 (line 1700) he welcomes a gospel laid at an aching head, only because it is preferred to amulets."
   },
   {
    "id": "p2",
@@ -274,7 +287,7 @@
     "C9.S5",
     "C9.S3"
    ],
-   "establishes": "He defends the action of Christian rulers against the Donatists, calling their suffering bodily only, and rejects their account of their martyrs' deaths.",
+   "establishes": "He defends Christian rulers acting against the Donatists, calls Donatist suffering bodily only, and disputes their account of how two of their martyrs died.",
    "limit": "A partisan defence; he says he does not know what happened to the two Donatists named and repeats his own side's version."
   },
   {
@@ -283,7 +296,7 @@
    "ref": "Tractate XXVI, 2-7",
    "lines": [
     4607,
-    4660
+    4661
    ],
    "anchor": {
     "line": 4628,
@@ -312,7 +325,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "He distinguishes the visible sacrament from its power, calls it a sign of unity in Christ's body, warns the unforgiving, and says it is kept daily in some places.",
+   "establishes": "He distinguishes the visible sacrament from its power, calls it a sign of unity in Christ's body, and warns the unforgiving. It is prepared daily in some places, at intervals in others.",
    "limit": "A sermon on John 6 whose stress is spiritual eating and unity; some words in square brackets may not be the text, so check them."
   },
   {
@@ -371,7 +384,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "The rock is Christ, whom Peter confessed; Peter stands for the whole church, which receives the keys to bind and loose sins.",
+   "establishes": "The rock is Christ, whom Peter confessed. Peter, because of \"the primacy of his apostleship\", stands for the whole church, which receives the keys to bind and loose sins.",
    "limit": "His reading of the passage in this sermon; it does not by itself settle what he thought about the bishop of Rome."
   }
  ]

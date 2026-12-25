@@ -10,7 +10,7 @@
   15994,
   18345
  ],
- "in_brief": "In four books to Boniface of Rome, Augustine answers two Pelagian letters, one said to be Julian's and one from eighteen bishops. He denies their charges, sets out his teaching on grace, sin, baptism and marriage, and calls on Cyprian and Ambrose as witnesses.",
+ "in_brief": "In four books to Boniface of Rome, Augustine answers two Pelagian letters, one said to be Julian's and one from eighteen bishops. He denies their charges and then examines what they say of creation, marriage, the law, free will and the saints. He calls on Cyprian and Ambrose as witnesses.",
  "claims": [
   {
    "id": "c1",
@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The first letter is one Julian is said to have sent to Rome; the second was written by eighteen bishops, as they are called, to the bishop of Thessalonica.",
+   "statement": "The first letter is one Julian is said to have sent to Rome. The second, Augustine says, was sent to the bishop of Thessalonica by eighteen \"so-called bishops\" who shared Julian's error.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "A four-book reply that quotes the letters' charges and answers them in turn, then examines what the writers themselves profess.",
+   "statement": "A four-book reply. It quotes the letters' charges and answers them, then takes five things the writers praise: creation, marriage, the law, free will and the saints.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -105,15 +105,15 @@
      "words": "Let us now, therefore, reply to Julian"
     },
     {
-     "line": 17590,
-     "words": "the snares which lie hidden in the remaining part of the second epistle"
+     "line": 17601,
+     "words": "the praise, to wit, of the creature, the praise of marriage"
     }
    ]
   },
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "This is one side of the dispute. Augustine presents his teaching as the catholic mean between the Manicheans and the Pelagians.",
+   "statement": "This is one side of the dispute. Augustine sets the Manicheans and the Pelagians against each other as opposite errors, and presents his own teaching as the catholic faith that condemns both.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -160,9 +160,9 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The edition's introduction says Alypius brought the letters from Italy to Africa and apparently carried Augustine's answer back the following year.",
+   "statement": "The edition's introduction says Alypius brought the letters from Italy to Africa and appears to have carried Augustine's answer to Italy in 421.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1539,
@@ -209,6 +209,36 @@
     {
      "line": 702,
      "words": "New York, September, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The introduction says Julian later disowned the letter to Rome, perhaps because it had been falsified in places. Its writer, Warfield, still thinks it was certainly Julian's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1537,
+     "words": "Julian afterwards repudiated this letter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Warfield judges Augustine's defence of the Roman clergy less successful than his other replies, and calls Pope Zosimus's policy wavering.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1562,
+     "words": "and then defends (with less success) the Roman clergy"
+    },
+    {
+     "line": 1562,
+     "words": "wavering policy is said well and strongly"
     }
    ]
   }

@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-in-ioannis-evangelium-tractatus-lat-mign/tractatus-in-ioannis-evangelium-cxxiv-maurist-edition-migne",
+ "file": "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+ "title": "Augustine's 124 tractates on the Gospel of John (Latin, Maurist text reissued by Migne)",
+ "row_ids": [
+  "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2--tractatus-in-ioannis-evangelium-cxxiv-maurist-edition-migne"
+ ],
+ "work_lines": [
+  4451,
+  46774
+ ],
+ "in_brief": "Augustine's Latin sermons working through John's Gospel, addressed to a congregation. They often answer the Donatists. The editors date them to about 416 or later. This is the old Maurist text in a rough scan, so check any wording against a page image or clean witness.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as 124 tractates on John's Gospel by Augustine, bishop of Hippo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4451,
+     "words": "S. AURELll AUGUSTINI"
+    },
+    {
+     "line": 4455,
+     "words": "IN JOANIS EVANGELIW"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "In On the Trinity, Augustine copies a passage from a sermon he had preached and then written down. An editor's note identifies it as Tractate 99 on John.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19809,
+     "words": "Serm. in <i>Joh. Evang.",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml"
+    },
+    {
+     "line": 19810,
+     "words": "transferred this from that sermon into this book",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The Maurists report a title in three manuscripts: homilies Augustine first spoke to the people, taken down by notaries as he spoke, then dictated word for word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4381,
+     "words": "Sed paulo amplior titulus estin Mss."
+    },
+    {
+     "line": 4383,
+     "words": "inter loquendum a notariis exceptas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Maurists place the series in 416 or soon after, arguing from the live Donatist struggle, silent digs at Pelagians, and a mention of Stephen's relics in Tractate 120.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4315,
+     "words": "adscripserimus anno Christi"
+    },
+    {
+     "line": 4322,
+     "words": "per hos ipsos, de quibus agimus"
+    },
+    {
+     "line": 4327,
+     "words": "expreBsiusexTract. cxx"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The 1888 editor says Augustine delivered these sermons to his flock at Hippo, about 416 or later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "delivered them to his flock at Hippo about",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Augustine addresses a crowd he calls brothers, expecting that many cannot yet grasp spiritual things while some can follow even before he explains.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4472,
+     "words": "praesenti turba Gharitatisveslrae"
+    },
+    {
+     "line": 4481,
+     "words": "non dubito in numero vestro quosdam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Augustine says he usually expounded John's Gospel in the order of the readings, and broke off at the Easter festival days to preach on John's first letter.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46832,
+     "words": "Evangelium secundum"
+    },
+    {
+     "line": 46834,
+     "words": "inter posita est solemnitas sanctorum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He preaches as a Catholic against the Donatists, telling them to come over to the Catholic Church and arguing that property is held by human, imperial law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8528,
+     "words": "quo jure defendis villas?"
+    },
+    {
+     "line": 8583,
+     "words": "veniant ad Galholicam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4469,
+     "words": "quod morio audivimus ex lectione"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the pre-critical Maurist text as reissued in Migne's Patrologia Latina, volume 35, printed in 1902. The Maurists list the manuscripts and older printed editions they compared.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, series Latina, Tomus XXXV"
+    },
+    {
+     "line": 3,
+     "words": "reissue of Migne's Patrologia Latina"
+    },
+    {
+     "line": 4534,
+     "words": "novimu8 ad Mss. Fossatensem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The preface beginning on the excellence of the Gospel is by an unknown author. The Maurists report it is in no manuscript and that the Louvain editors denied it was Augustine's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4384,
+     "words": "quod ad prajfalionem hic subjeclam attinet"
+    },
+    {
+     "line": 4385,
+     "words": "qui tamen observant nec Augustini esse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The main file is uncorrected scan text with misread letters about one word in ten. Quote nothing until it is checked against a page image or a clean witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing stripped, normalized or corrected"
+    },
+    {
+     "line": 9,
+     "words": "about one word in ten"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "An English translation is held in the Nicene series. It was made by Gibb and Innes for an Edinburgh set of 1873.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "The present translation was made jointly by Rev.",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    },
+    {
+     "line": 407,
+     "words": "published by T. &amp; T. Clark, Edinburgh, 1873",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A preacher's difficulty with 'In the beginning was the Word'",
+   "ref": "Tractate I, 1-3",
+   "lines": [
+    4460,
+    4530
+   ],
+   "anchor": {
+    "line": 4480,
+    "words": "Quare ergo legitur, si siiebitur ?"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "He hesitates over how to explain John's opening, and says even John, inspired but still a man, spoke only as far as a man could.",
+   "limit": "One preacher opening a sermon; it shows his view of John's inspiration, not a full account of how scripture was read."
+  },
+  {
+   "id": "p2",
+   "label": "Church estates and the emperor's law",
+   "ref": "Tractate VI, 25-26",
+   "lines": [
+    8513,
+    8585
+   ],
+   "anchor": {
+    "line": 8528,
+    "words": "quo jure defendis villas?"
+   },
+   "speaker": "Augustine, quoting and answering Donatist complaints about lost property",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C6.S4"
+   ],
+   "establishes": "He argues that property is held by imperial law, and that emperors ruled those outside Catholic communion may hold nothing in the Church's name.",
+   "limit": "A Catholic bishop's defence of confiscation from his opponents. The Donatist complaint is heard only through him. Legal terms need checking against a clean text."
+  },
+  {
+   "id": "p3",
+   "label": "Headaches, amulets and the Gospel",
+   "ref": "Tractate VII, 7-12",
+   "lines": [
+    8790,
+    9017
+   ],
+   "anchor": {
+    "line": 8969,
+    "words": "Quid ergo facturus es ? dic mihi."
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C13.S6",
+    "C14.S1"
+   ],
+   "establishes": "He rebukes Christians who run to enchanters and charms when ill, prefers a Gospel laid on an aching head, and urges laying it on the heart.",
+   "limit": "A preacher's complaint; it shows the practices he says he met daily, not how common they were."
+  },
+  {
+   "id": "p4",
+   "label": "Eating inwardly: the bread and the body",
+   "ref": "Tractate XXVI, 12-14",
+   "lines": [
+    20906,
+    20991
+   ],
+   "anchor": {
+    "line": 20975,
+    "words": "signum unitatis!"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He distinguishes the visible sacrament from its power, says one eats in the heart and not by biting, and calls it a sign of unity and bond of love.",
+   "limit": "One sermon's teaching on the Eucharist; later disputes about presence should not be read into it."
+  },
+  {
+   "id": "p5",
+   "label": "Sheep outside and wolves inside",
+   "ref": "Tractate XLV, 12-13",
+   "lines": [
+    29067,
+    29163
+   ],
+   "anchor": {
+    "line": 29099,
+    "words": "quam multse oves foris"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C4.S3",
+    "C4.S4",
+    "C6.S4"
+   ],
+   "establishes": "By God's foreknowledge many now outside are sheep and many inside are wolves; the sheep's mark is hearing that whoever perseveres to the end is saved.",
+   "limit": "Augustine's teaching on predestination in one sermon; he calls the question deep and offers his solution as far as he can."
+  },
+  {
+   "id": "p6",
+   "label": "Hired shepherds who stay silent",
+   "ref": "Tractate XLVI, 6-8",
+   "lines": [
+    29456,
+    29602
+   ],
+   "anchor": {
+    "line": 29564,
+    "words": "Quis est merceuarius, qui videt lupum"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Some who preach for their own gain are still to be heard; the hireling is one who fears to rebuke a serious sinner and so flees in spirit.",
+   "limit": "A preacher's picture of failing pastors, not a report about any named person."
+  },
+  {
+   "id": "p7",
+   "label": "The word added to the water",
+   "ref": "Tractate LXXX, 3",
+   "lines": [
+    37170,
+    37212
+   ],
+   "anchor": {
+    "line": 37175,
+    "words": "cedit verbum ad elemenlum"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Water cleanses by the word, believed and not merely spoken; the word added to the element makes a sacrament, even cleansing an infant who cannot yet believe.",
+   "limit": "Augustine's theology of baptism; it does not describe the rite's steps."
+  },
+  {
+   "id": "p8",
+   "label": "Peter, the rock and two lives",
+   "ref": "Tractate CXXIV, 5",
+   "lines": [
+    46479,
+    46663
+   ],
+   "anchor": {
+    "line": 46559,
+    "words": "sed Petrus a"
+   },
+   "speaker": "Augustine to his congregation",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He reads the rock as Christ whom Peter confessed, says the Church received the keys in Peter, and makes Peter and John figures of two lives.",
+   "limit": "His reading of these verses here; it should not be taken as a full account of his view of Rome."
+  }
+ ]
+}

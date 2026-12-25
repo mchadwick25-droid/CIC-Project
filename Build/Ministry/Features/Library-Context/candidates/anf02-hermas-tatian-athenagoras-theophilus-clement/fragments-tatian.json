@@ -10,7 +10,7 @@
   7484,
   7604
  ],
- "in_brief": "Twelve short pieces from later writers: some quote Tatian, many attack him. They touch marriage, abstinence, scripture and creation. Read them as other people's selection and judgment.",
+ "in_brief": "Twelve short pieces from later writers: some quote Tatian, several attack him. They touch marriage, abstinence, scripture and creation. Read them as other people's selection and judgment.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "Many witnesses here write against Tatian, calling him a heresiarch or impious; their reports of his views are hostile.",
+   "statement": "Several witnesses here write against Tatian, calling him a heresiarch or impious; their reports of his views are hostile.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -142,17 +142,27 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Item II and the second paragraph of item VI do not plainly name whose words are reported; do not assume they are Tatian's.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Item II names nobody, though Otto (1851) reports Olshausen's view that only Tatian can be meant. In item VI, 'He said' rests on an editor's correction.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 7503,
+     "words": "A certain person inveighs against generation"
+    },
+    {
+     "line": 14543,
+     "words": "dem ganzen Zusammenhange deut",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    },
     {
      "line": 7549,
      "words": "He said that there are punishments for blasphemies"
     },
     {
-     "line": 7503,
-     "words": "A certain person inveighs against generation"
+     "line": 14914,
+     "words": "Emendationem Marano",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
     }
    ]
   },
@@ -172,6 +182,92 @@
      "words": "a.d. 280), Bishop of Carrha"
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Otto's 1851 edition, held separately, prints the items from Clement and Origen in Greek and those from Jerome in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14362,
+     "words": "ἐν τῷ Περὶ τοῦ κατὰ τὸν σωτῆρα",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    },
+    {
+     "line": 14516,
+     "words": "putativam carnem Christi introducens",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Irenaeus, held in full in another volume, derives the Encratites from Saturninus and Marcion and names Tatian as first to deny Adam's salvation. Jerome calls Tatian their chief.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33650,
+     "words": "Springing from Saturninus and Marcion",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+     "line": 33663,
+     "words": "A certain man named Tatian first introduced",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+     "line": 7581,
+     "words": "Tatian the chief of the Encratites"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Otto points out that Jerome himself admits only the Address to the Greeks survived in his day, so Jerome's reports of other views may be second-hand.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15052,
+     "words": "Nam ipse fatetur suo tem",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Jerome says Tatian rejected some of Paul's letters but held the letter to Titus to be the apostle's, against Marcion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7591,
+     "words": "rejected some of Paul"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Clement quotes item I in order to answer it, saying next that Tatian dodges the truth. This volume prints that book of Clement in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36521,
+     "words": "communio autem corruptel"
+    },
+    {
+     "line": 36528,
+     "words": "Sophistice autem eludit veritatem"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -186,10 +282,6 @@
   {
    "field": "occasion",
    "looked_in": "the Fragments section, lines 7484-7604"
-  },
-  {
-   "field": "language",
-   "looked_in": "the Fragments section, lines 7484-7604, and its footnote"
   }
  ],
  "passages": [

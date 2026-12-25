@@ -228,6 +228,57 @@
      "words": "have omitted a few which were neither important in themselves nor"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Augustine's Retractations, quoted in the note here, say Jerome had no leisure to answer the two books on the soul and on James. Augustine published them only after Jerome's death.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50898,
+     "words": "questions to him, but saying that he had not leisure to send me a"
+    },
+    {
+     "line": 50902,
+     "words": "After his decease, however, I published them"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "In a letter to Oceanus dated 416, Augustine says Jerome's late work against Pelagius holds the same view of Paul's rebuke of Peter that Augustine had held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53258,
+     "words": "venerable Father Jerome and I have discussed fully in letters"
+    },
+    {
+     "line": 53261,
+     "words": "he has maintained the same opinion"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The edition prints letters in date order, so letters to and from other people stand between these. Read only those headed as to or from Jerome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25090,
+     "words": "To Jerome, His Most Beloved"
+    },
+    {
+     "line": 34030,
+     "words": "Hear, O Donatists, what the Catholic Church"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -273,7 +324,7 @@
     "C5.S3b"
    ],
    "establishes": "Augustine prefers a Latin version made from the Septuagint. He reports that a bishop using Jerome's version faced uproar over one word and nearly lost his congregation.",
-   "limit": "Augustine tells of another bishop's church and does not say he was there; Jerome disputes what follows from it."
+   "limit": "Augustine tells this of another bishop's church. Jerome disputes the conclusion he draws from it in Letter LXXV."
   },
   {
    "id": "p3",
@@ -290,7 +341,7 @@
    "speaker": "Jerome",
    "questions": [],
    "establishes": "Jerome asks for a signed copy of the disputed letter, reports friends who thought Augustine sought fame at his expense, and warns that friendship is being wounded.",
-   "limit": "Jerome's side only, written before his full answer; the suspicion of seeking fame is one that others put to him."
+   "limit": "Jerome's side only, written before his full answer. Friends suggested the hunger for fame; Jerome himself adds that Augustine seems to want to display his learning."
   },
   {
    "id": "p4",
@@ -308,7 +359,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "Jerome likens Augustine's view to the heresy of Cerinthus and Ebion, and declares Jewish ceremonies harmful to Christians of Jewish or Gentile birth alike.",
+   "establishes": "Jerome likens Augustine's view to the heresy of Cerinthus and Ebion, describes Nazarenes in eastern synagogues, and calls Jewish ceremonies hurtful and fatal to Christians, whether Jew or Gentile by origin.",
    "limit": "Jerome's polemical account, including of Augustine's position, which Augustine answers in Letter LXXXII."
   },
   {
@@ -384,10 +435,11 @@
    "speaker": "Augustine",
    "questions": [
     "C4.S2",
-    "C4.S5"
+    "C4.S5",
+    "C3.S7"
    ],
-   "establishes": "Augustine states that every soul needs Christ's grace and that infant baptism removes guilt from Adam, then asks Jerome how a soul contracts that guilt.",
-   "limit": "He puts the origin of the soul as an open question; the certainties around it are his own confession of them."
+   "establishes": "Augustine states that every soul needs Christ's grace, that those who die without its sacrament go to punishment, and that infant baptism removes guilt from Adam. He asks Jerome how a soul contracts that guilt.",
+   "limit": "He puts the way a soul contracts guilt as an open question; the certainties around it are his own confession of them."
   }
  ]
 }

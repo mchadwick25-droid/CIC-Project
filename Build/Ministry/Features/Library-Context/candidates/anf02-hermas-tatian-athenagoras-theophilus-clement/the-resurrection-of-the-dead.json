@@ -62,7 +62,7 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "The Apology breaks off by putting off a discourse on the resurrection; an editorial note there infers that this treatise was written afterwards.",
+   "statement": "Near its end the Apology puts off a discourse on the resurrection; an editorial note there infers that this treatise was written afterwards.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -113,10 +113,18 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "A remark that he speaks for those present and others who may attend suggests that hearers were in view as well as readers.",
+   "statement": "He speaks of 'those who have assembled' and suits his arguments to 'those present', which suggests a spoken discourse to a gathering, though others who may attend are also in view.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 14598,
+     "words": "but to point out in a summary manner to those who have assembled what"
+    },
+    {
+     "line": 14600,
+     "words": "capacity of those present the arguments bearing on this question."
+    },
     {
      "line": 14616,
      "words": "those present, therefore, and of others who may pay attention to this"
@@ -160,17 +168,17 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "His answer in chapters 5 to 7 rests on an account of how food is digested and joined to the body, the physiology he had to hand.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "His answer in chapters 5 to 8 rests on an account of how food is digested and joined to the body. The American editor traces the work's faults to the defective science of its age.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 13672,
      "words": "even everything which has been digested in the stomach and received the"
     },
     {
-     "line": 13695,
-     "words": "it follows that whatever is alien from the nourishment"
+     "line": 13465,
+     "words": "Its faults arise from the defective science of the age"
     }
    ]
   },
@@ -203,13 +211,30 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The notice observes that early writers scarcely name Athenagoras: only two references to him and his writings had been found.",
+   "statement": "The notice says early writers scarcely name Athenagoras: only two references had been found, in Methodius and in Philip of Side, and Eusebius is silent about him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 11347,
      "words": "the name of Athenagoras is scarcely ever mentioned. Only two references"
+    },
+    {
+     "line": 11357,
+     "words": "is very remarkable that Eusebius should have been altogether silent"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The American editor says the treatise addresses sceptics rather than believers and meets them on their own level of speech and reason.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13465,
+     "words": "He does not address himself to believers, but to sceptics"
     }
    ]
   }
@@ -243,10 +268,10 @@
   {
    "id": "p2",
    "label": "Bodies eaten and rebuilt: the objection and the reply",
-   "ref": "On the Resurrection, ch. 4-7",
+   "ref": "On the Resurrection, ch. 4-8",
    "lines": [
     13616,
-    13792
+    13831
    ],
    "anchor": {
     "line": 13654,
@@ -256,7 +281,7 @@
    "questions": [
     "C3.S6"
    ],
-   "establishes": "Objectors say human flesh passes into other bodies and cannot be restored to both; Athenagoras answers that only fitting food is truly joined to a body, and each body rises from its own proper parts.",
+   "establishes": "Objectors say eaten human flesh cannot be restored to both bodies. Athenagoras answers that only fitting food truly joins a body, human flesh is not such food, and God reunites each body's parts.",
    "limit": "Chapter 4 is the opponents' case. The reply depends on ancient ideas of nourishment."
   },
   {
@@ -337,6 +362,25 @@
    ],
    "establishes": "The human end is not freedom from pain or bodily pleasure, but delighting without ceasing in the contemplation of God, which requires body and soul reunited.",
    "limit": "A philosophical statement of the goal of life. He adds that most people pass through life without attaining it."
+  },
+  {
+   "id": "p7",
+   "label": "Young children rise, though not to be judged",
+   "ref": "On the Resurrection, ch. 14",
+   "lines": [
+    14131,
+    14150
+   ],
+   "anchor": {
+    "line": 14140,
+    "words": "yet not all who rise again are to be judged"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "He says all who die will rise but not all will be judged: very young children have done neither evil nor good. So judgment is not the main reason for the resurrection.",
+   "limit": "A step in an argument about why the dead rise, not a ruling on baptism or on who is saved. The bracketed remark on the innocence of babes is the editor's."
   }
  ]
 }

@@ -50,13 +50,19 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "The headnote says it answered what remained of Jovinian's teaching, and aimed to praise virginity without seeming to condemn marriage, a charge said to touch Jerome's reply.",
-   "basis": "editor",
+   "statement": "Augustine says he published it because Jovinian's arguments lingered in whispers, and people boasted he could be answered only by blaming marriage. The headnote says Jerome's reply had drawn that complaint.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 32366,
-     "words": "treatise, and the following, were written"
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10664,
+     "words": "librum edidi, cuius inscriptio est: de bono coniugali"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10658,
+     "words": "remanserant autem istae disputatione"
     },
     {
      "line": 32379,
@@ -80,7 +86,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Its closing sections speak to Christians: advice to those who have wives, to the widowed and others who have vowed continence, and to young virgins.",
+   "statement": "Its closing sections speak to Christians: advice to those who have wives, to the widowed and couples who have vowed continence, and to boys and virgins dedicating their chastity to God.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -106,8 +112,8 @@
      "words": "but marriage and continence are two"
     },
     {
-     "line": 33593,
-     "words": "The right question"
+     "line": 32772,
+     "words": "this we do not so call a good"
     }
    ]
   },
@@ -276,8 +282,8 @@
     "C8.S4",
     "C8.S5"
    ],
-   "establishes": "Spouses owe each other sex and fidelity; intercourse beyond procreation is a pardonable fault, a union that works to prevent births is not marriage, and even an injured husband seemingly may not remarry.",
-   "limit": "He questions some points rather than settling them, and notes that Roman and other peoples' divorce laws differ from the church's rule."
+   "establishes": "Spouses owe each other sex and fidelity; intercourse beyond procreation is a pardonable fault; an unwed couple who shun children he cannot call married; even a husband who leaves an adulteress seemingly may not remarry.",
+   "limit": "He questions some points rather than settling them, and says the laws of the Gentiles allow remarriage after divorce, unlike the rule in the City of God."
   },
   {
    "id": "p3",
@@ -293,10 +299,9 @@
    },
    "speaker": "The author, answering an objection",
    "questions": [
-    "C8.S5",
-    "C8.S4"
+    "C8.S5"
    ],
-   "establishes": "Continence is better, yet marriage is no sin; asked who would continue the race if all abstained, he answers that God's city would fill sooner.",
+   "establishes": "Continence is better, yet marriage is no sin; asked how the human race would exist if all abstained, he answers that God's city would fill sooner and the end of the world be hastened.",
    "limit": "An argument for a ranking; the objectors are quoted only briefly."
   },
   {
@@ -317,7 +322,7 @@
     "C8.S2",
     "C8.S4"
    ],
-   "establishes": "The patriarchs' many wives and today's single marriage are read as signs; a twice-married man is not ordained, though second marriage was no sin.",
+   "establishes": "A husband, as \"chief\", might once have several wives, but no wife several husbands. Many wives then and one now are signs; a twice-married man is not ordained, though remarriage was no sin.",
    "limit": "A symbolic explanation; the rule on ordination is reported with a reference to some who apply it more strictly."
   },
   {

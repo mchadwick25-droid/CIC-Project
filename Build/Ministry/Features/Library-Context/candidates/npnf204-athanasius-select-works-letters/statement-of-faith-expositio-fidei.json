@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Robertson calls the date quite uncertain but sees grounds for placing it before the explicitly anti-Arian treatises.",
+   "statement": "Robertson calls the date quite uncertain but sees grounds for placing it before the explicitly anti-Arian treatises. His list of writings gives 328 to 335, with a question mark.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,13 +43,17 @@
     {
      "line": 20459,
      "words": "placing it earlier than the explicitly anti-Arian treatises"
+    },
+    {
+     "line": 7287,
+     "words": "328–335? *Ecthesis"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "date",
-   "statement": "As a conjecture only, Robertson suggests Athanasius published it on becoming bishop in 328.",
+   "field": "occasion",
+   "statement": "Why it was written is not settled. As a conjecture only, Robertson suggests Athanasius published it on becoming bishop in 328.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -219,16 +223,25 @@
      "words": "this Statement to the"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Robertson finds no express reference to the Arian controversy, yet thinks it clearly in view in sections 3 and 4, on texts that speak of the Saviour as created.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20460,
+     "words": "the absence of any express reference to the controversy"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
    "looked_in": "Robertson's introduction (lines 20452-20523) and the whole text (20528-20688)"
-  },
-  {
-   "field": "occasion",
-   "looked_in": "introduction (20452-20523), text (20528-20688) and Prolegomena list of writings (7282-7295)"
   },
   {
    "field": "place",
@@ -291,7 +304,7 @@
    "speaker": "The tract's author",
    "questions": [
     "C1.S2",
-    "C2.S3"
+    "C5.S2c"
    ],
    "establishes": "Reads Proverbs 8:22 and Jeremiah 31:22 as speaking of the body or humanity the Lord took, so that the Word himself is not a creature.",
    "limit": "One writer's rule for reading disputed texts, part of his own argument. Section 4 also turns briefly to the Holy Spirit."

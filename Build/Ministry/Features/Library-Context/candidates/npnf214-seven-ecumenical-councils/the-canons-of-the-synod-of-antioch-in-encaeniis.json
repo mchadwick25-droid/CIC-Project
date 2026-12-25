@@ -10,26 +10,26 @@
   9290,
   10466
  ],
- "in_brief": "Twenty-five canons, with a covering letter, from a synod of Eastern bishops at Antioch in 341. They order Easter, communion, discipline, appeals, bishops' appointments and church property. The editor reports a long dispute about the synod's standing toward Athanasius.",
+ "in_brief": "Twenty-five canons, with a covering letter, from a synod of Eastern bishops at Antioch, dated 341 by the editor. They cover Easter, communion, discipline, appeals, bishops and church property. Whether orthodox bishops or opponents of Athanasius made them was disputed.",
  "claims": [
   {
    "id": "c1",
    "field": "date",
-   "statement": "The editor says the synod met in the summer of 341, when the Golden church at Antioch was dedicated, so the date is exactly known.",
+   "statement": "The editor dates the synod to the summer of 341, at the dedication of Antioch's Golden church. He reports, and Hefele rejects, a theory that the canons come from an earlier synod in 332.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 9309,
      "words": "Golden,” which had been begun by his father"
     },
     {
-     "line": 9312,
-     "words": "i.e., at the dedication"
-    },
-    {
      "line": 9313,
      "words": "was holden in the summer of the year 341"
+    },
+    {
+     "line": 9364,
+     "words": "These maintain that the canons did not come"
     }
    ]
   },
@@ -70,17 +70,29 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "The work is a short synodal letter and twenty-five canons. The editor says the letter is no part of the canons, though Greek copies usually prefix it.",
+   "statement": "The work is a short synodal letter and twenty-five canons, on matters such as Easter, communion, discipline, appeals, bishops and church property. The editor says the letter is no part of the canons.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9400,
-     "words": "Found in Labbe and Cossart"
-    },
-    {
      "line": 9401,
      "words": "It really is no part of the canons"
+    },
+    {
+     "line": 9441,
+     "words": "concerning the holy and salutary feast of Easter"
+    },
+    {
+     "line": 9493,
+     "words": "All who enter the church of God"
+    },
+    {
+     "line": 9933,
+     "words": "If any presbyter or deacon"
+    },
+    {
+     "line": 10161,
+     "words": "A bishop shall not be ordained"
     },
     {
      "line": 10419,
@@ -117,8 +129,12 @@
      "words": "It behoves the bishops in every"
     },
     {
+     "line": 9963,
+     "words": "No bishop shall presume to pass"
+    },
+    {
      "line": 9935,
-     "words": "to submit his case to a greater synod"
+     "words": "is his duty to submit his"
     }
    ]
   },
@@ -163,13 +179,17 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The editor says two of the canons were read at Chalcedon as canons of the holy fathers, and several popes approved them.",
+   "statement": "Notes here say Canons IV, V, XVI and XVII were read at Chalcedon from a book of canons. The editor adds that three popes approved these canons as those of holy fathers.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9333,
-     "words": "that two of its canons were read at Chalcedon"
+     "line": 9666,
+     "words": "This canon, together with the preceding was read from"
+    },
+    {
+     "line": 10078,
+     "words": "This, together with the following canon, was recited by"
     },
     {
      "line": 9335,
@@ -193,7 +213,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Canon I upholds the Nicene decision on Easter and excludes those who keep the feast at the same time as the Jews.",
+   "statement": "Canon I upholds the Nicene decision on Easter. Lay people who obstinately oppose it are excommunicated; clergy who keep the feast at the same time as the Jews are cast out and deposed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -240,6 +260,40 @@
      "words": "The Canons, with the Ancient Epitome"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor says this synod also set forth creeds to rival that of Nicaea, a difficulty for those who honour its canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9337,
+     "words": "And yet this synod set forth creeds to rival that"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Some Latin versions end by saying thirty bishops signed, against the editor's ninety-seven present. Van Espen finds the clause missing from the Greek and unlikely to be as old as the canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10454,
+     "words": "And thirty bishops"
+    },
+    {
+     "line": 10461,
+     "words": "that this addition is not found in the Greek"
+    },
+    {
+     "line": 9313,
+     "words": "Ninety-seven bishops"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -280,7 +334,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "A presbyter or deacon who forms a separate assembly and altar is deposed, and if he goes on troubling the church the civil power may correct him.",
+   "establishes": "A presbyter or deacon who forms a separate assembly and altar, and ignores his bishop's summons, is deposed. If he goes on troubling the church, he is to be corrected by the civil power.",
    "limit": "A rule on paper. The later use against Chrysostom is the editor's report."
   },
   {
@@ -318,7 +372,7 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "Clergy may not go to the Emperor without the consent of metropolitan and bishops, and a deposed man must appeal to a larger synod instead.",
+   "establishes": "Clergy may not go to the Emperor without the consent and letters of the metropolitan and provincial bishops. A deposed man must take his case to a larger synod instead.",
    "limit": "The canons show what the synod forbade. The note says the Church often failed in this, pointing to the later commentator Balsamon."
   },
   {
@@ -356,7 +410,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "The bishop manages church property with presbyters and deacons knowing what it is. Misuse for himself or his family, to the harm of the poor, is answerable to the synod.",
+   "establishes": "The bishop manages church property, with presbyters and deacons knowing what it is. If he uses it privately or hands it to relatives, or is accused of taking what is the church's, the synod judges.",
    "limit": "Rules that aim to prevent abuse; they do not show how common it was."
   }
  ]

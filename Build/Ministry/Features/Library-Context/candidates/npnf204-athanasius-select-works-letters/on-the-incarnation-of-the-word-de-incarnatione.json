@@ -10,7 +10,7 @@
   15145,
   18895
  ],
- "in_brief": "Athanasius explains to one Macarius why the Word of God became man, died and rose, and argues against Jewish and Greek unbelief. The edition's translator dates it to 318 or shortly before. The chapter headings are his, not ancient, and the case against Jews is hostile polemic.",
+ "in_brief": "Athanasius explains to a Christian reader why the Word of God became man, died and rose, and argues against Jewish and Greek unbelief. The edition's translator gives the usual date, 318 or shortly before. The chapter headings are his, not ancient, and the case against Jews is hostile polemic.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Robertson gives the usual date, in or shortly before 318, partly because the Arian controversy leaves no trace in it. How long before, he says, cannot be known.",
+   "statement": "Robertson gives the usual date, in or shortly before 318, since the Arian controversy leaves no trace in it. He takes a hint in the first part as pointing to a time after Constantine's conversion.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,19 +43,27 @@
     {
      "line": 12090,
      "words": "Hence the date usually adopted"
+    },
+    {
+     "line": 12085,
+     "words": "for the deification of emperors by decree"
     }
    ]
   },
   {
    "id": "c3",
    "field": "audience",
-   "statement": "The writer addresses one Macarius, whom he calls a true lover of Christ, and writes to increase his piety.",
-   "basis": "text",
+   "statement": "The writer addresses one reader, a true lover of Christ, to increase his piety. Robertson takes Macarius as his name, though the Greek word may be only an adjective.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 16037,
      "words": "(worthy of that name), and true lover"
+    },
+    {
+     "line": 16033,
+     "words": "be an adjective only, but its occurrence"
     },
     {
      "line": 16043,
@@ -194,7 +202,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "The translation is Robertson's own, first printed in 1885 and revised slightly for this volume; it began as material for Oxford lectures.",
+   "statement": "The translation is Robertson's own, printed in 1885 and changed in very few places for this volume. It was first made for lectures at Oxford.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -237,6 +245,27 @@
      "words": "wholesale from the present treatise"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Robertson says the treatise keeps the idea of a debt paid by Christ's death, but gives most weight to restoring human nature. He distinguishes it from medieval and Reformation teaching.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 15358,
+     "words": "Lastly, the close relation between the doctrine"
+    },
+    {
+     "line": 15361,
+     "words": "Athanasius does not leave out of sight the idea of satisfaction"
+    },
+    {
+     "line": 15363,
+     "words": "But the idea of Restoration is most"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -249,9 +278,9 @@
   {
    "id": "p1",
    "label": "Creation from nothing, the fall and corruption",
-   "ref": "sections 3 to 5",
+   "ref": "sections 2 to 5",
    "lines": [
-    16144,
+    16071,
     16294
    ],
    "anchor": {
@@ -260,11 +289,12 @@
    },
    "speaker": "Athanasius",
    "questions": [
+    "C5.S4",
     "C4.S2",
     "C2.S7"
    ],
-   "establishes": "God made humanity from nothing, in his image and able to stay incorrupt; by transgression and the devil's counsel people fell into death and spreading wrongdoing.",
-   "limit": "One writer's account of the fall, speaking of death and corruption passed through the race. The headings are the translator's."
+   "establishes": "Rejects creation by chance, from existing matter, or by another maker. God made humanity from nothing, in his image; by transgression and the devil's counsel people fell into death and spreading wrongdoing.",
+   "limit": "One writer's account, sketching rival views in order to refute them. It speaks of death and corruption passing through the race. The headings are the translator's."
   },
   {
    "id": "p2",
@@ -397,7 +427,7 @@
    "questions": [
     "C1.S2",
     "C3.S1",
-    "C5.S2"
+    "C5.S2a"
    ],
    "establishes": "States why the Word became man, promises a second coming with everlasting fire for evildoers, and says Scripture is understood only with a pure life.",
    "limit": "His closing summary and exhortation to Macarius. \"Made God\" needs the whole treatise's argument, not the phrase alone."

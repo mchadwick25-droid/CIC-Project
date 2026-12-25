@@ -109,13 +109,17 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "On Our Lord teaches that the Son is begotten of the Father and born of Mary, and that his Godhead is before all.",
+   "statement": "On Our Lord teaches that the Son, whose Godhead is before all, was begotten of the Father and born of Mary, and by dying overcame Death.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 22352,
      "words": "whoso denies His birth may be"
+    },
+    {
+     "line": 22366,
+     "words": "But our Lord was trampled on by Death"
     }
    ]
   },
@@ -169,10 +173,14 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The homilies speak sharply against Israel and the Pharisee, and the admonition calls womankind weak; these need care when repeated.",
+   "statement": "On Our Lord speaks sharply against Israel, saying it slew Christ, and against the Pharisee. The admonition calls womankind weak. These need care when repeated.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 22436,
+     "words": "because Israel slew Thee and was defiled"
+    },
     {
      "line": 23446,
      "words": "Now observe this son of Israel, how he was like"
@@ -180,6 +188,48 @@
     {
      "line": 24044,
      "words": "For weak is womankind"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "On the Sinful Woman has damaged places. The edition marks a gap before Simon opens the door, one defective line, and two places where text and rendering are doubtful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24375,
+     "words": "rendering of these two places are doubtful"
+    },
+    {
+     "line": 24438,
+     "words": "Text defective"
+    },
+    {
+     "line": 24469,
+     "words": "without rebuke I bid thee"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "On the Sinful Woman retells the story of the woman forgiven at Simon's house as a drama, with long speeches for the woman, a perfumer, Satan, Simon and Jesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24290,
+     "words": "These things spake the perfumer"
+    },
+    {
+     "line": 24340,
+     "words": "The sinful woman answered and said to him"
+    },
+    {
+     "line": 24515,
+     "words": "thy sins are forgiven thee"
     }
    ]
   }
@@ -288,10 +338,10 @@
    },
    "speaker": "A narrator with the woman, Simon and Jesus speaking",
    "questions": [
-    "C4.S1"
+    "C1.S8"
    ],
-   "establishes": "The woman begs entry, Simon bars the door, Jesus bids him open, and her tears are answered with forgiveness.",
-   "limit": "A dramatic retelling; speeches go well beyond the Gospel story and are the homily's own."
+   "establishes": "The woman begs entry, Simon shuts the door, Jesus bids him open for sinners' sake, and her tears are answered with forgiveness.",
+   "limit": "A dramatic retelling whose speeches are the homily's own; here Jesus makes Simon the greater debtor. The edition marks a gap before Simon opens the door."
   }
  ]
 }

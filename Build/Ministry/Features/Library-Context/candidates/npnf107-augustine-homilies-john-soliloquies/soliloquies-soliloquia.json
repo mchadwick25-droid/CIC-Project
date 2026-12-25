@@ -51,7 +51,7 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "The held texts disagree on timing. The translator's preface to the Soliloquies puts it just after his baptism; the Confessions describes writing at the villa before he returned to Milan to be baptised.",
+   "statement": "The held texts disagree on timing. The translator's preface puts it just after his baptism, at his friend's villa; the Confessions describes writing at the villa before he returned to Milan to be baptised.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -74,20 +74,25 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The 1888 general preface dates the work to 387, shortly after his conversion, and calls it a specimen of his earliest philosophical writings.",
+   "statement": "The 1888 general preface dates the work to 387, shortly after his conversion, and calls it a specimen of his earliest philosophical writings. A companion volume's introduction also gives 387.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 416,
      "words": "They were written by Augustin shortly after his conversion (387)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2108,
+     "words": "(387), communings with his own soul"
     }
    ]
   },
   {
    "id": "c5",
    "field": "genre",
-   "statement": "A dialogue in two books between Augustine (marked A) and Reason (marked R). Augustine chooses the name Soliloquies because he is talking with himself alone.",
+   "statement": "A dialogue in two books between Augustine (marked A) and Reason (marked R). Reason names it Soliloquies, because the two are talking with themselves alone.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -104,7 +109,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "It opens with him long searching into himself and his chief good. Reason urges him to write down what he finds, since writing tires his health and dictation does not suit solitude.",
+   "statement": "He had long been inquiring into himself and his chief good. Reason says he must write down what he finds, though his health shrinks from writing and such thoughts need solitude, not dictation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -121,7 +126,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Reason tells him not to seek a crowd of readers: it will be enough if a few people of his own city hear these things.",
+   "statement": "Reason tells him not to seek a crowd of readers yet: it will be enough if a few people of his own city hear these things.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -149,7 +154,7 @@
    "field": "perspective",
    "statement": "The translator's preface judges it raw and crude, says he had not yet decided the course of his life, and finds little in it that is distinctively Christian.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 16538,
@@ -253,7 +258,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The translator's preface says Ambrose is the one withdrawn beyond the Alps. Book II speaks of one man present and another far off, naming neither there, so check that identification.",
+   "statement": "The translator's preface says Ambrose is the one withdrawn beyond the Alps. Book II speaks of one man near at hand and another far off, naming neither there, so check that identification.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -268,6 +273,23 @@
     {
      "line": 16892,
      "words": "But that other knows indeed from old familiarity"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1888 general preface says King Alfred translated parts of the Soliloquies into Anglo-Saxon. It also mentions a partial translation of 1631 that its writer had not seen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "King Alfred translated parts of the Soliloquies"
+    },
+    {
+     "line": 417,
+     "words": "a partial translation appeared in 1631"
     }
    ]
   }
@@ -315,16 +337,16 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "Faith, hope and love are needed for the mind to be healed and see God; in this life all three remain, after it love alone.",
+   "establishes": "Reason argues that the mind needs faith, hope and love to be healed and see God; in this life all three remain, after it love alone.",
    "limit": "An early argument built on the likeness of eyes and sun; it is philosophical reasoning rather than preaching."
   },
   {
    "id": "p3",
    "label": "Riches, honour, a wife and food",
-   "ref": "Book I, 17-20",
+   "ref": "Book I, 17-19",
    "lines": [
     16657,
-    16683
+    16677
    ],
    "anchor": {
     "line": 16662,
@@ -358,7 +380,7 @@
   {
    "id": "p5",
    "label": "Truth in the soul, therefore the soul is immortal",
-   "ref": "Book II, 32-34",
+   "ref": "Book II, 32-33",
    "lines": [
     16931,
     16944
@@ -370,7 +392,7 @@
    "speaker": "Augustine and Reason",
    "questions": [],
    "establishes": "Reason concludes that since truth cannot perish and lives in the mind, the soul is immortal; Augustine asks how this holds for the untaught.",
-   "limit": "A philosophical argument that the text itself leaves partly open: a further volume is said to be needed."
+   "limit": "A philosophical argument that the text leaves partly open: Reason says the question about the untaught needs another volume."
   }
  ]
 }

@@ -91,8 +91,8 @@
   },
   {
    "id": "c6",
-   "field": "relationship",
-   "statement": "The editor calls it Luther's first extended statement on the Lord's Supper, shows its stress on faith, and links it to later treatises on the New Testament and the Ban.",
+   "field": "caution",
+   "statement": "The editor calls it Luther's first extended statement on the Lord's Supper. He says it leaves the sacrifice of the mass unmentioned and does not yet tie faith to the promise of forgiveness.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -101,8 +101,12 @@
      "words": "It was Luther's first extended statement"
     },
     {
-     "line": 124,
-     "words": "antidote for the false doctrine of sacrifice"
+     "line": 117,
+     "words": "There is no reference"
+    },
+    {
+     "line": 125,
+     "words": "The object of this faith, however, is"
     }
    ]
   },
@@ -152,13 +156,21 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "A footnote says Luther here still holds transubstantiation, which he later criticises in the Babylonian Captivity; do not read this work as his later view.",
+   "statement": "A footnote says Luther here still holds transubstantiation. His Babylonian Captivity of 1520 rejects it as a required belief, so this work should not be read as his later view.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 983,
      "words": "Luther still adheres to the doctrine of transubstantiation."
+    },
+    {
+     "line": 7089,
+     "words": "But since it is not necessary to assume a"
+    },
+    {
+     "line": 7221,
+     "words": "At the same time, I permit other"
     }
    ]
   },
@@ -193,6 +205,57 @@
     {
      "line": 54,
      "words": "Translation (J. J. Schindel)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther says the sacrament signifies the fellowship of all saints, and that receiving it is receiving a sure sign of being joined to Christ and all saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "4. The significance or purpose of this sacrament is the fellowship of"
+    },
+    {
+     "line": 279,
+     "words": "To receive the bread and wine of this sacrament, then, is nothing else"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The added part attacks lay brotherhoods for drunken feasting and for seeking only their own good. The editor says Wittenberg alone was reported to have twenty-one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 782,
+     "words": "1. First, let us consider the evil practices of the brotherhoods."
+    },
+    {
+     "line": 828,
+     "words": "3. Another evil feature of the brotherhoods is of a spiritual nature"
+    },
+    {
+     "line": 152,
+     "words": "there were many at this time, Wittenberg alone being reported as"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text has dropped letters, so that some words mislead, such as 'necessary or us to know', where 'for' seems meant.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "it is necessary or us to know"
     }
    ]
   }
@@ -299,7 +362,7 @@
     "C7.S2"
    ],
    "establishes": "Bread and wine are changed into Christ's true body and blood, so that believers are drawn into fellowship with him; how and where is left to him.",
-   "limit": "Reflects Luther in 1519; a footnote marks that he changed this later."
+   "limit": "Luther's view in 1519. A footnote says he still held transubstantiation here and points to his later treatise, which rejects it as a required belief."
   },
   {
    "id": "p6",
@@ -353,8 +416,7 @@
    },
    "speaker": "Luther",
    "questions": [
-    "C10.S4",
-    "C10.S6"
+    "C10.S4"
    ],
    "establishes": "He attacks religious societies for drunken feasts and serving only members, and urges them to feed the poor and fund needy workmen.",
    "limit": "A reformer's complaint; it says what he saw as abuses, not how every brotherhood behaved."

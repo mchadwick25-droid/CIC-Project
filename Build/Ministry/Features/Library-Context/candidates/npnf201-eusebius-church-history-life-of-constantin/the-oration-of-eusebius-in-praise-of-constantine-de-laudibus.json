@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "It was pronounced for the thirtieth anniversary of Constantine's reign. Richardson dates it to 336, or possibly 335.",
+   "statement": "It was pronounced for the thirtieth anniversary of Constantine's reign. Richardson dates it to 336, or possibly 335; McGiffert, in the same volume, says 335.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 70435,
@@ -43,6 +43,10 @@
     {
      "line": 60221,
      "words": "It was delivered in the year 336"
+    },
+    {
+     "line": 4399,
+     "words": "was delivered in Constantinople in 335"
     }
    ]
   },
@@ -181,7 +185,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Chapter VIII repeats, almost word for word, the account of stripped and destroyed temples found in Eusebius's Life of Constantine, Book III.",
+   "statement": "Chapter VIII repeats, almost word for word, an account of stripped and destroyed temples in the Life of Constantine, Book III. McGiffert says large portions of the oration were later worked into the Life.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -192,6 +196,10 @@
     {
      "line": 65605,
      "words": "For as soon as he understood that the ignorant multitudes"
+    },
+    {
+     "line": 4404,
+     "words": "Large portions of it"
     }
    ]
   },
@@ -241,6 +249,36 @@
      "words": "Wars were no more, for the gods were not"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "McGiffert says the oration is still found at the end of the manuscripts of the Life of Constantine, to which Eusebius had promised to append it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4396,
+     "words": "Eusebius promised to"
+    },
+    {
+     "line": 4398,
+     "words": "is still found at"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Richardson says this translation shares Eusebius's florid style, even more than those of the Life and Constantine's oration, but is on the whole very accurate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 70445,
+     "words": "The translation of this oration shows"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -284,7 +322,7 @@
     "C9.S3"
    ],
    "establishes": "Agents strip cult statues and a shrine on Lebanon is destroyed by soldiers; the emperor teaches his army to pray, sets apart the Lord's day, and builds churches in several places.",
-   "limit": "A celebrating account of selected acts. It does not show how widely temples were touched or how people responded."
+   "limit": "A celebrating account of selected acts. The claim that people rejoiced at being freed from error is Eusebius's, before the emperor himself."
   },
   {
    "id": "p3",
@@ -292,7 +330,7 @@
    "ref": "XI",
    "lines": [
     71905,
-    72000
+    72010
    ],
    "anchor": {
     "line": 71942,
@@ -300,10 +338,9 @@
    },
    "speaker": "Eusebius, voicing an imagined objector",
    "questions": [
-    "C13.S5",
     "C11.S2"
    ],
-   "establishes": "An objector asks why a prince spends zeal on graves of the dead; Eusebius answers that Christ invites all kinds of people and promises to explain the emperor's works.",
+   "establishes": "An objector prefers the old rites and says the gods deserve equal honour with a Christ who suffered. Eusebius answers that Christ invites all kinds of people, and promises to explain the emperor's works.",
    "limit": "The objector is Eusebius's construction. These lines open the answer; they do not complete it."
   },
   {
@@ -332,7 +369,7 @@
    "ref": "XVII",
    "lines": [
     73169,
-    73378
+    73376
    ],
    "anchor": {
     "line": 73354,
@@ -340,8 +377,6 @@
    },
    "speaker": "Eusebius",
    "questions": [
-    "C9.S1",
-    "C8.S5",
     "C7.S6",
     "C11.S1"
    ],

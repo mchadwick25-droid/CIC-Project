@@ -10,7 +10,7 @@
   15292,
   19265
  ],
- "in_brief": "Three books in which Augustine answers Petilian, the Donatist bishop of Cirta. He argues that Christ, not the minister, gives baptism its force, that Africa's Donatists have cut themselves off from the worldwide church, and that Christian rulers may restrain schism. Petilian's words are quoted and answered piece by piece.",
+ "in_brief": "Three books in which Augustine answers Petilian, the Donatist bishop of Cirta. He argues that Christ, not the minister, gives baptism its force, that the Donatists have cut themselves off from the worldwide church, and that Christian rulers may act against schism. The second book quotes Petilian's letter and answers it piece by piece.",
  "claims": [
   {
    "id": "c1",
@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The translator's headnote dates the work to about 400, some saying 398, with the second book around 401 and the third around 402.",
+   "statement": "The headnote dates the work about 400, noting that some say 398, with the second book about 401 and the third about 402. King's preface puts the second book in 402.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15338,
@@ -43,6 +43,10 @@
     {
      "line": 15339,
      "words": "The answer to this latter is Book Third"
+    },
+    {
+     "line": 10733,
+     "words": "the first in the year 400, before he was in possession of the whole letter, the remainder in 402"
     }
    ]
   },
@@ -90,7 +94,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The first book is addressed to the Catholics in Augustine's care, asking them to keep these points for their own preaching and action.",
+   "statement": "The first book is addressed to the Catholics in Augustine's care. The third turns to everyone who has read Petilian's attack on him, readers of Donatus's party included.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -99,8 +103,12 @@
      "words": "Augustin, to the well-beloved brethren that belong to the care of our charge"
     },
     {
-     "line": 15742,
-     "words": "These things, brethren, I would have you retain as the basis"
+     "line": 18225,
+     "words": "Hear therefore, all ye who have read his revilings"
+    },
+    {
+     "line": 18421,
+     "words": "being of the party of Donatus, have read the evil words"
     }
    ]
   },
@@ -201,7 +209,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The headnote reports opponents' charges that Petilian joined the Donatists by compulsion, took the title Paraclete and blocked access to his writings.",
+   "statement": "The headnote reports opponents' charges that Petilian became a Donatist by compulsion, took the title Paraclete and tried to keep his writings from them.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -214,20 +222,24 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The title is Latin, Contra litteras Petiliani, and the volume prints an English translation.",
+   "statement": "The Latin title is Contra litteras Petiliani, and the volume prints an English translation. The headnote names Petilian as Donatist bishop of Cirta.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 15309,
      "words": "[contra litteras petiliani donatist"
+    },
+    {
+     "line": 15334,
+     "words": "Bishop of cirta."
     }
    ]
   },
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This is J. R. King’s translation in the Nicene and Post-Nicene Fathers, with a preface to the Donatist treatises signed by King.",
+   "statement": "This is J. R. King's translation in the Nicene and Post-Nicene Fathers. A reviser says that changes were made to it for this edition and are not marked.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -236,8 +248,46 @@
      "words": "rev. j. r. king, m.a.,"
     },
     {
-     "line": 10750,
-     "words": "J. R. King"
+     "line": 10697,
+     "words": "No changes made by the reviser have been indicated"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Augustine argues that Christ always gives the faith received in baptism, that the Donatists are separated from the communion of the whole world, and that kings serve God by laws against such wrongs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15418,
+     "words": "it is always Christ who gives faith"
+    },
+    {
+     "line": 15922,
+     "words": "we see you separated from the communion of the whole world"
+    },
+    {
+     "line": 17781,
+     "words": "have a service which they can render to the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "In the third book Augustine cites city records of Constantina and an inquiry before Zenophilus, to charge that the Donatist bishop Silvanus had handed over sacred books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19226,
+     "words": "as to the time of the information laid before Zenophilus"
+    },
+    {
+     "line": 19238,
+     "words": "your predecessors ordained Silvanus bishop"
     }
    ]
   }
@@ -255,7 +305,7 @@
    "ref": "Book I, chapters 1-5",
    "lines": [
     15352,
-    15420
+    15432
    ],
    "anchor": {
     "line": 15418,
@@ -264,7 +314,7 @@
    "speaker": "Augustine, quoting Petilian",
    "questions": [
     "C4.S5",
-    "C7.S1"
+    "C6.S8"
    ],
    "establishes": "Petilian holds that cleansing depends on the giver's conscience. Augustine answers that no one can see it, and that Christ is always the Christian's origin, root and head.",
    "limit": "Augustine's first answer, made from part of the letter only. Petilian's case is known here from the lines Augustine picks."
@@ -286,7 +336,7 @@
     "C6.S4",
     "C6.S8"
    ],
-   "establishes": "Petilian compares Catholic bishops with Judas for surrendering the scriptures. Augustine denies it, says records point to Donatist founders, and rests on the church spread through all nations.",
+   "establishes": "Petilian compares Catholic bishops with Judas for surrendering the scriptures. Augustine denies he did so, says records point instead to those who ordained the rival bishop, and appeals to the worldwide church.",
    "limit": "Accusation and counter-accusation between rivals. These lines do not prove either side's records."
   },
   {
@@ -308,7 +358,7 @@
     "C6.S7"
    ],
    "establishes": "Petilian rejects compulsion. Augustine says faith cannot be forced, but laws may restrain wrongdoing, and he lists violence he attributes to Donatists and their Circumcellions.",
-   "limit": "Augustine's defence of the laws, with his side's charges. Petilian's denial and the Donatist experience of the laws get only the quoted lines here."
+   "limit": "Augustine's defence of the laws, with his side's charges. Petilian speaks here only in the lines Augustine quotes, and the violence is told by his opponent."
   },
   {
    "id": "p4",
@@ -328,7 +378,7 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "Petilian says kings have always envied Christianity and Catholics incite them. Augustine answers that kings serve God in a way only they can, by forbidding blasphemy and schism.",
+   "establishes": "Petilian says Christianity has found only envy in kings, and that Catholics incite them. Augustine answers that kings can serve God as no private person can, commanding against idols, blasphemy and schism.",
    "limit": "Two rival readings of the same biblical kings. It shows what each argued, not what the emperors decided or did."
   },
   {
@@ -345,10 +395,11 @@
    },
    "speaker": "Petilian quoted, then Augustine",
    "questions": [
-    "C4.S2"
+    "C4.S2",
+    "C7.S1"
    ],
-   "establishes": "Against Petilian, Augustine says no one comes to baptism free from sin, not even a one-day infant, and asks why else people hasten with infants to seek forgiveness.",
-   "limit": "A passing argument around 401. It assumes the practice of baptising infants without describing it, and does not set out his later teaching."
+   "establishes": "Against Petilian, Augustine says no one but Christ comes to baptism free from sin, not even a one-day infant, and asks why else people hasten with infants to seek forgiveness.",
+   "limit": "A passing argument within a dispute about who may baptise. It takes the baptising of infants for granted and does not describe it."
   },
   {
    "id": "p6",
@@ -388,7 +439,7 @@
     "C9.S5"
    ],
    "establishes": "He asks his readers to preach and act with gentleness, to strive for truth without cruelty, and to pray for those they refute.",
-   "limit": "A closing exhortation at the start of the controversy. Elsewhere in the work he defends laws against the Donatists."
+   "limit": "The closing words of the first book, to his own side. Elsewhere in the work he defends laws against the Donatists."
   }
  ]
 }

@@ -147,7 +147,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "Augustine says he copied his account of why burial matters from another book of his. That account refers to the first book of On the City of God.",
+   "statement": "Augustine says he transferred his account of why burial matters from another book of his. He names the first book of On the City of God as where he had treated it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -190,7 +190,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The dream and vision stories are things Augustine heard or was told. He uses them to argue that a dreamer sees a likeness, not the dead person's own soul.",
+   "statement": "The dream and vision stories are things Augustine was told. He uses them to argue that a dreamer sees a likeness, though he grants that scripture shows some of the dead sent to the living.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -201,6 +201,31 @@
     {
      "line": 44097,
      "words": "it should not be their souls, but their likenesses that appear"
+    },
+    {
+     "line": 44354,
+     "words": "Moreover, that some from the dead are sent to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "His conclusion is that sacrifices of the altar, prayers and alms reach the dead, but help only those whose lives earned that help. Burial itself is no aid to salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44536,
+     "words": "by sacrifices either of the altar, or of"
+    },
+    {
+     "line": 44538,
+     "words": "but to them only by whom"
+    },
+    {
+     "line": 44547,
+     "words": "is no aid of salvation, but an office of humanity"
     }
    ]
   }
@@ -306,8 +331,7 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C13.S7",
-    "C3.S6"
+    "C13.S7"
    ],
    "establishes": "Augustine argues that the dead at rest do not see events among the living, citing his own mother, who does not visit him in his sorrows.",
    "limit": "Later sections qualify this: the dead may learn things from others who die, from angels or by revelation. Read those with it."

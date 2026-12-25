@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The American edition's note reports that the Oxford edition assigns it to A.D. 254.",
+   "statement": "The American edition's note says it is numbered tenth in the Oxford edition and assigned to A.D. 254.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -54,6 +54,11 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 20655,
      "words": "(7)  De  mortalitate  und"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1387,
+     "words": "Abfassungszeit  nicht  genauer"
     },
     {
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
@@ -100,7 +105,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is an exhortation to almsgiving argued chiefly from Scripture.",
+   "statement": "It is an exhortation to give to the poor and make offerings to the church, argued from many passages of Scripture.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -196,6 +201,25 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1407,
      "words": "griechische  Zitate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Bardenhewer reports the customary view that a barbarian raid on Numidia, for whose captives Cyprian collected money, prompted it. Harnack calls linking it with that letter arbitrary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1392,
+     "words": "jene  Heimsuchung  der  Provinz  Numidien"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20660,
+     "words": "mit  der  ep.  62  zu  kombinieren,  ist  willkürlich"
     }
    ]
   }
@@ -299,7 +323,7 @@
     "line": 47918,
     "words": "22. And that the indolent and the barren"
    },
-   "speaker": "Cyprian, voicing the devil in an imagined speech",
+   "speaker": "Cyprian, as the edition ascribes; in ch. 22 he voices the devil in an imagined speech",
    "questions": [
     "C10.S4",
     "C3.S1"

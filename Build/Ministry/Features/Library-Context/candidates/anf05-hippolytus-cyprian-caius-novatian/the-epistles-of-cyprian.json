@@ -208,7 +208,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is the Ante-Nicene Fathers English, translated by Ernest Wallis in Migne's order and generally his text, with Oxford edition numbers in notes.",
+   "statement": "This is the Ante-Nicene Fathers English by Ernest Wallis. It keeps Migne's order and generally his text. Letter numbers differ between editions, so notes give the Oxford numbers.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -315,7 +315,7 @@
     "C9.S2",
     "C4.S4"
    ],
-   "establishes": "Celerinus, at Rome, asks Lucian for peace for sisters who fell; Lucian, shut up under sentence, says the martyr Paulus charged him to grant it.",
+   "establishes": "Celerinus, at Rome, asks Lucian for peace for sisters who fell. Lucian, imprisoned, says the martyr Paulus charged him to grant it, once their case is put to the bishop and confession made.",
    "limit": "Two sufferers' own letters, imperfect in places. They show the confessors' claim to grant peace, not what bishops decided."
   },
   {
@@ -334,10 +334,9 @@
    "questions": [
     "C4.S4",
     "C9.S2",
-    "C14.S7",
     "C7.S5"
    ],
-   "establishes": "Cyprian explains the bishops' decision: neither refuse the lapsed all hope nor readmit them rashly; judge each case, after long repentance.",
+   "establishes": "Cyprian explains the bishops' decision: neither refuse the lapsed all hope nor readmit them rashly. Cases were judged singly; certificate-holders were admitted meanwhile, those who sacrificed helped at death.",
    "limit": "Cyprian defending his own change of position against Novatian. The rules are those of African bishops and Rome as he reports them."
   },
   {
@@ -366,7 +365,7 @@
    "ref": "Epistle LXII",
    "lines": [
     36367,
-    36600
+    36597
    ],
    "anchor": {
     "line": 36413,
@@ -396,7 +395,7 @@
     "C6.S1",
     "C6.S8"
    ],
-   "establishes": "The bishops tell Spanish churches that people should separate from a sinful bishop and that bishops should be chosen with the people present.",
+   "establishes": "The bishops tell Spanish churches that people should separate from a sinful bishop, and that a bishop should be chosen with the people present and the province's neighbouring bishops assembled.",
    "limit": "A ruling on two Spanish bishops, defended from scripture. One had gone to Rome for restoration, so it was contested."
   },
   {
@@ -416,7 +415,7 @@
     "C10.S4"
    ],
    "establishes": "Cyprian reports that clergy and people gave a hundred thousand sesterces to redeem captives, and asks prayers for the givers.",
-   "limit": "One collection for one emergency, described by the bishop who sent it."
+   "limit": "One collection for one emergency, described by the bishop who sent it. An edition note calls the text of the sum doubtful."
   },
   {
    "id": "p7",
@@ -440,7 +439,7 @@
   },
   {
    "id": "p8",
-   "label": "An eastern bishop answers Rome's claim to Peter",
+   "label": "An eastern bishop on Stephen's claim to Peter's succession",
    "ref": "Epistle LXXIV",
    "lines": [
     39829,

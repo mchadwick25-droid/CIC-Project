@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "It is printed as Cyprian's. Pontius, Cyprian's deacon, in his life of him, asks who else would have restrained virgins into modest discipline and holy dress.",
+   "statement": "It is printed as Cyprian's. Pontius, his deacon, asks who else would have restrained virgins into modest discipline and holy dress, and Augustine quotes it as Cyprian's.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -26,15 +26,20 @@
     {
      "line": 42955,
      "words": "deacon Pontius, in his life of Cyprian, in few words comprises the"
+    },
+    {
+     "line": 55289,
+     "words": "shouldst dye it the color of flame",
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "A bracketed editor's note says it was written in 248. The Edinburgh introduction gives 248 as the year Cyprian became bishop of Carthage.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "A bracketed editor's note dates it to 248, the year the introduction makes Cyprian bishop. Harnack (1904) thinks it probably belongs to 249, his first year as bishop.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 42986,
@@ -43,6 +48,11 @@
     {
      "line": 27524,
      "words": "constrained him to accept the office of Bishop of Carthage"
+    },
+    {
+     "line": 20599,
+     "words": "wahrscheinlich  im  ersten  Jahr  des  Episkopats",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -96,7 +106,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is an exhortation: it opens in praise of discipline, then addresses virgins with rebukes, scripture and appeals, and ends asking them to remember the writer.",
+   "statement": "It is an exhortation. After praising discipline it tells virgins to dress simply, give their wealth to the poor, avoid cosmetics, wedding parties and mixed baths, and keep what they have begun.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -109,8 +119,16 @@
      "words": "I exhort with affection rather"
     },
     {
-     "line": 43599,
-     "words": "Only remember us at"
+     "line": 43262,
+     "words": "Let the poor"
+    },
+    {
+     "line": 43503,
+     "words": "baths be performed with women"
+    },
+    {
+     "line": 43530,
+     "words": "Hold fast, O virgins"
     }
    ]
   },
@@ -219,19 +237,69 @@
      "words": "But what of those who frequent promiscuous"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "It was written in Latin. A Latin text, transcribed from Hartel's 1868 edition, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Disciplina custos spei, retinaculum fidei",
+     "file": "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Augustine says Cyprian wrote it about the dress and conduct of virgins, not about the duty of taking up virginity, and quotes it as an example of temperate and majestic style.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55254,
+     "words": "did not write about the duty of taking up the",
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+    },
+    {
+     "line": 55182,
+     "words": "celebrated encomium on virginity from",
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the treatise and its notes, lines 42953-43603, and the introduction to Cyprian, lines 27382-27656"
-  },
-  {
-   "field": "language",
-   "looked_in": "the introduction to Cyprian, lines 27382-27656, and the treatise with its notes, lines 42953-43603"
   }
  ],
  "passages": [
+  {
+   "id": "p7",
+   "label": "Discipline after baptism, and the danger of sinning again",
+   "ref": "ch. 2",
+   "lines": [
+    43021,
+    43062
+   ],
+   "anchor": {
+    "line": 43054,
+    "words": "had not known God’s discipline; but there is no further pardon"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing all Christians",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "The baptised are God's temples and must stay clean. The writer warns men, women, boys and girls that there is no further pardon for sinning after coming to know God.",
+   "limit": "A stern warning inside an exhortation, not a worked-out rule on penance. It stands beside his later hope of pardon for the fallen.",
+   "read_with": "On the Lapsed, ch. 35-36 (lines 44548-44618), where the penitent may be pardoned"
+  },
   {
    "id": "p1",
    "label": "Who the virgins are and why he speaks",
@@ -248,7 +316,7 @@
    "questions": [
     "C8.S5"
    ],
-   "establishes": "Virgins are praised as the more illustrious part of Christ's flock; the vow is a chosen giving of body and spirit, open to women as to men.",
+   "establishes": "Virgins are praised as the more illustrious part of Christ's flock; they have vowed themselves to God in flesh and spirit, and the promise is for women as well as men.",
    "limit": "One pastor's praise; it shows the honour he gave virginity, not how others ranked it."
   },
   {
@@ -265,8 +333,7 @@
    },
    "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
    "questions": [
-    "C12.S2",
-    "C8.S5"
+    "C12.S2"
    ],
    "establishes": "A virgin should be seen to be one by her dress; if she glories in the body, let it be in suffering for the faith.",
    "limit": "A rule urged, with a rebuke implying some dressed otherwise."
@@ -325,10 +392,9 @@
    },
    "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
    "questions": [
-    "C12.S1",
-    "C8.S5"
+    "C12.S1"
    ],
-   "establishes": "Virgins are told to avoid bawdy wedding banquets and baths shared with men; the writer quotes their defence that they only wash.",
+   "establishes": "Virgins are rebuked for going to bawdy wedding banquets and to baths shared with men; the writer quotes their defence that they only wash.",
    "limit": "Their defence comes only through the writer, who rejects it."
   },
   {

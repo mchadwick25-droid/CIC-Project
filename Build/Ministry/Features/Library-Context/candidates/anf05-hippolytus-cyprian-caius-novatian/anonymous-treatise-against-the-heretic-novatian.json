@@ -10,7 +10,7 @@
   64269,
   64956
  ],
- "in_brief": "An unnamed writer, called a bishop, attacks Novatian for denying hope to Christians who fell in persecution. He argues from Scripture that God receives penitents and urges confession while there is time. Author, date and place are disputed; he is not generally taken to be Cyprian.",
+ "in_brief": "An unnamed writer, called a bishop, attacks Novatian for denying hope to Christians who fell in persecution. He argues from Scripture that God receives penitents and urges confession while there is time. Author, date and place are disputed; the old introduction and Koch both judge that he was not Cyprian.",
  "claims": [
   {
    "id": "c1",
@@ -69,7 +69,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The introduction dates it to 254-256, in Valerian's early reign, and reports Ceillier's date of about 255, while Novatian was still alive.",
+   "statement": "The introduction dates it to 254-256, early in Valerian's reign, and reports Ceillier's date of about 255. Benson, 1897, reports that Harnack placed it in 257-258, under Sixtus II.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -80,6 +80,11 @@
     {
      "line": 64300,
      "words": "about the year 255, while Novatian was still alive"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32307,
+     "words": "unrecognised Writing of Pope Sixtus II"
     }
    ]
   },
@@ -104,13 +109,18 @@
   {
    "id": "c6",
    "field": "place",
-   "statement": "The introduction says the writer is generally believed to have been African; Koch reports that Franchi supposed a Roman origin.",
+   "statement": "The introduction says the writer is generally believed to have been African. Benson reports Harnack's case for a bishop at Rome; Koch reports that Franchi also supposed a Roman origin.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 64287,
      "words": "He is generally believed to have been an African"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32451,
+     "words": "Our author then is a Bishop at Rome between Aug. 253"
     },
     {
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
@@ -224,7 +234,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Erasmus first published it among Cyprian's works. The introduction gives the year as 1520; Hartel's apparatus gives 1519.",
+   "statement": "The first printing is disputed. The introduction says Erasmus first published it, in 1520; Hartel's apparatus says Erasmus, 1519; Benson says Hartel corrected this to the Deventer edition.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -236,6 +246,11 @@
      "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
      "line": 3053,
      "words": "Erasmus qui a. 1519 primus edidit"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32344,
+     "words": "Ad Novatianum first appeared not"
     }
    ]
   },
@@ -259,10 +274,14 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Koch says the Latin text of section 3 has a gap and is corrupt at the point where the dove's first meaning is introduced.",
+   "statement": "The text of section 3 is damaged where the dove's first meaning, baptism, is introduced. The translator's note calls it corrupt and unintelligible; Koch says it has a gap.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 64453,
+     "words": "This passage is altogether corrupt and unintelligible"
+    },
     {
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
      "line": 18003,
@@ -290,7 +309,7 @@
     "C6.S4",
     "C14.S7"
    ],
-   "establishes": "He accuses Novatian of destroying the wounded by refusing hope, argues the one Church, like Noah's ark, held unclean with clean, yet likens apostates to the raven that never returned.",
+   "establishes": "He accuses Novatian of destroying the wounded by refusing hope. The one Church, like Noah's ark, held unclean with clean; yet apostates like the raven, he says, will not be able to return.",
    "limit": "Fierce polemic against a rival. The charges show how one opponent saw him, not what Novatian himself wrote."
   },
   {
@@ -311,7 +330,7 @@
     "C6.S4"
    ],
    "establishes": "He says baptism is celebrated in the Church only, and that some who fell under Decius stood firm in a second trial, ready to give their lives.",
-   "limit": "An allegorical argument. Whether the second trial was a later persecution is disputed."
+   "limit": "An allegorical argument. The words on baptism stand in a passage the translator calls corrupt, and whether the second trial was a later persecution is disputed."
   },
   {
    "id": "p3",
@@ -369,7 +388,7 @@
    "questions": [
     "C4.S4"
    ],
-   "establishes": "He claims that Novatian earlier taught that deliberate sins could be wiped out by later good deeds, and now refuses that hope to the fallen.",
+   "establishes": "He claims that Novatian, before leaving the Church, taught that deliberate sins could be wiped out by later good deeds, and now refuses that hope to the fallen.",
    "limit": "A hostile writer's report of his opponent's past teaching; these lines quote no work of Novatian."
   },
   {

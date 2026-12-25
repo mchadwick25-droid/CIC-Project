@@ -10,7 +10,7 @@
   2856,
   3993
  ],
- "in_brief": "Luther's 1520 Latin advice on how to confess. He asks penitents to rest on God's promise of pardon, confess briefly by the Commandments, and not try to list every sin. He criticises church rules that trouble consciences and questions self-chosen vows.",
+ "in_brief": "Luther's 1520 Latin advice on how to confess. He asks penitents to rest on God's promise of pardon, confess briefly by the Commandments, and give up trying to list every sin. He criticises church-made rules and sets self-chosen vows below baptism.",
  "claims": [
   {
    "id": "c1",
@@ -126,7 +126,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "H. E. Jacobs calls it a Latin reworking of Luther's German instruction on how to confess, dating that 1519 in his text but 1518 in his footnote.",
+   "statement": "H. E. Jacobs calls it a Latin reworking of Luther's German guide to confession, dated 1519 in his text but 1518 in his footnote. That guide, he adds, was itself first written in Latin.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -141,6 +141,10 @@
     {
      "line": 3113,
      "words": "Published 1518. Contains eight introductory"
+    },
+    {
+     "line": 3112,
+     "words": "first in Latin, and then translated"
     }
    ]
   },
@@ -185,7 +189,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Luther leaves some points open: whether hidden sins of the heart belong to sacramental confession, and whether the guilt of any sin can be reserved to higher authority.",
+   "statement": "Luther leaves some points open: whether hidden sins of the heart belong to sacramental confession, though he would rather say not, and whether the guilt of any sin can be reserved to higher authority.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -247,6 +251,44 @@
     {
      "line": 3327,
      "words": "FIFTH\n\n[Sidenote: The Purpose of a Better Life--Its Nature]"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Luther's first rule is that penitents trust God's promise of pardon, not their confession. No one, he says, can confess every mortal sin; confession should be brief and guided by the Commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3181,
+     "words": "should not place his trust in his confession"
+    },
+    {
+     "line": 3443,
+     "words": "ever confess all his\nmortal sins"
+    },
+    {
+     "line": 3551,
+     "words": "Confession should be brief"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He wishes Christians would make no vows beyond those of baptism, and sets vowed pilgrimages, fasts and prayers below the works God commands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3770,
+     "words": "when compared with the works commanded by God"
+    },
+    {
+     "line": 3781,
+     "words": "there should not henceforth be any vows"
     }
    ]
   }
@@ -332,7 +374,7 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "No one can know or confess all his sins; the yearly duty to confess all must be read loosely, as covering what conscience actually accuses.",
+   "establishes": "No one can know or confess all his sins; the yearly duty to confess all must be read loosely, as covering what others or a person's own conscience accuse him of.",
    "limit": "Argues against the distinction of mortal and venial sins as theologians then drew it; their side is heard only through him."
   },
   {
@@ -372,7 +414,7 @@
     "C7.S5"
    ],
    "establishes": "He advises going to the sacrament occasionally without prior confession, to learn trust in God's mercy, while saying one should not always do so.",
-   "limit": "Advice for troubled consciences, with lesser faults in view; not a rejection of confession."
+   "limit": "Advice for troubled consciences; the faults he names are too much drinking, talking or sleep, missed prayers, or some other wrong. Not a rejection of confession."
   },
   {
    "id": "p7",
@@ -391,7 +433,7 @@
     "C4.S1"
    ],
    "establishes": "Luther ranks self-chosen vows such as pilgrimages below God's commands and baptismal vows, denies popes special power to dispense vows to God, and questions childhood vows of chastity.",
-   "limit": "His wishes and opinions in 1520; he does not here call all existing vows void."
+   "limit": "His wishes and opinions in 1520. He still treats vows made to God as matters of divine law, which is why he doubts that a pope can release anyone from them."
   },
   {
    "id": "p8",

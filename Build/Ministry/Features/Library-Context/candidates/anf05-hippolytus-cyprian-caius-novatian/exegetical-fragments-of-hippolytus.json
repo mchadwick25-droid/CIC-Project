@@ -66,13 +66,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The edition's introductory notice gives Hippolytus's life as A.D. 170 to 236.",
+   "statement": "The introductory notice puts A.D. 170 to 236 beside Hippolytus's name. A note says he wrote on Isaiah to make the most of Emperor Alexander Severus's goodwill towards Christians.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 579,
      "words": "Introductory Notice to Hippolytus."
+    },
+    {
+     "line": 18429,
+     "words": "Hippolytus wrote on Isaiah with the view of making the most of the"
     }
    ]
   },
@@ -148,9 +152,9 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The pieces are English translations, mostly of Greek; the doubtful Pentateuch fragments are translated from a Latin version.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Notes give Greek wording behind the English in places, and one says the Song commentary was put from Greek into Syriac. The doubtful Pentateuch pieces are translated from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 20162,
@@ -159,6 +163,10 @@
     {
      "line": 18318,
      "words": "translated the Commentary of"
+    },
+    {
+     "line": 18339,
+     "words": "These are the mixed"
     }
    ]
   },
@@ -225,6 +233,44 @@
      "words": "[I omit here the suffix"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The Daniel exposition puts Christ's first coming in the year 5500 from Adam and expects the end when 6,000 years are complete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18656,
+     "words": "year 5500; and He suffered"
+    },
+    {
+     "line": 18694,
+     "words": "From the birth of Christ, then"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Several headings call Hippolytus bishop of Rome. The American editor drops \"Pope of Rome\" from one as a medieval blunder and places him at Portus, which the introduction says Döllinger denied.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18473,
+     "words": "Preface by the most holy Hippolytus, (Bishop) of"
+    },
+    {
+     "line": 18253,
+     "words": "[I omit here the suffix"
+    },
+    {
+     "line": 832,
+     "words": "Hippolytus was, as is generally maintained, Bishop of Portus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -266,13 +312,13 @@
     "line": 18292,
     "words": "which day by day are administered and offered sacrificially"
    },
-   "speaker": "Hippolytus, according to the fragment's heading",
+   "speaker": "A fragment under Hippolytus's name, reporting what \"he means\"",
    "questions": [
     "C7.S2",
     "C1.S2"
    ],
-   "establishes": "It reads Wisdom's house as Christ's flesh from the Virgin and her table as his body and blood, administered and offered daily as a memorial of the supper.",
-   "limit": "An extract printed from a later collection (Gallandi). It does not show how widely daily offering was practised."
+   "establishes": "It reads Wisdom's house as Christ's human nature from the Virgin, and her table as knowledge of the Trinity and as his body and blood, offered daily as a memorial.",
+   "limit": "It reports Hippolytus's meaning in another's words, from a late printed collection (Gallandi). It does not show how widely daily offering was practised."
   },
   {
    "id": "p3",
@@ -289,10 +335,10 @@
    "speaker": "Hippolytus",
    "questions": [
     "C3.S8",
-    "C5.S4"
+    "C5.S5"
    ],
    "establishes": "He dates Christ's birth to year 5500, holds that 6,000 years must pass before the Sabbath rest, and expects Antichrist before the Lord's return.",
-   "limit": "One writer's calculation from types and numbers. A note reports that Photius condemned this view and that others held it."
+   "limit": "One writer's calculation from types and numbers. A note reports that Photius condemned this view and that Irenaeus and the Epistle of Barnabas held it."
   },
   {
    "id": "p4",
@@ -309,11 +355,10 @@
    "speaker": "Hippolytus",
    "questions": [
     "C5.S2",
-    "C7.S1",
-    "C7.S6"
+    "C7.S1"
    ],
    "establishes": "He reads Susanna's bathing as the church taking the washing at Passover, with faith and love, and anointing afterwards with the Holy Spirit.",
-   "limit": "Figurative reading of a story. It suggests baptism at Passover and anointing, but is not a description of a service."
+   "limit": "Figurative reading of a story, and hostile to Jews and Gentiles, whom the elders stand for. It suggests baptism at Passover and anointing afterwards, without describing a service."
   },
   {
    "id": "p5",
@@ -332,7 +377,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "He says Jews and Gentiles together seize Christians at prayer, demand they worship other gods, accuse them before the court and have them condemned to death.",
+   "establishes": "He says \"the two peoples\", Jews and Gentiles, seize Christians at prayer, press them to worship other gods, and have them condemned to death as breaking Caesar's decrees.",
    "limit": "His application of a story to his own time, with a hostile charge against Jews. It is not an account of a particular event."
   },
   {

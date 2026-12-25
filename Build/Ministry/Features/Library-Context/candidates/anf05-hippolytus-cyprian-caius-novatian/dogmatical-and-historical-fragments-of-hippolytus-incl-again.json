@@ -10,7 +10,7 @@
   22695,
   25322
  ],
- "in_brief": "A mixed group under Hippolytus's name: pieces against Jews, against Plato and against a teacher named Beron, a baptismal sermon, and short excerpts kept by later writers. Several are broken off or survive only in part.",
+ "in_brief": "A mixed group under Hippolytus's name: pieces against Jews, against Plato and against a teacher named Beron, a baptismal sermon, and short excerpts kept by later writers. Several are broken off or survive only in part. Harnack in 1904 accepts the piece against Plato, rejects the one against Beron and doubts the sermon.",
  "claims": [
   {
    "id": "c1",
@@ -183,9 +183,9 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The story of a maiden of Corinth is an extract from Palladius's Lausiac History, which says it found it in a book bearing Hippolytus's name.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The maiden of Corinth story comes from Palladius, who found it in a book bearing Hippolytus's name. Harnack calls it a conventional martyr tale, first set under Diocletian and later ascribed to Hippolytus.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 25225,
@@ -194,13 +194,18 @@
     {
      "line": 25227,
      "words": "In another little book bearing the name of Hippolytus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14318,
+     "words": "Es ist eine konventionelle Geschichte einer"
     }
    ]
   },
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is the English of the section headed Dogmatical and Historical in volume 5 of the Ante-Nicene Fathers.",
+   "statement": "This is the English of the section headed Dogmatical and Historical in volume 5 of the Ante-Nicene Fathers. The homily against Noetus stands among these pieces.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -211,6 +216,10 @@
     {
      "line": 50,
      "words": "ANF05. Fathers of the Third Century: Hippolytus,"
+    },
+    {
+     "line": 23117,
+     "words": "who have become disciples of one Noetus"
     }
    ]
   },
@@ -243,16 +252,102 @@
      "words": "It would be hard to frame a system of belief"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Harnack in 1904 lists the work against Beron among the notable spurious writings under Hippolytus's name, and says it presupposes the writings called Pseudo-Dionysius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14321,
+     "words": "notabelsten unechten Schriften Hippolyts"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14323,
+     "words": "sie setzt den Pseudodionysius vor"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12167,
+     "words": "Dem Hippolyt ist eine"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The Theophany discourse is disputed. Zahn, Salmon and Lightfoot defended it. Harnack thinks its genuineness can hardly be upheld, with signs of a time after Constantine, yet claims no certainty.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12199,
+     "words": "habe ich vollends"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12209,
+     "words": "Das scheint die nachkonstan"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12255,
+     "words": "Gewißheit in bezug auf die"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Harnack judges the treatise against the Jews most likely a genuine piece of Hippolytus that was reworked by monophysites, but says it is too short to prove either way.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12295,
+     "words": "bietet bei seiner Kürze"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12317,
+     "words": "monophysitisch"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The piece against Plato has also gone under the names of Josephus and Caius, as Photius reports. Harnack argues that it is by Hippolytus and older than his Refutation.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15838,
+     "words": "was said to be written by Josephus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12331,
+     "words": "Eine Schrift mit Titel (1) legt sich Hippolyt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12373,
+     "words": "Damit ist die Echtheit erwiesen"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "authorship",
-   "looked_in": "a statement on whether the Theophany discourse or the Beron fragments are genuine: their headings and notes, lines 24041-24065 and 24546-24590, and a search of the file for both titles"
-  },
-  {
    "field": "date",
-   "looked_in": "a date for any piece: headings and notes of lines 22695-22700, 22896-22905, 24041-24065, 24546-24590, 24914-24925 and 25152-25200"
+   "looked_in": "a year for any piece: headings and notes of lines 22695-22700, 22896-22905, 24041-24065, 24546-24590, 24914-24925 and 25152-25200, and Harnack 1904, lines 12155-12395 and 14298-14336"
   }
  ],
  "passages": [
@@ -273,7 +368,7 @@
     "C11.S1"
    ],
    "establishes": "It reads Psalm 69 and Wisdom 2 and 5 as foretelling Christ's death, and blames the Jews' servitude and the temple's desolation on it.",
-   "limit": "Anti-Jewish polemic from one writer. It is not evidence of what Jews said or believed. The ending is missing."
+   "limit": "Anti-Jewish polemic from one writer. It is not evidence of what Jews said or believed. The ending is missing, and Harnack suspects a later hand reworked it."
   },
   {
    "id": "p2",
@@ -313,7 +408,7 @@
     "C3.S2",
     "C3.S1"
    ],
-   "establishes": "God raises the same body, purified for the righteous; Christ judges all; the good receive eternal bliss and lovers of evil unending fire.",
+   "establishes": "God raises bodies themselves, not souls into other bodies; those of the righteous become pure. Christ judges all; the good receive eternal bliss and lovers of evil unending fire.",
    "limit": "An argument to Greeks, who are reminded of Plato. It states this writer's expectation."
   },
   {
@@ -333,7 +428,7 @@
     "C1.S2"
    ],
    "establishes": "Christ is perfect God and perfect man; divine works shine through the flesh without the flesh becoming divine by nature, as thought shows through tongue and hand.",
-   "limit": "Dense polemic preserved in fragments. The held headings and notes give no date for it, and its vocabulary should not be read back into earlier writers."
+   "limit": "Dense polemic preserved in fragments. Harnack rejects it as a work of Hippolytus and thinks it much later, so it should not be used for third-century teaching."
   },
   {
    "id": "p5",
@@ -353,7 +448,7 @@
     "C7.S1"
    ],
    "establishes": "Baptism by water and Spirit makes a person a child of God. Coming includes giving up adultery, murder and idols, renouncing the devil and confessing Christ.",
-   "limit": "Preaching to would-be baptised. It shows what was asked and promised, not the order of the rite."
+   "limit": "Preaching to people not yet baptised, by an uncertain author. It shows what was asked and promised, not the order of the rite."
   },
   {
    "id": "p6",
@@ -390,7 +485,7 @@
    "questions": [
     "C11.S7"
    ],
-   "establishes": "Some deny Christ's divinity; others, naming Marcion, Valentinus and the Gnostics, deny his true manhood and make him an apparition.",
+   "establishes": "Some deny Christ's divinity. Others deny his true manhood and make him an apparition; among these the speaker names Marcion, Valentinus and the Gnostics.",
    "limit": "A brief excerpt judging opponents, without their own words or arguments."
   },
   {
@@ -406,12 +501,9 @@
     "words": "some persons falsely charged her before the judge"
    },
    "speaker": "Palladius, retelling a book bearing Hippolytus's name",
-   "questions": [
-    "C9.S1",
-    "C9.S2"
-   ],
+   "questions": [],
    "establishes": "A Christian woman sent to a brothel by a judge is rescued by Magistrianus, who gives her his own clothes to leave in and is thrown to the beasts.",
-   "limit": "A moral story reaching us at second hand. It is not an eyewitness record of a trial."
+   "limit": "A moral story reaching us at second hand, which Harnack counts as wrongly ascribed. It is not an eyewitness record of a trial."
   }
  ]
 }

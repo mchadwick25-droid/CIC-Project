@@ -189,7 +189,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The editor knows of no reply and thinks the letter may never have arrived, since Columbanus later told Pope Boniface IV that Satan had hindered his letters to Gregory.",
+   "statement": "The editor knows of no reply, thinks probably none was sent, and says the letter may never have arrived: Columbanus later told Boniface IV that Satan had hindered those carrying his letters to Gregory.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -253,6 +253,40 @@
      "words": "appears to be founded on an error"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor explains the dispute: Celtic churches kept Easter on a Sunday from the 14th to the 20th day of the moon, Gaul from the 16th to the 22nd.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4224,
+     "words": "British and Scottish"
+    },
+    {
+     "line": 4232,
+     "words": "with Bede as to the Celtic usage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor reads the letter as deferential to Rome yet unwilling to submit, with a vein of sarcasm. He notes that the surviving Easter work under Anatolius's name is of doubted genuineness.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4201,
+     "words": "the utmost deference"
+    },
+    {
+     "line": 4328,
+     "words": "genuineness is doubted"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -273,7 +307,7 @@
    "questions": [
     "C7.S6"
    ],
-   "establishes": "Columbanus rejects Easter on the 21st or 22nd day of the moon, because darkness then outweighs light, and blames Victorius's cycle for the error in Gaul.",
+   "establishes": "Columbanus rejects Easter on the 21st or 22nd day of the moon, because darkness then outweighs light, and says Victorius's cycle brought this error into Gaul or confirmed an old one.",
    "limit": "One side of a live quarrel, argued by a party to it; the reply and the other side's case are not here."
   },
   {
@@ -313,7 +347,7 @@
     "C6.S2"
    ],
    "establishes": "Columbanus grants that Gregory sits lawfully on Peter's seat, yet warns that whoever contradicts Jerome will be rejected as a heretic by the churches of the West.",
-   "limit": "One Irish monk's stance in one letter; it is not a statement of what the Western churches actually did."
+   "limit": "One Irish monk's stance in one letter; it is not a statement of what the Western churches actually did. The editor takes the churches meant to be the Celtic ones."
   },
   {
    "id": "p4",
@@ -331,8 +365,8 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "Columbanus asks about communion with bishops who bought office, reports that some such bishops fear to minister, and asks about monks who leave against their abbots' will.",
-   "limit": "These are questions, not rulings; no answer is given here, and 'many such' is the writer's report."
+   "establishes": "Columbanus asks about communion with bishops who bought office, about men made bishops after secret adultery as deacons, and about monks who leave against their abbots' will.",
+   "limit": "These are questions, not rulings; no answer is given here. That there are 'many such' bishops in the province is the writer's report."
   },
   {
    "id": "p5",
@@ -347,9 +381,7 @@
     "words": "I have read thy book containing the Pastoral Rule"
    },
    "speaker": "Columbanus, to Gregory",
-   "questions": [
-    "C12.S3"
-   ],
+   "questions": [],
    "establishes": "Weak health and care of his fellow pilgrims keep him from Rome; he has read the Pastoral Rule and asks for Gregory's works on Ezekiel, the Song of Songs and Zechariah.",
    "limit": "One writer's circumstances and wishes, in the polite and elaborate style of the letter."
   }

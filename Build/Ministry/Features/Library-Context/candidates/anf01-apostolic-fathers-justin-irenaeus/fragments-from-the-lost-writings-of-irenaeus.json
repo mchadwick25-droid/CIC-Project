@@ -10,7 +10,7 @@
   54529,
   55915
  ],
- "in_brief": "Fifty-five short pieces under Irenaeus's name, saved by later writers and in manuscripts. They include memories of Polycarp and a letter to Victor of Rome about Easter fasting. Some are summaries, and some are doubted.",
+ "in_brief": "Fifty-five short pieces under Irenaeus's name, saved by later writers and in manuscripts. They include memories of Polycarp and part of a letter to Victor of Rome about Easter fasting. Some are summaries, and some are doubted.",
  "claims": [
   {
    "id": "c1",
@@ -115,7 +115,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "Fragments XXXVI to XXXIX come from manuscripts Pfaff reported at Turin in 1715. They have since disappeared, and their source treatises cannot be told.",
+   "statement": "Fragments XXXVI to XXXIX come from manuscripts Pfaff found at Turin in 1715. A note says these have since disappeared, and that nobody can tell with any probability which treatises the pieces came from.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -174,7 +174,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The pieces have no single occasion. Two that show one answer Florinus's teaching and the quarrel over the Easter fast.",
+   "statement": "The pieces have no single occasion. Two show theirs: II answers opinions held by Florinus, and III belongs to the controversy over the Easter day and fast.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -246,13 +246,18 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "In fragment III the sentence on how long people fasted is disputed in both reading and punctuation.",
+   "statement": "In fragment III the sentence on lengths of fasting is disputed. ANF reads one day, two, more, or forty; McGiffert reads a single day counted as forty hours.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 54621,
      "words": "Both reading and punctuation"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31462,
+     "words": "others more; some, moreover, count their day as consisting of forty"
     }
    ]
   },
@@ -274,6 +279,73 @@
     {
      "line": 55787,
      "words": "Armenian text is confused here"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The held texts disagree on fragment II. The ANF note takes it from the work On the Ogdoad; Eusebius quotes it from the letter to Florinus, which McGiffert identifies as On Monarchy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 54558,
+     "words": "took it from the work"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30779,
+     "words": "In the letter to Florinus, of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30780,
+     "words": "mentioned at the beginning of this"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The letter to Florinus is variously dated. McGiffert reports that Lightfoot put it among Irenaeus's earliest writings; he himself follows Lipsius, who puts it after Against Heresies, in Victor's time.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30698,
+     "words": "that this epistle to Florinus was one of the earliest of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30700,
+     "words": "has given other and satisfactory reasons for thinking that"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Some pieces overlap, so they are not separate witnesses. XLII closely repeats IX, XLV is almost identical with XXV, and LIII is a shorter form of LIV, which seems interpolated in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54785,
+     "words": "indeed, speaking well of the deserving, but never ill of the undeserving"
+    },
+    {
+     "line": 55533,
+     "words": "Speaking always well of the worthy, but never ill of"
+    },
+    {
+     "line": 55574,
+     "words": "almost identical with No. xxv."
+    },
+    {
+     "line": 55754,
+     "words": "form of the next fragment, which seems to be interpolated"
     }
    ]
   }
@@ -320,7 +392,7 @@
     "C6.S2"
    ],
    "establishes": "Christians differed over the fast and Easter observance; earlier Roman presbyters stayed in peace, and Polycarp and Anicetus parted in fellowship.",
-   "limit": "One side's plea to Victor, recounting earlier history. The sentence on fast lengths is textually disputed."
+   "limit": "Irenaeus's appeal for peace, retelling earlier history. McGiffert notes he shared Victor's Easter date but opposed cutting others off. The sentence on fast lengths is textually disputed."
   },
   {
    "id": "p3",
@@ -339,7 +411,7 @@
     "C7.S4"
    ],
    "establishes": "Standing on Sunday is called a sign of resurrection, said to go back to apostolic times, and linked also with Pentecost.",
-   "limit": "A summary made after Nicaea, not Irenaeus's exact words. The origin claim is as reported."
+   "limit": "A summary made after Nicaea, not Irenaeus's exact words. The ANF note says 'Sunday' here must mean Easter Sunday. The origin claim is as reported."
   },
   {
    "id": "p4",
@@ -379,7 +451,7 @@
     "C9.S1"
    ],
    "establishes": "Tortured slaves reported that the communion was body and blood, taking it for literal flesh; Blandina denied the charge drawn from this.",
-   "limit": "A condensed account. It separates the pagans' literal reading from the Christians' practice but does not explain the meal."
+   "limit": "A condensed account. The literal reading is the slaves' own, and their questioners took it up. It does not set out what Christians meant by the meal."
   },
   {
    "id": "p6",
@@ -416,7 +488,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "The eucharist is called a spiritual offering of bread and cup, with thanks and an invocation of the Holy Spirit.",
+   "establishes": "The eucharist is called a spiritual offering of bread and cup, with thanks. The Holy Spirit is invoked to show the bread as Christ's body and the cup as his blood.",
    "limit": "Its manuscripts have disappeared, so it cannot be checked. Do not rest a teaching of Irenaeus on it alone."
   },
   {
@@ -431,12 +503,12 @@
     "line": 55710,
     "words": "books acknowledge with regard to Christ"
    },
-   "speaker": "Attributed to Irenaeus (extract printed earlier by Pitra)",
+   "speaker": "Attributed to Irenaeus (Syriac extract)",
    "questions": [
     "C1.S2"
    ],
    "establishes": "A chain of paired statements: Christ hungered and fed others, died and is the resurrection, is Son of man and God.",
-   "limit": "A hymn-like summary from a single extract; check its source before quoting it as Irenaeus's own wording."
+   "limit": "A hymn-like summary, from a series the notes trace to Syriac manuscripts in the British Museum. The English here is a translation of that extract."
   }
  ]
 }

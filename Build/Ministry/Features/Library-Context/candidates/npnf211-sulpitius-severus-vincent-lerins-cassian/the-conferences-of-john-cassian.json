@@ -10,7 +10,7 @@
   25863,
   48458
  ],
- "in_brief": "Cassian's Latin record, written in Gaul, of talks with monastic elders he had met in Egypt, on prayer, grace, Scripture and the monk's life. Its editor says one cannot be sure how far the speeches are theirs or his. This translation leaves out two of the twenty-four.",
+ "in_brief": "Cassian's Latin account, written in Gaul, of talks with monastic elders of the Egyptian desert. Its editor says one cannot be sure how far the speeches are theirs or his. Conference XIII, on grace, was attacked by Prosper of Aquitaine. This translation leaves out two of the twenty-four.",
  "claims": [
   {
    "id": "c1",
@@ -33,8 +33,8 @@
    "id": "c2",
    "field": "genre",
    "statement": "The work is a series of conferences in three parts, presented as discourses by named abbots, drawn out by questions, with Cassian and his companion Germanus as hearers.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 25994,
@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Preface one says Bishop Castor, since dead, asked for the first ten; the later prefaces name Helladius and Leontius. The later sets answer readers' wish for fuller teaching.",
+   "statement": "Preface one says the late Bishop Castor had asked for the first ten. The second set, says its preface, is to strengthen one dedicatee's teaching and spare the other a risky journey to Egypt.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -83,16 +83,12 @@
      "words": "the aforesaid Bishop has left us and departed to Christ"
     },
     {
-     "line": 36741,
-     "words": "desert of Scete, which we composed"
+     "line": 36729,
+     "words": "that is frozen as it were"
     },
     {
-     "line": 36745,
-     "words": "seven Conferences of the three fathers whom we first"
-    },
-    {
-     "line": 42292,
-     "words": "at the urgent request of the most blessed Helladius"
+     "line": 36736,
+     "words": "the necessity for so risky a journey"
     }
    ]
   },
@@ -101,7 +97,7 @@
    "field": "date",
    "statement": "The editor Gibson places the whole work between 426 and 428, reasoning from the titles given to the people named in the three prefaces.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 15568,
@@ -116,17 +112,17 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "These are memories of Egypt set down years later in Gaul. Cassian presents the elders as models and warns readers not to judge their teaching by their own limits.",
+   "statement": "Cassian writes from memory: he prays for perfect recollection of what the elders taught. He presents them as models and warns readers not to judge their teaching by their own limits.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 25954,
-     "words": "that if there chances to be anything herein which by"
+     "line": 25947,
+     "words": "grant us a perfect"
     },
     {
-     "line": 25952,
-     "words": "speaking in the Latin tongue"
+     "line": 25954,
+     "words": "that if there chances to be anything herein which by"
     }
    ]
   },
@@ -201,17 +197,17 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Gibson holds that Conference XIII, on God's protection, was meant to answer Augustine's followers on grace. Prosper of Aquitaine wrote a treatise against it.",
+   "statement": "Gibson thinks Conference XIII was meant to answer the Augustinians, who in Cassian's eyes denied the need of human effort. This is his inference: he says Cassian never joined the controversy directly.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 15686,
      "words": "that the thirteenth Conference, containing the teaching of Abbot"
     },
     {
-     "line": 15775,
-     "words": "Contra Collatorem,"
+     "line": 15683,
+     "words": "directly enter into the controversy himself"
     }
    ]
   },
@@ -252,14 +248,60 @@
      "words": "Conferences, and their three divisions"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gibson reports that Prosper of Aquitaine attacked Conference XIII in a treatise, allowing the first of twelve propositions he drew from it and calling all the others erroneous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15775,
+     "words": "Contra Collatorem,"
+    },
+    {
+     "line": 15784,
+     "words": "extracts twelve propositions"
+    }
+   ]
+  },
+  {
+   "id": "c15",
    "field": "place",
-   "looked_in": "the three prefaces, lines 25873-25974, 36709-36756 and 42282-42325, for where Cassian was when he wrote"
+   "statement": "Gibson says Cassian wrote the Conferences at Marseilles. The second preface speaks of the dedicatee's wish to leave this province, frozen with the cold of Gaul.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15510,
+     "words": "At Marseilles, then, Cassian settled"
+    },
+    {
+     "line": 36729,
+     "words": "that is frozen as it were"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Gibson notes that Benedict's Rule had the Conferences read aloud to monks, while Cassiodorus recommended Cassian but warned readers to be careful wherever he touches on free will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16052,
+     "words": "should read the Conferences"
+    },
+    {
+     "line": 16060,
+     "words": "he reminds his readers"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -336,8 +378,8 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "Chaeremon says the main share in salvation belongs to grace, yet God does not take away free will, and how both hold cannot be fully grasped.",
-   "limit": "The most disputed conference: Prosper attacked it and the editor calls its view Semi-Pelagian. Read the whole conference before summing it up.",
+   "establishes": "Chaeremon says the main share in salvation belongs to grace, which draws even some who resist; yet God does not take away free will, and how both hold cannot be fully grasped.",
+   "limit": "From a disputed conference: Prosper attacked it and the editor calls its teaching Semi-Pelagian. Read the whole conference before summing it up.",
    "read_with": "Conference XIII, ch. 7-12"
   },
   {
@@ -397,8 +439,8 @@
     "C8.S4",
     "C8.S5"
    ],
-   "establishes": "Theonas urges his wife to join him in chastity; when she refuses, he leaves. Cassian says he neither condemns marriage nor encourages divorce, and leaves readers to judge.",
-   "limit": "One story, told in the man's favour. The wife's words reach us only through it, and Cassian expects some readers to disapprove."
+   "establishes": "Theonas urges his wife to join him in chastity; when she refuses, he leaves. Cassian says he neither condemns marriage nor encourages divorce, but advises readers to be slow to blame Theonas.",
+   "limit": "One story, told in the man's favour: Cassian argues that signs and the elders' esteem confirmed the act. The wife's words reach us only through it."
   }
  ]
 }

@@ -49,13 +49,18 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The older notice says it was presented to those emperors about A.D. 177.",
+   "statement": "The older notice dates the plea about A.D. 177. Goodspeed, in 1914, places it between 177 and 180.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 11366,
      "words": "was presented to the Emperors Aurelius and Commodus"
+    },
+    {
+     "line": 15576,
+     "words": "Athenagoras, ein Athenienser, hat zwischen 177 und",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
     }
    ]
   },
@@ -109,7 +114,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "It speaks for Christians to outsiders in power, presenting them as loyal, chaste and gentle; read its picture of conduct as a defence, not a survey.",
+   "statement": "It speaks for Christians to outsiders in power, presenting them as loyal, pious and gentle; read its picture of conduct as a defence, not a survey.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -126,24 +131,25 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The American editor speaks of having the Greek of Athenagoras, and the title word is given as Greek for 'embassy'.",
-   "basis": "editor",
+   "statement": "The plea was written in Greek. Otto's 1857 Greek text is held separately; this volume gives only an English version.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 11307,
-     "words": "Greek of Tatian, Theophilus, and Athenagoras"
+     "line": 6,
+     "words": "Language: grc",
+     "file": "athenagoras_legatio-grc_otto1857.txt"
     },
     {
-     "line": 11365,
-     "words": "styles it, “Embassy”"
+     "line": 11307,
+     "words": "Greek of Tatian, Theophilus, and Athenagoras"
     }
    ]
   },
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is B. P. Pratten's English translation, with bracketed notes by the American editor.",
+   "statement": "This is B. P. Pratten's English translation, in the American reprint of the Ante-Nicene Fathers, with bracketed notes added by its editor, A. Cleveland Coxe.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -152,32 +158,46 @@
      "words": "[Translated by the Rev. B. P. Pratten.]"
     },
     {
-     "line": 11343,
-     "words": "The following is the original Introductory Notice"
+     "line": 189,
+     "words": "with brief prefaces and occasional notes"
+    },
+    {
+     "line": 193,
+     "words": "A. CLEVELAND COXE"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The older notice says Athenagoras is scarcely ever mentioned by early writers; it knows only two references and notes Eusebius's silence.",
+   "statement": "The older notice finds only two early references to Athenagoras and calls Eusebius's silence remarkable. An 1890 note favours Harnack's theory that the plea had circulated under Justin's name.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 11346,
-     "words": "is one of the most singular facts in early ecclesiastical history"
+     "line": 11347,
+     "words": "Only two references"
     },
     {
      "line": 11357,
      "words": "is very remarkable that Eusebius should have been altogether silent"
+    },
+    {
+     "line": 24243,
+     "words": "But the explanation given by Harnack",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24254,
+     "words": "The erasure of the name of Athenagoras",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The older notice says the only other work of his that survives is On the Resurrection, probably written somewhat after this plea.",
+   "statement": "The older notice says his only other surviving work is On the Resurrection, probably written somewhat later; Goodspeed also calls it later.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -187,7 +207,12 @@
     },
     {
      "line": 11369,
-     "words": "this work was composed somewhat later than the Apology"
+     "words": "this work was composed somewhat later than the"
+    },
+    {
+     "line": 15579,
+     "words": "noch einen spater",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
     }
    ]
   },
@@ -224,26 +249,67 @@
      "words": "book of my own, rebuking this inquity"
     }
    ]
-  }
- ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "the introductory note, lines 11204-11396, and the opening and ending of the plea"
   },
   {
-   "field": "dependency",
-   "looked_in": "the introductory note, lines 11204-11396, for written sources the plea draws on beyond the poets, philosophers and scriptures it quotes"
+   "id": "c14",
+   "field": "place",
+   "statement": "Goodspeed, in 1914, thinks the plea was probably written at Rome, pointing to chapter 16.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15577,
+     "words": "wahrscheinlich zu Rom (c. 16)",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Goodspeed says all other manuscripts of Athenagoras's two works go back to one, copied in 914 for the scholar Arethas and now in Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15580,
+     "words": "Arethas-Codex, Paris. Graec. 451",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 15583,
+     "words": "Alle anderen Handschriften der beiden Schriften",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "In chapter 32 a warning about a second kiss is quoted as from 'the Logos'. The translator thinks it probably comes from an apocryphal writing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13229,
+     "words": "If any one kiss a second time"
+    },
+    {
+     "line": 13233,
+     "words": "Probably from some"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
    "label": "Punished for a name: the plea opens",
    "ref": "Chs. I-II",
    "lines": [
-    11419,
-    11520
+    11417,
+    11546
    ],
    "anchor": {
     "line": 11451,
@@ -314,8 +380,8 @@
     "C8.S4",
     "C8.S5"
    ],
-   "establishes": "He says Christians marry to have children, that many men and women stay unmarried, and that a second marriage is 'specious adultery'.",
-   "limit": "One apologist's strict statement of Christian practice; others judged remarriage differently, and it should not be taken as a universal rule."
+   "establishes": "He says Christians marry to have children, that many men and women grow old unmarried, and that remarriage, even after a wife's death, is disguised adultery.",
+   "limit": "One apologist's strict statement to rulers. The editor's note in these lines says Callistus of Rome allowed even third marriages among clergy."
   },
   {
    "id": "p5",
@@ -336,8 +402,8 @@
     "C8.S3",
     "C12.S1"
    ],
-   "establishes": "He says Christians own slaves, will not watch a man put to death, shun gladiatorial shows, and call abortion and exposing infants murder.",
-   "limit": "A defence against the cannibalism charge; it mentions slaveholding in passing and does not argue whether slavery is right.",
+   "establishes": "He says Christians own slaves, cannot bear to see a man put to death even justly, shun gladiatorial shows, and call abortion and exposing infants murder.",
+   "limit": "A defence against the charge of cannibalism; slaveholding comes up only because slaves would be witnesses.",
    "read_with": "Skip the long bracketed editorial notes."
   },
   {
@@ -394,8 +460,7 @@
    },
    "speaker": "Athenagoras, to the emperors",
    "questions": [
-    "C9.S3",
-    "C7.S3"
+    "C9.S3"
    ],
    "establishes": "He says Christians pray that the emperors' rule pass from father to son and grow, so that they may live quietly and obey.",
    "limit": "A closing appeal to the rulers being petitioned; it shows the public stance offered to them."

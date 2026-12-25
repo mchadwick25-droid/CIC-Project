@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The work is The Octavius of Minucius Felix. The narrator sits as arbiter, and one speaker addresses him as Marcus.",
+   "statement": "The work is The Octavius of Minucius Felix. The narrator sits as arbiter, and both other speakers address him as Marcus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 17267,
      "words": "good man, my brother Marcus"
+    },
+    {
+     "line": 17350,
+     "words": "Although to you, Marcus my brother"
     },
     {
      "line": 17334,
@@ -81,13 +85,17 @@
     {
      "line": 17063,
      "words": "The modern discussion of the matter is"
+    },
+    {
+     "line": 17059,
+     "words": "he could not have written before"
     }
    ]
   },
   {
    "id": "c5",
    "field": "place",
-   "statement": "The American editor suggests it was probably written at Cirta in Africa, partly because the pagan speaker calls Fronto 'our Cirtensian'. The story itself is set at Ostia.",
+   "statement": "The American editor suggests it was probably written at Cirta in Africa, because the pagan speaker calls Fronto 'our Cirtensian'. The story itself is set at Ostia.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -149,6 +157,10 @@
     {
      "line": 17214,
      "words": "after the gloom had been dispersed, I emerged from the abyss of"
+    },
+    {
+     "line": 17351,
+     "words": "being carefully informed in both kinds of life, you have rejected the"
     },
     {
      "line": 19523,
@@ -244,13 +256,60 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "A footnote says a discovery shows the author was chief magistrate of Cirta from 210 to 217. It cites Schaff's history and sets out no evidence itself.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "An ANF footnote makes the author chief magistrate of Cirta from 210 to 217. Harnack in 1904 reports the Cirta inscriptions as naming Marcus Caecilius Natalis, perhaps, but doubtfully, the dialogue's pagan speaker.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 17656,
      "words": "discovery goes to show that our author was the chief"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18420,
+     "words": "einen M. Caecilius Natalis in den JJ. 210"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18550,
+     "words": "doch bleibt die Identität zweifelhaft"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Harnack in 1904 argued that Minucius wrote a considerable time after Tertullian, most likely between the emperors Maximinus Thrax and Decius. He admits that most critics then thought otherwise.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18515,
+     "words": "Minucius hat nach Tertullian geschrieben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18547,
+     "words": "daß er zwischen Maximinus Thrax"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18369,
+     "words": "Die große Menge der Kritiker"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The American editor notes that Minucius is blamed for using little Scripture. He replies that Octavius could hardly have used it against a scoffing pagan opponent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19133,
+     "words": "for not introducing more Scripture"
     }
    ]
   }
@@ -278,8 +337,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The accusations the dialogue puts in a pagan's mouth: a secretive faction of the unlearned and women, incest, worship of an ass's head, infant murder and shameful feasts.",
-   "limit": "An opponent's charges, set down by a Christian author to be answered. They show what was said against Christians, not what Christians did.",
+   "establishes": "The accusations the dialogue puts in a pagan's mouth: a secretive faction of the unlearned and women, worship of a crucified man and an ass's head, infant murder, incest and shameful feasts.",
+   "limit": "An opponent's charges, set down by a Christian author to be answered, and partly given as hearsay. They are not evidence of what Christians did.",
    "read_with": "p4"
   },
   {
@@ -300,7 +359,7 @@
     "C2.S6"
    ],
    "establishes": "Octavius argues from sky, seasons, sea and the human body that one God governs all, cannot be seen or measured, and needs no other name.",
-   "limit": "One Christian speaker's argument to a pagan in a literary debate. It reasons from nature and common speech, not from scripture."
+   "limit": "One Christian speaker's argument to a pagan in a literary debate. It reasons from nature, earthly kingdoms and common speech."
   },
   {
    "id": "p3",
@@ -316,7 +375,8 @@
    },
    "speaker": "Octavius, the Christian speaker",
    "questions": [
-    "C13.S2"
+    "C13.S2",
+    "C11.S2"
    ],
    "establishes": "Octavius says demons lurk in statues and oracles, disturb bodies and minds, and confess and leave bodies when Christians command them by the one true God.",
    "limit": "A debater's claim in a polemic against pagan worship. It states what Christians are presented as believing and doing, not an observed case."
@@ -338,7 +398,7 @@
     "C9.S1",
     "C8.S5"
    ],
-   "establishes": "He says he once believed the rumours and shared in torturing Christians to make them deny. He rejects the charges, condemns exposure and abortion, and describes single marriage and sober meals.",
+   "establishes": "Speaking as 'we', he says converts once believed the rumours and tortured Christians into denial. He rejects the charges, condemns exposure and abortion, and describes single marriage and sober meals.",
    "limit": "A defence against slander, so it shows Christians at their best. The counter-charges against pagans are polemic.",
    "read_with": "p1"
   },
@@ -382,7 +442,7 @@
     "C12.S5"
    ],
    "establishes": "He argues the body can be raised, says Christians prefer burial in the earth, and describes punishing fire with no measure or end.",
-   "limit": "Argument aimed at a pagan, leaning on philosophers and poets. The translator and editor mark parts of the wording as doubtful."
+   "limit": "Argument aimed at a pagan, leaning on philosophers and poets. Notes mark some wording as doubtful, and the American editor takes the line about being 'nothing after death' as argument, not the author's belief."
   },
   {
    "id": "p7",
@@ -401,10 +461,12 @@
     "C4.S3",
     "C14.S1",
     "C9.S2",
-    "C12.S1"
+    "C12.S1",
+    "C10.S1",
+    "C11.S3"
    ],
-   "establishes": "He answers that the mind is free, poverty and pain are training, martyrs' endurance is victory, and Christians avoid the games, theatre and crowning the dead.",
-   "limit": "An idealised reply to pagan mockery. It praises endurance in general terms and is not an account of a particular persecution."
+   "establishes": "He answers that the mind is free and fate is God's foreseeing judgement; poverty and pain are training; martyrs' endurance is victory. Christians avoid the shows, sacrificial leavings and crowning the dead.",
+   "limit": "An idealised reply to pagan mockery, praising endurance in general terms. A footnote says some have taken the chapter as a sign of persecution at the time of writing."
   }
  ]
 }

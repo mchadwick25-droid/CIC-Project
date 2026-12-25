@@ -41,6 +41,10 @@
      "words": "circa A.D. 495."
     },
     {
+     "line": 9332,
+     "words": "c. a.d. 405."
+    },
+    {
      "line": 9336,
      "words": "Written after the year 404."
     }
@@ -49,13 +53,17 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is a reasoned treatise in short chapters, first arguing, then citing Scripture, then attacking Manichaean texts, and ending in prayer.",
+   "statement": "It is a treatise in short chapters. It argues that God is the highest good and evil a corruption of measure, form or order, then cites Scripture, attacks Manichaean texts and ends in prayer.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 9345,
      "words": "The highest good, than which there is no higher, is God"
+    },
+    {
+     "line": 9375,
+     "words": "which is nothing else than corruption, either of the measure"
     },
     {
      "line": 9956,
@@ -152,7 +160,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The Retractations describes it as a book against the Manichaeans showing God as unchangeable and highest good, and evil as not a nature of its own.",
+   "statement": "The Retractations says the book shows that God is unchangeable and the highest good, that all other natures come from him and are good as natures, and what evil is and where it comes from.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -163,8 +171,13 @@
     },
     {
      "file": "augustine_retractationes-lat_knoll-csel36.txt",
-     "line": 9712,
-     "words": "quanta mala Manichei ponant in natura"
+     "line": 9710,
+     "words": "atque ab illo esse ceteras naturas"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9711,
+     "words": "in quantum naturae sunt, bonas esse"
     }
    ]
   },
@@ -243,7 +256,7 @@
     "C4.S3"
    ],
    "establishes": "Evil is not a thing but the spoiling of a good nature. Rational spirits are corrupted willingly in sin and unwillingly in punishment.",
-   "limit": "Augustine's definition. It does not address particular sufferings such as illness or a child's death."
+   "limit": "Augustine's definition, argued against the Manichaeans. It is a general account of evil, not a word to someone who is suffering."
   },
   {
    "id": "p3",
@@ -338,8 +351,7 @@
    },
    "speaker": "Augustine, praying",
    "questions": [
-    "C11.S7",
-    "C6.S5"
+    "C11.S7"
    ],
    "establishes": "He prays that Manichaeans may repent and receive forgiveness through baptism or penitence, and says no one living should be despaired of.",
    "limit": "A prayer at the end of a polemic. It states Augustine's hope, not how converts were received."

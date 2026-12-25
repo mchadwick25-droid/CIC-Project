@@ -11,7 +11,7 @@
   21059,
   21579
  ],
- "in_brief": "Athanasius appeals to bishops everywhere after a government edict installs Gregory in his place at Alexandria. He describes violence in the churches and his own withdrawal, and asks them to reject Gregory. The 1892 edition dates it to 339.",
+ "in_brief": "Athanasius appeals to bishops everywhere after the Prefect of Egypt announces Gregory as his successor at Alexandria. He describes violence in the churches and his own withdrawal, and asks them to reject Gregory. The 1892 edition dates it to 339.",
  "claims": [
   {
    "id": "c1",
@@ -169,7 +169,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The editor quotes Newman: editions before the Benedictine one read George for Gregory, and Montfaucon used manuscripts to correct this and restore the true title.",
+   "statement": "The editor quotes Newman: editions before the Benedictine one read George for Gregory. Montfaucon corrected this from manuscripts, and also restored the letter's true title.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -242,14 +242,43 @@
      "words": "by enquiry of those who are sojourning among you"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "place",
-   "looked_in": "editor's introduction, lines 21063-21123, and Prolegomena account of the flight, lines 5117-5141; the exact place of writing is not fixed there"
+   "statement": "The editor places the writing in Alexandria, on or just after Easter Day 339, while Athanasius was in hiding there and just before he left for Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21104,
+     "words": "was written just before his departure from"
+    },
+    {
+     "line": 5136,
+     "words": "just after Easter Day (April 15)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor warns that the later historians Socrates and Sozomen confuse this escape with a church scene that took place in February 356.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21114,
+     "words": "in describing this escape of Athan"
+    },
+    {
+     "line": 21115,
+     "words": "which really took place in Feb. 356"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -286,7 +315,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "He argues that even a justified replacement needs charges from churchmen and a canonical inquiry with the laity and clergy who sought the change, not imposition by officials.",
+   "establishes": "He argues that, even had there been complaint against him, the matter needed a canonical inquiry before the laity and clergy who sought the change, not a stranger imposed by officials.",
    "limit": "One bishop's account of right procedure, argued in his own defence."
   },
   {
@@ -305,7 +334,7 @@
    "questions": [
     "C9.S5",
     "C11.S1",
-    "C5.S6"
+    "C5.S6b"
    ],
    "establishes": "He reports arson, assaults on virgins and monks, plunder, and public scourging, including a studious virgin holding a Psalter, and blames Gregory, the prefect and their supporters.",
    "limit": "His opponents are accused, not heard. The language about Jews and pagans is hostile and polemical."

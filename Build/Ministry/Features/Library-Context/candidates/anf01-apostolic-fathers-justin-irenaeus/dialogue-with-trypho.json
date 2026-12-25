@@ -133,13 +133,17 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Justin narrates in the first person, so Trypho's words and replies reach the reader only through a Christian's account.",
+   "statement": "Justin narrates in the first person and reports Trypho's words himself. This is a Christian's account of what both sides said.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 17339,
      "words": "But who are you, most excellent man?"
+    },
+    {
+     "line": 17345,
+     "words": "Then he told me frankly both his name and his family"
     }
    ]
   },
@@ -349,7 +353,7 @@
   },
   {
    "id": "p5",
-   "label": "The bread and cup, and the first day",
+   "label": "The Eucharist and circumcision read as figures",
    "ref": "Chapter 41",
    "lines": [
     19546,
@@ -362,10 +366,10 @@
    "speaker": "Justin",
    "questions": [
     "C7.S2",
-    "C7.S6"
+    "C5.S2c"
    ],
-   "establishes": "Justin reads the flour offering as a type of the Eucharist, kept in memory of Christ's suffering with thanks; the first day after the Sabbath is also the eighth.",
-   "limit": "An argument from Old Testament figures, not a description of how a service was held."
+   "establishes": "Justin reads the flour offering as a type of the Eucharist, kept with thanks in memory of Christ's suffering, and eighth-day circumcision as a type of true circumcision through Christ, risen on the first day.",
+   "limit": "An argument from Old Testament figures, not a description of how a service was held or which day was kept."
   },
   {
    "id": "p6",

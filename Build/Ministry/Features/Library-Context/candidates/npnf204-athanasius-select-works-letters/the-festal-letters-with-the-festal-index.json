@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letters are Athanasius's. The Index is a different writing; the editor thinks it comes from the hand of the letters' original collector, whom he does not name.",
+   "statement": "The letters are Athanasius's. The Index, a yearly summary, is a different writing; the editor thinks it comes from the letters' original collector, but notes signs that it once belonged to another collection.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 61994,
      "words": "from the hand, it would seem, of the original collector"
+    },
+    {
+     "line": 62137,
+     "words": "phenomena might suggest"
     }
    ]
   },
@@ -113,6 +117,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 62007,
+     "words": "interval beforehand by circular letters"
+    },
+    {
      "line": 62100,
      "words": "Their interest, however"
     },
@@ -142,13 +150,13 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The letters survive mainly in Syriac translation; the editor refers to the Greek copy the Syriac translator worked from, and to some fragments preserved in Greek.",
+   "statement": "The bulk of the letters survive only in a Syriac translation; the editor refers to the Greek copy the translator worked from. Some fragments of the later letters are preserved in the original Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 62035,
-     "words": "Among these, when deposited in the"
+     "line": 61008,
+     "words": "the other prefixed to the Syriac"
     },
     {
      "line": 66569,
@@ -180,10 +188,14 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Letter 39 is not from that Syriac collection: its main part survives in Greek through Theodore Balsamon, and its first section comes from a Coptic Life of Theodore.",
+   "statement": "Letter 39, which lists the books of Scripture, came by another route: its main part survives in Greek through Theodore Balsamon, and its first section in a Coptic Life of Theodore.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 68719,
+     "words": "wherein he defines canonically what are the divine books"
+    },
     {
      "line": 68744,
      "words": "remainder of the thirty-ninth Letter has long been"
@@ -280,6 +292,10 @@
     {
      "line": 62091,
      "words": "where the Pope is stated to have written no letter"
+    },
+    {
+     "line": 62092,
+     "words": "contains one, apparently entire"
     }
    ]
   }
@@ -294,10 +310,10 @@
   {
    "id": "p1",
    "label": "A fast of the soul as well as the body",
-   "ref": "Letter 1, §§4-7",
+   "ref": "Letter 1, §§4-6",
    "lines": [
     64657,
-    64765
+    64746
    ],
    "anchor": {
     "line": 64695,
@@ -347,7 +363,7 @@
     "C7.S6"
    ],
    "establishes": "He reads the Passover as a shadow fulfilled in Christ, so the feast is no longer tied to Jerusalem; he ends with dates and news from the court.",
-   "limit": "A Christian reading against Jewish observance, stated polemically; it gives no Jewish voice."
+   "limit": "A Christian argument against Jewish observance, which he calls \"unseasonable\". It is not evidence for how Jews kept or understood the feast."
   },
   {
    "id": "p4",
@@ -365,8 +381,8 @@
    "questions": [
     "C4.S4"
    ],
-   "establishes": "He warns that one who despises the calling is shut out, and uses the lost son to promise that those who confess and return are welcomed to the feast.",
-   "limit": "A festal exhortation; it does not describe any church procedure of penance."
+   "establishes": "He warns that one who grows careless in the calling is defiled and shut out. He uses the lost son to promise that those who confess and return are welcomed to the feast.",
+   "limit": "A festal sermon on the parable, promising God's welcome. It is not a church rule on penance."
   },
   {
    "id": "p5",
@@ -384,8 +400,8 @@
    "questions": [
     "C12.S6"
    ],
-   "establishes": "Writing from a great distance under persecution, he says shared faith and prayer unite separated believers in one feast.",
-   "limit": "His own words to his flock during an exile; it does not report how they answered."
+   "establishes": "He writes as one kept at a great distance by persecution, and says shared faith and prayer unite separated believers in one feast.",
+   "limit": "His own words to his flock. The editor thinks this opening fits only his exile at Trier, but that the letter may have been finished after his return."
   },
   {
    "id": "p6",
@@ -408,7 +424,7 @@
   },
   {
    "id": "p7",
-   "label": "Keep the forty days, or Egypt is mocked",
+   "label": "Persuade Egypt to keep the forty-day fast",
    "ref": "Letter 12, to Serapion",
    "lines": [
     67480,
@@ -423,8 +439,8 @@
     "C7.S5",
     "C7.S6"
    ],
-   "establishes": "From Rome he asks Serapion to persuade the brethren to fast forty days, saying others mock Egypt as the only people not fasting.",
-   "limit": "A private instruction to one bishop; it shows his worry, on the reports he had, that the fast was being neglected in Egypt."
+   "establishes": "He asks Serapion to persuade the brethren to fast forty days. Others mock Egypt, he says, as the only people who do not fast.",
+   "limit": "A letter to one bishop, though he says he wrote the same to each. It shows his worry that Egypt neglected the fast. A closing note says he wrote from Rome."
   },
   {
    "id": "p8",
@@ -445,8 +461,8 @@
     "C5.S1c",
     "C5.S1d"
    ],
-   "establishes": "He lists the Old and New Testament books as divine, names others to be read by newcomers but outside the Canon, and rejects apocryphal writings as heretics' inventions.",
-   "limit": "One bishop's ruling for his churches in 367; it does not report a council or vote."
+   "establishes": "He lists the Old and New Testament books as divine. He names others, Esther among them, as outside the Canon but read to newcomers, and rejects apocryphal writings as inventions of heretics.",
+   "limit": "One bishop's list for his churches in 367. He presents it as handed down, and writes because he fears some will read apocryphal books."
   }
  ]
 }

@@ -10,7 +10,7 @@
   13949,
   16722
  ],
- "in_brief": "Justin petitions the emperor Antoninus Pius, his sons and the senate, asking that Christians be judged by their deeds, not their name. He defends their beliefs and conduct and describes baptism, the shared meal and Sunday worship. Some documents appended at the end are spurious.",
+ "in_brief": "Justin petitions the emperor Antoninus Pius, his sons and the senate, asking that Christians be judged by their deeds, not their name. He defends their beliefs and conduct and describes baptism, the shared meal and Sunday worship. Letters of three emperors are printed at the end; the editors judge some of them spurious.",
  "claims": [
   {
    "id": "c1",
@@ -146,13 +146,18 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "Justin explains the Hebrew word Amen with a Greek equivalent, which indicates he wrote in Greek.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The work is in Greek. A 1911 Greek edition is held, and Justin explains the Hebrew word Amen with a Greek equivalent.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 16430,
      "words": "This word Amen answers in the Hebrew language to"
+    },
+    {
+     "line": 9,
+     "words": "The First Apology (chapters 1-68, Greek only)",
+     "file": "justin-martyr_first-apology-grc_rauschen1911.txt"
     }
    ]
   },
@@ -164,8 +169,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14582,
-     "words": "and extraordinary"
+     "line": 14581,
+     "words": "endeavour to pay to those appointed by you the taxes"
     },
     {
      "line": 14592,
@@ -187,6 +192,10 @@
     {
      "line": 14915,
      "words": "There was a Samaritan, Simon"
+    },
+    {
+     "line": 14939,
+     "words": "Menander, also a Samaritan"
     },
     {
      "line": 14943,
@@ -222,7 +231,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "ANF notes call Marcus Aurelius's appended letter spurious and Antoninus's regarded as spurious. Hadrian's is printed as generally credited, but McGiffert judges it forged.",
+   "statement": "ANF notes call Marcus Aurelius's letter spurious and Antoninus's regarded as spurious. They print Hadrian's as generally credited; McGiffert judges it forged but names scholars who defend it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -241,6 +250,11 @@
     {
      "line": 21975,
      "words": "reasons presented by Keim and Overbeck",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 21946,
+     "words": "The genuineness of the edict, however, has been defended",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
@@ -359,7 +373,7 @@
     "C4.S1"
    ],
    "establishes": "Describes converts giving up vices and pooling goods; quotes teaching on chastity, patience and taxes; says only doers are Christians.",
-   "limit": "Apologetic description aimed at rulers, presenting the community at its best; the sayings are quoted as Justin gives them."
+   "limit": "Apologetic description aimed at rulers, showing the community at its best. An ANF note says Justin quotes Jesus from memory, so his wording differs slightly from the Gospels."
   },
   {
    "id": "p3",
@@ -387,7 +401,7 @@
    "ref": "chs. 27-29",
    "lines": [
     14969,
-    15052
+    15058
    ],
    "anchor": {
     "line": 14972,
@@ -395,8 +409,7 @@
    },
    "speaker": "Justin, speaking for Christians",
    "questions": [
-    "C8.S5",
-    "C8.S4"
+    "C8.S5"
    ],
    "establishes": "Says Christians hold exposure of infants wicked, marry only to raise children or live continently, and tells of a youth seeking to be made a eunuch.",
    "limit": "A stated ideal in a defence; its picture of pagan practice is polemic, and it does not show how every Christian lived."
@@ -480,7 +493,7 @@
     "C10.S4"
    ],
    "establishes": "Describes prayers, bread and mixed wine, its meaning, who may share, readings and teaching on Sunday, and collections for those in need.",
-   "limit": "An account for outsiders of worship as Justin knew it; it is not a rule laid down for every church."
+   "limit": "An account for outsiders of worship as Justin knew it, not a rule for every church. The notes say rival churches each claim his words on the bread and cup."
   }
  ]
 }

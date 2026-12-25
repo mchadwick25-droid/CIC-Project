@@ -175,7 +175,7 @@
    "field": "uncertainty",
    "statement": "Percival reports that Baronius held the Acts were forged or corrupted about Honorius, and that others of his own church have rejected that view.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 26212,
@@ -216,6 +216,27 @@
      "words": "With such an array of proof no conservative historian,"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The introduction says the Emperor presided in person, though not after the eleventh session until the last, and had not first meant the council to be ecumenical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24577,
+     "words": "When the Emperor first summoned the council he had no"
+    },
+    {
+     "line": 24588,
+     "words": "In this Council the Emperor presided in person"
+    },
+    {
+     "line": 24595,
+     "words": "but returned and presided at the closing meeting"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -234,8 +255,7 @@
    },
    "speaker": "The papal legates, then the Monothelites",
    "questions": [
-    "C6.S3",
-    "C1.S2"
+    "C6.S5"
    ],
    "establishes": "The legates call one-will teaching a novelty and ask its source; its holders answer that they received it from councils, fathers, bishops of Constantinople, Pope Honorius and Cyrus.",
    "limit": "A brief exchange from the Acts. The legates' charge and the reply are each a party's claim."
@@ -298,7 +318,7 @@
     "C6.S2"
    ],
    "establishes": "The council rejects the letters of Sergius and Honorius, anathematizes the named teachers including Pope Honorius, and receives Sophronius's synodal letter as orthodox.",
-   "limit": "The judgment and its names. The condemned letters are not printed here in this extract."
+   "limit": "The council's judgment and its reasons in brief. It describes the condemned letters without quoting them in this extract."
   },
   {
    "id": "p5",
@@ -316,7 +336,7 @@
    "questions": [
     "C1.S2",
     "C1.S6",
-    "C2.S5"
+    "C6.S3"
    ],
    "establishes": "The council confesses two natural wills and operations in the one Christ, not contrary, the human will subject to the divine, and forbids any other creed.",
    "limit": "A conciliar definition. The two earlier creeds it cites are abbreviated here to their opening words."
@@ -380,7 +400,7 @@
     "C6.S2",
     "C6.S5"
    ],
-   "establishes": "Percival lists evidence from the Acts, the next council, Pope Leo II and Roman liturgical texts that Honorius was anathematized, and reports the ways writers have answered it.",
+   "establishes": "Percival lists evidence from the Acts, later councils, Pope Leo II and Roman liturgical texts that Honorius was anathematized, and reports the ways writers have answered it.",
    "limit": "The editor's essay, written with later controversy over papal authority in view. Not a text of the council."
   }
  ]

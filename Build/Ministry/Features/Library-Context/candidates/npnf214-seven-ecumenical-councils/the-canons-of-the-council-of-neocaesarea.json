@@ -66,24 +66,36 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "They are disciplinary rulings: short cases that state what penance, exclusion or limit on ministry follows.",
+   "statement": "They are short disciplinary rulings on clergy marriage and misconduct, penance, catechumens, baptism and ordained ministry, stating what penalty or limit follows.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7769,
-     "words": "Canon I. If a presbyter marry, let him be removed"
+     "line": 7770,
+     "words": "If a presbyter marry, let him be"
     },
     {
-     "line": 8064,
-     "words": "Canon VIII. If the wife of a layman has"
+     "line": 7858,
+     "words": "Concerning those who fall into"
+    },
+    {
+     "line": 7972,
+     "words": "If a catechumen coming into the"
+    },
+    {
+     "line": 7999,
+     "words": "Concerning a woman with child"
+    },
+    {
+     "line": 8158,
+     "words": "Let not a presbyter be ordained"
     }
    ]
   },
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The prefixed note says only that the fathers adopted canons to establish church order.",
+   "statement": "The prefixed note says the fathers adopted canons to establish church order.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -194,6 +206,23 @@
      "words": "may possibly suggest that something has dropped out"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The canons are numbered fifteen here. The editor says many manuscripts join Canons XIII and XIV and count fourteen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8257,
+     "words": "this canon is united with the following"
+    },
+    {
+     "line": 8306,
+     "words": "The deacons ought to be seven in"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -203,7 +232,7 @@
   },
   {
    "field": "perspective",
-   "looked_in": "the prefixed note and canons, lines 7729-8346; no statement of the council's standpoint beyond the rules themselves was found there"
+   "looked_in": "the prefixed note and canons, lines 7729-8346"
   }
  ],
  "passages": [
@@ -225,8 +254,8 @@
     "C7.S5",
     "C6.S6"
    ],
-   "establishes": "The council bars a presbyter from marrying, excludes a woman married to two brothers, and speaks of set penance for many marriages that conduct and faith can shorten.",
-   "limit": "Rules of one regional council. The penance periods quoted in the notes come from later writers and commentators, not from these canons."
+   "establishes": "The council removes a presbyter who marries, excludes a woman married to two brothers until near death, and says conduct and faith shorten the known penance for many marriages.",
+   "limit": "Rules of one regional council. The penance periods quoted in the notes come from later writers and commentators, not from these canons. The editor finds Canon IV very obscure."
   },
   {
    "id": "p2",
@@ -242,11 +271,10 @@
    },
    "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
    "questions": [
-    "C7.S1",
-    "C7.S5"
+    "C7.S1"
    ],
    "establishes": "Catechumens had graded places and could be moved down or cast out for sin. A pregnant woman might be baptized when she wished, since the profession is each person's own.",
-   "limit": "The account of catechumen ranks in the note is Zonaras's, a later commentator."
+   "limit": "Rules of one regional council. The account of catechumen ranks in the note is by Zonaras, a later commentator."
   },
   {
    "id": "p3",
@@ -265,7 +293,7 @@
     "C6.S6",
     "C8.S4"
    ],
-   "establishes": "A presbyter is not to attend a second wedding feast. A wife's proven adultery bars or limits her husband's ministry, and earlier sexual sin restricts a presbyter or deacon.",
+   "establishes": "Presbyters may not attend second-wedding feasts. A wife's proven adultery bars a layman from ministry; a cleric must put her away or lose his. Past sexual sin restricts presbyters and deacons.",
    "limit": "Canon IX is obscure by the editor's own account. These are rules, not evidence of how often they were applied."
   },
   {
@@ -284,8 +312,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Presbyters must be thirty, clinical baptism normally bars promotion, country presbyters and chorepiscopi have defined rights, and a city's deacons number seven, citing Acts.",
-   "limit": "Regional rules. Whether the chorepiscopi were true bishops is the commentators' question, which the canon does not state."
+   "establishes": "Presbyters must be thirty; baptism during illness normally bars a man from becoming one; country presbyters and chorepiscopi (country bishops) have defined rights; a city's deacons number seven, citing Acts.",
+   "limit": "Regional rules. That chorepiscopi were not held to be true bishops is Van Espen's inference from the canon's reference to the Seventy."
   }
  ]
 }

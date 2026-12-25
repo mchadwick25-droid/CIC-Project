@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editor says the first five books were written at Alexandria before 231, and the volumes from the twenty-second onward after the persecution of 238.",
+   "statement": "The editor says five books were written at Alexandria before 231, book six was begun again at Caesarea, and volume twenty-two onward followed the persecution of 238.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -84,8 +84,8 @@
      "words": "The first five books on"
     },
     {
-     "line": 20134,
-     "words": "The work was again interrupted by the persecution"
+     "line": 20133,
+     "words": "Cæsarea. The work was again interrupted by the persecution"
     }
    ]
   },

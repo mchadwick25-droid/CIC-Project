@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-epistulam-parmeniani-libri-tres",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Against the Letter of Parmenian, in three books",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-epistulam-parmeniani-libri-tres"
+ ],
+ "work_lines": [
+  2086,
+  8460
+ ],
+ "in_brief": "Augustine's three books answer a letter that Parmenian, Donatist bishop of Carthage, wrote against Tyconius. They argue about how the schism began, state penalties, baptism and bad members in the church. The held Latin text is an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's review of his works lists his books against the letter of Parmenian, Donatist bishop of Carthage and successor of Donatus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8440,
+     "words": "In quibusdam libris contra epistulam Parmeniani"
+    },
+    {
+     "line": 8441,
+     "words": "Carthaginiensis episcopi successorisque Donati"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Parmenian had written to Tyconius, a gifted Donatist who argued that the church was spread through the world. Brothers urged Augustine to answer the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2128,
+     "words": "quoniam incidit in manus nostras"
+    },
+    {
+     "line": 2134,
+     "words": "petentibus, immo iubentibus fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Petschenig describes three books: the first answers Parmenian's complaints and charges against Catholics, the other two the scripture texts he cited.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "quam Parmenianum redarguere studens, primo libro contra"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Petschenig dates it about 400, because it speaks of Optatus the partisan of Gildo as dead and of recent laws against pagan images.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 361,
+     "words": "hoc opus circiter annum 400 scriptum esse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Augustine sends readers to Optatus, the Catholic bishop of Milevis, for documents on how the schism began, including the part of a woman named Lucilla.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2374,
+     "words": "Legant qui uolunt quae narret"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He argues from the Donatists' own split with the Maximianists, whose baptism they accepted back, citing the sentence of their council of Bagai.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8411,
+     "words": "damnati Maximianistae recipiuntur"
+    },
+    {
+     "line": 8416,
+     "words": "inter damnatos Bagaiensi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a Catholic bishop's polemic. Parmenian's claims appear here as Augustine quotes them in order to refute them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2635,
+     "words": "Cum enim diceret per Ossium Hispanum"
+    },
+    {
+     "line": 2187,
+     "words": "hoc opere statuimus respondere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Augustine praises Tyconius's mind and eloquence but notes he stayed a Donatist, and says he did not draw the full consequence of his own argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2130,
+     "words": "hominem quidem et acri ingenio praeditum"
+    },
+    {
+     "line": 2152,
+     "words": "non uidit quod consequenter uidendum fuit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Later, Augustine revised one reading in Book III: the Greek shows 'remove the evil' means expelling an evil person by church discipline, not evil within oneself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8449,
+     "words": "illud, quod dixi"
+    },
+    {
+     "line": 8451,
+     "words": "malus auferatur ex hominibus bonis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Petschenig's 1908 Latin text (CSEL 51), for which eight manuscripts were compared.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "E multis codicibus, in quibus hi libri continentur"
+    },
+    {
+     "line": 116,
+     "words": "PARMENIANI LIBRI TRES"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text, with the editor's notes mixed into the pages. Check wording against the printed page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the prooemium, lines 2123-2200, Augustine's review, lines 8438-8460, and Petschenig's preface, lines 345-385"
+  },
+  {
+   "field": "audience",
+   "looked_in": "who the books were meant to be read by: the prooemium, lines 2123-2200, review, lines 8438-8460, and Petschenig's preface, lines 345-385"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Tyconius, Parmenian and the church spread through the world",
+   "ref": "Book I, chapter 1",
+   "lines": [
+    2123,
+    2200
+   ],
+   "anchor": {
+    "line": 2148,
+    "words": "hoc ergo Tychonius cum"
+   },
+   "speaker": "Augustine, opening the work",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Tyconius held that no one's sin can cancel God's promise of a worldwide church; Parmenian wrote to correct him, and Augustine sets out to answer that letter.",
+   "limit": "Augustine's account of two Donatists, told by their opponent. Parmenian's letter reaches the reader through Augustine."
+  },
+  {
+   "id": "p2",
+   "label": "Who first took the case to Constantine and lost",
+   "ref": "Book I, chapters 5-6",
+   "lines": [
+    2634,
+    2741
+   ],
+   "anchor": {
+    "line": 2639,
+    "words": "adisse etiam Constantinum"
+   },
+   "speaker": "Augustine, reporting and answering Parmenian",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Augustine says Parmenian admits Donatists asked Constantine for judges; bishops under Miltiades of Rome, then at Arles, and finally the emperor ruled against them.",
+   "limit": "An opponent's use of Parmenian's words. The claim that the judges were fair is Augustine's argument."
+  },
+  {
+   "id": "p3",
+   "label": "May the emperor punish religion? Suffering and martyrdom",
+   "ref": "Book I, chapters 8-9",
+   "lines": [
+    2912,
+    3060
+   ],
+   "anchor": {
+    "line": 3006,
+    "words": "ait enim: beati qui perse"
+   },
+   "speaker": "Augustine, against Donatist complaints",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "He argues that suffering alone makes no martyr, that rulers rightly restrain false religion, as with pagan idols, and that only suffering for righteousness is blessed.",
+   "limit": "One bishop's defence of state penalties against his opponents, written from the side that had imperial support."
+  },
+  {
+   "id": "p4",
+   "label": "Cyprian stayed in one church with greedy colleagues",
+   "ref": "Book III, chapter 2",
+   "lines": [
+    6736,
+    6850
+   ],
+   "anchor": {
+    "line": 6749,
+    "words": "meliorem se atque purgatiorem"
+   },
+   "speaker": "Augustine, citing Cyprian's complaint about bishops",
+   "questions": [
+    "C6.S8",
+    "C6.S4",
+    "C14.S5"
+   ],
+   "establishes": "Cyprian rebuked colleagues who took property and lent at interest while the poor went hungry, yet stayed in communion with them; Augustine asks whether that church was Christ's.",
+   "limit": "An argument drawn from Cyprian. It shows Augustine's use of him, not a full account of Cyprian's church."
+  },
+  {
+   "id": "p5",
+   "label": "When to excommunicate, and when to hold back",
+   "ref": "Book III, chapter 2",
+   "lines": [
+    7026,
+    7345
+   ],
+   "anchor": {
+    "line": 7069,
+    "words": "non dormiat seueritas disciplinae"
+   },
+   "speaker": "Augustine, on church discipline",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Expel a clear offender when few would defend him and no split will follow; when many share the fault, rebuke them all and mourn, keeping unity.",
+   "limit": "One bishop's counsel about discipline in his setting, argued against Donatist separation."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism given outside the church is not repeated",
+   "ref": "Book II, chapter 13",
+   "lines": [
+    5255,
+    5330
+   ],
+   "anchor": {
+    "line": 5285,
+    "words": "aut si quisque siue desertor"
+   },
+   "speaker": "Augustine, arguing from the soldier's mark",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Like a military brand, baptism given irregularly or outside unity is not given again; the person who returns is corrected and the mark acknowledged.",
+   "limit": "An argument by comparison. Augustine says baptism by people never Christians is another question, not to be decided lightly."
+  }
+ ]
+}

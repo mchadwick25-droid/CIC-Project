@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's chronology, based on Heyns and Rupp, places the Great Catechism in 385.",
+   "statement": "The edition's chronology, based on Heyns and Rupp, places it in 385. A note adds that its mention of earlier controversial works, taken as those against Eunomius, helps date it.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,6 +43,14 @@
     {
      "line": 433,
      "words": "385. The Great Catechism."
+    },
+    {
+     "line": 45424,
+     "words": "elaborate account we have already published it in other works"
+    },
+    {
+     "line": 45440,
+     "words": "suneplakemen, i.e. against Eunomius"
     }
    ]
   },
@@ -143,10 +151,14 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The chapter summary printed before the prologue is not part of the instruction itself, and the edition warns that the chapter divisions are a poor guide.",
+   "statement": "The edition prints a chapter-by-chapter summary before the prologue. Its note warns that the chapter divisions, whoever made them, are far from a correct guide to the contents.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 42024,
+     "words": "Prologue and Chapter 1.--The belief in God rests on the art"
+    },
     {
      "line": 42224,
      "words": "The division, however, of the"
@@ -171,19 +183,6 @@
    ]
   },
   {
-   "id": "c11",
-   "field": "relationship",
-   "statement": "The author says he has treated faith more fully in other works of his own, including controversy with opponents.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 45424,
-     "words": "elaborate account we have already published it in other works"
-    }
-   ]
-  },
-  {
    "id": "c12",
    "field": "perspective",
    "statement": "The author writes as a Christian teacher answering outsiders. Objections are put in their mouths in order to be refuted, so quoted objections are not his view.",
@@ -203,7 +202,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The work argues against Jewish belief and reads the ruin of the Temple and Jerusalem as evidence against the Jews.",
+   "statement": "The work argues against Jewish belief. It treats the ruin of the Temple and Jerusalem as proof, against the Jews, that Christ had come among them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,7 +219,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Chapter 26 speaks of healing even for the author of evil. The edition disputes calling Gregory a universalist and notes other writings speaking of eternal punishment.",
+   "statement": "Chapter 26 speaks of healing even the author of evil. The edition is divided: its preface doubts Gregory taught universal hope; its prolegomena say he did, while citing contrary passages elsewhere.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -231,6 +230,10 @@
     {
      "line": 304,
      "words": "the doctrine of \"Eternal Hope\" in a universal sense is hardly possible"
+    },
+    {
+     "line": 1519,
+     "words": "worlds: the present and the next; and in the next the apokatastasis"
     },
     {
      "line": 1528,
@@ -270,6 +273,40 @@
      "words": "these cases the water is but water"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "One manuscript adds a further section after the ending. The edition leaves it out, quoting the view that a blundering copyist added it, and says none of Krabinger's manuscripts has it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45692,
+     "words": "The section beginning here, which one Cod."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "caution",
+   "statement": "Chapter 37's account of the eucharist is debated. The editor finds it very like later transubstantiation; he reports Harnack, that the idea does not exactly correspond, and rejects Suicer's weaker reading.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45368,
+     "words": "elements very like the later transubstantiation"
+    },
+    {
+     "line": 45387,
+     "words": "Harnack does not attempt to weaken the force"
+    },
+    {
+     "line": 45399,
+     "words": "Suicer labours, without success"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -281,20 +318,24 @@
  "passages": [
   {
    "id": "p1",
-   "label": "Fit the teaching to the hearer",
-   "ref": "Prologue",
+   "label": "Word and Spirit: three persons, one nature",
+   "ref": "Ch. 2-3",
    "lines": [
-    42229,
-    42366
+    42605,
+    42723
    ],
    "anchor": {
-    "line": 42236,
-    "words": "The catechism must be adapted"
+    "line": 42686,
+    "words": "words the ineffable depth of this mystery"
    },
-   "speaker": "The author, instructing teachers",
-   "questions": [],
-   "establishes": "Teachers should start from what a hearer already accepts; the prologue shows this with an argument against many gods for those of Greek opinions.",
-   "limit": "One teacher's method, set out in writing; it does not show how catechumens in any church were actually taught."
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "Argues from human speech and breath that God's Spirit, like his Word, exists as a person with will. The three are distinct in person and one in nature, a depth beyond clear explanation.",
+   "limit": "One teacher's argument for use with Greeks and Jews. What he calls Jewish dogma and Greek error are his descriptions, not their own words.",
+   "read_with": "Prologue and ch. 1, on fitting the argument to the hearer"
   },
   {
    "id": "p2",
@@ -353,8 +394,8 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "Humanity sold itself to the enemy; justice required a ransom, and the Deity hidden in flesh was offered in exchange.",
-   "limit": "One explanation of Christ's work by one author; the edition's prolegomena discuss it as Gregory's theory of ransom."
+   "establishes": "Humanity sold itself to the enemy; justice required a ransom paid to him, not force. The Deity, veiled in flesh so that he would not be afraid, was accepted in exchange.",
+   "limit": "One explanation of Christ's work by one author. The editor calls a ransom paid to the devil peculiar, names others who share it, and says some gave the ransom to the Father."
   },
   {
    "id": "p5",
@@ -374,7 +415,7 @@
     "C3.S3"
    ],
    "establishes": "Defends the deception of the enemy as just, and says that after long ages evil will be expelled and even its author healed.",
-   "limit": "The edition disputes how far Gregory holds universal restoration; do not read this chapter alone as settled church teaching."
+   "limit": "Gregory's own argument, not settled church teaching. The edition's preface and prolegomena differ on whether he held universal restoration, and a note in one manuscript's margin warns readers here."
   },
   {
    "id": "p6",
@@ -395,7 +436,7 @@
     "C3.S2",
     "C3.S7"
    ],
-   "establishes": "Explains new birth by water with invocation and faith, the threefold washing as imitating Christ's three days, and purifying fire for those not so cleansed.",
+   "establishes": "Explains new birth by prayer, water and faith, the threefold washing as imitating Christ's three days, and fire that purifies those not so cleansed until, after long ages, their nature is restored to God.",
    "limit": "A theological explanation, not a full service order; it does not settle practice elsewhere."
   },
   {
@@ -414,7 +455,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Teaches that consecrated bread and wine are changed into the Body of the Word and give the believer's body a share in immortality.",
+   "establishes": "Teaches that bread consecrated by the Word is changed into the Body of God the Word, and that through this flesh, from bread and wine, the believer's body shares in incorruption.",
    "limit": "Gregory's explanation, using the physiology of his time; later terms and disputes should not be read into it."
   },
   {

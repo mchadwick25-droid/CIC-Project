@@ -10,18 +10,22 @@
   32849,
   33737
  ],
- "in_brief": "A treatise answering a patron who asked what becomes of those who die almost as soon as they are born. It holds that such an infant is free of evil's sickness, shares in God only as far as it can yet receive, and grows. It also offers reasons, as conjecture, why providence lets some die early.",
+ "in_brief": "A treatise answering someone who asked what to think of those who die almost as soon as they are born. It holds that such an infant is free of the disease of evil, and shares in God at first only as far as it can receive, then grows. It also offers reasons, as conjecture, why some die early.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume gives this treatise to Gregory of Nyssa; its editor's note says it was written for Hierius, in Gregory's old age.",
+   "statement": "The volume prints this treatise as Gregory of Nyssa's. Its editor's note says it was written for Hierius, in Gregory's old age, and that Anastasius Sinaita mentions it.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 33553,
      "words": "This treatise is written for Hierius, in Gregory's old age."
+    },
+    {
+     "line": 33557,
+     "words": "opinion. Anastasius Sinaita mentions it"
     }
    ]
   },
@@ -47,7 +51,7 @@
    "field": "date",
    "statement": "The editor's chronology places the treatise in 395. The author's own opening speaks of old age and a veteran pen.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 443,
@@ -121,7 +125,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The author says reason must grope in the dark on why particular children die, so he offers several conjectures and holds only that these things happen for the best.",
+   "statement": "The author says reason must grope in the dark on why some die in infancy, so he offers several conjectures; whatever the cause, he says, these things happen for the best.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -219,17 +223,38 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The translation is from the volume by William Moore and Henry Austin Wilson. It lists a Turin manuscript among important ones for this treatise.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The translation is from the volume by William Moore and Henry Austin Wilson. For treatises not separately listed, this one among them, it relied on the 1638 Paris edition and Migne.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 95,
      "words": "Translated, with prolegomena, notes, and indices,"
     },
     {
-     "line": 2682,
-     "words": "ms. Turin (Royal Library)."
+     "line": 2620,
+     "words": "For the other Treatises and Letters the text of the Paris Edition of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "His own answer: the infant never caught the disease of evil, so it needs no purging. At first it shares in God only as far as it can receive, then takes more as it grows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33209,
+     "words": "Whereas the innocent babe has no such plague"
+    },
+    {
+     "line": 33257,
+     "words": "of evil at all, does nevertheless in the first instance"
+    },
+    {
+     "line": 33260,
+     "words": "can receive; until the time comes that it has thriven"
     }
    ]
   }
@@ -246,8 +271,8 @@
    "label": "The problem and the objection",
    "ref": "On Infants' Early Deaths (question)",
    "lines": [
-    32955,
-    33040
+    32952,
+    33039
    ],
    "anchor": {
     "line": 32969,
@@ -291,7 +316,7 @@
    "ref": "On Infants' Early Deaths (providence)",
    "lines": [
     33328,
-    33458
+    33457
    ],
    "anchor": {
     "line": 33328,
@@ -302,8 +327,8 @@
     "C14.S1",
     "C12.S4"
    ],
-   "establishes": "Proposes that God, foreseeing a life of evil, may withdraw a child early, and asks why others are left to become wicked.",
-   "limit": "Offered as conjecture. It also speaks of infants exposed or made away with, whose deaths it lays to human wrongdoing."
+   "establishes": "Proposes that God, foreseeing a life of evil, may withdraw a child early, perhaps in kindness to a good family. He also faces the question why others are left to grow wicked.",
+   "limit": "Offered as conjecture. He sets apart infants made away with by their parents, whose deaths he lays to human wickedness that God will judge."
   },
   {
    "id": "p4",
@@ -320,11 +345,10 @@
    "speaker": "Gregory, as the volume attributes it",
    "questions": [
     "C14.S1",
-    "C3.S7",
-    "C4.S2"
+    "C3.S7"
    ],
    "establishes": "Sums up: an early death is no grievous misfortune for the infant, though not equal to a life purified by virtue, and providence limits sin.",
-   "limit": "A summary of one treatise's argument, including hard reasoning about the punishment of the wicked."
+   "limit": "A summary of one treatise's argument. It includes the hard claim that seeing the wicked punished adds to the happiness of the good."
   }
  ]
 }

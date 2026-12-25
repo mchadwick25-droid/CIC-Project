@@ -11,7 +11,7 @@
   50868,
   56447
  ],
- "in_brief": "In three books Jerome defends himself against his former friend Rufinus, chiefly over Origen: who translated him, and how faithfully. He also defends his Bible translation from the Hebrew, his reading of secular authors and his past. It is one side of a bitter quarrel, often sharply worded.",
+ "in_brief": "In three books Jerome defends himself against his former friend Rufinus, chiefly over the translating of Origen. He also defends his Bible translation from the Hebrew and his use of secular books. It is one side of a bitter quarrel, often sharply worded.",
  "claims": [
   {
    "id": "c1",
@@ -93,7 +93,7 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "When Jerome wrote, the editor says, he did not have the full text of Rufinus' Apology, only its chief points and what his brother had memorised.",
+   "statement": "When Jerome wrote the first two books, the editor says, he did not have the full text of Rufinus' Apology, only its chief points and what his brother had memorised.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -104,6 +104,10 @@
     {
      "line": 50902,
      "words": "there heard and saw portions of Rufinus’ Apology, which he"
+    },
+    {
+     "line": 54325,
+     "words": "when Jerome should have received Rufinus"
     }
    ]
   },
@@ -149,6 +153,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 50909,
+     "words": "It is hard that an old friend"
+    },
+    {
      "line": 51078,
      "words": "true friend who knew what he was about would, after our previous"
     },
@@ -161,7 +169,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "The editor lists what Jerome answered: Rufinus' translations and prefaces, his Apology to Anastasius, and Anastasius' letter to John of Jerusalem.",
+   "statement": "The editor lists papers Jerome had before him. They include Rufinus' translations of Origen and of Pamphilus' Apology, with their prefaces, his Apology to Anastasius, and Anastasius' letter to John of Jerusalem.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -178,7 +186,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Jerome says the defence of Origen under Pamphilus' name is Eusebius' and Pamphilus wrote nothing. The edition's note quotes Lightfoot: Pamphilus was joint author of such a work.",
+   "statement": "Jerome says the defence of Origen under Pamphilus' name is by Eusebius, since Pamphilus wrote only short letters. The edition's notes quote Lightfoot, who calls it the joint work of both men.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -191,8 +199,8 @@
      "words": "Pamphilus wrote nothing except some short letters to his friends, and"
     },
     {
-     "line": 51419,
-     "words": "from Origen with Comments, and of which he was only the joint author,"
+     "line": 51375,
+     "words": "Defence of Origen was the joint work of Pamphilus and Eusebius"
     }
    ]
   },
@@ -227,6 +235,40 @@
     {
      "line": 54196,
      "words": "[Chapters 26 to 32 are taken up"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Jerome also answers charges about his Bible translation from the Hebrew, which he says is no attack on the Seventy, and about reading secular books after promising in a dream not to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54280,
+     "words": "I do not say this in order to aim a blow at the seventy"
+    },
+    {
+     "line": 52451,
+     "words": "that I would never again pay attention to secular literature"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Book III answers a private letter from Rufinus which, the editor says, has not come down to us. Its contents are known only from Jerome's extracts and reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54332,
+     "words": "He wrote a private letter, however, to Jerome, which has not"
+    },
+    {
+     "line": 54334,
+     "words": "Its details may be"
     }
    ]
   }
@@ -307,7 +349,7 @@
    "questions": [
     "C4.S5"
    ],
-   "establishes": "He holds that the old man dies completely in baptism and a new one rises, so a marriage before baptism belongs to the old life.",
+   "establishes": "He holds that the old Adam dies completely in baptism and a new man rises with Christ. He had applied this to a twice-married man, whose first marriage, the editor explains, came before baptism.",
    "limit": "Jerome says he gives his opinion when asked, not prescribing what others may believe."
   },
   {
@@ -384,7 +426,7 @@
    "speaker": "Jerome, with long quotations from scripture",
    "questions": [],
    "establishes": "He will not be silent about heretics or his own orthodoxy; let Rufinus stop accusing, and peace will follow once they are one in faith.",
-   "limit": "The last word in this work, from one side. It says nothing of what Rufinus did next."
+   "limit": "The last word in this work, from one side. The long quotations from Proverbs and the Psalms are aimed at Rufinus."
   }
  ]
 }

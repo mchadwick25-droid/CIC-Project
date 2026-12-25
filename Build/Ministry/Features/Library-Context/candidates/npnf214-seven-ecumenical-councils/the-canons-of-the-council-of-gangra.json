@@ -11,7 +11,7 @@
   8347,
   9289
  ],
- "in_brief": "A council's letter to bishops in Armenia and its canons against the followers of Eustathius. They reject contempt for marriage, meat, married clergy and church gatherings, while still honouring virginity. The date is disputed. The accused are heard only through their judges.",
+ "in_brief": "A council's letter to bishops in Armenia and its canons against the followers of Eustathius. They reject contempt for marriage, meat, married clergy and church gatherings, while still honouring virginity. The date is disputed. The text gives the judges' account of the accused.",
  "claims": [
   {
    "id": "c1",
@@ -67,13 +67,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor leaves the year undetermined between Nicaea (325) and Constantinople (381). He reports proposals ranging from about the 340s to after 376.",
+   "statement": "The editor leaves the year undetermined between 325 and 381. Dates he reports run from a traditional place before the Council of Antioch, through 358 and the 360s, to after 376.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 8371,
      "words": "With regard to the date, there can be no doubt"
+    },
+    {
+     "line": 8389,
+     "words": "But in the old collections of canons"
     },
     {
      "line": 8380,
@@ -90,7 +94,7 @@
    "field": "relationship",
    "statement": "The editor holds that the condemned Eustathius was the well-known bishop of Sebaste. He reports that some writers thought another man was meant.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 8395,
@@ -124,7 +128,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a synodal letter followed by twenty canons, each ending in anathema, and a closing statement of what the council approves, which some Greek commentators number as canon 21.",
+   "statement": "It is a synodal letter followed by twenty canons, each ending in anathema, and a closing statement of what the council approves, which the Greek scholiasts number as Canon XXI.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -145,7 +149,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "This is the accusers' account of the Eustathians. The council says it condemns not ascetic life according to scripture but ascetic pretence that looks down on others.",
+   "statement": "The council speaks as judge of the Eustathians. It says it condemns not ascetic life according to scripture but ascetic pretence that looks down on others, and it admires humble virginity.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -156,13 +160,17 @@
     {
      "line": 9241,
      "words": "both exalting themselves above those"
+    },
+    {
+     "line": 9244,
+     "words": "admire virginity accompanied by humility"
     }
    ]
   },
   {
    "id": "c9",
    "field": "language",
-   "statement": "The editor refers to a Greek text of the letter and compares the Latin versions of the canons with the original Greek.",
+   "statement": "The editor refers to a Greek text of the letter and cites the Roman correctors, who measure a Latin version of the canons against the original Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -234,6 +242,48 @@
      "words": "I have translated literally and"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A note reports that one early collection, printed by Quesnel, lacks Canon IV, on married presbyters, and so has only nineteen canons of Gangra.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8689,
+     "words": "The so-called Codex"
+    },
+    {
+     "line": 8693,
+     "words": "not Roman origin, has not this canon"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The letter charges the Eustathians with abhorring marriage, holding separate meetings and despising married presbyters. It says slaves left their masters and some of the group abhorred meat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8486,
+     "words": "For, from their utter abhorrence of marriage"
+    },
+    {
+     "line": 8493,
+     "words": "treating the Church and its members with disdain"
+    },
+    {
+     "line": 8507,
+     "words": "certain of them abhor the eating"
+    },
+    {
+     "line": 8511,
+     "words": "contemning married presbyters"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -254,7 +304,6 @@
    "questions": [
     "C8.S5",
     "C8.S3",
-    "C8.S2",
     "C7.S5"
    ],
    "establishes": "The council accuses Eustathius's partisans of rejecting marriage, separate meetings, strange dress, slaves leaving and slighting masters, women in men's clothes, and irregular fasting.",
@@ -278,8 +327,8 @@
     "C8.S3",
     "C6.S6"
    ],
-   "establishes": "The council anathematizes condemning marriage or faithful meat-eaters, teaching a slave to leave a master under pretext of piety, and refusing a married presbyter's offering.",
-   "limit": "Canon III upholds the master's claim against one ground for leaving. The reading of New Testament household texts beneath it is Van Espen's note."
+   "establishes": "The council anathematizes condemning marriage, condemning believers who eat lawful meat, teaching a slave to despise and leave a master under pretext of piety, and calling a married presbyter's offering unlawful to share.",
+   "limit": "Canon II still excepts blood, strangled meat and idol offerings. Canon III upholds the master's claim against flight on grounds of piety. The New Testament texts beneath it are cited by Van Espen."
   },
   {
    "id": "p3",

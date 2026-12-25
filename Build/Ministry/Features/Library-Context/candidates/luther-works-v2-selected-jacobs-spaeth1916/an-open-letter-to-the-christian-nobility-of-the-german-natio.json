@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Doctor Martin Luther signs the covering letter to Nicholas von Amsdorf and the address to the emperor and nobility. C. M. Jacobs introduces the work in this volume.",
+   "statement": "Doctor Martin Luther is named as writer at the head of the covering letter to Nicholas von Amsdorf and of the address itself. C. M. Jacobs introduces and translates the work in this volume.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,14 @@
     {
      "line": 1948,
      "words": "CHARLES M. JACOBS."
+    },
+    {
+     "line": 2061,
+     "words": "Doctor Martin Luther."
+    },
+    {
+     "line": 60,
+     "words": "Translation (C. M. Jacobs)"
     }
    ]
   },
@@ -122,10 +130,14 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "This is one party's polemic against Rome. It calls Rome's claims devilish and says those who act on them belong to Antichrist.",
+   "statement": "This is one party's polemic against Rome. It calls the canon-law rule that a scandalously bad pope cannot be deposed devilish, and says Romans who block a council are Antichrist's communion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2332,
+     "words": "yet he could not be deposed"
+    },
     {
      "line": 2334,
      "words": "On this accursed and devilish foundation they build at Rome"
@@ -180,7 +192,7 @@
    "field": "language",
    "statement": "The original was German. The volume's notes quote Luther's German wording behind the English.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 6303,
@@ -202,6 +214,14 @@
     {
      "line": 1938,
      "words": "The present translation is based on the text of"
+    },
+    {
+     "line": 4,
+     "words": "Notes, Volume II"
+    },
+    {
+     "line": 8,
+     "words": "Philadelphia: A. J. Holman Company, 1916"
     }
    ]
   },
@@ -228,6 +248,19 @@
     {
      "line": 2270,
      "words": "act that the temporal power has a smaller place"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor passes on a surmise that the earlier portion of the work was not in the manuscript sent to Amsdorf, but was added while the book was at the printer's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1870,
+     "words": "It is\nsurmised[11] that the earlier portion"
     }
    ]
   }
@@ -269,7 +302,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Denies that only the pope may interpret scripture or cannot err, says the keys were given to the whole community, and lets ordinary believers judge.",
+   "establishes": "Denies that scripture's interpretation belongs to the pope alone and that he cannot err in faith; says the keys were given to the whole community, and lets ordinary believers judge.",
    "limit": "Polemic from one side; the Roman claims appear in Luther's wording, written to be refuted."
   },
   {
@@ -310,7 +343,7 @@
     "C6.S6"
    ],
    "establishes": "Proposes that each town choose its minister and leave him free to marry, and advises a priest and woman who mean to live faithfully together to count themselves married.",
-   "limit": "Luther's advice against the church law of his day; his history of how celibacy was imposed is his own."
+   "limit": "Luther's advice against the church law of his day; he speaks of parish ministers and sets aside popes, bishops, canons and monks. His history of how celibacy was imposed is his own."
   },
   {
    "id": "p5",
@@ -368,7 +401,7 @@
     "C7.S2"
    ],
    "establishes": "Says Hus was burned unjustly, heretics need books not fire, Bohemians may keep both kinds, and differing views on whether bread remains should be tolerated.",
-   "limit": "Luther's view in 1520, when he says he has not yet found errors in Hus; his view of the sacrament here is also that stage."
+   "limit": "Luther's view in 1520. He says he has not yet found errors in Hus, and declines to call him a saint or martyr."
   },
   {
    "id": "p8",

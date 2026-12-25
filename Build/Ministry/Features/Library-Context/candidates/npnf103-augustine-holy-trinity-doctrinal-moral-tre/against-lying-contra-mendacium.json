@@ -11,7 +11,7 @@
   38834,
   40655
  ],
- "in_brief": "Augustine's answer to Consentius on whether Catholics may pose as Priscillianists to uncover them. He says no: lies about religion are never right. He tests hard cases and Bible stories, and admits that one case, a gravely sick man, moves him deeply.",
+ "in_brief": "Augustine's answer to Consentius on whether Catholics may pose as Priscillianists to uncover them. He says no: it is never right to lie, least of all in religion. He tests hard cases and Bible stories, and admits that one case, a gravely sick man, moves him deeply.",
  "claims": [
   {
    "id": "c1",
@@ -35,7 +35,7 @@
    "field": "date",
    "statement": "A note on the Retractations extract dates it to 420.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 38856,
@@ -115,15 +115,15 @@
      "words": "for, as thyself hast shown, this is the sentiment of the"
     },
     {
-     "line": 39086,
-     "words": "Then, passing on to Priscillian"
+     "line": 39883,
+     "words": "who hast laid open the hiding-places of the Priscillianists"
     }
    ]
   },
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "Augustine works from writings Consentius sent, and discusses a book of the Priscillianist side, Dictinius's 'the Pound'.",
+   "statement": "Augustine works from writings Consentius sent, and discusses 'the Pound', a book by the bishop Dictinius that defended lying. He notes that Dictinius is held to have been corrected of that error.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -134,6 +134,14 @@
     {
      "line": 39096,
      "words": "then speaking of Dictinius"
+    },
+    {
+     "line": 39084,
+     "words": "because Dictinius is accounted to have been a Catholic"
+    },
+    {
+     "line": 40356,
+     "words": "are set down as precedents of lying"
     }
    ]
   },
@@ -217,6 +225,23 @@
      "words": "This is the work referred to in the Enchiridion"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "This is his second book on the subject. In the Retractations he contrasts them: this one attacks lying openly, while the earlier On Lying largely discusses the question for and against.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37011,
+     "words": "another book, under this title"
+    },
+    {
+     "line": 37019,
+     "words": "throughout the one is an open assault upon lying"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -231,7 +256,7 @@
    "label": "You cannot hunt down lies by lying",
    "ref": "Sections 1-2",
    "lines": [
-    38866,
+    38872,
     38953
    ],
    "anchor": {
@@ -251,7 +276,7 @@
    "ref": "Section 3",
    "lines": [
     38954,
-    39001
+    39003
    ],
    "anchor": {
     "line": 38954,
@@ -299,8 +324,8 @@
    "questions": [
     "C5.S7a"
    ],
-   "establishes": "Lot's offer of his daughters is not to be imitated: fear may have disturbed a just man. One may not sin to stop another's greater sin.",
-   "limit": "The long defence of Lot in section 22 is put as what someone might say; it is not Augustine's verdict.",
+   "establishes": "Lot's offer of his daughters is not to be imitated: fear may have disturbed a just man, as anger did David when he swore rashly. One may not sin to stop another's greater sin.",
+   "limit": "The long defence of Lot in section 22 is put as what someone might say. Augustine declines to argue out its comparison with a master's right over slaves.",
    "read_with": "the lines before and after, to tell the objection from the answer"
   },
   {
@@ -353,8 +378,8 @@
    },
    "speaker": "Augustine, speaking of himself",
    "questions": [],
-   "establishes": "He admits human feeling often overcomes him here, yet refuses the lie, fearing that once one is allowed, lies will grow even to perjury.",
-   "limit": "A rare personal admission; the verdict is his own, and he presents it as hard."
+   "establishes": "He admits human feeling often overcomes him here, yet refuses the lie, out of love for truth and for fear that once one is allowed, lies will grow even to perjury.",
+   "limit": "A personal admission inside an argument; the verdict is his own, and he presents it as hard."
   },
   {
    "id": "p8",

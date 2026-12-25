@@ -10,7 +10,7 @@
   27250,
   54276
  ],
- "in_brief": "Clement's long, deliberately mixed collection of notes on faith, philosophy, the Church and the mature believer he calls the 'gnostic'. It moves from subject to subject. This edition gives Book III, on marriage, only in Latin, and quotes rival teachers in order to answer them.",
+ "in_brief": "Clement's deliberately mixed collection of notes on faith, philosophy and the mature believer he calls the 'Gnostic'. It passes constantly from one subject to another and sets out rival teachings in order to oppose them. This edition gives Book III, on marriage, only in Latin; the beginning of Book I and the original Book VIII are missing.",
  "claims": [
   {
    "id": "c1",
@@ -96,17 +96,17 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "Book I reckons years to the death of Commodus, so that part was written after it; the editor's notice reports Eusebius placing the work under Severus.",
-   "basis": "editor",
-   "confidence": "Widely Accepted",
+   "statement": "Book I reckons the years from Adam to the death of Commodus, which the editor's notice puts in a.d. 192.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 30603,
      "words": "and from Adam to the death of Commodus, five thousand"
     },
     {
-     "line": 14989,
-     "words": "concludes that he wrote this work during the"
+     "line": 14985,
+     "words": "The latest date to which he brings down his chronology"
     }
    ]
   },
@@ -147,7 +147,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "'Gnostic' here is Clement's own name for the truly pious believer he commends, so it should not be read as meaning the rival sects.",
+   "statement": "Clement uses 'Gnostic' for the truly pious believer he commends. Used in that way, it should not be read as a name for the rival sects he opposes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -164,13 +164,17 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Views of teachers such as Basilides and Valentinus reach the reader here through Clement, who reports them in order to answer them.",
+   "statement": "Clement says he will set out the dogmas of notable sects and oppose them. Words of Basilides and Valentinus therefore reach the reader through an opponent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 38949,
-     "words": "Idea of Martyrdom Refuted."
+     "line": 27584,
+     "words": "The dogmas taught by remarkable sects will be"
+    },
+    {
+     "line": 38952,
+     "words": "Basilides, in the twenty-third book of the"
     },
     {
      "line": 39087,
@@ -215,7 +219,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The opening of Book I is missing; the editor's notice says the original eighth book is lost and the text now under that name is unconnected.",
+   "statement": "The opening of Book I is missing. The notice says the original eighth book is lost, the text now so called is unconnected, and the text of Clement's works greatly needs correction.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +230,10 @@
     {
      "line": 14956,
      "words": "of eight books. The eighth book is lost;"
+    },
+    {
+     "line": 15080,
+     "words": "greatly needs to be expurgated and amended."
     }
    ]
   },
@@ -252,6 +260,27 @@
     {
      "line": 54227,
      "words": "On the 18th of July, 1870, Pius the Ninth,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor's notice reports Eusebius placing the work under Severus (193-211). It thinks the first part probably appeared about 194 and the whole likely before Clement left Alexandria in 202.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14983,
+     "words": "In all probability, the first part of it was given"
+    },
+    {
+     "line": 14989,
+     "words": "concludes that he wrote this work during the"
+    },
+    {
+     "line": 14991,
+     "words": "It is likely"
     }
    ]
   }
@@ -309,7 +338,7 @@
    "ref": "Book IV, ch. 8",
    "lines": [
     38567,
-    38607
+    38648
    ],
    "anchor": {
     "line": 38581,
@@ -319,8 +348,8 @@
    "questions": [
     "C8.S2"
    ],
-   "establishes": "Clement says women and men, slave and free, share one nature of soul and the same virtue and may philosophize without learning, while bodily differences fit women for childbearing and housekeeping.",
-   "limit": "Equality of virtue is joined with differing roles; both belong to what he says."
+   "establishes": "Clement says women and men share one human nature and virtue; slave, woman or boy may philosophize without learning. Yet women are for childbearing and housekeeping, and males are 'preferable at everything' unless effeminate.",
+   "limit": "Equal virtue is joined with different roles and a male preference in the same chapter; quoting only one side misleads."
   },
   {
    "id": "p4",
@@ -338,7 +367,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Clement says fleeing persecution is commanded care, and that one who offers himself for arrest or provokes it shares in the persecutor's guilt.",
+   "establishes": "Clement says the Lord's command to flee persecution teaches care, and that one who presents himself for capture becomes an accomplice in the persecutor's crime, and wholly guilty if he provokes it.",
    "limit": "An argument aimed at rash volunteers. It implies some did this, but not how many."
   },
   {
@@ -347,7 +376,7 @@
    "ref": "Book VI, ch. 6",
    "lines": [
     46430,
-    46530
+    46578
    ],
    "anchor": {
     "line": 46456,
@@ -359,8 +388,8 @@
     "C4.S6",
     "C11.S5"
    ],
-   "establishes": "Clement argues that the Lord preached in Hades to Jews and righteous Gentiles, and that the apostles did too, so that those willing could repent and be saved.",
-   "limit": "He marks part of it as his own opinion. It is one writer's argument from Scripture and fairness."
+   "establishes": "Clement argues that the Lord, and his apostles after him, preached the Gospel in Hades, so that Jews and Gentiles who had lived righteously could repent and be saved; condemning them unheard would be unjust.",
+   "limit": "He marks parts of it as his own opinion, and leaves open whether the Lord himself preached to the Gentiles there or the apostles did. One writer's argument from Scripture and fairness."
   },
   {
    "id": "p6",
@@ -398,7 +427,7 @@
     "C2.S8",
     "C7.S4"
    ],
-   "establishes": "Clement says made images and buildings cannot be holy and God needs no sacrificial food; the altar on earth is the congregation gathered in prayer.",
+   "establishes": "Clement says man-made temples and images cannot be holy and God needs no sacrificial food. By 'the Church' he means the assembled elect, not the place; the earthly altar is the congregation at prayer.",
    "limit": "Apologetic argument against pagan worship, quoting pagan poets. It states his view of worship, not the arrangement of meeting places."
   },
   {
@@ -407,7 +436,7 @@
    "ref": "Book VII, ch. 17",
    "lines": [
     52888,
-    53012
+    53025
    ],
    "anchor": {
     "line": 52903,
@@ -420,7 +449,7 @@
     "C11.S7"
    ],
    "establishes": "Clement argues that the true Church is one and older than the heresies, which arose later and break from the apostles' single tradition.",
-   "limit": "A partisan argument against rivals, with his own reckoning of dates; the rivals do not speak for themselves here."
+   "limit": "A partisan argument against rivals, with his own reckoning of dates; the rivals do not speak for themselves here. The English follows a proposed correction to one emperor's name, as a footnote explains."
   }
  ]
 }

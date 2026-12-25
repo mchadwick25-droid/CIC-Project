@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition dates the treatise to 426 or 427.",
+   "statement": "The edition dates the treatise to 426 or 427, because Augustine's Retractations, which it puts about 427, name it among the very last of his works.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 644,
      "words": "One Book. Written in 426 or 427."
+    },
+    {
+     "line": 18370,
+     "words": "they are in that work mentioned the very last"
     }
    ]
   },
@@ -198,6 +202,40 @@
      "words": "New York, September, 1887."
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Augustine argues that Scripture shows both a free choice of will, since God gives commands, and a grace without which no good can be done and which is not given for merits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18597,
+     "words": "precepts themselves would be of no use to a man unless"
+    },
+    {
+     "line": 18767,
+     "words": "without which we are not able to do any good thing"
+    },
+    {
+     "line": 18906,
+     "words": "grace is not given according to our merits"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "An editor's note says Augustine wrote two works for these monks: this one first, and then On Rebuke and Grace.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18369,
+     "words": "for whose instruction Augustin composed the two following treatises"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -284,7 +322,7 @@
     "C4.S1"
    ],
    "establishes": "Faith without good works is not enough; faith that works by love is rewarded with eternal life, which is still grace because the good works are God's gift.",
-   "limit": "Augustine's reading of Paul and James against two opposite errors; other Christians of his day could dispute it."
+   "limit": "Augustine's reading of Paul and James, set against two opposite errors: relying on faith without good works, and boasting of works as one's own."
   },
   {
    "id": "p5",
@@ -353,7 +391,7 @@
    "ref": "Ch. 44-45",
    "lines": [
     19709,
-    19750
+    19772
    ],
    "anchor": {
     "line": 19712,
@@ -366,8 +404,8 @@
     "C3.S7",
     "C4.S5"
    ],
-   "establishes": "Infants receive grace without merit; why one is baptised and another dies unbaptised he refers to God's secret judgment, without injustice in God.",
-   "limit": "Augustine's use of infant baptism against the Pelagians; he says the reason is not known in this life."
+   "establishes": "Infants receive grace without merit. Why one is baptised and another dies unbaptised he leaves to God's secret, just judgment. Pharaoh, he adds, was hardened both by God and by his own free will.",
+   "limit": "Augustine's use of infant baptism against the Pelagians. He offers no reason for the difference, only that God will reveal it, if not in this life then in the next."
   }
  ]
 }

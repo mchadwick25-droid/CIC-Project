@@ -10,7 +10,7 @@
   15073,
   22097
  ],
- "in_brief": "Basil's nine sermons on the creation account in Genesis, preached to a congregation that included working people. He mostly reads the text plainly, draws on the science of his day, argues with philosophers, astrologers, Jews and others, and turns creatures into moral lessons.",
+ "in_brief": "Basil's nine sermons on the creation account in Genesis, preached to a congregation that included working people. In the last he insists on the literal sense. He uses the science of his day, argues with Greek philosophers and with Jews, and says he aims to build up the Church.",
  "claims": [
   {
    "id": "c1",
@@ -32,13 +32,21 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor says it is quite uncertain when, and where, the homilies were delivered.",
+   "statement": "The editor calls when and where the homilies were delivered quite uncertain. He quotes Fialon, who places them in Basil's years as bishop, but he questions Fialon's reasoning.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15085,
      "words": "they were delivered is quite"
+    },
+    {
+     "line": 4845,
+     "words": "épiscopat, enfin. l’Hexaméron"
+    },
+    {
+     "line": 4849,
+     "words": "The theory is suggestive, but I am"
     }
    ]
   },
@@ -194,7 +202,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Basil's brother Gregory wrote his own Hexaemeron and praised this one highly; the editor calls Ambrose's work of the same name an imitation.",
+   "statement": "Basil's brother Gregory wrote his own Hexaemeron. The editor calls Ambrose's work of that name an imitation of Basil's, and says Eustathius Afer translated Basil's into Latin about 440.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -205,19 +213,27 @@
     {
      "line": 15123,
      "words": "The Hexæmeron of Ambrose is rather an"
+    },
+    {
+     "line": 15125,
+     "words": "was translated into Latin by"
     }
    ]
   },
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The editor notes that the ninth homily ends abruptly. Some other sermons on creation printed among Basil's works are not considered genuine by several scholars.",
+   "statement": "The editor notes that the ninth homily ends abruptly. Three further sermons, on man's creation and Paradise, are credited to Basil by Combefis and Du Pin but rejected by Tillemont, Maran, Garnier and others.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 4759,
      "words": "here. It may, however, be noted that the Ninth Homily ends"
+    },
+    {
+     "line": 4770,
+     "words": "which are attributed to Basil by Combefis and Du Pin"
     },
     {
      "line": 4771,
@@ -294,7 +310,8 @@
    },
    "speaker": "Basil",
    "questions": [
-    "C5.S4"
+    "C5.S4",
+    "C11.S3"
    ],
    "establishes": "Against philosophers who made the world eternal or ruled by chance, Basil argues that Genesis names a Creator, a beginning and therefore an end.",
    "limit": "A preacher's argument against views as he sums them up, using the geometry and astronomy of his time."
@@ -351,11 +368,10 @@
    },
    "speaker": "Basil",
    "questions": [
-    "C4.S3",
-    "C13.S6"
+    "C4.S3"
    ],
    "establishes": "Basil attacks astrology: birth moments cannot be measured so finely, and fate would destroy free action, reward and punishment.",
-   "limit": "An argument against astrologers as he describes them; it shows the preacher's concern, not how many hearers consulted them."
+   "limit": "An argument against astrologers as he describes them. His remark that the error holds a great many is a preacher's impression, not a count."
   },
   {
    "id": "p5",

@@ -10,7 +10,7 @@
   3582,
   4259
  ],
- "in_brief": "Augustine, once a Manichaean, answers the opening of a letter of Manichaeus that he says nearly all his hearers' beliefs are contained in. He asks for proof, attacks the picture of two bordering realms, and argues that every nature, as nature, is good. Only the start of the letter is refuted.",
+ "in_brief": "Augustine, once a Manichaean, answers the opening of a letter of Manichaeus. He says it holds almost all that Manichaeans believe. He asks for proof, attacks the picture of a land of light bordered by a land of darkness, and argues that every nature, as nature, is good. Only the start of the letter is refuted.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "The NPNF headnote dates the work to about 397, after Augustine had become bishop of Hippo.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 3612,
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a point-by-point refutation that quotes the Manichaean letter and answers it, with prayer and appeals to the reader.",
+   "statement": "It is a point-by-point refutation that quotes the Manichaean letter and answers it, opening with a prayer and speaking directly to Manichaeans.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -83,13 +83,17 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Augustine chose this letter because, he says, almost all the Manichaeans' belief is contained in it and they had read it as enlightenment.",
+   "statement": "Augustine takes up this letter because, he says, almost all that Manichaeans believe is in it. He recalls that when he read it with them they thought him enlightened.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3675,
      "words": "that treatise which he calls the Fundamental Epistle"
+    },
+    {
+     "line": 3675,
+     "words": "For in that unhappy time when we read it"
     }
    ]
   },
@@ -143,7 +147,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Augustine later says the book refutes only the start of the letter; on the rest he made notes, to draw on if he ever had leisure for a full answer.",
+   "statement": "Augustine later says the book refutes only the start of the letter. On the rest he added notes that he says overthrow it all, for use if he ever had time to answer the whole.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -218,6 +222,40 @@
      "words": "This work was written after the author had become Bishop of Hippo.—A.H.N."
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Augustine attacks Manichaeus's land of light bordered by a land of darkness, and argues that every nature, as nature, is good and that evil is corruption.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3844,
+     "words": "In one direction on the border of this bright and holy land"
+    },
+    {
+     "line": 4095,
+     "words": "every nature, as far as it is nature, is good"
+    },
+    {
+     "line": 4124,
+     "words": "the whole of that which is called evil is nothing else than corruption"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor thinks the Fundamental Epistle was a kind of handbook for Manichaean catechumens or Hearers. He offers this as what it seems to have been.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3612,
+     "words": "The Fundamental Epistle seems to have been a sort of hand-book"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -246,7 +284,7 @@
     "C11.S7"
    ],
    "establishes": "Augustine wants Manichaeans amended, by consolation, exhortation and quiet discussion rather than strife or persecution, because he once held their errors himself.",
-   "limit": "Augustine's stance toward Manichaeans in this book around 397. It does not show how Manichaeans were treated, or what he urged toward other groups."
+   "limit": "Augustine's stance toward Manichaeans in this book. He also says here that God uses punishment, even through human hands, to heal. It does not show how Manichaeans were in fact treated."
   },
   {
    "id": "p2",
@@ -286,7 +324,7 @@
     "C6.S4"
    ],
    "establishes": "Augustine says he would not believe the gospel unless moved by the Catholic Church's authority, so Manichaeans cannot use it to prove Manichaeus an apostle.",
-   "limit": "A sentence inside an argument about Manichaeus. The editor marks it as an early assertion of Scripture depending on the Church; later uses are not Augustine's."
+   "limit": "A sentence inside an argument about Manichaeus, giving Augustine's own reason for belief. The nineteenth-century editor calls it one of the earliest distinct statements that Scripture depends on the Church for authority."
   },
   {
    "id": "p4",
@@ -302,11 +340,10 @@
    },
    "speaker": "Augustine, recalling his years as a Manichaean",
    "questions": [
-    "C11.S7",
-    "C7.S6"
+    "C11.S7"
    ],
    "establishes": "The Manichaeans honoured the day Manichaeus died with a cloth-draped platform, but kept the Pascha with little interest or special fast, because, he was told, Christ only seemed to suffer.",
-   "limit": "A former Hearer's memory, told against the sect years later. The explanation of the Pascha is the reply he says he received."
+   "limit": "A former Manichaean's memory, told against the sect years later. The explanation of the Pascha is the reply he says he received; the motive he gives Manichaeus is his own suspicion."
   },
   {
    "id": "p5",
@@ -325,7 +362,7 @@
     "C11.S7"
    ],
    "establishes": "Augustine says Mani's promise of certain knowledge ends in a demand to believe, and that faith rightly begins with the Church's wide authority before understanding follows.",
-   "limit": "A controversial argument against one Manichaean text. It reports no Manichaean reply."
+   "limit": "A controversial argument against one Manichaean text. The replies given to Manichaeus here are ones Augustine imagines for him."
   },
   {
    "id": "p6",
@@ -351,7 +388,7 @@
    "label": "Corruption permitted, punishment just, and a call back",
    "ref": "Chapters 37-41",
    "lines": [
-    4160,
+    4148,
     4226
    ],
    "anchor": {

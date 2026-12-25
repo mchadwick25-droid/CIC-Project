@@ -15,35 +15,50 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The work speaks in the name of Theophilus to Autolycus; the third book opens with that greeting.",
-   "basis": "text",
+   "statement": "The work speaks as Theophilus writing to Autolycus. The annotator of Eusebius says its genuineness has been attacked, in his view without sufficient reason.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10150,
      "words": "Theophilus to Autolycus, greeting"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25218,
+     "words": "The genuineness of the work has been attacked"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The volume's introductory notice reports from Eusebius that Theophilus was the sixth bishop of Antioch in Syria from the apostles.",
+   "statement": "The introductory notice, following Eusebius, makes Theophilus sixth bishop of Antioch in Syria. The annotator of Eusebius says this rests on Eusebius alone, but sees no good ground to doubt it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 7698,
      "words": "declares that he was the sixth bishop of Antioch in Syria"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25168,
+     "words": "We have only Eusebius"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25171,
+     "words": "there is no good ground for"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The introductory notice reports that he became bishop in 168 and died in 181 or 188.",
+   "statement": "The introductory notice puts his start as bishop in 168 and his death in 181 or 188. The annotator of Eusebius has him alive at least until 181 or 182.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 7701,
@@ -52,35 +67,41 @@
     {
      "line": 7703,
      "words": "a.d. 181, or in a.d. 188"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25282,
+     "words": "Theophilus must have lived at least as late as 181 or 182"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "Book III reckons years to the death of \"Emperor Verus\", so was finished later. The chapter heading says Marcus Aurelius; a footnote says Verus died in 169.",
-   "basis": "text",
+   "statement": "Book III counts to the death of an emperor it calls Aurelius Verus. A footnote dates this 169; the annotator of Eusebius takes it as Marcus Aurelius's death in 180, making the work later.",
+   "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 11058,
-     "words": "the Emperor Verus is 237 years 5 days"
-    },
-    {
-     "line": 11023,
-     "words": "Roman Chronology to the Death of M. Aurelius"
+     "line": 11076,
+     "words": "the death of the Emperor Aurelius Verus"
     },
     {
      "line": 11079,
      "words": "As Verus died"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25164,
+     "words": "quotes from a work in which the death of Marcus"
     }
    ]
   },
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Book II follows a conversation in which Autolycus asked who Theophilus's God was, called the teaching foolishness, and afterwards urged a fuller explanation.",
-   "basis": "text",
+   "statement": "Book II follows a conversation in which Autolycus thought the teaching foolish, then asked for more. The notice calls the occasion doubtful, but prefers spoken remarks to a published attack.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -90,6 +111,10 @@
     {
      "line": 8248,
      "words": "you then afterwards urged me to do"
+    },
+    {
+     "line": 7713,
+     "words": "occasion which called these forth is somewhat doubtful"
     }
    ]
   },
@@ -206,39 +231,57 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The introductory notice says these three books are his only surviving writing, though works against heresies and commentaries are attributed to him.",
+   "statement": "The introductory notice calls these three books his only surviving writing. Otto in 1861 knew just three manuscripts of them, the Paris one holding only Book III.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 7711,
      "words": "the sole remaining specimen of his writings consists of"
+    },
+    {
+     "file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
+     "line": 505,
+     "words": "Reperiuntur hodie, ut investigando cognovi, tres"
+    },
+    {
+     "file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
+     "line": 508,
+     "words": "lectiones suppeditat et ultimus, h. e. Parisinus, non"
     }
    ]
   },
   {
    "id": "c13",
-   "field": "relationship",
-   "statement": "Theophilus says he has given an account of Satan in another place, so this is not all he wrote.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "place",
+   "statement": "He says the Tigris and Euphrates border on \"our own regions\". That would fit the report that he was bishop of Antioch in Syria.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 9475,
-     "words": "for I have also given an account of him in another"
+     "line": 9325,
+     "words": "for these border on our own regions"
+    },
+    {
+     "line": 7698,
+     "words": "declares that he was the sixth bishop of Antioch in Syria"
     }
    ]
   },
   {
    "id": "c14",
    "field": "dependency",
-   "statement": "For his dating he appeals to older records and writers, naming Manetho the Egyptian, Menander of Ephesus and Josephus.",
+   "statement": "For his dating he appeals to other records and writers, naming Manetho the Egyptian, Menander of Ephesus and Josephus, as well as the years given in Scripture.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10869,
      "words": "our chronology given by the writers Manetho the Egyptian"
+    },
+    {
+     "line": 10897,
+     "words": "I will then begin first with the recorded genealogies"
     }
    ]
   },
@@ -258,13 +301,17 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The introductory notice judges him somewhat fond of fanciful interpretations of Scripture. That is the editors' judgment.",
+   "statement": "The introductory notice judges him somewhat fond of fanciful interpretations of Scripture. Footnotes also correct some of his references, such as a Plato quotation credited to the wrong book.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 7721,
      "words": "somewhat fond of fanciful interpretations of Scripture"
+    },
+    {
+     "line": 10653,
+     "words": "The following quotation is"
     }
    ]
   }
@@ -272,7 +319,7 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "introductory notes and notice, lines 7626-7737; Book III, chapters 27-30, lines 11022-11175"
+   "looked_in": "where the work was written: introductory notes and notice, lines 7626-7737; Book III, chapters 27-30, lines 11022-11175"
   }
  ],
  "passages": [
@@ -294,7 +341,7 @@
     "C2.S2"
    ],
    "establishes": "Theophilus answers that sin clouds the soul's sight of God. God cannot be described; he is angry with wrongdoers and merciful to those who love and fear him.",
-   "limit": "One apologist's reply to one challenger. \"Show me thy God\" is the challenge he puts in Autolycus's mouth; the answer is Theophilus's."
+   "limit": "One apologist's reply to one challenger. \"Show me thy God\" is the challenge he attributes to Autolycus; the answer is Theophilus's."
   },
   {
    "id": "p2",
@@ -318,7 +365,7 @@
   },
   {
    "id": "p3",
-   "label": "Honour the emperor, worship God only",
+   "label": "Honour the king, worship God only",
    "ref": "Book I, ch. 11",
    "lines": [
     8069,
@@ -330,6 +377,7 @@
    },
    "speaker": "Theophilus, addressing Autolycus",
    "questions": [
+    "C9.S3",
     "C9.S4"
    ],
    "establishes": "He will honour and pray for the king, who is a man appointed by God to judge justly, but will not worship him.",
@@ -371,10 +419,11 @@
    "speaker": "Theophilus, addressing Autolycus",
    "questions": [
     "C2.S3",
-    "C5.S2"
+    "C5.S2",
+    "C5.S4"
    ],
    "establishes": "Theophilus reads the fourth day of creation as figures: sun for God, moon for man, the three earlier days for God, his Word and his wisdom.",
-   "limit": "A figurative reading made in passing. It names a threesome but does not set out a developed doctrine of three persons."
+   "limit": "A figurative reading made in passing; it names the three without explaining how they are one. A footnote calls this the earliest use of the word \"Trinity\"; that is the editor's claim."
   },
   {
    "id": "p6",
@@ -394,8 +443,8 @@
     "C4.S2",
     "C2.S7"
    ],
-   "establishes": "The tree was good; disobedience brought pain and death. Adam was as an infant. Man was made neither mortal nor immortal, but free and capable of either.",
-   "limit": "One second-century author's reading of Genesis. It speaks of what Adam's disobedience brought, not of guilt passed to infants."
+   "establishes": "The tree was good; disobedience brought pain and death. Adam was as an infant. Man was made neither mortal nor immortal, but free. Expulsion was a kindness, and the obedient can gain everlasting life.",
+   "limit": "One early author's reading of Genesis. These lines tell what Adam's disobedience brought and what each person's obedience can gain; read them as that, not as a full teaching on inherited guilt."
   },
   {
    "id": "p7",
@@ -412,9 +461,10 @@
    "speaker": "Theophilus, addressing Autolycus",
    "questions": [
     "C9.S1",
-    "C8.S4"
+    "C8.S4",
+    "C12.S1"
    ],
-   "establishes": "He cites prophets and Gospel on chastity, divorce and love of enemies, then denies charges of loose living and eating human flesh; Christians may not even watch gladiators.",
+   "establishes": "He cites Solomon, Isaiah and the Gospel on chastity, divorce and love of enemies, then denies charges of loose living and eating human flesh. Christians may not watch gladiators or the other shows.",
    "limit": "A defence of Christians by one of them, stating what they are taught and claim to do. The charges he answers are reported in chapter 4."
   },
   {

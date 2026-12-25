@@ -12,7 +12,7 @@
   974,
   16211
  ],
- "in_brief": "A long Greek work against heresies, taken by the edition to be by Hippolytus of Rome. It argues that they borrow from Greek philosophy, attacks Callistus, a church leader at Rome,, and ends with the writer's own faith. Read it as an opponent's account.",
+ "in_brief": "A long Greek work against heresies, taken by the edition to be by Hippolytus of Rome. It argues that heresies borrow from Greek philosophy, attacks Callistus, a church leader at Rome, and ends with the writer's own faith. Read it as an opponent's account.",
  "claims": [
   {
    "id": "c1",
@@ -39,7 +39,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The rediscovered manuscript had Origen's name written on it, and it was first published as his; the edition rejects that attribution.",
+   "statement": "The rediscovered manuscript had Origen's name written on it, and it was first published as his. The edition rejects that, and reports that others had proposed Caius, Epiphanius or Tertullian.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -50,6 +50,10 @@
     {
      "line": 755,
      "words": "Miller in ascribing the work to Origen"
+    },
+    {
+     "line": 764,
+     "words": "Fessler and Baur ascribed to Caius"
     }
    ]
   },
@@ -69,7 +73,7 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "A note to Eusebius argues the writer was probably a Roman presbyter leading a party that rejected Callistus; the Refutation's edition calls him bishop of Portus.",
+   "statement": "A note to Eusebius thinks the writer was probably a Roman presbyter whose party rejected Callistus and set him up as rival bishop. The Refutation's edition calls him bishop of Portus.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -155,7 +159,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The writer is a party to the quarrels at Rome: he says he and others opposed Zephyrinus and Callistus, who he says aided Noetus's followers.",
+   "statement": "The writer is a party to the quarrels at Rome. He says Zephyrinus and Callistus helped Noetus's followers to prevail, while he and others opposed and refuted those followers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -209,9 +213,9 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "The English here is the Ante-Nicene Fathers translation by J. H. MacMahon, with bracketed additions and notes from the American editor.",
+   "statement": "The English is J. H. MacMahon's Ante-Nicene Fathers translation. The American editor calls the translator's insertions sometimes excessive, says he trims some, and adds bracketed notes of his own.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 980,
@@ -338,7 +342,7 @@
   },
   {
    "id": "p3",
-   "label": "Callistus's own words about one God",
+   "label": "Callistus on one God, as his opponent reports him",
    "ref": "Book IX, ch. 7",
    "lines": [
     13842,
@@ -370,12 +374,13 @@
    "speaker": "The writer, attacking Callistus",
    "questions": [
     "C6.S1",
+    "C6.S6",
     "C7.S5",
     "C8.S4",
     "C8.S5"
    ],
-   "establishes": "Attacks Callistus for receiving sinners, keeping sinful or remarried clergy, allowing certain unmarried unions, and comparing the Church to Noah's ark with clean and unclean.",
-   "limit": "An opponent's indictment. It shows what was disputed at Rome, not Callistus's own account of his rules or their results."
+   "establishes": "Attacks Callistus for receiving sinners, keeping sinful bishops and remarried or married clergy, allowing certain unmarried unions, which he says led to abortion, and likening the Church to Noah's ark.",
+   "limit": "An opponent's indictment. It shows what was disputed at Rome, not Callistus's own account. A note says the wording about unwedded women is read in different ways."
   },
   {
    "id": "p5",
@@ -434,8 +439,8 @@
     "C3.S1",
     "C3.S6"
    ],
-   "establishes": "Says the Logos took real human nature, toiled, hungered and suffered; those who learn the true God escape judgment fire and receive immortality and deification.",
-   "limit": "A preacher's appeal closing a polemical work; its images of punishment and reward are his own."
+   "establishes": "Says the Logos took real human nature, toiled, hungered and suffered. Those who learn the true God escape the fire of judgment and receive an immortal body and deification.",
+   "limit": "The writer's appeal closing a polemical work. It gives his own picture of judgment and reward, not a survey of what Christians held."
   },
   {
    "id": "p8",
@@ -453,8 +458,8 @@
    "questions": [
     "C2.S4"
    ],
-   "establishes": "Says they hold Priscilla and Maximilla prophetesses, rank these women above the apostles, and add new fasts, while agreeing with the Church about God and Christ.",
-   "limit": "An outside and scornful description of a rival group; their books are not quoted here."
+   "establishes": "Says they hold Priscilla and Maximilla prophetesses and rank them above the apostles, and add new fasts. They agree with the Church about God and Christ, though some side with Noetus.",
+   "limit": "An outside and scornful description of a rival group. He judges their many books silly rather than letting them speak in these lines."
   }
  ]
 }

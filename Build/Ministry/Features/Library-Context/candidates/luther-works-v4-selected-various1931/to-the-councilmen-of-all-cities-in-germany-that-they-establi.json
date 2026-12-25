@@ -100,21 +100,25 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "It argues as one side in the Reformation quarrel, treating monasteries, the old universities and the pope as the devil's work.",
+   "statement": "It argues as one side in the Reformation quarrel, calling monasteries the devil's nests, the old universities and monasteries devil's schools, and the pope's realm antichristian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 4948,
+     "words": "to see his nests, the monasteries"
+    },
+    {
      "line": 5101,
-     "words": "that those ass-stables and devil's-schools"
+     "words": "those ass-stables and devil"
     },
     {
-     "line": 4946,
-     "words": "prince and god of this world"
+     "line": 5649,
+     "words": "then have left undisturbed the pope and the sophists"
     },
     {
-     "line": 5648,
-     "words": "have left undisturbed the pope and the sophists"
+     "line": 5650,
+     "words": "the whole antichristian realm"
     }
    ]
   },
@@ -136,6 +140,10 @@
     {
      "line": 5263,
      "words": "Thus it was done in ancien"
+    },
+    {
+     "line": 5832,
+     "words": "In these branches the Greeks in former"
     }
    ]
   },
@@ -162,19 +170,23 @@
     {
      "line": 4813,
      "words": "translated into Latin by Obsopoeus"
+    },
+    {
+     "line": 4814,
+     "words": "with a highly laudatory preface by Melanchthon"
     }
    ]
   },
   {
    "id": "c10",
    "field": "language",
-   "statement": "It was evidently written in German: it addresses German councils, and the introduction speaks of a later Latin translation.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "A translator's note quotes Luther's own German wording, and the introduction says the treatise was translated into Latin. What is held here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 4848,
-     "words": "To the Burgomasters and Councilmen of all cities"
+     "line": 5064,
+     "words": "eyn recht gulden iar"
     },
     {
      "line": 4813,
@@ -228,6 +240,69 @@
      "words": "Paul brought it to the Greeks"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "It asks councils to pay for schools for boys and girls, giving as reasons God's command, the languages of Scripture and good civil government. It also asks for good libraries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5010,
+     "words": "why should not at least as much be devoted to the poor"
+    },
+    {
+     "line": 5130,
+     "words": "it is the command of God"
+    },
+    {
+     "line": 5417,
+     "words": "we shall not long preserve the"
+    },
+    {
+     "line": 5752,
+     "words": "suffice to establish"
+    },
+    {
+     "line": 5984,
+     "words": "effort or expense should be spared to found good libraries"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1931 editor says Luther has chiefly the Latin or higher schools in view, though he does not ignore the need for common schools.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4771,
+     "words": "Though Luther has in view primarily"
+    },
+    {
+     "line": 4773,
+     "words": "common or public schools"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "An editor's note says the text misnumbers one of two psalms cited on Scripture study, through Luther or his printer, and calls the use made of both verses forced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5654,
+     "words": "By mistake Luther or his printer prefixed"
+    },
+    {
+     "line": 5655,
+     "words": "mistake is the forced application of the two psalm verses"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -263,7 +338,7 @@
    "ref": "Third consideration",
    "lines": [
     5129,
-    5305
+    5306
    ],
    "anchor": {
     "line": 5247,
@@ -313,7 +388,7 @@
     "C5.S2",
     "C6.S4"
    ],
-   "establishes": "Reading Scripture through the fathers' expositions is, he says, half guesswork; knowledge of the languages serves far better and lets hearers judge teaching.",
+   "establishes": "He calls the fathers' comment half guesswork, half error; the languages give a far better reading, and those who judge a preacher's teaching must know them.",
    "limit": "Luther's judgement in 1524, against medieval theologians. He honours the fathers' diligence while faulting their lack of languages."
   },
   {
@@ -342,7 +417,7 @@
    "ref": "On libraries",
    "lines": [
     5954,
-    6129
+    6146
    ],
    "anchor": {
     "line": 6105,

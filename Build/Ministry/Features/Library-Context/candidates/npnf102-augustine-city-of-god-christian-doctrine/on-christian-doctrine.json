@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   48139,
-  55780
+  55779
  ],
- "in_brief": "Augustine's four books on how to discover the meaning of Scripture and how to make it known. The editor dates the first three to 397 and the fourth to 426. Books I to III deal with interpretation; Book IV with the Christian teacher's speech. This English translation is by J. F. Shaw.",
+ "in_brief": "Augustine's four books on finding the meaning of Scripture and making it known. Books I to III deal with interpretation, Book IV with the Christian teacher's speech. The editor dates the first three to 397 and the fourth to 426, though Augustine says he finished Book III only later. This is J. F. Shaw's English translation.",
  "claims": [
   {
    "id": "c1",
@@ -32,20 +32,30 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor says the first three books were written in 397 and the fourth added in 426.",
+   "statement": "Schaff dates the first three books to 397 and the fourth to 426. Bruder, in 1838, says about 397, and works out the finishing year from Augustine's remark on Caesarea eight years earlier.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 48168,
      "words": "three books were written a.d. 397"
+    },
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 119,
+     "words": "circa annum Chr."
+    },
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 130,
+     "words": "libri IV. cap. 24., ubi in"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Augustine's quoted account says the work lay unfinished partway through Book III; later he completed that book and added the fourth.",
+   "statement": "Augustine's quoted account says he found the work unfinished, partway through Book III. He then completed that book and added the fourth.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -164,7 +174,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "He says he once learnt and taught rhetoric in secular schools. Book IV does not lay out its rules, but draws on Cicero.",
+   "statement": "He says he learnt and taught rhetoric in secular schools. Book IV does not lay out its rules, but quotes an unnamed master of Roman eloquence, whom the edition identifies as Cicero.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -173,25 +183,35 @@
      "words": "such as I have learnt, and taught too, in the secular schools"
     },
     {
-     "line": 54699,
-     "words": "himself seems to have intended that the following three directions"
+     "line": 54698,
+     "words": "the great master of Roman eloquence"
+    },
+    {
+     "line": 54427,
+     "words": "Orator, According to Cicero, is to Teach"
     }
    ]
   },
   {
    "id": "c11",
-   "field": "relationship",
-   "statement": "In Book IV he draws examples of speaking styles from Scripture and from Church teachers, especially Cyprian and Ambrose.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Which Latin version Augustine means by the 'Itala' is disputed. A note here says a revised Old Latin; Burkitt, in 1896, said Jerome's Vulgate; others, reported in 1926, suspected a copying mistake.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 55093,
-     "words": "Chapter 21.—Examples of the"
+     "line": 50527,
+     "words": "Vetus Latina"
     },
     {
-     "line": 55094,
-     "words": "Drawn from the Teachers of the Church, Especially"
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 7552,
+     "words": "Itala in which he identified the much discussed word"
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 7577,
+     "words": "that Iíaía is a copyist's"
     }
    ]
   },
@@ -232,8 +252,8 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "The work is in Latin in the original; the editor cites it as De Doctrina Christiana and names Latin editions.",
-   "basis": "editor",
+   "statement": "Augustine wrote in Latin; this file is an English translation. A Latin text, edited by Bruder in 1838 from the Benedictine text, is held separately.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -241,8 +261,9 @@
      "words": "De Doctrina Christiana libri quatuor"
     },
     {
-     "line": 724,
-     "words": "Car. Herm. Bruder"
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 30,
+     "words": "BENEDICTINORUM RECENSIONE"
     }
    ]
   },
@@ -266,9 +287,9 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The summaries headed Argument speak of 'the author' in the third person, so they should not be quoted as Augustine's words.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The summaries headed Argument, before the books, speak of Augustine as 'the author'. They describe his work and are not in his own voice.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 53578,
@@ -284,11 +305,11 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "editor's preface, lines 719-745; introductory note, lines 48156-48203; Augustine's preface, lines 48341-48546"
+   "looked_in": "editor's preface, lines 719-745; introductory note, lines 48156-48203; Augustine's preface, lines 48341-48546; Bruder's 1838 preface"
   },
   {
    "field": "transmission",
-   "looked_in": "editor's preface, lines 719-739; introductory note, lines 48156-48203"
+   "looked_in": "which manuscripts lie behind Shaw's English: editor's preface, lines 719-739; introductory note, lines 48156-48203"
   }
  ],
  "passages": [
@@ -325,8 +346,7 @@
    },
    "speaker": "Augustine, in his own voice",
    "questions": [
-    "C5.S2a",
-    "C5.S2b"
+    "C5.S2a"
    ],
    "establishes": "A reading that builds up love is not deceptive even if it misses the writer's meaning, but the reader should still be corrected.",
    "limit": "Augustine's own principle of interpretation; he also warns that rash readings can shake faith."
@@ -367,8 +387,8 @@
    "questions": [
     "C5.S3b"
    ],
-   "establishes": "Augustine describes very many Latin translations, shows errors in some, prefers the Itala, and corrects the Latin from the Greek.",
-   "limit": "His judgment as a Latin teacher; the story of the seventy translators working apart he gives as a report."
+   "establishes": "Augustine describes very many Latin translations, shows errors in some, prefers the Itala, and would correct the Latin from the Greek. He gives way to the Septuagint even where the Hebrew differs.",
+   "limit": "His judgment as a Latin teacher. The story of the seventy translators working apart he gives as a report. Which version he means by the Itala is disputed."
   },
   {
    "id": "p5",
@@ -406,11 +426,30 @@
     "C5.S2b",
     "C5.S7a"
    ],
-   "establishes": "What cannot be referred to purity of life or sound doctrine is figurative; this shapes his reading of severity and seemingly wicked deeds.",
-   "limit": "Augustine's rule; he also says clear statements of severity are not to be taken figuratively."
+   "establishes": "What cannot, taken literally, be referred to purity of life or sound doctrine is figurative. He applies this to severity and seemingly wicked deeds ascribed to God and the saints.",
+   "limit": "Augustine's rule. He also says severity whose meaning is clear is not to be taken figuratively, and that the old saints' several wives were blameless in their time."
   },
   {
    "id": "p7",
+   "label": "One passage, more than one meaning",
+   "ref": "Book III, chs. 27-28",
+   "lines": [
+    52902,
+    52942
+   ],
+   "anchor": {
+    "line": 52923,
+    "words": "same words might be understood in several senses"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Several readings of the same words are safe if other passages of Scripture show them to be true. The Holy Spirit, he says, foresaw and provided for such readings.",
+   "limit": "Augustine's own principle. He ties it to support from other passages, and calls relying on reason alone dangerous."
+  },
+  {
+   "id": "p8",
    "label": "Preaching so that hearers understand",
    "ref": "Book IV, ch. 10",
    "lines": [
@@ -427,25 +466,6 @@
    ],
    "establishes": "A teacher should prefer being understood to fine Latin, watch whether the crowd follows, and rephrase until it does.",
    "limit": "Advice on how preaching ought to be done, by one teacher; it is not a record of any one service."
-  },
-  {
-   "id": "p8",
-   "label": "The preacher's life and his hearers",
-   "ref": "Book IV, ch. 27",
-   "lines": [
-    55582,
-    55634
-   ],
-   "anchor": {
-    "line": 55586,
-    "words": "But whatever may be the"
-   },
-   "speaker": "Augustine, in his own voice",
-   "questions": [
-    "C6.S8"
-   ],
-   "establishes": "A preacher who lives badly may still be heard with profit, but his conduct leads some to despise the word preached.",
-   "limit": "Augustine's view, about teachers in general whose lives do not match their words."
   }
  ]
 }

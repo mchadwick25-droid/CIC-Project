@@ -15,13 +15,17 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Letters two and three open in the name of Sulpitius Severus, and the first speaks of the life of Martin as the writer's own work. The volume lists them as undoubted.",
+   "statement": "Letters two and three open in the name of Sulpitius Severus, though Halm's edition omits the second greeting. The first calls the life of Martin the writer's own work. The volume lists them as undoubted.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2144,
      "words": "Sulpitius Severus to"
+    },
+    {
+     "line": 2145,
+     "words": "This salutation is"
     },
     {
      "line": 1996,
@@ -159,13 +163,17 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "For the death scene Sulpitius sends Bassula to those who were present, and says those present testified to him how Martin's face looked.",
+   "statement": "Sulpitius tells Bassula to ask those present at the death, then offers what he says is within his own knowledge. He cites those present for how Martin's face looked.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2365,
      "words": "direct your enquiries rather to those who were present"
+    },
+    {
+     "line": 2377,
+     "words": "comprised within my own knowledge"
     },
     {
      "line": 2479,
@@ -231,9 +239,45 @@
      "words": "sentence which soon follows is very confused"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume's introduction calls Sulpitius sincere, but says readers may often feel he is over-credulous in accepting miracles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "over-credulous in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Gennadius says Severus was led astray by the Pelagians in old age and then kept silent in penitence. The volume's introduction sees no ground for the charge of such opinions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42555,
+     "words": "In his old age, he was led",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 377,
+     "words": "incurred the charge of heresy"
+    }
+   ]
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a calendar year for the letters: the introduction, lines 343-495, and the three letters with their notes, lines 1980-2525"
+  }
+ ],
  "passages": [
   {
    "id": "p1",
@@ -251,7 +295,7 @@
    "questions": [
     "C14.S1"
    ],
-   "establishes": "Sulpitius argues that the saints are marked out more by dangers endured than by powers shown, and that Martin's escape from fire does him credit.",
+   "establishes": "Sulpitius argues that almost all the saints are more remarkable for dangers met than for virtues shown, and that Martin's escape from fire does him credit.",
    "limit": "A heated defence of Martin against a critic, whose words reach us only as Sulpitius reports them."
   },
   {
@@ -309,7 +353,7 @@
     "C12.S5"
    ],
    "establishes": "Martin dies praying on sackcloth and ashes after settling a church quarrel; monks, virgins and townspeople follow his body with hymns and mixed grief and joy.",
-   "limit": "Sulpitius relies partly on those present, and the speeches are as he gives them. The number of mourners is a reported figure.",
+   "limit": "Sulpitius relies partly on those present, and the speeches are as he gives them. The count of nearly two thousand monks is what he says people reported.",
    "read_with": "Letter III, opening"
   }
  ]

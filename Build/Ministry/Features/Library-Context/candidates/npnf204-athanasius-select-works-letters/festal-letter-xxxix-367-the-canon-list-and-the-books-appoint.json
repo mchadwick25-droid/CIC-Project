@@ -38,12 +38,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8444,
-     "words": "the fragments of the thirty-ninth"
+     "line": 8443,
+     "words": "fragments of the thirty-ninth"
     },
     {
      "line": 68717,
-     "words": "Of the particular books and their"
+     "words": "(For 367.) Of the particular books and their"
     }
    ]
   },
@@ -78,6 +78,10 @@
     {
      "line": 68760,
      "words": "matters with which you are"
+    },
+    {
+     "line": 68823,
+     "words": "But the former, my brethren"
     }
    ]
   },
@@ -252,8 +256,7 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C5.S1b",
-    "C5.S1c"
+    "C5.S1b"
    ],
    "establishes": "He writes against mixing apocryphal books with inspired Scripture, and presents his list as what was handed down to the fathers, urged by brethren.",
    "limit": "His own account of the ground of the list: what was handed down, as he understands it. It is not a record of a decision."
@@ -274,7 +277,7 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "He names twenty-two Old Testament books, with Baruch and the Epistle joined to Jeremiah, and a New Testament of Gospels, Acts, seven Catholic Epistles, fourteen of Paul and Revelation.",
+   "establishes": "He names twenty-two Old Testament books, with Baruch, Lamentations and the Epistle joined to Jeremiah, and a New Testament of Gospels, Acts, seven Catholic Epistles, fourteen of Paul and Revelation.",
    "limit": "One Alexandrian bishop's list in 367, as translated here. It does not show what every church then read."
   },
   {

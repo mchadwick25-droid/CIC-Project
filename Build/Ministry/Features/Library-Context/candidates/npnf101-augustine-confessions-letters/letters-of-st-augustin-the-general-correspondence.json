@@ -10,7 +10,7 @@
   21892,
   57638
  ],
- "in_brief": "A large selection of Augustine's letters outside the Jerome, Donatist and Pelagian groups, in Cunningham's English. Some are written to him by others. They answer questions on custom, baptism, prayer, war and church order. The translation is a selection, and the editor lists kinds of letters he left out.",
+ "in_brief": "A large selection of Augustine's letters, with some written to him by others, in Cunningham's English. Many answer requests, on church questions, on prayer and on what to do in danger. The editor lists the kinds of letters he left out. Letters with Jerome and letters to Donatists stand among them in the printed order.",
  "claims": [
   {
    "id": "c1",
@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The letters give Augustine's side. Where he reports a question or an objection, the words may be another's, as with arguments of Porphyry relayed to him.",
+   "statement": "Most of these letters give Augustine's side. Where he reports a question or an objection, the words may be another's, as with arguments of Porphyry relayed to him.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -130,13 +130,17 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "A translator's note on Letter XCI says a play on words lies in the Latin original and is necessarily lost in English.",
+   "statement": "The letters are translated from Latin. A note on Letter XCI explains a play on two Latin words in the original, which it says is lost in English.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 37326,
      "words": "Here culminates in the original a play upon words"
+    },
+    {
+     "line": 37332,
+     "words": "verb in Latin"
     }
    ]
   },
@@ -164,7 +168,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "In the later volume the selection omits almost all letters on Donatism, Pelagianism and the Trinity, long treatise-like letters, and many smaller ones.",
+   "statement": "The note to the second volume of the original translation says it omits almost all letters on Donatism, Pelagianism and the Trinity, long treatise-like letters, and many smaller ones.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -203,12 +207,29 @@
      "words": "used on both sides in regard to the genuineness of this letter,"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The printed order mixes groups. Letters to and from Jerome, and letters to Donatists, stand between the general letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25090,
+     "words": "To Jerome, His Most Beloved"
+    },
+    {
+     "line": 34030,
+     "words": "Hear, O Donatists, what the Catholic Church"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "editor's preface (lines 21716-21886) and the headings of the letters; Hippo appears in some letters but not for all"
+   "looked_in": "one place of writing for the letters: editor's preface (lines 21716-21886) and the headings of the letters"
   }
  ],
  "passages": [
@@ -236,7 +257,7 @@
   {
    "id": "p2",
    "label": "Infant baptism, sponsors and inherited guilt",
-   "ref": "Letter XCVIII",
+   "ref": "Letter XCVIII, sections 1-6",
    "lines": [
     39939,
     40151
@@ -245,13 +266,13 @@
     "line": 40110,
     "words": "by all who take pleasure in their baptism, and through whose holy"
    },
-   "speaker": "Augustine, quoting Boniface's questions",
+   "speaker": "Augustine, quoting Boniface's questions and Cyprian",
    "questions": [
     "C7.S1",
     "C4.S2",
     "C4.S5"
    ],
-   "establishes": "Augustine answers Boniface: the Spirit, not the sponsor's faith alone, gives new birth; baptism cancels guilt from Adam; later heathen rites by parents do not restore it.",
+   "establishes": "Augustine answers Boniface: new birth is the Spirit's work, even when those bringing the child intend only bodily healing; baptism cancels guilt from Adam; later heathen rites by parents do not restore it.",
    "limit": "His theological answer to one bishop's questions; the practice of others presenting orphans and slaves' children is what he says sometimes happens."
   },
   {
@@ -271,8 +292,8 @@
     "C4.S6",
     "C11.S5"
    ],
-   "establishes": "Augustine answers an objection drawn from Porphyry: whoever believed in Christ and lived piously, in any age or place, was saved by him.",
-   "limit": "The note here says he later explained one sentence on foreknowledge after Semipelagians used it; read the passage with that correction."
+   "establishes": "Answering Porphyry, Augustine says whoever believed in Christ, in any way knew him, and lived piously was saved, in any age. Where the gospel was not preached, Christ foresaw refusal.",
+   "limit": "Salvation here is always through Christ. The notes report that Augustine later explained his sentence on foreknowledge, after Semipelagians had quoted it."
   },
   {
    "id": "p4",
@@ -296,7 +317,7 @@
   {
    "id": "p5",
    "label": "A soldier can please God",
-   "ref": "Letter CLXXXIX",
+   "ref": "Letter CLXXXIX, sections 4-6",
    "lines": [
     53745,
     53808
@@ -364,11 +385,9 @@
     "words": "clergy, and laity, is alike, let not those who depend upon the aid"
    },
    "speaker": "Augustine, quoting Honoratus",
-   "questions": [
-    "C9.S1"
-   ],
-   "establishes": "Augustine says ministers should not leave people who need them: flee only if singled out while others can serve, or if no congregation remains.",
-   "limit": "His advice to Honoratus, who had argued otherwise; he says Honoratus need not follow it if he finds better."
+   "questions": [],
+   "establishes": "Augustine says ministers should not leave people who need them. They may flee when singled out while others can serve, when all remove together, or when no congregation remains.",
+   "limit": "His advice to Honoratus, who had argued otherwise, about barbarian raids; he says Honoratus need not follow it if he finds better."
   }
  ]
 }

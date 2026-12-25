@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Editors compare three Syriac manuscripts; one cites the piece as Canons of the Apostles, and one ends by calling it the treatise of Addaeus the apostle.",
+   "statement": "Editors compare three Syriac manuscripts; the third cites the piece as Canons of the Apostles and ends by calling it the treatise of Addaeus the apostle.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -201,7 +201,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "A bracketed editorial note links it with the Bryennios fragment and calls it a natural preface to that text's form and the Apostolic Constitutions.",
+   "statement": "A bracketed note judges it and the Bryennios fragment relics of an older original, and calls it a natural preface to that fragment and the Apostolic Constitutions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

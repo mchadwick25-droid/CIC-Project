@@ -8,27 +8,14 @@
  ],
  "work_lines": [
   34,
-  1565
+  1567
  ],
- "in_brief": "A statement of faith offered to Emperor Charles V at the Diet of Augsburg in 1530 for Lutheran princes and cities. It sets out doctrine, then abuses they say they have corrected. This English text names no translator, so check wording before quoting.",
+ "in_brief": "A statement of faith offered to Emperor Charles V at the Diet of Augsburg in 1530 for princes and city councils. It sets out doctrine, then abuses they say they have corrected. Reu (1930) reports that early printed editions differ from the text presented. This English text names no translator or print source.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title page of the held file names Philip Melanchthon as author.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 39,
-     "words": "by Philip Melanchthon, 1497-1560"
-    }
-   ]
-  },
-  {
-   "id": "c2",
-   "field": "authorship",
-   "statement": "The text speaks for the signing Elector and princes and those joined with them. It offers the confession of their preachers and of themselves.",
+   "statement": "The text speaks for the signing Elector, princes and city councils. It offers the confession of their preachers and of themselves.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -39,16 +26,24 @@
     {
      "line": 80,
      "words": "we offer, in this matter of religion, the Confession of our preachers"
+    },
+    {
+     "line": 1566,
+     "words": "Senate and Magistracy of Nuremburg"
     }
    ]
   },
   {
-   "id": "c3",
+   "id": "c2",
    "field": "authorship",
-   "statement": "Reu (1930) says Chancellor Brück wrote the preface in German, and probably the conclusion, with Justus Jonas making the Latin. Melanchthon did the detailed work on the articles.",
+   "statement": "The title page names Philip Melanchthon. Reu (1930) says he did the detailed work on the articles, while Chancellor Brück wrote the preface in German and Justus Jonas put it into Latin.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 39,
+     "words": "by Philip Melanchthon, 1497-1560"
+    },
     {
      "line": 5083,
      "words": "While this detailed work was left to Melanchthon",
@@ -58,16 +53,11 @@
      "line": 5085,
      "words": "Chancellor Brueck wrote them in German while",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
-    },
-    {
-     "line": 5090,
-     "words": "The same is probably true",
-     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     }
    ]
   },
   {
-   "id": "c4",
+   "id": "c3",
    "field": "date",
    "statement": "The title places the Confession at the Diet of Augsburg in 1530. Reu (1930) says it was read there on June 25.",
    "basis": "other_source",
@@ -90,7 +80,7 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c4",
    "field": "audience",
    "statement": "It is addressed to the Emperor Charles V, who had summoned the Diet.",
    "basis": "text",
@@ -107,7 +97,7 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c5",
    "field": "occasion",
    "statement": "The preface says the Diet was called about war against the Turk and about religious dissension. The estates were asked to submit their opinions on religion in German and Latin.",
    "basis": "text",
@@ -118,13 +108,13 @@
      "words": "Your Imperial Majesty has summoned a Diet of the Empire"
     },
     {
-     "line": 75,
+     "line": 76,
      "words": "should set forth and submit their opinions and judgments in the German"
     }
    ]
   },
   {
-   "id": "c7",
+   "id": "c6",
    "field": "genre",
    "statement": "It is a confession of faith in numbered articles: twenty-one on doctrine, then seven on abuses the signers say have been corrected, then a conclusion.",
    "basis": "text",
@@ -145,7 +135,7 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c7",
    "field": "perspective",
    "statement": "It presents its teaching as not varying from Scripture, the Church Catholic, or the Roman Church as known from its writers. The dispute it admits concerns certain abuses.",
    "basis": "text",
@@ -162,7 +152,7 @@
    ]
   },
   {
-   "id": "c9",
+   "id": "c8",
    "field": "language",
    "statement": "Reu (1930) says German and Latin copies were handed to the Emperor, and that the German was the one read aloud.",
    "basis": "other_source",
@@ -174,8 +164,8 @@
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
     {
-     "line": 5223,
-     "words": "Confession should",
+     "line": 5224,
+     "words": "they were on German soil and therefore the Confession should",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
     {
@@ -186,15 +176,47 @@
    ]
   },
   {
+   "id": "c9",
+   "field": "language",
+   "statement": "Two bracketed passages, on forced celibacy and on Christ's death covering only original sin, match the German text Reu prints. They look like additions from the German.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "[For it is manifest, and many have confessed"
+    },
+    {
+     "line": 23824,
+     "words": "Erfahrung allzu klar geben",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    },
+    {
+     "line": 851,
+     "words": "[It is an unheard-of innovation in"
+    },
+    {
+     "line": 25025,
+     "words": "tan. Es ist gar eine unerhorte",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    }
+   ]
+  },
+  {
    "id": "c10",
    "field": "transmission",
-   "statement": "Reu says both copies handed to the Emperor are lost. Following Ficker, he holds that a Mainz manuscript is a careful copy of the German text read, without the signatures.",
+   "statement": "Reu says both copies handed to the Emperor are lost. Against an older view that their wording is unknown, he follows Ficker: a Mainz manuscript carefully copies the German text read, without the signatures.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5005,
      "words": "German and Latin copies .of the Confession",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    },
+    {
+     "line": 5001,
+     "words": "True, it has long been contended that we do not know",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
     {
@@ -203,7 +225,7 @@
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
     {
-     "line": 5016,
+     "line": 5017,
      "words": "Only the signatures of the",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     }
@@ -212,24 +234,46 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Printed forms of the Confession differ. Jacobs (1911) notes readings from the altered edition called the Variata, and Reu names the Variata of 1540.",
+   "statement": "Reu says Melanchthon's first official edition of 1531 already differed from the text presented, and that his changes peaked in the Latin edition of 1540, called the Variata.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4455,
-     "words": "In the Variata, Melanchthon adds the example of Abraham",
-     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt"
+     "line": 6874,
+     "words": "the Latin text of the Editio princeps varies",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
     {
-     "line": 6907,
-     "words": "its final result in the Variata of 1540",
+     "line": 6924,
+     "words": "But Melanchthon’s changes reach their climax",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     }
    ]
   },
   {
    "id": "c12",
+   "field": "caution",
+   "statement": "Reu, citing Kolde, says condemnations in Articles 13 and 18 were not in the Latin copy presented in 1530. The held English has condemnations there, so it is not simply the presented text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6876,
+     "words": "when he said, in reference to the 13th and the 18th Article",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    },
+    {
+     "line": 374,
+     "words": "They therefore condemn those who teach that the Sacraments justify"
+    },
+    {
+     "line": 472,
+     "words": "They condemn the Pelagians and others, who teach that without"
+    }
+   ]
+  },
+  {
+   "id": "c13",
    "field": "edition",
    "statement": "This English text comes from Project Gutenberg eBook 275, which names no translator or print source. The file header says it is not confirmed as the Bente and Dau translation.",
    "basis": "editor",
@@ -250,36 +294,24 @@
    ]
   },
   {
-   "id": "c13",
-   "field": "caution",
-   "statement": "Some sentences stand in square brackets, and some words look misprinted, such as \"the ease\" for \"the case\". Check exact wording against another edition before quoting.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
-   "anchors": [
-    {
-     "line": 721,
-     "words": "[For it is manifest, and many have confessed"
-    },
-    {
-     "line": 780,
-     "words": "as heretofore has generally been the ease"
-    }
-   ]
-  },
-  {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The held file lists John Frederick of Saxony and Francis of Lüneburg among the signers. Reu says they perhaps signed.",
+   "statement": "The held file lists John Frederick of Saxony and Francis of Lüneburg among the signers. Reu says only that they perhaps signed, since the surviving German copy lacks the signatures.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 1562,
+     "line": 1563,
      "words": "John Frederick, Duke of Saxony."
     },
     {
      "line": 5188,
      "words": "perhaps Prince John Fredrick of Saxony and Duke Francis",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    },
+    {
+     "line": 10136,
+     "words": "German original does not contain the signatures",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     }
    ]
@@ -287,12 +319,12 @@
   {
    "id": "c15",
    "field": "dependency",
-   "statement": "Reu says Melanchthon drew on the Schwabach Articles for the doctrinal part and went beyond them, adding Articles 18 to 21.",
+   "statement": "Reu says Melanchthon built the doctrinal part on the Schwabach Articles, adding Articles 18 to 21, and the part on abuses on the Torgau Articles.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3414,
+     "line": 3415,
      "words": "moreover went beyond his source, the Schwabach Articles",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
@@ -300,13 +332,18 @@
      "line": 3416,
      "words": "and added Articles 18-21",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    },
+    {
+     "line": 2716,
+     "words": "that they are, in spite of all later changes, the basis",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     }
    ]
   },
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "Reu says the Diet's recess of September 22 declared the Confession answered and rejected. The Lutheran estates protested and offered Melanchthon's Apology in its defence.",
+   "statement": "Reu says the Diet's recess of September 22 declared the Confession answered and rejected. The Lutheran estates protested and offered an Apology by Melanchthon, which the Emperor refused.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -316,8 +353,13 @@
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     },
     {
-     "line": 6167,
+     "line": 6168,
      "words": "an Apology of the Confession written",
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
+    },
+    {
+     "line": 6219,
+     "words": "whereupon the Emperor refused the document",
      "file": "reu_augsburg-confession-collection-of-sources_1930.txt"
     }
    ]
@@ -326,11 +368,11 @@
  "gaps": [
   {
    "field": "language",
-   "looked_in": "The file header and whole text, lines 1-1567, for whether this English renders the Latin or the German"
+   "looked_in": "The file header and whole text, lines 1-1567, for whether the English outside the square brackets renders the Latin or the German"
   },
   {
    "field": "edition",
-   "looked_in": "The file header and whole text, lines 1-1567, for what the square brackets mark"
+   "looked_in": "The file header and whole text, lines 1-1567, for a statement of what the square brackets mark"
   }
  ],
  "passages": [
@@ -373,18 +415,18 @@
     "C4.S5",
     "C7.S2",
     "C4.S4",
-    "C6.S8"
+    "C7.S5"
    ],
-   "establishes": "Teaches that baptism is necessary and children are to be baptized, that Christ's body and blood are truly present, and that evil ministers' sacraments still work.",
+   "establishes": "Teaches that baptism is necessary and children are to be baptized, that Christ's body and blood are truly present, that the fallen may return, and that sacraments work even through evil ministers.",
    "limit": "These are the signers' positions in 1530; what it reports of those it condemns is their opponents' account, not those groups' own words."
   },
   {
    "id": "p3",
-   "label": "Christians in civil office, courts and war",
-   "ref": "Article XVI",
+   "label": "Christians in civil office and war, and the last judgment",
+   "ref": "Articles XVI-XVII",
    "lines": [
     409,
-    431
+    445
    ],
    "anchor": {
     "line": 409,
@@ -393,10 +435,12 @@
    "speaker": "The Confession, speaking for the signing Lutheran princes and city councils",
    "questions": [
     "C9.S4",
-    "C9.S3"
+    "C9.S3",
+    "C3.S2",
+    "C3.S1"
    ],
-   "establishes": "Says Christians may hold office, judge, punish, fight in just wars, serve as soldiers, take oaths and own property, and must obey rulers unless commanded to sin.",
-   "limit": "A statement to the Emperor by these signers, set against Anabaptists; it does not show how ordinary believers lived this out."
+   "establishes": "Says Christians may hold office, judge, fight in just wars and own property, obeying rulers unless commanded to sin. Then teaches endless torment for the ungodly, condemning those who expect it to end.",
+   "limit": "A statement to the Emperor by these signers, set against Anabaptists and others; it does not show how ordinary believers lived this out."
   },
   {
    "id": "p4",
@@ -421,7 +465,7 @@
   },
   {
    "id": "p5",
-   "label": "Honoring saints without invoking them, and the doctrinal summary",
+   "label": "Remembering saints without calling on them, and the doctrinal summary",
    "ref": "Article XXI and summary",
    "lines": [
     618,
@@ -474,7 +518,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Says the Mass is kept, with German hymns among the Latin, communicants examined first, private Masses ended, and communion every holy-day and when others ask.",
+   "establishes": "Says the Mass is kept, with German hymns among the Latin, communicants examined first and private Masses ended. Communion is held every holy-day, and on other days for those who ask.",
    "limit": "Describes what the signers say their churches do, to answer a charge of abolishing the Mass; its account of earlier history supports that defence."
   },
   {
@@ -494,8 +538,8 @@
     "C6.S1",
     "C7.S6"
    ],
-   "establishes": "Separates the church's power from the sword, limits bishops as bishops to Word, sacraments and discipline, and treats Sunday as a church ordinance for order, not necessary for salvation.",
-   "limit": "The signers' proposal in a live dispute; they say they do not seek to take government from the bishops, only relief from certain burdens."
+   "establishes": "Separates the church's power from the sword, limits bishops as bishops to Word, sacraments and discipline, and treats Sunday as a day the Church appointed for gathering, not as necessary for salvation.",
+   "limit": "The signers' position in a live dispute. They say they do not seek to take government from the bishops, only that the Gospel be purely taught and some observances relaxed."
   }
  ]
 }

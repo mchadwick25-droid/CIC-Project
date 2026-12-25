@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume's translators, Dods and Reith, count both Apologies as unquestionably Justin's.",
+   "statement": "The volume's translators, Dods and Reith, count both Apologies as unquestionably Justin's. Eusebius quotes this work's account of Ptolemaeus as Justin's own.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -26,6 +26,11 @@
     {
      "line": 13848,
      "words": "Messrs. Dods and Reith"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24194,
+     "words": "To this, Justin fittingly"
     }
    ]
   },
@@ -196,17 +201,23 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The edition is an English translation; its notes quote the Greek wording, for example on the husband's dissolute life and the bill of divorce.",
+   "statement": "The work is in Greek, and a Greek edition of 1911 is held. The text here is an English translation whose notes quote some of the Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16770,
-     "words": "which word includes unchastity"
+     "file": "justin-martyr_second-apology-grc_rauschen1911.txt",
+     "line": 1,
+     "words": "Apologia secunda (S. Iustini Apologiae duae"
     },
     {
-     "line": 16791,
-     "words": "a bill of repudiation"
+     "file": "justin-martyr_second-apology-grc_rauschen1911.txt",
+     "line": 9,
+     "words": "(chapters 1-15, Greek only)"
+    },
+    {
+     "line": 16770,
+     "words": "which word includes unchastity"
     }
    ]
   },
@@ -247,7 +258,7 @@
   {
    "id": "c14",
    "field": "dependency",
-   "statement": "It draws on Greek writing, retelling Xenophon's tale of Hercules choosing between Virtue and Vice and citing Plato on Socrates and truth.",
+   "statement": "It draws on Greek writing, retelling Xenophon's tale of Hercules meeting Virtue and Vice and quoting sayings of Socrates that the notes trace to Plato.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -256,8 +267,42 @@
      "words": "what is related"
     },
     {
-     "line": 16871,
+     "line": 16878,
      "words": "Socratic and most admirable saying"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A note says one quotation from Plato's Timaeus is changed: where Justin says it is not safe to declare the Father to all, Plato's word is \"possible\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17110,
+     "words": "is the word"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The author argues that demons stir up persecution, that people act by free choice and will be judged, and that the Word is present in every person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16755,
+     "words": "and the evil demons, who hate us"
+    },
+    {
+     "line": 16995,
+     "words": "each man by free choice acts rightly or"
+    },
+    {
+     "line": 17114,
+     "words": "was and is the Word who is in every man"
     }
    ]
   }
@@ -281,7 +326,7 @@
     "C9.S1",
     "C8.S4"
    ],
-   "establishes": "A Christian wife divorced a dissolute husband; he accused her; her teacher Ptolemaeus was condemned for confessing Christ, then Lucius, who objected, and a third.",
+   "establishes": "A Christian wife, first persuaded by friends to stay, divorced a dissolute husband; he accused her. Her teacher Ptolemaeus was condemned for confessing Christ, then Lucius, who objected, and a third.",
    "limit": "A Christian advocate's account of one case in Rome, written to protest it."
   },
   {
@@ -340,10 +385,11 @@
    "questions": [
     "C4.S3",
     "C3.S1",
+    "C3.S2",
     "C14.S1"
    ],
    "establishes": "God delays the world's end for the Christians' sake; people and angels choose freely; eternal fire is real punishment, not a scare.",
-   "limit": "Justin's argument to a pagan audience. It does not settle later debates on grace or the length of punishment."
+   "limit": "Justin's argument to a pagan audience. He calls the fire eternal, yet says wicked angels, demons and men will cease to exist. Editors differ, a note says, on the clause about Christians preserving nature."
   },
   {
    "id": "p5",
@@ -363,7 +409,7 @@
     "C4.S6"
    ],
    "establishes": "Philosophers and lawgivers grasped part of the Word; Christ is the whole Word, and ordinary uneducated people die for him as none did for Socrates.",
-   "limit": "A claim for Christianity's superiority made to Romans. It does not say here whether such philosophers are saved."
+   "limit": "A claim for Christianity's superiority made to Romans. It compares knowledge of the truth and readiness to die; it is not a ruling on who is saved."
   },
   {
    "id": "p6",

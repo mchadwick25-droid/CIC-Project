@@ -184,10 +184,15 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Augustine quotes these bishops' opinions and answers them one by one in Books VI and VII of On Baptism, Against the Donatists.",
+   "statement": "Augustine says the Donatists appealed to this council. A note adds that he quotes and answers its bishops one by one in Books VI and VII of On Baptism, Against the Donatists.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 11251,
+     "words": "we all know, decreed in a Council"
+    },
     {
      "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
      "line": 11253,
@@ -248,7 +253,7 @@
    "field": "edition",
    "statement": "This is the Ante-Nicene Fathers English in the Cyprian volume, translated under the name of Ernest Wallis, with notes that sometimes cite the Oxford translation.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 27378,
@@ -257,6 +262,23 @@
     {
      "line": 56826,
      "words": "[On councils, see Oxford trans."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The edition says it is a mistake to call this council overruled, citing Basil. Yet its note after Cyprian's Epistle 81 says the African Church practically gave the question up.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 57649,
+     "words": "his judgment concerning the question of baptism, and it is a mistake to"
+    },
+    {
+     "line": 41205,
+     "words": "[The baptismal question went by default, and was practically"
     }
    ]
   }
@@ -324,7 +346,7 @@
     "C14.S7",
     "C7.S1"
    ],
-   "establishes": "Shows bishops requiring exorcism and baptism for heretics, but the laying on of hands for those once baptized in the Catholic Church who left and returned.",
+   "establishes": "Shows bishops requiring baptism for heretics, with exorcism first in Crescens's judgment, but the laying on of hands for those once baptized in the Catholic Church who left and returned.",
    "limit": "Judgments by individual bishops about how to receive people. They do not show how often this happened."
   },
   {
@@ -343,7 +365,7 @@
    "questions": [
     "C4.S5"
    ],
-   "establishes": "Two bishops say they do not rebaptize: the Church has one baptism, and those baptized by heretics are being baptized, not baptized again.",
+   "establishes": "Adelphius says the Church does not rebaptize heretics but baptizes them. Demetrius says it holds one baptism, while those who accept heretics' baptism make many.",
    "limit": "Their answer to critics. It depends on their view that heretics' washing was no baptism."
   },
   {

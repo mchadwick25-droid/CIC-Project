@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-passion-of-the-scillitan-martyrs",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Passion of the Scillitan Martyrs",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-passion-of-the-scillitan-martyrs"
+ ],
+ "work_lines": [
+  19712,
+  19838
+ ],
+ "in_brief": "A short account of Christians tried before the proconsul at Carthage and sentenced to the sword. It is mostly question and answer. The year is read as 180 from the consuls' names. J. A. Robinson translated it from a brief Latin text he took to be the original.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The piece is mostly an exchange between the proconsul Saturninus and the accused, followed by a written sentence, a herald's list of names and a short Christian closing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19772,
+     "words": "Saturninus the proconsul said"
+    },
+    {
+     "line": 19821,
+     "words": "Saturninus the proconsul read out the decree from the"
+    },
+    {
+     "line": 19835,
+     "words": "crowned with martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text dates the hearing to 17 July, when Praesens (for the second time) and Claudianus were consuls, at Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19769,
+     "words": "second time, and Claudianus were the consuls, on the seventeenth day of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introduction and Monceaux put the trial in 180. The year rests on Renier's reading of a damaged consul name, which Robinson and Monceaux say later finds confirmed.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19741,
+     "words": "conjectured that the word"
+    },
+    {
+     "line": 19743,
+     "words": "suggested the year 180"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 4950,
+     "words": "Aucun doute ne peut subsister"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7148,
+     "words": "ingenious conjecture of M. Renier has been completely"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Robinson argued the original was Latin, from the short text he found. He reports that Aubé, Bonnet and Sittl held for a Greek original; Monceaux thinks Robinson's Latin is very probably the original.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7166,
+     "words": "Aubé contended that the original document"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 5116,
+     "words": "chances d'être l'original"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The martyrdom survives in several forms: longer Latin recensions, a Greek version, and the brief Latin text Robinson found in a ninth-century British Museum manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19754,
+     "words": "Armitage Robinson’s discovery of a Latin"
+    },
+    {
+     "line": 19756,
+     "words": "in a form briefer than any of the"
+    },
+    {
+     "line": 19751,
+     "words": "believed this version to be a translation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This English version is J. A. Robinson's, made from the Latin text he discovered and printed in Texts and Studies; the introduction is by Andrew Rutherford.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19757,
+     "words": "Robinson’s translation which follows, is from the Latin which he"
+    },
+    {
+     "line": 19721,
+     "words": "Translation by Prof. J. A."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The account is told from the Christians' side: it ends by saying they were crowned with martyrdom and reign with Father, Son and Holy Ghost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19835,
+     "words": "so they all together were crowned with martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Six people are named at the opening as set in the judgment-hall. The herald's order at the end names twelve.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19770,
+     "words": "there were set in the judgment-hall Speratus"
+    },
+    {
+     "line": 19831,
+     "words": "Speratus, Nartzalus, Cittinus, Veturius, Felix"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Other copies expand some lines. Where the short Latin has books and letters of Paul, two manuscripts Robinson cites speak of venerable books of the divine law.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7634,
+     "words": "legis divinae BC"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7525,
+     "words": "Libri et epistulae Pauli uiri iusti"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "authorship",
+   "statement": "No author or recorder is named in the account itself; it reads as a report of the hearing with a Christian conclusion added by whoever set it down.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19769,
+     "words": "second time, and Claudianus were the consuls"
+    },
+    {
+     "line": 19835,
+     "words": "so they all together were crowned with martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The occasion is the hearing: the proconsul offers the emperor's pardon if the accused return to a sound mind, and they refuse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19772,
+     "words": "indulgence of our lord the Emperor"
+    },
+    {
+     "line": 19825,
+     "words": "they have obstinately persisted"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the introduction and text, lines 19725-19838, and Robinson's introduction, lines 7097-7230"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The demand to swear by the emperor, and Speratus's answer",
+   "ref": "opening exchange",
+   "lines": [
+    19768,
+    19802
+   ],
+   "anchor": {
+    "line": 19787,
+    "words": "The empire of this world I know"
+   },
+   "speaker": "Saturninus and the accused, mainly Speratus",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C16.S5"
+   ],
+   "establishes": "Asked to swear by the emperor's genius, Speratus says he does not know this world's empire, yet pays tax; Donata gives Caesar honour and God fear.",
+   "limit": "These are the answers of a few accused people at one trial, as a Christian account records them. They do not show what all Christians taught about the state."
+  },
+  {
+   "id": "p2",
+   "label": "Books of Paul, the sentence and the deaths",
+   "ref": "end of the hearing",
+   "lines": [
+    19805,
+    19838
+   ],
+   "anchor": {
+    "line": 19815,
+    "words": "Books and epistles of Paul"
+   },
+   "speaker": "The proconsul, Speratus, Nartzalus and the narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C5.S6b"
+   ],
+   "establishes": "The accused decline time to reconsider, name books and letters of Paul in their chest, are sentenced to the sword, and give thanks.",
+   "limit": "One local trial, told by Christians. It is no measure of how widely Christians were prosecuted, or of how many could read."
+  }
+ ]
+}

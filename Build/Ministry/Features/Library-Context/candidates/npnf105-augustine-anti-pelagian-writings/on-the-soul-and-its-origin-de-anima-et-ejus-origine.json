@@ -86,6 +86,14 @@
     {
      "line": 14274,
      "words": "he has lately become a catholic"
+    },
+    {
+     "line": 14282,
+     "words": "especially as he is said to be young"
+    },
+    {
+     "line": 14198,
+     "words": "which split off from the Donatist schism"
     }
    ]
   },
@@ -125,6 +133,10 @@
     {
      "line": 14186,
      "words": "or whether they are severally assigned to each person"
+    },
+    {
+     "line": 14890,
+     "words": "a point which still requires proof"
     }
    ]
   },
@@ -161,26 +173,34 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The preface printed before the work says Victor's books held some Pelagian notions and worse; this is an editor's judgment, not Victor's own description.",
+   "statement": "The printed preface says Victor's books held some Pelagian notions and worse. Warfield reports the same as what Augustine insists. It is the critics' verdict, not Victor's description of himself.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 14203,
      "words": "containing some conceits of the Pelagian heretics"
+    },
+    {
+     "line": 1511,
+     "words": "on assumptions that were partly Pelagian and partly worse"
     }
    ]
   },
   {
    "id": "c12",
    "field": "language",
-   "statement": "The work has a Latin title and was translated from the Benedictine edition; we take Latin as its original language.",
+   "statement": "The work has a Latin title, and Warfield says the translation was compared with the Latin; we take Latin as its original language.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2112,
      "words": "De Animâ et ejus origine, contra Vincentium Victorem"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
     }
    ]
   },
@@ -200,6 +220,36 @@
      "words": "THE TRANSLATION REVISED"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The printed preface calls Peter a presbyter of Spain. Augustine's review says Victor found the little work with Peter in Mauritania Caesariensis. This record does not settle where Peter belonged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14203,
+     "words": "a presbyter of Spain, against Augustin on this subject"
+    },
+    {
+     "line": 14186,
+     "words": "a certain presbyter called Peter, in Mauritania"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine's later review says Victor wrote back to him, and that he accepted the account Victor gave of his conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14188,
+     "words": "I accepted the account of his conduct which"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -209,7 +259,7 @@
    "label": "Martyrdom in place of baptism, and no middle place",
    "ref": "Book I, ch. 10-11",
    "lines": [
-    14343,
+    14346,
     14374
    ],
    "anchor": {
@@ -272,8 +322,8 @@
    "label": "What anyone holding a new soul for each birth must avoid",
    "ref": "Book I, ch. 33-34",
    "lines": [
-    14714,
-    14734
+    14716,
+    14732
    ],
    "anchor": {
     "line": 14728,
@@ -284,7 +334,7 @@
     "C4.S2",
     "C3.S7"
    ],
-   "establishes": "Augustine will accept the view that God makes each soul fresh, provided it denies neither original sin nor the need of baptism and teaches no earlier life.",
+   "establishes": "Augustine would welcome proof that God makes each soul fresh, provided its defenders avoid four errors. These include an earlier life, salvation for infants dying unbaptized, and punishment for sins only foreseen.",
    "limit": "States the limits he sets in this dispute. He still asks for clear scriptural proof of either view."
   },
   {

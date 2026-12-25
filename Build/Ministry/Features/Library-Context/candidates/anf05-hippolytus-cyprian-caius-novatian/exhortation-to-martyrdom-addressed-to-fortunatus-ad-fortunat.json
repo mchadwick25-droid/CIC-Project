@@ -160,13 +160,13 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The edition's notes report differing wording among editions, including phrases the Oxford edition adds or omits.",
+   "statement": "The notes report differing wording among editions. One variant concerns whether the martyrs' mother was founded on \"a rock\" or on Peter; the note prefers \"a rock\" over Migne's reading.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 49695,
-     "words": "The Oxford edition adds, “because neither did He account of"
+     "line": 50096,
+     "words": "is the reading of Migne; but by far the more"
     },
     {
      "line": 49729,
@@ -224,16 +224,64 @@
      "words": "For a similar reason, the general form of"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Its headings move from rejecting idols, through clinging to Christ and not returning to the world, to persecution as a test and the reward awaiting martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49420,
+     "words": "in the first place, that"
+    },
+    {
+     "line": 49454,
+     "words": "For that afflictions and persecutions are"
+    },
+    {
+     "line": 49469,
+     "words": "In the last place, it must be laid down what"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The American edition's note says a bishop of Tucca at the Council of Carthage in 256 was named Fortunatus. It stops short of saying he is the man addressed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 49316,
+     "words": "[In the Council of Carthage,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Jerome names Cyprian among writers on numbers and points to what he said about the number seven in what he sent to Fortunatus. The passage is under heading 11.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10189,
+     "words": "Cyprian said to Fortunatus about the number seven",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 50083,
+     "words": "here also the number seven of the"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the preface, headings and close, lines 49305-49475 and 50357-50415"
-  },
-  {
-   "field": "uncertainty",
-   "looked_in": "the heading note and footnotes, lines 49305-50415"
   }
  ],
  "passages": [
@@ -261,7 +309,7 @@
   },
   {
    "id": "p2",
-   "label": "Idolaters' enticers to be slain, and Christ's example",
+   "label": "Enticers to idolatry to be slain, and Christ's example",
    "ref": "Heading 5",
    "lines": [
     49628,
@@ -273,11 +321,10 @@
    },
    "speaker": "Scripture quoted and applied by Cyprian",
    "questions": [
-    "C5.S7",
-    "C11.S2"
+    "C5.S7"
    ],
-   "establishes": "Cyprian quotes the death command of Deuteronomy, says it is all the more to be regarded since Christ, and then urges Christians to suffer and die.",
-   "limit": "His use here is to steel Christians against sacrificing. The lines do not tell them to kill anyone; his own turn is to suffering."
+   "establishes": "Cyprian quotes Deuteronomy's death command, recalls Mattathias killing a man who came to sacrifice, says such precepts matter even more since Christ, then urges Christians to suffer and die.",
+   "limit": "His aim is to steel Christians against sacrificing. His sentence on keeping these precepts runs straight on to Christ's suffering as the example, so it should not be read alone."
   },
   {
    "id": "p3",
@@ -351,9 +398,10 @@
    },
    "speaker": "The writer, Cyprian",
    "questions": [
-    "C3.S6"
+    "C3.S6",
+    "C3.S5"
    ],
-   "establishes": "Cyprian says suffering cannot compare with glory: the martyr goes swiftly to the heavenly kingdom, and one called before persecution still has a reward.",
+   "establishes": "Cyprian says suffering cannot compare with glory: the martyr closes his eyes on the world and at once sees God, and one called before persecution still has his reward.",
    "limit": "Words to strengthen people facing death. They give Cyprian's hope, not a full account of what follows death."
   }
  ]

@@ -11,12 +11,12 @@
   42,
   2950
  ],
- "in_brief": "Sayings, stories and questions and answers of monks, in Budge's 1907 English from the Syriac version of Anan-Isho. The voice is monastic, though some stories honour married people highly. Budge doubts that all are early or Egyptian.",
+ "in_brief": "Sayings, stories, and questions and answers of monks, in Budge's 1907 English from the Syriac version of Anan-Isho. Budge holds that very many are Egyptian, but not all, and that many are of doubtful authorship. One answer ranks a beginning monk above a righteous person in the world; one story has Macarius say that virginity and marriage are nothing by themselves.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1907 translator, E. A. Wallis Budge, says he translated the Syriac version owed to Anan-Isho, a monk of northern Mesopotamia in the latter sixth and first half of the seventh century.",
+   "statement": "E. A. Wallis Budge, the 1907 translator, says he worked from the Syriac version owed to Anan-Isho, a monk of northern Mesopotamia. He dates that version probably early in the seventh century.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -29,13 +29,18 @@
      "file": "palladius_paradise-v1-syriac_budge1907.txt",
      "line": 105,
      "words": "a monk who flourished in Northern Mesopotamia"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 45,
+     "words": "probably early in the seventh century"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The book names Palladius in its first chapter heading and a closing note. Budge says Anan-Isho credits him with all, but that he very doubtfully collected more than a few.",
+   "statement": "The first chapter heading and a closing note name Palladius as author, for the prefect Lausus. Budge says Anan-Isho credits him with all, but very much doubts that he collected more than a few.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -57,7 +62,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Budge judges it almost certain that sayings were first written down in the fifth century. He also judges it impossible that all those Anan-Isho collected are so early or Egyptian.",
+   "statement": "Budge judges it almost certain that sayings were first written down in the fifth century. Not all can be so early or Egyptian, he says, but a very large proportion certainly are Egyptian.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -70,6 +75,11 @@
      "file": "palladius_paradise-v1-syriac_budge1907.txt",
      "line": 479,
      "words": "to belong to this early period or to be of Egyptian origin"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "a very large proportion of them is of Egyptian origin"
     }
    ]
   },
@@ -128,7 +138,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "This volume holds short sayings and stories in fourteen chapters by theme, followed by further stories, then questions put by brothers with answers from old men.",
+   "statement": "This volume holds sayings and stories in fourteen chapters by theme, a second numbered series of stories, sayings and answers, and, after a closing note, an appendix of brothers' questions with fathers' answers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -145,8 +155,8 @@
      "words": "Questions And Answers On The Rule Of Life"
     },
     {
-     "line": 2476,
-     "words": "Questions By The Pupils And The Answers"
+     "line": 2726,
+     "words": "Questions of the Brethren, and Answers of the Fathers"
     }
    ]
   },
@@ -174,26 +184,36 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The voice is monastic. One answer holds that even a beginning monk is more excellent than a person in the world who keeps every just demand.",
+   "statement": "The voice is monastic. One answer ranks even a beginning monk above a righteous person in the world. Yet one story has Macarius conclude that virginity, marriage and the monk's life are nothing by themselves.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2754,
      "words": "he is still more excellent than the man in the world"
+    },
+    {
+     "line": 1370,
+     "words": "Verily, virginity by itself is nothing, nor marriage"
     }
    ]
   },
   {
    "id": "c10",
-   "field": "perspective",
-   "statement": "One story has Macarius conclude that virginity, marriage, the monk's life and life in the world are nothing by themselves; God looks for a person's desire.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "caution",
+   "statement": "Budge says the authorship of many sayings is doubtful, probably through copyists' mistakes. Treat the name attached to a saying as the collection's word for who said it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1370,
-     "words": "Verily, virginity by itself is nothing, nor marriage"
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "the authorship of many of them is doubtful"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "attribute to the mistakes of copyists"
     }
    ]
   },
@@ -237,7 +257,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is Budge's popular edition of 1907, revising his privately printed 1904 translation. That one rested on a copy of a Mosul manuscript he dated to the thirteenth or fourteenth century.",
+   "statement": "This is Budge's popular edition of 1907, revising his privately printed 1904 translation. That one rested on a copy of a Mosul manuscript he dated probably to the thirteenth or fourteenth century.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -299,7 +319,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Budge held that early monks trusted very largely to their own works for salvation. Answer 617 here says passions cannot be purged without the Spirit's power given in baptism. Weigh both.",
+   "statement": "Budge held that the monks trusted very largely to their own works for salvation. Answer 617 here has Abba Isidore say that passions cannot be purged without the Spirit's power given in baptism.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -346,7 +366,7 @@
    "questions": [
     "C14.S8"
    ],
-   "establishes": "A brother whose wandering thoughts drive him to despair is told this is Satan's attack, and to stay in his cell and pray for patience.",
+   "establishes": "A brother whose wandering thoughts drive him to despair is told this is Satan's attack. He should stay in his cell and pray for patience, and in time his mind will come back.",
    "limit": "Counsel to a monk tempted to leave the ascetic life, in a collection of sayings. It is not advice to people outside that life."
   },
   {
@@ -382,8 +402,7 @@
    },
    "speaker": "Several old men, including Anthony, Poemen and Sisoes",
    "questions": [
-    "C4.S4",
-    "C4.S5"
+    "C4.S4"
    ],
    "establishes": "These sayings tell monks who have fallen to repent and begin again. Sisoes says to rise each time, and Anthony urges a monastery to take back a fallen brother.",
    "limit": "Addressed mainly to monks, chiefly about sexual sin and leaving the monk's life. It is not a church rule on penance."
@@ -442,8 +461,7 @@
    },
    "speaker": "Several old men and a bishop, Serapion",
    "questions": [
-    "C10.S1",
-    "C10.S2"
+    "C10.S1"
    ],
    "establishes": "Sayings praising voluntary poverty. One monk sells useful books for the poor, and a bishop rebukes another's stored books as taken from orphans and widows.",
    "limit": "Counsel given within monastic life, to people who had taken up voluntary poverty. It is not a rule set for ordinary believers."
@@ -466,7 +484,7 @@
     "C2.S6"
    ],
    "establishes": "A brother asks how to pray without stopping and how the mind can see God. The answer keeps prayer in the heart during work and follows Scripture's visions.",
-   "limit": "Questions of a contemplative monk to one teacher. The Lord's Prayer is named as the prayer to pray. It is a section of this Syriac collection, not an early dated record."
+   "limit": "Questions of a contemplative monk to one unnamed teacher, within this Syriac collection. The Lord's Prayer is named as the prayer to pray."
   },
   {
    "id": "p8",
@@ -480,13 +498,13 @@
     "line": 2768,
     "words": "confirmed in us each day by the taking of His Body and Blood"
    },
-   "speaker": "An unnamed old man explaining a saying about Abba Isidore and Abba Moses",
+   "speaker": "An unnamed old man, who gives part of his answer as Abba Isidore's words to Abba Moses",
    "questions": [
     "C4.S1",
     "C7.S2"
    ],
-   "establishes": "The answer says many monks thought labour would heal their passions. Without the Spirit given in baptism and confirmed by daily communion, monks cannot be purified.",
-   "limit": "A later explanation of an older story, given by an unnamed teacher. It shows this answerer's view and not one rule for all the monks."
+   "establishes": "Many monks, the answer says, thought labour alone would heal their passions. Isidore is quoted: we cannot be purified without the Spirit received in baptism and confirmed daily by Christ's Body and Blood.",
+   "limit": "An unnamed teacher's explanation of an older story, so Isidore's words come at second hand. It shows this answerer's view and not one rule for all the monks."
   }
  ]
 }

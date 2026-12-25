@@ -63,7 +63,7 @@
    "id": "c4",
    "field": "caution",
    "statement": "The same introduction later calls the first Sunday of preaching 6 March, after giving 6 March as the Thursday he arrived.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -75,13 +75,17 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Steimle says that during Luther's Wartburg stay radical changes and disorder, led by Carlstadt and Zwilling, broke out; council and university turned to Luther.",
+   "statement": "Steimle says that while Luther was at the Wartburg radical changes and disorder broke out in Wittenberg, with Carlstadt and Zwilling prominent; the council and university turned to Luther.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 14439,
      "words": "Melanchthon, ardent in the beginning, could not hold back"
+    },
+    {
+     "line": 14467,
+     "words": "the Augustinian monk Gabriel Zwilling labored"
     },
     {
      "line": 14491,
@@ -180,6 +184,14 @@
     {
      "line": 14550,
      "words": "The translation which follows is based on the older text"
+    },
+    {
+     "line": 4,
+     "words": "Notes, Volume II"
+    },
+    {
+     "line": 8,
+     "words": "Philadelphia: A. J. Holman Company, 1916"
     }
    ]
   },
@@ -219,6 +231,19 @@
     {
      "line": 14885,
      "words": "and all away from the mass"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Steimle says a fragment covering the thoughts of sermons 1 to 4, once called a pastoral letter to the Wittenberg congregation, is now held to be Luther's own written preparation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14526,
+     "words": "A fragment,\ncovering the thoughts of sermons 1 to 4"
     }
    ]
   }
@@ -262,10 +287,8 @@
     "words": "but I will\nconstrain no man by force"
    },
    "speaker": "Luther",
-   "questions": [
-    "C7.S2"
-   ],
-   "establishes": "Calls the private mass evil and to be abolished, but says only preaching should do it, since faith cannot be compelled.",
+   "questions": [],
+   "establishes": "Calls the mass evil when performed as a sacrifice and work of merit, and says the private mass must go, but only through preaching, since faith cannot be compelled.",
    "limit": "Said to reformers in Wittenberg about worship practices; it is not a general statement on how civil power should treat dissent."
   },
   {
@@ -284,7 +307,7 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "Holds that priests, monks and nuns may marry when unable to keep chastity, that vows against this liberty do not bind, and none must be forced.",
+   "establishes": "Holds that priests, monks and nuns who cannot keep chastity should marry, that vows against this liberty do not bind, and that none must be forced either way.",
    "limit": "Luther's advice in 1522; he also insists each person be sure from scripture and not merely copy others."
   },
   {
@@ -343,7 +366,7 @@
     "C7.S2"
    ],
    "establishes": "Allows that touching the sacrament is no sin and holds both kinds necessary by Christ's institution, yet forbids compelling either.",
-   "limit": "Luther's ruling for Wittenberg at that moment, to avoid offence; it was not offered as a permanent order of worship."
+   "limit": "Luther's counsel to Wittenberg at that moment, aimed at avoiding offence to those not yet persuaded; his picture of local conduct is a rebuke."
   },
   {
    "id": "p7",
@@ -382,7 +405,7 @@
     "C7.S5"
    ],
    "establishes": "Describes public accusation before the congregation, confession to God, and private confession, which he values highly but would force on no one.",
-   "limit": "Survives as a short summary according to its heading; Luther says public discipline was then not practised there."
+   "limit": "Preserved from a hearer's notes. The heading calls it a short summary, though Steimle says it is longer than the seventh sermon. Luther says public discipline was then not practised there."
   }
  ]
 }

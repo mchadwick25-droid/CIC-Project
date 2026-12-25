@@ -205,13 +205,17 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Percival calls the Arabic canons attributed to Nicaea spurious. They are printed here as well and should not be quoted as the council's.",
+   "statement": "Percival calls the Arabic canons attributed to Nicaea spurious, and Hefele accepts only the twenty. The Arabic headings are printed here and should not be quoted as the council's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2322,
      "words": "Excursus on the Number of the Nicene Canons, with the Contents of the spurious Arabic Canons."
+    },
+    {
+     "line": 5589,
+     "words": "these twenty canons which were really the work"
     },
     {
      "line": 5755,
@@ -312,7 +316,7 @@
     "C6.S7"
    ],
    "establishes": "The letter reports a unanimous decision that all keep Easter on one day, and argues for it with bitter hostility toward Jews.",
-   "limit": "The Emperor's letter, preserved by Eusebius, not a canon. It shows how this ruling was explained and contains anti-Jewish abuse; it is not evidence of what Jews did or believed."
+   "limit": "The Emperor's letter, preserved by Eusebius, not a canon. It contains anti-Jewish abuse and is not evidence of Jewish practice. Hefele says Rome and Alexandria still differed over the date afterwards."
   },
   {
    "id": "p4",
@@ -332,7 +336,7 @@
     "C6.S2"
    ],
    "establishes": "Alexandria keeps jurisdiction over Egypt, Libya and Pentapolis, as is customary for Rome also; Antioch and other provinces keep their privileges; bishops need the metropolitan's consent.",
-   "limit": "A rule on jurisdiction and election. These lines compare Alexandria with Rome and do not define any wider authority for either. Percival's notes on it are not part of the canon."
+   "limit": "These lines compare Alexandria with Rome; what they imply for papal claims has long been disputed, Percival says. His notes are not part of the canon."
   },
   {
    "id": "p5",
@@ -390,8 +394,8 @@
     "C6.S6",
     "C8.S2"
    ],
-   "establishes": "Paulianists joining the Catholic Church must be rebaptized; fit clergy may then be ordained. Their deaconesses without imposition of hands are counted among the laity.",
-   "limit": "Said about deaconesses of one dissenting group being received. It should not be stretched into a ruling on all deaconesses everywhere."
+   "establishes": "Paulianists joining the Catholic Church must be rebaptized; fit clergy may then be ordained. Their deaconesses, having no imposition of hands, are counted among the laity.",
+   "limit": "Said about one group being received; not to be stretched into a ruling on all deaconesses. Percival says the text of the deaconess clause is very difficult."
   },
   {
    "id": "p8",

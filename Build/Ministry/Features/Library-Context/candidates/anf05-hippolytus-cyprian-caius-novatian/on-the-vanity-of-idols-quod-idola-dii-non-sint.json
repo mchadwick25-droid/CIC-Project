@@ -92,9 +92,9 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The American edition's note says it was written in A.D. 247, and the Edinburgh editor places it before Cyprian became bishop.",
+   "statement": "The American edition's note says A.D. 247, and the Edinburgh editor places it before Cyprian became bishop. Both datings assume that Cyprian wrote it.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 46330,
@@ -126,7 +126,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Harnack notes that it has no particular addressee. The writer refutes what \"the common people\" worship and speaks as \"we Christians\".",
+   "statement": "Harnack, following Haussleiter, notes that it has no particular addressee. The writer refutes what \"the common people\" worship and speaks as \"we Christians\".",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -155,6 +155,10 @@
     {
      "line": 46443,
      "words": "as to the others. But if you recur to its origin"
+    },
+    {
+     "line": 46557,
+     "words": "subsequently becoming neglectful of discipline"
     },
     {
      "line": 46597,
@@ -200,6 +204,52 @@
     {
      "line": 27622,
      "words": "Migne’s text has been used in the following translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Harnack counts against Cyprian that Pontius's Life passes over this work when listing his treatises, and that no other treatise of his copies sources in this way.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18893,
+     "words": "von  ihr  geschwiegen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18928,
+     "words": "dafür  fehlt  uns  jedes  Beispiel"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Haussleiter (1894) ascribed it to Novatian. Bardenhewer calls that attempt decidedly mistaken.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1763,
+     "words": "Novatian  zuzuschieben,  ist  entschieden  verfehlt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In chapter 4, a passage on further minor Roman gods appears in some editions; the translation puts it in a note as of doubtful authenticity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46420,
+     "words": "following passage, accepted in some editions, is of doubtful"
     }
    ]
   }
@@ -269,10 +319,11 @@
    "speaker": "the treatise's writer (authorship disputed)",
    "questions": [
     "C1.S2",
+    "C1.S3",
     "C1.S4",
     "C11.S1"
    ],
-   "establishes": "Christ is God mingled with man, born of a virgin, crucified, risen and taken up; the Jews are said to have missed his first coming because of their sins.",
+   "establishes": "Christ is God mingled with man, crucified, risen and taken up. The writer blames Jewish leaders for demanding his death and says the Jews missed his first coming because of their sins.",
    "limit": "A compressed statement for argument, drawn largely from Tertullian, with hostile claims about Jews."
   }
  ]

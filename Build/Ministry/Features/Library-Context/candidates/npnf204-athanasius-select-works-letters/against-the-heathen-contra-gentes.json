@@ -206,13 +206,26 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The editor, noting that the Greek word may be only an adjective, concludes from its use in both treatises that Macarius was a Christian so named.",
+   "statement": "The Greek word rendered Macarius may be only an adjective, the editor notes. From its use in both treatises he takes it as a name, and holds that Macarius was a Christian.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 16033,
      "words": "be an adjective only, but its occurrence"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The editor sums up the argument: idolatry springs from the same cause as evil in general, humanity's departure from the Logos, its original pattern.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12104,
+     "words": "the necessity of refuting idolatry, which is deduced from the same"
     }
    ]
   }
@@ -325,7 +338,7 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "The soul is immortal and, once cleansed of the stains of sin, can behold the Word like a mirror; if clouded, it can still learn of God from creation.",
+   "establishes": "The soul is immortal and, once cleansed of the filth of sin, beholds the Word as in a mirror; if its own teaching is clouded, it can still learn of God from creation.",
    "limit": "An argument about what every soul can do in principle, made by one writer; it is not a report of anyone's experience."
   },
   {
@@ -364,7 +377,7 @@
    "questions": [
     "C1.S2",
     "C11.S1",
-    "C2.S3"
+    "C5.S2d"
    ],
    "establishes": "He reads God's words at creation as spoken to the Word, faults Jews for not attending to this, and says the Son is Wisdom and Power himself, not by sharing.",
    "limit": "One Christian reading of Genesis and the Psalms, stated against others; no Jewish voice is heard."

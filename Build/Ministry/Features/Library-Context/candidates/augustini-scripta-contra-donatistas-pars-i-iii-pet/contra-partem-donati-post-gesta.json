@@ -1,0 +1,341 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-partem-donati-post-gesta",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "To the Donatists after the Conference (Against the party of Donatus after the proceedings)",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-partem-donati-post-gesta"
+ ],
+ "work_lines": [
+  66508,
+  71486
+ ],
+ "in_brief": "Augustine's Latin appeal to ordinary Donatists after the conference at Carthage between the two churches. He warns them not to be led on by their bishops, answers the claim that the judge was bribed, and argues from what the Donatist bishops themselves said there.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine later says he wrote a fairly large book, addressed to the Donatists, after the conference held with their bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71470,
+     "words": "Librum etiam scripsi grandem satis, quantum existimo"
+    },
+    {
+     "line": 71471,
+     "words": "diligenter ad ipsos Donatistas post conlationem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He wrote so that they should not be further led astray by their bishops, and to answer some empty claims the defeated side was spreading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71472,
+     "words": "ne ab eis seducerentur ulterius"
+    },
+    {
+     "line": 71473,
+     "words": "ubi respondi etiam quibusdam uanitatibus eorum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The book speaks directly to Donatist believers, asking why they are still led on by their bishops and still trust defeated men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66520,
+     "words": "Quid adhuc, Donatistae, seducimini ab episcopis uestris"
+    },
+    {
+     "line": 66524,
+     "words": "cum uobis dicunt iudicem praemio fuisse corruptum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It was written soon after the conference; the 1887 English series dates it about 412.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60655,
+     "words": "Augustinus libello satis prolixo paulo post col-"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10496,
+     "words": "compelled to write, <i>c</i>. 412"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a polemical address built on the conference record: it quotes what Donatist bishops said there and turns their statements against their case.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 66569,
+     "words": "gesta proclamant"
+    },
+    {
+     "line": 66972,
+     "words": "nec causae causa nec personae"
+    },
+    {
+     "line": 60658,
+     "words": "Donatistaa monet, ne diutius a suis seducantur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is the winning side's account: Augustine calls the Donatists defeated and their charges lies, and reports their arguments in order to refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66522,
+     "words": "quorum pertinacia superata est"
+    },
+    {
+     "line": 66525,
+     "words": "quid aliud omnes uicti facere consuerunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "It draws on the written proceedings, including a statement by Primian, Donatist bishop of Carthage, that sons of martyrs should not meet with the offspring of traitors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66534,
+     "words": "indignume8tutinunumconueniantfiliimartyrura"
+    },
+    {
+     "line": 66570,
+     "words": "Carthaginiensis episcopus eorum Primianus hoc dixit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The editor keeps the title found in most manuscripts and notes that Augustine's later review words it differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60671,
+     "words": "Retinui hanc titulum contra uulgatnm"
+    },
+    {
+     "line": 60672,
+     "words": "tionem, quoniam quae Betract. II 66 leguntur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor used five manuscripts, all from Gaul, descended from one old copy with gaps and faults; the oldest is of the sixth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60663,
+     "words": "Quinque codices quibus usus sum omnes Gallici sunt"
+    },
+    {
+     "line": 60665,
+     "words": "id minimum saeculo sexto scriptum fnisse demonstrat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Augustine mentions a shorter letter on the same matter, sent to the Donatists by bishops of the council of Zerta, himself among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71477,
+     "words": "breuius id egi in quadam ad eosdem mrsus epistula"
+    },
+    {
+     "line": 71483,
+     "words": "Donatus et ceteri episcopi e concilio Zertensi ad Donatistas"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    },
+    {
+     "line": 66508,
+     "words": "CONTRA PARTEM DONATI"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is Petschenig's Latin edition (CSEL 53, 1910) as raw, uncorrected scan text with the apparatus mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "Vol. LIII (Pars III, MDCCCCX, title page at file"
+    },
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR of a dense Latin critical"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held scan repeats long stretches of pages in this work; even the opening chapter appears twice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66520,
+     "words": "Quid adhuc, Donatistae, seducimini"
+    },
+    {
+     "line": 66774,
+     "words": "Qaid adhuc, Donatistae, seducimini"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, the close, the later review and the editor's preface, lines 60636-60700, 66508-66560 and 71369-71486"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charge of a bribed judge and the sons of martyrs",
+   "ref": "Chapter 1",
+   "lines": [
+    66518,
+    66600
+   ],
+   "anchor": {
+    "line": 66534,
+    "words": "indignume8tutinunumconueniantfiliimartyrura"
+   },
+   "speaker": "Augustine, quoting Primian's earlier statement",
+   "questions": [],
+   "establishes": "Augustine treats the bribery claim as the usual excuse of losers and asks why Donatists came to meet people they had called the offspring of traitors.",
+   "limit": "Partisan argument just after the dispute; it does not test the bribery claim in these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Eastern churches are made to ask why they were left",
+   "ref": "Chapters 3-4",
+   "lines": [
+    66882,
+    67003
+   ],
+   "anchor": {
+    "line": 66931,
+    "words": "Si uoce ipsius unitatis clament ecclesiae Ponti"
+   },
+   "speaker": "Augustine, speaking in the voice of churches named in the New Testament",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Since Donatists said one case does not prejudge another, he asks why Caecilian's case should cut them off from churches the apostles founded.",
+   "limit": "The churches' speech is Augustine's rhetorical device, not a letter they sent."
+  },
+  {
+   "id": "p3",
+   "label": "Good and bad together until the harvest",
+   "ref": "Chapter 8",
+   "lines": [
+    67303,
+    67345
+   ],
+   "anchor": {
+    "line": 67324,
+    "words": "quam ex euangelio commemorauimus, quod et boni et mali"
+   },
+   "speaker": "Augustine, reporting both sides' biblical texts",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He says the Donatists, pressed by the parable of the net, admitted that bad people are mixed in the church to the end, though they called such people hidden ones.",
+   "limit": "Augustine's account of what opponents conceded; check the proceedings before treating it as their own settled view."
+  },
+  {
+   "id": "p4",
+   "label": "The order of Caecilian's acquittals",
+   "ref": "Chapter 33",
+   "lines": [
+    71250,
+    71305
+   ],
+   "anchor": {
+    "line": 71260,
+    "words": "Caecilianus episcopali iudicio Miltiadis est absolutus"
+   },
+   "speaker": "Augustine, setting out dates from the records",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He orders the steps by consulships: the bishops' court under Miltiades cleared Caecilian, then a proconsul cleared Felix, then the emperor cleared Caecilian; exiles were later relaxed.",
+   "limit": "A chronology argued for one side from documents he cites. The scan garbles some figures."
+  },
+  {
+   "id": "p5",
+   "label": "Closing appeal to return",
+   "ref": "Chapter 35",
+   "lines": [
+    71369,
+    71455
+   ],
+   "anchor": {
+    "line": 71369,
+    "words": "Quapropter, fratres, si tamen non irascimini"
+   },
+   "speaker": "Augustine to Donatist laity",
+   "questions": [],
+   "establishes": "He calls them brothers, though their bishops objected to the word, asks them to love peace, and notes that many of them had wished for such a meeting.",
+   "limit": "An invitation that assumes the Donatists were wrong; it shows how Augustine addressed them, not how they replied."
+  }
+ ]
+}

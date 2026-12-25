@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Martin Luther names himself as publisher of the book. W. A. Lambert introduces it in this volume.",
+   "statement": "Martin Luther says in the opening that he has published the book. W. A. Lambert introduces it in this volume.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -36,6 +36,10 @@
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 74,
+     "words": "THAT DOCTRINES OF MEN ARE TO BE REJECTED (1522)"
+    },
     {
      "line": 15844,
      "words": "on the 28th of March sent the first part of"
@@ -136,12 +140,16 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15840,
-     "words": "To this desire of von Berlepsch we can trace"
+     "line": 4,
+     "words": "Notes, Volume II"
     },
     {
-     "line": 15890,
-     "words": "South Bethlehem, PA."
+     "line": 8,
+     "words": "Philadelphia: A. J. Holman Company, 1916"
+    },
+    {
+     "line": 15888,
+     "words": "W. A. LAMBERT."
     }
    ]
   },
@@ -215,6 +223,10 @@
     {
      "line": 16099,
      "words": "this passage its them and is"
+    },
+    {
+     "line": 16242,
+     "words": "ables and old wives' chatter"
     }
    ]
   }
@@ -321,7 +333,7 @@
     "C6.S4"
    ],
    "establishes": "Answers the use of Augustine's saying on believing the Gospel: it means the whole church as outward proof, not Rome above scripture.",
-   "limit": "Luther's reading of Augustine in a dispute; it is not evidence of what Augustine himself meant."
+   "limit": "Luther's reading of Augustine in a dispute; it is not evidence of what Augustine himself meant. The volume's note 7, at line 16814, prints Augustine's Latin for comparison."
   },
   {
    "id": "p6",

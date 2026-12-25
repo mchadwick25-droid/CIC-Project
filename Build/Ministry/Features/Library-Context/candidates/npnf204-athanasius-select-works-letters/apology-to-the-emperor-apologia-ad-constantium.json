@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 34882,
+     "line": 34887,
      "words": "cheerfully undertake to answer for myself at"
     },
     {
@@ -121,10 +121,14 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The accused bishop's own case, addressed to the ruler he needs to persuade. He praises Constantius and lays the violence on Arians and officials.",
+   "statement": "The accused bishop's own case, put to the ruler he hopes to persuade. He praises Constantius and blames Arians and officials for the violence against bishops and virgins.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 36197,
+     "words": "could expose them. I fled, not because I feared your Piety"
+    },
     {
      "line": 36200,
      "words": "would make use of all possible means to accomplish my destruction"
@@ -138,7 +142,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "The editor notes that Gibbon charged Athanasius with feigning respect here while attacking the emperor elsewhere. The editor disputes that the writings were simultaneous and defends his hope.",
+   "statement": "Gibbon charged Athanasius with feigning respect here while denouncing the emperor elsewhere. The editor grants the contrast is startling, but denies the writings were simultaneous and says Athanasius still hoped.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -193,7 +197,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The letter Montanus brought, which Athanasius calls a forgery, is not printed here; a note says it is lost or was never inserted.",
+   "statement": "The letter Montanus brought is not printed here; a note says it is lost or was never inserted. Athanasius says it answered a request he had never written.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -202,8 +206,8 @@
      "words": "This is as follows"
     },
     {
-     "line": 35666,
-     "words": "they have forged this"
+     "line": 35648,
+     "words": "For I never wrote to you, nor will"
     }
    ]
   },
@@ -238,6 +242,23 @@
     {
      "line": 907,
      "words": "A great part of the volume, including the bulk of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The attack on worshippers near the cemetery is hard to date. The editor places it in 357, following two early chronicles, though others put it in 356.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34821,
+     "words": "secondly, that of further military"
+    },
+    {
+     "line": 34826,
+     "words": "to place these in"
     }
    ]
   }
@@ -286,8 +307,7 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C7.S4",
-    "C7.S6"
+    "C7.S4"
    ],
    "establishes": "Crowds too large for the churches insisted on keeping Easter in the unfinished great church. He defends it as prayer, not dedication, citing Alexander, other cities and Israel's return.",
    "limit": "A defence of his own decision. The crowding and the people's insistence are reported by the man charged."
@@ -306,8 +326,7 @@
    },
    "speaker": "Athanasius",
    "questions": [
-    "C6.S7",
-    "C6.S1"
+    "C6.S7"
    ],
    "establishes": "He would not quit his church on a spoken claim of the emperor's will; Syrianus then broke into a night vigil. A bishop must not desert his flock.",
    "limit": "His version of a contested event; the officials' side is not given. It accepts that a written imperial order would have moved him."
@@ -349,7 +368,7 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "The emperor praises George, threatens Athanasius's followers, and tells the rulers of Auxum that their churches must profess the same doctrine as Roman ones.",
+   "establishes": "The emperor praises George, threatens Athanasius's followers, and tells the rulers of Auxum to send Frumentius to George and to have their churches profess the same doctrine as the Romans.",
    "limit": "Documents preserved inside Athanasius's defence, chosen by him. They show what was ordered, not whether it was carried out."
   },
   {
@@ -368,7 +387,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "He argues flight obeys the Saviour: giving oneself to murderers is like self-murder, and fleeing keeps persecutors from bloodguilt. He asks the exiles' restoration.",
+   "establishes": "He argues flight obeys the Saviour: giving oneself up to murderers is the same as self-murder, and fleeing keeps persecutors from bloodguilt. He asks that the exiles be restored.",
    "limit": "A defence against an implied charge of cowardice, shaped for the emperor. It is one bishop's reasoning about his own case."
   },
   {

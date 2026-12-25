@@ -11,12 +11,12 @@
   2527,
   5445
  ],
- "in_brief": "Sulpitius Severus reports conversations with two friends: a traveller's account of monks in the East, then stories of Martin of Tours told by one of his disciples. The work openly champions Martin, mixes eyewitness claims with reports, and speaks of Martin's life as over.",
+ "in_brief": "Sulpitius Severus reports talk with two friends: a traveller's account of monks in the East, then stories of Martin of Tours told by one of his disciples. The work openly champions Martin and mixes eyewitness claims with reports. Manuscripts differ, and one editor counts two dialogues, not three.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The speaker who writes as \"I\" is Sulpitius. He reports talk among himself, his friend Postumianus, lately back from the East, and a Gaul who had been Martin's disciple.",
+   "statement": "The \"I\" of the work is Sulpitius. In his remote cell he talks with his friend Postumianus, lately back from the East, and a Gaul who had been Martin's disciple.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -31,6 +31,10 @@
     {
      "line": 2654,
      "words": "Sulpitius, at which time, leaving this neighborhood"
+    },
+    {
+     "line": 2581,
+     "words": "while no one at all is admitted to our retirement, which this remote"
     }
    ]
   },
@@ -75,7 +79,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "In the dialogue, Postumianus says readers of Sulpitius's published Life of Martin want what it passed over, and Sulpitius's friends ask for those further stories.",
+   "statement": "Postumianus says readers of Sulpitius's published Life of Martin want what it passed over. He asks for those further deeds, and Sulpitius hands the telling to the Gaul.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -88,8 +92,8 @@
      "words": "find you well, I should constrain you to supply those particulars which"
     },
     {
-     "line": 3835,
-     "words": "Then, after we had all kept silence for a little, the"
+     "line": 3786,
+     "words": "request would more properly be directed to our friend the Gaul"
     }
    ]
   },
@@ -147,7 +151,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "English translation by Alexander Roberts in the Nicene and Post-Nicene Fathers, second series, volume 11. The translator names the editions of Sigonius, Hornius, Vorstius and Halm.",
+   "statement": "English by Alexander Roberts, Nicene and Post-Nicene Fathers, second series, volume 11, from the editions of Sigonius, Hornius, Vorstius and Halm. Halm's 1866 Latin edition is also held, as uncorrected scan text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -158,24 +162,34 @@
     {
      "line": 405,
      "words": "have had constantly before us the editions of Sigonius"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 1,
+     "words": "recensuit et commentario critico instruxit Carolus Halm"
     }
    ]
   },
   {
    "id": "c9",
-   "field": "relationship",
-   "statement": "Gennadius knows the work as a Conference between Postumianus and Gallus in two divisions; this edition prints three dialogues.",
+   "field": "uncertainty",
+   "statement": "This translation prints three dialogues. Gennadius describes two divisions, and Halm argues from the better manuscripts that there were only two, printed editions having split the first.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
-     "line": 42548,
-     "words": "Conference between Postumianus and Gallus,"
-    },
     {
      "line": 4634,
      "words": "The Virtues of Martin Continued."
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42551,
+     "words": "a sort of dialogue in two divisions"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 291,
+     "words": "rantur; sed eum non constitisse nisi duobus dialogis"
     }
    ]
   },
@@ -243,7 +257,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The 1894 volume's introduction judges that Sulpitius is sincere but often seems over-credulous in accepting miracles.",
+   "statement": "This volume's introduction judges that Sulpitius is sincere but often seems over-credulous in accepting miracles.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -260,34 +274,60 @@
   {
    "id": "c14",
    "field": "authorship",
-   "statement": "The volume's introduction says Sulpitius Severus was born in Aquitania about 363, left a legal career for a secluded religious life, and attached himself to Martin of Tours.",
+   "statement": "This volume's introduction puts Sulpitius's birth in Aquitania about 363 and his death, as generally supposed, in 420. A note to Gennadius says born after 353, died about 410.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 350,
-     "words": "Sulpitius (or Sulpicius)"
+     "words": "was born in Aquitania about"
     },
     {
-     "line": 361,
-     "words": "acquired a high reputation at the bar"
-    },
-    {
-     "line": 370,
-     "words": "seclusion. Becoming a Presbyter of the Church, he attached himself to"
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42536,
+     "words": "Severus born after 353, died about 410"
     }
    ]
   },
   {
    "id": "c15",
-   "field": "place",
-   "statement": "The conversation is set in Sulpitius's own remote cell.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Gennadius says Sulpitius was led astray by the Pelagians in old age and then kept silent in penitence. This volume's introduction finds no ground for the charge in his works.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 2581,
-     "words": "while no one at all is admitted to our retirement, which this remote"
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42555,
+     "words": "In his old age, he was led"
+    },
+    {
+     "line": 376,
+     "words": "It is stated by some ancient writers that Sulpitius ultimately"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Halm says two manuscript families differ greatly. One cuts the Antichrist passage (II, 14); the other lacks the attack on Brictio (III, 15 and following), removed, he thinks, from reverence for the saint.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 316,
+     "words": "exstiteruntque duae codicum familiae"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 399,
+     "words": "quod in altera familia locus de"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 402,
+     "words": "contra in altera desideratur uehemens"
     }
    ]
   }
@@ -296,10 +336,6 @@
   {
    "field": "date",
    "looked_in": "the dialogues and their notes, lines 2527-5445, and the volume's introduction, lines 343-495, for a year of writing"
-  },
-  {
-   "field": "transmission",
-   "looked_in": "the volume's introduction, lines 343-495, and the notes to the dialogues for the manuscripts"
   }
  ],
  "passages": [
@@ -320,7 +356,7 @@
     "C7.S4",
     "C10.S1"
    ],
-   "establishes": "In a remote Cyrenian settlement a presbyter lives by a hut, serves a low church built of poor wood, and refuses ten gold coins as harmful to the church.",
+   "establishes": "In remote Cyrenian country a presbyter lives in a hut and serves a church built of poor wood. He refuses ten gold coins, saying gold harms the church. The people neither buy nor sell.",
    "limit": "One traveller's idealized picture of one community, told inside a literary dialogue with Gallic table jokes. He does accept a gift of clothing."
   },
   {
@@ -338,9 +374,10 @@
    "speaker": "Postumianus",
    "questions": [
     "C6.S5",
-    "C9.S5"
+    "C9.S5",
+    "C3.S3"
    ],
-   "establishes": "Bishops condemn Origen's books; monks resist; the city governor is called in and the monks scatter. Postumianus finds faults in Origen but holds bishops should not have persecuted.",
+   "establishes": "Bishops condemn Origen's books, including his hope that even the devil would be redeemed; monks resist; the governor is called in and the monks scatter. Postumianus faults Origen but says bishops should not have persecuted.",
    "limit": "A visitor's account and opinion, not a record of the decrees. He calls the appeal to the governor a perverse precedent."
   },
   {
@@ -377,7 +414,7 @@
     "C8.S7"
    ],
    "establishes": "Monks obey the abbot in everything. Two boys, fifteen and twelve, who bring back a snake are punished to keep them from pride; a hermit is then fed, the story says, from heaven.",
-   "limit": "A wonder story told to teach humility. It shows the ideal the teller admires, including physical punishment of children, not common practice."
+   "limit": "A wonder story told to teach humility. It shows an ideal the teller admires, including physical punishment of children; it is one incident, heard by a visitor."
   },
   {
    "id": "p5",
@@ -396,7 +433,7 @@
     "C13.S3",
     "C16.S2"
    ],
-   "establishes": "Someone had said Sulpitius told many lies in his book. Postumianus answers that disbelieving Martin's deeds is disbelieving Christ; the Gaul promises only what he witnessed.",
+   "establishes": "Postumianus has heard that a man said Sulpitius told many lies in his book. He answers that disbelieving Martin's deeds is disbelieving Christ's words; the Gaul promises only what he witnessed.",
    "limit": "The defenders' side only; the doubter is not heard. The doubt shows that not all accepted these stories."
   },
   {
@@ -438,8 +475,8 @@
     "C6.S8",
     "C8.S3"
    ],
-   "establishes": "Martin rebukes a cleric he raised, accused of keeping horses and buying slaves, including girls; Brictio rages, then repents; Martin forgives him and will not remove him.",
-   "limit": "A story favouring Martin, with demons as its explanation. The buying of boys and girls is reported as an accusation made by many."
+   "establishes": "Martin rebukes a cleric he brought up for keeping horses and buying slaves; many accused him of buying boys and comely girls. Brictio rages, then repents; Martin forgives him and will not remove him.",
+   "limit": "A story favouring Martin, with demons as its explanation. The buying of boys and girls is reported as an accusation. Halm says one manuscript family lacks this attack on Brictio."
   },
   {
    "id": "p8",
@@ -455,10 +492,11 @@
    },
    "speaker": "The Gaul, reporting Martin",
    "questions": [
-    "C5.S5"
+    "C5.S5",
+    "C3.S8"
    ],
    "establishes": "Martin is reported to have expected Nero in the West and Antichrist in the East, persecution, then Christ's coming, with Antichrist already born.",
-   "limit": "One report of one man's expectation, eight years after he said it, by the speaker's reckoning."
+   "limit": "One report of one man's expectation, in the eighth year after he said it, by the speaker's reckoning. Halm says one manuscript family cut this passage, once the prediction was seen to have failed."
   }
  ]
 }

@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-creed-a-sermon-to-catechumens",
  "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
- "title": "On the Creed: A Sermon to Catechumens (Augustine)",
+ "title": "On the Creed: A Sermon to Catechumens (attributed to Augustine)",
  "row_ids": [
   "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-creed-a-sermon-to-catechumens"
  ],
@@ -10,14 +10,14 @@
   30450,
   31035
  ],
- "in_brief": "A sermon that gives candidates for baptism the Creed to learn by heart and explains it clause by clause. It defends the Son's equality with the Father against Arians, teaches patience without hope of earthly reward, and says how sins are forgiven in the Church.",
+ "in_brief": "A sermon, printed as Augustine's though its authorship is not settled, that gives candidates for baptism the Creed to learn by heart and explains it clause by clause. It defends the Son's equality with the Father against Arians, and says how sins are forgiven in the Church.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The NPNF volume prints this sermon among Augustine's doctrinal treatises.",
+   "statement": "The NPNF volume prints this sermon among Augustine's doctrinal treatises, and the Benedictine editors judged it wholly in his manner.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 615,
@@ -26,6 +26,49 @@
     {
      "line": 579,
      "words": "Doctrinal Treatises of St. Augustin"
+    },
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 42329,
+     "words": "Primus quidem sermo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Whether Augustine wrote it is not settled. Bardenhewer (1924) says no decisive testimony can be brought for the genuineness of the first of the four creed sermons, which is this one.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1457,
+     "words": "sind die drei letzten aus innern"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1458,
+     "words": "für die Echtheit des ersten"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Manuscripts and printed books carry it with three other creed sermons under Augustine's name. The Benedictine editors rejected those three; one manuscript has this sermon without them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 42328,
+     "words": "Quatuor isti sermones conjunctim vulgati"
+    },
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 42431,
+     "words": "Primus sermo repertus etiam est in"
     }
    ]
   },
@@ -43,6 +86,10 @@
     {
      "line": 30474,
      "words": "and what ye shall have believed"
+    },
+    {
+     "line": 30898,
+     "words": "for this be baptized"
     }
    ]
   },
@@ -198,7 +245,8 @@
    "questions": [
     "C7.S1",
     "C4.S2",
-    "C13.S1"
+    "C13.S1",
+    "C13.S2"
    ],
    "establishes": "The Creed is to be memorised and said daily; all are born with sin's guilt, so even infants are breathed on and exorcised to drive off the devil.",
    "limit": "One preacher's explanation of a rite he says the hearers saw that day."
@@ -218,8 +266,7 @@
    "speaker": "The preacher to catechumens",
    "questions": [
     "C1.S2",
-    "C2.S3",
-    "C2.S5"
+    "C2.S3"
    ],
    "establishes": "Father and Son are one God with one will; a greater and a lesser God, and the Arian claim that the Son lacks something, are refused.",
    "limit": "A catholic preacher's case; the Arian view is given only in his words."
@@ -238,8 +285,7 @@
    },
    "speaker": "The preacher to catechumens",
    "questions": [
-    "C10.S1",
-    "C14.S1"
+    "C10.S1"
    ],
    "establishes": "Do not endure loss expecting to be repaid as Job was; that is greed. Christ on the cross shows that the hoped-for end is resurrection, not present gain.",
    "limit": "A sermon's moral reading of Job; it does not try to explain why suffering happens."
@@ -261,10 +307,11 @@
     "C4.S8",
     "C4.S5",
     "C7.S5",
-    "C6.S4"
+    "C6.S4",
+    "C11.S1"
    ],
-   "establishes": "Baptism forgives any sin; daily prayer washes light sins; grave sins such as adultery need public penance. Sins are forgiven only to the baptised, and heretics' baptism is not repeated.",
-   "limit": "Church teaching as this preacher gave it to beginners; it does not show how penance was carried out."
+   "establishes": "Baptism forgives any sin, even killing Christ, which he charges to \"the Jews\". Daily prayer washes light sins; grave ones need penance. Only the baptised are forgiven; heretics' baptism is not repeated.",
+   "limit": "Church teaching as this preacher gave it to beginners, including his charge against the Jews, which is his and not a historical finding. It does not show how penance was carried out."
   }
  ]
 }

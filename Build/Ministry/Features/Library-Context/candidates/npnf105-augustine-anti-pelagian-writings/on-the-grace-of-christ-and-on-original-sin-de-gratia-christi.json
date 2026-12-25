@@ -66,26 +66,38 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "They reported that Pelagius, at their request, had condemned in front of them the view that grace is not needed for every act.",
+   "statement": "They reported that Pelagius had condemned in front of them the view that grace is not needed for every act, and had read out that infants should be baptised with the same words as adults.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10658,
      "words": "you had entreated Pelagius to express in writing his condemnation"
+    },
+    {
+     "line": 11527,
+     "words": "infants ought to be baptized with the same formula"
     }
    ]
   },
   {
    "id": "c5",
    "field": "place",
-   "statement": "He wrote while a messenger was waiting to leave, amid business at Carthage that took more of him there than anywhere else.",
-   "basis": "text",
+   "statement": "Augustine says he wrote in haste, busier at Carthage than anywhere else. The editor places this during his stay there after the council of 1 May 418.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10651,
      "words": "while our messenger was in a hurry to be gone"
+    },
+    {
+     "line": 10651,
+     "words": "much more absorbing to me at Carthage"
+    },
+    {
+     "line": 10617,
+     "words": "the precise date of which council is May 1st"
     }
    ]
   },
@@ -146,8 +158,8 @@
   },
   {
    "id": "c9",
-   "field": "transmission",
-   "statement": "It reproduces passages from the record of Coelestius's hearing at Carthage and from the proceedings of the synod in Palestine that heard Pelagius.",
+   "field": "dependency",
+   "statement": "It copies passages from the record of Coelestius's hearing at Carthage, from the proceedings of the synod in Palestine that heard Pelagius, and from a letter of Pope Innocent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -158,6 +170,10 @@
     {
      "line": 11649,
      "words": "A Portion of the Proceedings of the Synod of Palestine"
+    },
+    {
+     "line": 11631,
+     "words": "Innocent replied in a letter"
     }
    ]
   },
@@ -181,13 +197,21 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The 1887 introduction says Pinianus and Melania were husband and wife who left Rome, lived in Africa as Augustine's friends, and then moved to Palestine.",
+   "statement": "The 1887 introduction says Pinianus and Melania, husband and wife, had been Augustine's friends in Africa before moving to Palestine. The older Edinburgh preface says the addressees were not personally known to him.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1340,
      "words": "Pinianus and Melania, the daughter of Albina, were husband and wife"
+    },
+    {
+     "line": 1341,
+     "words": "in the enjoyment of the friendship and instruction of Augustin"
+    },
+    {
+     "line": 2126,
+     "words": "who were not personally known to the author"
     }
    ]
   },
@@ -245,13 +269,47 @@
      "words": "THE TRANSLATION REVISED, AND AN INTRODUCTION PREFIXED"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Augustine presents Pope Innocent as judging against Pelagius's acquittal in Palestine. The letter he quotes says Innocent could neither approve nor blame those proceedings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11633,
+     "words": "We are therefore unable either to approve of or to blame"
+    },
+    {
+     "line": 11637,
+     "words": "You see what opinion he entertained about his acquittal"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Augustine describes Pope Zosimus as treating Coelestius gently before the sentence was carried out. The Edinburgh preface says Zosimus had at first shown the two men some favour.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11606,
+     "words": "Thus the man was treated with gentle remedies"
+    },
+    {
+     "line": 2117,
+     "words": "who had at first shown some favour to them"
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Pelagius's condemnation of his opponents, and how to read it",
+   "label": "Pelagius's assurance about grace, and how Augustine reads it",
    "ref": "Book I, chs. 1-3",
    "lines": [
     10646,
@@ -285,7 +343,7 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "Pelagius is quoted placing ability in nature from God and willing and doing in ourselves; Augustine answers that God works both willing and doing.",
+   "establishes": "Pelagius is quoted: ability comes from God, who also helps it by grace, while willing and doing are ours. Augustine answers that God works both willing and doing.",
    "limit": "The quotation is Pelagius's as Augustine gives it; the conclusions drawn from it are Augustine's."
   },
   {
@@ -320,9 +378,7 @@
     "words": "although this cannot be denied if God wills it"
    },
    "speaker": "Augustine, quoting Ambrose",
-   "questions": [
-    "C4.S1"
-   ],
+   "questions": [],
    "establishes": "Praise of Zacharias and Elisabeth as blameless means upright conduct among people, not final purity; Ambrose is quoted saying no one in this world is sinless.",
    "limit": "Augustine's interpretation of Ambrose, answering Pelagius's use of the same author."
   },
@@ -358,11 +414,11 @@
     "line": 11833,
     "words": "he is greatly mistaken in this opinion"
    },
-   "speaker": "Augustine, quoting Coelestius and Pelagius",
+   "speaker": "Augustine, quoting Coelestius",
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Against the plea that original sin is an open question, he lists matters where Christians may be unsure, such as where Paradise or Elijah is.",
+   "establishes": "Against Coelestius's plea that original sin is an open question, he lists matters where Christians may be unsure, such as where Paradise is, or where Elijah is now.",
    "limit": "One bishop's line between tolerable uncertainty and heresy, drawn in a dispute where he wanted this question closed."
   },
   {

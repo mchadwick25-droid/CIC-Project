@@ -243,6 +243,30 @@
      "words": "there seems but one conclusion possible"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Cosmas, arguing that the catholic letters were long held doubtful, cites these verses to Seleucus as declaring them doubtful. The held Greek reports the disagreement: some accept seven, others only three.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15335,
+     "words": "with,4 the blessed Basil, and who in the iambic verses"
+    },
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15372,
+     "words": "to be doubtful.1 In like manner Severianus also"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 135222,
+     "words": "Τινὲς μὲν ἑπτά φασιν, οἱ δὲ τρεῖς μόνας"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -264,12 +288,12 @@
     "line": 44084,
     "words": "We should know that not every book"
    },
-   "speaker": "Amphilochius in the editor's summary; the closing Note is the editor's",
+   "speaker": "The poet, named here as Amphilochius, in the editor's summary; the brackets and the closing Note are the editor's",
    "questions": [
     "C5.S1a"
    ],
    "establishes": "Books called Scripture must be sorted. Some add Esther; some add Revelation, which most call spurious. The list is offered as the truest canon.",
-   "limit": "An editor's summary, not the full verses. It leaves out the disputes over Hebrews and the catholic letters. The book titles are not given."
+   "limit": "An editor's summary, not the full verses. It leaves out the disputes over Hebrews and the catholic letters, and replaces most of the book titles with bracketed descriptions."
   }
  ]
 }
