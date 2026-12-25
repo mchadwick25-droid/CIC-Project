@@ -19,7 +19,6 @@ cappadocian.story.basil-death-funeral	correct	npnf207_cyril-jerusalem-gregory-na
 cappadocian.story.brotherhood-day	correct	basil_ascetic-works-longer-shorter-rules_clarke1925.txt	10670, 14534	
 cappadocian.story.famine-open-barns	correct	basil_opera-omnia-pg31-grc-lat_migne1857.txt	20228-20283	Confirmed in Greek
 cappadocian.story.forty-sebaste	correct	npnf208_basil-letters-select-works.xml	7755-7800	
-cappadocian.story.gregory-constantinople	correct	npnf207_cyril-jerusalem-gregory-nazianzen.xml	40672, 40853	
 cappadocian.story.julian-schools	correct	julian_letters-1-73_wright1923.txt	556	
 cappadocian.story.macrina-deathbed	correct	gregory-nyssa_life-of-macrina_clarke1916.txt	192-240	
 cappadocian.story.macrina-refusal	correct	gregory-nyssa_life-of-macrina_clarke1916.txt	124-128	
@@ -37,7 +36,6 @@ cappadocian.contested.agennetos-transmission	correct	npnf202_socrates-sozomen-ec
 cappadocian.figure.basil	correct	npnf207_cyril-jerusalem-gregory-nazianzen.xml	42340-42440	
 cappadocian.figure.eupsychius	correct	npnf202_socrates-sozomen-ecclesiastical-histories.xml	36048	Sozomen, outside the circle, does not tell how he died either
 cappadocian.figure.eustathius	correct	npnf208_basil-letters-select-works.xml	30238-30246	
-cappadocian.figure.forty-of-sebaste	correct	npnf208_basil-letters-select-works.xml	7755-7800	
 cappadocian.figure.gregory-of-nazianzus	correct	npnf207_cyril-jerusalem-gregory-nazianzen.xml	40672, 45801	
 cappadocian.figure.gregory-of-nyssa	correct	npnf205_gregory-nyssa-dogmatic-treatises.txt	34011	
 cappadocian.figure.gregory-thaumaturgus	correct	gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863.txt	66365	

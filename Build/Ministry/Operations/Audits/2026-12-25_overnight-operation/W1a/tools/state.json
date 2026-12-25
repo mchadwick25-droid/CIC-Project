@@ -1,1 +1,24 @@
-{"examined": {"syr": 92, "alx": 126, "desert": 93, "cappadocian": 144}, "done": ["screening of all four worlds", "all four worlds: every screened claim record read; highest-risk records checked against sources", "findings and candidates for all four worlds", "second pass: recurrence in sibling records, registry cards and world fronts"], "in_progress": [], "remaining": ["records examined but not source-verified (see SUMMARY.md)", "candidate edits for world fronts and registry cards: wording proposed in findings only", "independent review"], "blockers": []}
+{
+ "examined": {
+  "syr": 92,
+  "alx": 126,
+  "desert": 93,
+  "cappadocian": 144
+ },
+ "done": [
+  "screening of all four worlds",
+  "all four worlds: every screened claim record read; highest-risk records checked against sources",
+  "findings and candidates for all four worlds",
+  "second pass: recurrence in sibling records, registry cards and world fronts",
+  "follow-on pass: all 366 records not yet checked now have a verdict (tools/checks_<world>.tsv)",
+  "root faults grouped (tools/roots.py)",
+  "remaining silence sentences listed and read (tools/silences.py)"
+ ],
+ "in_progress": [],
+ "remaining": [
+  "52 records that cannot be checked from the Library (listed as uncheckable in tools/checks_<world>.tsv)",
+  "candidate edits for world fronts and registry cards: wording proposed in findings only",
+  "independent review"
+ ],
+ "blockers": []
+}

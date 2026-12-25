@@ -214,4 +214,13 @@ SPECS = {
 'cappadocian.demo.was-jesus-god': {
   'edit': {'exchange': [("the customs no council decreed and every church keeps.", "the customs that Scripture does not command and the churches keep.")]},
   'add_sources': [S('nicaea-325-canons', "canon XX (npnf214 lines 5498-5504)")]},
+
+'cappadocian.story.gregory-constantinople': {
+  'edit': {'absent_detail': [("both are known only through Gregory's own retrospective framing of them as adversaries.", "Gregory calls them adversaries. Two historians add a little: Socrates says some murmured because he was a stranger, and Theodoret says Timothy of Alexandria had consecrated a rival, Maximus.")],
+    'modern_contrast': [("because no other account exists to adjudicate against.", "because the later historians Socrates and Theodoret add only brief reports, both friendly to him.")]},
+  'add_sources': [S('church-historians-socrates-sozomen-theodoret', "Socrates V.7 (npnf202 lines 15003-15006); Theodoret V.8 (npnf203 lines 15803-15843)")]},
+
+'cappadocian.figure.forty-of-sebaste': {
+  'edit': {'bridge_line': [("The tradition does not name them one by one; they were honored as one company.", "Our preachers honor the company more than the single names; they were honored as one company.")]},
+  'add_sources': [S('basil-letters-general-corpus', "npnf208 Prolegomena, Homily XIX (lines 7755-7800; the editor gives the youngest one's name as Melito)")]},
 }
