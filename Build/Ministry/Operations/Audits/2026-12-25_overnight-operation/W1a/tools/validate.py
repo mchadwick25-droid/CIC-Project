@@ -9,7 +9,7 @@ from engine.m1 import gates, loader, registry
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE)
 fleet = loader.load_fleet_records()
 res = {}
-for w in ['alx', 'cappadocian', 'desert', 'syr']:
+for w in sys.argv[1:] or ['alx', 'cappadocian', 'desert', 'syr']:
     files = sorted(glob.glob(os.path.join(OUT, 'candidates', w, '*.md')))
     if not files: continue
     reg = registry.load_registry()
@@ -31,4 +31,4 @@ for w in ['alx', 'cappadocian', 'desert', 'syr']:
         n = d['new'] if 'status draft' not in ' '.join(d['new'][:1]) else [f"{len(d['new'])} expected status-draft findings"]
         for x in n: print('  NEW', g, '|', x[:400])
         for x in d['gone']: print('  GONE', g, '|', x[:200])
-json.dump(res, open(os.path.join(OUT, 'validation.json'), 'w'), indent=1, ensure_ascii=False)
+for w, r in res.items(): json.dump(r, open(os.path.join(OUT, f'validation-{w}.json'), 'w'), indent=1, ensure_ascii=False)

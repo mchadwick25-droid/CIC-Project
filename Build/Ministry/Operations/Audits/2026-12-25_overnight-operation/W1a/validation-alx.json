@@ -1,0 +1,27 @@
+{
+ "candidates": 15,
+ "baseline_findings": 7,
+ "overlay_findings": 22,
+ "diff": {
+  "status-ready": {
+   "new": [
+    "alx.core.alexandria: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.demo.going-to-hell: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.demo.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.demo.woman-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.dw.apostolic: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.dw.church-failure: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.dw.jesus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.dw.record: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.force.gnostic-challenge: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.force.persecution: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.gravity.teacher-bishop-tension: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.limit.marriage: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.gnosis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.mysterion: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.salvation: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+   ],
+   "gone": []
+  }
+ }
+}

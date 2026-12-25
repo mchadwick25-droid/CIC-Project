@@ -16,7 +16,8 @@ def src(f, rng):
     s = '\n'.join(out); s = re.sub(r'<note.*?</note>', '', s, flags=re.S); s = re.sub(r'<[^>]*>', '', s, flags=re.S)
     return re.sub(r'\[[^\]]{0,20}\]', '', s)
 bad, F, C, n = [], [], [], 0
-for p in sorted(glob.glob(os.path.join(HERE, 'findings_*.py'))):
+ORDER = ['syr', 'alx', 'desert', 'cappadocian']  # fixed, so ids stay stable as worlds are added
+for p in [q for q in (os.path.join(HERE, f'findings_{w}.py') for w in ORDER) if os.path.exists(q)]:
     sp = importlib.util.spec_from_file_location('m', p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
     for e in m.FINDINGS:
         n += 1; e = {'id': f'W1a-{n:03d}', 'world': m.WORLD, **e}
