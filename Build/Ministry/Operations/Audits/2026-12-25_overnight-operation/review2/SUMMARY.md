@@ -1,6 +1,6 @@
 # Second review: W1c, W2 and W4c (eras 6 to 10)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `f05a327d`, W4c to `668002b6`, with its corrections at `2de8190d`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `f05a327d`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
 | | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
 |---|---|---|---|---|---|---|
@@ -74,9 +74,7 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - **Half-finished corrections (W1c).** The text changes, but a `use_note` or position keeps the old claim: 003, 007, 010, 011, 017, 023, 026, 044, 045, 052, 056.
 - **Omission called falsehood (W1c).** This is why most of its blocking labels came down.
 - **One place read, not the whole source.** This caused both false alarms about real details.
-- **Unsourced words in replacements (W4c).** 136 says "historians think", and 131 cites a book nobody opened.
-- **Replacement sentences still to mend at `2de8190d` (W4c).** 047 keeps one of two reasons for the prison. 093 says "All say" on one account. 104 should name Badger, a rival missionary, as the source. 105 describes a speech that the acts do not print. 130 should say "more than sixty". 131 and 136 are above. 137 leaves out the blind, lame, hungry and thirsty, whom the will names.
-- **Put right since:** 039 is withdrawn and 023 is corrected.
+- **Put right by W4c at `072ffce1`:** the eight replacement sentences I had faulted (047, 093, 104, 105, 130, 131, 136, 137), the two extra findings I raised (now 147 and 148), 023, and 039, which is withdrawn. In 131, what the bishops decided still rests on a book nobody opened.
 - **One wrong author (W4c-023).** Its "later acceptance" by Afonso is a Portuguese official's letter.
 - **W2** is the most reliable. Its faults are one letter number, one conditional order told as done, and a few labels.
 

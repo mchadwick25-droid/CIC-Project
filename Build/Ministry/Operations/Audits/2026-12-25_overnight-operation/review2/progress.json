@@ -4,7 +4,7 @@
  "reviewed_commits": {
   "W1c": "1714166c (no new findings after d538184f)",
   "W2": "f05a327d",
-  "W4c": "668002b6, corrections at 2de8190d"
+  "W4c": "668002b6, corrections at 072ffce1"
  },
  "done": [
   "W1c to 1e136645: 23 blocking, 39 major, licence check",
@@ -15,7 +15,7 @@
   "W4c eras 6 and 10: 3 blocking, 14 major, 8 stories called correct"
  ],
  "in_progress": [
-  "watching for later pushes until 17:00 UTC"
+  "waiting for W1c correction pass"
  ],
  "remaining": [
   "W1c: 13 major and 9 minor of batch 3, 7 earlier minor; 6 findings reworded in 1714166c",
