@@ -1,0 +1,12 @@
+# Pairs found while judging that no coverage map lists for the sub-question. [sub-question, record, reason]
+cappadocian:
+  - [C10.S5, cappadocian.story.famine-open-barns, "Basil preached against usury and hoarding in the famine of 368/9."]
+  - [C13.S7, cappadocian.gravity.martyrs-land, "The dead of the persecutions as patrons, with relics kept by families. It is about martyrs, not every dead parent."]
+syr:
+  - [C13.S7, syr.dw.death-judgment, "Sheol as 'the silent country of the dead'. It does not mention dreams or felt presence."]
+ijc:
+  - [C4.S8, ijc.quote.sin-is-not-done-away-but-by-tears, "The Lord forgives only those who repent. It is not about the sin against the Spirit."]
+don:
+  - [C1.S8, don.dw.room-for-dissent, "Where doubt had room among them."]
+rzg:
+  - [C10.S2, rzg.limit.no-teaching-on-wealth-or-marriage, "States what can and cannot be said on wealth."]

@@ -38,14 +38,16 @@ def clip(s, n):
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " …"
 
 
-def line(world, rid):
+def line(world, rid, short=False):
     r = world.records[rid]
     note = r.get("use_note") or {}
     guards = list(r.get("claim_guards") or []) + list(note.get("not_for") or [])
     out = f"{clip(_head_text(r), 250)}"
     if note.get("means"):
         out += f" | MEANS {clip(note['means'], 165)}"
-    if guards:
+    if short:
+        out = clip(_head_text(r), 170) + (f" | MEANS {clip(note['means'], 150)}" if note.get("means") else "")
+    elif guards:
         out += f" | NOT {clip('; '.join(map(str, guards)), 95)}"
     return out
 
@@ -59,7 +61,7 @@ def write(name, items):
         sheet.append(f"\n### {key} | {text}")
         for n, rid in enumerate(ids, 1):
             rows.append([key, n, rid])
-            sheet.append(f"{n}. [{rid.split('.', 1)[1]}] {line(world, rid)}")
+            sheet.append(f"{n}. [{rid.split('.', 1)[1]}] {line(world, rid, name == 'others')}")
     (SHEETS / f"sheet_{name}.txt").write_text("\n".join(sheet) + "\n")
     (SHEETS / f"key_{name}.json").write_text(json.dumps(rows))
     print(name, "questions", len(items), "pairs", len(rows), "characters", len("\n".join(sheet)))
@@ -76,3 +78,23 @@ if __name__ == "__main__" and sys.argv[1] == "latin":
         ids |= set(search(w, e["text"]))
         items.append((qid[-2:], w, e["text"], {i for i in ids if i in w.records}))
     write("latin", items)
+
+if __name__ == "__main__" and sys.argv[1] == "others":
+    from common import WORLDS
+    offers = json.loads((HERE / "results/worlds_offers.json").read_text())
+    rng = random.Random("w3-design-2026-12-25")
+    deck = []
+    while len(deck) < 4 * len(WORLDS):               # balanced: every question is used before any is used again
+        deal = [f"{i:02d}" for i in range(1, 21)]
+        rng.shuffle(deal)
+        deck += deal
+    items, withheld = [], 0
+    for n, code in enumerate(WORLDS):
+        w = World(code)
+        for q in sorted(deck[4 * n:4 * n + 4]):
+            e = offers[code]["questions"][q]
+            ids = {i for a in e["arms"].values() for i in a["ids"]} | set(e["mapped_fixed"]) | set(search(w, e["text"], 5))
+            withheld += sum(map(held, ids))
+            items.append((f"{code}-{q}", w, e["text"], {i for i in ids if i in w.records}))
+    print("records under blind review left out of the sheet:", withheld)
+    write("others", items)

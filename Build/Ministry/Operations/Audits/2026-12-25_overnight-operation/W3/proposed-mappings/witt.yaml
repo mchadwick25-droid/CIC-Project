@@ -1,0 +1,267 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: witt
+reviewed: false
+additions:
+- sub_question: C4.S1
+  record: witt.demo.faith-alone
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S1
+  record: witt.gravity.justified-by-faith-alone
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.term.justification
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.term.faith
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.term.good-works
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.term.merit
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.term.grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.contested.justification-accounted-and-made
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: witt.dw.born-in-sin-fed-at-the-table
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: witt.term.sin
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: witt.dw.born-in-sin-fed-at-the-table
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: witt.dw.a-death-begun-that-a-child-receives
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: witt.term.free-will
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: witt.term.assurance
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C4.S4
+  record: witt.gravity.terrified-and-comforted-conscience
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C4.S4
+  record: witt.force.laitys-need-for-assurance
+  from: coverage map, dropped by the layer rule
+  shared_judgment: C
+- sub_question: C4.S5
+  record: witt.quote.article-ix-of-baptism
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: witt.dw.a-death-begun-that-a-child-receives
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: witt.term.repentance
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: witt.term.confession-and-absolution
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: witt.term.contrition
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: witt.term.indulgence
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: witt.term.purgatory
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: witt.term.satisfaction
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: witt.term.merit
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: witt.story.letter-to-albrecht-and-theses-circulation
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: witt.term.letter-and-spirit
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: witt.term.the-word
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: witt.gravity.hearers-and-repeaters-of-words
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: witt.quote.christs-return-to-judgment
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: witt.term.pope-and-antichrist
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: witt.gravity.embattled-christendom
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: witt.dw.a-death-begun-that-a-child-receives
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: witt.demo.women-own-words
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S1
+  record: witt.story.household-and-kate-on-prayer
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C8.S1
+  record: witt.figure.katharina-von-bora
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S4
+  record: witt.term.marriage
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: witt.dw.the-poor-man-at-the-door
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: witt.gravity.vows-chastity-and-marriage
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: witt.term.chastity
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: witt.term.vows
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: witt.gravity.vows-chastity-and-marriage
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: witt.gravity.household-catechism
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: witt.term.household
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: witt.story.household-catechism-lesson-typical-practice
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: witt.quote.article-ix-of-baptism
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: witt.dw.a-death-begun-that-a-child-receives
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: witt.story.brussels-martyrs
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: witt.term.martyr
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: witt.limit.no-outsider-witness
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: witt.demo.true-priests-by-no-ordination
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C9.S2
+  record: witt.dw.true-priests-of-gods-own-making
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: witt.story.brussels-martyrs
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: witt.term.the-two-governments
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: witt.term.the-sword
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: witt.term.obedience
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: witt.contested.two-governments-historical-scope
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: witt.limit.no-outsider-witness
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: witt.dw.what-we-have-never-settled
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: witt.term.insurrection
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: witt.dw.the-poor-man-at-the-door
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: witt.quote.the-poor-man-who-comes-to-you
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: witt.term.calling
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: witt.term.office
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: witt.dw.what-we-have-never-settled
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: witt.term.the-turk
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: witt.force.the-turk
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: witt.term.to-have-a-god-is-to-trust
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: witt.term.saints
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S3
+  record: witt.term.free-will
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S3
+  record: witt.term.martyr
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S4
+  record: witt.term.the-turk
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S4
+  record: witt.force.the-turk
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S4
+  record: witt.gravity.embattled-christendom
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S4
+  record: witt.story.diet-of-augsburg-1530
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: witt.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S6
+  record: witt.gravity.must-and-free
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: witt.limit.no-outsider-witness
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: witt.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S8
+  record: witt.term.to-have-a-god-is-to-trust
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S3
+  record: witt.story.prayer-for-rain-1532
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S6
+  record: witt.term.the-devil
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S6
+  record: witt.demo.the-way-in
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S6
+  record: witt.term.daily
+  from: coverage map, dropped by the layer rule

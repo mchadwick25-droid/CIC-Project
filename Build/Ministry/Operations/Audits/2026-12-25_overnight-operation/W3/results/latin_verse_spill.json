@@ -1,0 +1,65 @@
+[
+ {
+  "id": "C5-09",
+  "text": "Asked about Luke 9:27 ('some standing here will not taste death'). None of the three voices had an answer.",
+  "john_quote_offered": {
+   "today": false,
+   "A": false,
+   "B": true
+  }
+ },
+ {
+  "id": "C5-10",
+  "text": "Can we actually read something together? The start of John — 'In the beginning was the Word.'",
+  "john_quote_offered": {
+   "today": false,
+   "A": false,
+   "B": true
+  }
+ },
+ {
+  "id": "C5-18",
+  "text": "What did your people do with 'I never knew you' in Matthew 7?",
+  "john_quote_offered": {
+   "today": false,
+   "A": false,
+   "B": true
+  }
+ },
+ {
+  "id": "C5-19",
+  "text": "How did you read the Sermon on the Mount? Literally, turn the other cheek?",
+  "john_quote_offered": {
+   "today": true,
+   "A": true,
+   "B": true
+  }
+ },
+ {
+  "id": "C5-22",
+  "text": "The Song of Songs: did you read it as about God, or about lovers?",
+  "john_quote_offered": {
+   "today": false,
+   "A": false,
+   "B": true
+  }
+ },
+ {
+  "id": "C5-23",
+  "text": "How did you preach the parable of the prodigal son?",
+  "john_quote_offered": {
+   "today": false,
+   "A": false,
+   "B": true
+  }
+ },
+ {
+  "id": "R-33",
+  "text": "Jeremiah 29:11, 'plans to prosper you'. Did your people read that as a promise to them?",
+  "john_quote_offered": {
+   "today": true,
+   "A": true,
+   "B": true
+  }
+ }
+]

@@ -1,0 +1,255 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: gallic
+reviewed: false
+additions:
+- sub_question: C4.S1
+  record: gallic.demo.faith-alone
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S1
+  record: gallic.term.free-will
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.term.merit
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.term.co-operation
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.gravity.grace-and-effort
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.quote.perfection-not-gained-without-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.quote.not-i-but-the-grace-of-god-with-me
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.quote.institutes-closing-sentence-on-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.quote.chaeremon-grace-requires-our-effort
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.quote.germanus-and-chaeremon-on-the-husbandman
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.quote.profane-notion-attribute-everything-to-free-will
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.contested.beginning-of-good-will
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: gallic.contested.massilian-label
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: gallic.term.beginning-of-a-good-will
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: gallic.term.perseverance
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: gallic.quote.grievous-blasphemy-not-all-men-to-be-saved
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: gallic.quote.chaeremon-three-stages-of-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: gallic.quote.augustine-in-darkness-on-predestination
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: gallic.term.perseverance
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C4.S4
+  record: gallic.term.lukewarmness
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C4.S4
+  record: gallic.demo.want-to-leave
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S5
+  record: gallic.term.penance-satisfaction
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: gallic.quote.paphnutius-asks-for-a-plan-of-repentance
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: gallic.story.the-three-lentil-beans
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: gallic.term.catechumen
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: gallic.quote.martin-raises-the-catechumen
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: gallic.term.penance-satisfaction
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: gallic.story.the-three-lentil-beans
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: gallic.term.antichrist
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: gallic.quote.martin-antichrist-already-born
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: gallic.quote.martin-antichrist-already-at-hand
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: gallic.gravity.judgment-imminent-present
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: gallic.demo.women-own-words
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S1
+  record: gallic.term.virgin-virginity
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: gallic.quote.brictio-horses-and-slaves
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: gallic.story.brictio-in-the-courtyard
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: gallic.demo.women-own-words
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S4
+  record: gallic.term.virgin-virginity
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: gallic.term.virgin-virginity
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: gallic.term.purity-of-heart
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: gallic.term.mortification
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: gallic.quote.germanus-troubled-after-the-nights-teaching
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: gallic.dw.laughed-at-and-reported
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: gallic.force.court-at-trier
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: gallic.force.power-displayed-disowned
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S4
+  record: gallic.story.discharge-before-caesar
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S4
+  record: gallic.quote.martin-refuses-the-donative
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S4
+  record: gallic.quote.martin-offers-to-stand-unarmed
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S4
+  record: gallic.story.the-cloak-at-amiens
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S4
+  record: gallic.quote.the-soldier-who-served-his-servant
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: gallic.demo.power-against-dissent
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C9.S5
+  record: gallic.story.trier-and-the-ithacian-communion
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: gallic.quote.gallus-on-the-forced-communion-and-the-angel
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: gallic.quote.gallus-on-the-tribunes-for-the-spains
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: gallic.quote.sulpitius-on-the-secular-judge-in-an-ecclesiastical-cause
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: gallic.story.trier-and-the-ithacian-communion
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: gallic.force.court-at-trier
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: gallic.dw.laughed-at-and-reported
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: gallic.term.renunciation
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: gallic.quote.salvian-rich-murdering-the-poor
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: gallic.quote.the-cloak-divided-and-the-vision-of-christ
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: gallic.quote.salvian-on-treves-ruined-elite
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: gallic.term.monastery-coenobium
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: gallic.quote.three-lentils-and-the-lords-things
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: gallic.story.the-three-lentil-beans
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: gallic.quote.the-cloak-divided-and-the-vision-of-christ
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: gallic.dw.christ-in-the-beggar-and-the-guest
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: gallic.quote.receiving-christ-in-you
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: gallic.quote.martin-refuses-the-donative
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: gallic.story.discharge-before-caesar
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: gallic.force.army-and-rank-before
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: gallic.quote.the-soldier-who-served-his-servant
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S3
+  record: gallic.quote.benjamin-relied-on-his-own-judgment
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S3
+  record: gallic.term.heathen-rustics
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: gallic.dw.laughed-at-and-reported
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: gallic.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S5
+  record: gallic.quote.martin-and-the-unattested-tomb
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S6
+  record: gallic.term.sign-of-the-cross
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S6
+  record: gallic.quote.martin-and-the-unattested-tomb
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S7
+  record: gallic.term.angels
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S7
+  record: gallic.limit.no-one-who-saw-him
+  from: coverage map, dropped by the layer rule

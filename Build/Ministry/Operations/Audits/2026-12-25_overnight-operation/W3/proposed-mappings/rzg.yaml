@@ -1,0 +1,90 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: rzg
+reviewed: false
+additions:
+- sub_question: C4.S2
+  record: rzg.witness.why-the-children-too
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: rzg.contested.anabaptist-schism-legitimacy
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: rzg.gravity.sovereignty-of-god-predestination-election
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: rzg.term.predestination-election
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: rzg.term.providence
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: rzg.quote.christ-the-mirror-of-election
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: rzg.demo.predestination-and-dread
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S3
+  record: rzg.force.bolsec-controversy
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: rzg.witness.a-quieted-mind
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: rzg.term.sola-scriptura
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: rzg.term.disputation
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S4
+  record: rzg.term.sola-scriptura
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S4
+  record: rzg.witness.triple-refusal
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S4
+  record: rzg.witness.a-narrow-true-church
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S4
+  record: rzg.witness.what-we-have-of-christ
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S8
+  record: rzg.limit.consistory-case-narrative
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S8
+  record: rzg.limit.marburg-bolsec-perrinist-narrative
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S8
+  record: rzg.witness.what-we-have-not-agreed
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: rzg.witness.why-the-children-too
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: rzg.witness.defending-the-anabaptist-suppression
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: rzg.contested.anabaptist-schism-legitimacy
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: rzg.witness.triple-refusal
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: rzg.force.anabaptist-schism
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S5
+  record: rzg.witness.a-narrow-true-church
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: rzg.witness.defending-the-anabaptist-suppression
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: rzg.witness.triple-refusal
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: rzg.force.counter-reformation-sustained-pressure
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S2
+  record: rzg.limit.no-teaching-on-wealth-or-marriage
+  from: W3 reading
+  reason: States what can and cannot be said on wealth.

@@ -1,0 +1,143 @@
+{
+ "lpc": {
+  "map": "reviewed",
+  "pairs": 413,
+  "pairs_never_carried": 17,
+  "never_carried_types": {
+   "demonstration": 10,
+   "figure": 7
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": null,
+  "sub_questions_mapped": 80
+ },
+ "alx": {
+  "map": "corrected build, unreviewed",
+  "pairs": 239,
+  "pairs_never_carried": 18,
+  "never_carried_types": {
+   "demonstration": 18
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 66,
+  "sub_questions_mapped": 71
+ },
+ "cappadocian": {
+  "map": "corrected build, unreviewed",
+  "pairs": 289,
+  "pairs_never_carried": 17,
+  "never_carried_types": {
+   "demonstration": 16,
+   "world_core": 1
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 91,
+  "sub_questions_mapped": 75
+ },
+ "desert": {
+  "map": "corrected build, unreviewed",
+  "pairs": 233,
+  "pairs_never_carried": 19,
+  "never_carried_types": {
+   "demonstration": 19
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 60,
+  "sub_questions_mapped": 74
+ },
+ "don": {
+  "map": "corrected build, unreviewed",
+  "pairs": 180,
+  "pairs_never_carried": 12,
+  "never_carried_types": {
+   "demonstration": 12
+  },
+  "sub_questions_with_only_uncarried_records": [
+   "C8.S2",
+   "C11.S8"
+  ],
+  "pairs_added_by_corrected_layer_rule": 58,
+  "sub_questions_mapped": 64
+ },
+ "gallic": {
+  "map": "corrected build, unreviewed",
+  "pairs": 295,
+  "pairs_never_carried": 14,
+  "never_carried_types": {
+   "demonstration": 14
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 81,
+  "sub_questions_mapped": 76
+ },
+ "hal": {
+  "map": "corrected build, unreviewed",
+  "pairs": 209,
+  "pairs_never_carried": 18,
+  "never_carried_types": {
+   "demonstration": 17,
+   "source": 1
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 82,
+  "sub_questions_mapped": 71
+ },
+ "ijc": {
+  "map": "corrected build, unreviewed",
+  "pairs": 198,
+  "pairs_never_carried": 13,
+  "never_carried_types": {
+   "demonstration": 13
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 55,
+  "sub_questions_mapped": 61
+ },
+ "pahc": {
+  "map": "corrected build, unreviewed",
+  "pairs": 229,
+  "pairs_never_carried": 12,
+  "never_carried_types": {
+   "demonstration": 11,
+   "source": 1
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 57,
+  "sub_questions_mapped": 78
+ },
+ "rzg": {
+  "map": "corrected build, unreviewed",
+  "pairs": 131,
+  "pairs_never_carried": 5,
+  "never_carried_types": {
+   "ambient": 1,
+   "demonstration": 4
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 27,
+  "sub_questions_mapped": 49
+ },
+ "syr": {
+  "map": "corrected build, unreviewed",
+  "pairs": 236,
+  "pairs_never_carried": 15,
+  "never_carried_types": {
+   "demonstration": 15
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 53,
+  "sub_questions_mapped": 78
+ },
+ "witt": {
+  "map": "corrected build, unreviewed",
+  "pairs": 276,
+  "pairs_never_carried": 14,
+  "never_carried_types": {
+   "demonstration": 13,
+   "figure": 1
+  },
+  "sub_questions_with_only_uncarried_records": [],
+  "pairs_added_by_corrected_layer_rule": 84,
+  "sub_questions_mapped": 84
+ }
+}

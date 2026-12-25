@@ -1,0 +1,161 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: syr
+reviewed: false
+additions:
+- sub_question: C4.S1
+  record: syr.dw.adam-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: syr.dw.adam-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: syr.quote.warned-before-baptism
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: syr.dw.penitence-prayer
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: syr.dw.physician
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: syr.dw.born-again-endtimes
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: syr.dw.adam-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: syr.dw.reading
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: syr.gravity.raza-shrara-method
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: syr.term.raza-shrara
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: syr.quote.on-a-certain-day-a-pearl
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: syr.quote.nativity-this-is-the-day
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: syr.quote.aphrahat-anti-jewish-frame
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: syr.dw.reading
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: syr.dw.god
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: syr.quote.on-a-certain-day-a-pearl
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: syr.dw.born-again-endtimes
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: syr.quote.death-knew-his-kingdom-was-to-be-made-void
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: syr.dw.gospel-harmony
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: syr.gravity.diatessaron-normative
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: syr.contested.diatessaron-name
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: syr.term.ewangeliyon-da-mhallete
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: syr.term.ihidaya
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S8
+  record: syr.dw.failures
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S8
+  record: syr.dw.unsettled
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S8
+  record: syr.contested.papa-primacy
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: syr.demo.woman-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S5
+  record: syr.quote.the-wedding-feast-continues-for-but-seven-days
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: syr.gravity.covenant-life
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: syr.dw.outsiders-empire
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: syr.force.shapur-persecution
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: syr.story.simeon-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: syr.dw.cost-distance
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: syr.dw.outsiders-empire
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: syr.force.two-empires-frontier
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: syr.force.yazdegerd-toleration
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: syr.dw.failures
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: syr.dw.outsiders-empire
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: syr.force.shapur-persecution
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: syr.story.ephrem-famine-death
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: syr.story.ephrem-famine-death
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: syr.quote.dem6-visit-the-sick
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: syr.story.ephrem-famine-death
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: syr.force.frontier-plural-milieu
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: syr.story.edessa-flood-201
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: syr.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S8
+  record: syr.force.frontier-plural-milieu
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S2
+  record: syr.dw.unsettled
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S2
+  record: syr.demo.unsettled
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S6
+  record: syr.contested.bardaisan-nicene-floor
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S7
+  record: syr.dw.death-judgment
+  from: W3 reading
+  reason: Sheol as 'the silent country of the dead'. It does not mention dreams or felt presence.

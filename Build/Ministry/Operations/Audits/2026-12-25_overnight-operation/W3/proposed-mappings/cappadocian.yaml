@@ -1,0 +1,291 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: cappadocian
+reviewed: false
+additions:
+- sub_question: C4.S1
+  record: cappadocian.term.theosis
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: cappadocian.quote.gregory-nyssa-on-becoming-god
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: cappadocian.dw.not-later-formulas
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: cappadocian.dw.baptism-and-new-birth
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: cappadocian.quote.basil-canon-to-amphilochius
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: cappadocian.quote.basil-canon-on-digamy
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: cappadocian.dw.baptism-and-new-birth
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: cappadocian.dw.becoming-one-of-us
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: cappadocian.term.philoptochia
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: cappadocian.term.philanthropia
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: cappadocian.dw.reading-scripture
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: cappadocian.quote.reading-scripture-hexaemeron
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: cappadocian.dw.psalms-teach-the-singer
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: cappadocian.term.psalmodia
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: cappadocian.quote.basil-on-antiphonal-psalmody
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: cappadocian.dw.reading-scripture
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: cappadocian.term.psalmodia
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: cappadocian.dw.how-it-reached-us
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: cappadocian.limit.whose-voice-we-lack
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: cappadocian.term.kanon-kanonikai
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: cappadocian.quote.basil-canon-on-digamy
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: cappadocian.dw.macrina-and-its-cost
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: cappadocian.story.macrina-deathbed
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: cappadocian.story.macrina-refusal
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: cappadocian.quote.macrina-the-elder-taught-me
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: cappadocian.limit.whose-voice-we-lack
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: cappadocian.term.adelphotes
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: cappadocian.demo.woman-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S2
+  record: cappadocian.dw.macrina-and-its-cost
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: cappadocian.term.kanon-kanonikai
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: cappadocian.story.slave-market-sermon
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: cappadocian.term.eikon
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: cappadocian.demo.hardest-true-thing
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S3
+  record: cappadocian.contested.eustathian-radicals
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: cappadocian.gravity.renunciation-order
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: cappadocian.dw.marriage-ending
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: cappadocian.quote.basil-canon-on-digamy
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: cappadocian.quote.macrina-refuses-remarriage
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: cappadocian.story.macrina-refusal
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: cappadocian.quote.basil-canon-to-amphilochius
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: cappadocian.quote.basil-canon-on-digamy
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: cappadocian.term.askesis
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: cappadocian.quote.macrina-the-elder-taught-me
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: cappadocian.quote.basil-against-delaying-baptism
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: cappadocian.dw.baptism-and-new-birth
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: cappadocian.gravity.paideia-converted
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: cappadocian.dw.a-stranger-weather
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: cappadocian.force.persecutions-nearness
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: cappadocian.story.forty-sebaste
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: cappadocian.gravity.martyrs-land
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: cappadocian.dw.a-stranger-weather
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: cappadocian.force.imperial-church-arrival
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: cappadocian.force.policy-oscillation
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: cappadocian.story.valens-caesarea
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: cappadocian.quote.julian-galilaeans
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: cappadocian.dw.power-and-its-discipline
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: cappadocian.story.gregory-constantinople
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: cappadocian.story.nyssa-exile
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: cappadocian.term.exoria
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: cappadocian.dw.wealth-answerable-to-the-poor
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: cappadocian.story.famine-open-barns
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: cappadocian.term.pleonexia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: cappadocian.gravity.ascetic-reordering
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S2
+  record: cappadocian.term.philoptochia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S2
+  record: cappadocian.term.philanthropia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: cappadocian.quote.basil-on-common-life
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: cappadocian.term.koinonia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: cappadocian.dw.ordinary-day
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: cappadocian.term.basileias
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: cappadocian.term.philoptochia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: cappadocian.story.poorhouse-famine-month
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: cappadocian.limit.no-stones-to-show
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S5
+  record: cappadocian.term.pleonexia
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C10.S5
+  record: cappadocian.dw.wealth-answerable-to-the-poor
+  from: coverage map, dropped by the layer rule
+  shared_judgment: C
+- sub_question: C10.S6
+  record: cappadocian.gravity.bishop-patron
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: cappadocian.term.oikonomos
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: cappadocian.quote.basil-on-work-and-prayer
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: cappadocian.dw.ordinary-day
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: cappadocian.gravity.athens-fishermen
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: cappadocian.story.slave-market-sermon
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: cappadocian.story.basil-death-funeral
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: cappadocian.dw.want-to-believe
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: cappadocian.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S6
+  record: cappadocian.story.thaumaturgus-legend
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: cappadocian.dw.authority-and-spread
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: cappadocian.quote.julian-galilaeans
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: cappadocian.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S8
+  record: cappadocian.dw.want-to-believe
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S1
+  record: cappadocian.term.phthonos
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S3
+  record: cappadocian.story.thaumaturgus-legend
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S3
+  record: cappadocian.term.martys-martyrion
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S5
+  record: cappadocian.story.famine-open-barns
+  from: W3 reading
+  reason: Basil preached against usury and hoarding in the famine of 368/9.
+- sub_question: C13.S7
+  record: cappadocian.gravity.martyrs-land
+  from: W3 reading
+  reason: The dead of the persecutions as patrons, with relics kept by families. It is about martyrs, not every dead parent.

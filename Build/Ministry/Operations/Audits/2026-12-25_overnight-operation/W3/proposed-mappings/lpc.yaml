@@ -1,0 +1,116 @@
+# Proposed, unreviewed. The split keeps the John quote away from other verse questions (results/latin_verse_spill.json).
+world: lpc
+reviewed: false
+splits:
+  C5.S8a:
+    parent: C5.S8
+    label: 'The opening of John: In the beginning was the Word'
+additions:
+- sub_question: C2.S3
+  record: lpc.quote.the-father-is-god-the-son-is-god
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C2.S7
+  record: lpc.quote.if-from-an-angel-what-was-the-angel
+  from: passage finder, December
+  shared_judgment: not in the 20 questions
+- sub_question: C3.S2
+  record: lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless
+  from: passage finder, December
+  shared_judgment: not in the 20 questions
+- sub_question: C3.S3
+  record: lpc.quote.origen-was-even-more-indulgent
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C4.S2
+  record: lpc.quote.it-was-not-i-who-devised-the-original-sin
+  from: passage finder, December
+  shared_judgment: not in the 20 questions
+- sub_question: C4.S4
+  record: lpc.quote.but-since-no-one-has-perseverance-to-the-end
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C4.S8
+  record: lpc.quote.all-sins-then-are-forgiven-to-them
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C5.S1
+  record: lpc.quote.the-authority-of-the-old-testament
+  from: passage finder, December
+  shared_judgment: not in the 20 questions
+- sub_question: C5.S8a
+  record: lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C7.S6
+  record: lpc.quote.what-you-call-sunday-we-call-the-lords-day
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C9.S4
+  record: lpc.quote.since-therefore-a-righteous-man-serving-it
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C9.S5
+  record: lpc.quote.a-pious-man-should-eject-an-impious-man
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C10.S2
+  record: lpc.quote.cut-off-then-and-prune-off-some-fixed-sum
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C10.S5
+  record: lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C11.S1
+  record: lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C11.S5
+  record: lpc.quote.that-man-therefore-obtains-heaven
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C13.S5
+  record: lpc.quote.it-is-true-that-christians-pay-religious-honor
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C13.S7
+  record: lpc.quote.if-the-souls-of-the-dead-took-part
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C14.S1
+  record: lpc.quote.one-principal-reason-why-the-good-are-chastised
+  from: passage finder, December
+  shared_judgment: D
+- sub_question: C4.S8
+  record: lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins
+  from: Experiment 2, agent A
+  shared_judgment: C
+- sub_question: C7.S2
+  record: lpc.quote.it-is-true-that-christians-pay-religious-honor
+  from: Experiment 2, agent A
+  shared_judgment: C
+- sub_question: C8.S1
+  record: lpc.story.celerinus-writes-to-lucian
+  from: Experiment 2, agent A
+  shared_judgment: C
+- sub_question: C8.S1
+  record: lpc.quote.remember-me-at-the-lords-altar
+  from: Experiment 2, agent A
+  shared_judgment: D
+- sub_question: C8.S1
+  record: lpc.story.numidicus
+  from: Experiment 2, agent A
+  shared_judgment: C
+- sub_question: C13.S7
+  record: lpc.witness.remembered-at-the-altar
+  from: Experiment 2, agent A
+  shared_judgment: C
+- sub_question: C4.S8
+  record: lpc.quote.pardon-through-a-wicked-clergyman
+  from: W3 reading
+  shared_judgment: D
+- sub_question: C1.S1
+  record: lpc.witness.the-only-son-and-the-trinity
+  from: W3 reading; it already serves C1.S2
+  shared_judgment: D

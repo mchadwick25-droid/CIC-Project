@@ -1,0 +1,258 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: hal
+reviewed: false
+additions:
+- sub_question: C4.S2
+  record: hal.dw.sin-grace
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: hal.quote.let-her-be-brought-up-in-a-monastery
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: hal.term.pelagianism
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: hal.dw.believe
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: hal.demo.born-again
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S5
+  record: hal.dw.practices
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: hal.demo.born-again
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S5
+  record: hal.quote.she-put-on-sackcloth
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: hal.quote.helmeted-preface
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: hal.term.hebraica-veritas
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: hal.dw.record
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: hal.term.hebraica-veritas
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: hal.term.exegesis-as-practiced-authority
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: hal.story.translating-a-book
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: hal.quote.paula-hebrew-psalms
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: hal.dw.record
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: hal.quote.partially-acquired-hebrew
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: hal.contested.hebrew-fluency
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: hal.term.vulgata
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: hal.story.translating-a-book
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: hal.term.scriptorium
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: hal.quote.paula-hebrew-psalms
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: hal.term.vulgata
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: hal.term.patrocinium
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: hal.term.exegesis-as-practiced-authority
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: hal.quote.rome-resounded
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: hal.dw.authority
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: hal.quote.rufinus-writes-because-rome-is-where-the-news-is
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: hal.story.rufinus-rupture
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: hal.force.jerome-arrival
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S7
+  record: hal.dw.empire
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: hal.demo.women-own-words
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S1
+  record: hal.limit.f5-women-own-words
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: hal.quote.paula-hebrew-psalms
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: hal.quote.recourse-to-marcella
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: hal.term.vidua
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: hal.term.virginitas
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: hal.demo.woman-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S2
+  record: hal.quote.recourse-to-marcella
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: hal.story.marcella-standing
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: hal.contested.marcella-agency
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: hal.dw.marriage-ending
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: hal.demo.marriage-ending
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S4
+  record: hal.quote.she-put-on-sackcloth
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: hal.quote.i-gather-the-rose-from-the-thorns
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: hal.term.virginitas
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: hal.quote.ever-let-the-bridegroom-sport-with-you
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: hal.quote.i-gather-the-rose-from-the-thorns
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: hal.story.desert-romances
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: hal.quote.let-her-be-brought-up-in-a-monastery
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: hal.quote.boxwood-letters
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: hal.term.grammaticus
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: hal.dw.empire
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: hal.quote.always-at-his-books
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: hal.dw.church-failure
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: hal.contested.origenist-substance
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: hal.story.rufinus-rupture
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: hal.term.renuntiatio
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: hal.term.matrona
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: hal.contested.paula-renunciation-totality
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: hal.quote.house-destroyed
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S2
+  record: hal.dw.practices
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: hal.quote.fabiola-hospital
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: hal.quote.portus-strangers
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: hal.term.nosocomium
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: hal.term.xenodochium
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: hal.term.vidua
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: hal.term.patrocinium
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: hal.gravity.patronage-authority
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: hal.term.xenodochium
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: hal.gravity.hebraica-veritas
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: hal.story.oea-gourd
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: hal.quote.oea-tumult
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: hal.contested.hebrew-fluency
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: hal.force.pagan-backlash
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: hal.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S6
+  record: hal.term.xenodochium
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: hal.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S8
+  record: hal.term.xenodochium
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S1
+  record: hal.dw.hell
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S1
+  record: hal.demo.hell
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S3
+  record: hal.story.desert-romances
+  from: coverage map, dropped by the layer rule

@@ -1,0 +1,178 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: ijc
+reviewed: false
+additions:
+- sub_question: C4.S2
+  record: ijc.dw.baptism-threshold
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: ijc.dw.baptism-threshold
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: ijc.story.emperor-penance
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: ijc.quote.the-rudiments-of-the-creed
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S7
+  record: ijc.dw.collections-discipline
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: ijc.dw.how-we-read
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: ijc.limit.reading-alone
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: ijc.demo.reading-confusion
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C5.S2
+  record: ijc.quote.hymns-and-psalms-should-be-sung
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: ijc.quote.socrates-damasus-election
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: ijc.contested.bishop-of-those-outside
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: ijc.term.imperator-intra-ecclesiam
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: ijc.demo.woman-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S2
+  record: ijc.dw.women-authority-cost
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: ijc.dw.marriage-ranked
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: ijc.quote.the-rewards-of-virginity-the-merits-of-widowhood
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: ijc.limit.marriage-money
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: ijc.dw.marriage-ranked
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: ijc.quote.the-rewards-of-virginity-the-merits-of-widowhood
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.force.constantine-alliance
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.contested.constantine-conversion
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.quote.milan-edict
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.quote.vc-conquer-by-this
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.quote.lactantius-dream
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.quote.happy-christian-emperors
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.quote.no-power-but-of-god
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: ijc.quote.constantine-bishop-outside
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: ijc.quote.compelled-to-come-in
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: ijc.story.callinicum-synagogue
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: ijc.story.altar-of-victory
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: ijc.quote.sozomen-thessalonica-law
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: ijc.quote.secular-ruler-ecclesiastical-cause
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: ijc.quote.ammianus-sicininus-massacre
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: ijc.force.imperial-policy-oscillation
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: ijc.story.vigil-in-basilica
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: ijc.story.callinicum-synagogue
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: ijc.demo.hypocrisy
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C10.S2
+  record: ijc.dw.collections-discipline
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: ijc.dw.collections-discipline
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: ijc.story.emperor-builds-another-basilica
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: ijc.limit.marriage-money
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: ijc.story.callinicum-synagogue
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: ijc.limit.earlier-windows
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: ijc.demo.hypocrisy
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S1
+  record: ijc.gravity.episcopal-independence
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S5
+  record: ijc.quote.constantine-bishop-outside
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S5
+  record: ijc.term.haeresis
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S5
+  record: ijc.quote.leo-sinner-be-glad
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: ijc.story.altar-of-victory
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: ijc.quote.leo-sinner-be-glad
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: ijc.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S3
+  record: ijc.quote.vc-conquer-by-this
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S3
+  record: ijc.story.dream-before-battle
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S5
+  record: ijc.term.martyrium
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S5
+  record: ijc.limit.earlier-windows
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S8
+  record: ijc.quote.sin-is-not-done-away-but-by-tears
+  from: W3 reading
+  reason: The Lord forgives only those who repent. It is not about the sin against the Spirit.

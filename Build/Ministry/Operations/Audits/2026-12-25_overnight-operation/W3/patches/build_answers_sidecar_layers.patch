@@ -1,0 +1,21 @@
+--- a/tools/build_answers_sidecar.py
++++ b/tools/build_answers_sidecar.py
+@@ -24,7 +24,8 @@
+ 
+ REPO_ROOT = Path(__file__).resolve().parents[1]
+ COVERAGE = REPO_ROOT / "Build" / "Ministry" / "Features" / "Question-Coverage"
+-RENDERED_LAYERS = ("RENDERED", "R*")
++# Every code the coverage maps' legends give for "a record speaks to it": RENDERED or R, alone or with a suffix (RENDERED*, R*, RENDERED-quote, RENDERED (partial or guard)).
++RENDERED_LAYER = re.compile(r"(RENDERED|R)(\W.*)?")
+ 
+ 
+ def _record_ids(entry: dict) -> list[str]:
+@@ -51,7 +52,7 @@
+             if sid not in sub_questions:
+                 unknown_ids.append(sid)
+                 continue
+-            if entry.get("layer") not in RENDERED_LAYERS:
++            if not RENDERED_LAYER.fullmatch(entry.get("layer") or ""):
+                 continue
+             for rid in _record_ids(entry):
+                 if rid not in repository_records:

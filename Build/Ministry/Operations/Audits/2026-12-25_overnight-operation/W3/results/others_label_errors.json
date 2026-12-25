@@ -1,0 +1,112 @@
+{
+ "A|incomplete": {
+  "direct": 24,
+  "complementary": 38,
+  "limit": 5,
+  "irrelevant": 239,
+  "not_judged": 84,
+  "records": 390,
+  "characters": 413763,
+  "questions": 44,
+  "trials": 44
+ },
+ "A|missing": {
+  "direct": 19,
+  "complementary": 36,
+  "limit": 6,
+  "irrelevant": 271,
+  "not_judged": 12,
+  "records": 344,
+  "characters": 405006,
+  "questions": 44,
+  "trials": 44
+ },
+ "A|related": {
+  "direct": 20.0,
+  "complementary": 33.6,
+  "limit": 5.8,
+  "irrelevant": 226.3,
+  "not_judged": 97.3,
+  "records": 383.0,
+  "characters": 409288.4,
+  "questions": 43,
+  "trials": 219
+ },
+ "A|right": {
+  "direct": 33,
+  "complementary": 46,
+  "limit": 6,
+  "irrelevant": 257,
+  "not_judged": 7,
+  "records": 349,
+  "characters": 398082,
+  "questions": 44,
+  "trials": 44
+ },
+ "A|unrelated": {
+  "direct": 19.4,
+  "complementary": 31.0,
+  "limit": 4.4,
+  "irrelevant": 222.8,
+  "not_judged": 121.8,
+  "records": 399.4,
+  "characters": 421214.6,
+  "questions": 44,
+  "trials": 220
+ },
+ "B|incomplete": {
+  "direct": 24,
+  "complementary": 36,
+  "limit": 5,
+  "irrelevant": 244,
+  "not_judged": 66,
+  "records": 375,
+  "characters": 401161,
+  "questions": 44,
+  "trials": 44
+ },
+ "B|missing": {
+  "direct": 19,
+  "complementary": 36,
+  "limit": 6,
+  "irrelevant": 271,
+  "not_judged": 12,
+  "records": 344,
+  "characters": 405006,
+  "questions": 44,
+  "trials": 44
+ },
+ "B|related": {
+  "direct": 20.5,
+  "complementary": 33.4,
+  "limit": 5.8,
+  "irrelevant": 230.4,
+  "not_judged": 83.2,
+  "records": 373.4,
+  "characters": 402629.7,
+  "questions": 43,
+  "trials": 219
+ },
+ "B|right": {
+  "direct": 33,
+  "complementary": 43,
+  "limit": 6,
+  "irrelevant": 259,
+  "not_judged": 7,
+  "records": 348,
+  "characters": 396610,
+  "questions": 44,
+  "trials": 44
+ },
+ "B|unrelated": {
+  "direct": 19.2,
+  "complementary": 31.2,
+  "limit": 4.4,
+  "irrelevant": 229.2,
+  "not_judged": 105.0,
+  "records": 389.0,
+  "characters": 414552.8,
+  "questions": 44,
+  "trials": 220
+ }
+}

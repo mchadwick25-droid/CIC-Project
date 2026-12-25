@@ -1,0 +1,181 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: pahc
+reviewed: false
+additions:
+- sub_question: C4.S4
+  record: pahc.witness.doubt-and-asking
+  from: coverage map, dropped by the layer rule
+  shared_judgment: C
+- sub_question: C4.S4
+  record: pahc.story.hermas-visions
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C4.S5
+  record: pahc.term.baptisma
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: pahc.quote.in-living-water
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S6
+  record: pahc.quote.justin-reasonable-livers
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S6
+  record: pahc.quote.those-who-lived-reasonably-are-christians
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S8
+  record: pahc.witness.doubt-and-asking
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: pahc.witness.scripture-and-testimony
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: pahc.source.second-century-apocrypha
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C5.S2
+  record: pahc.witness.reading-scripture
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: pahc.quote.the-memoirs-of-the-apostles-are-read
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: pahc.quote.moses-is-more-ancient
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: pahc.witness.scripture-and-testimony
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: pahc.quote.moses-is-more-ancient
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: pahc.witness.reading-scripture
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: pahc.quote.the-memoirs-of-the-apostles-are-read
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: pahc.limit.ordinary-majority
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S3
+  record: pahc.witness.god-and-argument
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S3
+  record: pahc.quote.not-every-one-that-speaketh-in-the-spirit
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S3
+  record: pahc.term.prophetes
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: pahc.term.diakonos
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: pahc.term.ministrae
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: pahc.quote.two-female-slaves-who-were-called-deaconesses
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S7
+  record: pahc.witness.outsider-view
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: pahc.demo.identity-collision-womens-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S2
+  record: pahc.term.ministrae
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: pahc.term.diakonos
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: pahc.limit.enslaved-voices
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: pahc.quote.two-female-slaves-who-were-called-deaconesses
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: pahc.story.pliny-interrogation
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S3
+  record: pahc.story.hermas-visions
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: pahc.witness.marriage-and-wealth
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: pahc.quote.ignatius-marriage-bishop
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: pahc.demo.identity-collision-divorce
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S5
+  record: pahc.story.two-ways-catechumen
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: pahc.witness.marriage-and-wealth
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: pahc.witness.outsider-view
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: pahc.quote.tacitus-hatred-against-mankind
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: pahc.story.pliny-interrogation
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: pahc.force.state-pressure
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: pahc.story.nero-scapegoating
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: pahc.story.quintus-recantation
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: pahc.story.martyrdom-of-polycarp
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: pahc.force.martyrdom-meaning
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: pahc.story.ignatius-guarded-journey
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: pahc.term.pertinacia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: pahc.witness.marriage-and-wealth
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: pahc.quote.lucian-all-brothers
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: pahc.story.two-ways-catechumen
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: pahc.quote.lucian-orphans-and-widows
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: pahc.story.mutual-aid-prisoner
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: pahc.term.diakonos
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: pahc.story.justin-sunday-gathering
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: pahc.witness.hard-texts
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: pahc.quote.polycrates-to-victor
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S5
+  record: pahc.story.martyrdom-of-polycarp
+  from: coverage map, dropped by the layer rule
+  shared_judgment: D
+- sub_question: C13.S6
+  record: pahc.story.two-ways-catechumen
+  from: coverage map, dropped by the layer rule

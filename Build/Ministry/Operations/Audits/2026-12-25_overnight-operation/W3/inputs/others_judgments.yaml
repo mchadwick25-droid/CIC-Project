@@ -1,0 +1,45 @@
+# Same codes as the Latin file. Judged from the first 170 characters of the speakable text and the stated meaning; six doubtful records were read in full.
+alx-03: {C: [6, 10]}
+alx-04: {D: [13], C: [7, 10, 11]}
+alx-05: {}
+alx-20: {C: [3, 7, 10], L: [9]}
+cappadocian-02: {D: [1, 3], C: [4]}
+cappadocian-06: {D: [2], C: [8]}
+cappadocian-15: {D: [14], C: [3], L: [1]}
+cappadocian-16: {D: [3, 7, 9], C: [1, 6]}
+desert-07: {}
+desert-08: {D: [2, 15]}
+desert-13: {D: [5, 6], C: [10]}
+desert-14: {}
+don-09: {}
+don-12: {C: [8, 10]}
+don-17: {C: [2, 9, 12]}
+don-18: {}
+gallic-01: {}
+gallic-10: {D: [1, 7], C: [4, 8]}
+gallic-11: {C: [9]}
+gallic-19: {C: [12, 13]}
+hal-07: {D: [7], C: [1, 2, 10, 14, 15, 17]}
+hal-12: {C: [3]}
+hal-15: {D: [7], C: [1, 3, 8]}
+hal-17: {D: [8], C: [3, 9]}
+ijc-02: {L: [3]}
+ijc-09: {C: [11]}
+ijc-11: {D: [1]}
+ijc-14: {C: [1, 4]}
+pahc-04: {D: [6, 7, 13], C: [1, 4, 9, 14]}
+pahc-05: {D: [5]}
+pahc-10: {D: [3], C: [2]}
+pahc-19: {D: [4, 5, 10, 11, 14], C: [1, 7, 8, 15], L: [9]}
+rzg-01: {L: [6]}
+rzg-03: {}
+rzg-13: {L: [1]}
+rzg-20: {D: [4], L: [3]}
+syr-06: {}
+syr-08: {D: [8], C: [4, 9]}
+syr-16: {D: [2, 5, 7, 11], C: [6, 8, 9, 13, 14]}
+syr-18: {C: [5, 7, 15]}
+witt-04: {D: [3], C: [1]}
+witt-10: {D: [1, 3], C: [2]}
+witt-13: {}
+witt-20: {D: [9], C: [1], L: [12]}

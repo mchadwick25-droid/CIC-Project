@@ -1,0 +1,204 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: alx
+reviewed: false
+additions:
+- sub_question: C4.S4
+  record: alx.term.lapsi
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: alx.dw.church-failure
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: alx.story.john-young-robber
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: alx.term.baptism
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: alx.term.photismos
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: alx.term.lapsi
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: alx.dw.church-failure
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: alx.quote.appointed-by-the-fathers-to-be-read
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: alx.quote.athanasius-fountains
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: alx.quote.ecclesiastical-and-apostolical-tradition
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: alx.term.kanon-pisteos
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: alx.quote.origen-scripture-senses
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: alx.term.allegoria
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: alx.term.christological-reading
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: alx.term.scripture-as-address
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: alx.contested.allegory-from-within
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: alx.gravity.scripture-formative
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: alx.quote.dionysius-too-high-for-me-to-grasp
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: alx.dw.record
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: alx.dw.doubt
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S3
+  record: alx.quote.no-sun-no-moon-no-sky
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: alx.quote.no-sun-no-moon-no-sky
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S4
+  record: alx.term.allegoria
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: alx.quote.dionysius-nepos
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: alx.quote.dionysius-too-high-for-me-to-grasp
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: alx.story.arsinoite-conference
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S5
+  record: alx.dw.record
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: alx.term.episkopos
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: alx.quote.the-grades-here-in-the-church
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: alx.story.origen-demetrius
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S1
+  record: alx.quote.demetrius-accused-him-bitterly
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S6
+  record: alx.quote.the-grades-here-in-the-church
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: alx.demo.women-own-words
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S1
+  record: alx.limit.f5-women-own-words
+  from: coverage map, dropped by the layer rule
+  shared_judgment: L
+- sub_question: C8.S1
+  record: alx.story.potamiaena
+  from: coverage map, dropped by the layer rule
+  shared_judgment: C
+- sub_question: C8.S2
+  record: alx.demo.woman-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S2
+  record: alx.story.potamiaena
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: alx.story.origen-daring-deed
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: alx.limit.marriage
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: alx.quote.timothy-ordinary-questions
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: alx.quote.clement-schoolmaster
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: alx.gravity.divine-pedagogy
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S7
+  record: alx.story.leonides-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: alx.quote.clement-rash-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: alx.term.lapsi
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: alx.dw.church-failure
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: alx.term.martys
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: alx.quote.no-festal-letter-was-written
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: alx.dw.councils
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: alx.dw.church-failure
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: alx.force.origen-demetrius-conflict
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: alx.quote.clement-possessions
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: alx.quote.couches-and-trenchers-and-bowls
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: alx.story.plague-nursing
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S4
+  record: alx.quote.dionysius-plague
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S1
+  record: alx.term.christological-reading
+  from: coverage map, dropped by the layer rule
+  shared_judgment: I
+- sub_question: C11.S1
+  record: alx.force.septuagint-inheritance
+  from: coverage map, dropped by the layer rule
+  shared_judgment: C
+- sub_question: C11.S1
+  record: alx.force.philonic-inheritance
+  from: coverage map, dropped by the layer rule
+  shared_judgment: C
+- sub_question: C11.S2
+  record: alx.story.plague-nursing
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: alx.dw.resurrection
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: alx.force.neoplatonic-challenge
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: alx.quote.clement-schoolmaster
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: alx.quote.clement-rash-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: alx.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry

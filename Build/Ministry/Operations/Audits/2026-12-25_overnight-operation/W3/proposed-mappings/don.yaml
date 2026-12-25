@@ -1,0 +1,188 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: don
+reviewed: false
+additions:
+- sub_question: C4.S2
+  record: don.limit.questions-we-never-argued
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S2
+  record: don.dw.washed-for-the-first-time
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: don.force.cyprianic-rigorist-inheritance
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: don.term.purity-ministerial
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: don.gravity.purity-rigor-vs-institutional-reception
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: don.dw.washed-for-the-first-time
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: don.demo.born-again
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C4.S5
+  record: don.term.rebaptism
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S5
+  record: don.dw.becoming-one-of-us
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: don.dw.the-books-they-came-for
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: don.dw.how-we-read-and-heard
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: don.dw.scripture-and-the-african-fathers
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: don.dw.how-we-read-and-heard
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: don.dw.the-test-we-took-from-the-text
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: don.dw.how-we-read-and-heard
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S6
+  record: don.dw.the-books-they-came-for
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: don.term.primas
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: don.dw.the-word-catholic-and-no-door-today
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S2
+  record: don.force.cyprianic-rigorist-inheritance
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: don.demo.woman-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C9.S1
+  record: don.dw.the-emperor-and-the-church
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: don.dw.what-belonging-cost
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: don.force.diocletianic-traditio-demand
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: don.story.passio-donati-sermon
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S1
+  record: don.story.macrobius-letter
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: don.dw.not-a-death-wish
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: don.force.diocletianic-traditio-demand
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: don.story.council-of-cirta
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: don.story.acta-purgationis-felicis
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: don.contested.rigor-against-reception
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: don.dw.the-emperor-and-the-church
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: don.contested.refusal-of-imperial-legitimacy
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: don.contested.refusal-against-recourse
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S3
+  record: don.quote.donatus-quid-est-imperatori
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: don.dw.what-we-did-with-the-power-we-had
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: don.limit.bagai-violence-no-account
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: don.quote.the-shores-are-covered
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S5
+  record: don.demo.power-against-dissenters
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C9.S5
+  record: don.force.macarian-repression
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: don.contested.refusal-against-recourse
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: don.dw.what-we-did-with-the-power-we-had
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S6
+  record: don.force.oscillating-imperial-policy
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: don.dw.silver-and-the-goods-of-the-poor
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: don.story.gesta-apud-zenophilum
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S6
+  record: don.dw.what-we-did-with-the-power-we-had
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: don.term.persecutio
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: don.term.martyr-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: don.story.gesta-apud-zenophilum
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S3
+  record: don.limit.theology-beyond-tyconius
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S5
+  record: don.dw.the-line-we-actually-drew
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: don.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S6
+  record: don.contested.rebaptism-boundary
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: don.force.macarian-repression
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: don.demo.power-against-dissenters
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S8
+  record: don.demo.someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S5
+  record: don.story.macrobius-letter
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S5
+  record: don.story.macrobius-letter-isaac-maximianus
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S5
+  record: don.term.martyr-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C1.S8
+  record: don.dw.room-for-dissent
+  from: W3 reading
+  reason: Where doubt had room among them.

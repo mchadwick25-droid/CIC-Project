@@ -1,0 +1,189 @@
+# Proposed, unreviewed. Each pair needs a check against the record's own limits before use, as lpc's map had.
+world: desert
+reviewed: false
+additions:
+- sub_question: C4.S1
+  record: desert.quote.grace-and-free-will-in-harmony
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: desert.quote.the-main-share-is-not-our-works
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: desert.quote.he-puts-into-us-the-beginnings
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S1
+  record: desert.limit.original-sin-eucharist-faith
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: desert.quote.grace-and-free-will-in-harmony
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: desert.quote.he-puts-into-us-the-beginnings
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S3
+  record: desert.dw.grace-and-effort
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: desert.quote.sin-and-grace-in-one-soul
+  from: coverage map, dropped by the layer rule
+- sub_question: C4.S4
+  record: desert.dw.the-heart-and-the-spirit
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: desert.dw.writings
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: desert.quote.whence-canst-thou-prove-to-us
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: desert.limit.f2-scripture-detail
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S1
+  record: desert.force.scriptural-address
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: desert.gravity.scriptural-engagement
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: desert.force.scriptural-address
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: desert.dw.writings
+  from: coverage map, dropped by the layer rule
+- sub_question: C5.S2
+  record: desert.demo.honest-limit-scripture-difficulty
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C6.S4
+  record: desert.dw.only-true-religion
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S4
+  record: desert.dw.councils
+  from: coverage map, dropped by the layer rule
+- sub_question: C6.S4
+  record: desert.contested.alexandria-continuity
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: desert.quote.sarah-man-among-you
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: desert.quote.womens-house-across-the-river
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: desert.quote.talida-key-never-taken
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S1
+  record: desert.story.sarah-answer
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: desert.demo.identity-collision-womens-authority
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S2
+  record: desert.gravity.elder-authority
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S2
+  record: desert.quote.talida-key-never-taken
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: desert.dw.marriage-ending
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: desert.quote.good-good-i-dont-mind
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S4
+  record: desert.demo.identity-collision-divorce
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C8.S5
+  record: desert.term.apotage
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: desert.quote.eight-principal-faults
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: desert.quote.the-eight-generic-thoughts
+  from: coverage map, dropped by the layer rule
+- sub_question: C8.S5
+  record: desert.story.virgin-who-hid-athanasius
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: desert.dw.death-wish
+  from: coverage map, dropped by the layer rule
+- sub_question: C9.S2
+  record: desert.quote.he-longed-to-suffer-martyrdom
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: desert.story.antony-call
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: desert.term.apotage
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: desert.quote.three-hundred-acres-to-the-villagers
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: desert.quote.melania-to-the-governor
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S1
+  record: desert.quote.ladder-from-compunction
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: desert.gravity.koinonia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: desert.term.koinonia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S3
+  record: desert.quote.three-kinds-of-monks
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: desert.gravity.manual-labor
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: desert.term.cheironaxia
+  from: coverage map, dropped by the layer rule
+- sub_question: C10.S7
+  record: desert.quote.equal-measure-of-strength
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: desert.dw.only-true-religion
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: desert.dw.god
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S2
+  record: desert.dw.jesus
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: desert.dw.someone-like-me
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S6
+  record: desert.demo.identity-collision-someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C11.S8
+  record: desert.dw.strangest
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: desert.dw.someone-like-me
+  from: coverage map, dropped by the layer rule
+- sub_question: C11.S8
+  record: desert.demo.identity-collision-someone-like-me
+  from: coverage map, dropped by the layer rule
+  note: a type the offer does not carry
+- sub_question: C13.S4
+  record: desert.story.angel-hands-the-tablet
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S4
+  record: desert.story.pachomius-founding
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S4
+  record: desert.quote.rule-for-the-weak
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S4
+  record: desert.quote.pachomian-rule-opening-superscription
+  from: coverage map, dropped by the layer rule
+- sub_question: C13.S5
+  record: desert.story.antony-secret-burial
+  from: coverage map, dropped by the layer rule
