@@ -1,8 +1,8 @@
 # Independent review: summary
 
-Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W3 is not covered. A second reviewer now has W1c and W2; the W1c verdicts here were written before that and are kept. Nothing here is approved.
+Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`, W4b `e95c62dc`. W3 is not covered. A second reviewer now has W1c and W2; the W1c verdicts here were written before that and are kept. Nothing here is approved.
 
-**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 172 findings: all 59 blocking ones, and every major one in W1a, W1b and W4 (W1c majors were sampled). Each was checked against its source passage where one is cited. One is a false alarm as argued (W1a-044). One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
+**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 179 findings: all 61 blocking ones so far, and every major one in W1a, W1b and W4 (W1c and W4b majors were sampled). Each was checked against its source passage where one is cited. One is a false alarm as argued (W1a-044). One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
 
 | Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled | Not a defect |
 |---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W3 is
 | W1b (lpc, don, gallic) | 32 | 25 | 6 | 1 | 0 | 0 |
 | W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 | 0 |
 | W4 (Church Family Tree) | 31 | 27 | 2 | 1 | 1 | 0 |
+| W4b (stories, eras 1 to 5, first batch) | 7 | 7 | 0 | 0 | 0 | 0 |
 
 W1c-041 needed both a lower grade and a text change; it is counted once, under text.
 
@@ -32,6 +33,7 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 - **"Several invent details or reverse facts": true.** All ten blocking findings hold.
 - **A story W4 read and did not flag is not thereby clean.** I tested eight against their sources, and two have serious faults. Origen does not concede the point about the puns (`palestinian-church-pre-constantinian#1`); he says he is "still in doubt". The Erbil story (`church-of-the-east-under-the-mongols#1`) has a quotation I could not find, and leaves out that the patriarch himself called people down to their deaths.
 - The label "checked directly against the primary text" is not safe either: W4-008 carries it and reverses its source.
+- W4b is catching what W4 passed over: it found the Origen fault on its own. I checked eight stories it marked clean and all hold, two with small points on wording in quotation marks.
 - Eight stories are too few to give a rate for the whole.
 
 ## Faults in the replacement texts

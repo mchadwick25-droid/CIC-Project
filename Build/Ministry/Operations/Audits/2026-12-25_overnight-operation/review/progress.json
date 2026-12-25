@@ -1,8 +1,9 @@
 {
  "workstream": "review",
- "updated_utc": "2026-12-25T06:25Z",
+ "updated_utc": "2026-12-25T06:26Z",
  "done": [
   "all 59 blocking findings in W1a, W1b, W1c and W4",
+  "W4b first batch: 2 blocking, 5 of 10 majors, 8 clean stories",
   "all major findings in W1a, W1b and W4",
   "sampled W1c majors",
   "12 worker controls",
@@ -20,12 +21,13 @@
   "W1a": "0843163a",
   "W1b": "94c8e949",
   "W1c": "1e136645",
-  "W4": "607f76f1"
+  "W4": "607f76f1",
+  "W4b": "e95c62dc"
  },
  "counts": {
-  "independently_checked": 171,
+  "independently_checked": 178,
   "unresolved": 1,
-  "controls": 29
+  "controls": 37
  },
  "paths": [
   "verdicts.jsonl",
