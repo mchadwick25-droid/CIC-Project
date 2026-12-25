@@ -1,8 +1,8 @@
 {
  "worlds": {
   "ijc": {
-   "source_opened": 42,
-   "held": 23,
+   "source_opened": 44,
+   "held": 25,
    "faulty": 19,
    "correct_in_part_but_repeats_a_fault": 0,
    "in_both_lists": [
@@ -18,8 +18,8 @@
    "minor": 1
   },
   "hal": {
-   "source_opened": 34,
-   "held": 15,
+   "source_opened": 36,
+   "held": 17,
    "faulty": 19,
    "correct_in_part_but_repeats_a_fault": 0,
    "in_both_lists": [],
@@ -31,8 +31,8 @@
    "minor": 2
   },
   "pahc": {
-   "source_opened": 47,
-   "held": 20,
+   "source_opened": 53,
+   "held": 26,
    "faulty": 27,
    "correct_in_part_but_repeats_a_fault": 0,
    "in_both_lists": [
@@ -46,21 +46,21 @@
    "minor": 6
   },
   "rzg": {
-   "source_opened": 36,
-   "held": 15,
+   "source_opened": 42,
+   "held": 21,
    "faulty": 20,
    "correct_in_part_but_repeats_a_fault": 1,
    "in_both_lists": [],
    "root_faults": 16,
    "missing_record_findings": 1,
-   "other_records_repeating_a_fault": 6,
+   "other_records_repeating_a_fault": 7,
    "blocking": 5,
    "major": 14,
    "minor": 2
   },
   "witt": {
-   "source_opened": 38,
-   "held": 20,
+   "source_opened": 42,
+   "held": 24,
    "faulty": 18,
    "correct_in_part_but_repeats_a_fault": 0,
    "in_both_lists": [
@@ -93,7 +93,7 @@
     3
    ],
    "witt": [
-    2,
+    3,
     4
    ]
   },
@@ -125,11 +125,11 @@
     12
    ],
    "hal": [
-    9,
+    10,
     16
    ],
    "pahc": [
-    14,
+    15,
     17
    ],
    "rzg": [
@@ -143,23 +143,23 @@
   },
   "figure": {
    "ijc": [
-    4,
+    6,
     12
    ],
    "hal": [
-    1,
+    2,
     11
    ],
    "pahc": [
-    0,
+    3,
     11
    ],
    "rzg": [
-    0,
+    5,
     8
    ],
    "witt": [
-    0,
+    1,
     6
    ]
   },
@@ -173,7 +173,7 @@
     12
    ],
    "pahc": [
-    3,
+    4,
     14
    ],
    "rzg": [
@@ -203,7 +203,7 @@
     6
    ],
    "witt": [
-    2,
+    3,
     13
    ]
   },
@@ -261,15 +261,15 @@
     23
    ],
    "pahc": [
-    3,
+    4,
     13
    ],
    "rzg": [
-    4,
+    5,
     17
    ],
    "witt": [
-    1,
+    2,
     72
    ]
   },

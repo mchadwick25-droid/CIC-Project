@@ -24,7 +24,7 @@ FINDINGS = [
       "omission that changes meaning", "blocking", Z, "5567-5569",
       "the senate decreed that he should be drowned who rebaptized another.",
       EG + ":28360-28378, mandate of 7 March 1526: whoever baptizes again will be drowned 'on alle gnad' (without any mercy); it also says men, women and girls had been imprisoned. Same file 33680-33755: on 5 January 1527 the council sentenced Felix Manz to be bound and thrown into the water to die. rzg.contested.anabaptist-schism-legitimacy already quotes the decree.",
-      "", unc="An earlier version of this entry said the passage on Felix Manz was not found; a looser search found it."),
+      "", unc="An earlier version of this entry said the passage on Felix Manz was not found; a looser search found it.", dep="Repeats: rzg.witness.triple-refusal ('turned to civil force'). The rzg facilitator brief and world_front record also say 'civil force' and do not name drowning."),
     f("rzg.story.servetus-at-geneva", "(no record) The burning of Michael Servetus at Geneva in 1553",
       "Known gap (rzg entry 90): an in-window execution for belief, at Geneva, with Calvin as instigator, is told by no voiced record. A visitor who asks about power used against dissenters hears only of Zurich.",
       "missing evidence that changes the meaning of related records", "blocking", L2, "1774-1780; 19400-19440; 19944-19950; 20300-20333",

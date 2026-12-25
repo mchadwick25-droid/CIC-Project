@@ -1,38 +1,36 @@
 {
  "workstream": "W1c",
- "updated_utc": "2026-12-25T06:14Z",
+ "updated_utc": "2026-12-25T06:30Z",
  "done": [
   "screening of all five worlds",
-  "ijc and hal read in full",
-  "pahc and rzg read except some terms",
-  "witt doctrinal, contested, demonstration, limit and figure records, and selected terms and stories",
+  "all witness, contested, limit, story and figure records read; force and gravity records read outside witt",
+  "source checks on 217 records, with a per-world fault rate",
   "candidate records with gate checks",
-  "source passages re-matched to their cited lines",
-  "searches that found nothing re-run allowing for line breaks and hyphens; two rzg entries corrected"
+  "repeats listed in world cores, facilitator briefs and site text"
  ],
  "in_progress": [],
  "remaining": [
-  "witt: most terms, forces and gravities, scanned only",
-  "pahc terms, scanned only",
-  "linked world cores, facilitator briefs and site text"
+  "witt terms: searched for absence claims only",
+  "witt forces and gravities: first part of each description read",
+  "sources not opened for most terms, forces, gravities and many figures (fault-rate.json, opened_by_type)"
  ],
  "blockers": [],
  "counts": {
   "screened": 530,
-  "findings": 69,
+  "findings": 109,
   "findings_by_status": {
-   "candidate_prepared": 66,
+   "candidate_prepared": 100,
    "examined": 1,
-   "source_verified": 1,
+   "source_verified": 7,
    "unresolved": 1
   },
   "findings_by_severity": {
-   "blocking": 23,
-   "major": 39,
-   "minor": 7
+   "blocking": 27,
+   "major": 66,
+   "minor": 16
   },
-  "candidate_files": 78,
-  "examined_correct": 29
+  "candidate_files": 118,
+  "examined_correct": 119
  },
  "paths": [
   "SUMMARY.md",
@@ -44,7 +42,10 @@
   "data_4_rzg.py",
   "data_5_witt.py",
   "data_6_second_pass.py",
+  "data_7_third_batch.py",
   "examined-correct.jsonl",
+  "fault-rate.json",
+  "fault_rate.py",
   "findings.jsonl",
   "finish.py",
   "progress.json",
