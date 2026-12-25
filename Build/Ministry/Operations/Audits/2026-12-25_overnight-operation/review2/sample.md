@@ -29,3 +29,12 @@ Seed: `20261225` (Python `random.Random`), used once for W1c and once for W2.
 **W4c eras 8 and 9** (at `a53d900d`)
 - All 5 blocking findings. Majors: 14 drawn by seed 2026122504 (5 of 9 in era 8, 9 of 18 in era 9), then 8 more, one or more for each story called serious and not yet covered, so that the rate could be tested.
 - 8 stories called correct, 4 per era, drawn by the same seed from those with no finding.
+
+**W4c eras 6 and 10** (at `668002b6`)
+- All 3 blocking and all 14 major findings, so no draw was needed.
+- Stories called correct with no finding: only 8 exist (2 in era 6, 6 in era 10). All were checked.
+
+**W2, second round** (at `f05a327d`, seed 2026122505)
+- 15 of the 53 new passages, by seed: syr-016, gallic-016, alx-019, witt-015, lpc-020, syr-015, ijc-026, syr-013, don-010, lpc-022, pahc-019, don-009, syr-014, pahc-018, lpc-018. Also rzg-047 and findings F15 to F17, as the coordinator asked.
+- 10 of the 87 rows called answered, by seed, with every passage behind them: lpc C13.S1, S2 and S6, ijc C11.S3, cappadocian C4.S3 and C13.S6, rzg C11.S1 and C13.S3, witt C5.S8 and C10.S6.
+- 5 of the 41 rows with no answer, by seed: ijc C8.S8, rzg C11.S4, syr C8.S7, don C8.S8, cappadocian C13.S2.
