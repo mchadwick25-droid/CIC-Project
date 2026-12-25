@@ -30,6 +30,8 @@ Mark closed this work on 2026-12-25: hundreds of single fixes are not the way fo
 
 ## 5. Next step
 
+Read `Build/Ministry/Operations/Audits/2026-12-25_engine-lessons.md` first: what this work showed about the engine, and six proposed changes for Mark to decide.
+
 Open `W2/SUMMARY.md` on `claude/overnight-w2` (`Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/W2/`). It reports that most of the gap in the twelve built worlds is indexing, not missing books: 218 rows had held text nobody had read, and passages were found for 160. Its ranked list of 26 sources to acquire is `acquisition-priorities.md`. Take the Library's next assignment from Mark.
 
 ## 6. Spend
