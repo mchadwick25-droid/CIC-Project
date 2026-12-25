@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf108-augustine-exposition-psalms/expositions-on-the-book-of-psalms-enarrationes-in-psalmos",
+ "file": "npnf108_augustine-exposition-psalms.xml",
+ "title": "Augustine's Expositions on the Psalms (abridged English)",
+ "row_ids": [
+  "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+ ],
+ "work_lines": [
+  379,
+  28874
+ ],
+ "in_brief": "Augustine's expositions of the Psalms, partly preached and partly dictated, in a shortened English version. He often hears Christ and the Church speaking together in the psalms. Check the fuller Latin before saying an idea is missing, and read the 1888 editor's notes as his own views.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are Augustine's expositions of the Psalms, in an English version edited, briefly annotated and condensed from the Oxford translation by A. Cleveland Coxe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 388,
+     "words": "saint AUGUSTIN,"
+    },
+    {
+     "line": 392,
+     "words": "edited, with brief annotations, and condensed from the six volumes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is an abridgement. Coxe says six volumes had to fit into one, and that he kept the whole African Psalter with as much of the comment as possible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "the whole work must be comprised in a single volume"
+    },
+    {
+     "line": 408,
+     "words": "I have preserved the African Psalter entire, with as much of the comment"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Coxe's notes say second expositions of Psalms 19 and 22 are omitted, and he says he shortened the comment. The held Latin file gives the fuller work, so look there before calling an idea missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3051,
+     "words": "says our author in his second homily (omitted)"
+    },
+    {
+     "line": 3275,
+     "words": "the (omitted) Second Exposition"
+    },
+    {
+     "line": 13245,
+     "words": "ENARRATIO II.",
+     "file": "augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The Oxford translation had several hands: an unnamed friend of the editors, J. E. Tweed, T. Scratton and H. M. Wilkins, with H. Walford completing the last volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "the editors are indebted to a friend who conceals his name"
+    },
+    {
+     "line": 484,
+     "words": "is translated by T. Scratton, Esq."
+    },
+    {
+     "line": 485,
+     "words": "H. M. Wilkins, M.A., of Merton College"
+    },
+    {
+     "line": 491,
+     "words": "completed by the Rev. H. Walford"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Augustine says, in a preface quoted at Psalm 119, that he had expounded the other psalms partly by preaching to the people and partly by dictation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24101,
+     "words": "partly by preaching among the people, partly by dictations"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Headnotes give a few dates: one piece perhaps before or shortly after Augustine became bishop, one perhaps in 405, one dictated in 415, one in his old age.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20420,
+     "words": "either before or shortly after St. Augustin was consecrated bishop"
+    },
+    {
+     "line": 20533,
+     "words": "Delivered perhaps in the year 405"
+    },
+    {
+     "line": 16436,
+     "words": "Dictated A.D. 415"
+    },
+    {
+     "line": 21954,
+     "words": "At Carthage, in his old age"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Many headnotes call a piece a sermon to the people, some at Carthage. One exposition was delivered at a council, where Augustine begins by addressing fellow-bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18289,
+     "words": "A sermon to the people at Carthage"
+    },
+    {
+     "line": 10233,
+     "words": "A discourse to the people of Carthage"
+    },
+    {
+     "line": 4295,
+     "words": "Delivered upon the occasion of some Council"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Some were preached on particular days, such as a festival of the martyrs or the Paschal festival. The psalm in hand had often just been sung or read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12070,
+     "words": "while keeping the festival of the holy Martyrs"
+    },
+    {
+     "line": 23390,
+     "words": "A sermon to the people at the Paschal festival"
+    },
+    {
+     "line": 21150,
+     "words": "Ye heard the Psalm, brethren, while it was being chanted"
+    },
+    {
+     "line": 5286,
+     "words": "when the Psalm was read"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine often hears the Psalms as Christ, the Head, speaking together with his Body, the Church. In one sermon he says Christ prays for us, prays in us, and is prayed to by us.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18292,
+     "words": "who both prays for us, and prays in us"
+    },
+    {
+     "line": 18294,
+     "words": "making us with Himself one Man, Head and Body"
+    },
+    {
+     "line": 4088,
+     "words": "So speaketh Christ, so also let a Christian speak"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The 1847 preface says circumstances sometimes lead Augustine into long controversy, especially with the Donatists, against whom he urges prophecies of the Church's universality.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 474,
+     "words": "Occasionally the author is led by the circumstances of the time"
+    },
+    {
+     "line": 475,
+     "words": "against whose narrow and exclusive views he urges strongly"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The English comes from Latin. Coxe says he kept the Benedictine Latin edition at hand, in the Louvain and Migne printings, and says the beauty of Augustine's Latin cannot be translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "I have had the Benedictine edition in the types of Louvain and of Migne"
+    },
+    {
+     "line": 444,
+     "words": "Latin being untranslatable"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Coxe says the work preserves the old African Psalter, drawn from the Septuagint. Pusey says its wording differs from the English Bible, and the 1847 preface warns that Augustine worked without Hebrew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "It gives us the old African psalter"
+    },
+    {
+     "line": 462,
+     "words": "exact criticism, and freedom from mistake, must not be expected"
+    },
+    {
+     "line": 493,
+     "words": "because it explains minutely and verbally a translation of Holy Scripture different from"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Headings give the English psalm numbers. Where the Latin number differs, a footnote gives it; for example, the exposition headed Psalm 137 is Latin 136.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27073,
+     "words": "Psalm CXXXVII."
+    },
+    {
+     "line": 27075,
+     "words": "Lat. CXXXVI."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Coxe's bracketed notes carry his initial, and some argue his own case. One calls a passage evidence against saint-worship; his preface claims the work shows an early Church free of medieval corruption.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "My brief annotations are always bracketed"
+    },
+    {
+     "line": 25962,
+     "words": "Evidence against saint-worship"
+    },
+    {
+     "line": 428,
+     "words": "it shows the absolute freedom of the early Church"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A Benedictine note reports from the Life of St. Fulgentius that Augustine's exposition of Psalm 37 moved Fulgentius to declare his vow to renounce the world.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4785,
+     "words": "we are told that"
+    },
+    {
+     "line": 4785,
+     "words": "Augustin’s exposition of this Psalm that he determined to make his vow public"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The 1847 preface says the discourses were not delivered continuously, nor all at the same place.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 474,
+     "words": "They were not delivered continuously, nor all at the same place"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date or range for the whole work: the prefaces, lines 405-501, and the headnotes to the psalms"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ and the Church praying the Psalms together",
+   "ref": "Psalm 86 (Latin 85), section 1",
+   "lines": [
+    18285,
+    18295
+   ],
+   "anchor": {
+    "line": 18293,
+    "words": "He prays for us, as our Priest; He prays in us"
+   },
+   "speaker": "Augustine, preaching",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c"
+   ],
+   "establishes": "Augustine sets out how to hear a psalm: Christ speaks and so does the believer in Christ's Body; humble words may be ascribed to Christ.",
+   "limit": "A preacher's rule for reading, given in one sermon at Carthage. It shows his method, not how every Christian of his time read."
+  },
+  {
+   "id": "p2",
+   "label": "Dashing Babylon's little ones against the rock",
+   "ref": "Psalm 137 (Latin 136), a sermon to the people",
+   "lines": [
+    27071,
+    27129
+   ],
+   "anchor": {
+    "line": 27117,
+    "words": "dasheth thy little ones against the rock"
+   },
+   "speaker": "Augustine, preaching",
+   "questions": [
+    "C5.S7b",
+    "C5.S2b"
+   ],
+   "establishes": "He reads Babylon's little ones as evil desires at their birth, to be broken while still small against the Rock, which is Christ.",
+   "limit": "His figurative reading of the verse in one sermon, abridged here. It does not show how others read it."
+  },
+  {
+   "id": "p3",
+   "label": "The heart's desire as unceasing prayer",
+   "ref": "Psalm 38 (Latin 37), sections 12-13",
+   "lines": [
+    5436,
+    5462
+   ],
+   "anchor": {
+    "line": 5447,
+    "words": "desire that is thy prayer"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Augustine teaches that continuing desire for God's rest is continuing prayer, and that one should not pray for an enemy's death but for his reclaiming.",
+   "limit": "His pastoral teaching on inward prayer in one exposition. He speaks of kneeling and lifting hands too; this does not dismiss them."
+  },
+  {
+   "id": "p4",
+   "label": "A cleansing fire for some who are saved",
+   "ref": "Psalm 38 (Latin 37), section 2",
+   "lines": [
+    5292,
+    5319
+   ],
+   "anchor": {
+    "line": 5304,
+    "words": "stand in no need of the cleansing fire"
+   },
+   "speaker": "Augustine; Coxe in the bracketed note",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Explaining the psalm's prayer, Augustine takes it to ask for cleansing in this life, so as not to need a purging fire afterwards. That fire saves some, yet hurts more than anything suffered here.",
+   "limit": "One short passage. These lines do not fix whether the fire comes straight after death or at the judgment. Coxe's note argues there was no dogma of purgatory then; that is his view.",
+   "read_with": "Augustine, City of God, Book XXI, ch. 26 (npnf102_augustine-city-of-god-christian-doctrine.xml), which Coxe's note cites"
+  },
+  {
+   "id": "p5",
+   "label": "Christ carried in his own hands at the Supper",
+   "ref": "Psalm 34 (Latin 33), section 1",
+   "lines": [
+    4071,
+    4086
+   ],
+   "anchor": {
+    "line": 4082,
+    "words": "was carried in His Own Hands"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Augustine says that in giving his Body and Blood, Christ took into his hands what the faithful know, and in a manner carried himself.",
+   "limit": "A figural reading of a psalm title, with the qualification 'in a manner'. It does not by itself settle later disputes about presence."
+  },
+  {
+   "id": "p6",
+   "label": "Charms, astrologers and pressure to do as others do",
+   "ref": "Psalm 94 (Latin 93), sections 15-16",
+   "lines": [
+    20318,
+    20332
+   ],
+   "anchor": {
+    "line": 20319,
+    "words": "Why dost thou not use charms and"
+   },
+   "speaker": "Augustine, voicing tempters and the Christian's reply",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He voices people urging a Christian to use charms, amulets and astrologers like everyone else, and the refusal: a few more days are not worth losing eternal life. A spouse may press too.",
+   "limit": "The urgings are tempters' words that Augustine puts in order to answer them. He says the enemy uses Christians' own example, but this is a preacher's picture, not a count."
+  },
+  {
+   "id": "p7",
+   "label": "Slaves, masters and soldiers under Julian",
+   "ref": "Psalm 125 (Latin 124), sections 7-8",
+   "lines": [
+    25982,
+    26000
+   ],
+   "anchor": {
+    "line": 25993,
+    "words": "Christian soldiers served an infidel Emperor"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S3",
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "He tells Christian slaves to keep serving even bad masters, and says rulers must be honoured. Christian soldiers, he says, obeyed Julian in war but refused idolatry. Unjust rule will not last.",
+   "limit": "A preacher defending submission; no slave's own voice appears. Julian's soldiers are his illustration, and he does not argue here about whether war is right."
+  },
+  {
+   "id": "p8",
+   "label": "Bad members in the church and the monastery",
+   "ref": "Psalm 100 (Latin 99), sections 8-9",
+   "lines": [
+    21198,
+    21225
+   ],
+   "anchor": {
+    "line": 21216,
+    "words": "Thus also in that common life of brethren"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He warns that both the Church and monasteries mix good and bad, so praising either without saying so leaves newcomers disillusioned; bear with the wicked.",
+   "limit": "His counsel to a congregation. It concerns patience with difficult members and should not be stretched to cover abuse by leaders."
+  }
+ ]
+}

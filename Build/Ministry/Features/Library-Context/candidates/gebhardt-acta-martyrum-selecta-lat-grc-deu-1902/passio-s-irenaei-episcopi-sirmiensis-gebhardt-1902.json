@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "work_key": "gebhardt-acta-martyrum-selecta-lat-grc-deu-1902/passio-s-irenaei-episcopi-sirmiensis-gebhardt-1902",
+ "file": "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+ "title": "The martyrdom of Irenaeus, bishop of Sirmium (Latin)",
+ "row_ids": [
+  "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902--passio-irenaei-sirmiensis"
+ ],
+ "work_lines": [
+  8221,
+  8383
+ ],
+ "in_brief": "A short Latin account of Bishop Irenaeus of Sirmium before the governor Probus under Diocletian and Maximian. His family and friends beg him to sacrifice. He refuses and is killed at a bridge over the Save.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrator's opening and closing frame a question-and-answer hearing between the governor Probus and Irenaeus, with torture, a family's pleas, sentence and execution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8231,
+     "words": "cuius iam nunc uobis certamen pandam uictoriamque"
+    },
+    {
+     "line": 8238,
+     "words": "praesidi Pannoniae. Probus praeses dixit ad eum:"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Ruinart judged that the account was taken almost word for word from the governor's official records.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44279,
+     "words": "ex Praesidialibus Actis paene verbotenus exceptam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Harnack (1904) judges the acts essentially reliable.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26726,
+     "words": "Die  Akten  sind  wesentlich  zuverlässig."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The text places the death under Diocletian, eight days before the Ides of April; Ruinart says other manuscripts read the Kalends instead.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8381,
+     "words": "idus Aprilis sub Diocletiano imperatore, agente"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44295,
+     "words": "pro octavo Idus legunt octavo Kalendas Aprilis."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Ruinart reckons the year as 304; Harnack thinks spring 304 probable. Ruinart says the year is nowhere stated in the acts.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44297,
+     "words": "id anno CCCIV. contigisse"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26720,
+     "words": "Passio  Irenaei  episc.  Sirm.  im  Frühjahr  304  wahrscheinlich"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Irenaeus is bishop of Sirmium, tried by the governor of Pannonia; after the sentence he is killed at a bridge and thrown into the Save.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8230,
+     "words": "famulum dei Irenaeum episcopum urbis Sirmiensium,"
+    },
+    {
+     "line": 8238,
+     "words": "praesidi Pannoniae. Probus praeses dixit ad eum:"
+    },
+    {
+     "line": 8377,
+     "words": "iectus est in fluuium Saui."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The narrator sets the story in the persecution under Diocletian and Maximian, when the governor cites the rulers' order to sacrifice or be tortured.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8224,
+     "words": "I. Cum esset persecutio sub Diocletiano et"
+    },
+    {
+     "line": 8243,
+     "words": "Clementissimi principes iusserunt aut sacrificare, aut"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The narrator speaks to hearers or readers, saying he will now set out Irenaeus's struggle and victory to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8231,
+     "words": "cuius iam nunc uobis certamen pandam uictoriamque"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It is told in praise of Irenaeus: he is modest, fears God and is worthy of his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8232,
+     "words": "ostendam; qui pro modestia sua ingenita et timore"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text printed here is Latin; Ruinart refers to a Greek version printed by the Bollandists.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8224,
+     "words": "I. Cum esset persecutio sub Diocletiano et"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44284,
+     "words": "Acta vero Graeca"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Gebhardt (1902) says he reprints this Passion from Ruinart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "Texte angemerkt. Die Passio S. Irenaei ep."
+    },
+    {
+     "line": 267,
+     "words": "miensis (XV) ist nach Ruinart"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Children call him father, yet under questioning he denies having wife, children or parents. Harnack reads him as a married young father and sees no contradiction.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 8272,
+     "words": "eum torqueri precabantur eum. hinc pueri pedes"
+    },
+    {
+     "line": 8320,
+     "words": "aeternam. ° Probus dixit: Vxorem habes? Irenaeus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26724,
+     "words": "junger  Manu  war,  verheiratet  war  und  Kinder  hatte"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First hearing and the family's pleas",
+   "ref": "Passio II-III",
+   "lines": [
+    8237,
+    8291
+   ],
+   "anchor": {
+    "line": 8272,
+    "words": "eum torqueri precabantur eum. hinc pueri pedes"
+   },
+   "speaker": "the narrator, with Probus, Irenaeus and the family quoted",
+   "questions": [
+    "C12.S6",
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Irenaeus refuses to sacrifice under torture while boys who call him father, weeping wives (so the plural reads), household and friends beg him to spare himself, and he does not answer them.",
+   "limit": "One bishop's case in a praising account. It shows a cost as this narrator presents it, not the families' later view."
+  },
+  {
+   "id": "p2",
+   "label": "Second hearing and the denial of family ties",
+   "ref": "Passio IV",
+   "lines": [
+    8293,
+    8358
+   ],
+   "anchor": {
+    "line": 8326,
+    "words": "mei Iesu Christi dicentis: Qui diligit patrem aut"
+   },
+   "speaker": "Probus and Irenaeus, in the account",
+   "questions": [
+    "C12.S6",
+    "C9.S2"
+   ],
+   "establishes": "Irenaeus says he has no wife, children or parents, cites Christ's words on loving family more than him, and says God can save his children.",
+   "limit": "A speech under interrogation in this account; it is not a general rule about leaving family."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer at the bridge and death",
+   "ref": "Passio V-VI",
+   "lines": [
+    8360,
+    8383
+   ],
+   "anchor": {
+    "line": 8373,
+    "words": "productam de ecclesia tua catholica Sirmiensium haec"
+   },
+   "speaker": "Irenaeus, as quoted; then the narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Irenaeus is beheaded after praying at a bridge that heaven receive him and that his people in the catholic church of Sirmium be strengthened.",
+   "limit": "The prayer is given as the account reports it; no witness is named for its wording."
+  }
+ ]
+}

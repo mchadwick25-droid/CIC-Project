@@ -10,7 +10,7 @@
   71396,
   71706
  ],
- "in_brief": "Surviving pieces of Hegesippus's five books on the church's history, in English: the death of James, the Lord's relatives before Domitian, the death of Symeon, a journey to Rome and a list of sects. The ANF notes point to Eusebius for them. Some parts are Eusebius reporting, not Hegesippus's own words.",
+ "in_brief": "Surviving pieces of Hegesippus's five books, in English: the death of James, the Lord's relatives before Domitian, the death of Symeon, a journey to Rome and a list of sects. The ANF notes point to Eusebius for them. Some parts are Eusebius reporting, not Hegesippus's own words.",
  "claims": [
   {
    "id": "c1",
@@ -74,7 +74,7 @@
    "field": "date",
    "statement": "The ANF editor dates him about 170. The 1890 Eusebius translator says he apparently wrote while Eleutherus was bishop of Rome, 175 to 189.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 71402,
@@ -148,9 +148,9 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "In the Symeon section the narrator speaks of \"the same writer\" and \"the same historian\". Those framing sentences are Eusebius speaking about Hegesippus, not Hegesippus himself.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "In the Symeon section, the sentences naming \"the same writer\" and \"the same historian\" are Eusebius speaking about Hegesippus. The 1890 Eusebius prints them outside the quotation marks.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 71607,
@@ -158,7 +158,12 @@
     },
     {
      "line": 71615,
-     "words": "The same historian mentions others also"
+     "words": "The same historian mentions"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19352,
+     "words": "And the same writer says that"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -170,7 +175,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The picture of the church as a pure virgin until the apostles died appears in Eusebius as his indirect report of Hegesippus, though ANF prints it without that frame.",
+   "statement": "The longer passage on the church as a pure virgin is Eusebius's indirect report, though ANF prints it without that frame. The image also stands in words he quotes directly from Hegesippus.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -182,6 +187,10 @@
     {
      "line": 71634,
      "words": "like a virgin pure and uncorrupted"
+    },
+    {
+     "line": 71678,
+     "words": "Therefore was the Church called a virgin"
     }
    ]
   },
@@ -211,22 +220,30 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The American editor says the translator of these Remains is B. P. Pratten, in the Ante-Nicene Fathers series.",
+   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 69936,
      "words": "collaborator, the Rev. B. P. Pratten"
+    },
+    {
+     "line": 73682,
+     "words": "be worth while to"
+    },
+    {
+     "line": 73691,
+     "words": "All the introductions in these"
     }
    ]
   },
   {
    "id": "c12",
    "field": "caution",
-   "statement": "A note in the 1890 Eusebius quotes Schaff: the account of James is an overdrawn picture from the mid second century, coloured by Judaizing traits.",
+   "statement": "The 1890 Eusebius quotes Schaff calling the account of James an overdrawn mid-second-century picture. Its translator adds that one exchange, where James is asked to restrain the people, shows its legendary character.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -237,6 +254,36 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 13290,
      "words": "picture from the middle of the second century"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 13376,
+     "words": "sentence sufficiently reveals the legendary character of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The pieces printed here tell of James's death, the Lord's relatives, Symeon's death, a journey to Rome, and the Jewish sects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71446,
+     "words": "Concerning the Martyrdom of James"
+    },
+    {
+     "line": 71554,
+     "words": "Concerning the Relatives of"
+    },
+    {
+     "line": 71598,
+     "words": "Concerning the Martyrdom"
+    },
+    {
+     "line": 71654,
+     "words": "Concerning His Journey to"
     }
    ]
   }
@@ -267,10 +314,10 @@
    "speaker": "Hegesippus, as quoted by Eusebius",
    "questions": [
     "C6.S1",
-    "C9.S3"
+    "C9.S1"
    ],
    "establishes": "How this writer remembered James: leading the church with the apostles, living austerely, witnessing to Jesus at Passover, and praying for those who stoned him.",
-   "limit": "One later writer's account, with a Jewish Christian outlook according to its editors. A note in the 1890 Eusebius quotes Schaff calling it an overdrawn picture."
+   "limit": "One later writer's account, which the 1890 Eusebius translator and Schaff judge partly legendary. It lays the killing on scribes and Pharisees in its own hostile telling."
   },
   {
    "id": "p2",
@@ -292,7 +339,7 @@
    ],
    "establishes": "A story of two relatives of the Lord who showed their worked hands, said Christ's kingdom was heavenly and would come at the end, and were released.",
    "limit": "Only the opening is direct quotation according to the 1890 Eusebius translator. The claim that Domitian stopped the persecution belongs to the retold part.",
-   "read_with": "Caution on Eusebius's retelling"
+   "read_with": "p3, where Hegesippus's own words on these relatives are quoted"
   },
   {
    "id": "p3",
@@ -306,12 +353,12 @@
     "line": 71601,
     "words": "Some of these heretics, forsooth, laid an"
    },
-   "speaker": "Eusebius reporting, then quoting Hegesippus from line 71620",
+   "speaker": "Hegesippus quoted, then Eusebius reporting and arguing, then Hegesippus quoted again from line 71620",
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Hegesippus is reported to say that Symeon, aged 120, was accused as David's descendant and a Christian, tortured and crucified under Trajan.",
-   "limit": "Mixed voices: the lines before the quotation, including the argument that Symeon had seen the Lord, are Eusebius's. The age is the account's own figure."
+   "establishes": "Hegesippus says that Symeon, aged 120, was accused as David's descendant and a Christian, suffered for many days, and was crucified under Trajan.",
+   "limit": "Mixed voices: the middle lines, with the argument that Symeon had seen the Lord, are Eusebius's. The 1890 translator thinks the age of 120 may be an exaggeration."
   },
   {
    "id": "p4",
@@ -327,10 +374,11 @@
    },
    "speaker": "Eusebius reporting Hegesippus",
    "questions": [
-    "C6.S5"
+    "C11.S7"
    ],
    "establishes": "A view that open false teaching arose only after the apostles and their hearers had died.",
-   "limit": "An indirect report in Eusebius, and a retrospective picture of an earlier age; it is not proof that no disputes existed then."
+   "limit": "An indirect report in Eusebius, and a retrospective picture of an earlier age; it is not proof that no disputes existed then.",
+   "read_with": "p6, where Hegesippus is quoted directly on the virgin church"
   },
   {
    "id": "p5",
@@ -366,11 +414,10 @@
    },
    "speaker": "Hegesippus",
    "questions": [
-    "C6.S5",
     "C11.S7"
    ],
    "establishes": "He says Thebulis, displeased at not being made bishop, first corrupted the church, and traces rival groups, including Marcionites and Valentinians, back to the seven Jewish sects.",
-   "limit": "A hostile account of opponents by someone on the other side; it does not give their own voice."
+   "limit": "A hostile account of opponents by someone on the other side. The 1890 Eusebius translator, who spells the name Thebuthis, gives little credit to the story of the disappointed candidate."
   }
  ]
 }

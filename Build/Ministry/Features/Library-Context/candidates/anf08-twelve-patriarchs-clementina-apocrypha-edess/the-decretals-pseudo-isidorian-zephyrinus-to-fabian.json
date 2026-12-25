@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "Milman, as quoted, places the collection after the Council of Paris of 829, and says it was known to Benedict of Mentz, whose supplement dates from 840 to 847.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 57642,
@@ -154,13 +154,13 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Dupin, as quoted, holds that much in the collection was framed to favour the court of Rome against the rights of bishops and the liberties of churches.",
+   "statement": "Dupin, as quoted, holds that many things in the collection were framed to favour the court of Rome against the rights of bishops and the liberties of churches.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 57602,
-     "words": "In them are many things that clash with the known history"
+     "line": 57603,
+     "words": "purposely framed to favour the"
     }
    ]
   },
@@ -256,6 +256,69 @@
      "words": "they are made specious by piety and texts of Scripture"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Dupin, as quoted, cites Hincmar that Riculphus, bishop of Mentz, first published the letters. He thinks some were added later, and that the deacon Benedict may have finished the collection.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 57393,
+     "words": "believe Hincmar, was one Riculphus"
+    },
+    {
+     "line": 57401,
+     "words": "Benedict, a deacon of the church of Mentz"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Dupin, as quoted, says the letters met little opposition in general, though Hincmar and other French bishops were slow to accept them. Support from the court of Rome later gave them authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57413,
+     "words": "And yet Archbishop Hincmar of Rheims"
+    },
+    {
+     "line": 57415,
+     "words": "they acquired some authority, owing to the support of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Their headed topics include the trials of bishops, expelled bishops, marriage between blood relations, church property and the offering at the altar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57676,
+     "words": "Of the final decision of the trials of bishops"
+    },
+    {
+     "line": 57820,
+     "words": "On the Spoliation or Expulsion of certain Bishops"
+    },
+    {
+     "line": 58298,
+     "words": "Of marriages among blood-relations"
+    },
+    {
+     "line": 58563,
+     "words": "Of the life in common"
+    },
+    {
+     "line": 60383,
+     "words": "That the oblation of the altar should be made"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -310,10 +373,8 @@
     "words": "Moreover, let no primate or metropolitan invade"
    },
    "speaker": "A forger writing as Callistus of Rome",
-   "questions": [
-    "C6.S1"
-   ],
-   "establishes": "Forbids judging or ordaining in another bishop's district, pictures a bishop's church as his wife, and allows a move for the church's good only by invitation and with Rome's sanction.",
+   "questions": [],
+   "establishes": "Forbids judging or ordaining uninvited in another bishop's district, pictures a bishop's church as his wife, and allows a move for the church's good only by invitation and with Rome's sanction.",
    "limit": "Ninth-century rule under a third-century name; it does not show third-century practice."
   },
   {
@@ -330,7 +391,8 @@
    },
    "speaker": "A forger writing as Callistus",
    "questions": [
-    "C4.S4"
+    "C4.S4",
+    "C6.S8"
    ],
    "establishes": "Argues from the power of the keys and from David and the prophets that priests and other believers may return to their honours after proper satisfaction.",
    "limit": "Forged letter. It is one argument on restoration, not evidence of what Callistus taught."
@@ -352,7 +414,7 @@
     "C10.S3",
     "C10.S6"
    ],
-   "establishes": "Traces church property to the sharing in Acts, places it under the bishops for the common life and the poor, and threatens those who divert it.",
+   "establishes": "Traces church property to the sharing in Acts, says common life goes on, above all among clergy, puts the property under bishops for that life and the poor, and threatens those who divert it.",
    "limit": "A later defence of church property in an early bishop's voice. Its history of how the Church came to own land is not reliable testimony."
   },
   {
@@ -391,7 +453,7 @@
     "C7.S2"
    ],
    "establishes": "One decree asks lay people to communicate at least at Easter, Pentecost and the Nativity; another orders men and women to offer bread and wine each Lord's day.",
-   "limit": "Taken from later collections under Fabian's name. Not evidence for the third century."
+   "limit": "Taken from later collections under Fabian's name, which the volume's note counts among the forged decretals. They are not safe evidence for the third century."
   }
  ]
 }

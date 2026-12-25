@@ -48,7 +48,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The American editor gives A.D. 126. The Eusebius editor holds 125 correct, and cites a modern study placing Hadrian in Athens in 125 to 126 and again in 129 to 130.",
+   "statement": "The American editor gives A.D. 126. The Eusebius editor holds 125 correct, and cites an 1881 study placing Hadrian in Athens in 125 to 126 and again in 129 to 130.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -89,7 +89,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Eusebius says Quadratus wrote because certain wicked people had tried to trouble the Christians.",
+   "statement": "Eusebius says Quadratus wrote because certain wicked men had tried to trouble the Christians.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -108,15 +108,10 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "The work was addressed to the emperor Hadrian, according to Eusebius; the fragment itself names no reader.",
+   "statement": "Eusebius says the work was addressed to the emperor Hadrian.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
-    {
-     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 21074,
-     "words": "an apology for"
-    },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 20994,
@@ -161,10 +156,14 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Jerome identifies this writer with the Quadratus who became bishop of Athens. The Eusebius editor rejects that; J. Rendel Harris, in 1893, thought it might be right.",
+   "statement": "This volume heads the piece \"Bishop of Athens\", as Jerome holds, but points to Lightfoot against it. The Eusebius editor rejects the identification; J. Rendel Harris thought it might be right.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 70015,
+     "words": "Quadratus, Bishop of Athens."
+    },
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 39893,
@@ -185,9 +184,9 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Jerome's later summary says Quadratus had seen many who were healed or raised. The fragment quoted by Eusebius says only that some survived to his times.",
+   "statement": "Jerome says Quadratus had seen many who were healed and some who were raised. The Eusebius editor judges that he had seen none himself and had only heard of them.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
@@ -195,17 +194,18 @@
      "words": "he says that he has seen many who"
     },
     {
-     "line": 70036,
-     "words": "some of them have survived even down to our own"
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21068,
+     "words": "Quadratus had evidently seen none of these pers"
     }
    ]
   },
   {
    "id": "c11",
    "field": "language",
-   "statement": "The fragment is Greek in origin: the Eusebius editor quotes its opening words in Greek.",
+   "statement": "The fragment is quoted in Greek: the Eusebius editor gives its opening words in that language.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -230,18 +230,45 @@
      "words": "[Translated by the Rev. B. P."
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "dependency",
-   "looked_in": "the fragment and its notes, lines 70010-70039, and Eusebius IV.3 with notes, npnf201 lines 20990-21072"
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Eusebius also mentions a prophet named Quadratus. His editor says many scholars identify the prophet with this apologist, and leaves the matter undecided.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21025,
+     "words": "identify the prophet and the apologist"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21029,
+     "words": "undecided. Jerome"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The American editor notes Westcott's suggestion that the Epistle to Diognetus may be Quadratus's work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 70037,
+     "words": "supposes the"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Those healed and raised were still to be seen",
+   "label": "Those healed and raised lived on after the Saviour",
    "ref": "Apology, fragment",
    "lines": [
     70026,

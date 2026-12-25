@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/oration-on-the-palms",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Oration on the Palms (a Palm Sunday sermon)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--oration-on-the-palms"
+ ],
+ "work_lines": [
+  38141,
+  38573
+ ],
+ "in_brief": "A sermon for the feast of Christ's entry into Jerusalem, printed under Methodius's name, though the edition's notes report doubts. It praises the children's hosannas, confesses one Godhead in three Persons, and rebukes Jews harshly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the homily under Methodius, with a note that Dupin hardly credits it to him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38146,
+     "words": "hardly credits this oration to Methodius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The edition's added note reports that Dupin doubts parts of this homily, if not the whole.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38564,
+     "words": "Dupin doubts as to parts of this homily"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The added note reports that the text is owed to Combefis, from a manuscript in Paris, and that it appeared in Savile's edition of Chrysostom under Chrysostom's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38560,
+     "words": "this to Père Combefis"
+    },
+    {
+     "line": 38562,
+     "words": "in the Royal Library of Paris. It appeared in Sir"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preacher speaks on a most sacred feast recalling Christ's entry on a colt. An editorial note says it is evidently a homily for Palm Sunday.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38162,
+     "words": "God shall say unto us out of the prophets and Gospels concerning this"
+    },
+    {
+     "line": 38166,
+     "words": "Evidently a homily for Palm Sunday"
+    },
+    {
+     "line": 38242,
+     "words": "mounted upon an ass"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preacher addresses his hearers as brethren and beloved and calls every age and condition to praise. He speaks of the faithful being summoned from holy fasting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38150,
+     "words": "let us proceed, brethren, from wonders"
+    },
+    {
+     "line": 38170,
+     "words": "summoning the faithful from the"
+    },
+    {
+     "line": 38200,
+     "words": "Every age and condition does this discourse summon"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a festival sermon that walks through the Gospel account of the entry and the temple, with repeated refrains of 'Blessed is He that cometh' and addresses to unbelievers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38274,
+     "words": "But while these things were doing"
+    },
+    {
+     "line": 38411,
+     "words": "Let us exclaim without ceasing, Blessed is He"
+    },
+    {
+     "line": 38490,
+     "words": "Let us look also at what follows"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preacher confesses one substance and dominion of Father, Son and Holy Spirit, one Deity in three Persons, and warns a heretic not to speak against Christ's kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38421,
+     "words": "Son, and of the Holy Ghost, is one, even as their substance is one"
+    },
+    {
+     "line": 38423,
+     "words": "we worship the one Deity in"
+    },
+    {
+     "line": 38435,
+     "words": "Speak not, O heretic, against the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The sermon attacks Jews at length: it calls them unbelieving, foolish and envious, and sets their children's praise against their refusal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38283,
+     "words": "understand the ancient and disorderly multitude of the"
+    },
+    {
+     "line": 38376,
+     "words": "Seest thou, O foolish Jew"
+    },
+    {
+     "line": 38326,
+     "words": "that had waxen old in wickedness inquired"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The edition gives no settled date. Its notes question whether Methodius wrote it, so his lifetime cannot safely be used to date the sermon.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38146,
+     "words": "hardly credits this oration to Methodius"
+    },
+    {
+     "line": 38564,
+     "words": "Dupin doubts as to parts of this homily"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is an English translation in the Ante-Nicene Fathers series; the introduction says Methodius's works were translated almost entirely from Migne's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29795,
+     "words": "The following translation has been made almost"
+    },
+    {
+     "line": 29796,
+     "words": "entirely from the text of Migne"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the homily and elucidation, lines 38141-38573, and the introduction to Methodius, lines 29728-29820"
+  },
+  {
+   "field": "place",
+   "looked_in": "the homily and elucidation, lines 38141-38573"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Calling all to the Palm feast",
+   "ref": "section I",
+   "lines": [
+    38150,
+    38209
+   ],
+   "anchor": {
+    "line": 38165,
+    "words": "trumpet-blast of the prophets have roused the world"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "The preacher calls the faithful from their fasting to a feast of the entry, with psalms, hymns and shouts of blessing, for every age.",
+   "limit": "One sermon of doubtful authorship and unsettled date; it does not show when this feast began or how widely it was kept."
+  },
+  {
+   "id": "p2",
+   "label": "The children and the synagogue",
+   "ref": "sections III-IV",
+   "lines": [
+    38274,
+    38385
+   ],
+   "anchor": {
+    "line": 38376,
+    "words": "Seest thou, O foolish Jew"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The children's hosannas are set against the refusal of the synagogue and its elders, whom the preacher rebukes with prophecy and urges to join their children.",
+   "limit": "Christian polemic in a sermon; it is no report of what Jews of the preacher's time said or did."
+  },
+  {
+   "id": "p3",
+   "label": "One kingdom, one Godhead",
+   "ref": "section V",
+   "lines": [
+    38386,
+    38442
+   ],
+   "anchor": {
+    "line": 38423,
+    "words": "we worship the one Deity in"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "The preacher says the Son's kingdom is his own by nature, not from another source, and confesses one Deity in three Persons.",
+   "limit": "Developed Trinitarian wording in a sermon of disputed origin; do not quote it as evidence for Methodius's own teaching."
+  },
+  {
+   "id": "p4",
+   "label": "Why he came in weakness",
+   "ref": "section VI",
+   "lines": [
+    38443,
+    38489
+   ],
+   "anchor": {
+    "line": 38453,
+    "words": "God against the devil; not manifestly in His might"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C1.S3",
+    "C1.S1"
+   ],
+   "establishes": "Christ is praised as shepherd who offers himself, binds the strong man through the weakness of flesh and the cross, and saves humanity himself.",
+   "limit": "Festal praise built from images, not a worked-out account of how the death saves."
+  }
+ ]
+}

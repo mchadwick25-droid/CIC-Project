@@ -10,12 +10,12 @@
   51143,
   51727
  ],
- "in_brief": "A wonder story in which Christ, appearing as a child, sends Matthew to the city of man-eaters, where the king burns him and is afterwards converted. The translator in this volume calls it a much later work than the Acts of Andrew and Matthias, in bad Greek.",
+ "in_brief": "A wonder story in which Christ, appearing as a child, sends Matthew to the city of man-eaters. The king tries to burn him, Matthew dies, and the king is converted. The translator calls it a much later work than the Acts of Andrew and Matthias, in bad Greek.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The story tells of Matthew's mission to Myrna, the city of man-eaters, his death by fire, the wonders around his body, and the king's conversion.",
+   "statement": "The story tells of Matthew's mission to Myrna, the city of man-eaters, the king's attempts to burn him, his death, the wonders around his body, and the king's conversion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 51461,
      "words": "he resolved to put him to death by fire"
+    },
+    {
+     "line": 51545,
+     "words": "he went to his rest about the"
     }
    ]
   },
@@ -92,7 +96,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The manuscripts differ. The Paris one is usually followed, but the three closing paragraphs come from the Vienna one.",
+   "statement": "The manuscripts differ. An editor's note says Tischendorf usually follows the Paris one, but the three concluding paragraphs printed here follow the Vienna one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -165,10 +169,14 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "A professor's introduction to these apocrypha says none of them ever won general recognition among Christians, still less a place in the New Testament canon.",
+   "statement": "Professor Riddle's introduction to these apocrypha says none of them ever won general recognition among Christians, still less a place in the New Testament canon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 35822,
+     "words": "By Professor M. B. Riddle"
+    },
     {
      "line": 35843,
      "words": "No one of them ever obtained any general"
@@ -206,6 +214,23 @@
     {
      "line": 35829,
      "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "A note says Matthew's healing words, \"Ephphatha, Jesus\", show that the writer did not know what the Aramaic word meant.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51450,
+     "words": "The addition of Jesus here shows"
+    },
+    {
+     "line": 51451,
+     "words": "that the writer did not know the meaning"
     }
    ]
   }
@@ -246,7 +271,7 @@
     "C7.S1",
     "C7.S2"
    ],
-   "establishes": "In the story the queen and her household ask for the seal, are baptized in the threefold name, then share the holy mysteries and sing through the night.",
+   "establishes": "In the story the king's wife, his son and the son's wife ask for the seal, are baptized in the threefold name, share the holy mysteries and sing through the night.",
    "limit": "A wonder tale's picture of rites, from a text its translator judges late. Not evidence for apostolic practice."
   },
   {
@@ -281,6 +306,7 @@
    "speaker": "The narrator, with a voice directing Bishop Plato",
    "questions": [
     "C7.S2",
+    "C7.S4",
     "C13.S5"
    ],
    "establishes": "The story shows bishop and people singing psalms, reading the Gospel and offering bread and cup for Matthew, then receiving his coffin from the sea.",
@@ -292,7 +318,7 @@
    "ref": "The conversion of King Fulvanus",
    "lines": [
     51623,
-    51674
+    51677
    ],
    "anchor": {
     "line": 51665,
@@ -302,11 +328,11 @@
    "questions": [
     "C7.S1",
     "C7.S2",
-    "C6.S1",
+    "C6.S6",
     "C8.S2"
    ],
    "establishes": "The story has the king examined, confess, be anointed, baptized in the sea and given communion; Matthew makes him presbyter, his son deacon, their wives presbyteress and deaconess.",
-   "limit": "Instant ordinations by an apparition, in a tale. A note says a Vienna manuscript calls both women deaconesses."
+   "limit": "Instant ordinations by an apparition, in a tale; the king then wakes, and the text calls it a vision. A note says the Vienna manuscript makes both women deaconesses."
   },
   {
    "id": "p5",

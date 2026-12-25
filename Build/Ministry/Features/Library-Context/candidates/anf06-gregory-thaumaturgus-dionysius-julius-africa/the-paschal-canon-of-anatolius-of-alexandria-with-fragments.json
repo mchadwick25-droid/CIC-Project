@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-paschal-canon-of-anatolius-of-alexandria-with-fragments",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Anatolius on reckoning the date of Easter, with fragments on arithmetic",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-paschal-canon-of-anatolius-of-alexandria-with-fragments"
+ ],
+ "work_lines": [
+  14762,
+  15605
+ ],
+ "in_brief": "A treatise on fixing the date of Easter, given under the name of Anatolius, bishop of Laodicea, with short fragments on arithmetic. The whole Canon survives in Latin, and that version's date and worth have been disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives the Canon to Anatolius of Alexandria, later bishop of Laodicea. Eusebius quotes him on the Passover in words that match its second to fifth sections.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14716,
+     "words": "he became bishop of Laodicea"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 42788,
+     "words": "From the Paschal Canons"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 42789,
+     "words": "There is then in the first year the new moon"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator's notice says Anatolius became bishop of Laodicea about the year 270; it does not know how long he held the office.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14740,
+     "words": "have been about the year 270"
+    },
+    {
+     "line": 14742,
+     "words": "long he held that dignity, however, we do not"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A technical treatise on how to reckon the date of Easter, with a nineteen-year table. The edition adds short question-and-answer fragments from his books on arithmetic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15251,
+     "words": "The Paschal or Easter Table of Anatolius"
+    },
+    {
+     "line": 15419,
+     "words": "What is mathematics?"
+    },
+    {
+     "line": 14788,
+     "words": "thereby an exact method of calculating"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses someone who had written to him, asked for a note on the sun's rising and falling, and promised prayers for the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15337,
+     "words": "Furthermore, as to the proposal subjoined to your"
+    },
+    {
+     "line": 14830,
+     "words": "assistance of your promised prayers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers rival Easter reckonings: cycles of other lengths, calculators of Gaul who allow the twenty-first day of the moon, and African investigators with longer cycles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14787,
+     "words": "twenty-five years, others by thirty, and some by"
+    },
+    {
+     "line": 15034,
+     "words": "Accordingly, it is not the case, as certain"
+    },
+    {
+     "line": 15309,
+     "words": "certain African investigators who have drawn up larger"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues one side: Easter falls on the Lord's day after the spring equinox, and the moon may be as late as its twentieth day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15178,
+     "words": "we are pressed by three difficulties, namely, that"
+    },
+    {
+     "line": 15181,
+     "words": "moon's twentieth day"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The translator's notice says the treatise now exists as a whole only in a Latin version; Eusebius preserves a considerable extract of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14746,
+     "words": "The book itself exists now only in a Latin"
+    },
+    {
+     "line": 14745,
+     "words": "of which a considerable extract is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Latin version is often ascribed to Rufinus, but uncertainly. A note to Eusebius reports Ideler's claim of a seventh-century work, but judges it an early translation of the genuine one.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14747,
+     "words": "version, which is generally ascribed to Rufinus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 42776,
+     "words": "claims that this supposed translation of Anatolius is a work of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 42778,
+     "words": "there are the best of reasons for supposing it"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Canon names Isidore, Jerome and Clement as predecessors. The translator cites a Jerome who wrote about Anatolius; if the same man is meant, this wording cannot be Anatolius's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14790,
+     "words": "the Hebrews and Greeks,—I mean Isidore and Jerome"
+    },
+    {
+     "line": 14712,
+     "words": "we learn that Anatolius flourished"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The ninth line of the Easter table gives 14 March, before the equinox the Canon requires, so the figure looks wrong.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15280,
+     "words": "May, i.e., 14th March"
+    },
+    {
+     "line": 15319,
+     "words": "viz., that the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The edition's notes say the text is doubtful and corrupt at one place in the opening section, where an earlier writer on Easter is quoted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14821,
+     "words": "text is doubtful and corrupt here"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It draws on Philo, Josephus, Musaeus, Aristobulus, the book of Enoch and a little book on Easter by Origen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14800,
+     "words": "But Origen also, the most erudite"
+    },
+    {
+     "line": 14882,
+     "words": "Philo, and Josephus, and Musæus have written"
+    },
+    {
+     "line": 14969,
+     "words": "is clearly shown also by what"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is from the Ante-Nicene Fathers, volume 6, in a section marked as translated by S. D. F. Salmond. Bucherius first edited the Canon from an ancient manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14665,
+     "words": "Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 14764,
+     "words": "edited from ancient manuscript by Ægidius Bucherius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the reckoners of Easter disagree",
+   "ref": "Paschal Canon, secs. I and II",
+   "lines": [
+    14768,
+    14873
+   ],
+   "anchor": {
+    "line": 14788,
+    "words": "thereby an exact method of calculating"
+   },
+   "speaker": "Anatolius, as the edition ascribes it",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Faults cycles that follow the moon alone, praises Origen's book on Easter, and opens the nineteen-year cycle with a Phamenoth new moon, after the sun has passed the equinox.",
+   "limit": "A Latin version of a technical argument; one note says the text is corrupt where Origen is quoted."
+  },
+  {
+   "id": "p2",
+   "label": "The Passover after the equinox, from Jewish writers",
+   "ref": "Paschal Canon, secs. III to V",
+   "lines": [
+    14877,
+    14975
+   ],
+   "anchor": {
+    "line": 14878,
+    "words": "is this an opinion confined to ourselves"
+   },
+   "speaker": "Anatolius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Cites older Jewish writers and Enoch to show that the Passover belongs after the spring equinox, with the moon opposite the sun.",
+   "limit": "His use of earlier writers to support a Christian reckoning; an editor's note disputes his dating of some of them."
+  },
+  {
+   "id": "p3",
+   "label": "Light over darkness and the moon's limit",
+   "ref": "Paschal Canon, secs. VI and VII",
+   "lines": [
+    14979,
+    15029
+   ],
+   "anchor": {
+    "line": 15006,
+    "words": "To us, however, with whom it is impossible for all"
+   },
+   "speaker": "Anatolius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Easter is kept when light has overcome darkness, on the Lord's day, extending at most to the moon's twentieth day.",
+   "limit": "One scholar's theological reading of the calendar; he treats later moon dates as gravely wrong."
+  },
+  {
+   "id": "p4",
+   "label": "Asia kept the fourteenth; Peter and Paul's successors did not",
+   "ref": "Paschal Canon, sec. X",
+   "lines": [
+    15095,
+    15137
+   ],
+   "anchor": {
+    "line": 15099,
+    "words": "the present time all the bishops of Asia"
+   },
+   "speaker": "Anatolius",
+   "questions": [
+    "C7.S6",
+    "C6.S3"
+   ],
+   "establishes": "Reports that the bishops of Asia followed John in keeping the fourteenth, others only the Lord's day, and that Irenaeus settled the quarrel so each kept its order.",
+   "limit": "His account of an earlier dispute, in Latin; it shows difference of practice tolerated, not a council ruling."
+  },
+  {
+   "id": "p5",
+   "label": "Why the Lord's day outweighs the fourteenth",
+   "ref": "Paschal Canon, sec. XI",
+   "lines": [
+    15141,
+    15181
+   ],
+   "anchor": {
+    "line": 15150,
+    "words": "with the day on which the Lord rose"
+   },
+   "speaker": "Anatolius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Argues from resurrection and Leviticus that it is better to go as late as the twentieth than to move ahead of the Lord's day.",
+   "limit": "An argument against opponents, whose own case appears only as he states it."
+  },
+  {
+   "id": "p6",
+   "label": "Fixed limits and the rejection of other cycles",
+   "ref": "Paschal Canon, secs. XV and XVI",
+   "lines": [
+    15307,
+    15362
+   ],
+   "anchor": {
+    "line": 15317,
+    "words": "followed, but to be detested and overturned"
+   },
+   "speaker": "Anatolius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Rejects the limits set by African calculators and restates the rule: not before the equinox, and not beyond the moon's twentieth.",
+   "limit": "One position in a live dispute, stated sharply; it does not show what other churches actually did."
+  },
+  {
+   "id": "p7",
+   "label": "What mathematics is",
+   "ref": "Fragments of the Books on Arithmetic",
+   "lines": [
+    15413,
+    15510
+   ],
+   "anchor": {
+    "line": 15420,
+    "words": "Aristotle thinks that all philosophy consisted of"
+   },
+   "speaker": "The writer of the arithmetic books",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Defines mathematics with Aristotle, the Peripatetics and the Pythagoreans, and lists its branches.",
+   "limit": "Short fragments, with gaps, on school learning; they say nothing about faith."
+  }
+ ]
+}

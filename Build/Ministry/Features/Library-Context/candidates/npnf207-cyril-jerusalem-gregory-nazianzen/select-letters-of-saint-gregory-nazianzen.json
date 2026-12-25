@@ -11,7 +11,7 @@
   44386,
   48367
  ],
- "in_brief": "A selection of Gregory of Nazianzus's letters in three groups: against Apollinarian teaching, to Basil, and to family, friends and officials. They show his theology and his dealings with people. Editors' notes in brackets set the scene and are not Gregory's words.",
+ "in_brief": "A selection of Gregory of Nazianzus's letters in three groups: against Apollinarian teaching, to Basil, and miscellaneous. They range from doctrine to condolence, recommendation and friendly notes. Editors' notes in brackets set the scene and are not Gregory's words.",
  "claims": [
   {
    "id": "c1",
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Editors date some pieces: the letter to Nectarius about 383, the one to Olympius to 382, the condolence on Theosebia probably after 381.",
+   "statement": "Editors date the letter to Nectarius about 383. They say Olympius, who received another, was governor in 382, and put Theosebia's death probably after 381.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -69,6 +69,10 @@
     {
      "line": 45648,
      "words": "that you had been placed on the lofty"
+    },
+    {
+     "line": 44465,
+     "words": "was Governor of Cappadocia Secunda in a.d. 382"
     }
    ]
   },
@@ -113,7 +117,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "They range from doctrinal statements to condolence, advice, requests to officials and short notes to friends.",
+   "statement": "The volume's introduction says some letters treat theology, but most are to private friends: condolence, congratulation, recommendation or matters of general interest.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -130,7 +134,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Apollinarius's views appear through Gregory. The introduction cites Ullmann's view that Gregory, perhaps unconsciously, pushed them further than their author would.",
+   "statement": "Apollinarius's views appear through Gregory. The editors cite Ullmann's view that Gregory, perhaps unconsciously, pushed a pamphlet's statements further than its author would accept.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -147,7 +151,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Whose wife or sister Theosebia was is disputed in the editorial note: one writer takes her as Gregory of Nyssa's wife, though the letter calls her his sister.",
+   "statement": "Who Theosebia was is disputed. One reference work makes her Gregory of Nyssa's wife; the headnote answers that the letter calls her his sister, and reports a view that she was a deaconess.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -158,13 +162,17 @@
     {
      "line": 46447,
      "words": "she is expressly called his Sister"
+    },
+    {
+     "line": 46453,
+     "words": "shared in the same work"
     }
    ]
   },
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The editors say the first letter to Cledonius was adopted as a standard of faith at the Councils of Ephesus and Chalcedon.",
+   "statement": "The volume's introduction says the two letters to Cledonius were adopted as statements of faith at the Councils of Ephesus and Chalcedon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -181,7 +189,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The letters were written in Greek; a Greek text of the first letter to Cledonius is held.",
+   "statement": "The letters were written in Greek. A Greek text of the first letter to Cledonius is held, in a damaged scan.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -204,8 +212,8 @@
      "words": "Letters on the Apollinarian"
     },
     {
-     "line": 45641,
-     "words": "After the Consecration every one thought that Gregory"
+     "line": 45115,
+     "words": "Correspondence with Saint Basil"
     },
     {
      "line": 46032,
@@ -229,6 +237,23 @@
      "words": "How hotly and like a colt you skip in your"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Letter 77 blames monks and beggars for the attack on Gregory's service, while the editors' headnote says Arians broke in and stoned the clergy at Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47348,
+     "words": "I hear that you are indignant at the outrages"
+    },
+    {
+     "line": 47338,
+     "words": "shared his persecution by the Arians"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -250,7 +275,7 @@
     "C9.S5",
     "C6.S5"
    ],
-   "establishes": "He urges Nectarius to teach the Emperor that letting Apollinarians meet and preach amounts to condemning the church's doctrine.",
+   "establishes": "He argues that letting Apollinarians meet and preach amounts to condemning the church's own doctrine, and urges Nectarius to teach the emperor so.",
    "limit": "One bishop's request for state restraint of opponents, with his own account of their views."
   },
   {
@@ -267,8 +292,7 @@
    },
    "speaker": "Gregory, to the priest Cledonius",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
    "establishes": "He insists Christ is one person, God and fully human, including a human mind, because only what the Son took on is saved.",
    "limit": "A polemical statement against Apollinarians, quoting and answering their claims."
@@ -325,19 +349,18 @@
    },
    "speaker": "Gregory, to a bishop angry after an attack",
    "questions": [
-    "C14.S5",
-    "C9.S5"
+    "C14.S5"
    ],
    "establishes": "After monks and beggars attacked a service, he urges forgiveness, grants that penalties can be useful, and asks this as a favour for the poor, monks and virgins pleading for them.",
-   "limit": "Counsel about one attack on his own church; not a general rule on courts."
+   "limit": "Counsel about one attack on his own church, not a general rule on courts. The letter names monks and beggars; the editors' headnote names Arians."
   },
   {
    "id": "p6",
    "label": "Staying away from synods",
-   "ref": "Letter CXXIV",
+   "ref": "Letter CXXIV, to Theodore of Tyana",
    "lines": [
-    47516,
-    47520
+    47510,
+    47521
    ],
    "anchor": {
     "line": 47517,
@@ -347,8 +370,8 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "He will visit privately but will not attend the provincial synod, saying most such meetings in his experience are sorry affairs.",
-   "limit": "A brief personal judgement, from experience, in a short note."
+   "establishes": "He will come for a private visit but greets synods from afar, saying that in his experience most of them are sorry affairs.",
+   "limit": "A brief personal judgement, from experience, in a short note. That a provincial synod was meant comes from the editors' headnote."
   },
   {
    "id": "p7",
@@ -366,7 +389,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "Asked to arbitrate, he judges the young woman still attached to her husband, calls the divorce contrary to Christian law, though Roman law may allow it, and declines.",
+   "establishes": "Asked to look into the case, he judges the young woman still attached to her husband, calls the divorce contrary to 'our law', though Roman law may differ, and will not confirm it.",
    "limit": "One case and one bishop's judgement."
   },
   {

@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragment-of-theophilus-of-caesarea",
  "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
- "title": "Fragment of the Caesarea synod's letter on the Passover (Theophilus of Caesarea)",
+ "title": "Fragment of a Palestinian synod's letter on the Passover (Theophilus of Caesarea)",
  "row_ids": [
   "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragment-of-theophilus-of-caesarea"
  ],
@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "This edition heads the lines as from Theophilus's letter written in the name of the synod of Caesarea.",
+   "statement": "This edition heads the lines as from Theophilus's letter written in the name of the synod of Caesarea. Jerome says he wrote a synodical letter together with other bishops.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,11 @@
     {
      "line": 72661,
      "words": "Passover, Written in the Name of the Synod of Cæsarea."
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40363,
+     "words": "wrote, in conjunction with other bishops, a"
     }
    ]
   },
@@ -93,7 +98,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The lines ask the recipients to send copies of the letter to every church.",
+   "statement": "The lines ask the recipients to send copies of the letter to all the churches, so that people who deceive themselves cannot blame the writers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -104,6 +109,10 @@
     {
      "line": 72664,
      "words": "abroad copies of our epistle among all the churches"
+    },
+    {
+     "line": 72664,
+     "words": "so that those who"
     }
    ]
   },
@@ -146,7 +155,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 72651,
+     "line": 72652,
      "words": "over a council in Cæsarea"
     },
     {
@@ -195,17 +204,58 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The headnote's wider points, that this usage rests on Alexandria's authority and was general by Nicaea, are the editor's argument, going beyond the fragment's words.",
+   "statement": "The headnote says Theophilus cites Alexandria as authority for this custom. The fragment's own words are that Alexandria keeps the same day and exchanges paschal letters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 72654,
+     "line": 72655,
      "words": "is cited by Theophilus as authority for this custom"
     },
     {
-     "line": 72656,
-     "words": "quite correct to say that the Western usage"
+     "line": 72667,
+     "words": "also they observe the"
+    },
+    {
+     "line": 72668,
+     "words": "For the Paschal"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "This edition places the synod at Caesarea. A note to Eusebius accepts one synod in Palestine, and says the ninth-century report placing Theophilus's at Caesarea is too late to be authoritative.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72661,
+     "words": "Written in the Name of the Synod of Cæsarea"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31228,
+     "words": "viz. one in Palestine"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31230,
+     "words": "but the report is too late"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Jerome says the synodical letter was written against those who kept the Passover with the Jews on the fourteenth day of the month.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40364,
+     "words": "against those who celebrated the"
     }
    ]
   }
@@ -214,10 +264,6 @@
   {
    "field": "language",
    "looked_in": "headnote and fragment (lines 72641-72670), translator's notice (69949-69990) and Eusebius V.22-25 with notes (Eusebius volume 31055-31700)"
-  },
-  {
-   "field": "place",
-   "looked_in": "headnote and fragment (lines 72641-72670); the synod of Caesarea is named in the heading"
   }
  ],
  "passages": [
@@ -237,7 +283,7 @@
    "questions": [
     "C7.S6"
    ],
-   "establishes": "The writers want their letter sent to all churches and say Alexandria and they exchange paschal letters so as to keep the day together.",
+   "establishes": "The writers want their letter sent to all churches so that the self-deceived cannot blame them. They say Alexandria keeps the same day, with paschal letters passing both ways.",
    "limit": "The closing lines of one regional synod's letter; the day and the reasons for it have to be learned from Eusebius's account.",
    "read_with": "Eusebius, Church History V.23 and V.25, in the Eusebius volume."
   }

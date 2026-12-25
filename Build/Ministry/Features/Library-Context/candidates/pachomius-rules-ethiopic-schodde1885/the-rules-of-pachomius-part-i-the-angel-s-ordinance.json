@@ -10,7 +10,7 @@
   166,
   184
  ],
- "in_brief": "An angel gives Pachomius a tablet of rules on food, work, sleep, dress, strangers, newcomers and prayer. A report about the monasteries follows, including a women's house. Schodde links this part to a shorter Greek list in Palladius and Sozomen.",
+ "in_brief": "The text says an angel gave Pachomius an iron tablet of rules on food, work, sleep, dress, strangers, newcomers and prayer. A report about the monasteries follows, including a women's house. Schodde links this part to a shorter Greek list in Palladius and Sozomen.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
    "field": "authorship",
    "statement": "Schodde judges this part, if not verbatim from Pachomius' pen, authentic enough for practical purposes.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 162,
@@ -47,7 +47,7 @@
    "field": "date",
    "statement": "Schodde says this part matches a Greek form that reaches up almost to the days of Pachomius himself.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 162,
@@ -58,13 +58,21 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "A narrative frame and ordinance, followed by a descriptive report of the monasteries, their work, meals, the women's house and its burials.",
+   "statement": "A short story frames rules on food, work, sleep, dress, strangers, newcomers and prayer; a report then describes the monasteries, their work, meals and women's house.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 170,
      "words": "upon which was written as follows"
+    },
+    {
+     "line": 174,
+     "words": "Suffer each one to eat and to drink"
+    },
+    {
+     "line": 174,
+     "words": "And when a stranger comes from another cloister"
     },
     {
      "line": 182,
@@ -79,7 +87,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "The report speaks in the first person, about an old friend and monasteries visited. A translator's bracket identifies the speaker as Palladius, so it is not Pachomius' rule speaking.",
+   "statement": "The closing report speaks in the first person, of an old friend and of monasteries visited. The translator's bracket identifies the speaker as Palladius.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -158,13 +166,17 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The figures differ from the held Palladius: here five thousand men and three hundred in the first cloister; there 7000 men and 1300 members.",
+   "statement": "Figures differ. This text has five thousand men, three hundred in the first cloister. The held English Palladius has 7000 and 1300, as does the Sozomen account Schodde quotes.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 182,
      "words": "and they amount to five thousand men"
+    },
+    {
+     "line": 182,
+     "words": "had three hundred men"
     },
     {
      "file": "palladius_lausiac-history_clarke1918.txt",
@@ -175,6 +187,14 @@
      "file": "palladius_lausiac-history_clarke1918.txt",
      "line": 405,
      "words": "it has 1300 members"
+    },
+    {
+     "line": 156,
+     "words": "they amounted to seven thousand men"
+    },
+    {
+     "line": 156,
+     "words": "numbered one thousand and three hundred monks"
     }
    ]
   },
@@ -198,10 +218,18 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "Schodde identifies this Ethiopic part with a Greek form of the rule that he knew through Palladius and Sozomen.",
+   "statement": "Schodde translates from Ethiopic, and identifies this part with a Greek form of the rule that he discusses through Palladius and Sozomen.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 158,
+     "words": "The Ethiopic versions of the rules of Pachomius"
+    },
+    {
+     "line": 148,
+     "words": "This shorter and better known list is found in the Historia Lausiaca"
+    },
     {
      "line": 162,
      "words": "The first part is, as we have seen, the same as the Greek form"
@@ -223,6 +251,36 @@
      "file": "palladius_lausiac-history_clarke1918.txt",
      "line": 405,
      "words": "there was also the noble Aphthonius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Dillmann published the Ethiopic in 1866 from a manuscript owned by d'Abbadi, compared with a copy in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "were published by Prof. Dillmann, in his Chrestomathia Aethiopica, 1866"
+    },
+    {
+     "line": 162,
+     "words": "compared with a copy in the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Schodde reports that some German scholars had tried to make the Rules of Pachomius in substance a reproduction of the order kept by the priests of Serapis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "the attempt has been made to make these very Rules of Pachomius in substance a reproduction"
     }
    ]
   }
@@ -268,12 +326,13 @@
    },
    "speaker": "The angel's tablet",
    "questions": [
+    "C7.S1",
     "C7.S3",
     "C7.S5",
     "C12.S1",
     "C12.S2"
    ],
-   "establishes": "Eating and fasting fitted to strength, three to a house, sitting sleep, set clothing, lettered groups, outsiders under other rules kept apart, a three-year wait, silent covered meals and set daily prayers.",
+   "establishes": "Work is fitted to each one's eating; neither fasting nor eating is forbidden. Three share a house. Dress, lettered groups, strangers, three years' service before entry, silent covered meals and daily prayers are set.",
    "limit": "A rule saying what should be done, not a record of practice; one bracketed line comes from the Greek."
   },
   {
@@ -293,7 +352,7 @@
     "C7.S3"
    ],
    "establishes": "The angel answers that the prayer count is set low so the weak can keep it without grief, while the perfect need no ordinance.",
-   "limit": "Speaks of this rule's minimum only; it does not say how much any monk actually prayed."
+   "limit": "The rule's own explanation, set in an angel's mouth. It concerns the set minimum, not how much any monk prayed."
   },
   {
    "id": "p4",
@@ -334,7 +393,7 @@
     "C8.S1",
     "C12.S5"
    ],
-   "establishes": "Women, numbered four hundred, live under the ordinance across the river; brethren ferry their dead over with psalm-singing and bury them.",
+   "establishes": "Women, numbered four hundred, live under the ordinance, except for the shaggy clothing, across the river. Brethren ferry their dead over with psalm-singing and bury them; otherwise only priest and deacon cross.",
    "limit": "Told from outside the women's house, not in the women's words; Part II gives one hundred and eighty women."
   }
  ]

@@ -16,9 +16,9 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The editor's introduction gives these books to Ambrose. It says some have doubted this, probably on doctrinal grounds, but Augustine quotes the work and there has been no real doubt.",
-   "basis": "editor",
-   "confidence": "Widely Accepted",
+   "statement": "The introduction gives these books to Ambrose. It says a few have doubted this, probably on doctrinal grounds. Augustine quotes the work as Ambrose's writing against the Novatians.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 33407,
@@ -27,6 +27,11 @@
     {
      "line": 33409,
      "words": "by St. Augustine, and there has never been any real doubt"
+    },
+    {
+     "line": 12268,
+     "words": "writing against the Novatians, he says",
+     "file": "npnf105_augustine-anti-pelagian-writings.xml"
     }
    ]
   },
@@ -55,8 +60,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 33498,
-     "words": "But the Church rightly claims the power"
+     "line": 33545,
+     "words": "Each is allowed to the Church, neither"
     },
     {
      "line": 34941,
@@ -152,7 +157,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This English text uses sometimes 'repentance' and sometimes 'penance' for one Latin word. Readers should not build an argument on the difference between the two English words alone.",
+   "statement": "The translator writes sometimes 'repentance' and sometimes 'penance' for one Latin word, so the two English words do not by themselves mark a difference in the Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -168,6 +173,23 @@
   },
   {
    "id": "c10",
+   "field": "edition",
+   "statement": "This is the English translation by H. de Romestin, with two assistants, in the second series of the Nicene and Post-Nicene Fathers, volume 10.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "The Rev. H. De Romestin"
+    },
+    {
+     "line": 287,
+     "words": "Ambrose: Select Works and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
    "field": "caution",
    "statement": "The edition's notes warn that Ambrose sometimes takes scripture words out of their context or original meaning to serve his argument.",
    "basis": "editor",
@@ -184,7 +206,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c12",
    "field": "uncertainty",
    "statement": "A note reports controversy over one sentence in Book II that contrasts confessing to God and to a man: whether 'a man' means a bishop or priest.",
    "basis": "editor",
@@ -197,6 +219,19 @@
     {
      "line": 36060,
      "words": "to contrast confession to God and to a man"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The edition's closing note says the early rule of one formal penance was a matter of discipline and did not imply doubt that God might forgive.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36336,
+     "words": "And this rule seems to have been maintained as regards the"
     }
    ]
   }
@@ -251,7 +286,7 @@
     34840
    ],
    "anchor": {
-    "line": 34834,
+    "line": 34835,
     "words": "known penitents whose countenance was furrowed with tears"
    },
    "speaker": "Ambrose",
@@ -298,7 +333,7 @@
     "C4.S8"
    ],
    "establishes": "Ambrose ties the unforgiven blasphemy to calling Christ's power devilish and to dividing the Church, yet calls those who separated to return and be forgiven.",
-   "limit": "A polemical reading that turns the text on heretics and schismatics. It is not the only ancient reading of the saying."
+   "limit": "A polemical reading that turns the text on heretics and schismatics. The same lines speak harshly of the Jews who accused Jesus."
   },
   {
    "id": "p6",
@@ -316,8 +351,8 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "Ambrose counts himself a greater debtor than others and asks to grieve with the fallen instead of rebuking them proudly.",
-   "limit": "A prayer about his own intentions; it is not evidence of how he or other clergy behaved."
+   "establishes": "Ambrose says more has been forgiven him than the woman who washed Jesus' feet. He asks to grieve with the fallen, not rebuke them proudly, and tells readers to weigh their own faults first.",
+   "limit": "A prayer and an exhortation; it is not evidence of how he or other clergy behaved."
   },
   {
    "id": "p7",
@@ -335,8 +370,8 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Ambrose urges sinners past shame to seek the congregation's prayers, holds that outward penance is done once, and describes the changed life it asks.",
-   "limit": "He sets out what penance ought to be, and says few he has found did it fittingly."
+   "establishes": "Ambrose urges sinners past shame to seek the congregation's prayers. He holds that outward penance for graver sins is done once, and describes the changed life it asks.",
+   "limit": "He sets out what penance ought to be, and says he has more easily found people who kept their innocence than people who repented fittingly."
   }
  ]
 }

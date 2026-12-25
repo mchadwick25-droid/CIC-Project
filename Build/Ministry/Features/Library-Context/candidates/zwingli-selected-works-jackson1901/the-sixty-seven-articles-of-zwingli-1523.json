@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "zwingli-selected-works-jackson1901/the-sixty-seven-articles-of-zwingli-1523",
+ "file": "zwingli_selected-works_jackson1901.txt",
+ "title": "Zwingli, The Sixty-Seven Articles (1523)",
+ "row_ids": [
+  "zwingli_selected-works_jackson1901--the-sixty-seven-articles-of-zwingli-1523"
+ ],
+ "work_lines": [
+  4485,
+  4812
+ ],
+ "in_brief": "Sixty-seven short theses in which Zwingli states what he says he has preached in Zurich, for the disputation of January 1523. They put the Gospel above church approval, reject papal high priesthood, the mass as sacrifice, saints as mediators and food rules, defend priests' marriage, and find no purgatory in Scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Zwingli speaks in his own name, confessing that he has preached these articles and opinions in Zurich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4487,
+     "words": "The articles and opinions below, I, Ulrich Zwingli, confess"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Sixty-seven numbered theses, short assertions mostly grouped under topic headings, offered to be defended rather than argued out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4490,
+     "words": "protect and conquer with the said articles"
+    },
+    {
+     "line": 4557,
+     "words": "ABOUT THE POPE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "At the disputation Zwingli says he gathered the content of his sermons in outline and issued it in print, so all might know his doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1889,
+     "words": "I have also brought together in outline"
+    },
+    {
+     "line": 1891,
+     "words": "Zurich, have issued the same in German through the press"
+    },
+    {
+     "line": 1920,
+     "words": "This refers to the 67 Articles he issued"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "They were issued before the Zurich disputation of January 1523. The council's mandate and the record's heading date it 29 January; Jackson's introduction has 23 January.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1543,
+     "words": "Zwingli prepared and had"
+    },
+    {
+     "line": 1545,
+     "words": "which was the 23d of January, 1523"
+    },
+    {
+     "line": 1514,
+     "words": "WORTHY CITY OF ZURICH ON THE 29TH DAY OF"
+    },
+    {
+     "line": 1692,
+     "words": "Day, the zgth day of the month of January"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "How long beforehand they circulated is uncertain: Faber is quoted as saying one day; Werner Steiner notes they were handed over on a journey about two or three days before.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3814,
+     "words": "published the 67 articles only a day before"
+    },
+    {
+     "line": 3817,
+     "words": "handed to him by the pastor of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "They were put forward for a disputation before the Zurich council, to which the territory's clergy were summoned and the Bishop of Constance was asked to send a representative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1889,
+     "words": "I have also brought together in outline"
+    },
+    {
+     "line": 1692,
+     "words": "Day, the zgth day of the month of January"
+    },
+    {
+     "line": 1751,
+     "words": "It also requested the worthy"
+    },
+    {
+     "line": 1750,
+     "words": "the honorable and wise Council has summoned all of you priests"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Zwingli says he issued his outline in German; the text here is an English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1891,
+     "words": "Zurich, have issued the same in German through the press"
+    },
+    {
+     "line": 110,
+     "words": "those from the Zurich German by"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The volume prints them after the disputation record. Jackson's preface says its Zurich German pieces were translated by Lawrence A. McLouth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4485,
+     "words": "THE SIXTY-SEVEN ARTICLES OF ZWINGLI"
+    },
+    {
+     "line": 110,
+     "words": "those from the Zurich German by"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "A reforming preacher's position: he asks to be corrected only from Scripture and names Scripture, not human argument, as judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4492,
+     "words": "taught better, but only from said Scriptures"
+    },
+    {
+     "line": 4804,
+     "words": "foolishness, but come to the Scriptures to accept them as the judge"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The text closes by promising a printed basis and commentary soon. An editor's note in the 1929 English volume of Zwingli dates that exposition 14 July 1523.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4811,
+     "words": "The basis and commentary of these articles will soon appear"
+    },
+    {
+     "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+     "line": 13453,
+     "words": "Griinde der Schlussreden. (July 14, 1523.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "At the disputation the Constance vicar-general said the printed articles were opposed to the Gospel and Saint Paul and offered to prove it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4352,
+     "words": "I say that your Articles, as these"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The theses state conclusions with little argument, and the last leaves interest, tithes, unbaptised children and confirmation for conversation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4799,
+     "words": "wishes conversation with me concerning"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Article XL's parenthesis reads obscurely in this English; check another edition before resting anything on it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4685,
+     "words": "XL. They alone may put to death justly"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Among other things the articles put the Gospel above Church approval, reject papal high priesthood, the mass as sacrifice, saints as mediators and food rules, defend priests' marriage, and find no purgatory in Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4494,
+     "words": "I. All who say that the Gospel is invalid"
+    },
+    {
+     "line": 4559,
+     "words": "XVII. That Christ is the only eternal high priest"
+    },
+    {
+     "line": 4565,
+     "words": "XVIII. That Christ, having sacrificed himself once"
+    },
+    {
+     "line": 4578,
+     "words": "XX. That God desires to give us all things"
+    },
+    {
+     "line": 4601,
+     "words": "XXIV. That no Christian is bound"
+    },
+    {
+     "line": 4634,
+     "words": "XXIX. That all who are called clericals sin"
+    },
+    {
+     "line": 4756,
+     "words": "LVII. The true divine Scriptures know naught"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Two years later Zwingli said that under the eighteenth article, on the Eucharist, he had written many things to suit the times, and that his newer account should outweigh it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+     "line": 10058,
+     "words": "Two years ago I wrote among sixty-seven articles"
+    },
+    {
+     "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+     "line": 10087,
+     "words": "the understanding that what I offer here"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Gospel, Christ and the Church",
+   "ref": "Preface and Articles I to XVI",
+   "lines": [
+    4485,
+    4556
+   ],
+   "anchor": {
+    "line": 4494,
+    "words": "I. All who say that the Gospel is invalid"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C6.S4",
+    "C5.S1d",
+    "C11.S5"
+   ],
+   "establishes": "The Gospel needs no confirmation from the Church; Christ is the only way to salvation for all; the church is all who live in that head.",
+   "limit": "Bare theses in Zwingli's own name; they assert and do not argue. Article III is a general statement, not a discussion of particular outsiders."
+  },
+  {
+   "id": "p2",
+   "label": "Pope, mass, saints, food, marriage and ban",
+   "ref": "Articles XVII to XXXIII",
+   "lines": [
+    4557,
+    4659
+   ],
+   "anchor": {
+    "line": 4565,
+    "words": "XVIII. That Christ, having sacrificed himself once"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C7.S2",
+    "C13.S5",
+    "C6.S6",
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "The mass is a remembrance and assurance, not a sacrifice; Christ alone mediates; works are good only as Christ's; food is free; clergy may marry; the ban belongs to the congregation with its pastor.",
+   "limit": "Positions put up for dispute, not a record of what Zurich had yet changed. Zwingli later said he wrote on the Eucharist here with the times in view."
+  },
+  {
+   "id": "p3",
+   "label": "Magistrates, forgiveness, purgatory and priesthood",
+   "ref": "Articles XXXIV to LXVII",
+   "lines": [
+    4660,
+    4812
+   ],
+   "anchor": {
+    "line": 4756,
+    "words": "LVII. The true divine Scriptures know naught about purgatory"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C9.S4",
+    "C3.S5",
+    "C7.S5",
+    "C4.S7"
+   ],
+   "establishes": "Christians owe magistrates obedience unless commanded against God; magistrates alone may put to death; God alone remits sin; Scripture knows no purgatory; priests are those who proclaim the word.",
+   "limit": "Theses for debate. Article LX does not condemn asking God's mercy on the dead; it condemns fixing a period for it and lying for gain."
+  }
+ ]
+}

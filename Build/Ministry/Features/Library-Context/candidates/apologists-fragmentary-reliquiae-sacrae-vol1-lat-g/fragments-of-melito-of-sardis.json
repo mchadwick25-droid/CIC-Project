@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-sacrae-vol1-lat-g/fragments-of-melito-of-sardis",
+ "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+ "title": "Fragments of Melito of Sardis",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846--fragments-of-melito-of-sardis"
+ ],
+ "work_lines": [
+  6608,
+  8911
+ ],
+ "in_brief": "Pieces of the lost writings of Melito, bishop of Sardis: a petition to Marcus Aurelius, the opening of a book on the Passover, a list of Old Testament books, and passages on Christ and Isaac. Routh gathers them from later writers, with long Latin notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome calls Melito bishop of Sardis and lists many works, saying Tertullian mocked or praised his elegant style and said many Christians thought him a prophet.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6615,
+     "words": "MELITO Asianus, Sardensis Episcopus"
+    },
+    {
+     "line": 6631,
+     "words": "tullianus *in septem libris"
+    },
+    {
+     "line": 6632,
+     "words": "clesiam pro Montano, dicit eum a plerisque nostrorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Polycrates of Ephesus calls Melito a eunuch who lived wholly in the Holy Spirit and lies at Sardis awaiting the resurrection.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6668,
+     "words": "τὸν Μελίτωνα τὸν εὐνοῦχον"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 72605,
+     "words": "and of Melito the eunuch"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Valesius, in Routh's notes, argues the petition came after Lucius Verus's death, since it names only Marcus's son; Eusebius's Chronicle places it in Marcus's tenth year.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7739,
+     "words": "P. 117. l. 3."
+    },
+    {
+     "line": 7748,
+     "words": "manifestum est, ut dixi"
+    },
+    {
+     "line": 7756,
+     "words": "Veri Marco oblatum fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book on the Passover says it was written when Servilius Paulus was proconsul of Asia, at the time Sagaris was martyred.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6690,
+     "words": "Ezi Σερουϊλίου"
+    },
+    {
+     "line": 6706,
+     "words": "Servilio Paulo, inquit, Asiz Pro"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Passover book was written when a great dispute about the Passover had arisen at Laodicea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6699,
+     "words": "controversia Laodices excitata"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 70945,
+     "words": "there arose a great controversy at Laodicea"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The petition complains that new decrees in Asia let informers plunder innocent Christians openly by night and day, and asks the emperor to examine the matter himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6732,
+     "words": "Quod enim nunquam antea nunc patitur"
+    },
+    {
+     "line": 6785,
+     "words": "palam diu noctuque grassantur"
+    },
+    {
+     "line": 6797,
+     "words": "prius examinaveris, tum deinde"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The petition addresses the emperor Marcus Antoninus directly; the preface to the extracts is a letter to a brother, Onesimus, who had asked for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6719,
+     "words": "LIBELLO AD MARCUM ANTONINUM VERUM"
+    },
+    {
+     "line": 7069,
+     "words": "Melito Onesimo fratri salu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The fragments come from unlike works: a petition, a Passover treatise, scripture extracts, a work on the incarnation against Marcion, a passion sermon and pieces from Genesis catenae.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6715,
+     "words": "APOLOGIA PRO RELIGIONE CHRISTIANA"
+    },
+    {
+     "line": 7223,
+     "words": "OPERIS DE INCARNATIONE CHRISTI"
+    },
+    {
+     "line": 7300,
+     "words": "EX SERMONE DE PASSIONE"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Melito presents Christianity as a philosophy that arose among barbarians, flourished under Augustus and brought the empire good fortune, so a ruler should protect it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6812,
+     "words": "philosophie secta quam"
+    },
+    {
+     "line": 6896,
+     "words": "bono publico adolevisse una cum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The pieces reach us through later writers: Eusebius, the Paschal Chronicle, Anastasius of Sinai and collections of comments on Genesis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7114,
+     "words": "Attulit Eusebius lib. iv. Hist."
+    },
+    {
+     "line": 6985,
+     "words": "Afferuntur hec ab Auctore Chronici Paschalis"
+    },
+    {
+     "line": 7288,
+     "words": "Hec attulit Anastasius Sinaita"
+    },
+    {
+     "line": 7494,
+     "words": "Ex Catenis duabus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Routh notes that Anastasius's works on the incarnation and passion are missing from Eusebius's list; he does not think the three-year ministry in one is ground to call it spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8526,
+     "words": "P. 122. l. 3."
+    },
+    {
+     "line": 8507,
+     "words": "potest suboriri"
+    },
+    {
+     "line": 8517,
+     "words": "notam inde affigi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The ANF volume also prints Syriac pieces under Melito's name; its editor says the genuineness of the Syriac fragments is open to question.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 69967,
+     "words": "The genuineness of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The fragments are printed in Greek, most with Latin versions beside them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7017,
+     "words": "Μελίτων ᾿Ονησίμῳ τῷ ἀδελφῷ χαίρειν"
+    },
+    {
+     "line": 7069,
+     "words": "Melito Onesimo fratri salu"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan damages the Greek and mixes the two columns. Check any Greek wording against the page image before quoting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS: check every Greek reading"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is volume one of the second edition of Routh's Reliquiae sacrae, Oxford 1846. Routh says the first appeared over thirty years earlier, and that the notes are now much changed and enlarged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "EDITIO ALTERA."
+    },
+    {
+     "line": 285,
+     "words": "ANNI plus triginta sunt"
+    },
+    {
+     "line": 291,
+     "words": "sunt tamen multa in"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Petition to Marcus Aurelius",
+   "ref": "Eusebius, History 4.26, as printed by Routh",
+   "lines": [
+    6714,
+    6966
+   ],
+   "anchor": {
+    "line": 6732,
+    "words": "Quod enim nunquam antea nunc patitur"
+   },
+   "speaker": "Melito, quoted by Eusebius",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "Protests plundering by informers under new decrees in Asia, asks for a fair hearing, and argues that Christianity has prospered alongside the empire since Augustus.",
+   "limit": "A bishop's plea to an emperor, shaped to persuade. His claim that only Nero and Domitian attacked Christians is his own argument."
+  },
+  {
+   "id": "p2",
+   "label": "We worship God and Christ, not stones",
+   "ref": "Paschal Chronicle, from the petition",
+   "lines": [
+    6968,
+    7000
+   ],
+   "anchor": {
+    "line": 6991,
+    "words": "Non sumus cultores lapidum"
+   },
+   "speaker": "Melito, quoted in the Paschal Chronicle",
+   "questions": [
+    "C1.S2",
+    "C11.S2"
+   ],
+   "establishes": "Sets Christians apart from worshippers of lifeless stones: they worship the one God, and his Christ, truly God the Word before the ages.",
+   "limit": "Two lines preserved by a later chronicle, spoken in a defence to the emperor."
+  },
+  {
+   "id": "p3",
+   "label": "Letter to Onesimus with the Old Testament books",
+   "ref": "Eusebius, History 4.26",
+   "lines": [
+    7010,
+    7134
+   ],
+   "anchor": {
+    "line": 7091,
+    "words": "cum in orientem profectus es"
+   },
+   "speaker": "Melito, writing to Onesimus",
+   "questions": [
+    "C5.S1a",
+    "C5.S2c"
+   ],
+   "establishes": "Melito went east to learn the number and order of the old books, lists them, and says he drew six books of extracts concerning the Saviour.",
+   "limit": "One bishop's list, from his own inquiry. Read the list itself; the scan and the Latin differ in small details from the Greek."
+  },
+  {
+   "id": "p4",
+   "label": "Christ truly human and truly God",
+   "ref": "On the Incarnation, book 3, quoted by Anastasius",
+   "lines": [
+    7222,
+    7298
+   ],
+   "anchor": {
+    "line": 7267,
+    "words": "sunt, inquit, maxime miracula"
+   },
+   "speaker": "Melito, as reported and quoted by Anastasius of Sinai",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Argues that signs after baptism showed Christ's hidden divinity, and the thirty years before it his true humanity.",
+   "limit": "Preserved by a later writer from a work missing in Eusebius's list; the wording may mix report with quotation."
+  },
+  {
+   "id": "p5",
+   "label": "God suffered at an Israelite hand",
+   "ref": "Sermon on the Passion, quoted by Anastasius",
+   "lines": [
+    7300,
+    7307
+   ],
+   "anchor": {
+    "line": 7302,
+    "words": "δεξίας ᾿Ισραηλίτιδος"
+   },
+   "speaker": "Melito, as quoted by Anastasius of Sinai",
+   "questions": [
+    "C1.S3",
+    "C11.S1"
+   ],
+   "establishes": "One sentence: God has suffered by an Israelite right hand. It states both that Christ is God and who is blamed for his death.",
+   "limit": "A single sentence without context, from a work missing in Eusebius's list. It is a charge against Jews that later readers need handled with care."
+  },
+  {
+   "id": "p6",
+   "label": "Isaac, the ram and the cross",
+   "ref": "Fragments from the Genesis catenae",
+   "lines": [
+    7309,
+    7545
+   ],
+   "anchor": {
+    "line": 7417,
+    "words": "ὑπὲρ Ισαὰκ τοῦ δικαίου ἐφάνη κριὸς"
+   },
+   "speaker": "Melito, as excerpted in Genesis catenae",
+   "questions": [
+    "C5.S2c",
+    "C1.S3"
+   ],
+   "establishes": "Reads Isaac and the ram as figures of Christ: Christ suffered where Isaac did not, was slain and bound, and so saved, freed and redeemed.",
+   "limit": "Excerpts from compiled commentaries. They show how the passage was read, not a full account of the saving work."
+  },
+  {
+   "id": "p7",
+   "label": "Opening of the book on the Passover",
+   "ref": "Eusebius, History 4.26",
+   "lines": [
+    6683,
+    6712
+   ],
+   "anchor": {
+    "line": 6706,
+    "words": "Servilio Paulo, inquit, Asiz Pro"
+   },
+   "speaker": "Melito, quoted by Eusebius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Dates the work to a proconsul's term and the martyrdom of Sagaris, when a dispute about the Passover arose at Laodicea.",
+   "limit": "Only the opening notice. It does not say what side Melito took."
+  }
+ ]
+}

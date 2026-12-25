@@ -1,0 +1,290 @@
+{
+ "schema_version": 1,
+ "work_key": "gebhardt-acta-martyrum-selecta-lat-grc-deu-1902/acta-proconsularia-of-cyprian-latin-gebhardt-1902-no-xi",
+ "file": "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+ "title": "The proconsul's records of Bishop Cyprian's trial and death (Latin)",
+ "row_ids": [
+  "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902--acta-proconsularia-of-cyprian-latin-gebhardt-1902-no-xi"
+ ],
+ "work_lines": [
+  6474,
+  6663
+ ],
+ "in_brief": "A short Latin account of Cyprian's hearing and exile, his later arrest, his death sentence and his beheading at Carthage. Old scholars valued it highly. Monceaux and others hold that it joins earlier pieces, and they argued over how.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Much of the work is question and answer between a proconsul and Cyprian, set within a dated, third-person narrative of exile, arrest, sentence and beheading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6483,
+     "words": "5 Carthagine in secretario Paternus proconsul Oypriano"
+    },
+    {
+     "line": 6593,
+     "words": "sul Cypriano episcopo dixit: Tu es Thascius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text dates the first hearing to 30 August, under Valerian's fourth and Gallienus's third consulship, and the death to 14 September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6481,
+     "words": "I. Imperatore Valeriano quartum et Gallieno"
+    },
+    {
+     "line": 6482,
+     "words": "tertium consulibus, tertio kalendarum Septembrium,"
+    },
+    {
+     "line": 6660,
+     "words": "martyr die octaua decima kalendarum Octobrium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Harnack and the 1922 Schanz history give the death as 14 September 258; Schanz gives the first hearing as 30 August 257.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20731,
+     "words": "258  schilderte"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 31662,
+     "words": "das Verhör Cyprians vor dem Prokonsul Paternus vom 30. August 257"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 31664,
+     "words": "Maximus vom 14. Sept. 258 mit der Verurteilung zum Tode"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Monceaux (1902) holds that a cleric later joined three earlier records with a few linking phrases, for reading to the faithful on Cyprian's anniversary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10458,
+     "words": "de trois documents distincts, et de quelques légères additions."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10684,
+     "words": "clerc se charge de composer cette relation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The 1922 Schanz history reports that Reitzenstein finds two old documents behind it; Franchi defends the transmitted form as original, while Reitzenstein and Corssen dispute that.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 31660,
+     "words": "Die Acta. CSEL 3, 3 p. CX. Nach Reitzensteins Untersuchungen"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 31671,
+     "words": "keit sucht Franchi zu verteidigen, während Reitzenstein und Corssen sie bestreiten."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The narrator writes from the Christian side: he calls Cyprian a blessed and holy martyr chosen by God, and ends by naming Christ as the true ruler.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6551,
+     "words": "martyr electus a deo de civitate Curubitana, in qua"
+    },
+    {
+     "line": 6661,
+     "words": "sub Valeriano et Gallieno imperatoribus, regnante"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Paternus says the emperors Valerian and Gallienus have written to him that those who do not follow the Roman religion must observe Roman rites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6486,
+     "words": "praeceperunt eos qui Romanam religionem non"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Monceaux reads it as a brief account of the Carthaginian church, of the kind read at the faithful's gatherings on martyrs' anniversaries.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10311,
+     "words": "brèves relations, en style lapidaire, qu'on lisait dans les réunions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text printed here is Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6481,
+     "words": "I. Imperatore Valeriano quartum et Gallieno"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Gebhardt (1902) says he gives these acts essentially after Hartel's edition, and prints a few variant readings below the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "Texte. Die Acta S. Cypriani (XI) gebe ich im"
+    },
+    {
+     "line": 255,
+     "words": "Wesentlichen nach Hartel"
+    },
+    {
+     "line": 6608,
+     "words": "10 custodiri] al. castigari 17 Sauciolo] al. Saucio, Secutiolo,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Harnack notes that the Life of Cyprian refers to records of what the bishop answered when the proconsul questioned him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20752,
+     "words": "(c.  11)  liest  man:  „Quid  sacerdos  dei  proconsule  interrogante"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan misreads some letters, for example Oypriano for Cypriano; check a quoted word against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6483,
+     "words": "5 Carthagine in secretario Paternus proconsul Oypriano"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "none; the text places the hearings at Carthage and nearby. Where the account was written: lines 6474-6663 and Monceaux tome 2, lines 10262-10720"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First hearing and sentence of exile",
+   "ref": "Acta I-II.1",
+   "lines": [
+    6481,
+    6536
+   ],
+   "anchor": {
+    "line": 6492,
+    "words": "in eis omnia. huic deo nos Christiani deseruimus,"
+   },
+   "speaker": "Cyprian and the proconsul Paternus, in the record",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C9.S2"
+   ],
+   "establishes": "Cyprian confesses one God, says Christians pray for the emperors, is exiled, will not name his presbyters, and says discipline forbids anyone to offer himself.",
+   "limit": "One bishop's answers at one hearing, as this account records them. It shows what was demanded in this case, not how every place was treated."
+  },
+  {
+   "id": "p2",
+   "label": "Second hearing and death sentence",
+   "ref": "Acta III-IV",
+   "lines": [
+    6587,
+    6626
+   ],
+   "anchor": {
+    "line": 6595,
+    "words": "* Galerius Maximus proconsul dixit: Tu papam te"
+   },
+   "speaker": "Cyprian and the proconsul Galerius Maximus, in the record",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The charges put to Cyprian, his refusal to take part in the rites, the sentence of beheading, and his answer, thanks be to God.",
+   "limit": "The proconsul's charges are an accuser's words. The record is told from the Christian side."
+  },
+  {
+   "id": "p3",
+   "label": "Execution and burial",
+   "ref": "Acta V",
+   "lines": [
+    6628,
+    6658
+   ],
+   "anchor": {
+    "line": 6638,
+    "words": "aureos darent. °linteamina uero et manualia a"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C13.S5",
+    "C12.S5",
+    "C9.S1"
+   ],
+   "establishes": "The crowd of brothers, cloths laid before Cyprian, payment to the executioner, and the body carried off by night with candles and torches.",
+   "limit": "Describes one bishop's death and burial. The cloths are reported without any word on what was later done with them."
+  }
+ ]
+}

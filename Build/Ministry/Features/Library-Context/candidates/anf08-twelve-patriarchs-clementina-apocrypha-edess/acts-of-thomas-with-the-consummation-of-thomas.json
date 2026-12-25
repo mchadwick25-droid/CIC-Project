@@ -10,7 +10,7 @@
   51732,
   53298
  ],
- "in_brief": "Stories of the apostle Thomas in India: sold as a carpenter, he preaches, baptises, urges abstinence from marriage and dies by the spear. The translator thinks the substance very ancient and once prized by heretics. Germann in 1877 calls it Manichaean.",
+ "in_brief": "Stories of the apostle Thomas in India: sold as a carpenter, he preaches, seals converts with oil, urges abstinence from sex and dies by the spear. The English is from Greek, but Connolly in 1909 calls it generally recognised as first written in Syriac. Its translator thinks the substance very ancient and once prized by heretics; Germann in 1877 calls it Manichaean.",
  "claims": [
   {
    "id": "c1",
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "The translator says the English is made from a Greek recension of five manuscripts, the oldest of the tenth century, and that Pseudo-Abdias revised the book, cutting more heretical parts.",
+   "statement": "The translator says the English is made from a Greek recension of five manuscripts, the oldest of the tenth century, and that Pseudo-Abdias revised the book, rejecting its more heretical parts.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -83,17 +83,23 @@
   {
    "id": "c5",
    "field": "language",
-   "statement": "Thilo first edited the Greek text in 1823. Within the story Thomas sings in Hebrew, which only a Hebrew flute-girl understands.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The English is from Greek. Connolly in 1909 calls the Acts generally recognised as first composed in Syriac, though he gives no assurance that the question is finally settled.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 36362,
      "words": "The Greek text was first edited, with copious"
     },
     {
-     "line": 51889,
-     "words": "But the flute-girl alone heard all"
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2516,
+     "words": "Acts of Judas Thomas are now generally recognised to have been"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2519,
+     "words": "any assurance that the question has been finally laid at rest"
     }
    ]
   },
@@ -219,6 +225,81 @@
      "words": "following translation of a ms."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Duchesne in 1907 says the legend was written at Edessa in Syriac, and that it seems to come from the circle of Bardesanes. Burkitt later judged any link with Bardesanes improbable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18601,
+     "words": "c'est à Edesse et en syriaque que sa légende a été écrite"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18608,
+     "words": "que l'on peut attendre du milieu bardesanite"
+    },
+    {
+     "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+     "line": 2692,
+     "words": "any connexion of Bardaisan with any part of the 'Acts of Thomas' improbable"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Duchesne places the Acts of Thomas among apostle romances that seem to have been in circulation from the first years of the third century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18542,
+     "words": "des Actes de Jean, de Pierre, d'André et de Thomas"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18543,
+     "words": "qui paraissent avoir été en circulation dès les premiè"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Greek and Syriac differ on the king's baptism. In the Syriac, as Connolly summarises it, Thomas pours oil and then baptises; he notes that the Greek has no mention of water.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2463,
+     "words": "He pours oil upon their heads"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2492,
+     "words": "In these two cases the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The opening speaks as one of the apostles, saying \"we the apostles were all in Jerusalem\", before the story turns to Thomas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51739,
+     "words": "At that time we the"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -229,10 +310,6 @@
   {
    "field": "occasion",
    "looked_in": "the translator's notice, lines 36346-36364, and the opening and ending of the work"
-  },
-  {
-   "field": "place",
-   "looked_in": "the translator's notice, lines 36346-36369, for where the book was written"
   }
  ],
  "passages": [
@@ -269,11 +346,10 @@
    },
    "speaker": "the Lord, in Thomas's likeness, then the bride and bridegroom",
    "questions": [
-    "C8.S5",
-    "C8.S4"
+    "C8.S5"
    ],
    "establishes": "The couple are told to abstain from intercourse and the cares of children; they do, and the bride speaks of a true Husband.",
-   "limit": "One book's ascetic teaching, which the translator associates with heretics. It is not the general Christian view of marriage."
+   "limit": "One book's ascetic teaching, put in Christ's mouth. It does not show what Christians in general held about marriage."
   },
   {
    "id": "p3",
@@ -293,8 +369,8 @@
     "C10.S4",
     "C3.S6"
    ],
-   "establishes": "Thomas gives the king's building money to the poor. The king's brother, dying, sees the palace this has built in heaven, and both seek faith.",
-   "limit": "A teaching tale about giving. It pictures reward vividly and should not be read as a doctrine of buying salvation."
+   "establishes": "Thomas gives the king's building money to the poor. The king's brother dies, sees the palace this has built in heaven, and returns to life; both then seek faith.",
+   "limit": "A teaching tale about giving, told within a legend. The palace that can be seen, asked for and sold is the story's picture."
   },
   {
    "id": "p4",
@@ -314,7 +390,8 @@
     "C7.S2"
    ],
    "establishes": "The king and his brother are sealed with oil and a prayer to the Spirit, using mother-language, then share bread of the thanksgiving.",
-   "limit": "The manuscripts differ here, and one footnoted version speaks of baptising as well as sealing. It is one text's rite, not a general one."
+   "limit": "The manuscripts differ here, and one footnoted version speaks of baptising as well as sealing. It is one text's rite, not a general one.",
+   "read_with": "Connolly's summary of the Syriac form, in the introduction to Narsai's Liturgical Homilies (1909), where baptism follows the oil."
   },
   {
    "id": "p5",
@@ -350,10 +427,11 @@
    "speaker": "the raised woman, a character, then Thomas",
    "questions": [
     "C3.S1",
+    "C3.S2",
     "C3.S5"
    ],
    "establishes": "She describes punishments for adultery, slander, shamelessness, theft and neglect, with souls held in turn; Thomas calls the hearers to repent.",
-   "limit": "A vision inside this story, used to urge repentance. It is one picture, with punishments that succeed one another."
+   "limit": "A vision inside this story, used to urge repentance. Her guide speaks of punishments completed and followed by others; Thomas warns of everlasting punishment. The passage does not reconcile them."
   },
   {
    "id": "p7",
@@ -369,7 +447,6 @@
    },
    "speaker": "the narrator, with Thomas and King Misdeus",
    "questions": [
-    "C9.S2",
     "C13.S5"
    ],
    "establishes": "Soldiers spear Thomas; he appears to disciples; later the king heals his son with dust from the grave, the bones having been taken west.",

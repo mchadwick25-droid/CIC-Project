@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The volume's editors treat it as a compilation from sources of different ages, not as the apostles' own writing; who compiled it they reported as unsettled.",
+   "statement": "The volume's editors treat it as a compilation from sources of different ages, not the apostles' own writing. They call its authorship unsettled, though the annotator says the last compiler was not Clement of Rome.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 13298,
      "words": "great diversity of opinion as to the author"
+    },
+    {
+     "line": 17550,
+     "words": "he was not Clement of Rome"
     }
    ]
   },
@@ -70,6 +74,10 @@
      "line": 360,
      "words": "which are an amplification of the",
      "file": "didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903.txt"
+    },
+    {
+     "line": 13278,
+     "words": "he enlarged and adapted the Didascalia of the third"
     }
    ]
   },
@@ -101,7 +109,7 @@
   {
    "id": "c6",
    "field": "place",
-   "statement": "Place is disputed. One scholar cited thinks the first six books mainly Syrian; Bunsen puts them in Asia Minor and denies they belong to Antioch.",
+   "statement": "Place is disputed. One scholar cited thinks the first six books mainly Syrian; Bunsen thinks Asia Minor probable and denies they belong to Antioch or Alexandria.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -152,10 +160,14 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The American annotator says it was then generally held that the aim was simply to give clergy and laity a manual of instruction, worship, order and usage.",
+   "statement": "The purpose is debated. Krabbe thought it was to confirm the bishops' authority; the American annotator says it was then generally held to be simply a manual of instruction, worship and order.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 13282,
+     "words": "was to confirm the episcopal hierarchy"
+    },
     {
      "line": 13282,
      "words": "merely to present a manual of instruction"
@@ -220,7 +232,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The Council in Trullo, as held, confirmed eighty-five apostolic canons but rejected the Constitutions, saying heretics had introduced adulterated matter into them.",
+   "statement": "The Council in Trullo, as held, confirmed eighty-five apostolic canons but rejected the Constitutions, saying people who erred from the faith had introduced matter contrary to piety into them.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -274,10 +286,14 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "The annotator reports a strengthened opinion that the hand which enlarged Ignatius's letters also adapted earlier matter here, and notes that Lightfoot opposes this view.",
+   "statement": "Harnack, as reported, held that one Syrian bishop, between 340 and 360, compiled this work and enlarged Ignatius's letters. The annotator finds the one-hand view strengthened, but notes that Lightfoot opposes it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 13278,
+     "words": "anti-ascetic Bishop of Syria"
+    },
     {
      "line": 13264,
      "words": "the same hand enlarged the Ignatian Epistles"
@@ -296,8 +312,8 @@
    "label": "Choosing and ordaining a bishop",
    "ref": "Book VIII, ch. 4-5",
    "lines": [
-    16694,
-    16716
+    16690,
+    16720
    ],
    "anchor": {
     "line": 16698,
@@ -327,7 +343,7 @@
     "C7.S2",
     "C7.S4"
    ],
-   "establishes": "Unbelievers and catechumens leave; a long prayer recalls creation and Christ, asks the Spirit to show bread and cup as his body and blood, and all receive in order.",
+   "establishes": "Unbelievers and catechumens leave; a long prayer recalls creation and Christ and asks God to send the Spirit to show bread and cup as his body and blood; all receive in order.",
    "limit": "A model liturgy in a compiled book. It does not prove that any church used these exact words."
   },
   {
@@ -366,7 +382,7 @@
     "C7.S5",
     "C4.S4"
    ],
-   "establishes": "The bishop must neither overlook sin nor reject the penitent: the offender is put out, others plead for him, he fasts for some weeks and is received again.",
+   "establishes": "The bishop must neither overlook sin nor reject the penitent: the offender is put out, the deacons plead for him, he fasts for some weeks and is received again.",
    "limit": "A rule for discipline as the compiler wished it. The length of fasting is tied to the offence."
   },
   {
@@ -385,9 +401,11 @@
    "questions": [
     "C10.S7",
     "C8.S3",
-    "C7.S1"
+    "C7.S1",
+    "C9.S4",
+    "C7.S6"
    ],
-   "establishes": "Candidates are examined about work and status; some trades must be given up; a Christian master vouches for a slave; slaves are to rest on Sabbath, Lord's day and festivals.",
+   "establishes": "Candidates are examined; some trades must be given up; soldiers are received if they do no injustice; a Christian master vouches for a slave; slaves rest on Sabbath, Lord's day and listed festivals.",
    "limit": "Rules that accept slavery and regulate it. They show demands made, not how far masters obeyed."
   },
   {
@@ -405,16 +423,15 @@
    "speaker": "The work, giving prayers for deacon and bishop",
    "questions": [
     "C3.S5",
-    "C12.S5",
-    "C10.S2"
+    "C12.S5"
    ],
    "establishes": "The church asks God to forgive the departed believer and give rest; set days are kept with psalms and alms; such gifts are said not to help the ungodly.",
-   "limit": "Prayers and rules from the latest book. They are one church order's practice, not a full doctrine of the intermediate state."
+   "limit": "Prayers and rules from the latest book. They show what one church order prescribes, not a full doctrine of the state after death."
   },
   {
    "id": "p7",
    "label": "Women forbidden to teach or baptize",
-   "ref": "Book III, ch. 6 and 9",
+   "ref": "Book III, ch. 6-9",
    "lines": [
     14507,
     14556
@@ -447,7 +464,7 @@
     "C5.S1a"
    ],
    "establishes": "It lists Old and New Testament books, including Judith and three Maccabees, commends Sirach for the young, and counts two Epistles of Clement and these Constitutions.",
-   "limit": "One list from a disputed, compiled collection of canons. It is not the list of every church."
+   "limit": "One list from a compiled collection of canons, not the list of every church. The volume's notes report this as probably the latest canon in the collection."
   }
  ]
 }

@@ -66,13 +66,13 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The Abgar letters are disputed. The translator puts them probably in third-century Syriac; McGiffert thinks them very likely forged; Cureton's editor reports that Cureton firmly held them genuine.",
+   "statement": "The genuineness of the Abgar letters was disputed. Cureton, Wright reports, held them genuine; McGiffert thinks them very likely forged and the matter no longer in dispute.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 36398,
-     "words": "They were probably written"
+     "line": 60875,
+     "words": "He was himself firmly persuaded"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -80,18 +80,23 @@
      "words": "Soon after the time of this Abgar the pretended"
     },
     {
-     "line": 60875,
-     "words": "He was himself firmly persuaded"
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9511,
+     "words": "character of these letters is no longer a matter of dispute"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "occasion",
-   "statement": "The translator suggests the letters were written by a native of Edessa who wished to add to the importance of his city and the antiquity of his church.",
+   "field": "dependency",
+   "statement": "Of the Abgar letters, not this Acts, the translator says they were probably written in third-century Syriac by a native of Edessa wishing to raise his city's importance and his church's antiquity.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 36398,
+     "words": "They were probably written"
+    },
     {
      "line": 36399,
      "words": "by some native of Edessa, who wished to"
@@ -248,11 +253,39 @@
      "words": "the chief priests answered and said, His blood be upon us"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Duchesne in 1907 treats the Abgar story as legend, in writings circulating by the end of the third century. He holds that the kingdom's conversion was moved back to apostolic times.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 16456,
+     "words": "des origines chrétiennes a été remplacée par leur"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 16458,
+     "words": "cle il circulait des écrits"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 16479,
+     "words": "porté aux temps apostoliques, avec le fait capital"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
+   "looked_in": "the translator's notice, lines 36389-36408, and the whole work, lines 53692-53831"
+  },
+  {
+   "field": "occasion",
    "looked_in": "the translator's notice, lines 36389-36408, and the whole work, lines 53692-53831"
   }
  ],
@@ -295,7 +328,7 @@
     "C7.S2",
     "C6.S9"
    ],
-   "establishes": "Thaddaeus baptises Abgar and many others, anoints them, gives the mysteries, the law of Moses and apostolic teaching, and ordains a bishop, presbyters and deacons.",
+   "establishes": "Thaddaeus baptises Abgar and many others after anointing them, and gives the mysteries, the law of Moses and apostolic teaching. They destroy idol temples and build churches; he ordains a bishop, presbyters and deacons.",
    "limit": "A later founding story. It shows how the writer pictured a beginning, not what Edessa's first Christians are known to have done."
   },
   {

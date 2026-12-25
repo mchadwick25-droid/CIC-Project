@@ -225,6 +225,10 @@
      "line": 990,
      "words": "April 15, 1890.",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 438,
+     "words": "It was published in 1892"
     }
    ]
   },
@@ -259,6 +263,36 @@
     {
      "line": 629,
      "words": "carefully revised in accordance with the photographic facsimile."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Eusebius, as Rutherfurd quotes him, counts it among gospels heretics put out under the apostles' names. Rutherfurd says it is uncertain whether Eusebius knew the book himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "he includes the Gospel of Peter among the"
+    },
+    {
+     "line": 497,
+     "words": "uncertain whether Eusebius himself was acquainted with the Gospel of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Origen, as Rutherfurd quotes him, names the Gospel according to Peter or the Book of James as recording that Jesus' brothers were Joseph's sons by a former wife.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "the tradition that is recorded in the Gospel according to Peter or in"
     }
    ]
   }
@@ -317,7 +351,7 @@
     "C11.S1"
    ],
    "establishes": "This account has Herod order the execution and 'the people' carry it out, and tells of a darkness and the cry 'My power'.",
-   "limit": "A second-century writing under Peter's name. Its blame on the Jews is its own telling, not evidence of what happened, and has to be read critically."
+   "limit": "A writing under Peter's name, of disputed date. Its blame on the Jews is its own telling, not evidence of what happened, and has to be read critically."
   },
   {
    "id": "p3",

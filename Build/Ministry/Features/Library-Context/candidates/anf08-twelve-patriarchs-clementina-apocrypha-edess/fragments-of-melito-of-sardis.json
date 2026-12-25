@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The 1890 Eusebius translator says it has been proved that the Syriac Apology under Melito's name, printed here as the first discourse, is not by him.",
+   "statement": "The 1890 Eusebius translator says it is proved that the Syriac Apology, printed here as the first discourse, is not Melito's but probably by someone in Syria, late second or early third century.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -40,6 +40,11 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 25447,
      "words": "It has been proved, however, that this"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25449,
+     "words": "by an inhabitant of Syria"
     },
     {
      "line": 69967,
@@ -54,9 +59,9 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "The closing footnote says the last fragment, a list of symbolic meanings from The Key, is not Melito's but probably a sixth-century compilation.",
+   "statement": "The closing footnote says the last piece, a list of symbolic meanings from The Key, is not Melito's but probably sixth-century. The 1890 Eusebius translator places the Latin Key in the Carolingian period.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 71386,
@@ -65,6 +70,11 @@
     {
      "line": 71231,
      "words": "Head of the Lord"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25457,
+     "words": "of the Carlovingian period"
     }
    ]
   },
@@ -94,9 +104,9 @@
   {
    "id": "c5",
    "field": "authorship",
-   "statement": "The 1890 translator judges a Syriac fragment on Soul and Body, in a British Museum manuscript, undoubtedly genuine, and leaves one on the Cross uncertain.",
+   "statement": "Of four Syriac fragments, the 1890 translator judges Soul and Body undoubtedly genuine, leaves the Cross uncertain, and thinks the fourth in all probability from Melito's work on the Passion.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -109,6 +119,11 @@
      "words": "which may or may not have been by"
     },
     {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25441,
+     "words": "The fourth fragment was taken in all probability from"
+    },
+    {
      "line": 70720,
      "words": "From the Discourse on Soul and"
     }
@@ -117,9 +132,9 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The 1890 Eusebius translator says Melito wrote his Apology under Marcus Aurelius after 169, and was already some years dead when Polycrates wrote to Victor.",
+   "statement": "The 1890 Eusebius translator puts Melito's Apology after 169, under Marcus Aurelius, with Melito some years dead when Polycrates wrote to Victor. The ANF editor puts the Apology about 170.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -135,6 +150,10 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 25398,
      "words": "he had been dead"
+    },
+    {
+     "line": 70172,
+     "words": "Apology of our author was addressed to Aurelius"
     }
    ]
   },
@@ -175,7 +194,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The Apology complains that new edicts in Asia let informers rob Christians. The Passover treatise followed a controversy at Laodicea.",
+   "statement": "The Greek Apology complains that new edicts in Asia let informers rob Christians. The Passover treatise says it was written when a controversy arose at Laodicea.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -278,7 +297,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The American editor says the translator of these Remains is B. P. Pratten; some footnotes compare Cureton's renderings of the Syriac.",
+   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -287,8 +306,31 @@
      "words": "collaborator, the Rev. B. P. Pratten"
     },
     {
-     "line": 70197,
-     "words": "Cureton renders, “Who was in the presence"
+     "line": 73682,
+     "words": "be worth while to"
+    },
+    {
+     "line": 73691,
+     "words": "All the introductions in these"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The 1890 Eusebius translator says Melito's list of Old Testament books leaves out Esther, and thinks the omission more probably accidental.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16137,
+     "words": "omitting the Book of Esther"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16142,
+     "words": "makes it more probable that the omission of Esther"
     }
    ]
   }
@@ -317,7 +359,7 @@
     "C2.S8"
    ],
    "establishes": "An argument that God is present everywhere and unseen, so a carved image made in his honour insults him.",
-   "limit": "From the Syriac discourse, whose attribution to Melito is disputed. It opens by quoting the view it rejects, and concerns pagan images."
+   "limit": "From the Syriac discourse, which the 1890 Eusebius translator says is not Melito's. It opens by quoting the view it rejects, and concerns pagan images."
   },
   {
    "id": "p2",
@@ -333,11 +375,10 @@
    },
    "speaker": "The writer of the Syriac discourse",
    "questions": [
-    "C9.S3",
-    "C6.S7"
+    "C9.S3"
    ],
    "establishes": "A ruler should lead his people to know God; fear of God restrains both sovereign and subjects from wronging one another, and the realm has peace.",
-   "limit": "Advice addressed to an emperor, from a discourse whose attribution is disputed; it describes a hope, not an arrangement that existed."
+   "limit": "Advice addressed to an emperor, from a discourse the 1890 Eusebius translator says is not Melito's. It describes a hope, not an arrangement that existed."
   },
   {
    "id": "p3",
@@ -357,8 +398,8 @@
     "C1.S3",
     "C1.S2"
    ],
-   "establishes": "A preacher's address that blames Israel for killing Jesus, calls him Lord and maker of the world, and says he suffered for those who suffer.",
-   "limit": "Severe accusation against a whole people, in a Syriac extract whose attribution the translator questions. It shows one strand of speech, not every Christian's."
+   "establishes": "An address that blames Israel for killing Jesus, calls him God and maker of the world, and says he suffered for those who suffer.",
+   "limit": "Severe accusation against a whole people, one strand of Christian speech. ANF's translator questions the Syriac pieces; the 1890 Eusebius translator thinks the fourth, apparently this one, probably Melito's."
   },
   {
    "id": "p4",
@@ -377,7 +418,7 @@
     "C7.S6"
    ],
    "establishes": "A controversy about when to keep the Passover arose at Laodicea when Sagaris was martyred, and this treatise was written then.",
-   "limit": "The fragment gives the occasion only; the explanation of Quartodeciman practice is in the editor's footnote. The 1890 Eusebius translator notes that Rufinus reads Sergius Paulus."
+   "limit": "The fragment gives the occasion; the footnote explains the fourteenth-day practice. The 1890 Eusebius translator prefers Rufinus's reading, Sergius Paulus, and so dates the work to the early 160s."
   },
   {
    "id": "p5",
@@ -397,7 +438,7 @@
     "C9.S3"
    ],
    "establishes": "Christians in Asia are being plundered under new edicts; the writer asks the emperor to judge Christians only after examining them, and argues their faith has prospered alongside the empire since Augustus.",
-   "limit": "A petition that flatters its reader and says only Nero and Domitian opposed the faith; this is advocacy, not a neutral record."
+   "limit": "A petition that flatters its reader and blames only Nero and Domitian among emperors. The ANF editor warns that his silence on other emperors does not clear them."
   },
   {
    "id": "p6",
@@ -415,8 +456,9 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "Melito says he went to the East to learn the Old Testament books and lists them; the list as printed does not name Esther.",
-   "limit": "One bishop's inquiry and list, not a church decision. Whether the omission of Esther was deliberate is not settled by these lines."
+   "establishes": "Melito says he went to the East, learned the books of the Old Testament accurately, and lists them from the five books of Moses to Esdras.",
+   "limit": "One bishop's inquiry and list, not a church decision. On Esther, see the claim on the 1890 translator's view.",
+   "read_with": "c15"
   },
   {
    "id": "p7",
@@ -451,8 +493,7 @@
    },
    "speaker": "Melito, as quoted by Anastasius of Sinai",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
    "establishes": "The miracles after baptism show his deity and the thirty years before show his humanity; both soul and body were real, no phantom.",
    "limit": "Quoted by a later writer, Anastasius; the wording about two natures rests on that transmission."

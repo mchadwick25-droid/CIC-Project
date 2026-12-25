@@ -10,25 +10,30 @@
   72678,
   72741
  ],
- "in_brief": "Two short pieces kept by Eusebius. One calls the New Prophecy a lying movement rejected by the brotherhood. The other explains why the bishop, after first allowing it to be read, found fault with a Gospel bearing Peter's name used at Rhossus. The second passage is damaged and translated differently.",
+ "in_brief": "Two short pieces kept by Eusebius. One calls the New Prophecy a lying movement rejected by the brotherhood. The other explains why the bishop, after first allowing it to be read, found fault with a Gospel bearing Peter's name used at Rhossus. The second has a faulty sentence, and translators differ over it.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The pieces are by Serapion, bishop of Antioch, whom the American editor counts as its eighth bishop.",
-   "basis": "editor",
-   "confidence": "Widely Accepted",
+   "statement": "Eusebius quotes both pieces as the words of Serapion, bishop of Antioch. The American editor counts him as its eighth bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 72683,
      "words": "He was the eighth bishop of Antioch"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30538,
+     "words": "bishop of the church of Antioch, mentions the works"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "Held editors give different years: about 190 to 211 here, 190 to 203 in another volume, and a note on Jerome dates his episcopate from 199.",
+   "statement": "Editors date his time as bishop, not these pieces: about 190 to 211 here; 190 to 203, or 199 to 211, elsewhere. The Eusebius editor has him in office before the end of 192.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -45,6 +50,11 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 40326,
      "words": "Bishop 199, died 211"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30504,
+     "words": "already bishop before the end of"
     }
    ]
   },
@@ -70,7 +80,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The first extract is from a letter to Caricus and Ponticus. Eusebius says the work on the Gospel of Peter was for some at Rhossus who had been led astray.",
+   "statement": "The first extract is from a letter to Caricus and Ponticus. Eusebius says the work on the Gospel of Peter was written because of some at Rhossus whom it had led astray.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -93,7 +103,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "In the second extract Serapion says he had allowed the Gospel to be read, then learned that its users were secretly holding some heresy.",
+   "statement": "In the second extract Serapion says he had allowed the Gospel to be read, then learned that those who put it forward were secretly cherishing some heresy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -171,9 +181,9 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The second extract is damaged: a note here says one construction is never resumed, and another held translation says the text is faulty at that point.",
+   "statement": "One sentence of the second extract is faulty: a note here says its construction is never resumed, and another held translation calls the text faulty there.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 72731,
@@ -225,7 +235,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Edessene documents in this volume say Serapion ordained Palut of Edessa. A note calls one such paragraph a much later interpolation.",
+   "statement": "Two Edessene documents in this volume say Serapion ordained Palut of Edessa. Their notes call both statements much later additions.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -236,15 +246,23 @@
     {
      "line": 62483,
      "words": "is a barefaced interpolation"
+    },
+    {
+     "line": 64733,
+     "words": "from Serapion, bishop of Antioch; and by Serapion"
+    },
+    {
+     "line": 64726,
+     "words": "down to the end, is a much later addition"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "The originals were Greek: the translator's notes quote the Greek wording.",
+   "statement": "The surviving text is Greek: the notes here quote and discuss its Greek wording.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 72713,
@@ -255,13 +273,55 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The English is from the Ante-Nicene Fathers volume 8, within Remains of the Second and Third Centuries.",
-   "basis": "editor",
+   "statement": "The English is B. P. Pratten's, in Ante-Nicene Fathers volume 8. Its note cites Eusebius V.12 for the second extract; in the held Eusebius translation it stands in Book VI, chapter 12.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 69914,
-     "words": "Remains of the Second and Third Centuries."
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    },
+    {
+     "line": 72708,
+     "words": ", v. 12."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33702,
+     "words": "For we, brethren,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Eusebius editor argues that Serapion's Docetae were a Gnostic sect who held that Christ had a true body, so their use of this Gospel does not show it denied one.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33758,
+     "words": "taught that Christ was born, and had a true body"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33772,
+     "words": "reason to conclude that the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Eusebius says the letter to Caricus and Ponticus also carried the signatures of other bishops, and quotes two of them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30565,
+     "words": "Serapion the signatures of several bishops are found"
     }
    ]
   }
@@ -287,15 +347,14 @@
    },
    "speaker": "Serapion, as quoted by Eusebius",
    "questions": [
-    "C2.S4",
     "C6.S5"
    ],
    "establishes": "Serapion calls the New Prophecy a lying confederacy abominated throughout the brotherhood, and sends Apollinaris's letters as support.",
-   "limit": "One bishop's polemic in a short extract. His claim of worldwide rejection is his own; the prophets do not speak here."
+   "limit": "One bishop's polemic in a short extract. The claim of worldwide rejection is his own, and the prophets do not speak here."
   },
   {
    "id": "p2",
-   "label": "Why he turned against the Gospel of Peter",
+   "label": "Why he turned against a Gospel under Peter's name",
    "ref": "On the Gospel of Peter",
    "lines": [
     72706,
@@ -305,13 +364,13 @@
     "line": 72718,
     "words": "Peter which was brought forward by them"
    },
-   "speaker": "Serapion, writing to the believers concerned",
+   "speaker": "Serapion, writing to the believers concerned, as quoted by Eusebius",
    "questions": [
     "C5.S1c",
     "C1.S7"
    ],
-   "establishes": "He receives Peter and the apostles as Christ, rejects writings falsely under their names, and after first permitting reading found the Gospel partly inconsistent.",
-   "limit": "One bishop's judgement about one book in one community. The extract is damaged in the middle and does not include his list of faults."
+   "establishes": "He receives Peter and the apostles as Christ and rejects writings falsely under their names. Having first permitted this Gospel unread, he later read it and found most of it orthodox, but some things not.",
+   "limit": "One bishop's judgement about one book in one community. One sentence is faulty, and the extract stops before the points he set down against the book."
   }
  ]
 }

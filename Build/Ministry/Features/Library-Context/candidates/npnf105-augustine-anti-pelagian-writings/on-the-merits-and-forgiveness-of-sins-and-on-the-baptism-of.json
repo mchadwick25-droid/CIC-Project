@@ -10,7 +10,7 @@
   2146,
   4994
  ],
- "in_brief": "Augustine's three books of 412 to Marcellinus against those who denied that Adam's sin passes to his descendants. He argues that infants are baptized for forgiveness, discusses whether anyone can live without sin, and answers arguments he found in Pelagius's notes on Paul.",
+ "in_brief": "Augustine's three books to Marcellinus, dated 412 in the printed heading, against those who denied that Adam's sin passes to his descendants. He argues that infants are baptized for forgiveness, discusses whether anyone can live without sin, and answers arguments he found in Pelagius's notes on Paul.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The printed heading of this translation gives the date as 412, and Holmes's preface lists the work as written that year.",
+   "statement": "The printed heading and Holmes's preface date the work to 412. Warfield's introduction puts the first two books in 412 and says the third, a later supplement, took some time to finish.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -39,6 +39,14 @@
     {
      "line": 1984,
      "words": "libri tres, scripti anno Christi 412"
+    },
+    {
+     "line": 1016,
+     "words": "consisting of two books, and written in 412"
+    },
+    {
+     "line": 1032,
+     "words": "He was some time in completing this letter"
     }
    ]
   },
@@ -109,7 +117,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "This is one side of a dispute. Augustine writes to refute those who deny that Adam's sin passes to descendants and that infants are baptized for forgiveness.",
+   "statement": "This is one side of a dispute. Augustine writes to refute those who deny that Adam's sin passes to descendants and, in some cases, that infants are baptized for forgiveness.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -120,6 +128,10 @@
     {
      "line": 4625,
      "words": "nothing of his sin has passed to his posterity by natural transmission"
+    },
+    {
+     "line": 2596,
+     "words": "not for the remission of sin"
     }
    ]
   },
@@ -218,6 +230,10 @@
     {
      "line": 514,
      "words": "THE TRANSLATION REVISED"
+    },
+    {
+     "line": 702,
+     "words": "September, 1887"
     }
    ]
   },

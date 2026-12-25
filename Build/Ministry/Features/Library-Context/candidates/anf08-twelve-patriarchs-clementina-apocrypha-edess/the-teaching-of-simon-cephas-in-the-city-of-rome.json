@@ -227,6 +227,23 @@
      "words": "selected by the late Dr. Cureton, from manuscripts acquired by the"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The American editor's notice to these Syriac documents calls them interesting early relics, but neither wholly genuine nor authentic in detail, and says they have been interpolated and corrupted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60785,
+     "words": "of the primitive ages, but neither wholly genuine nor in details"
+    },
+    {
+     "line": 60786,
+     "words": "They have been interpolated and corrupted"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -267,7 +284,7 @@
     "C2.S3"
    ],
    "establishes": "The speech calls Jesus God and Son of God who became man, forgave sins and was crucified; Father, Son and Spirit are worshipped together; creatures must not be worshipped.",
-   "limit": "A speech put in Peter's mouth by an account editors judge unhistorical. It shows this writer's teaching, not Peter's own words."
+   "limit": "A speech put in Peter's mouth by an account editors judge unhistorical in part. It shows this writer's teaching, not Peter's own words."
   },
   {
    "id": "p2",
@@ -305,7 +322,7 @@
     "C6.S2",
     "C5.S1"
    ],
-   "establishes": "Peter is said to rule in Rome twenty-five years, appoint Ansus (read as Linus) bishop, forbid public reading beyond the New and Old Testaments, and be crucified head downwards.",
+   "establishes": "Peter is said to rule in Rome twenty-five years, appoint Ansus (read as Linus) bishop, forbid public reading beyond the New and Old Testaments, and be crucified head downwards; Paul is beheaded.",
    "limit": "An account whose chronology editors dispute. The reading rule concerns what is read publicly before the people, as the editor notes."
   }
  ]

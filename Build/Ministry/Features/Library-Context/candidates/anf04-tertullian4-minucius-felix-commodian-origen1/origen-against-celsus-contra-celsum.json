@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "Origen first meant to list the main objections with brief replies, then changed to grappling closely with Celsus's charges in turn.",
+   "statement": "Origen first meant to list the main objections with brief answers and then write a systematic treatise. To save time, he changed to grappling closely with Celsus's charges.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -96,13 +96,28 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The 1885 volume's editor says Origen wrote it in his old age.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "Eusebius places the work when Origen was, as they say, over sixty; his editor reckons that as 245 or later. The introduction in this volume also puts it in Origen's old age.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 22156,
      "words": "This work was written in the old age of our author"
+    },
+    {
+     "line": 37089,
+     "words": "At this time, as the faith extended",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 37093,
+     "words": "being, as they say, over sixty years old",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 37104,
+     "words": "He also at this time composed a work of eight books",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -135,7 +150,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Origen calls Celsus an Epicurean hiding his views; the volume's editor notes that others have thought him a Platonist.",
+   "statement": "Origen calls Celsus an Epicurean hiding his views. This volume's introduction notes that others have thought him a Platonist, and Eusebius's editor says the work is clearly not an Epicurean's.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -146,6 +161,11 @@
     {
      "line": 22150,
      "words": "According to Origen, he was a follower of Epicures, but others"
+    },
+    {
+     "line": 37112,
+     "words": "was clearly the work, not of an Epicurean, but of a Platonist",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -208,12 +228,64 @@
      "words": "Cairns (since deceased) was the translator of Books"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Eusebius's editor says all eight books survive in the original Greek; this text is an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37153,
+     "words": "The entire work of eight books is extant in the original Greek",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Eusebius's editor says Origen usually gives Celsus's arguments in Celsus's own words, but in many places does not succeed in answering him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37145,
+     "words": "in many places he does not succeed in answering his opponent",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 37147,
+     "words": "He attempts to answer every argument urged by Celsus",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Philocalia, a collection of extracts from Origen held in Lewis's 1911 English, also gives passages from several books of this work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 178,
+     "words": "Book III. against Celsus"
+    },
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 183,
+     "words": "Books I. and V. against Celsus"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "language",
-   "looked_in": "the volume's introductory note, lines 21336-22204, and Origen's preface, lines 35879-36072"
+   "field": "place",
+   "looked_in": "where Origen wrote it: this volume's notes on the work, lines 21941-21981 and 22143-22162; Origen's preface, lines 35879-36072; Eusebius's notice in npnf201, lines 37085-37160"
   }
  ],
  "passages": [
@@ -289,7 +361,7 @@
     "C10.S7",
     "C8.S7"
    ],
-   "establishes": "Celsus charges that uneducated workers win over children and women in secret; Origen answers that they teach self-restraint and call people openly.",
+   "establishes": "Celsus charges that uneducated workers win over children and women in secret. Origen answers that they teach self-restraint and speak openly, but grants that they keep silent before a father who hates virtue.",
    "limit": "Celsus's picture is hostile and Origen's is a defence. Neither counts who the members were."
   },
   {
@@ -314,11 +386,11 @@
   },
   {
    "id": "p6",
-   "label": "Temples, altars and holy days",
-   "ref": "Book VIII, chs. 20-22",
+   "label": "Temples, altars, public feasts and holy days",
+   "ref": "Book VIII, chs. 20-23",
    "lines": [
     61053,
-    61150
+    61191
    ],
    "anchor": {
     "line": 61124,
@@ -327,10 +399,11 @@
    "speaker": "Origen",
    "questions": [
     "C7.S6",
-    "C11.S2"
+    "C11.S2",
+    "C7.S4"
    ],
-   "establishes": "Origen calls the righteous God's temples, rejects the public feasts, and names the Lord's day, Preparation, Passover and Pentecost as observed days, which the perfect keep always.",
-   "limit": "His spiritual reading of the days, given in answer to Celsus. It does not describe how the days were kept."
+   "establishes": "Origen says Christians refuse lifeless temples, statues and altars, and shun public feasts. They observe the Lord's day, Preparation, Passover and Pentecost; the perfect keep these always, but most believers need set days as reminders.",
+   "limit": "His spiritual reading, given in answer to Celsus. It names the days without giving a full account of how they were kept."
   },
   {
    "id": "p7",
@@ -350,7 +423,7 @@
     "C3.S2"
    ],
    "establishes": "Origen holds that the Word will prevail over all rational creatures and that no evil in the mind is beyond his healing.",
-   "limit": "He cites prophecy as obscure and leaves open whether evil can never arise again. The devil is not discussed in this chapter."
+   "limit": "He calls the prophecies on this obscure, leaves open whether evil could ever arise again, and suggests that full agreement may be impossible for those still in the body."
   },
   {
    "id": "p8",
@@ -369,7 +442,7 @@
     "C9.S4",
     "C9.S3"
    ],
-   "establishes": "Origen says Christians help rulers by prayer rather than fighting, and decline public office in order to serve in the church.",
+   "establishes": "Origen says Christians will not fight under the king, but help by praying for those who fight in a righteous cause. They decline public office in order to serve the church.",
    "limit": "One Christian apologist's answer to a challenge. It does not show that no Christian served as a soldier or official."
   }
  ]

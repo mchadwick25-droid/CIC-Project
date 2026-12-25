@@ -169,9 +169,9 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "An editor's footnote identifies the council that sent the envoys as Carthage in June 401. The year is the footnote's; Augustine's sentence says only \"our council\".",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The council that sent the envoys is dated differently: this edition's footnote says June 401, Monceaux 16 June 404. The held African canons list a June 404 council and record a legation against the Donatists.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 19629,
@@ -180,6 +180,21 @@
     {
      "line": 19628,
      "words": "it was decreed in our council"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 34212,
+     "words": "le  16  juin  404"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 32294,
+     "words": "IX.   “   (June)—404"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 35829,
+     "words": "received a legation against the Donatists"
     }
    ]
   },
@@ -266,13 +281,17 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "King says that throughout the controversy Augustine practically begs the question, by assuming that he, and not the Donatists, belonged to the Catholic communion.",
+   "statement": "King says Augustine practically begs the question by assuming that he, not the Donatists, was in the Catholic communion. King adds that the argument itself is conducted independently of that premise.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10717,
      "words": "He practically begs the very point at issue"
+    },
+    {
+     "line": 10717,
+     "words": "though his argument is conducted independently of this premise"
     }
    ]
   },

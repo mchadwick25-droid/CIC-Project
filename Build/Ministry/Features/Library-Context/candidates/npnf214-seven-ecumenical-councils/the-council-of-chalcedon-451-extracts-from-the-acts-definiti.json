@@ -39,7 +39,7 @@
    "anchors": [
     {
      "line": 18941,
-     "words": "The Council of Chalcedon."
+     "words": "The Council of Chalcedon. a.d. 451."
     }
    ]
   },
@@ -310,7 +310,7 @@
    "ref": "Session II",
    "lines": [
     19287,
-    19389
+    19388
    ],
    "anchor": {
     "line": 19340,
@@ -363,7 +363,7 @@
     "C6.S7"
    ],
    "establishes": "Legates demand Leo's letter be followed; most bishops defend the drafted definition even against a threatened council in the West. Judges press Leo against Dioscorus, and a committee then reports a definition.",
-   "limit": "The middle of the debate is the editor's summary, not the recorded words."
+   "limit": "The middle of the debate and the closing report of the committee are the editor's summaries, not the recorded words."
   },
   {
    "id": "p5",

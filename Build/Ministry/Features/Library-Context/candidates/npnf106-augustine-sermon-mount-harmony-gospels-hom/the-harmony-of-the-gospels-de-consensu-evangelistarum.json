@@ -10,7 +10,7 @@
   3212,
   9331
  ],
- "in_brief": "Augustine defends the four Gospels against charges that they disagree. Book I answers pagan critics who honour Christ as a wise man but reject his disciples' teaching. Books II to IV compare the accounts passage by passage.",
+ "in_brief": "Augustine defends the four Gospels against charges that they disagree. The translator says the work's great object is to answer pagan attacks. Book I answers people who honour Christ as a wise man but reject the Gospels his disciples wrote. The other books compare the accounts.",
  "claims": [
   {
    "id": "c1",
@@ -73,6 +73,23 @@
      "file": "augustine_retractationes-lat_knoll-csel36.txt",
      "line": 10195,
      "words": "propter eos, qui tamquam dissentientibus calumniantur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The translator says the work's great object is to defend the Gospel against pagan attacks, which were helped at times by some of Augustine's heretical opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3362,
+     "words": "to vindicate the Gospel against the critical assaults"
+    },
+    {
+     "line": 3362,
+     "words": "aided by some of Augustin’s heretical antagonists"
     }
    ]
   },
@@ -146,9 +163,14 @@
    "id": "c9",
    "field": "language",
    "statement": "The work was written in Latin, under the title De Consensu Evangelistarum; this is an English translation.",
-   "basis": "editor",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10265,
+     "words": "Hoc opus sic incipit: Inter omnes diuinas auctoritates"
+    },
     {
      "line": 3242,
      "words": "De Consensu Evangelistarum"
@@ -233,8 +255,8 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Augustine says Mark follows Matthew closely and looks like his abridger. The editor Riddle calls this opinion unwarranted and harmful to a right view of Mark.",
-   "basis": "editor",
+   "statement": "In Book I Augustine says Mark looks like Matthew's follower and abridger, a view the editor Riddle calls unwarranted. In Book IV he thinks it more probable that Mark goes with both Matthew and Luke.",
+   "basis": "text",
    "confidence": "Contested",
    "anchors": [
     {
@@ -244,6 +266,10 @@
     {
      "line": 3433,
      "words": "This opinion is not only unwarranted"
+    },
+    {
+     "line": 9122,
+     "words": "in accordance with the more probable account of the"
     }
    ]
   }

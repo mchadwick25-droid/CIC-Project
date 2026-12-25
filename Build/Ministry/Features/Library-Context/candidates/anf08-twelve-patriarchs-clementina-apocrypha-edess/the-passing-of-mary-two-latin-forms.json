@@ -206,7 +206,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Both forms cast Jews as enemies who wish to burn or overturn Mary's body and are punished.",
+   "statement": "Both forms cast Jews as enemies who wish to burn or overturn Mary's body and are struck down. In each, the man who seizes the bier is healed after turning to Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -217,6 +217,14 @@
     {
      "line": 56947,
      "words": "And going up, he wished to overturn the bier"
+    },
+    {
+     "line": 56609,
+     "words": "prayer he might be saved and made a Christian"
+    },
+    {
+     "line": 56988,
+     "words": "And going up, he kissed the couch"
     }
    ]
   },
@@ -238,6 +246,10 @@
   {
    "field": "place",
    "looked_in": "both forms, lines 56464-57063, and the translator's notice, lines 36537-36576, for a place of composition"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the two Latin forms themselves, as distinct from the Greek book: the translator's notice, lines 36537-36576"
   }
  ],
  "passages": [
@@ -294,7 +306,7 @@
     "C13.S5"
    ],
    "establishes": "Angels carry the body to heaven; Thomas receives Mary's girdle, and the apostles find the tomb empty.",
-   "limit": "A story explaining a revered object and Mary's assumption; this work alone does not show how widely either was honoured."
+   "limit": "A legend about Mary's assumption and her girdle. This work alone does not show how widely either was honoured."
   },
   {
    "id": "p4",
@@ -350,8 +362,8 @@
     "C3.S5",
     "C13.S4"
    ],
-   "establishes": "Mary asks freedom from the powers of darkness; Christ assures her, and hands her soul to Michael, with Gabriel beside him.",
-   "limit": "Imagined speech in a legend about one unique person; it need not apply to every believer's death."
+   "establishes": "Mary asks to be spared the sight of evil spirits. Christ says she will see the prince of darkness, as all humans do, but unharmed; he hands her soul to Michael.",
+   "limit": "Imagined speech in a legend about Mary. The protection and escort are promised to her, not here to every believer."
   },
   {
    "id": "p7",

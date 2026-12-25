@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "This is a martyrdom narrative: arrests, examinations with long speeches and tortures, then deaths and burial, closing with praise of the Trinity.",
+   "statement": "This is a martyrdom narrative: arrests, examinations with long speeches and tortures, two beheadings and a burning, and burial, with praise of the Trinity near the end.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -81,6 +81,10 @@
     {
      "line": 65729,
      "words": "kneeled down along with Guria, and they were beheaded"
+    },
+    {
+     "line": 65822,
+     "words": "the wood was kindled by them, and he was cast into"
     },
     {
      "line": 65830,
@@ -167,10 +171,14 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Here Habib dies on the day of the others' martyrdom, which the translator takes as the anniversary. The Syriac Acts of Habib put his burning on the second of Ilul.",
+   "statement": "Here Habib dies on the day of the others' martyrdom, 15 November, which the translator takes as the anniversary. The Syriac Acts of Habib put his burning on the second of Ilul.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 65729,
+     "words": "they were beheaded, on the 15th of"
+    },
     {
      "line": 65736,
      "words": "journey, and on the very day"
@@ -235,6 +243,27 @@
      "words": "Again the governor said:  It is not that you may"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The same volume prints other Syriac works on these martyrs: the Acts of Habib, and Mar Jacob's homilies on Habib and on Guria and Shamuna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65324,
+     "words": "copy of these Acts of Habib"
+    },
+    {
+     "line": 67089,
+     "words": "A Homily on Guria and"
+    },
+    {
+     "line": 66369,
+     "words": "Homily on Habib the Martyr, Composed by"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -268,8 +297,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The story says teaching and encouraging others around Edessa brought the charge, and that the governor flogged and tortured some and sent others home.",
-   "limit": "A later, admiring narrator's account. Its list of martyrs in other provinces and its figures are his, not checked evidence."
+   "establishes": "The story says Guria and Shamuna were charged with teaching around Edessa and strengthening believers. The judge had some Christians flogged or tortured until they obeyed, sent others home, and kept these two in prison.",
+   "limit": "A later, admiring narrator's account. His list of martyrs in other provinces is his own report, not checked evidence."
   },
   {
    "id": "p2",

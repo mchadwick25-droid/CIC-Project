@@ -10,7 +10,7 @@
   6204,
   8523
  ],
- "in_brief": "Luther's 1530 exhortation to pastors and parents to keep children in school. It argues that the church needs preachers and teachers, and that worldly government needs educated jurists and secretaries. It ends by saying government should compel parents to keep children, especially able ones, in school.",
+ "in_brief": "Luther's 1530 exhortation, sent to pastors and spoken to parents, to keep children in school. It argues that the church needs preachers and that worldly government needs educated jurists and secretaries. It ends by saying government should compel subjects to keep their children in school.",
  "claims": [
   {
    "id": "c1",
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The sermon goes out to pastors and preachers, so that they will urge their people to keep their children in school.",
+   "statement": "Luther sends the sermon to pastors and preachers, so that they will urge people to keep children in school; within it he speaks to parents.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -81,6 +81,10 @@
     {
      "line": 6314,
      "words": "I have composed a sermon to the preachers here and there, to the effect that they shall exhort their people"
+    },
+    {
+     "line": 6757,
+     "words": "from those who have children? If you will not raise your"
     }
    ]
   },
@@ -240,6 +244,53 @@
      "words": "I estimate that there are scarcely eight hundred"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Jacobs says the sermon carries out an intention Luther had stated in his 1529 preface to a book by Justus Menius: to write separately against parents who neglect education.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6217,
+     "words": "by his friend, Justus Menius, under the title"
+    },
+    {
+     "line": 6234,
+     "words": "Luther carried out this intention in the Summer"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Luther argues that without schooled children the preaching office will fail for want of people, and that worldly government needs jurists and secretaries to maintain its law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6757,
+     "words": "from those who have children? If you will not raise your"
+    },
+    {
+     "line": 7639,
+     "words": "Thus the jurists and scholars in this worldly government"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Luther ends by holding that government has a duty to compel its subjects to keep their children in school, and should have promising boys kept there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8470,
+     "words": "But I hold that it is the duty of the government to compel"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -261,7 +312,7 @@
     "C8.S7"
    ],
    "establishes": "Luther sees parents' neglect of schooling as the devil's work and tells pastors they must warn and press their people.",
-   "limit": "Luther's own reading of his moment, in polemical terms; not a measured account of why enrolment fell."
+   "limit": "Luther's own reading of his moment, in polemical terms; not a measured account of school numbers or their causes."
   },
   {
    "id": "p2",
@@ -334,9 +385,7 @@
     "words": "Nevertheless it is a glorious ordinance of God"
    },
    "speaker": "Luther",
-   "questions": [
-    "C9.S3"
-   ],
+   "questions": [],
    "establishes": "Luther ranks government far below preaching yet calls it God's gift that protects life, family and property, and needs wisdom and law.",
    "limit": "One theologian's case for training jurists in Germany under imperial law."
   },
@@ -396,7 +445,7 @@
     "C12.S3"
    ],
    "establishes": "Luther holds that government should compel parents to keep children, especially able ones, in school, help poor ones from church property, and that the rich should leave bequests.",
-   "limit": "His proposal, addressed to rulers and the wealthy; it shows no law passed or practice followed."
+   "limit": "His proposal to rulers and the wealthy. He says some have already endowed stipends; the rest is what he thinks ought to be done."
   }
  ]
 }

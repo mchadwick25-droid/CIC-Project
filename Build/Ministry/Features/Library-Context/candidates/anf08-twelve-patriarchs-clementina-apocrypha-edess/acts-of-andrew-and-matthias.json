@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The work is a narrative of apostles on mission, full of visions, miracles and speaking statues. It opens with the apostles casting lots to share out the countries.",
+   "statement": "The work is a narrative of apostles on mission, full of visions and miracles, among them a speaking stone sphinx. It opens with the apostles casting lots to share out the countries.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -211,6 +211,36 @@
      "words": "And the Jews answered and said, By magic these stones speak"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The translator says Epiphanius the monk, writing in the tenth century, gives extracts from this history, and that an Old English poem largely follows the same story.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36311,
+     "words": "Epiphanius the monk"
+    },
+    {
+     "line": 36315,
+     "words": "the argument of which in great part coincides with that"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume's introduction says, of the New Testament apocrypha as a whole, that none ever won general recognition among Christians or a place in the New Testament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -257,7 +287,7 @@
     "line": 50393,
     "words": "Truly, brother, He showed us that He was God"
    },
-   "speaker": "Andrew, a character, answering Jesus disguised as a pilot",
+   "speaker": "Andrew, a character, answering Jesus disguised as a pilot; the sphinx and the chief priests speak within his tale",
    "questions": [
     "C1.S2",
     "C11.S1",
@@ -291,7 +321,7 @@
    "label": "Andrew's torment and complaint, and the Lord's answer",
    "ref": "Andrew's three days",
    "lines": [
-    50778,
+    50757,
     50855
    ],
    "anchor": {
@@ -302,15 +332,15 @@
    "questions": [
     "C14.S2"
    ],
-   "establishes": "Dragged through the streets, Andrew asks where the Lord's promises are. He is answered with a sign from his fallen flesh and hair, then healed.",
-   "limit": "A legendary martyr-style scene. The quick rescue belongs to the story's plot."
+   "establishes": "Dragged through the streets for three days, Andrew asks where the Lord's words are now. His fallen flesh and hair are shown to him as fruit trees, and later he is healed.",
+   "limit": "A scene from a legend, in which the Lord had foretold the suffering. The quick rescue belongs to the story's plot."
   },
   {
    "id": "p5",
    "label": "The flood, the city's repentance and the new church",
    "ref": "ending",
    "lines": [
-    50856,
+    50855,
     50971
    ],
    "anchor": {

@@ -33,9 +33,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The introduction dates the work to 381, some years after the books on the Faith.",
+   "statement": "The introduction dates the work to 381, some years after the books on the Faith; the volume's survey puts the last of those books in 379 or 380.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 10419,
@@ -44,6 +44,10 @@
     {
      "line": 10420,
      "words": "years later, a.d. 381."
+    },
+    {
+     "line": 1137,
+     "words": "Books III.–V. were written in 379 or"
     }
    ]
   },
@@ -61,6 +65,10 @@
     {
      "line": 10889,
      "words": "gracious Emperor, to be a full account"
+    },
+    {
+     "line": 10805,
+     "words": "most merciful Emperor"
     }
    ]
   },
@@ -84,7 +92,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "A theological argument from scripture in three books, replying to objections one by one to show that the Spirit is God.",
+   "statement": "A theological argument from scripture in three books, meant to prove that the Spirit is truly God, with replies to opponents' objections along the way.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -95,6 +103,10 @@
     {
      "line": 10447,
      "words": "The third book continues the same argument"
+    },
+    {
+     "line": 10892,
+     "words": "For the heretics are wont to say"
     }
    ]
   },
@@ -139,7 +151,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "The work's originality was disputed in antiquity: the editor reports Jerome attacking it as plagiarism from the Greek, Rufinus defending Ambrose, and Augustine praising its plain style.",
+   "statement": "The editor has little doubt this is the work Jerome attacked as borrowed from the Greek. Against that he sets Rufinus's defence of Ambrose and Augustine's praise of its simple style.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -207,14 +219,43 @@
      "words": "that now the whole world is moistened with the dew"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Ambrose charges Arians with erasing \"the Spirit is God\" from John. The editors' note quotes Westcott calling such accusations groundless: the words have no Greek authority and are obviously a comment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15427,
+     "words": "Which passage you, Arians, so"
+    },
+    {
+     "line": 15429,
+     "words": "an admirable illustration of the groundlessness of such accusations"
+    },
+    {
+     "line": 15431,
+     "words": "Greek authority at all, and are obviously a comment"
+    }
+   ]
+  },
+  {
+   "id": "c13",
    "field": "transmission",
-   "looked_in": "the introduction, lines 10409-10487, and the survey of writings, lines 1144-1152"
+   "statement": "The volume's preliminary survey calls the text of Ambrose's works very corrupt and sees room for a critical edition, but doubts that the Benedictine editors' work can be bettered in many points.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "There is still room for a critical edition"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -249,11 +290,9 @@
     "words": "So, then, we have received the grace of your"
    },
    "speaker": "Ambrose, to Gratian",
-   "questions": [
-    "C6.S7"
-   ],
+   "questions": [],
    "establishes": "Thanks the emperor for restoring a church building he had sequestered, and reads both acts as showing his faith.",
-   "limit": "Courteous praise addressed to a ruler at the start of a dedication; it does not give the dispute's history."
+   "limit": "Courteous praise addressed to a ruler; it says the seizure was not Gratian's own doing, without explaining the dispute. It concerns control of a building, not an emperor deciding doctrine."
   },
   {
    "id": "p3",
@@ -327,11 +366,10 @@
    },
    "speaker": "Ambrose, to Arians",
    "questions": [
-    "C5.S3a",
-    "C6.S5"
+    "C5.S3a"
    ],
    "establishes": "Accuses Arians of removing 'The Spirit is God' from their copies, and says the same falsification reached church books.",
-   "limit": "A polemical accusation by one side; the opponents' account is not given, and the lines do not prove who altered the books."
+   "limit": "A one-sided polemical charge. The editors' note quotes Westcott that the disputed words have no Greek authority and are a comment, so the passage does not prove Arian tampering."
   },
   {
    "id": "p7",
@@ -354,23 +392,22 @@
   },
   {
    "id": "p8",
-   "label": "Four marks of the Godhead",
-   "ref": "Book III, chapter 18",
+   "label": "The Spirit sent, and proceeding from Father and Son",
+   "ref": "Book I, chapter 11",
    "lines": [
-    16510,
-    16560
+    12014,
+    12102
    ],
    "anchor": {
-    "line": 16514,
-    "words": "God is known by these marks"
+    "line": 12069,
+    "words": "when He proceeds from the Father and the Son"
    },
    "speaker": "Ambrose",
    "questions": [
-    "C2.S4",
-    "C2.S3"
+    "C2.S5"
    ],
-   "establishes": "Sums up: God is sinless, forgives sin, is Creator not creature, and receives worship; he sets out to test the Spirit by these marks.",
-   "limit": "Only the opening of the closing summary; the proof of the marks continues past these lines."
+   "establishes": "Says the Spirit is not sent from place to place like a creature, and that in proceeding from the Father and the Son he is not separated from either.",
+   "limit": "The concern here is movement and place, and the Spirit's unity with Father and Son. It should not be read as an answer to the later East-West dispute about procession."
   }
  ]
 }

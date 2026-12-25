@@ -75,9 +75,9 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editor says five books were written at Alexandria before 231, book six was begun again at Caesarea, and volume twenty-two onward followed the persecution of 238.",
+   "statement": "The editor puts five books at Alexandria before 231, a restarted book six at Caesarea, and volume twenty-two onward after a persecution in 238. A note to Eusebius dates that persecution 235 to 238.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 20127,
@@ -86,6 +86,11 @@
     {
      "line": 20133,
      "words": "Cæsarea. The work was again interrupted by the persecution"
+    },
+    {
+     "line": 36007,
+     "words": "persecution of Maximinus (235–238)",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -204,7 +209,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This volume prints books one, two, six and ten, with fragments of four and five. The editor lists further surviving books it does not print.",
+   "statement": "This volume prints books one, two, six and ten, with extracts of four and five taken from the Philocalia. The editor lists further surviving books that it does not print.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -219,6 +224,10 @@
     {
      "line": 24363,
      "words": "Fragments of the Fourth Book."
+    },
+    {
+     "line": 24414,
+     "words": "From the Fifth Book."
     }
    ]
   },
@@ -314,7 +323,7 @@
    "ref": "Book II, ch. 2",
    "lines": [
     22516,
-    22564
+    22562
    ],
    "anchor": {
     "line": 22533,
@@ -383,7 +392,7 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "He says martyrs' deaths weaken evil powers and benefit others, and that Christ's death takes away the world's sin and defeats his enemies.",
+   "establishes": "He says martyrs' deaths weaken evil powers and benefit others. Christ's death takes away the world's sin and defeats his enemies, though not the sin of those who do not grieve over it.",
    "limit": "Origen offers this as higher speculation; he says the martyrs' benefit works in a way he cannot describe."
   },
   {

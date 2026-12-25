@@ -36,13 +36,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The text dates the hearing to 17 July, when Praesens (for the second time) and Claudianus were consuls, at Carthage.",
+   "statement": "The text dates the hearing to 17 July, at Carthage, when Praesens (for the second time) and Claudianus were consuls. The introduction gives the second consul as Condianus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 19769,
      "words": "second time, and Claudianus were the consuls, on the seventeenth day of"
+    },
+    {
+     "line": 19738,
+     "words": "Saturninus.  The consuls for the year were Præsens II. and"
     }
    ]
   },
@@ -54,11 +58,11 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 19741,
+     "line": 19746,
      "words": "conjectured that the word"
     },
     {
-     "line": 19743,
+     "line": 19748,
      "words": "suggested the year 180"
     },
     {
@@ -100,7 +104,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19754,
+     "line": 19755,
      "words": "Armitage Robinson’s discovery of a Latin"
     },
     {
@@ -108,7 +112,7 @@
      "words": "in a form briefer than any of the"
     },
     {
-     "line": 19751,
+     "line": 19753,
      "words": "believed this version to be a translation"
     }
    ]
@@ -121,7 +125,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19757,
+     "line": 19758,
      "words": "Robinson’s translation which follows, is from the Latin which he"
     },
     {
@@ -163,7 +167,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Other copies expand some lines. Where the short Latin has books and letters of Paul, two manuscripts Robinson cites speak of venerable books of the divine law.",
+   "statement": "Other copies expand some lines. Where the short Latin has books and letters of Paul, two manuscripts Robinson cites read venerable books of the divine law and letters of Paul the apostle.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -182,7 +186,7 @@
   {
    "id": "c10",
    "field": "authorship",
-   "statement": "No author or recorder is named in the account itself; it reads as a report of the hearing with a Christian conclusion added by whoever set it down.",
+   "statement": "The account gives no author's or recorder's name. It reads as a report of the hearing with a Christian ending.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -204,12 +208,58 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19772,
+     "line": 19773,
      "words": "indulgence of our lord the Emperor"
     },
     {
      "line": 19825,
      "words": "they have obstinately persisted"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The date was long disputed. Baronius set it in 202, and later Latin copies name Severus and Antoninus as emperors; Monceaux explains those names as copyists' changes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19742,
+     "words": "Baronius placed the date as late as"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7118,
+     "words": "The recension of Baronius mentioned Severus and Antoninus"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 4928,
+     "words": "Enfin vinrent des copistes qui ajoutèrent"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The introduction sets the martyrs' home, Scili, in Numidia. Monceaux says the Latin accounts leave it out except in titles, and calls the Greek text's mention of Numidia a later addition.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19734,
+     "words": "The martyrs belonged to Scili, a place in"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 4954,
+     "words": "Quant à la patrie des martyrs, elle n'est pas"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 5000,
+     "words": "montrerons plus loin que ce passage est"
     }
    ]
   }
@@ -227,7 +277,7 @@
    "ref": "opening exchange",
    "lines": [
     19768,
-    19802
+    19808
    ],
    "anchor": {
     "line": 19787,
@@ -239,7 +289,7 @@
     "C9.S4",
     "C16.S5"
    ],
-   "establishes": "Asked to swear by the emperor's genius, Speratus says he does not know this world's empire, yet pays tax; Donata gives Caesar honour and God fear.",
+   "establishes": "Told to swear by the emperor's genius, Speratus says he does not know this world's empire but pays tax on what he buys. Donata gives Caesar honour and God fear. All hold to being Christian.",
    "limit": "These are the answers of a few accused people at one trial, as a Christian account records them. They do not show what all Christians taught about the state."
   },
   {
@@ -247,7 +297,7 @@
    "label": "Books of Paul, the sentence and the deaths",
    "ref": "end of the hearing",
    "lines": [
-    19805,
+    19809,
     19838
    ],
    "anchor": {
@@ -260,7 +310,7 @@
     "C9.S2",
     "C5.S6b"
    ],
-   "establishes": "The accused decline time to reconsider, name books and letters of Paul in their chest, are sentenced to the sword, and give thanks.",
+   "establishes": "Speratus declines time to reconsider and names books and letters of Paul in their chest. All are sentenced to the sword for persisting, and give thanks.",
    "limit": "One local trial, told by Christians. It is no measure of how widely Christians were prosecuted, or of how many could read."
   }
  ]

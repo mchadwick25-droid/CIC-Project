@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf212-leo-great-gregory-great/register-of-the-epistles-of-st-gregory-the-great-books-i-vii",
+ "file": "npnf212_leo-great-gregory-great.xml",
+ "title": "Letters of Gregory the Great (Register, Books I to VIII, selected)",
+ "row_ids": [
+  "npnf212_leo-great-gregory-great--register-of-the-epistles-of-st-gregory-the-great-books-i",
+  "npnf212_leo-great-gregory-great--register-of-the-epistles-of-st-gregory-the-great-books-i-2"
+ ],
+ "work_lines": [
+  30953,
+  48478
+ ],
+ "in_brief": "Selected letters of Gregory, bishop of Rome, from the first eight years of his office, translated by James Barmby. They show him running church estates, dealing with emperors, bishops and rulers, sending monks to England, and refusing the title Universal Bishop. They give his side only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are headed as Gregory's, bishop of Rome. The Register also prints some letters to him, among them ones from John of Ravenna and from Licinianus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30976,
+     "words": "Gregory, servant of the servants of God"
+    },
+    {
+     "line": 37913,
+     "words": "From John, Bishop of Ravenna to Pope Gregory"
+    },
+    {
+     "line": 35949,
+     "words": "Here follows the Epistle of Saint Licinianus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Barmby says the books answer to the years of Gregory's reign, counted by indictions from September. Book I is 590 to 591, and Book VIII is 597 to 598.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22986,
+     "words": "called the 1st, 2nd, 3rd year of the Indiction"
+    },
+    {
+     "line": 22995,
+     "words": "Book I. Indiction IX."
+    },
+    {
+     "line": 23706,
+     "words": "Book VII. Indiction XV."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The order of the books is the work of the Benedictine editors, who arranged the surviving letters in fourteen books. Earlier editions had twelve, with many letters wrongly placed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22975,
+     "words": "Benedictine Editors of his works have arranged his extant epistles"
+    },
+    {
+     "line": 22978,
+     "words": "Previous editions had given them in 12"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "James Barmby translated from the Benedictine text in Migne. His is a selection: letters on major subjects are given whole, and on lesser ones only specimens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22121,
+     "words": "The Text followed in"
+    },
+    {
+     "line": 22130,
+     "words": "his views and character, as well as"
+    },
+    {
+     "line": 22136,
+     "words": "relate to subjects of less moment specimens only have been selected"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This volume prints Books I to VIII. A companion volume held in the library, NPNF volume 13, carries the Register on from Book IX to Book XIV.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23707,
+     "words": "VIII. Indiction I. (a.d. 597"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 829,
+     "words": "Book IX. Epistle I. To Januarius"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 9698,
+     "words": "XIV. Epistle II."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Barmby says Gregory knew no language but his own and no Greek literature. What this volume prints is an English translation of a Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22710,
+     "words": "him, as it did, entirely unacquainted"
+    },
+    {
+     "line": 22425,
+     "words": "he himself, being wholly ignorant of Greek"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters go to many kinds of people: bishops, the emperor and empress, officials, rulers in Gaul, noblewomen, monks, and his agents managing church lands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30974,
+     "words": "To all the Bishops of Sicily."
+    },
+    {
+     "line": 38126,
+     "words": "To Mauricius Augustus"
+    },
+    {
+     "line": 31149,
+     "words": "To Theoctista, Sister of the Emperor."
+    },
+    {
+     "line": 32634,
+     "words": "To Peter, Subdeacon of Sicily."
+    },
+    {
+     "line": 43004,
+     "words": "To Queen Brunichild."
+    },
+    {
+     "line": 39577,
+     "words": "To Constantina Augusta."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are working letters and formal documents, not one treatise. They include administrative orders, a charter freeing two slaves, and letters of spiritual lament and counsel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32645,
+     "words": "We have ascertained that the peasants"
+    },
+    {
+     "line": 43328,
+     "words": "This writ of manumission we have"
+    },
+    {
+     "line": 31164,
+     "words": "For I have lost the deep joys of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Barmby says Gregory ruled Rome in effect as its bishop while remaining the emperor's subject, amid Lombard attack, and managed the church's lands by letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22216,
+     "words": "virtually, as bishop, the ruler of Rome"
+    },
+    {
+     "line": 22169,
+     "words": "a large portion of it being already occupied by the"
+    },
+    {
+     "line": 22249,
+     "words": "exercised personal superintendence by letters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The letters give one bishop of Rome's side of each matter. Barmby notes flattery toward the powerful in some and marked personal irritation in others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23928,
+     "words": "traced the tone of flattery"
+    },
+    {
+     "line": 23940,
+     "words": "symptoms, no doubt, of"
+    },
+    {
+     "line": 23942,
+     "words": "But, if his politic flattery in some cases"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Gregory backed coercion of some dissenters. Barmby says that in many letters he urges measures against the Donatists and stricter use of penal laws.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22474,
+     "words": "Further, the schism of the Donatists still lingered"
+    },
+    {
+     "line": 22477,
+     "words": "urging measures against them, and more rigid"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Barmby holds that Gregory claimed a primacy of authority over the whole Church, while noting that his refusal of the title Universal Bishop is often quoted against later papal claims.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22558,
+     "words": "he undoubtedly claimed for it"
+    },
+    {
+     "line": 22586,
+     "words": "of his own to assume such a title, has often been quoted"
+    },
+    {
+     "line": 22587,
+     "words": "protest against such papal supremacy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Barmby notes that the letter to the missionaries bound for England (VI.51) is not found in the Register itself, but is given by Bede and John the Deacon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44458,
+     "words": "This letter is not found in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Barmby's prefatory note and prolegomena, lines 22113-23973, and the opening letters of Book I; no single statement of where all the letters were written was noted"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new pope mourns his lost quiet",
+   "ref": "Book I, Ep. 5",
+   "lines": [
+    31146,
+    31261
+   ],
+   "anchor": {
+    "line": 31164,
+    "words": "For I have lost the deep joys of"
+   },
+   "speaker": "Gregory, to Theoctista, the emperor's sister",
+   "questions": [],
+   "establishes": "Gregory says office has thrown him back into the world, contrasts contemplative and active life, and calls the emperor's order an ape made a lion.",
+   "limit": "His own account of his feelings, written to a member of the imperial family. It does not tell how the election happened."
+  },
+  {
+   "id": "p2",
+   "label": "Jews of Terracina and their meeting place",
+   "ref": "Book I, Ep. 35",
+   "lines": [
+    32319,
+    32347
+   ],
+   "anchor": {
+    "line": 32337,
+    "words": "dissent from the Christian religion must needs be gathered"
+   },
+   "speaker": "Gregory, to Bishop Peter of Terracina",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Gregory tells a bishop to let Jews keep the meeting place they had moved to with his consent, saying dissenters should be drawn to faith by gentleness and persuasion, not threats.",
+   "limit": "One ruling on one complaint. Its stated aim is still the Jews' conversion, and it does not show how all bishops acted."
+  },
+  {
+   "id": "p3",
+   "label": "Rules against cheating the church's peasants",
+   "ref": "Book I, Ep. 44",
+   "lines": [
+    32630,
+    33098
+   ],
+   "anchor": {
+    "line": 32645,
+    "words": "We have ascertained that the peasants"
+   },
+   "speaker": "Gregory, to Peter the subdeacon, his agent in Sicily",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Gregory finds peasants on church estates overcharged by price, measure and extra dues, orders fixed payments and true weights, and has his letters read on the estates.",
+   "limit": "Orders for the Roman church's own lands. They show the abuses reported to him, not whether his remedy was carried out."
+  },
+  {
+   "id": "p4",
+   "label": "Objecting to an emperor's law on monks",
+   "ref": "Book III, Ep. 65",
+   "lines": [
+    38123,
+    38227
+   ],
+   "anchor": {
+    "line": 38155,
+    "words": "be lawful for him to become a monk, I was altogether surprised"
+   },
+   "speaker": "Gregory, to the emperor Maurice",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Gregory praises part of a law, objects that barring soldiers from becoming monks closes the way to heaven, and says he has nevertheless sent the law out as ordered.",
+   "limit": "A protest about monastic entry, not doctrine. It shows one bishop both obeying and objecting; the law is known here through his words."
+  },
+  {
+   "id": "p5",
+   "label": "Against the title Universal Bishop",
+   "ref": "Book V, Ep. 43",
+   "lines": [
+    41978,
+    42162
+   ],
+   "anchor": {
+    "line": 41996,
+    "words": "another cause, held a synod in which he attempted to call himself"
+   },
+   "speaker": "Gregory, to the patriarchs of Alexandria and Antioch",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Gregory says Chalcedon offered the title to Rome, no predecessor used it, and if one patriarch is called universal the others are diminished.",
+   "limit": "One party to the quarrel, seeking allies against John of Constantinople. It does not give John's case or show what Chalcedon did."
+  },
+  {
+   "id": "p6",
+   "label": "Freeing two slaves of the Roman church",
+   "ref": "Book VI, Ep. 12",
+   "lines": [
+    43272,
+    43336
+   ],
+   "anchor": {
+    "line": 43283,
+    "words": "deed if men whom nature originally produced free"
+   },
+   "speaker": "Gregory, to Montana and Thomas",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Gregory calls manumission a saving act, since nature made people free, frees two slaves of the Roman church, and attaches property conditions.",
+   "limit": "A grant to two named people. It does not say slavery should end or that the church freed all its slaves."
+  },
+  {
+   "id": "p7",
+   "label": "Sending the missionaries on to England",
+   "ref": "Book VI, Ep. 51",
+   "lines": [
+    44425,
+    44490
+   ],
+   "anchor": {
+    "line": 44468,
+    "words": "Since it had"
+   },
+   "speaker": "Gregory, to the monks travelling with Augustine",
+   "questions": [],
+   "establishes": "Gregory tells the monks not to turn back, to obey Augustine as their abbot, and to expect eternal reward for the toil.",
+   "limit": "A short letter of encouragement. The story that they had grown afraid comes from the note, citing Bede and John the Deacon."
+  },
+  {
+   "id": "p8",
+   "label": "English baptisms, and no 'Universal Pope'",
+   "ref": "Book VIII, Ep. 30",
+   "lines": [
+    48123,
+    48232
+   ],
+   "anchor": {
+    "line": 48207,
+    "words": "thought fit to make use of a proud appellation, calling me Universal"
+   },
+   "speaker": "Gregory, to Eulogius, bishop of Alexandria",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Gregory reports more than ten thousand English baptised at Christmas, then asks Eulogius not to write as though commanded, or call him Universal Pope.",
+   "limit": "The number and the miracles are reports Gregory had received. His refusal of the title does not by itself settle what authority Rome claimed."
+  }
+ ]
+}

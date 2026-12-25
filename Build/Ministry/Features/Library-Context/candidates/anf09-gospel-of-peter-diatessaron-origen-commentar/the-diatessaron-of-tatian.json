@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The closing note in both Arabic manuscripts names Titianus as compiler. The editor identifies him with Tatian, a pupil of Justin Martyr.",
+   "statement": "The closing notes of the two Arabic manuscripts name the compiler, one as Tatianus and one as Titianus. Eusebius credits Tatian with the Diatessaron, and the editor identifies him as Justin Martyr's pupil.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -41,12 +41,17 @@
      "words": "Here endeth the Gospel which Tatianus compiled"
     },
     {
-     "line": 10440,
-     "words": "Here endeth, by the help of God, the holy Gospel"
+     "line": 10441,
+     "words": "that Titianus compiled from the four Gospels"
     },
     {
      "line": 1955,
      "words": "a pupil of Justin Martyr, professed Christianity"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26425,
+     "words": "formed a certain combination and collection of the Gospels"
     }
    ]
   },
@@ -64,6 +69,11 @@
     {
      "line": 1960,
      "words": "after Justin"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 7460,
+     "words": "I was born in the land of the Assyrians"
     }
    ]
   },
@@ -125,7 +135,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "The Borgian manuscript says Abu'l Faraj ibn-at-Tayyib made the Arabic translation. The editor calls it a late witness that most probably preserves a genuine tradition.",
+   "statement": "The Borgian manuscript says Abu'l Faraj ibn-at-Tayyib made the Arabic translation. The editor calls it a late witness that most probably keeps a genuine tradition, though not necessarily correct in every point.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -240,7 +250,7 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "The editor calls it so impersonal a work that little needs to be known about its compiler. Its Greek critics came to regard Tatian as a heretic.",
+   "statement": "The editor calls it so impersonal a work that little needs to be known about its compiler. He adds that Greek scholars came more and more to regard Tatian as a heretic.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,7 +267,7 @@
   {
    "id": "c15",
    "field": "edition",
-   "statement": "Hope W. Hogg's English, from Agostino Ciasca's Arabic text of 1888. He aimed to be literal; Ciasca's text was not a critical edition.",
+   "statement": "An English translation by Hope W. Hogg and his wife, who he says did considerably more than half. It aims to be literal, and follows Ciasca's 1888 Arabic text, not a critical edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -272,6 +282,31 @@
     {
      "line": 1566,
      "words": "text, but he does not profess to have produced a critical"
+    },
+    {
+     "line": 2007,
+     "words": "considerably more than half of it is the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor sees the text growing over time. The genealogies stand inside one Arabic manuscript but after the end in the other, and he thinks the Arabic first began with John 1:1.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1863,
+     "words": "We seem thus to detect a process of gradual accretion"
+    },
+    {
+     "line": 1858,
+     "words": "make it almost certain that the genuine Arabic"
+    },
+    {
+     "line": 1864,
+     "words": "genealogies illustrate the same process"
     }
    ]
   }
@@ -309,7 +344,7 @@
    "ref": "Section I",
    "lines": [
     2194,
-    2256
+    2292
    ],
    "anchor": {
     "line": 2195,
@@ -317,10 +352,9 @@
    },
    "speaker": "The harmony, using the gospels' wording",
    "questions": [
-    "C1.S2",
-    "C1.S7"
+    "C1.S2"
    ],
-   "establishes": "In this form the harmony opens with John's first verses on the Word, then passes to Luke's account of Zacharias.",
+   "establishes": "In this form the harmony opens with John's first verses on the Word, then turns to Luke: the angel's message to Zacharias, and to Mary, whose child will be called the Son of God.",
    "limit": "An Arabic-derived text. Other witnesses and the manuscripts differ about the opening, so it is not certain how Tatian began."
   },
   {

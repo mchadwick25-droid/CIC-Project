@@ -10,7 +10,7 @@
   72961,
   73625
  ],
- "in_brief": "The churches of Vienne and Lyons write to Christians in Asia and Phrygia about a persecution: arrests, torture, deaths, and members who denied and later confessed. It survives in extracts kept by Eusebius. The editor dates it to 177 and says authorship by Irenaeus cannot be proved.",
+ "in_brief": "The churches of Vienne and Lyons write to Christians in Asia and Phrygia about a persecution: arrests, torture, deaths, and members who denied, many of whom later confessed. It survives in extracts kept by Eusebius. The editor dates it to 177 and says authorship by Irenaeus cannot be proved.",
  "claims": [
   {
    "id": "c1",
@@ -45,9 +45,9 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The American editor says some critics credited the letter to Irenaeus, but since this cannot be proved he marked the name as a pseudonym.",
+   "statement": "The American editor says some critics credited the letter to Irenaeus, which cannot be proved. Eusebius' translator says Valesius held that view, and calls it highly improbable.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 72967,
@@ -56,6 +56,11 @@
     {
      "line": 72968,
      "words": "cannot be proved, I have accordingly marked it as a"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26867,
+     "words": "In fact, Valesius’ opinion seems to"
     }
    ]
   },
@@ -196,7 +201,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The translator renders the Greek word behind 'martyrs' as 'Witnesses', and the letter uses it for people still alive as well as the dead.",
+   "statement": "The translator renders the Greek word behind 'martyrs' as 'Witnesses'. The letter uses it for the living as well as the dead, though the confessors themselves refused the title.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -207,6 +212,10 @@
     {
      "line": 73401,
      "words": "and the Witnesses conferred favours on"
+    },
+    {
+     "line": 73555,
+     "words": "neither proclaim themselves Witnesses"
     }
    ]
   },
@@ -226,6 +235,29 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 26820,
      "words": "genuineness is in fact questioned by no one so far as I am aware"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The scale is disputed. Lightfoot, quoted in the headnote, calls the persecution wholesale; Eusebius' translator says that overstates it, and that later persecutions were far greater.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 73003,
+     "words": "The persecution was wholesale"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26836,
+     "words": "is rather overstating the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26842,
+     "words": "sinks into insignificance when compared with those"
     }
    ]
   }
@@ -294,7 +326,7 @@
     "C9.S1",
     "C8.S3"
    ],
-   "establishes": "Torture was used to extract admissions; Blandina and Sanctus held firm, and Biblias, who had denied, confessed again.",
+   "establishes": "Torture was used to extract admissions. Blandina, who had an earthly mistress among the prisoners, and Sanctus held firm; Biblias, who had denied, confessed.",
    "limit": "A devout account that reads endurance and healing as Christ's work; it is narrative from within the community."
   },
   {
@@ -389,10 +421,9 @@
    },
    "speaker": "Eusebius introducing the churches' account",
    "questions": [
-    "C8.S5",
-    "C12.S1"
+    "C8.S5"
    ],
-   "establishes": "A revelation given to Attalus led the ascetic Alcibiades to eat all foods, thanking God.",
+   "establishes": "The letter says a revelation to Attalus showed that the ascetic Alcibiades was wrong to refuse God's creatures; he then ate all foods, thanking God.",
    "limit": "One case in prison, about one man's practice; it is not a rule laid down for all."
   }
  ]

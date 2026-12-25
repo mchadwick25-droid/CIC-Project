@@ -196,7 +196,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "Gennadius says the work reports an Alexandrian decree allowing careful reading of Origen. In this translation the bishops insist that even his whole works be condemned.",
+   "statement": "Gennadius says the work reports an Alexandrian decree: the wise may read Origen cautiously, the less able must reject him. In this translation the bishops insist that even his whole works be condemned.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -209,6 +209,11 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 42552,
      "words": "mentions a decree of the bishops at the synod of Alexandria"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42553,
+     "words": "Origen is to be read, though cautiously, by"
     },
     {
      "line": 2819,

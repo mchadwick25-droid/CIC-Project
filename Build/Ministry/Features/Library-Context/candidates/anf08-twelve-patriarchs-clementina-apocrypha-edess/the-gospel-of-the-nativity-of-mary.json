@@ -144,6 +144,23 @@
      "words": "No one of them ever obtained any general"
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "This book and Pseudo-Matthew differ on Joachim's home: here his family is from Nazareth in Galilee, there he is a man in Jerusalem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38769,
+     "words": "from Galilee and the city of Nazareth"
+    },
+    {
+     "line": 37293,
+     "words": "there was a man in Jerusalem"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -173,12 +190,12 @@
     "line": 38829,
     "words": "avenger of sin, not of nature"
    },
-   "speaker": "Narrator, the priest Issachar and an angel",
+   "speaker": "Narrator, the high priest Issachar and an angel",
    "questions": [
     "C10.S2"
    ],
    "establishes": "A childless couple, who give one part of their goods to strangers and the poor, are scorned at the temple; an angel promises them Mary.",
-   "limit": "A story. The priest's curse and the angel's argument are speeches within it."
+   "limit": "A story. The high priest's rebuke and the angel's argument are speeches within it."
   },
   {
    "id": "p2",

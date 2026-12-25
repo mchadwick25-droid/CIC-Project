@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-philocalia-lewis1911/the-philocalia-of-origen",
+ "file": "origen_philocalia_lewis1911.txt",
+ "title": "The Philocalia of Origen (an anthology of his writings)",
+ "row_ids": [
+  "origen_philocalia_lewis1911--the-philocalia-of-origen",
+  "origen_philocalia_lewis1911--the-philocalia-of-origen-4",
+  "origen_philocalia_lewis1911--the-philocalia-of-origen-2",
+  "origen-desert-additions--the-philocalia-of-origen",
+  "origen_philocalia_lewis1911--the-philocalia-of-origen-3"
+ ],
+ "work_lines": [
+  43,
+  447
+ ],
+ "in_brief": "Twenty-seven chapters of extracts from Origen on reading scripture, answering Celsus, free will, fate and providence, in Lewis's English. Older editors credit Basil and Gregory of Nazianzus with the collection. Some pages quote other writers, and the file seems to lack the footnotes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "An anthology of Origen's writing in twenty-seven chapters on scripture, replies to critics, free will, fate, evil and providence. Most chapter headings name the work the extracts come from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "From the work on \"Principles\" and various other works of Origen."
+    },
+    {
+     "line": 99,
+     "words": "From the Commentary on the 1st Psalm."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not every page is Origen speaking. Chapter XXIII quotes a passage from Clement of Rome's \"Travels\", in which a father and his son argue about astrology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "the passage occurs in The Travels"
+    },
+    {
+     "line": 357,
+     "words": "I answered, consider with me, father, what the nature of Astrology"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Older editors say Basil and Gregory of Nazianzus compiled the collection. Gregory's letter sends a copy as a keepsake; the words saying the two edited it are an editor's headnote.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 47442,
+     "words": "works edited by himself and S. Basil."
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 47449,
+     "words": "that you may have some small thing to remember us"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 22031,
+     "words": "and executed by Basil the Great and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "An editor of Basil places the compiling probably in Basil's early monastic retreat. An editor of Gregory's letters dates the sending of a copy to about Easter 382.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 1466,
+     "words": "about this time, in conjunction with his friend Gregory"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 47441,
+     "words": "Sent about Easter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The file's header identifies the English as George Lewis's translation (T. & T. Clark, 1911), checked against an outside listing because the transcription does not state it. Roger Pearse transcribed it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "identification (George Lewis, T. & T. Clark, 1911)"
+    },
+    {
+     "line": 12,
+     "words": "not stated inline in this transcription itself."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Another held English edition prints the free-will and inspiration discussions as translated from the Greek, apart from Rufinus's paraphrase. Their openings match chapters XXI and I here.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 33018,
+     "words": "The translation from the Greek is designedly literal"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 29014,
+     "words": "Translation from the"
+    },
+    {
+     "line": 293,
+     "words": "Since the doctrine of a righteous judgment of God forms part of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "An editor of Gregory says the collection is valuable for preserving many passages otherwise lost or surviving only in Latin translation.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 22756,
+     "words": "preserving for us many passages otherwise lost, or existing"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The source works had their own readers. Chapter XV's passage against Celsus addresses \"holy Ambrose\"; chapter XIII is a letter to Gregory, called \"my good lord and most reverend son\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "we desire, holy Ambrose, to meet the charges brought by Celsus"
+    },
+    {
+     "line": 149,
+     "words": "from Origen to my good lord and most reverend son"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "An editor of another held translation identifies the letter's Gregory as Gregory Thaumaturgus, afterwards bishop of Neo-Caesarea.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 35738,
+     "words": "This Gregory, styled"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Much of chapters XV to XX answers Celsus, a writer against Christians, quoting his charges and replying to them one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "From the treatise against Celsus, who wrote against Christians"
+    },
+    {
+     "line": 178,
+     "words": "Concerning those who slander Christianity on account of the heresies in the Church."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Origen writes for the Church against those he calls heretics and against reading by the bare letter. He says wrong views of God come from missing Scripture's spiritual sense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "Scripture on the spiritual side is not understood"
+    },
+    {
+     "line": 74,
+     "words": "we keep to the rule of the heavenly Church of Jesus Christ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Chapter I speaks harshly of Jews who read the prophets literally, calling them hardhearted and unlearned and saying they crucified Jesus. This is Origen's polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "Hardhearted and unlearned readers belonging to the Circumcision"
+    },
+    {
+     "line": 73,
+     "words": "but crucified Him"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Chapter XXIV, on matter and evil, comes from Eusebius, who assigns it to a Christian, Maximus. A closing note says it is also found word for word in Origen's discussion with Marcionites.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "being, as he says, the work of Maximus"
+    },
+    {
+     "line": 414,
+     "words": "But it has been discovered word"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Chapter I is not all from \"Principles\": it closes with extracts from a homily on Jeremiah, a commentary on Psalm 50 and a homily on Leviticus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "From the 39th Homily on Jeremiah."
+    },
+    {
+     "line": 95,
+     "words": "From the Commentary on the 50th Psalm"
+    },
+    {
+     "line": 97,
+     "words": "From the 5th Homily on Leviticus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The text carries note numbers and page marks inside its sentences. The file passes from the last chapter straight to the transcriber's statement, so the notes themselves appear to be absent.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 447,
+     "words": "This text was transcribed by Roger Pearse, 2003."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when Origen wrote the works excerpted: chapter headings and the file header, lines 1-60 and the headings to line 447"
+  },
+  {
+   "field": "place",
+   "looked_in": "file header, chapter headings, chapter XIII (lines 148-152)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Body, soul and spirit of Scripture",
+   "ref": "Ch. I, sections 11-13",
+   "lines": [
+    76,
+    78
+   ],
+   "anchor": {
+    "line": 76,
+    "words": "that the simple may be edified by, as it were, the flesh of Scripture"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Origen teaches three ways of receiving Scripture, matched to the simple, the more advanced and the perfect, and argues from Paul for a sense beyond the letter.",
+   "limit": "One teacher's method, in extracts chosen by others. He also affirms that the primary sense profits many believers."
+  },
+  {
+   "id": "p2",
+   "label": "When the letter cannot be true",
+   "ref": "Ch. I, sections 16-21",
+   "lines": [
+    81,
+    86
+   ],
+   "anchor": {
+    "line": 82,
+    "words": "will any man of sense suppose that there was a first day"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2b",
+    "C5.S2e",
+    "C5.S3a",
+    "C5.S4"
+   ],
+   "establishes": "Origen holds that some things in the creation story, the Law and the Gospels could not happen or be kept literally, and that these push readers to a deeper meaning.",
+   "limit": "He also insists that far more is historically true than not, and that many commands are to be kept literally. Read section 20 with section 17."
+  },
+  {
+   "id": "p3",
+   "label": "Profit from readings not understood",
+   "ref": "Ch. XII, from the 20th Homily on Joshua",
+   "lines": [
+    145,
+    147
+   ],
+   "anchor": {
+    "line": 147,
+    "words": "We must, however, know that we often profit without perceiving it"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Preaching to hearers, Origen urges them not to tire of hard readings: hearing Scripture strengthens the soul like a charm, even when the mind gets nothing from it.",
+   "limit": "Encouragement from one homily about hearing difficult lists and names. It does not describe how readings were arranged or who could read."
+  },
+  {
+   "id": "p4",
+   "label": "The letter to Gregory: Greek learning and Scripture",
+   "ref": "Ch. XIII",
+   "lines": [
+    148,
+    152
+   ],
+   "anchor": {
+    "line": 150,
+    "words": "by spoiling the Egyptians they might find materials"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C11.S3",
+    "C5.S2a"
+   ],
+   "establishes": "Origen asks Gregory to take from Greek philosophy and the sciences what serves Christianity, warns that few do so safely, and urges attentive reading of Scripture with prayer.",
+   "limit": "Private advice to one pupil. It both welcomes and warns against Greek learning, so neither side should be quoted alone."
+  },
+  {
+   "id": "p5",
+   "label": "Free will and responsibility",
+   "ref": "Ch. XXI, sections 1-5",
+   "lines": [
+    286,
+    297
+   ],
+   "anchor": {
+    "line": 293,
+    "words": "to live good lives and by all means to avoid sin"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Origen argues that rational creatures judge their impulses by reason, so praise and blame are deserved, and gathers scripture texts that assume people can obey or refuse.",
+   "limit": "His argument, partly philosophical. The hard texts listed at the chapter's head are answered in the later sections."
+  },
+  {
+   "id": "p6",
+   "label": "The potter and the clay (Romans 9)",
+   "ref": "Ch. XXI, sections 20-23",
+   "lines": [
+    311,
+    314
+   ],
+   "anchor": {
+    "line": 311,
+    "words": "the utterance of the Apostle will seem to force us to the conclusion"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Origen answers the potter image: God does not make some for ruin from the start; people who purge themselves become vessels of honour, and God's help and human choice work together.",
+   "limit": "His answer also appeals to causes before birth, including for Jacob and Esau. That is his own speculation and should not be passed over or generalised."
+  },
+  {
+   "id": "p7",
+   "label": "Foreknowledge and fate",
+   "ref": "Ch. XXIII, sections 1-10",
+   "lines": [
+    327,
+    337
+   ],
+   "anchor": {
+    "line": 335,
+    "words": "but is not at all the cause of the occurrence of any particular event"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Origen rejects rule by the stars as destroying free will and argues that God foreknows what people will do without causing it.",
+   "limit": "In the same chapter he also holds that the stars can be signs, read by higher powers. From a commentary on Genesis."
+  },
+  {
+   "id": "p8",
+   "label": "God's punishments as healing",
+   "ref": "Ch. XXVII, sections 4-8",
+   "lines": [
+    433,
+    437
+   ],
+   "anchor": {
+    "line": 436,
+    "words": "are never inflicted to injure the sufferers, but always to do them good"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S3",
+    "C14.S1",
+    "C2.S2"
+   ],
+   "establishes": "To explain Pharaoh's hardened heart, Origen pictures God as a physician whose severe treatments, including what is called anger, aim at the sufferer's good.",
+   "limit": "He offers this as a suggestion and invites better arguments. It is an explanation of particular texts, not a full teaching on the final judgment."
+  }
+ ]
+}

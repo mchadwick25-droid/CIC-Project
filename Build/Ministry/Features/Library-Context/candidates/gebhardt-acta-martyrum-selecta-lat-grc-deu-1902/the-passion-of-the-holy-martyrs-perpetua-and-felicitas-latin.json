@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "gebhardt-acta-martyrum-selecta-lat-grc-deu-1902/the-passion-of-the-holy-martyrs-perpetua-and-felicitas-latin",
+ "file": "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+ "title": "The Passion of the Holy Martyrs Perpetua and Felicitas (Latin)",
+ "row_ids": [
+  "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902--the-passion-of-the-holy-martyrs-perpetua-and-felicitas-latin"
+ ],
+ "work_lines": [
+  3489,
+  5201
+ ],
+ "in_brief": "A Latin account of Christians condemned to fight in games in honour of Geta Caesar, holding Perpetua's own prison narrative and a vision by Saturus inside a narrator's frame. The preface presents new visions as the Spirit's gifts. The narrator's identity and the original language are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A martyr account in Latin with a preface, a first-person narrative by Perpetua, a vision by Saturus, and a narrator's account of the deaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3635,
+     "words": "ipsa narrauit, sicut consceriptum manu sua"
+    },
+    {
+     "line": 4381,
+     "words": "quam ipse conscripsit"
+    },
+    {
+     "line": 4687,
+     "words": "Perpetuae, immo fideicommissum eius exequimur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The narrator speaks as \"we\", says Perpetua and Saturus wrote their own visions, and presents the rest as carrying out Perpetua's charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4584,
+     "words": "quas ipsi conscripserunt"
+    },
+    {
+     "line": 4687,
+     "words": "Perpetuae, immo fideicommissum eius exequimur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Who the narrator was is disputed: Robinson (1891) argued for Tertullian; an older translator's notice says the writer is not known.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2857,
+     "words": "Ts it possible also to identify the redactor? I believe that it is.",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 59475,
+     "words": "Who the writer of the remaining portion was, is not",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The text says the prisoners were to fight in military games on the \"natale\" of Geta Caesar. Monceaux takes this as the anniversary of his being named Caesar, not his birth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4120,
+     "words": "munere enim castrensi eramus pugnaturi: natale"
+    },
+    {
+     "line": 5614,
+     "words": "les condamnés ont été",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 5616,
+     "words": "l'anniversaire de la nomination de",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Monceaux (1901) dates the deaths to 7 March 203, under Severus; an older translator's notice says about 202.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5550,
+     "words": "qu'entre 202 ou l'une des années qui suivent",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 5625,
+     "words": "le martyre le 7 mars 203",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 59461,
+     "words": "reign of Septimius Severus, about the year 202",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Monceaux puts the arrest at Thuburbo and the deaths at Carthage; Robinson gives reasons to doubt that the martyrs came from Thuburbo.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5793,
+     "words": "au commencement de l'année 203, on arrêtait",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 5787,
+     "words": "qu'elles ont",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 5788,
+     "words": "été martyrisées dans la capitale de l'Afrique",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 1749,
+     "words": "may shake our belief in the",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preface says new proofs of the Spirit's work, like old examples of faith, should be written and read for God's glory and people's strengthening.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3496,
+     "words": "cur non et noua documenta aeque utrique"
+    },
+    {
+     "line": 3578,
+     "words": "ad gloriam dei lectione celebramus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The narrator addresses \"brothers and little children\", both those who were present and those now learning of the events by hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3585,
+     "words": "et uobis, fratres et filioli"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The preface ranks new prophecies and visions as gifts of the Spirit for the church. Monceaux judges the narrator Montanist, but will not conclude from a detail in her dream that Perpetua was.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3542,
+     "words": "uisiones nouas pariter repromissas"
+    },
+    {
+     "line": 6302,
+     "words": "l'auteur de la Passio n'ait appartenu à la secte",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 6300,
+     "words": "saurait conclure que sainte Perpétue ait été montaniste",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original language is disputed. Gebhardt calls the Latin the original; Monceaux agrees, but thinks Perpetua may have written her part in Greek; a translator's notice quotes Milman for a Greek original.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "Revision des lateinischen Originals der Passio SS."
+    },
+    {
+     "line": 6491,
+     "words": "la Passio elle-même ont dû être rédigées d'abord en latin",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 59485,
+     "words": "acts of these African martyrs are translated from",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Besides this Latin text, Monceaux reports a close Greek version and a much shorter Latin Acts, which he dates to the fourth century.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5996,
+     "words": "C'est d'abord un texte grec, qui a été trouvé en 1890",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 6096,
+     "words": "la relation abrégée a dû être composée au cours du",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Gebhardt's 1902 Latin text used Franchi de' Cavalieri's edition; he says departures not marked as conjectures rest on manuscripts not used before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "Revision des lateinischen Originals der Passio SS."
+    },
+    {
+     "line": 211,
+     "words": "benutzte Handschriften zurück"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Tertullian cites Perpetua's vision of Paradise. Monceaux notes that the detail Tertullian cites stands in Saturus's vision, not hers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19459,
+     "words": "most heroic martyr Perpetua on the day of her passion saw only her",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 5967,
+     "words": "le détail auquel il fait allusion se trouve, non dans",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This copy is uncorrected scan text with letter misreadings, and the facing Greek does not come through at all.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the Greek acts come out as Latin-letter noise"
+    },
+    {
+     "line": 3628,
+     "words": "Felieitas conserua eius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The English edition's American editor calls Perpetua and Felicitas evidently Montanistic in character, though always reputed Catholic. The translator reports that scholars disagreed about both the martyrs and the narrator.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59501,
+     "words": "Both Perpetua and",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 59476,
+     "words": "some have maintained",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The shorter Latin Acts set the deaths at Thuburbo under Valerian and Gallienus. Monceaux rejects both points against this longer account.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5635,
+     "words": "on ne peut admettre, comme le veut l'auteur de la",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 6092,
+     "words": "placent le martyre au milieu du",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: new visions deserve writing down like the old",
+   "ref": "ch. 1",
+   "lines": [
+    3489,
+    3625
+   ],
+   "anchor": {
+    "line": 3529,
+    "words": "In nouissimis enim die-"
+   },
+   "speaker": "The unnamed narrator",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The narrator holds that the Spirit still gives prophecies and visions, and that accounts of them should be read to honour God.",
+   "limit": "One compiler's argument for his own book. It does not show what all African Christians thought of new visions."
+  },
+  {
+   "id": "p2",
+   "label": "Arrest, a father's pressure, baptism, prison and a ladder vision",
+   "ref": "chs. 2-4",
+   "lines": [
+    3626,
+    3887
+   ],
+   "anchor": {
+    "line": 3627,
+    "words": "Apprehensi sunt adolescentes catechumini"
+   },
+   "speaker": "Narrator (ch. 2), then Perpetua in her own account",
+   "questions": [
+    "C7.S1",
+    "C8.S1",
+    "C12.S6"
+   ],
+   "establishes": "A young married mother among arrested catechumens is baptized, nurses her child in prison, and dreams of climbing a guarded ladder to a garden.",
+   "limit": "Her account reaches us inside the narrator's book. It is one woman's experience, and the vision is reported as a dream."
+  },
+  {
+   "id": "p3",
+   "label": "The hearing before Hilarianus and the sentence",
+   "ref": "chs. 5-6",
+   "lines": [
+    3888,
+    4029
+   ],
+   "anchor": {
+    "line": 3982,
+    "words": "fac sacrum pro"
+   },
+   "speaker": "Perpetua, quoting her father and Hilarianus",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Asked to spare her family and sacrifice for the emperors, she refuses, says she is a Christian, and is condemned to the beasts.",
+   "limit": "Her own brief report of one hearing, not a court record and not a picture of every persecution."
+  },
+  {
+   "id": "p4",
+   "label": "Two visions of her dead brother Dinocrates",
+   "ref": "chs. 7-8",
+   "lines": [
+    4030,
+    4174
+   ],
+   "anchor": {
+    "line": 4172,
+    "words": "intellexi translatum eum esse de"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C3.S5",
+    "C13.S7"
+   ],
+   "establishes": "Perpetua prays for a brother who died at seven, sees him suffering, then healed and drinking, and understands he has been moved from punishment.",
+   "limit": "One martyr's prayer and dreams. It is not a taught doctrine about the dead or a church's rule of prayer."
+  },
+  {
+   "id": "p5",
+   "label": "The last dream: a fight in the arena against the devil",
+   "ref": "ch. 10",
+   "lines": [
+    4220,
+    4379
+   ],
+   "anchor": {
+    "line": 4376,
+    "words": "contra diabolum esse pugnaturam"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C13.S1",
+    "C8.S1"
+   ],
+   "establishes": "Perpetua dreams she becomes a man, defeats an Egyptian opponent, and wakes understanding that her real fight is against the devil.",
+   "limit": "A dream and her reading of it, told in her own voice; it is not general teaching about women or about the devil."
+  },
+  {
+   "id": "p6",
+   "label": "Saturus's vision of paradise and a quarrel among clergy",
+   "ref": "chs. 11-13",
+   "lines": [
+    4380,
+    4582
+   ],
+   "anchor": {
+    "line": 4539,
+    "words": "Non tu es papa noster"
+   },
+   "speaker": "Saturus",
+   "questions": [
+    "C3.S6",
+    "C6.S8"
+   ],
+   "establishes": "Saturus sees angels, a garden, fellow martyrs and a throne. A bishop and a presbyter ask the martyrs to make peace between them, and angels tell the bishop to correct his people.",
+   "limit": "One prisoner's vision. It hints at local division but gives no outside account of the quarrel."
+  },
+  {
+   "id": "p7",
+   "label": "Felicitas gives birth in prison",
+   "ref": "ch. 15",
+   "lines": [
+    4631,
+    4682
+   ],
+   "anchor": {
+    "line": 4677,
+    "words": "Modo ego patior quod patior"
+   },
+   "speaker": "Narrator, quoting Felicitas and a gaoler's attendant",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Felicitas grieves that pregnancy may delay her death. Her companions pray, she gives birth in the eighth month, and a sister brings up the daughter.",
+   "limit": "The narrator's account of one woman, called a fellow slave in ch. 2. Her wish not to be left behind is told with approval, not weighed."
+  },
+  {
+   "id": "p8",
+   "label": "The last meal, the arena and the deaths",
+   "ref": "chs. 17-21",
+   "lines": [
+    4733,
+    5201
+   ],
+   "anchor": {
+    "line": 5129,
+    "words": "O fortissimi ac beatissimi"
+   },
+   "speaker": "Narrator, quoting Saturus and Perpetua",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "The martyrs share a love-feast, refuse to wear the dress of pagan priests, face the animals, exchange the kiss of peace and die by the sword.",
+   "limit": "An admiring narrator writing to strengthen believers; details of courage and crowd response are told from the martyrs' side."
+  }
+ ]
+}

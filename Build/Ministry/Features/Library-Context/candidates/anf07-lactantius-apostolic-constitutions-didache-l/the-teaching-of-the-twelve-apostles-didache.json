@@ -17,7 +17,7 @@
    "field": "authorship",
    "statement": "Its title calls it the Lord's teaching through the twelve apostles. The editor says the text makes no claim of apostolic origin and finding the author is futile.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 12692,
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "Alexandria, Antioch, Jerusalem and other places have been proposed. The editor says the region cannot be determined.",
+   "statement": "Alexandria, Antioch, Jerusalem and other places have been proposed. The editor says the region cannot be determined; an editor of Eusebius says Syria and rejects Harnack's case for Egypt.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -64,6 +64,11 @@
     {
      "line": 12670,
      "words": "The document has been assigned to Alexandria, to Antioch, to Jerusalem"
+    },
+    {
+     "line": 18121,
+     "words": "dates from Syria, though this is denied by many writers",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -128,7 +133,7 @@
    "field": "language",
    "statement": "It was found in Greek, with features the editor calls a transition from New Testament usage to later church Greek.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 12602,
@@ -139,7 +144,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Bryennios found it in a manuscript dated 1056 and published it in 1883. The editor expects many minor corruptions, having no other copy to compare.",
+   "statement": "Bryennios found it in 1873 in a manuscript dated 1056 and published it in 1883. The editor expects many minor corruptions, having no other Greek copy to compare.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -177,7 +182,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "It draws most on Matthew. Whether it used the Letter of Barnabas, was used by it, or shares a 'Two Ways' source with it was unsettled.",
+   "statement": "It draws most on Matthew. Whether it used the Letter of Barnabas, was used by it, or shares a source with it was debated; the editor thinks a shared earlier source likeliest.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -188,6 +193,10 @@
     {
      "line": 12633,
      "words": "a common (earlier and unknown) source"
+    },
+    {
+     "line": 12633,
+     "words": "there remains a strong probability that"
     }
    ]
   },
@@ -237,6 +246,33 @@
      "words": "neither is very intelligible"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A fragment of an old Latin translation also survives. The editor says it supports the Greek copy in general, while its differences suggest many corruptions in the text.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12621,
+     "words": "The existence of an old Latin translation of the Teaching"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "An editor of Eusebius says chapters 1-6 rework an independent moral treatise called the Two Ways, probably of Jewish origin, later built into this church manual.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18105,
+     "words": "is a redaction of an independent moral treatise, probably of Jewish origin",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -278,7 +314,7 @@
     "C8.S5"
    ],
    "establishes": "Among forbidden acts are sex with boys, magic, abortion and killing 'that which is begotten'.",
-   "limit": "A bare command without argument or penalty; it does not show how the community treated offenders."
+   "limit": "A bare command, with no argument or penalty given here. 'That which is begotten' rests on an editor's change to the manuscript, which Schaff renders 'the new-born child'."
   },
   {
    "id": "p3",
@@ -297,9 +333,11 @@
     "C10.S3",
     "C8.S3",
     "C8.S7",
-    "C10.S2"
+    "C10.S2",
+    "C4.S7",
+    "C7.S5"
    ],
-   "establishes": "Share with those in need, teach children the fear of God, confess transgressions in church; masters are not to command slaves in bitterness, and slaves are to obey.",
+   "establishes": "Share with those in need, give as a ransom for sins, teach children the fear of God, confess transgressions in church. Masters must not command slaves in bitterness; slaves are to obey.",
    "limit": "It addresses both masters and slaves and takes slavery as existing. These are rules, not evidence of practice."
   },
   {
@@ -339,7 +377,7 @@
     "C7.S5"
    ],
    "establishes": "Fast on Wednesday and Friday, not on the 'hypocrites'' days, and pray the Lord's Prayer three times a day.",
-   "limit": "The 'hypocrites' are not named in the text; identifying them as Jews is the annotator's note."
+   "limit": "The 'hypocrites' are not named in these lines. The annotator adds that Monday and Thursday were the Jewish fast days."
   },
   {
    "id": "p6",
@@ -357,7 +395,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Set thanksgivings, cup first, for the broken bread and spiritual food; only the baptised may share; prophets may give thanks freely.",
+   "establishes": "Set thanksgivings: first for the cup, then the broken bread, then after the meal for spiritual food and drink. Only the baptised may share; prophets may give thanks as they wish.",
    "limit": "A note connects this meal with the love feast. These are one manual's set prayers, not a record of how every church gave thanks.",
    "read_with": "ch. 14, lines 13081-13105"
   },
@@ -379,7 +417,7 @@
     "C2.S4",
     "C10.S2"
    ],
-   "establishes": "Travelling apostles and prophets are welcomed but tested by conduct and money; settled prophets and teachers deserve support, and prophets receive first-fruits.",
+   "establishes": "Travelling apostles and prophets are welcomed but known by conduct and by asking for money, though a prophet speaking in the Spirit must not be judged. Settled prophets and teachers deserve support.",
    "limit": "Describes what these readers were to do; it does not show how common such visitors were elsewhere."
   },
   {

@@ -49,17 +49,21 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "This volume elsewhere speaks of Mar Jacob, bishop of Sarug (born 452, died 521). That he wrote this canticle is our identification from the shared name.",
+   "statement": "A note elsewhere describes Mar Jacob, bishop of Sarug (born 452, died 521), whose homily on Habib is in the same manuscript, 17,158. That he wrote this canticle is our inference.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 66373,
+     "words": "from which this is taken is Cod. Add"
+    },
     {
      "line": 66374,
      "words": "Mar Jacob, bishop of Sarug"
     },
     {
-     "line": 66377,
-     "words": "bishop of Sarug a.d. 519, and died"
+     "line": 61281,
+     "words": "Cod. Add. 17, 158, fol. 56"
     }
    ]
   },
@@ -105,10 +109,14 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "The poem speaks in the words of the Song of Songs: the Bridegroom's kiss, love better than wine, and \"Black am I, yet comely\".",
-   "basis": "text",
+   "statement": "An editor's note calls the poem an ancient imitation of the Canticles, the Song of Songs. Its lines include the Bridegroom's kiss, love better than wine, and \"Black am I, yet comely\".",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 61336,
+     "words": "imitation of the Canticles shows how"
+    },
     {
      "line": 61300,
      "words": "Let the much-desired Bridegroom kiss me"
@@ -122,7 +130,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The speaker is a church drawn from the peoples, who says she loved the Only-begotten whom his betrothed hated. A bracketed note says it shows the Song was understood as about Christ and his Church.",
+   "statement": "The speaker is a church drawn from the peoples, who says she loved the Only-begotten whom his betrothed hated.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -131,8 +139,8 @@
      "words": "A church am I from among the peoples"
     },
     {
-     "line": 61336,
-     "words": "that book was understood, as of"
+     "line": 61321,
+     "words": "loved the Only-begotten who was sent by God"
     }
    ]
   },
@@ -156,10 +164,14 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The volume prints this piece among documents its translator describes as translated from Syriac.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The volume prints this piece under the heading \"Ancient Syriac Documents\", among portions its translator says he translated from Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 61276,
+     "words": "Ancient Syriac Documents"
+    },
     {
      "line": 60941,
      "words": "The translation of the Syriac portions"
@@ -169,7 +181,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This is the English of B. P. Pratten in the Ante-Nicene Fathers volume of Memoirs of Edessa and other Syriac documents, drawn from manuscripts selected by Cureton.",
+   "statement": "This is B. P. Pratten's English, in the Ante-Nicene Fathers volume's Memoirs of Edessa and other Syriac documents, which Cureton had selected from manuscripts in the British Museum.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -180,6 +192,27 @@
     {
      "line": 60853,
      "words": "selected by the late Dr. Cureton"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The poem takes Abgar's message to Christ as given. The translator's notice holds it inconceivable that anything written by Christ stayed unknown until Eusebius, and casts doubt on Abgar's conversion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 61321,
+     "words": "by the hands of Abgar the"
+    },
+    {
+     "line": 60889,
+     "words": "Lardner and Neander, that it is inconceivable"
+    },
+    {
+     "line": 60893,
+     "words": "conversion of Abgar is a distinct matter of inquiry"
     }
    ]
   }
@@ -209,7 +242,7 @@
    },
    "speaker": "Edessa, personified in the poet's voice",
    "questions": [
-    "C5.S2",
+    "C5.S2c",
     "C11.S1"
    ],
    "establishes": "A Syriac poem reads Song of Songs imagery as a city's longing for Christ, who gathers the lost sheep and gives new life by the cup of his blood.",

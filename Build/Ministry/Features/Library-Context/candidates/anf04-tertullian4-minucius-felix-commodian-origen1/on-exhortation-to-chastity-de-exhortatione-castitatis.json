@@ -10,7 +10,7 @@
   4899,
   5713
  ],
- "in_brief": "Tertullian urges a widowed brother not to marry again. He argues that second marriage is nearly fornication, that laymen share the clergy's rule of one marriage, and he quotes the prophetess Prisca. Objections to his view appear in the text and are answered.",
+ "in_brief": "Tertullian urges a widowed brother not to marry again. He argues that second marriage is a kind of fornication, that laymen share the clergy's rule of one marriage, and he quotes the prophetess Prisca. Objections to his view appear in the text and are answered.",
  "claims": [
   {
    "id": "c1",
@@ -38,17 +38,22 @@
   {
    "id": "c2",
    "field": "audience",
-   "statement": "It addresses a \"brother\" whose wife has died and who is thinking about how to live the rest of his life alone.",
+   "statement": "It addresses a \"brother\" whose wife has died and who is seriously thinking, the writer says, about \"the end of your lone life\"; the Latin speaks of leaving the single state.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4914,
-     "words": "I doubt not, brother, that"
-    },
-    {
      "line": 4915,
      "words": "premission in peace of your wife"
+    },
+    {
+     "line": 4917,
+     "words": "about the end of your lone life"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 67414,
+     "words": "de exitu singularitatis cogitare"
     }
    ]
   },
@@ -230,12 +235,59 @@
      "words": "Translated by the Rev. S."
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The edition's note gives an approximate date: written, possibly, circa A.D. 204.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4906,
+     "words": "[Written, possibly, circa a.d. 204.]"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator contrasts chapter 9, which says even first marriage shares the essence of fornication, with To His Wife, where the author denies forbidding the union of man and woman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5432,
+     "words": "But compare, or rather, contrast, herewith"
+    },
+    {
+     "line": 3874,
+     "words": "We do not indeed forbid the union of man"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "He quotes Leviticus as saying \"My priests shall not pluralize marriages\". The translator says he cannot find any such passage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5291,
+     "words": "My priests shall not pluralize marriages"
+    },
+    {
+     "line": 5292,
+     "words": "I cannot find any such passage"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "date",
-   "looked_in": "the work and its notes, lines 4899-5713, and the table of Tertullian's writings in anf03, lines 1040-1150, which gives only an order"
+   "field": "place",
+   "looked_in": "the work and its notes, lines 4899-5713"
   }
  ],
  "passages": [
@@ -276,7 +328,7 @@
     "C8.S4"
    ],
    "establishes": "He argues that Paul's leave to marry again is only human advice, while his preference for continence carries the Spirit's authority.",
-   "limit": "A strict reading of 1 Corinthians 7 by one side; the author's opponents, voiced as \"you say\", read the permission as real."
+   "limit": "A strict reading of 1 Corinthians 7 by one writer. He says others cling to Paul's words as leave to marry."
   },
   {
    "id": "p3",
@@ -293,9 +345,10 @@
    "speaker": "The author, answering objections",
    "questions": [
     "C6.S1",
+    "C6.S6",
     "C8.S4"
    ],
-   "establishes": "He argues from Adam and Eve and from priestly rules for single marriage, and says where no clergy sit, a layman offers and baptizes.",
+   "establishes": "He argues from Adam and Eve and from priestly rules for single marriage. He says clergy must be once married, and that where no clergy sit, a layman offers and baptizes.",
    "limit": "His case against remarriage, which shapes what he says about laity and clergy; it shows his argument, not the general church practice."
   },
   {
@@ -316,7 +369,7 @@
     "C8.S5"
    ],
    "establishes": "He presses that remarriage is close to fornication, ranks virginity highest, and tells the man to be thankful for one marriage.",
-   "limit": "The sharpest form of his view, stated to argue for continence; he does not forbid a first marriage here."
+   "limit": "The sharpest form of his view, stated to argue for continence. He grants that the same reasoning counts against first marriage too."
   },
   {
    "id": "p5",

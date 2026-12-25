@@ -197,13 +197,17 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The introducer reports that he has been thought to lean towards Praxeas and the millenarians, but says perhaps on insufficient grounds.",
+   "statement": "The introducer says he has been thought to lean towards Praxeas and the millenarians, perhaps on insufficient grounds, yet goes on to describe his millenarianism as reflecting a very early age.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 19609,
      "words": "supposed to incline to some ideas of Praxeas"
+    },
+    {
+     "line": 19610,
+     "words": "Millenarianism reflects the views of a very primitive age"
     }
    ]
   },
@@ -218,6 +222,23 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 42431,
      "words": "because he was very little acquainted with our literature"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The pieces addressed to the Jews are hostile: he calls them evil men, stiff-necked, and a people more unbelieving than any other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20393,
+     "words": "Evil always, and recalcitrant, with a stiff neck"
+    },
+    {
+     "line": 20420,
+     "words": "There is not an unbelieving people such as yours"
     }
    ]
   }
@@ -260,7 +281,7 @@
     "C10.S1"
    ],
    "establishes": "He warns the rich who trust their wealth of eternal punishment and urges them to be humble, to look on the poor and give up deceit.",
-   "limit": "Sharp moral preaching; it does not say that owning wealth is itself sin."
+   "limit": "Sharp moral preaching, aimed first at a rich man who does not believe in a life after death. One writer's warning, not a rule about owning property."
   },
   {
    "id": "p3",
@@ -340,7 +361,7 @@
     "C9.S2"
    ],
    "establishes": "He tells one who desires martyrdom to live well first, and says a person who conquers by good deeds is a martyr, even in peace.",
-   "limit": "One writer's counsel; it does not forbid martyrdom."
+   "limit": "One writer's counsel. He calls martyrdom a matter suited for the blessed, and warns against trusting in blood alone."
   },
   {
    "id": "p7",

@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "basil-ascetic-works-longer-shorter-rules-clarke192/the-ascetic-works-of-saint-basil-the-great-asketikon-longer",
+ "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+ "title": "Basil's ascetic works: the Longer and Shorter Rules, the Morals and shorter treatises",
+ "row_ids": [
+  "basil_ascetic-works-longer-shorter-rules_clarke1925--the-ascetic-works-of-saint-basil-the-great-asketikon-longer"
+ ],
+ "work_lines": [
+  56,
+  29370
+ ],
+ "in_brief": "Writings on the committed Christian life under Basil's name, in Clarke's 1925 English. They include question-and-answer Rules for communities on prayer, work, children, slaves, illness and forgiveness. Clarke doubts some of the shorter pieces.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers Basil's ascetic writings: introductory discourses, pieces on judgment and faith, the Morals, and the Longer and Shorter Rules, with the translator's introduction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 370,
+     "words": "PRELIMINARY SKETCH OF THE ASCETIC LIFE"
+    },
+    {
+     "line": 376,
+     "words": "ON THE JUDGMENT OF GoD"
+    },
+    {
+     "line": 388,
+     "words": "THE SHORTER RULES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is W. K. L. Clarke's English translation of 1925. Clarke calls it the first translation into any modern language.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "Printed in Great Britain"
+    },
+    {
+     "line": 218,
+     "words": "the translation, the first made into any"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Clarke worked from the printed Benedictine text. He says he had to give up checking it against ancient manuscripts, though he thought it mainly satisfactory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "abandon the idea of checking"
+    },
+    {
+     "line": 212,
+     "words": "that the printed text is in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Clarke says Basil's authorship of the pieces on judgment and faith, the Morals and both sets of Rules has never been seriously challenged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "since their authenticity has never been seriously challenged"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Clarke rejects Basil's authorship of the piece on renouncing the world and doubts the discourse on ascetic discipline and the two Ascetic Discourses.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 530,
+     "words": "The treatise is not by"
+    },
+    {
+     "line": 552,
+     "words": "confidence about so short a work, but the presumption is against"
+    },
+    {
+     "line": 582,
+     "words": "The voice of criticism is uniformly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Clarke defends the Preliminary Sketch as Basil's, while reporting that modern writers are inclined to reject it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "Modern writers are inclined to reject it"
+    },
+    {
+     "line": 446,
+     "words": "These are remarkable, seeing that the tract is so short"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Clarke favours 363 to 365 for the Longer Rules but says there is no certain evidence; he reports a suggestion by Holl that Basil was already bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1012,
+     "words": "There is no evidence enabling us to fix the date of the Longer"
+    },
+    {
+     "line": 1014,
+     "words": "Holl (p. 168) says Basil never forgets he"
+    },
+    {
+     "line": 1036,
+     "words": "In favour of an earlier date, 363-865"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Clarke holds that the Shorter Rules were given while Basil was bishop, to monks or to heads of monasteries at a night-long conference.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1098,
+     "words": "The Shorter Rules were given during Basil’s episcopate"
+    },
+    {
+     "line": 1102,
+     "words": "He is holding an all-night conference with the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The preface to the Longer Rules addresses people who share one aim, the life of piety, gathered in a quiet place and wanting to learn about salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11638,
+     "words": "one and the same end, namely, the life of piety"
+    },
+    {
+     "line": 11652,
+     "words": "and this place provides quiet and complete"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Clarke reads the Longer Rules as discourses taken down by shorthand, with most headings added later, and the Shorter Rules as unedited answers in confused order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1070,
+     "words": "They read like extempore addresses, taken down by"
+    },
+    {
+     "line": 1078,
+     "words": "But most of the headings are later"
+    },
+    {
+     "line": 1114,
+     "words": "taken down by shorthand and never edited"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "In the piece on God's judgment, the writer says the discord he saw in the Church, even among its leaders, set him searching for its cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6052,
+     "words": "in the Church of God alone, for which Christ died"
+    },
+    {
+     "line": 6060,
+     "words": "I saw its very leaders differing so"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The Longer Rules argue that a shared life with like-minded people is better than solitude, and expect members to accept or openly question a Superior's decisions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13190,
+     "words": "I recognise that the life of a number lived in common"
+    },
+    {
+     "line": 18332,
+     "words": "Ifa man does not accept the decisions of the Superior"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The writings are translated from Greek; the series is one of Greek texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "SERIES I. GREEK TEXTS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Rufinus made a Latin version after returning to Italy in 397, merging the two sets of Rules into one shorter book with free paraphrase and abbreviation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 638,
+     "words": "397, and translated hoc opus of Basil into Latin"
+    },
+    {
+     "line": 2166,
+     "words": "The Rules in Rufinus’ version are a conflation of the 55 Longer"
+    },
+    {
+     "line": 2176,
+     "words": "abbreviates freely. He found the Longer Rules"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Clarke says the Rule of St Benedict is partly based on Basil's Rules, which reached the West through Rufinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2230,
+     "words": "St. Benedict, which is based partly on St. Basil’s Rules"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This copy is a scan with misread letters and numbers, such as a wrong year for Rufinus's return; page headings and footnotes break into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2048,
+     "words": "In 897 Rufinus returned from the Hast"
+    },
+    {
+     "line": 636,
+     "words": "Rufinus returned to Italy from the Kast in"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why live in common rather than alone",
+   "ref": "Longer Rules 7",
+   "lines": [
+    13172,
+    13494
+   ],
+   "anchor": {
+    "line": 13190,
+    "words": "I recognise that the life of a number lived in common"
+   },
+   "speaker": "Basil, answering those gathered with him",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "The case for community over solitude: members need one another, can be corrected, can keep commandments that need others, and share spiritual gifts, after the pattern of holding all things common in Acts.",
+   "limit": "An argument for one form of committed life, addressed to people who had chosen it. It does not show how other Christians of the time shared property."
+  },
+  {
+   "id": "p2",
+   "label": "Runaway slaves and married applicants",
+   "ref": "Longer Rules 11-12",
+   "lines": [
+    14040,
+    14136
+   ],
+   "anchor": {
+    "line": 14044,
+    "words": "When slaves who are under the yoke flee to the brotherhoods"
+   },
+   "speaker": "Basil, answering those gathered with him",
+   "questions": [
+    "C8.S3",
+    "C8.S4"
+   ],
+   "establishes": "Runaway slaves are corrected and returned; under an evil master, they are readied to suffer or their hosts bear trouble. Married applicants need a wife's consent sought, but obedience to God comes first.",
+   "limit": "Rules for admission to these brotherhoods only, not church law for slaves or marriages in general. Clarke's footnotes on how they were received are his own."
+  },
+  {
+   "id": "p3",
+   "label": "Children brought up in the brotherhood",
+   "ref": "Longer Rules 15",
+   "lines": [
+    14256,
+    14544
+   ],
+   "anchor": {
+    "line": 14264,
+    "words": "Since the Lord says: “Suffer the children to come unto"
+   },
+   "speaker": "Basil, answering those gathered with him",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Orphans are accepted at once and other children from parents before witnesses. They live apart from adults, are taught from Scripture, are disciplined, and make a vow of virginity only once reason has developed.",
+   "limit": "A rule for how these houses should raise children. It does not show how Christian families raised them, or how the rule was carried out."
+  },
+  {
+   "id": "p4",
+   "label": "Opening the heart, and correcting the Superior",
+   "ref": "Longer Rules 26-27",
+   "lines": [
+    15842,
+    15904
+   ],
+   "anchor": {
+    "line": 15848,
+    "words": "Every man in a subordinate position"
+   },
+   "speaker": "Basil, answering those gathered with him",
+   "questions": [
+    "C7.S5",
+    "C14.S6"
+   ],
+   "establishes": "Members are to reveal their inner thoughts to those entrusted with caring for the weak. A Superior suspected of an offence is to be admonished by brothers senior in age and wisdom.",
+   "limit": "A monastic discipline, not penance for the whole church. The scan prints the second heading with a wrong number, and Clarke's note says the first heading does not describe its content well."
+  },
+  {
+   "id": "p5",
+   "label": "Work and the hours of prayer",
+   "ref": "Longer Rules 37",
+   "lines": [
+    16968,
+    17350
+   ],
+   "anchor": {
+    "line": 16978,
+    "words": "Since our Lord Jesus Christ says: ‘‘ Worthy of his food is"
+   },
+   "speaker": "Basil, answering those gathered with him",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "Prayer is no excuse for idleness. Praise can go on during work, and set times of prayer run from dawn through the day to midnight and before dawn, with variety to keep attention.",
+   "limit": "The timetable is a rule for brotherhoods. It is not evidence of how often lay Christians prayed."
+  },
+  {
+   "id": "p6",
+   "label": "Should Christians use medicine?",
+   "ref": "Longer Rules 55",
+   "lines": [
+    18678,
+    19058
+   ],
+   "anchor": {
+    "line": 18684,
+    "words": "Just * as each of the arts has been given us by God"
+   },
+   "speaker": "Basil, answering those gathered with him",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "Medicine is a gift of God to be used without putting all hope in it. Illness can have several causes, including correction for sin and testing, and some cases call for endurance instead of treatment.",
+   "limit": "One teacher's answer to his brotherhoods. It gives reasons for illness in general and should not be applied as a verdict on any person's sickness."
+  },
+  {
+   "id": "p7",
+   "label": "May anyone act without Scripture's witness?",
+   "ref": "Shorter Rules, preface and 1",
+   "lines": [
+    19070,
+    19226
+   ],
+   "anchor": {
+    "line": 19142,
+    "words": "Is it lawful or expedient for a man to allow himself to do or say"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "What Scripture commands or forbids may not be changed by anyone. For matters it passes over, the answer applies Paul's rule that not all lawful things help, and asks for mutual submission.",
+   "limit": "This answers a question about conduct in these communities. It is not a full account of how Basil weighed unwritten church tradition."
+  },
+  {
+   "id": "p8",
+   "label": "Sin after baptism and forgiveness",
+   "ref": "Shorter Rules 13-15",
+   "lines": [
+    19570,
+    19672
+   ],
+   "anchor": {
+    "line": 19580,
+    "words": "If it be possible to number the multitude of God’s mercies"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C4.S4",
+    "C14.S5"
+   ],
+   "establishes": "No one should despair after sinning since baptism, because God's mercy has no measure. Every sin is forgiven to those who repent worthily, but authority to forgive depends on the penitent's obedience and agreement.",
+   "limit": "Answers given within the brotherhoods, where authority to forgive is tied to the person entrusted with the penitent's soul. Clarke's footnote on earlier practice is his own."
+  }
+ ]
+}

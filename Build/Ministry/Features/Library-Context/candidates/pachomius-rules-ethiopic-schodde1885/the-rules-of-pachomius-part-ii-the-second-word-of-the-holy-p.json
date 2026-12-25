@@ -28,9 +28,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Schodde holds the three parts to differ in origin and date; his judgment of near-authentic Pachomian wording is given for the first part, not this one.",
+   "statement": "Schodde holds the three parts to differ in origin and date. His words about closeness to Pachomius' own days and pen are about the first part.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 162,
@@ -39,19 +39,35 @@
     {
      "line": 162,
      "words": "The first part is, as we have seen, the same as the Greek form"
+    },
+    {
+     "line": 162,
+     "words": "if not verbatim from his pen, are yet authentic enough"
     }
    ]
   },
   {
    "id": "c3",
    "field": "genre",
-   "statement": "Short, practical commands about daily conduct, many beginning 'And let no one', often with a stated penalty.",
+   "statement": "Short, practical commands on prayer, meals, the sick, newcomers, possessions and conduct between monks, some with a rebuke, judgment or penance attached.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 192,
      "words": "let him be rebuked before the altar"
+    },
+    {
+     "line": 194,
+     "words": "who is sick, asking what is desired"
+    },
+    {
+     "line": 196,
+     "words": "any one who comes out of the world"
+    },
+    {
+     "line": 196,
+     "words": "no one shall at all accumulate anything whatever"
     },
     {
      "line": 200,
@@ -79,7 +95,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "The rules watch conduct closely: little may be done, taken or undertaken without the prior's knowledge.",
+   "statement": "The rules set the prior over daily conduct: a monk may not go out, cut hair, take from a brother or start work without the prior's knowledge.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,13 +106,17 @@
     {
      "line": 204,
      "words": "And no one shall take anything whatever from his brother without the knowledge"
+    },
+    {
+     "line": 204,
+     "words": "And no one shall enter upon an act to undertake a work"
     }
    ]
   },
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "After the closing formula of the rules, a third-person account calls this 'the second word' and tells of Pachomius' sister and the women who gathered around her.",
+   "statement": "The commands end with a promise of the Eternal Kingdom. After words naming 'the second word of the holy Pachomius', a third-person account tells of his sister and the women who gathered at her urging.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -177,6 +197,23 @@
      "words": "cloister without the knowledge of the prior"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Dillmann published the Ethiopic in 1866 from a manuscript owned by d'Abbadi, compared with a copy in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "were published by Prof. Dillmann, in his Chrestomathia Aethiopica, 1866"
+    },
+    {
+     "line": 162,
+     "words": "compared with a copy in the British Museum"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -211,7 +248,7 @@
     "C7.S3",
     "C7.S4"
    ],
-   "establishes": "Monks hurry to psalm-singing while reading or praying, are rebuked for talk, laughter or missed prayers, and go over Gospel passages walking home.",
+   "establishes": "Monks hurry to psalm-singing while reading or praying. Talk, laughter or a missed prayer brings rebuke, and three missed at night bring judgment. They go over Gospel passages walking home.",
    "limit": "Commands of uncertain date; they show what was required, not how well it was kept."
   },
   {
@@ -232,7 +269,7 @@
     "C12.S4"
    ],
    "establishes": "Meals are quiet and watched; the prior is to meet a sick brother's wishes, and sick food, with wine, is kept separate and not abundant.",
-   "limit": "One house rule; it says little about kinds of illness or treatment."
+   "limit": "Commands from one rule about table and sick food; they show what was required, not how the sick fared."
   },
   {
    "id": "p3",
@@ -252,15 +289,15 @@
     "C10.S3",
     "C12.S2"
    ],
-   "establishes": "Newcomers learn the Gospel prayer and psalms while tried in the vestibule, give up worldly clothes and goods, and keep only a listed set of garments.",
-   "limit": "Concerns entry into the monastic community; the lines do not speak of baptism."
+   "establishes": "A newcomer learns the Gospel prayer and psalms, is tried in the vestibule, then hands over worldly clothes and goods. Monks may accumulate only listed clothing and what superiors give them.",
+   "limit": "A rule for entering a monastery, not for joining the church at large; it shows what was ordered, not what was done."
   },
   {
    "id": "p4",
    "label": "Conduct between brothers",
    "ref": "Part II",
    "lines": [
-    200,
+    198,
     204
    ],
    "anchor": {

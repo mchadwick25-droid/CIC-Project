@@ -32,28 +32,28 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "An editorial note in the 1885 edition dates the work to about 208, following the historian Neander.",
+   "statement": "An editorial note in the 1885 edition dates the work to about 208, giving Neander as its authority.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 635,
      "words": "Written, according to Neander, about"
-    },
-    {
-     "file": "anf03_tertullian.xml",
-     "line": 920,
-     "words": "commentators cannot agree as to who the three Augusti are"
     }
    ]
   },
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "Another held introduction says the date turns on who the three joint emperors are; rival identifications put it some twelve years or so apart.",
+   "statement": "The introduction in the volume before this says the date turns on who the three joint emperors are; rival identifications put it some twelve years or so apart.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 920,
+     "words": "commentators cannot agree as to who the three Augusti are"
+    },
     {
      "file": "anf03_tertullian.xml",
      "line": 921,
@@ -63,6 +63,25 @@
      "file": "anf03_tertullian.xml",
      "line": 922,
      "words": "Hence we have a difference of some twelve years"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "That introduction's author inclines to the later date, and says Salmasius and Neander support it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 931,
+     "words": "I should incline to agree, like Salmasius, with those who assign the later date"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 934,
+     "words": "supported in it by the authority of Neander"
     }
    ]
   },
@@ -137,9 +156,9 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "The translator says he kept all the work's extravagances, believing them intentional here. Its playful exaggeration should not be read as sober reporting.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The translator says he kept all the author's extravagances, believing them intentional here. The work's playful exaggeration therefore needs care when it is used as evidence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 1242,
@@ -182,7 +201,7 @@
    "field": "uncertainty",
    "statement": "The American editor reports that his Edinburgh translator took the garment for the ascetics' mantle. He allows it may be so, though his note calls the point questionable.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1421,
@@ -210,12 +229,59 @@
      "words": "Translated by the Rev. S. Thelwall"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A note by Salmasius, printed in Oehler's 1853 edition, argues that the mantle was then the dress of presbyters only, not of all who professed Christianity.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 80731,
+     "words": "proflterentur  babitam  Tuisse  piUnsi ted  solorum  preftbyterorna"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 80743,
+     "words": "(Cl  .S«lm.i&ius.)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Oehler's 1853 preface lists the work in several manuscripts of the fifteenth century, among them ones at Leiden and Florence. Thelwall calls one passage of chapter 2 hopelessly corrupt.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 331,
+     "words": "Leidensis,  membr.  saec  XV"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 339,
+     "words": "13.  De  Pallio"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 349,
+     "words": "Laurentianae,  pluL  26"
+    },
+    {
+     "line": 846,
+     "words": "intelligible sense to this hopelessly corrupt passage"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "transmission",
-   "looked_in": "the work and its notes and elucidations, lines 631-1461, and the volume's introductory notice, lines 532-605"
+   "field": "date",
+   "looked_in": "a settled date: the work and its notes, lines 631-1461, and the introduction in anf03_tertullian.xml, lines 880-940"
   }
  ],
  "passages": [
@@ -225,7 +291,7 @@
    "ref": "ch. 1",
    "lines": [
     641,
-    716
+    714
    ],
    "anchor": {
     "line": 643,

@@ -38,13 +38,18 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume's note places Victorinus toward the end of the third century and says he died in the persecution of 304.",
+   "statement": "The date rests on the author's life. The volume's note places Victorinus toward the end of the third century and says he died in the persecution of 304.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 11421,
      "words": "who flourished towards the end of the third century"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40945,
+     "words": "Bishop of Pettau 303, died 304"
     }
    ]
   },
@@ -108,7 +113,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "Haussleiter reports that a single Lambeth manuscript remained the only source of the text, and that William Cave first edited it in 1688.",
+   "statement": "Haussleiter reports that one Lambeth manuscript remained the only source. This part he dates to the tenth or eleventh century, others to the ninth. William Cave first edited it in 1688.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -121,13 +126,18 @@
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
      "line": 942,
      "words": "Lambethano edidit et Victorino Petauionensi uindicauit"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 969,
+     "words": "fol.  1—80  saec.  X— XI"
     }
    ]
   },
   {
    "id": "c7",
    "field": "language",
-   "statement": "It was written in Latin. Jerome says Victorinus was less at home in Latin than Greek, so his works are noble in thought but inferior in style.",
+   "statement": "It was written in Latin. Jerome says Victorinus was not equally familiar with Latin and Greek, so his works are noble in thought but inferior in style.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -240,6 +250,48 @@
      "words": "Behold the seven horns of the Lamb"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English has the writer say he set forth Christ's humanity to the Jews. Haussleiter's Latin has Christ himself showing it to them. The sentence is no evidence of the writer's audience.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11519,
+     "words": "I have also set forth His humanity to the Jews"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 4022,
+     "words": "quoque  humanitatem  suam  etiam  his  modis  ostendit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Haussleiter counts Victorinus a believer in Christ's thousand-year reign. He adds that Victorinus drew no line between the pre-existent Christ and the Holy Spirit, and dates his theology before Nicaea.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 909,
+     "words": "eum  chiliastam  fuisse"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 910,
+     "words": "eumque  nullum  discrimen"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 912,
+     "words": "theologiam  eius  ante  tempora"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,16 +302,20 @@
   {
    "field": "occasion",
    "looked_in": "the text and footnote, lines 11415-11530; Haussleiter's prolegomena on the tractate, lines 895-960"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for this piece itself, apart from the author's life: the text and footnote, lines 11415-11530; Haussleiter's prolegomena, lines 895-960"
   }
  ],
  "passages": [
   {
    "id": "p1",
    "label": "Why this church fasts on the fourth, sixth and seventh days",
-   "ref": "'Now is manifested' to Moses' raised hands",
+   "ref": "'Now is manifested' to the battle on the Sabbath",
    "lines": [
     11429,
-    11441
+    11446
    ],
    "anchor": {
     "line": 11437,
@@ -273,7 +329,7 @@
    ],
    "establishes": "The writer ties fasting to Christ's arrest and passion, prolongs it until the Lord's day, and rejects seeming to keep Sabbath with Jews.",
    "limit": "One church writer's account of practice. The English garbles the seventh-day sentence; check the Latin. His words on Jews are polemic.",
-   "read_with": "Haussleiter's Latin, lines 3840-3880."
+   "read_with": "Haussleiter's Latin, lines 3814-3881."
   },
   {
    "id": "p2",
@@ -292,8 +348,8 @@
     "C3.S8",
     "C5.S2"
    ],
-   "establishes": "Old Testament figures broke the Sabbath to point to a true one: a seventh millennium when Christ reigns with his elect.",
-   "limit": "One writer's reading by number and type. The English of the Isaiah and Matthew sentence is garbled."
+   "establishes": "Joshua, Mattathias and others are said to have broken the Sabbath, pointing to a true one: a seventh thousand years when Christ reigns with his elect.",
+   "limit": "One writer's reading by number and type. The claim about Isaiah breaking the Sabbath is his report of Matthew; check it against the Gospel."
   },
   {
    "id": "p3",
@@ -312,7 +368,7 @@
     "C5.S4",
     "C13.S4"
    ],
-   "establishes": "Events of Christ's life are matched to the days of creation and Adam's fall; twelve angels serve the day and twelve the night.",
+   "establishes": "Events of Christ's life are matched to the days of creation and Adam's fall; twelve angels of the day and twelve of the night are the elders before God's throne.",
    "limit": "A symbolic scheme, not a calendar proof. The English of several stages differs from the Latin."
   }
  ]

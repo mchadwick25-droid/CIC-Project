@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-sacrae-vol1-lat-g/fragments-of-claudius-apollinaris",
+ "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+ "title": "Fragments of Claudius Apollinaris of Hierapolis",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846--fragments-of-claudius-apollinaris",
+  "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846--fragments-of-claudius-apollinaris-2"
+ ],
+ "work_lines": [
+  8912,
+  9825
+ ],
+ "in_brief": "Three short pieces from Apollinaris, bishop of Hierapolis: a report of rain given to a praying legion, and two passages on the date of the Passover. Routh adds what later writers said of his works, and long notes on the disputes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome, quoted by Routh, says Apollinaris, bishop of Hierapolis in Asia, flourished under Marcus Antoninus and gave him a notable book for the Christian faith.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8919,
+     "words": "APOLLINARIS, Asi"
+    },
+    {
+     "line": 8920,
+     "words": "sub Imperatore M. Antonino Vero floruit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Routh places him at the same time as Melito.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8957,
+     "words": "QUI EODEM TEMPORE, QUO MELITO, FLORUIT"
+    },
+    {
+     "line": 8920,
+     "words": "sub Imperatore M. Antonino Vero floruit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Eusebius lists an address to the emperor, five books to the Greeks, two On Truth, two to the Jews and later writings against the Phrygian heresy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9156,
+     "words": "πρὸς τὸν προειρημένον βασιλέα"
+    },
+    {
+     "line": 9182,
+     "words": "sola ad nos pervenerunt. Oratio ad"
+    },
+    {
+     "line": 9186,
+     "words": "veritate duo. Duo item adversus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Eusebius lists among his works an address to the emperor Marcus Aurelius Antoninus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9156,
+     "words": "πρὸς τὸν προειρημένον βασιλέα"
+    },
+    {
+     "line": 9182,
+     "words": "nos pervenerunt. Oratio ad"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Passover passage answers people who, through ignorance, dispute and say the Lord ate the lamb on the fourteenth and suffered on the great day of unleavened bread.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9047,
+     "words": "Quidam igitur sunt, qui ex"
+    },
+    {
+     "line": 9052,
+     "words": "doctrina : aiuntque xiv. agnum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Apollinaris holds that the fourteenth is the Lord's true Passover, when the Son of God was the great sacrifice in place of the lamb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9079,
+     "words": "Decima quarta veri Paschatis"
+    },
+    {
+     "line": 9081,
+     "words": "pro agno Dei filius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The fragments are a short historical notice, apparently from an unnamed book, and two arguments from a book on the Passover.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8964,
+     "words": "LIBRO INCERTO."
+    },
+    {
+     "line": 9008,
+     "words": "LIBRO DE PASCHATE."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Eusebius preserves the words about the legion; the two Passover passages come from the preface to the Paschal Chronicle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8967,
+     "words": "inquit Eusebius lib. v. Hist. cap. 5."
+    },
+    {
+     "line": 9034,
+     "words": "runtur hec in Praefat. Chronici"
+    },
+    {
+     "line": 9486,
+     "words": "voeatur, Chronici Paschalis, sive Alexandrini"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Routh reports that Tillemont and Lardner would give the two Passover fragments to Pierius of Alexandria; Routh finds no reason to take them from Apollinaris.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9495,
+     "words": "Lardnerus interea, post Tillemontium"
+    },
+    {
+     "line": 9501,
+     "words": "mihi quidem videtur, quod abjudieare"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Scaliger, and Valesius in Routh's notes, say the legion was called 'thundering' long before Marcus, and Valesius doubts a whole legion was Christian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9400,
+     "words": "Jamdudum monuit Sealiger"
+    },
+    {
+     "line": 9440,
+     "words": "sentio, parum mihi probabile videtur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The notes report that pagan writers who mention the rain credit it either to magicians' spells or to the emperor Marcus's own prayers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9351,
+     "words": "qui hujus rei meminerunt"
+    },
+    {
+     "line": 9353,
+     "words": "cibus Imp. Marci."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Jerome names an Apollinaris among believers in an earthly thousand-year reign; Routh argues this is the later Apollinaris of Laodicea, not the bishop of Hierapolis.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 9817,
+     "words": "A pollinarem Laodicenum significari"
+    },
+    {
+     "line": 9821,
+     "words": "Est igitur pro"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The fragments are printed in Greek with Latin versions beside them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9009,
+     "words": "Εἰσὶ τοίνυν ot"
+    },
+    {
+     "line": 9047,
+     "words": "Quidam igitur sunt, qui ex"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan damages the Greek and mixes the two columns. Check any Greek wording against the page image before quoting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS: check every Greek reading"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is volume one of the second edition of Routh's Reliquiae sacrae, Oxford 1846. Routh says the first appeared over thirty years earlier, and that the notes are now much changed and enlarged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "EDITIO ALTERA."
+    },
+    {
+     "line": 285,
+     "words": "ANNI plus triginta sunt"
+    },
+    {
+     "line": 291,
+     "words": "sunt tamen multa in"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The legion's prayer and the rain",
+   "ref": "Eusebius, History 5.5",
+   "lines": [
+    8967,
+    9002
+   ],
+   "anchor": {
+    "line": 8986,
+    "words": "Atque ea res tum a scriptoribus"
+   },
+   "speaker": "Eusebius, reporting and quoting Apollinaris",
+   "questions": [
+    "C9.S4",
+    "C13.S3"
+   ],
+   "establishes": "Eusebius says Christian writers, Apollinaris among them, credit the rain to prayer; Apollinaris says the legion received a 'thunder' name from the emperor.",
+   "limit": "Only the clause on the name is quoted from Apollinaris. The legion's name and story are disputed in the notes.",
+   "read_with": "The note at lines 9400-9470"
+  },
+  {
+   "id": "p2",
+   "label": "The Passover: when did the Lord suffer",
+   "ref": "Paschal Chronicle, from the book On the Passover",
+   "lines": [
+    9007,
+    9140
+   ],
+   "anchor": {
+    "line": 9079,
+    "words": "Decima quarta veri Paschatis"
+   },
+   "speaker": "Apollinaris",
+   "questions": [
+    "C7.S6",
+    "C1.S3"
+   ],
+   "establishes": "Rejects the view that Jesus ate the lamb and died on the feast day; calls the fourteenth the true Passover, with Christ as sacrifice, water and blood flowing.",
+   "limit": "One side in the Passover dispute, known through a later chronicle. The authorship was questioned by some older scholars."
+  },
+  {
+   "id": "p3",
+   "label": "Serapion passes on Apollinaris against the new prophecy",
+   "ref": "Eusebius, History 5.19",
+   "lines": [
+    9202,
+    9240
+   ],
+   "anchor": {
+    "line": 9211,
+    "words": "Atque ut sciatis, inquit, qualiter"
+   },
+   "speaker": "Serapion of Antioch, quoted by Eusebius",
+   "questions": [
+    "C6.S5",
+    "C2.S4"
+   ],
+   "establishes": "Serapion says the brotherhood everywhere rejected the movement called the new prophecy, and that he sends Apollinaris's writing to show it.",
+   "limit": "Serapion's polemical claim about how widely it was rejected. Apollinaris's own words are not given here."
+  },
+  {
+   "id": "p4",
+   "label": "Christ had a human soul",
+   "ref": "Socrates, Church History 3.7",
+   "lines": [
+    9245,
+    9272
+   ],
+   "anchor": {
+    "line": 9264,
+    "words": "et Apollinaris Hierapoltanus"
+   },
+   "speaker": "Socrates, a later church historian",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Socrates says the ancients, including Apollinaris of Hierapolis, wrote that the incarnate Christ had a soul, as something already agreed.",
+   "limit": "A later historian's summary, made in a fourth-century setting. It quotes nothing from Apollinaris."
+  }
+ ]
+}

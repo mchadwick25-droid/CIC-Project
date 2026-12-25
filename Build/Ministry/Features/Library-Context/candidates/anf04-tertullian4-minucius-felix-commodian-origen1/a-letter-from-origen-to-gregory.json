@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume's editor dates it about 230, when Gregory was unbaptized. The volume 6 editor says Gregory's farewell speech, placed about 238, doubtless called it forth.",
+   "statement": "The volume's editor dates it about 230. The volume 6 editor says Gregory's farewell speech, about 238, called it forth. The volume 9 introduction, citing Dräseke, says about 235, before the speech.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -53,6 +53,16 @@
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 2297,
      "words": "a.d. 238.] Gallandi,"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20194,
+     "words": "was written about 235, when Origen"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20200,
+     "words": "Gregory at Cæsarea about 239"
     }
    ]
   },
@@ -76,7 +86,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Origen writes to ask Gregory to devote his powers to Christianity, drawing on Greek philosophy, geometry and astronomy as preparation and as help with Scripture.",
+   "statement": "Origen wants Gregory to devote his powers to Christianity. He asks him to take from Greek philosophy a preparation for it, and from geometry and astronomy help in explaining Scripture.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -87,15 +97,19 @@
     {
      "line": 35752,
      "words": "I wish to ask you to extract from the philosophy of"
+    },
+    {
+     "line": 35754,
+     "words": "Christianity, and from geometry and astronomy what will serve to"
     }
    ]
   },
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a short letter of fatherly counsel. The volume's Life of Origen doubts whether, being so brief, it is more than a fragment of the original.",
+   "statement": "It is a short letter of fatherly counsel. The volume's Life of Origen questions, from its brevity, whether it is more than a fragment. The Eusebius volume's note counts it preserved entire.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 35830,
@@ -108,13 +122,18 @@
     {
      "line": 22025,
      "words": "a fragment of the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37211,
+     "words": "Only two epistles are"
     }
    ]
   },
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Origen values Greek learning as a servant of Christianity, but says from experience that few take only what is useful and many produce heresies from it.",
+   "statement": "Origen values Greek learning as a help to Christianity, but says from experience that not many take only what is useful, and that others produce heretical notions from it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -135,9 +154,9 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "The letter also stands as chapter XIII of the Philocalia, a collection of extracts from Origen that the volume's Life ascribes to Basil and Gregory of Nazianzus.",
+   "statement": "The letter also stands as chapter XIII of the Philocalia, extracts from Origen. The volume's Life credits that collection to Basil and Gregory of Nazianzus; the volume 9 introduction, to Basil and Gregory of Nyssa.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "origen_philocalia_lewis1911.txt",
@@ -156,16 +175,30 @@
     {
      "line": 22031,
      "words": "passages of Scripture, and executed by Basil the Great and"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20186,
+     "words": "or collection of extracts from Origen’s works drawn up by Gregory"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20187,
+     "words": "of Nyssa and Basil of Cæsarea"
     }
    ]
   },
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Two held English versions differ in wording: this one calls the school subjects 'fellow-helpers' to philosophy, while Lewis's 1911 Philocalia calls them its handmaidens.",
+   "statement": "This English is headed as Crombie's. Two other versions are held. Where Crombie calls geometry and the rest 'fellow-helpers' to philosophy, Lewis's 1911 Philocalia has 'handmaidens' and volume 9 has 'ancillary'.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 21332,
+     "words": "Translated by the Rev. Frederick"
+    },
     {
      "line": 35757,
      "words": "as fellow-helpers to philosophy"
@@ -174,15 +207,20 @@
      "file": "origen_philocalia_lewis1911.txt",
      "line": 149,
      "words": "they are the handmaidens of philosophy"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20221,
+     "words": "astronomy as being ancillary to philosophy"
     }
    ]
   },
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The volume 6 translator says Gregory studied some five years under Origen, and the letter followed him home to Neo-Caesarea.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The volume 6 translator says the letter followed Gregory home to Neo-Caesarea after some five years under Origen. The volume 9 introduction judges from the letter's tenor that he had gone to Egypt.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
@@ -193,6 +231,16 @@
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 813,
      "words": "city. Soon, however, a letter followed him to Neo-Cæsareia,"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20196,
+     "words": "under Maximinus Thrax to Cappadocia; while Gregory, to judge from the"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20197,
+     "words": "tenor of this Epistle, had gone to Egypt."
     }
    ]
   },
@@ -254,16 +302,48 @@
      "words": "indispensable to the knowledge of the things of God."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The volume's editor calls the letter doubtless genuine and says it had very great consequences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35842,
+     "words": "This golden letter"
+    },
+    {
+     "line": 35843,
+     "words": "doubtless genuine, was attended with very great consequences"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The volume 9 introduction, citing Dräseke, has Origen in Cappadocia when he wrote, having fled there from persecution under Maximinus Thrax.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20195,
+     "words": "pupil at Cæsarea for some years, had fled before the persecution"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20196,
+     "words": "under Maximinus Thrax to Cappadocia"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "language",
    "looked_in": "the letter and elucidation, lines 35736-35851; the Life of Origen, lines 22000-22045; the Philocalia chapter XIII, lines 148-151"
-  },
-  {
-   "field": "place",
-   "looked_in": "the letter and elucidation, lines 35736-35851; the volume 6 notices of Gregory, lines 755-830"
   }
  ],
  "passages": [
@@ -300,11 +380,10 @@
    },
    "speaker": "Origen, writing to Gregory",
    "questions": [
-    "C5.S2",
     "C7.S3"
    ],
    "establishes": "Origen tells Gregory to study Scripture with care and faith, to seek its meaning, and to treat prayer as indispensable to understanding it.",
-   "limit": "Personal counsel to a student. It gives the manner of reading Origen urged, not a method of interpretation in detail."
+   "limit": "Personal counsel to a student, about prayer for understanding Scripture. It gives no form of prayer and no detailed method of interpretation."
   }
  ]
 }

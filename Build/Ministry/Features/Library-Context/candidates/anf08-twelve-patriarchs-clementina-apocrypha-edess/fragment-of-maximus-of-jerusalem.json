@@ -10,7 +10,7 @@
   71878,
   72420
  ],
- "in_brief": "A piece of a Greek dialogue arguing that matter is not uncreated and cannot explain evil without making God its cause. It is preserved through Eusebius. The held texts disagree on whether this Maximus was a bishop of Jerusalem.",
+ "in_brief": "A piece of a Greek dialogue arguing that matter is not uncreated, and that adding it does not free God from blame for evil. It is preserved through Eusebius under the name Maximus. Whether he was Jerusalem's bishop, or the text is really by Methodius, is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "A note to Eusebius in another volume calls the identification with the bishop baseless, since Eusebius never calls this writer a bishop.",
+   "statement": "A note to Eusebius in another volume calls the identification with the bishop baseless: it rests on a common name, and Eusebius does not call this writer a bishop where he cites him.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -43,7 +43,7 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 31842,
+     "line": 31843,
      "words": "and hence Gallandius"
     }
    ]
@@ -53,7 +53,7 @@
    "field": "date",
    "statement": "The American editor dates him 185-196 and reports from Jerome that he lived under Commodus and Severus.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 71882,
@@ -162,17 +162,22 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The work is Greek: the translation notes discuss Greek readings, and the Eusebius note quotes its title in Greek.",
+   "statement": "The text translated is Greek: the notes discuss Greek readings, and the note to Eusebius describes a Greek extract, On Matter.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 71953,
+     "line": 71954,
      "words": "the reading of one"
     },
     {
      "line": 72001,
      "words": "added from Migne"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31803,
+     "words": "is found a long extract from a work of Maximus"
     }
    ]
   },
@@ -207,6 +212,61 @@
     {
      "line": 72026,
      "words": "Such is my opinion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Harnack in 1904 says the piece Eusebius cites as by \"Maximus\" is really by Methodius, from On Free Will, and regards Zahn as having proved the mix-up.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8731,
+     "words": "in  Wahrheit  des  Methodius"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8732,
+     "words": "ist  von  Zahn"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "If Harnack is right that Methodius wrote it, the text belongs later than Maximus's time; he says Methodius may already have been writing about 270.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8731,
+     "words": "in  Wahrheit  des  Methodius"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8737,
+     "words": "kann  schon  um  d.  J.  270  geschrieben"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The arguing speaker says that if evils are qualities, God who made the qualities made them too, so adding matter as evil's cause does not help.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72105,
+     "words": "God will also be the former of that which is evil"
+    },
+    {
+     "line": 72107,
+     "words": "it seems to me"
     }
    ]
   }

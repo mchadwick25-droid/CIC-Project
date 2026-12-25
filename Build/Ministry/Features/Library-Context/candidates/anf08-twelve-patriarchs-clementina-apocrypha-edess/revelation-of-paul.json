@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Dates given: Tischendorf, followed by this translator's notice, says 380; the editor of the Latin version says about 388, when the book claims it was found.",
+   "statement": "The editors differ. Tischendorf, followed by this translator's notice, says 380. The introduction to the Latin version says probably about 388, the year it gives for the book's claimed discovery.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -49,6 +49,11 @@
     {
      "line": 10983,
      "words": "it is largely indebted to previous Apocalyptic writings, about the time",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 10984,
+     "words": "when it purports to have been discovered at Tarsus",
      "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
     }
    ]
@@ -144,13 +149,17 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It honours those living in deserts and fasting, condemns drunken or uncaring clergy, and consigns to a sealed well those denying Mary as mother of God or the eucharist.",
+   "statement": "It honours fasting desert-dwellers. It condemns clergy who served after eating and drinking or neglected widows, and those denying that Mary is mother of God or that the eucharist is Christ's flesh and blood.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 55103,
      "words": "world for Thy holy name’s sake, who in deserts, and mountains"
+    },
+    {
+     "line": 55388,
+     "words": "presbyter; and when he had eaten and"
     },
     {
      "line": 55393,
@@ -187,6 +196,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 36443,
+     "words": "Of these, the Greek text of the"
+    },
+    {
      "line": 36490,
      "words": "There appear to be versions of it in Coptic"
     },
@@ -218,7 +231,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Tischendorf found the text in 1843 and published it in 1866, from a Milan manuscript no earlier than the fifteenth century, with another two centuries older.",
+   "statement": "Tischendorf found the text in 1843 and published it in 1866, from a Milan manuscript no earlier than the fifteenth century. Another is two centuries older; both seem copied from one original.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -271,14 +284,40 @@
      "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Syriac wording differs where the Greek condemns those denying Mary as mother of God. The footnote recalls the dispute over that title, ended by Nestorius's condemnation at Ephesus in 431.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55441,
+     "words": "The Syriac has"
+    },
+    {
+     "line": 55445,
+     "words": "in the text was the occasion of the three years"
+    }
+   ]
+  },
+  {
+   "id": "c16",
    "field": "place",
-   "looked_in": "the translator's notice, lines 36480-36501, and the other volume's introduction, anf09 lines 10946-11002 (that editor suggests Jerusalem only as probable)"
+   "statement": "The introduction to the Latin version suggests Jerusalem: the story says the original was sent there, which probably shows where the book was composed or first circulated.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10986,
+     "words": "original to Jerusalem probably indicates the place where it was",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -324,7 +363,7 @@
    "label": "Repentance, the Acherusian lake and the city of God",
    "ref": "The land of the righteous",
    "lines": [
-    55264,
+    55263,
     55301
    ],
    "anchor": {
@@ -333,9 +372,10 @@
    },
    "speaker": "Paul and the angel",
    "questions": [
-    "C3.S5"
+    "C3.S5",
+    "C3.S6"
    ],
-   "establishes": "Those who repent are given to Michael, cast into the lake and brought into the city, where those who denied themselves receive a great reward.",
+   "establishes": "Righteous souls are kept in the land of the meek until the resurrection. Those who repent are given to Michael, cast into the lake and brought into the city, where the self-denying are richly rewarded.",
    "limit": "One writer's picture of reward, shaped by praise of self-denial."
   },
   {
@@ -356,7 +396,7 @@
     "C6.S8",
     "C8.S5"
    ],
-   "establishes": "Sinners stand in rivers of fire and pits; a presbyter, bishop and deacon are punished; women who killed their infants are beaten and the infants cry out.",
+   "establishes": "Sinners stand in fiery rivers. A presbyter and deacon who served after eating and drinking, and an uncaring bishop, are punished; women who killed their infants are beaten and the infants cry out.",
    "limit": "Lurid visionary warning from one anonymous writer. It shows what this writer condemned, not how often such things happened."
   },
   {
@@ -377,7 +417,7 @@
     "C3.S1",
     "C7.S2"
    ],
-   "establishes": "Some are beyond any angel's pleading; for others, at Gabriel's and Paul's plea, the Son of God grants rest for the night and day of the Lord's day.",
+   "establishes": "Those who deny that the eucharist is Christ's flesh and blood lie beyond any angel's pleading. Then, for Gabriel's and Paul's sake, those in torment are granted rest for a night and the Lord's day.",
    "limit": "The passage grants a rest, not release. It is this book's vision and does not speak for the church generally."
   },
   {
@@ -396,7 +436,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "Moses weeps over his people and says everlasting fire awaits those who did not understand the crucifixion; the prophets say the Jews persecuted them and stayed stony-hearted.",
+   "establishes": "Moses weeps over his people and says everlasting fire is prepared for the Jews, who did not understand at the crucifixion; Jeremiah says the Jews stoned him, and Ezekiel calls their heart stony.",
    "limit": "Words put into biblical figures by a later anonymous writer. Read as anti-Jewish polemic, not as anything those figures said."
   }
  ]

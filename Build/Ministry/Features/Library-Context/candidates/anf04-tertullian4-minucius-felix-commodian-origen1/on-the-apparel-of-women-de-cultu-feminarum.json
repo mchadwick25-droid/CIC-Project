@@ -10,7 +10,7 @@
   1477,
   2651
  ],
- "in_brief": "Tertullian urges Christian women to give up ornament, cosmetics and showy dress. He argues from Eve's sin, from the fallen angels of the book of Enoch, and from modesty. He ends by telling them to be ready for martyrdom.",
+ "in_brief": "Tertullian urges Christian women to give up showy dress, jewels and cosmetics. He argues from Eve's sin, from the fallen angels of the book of Enoch, and from modesty. He speaks of the time as one of martyrdom. Scholars disagree whether he wrote before or after joining Montanism.",
  "claims": [
   {
    "id": "c1",
@@ -39,11 +39,6 @@
     {
      "line": 1485,
      "words": "Written about a.d. 202. See Kaye"
-    },
-    {
-     "file": "anf03_tertullian.xml",
-     "line": 1143,
-     "words": "Montanist (probably)"
     }
    ]
   },
@@ -91,7 +86,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "He says most women behave as if modesty meant only bodily chastity, and dress and adorn themselves like the women of the nations.",
+   "statement": "He says most women behave as if modesty meant only bodily chastity, and go about looking like the women of the nations.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -102,6 +97,10 @@
     {
      "line": 1912,
      "words": "arrangement of dress and ornament"
+    },
+    {
+     "line": 1914,
+     "words": "wearing in their gait the self-same appearance as the women of the nations"
     }
    ]
   },
@@ -245,11 +244,47 @@
      "words": "Translated by the Rev. S. Thelwall"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The first book has reached us unevenly. The Agobard manuscript lacks its first four chapters and the start of the fifth; other copies and older editions title it 'On Women's Dress'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 228,
+     "words": "libri  de  cultu  feminarum  prioris  capita quattuor  prima  cum  initio  quinti"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 64427,
+     "words": "huius  libri  praeferunt  DE  HABITV  MVLIEBRI"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The second book ends by calling the present a time of iron, when robes of martyrdom are being prepared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2588,
+     "words": "But Christians always, and now more than ever"
+    },
+    {
+     "line": 2589,
+     "words": "the stoles of martyrdom are (now) preparing"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "transmission",
+   "field": "place",
    "looked_in": "both books with notes and elucidation, lines 1477-2651"
   }
  ],
@@ -271,7 +306,8 @@
     "C8.S2"
    ],
    "establishes": "He argues that women should dress in penitence because Eve brought in sin and death, and calls each woman the devil's gateway.",
-   "limit": "One author's argument, in a treatise on dress. It does not show what women thought, or what all Christians taught."
+   "limit": "One author's argument, in a treatise on dress. It does not show what women thought, or what all Christians taught.",
+   "read_with": "Book I, ch. 2, lines 1603-1611, where he says women are promised the same angelic nature and dignity as men"
   },
   {
    "id": "p2",
@@ -289,7 +325,7 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "He says angels taught the arts of ornament, then defends the book of Enoch against those who do not receive it.",
+   "establishes": "He says fallen angels taught the arts of ornament, and that women are promised the same angelic nature as men. He then defends the book of Enoch against those who do not receive it.",
    "limit": "His own case for a disputed book. It shows there was disagreement, not how widespread either view was."
   },
   {
@@ -306,7 +342,6 @@
    },
    "speaker": "Tertullian",
    "questions": [
-    "C8.S4",
     "C12.S2"
    ],
    "establishes": "Christian women should not invite desire, should not glory in beauty, and need not adorn themselves to keep a husband, whether believer or not.",
@@ -346,9 +381,9 @@
    "speaker": "Tertullian",
    "questions": [
     "C12.S1",
-    "C8.S2"
+    "C11.S2"
    ],
-   "establishes": "He names her serious reasons to go out: visiting the sick, the offering of the sacrifice, the word of God, and duties to non-Christian friends.",
+   "establishes": "He says Christian women do not go to temples, shows or pagan holy days. Their reasons to go out are visiting the sick, the sacrifice, the word of God, and duties to non-Christian friends.",
    "limit": "It states what he thinks should be. It also answers women who argue for keeping their old style."
   },
   {
@@ -365,10 +400,30 @@
    },
    "speaker": "Tertullian",
    "questions": [
-    "C9.S1"
+    "C9.S1",
+    "C8.S2"
    ],
-   "establishes": "He argues that women used to luxury may not endure chains or the sword, and calls them to practise hardship now.",
+   "establishes": "He argues that women used to luxury may not endure chains or the sword, and calls them to practise hardship now. He also tells them to submit to their husbands and stay at home.",
    "limit": "An exhortation that expects persecution. It gives no account of particular events or numbers."
+  },
+  {
+   "id": "p7",
+   "label": "Make-up, dyed hair and false hair",
+   "ref": "Book II, chs. 5-7",
+   "lines": [
+    2115,
+    2257
+   ],
+   "anchor": {
+    "line": 2126,
+    "words": "stain their cheeks with rouge"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He does not ask for squalor, but for a limit. He condemns skin preparations, rouge, eye make-up, dyed hair and hairpieces as changing what God made.",
+   "limit": "One strict writer's rebuke. It suggests that some women he had in view did these things, not how many."
   }
  ]
 }

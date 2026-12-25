@@ -95,15 +95,19 @@
     {
      "line": 36455,
      "words": "find in it any reference to any Christian writing"
+    },
+    {
+     "line": 36456,
+     "words": "too, it appears to be a portion of some larger work"
     }
    ]
   },
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The main text nevertheless ends with praise to God the Father and his life-giving Spirit, and one manuscript ends earlier naming Father, Son and Holy Spirit.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The main text ends with praise to God the Father and his life-giving Spirit. A footnote says one manuscript ends earlier, naming Father, Son and Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 54698,
@@ -118,13 +122,17 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Tischendorf made his text from four manuscripts, held at Venice, Vienna and Milan, dating from about the eleventh to the thirteenth century.",
+   "statement": "Tischendorf made his text from four manuscripts, held at Venice, Vienna and Milan. The translator dates them from about the eleventh to the thirteenth century; a footnote allows the fourteenth for one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 36467,
      "words": "Tischendorf’s text is made from four"
+    },
+    {
+     "line": 54463,
+     "words": "of the thirteenth or fourteenth"
     }
    ]
   },
@@ -182,7 +190,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Manuscripts differ: names of the sons, added speeches, and one long insertion giving Eve's age when she was deceived.",
+   "statement": "Manuscripts differ: in the names of Adam's sons, in how the book ends, and in added sentences, such as one saying Eve was twelve when she was deceived.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -193,6 +201,10 @@
     {
      "line": 54458,
      "words": "ms. B. inserts: And Eve was twelve years old"
+    },
+    {
+     "line": 54694,
+     "words": "D ends here with"
     }
    ]
   }
@@ -226,7 +238,7 @@
    },
    "speaker": "The narrator, with Seth, Adam and Eve speaking",
    "questions": [],
-   "establishes": "Adam, dying, tells his sons how he and Eve ate, and how God laid seventy plagues on his body; Eve asks to bear half; Adam sends her and Seth for the oil.",
+   "establishes": "Adam, dying, tells his sons how he and Eve ate, and how God laid seventy strokes on his body; Eve asks to bear half; Adam sends her and Seth for the oil.",
    "limit": "A story told of Adam and Eve. It is narrative, not a statement of any church's teaching on sickness."
   },
   {
@@ -241,13 +253,13 @@
     "line": 54295,
     "words": "in this supplication about the tree in which flows the oil to"
    },
-   "speaker": "The archangel Michael to Seth; then Adam to Eve",
+   "speaker": "The narrator, with Eve, Seth and a wild beast; the archangel Michael to Seth; then Adam to Eve",
    "questions": [
     "C3.S6",
     "C4.S2"
    ],
    "establishes": "Michael says the oil will come only at the last times, when the holy people rise and are given new hearts. Adam calls death the wrath now ruling the whole race.",
-   "limit": "One legendary account. Adam's words speak of death passing to the race; they do not set out a doctrine of inherited guilt."
+   "limit": "One legendary account. In these lines Adam speaks of death holding sway over the race, not of guilt passed on."
   },
   {
    "id": "p3",
@@ -305,7 +317,7 @@
     "C3.S5"
    ],
    "establishes": "Angels, sun and moon pray for Adam; God has compassion; a seraph washes him in the Acherusian lake and Michael takes him to the third heaven until the great day.",
-   "limit": "A visionary scene about the first man. It does not say what happens to others after death."
+   "limit": "A visionary scene about the first man. It should not be read as this book's account of what happens to everyone after death."
   },
   {
    "id": "p6",
@@ -324,7 +336,7 @@
     "C3.S6",
     "C12.S5"
    ],
-   "establishes": "God promises to raise Adam with all his seed; Adam, Abel and Eve are buried; Michael gives Seth a rule to mourn six days and rest on the seventh.",
+   "establishes": "God promises to raise Adam with all his seed; Adam, Abel and Eve are buried. Michael tells Seth to bury everyone who dies this way, mourn at most six days and rest on the seventh.",
    "limit": "A rule given inside a legend. It is not evidence that any community practised it."
   }
  ]

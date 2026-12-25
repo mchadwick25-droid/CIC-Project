@@ -10,18 +10,22 @@
   13068,
   14145
  ],
- "in_brief": "A story of Abraham refusing death, seeing the world and the judgment of souls, and at last dying. It is printed in a longer and a shorter version that differ in order. The introduction dates the original to the second century and the present form much later.",
+ "in_brief": "A story of how Abraham is told of his death, sees the world and the judgment of souls, and dies. It is printed in a longer and a shorter version that differ in order and outcome. The introduction reports a second-century date for the original and a much later one for the present form.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A narrative of Abraham's last days: God sends Michael to announce his death, Abraham delays, is taken to see the world and the judgment, and then dies.",
+   "statement": "A narrative of Abraham's last days. In the longer version God sends Michael to announce his death; Abraham refuses to go, is shown the world and the judgment, and finally dies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13185,
+     "line": 13186,
      "words": "Go down, chief-captain"
+    },
+    {
+     "line": 13376,
+     "words": "wast sent to take my soul, but I will not go"
     },
     {
      "line": 13438,
@@ -58,7 +62,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13089,
+     "line": 13091,
      "words": "Greek text of both the"
     },
     {
@@ -66,7 +70,7 @@
      "words": "W. A. Craigie"
     },
     {
-     "line": 13137,
+     "line": 13140,
      "words": "it has been judged best to give"
     }
    ]
@@ -92,7 +96,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 13142,
+     "line": 13143,
      "words": "The tone of the work is perhaps rather Jewish"
     }
    ]
@@ -100,13 +104,17 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The longer version ends by calling its hearers to imitate Abraham's hospitality, with praise to Father, Son and Holy Ghost, in a passage printed in brackets.",
+   "statement": "Both versions as printed end with praise to Father, Son and Holy Ghost. In the longer, a passage in brackets also calls the 'beloved brethren' to imitate Abraham's hospitality.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 13828,
      "words": "And let us, too, my beloved"
+    },
+    {
+     "line": 14143,
+     "words": "worship, of the Father, Son and Holy Ghost, now and always"
     }
    ]
   },
@@ -131,7 +139,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13089,
+     "line": 13091,
      "words": "Greek text of both the"
     },
     {
@@ -143,7 +151,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Neither version is a true copy of the original. The shorter moves sections and, unlike the longer, has the doubtful soul condemned rather than saved by Abraham's intercession.",
+   "statement": "The introduction says neither version can be a true copy of the original. The shorter moves sections and has the doubtful soul condemned, where in the longer Abraham's intercession saves it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -156,7 +164,7 @@
      "words": "the doubtful soul being there condemned"
     },
     {
-     "line": 14078,
+     "line": 14079,
      "words": "gave her over to the tormentors"
     }
    ]
@@ -169,7 +177,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 13129,
+     "line": 13130,
      "words": "may have been influenced by the"
     }
    ]
@@ -177,7 +185,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "How well it was known in ancient times is doubtful; it may be the book called 'Abraham' in early lists of apocryphal works.",
+   "statement": "The introduction calls it doubtful how well the work was known in ancient times; it is perhaps the 'Abraham' cited in early lists of apocryphal works.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -190,13 +198,39 @@
   {
    "id": "c12",
    "field": "place",
-   "statement": "Its features seem to the introduction to point to Egypt as its birthplace, for example the weighing of souls and recording angels.",
+   "statement": "The introduction, quoting James, says certain features seem to point to Egypt as its birthplace, among them the weighing of souls and the recording angels.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 13110,
      "words": "also “seem to point"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The introduction warns that some striking features may go back no further than the medieval editors of the text.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13149,
+     "words": "it is possible that some"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Abraham's unwillingness to die, prominent in the longer version, is missing from the shorter, says the introduction; it takes the theme to be original.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13134,
+     "words": "remarkable that in the shorter form there is no word"
     }
    ]
   }
@@ -224,7 +258,7 @@
    "questions": [
     "C2.S2"
    ],
-   "establishes": "Abraham calls destruction on wrongdoers; a voice from heaven says God does not wish to destroy any but waits for the sinner to turn and live.",
+   "establishes": "At Abraham's word robbers, fornicators and thieves are destroyed. A voice from heaven stops him: God does not wish to destroy any, but waits for the sinner to turn and live.",
    "limit": "A story's portrait of God and Abraham, from an apocryphal work of uncertain date and origin."
   },
   {
@@ -236,7 +270,7 @@
     13506
    ],
    "anchor": {
-    "line": 13503,
+    "line": 13504,
     "words": "for they are many that are lost"
    },
    "speaker": "Narrator and Michael",
@@ -263,8 +297,8 @@
     "C3.S1",
     "C3.S5"
    ],
-   "establishes": "Soon after death a soul is judged by Abel with records, a balance and testing fire; later judgments by Israel's tribes and by God are foretold.",
-   "limit": "A narrative picture with three tribunals, peculiar to this work's own telling."
+   "establishes": "Abel judges souls, with records, a balance and testing fire. Michael foretells two later judgments: by the twelve tribes at the second coming, and by God.",
+   "limit": "A narrative picture from the longer version, spoken partly by an angel. It is not a church's teaching."
   },
   {
    "id": "p4",
@@ -282,8 +316,8 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "A soul whose good and bad deeds are equal is saved after Abraham and Michael pray; Abraham then repents of the curses he spoke.",
-   "limit": "Story of a patriarch's prayer. It is not a church's rule about prayer for the dead."
+   "establishes": "A soul whose good and bad deeds are equal is saved after Abraham and Michael pray. Abraham then repents of his curses, and God restores those he had destroyed.",
+   "limit": "Story of a patriarch's prayer, in the longer version only; the shorter has the balanced soul condemned. It is not a church's rule about prayer for the dead."
   },
   {
    "id": "p5",
@@ -316,10 +350,11 @@
    },
    "speaker": "Narrator, God's voice and a closing exhortation",
    "questions": [
-    "C3.S5"
+    "C3.S5",
+    "C3.S6"
    ],
    "establishes": "Angels take Abraham's soul up; God orders it into Paradise, a place without grief; the hearers are urged to imitate his hospitality.",
-   "limit": "The closing exhortation is printed in brackets and speaks in a Christian voice unlike most of the story."
+   "limit": "The longer version's ending. The closing exhortation is printed in brackets and praises Father, Son and Holy Ghost."
   },
   {
    "id": "p7",
@@ -337,8 +372,8 @@
    "questions": [
     "C3.S1"
    ],
-   "establishes": "In the shorter version a woman's soul is convicted from a book of murder and other sins and handed to the tormentors.",
-   "limit": "The shorter version only, and its order is disturbed; do not merge it with the longer version's outcome."
+   "establishes": "In the shorter version a woman's soul, its sins equal to its works, is convicted from a book of killing her daughter and of other sins, and handed to the tormentors.",
+   "limit": "The shorter version only, whose order the introduction calls confused; do not merge it with the longer version's outcome."
   }
  ]
 }

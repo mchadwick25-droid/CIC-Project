@@ -96,14 +96,10 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The American editor's heading gives 182, 192 and 212; the translator says Pantaenus died about 212. Jerome says he taught under Severus and Caracalla.",
+   "statement": "ANF's translator says Pantaenus died about 212, and Jerome has him teaching under Severus and Caracalla. The 1890 Eusebius translator calls Jerome's dates mistaken and says his birth and death are unknown.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "line": 72874,
-     "words": "182–192–212.]  The world owes"
-    },
     {
      "line": 70000,
      "words": "till his death, which took place about the year 212"
@@ -112,6 +108,16 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 40220,
      "words": "taught in the reigns of the emperor Severus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28500,
+     "words": "Of his birth and death we know nothing"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28510,
+     "words": "during the reigns of Septimius Severus and Caracalla, is erroneous"
     }
    ]
   },
@@ -161,7 +167,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The footnotes quote Greek wording for both fragments' ideas, which suggests the English rests on Greek texts.",
+   "statement": "The footnotes give the Greek behind phrases in both fragments, which suggests the English rests on Greek texts.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -178,13 +184,40 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The American editor says the translator of these Remains is B. P. Pratten.",
+   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 69936,
      "words": "collaborator, the Rev. B. P. Pratten"
+    },
+    {
+     "line": 73682,
+     "words": "be worth while to"
+    },
+    {
+     "line": 73691,
+     "words": "All the introductions in these"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Jerome says many of his commentaries were extant. The 1890 Eusebius translator says no traces of his works remain, unless some brief reminiscences of his teaching come from them.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40217,
+     "words": "Many of his commentaries on Holy"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28533,
+     "words": "No traces of"
     }
    ]
   }

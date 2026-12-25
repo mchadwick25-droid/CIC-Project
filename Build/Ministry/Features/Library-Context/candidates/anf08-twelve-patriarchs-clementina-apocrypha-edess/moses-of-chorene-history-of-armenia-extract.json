@@ -10,7 +10,7 @@
   65844,
   66358
  ],
- "in_brief": "Chapters from an Armenian history, in English made from a French translation. They tell of King Abgar, his letters with Jesus and Tiberius, Thaddaeus's preaching in Edessa and the deaths that followed. The letters are doubted, and the author's date is given differently in held works.",
+ "in_brief": "Chapters from an Armenian history, in English made from a French translation. They tell of King Abgar, his letters with Jesus and Tiberius, Thaddaeus's preaching in Edessa and the deaths that followed. Old editors dispute the letters with Jesus, and held works date the author differently.",
  "claims": [
   {
    "id": "c1",
@@ -59,7 +59,7 @@
   {
    "id": "c3",
    "field": "edition",
-   "statement": "The English was made from Le Vaillant de Florival's French translation, printed at Paris beside the Armenian text. It gives Book II, chapters 26 to 36.",
+   "statement": "The English was made from Le Vaillant de Florival's French translation, printed at Paris with the Armenian text. It gives Book II, chapters 26 to 36.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -74,6 +74,10 @@
     {
      "line": 65859,
      "words": "Book ii. chapter."
+    },
+    {
+     "line": 66323,
+     "words": "Chapter xxxvi"
     }
    ]
   },
@@ -148,6 +152,10 @@
      "words": "Christ, as Josephus relates"
     },
     {
+     "line": 66060,
+     "words": "fact confirmed by these words of the Gospel"
+    },
+    {
      "line": 66254,
      "words": "circumstances related by others"
     },
@@ -184,22 +192,22 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The volume's translator doubts that the letters are Christ's and Abgar's exchange, finding it inconceivable that Christ's writing stayed unknown until Eusebius. A Eusebius editor calls the letters apocryphal.",
+   "statement": "The volume's translator finds it inconceivable that anything Christ wrote stayed unknown until Eusebius, and an editor of Eusebius calls the letters forged. Cureton, who gathered these documents, believed them genuine.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "line": 60886,
-     "words": "With regard to the"
-    },
     {
      "line": 60889,
      "words": "that it is inconceivable how anything written by"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 9511,
-     "words": "character of these letters is no longer a matter of dispute"
+     "line": 9510,
+     "words": "The epistles were forged"
+    },
+    {
+     "line": 60875,
+     "words": "He was himself firmly persuaded"
     }
    ]
   },
@@ -236,6 +244,23 @@
      "words": "a white dog, which was amongst the men sent in search"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The volume's translator also casts doubt on Abgar's conversion, because the cross is said to appear first on coins of a later king. He sees nothing to disprove the visit of Thaddaeus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60893,
+     "words": "conversion of Abgar is a distinct matter of inquiry"
+    },
+    {
+     "line": 60912,
+     "words": "disprove the visit of Thadd"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -263,10 +288,10 @@
    },
    "speaker": "The historian, quoting Abgar's letter and a reply written by Thomas",
    "questions": [
-    "C7.S4"
+    "C1.S2"
    ],
-   "establishes": "In this account Abgar asks Jesus to come and heal him; Thomas writes the reply at Jesus's command, and a portrait is brought, said to be still in Edessa.",
-   "limit": "Legendary letters retold by a later Armenian historian, and doubted by the editors. The portrait report is his."
+   "establishes": "Abgar concludes that Jesus is God or the Son of God and asks him to come and heal him. Thomas writes the reply for Jesus, and a portrait comes, said to remain in Edessa.",
+   "limit": "Letters given by an Armenian historian, and disputed by the editors. The portrait report is his. Abgar's letter also accuses the Jews."
   },
   {
    "id": "p2",
@@ -286,7 +311,7 @@
     "C13.S3"
    ],
    "establishes": "Thaddaeus heals the king and others; the town believes and idol temples close, yet Abgar is said to have compelled no one to accept the faith.",
-   "limit": "A later national history's account of first-century conversion. It is not independent proof of those events."
+   "limit": "A national history's account of first-century conversion, not independent proof of it. In it Abgar also says he wished to destroy the Jews."
   },
   {
    "id": "p3",
@@ -304,8 +329,8 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "The letters blame the Jewish nation for the crucifixion and report that the Roman senate refused to admit Christ among the gods.",
-   "limit": "Letters quoted inside a later history, with sharp anti-Jewish blame. They are not Roman records."
+   "establishes": "The letters blame the Jewish nation for the crucifixion, and Tiberius promises to treat the Jews as they deserve. He reports that the Roman senate refused to admit Christ among the gods.",
+   "limit": "Letters quoted inside a history of Armenia, with sharp anti-Jewish blame. They show what the historian passed on, not what Rome's records held."
   },
   {
    "id": "p4",
@@ -342,8 +367,8 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "Sanadroug breaks his oath to the Christians and kills Abgar's children; Helena goes to Jerusalem and gives corn to the poor during famine.",
-   "limit": "One historian's story about a royal woman; it shows charity praised, not a church's organised relief."
+   "establishes": "Edessa asks Sanadroug to leave its Christian worship undisturbed; he promises, breaks his oath and kills Abgar's children except the daughters. Helena goes to Jerusalem and gives corn to the poor during famine.",
+   "limit": "One historian's story about a royal woman, for which he cites Josephus. It shows charity praised, not a church's organised relief."
   }
  ]
 }

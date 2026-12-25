@@ -21,7 +21,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 25207,
+     "line": 25208,
      "words": "your most gracious Majesty had laid command upon me to write"
     },
     {
@@ -42,7 +42,7 @@
      "words": "of preservative against the corrupting influence of Arianism"
     },
     {
-     "line": 20254,
+     "line": 20255,
      "words": "Ambrose in 379, but the additional Books dealt"
     },
     {
@@ -65,6 +65,10 @@
     {
      "line": 20243,
      "words": "object in making this request was to secure some sort"
+    },
+    {
+     "line": 20355,
+     "words": "Your sacred Majesty, being about to go"
     }
    ]
   },
@@ -156,7 +160,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The work was written in Latin; a note says Ambrose here put the Nicene anathema into Latin.",
+   "statement": "The work was written in Latin; a note in Book I says Ambrose put the Nicene anathema into Latin there.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -169,13 +173,17 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The translation's note says notes on the first four books are partly taken from Hurter's edition, and Ambrose's Bible quotations are translated as he gave them.",
+   "statement": "The English text of the first four books was prepared with Hurter's edition, which also supplied some of the notes. Ambrose's Bible quotations are translated as he gave them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 20281,
      "words": "The notes to the first"
+    },
+    {
+     "line": 20284,
+     "words": "(Innsbruck: Wagner), which has been used in preparing the"
     },
     {
      "line": 20288,
@@ -186,9 +194,9 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "His account of Arius' death is told as a judgment like that of Judas. A note suggests the cause was an illness such as cholera.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Ambrose tells Arius' death as a judgment like that of Judas. A note suggests that he died of cholera or some similar illness.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 22710,
@@ -197,6 +205,70 @@
     {
      "line": 22716,
      "words": "Arius seems to have been"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English translation by H. de Romestin, with two assistants, in the second series of the Nicene and Post-Nicene Fathers, volume 10.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "The Rev. H. De Romestin"
+    },
+    {
+     "line": 287,
+     "words": "Ambrose: Select Works and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Ambrose says he wrote Books III to V because opponents kept up their attacks and the emperor wanted more. He feared that stopping might look like doubt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25228,
+     "words": "Seeing, however, that certain malicious minds"
+    },
+    {
+     "line": 25231,
+     "words": "to further labours, inasmuch as you desire to try in more things him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The preface says the work was widely known in later ages as On the Trinity as well as On the Faith, and that Ambrose himself gave it the second title.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20269,
+     "words": "Besides the title of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In Book V Ambrose says the ancient Greek manuscripts lack the words 'neither the Son' in Mark 13:32, and suggests heretics put them in. He then answers as if they were genuine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31887,
+     "words": "all the ancient Greek manuscripts do not contain the words"
+    },
+    {
+     "line": 31894,
+     "words": "Suppose however that the Evangelist wrote"
     }
    ]
   }
@@ -228,17 +300,17 @@
    "ref": "Book I, ch. 1",
    "lines": [
     20451,
-    20554
+    20616
    ],
    "anchor": {
-    "line": 20451,
+    "line": 20452,
     "words": "declaration of our Faith, that we say that God is One"
    },
    "speaker": "Ambrose",
    "questions": [
     "C2.S3"
    ],
-   "establishes": "Ambrose states that God is one without confusing Father and Son, and sets this against pagans, Jews, Sabellius, Photinus and Arius.",
+   "establishes": "Ambrose states that God is one, neither separating the Son from the Father nor confusing them, and sets this against pagans, Jews, Sabellius, Photinus and Arius. He argues one name, one power, one Trinity.",
    "limit": "A confession framed by its opponents; their views are given as he summarises them."
   },
   {
@@ -247,7 +319,7 @@
    "ref": "Book I, ch. 18",
    "lines": [
     22585,
-    22652
+    22687
    ],
    "anchor": {
     "line": 22629,
@@ -257,8 +329,8 @@
    "questions": [
     "C2.S5"
    ],
-   "establishes": "Ambrose quotes the Nicene words on the Son and the curse on those who deny them, and says the bishops recorded the errors to expose Arius.",
-   "limit": "His report of the decree and its purpose, given in his own Latin rendering."
+   "establishes": "Ambrose quotes the Nicene words on the Son and the curse on those who deny them. He says the errors were recorded to expose Arius, and that Ariminum confessed and later restored the same faith.",
+   "limit": "His report, given in his own Latin rendering. A note says the bishops at Ariminum gave way for a time, partly overawed by the emperor and partly deceived."
   },
   {
    "id": "p4",
@@ -285,7 +357,7 @@
    "ref": "Book II, ch. 16",
    "lines": [
     25089,
-    25181
+    25189
    ],
    "anchor": {
     "line": 25106,
@@ -294,7 +366,7 @@
    "speaker": "Ambrose, to Gratian",
    "questions": [
     "C9.S4",
-    "C9.S6"
+    "C9.S3"
    ],
    "establishes": "Ambrose reads Ezekiel's Gog as the Goths, blames Rome's disasters on Eastern heresy, and assures the Catholic emperor of victory.",
    "limit": "A bishop's wartime reading of prophecy, joining right belief to imperial success; it is not a general teaching on war."
@@ -320,11 +392,31 @@
   },
   {
    "id": "p7",
+   "label": "Disputed words: 'neither the Son'",
+   "ref": "Book V, ch. 16",
+   "lines": [
+    31883,
+    31963
+   ],
+   "anchor": {
+    "line": 31887,
+    "words": "all the ancient Greek manuscripts do not contain the words"
+   },
+   "speaker": "Ambrose, answering an Arian use of Mark 13:32",
+   "questions": [
+    "C5.S3a",
+    "C1.S2"
+   ],
+   "establishes": "Ambrose says old Greek copies lack the words and blames falsifiers of scripture. Granting the words, he refers the ignorance to Christ's human nature and argues that the maker of the ages knows the day.",
+   "limit": "An assertion about manuscripts made in the heat of dispute. It is evidence of what he believed, and cannot be checked from this passage alone."
+  },
+  {
+   "id": "p8",
    "label": "Why the day of judgment is hidden",
    "ref": "Book V, ch. 17",
    "lines": [
     32076,
-    32130
+    32133
    ],
    "anchor": {
     "line": 32099,

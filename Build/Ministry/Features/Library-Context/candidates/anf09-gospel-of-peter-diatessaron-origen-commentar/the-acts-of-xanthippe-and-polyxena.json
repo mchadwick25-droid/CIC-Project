@@ -10,7 +10,7 @@
   14212,
   15185
  ],
- "in_brief": "This is a religious novel about two sisters in Spain. Xanthippe is converted when Paul arrives. Polyxena is carried off, meets other apostles and comes home a Christian. Its Greek editor tentatively placed it in the middle third century.",
+ "in_brief": "This is a religious novel about two sisters in Spain. Xanthippe is converted when Paul arrives. Polyxena is carried off, and other apostles come into her adventures before she is brought back to Spain. Its Greek editor tentatively placed it in the middle third century.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "Two parts: Xanthippe's conversion, full of speeches and prayers, then the adventures of her sister Polyxena, carried off and meeting the apostles Peter, Philip and Andrew.",
+   "statement": "Two parts: Xanthippe's conversion, full of speeches and prayers, then the adventures of her sister Polyxena, who is carried off. Peter, Philip and Andrew are among those who appear.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "The story itself names Thecla: a prefect's son tells of a maid who believed Paul's preaching and faced the wild beasts.",
+   "statement": "The story itself names Thecla: a prefect's son tells of a maid who believed Paul's preaching, followed him and was condemned to the wild beasts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The story rests on the belief that Paul did visit Spain, as he said he intended in Romans. It is a novel, not a travel record.",
+   "statement": "The introduction says the story is based on the belief that Paul did visit Spain, as he said he intended in Romans. It calls the work a novel.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -113,7 +113,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Near the end the narrator speaks in the first person as Onesimus, who says he brought the maids to Paul.",
+   "statement": "Near the end the narrator speaks in the first person as Onesimus, told in a revelation to take the two maids to Paul in Spain.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -283,9 +283,10 @@
    },
    "speaker": "Narrator; Paul, a character, and Probus speak",
    "questions": [
-    "C8.S5"
+    "C8.S5",
+    "C7.S1"
    ],
-   "establishes": "Paul as a character allows lawful marriage and praises casting out desire; Probus, troubled at his wife's withdrawal, comes to baptism.",
+   "establishes": "Paul as a character allows lawful marriage and praises casting out desire. Probus, troubled at his wife's withdrawal, later leaps into the water, is baptized in the threefold name and receives the eucharist.",
    "limit": "Words put in Paul's mouth by a later story; they are not evidence for Paul's own teaching."
   },
   {

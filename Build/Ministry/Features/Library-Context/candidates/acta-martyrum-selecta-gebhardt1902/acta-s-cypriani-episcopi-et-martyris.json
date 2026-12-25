@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-martyrum-selecta-gebhardt1902/acta-s-cypriani-episcopi-et-martyris",
+ "file": "acta-martyrum-selecta_gebhardt1902.txt",
+ "title": "The Acts of Saint Cyprian, bishop and martyr",
+ "row_ids": [
+  "acta-martyrum-selecta_gebhardt1902--acta-s-cypriani-episcopi-et-martyris"
+ ],
+ "work_lines": [
+  6005,
+  6169
+ ],
+ "in_brief": "A short Latin account of Cyprian of Carthage before two proconsuls, his exile, sentence and beheading. Monceaux, writing in 1902, sees three older documents joined together. Gebhardt's printed text follows Hartel's, which Delehaye reports to be defective.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The account gives a first hearing before the proconsul Paternus, exile to Curubis, a second hearing and sentence under Galerius Maximus, and Cyprian's death and burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6011,
+     "words": "Carthagine in secretario Paternus proconsul Cypriano"
+    },
+    {
+     "line": 6131,
+     "words": "Cyprianum gladio animaduerti placet"
+    },
+    {
+     "line": 6149,
+     "words": "beatus Cyprianus passus est, eiusque corpus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Monceaux calls it a compilation of three pieces: the report of the first hearing, the report of the arrest and second hearing, and a short notice of the execution, with small joining additions.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10457,
+     "words": "En réalité, ces prétendus Actes proconsulaires se composent",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 10639,
+     "words": "En dehors de ces trois documents",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text dates the first hearing to 30 August under the consuls Valerian and Gallienus, the arrest to 13 September under Tuscus and Bassus, and the death to 14 September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6009,
+     "words": "Imperatore Valeriano quartum et Gallieno"
+    },
+    {
+     "line": 6070,
+     "words": "idibus Septembris Tusco et Basso"
+    },
+    {
+     "line": 6165,
+     "words": "Passus est autem beatissimus Cyprianus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Monceaux and Delehaye place the first hearing in 257 and the condemnation in 258.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10313,
+     "words": "Le 30 août 257, Cyprien",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 3461,
+     "words": "I. Le procès de 257 devant",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Monceaux thinks a cleric with Cyprian probably drew up the 258 report, and a very well informed person added the execution notice.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10561,
+     "words": "sistaient à l'interrogatoire du 14 septembre 258",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 10627,
+     "words": "évidemment l'œuvre d'un homme très bien renseigné",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The report of the first hearing already circulated while Cyprian lived; Monceaux notes that confessors in Numidian mines knew it and wrote to him about it.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10377,
+     "words": "Vers la fin de 257, les confesseurs des mines de",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 3469,
+     "words": "circulé du vivant de Cyprien",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Monceaux shows Augustine quoting the account, almost always word for word, in a sermon for Cyprian's feast, and takes it to have had its present shape by the fourth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10392,
+     "words": "Enfin, il est certain que, dès le ivG siècle",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 10396,
+     "words": "Dans un sermon prononcé",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Monceaux judges it an almost liturgical document of the Carthaginian church, a brief account read at gatherings of the faithful on the martyr's anniversary.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10310,
+     "words": "ficiel, presque liturgique, de l'Eglise de Carthage",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Monceaux thinks almost wholly authentic pieces, close to the events, were joined together for the needs of worship.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10440,
+     "words": "pieuse compilation, d'ailleurs presque contemporaine",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is written from the Christian side: it calls Cyprian a holy martyr chosen by God, and closes by naming Christ as the true reigning lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6064,
+     "words": "cumque Cyprianus sanctus"
+    },
+    {
+     "line": 6167,
+     "words": "sub Valeriano: et Gallieno imperatoribus, regnante"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text printed here is in Latin, the form in which the exchanges between bishop and proconsuls are given.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6017,
+     "words": "Cyprianus episcopus dixit: Christianus sum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Gebhardt (1902) says he gives these acts essentially after Hartel's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "Texte. Die Acta S. Cypriani (XI) gebe ich im"
+    },
+    {
+     "line": 310,
+     "words": "Wesentlichen nach Hartel"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Delehaye reports Reitzenstein: Hartel's text rests on too few manuscripts. The sentence joining exile to recall appears in none he examined and is judged an interpolation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3443,
+     "words": "tion de Hartel. Combien elle est défectueuse",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3601,
+     "words": "Le passage ne se lit dans aucun des",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In the second hearing some manuscripts, Delehaye says, combine two versions of the exchange; the printed text has both the 'papa' question and the order to sacrifice.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3650,
+     "words": "Certains manuscrits de A combinent les deux",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 6101,
+     "words": "Galerius Maximus proconsul dixit: Tu papam te"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Whether the first hearing keeps an official shorthand record, private notes or a report made from memory by Cyprian himself, Delehaye says cannot be decided.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3586,
+     "words": "une sténographie officielle plutôt que des notes privées",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First hearing: Cyprian refuses and will not inform",
+   "ref": "Ch. I",
+   "lines": [
+    6005,
+    6057
+   ],
+   "anchor": {
+    "line": 6044,
+    "words": "Cyprianus episcopus respondit: Legibus"
+   },
+   "speaker": "The account's report of the proconsul Paternus and Cyprian",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C9.S3"
+   ],
+   "establishes": "Cyprian confesses one God, says Christians pray for the emperors, accepts exile, refuses to name his presbyters, and hears meetings and cemeteries forbidden on pain of death.",
+   "limit": "One hearing of one bishop, as a Christian account records it; how exactly it was taken down is disputed."
+  },
+  {
+   "id": "p2",
+   "label": "Arrest and the night before judgment",
+   "ref": "Ch. II",
+   "lines": [
+    6059,
+    6092
+   ],
+   "anchor": {
+    "line": 6089,
+    "words": "uniuersus populus fratrum conuenit"
+   },
+   "speaker": "The account's narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Officers take Cyprian to the proconsul; the people gather overnight at the house, and he orders the young women watched over.",
+   "limit": "A narrative joint; Delehaye reports its opening transition sentence is an interpolation in the printed text."
+  },
+  {
+   "id": "p3",
+   "label": "Second hearing and death sentence",
+   "ref": "Ch. III-IV",
+   "lines": [
+    6093,
+    6132
+   ],
+   "anchor": {
+    "line": 6110,
+    "words": "uix et aegre dixit uerbis"
+   },
+   "speaker": "The account's report of Galerius Maximus and Cyprian",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Cyprian again refuses the rites; the proconsul, reluctantly the account says, sentences him to the sword for leading others against Rome's gods, and Cyprian thanks God.",
+   "limit": "The judge's reluctance is the Christian narrator's description; the text of this exchange differs between manuscripts."
+  },
+  {
+   "id": "p4",
+   "label": "Execution and night burial",
+   "ref": "Ch. V-VI",
+   "lines": [
+    6134,
+    6169
+   ],
+   "anchor": {
+    "line": 6151,
+    "words": "inde per noctem sublatum cum cereis"
+   },
+   "speaker": "The account's narrator",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The brothers ask to die with him; he pays the executioner; the body is laid nearby, then carried off at night with candles and buried.",
+   "limit": "Describes this one burial of a bishop; it shows nothing about ordinary Christian funerals."
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/extant-fragments-of-dionysius-of-alexandria-works-and-epistl",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Surviving pieces of Dionysius of Alexandria: excerpts from his books and letters",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--extant-fragments-of-dionysius-of-alexandria-works-and"
+ ],
+ "work_lines": [
+  7870,
+  11705
+ ],
+ "in_brief": "Excerpts from books and letters of Dionysius, bishop of Alexandria, much of it preserved by Eusebius. They treat an earthly millennium, the author of Revelation, the Trinity, fasting, persecution, the fallen, rebaptism and plague. Readers hear a bishop often defending his own conduct.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gathers these pieces as works and letters of Dionysius, bishop of Alexandria. One set of rulings opens with his own greeting to Bishop Basilides.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7876,
+     "words": "The Works of"
+    },
+    {
+     "line": 9505,
+     "words": "Dionysius to Basilides, my beloved son"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says Dionysius headed the Alexandrian school from about 232, was bishop from about 247 or 248, and died in 265.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7741,
+     "words": "presidency of the catechetical school there about"
+    },
+    {
+     "line": 7743,
+     "words": "episcopal throne of Alexandria about"
+    },
+    {
+     "line": 7745,
+     "words": "death in the year 265"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In a passage given under the letter to Hermammon, the writer says the emperor Gallienus has passed seven years and is now in his ninth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11373,
+     "words": "has passed his"
+    },
+    {
+     "line": 11124,
+     "words": "Epistle XI.—To"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The translator says the writings have perished except what Eusebius and other early authors preserved, with some parts of the work against Sabellius in Athanasius and Basil.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7828,
+     "words": "All these, however, have perished"
+    },
+    {
+     "line": 7839,
+     "words": "portions have come down to us in Athanasius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Notes trace pieces to Eusebius's History and Preparation for the Gospel, and one festival fragment to John of Damascus. Eusebius's own linking words appear among the excerpts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8345,
+     "words": "In Eusebius, Præpar."
+    },
+    {
+     "line": 11644,
+     "words": "From the Sacred Parallels of John of Damascus"
+    },
+    {
+     "line": 10626,
+     "words": "In the same letter, says Eusebius,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are excerpts, not whole books: parts of treatises, answers to a bishop's questions since received as canons, and letters or pieces of letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7881,
+     "words": "Containing Various"
+    },
+    {
+     "line": 9784,
+     "words": "Epistles, or Fragments of Epistles."
+    },
+    {
+     "line": 9498,
+     "words": "Containing explanations which were given as answers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The book On the Promises answers a work by Nepos that some held up as proof that Christ would reign on earth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7906,
+     "words": "produce a certain composition by Nepos"
+    },
+    {
+     "line": 7922,
+     "words": "there will be a (temporal) reign of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The held Athanasius volume's editor says churchmen complained at Rome about Dionysius's language on the Son, and he answered Dionysius of Rome with a Refutation and Defence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29228,
+     "words": "consulting Dionysius went to Rome",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 29242,
+     "words": "drew up a treatise in four books",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The translator says zeal against the Sabellians led Dionysius into views hard to square with orthodoxy, which he acknowledged. Athanasius, in a held text, insists Dionysius did not hold with Arius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7769,
+     "words": "uncompromising energy of his opposition"
+    },
+    {
+     "line": 7777,
+     "words": "he promptly and humbly acknowledged"
+    },
+    {
+     "line": 29517,
+     "words": "Dionysius did not hold with Arius",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The pieces address different readers, among them Bishop Basilides, Fabius of Antioch, Stephen and Sixtus of Rome, a presbyter Philemon, and the Alexandrians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9505,
+     "words": "Dionysius to Basilides"
+    },
+    {
+     "line": 9958,
+     "words": "III.—To Fabius"
+    },
+    {
+     "line": 10506,
+     "words": "Addressed to Stephen, Bishop of"
+    },
+    {
+     "line": 10644,
+     "words": "To Philemon, a Presbyter"
+    },
+    {
+     "line": 11398,
+     "words": "the Alexandrians."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writer speaks as a bishop involved in what he reports: persecution, exile, quarrels over baptism and teaching. In places he is defending his own conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10771,
+     "words": "Now I speak also before God"
+    },
+    {
+     "line": 10822,
+     "words": "was made plain by what followed"
+    },
+    {
+     "line": 11115,
+     "words": "But where in the world did Germanus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Dionysius wrote in Greek. The edition's notes quote his Greek wording, and the translator names a Greek and Latin edition of his works.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7727,
+     "words": "folio edition issued under his care in Greek"
+    },
+    {
+     "line": 7949,
+     "words": "ταυτῆ μᾶλλον"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is S. D. F. Salmond's English translation in volume 6 of the Ante-Nicene Fathers, with introductions and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7640,
+     "words": "[Translated by the Rev. S. D. F."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Not every line is Dionysius's own. The entry for his letter to Cornelius is chiefly a report of what he wrote, with only a short sentence quoted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10489,
+     "words": "In addition to all these, he writes likewise"
+    },
+    {
+     "line": 10499,
+     "words": "expressing himself in these very words"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The letter to Stephen on baptism is printed twice, as two different English renderings of the same passage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10575,
+     "words": "The Same, Otherwise Rendered."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notices and the headings and notes of the works and letters, lines 7636-7865, 9495-9505, 9957-9966, 11397-11413"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three days of debate with believers who expected an earthly kingdom",
+   "ref": "On the Promises, sections 1-2",
+   "lines": [
+    7906,
+    8051
+   ],
+   "anchor": {
+    "line": 8044,
+    "words": "And at last the author and introducer"
+   },
+   "speaker": "Dionysius, quoted by Eusebius",
+   "questions": [
+    "C3.S8",
+    "C6.S3",
+    "C5.S5"
+   ],
+   "establishes": "He praises Nepos yet disputes him; in Arsinoe he examined the book with presbyters, teachers and other brethren until Coracion, who had introduced the teaching, gave it up.",
+   "limit": "Dionysius's own account of a dispute he won; the other side speaks only through him."
+  },
+  {
+   "id": "p2",
+   "label": "Who wrote the Revelation of John",
+   "ref": "On the Promises, sections 3-7",
+   "lines": [
+    8052,
+    8330
+   ],
+   "anchor": {
+    "line": 8122,
+    "words": "of some holy and inspired man"
+   },
+   "speaker": "Dionysius, reporting others' objections and then his own view",
+   "questions": [
+    "C5.S5",
+    "C5.S3c",
+    "C5.S1a"
+   ],
+   "establishes": "He will not reject the book, takes it as inspired and by a John, but argues from style and Greek that this was not the apostle.",
+   "limit": "One bishop's judgement. The charge that Cerinthus wrote it belongs to earlier critics, not to him."
+  },
+  {
+   "id": "p3",
+   "label": "Father, Son and Spirit: defending himself to Rome",
+   "ref": "Epistle to Dionysius of Rome, fragments 1-9",
+   "lines": [
+    9211,
+    9343
+   ],
+   "anchor": {
+    "line": 9341,
+    "words": "expand the indivisible Unity"
+   },
+   "speaker": "Dionysius of Alexandria, answering charges",
+   "questions": [
+    "C2.S3",
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "He says God was always Father and the Son eternal, admits weak illustrations and not finding 'consubstantial' in scripture, and speaks of a Unity expanded into a Trinity.",
+   "limit": "Excerpts from a self-defence. They do not give the accusers' case in their own words."
+  },
+  {
+   "id": "p4",
+   "label": "When to end the fast, and who may come to the table",
+   "ref": "Letter to Basilides, canons 1-3",
+   "lines": [
+    9504,
+    9745
+   ],
+   "anchor": {
+    "line": 9560,
+    "words": "of our Lord, those who up to that time"
+   },
+   "speaker": "Dionysius, replying to Bishop Basilides",
+   "questions": [
+    "C7.S6",
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "He weighs the hour for ending the pre-Easter fast, notes that believers fast unequally, and advises that a woman in her period should not approach the table.",
+   "limit": "Counsel he offers as opinion, inviting Basilides's view; later received as canons."
+  },
+  {
+   "id": "p5",
+   "label": "Mob violence and the persecution edict at Alexandria",
+   "ref": "Letter to Fabius, sections 1-9",
+   "lines": [
+    9967,
+    10339
+   ],
+   "anchor": {
+    "line": 9967,
+    "words": "The persecution with us did not commence"
+   },
+   "speaker": "Dionysius writing to Fabius, bishop of Antioch",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "He describes popular attacks before the edict, then many who sacrificed or fled, others who held out and were killed, and Christians seized as slaves.",
+   "limit": "A bishop's account of his own city and region; it gives names and cases, not totals."
+  },
+  {
+   "id": "p6",
+   "label": "Readmitting the fallen: old Serapion's deathbed",
+   "ref": "Letter to Fabius, sections 10-11",
+   "lines": [
+    10340,
+    10480
+   ],
+   "anchor": {
+    "line": 10432,
+    "words": "that persons at the point of death"
+   },
+   "speaker": "Dionysius to Fabius",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C7.S2",
+    "C9.S2"
+   ],
+   "establishes": "Martyrs had received some who sacrificed; Dionysius had ordered absolution for the dying who asked, and a boy gave old Serapion the eucharist moistened in water.",
+   "limit": "He asks Fabius what to do and argues for mercy; the story is told to support that."
+  },
+  {
+   "id": "p7",
+   "label": "A man who doubts the baptism he had from heretics",
+   "ref": "Epistle to Sixtus II",
+   "lines": [
+    10732,
+    10762
+   ],
+   "anchor": {
+    "line": 10750,
+    "words": "that the long course of communion"
+   },
+   "speaker": "Dionysius, asking the bishop of Rome for advice",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "A long-standing member says his baptism among heretics was not like the church's; Dionysius will not baptise him again and urges him to keep receiving the sacrament.",
+   "limit": "One case and one bishop's handling of it; no reply is given here."
+  },
+  {
+   "id": "p8",
+   "label": "Care for the sick in the plague",
+   "ref": "Festival letter to the Alexandrians, sections 3-5",
+   "lines": [
+    11467,
+    11542
+   ],
+   "anchor": {
+    "line": 11516,
+    "words": "Yea, the very best of our brethren"
+   },
+   "speaker": "Dionysius in a festival letter to his people",
+   "questions": [
+    "C10.S4",
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "Christians nursed the sick and prepared the dead, and many died, including presbyters and deacons; he says the heathen drove out the sick and left them unburied.",
+   "limit": "A pastoral letter praising his own people. The picture of pagan conduct is his, drawn as a contrast."
+  }
+ ]
+}

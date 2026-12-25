@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-epistle-of-theonas-to-lucianus",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Letter of Theonas to Lucianus, chief chamberlain (its genuineness disputed)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-epistle-of-theonas-to-lucianus"
+ ],
+ "work_lines": [
+  16158,
+  16472
+ ],
+ "in_brief": "A letter in a bishop's voice telling a Christian chief chamberlain how he and other believers should serve a friendly but not yet Christian emperor. Older editors ascribe it to Theonas of Alexandria. Harnack in 1904 called it a modern forgery, so treat it with great caution.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "uncertainty",
+   "statement": "Harnack in 1904 calls this letter, first published by d'Achery, a modern forgery, citing his own study, and leaves it out of account.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4313,
+     "words": "Der Brief des Bischofs Theonas an den Oberkanimerheri-n Lucian",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 4314,
+     "words": "ist eine Fälschung der Neuzeit",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "McGiffert, earlier than Harnack's 1904 verdict in these held works, calls it commonly and without doubt correctly ascribed to Theonas of Alexandria.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43163,
+     "words": "is extant addressed to Lucian, the chief chamberlain",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 43165,
+     "words": "commonly and without doubt correctly ascribed to Theonas",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator notes the letter does not say which Theonas wrote it; some proposed Theonas of Cyzicus, which he thinks has little reason.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16144,
+     "words": "neither does the letter itself tell us who the Bishop"
+    },
+    {
+     "line": 16146,
+     "words": "supposed another Theonas, bishop of Cyzicus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator dates Theonas's episcopate about 282 to 300 and thinks Diocletian the emperor meant; Cave and others thought of Constantius Chlorus. All assumes the letter is genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16135,
+     "words": "His date is fixed as from"
+    },
+    {
+     "line": 16147,
+     "words": "have thought the emperor in question was"
+    },
+    {
+     "line": 16148,
+     "words": "the whole circumstances suit Diocletian"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Lucianus, styled head of the chamberlains, and speaks of fellow believers holding charge of the emperor's money, robes, vessels, goods and person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16166,
+     "words": "Bishop Theonas to Lucianus"
+    },
+    {
+     "line": 16258,
+     "words": "assigned to different offices, and you, Lucianus"
+    },
+    {
+     "line": 16264,
+     "words": "keeps the private moneys of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says peace has been granted to the churches by a gracious prince, and that palace servants have come to the faith; he offers advice on their duties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16177,
+     "words": "peace being granted to the churches by our gracious prince"
+    },
+    {
+     "line": 16190,
+     "words": "many persons belonging to the palace of the emperor"
+    },
+    {
+     "line": 16262,
+     "words": "bring before your notice"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a letter of advice on the duties of an office, going through one palace charge after another and ending with spiritual counsel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16140,
+     "words": "of advice to that individual on the duties of his office"
+    },
+    {
+     "line": 16443,
+     "words": "my dearest Lucianus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The voice urges faithful, honest service to the emperor: every imperial command that does not offend God is to be treated as coming from God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16231,
+     "words": "every command of"
+    },
+    {
+     "line": 16232,
+     "words": "the emperor which does not offend God has proceeded from God"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "McGiffert says the letter is in Latin, according to some a translation from Greek. The translator likewise reports that some infer a Greek original.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43168,
+     "words": "is in Latin (according to some a translation of a Greek original)",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 16154,
+     "words": "translation from a Greek original"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The translator says it was first published in d'Achery's Spicilegium and again in Galland's collection. His notice names no manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16141,
+     "words": "published in the Spicilegium of Dacherius"
+    },
+    {
+     "line": 16143,
+     "words": "Gallandi’s Bibliotheca"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English in Ante-Nicene Fathers volume 6, in the part headed as translated by S. D. F. Salmond, with a note citing d'Achery's Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14665,
+     "words": "Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 16163,
+     "words": "Dacherii Spicilegium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "On the librarian it holds up Aristeus, chamberlain of Ptolemy Philadelphus, and the story of the Greek translation of the scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16345,
+     "words": "Philadelphus chose for this charge"
+    },
+    {
+     "line": 16347,
+     "words": "whom he sent also as his legate"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the translator's notice and the whole letter, lines 16128-16472"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Serving an emperor honestly and cheerfully",
+   "ref": "Chapter II",
+   "lines": [
+    16212,
+    16253
+   ],
+   "anchor": {
+    "line": 16216,
+    "words": "Be it far from you that you should sell"
+   },
+   "speaker": "The letter's writer, to Lucianus and his fellow servants",
+   "questions": [],
+   "establishes": "Forbids selling access, bribery and avarice; asks obedience to commands that do not offend God, cheerfulness and patience.",
+   "limit": "Genuineness is disputed: Harnack calls the letter a modern forgery. Do not use it as evidence for early Christians until that is settled."
+  },
+  {
+   "id": "p2",
+   "label": "A Christian librarian and pagan literature",
+   "ref": "Chapter VII",
+   "lines": [
+    16339,
+    16392
+   ],
+   "anchor": {
+    "line": 16352,
+    "words": "he should not despise that secular literature"
+   },
+   "speaker": "The letter's writer",
+   "questions": [],
+   "establishes": "Advises that a believing librarian praise pagan poets, orators, philosophers and historians, commend the scriptures when occasion offers, and care well for the books.",
+   "limit": "Disputed text, judged a modern forgery by Harnack. Its view of pagan learning cannot be attributed to third-century Alexandria without settling that."
+  },
+  {
+   "id": "p3",
+   "label": "Forgiveness and daily reading of scripture",
+   "ref": "Chapter IX",
+   "lines": [
+    16443,
+    16472
+   ],
+   "anchor": {
+    "line": 16455,
+    "words": "Let no day pass by without reading"
+   },
+   "speaker": "The letter's writer, to Lucianus",
+   "questions": [],
+   "establishes": "Counsels bearing with the unwise, forgiving injuries, and reading some scripture and meditating every day, so as to do one's duties rightly.",
+   "limit": "Counsel to one court official in a letter whose genuineness is disputed (Harnack: a modern forgery)."
+  }
+ ]
+}

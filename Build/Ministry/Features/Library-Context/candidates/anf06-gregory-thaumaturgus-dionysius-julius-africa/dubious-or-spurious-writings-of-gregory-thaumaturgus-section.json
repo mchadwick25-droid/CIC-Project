@@ -1,0 +1,348 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/dubious-or-spurious-writings-of-gregory-thaumaturgus-section",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Dubious or spurious writings printed under Gregory Thaumaturgus's name",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--dubious-or-spurious-writings-of-gregory-thaumaturgus"
+ ],
+ "work_lines": [
+  4336,
+  7635
+ ],
+ "in_brief": "A mixed group of confessions, anathemas, a treatise on the soul, sermons and fragments that the edition files as dubious or spurious. Editors assign several to other authors or later times. Check each piece on its own before using it; none should be quoted as securely Gregory's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "The edition heads this whole group Dubious or Spurious Writings. It is a collection of separate pieces, not one work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4343,
+     "words": "Dubious or Spurious Writings"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The group includes a sectional confession of faith, a Trinity fragment, twelve anathemas, a discourse on the soul, four homilies, an All Saints sermon and a Matthew fragment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4346,
+     "words": "A Sectional Confession of"
+    },
+    {
+     "line": 5380,
+     "words": "Twelve Topics on the"
+    },
+    {
+     "line": 5774,
+     "words": "Subject of the Soul"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The NPNF editor of Basil calls the sectional confession falsely attributed to Gregory and possibly by Apollinaris.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 13275,
+     "words": "falsely attributed to Gregory Thaumaturgus, and possibly due to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Lietzmann's 1904 collection lists under Apollinaris the kata meros pistis, the Greek title that the ANF note gives this sectional confession.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 420,
+     "words": "Apollinaris ἡ κατὰ μέρος πίστις"
+    },
+    {
+     "line": 4361,
+     "words": "rendered the phrase"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The Elucidation says the twelve anathemas plainly refute Nestorians and later heretics, so they must be by another author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5713,
+     "words": "These “twelve"
+    },
+    {
+     "line": 5715,
+     "words": "Nestorians and later heretics"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "On the discourse on the soul, the editor quotes Dupin: it reads like a philosopher's work, from an age when Aristotle was gaining repute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6079,
+     "words": "rather the work of a philosopher than a bishop"
+    },
+    {
+     "line": 6080,
+     "words": "He assigns it to an age"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Following Dupin, the editor detects Proclus's style in the homilies, dates 'it', apparently the fourth, after Nicaea and probably Ephesus, and suspects interpolations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7429,
+     "words": "the style of Proclus"
+    },
+    {
+     "line": 7432,
+     "words": "probably after Ephesus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The homilies' titles, which carry Gregory's name, are judged the work of much later editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7434,
+     "words": "The titles of these Homilies are"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The discourse on the soul answers one Tatian, who asked for arguments without scripture to refute people who did not accept scripture's authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5779,
+     "words": "You have instructed us,"
+    },
+    {
+     "line": 5783,
+     "words": "of the testimonies of Scripture"
+    },
+    {
+     "line": 5794,
+     "words": "view to the confuting of men"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The All Saints sermon speaks to a crowded festival gathering, at a father's request and with the martyrs' strength.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7464,
+     "words": "this solemnity is a glorious one"
+    },
+    {
+     "line": 7474,
+     "words": "requests me, and the Church is with me"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The sectional confession rejects those who make the Son created and also those who deny three persons in the Trinity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4372,
+     "words": "Most hostile and alien to"
+    },
+    {
+     "line": 4404,
+     "words": "alienated from the true confession are those who hold not"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The pieces come down in different forms; the Trinity fragment, for instance, is taken from an Arabic codex published by Mai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5236,
+     "words": "from the Arabic"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "One fragment of the sectional confession comes through Leontius of Jerusalem's book against the Monophysites, cited as Gregory's with the words as they say.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5150,
+     "words": "From the book against the Monophysites by Leontius"
+    },
+    {
+     "line": 5152,
+     "words": "as They Say, in His Sectional Confession"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The pieces are printed in Ante-Nicene Fathers volume 6, translated by S. D. F. Salmond, from several earlier editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 596,
+     "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 4348,
+     "words": "Edited in Latin by Gerardus Vossius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A confession against Arian-style and Sabellian-style errors",
+   "ref": "A Sectional Confession of Faith, sections I-III",
+   "lines": [
+    4346,
+    4475
+   ],
+   "anchor": {
+    "line": 4421,
+    "words": "that brings salvation to the world"
+   },
+   "speaker": "An anonymous confession under Gregory's name",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "A detailed statement that the Son is not created, that there are three persons in one God, and that the Word took flesh without changing.",
+   "limit": "Held editors connect it with Apollinaris or call it falsely attributed. It is not third-century evidence for Gregory's teaching."
+  },
+  {
+   "id": "p2",
+   "label": "A fragment explaining the Trinity",
+   "ref": "On the Trinity",
+   "lines": [
+    5238,
+    5345
+   ],
+   "anchor": {
+    "line": 5257,
+    "words": "All (the persons) are one nature, one essence"
+   },
+   "speaker": "An unidentified writer, cited as Gregory",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "An argument that Father, Son and Spirit are subsisting persons of one nature, and that the Son's birth from the Father is beyond human grasp.",
+   "limit": "A fragment from an Arabic manuscript in a group marked doubtful; date and author are not settled by these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Arguing about the soul without scripture",
+   "ref": "On the Subject of the Soul, preface and section I",
+   "lines": [
+    5779,
+    5848
+   ],
+   "anchor": {
+    "line": 5783,
+    "words": "of the testimonies of Scripture"
+   },
+   "speaker": "An unidentified writer addressing Tatian",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "A Christian writer agrees to argue from common modes of reasoning, not scripture, so as to answer those who reject scripture's authority.",
+   "limit": "Filed as doubtful; Dupin, quoted by the editor, calls it a philosopher's work. It shows one method, not a church's rule."
+  },
+  {
+   "id": "p4",
+   "label": "The voice at the Jordan",
+   "ref": "Homily IV, On the Holy Theophany, closing part",
+   "lines": [
+    7357,
+    7420
+   ],
+   "anchor": {
+    "line": 7404,
+    "words": "hath sent me is greater than I"
+   },
+   "speaker": "A preacher, speaking partly in the Father's voice",
+   "questions": [
+    "C1.S2",
+    "C4.S5"
+   ],
+   "establishes": "The sermon has the Father declare the Son of one substance with him and with us, and reads 'greater than I' as belonging to the incarnation.",
+   "limit": "A homily judged probably later than Nicaea; the Father's speech is the preacher's invention around the gospel words."
+  },
+  {
+   "id": "p5",
+   "label": "What the martyrs show about death",
+   "ref": "On All the Saints",
+   "lines": [
+    7449,
+    7510
+   ],
+   "anchor": {
+    "line": 7477,
+    "words": "inspired aged men to accomplish"
+   },
+   "speaker": "A preacher at a festival, cited as Gregory",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "A sermon praising martyrs, old people, women and children among them, as proof that Christ has overcome death.",
+   "limit": "Festival preaching in a group marked doubtful. It is praise, not a record of particular martyrdoms or their numbers."
+  }
+ ]
+}

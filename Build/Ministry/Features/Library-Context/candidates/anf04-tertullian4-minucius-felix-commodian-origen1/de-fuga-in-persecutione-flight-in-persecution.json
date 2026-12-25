@@ -245,6 +245,23 @@
      "words": "proxime, Pabi irater"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The edition's editor says Tertullian's On Patience and To His Wife seem to allow fleeing from city to city, while in this work \"we have the enthusiast\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11827,
+     "words": "Tertullian reflects the views of Catholics"
+    },
+    {
+     "line": 11831,
+     "words": "we have the enthusiast"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -288,7 +305,7 @@
    "speaker": "The author",
    "questions": [
     "C13.S1",
-    "C2.S7"
+    "C14.S1"
    ],
    "establishes": "Persecution comes through the devil's agency but not from his origination; Satan can do nothing against God's servants unless the Lord permits it.",
    "limit": "A theological argument from scripture cases by one author, about persecution and trial, not a full account of the origin of evil."
@@ -366,7 +383,7 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "He objects that when deacons, presbyters and bishops flee, lay people cannot be asked to stand firm, and the flock is left without shepherds.",
+   "establishes": "He objects that when deacons, presbyters and bishops flee, no ordinary believer can hope to persuade others to stand firm, and the flock is left without shepherds.",
    "limit": "A charge made in argument. His argument assumes such flights happen; it is a rebuke, not a record of particular cases."
   },
   {

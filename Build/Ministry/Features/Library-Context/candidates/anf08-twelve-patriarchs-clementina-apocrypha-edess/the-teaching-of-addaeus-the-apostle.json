@@ -140,7 +140,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "The American editor takes the mission of Thaddaeus as fact. The translator finds the visit not improbable, allows it may be apocryphal, and rejects the Abgar letters.",
+   "statement": "The American editor thinks the mission of Thaddaeus seems historical. The translator finds the visit not improbable, allows it may be apocryphal, and rejects the letters between Abgar and Jesus.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -242,6 +242,44 @@
      "words": "The notes marked"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The American editor quotes Lardner's view that the whole Abgar history was a fiction made at Edessa in Eusebius's time or not long before, but himself allows some early basis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60827,
+     "words": "The whole history is the"
+    },
+    {
+     "line": 60828,
+     "words": "fiction of some Christian at Edessa"
+    },
+    {
+     "line": 60839,
+     "words": "favouring the idea that some knowledge of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Cureton thought these Syriac manuscripts hold a considerable part of the original document that Eusebius cites from the archives of Edessa.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60864,
+     "words": "a considerable portion of the"
+    },
+    {
+     "line": 60865,
+     "words": "original Aramaic document which Eusebius cites"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -306,7 +344,7 @@
    "label": "Conversions without force and the first church",
    "ref": "after the sermon",
    "lines": [
-    61961,
+    61947,
     62053
    ],
    "anchor": {
@@ -358,11 +396,10 @@
    },
    "speaker": "Abgar and Tiberius, in letters quoted by the narrator",
    "questions": [
-    "C11.S1",
-    "C9.S3"
+    "C11.S1"
    ],
    "establishes": "The story has Abgar blame the Jews for the crucifixion, and Tiberius promise and later carry out punishment.",
-   "limit": "Legendary letters; they are evidence of this story's hostility, not of anything an emperor wrote."
+   "limit": "Letters inside a story whose editors doubt its details; they are evidence of the story's hostility, not of anything an emperor wrote."
   },
   {
    "id": "p6",
@@ -370,7 +407,7 @@
    "ref": "before his death",
    "lines": [
     62261,
-    62345
+    62353
    ],
    "anchor": {
     "line": 62296,
@@ -382,7 +419,7 @@
     "C6.S8"
    ],
    "establishes": "Addaeus names Aggaeus his successor and tells the ministers to keep the Jerusalem ordinances, seek the lost and not seek honour.",
-   "limit": "A farewell speech written into the story; 'Guide and Ruler' is read by the translator as bishop."
+   "limit": "A farewell speech written into the story; an editor's note says 'Guide and Ruler' means the same as bishop."
   },
   {
    "id": "p7",
@@ -401,8 +438,8 @@
     "C12.S5",
     "C10.S6"
    ],
-   "establishes": "Addaeus refuses the king's gift, is mourned by Christians, Jews and pagans, and is remembered yearly; ministers take no silver.",
-   "limit": "An idealised portrait of the first ministry, offered as a model."
+   "establishes": "Addaeus refuses the king's gift, is mourned by Christians, Jews and pagans, and is remembered yearly; his successor Aggaeus takes no silver or gold.",
+   "limit": "An idealised portrait of the first ministry. The translator notes that only here do these documents link women with the ministry."
   },
   {
    "id": "p8",

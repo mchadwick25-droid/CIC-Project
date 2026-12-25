@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Two groups of pieces: the story of the King of Edessa with the two letters, then numbered extracts from various books about Abgar and the apostle Addaeus.",
+   "statement": "Two groups of pieces: the story of the King of Edessa with the two letters, then numbered extracts about Abgar and Addaeus. The canticle printed between them is a separate work.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 61349,
      "words": "Extracts from Various Books Concerning"
+    },
+    {
+     "line": 61279,
+     "words": "A Canticle of Mar"
     }
    ]
   },
@@ -117,7 +121,7 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "The American editor calls these Syriac documents neither wholly genuine nor authentic in detail, with later interpolations, yet thinks Thaddaeus's mission seems historical.",
+   "statement": "The volume's editor calls these Syriac documents neither wholly genuine nor authentic in detail, and interpolated, yet thinks Thaddaeus's mission seems a historical fact.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -134,7 +138,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "On the letters, Cureton was persuaded they were genuine. The translator's notice sides with Lardner and Neander: nothing written by Christ could have stayed unknown until Eusebius.",
+   "statement": "Cureton was persuaded the letters were genuine. The translator sides with Lardner and Neander against this. Wake, quoted here, says Gelasius of Rome had pronounced Christ's letter apocryphal.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -145,6 +149,10 @@
     {
      "line": 60889,
      "words": "Lardner and Neander, that it is inconceivable"
+    },
+    {
+     "line": 60808,
+     "words": "epistle of our Saviour to be apocryphal"
     }
    ]
   },
@@ -227,7 +235,7 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "The pieces speak for Edessa's claim to early faith, and several blame the Jews for the crucifixion; Abgar is shown wishing to destroy Jerusalem or its crucifiers.",
+   "statement": "The pieces speak for Edessa's claim to early faith. The story and Extract VI blame the Jews for the crucifixion and show Abgar wishing to destroy the crucifiers, or Jerusalem.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -244,7 +252,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Cureton selected these Syriac documents from manuscripts the British Museum acquired from the Nitrian monastery in Egypt, and died before writing a preface.",
+   "statement": "Cureton selected these documents from manuscripts the British Museum acquired from a monastery in Egypt. Notes place the manuscripts of several extracts in about the eighth or ninth century.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -253,8 +261,16 @@
      "words": "selected by the late Dr. Cureton"
     },
     {
-     "line": 60857,
-     "words": "closing days of his life"
+     "line": 61423,
+     "words": "written apparently in the"
+    },
+    {
+     "line": 61524,
+     "words": "apparently written in the ninth century"
+    },
+    {
+     "line": 61549,
+     "words": "14,590, of the eighth or ninth century"
     }
    ]
   },
@@ -272,6 +288,30 @@
     {
      "line": 60963,
      "words": "The notes marked Tr"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "A note to the English Eusebius judges the letters very likely forged soon after a Christian king Abgar of the late second century, probably long before Eusebius, who took them as genuine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9463,
+     "words": "Soon after the time of this Abgar the pretended",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 9459,
+     "words": "second century there was a Christian Abgar",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 9508,
+     "words": "probably long before his day",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   }
@@ -321,8 +361,7 @@
    },
    "speaker": "The narrator, quoting Thaddaeus and Abgar",
    "questions": [
-    "C6.S9",
-    "C10.S6"
+    "C6.S9"
    ],
    "establishes": "The story has Thaddaeus heal Abgar, promise to preach Christ's humbling, cross, descent to Hades and ascension, and refuse gold and silver.",
    "limit": "A founding story as Edessa told it, through Eusebius; the healing and dialogue are not independently attested here."
@@ -343,7 +382,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "The extract teaches that souls live on after death with knowledge and places of rest, but receive recompense only together with the body.",
+   "establishes": "The extract teaches that souls live on after death with knowledge and places of rest, but receive recompense only together with the body. The disobedient will then repent without avail.",
    "limit": "A short extract ascribed to an apostle; the attribution and date are not established by these lines."
   },
   {
@@ -359,9 +398,7 @@
     "words": "Give heed to this ministry which ye hold"
    },
    "speaker": "Ascribed to Addaeus, addressing ministers",
-   "questions": [
-    "C6.S1"
-   ],
+   "questions": [],
    "establishes": "Ministers are told to serve daily with care, keep praising and praying, guard the teaching received, and expect to answer to Christ for it.",
    "limit": "An exhortation ascribed to Addaeus, not a description of how any church chose or ran its leaders."
   },
@@ -400,8 +437,8 @@
    "questions": [
     "C6.S9"
    ],
-   "establishes": "Later verse pictures apostle and king building the church together; another homily assigns Addaeus the country of the Assyrians.",
-   "limit": "Homiletic memory, written long after the events it pictures. The bracketed note on Peter is an editor's."
+   "establishes": "Verse pictures apostle and king building the church together; another homily assigns Addaeus the country of the Assyrians.",
+   "limit": "Preachers' memory, in manuscripts the notes place about the eighth and ninth centuries; not a record of the mission. The bracketed note on Peter is an editor's."
   }
  ]
 }

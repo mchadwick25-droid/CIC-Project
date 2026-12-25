@@ -10,12 +10,12 @@
   37186,
   38755
  ],
- "in_brief": "A Latin story of Mary's parents, her girlhood in the temple, Jesus' birth, the flight to Egypt and his childhood miracles. Its prefaces claim Matthew wrote it and Jerome translated it. The volume's translator does not accept the Jerome letter as genuine. Its date is uncertain.",
+ "in_brief": "A Latin story of Mary's parents, her girlhood in the temple, Jesus' birth, the flight to Egypt and his childhood miracles. Its heading claims Matthew wrote it and Jerome translated it, but one prefaced letter leaves that open and the volume's translator rejects a Jerome letter. Its date is uncertain.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The heading says Matthew wrote the book in Hebrew and Jerome translated it, and prefaced letters in Jerome's and two bishops' names repeat the claim.",
+   "statement": "The heading says Matthew wrote the book in Hebrew and Jerome translated it. A letter in two bishops' names, and a reply in Jerome's, repeat the claim.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 37219,
      "words": "Reply to Their Letter by"
+    },
+    {
+     "line": 37206,
+     "words": "who said that your Holiness had found a Hebrew volume"
     }
    ]
   },
@@ -37,8 +41,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 35982,
-     "words": "professing to be written to and by"
+     "line": 35984,
+     "words": "no one who is acquainted with the style of Jerome"
     },
     {
      "line": 37286,
@@ -66,13 +70,17 @@
   {
    "id": "c4",
    "field": "language",
-   "statement": "The translator says it is not very clear whether the Latin is original or translated from Greek, though most of it seems original.",
+   "statement": "The translator says it is not very clear whether the Latin is original or translated from Greek. Most seems original, but some terms in chapter 31 look like mistranslated Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 35989,
      "words": "It is not very clear whether the Latin be original"
+    },
+    {
+     "line": 35993,
+     "words": "mistranslations of Greek technical terms"
     }
    ]
   },
@@ -220,6 +228,40 @@
      "words": "which is in substance the same as the"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A second letter attributed to Jerome says one Seleucus composed the book and invented much in it. It leaves Matthew's authorship open and calls the matter doubtful, not clearly false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37257,
+     "words": "For one Seleucus"
+    },
+    {
+     "line": 37266,
+     "words": "this be true or not, I leave to the author of the preface"
+    },
+    {
+     "line": 37268,
+     "words": "doubtful; I do not affirm that they are clearly false"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "On the road to Bethlehem an angel explains Mary's vision: Jews weeping because they have left God, Gentiles rejoicing because they are now brought near.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37830,
+     "words": "For she saw the"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -246,7 +288,7 @@
     "C5.S1c",
     "C16.S2"
    ],
-   "establishes": "The prefaces claim a hidden Hebrew book by Matthew, distinguish it from the canonical writings, and allow that its stories may be true or invented.",
+   "establishes": "The first pair claims a hidden Hebrew book by Matthew, kept apart from the canonical writings. The other letter credits Seleucus, leaves Matthew's part open, and allows that the stories may be true or invented.",
    "limit": "The volume's translator rejects the Jerome attribution. These letters are claims about the book, not evidence of its origin."
   },
   {
@@ -311,7 +353,7 @@
    "label": "Midwives at the birth",
    "ref": "ch. 13",
    "lines": [
-    37839,
+    37836,
     37890
    ],
    "anchor": {
@@ -322,7 +364,7 @@
    "questions": [
     "C1.S2"
    ],
-   "establishes": "The midwives find Mary still a virgin after the birth; Salome's doubting hand withers and is healed when she adores the child.",
+   "establishes": "The midwife Zelomi declares Mary still a virgin after the birth. Salome doubts and tests it, her hand withers, and it is healed when she adores the child and touches his wrappings.",
    "limit": "Legendary detail beyond the canonical Gospels. It shows a belief in virginity during birth, within this story."
   },
   {

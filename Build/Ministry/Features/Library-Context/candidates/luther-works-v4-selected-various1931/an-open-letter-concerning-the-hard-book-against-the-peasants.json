@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Luther writes in the first person, defending the book he published against the peasants and naming his office as preacher and teacher.",
+   "statement": "Luther writes in the first person, defending the book he published against the peasants and naming his office of teacher.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Jacobs calls the date uncertain, reasoning that it was written after June 27, 1525; a letter of Spalatin's shows copies being sent out on August 1.",
+   "statement": "Jacobs calls the date uncertain but concludes it was written after June 27, 1525, probably in early July. A letter of Spalatin's shows copies being sent out on August 1.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -91,10 +91,14 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Jacobs says the earlier tract appeared when the war was practically over, seemed to defend the lords' cruelties though composed in a different situation, and offended many of Luther's friends.",
+   "statement": "Jacobs says the earlier tract came out before mid-May but spread widely only as the war ended. It then seemed to defend the lords' cruelties, and offended many of Luther's friends.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 12281,
+     "words": "was published before the middle of"
+    },
     {
      "line": 12283,
      "words": "was practically at an end"
@@ -129,7 +133,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a letter answered in a printed book, taking critics' objections one after another and answering each.",
+   "statement": "It is an open letter: a printed reply to Mueller's letter that takes critics' objections one after another and answers each.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -206,13 +210,21 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Many sentences in quotation marks are critics' objections that Luther states in order to reject, such as that the captured should be shown mercy.",
+   "statement": "Many sentences in quotation marks are critics speaking. Luther agrees that the captured should be shown mercy; what he rejects is the charge that his book taught otherwise.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 12977,
      "words": "are not talking about the obdurate"
+    },
+    {
+     "line": 12983,
+     "words": "conquered peasants, or of those who have surrendered"
+    },
+    {
+     "line": 13458,
+     "words": "I did not teach, however, that mercy ought not to be shown"
     }
    ]
   },
@@ -230,6 +242,40 @@
     {
      "line": 13558,
      "words": "the furious, raving, senseless tyrants"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says rulers should strike rebel bands quickly even if innocent people are hit, and after victory show grace to the innocent and the guilty alike.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13549,
+     "words": "they ought quickly to smite the"
+    },
+    {
+     "line": 13554,
+     "words": "if they won, they were to show grace"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor notes that Mueller's letter, which Luther is answering, is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12377,
+     "words": "obliged to answer your letter"
+    },
+    {
+     "line": 12406,
+     "words": "letter is lost"
     }
    ]
   }
@@ -250,15 +296,15 @@
    },
    "speaker": "Luther",
    "questions": [],
-   "establishes": "Luther says complaints that his book was unchristian and too hard forced him to answer, though he had meant to ignore them.",
-   "limit": "His own account of his motive, written in anger at critics."
+   "establishes": "Luther says complaints that his book was unchristian and too hard forced him to answer. He calls the critics rebels at heart and says a rebel deserves force, not arguments.",
+   "limit": "His own account of his motive and a polemic against critics; it does not show what they actually intended."
   },
   {
    "id": "p2",
    "label": "Two kingdoms: mercy in one, the sword in the other",
    "ref": "Two kingdoms",
    "lines": [
-    12775,
+    12773,
     12880
    ],
    "anchor": {
@@ -269,7 +315,7 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "God's kingdom is one of mercy among Christians; the worldly kingdom wields wrath and the sword to restrain the wicked, and confusing them reverses heaven and hell.",
+   "establishes": "God's kingdom is one of mercy; the world's kingdom uses wrath and the sword to restrain the wicked. Confusing them, he says, puts the devil in heaven and God in hell.",
    "limit": "Luther's argument in defence of suppressing a revolt; the sharpness belongs to that dispute."
   },
   {
@@ -305,7 +351,7 @@
    },
    "speaker": "Luther, stating and rejecting the excuse",
    "questions": [],
-   "establishes": "Luther rejects compulsion as an excuse: no one can force the will, and a person should rather die than join in rebellion.",
+   "establishes": "Luther rejects compulsion as an excuse, since no one can force the will; better to die than join. Only someone carried off bound and protesting aloud would keep his honor.",
    "limit": "His judgement on people caught in one revolt; it is not a full teaching on the will."
   },
   {
@@ -329,7 +375,7 @@
   },
   {
    "id": "p6",
-   "label": "Faith, works, and the soldier's calling",
+   "label": "Faith, works, and bloodshed by rulers",
    "ref": "Objection on salvation",
    "lines": [
     13487,
@@ -344,7 +390,7 @@
     "C4.S1",
     "C9.S4"
    ],
-   "establishes": "Answering the charge that he made bloodshed a way to salvation, he says only faith avails before God, while Christian rulers fighting rebels rightly do their office.",
+   "establishes": "Charged with making bloodshed a way to salvation, he says only faith avails before God, while Christian rulers fighting rebels rightly do their office, even if innocent people are struck.",
    "limit": "A short defence of one phrase; he points to other writings for the fuller account."
   },
   {

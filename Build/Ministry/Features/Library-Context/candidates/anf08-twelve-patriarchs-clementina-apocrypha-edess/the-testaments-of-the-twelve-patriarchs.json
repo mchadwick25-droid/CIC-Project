@@ -201,7 +201,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The two main manuscripts differ considerably: the Oxford copy has many omissions, some as large as whole chapters.",
+   "statement": "The two manuscripts Sinker describes most fully, at Cambridge and Oxford, differ considerably: the Oxford copy has many omissions, some as large as whole chapters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -218,7 +218,7 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "The patriarchs often appeal to books of Enoch. An editorial note says most of these citations are not found in the Enoch that survives.",
+   "statement": "The patriarchs often appeal to books of Enoch. A translator's note says most of these citations are not found in the Enoch that survives.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -255,7 +255,7 @@
   },
   {
    "id": "c14",
-   "field": "uncertainty",
+   "field": "caution",
    "statement": "The American editor called it an ill-advised romance, yet valuable as a relic showing the convictions of early Jewish believers.",
    "basis": "editor",
    "confidence": "Documented",
@@ -273,7 +273,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Benjamin foretells one from his line who will bring new knowledge to the Gentiles; a note reads this as Paul and says Tertullian quotes it.",
+   "statement": "Benjamin foretells one from his line who will bring new knowledge to the Gentiles; a note on the chapter applies it to Paul and says Tertullian quotes it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -288,6 +288,27 @@
     {
      "line": 3700,
      "words": "is quoted by Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "After Origen, Sinker finds only possible mentions of the work before the thirteenth century, and some of those may mean a different writing, of three patriarchs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 839,
+     "words": "our document, we meet with nothing definite"
+    },
+    {
+     "line": 850,
+     "words": "reference may be to a writing"
+    },
+    {
+     "line": 855,
+     "words": "After this a blank ensues"
     }
    ]
   }
@@ -342,8 +363,8 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "Levi accuses his priestly descendants of corruption and of slaying the man who renews the law, foretells desolation and scattering, and hope of being taken back through faith and water.",
-   "limit": "A Christian writer's charge against Jewish priests, cast as prophecy after the events. It is polemic, not evidence of what happened."
+   "establishes": "Levi foretells that his priestly descendants will be corrupt and will slay the man who renews the law, then desolation, scattering, and at last being taken back through faith and water.",
+   "limit": "A charge against Jewish priests, cast as prophecy in a work its translator dates after Jerusalem's fall. It is polemic, not evidence of what happened."
   },
   {
    "id": "p3",
@@ -381,7 +402,7 @@
     "C10.S4",
     "C10.S2"
    ],
-   "establishes": "Keep God's commands with mercy to all, even beasts; feed stranger, sick and aged; clothe the naked; weep with one you cannot help; bear no grudge.",
+   "establishes": "Zebulun commands mercy to all, even beasts, and offers his own example: fish cooked for strangers, sick and aged, a garment for a naked man, tears with one he could not help.",
    "limit": "Moral teaching in a patriarch's voice. It states an ideal, with rewards promised, and does not show practice."
   },
   {
@@ -402,7 +423,7 @@
     "C13.S4"
    ],
    "establishes": "Avoid wrath and lying; draw near to God and the interceding Angel; a saviour from Judah and Levi will war on Beliar and the saints will rest in Eden and the new Jerusalem.",
-   "limit": "A prophetic speech. The interceding Angel called a mediator is this text's own language; read later doctrine into it only with care."
+   "limit": "A prophetic speech; the Oxford manuscript omits it from early chapter 5 into 6. The interceding Angel called a mediator is this text's own language; read later doctrine into it with care."
   },
   {
    "id": "p6",
@@ -421,7 +442,7 @@
     "C14.S5"
    ],
    "establishes": "Speak gently to the wrongdoer; forgive if he repents; do not quarrel if he denies it; if he persists, still forgive from the heart and leave vengeance to God.",
-   "limit": "One counsel among brothers, in a patriarch's voice. The translator notes the Oxford manuscript omits from mid-chapter 6."
+   "limit": "One counsel among brothers, in a patriarch's voice. The translator notes the Oxford manuscript omits nearly all of it, from early chapter 6 to the last clause of chapter 7."
   },
   {
    "id": "p7",
@@ -436,9 +457,7 @@
     "words": "will declare to you all that is right in the sight of God"
    },
    "speaker": "Asher to his sons",
-   "questions": [
-    "C4.S3"
-   ],
+   "questions": [],
    "establishes": "God gives two ways, good and evil, and two minds that distinguish them; mixed conduct is wholly evil; hold to goodness only.",
    "limit": "Moral instruction; an editor's note points to the Two Ways. Chapter 4 goes on to call some two-sided acts wholly good."
   },
@@ -459,7 +478,7 @@
     "C3.S6",
     "C3.S1"
    ],
-   "establishes": "The patriarchs will rise in gladness and worship the King who appeared in humility; all will rise, some to glory and some to shame; Israel is judged first.",
+   "establishes": "The patriarchs will rise in gladness and worship the King who appeared in humility; all will rise, some to glory and some to shame; Israel is judged first, then unbelieving Gentiles.",
    "limit": "The hope of one writer, voiced by a patriarch, with a harsh judgment on Israel's unbelief."
   }
  ]

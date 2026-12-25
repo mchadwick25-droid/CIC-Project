@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The liturgy bears the name of James, but scholars the volume lists disagree: some hold James wrote its main structure, some all of it, others deny any apostolic origin.",
+   "statement": "The liturgy bears James's name, but scholars the volume lists disagree: James wrote its main structure, or all of it, or none. The American editor finds the weight of authorities against apostolic origin.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 18547,
      "words": "entirely destitute of any claim to an apostolic origin"
+    },
+    {
+     "line": 18549,
+     "words": "Here the weight of authorities is clearly on this side"
     }
    ]
   },
@@ -216,6 +220,36 @@
      "words": "The Angelical Salutation is here an evident interpolation"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Edinburgh introduction says there can scarcely be a doubt that these liturgies were not written down until a comparatively late day, as even defenders of apostolic origin allow.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18527,
+     "words": "not committed to writing till a comparatively late day"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The American editor moved some words praising or commemorating Mary out of the text and into his footnotes, so the service printed on the page is not the whole received text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19626,
+     "words": "I place in a note what follows"
+    },
+    {
+     "line": 19350,
+     "words": "Here an interpolation as follows"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -236,7 +270,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "The service reads the Old Testament and prophets, sets out Christ's life and return, and answers the deacon's petitions for peace, unity and deliverance.",
+   "establishes": "Readings from the Old Testament and prophets are directed, with Christ's incarnation, sufferings, resurrection, ascension and return set forth, \"daily\". The deacon then leads petitions for peace, unity and deliverance.",
    "limit": "A service book of disputed date. The direction summarises the readings; it does not show which passages were read."
   },
   {
@@ -274,8 +308,7 @@
    "speaker": "The deacon, leading the people",
    "questions": [
     "C7.S3",
-    "C10.S4",
-    "C12.S3"
+    "C10.S4"
    ],
    "establishes": "The church prays set petitions for helpers of the poor, the sick, virgins and married, travellers, captives, slaves, the weather and the dead.",
    "limit": "Words of a set prayer in this rite. They show what was prayed for, not what was done for these people."
@@ -298,7 +331,7 @@
     "C2.S4"
    ],
    "establishes": "It recalls creation and Christ's supper, offers a \"dread and bloodless sacrifice\", and asks the Spirit to make the bread and cup Christ's body and blood.",
-   "limit": "The editor notes that the words about the bread were long understood mystically and spiritually. The wording includes later additions."
+   "limit": "The American editor's note says the words about the bread were long understood mystically and spiritually; that is his reading. The wording includes later additions."
   },
   {
    "id": "p5",
@@ -317,8 +350,8 @@
     "C3.S5",
     "C7.S7"
    ],
-   "establishes": "The priest asks rest in God's kingdom for the faithful departed from Abel onward; a hail to Mary and hymns praising her precede it.",
-   "limit": "The American editor calls the Marian salutation an interpolation. It is not safe evidence for early practice."
+   "establishes": "The priest asks rest in God's kingdom for those of the true faith from Abel onward. A \"Hail, Mary\" comes before; further hymns praising her are printed in a footnote.",
+   "limit": "The American editor calls the Marian salutation an interpolation, so it is weak evidence for early practice. The service's date is disputed."
   },
   {
    "id": "p6",

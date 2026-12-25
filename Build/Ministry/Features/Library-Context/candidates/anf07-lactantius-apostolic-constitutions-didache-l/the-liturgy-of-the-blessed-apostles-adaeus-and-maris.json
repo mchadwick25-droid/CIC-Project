@@ -64,7 +64,7 @@
    "field": "perspective",
    "statement": "The section introduction names it as one of three Nestorian liturgies, with those of Nestorius and of Theodore the interpreter.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 18579,
@@ -175,19 +175,27 @@
     {
      "line": 18583,
      "words": "Several prayers and hymns are indicated only by the initial words"
+    },
+    {
+     "line": 18583,
+     "words": "the rubrical directions are probably of a much later date than the text"
     }
    ]
   },
   {
    "id": "c11",
    "field": "caution",
-   "statement": "A footnote says the manuscript followed leaves out the whole recitation of Christ's words through a copyist's fault. The printed text marks the defect with asterisks.",
+   "statement": "A note says Christ's words over bread and cup are missing from the manuscript followed: a copyist's fault, or because they were to be taken from another liturgy. Asterisks mark the gap.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 21340,
      "words": "the whole recitation of the words of Christ is omitted through the fault of the transcriber"
+    },
+    {
+     "line": 21340,
+     "words": "or because these ought to have been taken from another source"
     }
    ]
   },
@@ -207,6 +215,53 @@
      "words": "O mother of our Lord Jesus Christ"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The American editor thinks the words of institution belong to this liturgy and were left out of the copy from deep reverence. An earlier heading says only 'Here follow the words of institution'.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21617,
+     "words": "suggest that they belong not less to this"
+    },
+    {
+     "line": 21242,
+     "words": "Here follow the words of institution"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The Edinburgh notice says of these ancient liturgies generally that they were hardly committed to writing until a comparatively late day, even in the view of those who think them apostolic in origin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18527,
+     "words": "not committed to writing till a comparatively late day"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The American editor says the apostle Thaddeus is called Addai in Syriac, and that Maris was first bishop of the people now called 'Nestorians'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21605,
+     "words": "is called Addai in Syriac"
+    },
+    {
+     "line": 21605,
+     "words": "He was the first bishop of the people now called"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -219,7 +274,7 @@
   {
    "id": "p1",
    "label": "The unbaptised and the offering",
-   "ref": "sections VII",
+   "ref": "section VII",
    "lines": [
     21062,
     21083
@@ -261,8 +316,8 @@
    "label": "Prayer for the church and the dead",
    "ref": "section XII",
    "lines": [
-    21256,
-    21281
+    21254,
+    21271
    ],
    "anchor": {
     "line": 21264,
@@ -272,13 +327,14 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "The offering is prayed for the whole church, for martyrs, the sick and oppressed, and for all the dead who have gone from among them.",
-   "limit": "One liturgy's prayer. It does not explain what the prayer does for the dead, and its date is unsettled."
+   "establishes": "The priest asks God to accept the offering for the whole church, for martyrs, the sick and oppressed, and for all the dead who have gone from among them.",
+   "limit": "One liturgy's prayer, with its date unsettled. A later prayer in the same service goes further and asks God to spare the sins of the dead.",
+   "read_with": "section XIV, lines 21304-21313"
   },
   {
    "id": "p4",
    "label": "Asking the Spirit to rest on the offering",
-   "ref": "sections XII-XIII",
+   "ref": "section XIII",
    "lines": [
     21272,
     21293
@@ -292,8 +348,8 @@
     "C7.S2"
    ],
    "establishes": "The priest asks that the Holy Spirit come to bless and sanctify the offering, for forgiveness, hope of resurrection and new life.",
-   "limit": "This prayer does not say how bread and cup change; read the words over the breaking of bread alongside it. Undated.",
-   "read_with": "Sections XVI, lines 21350-21377"
+   "limit": "One rite's prayer, undated. It asks for blessing and forgiveness and is not a teaching on how bread and cup change; read the words at the breaking alongside it.",
+   "read_with": "section XVI, lines 21350-21377"
   },
   {
    "id": "p5",
@@ -330,7 +386,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Priest and people say the Our Father together before communion, followed by a prayer to be delivered from the evil one.",
+   "establishes": "The priest invites all to pray the Our Father with one accord, the people say it, and he adds a prayer to be delivered from the evil one, before communion.",
    "limit": "The prayer's words are given only as 'Our Father, etc.'; this shows its use in this rite."
   }
  ]

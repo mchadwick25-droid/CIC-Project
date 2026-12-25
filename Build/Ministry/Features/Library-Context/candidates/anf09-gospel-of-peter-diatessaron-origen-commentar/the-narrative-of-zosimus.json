@@ -11,7 +11,7 @@
   15262,
   15602
  ],
- "in_brief": "A visionary tale of a hermit who visits a land of holy people descended from Rechab. Its date is unsure and it names Christian things. Read it as a story of an ideal life and a good death, not as history.",
+ "in_brief": "A tale of a hermit who is carried to a land of holy people descended from Rechab. Its date is unsure, and in its present form it speaks as a Christian text. Read it as a story of an ideal life and a good death, not as history.",
  "claims": [
   {
    "id": "c1",
@@ -152,13 +152,21 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The Blessed land and its people are a vision within a story; the editor praises its powers of imagination. It does not describe a known community.",
+   "statement": "Read it as a story, not a report of a real community. A river and a cloud speak, trees lift Zosimus across, and the editor praises its powers of imagination.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 15238,
      "words": "matter of the book is very interesting, and shows considerable powers"
+    },
+    {
+     "line": 15294,
+     "words": "some one cried as if from the water"
+    },
+    {
+     "line": 15307,
+     "words": "bending down set me on the ground"
     }
    ]
   },
@@ -178,10 +186,14 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The volume prints an English translation with an introduction; the Greek text was first printed in the Cambridge Texts and Studies.",
+   "statement": "The volume prints W. A. Craigie's English translation with an introduction. The Greek text was first printed in the Cambridge Texts and Studies.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 13079,
+     "words": "W. A. Craigie, M.A., B.A."
+    },
     {
      "line": 15213,
      "words": "The Greek text of this work is"
@@ -189,6 +201,10 @@
     {
      "line": 15214,
      "words": "printed for the first time in the same part of"
+    },
+    {
+     "line": 366,
+     "words": "now given first saw the light in the Cambridge Texts and"
     }
    ]
   },
@@ -208,13 +224,30 @@
      "words": "The name is"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Inside the story, Zosimus passes on the way of life to the fathers in the desert. The closing narrator gives it to all willing to learn, and blesses those who have heard it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15581,
+     "words": "communicated the way of life of the blessed to the fathers in the"
+    },
+    {
+     "line": 15592,
+     "words": "spread it abroad and gave it to all"
+    },
+    {
+     "line": 15600,
+     "words": "to all that have heard the memorial of the holy Zosimus"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "audience",
-   "looked_in": "Introduction, lines 15210-15259, and narrative, lines 15262-15602"
-  },
   {
    "field": "occasion",
    "looked_in": "Introduction, lines 15210-15259, and narrative, lines 15262-15602"
@@ -243,7 +276,7 @@
    },
    "speaker": "The Blessed Ones, writing on tablets for Zosimus",
    "questions": [],
-   "establishes": "They trace themselves to Rechab's family, who fasted for Jerusalem, refused the king's order to stop, and were led out by an angel.",
+   "establishes": "They say Rechab's family gave up clothing, wine and baked bread and prayed for Jerusalem, refused a later king's order to return to ordinary life, were imprisoned, and were led out by an angel.",
    "limit": "A story's own account of its people. It builds on Jeremiah's Rechabites and is not evidence about them."
   },
   {
@@ -263,7 +296,7 @@
     "C8.S5"
    ],
    "establishes": "Pictures constant prayer, simple food, two children and then chastity, one child left for marriage and one for virginity.",
-   "limit": "An ideal in a visionary tale. It shows what the story admires, not how any known group lived."
+   "limit": "An ideal in an imaginative tale. It shows what the story admires, not how any known group lived."
   },
   {
    "id": "p3",

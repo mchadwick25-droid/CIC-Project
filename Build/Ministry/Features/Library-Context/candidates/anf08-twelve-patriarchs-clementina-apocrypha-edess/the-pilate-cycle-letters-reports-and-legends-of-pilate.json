@@ -99,7 +99,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "The translator says the Letter's text is formed from four witnesses, none ancient; the oldest manuscripts used for the Paradosis and Joseph's narrative are twelfth century.",
+   "statement": "The translator says the Letter's text is formed from four witnesses, none ancient; the oldest manuscripts used for the Giving Up of Pilate and for Joseph's narrative are twelfth century.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -175,7 +175,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The editor calls the Avenging of the Saviour a version of the Veronica legend, joined somewhat clumsily to a second legend about Nathan's embassy.",
+   "statement": "The translator calls the Avenging of the Saviour a version of the Veronica legend, joined somewhat clumsily to a second legend about Nathan's embassy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -192,7 +192,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Pilate's fate differs between pieces: in the Giving Up he prays, is accepted and beheaded; in the Death of Pilate he kills himself in disgrace.",
+   "statement": "Pilate's fate differs between pieces: in the Giving Up he prays, is accepted and beheaded; in the Death of Pilate he is condemned to a disgraceful death and kills himself.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +245,23 @@
     {
      "line": 46717,
      "words": "through His own holy affection. A few lines of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The translator passes on a reviewer's remark that the early Church looked on Pilate with no unfavourable eye, and that the Coptic Church made him a saint.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36138,
+     "words": "early Church looked on Pilate with no unfavourable eye"
+    },
+    {
+     "line": 36142,
+     "words": "Coptic Church has even made him a saint"
     }
    ]
   }
@@ -375,7 +392,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "The legend turns the Roman war into revenge for Christ, with Jews killed and sold and the soldiers' acts approved.",
+   "establishes": "The legend turns the Roman war into revenge for Christ, with Jews killed and sold, and has the besieged themselves say they ought to die.",
    "limit": "A late legend with its own history, such as a seven-year siege; it records hostility, not events."
   },
   {

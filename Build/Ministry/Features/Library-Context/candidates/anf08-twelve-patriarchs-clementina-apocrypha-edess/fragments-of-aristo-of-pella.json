@@ -10,7 +10,7 @@
   70048,
   70109
  ],
- "in_brief": "Scraps and reports about a lost Greek dialogue in which a Christian and a Jew dispute from the Jewish Scriptures. They come through Jerome, Eusebius, Maximus and Origen. Whether Aristo wrote it, and how much of this is his, is not settled.",
+ "in_brief": "Scraps and reports about a lost Greek dialogue in which a Christian and a Jew dispute from the Jewish Scriptures. They come through Jerome, Eusebius, Maximus and Origen. Who wrote it was reported differently, and one passage is only perhaps from it.",
  "claims": [
   {
    "id": "c1",
@@ -78,7 +78,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a dialogue: a Christian disputes with a Jew from the Jewish Scriptures, arguing that prophecies about the Christ apply to Jesus.",
+   "statement": "Origen describes a dialogue: a Christian disputes with a Jew from the Jewish Scriptures, showing that the prophecies about the Christ apply to Jesus.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -161,7 +161,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The headnote's prose runs together \"Celsus\", named as Latin translator, and the Celsus whom Origen rebukes for scorning the work; keep the two apart.",
+   "statement": "The headnote does not separate two men called Celsus: the Latin translator, whose preface tells of Jason and Papiscus, and the critic whom Origen rebukes for scorning the work. Keep them apart.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -177,6 +177,11 @@
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 48771,
      "words": "Nevertheless I could wish that every one who heard Celsus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21381,
+     "words": "De Judaica Incredulitate"
     }
    ]
   },
@@ -217,6 +222,52 @@
     {
      "line": 70086,
      "words": "Perhaps from the Same Work."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The Latin translator's preface makes Jason a Hebrew Christian and Papiscus an Alexandrian Jew, who comes to believe and asks for the sign, which the American editor takes as baptism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 7042,
+     "words": "sumque lasonis Hebraei Christiani et Papisci Alexandrini"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 7045,
+     "words": "lasonis de spiritus saucti infusione"
+    },
+    {
+     "line": 70062,
+     "words": "Papiscus owns himself convinced"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "McGiffert, unlike the American editor, treats the dialogue as a Jewish Christian work, and suggests that Eusebius left it unnamed because it did not please him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21394,
+     "words": "Doubtless the work did not please him"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21397,
+     "words": "Jewish Christian work"
+    },
+    {
+     "line": 70054,
+     "words": "have been a Jew, whose work was designed"
     }
    ]
   }

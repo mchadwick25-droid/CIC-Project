@@ -100,10 +100,14 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The speaker says he has read the Christians' writings, was persuaded by them, and judges that they alone come near the truth.",
+   "statement": "The speaker says he writes not as the Christians' advocate but because their writings persuaded him, and he judges that they alone come near the truth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 19650,
+     "words": "nor spoken thus as their advocate"
+    },
     {
      "line": 19650,
      "words": "since I read in their"
@@ -211,7 +215,7 @@
    "id": "c12",
    "field": "caution",
    "statement": "The two forms differ: the Syriac counts four classes of people, the Greek three, and the Greek shortens the account of Christian life.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -248,7 +252,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The introduction's statement that Aristides shows no ill-feeling toward Jews does not fit the Greek form printed here, so check both forms.",
+   "statement": "The introduction says Aristides shows no ill-feeling to Jews. That sits badly with the Greek form's charges, and the Syriac too says Jesus \"was pierced by the Jews\".",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -259,16 +263,32 @@
     {
      "line": 18915,
      "words": "received him with wanton violence"
+    },
+    {
+     "line": 19112,
+     "words": "he himself was pierced by the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The introduction places the presentation to Hadrian at Athens, following Eusebius. Harris thought it conceivable that it was presented to Antoninus at Smyrna.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18491,
+     "words": "presented to Hadrian while he was in"
+    },
+    {
+     "line": 18500,
+     "words": "during an unrecorded visit of his"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "introduction, lines 18303-18552; it calls him an Athenian but the lines do not say where he wrote"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -390,8 +410,8 @@
     "C4.S2",
     "C7.S3"
    ],
-   "establishes": "He describes chastity, honesty, care for widows, orphans, strangers and prisoners, fasting to feed the poor, hourly thanks, burial, and children.",
-   "limit": "An advocate's ideal portrait sent to an emperor; slaves are persuaded to convert and then called brothers, not said to be freed."
+   "establishes": "He describes chastity, honesty, care for the needy and prisoners, fasting to feed the poor, slaves persuaded to convert and called brothers, burial, and thanks for a dead child as sinless.",
+   "limit": "An apologist's ideal portrait sent to an emperor, with no outside check in these lines. Calling slaves brothers is not the same as freeing them."
   },
   {
    "id": "p7",
@@ -408,6 +428,7 @@
    "speaker": "Aristides",
    "questions": [
     "C9.S1",
+    "C9.S3",
     "C10.S2"
    ],
    "establishes": "Christians hide their giving, pray for those who persecute them, and are falsely charged with impurity; he holds the world stands by their prayer.",
@@ -432,7 +453,7 @@
     "C1.S3"
    ],
    "establishes": "Christ came down for human salvation, took flesh of a virgin, chose to die and rose; Christians know God through the Son and Spirit.",
-   "limit": "The Greek was adapted inside a later romance; its doctrinal phrasing may differ from the Syriac and Armenian."
+   "limit": "This Greek was adapted inside a later romance. On the Holy Spirit, a note says the Armenian agrees with it against the Syriac."
   }
  ]
 }

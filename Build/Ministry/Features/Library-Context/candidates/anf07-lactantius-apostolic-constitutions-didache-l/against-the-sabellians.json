@@ -10,7 +10,7 @@
   12309,
   12342
  ],
- "in_brief": "A short extract in which Dionysius, bishop of Rome, rejects both merging Father and Son and splitting God into three, and denies that the Son was made. It survives here as quoted by Athanasius against the Arians. The editors differ on how sharp the dispute with Alexandria was.",
+ "in_brief": "A short extract in which Dionysius, bishop of Rome, rejects both merging Father and Son and splitting God into three, and denies that the Son was made. It survives here as quoted by Athanasius against the Arians. The editors differ on whether there was a controversy with Alexandria.",
  "claims": [
   {
    "id": "c1",
@@ -217,9 +217,9 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "He attacks dividing God into three hypostases. The editor of Athanasius notes that Dionysius of Alexandria insisted on three hypostases, so do not read the word in its later sense.",
+   "statement": "He attacks dividing God into three separate hypostases. The editor of Athanasius notes that Dionysius of Alexandria insisted on three hypostases, in contrast to Rome's language, so the two did not use the word alike.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 12317,
@@ -292,8 +292,7 @@
    "speaker": "Dionysius of Rome",
    "questions": [
     "C1.S2",
-    "C2.S3",
-    "C5.S8"
+    "C2.S3"
    ],
    "establishes": "He argues that if the Son was made there was a time God lacked Word and Wisdom, and reads Proverbs 8:22 'created' as 'set over', not 'made'.",
    "limit": "An argument against opponents, using their disputed verse. It shows one way of reading it, before the Council of Nicaea."
@@ -314,7 +313,7 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "He sums up: neither three divinities nor a created Son, but belief in the Father, Christ Jesus his Son and the Holy Spirit, one with God.",
+   "establishes": "He sums up: neither three divinities nor a created Son, but belief in the Father, Christ Jesus his Son and the Holy Spirit, with the Word united to the God of all.",
    "limit": "A brief closing statement within an excerpt. It is not a full creed or a developed account of the Trinity."
   }
  ]

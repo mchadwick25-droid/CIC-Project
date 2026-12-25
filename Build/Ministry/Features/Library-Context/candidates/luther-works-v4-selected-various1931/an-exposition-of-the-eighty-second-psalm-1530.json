@@ -81,7 +81,7 @@
    "field": "dependency",
    "statement": "Jacobs says the section on tolerating false doctrine was inserted, apparently at Lazarus Spengler's suggestion, passed to Luther through Veit Dietrich.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 13684,
@@ -160,10 +160,14 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Luther argues against two sides at once: rulers who will not be rebuked, and preachers such as Muenzer and Carlstadt who court the peasants.",
+   "statement": "Luther argues against rulers who will not be rebuked, and against one-sided preachers: Muenzer and Carlstadt, who court the peasants, and opponents who abuse the peasants to please the lords.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 13799,
+     "words": "they will not allow it to rebuke their wickedness"
+    },
     {
      "line": 14265,
      "words": "They are poisonous and dangerous preachers who take the"
@@ -171,6 +175,10 @@
     {
      "line": 14267,
      "words": "the peasants like Muenzer"
+    },
+    {
+     "line": 14268,
+     "words": "or call the peasants names in order"
     }
    ]
   },
@@ -258,6 +266,23 @@
      "words": "These, then, are the three chief virtues of the gods"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Luther's example of Constantine having Athanasius and Arius judged by Probus comes, the editor notes, from a dialogue against the Arians by Vigilius of Thapsus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14974,
+     "words": "Thus the great emperor Constantine did"
+    },
+    {
+     "line": 14985,
+     "words": "source for this disputation was"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -303,7 +328,7 @@
    "label": "A called preacher must rebuke rulers openly",
    "ref": "Verse 1",
    "lines": [
-    14163,
+    14122,
     14280
    ],
    "anchor": {
@@ -311,9 +336,7 @@
     "words": "shall rebuke and judge their gods"
    },
    "speaker": "Luther",
-   "questions": [
-    "C6.S1"
-   ],
+   "questions": [],
    "establishes": "A preacher in office must rebuke rulers openly by God's Word; those without the office should stop criticising, and secret complaint only breeds rebellion.",
    "limit": "Luther's rule for preachers and subjects; it restricts public rebuke to those holding an office."
   },
@@ -354,7 +377,7 @@
     "C6.S5",
     "C6.S7"
    ],
-   "establishes": "Rulers should punish seditious teachers and blasphemers, hear disputes where two parties claim Scripture, and silence quarrels over mere custom; he says no one is forced to believe.",
+   "establishes": "Rulers should punish seditious teachers and open blasphemers, the latter without a hearing; judge by Scripture where parties both claim it; and stop pulpit quarrels over custom. He says no one is forced to believe.",
    "limit": "Luther's own position in 1530 on coercing teachers; the distinction between forbidding teaching and forcing belief is his."
   },
   {
@@ -394,7 +417,7 @@
     "C11.S1",
     "C9.S5"
    ],
-   "establishes": "Asked why Jews are tolerated, he answers they are outside the Church, hold no public office and may not blaspheme publicly; he defends punishing false prophets despite persecutors.",
+   "establishes": "He defends his books by his doctor's office. Jews, he answers, are outside the Church, hold no public office and may not blaspheme publicly. Persecutors' misuse does not cancel punishing false prophets, once proven blasphemers.",
    "limit": "The objections are stated to be answered. His words on Jews are one polemical answer from 1530."
   }
  ]

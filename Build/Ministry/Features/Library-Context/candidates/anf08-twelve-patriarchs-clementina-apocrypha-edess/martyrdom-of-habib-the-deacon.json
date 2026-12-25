@@ -10,7 +10,7 @@
   64811,
   65364
  ],
- "in_brief": "A Syriac account of Habib, a village deacon near Edessa, who gave himself up, argued with the governor and was burned. A writer named Theophilus says he copied out the acts. Its dating is confused, and an American editor warns that these Syriac documents are not wholly genuine.",
+ "in_brief": "A Syriac account of Habib, a village deacon who gave himself up at Edessa, argued with the governor and was burned. A writer named Theophilus says he copied out the acts. It dates itself to year 620 of the Greek era, about A.D. 309, though its report of Constantine marching against Licinius does not fit Eusebius. An American editor warns that these Syriac documents are not wholly genuine.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "This martyrdom account tells of Habib, a village deacon near Edessa: his self-surrender, questioning before the governor, sentence, death by fire and burial, then a colophon.",
+   "statement": "This martyrdom account tells of Habib, deacon of the village of Telzeha: his self-surrender at Edessa, questioning before the governor, sentence, death by fire and burial, then a colophon.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -61,7 +61,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The story dates itself to Alexander's year 620, under consuls Licinius and Constantine. The editor's note lists three such consulships: 312, 313 and 315.",
+   "statement": "The story opens in Ab (August) of Alexander's year 620, under consuls Licinius and Constantine, and dates the burning to 2 Ilul. The editor's note lists their consulships as 312, 313 and 315.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -72,6 +72,10 @@
     {
      "line": 64823,
      "words": "consuls together in a.d. 312, 313,"
+    },
+    {
+     "line": 65310,
+     "words": "the second of"
     }
    ]
   },
@@ -91,7 +95,7 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "It has Constantine setting out from Spain to Rome to fight Licinius. Eusebius instead has Constantine and Licinius as allies, and Maxentius defeated at Rome.",
+   "statement": "It has Constantine setting out from Spain to Rome to fight Licinius. In Eusebius's account of the war at Rome, Constantine and Licinius act together, and Constantine defeats Maxentius there.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -126,14 +130,32 @@
   },
   {
    "id": "c7",
-   "field": "caution",
-   "statement": "Some wording rests on correction: the command that Habib be burned follows Wright's reading, changing one letter from 'shall perish'.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "date",
+   "statement": "Year 620 of the Greek era falls about A.D. 309. The editor's note lists consulships only for 312, 313 and 315, but Mommsen's consular list also gives Licinius and Constantine as consuls in 309.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 64878,
-     "words": "Wright’s reading, by the change of a letter"
+     "line": 64820,
+     "words": "of the year six hundred and twenty of"
+    },
+    {
+     "line": 63462,
+     "words": "But the Greek era commences 311"
+    },
+    {
+     "line": 64823,
+     "words": "consuls together in a.d. 312, 313,"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 56834,
+     "words": "p.  Chr.  309"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 56838,
+     "words": "Aug.  et  Constantino"
     }
    ]
   },
@@ -208,13 +230,17 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The translation is from Syriac; the translator's introduction says it was made with Cureton's version always in view.",
+   "statement": "The translation is from Syriac. The translator kept Cureton's version constantly in sight, but says his own may fairly be considered independent.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 60941,
      "words": "The translation of the Syriac portions"
+    },
+    {
+     "line": 60943,
+     "words": "be considered as independent"
     }
    ]
   },
@@ -225,6 +251,10 @@
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 60770,
+     "words": "Translated by the Rev. B. P. Pratten"
+    },
     {
      "line": 60852,
      "words": "These Documents were"
@@ -266,30 +296,38 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "A note on the colophon says Simeon Metaphrastes evidently used these Acts for his account of Habib.",
+   "statement": "The volume prints two related texts after this one: an account by Simeon Metaphrastes, which a note says evidently used these Acts, and a verse homily on Habib by Jacob of Serug.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 65329,
      "words": "evidently made use of these Acts of"
+    },
+    {
+     "line": 66371,
+     "words": "Homily on Habib the Martyr, Composed by"
     }
    ]
   },
   {
    "id": "c16",
-   "field": "relationship",
-   "statement": "The same collection prints a verse homily on Habib by Jacob of Serug, whom a note dates as born in 452.",
-   "basis": "editor",
+   "field": "perspective",
+   "statement": "Habib tells Theotecna he is concerned for his own salvation, not his family and villagers. He is also distressed that many are in irons on his account and that he is thought a fugitive.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 66371,
-     "words": "Homily on Habib the Martyr, Composed by"
+     "line": 64935,
+     "words": "It is not about my family"
     },
     {
-     "line": 66375,
-     "words": "was one of the most learned and celebrated among all the Syriac"
+     "line": 64936,
+     "words": "but for my own"
+    },
+    {
+     "line": 64939,
+     "words": "on my account lo! many are put"
     }
    ]
   }
@@ -297,7 +335,7 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "the martyrdom and its notes, lines 64811-65364, and the translator's introduction, lines 60850-60975: the events are at Edessa; where the account was written is not stated"
+   "looked_in": "where the account was written: the martyrdom and its notes, lines 64811-65364, and the translator's introduction, lines 60850-60975"
   }
  ],
  "passages": [
@@ -317,27 +355,27 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Under Licinius's order to sacrifice, Habib secretly ministers and reads Scripture in village churches, is reported, and is ordered burned; other refusers are to die by the sword.",
-   "limit": "A narrative of persecution with confused dating. Its claim that the persecuted outnumbered their persecutors is the writer's own."
+   "establishes": "Under Licinius's order to sacrifice, Habib secretly ministers and reads Scripture in village churches and is reported. The emperor orders the defiant burned and others who refuse to die by the sword.",
+   "limit": "A martyr narrative telling of the persecution from the Christian side. Its claim that the persecuted outnumbered their persecutors is the writer's own. \"Burned\" follows Wright's reading for \"shall perish\"."
   },
   {
    "id": "p2",
-   "label": "Habib gives himself up rather than let others suffer",
+   "label": "Habib gives himself up",
    "ref": "Surrender",
    "lines": [
     64882,
-    64965
+    64976
    ],
    "anchor": {
     "line": 64896,
     "words": "the judge of the country, rather than that I should remain"
    },
-   "speaker": "The narrator, Habib and the officer Theotecna",
+   "speaker": "The narrator, Habib, the officer Theotecna, the governor and bystanders",
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Hearing his family and villagers are jailed, Habib goes to Edessa and refuses an officer's advice to slip away.",
-   "limit": "One story's praise of one man's self-surrender, made to free others. It is not a general rule about seeking martyrdom."
+   "establishes": "Hearing that his family and villagers are jailed, Habib goes to Edessa and refuses an officer's advice to slip away, saying his concern is his own salvation. Bystanders disagree whether he did well to come.",
+   "limit": "One story's praise of one man's self-surrender. Its motives are mixed: shame that others should suffer because of him, and fear for his own salvation. It is not a general rule about seeking martyrdom."
   },
   {
    "id": "p3",
@@ -356,7 +394,7 @@
     "C11.S2",
     "C9.S1"
    ],
-   "establishes": "Habib answers that Christians worship God who made people, not things people make, and is scourged and imprisoned for refusing sacrifice.",
+   "establishes": "Habib answers that Christians worship God who made people, not things people make. He is scourged and imprisoned for refusing sacrifice.",
    "limit": "Courtroom speech as the narrative presents it, shaped to show the martyr winning the argument."
   },
   {
@@ -395,9 +433,9 @@
    "questions": [
     "C9.S1",
     "C3.S1",
-    "C7.S3"
+    "C13.S5"
    ],
-   "establishes": "Habib is condemned to slow burning, prays that this fire may save him from the unquenched fire, blesses the crowd and dies.",
+   "establishes": "Habib is condemned to slow burning, prays that this fire may save him from the unquenched fire, and blesses the crowd. They ask him to pray for them before his Lord; he dies.",
    "limit": "The prayer is as the narrative words it. It shows how the writer pictured a faithful death and judgement."
   },
   {
@@ -417,7 +455,7 @@
     "C12.S5",
     "C13.S5"
    ],
-   "establishes": "Mourners snatch pieces of wood from the pyre; Habib is buried beside Guria and Shamuna with psalms and hymns, and some Jews and pagans join.",
+   "establishes": "People snatch pieces of wood from the pyre; Habib is buried in the same grave as the martyrs Guria and Shamuna with psalms and hymns, and some Jews and pagans join.",
    "limit": "A description from one hagiographic account; it does not explain what the pieces of wood were taken for."
   }
  ]

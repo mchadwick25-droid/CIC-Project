@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "relationship",
-   "statement": "The editor identifies Gregory as the later bishop called Thaumaturgus. He calls him bishop of Caesarea; a note in volume 4 of the same series says Neo-Caesarea.",
+   "statement": "The editor says Gregory was Origen's pupil and later the bishop called Thaumaturgus. He calls him bishop of Caesarea; a note in volume 4 of the same series says Neo-Caesarea.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 20184,
      "words": "This letter to Gregory, afterwards bishop of"
+    },
+    {
+     "line": 20194,
+     "words": "was written about 235, when Origen, after having had Gregory as his"
     },
     {
      "line": 35739,
@@ -50,7 +54,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "The reader addressed is one gifted young man, who Origen says could become a fine Roman lawyer or Greek philosopher.",
+   "statement": "The reader addressed is one gifted man. Origen says his ability is enough to make him a consummate Roman lawyer and a Greek philosopher of the most famous schools.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -210,6 +214,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 19864,
+     "words": "Allan Menzies, D.D."
+    },
+    {
      "line": 20188,
      "words": "Lommatzsch in the forefront of their editions of the works."
     },
@@ -279,8 +287,8 @@
    "questions": [
     "C11.S3"
    ],
-   "establishes": "He reads the Egyptian spoils as learning turned to God's service, and warns that some who stay with Greek learning produce heretical ideas.",
-   "limit": "A figurative reading of scripture, offered with 'perhaps'; it shows Origen's view and does not report what heretics said.",
+   "establishes": "He reads the Egyptian spoils as learning turned to God's service, and warns that many, building on some piece of Greek learning, have brought forth heretical ideas.",
+   "limit": "A figurative reading of scripture, offered with 'perhaps', and Origen's own judgement of others.",
    "read_with": "p1"
   },
   {

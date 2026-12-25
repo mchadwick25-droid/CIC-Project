@@ -10,7 +10,7 @@
   8474,
   20475
  ],
- "in_brief": "Augustine's seven Latin books answering the Donatists on baptism, above all their appeal to Cyprian of Carthage. He argues that baptism given outside the church is real but does not profit until a person joins its unity, so it is not repeated.",
+ "in_brief": "Augustine's seven Latin books answering the Donatists on baptism, above all their appeal to Cyprian of Carthage. He argues that baptism can be given outside the church but does not profit there, and is not repeated for those who return.",
  "claims": [
   {
    "id": "c1",
@@ -65,18 +65,22 @@
   },
   {
    "id": "c4",
-   "field": "edition",
-   "statement": "The editor's outline: book one, baptism outside the church; book two, Cyprian's authority; three to five, his letters; six and seven, the opinions given at his Carthage council.",
+   "field": "genre",
+   "statement": "The editor's outline: book one, baptism can be given outside the church but cannot profit there; two, Cyprian's authority; three to five, his letters; six and seven, opinions at his Carthage council.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 558,
-     "words": "quorum primo baptis-"
+     "line": 565,
+     "words": "quorum primo"
     },
     {
-     "line": 565,
-     "words": "sexto et septimo sententiae concilii Car-"
+     "line": 567,
+     "words": "secundo auctoritatem Cypriani"
+    },
+    {
+     "line": 572,
+     "words": "sexto et septimo sententiae concilii"
     }
    ]
   },
@@ -100,7 +104,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The 1887 English series heads the work about A.D. 400. The text itself places it after the books against Parmenian.",
+   "statement": "The 1887 English series heads the work about A.D. 400. The Latin editor says it was finished a little after the books against Parmenian, which the text itself mentions.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -108,6 +112,10 @@
      "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
      "line": 10773,
      "words": "CIRCA A.D. 400."
+    },
+    {
+     "line": 565,
+     "words": "libris septem paulo post compositis"
     },
     {
      "line": 8510,
@@ -178,8 +186,8 @@
      "words": "Huius operis satis magna est copia codicum"
     },
     {
-     "line": 471,
-     "words": "graphia codicis Escorialensis saec. VI libros De baptismo con-"
+     "line": 478,
+     "words": "graphia codicis Escorialensis saec. VI libros De baptismo"
     }
    ]
   },
@@ -230,6 +238,40 @@
      "words": "utrum non fuerit baptizatus incertum est"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He holds that people who leave the church's unity do not lose their baptism, so it is not given again when they return.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8530,
+     "words": "qui per sacrilegium"
+    },
+    {
+     "line": 8533,
+     "words": "non eis iterum datur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Looking back, he says book seven followed Cyprian on the gold and wooden vessels in the great house, but he now prefers the reading he later found in Tyconius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20462,
+     "words": "sensum Cypriani secutus sum"
+    },
+    {
+     "line": 20466,
+     "words": "magis approbo, quod apud Tyconium postea repperi"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -244,8 +286,8 @@
    "label": "Baptism given and kept outside the church",
    "ref": "Book I, chs. 1-2",
    "lines": [
-    8508,
-    8668
+    8510,
+    8670
    ],
    "anchor": {
     "line": 8525,
@@ -253,10 +295,9 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C4.S5",
-    "C7.S1"
+    "C4.S5"
    ],
-   "establishes": "Leaving unity does not remove baptism or ordination; returners are not rebaptised or reordained. One who in dire need accepts baptism outside, holding to Catholic peace, counts as Catholic.",
+   "establishes": "Leaving unity does not remove baptism or ordination; returners are not rebaptised or reordained. Someone in extreme need who accepts baptism outside, keeping Catholic peace at heart, counts as Catholic.",
    "limit": "Augustine's own position in a live dispute. The emergency case is one he puts forward as a supposition, not a recorded event."
   },
   {
@@ -264,29 +305,29 @@
    "label": "Peter corrected; Scripture above bishops and councils",
    "ref": "Book II, chs. 1-4",
    "lines": [
-    10022,
-    10300
+    10015,
+    10307
    ],
    "anchor": {
     "line": 10203,
     "words": "sanctam scripturam canonicam tam ueteris quam noui testa-"
    },
-   "speaker": "Augustine, after stating the Donatist appeal to Cyprian",
+   "speaker": "Augustine, quoting the Donatist appeal and Cyprian's own words",
    "questions": [
     "C6.S3",
     "C6.S4",
     "C6.S2"
    ],
    "establishes": "Scripture stands above all later bishops' letters; these may be corrected by councils, regional councils yield to councils of the whole world, and even earlier general councils are often improved by later ones.",
-   "limit": "One bishop's account of authority, argued to answer an appeal to Cyprian. His remarks on Peter concern whether Peter could be corrected."
+   "limit": "One bishop's account of authority, argued to answer an appeal to Cyprian. He grants Peter first place among the apostles; his point is that Paul corrected Peter."
   },
   {
    "id": "p3",
    "label": "A custom he traces to the apostles",
-   "ref": "Book II, chs. 7-8",
+   "ref": "Book II, ch. 7",
    "lines": [
-    10640,
-    10700
+    10633,
+    10678
    ],
    "anchor": {
     "line": 10660,
@@ -305,8 +346,8 @@
    "label": "The robber on the cross and baptised infants",
    "ref": "Book IV, chs. 22-24",
    "lines": [
-    14230,
-    14420
+    14241,
+    14411
    ],
    "anchor": {
     "line": 14312,
@@ -318,15 +359,15 @@
     "C7.S1"
    ],
    "establishes": "Faith and conversion of heart can supply baptism where need, not contempt, prevents it. Infants are baptised though they cannot believe yet; others answer for them, and the whole church holds this.",
-   "limit": "Augustine's argument. He later withdrew confidence in the robber example, since that man's baptism is uncertain."
+   "limit": "Augustine's argument. He later called the robber a poor example, since it is uncertain whether that man had been baptised."
   },
   {
    "id": "p5",
    "label": "Many who seem outside are inside",
-   "ref": "Book V, chs. 27-28",
+   "ref": "Book V, ch. 27",
    "lines": [
     16126,
-    16225
+    16224
    ],
    "anchor": {
     "line": 16215,
@@ -338,15 +379,15 @@
     "C4.S3"
    ],
    "establishes": "In God's foreknowledge many who seem outside the church are within and many who seem inside are without; a fixed number of the predestined saints forms the enclosed garden.",
-   "limit": "A theological claim about hidden membership, made while arguing that wicked people may share baptism. It does not say that separation is harmless."
+   "limit": "A theological claim about hidden membership, made while arguing that wicked people may share baptism with the just."
   },
   {
    "id": "p6",
    "label": "Closing: bear differences rather than split",
-   "ref": "Book VII, end",
+   "ref": "Book VII, ch. 54",
    "lines": [
-    20325,
-    20398
+    20368,
+    20420
    ],
    "anchor": {
     "line": 20395,

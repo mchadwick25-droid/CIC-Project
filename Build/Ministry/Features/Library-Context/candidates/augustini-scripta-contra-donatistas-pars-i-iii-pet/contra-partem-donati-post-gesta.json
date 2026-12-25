@@ -66,10 +66,14 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "It was written soon after the conference; the 1887 English series dates it about 412.",
+   "statement": "The editor dates the conference to June 411 and this book soon after it; the 1887 English series says about 412.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 60623,
+     "words": "Anno 411 mense hmio iussu Honorii"
+    },
     {
      "line": 60655,
      "words": "Augustinus libello satis prolixo paulo post col-"
@@ -89,16 +93,16 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 66569,
-     "words": "gesta proclamant"
+     "line": 66878,
+     "words": "cum ipsi dixerint in hac ipsa conlatione"
     },
     {
      "line": 66972,
      "words": "nec causae causa nec personae"
     },
     {
-     "line": 60658,
-     "words": "Donatistaa monet, ne diutius a suis seducantur"
+     "line": 60659,
+     "words": "in collatione omnia documenta et testimonia"
     }
    ]
   },
@@ -122,17 +126,25 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "It draws on the written proceedings, including a statement by Primian, Donatist bishop of Carthage, that sons of martyrs should not meet with the offspring of traitors.",
+   "statement": "It draws on public records: the conference proceedings, and an earlier answer given in writing to a Carthage magistrate, in which Primian, Donatist bishop there, called meeting 'the offspring of traitors' unworthy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 66534,
-     "words": "indignume8tutinunumconueniantfiliimartyrura"
+     "line": 66530,
+     "words": "iam ante aliquot annos conueneramus eos publice"
     },
     {
      "line": 66570,
-     "words": "Carthaginiensis episcopus eorum Primianus hoc dixit"
+     "words": "Primianus hoc dixit"
+    },
+    {
+     "line": 66571,
+     "words": "hoc scriptum magistratui Carthaginis dedit"
+    },
+    {
+     "line": 71213,
+     "words": "sed gesta testantur: conscriptae sunt eorum prosecutiones"
     }
    ]
   },
@@ -212,6 +224,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 60484,
+     "words": "CONTRA PARTEM DONATI POST GESTA"
+    },
+    {
      "line": 25,
      "words": "Vol. LIII (Pars III, MDCCCCX, title page at file"
     },
@@ -237,6 +253,25 @@
      "words": "Qaid adhuc, Donatistae, seducimini"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A French translation, printed in 1869 in Raulx's edition of Augustine's works, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5142,
+     "words": "AVERTISSEMENT AUX DONATISTES",
+     "file": "augustine_oeuvres-completes-tome13-donatistes-slice-fra_raulx1869.txt"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1869",
+     "file": "augustine_oeuvres-completes-tome13-donatistes-slice-fra_raulx1869.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -251,25 +286,25 @@
    "label": "The charge of a bribed judge and the sons of martyrs",
    "ref": "Chapter 1",
    "lines": [
-    66518,
-    66600
+    66520,
+    66587
    ],
    "anchor": {
     "line": 66534,
     "words": "indignume8tutinunumconueniantfiliimartyrura"
    },
-   "speaker": "Augustine, quoting Primian's earlier statement",
+   "speaker": "Augustine, quoting Primian's statement from some years earlier",
    "questions": [],
    "establishes": "Augustine treats the bribery claim as the usual excuse of losers and asks why Donatists came to meet people they had called the offspring of traitors.",
-   "limit": "Partisan argument just after the dispute; it does not test the bribery claim in these lines."
+   "limit": "Partisan argument soon after the dispute. Augustine returns to the bribery charge in chapter 34."
   },
   {
    "id": "p2",
-   "label": "Eastern churches are made to ask why they were left",
+   "label": "New Testament churches are made to ask why they were left",
    "ref": "Chapters 3-4",
    "lines": [
     66882,
-    67003
+    67020
    ],
    "anchor": {
     "line": 66931,
@@ -288,7 +323,7 @@
    "ref": "Chapter 8",
    "lines": [
     67303,
-    67345
+    67357
    ],
    "anchor": {
     "line": 67324,
@@ -298,7 +333,7 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "He says the Donatists, pressed by the parable of the net, admitted that bad people are mixed in the church to the end, though they called such people hidden ones.",
+   "establishes": "Donatist bishops held that the weeds grow in the world, not the church. Pressed by the net parable, he says, they admitted bad people are in the church to the end, but hidden.",
    "limit": "Augustine's account of what opponents conceded; check the proceedings before treating it as their own settled view."
   },
   {
@@ -315,10 +350,10 @@
    },
    "speaker": "Augustine, setting out dates from the records",
    "questions": [
-    "C6.S7"
+    "C6.S3"
    ],
    "establishes": "He orders the steps by consulships: the bishops' court under Miltiades cleared Caecilian, then a proconsul cleared Felix, then the emperor cleared Caecilian; exiles were later relaxed.",
-   "limit": "A chronology argued for one side from documents he cites. The scan garbles some figures."
+   "limit": "A chronology argued for one side from documents he cites. The editor's notes correct one consulship number and question one official's name."
   },
   {
    "id": "p5",
@@ -336,6 +371,25 @@
    "questions": [],
    "establishes": "He calls them brothers, though their bishops objected to the word, asks them to love peace, and notes that many of them had wished for such a meeting.",
    "limit": "An invitation that assumes the Donatists were wrong; it shows how Augustine addressed them, not how they replied."
+  },
+  {
+   "id": "p6",
+   "label": "Does being persecuted prove a church true?",
+   "ref": "Chapter 17",
+   "lines": [
+    68363,
+    68439
+   ],
+   "anchor": {
+    "line": 68385,
+    "words": "facere persecutionem non est iniquitatis indicium"
+   },
+   "speaker": "Augustine to the Donatists",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Augustine argues that neither inflicting nor suffering persecution proves who is right. He defends mild legal penalties without bloodshed, and accuses Donatist clergy and circumcellions of burning churches and of blinding and killing people.",
+   "limit": "A defence of state pressure by a leader of the side that had it. The violence is his charge against opponents, told without their answer."
   }
  ]
 }

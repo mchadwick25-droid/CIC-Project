@@ -10,7 +10,7 @@
   55617,
   56059
  ],
- "in_brief": "A question-and-answer vision told in John's name, about the end of the world, Antichrist, resurrection and judgment. A ninth-century note, reported by the translator, calls it spurious. The manuscripts are comparatively recent and differ widely.",
+ "in_brief": "A question-and-answer vision told in John's name, about the end of the world, Antichrist, resurrection and judgment. A note ascribed to the ninth century, reported by the translator, calls a work of this name spurious. The manuscripts are comparatively recent and differ widely.",
  "claims": [
   {
    "id": "c1",
@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The answering voice speaks as the crucified Lord. It sends to Hades those who disbelieve the resurrection or will not confess Father, Son and Spirit, sends the Hebrews to Tartarus, and examines the baptised separately.",
+   "statement": "The answering voice speaks as the crucified Lord. It sends to Hades those who have not believed the resurrection or confessed Father, Son and Spirit, sends the Hebrews to Tartarus, and examines the baptised separately.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -136,6 +136,10 @@
     {
      "line": 36443,
      "words": "Of these, the Greek text of the"
+    },
+    {
+     "line": 36444,
+     "words": "the fourth, the Apocalypse of"
     }
    ]
   },
@@ -177,8 +181,8 @@
    "id": "c10",
    "field": "dependency",
    "statement": "It draws openly on scripture: David and Paul are quoted, and a Lamb with seven eyes opens a sealed book, as in the canonical Revelation.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 55776,
@@ -214,13 +218,34 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Manuscripts disagree on details: for the depth the earth is burnt, two give 8500 cubits and four give other figures.",
+   "statement": "The translator says these apocalypses' manuscripts vary extremely in their readings. For the depth the earth is burnt, for example, two give 8500 cubits and four give other figures.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 36449,
+     "words": "documents are characterized by extreme variety of readings"
+    },
+    {
      "line": 55806,
      "words": "they shall burn up the earth eight thousand five hundred"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "An editor's footnote calls all the manuscripts comparatively recent. The translator adds that Asseman reported finding the book in Arabic in three manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55659,
+     "words": "All the manuscripts are comparatively recent"
+    },
+    {
+     "line": 36510,
+     "words": "Asseman says he found the book in Arabic"
     }
    ]
   }
@@ -253,7 +278,7 @@
     "C3.S8"
    ],
    "establishes": "Antichrist is described bodily; drought follows; his three years are shortened; Enoch and Elijah convict him and he kills them.",
-   "limit": "One late apocryphal vision in John's name. The bracketed footnote material about Antichrist comes from particular manuscripts, not the main text."
+   "limit": "One late-attested apocryphal vision in John's name. The longer descriptions of Antichrist in the footnotes come from particular manuscripts, not the main text."
   },
   {
    "id": "p2",
@@ -313,6 +338,25 @@
    ],
    "establishes": "Paradise and the world become one, the righteous live on the earth with angels, and pain, envy, hatred, the devil and death are gone.",
    "limit": "A visionary picture in one apocryphal text, built largely from scripture phrases."
+  },
+  {
+   "id": "p5",
+   "label": "Holy things and people caught up on clouds",
+   "ref": "Questions on what follows the resurrection",
+   "lines": [
+    55784,
+    55802
+   ],
+   "anchor": {
+    "line": 55795,
+    "words": "lifted up all the race of men upon clouds"
+   },
+   "speaker": "John asking; the heavenly voice answering",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Angels lift images, crosses, church vessels and sacred books into the air; then all people are lifted on clouds to meet the Lord, and evil spirits and Antichrist are lifted too.",
+   "limit": "One apocryphal vision, leaning on a line of Paul. Here the whole human race is lifted up, after the resurrection, not a chosen group beforehand."
   }
  ]
 }

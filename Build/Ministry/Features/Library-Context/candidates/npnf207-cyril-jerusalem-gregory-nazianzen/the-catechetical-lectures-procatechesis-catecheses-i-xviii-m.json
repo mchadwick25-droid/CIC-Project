@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Gifford places the course in Lent of 348, following Touttée's argument from a remark on Mani; he notes that Tillemont had supposed 347.",
+   "statement": "Gifford dates the course about 348. His evidence is Cyril's remark that Mani's error began seventy years before; Touttée decided for Lent 348, Tillemont for 347.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -47,13 +47,17 @@
     {
      "line": 4178,
      "words": "decides, that of 348, not of 347"
+    },
+    {
+     "line": 740,
+     "words": "he was a Priest of some years"
     }
    ]
   },
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "A note in one older manuscript says these lectures were taken down in a year equal to 360. The edition's note rejects so late a date.",
+   "statement": "A note in the older Munich manuscript says these lectures were taken down in the year 352, which an editor reckons as 360. The edition's note calls so late a date impossible.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -142,7 +146,7 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "They are teaching addresses that follow the Jerusalem creed clause by clause, framed by an opening exhortation and lectures on the sacraments.",
+   "statement": "They are teaching addresses: an opening exhortation, lectures on repentance, baptism and ten main doctrines, then the Jerusalem creed point by point, and last the sacraments.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -159,7 +163,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "One older Munich manuscript adds that many lectures were given year by year, but these were taken down from speech by some earnest students.",
+   "statement": "The older Munich manuscript adds that many lectures were given year by year, but only these were taken down, by some earnest students.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -261,6 +265,40 @@
      "words": "26 May, 1893"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor's list of manuscripts shows the opening address also copied under Basil's name in some Paris manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5537,
+     "words": "sub ejus nomine Procatechesin"
+    },
+    {
+     "line": 5544,
+     "words": "Continet sub S. Basilii"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor quotes a later writer, Theophanes, who defends Cyril: the word 'homoousios' was rightly avoided before candidates, and Cyril taught the same belief in other words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5291,
+     "words": "Theophanes (575"
+    },
+    {
+     "line": 5295,
+     "words": "which at that time offended most persons"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -281,7 +319,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Candidates have forty days; mixed motives are accepted as a start; they must not tell catechumens what is taught; men and women sit apart during exorcisms.",
+   "establishes": "Candidates have forty days to repent; mixed motives are accepted as a start; they must not tell catechumens what is taught; men and women sit apart while waiting during exorcisms.",
    "limit": "One Jerusalem teacher's instructions to his own class. They show what he asked, not what everyone did."
   },
   {
@@ -317,10 +355,12 @@
    },
    "speaker": "Cyril, to candidates",
    "questions": [
-    "C5.S1"
+    "C5.S1a",
+    "C5.S1b",
+    "C5.S3b"
    ],
-   "establishes": "He lists twenty-two Old Testament books and the New Testament books, leaving out Revelation, and tells hearers to avoid apocryphal books and books not read in church.",
-   "limit": "The list of one Jerusalem teacher and church; it does not show that all churches agreed."
+   "establishes": "He lists twenty-two Old Testament books in the Greek translation, four Gospels, Acts, seven Catholic Epistles and fourteen of Paul, sets the rest in second rank, and forbids books not read in church.",
+   "limit": "One Jerusalem teacher's list; it does not show that all churches agreed. An editor's note observes that Revelation is missing. The tale of the seventy-two translators is told as Cyril had it."
   },
   {
    "id": "p4",
@@ -338,7 +378,7 @@
    "questions": [
     "C3.S8"
    ],
-   "establishes": "Cyril reads quarrels and false teaching as the falling away, expects Antichrist at the end of Roman rule, and admits he does not know whether it will be in hearers' lifetimes.",
+   "establishes": "Cyril reads quarrels and false teaching as the falling away, says the end draws near and Antichrist comes when Roman rule is complete, but does not know whether hearers will see it.",
    "limit": "Cyril's reading of Daniel and Paul in his own time. It is an expectation, not a report."
   },
   {
@@ -397,9 +437,10 @@
     "C7.S2",
     "C7.S3",
     "C3.S5",
-    "C7.S4"
+    "C7.S4",
+    "C7.S7"
    ],
-   "establishes": "He walks through handwashing, kiss, thanksgiving, calling on the Spirit, intercessions including for the dead, the Lord's Prayer and how to receive bread and cup.",
+   "establishes": "He walks through handwashing, kiss, thanksgiving, calling on the Spirit, intercessions, naming of saints and prayer for the dead, the Lord's Prayer, and how to receive bread and cup.",
    "limit": "A description of Jerusalem's service by its teacher; other churches' orders may differ."
   },
   {
@@ -416,10 +457,11 @@
    },
    "speaker": "Cyril, to candidates",
    "questions": [
-    "C6.S4"
+    "C6.S4",
+    "C11.S1"
    ],
    "establishes": "Cyril explains 'catholic' as worldwide, teaching all doctrine and healing all sins, and tells travellers to ask for the Catholic Church, not merely a church.",
-   "limit": "Cyril's argument against rival groups; it includes a harsh claim that the Jews were cast off."
+   "limit": "Cyril's argument against rival groups. It includes his harsh claim that the Jews were cast off for plotting against the Saviour."
   }
  ]
 }

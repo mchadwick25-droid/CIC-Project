@@ -10,7 +10,7 @@
   10798,
   11068
  ],
- "in_brief": "A few short pieces of Lactantius preserved by later writers, on the emotions, verse metre and the Gauls. The volume adds two poems under his name: The Phoenix, whose author is disputed, and a much later poem on the Passion.",
+ "in_brief": "Four short pieces of Lactantius preserved by later writers, on the emotions, verse metre and the Gauls. The volume adds two poems: The Phoenix, whose author is disputed, and one on the Passion, which Brandt puts about 1500.",
  "claims": [
   {
    "id": "c1",
@@ -101,7 +101,7 @@
   {
    "id": "c5",
    "field": "edition",
-   "statement": "Brandt's Latin edition prints two further fragments from Jerome, reporting that Lactantius denied the Holy Spirit a distinct substance. These four numbered pieces omit them.",
+   "statement": "Brandt's Latin edition prints two further fragments from Jerome. In them Lactantius takes the Holy Spirit as a name for Father or Son and denies his distinct substance. These four numbered pieces omit them.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -141,7 +141,7 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "Who wrote The Phoenix is disputed. The translator Fletcher thinks it comparatively modern; Brandt thinks Lactantius wrote it as a young man before he was fully Christian.",
+   "statement": "Who wrote The Phoenix is disputed. Fletcher, translating here, thinks it comparatively modern. Brandt gives it to a young Lactantius not yet a Christian. A 1922 handbook calls his authorship the general view.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -153,13 +153,18 @@
      "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
      "line": 830,
      "words": "hoc Carmen conposnisse existimauerunt, sed adulescentem"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40482,
+     "words": "Daß Lactantius der Dichter sei"
     }
    ]
   },
   {
    "id": "c8",
    "field": "authorship",
-   "statement": "The held editors deny the Passion poem to Lactantius. The volume's note finds no manuscript authority, and Brandt judges it written about 1500, probably by an Italian.",
+   "statement": "The volume's note finds no manuscript authority for giving the Passion poem to Lactantius. Brandt places its author about 1500, probably an Italian; he reports that Manitius still thought it ancient.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -175,6 +180,11 @@
     {
      "line": 502,
      "words": "bears the impress of a later age"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 901,
+     "words": "etiamnunc Carmen"
     }
    ]
   },
@@ -226,6 +236,25 @@
      "words": "in his third volume to"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Brandt lists a ninth-century Verona manuscript of The Phoenix. The 1922 handbook names Gregory of Tours as the oldest witness giving the poem to Lactantius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 683,
+     "words": "saeculi IX, in quo Phoenix"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40488,
+     "words": "Aeltester Zeuge für das Gedicht"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -271,7 +300,7 @@
    "speaker": "The poet; authorship disputed",
    "questions": [],
    "establishes": "A Latin poem retells the story of the bird that burns, is reborn from itself and gains eternal life by death.",
-   "limit": "The volume marks its author as uncertain. The lines retell a fable; they do not themselves state a Christian doctrine."
+   "limit": "The volume marks its author as uncertain. The lines retell a fable about a bird that attends the sun god; the 1922 handbook finds pagan and Christian ideas mixed in it."
   },
   {
    "id": "p3",

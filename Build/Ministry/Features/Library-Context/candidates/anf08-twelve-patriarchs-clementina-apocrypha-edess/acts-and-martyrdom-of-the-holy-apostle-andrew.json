@@ -10,7 +10,7 @@
   49713,
   50188
  ],
- "in_brief": "A letter in the name of the presbyters and deacons of Achaia telling how the apostle Andrew debated the proconsul of Patras and died on a cross. It claims eyewitness, but the translator in this volume reports long dispute over its origin and date.",
+ "in_brief": "A letter in the name of the presbyters and deacons of Achaia telling how the apostle Andrew debated a proconsul at Patras and died on a cross. It claims eyewitness, but the translator in this volume reports long dispute over its origin and date.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The writers claim to have seen with their own eyes what they describe, and name themselves only as presbyters and deacons of Achaia.",
+   "statement": "The writers claim to have seen with their own eyes what they describe, and call themselves the presbyters and deacons of the churches of Achaia.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -58,13 +58,17 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The writers say they write so that, with the faith learned from Andrew, his passion may be known.",
+   "statement": "The writers say they learned their faith from Andrew and, having seen his passion, have not hesitated to give an account of it as well as they are able.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 49726,
      "words": "faith we have learned from the blessed Andrew"
+    },
+    {
+     "line": 49728,
+     "words": "have not hesitated to give an account of"
     }
    ]
   },
@@ -114,7 +118,7 @@
   {
    "id": "c8",
    "field": "authorship",
-   "statement": "The translator thinks the book was probably written by Leucius from earlier traditions, then revised by an orthodox hand; Innocent I had named other authors.",
+   "statement": "The translator thinks the book was probably written by Leucius from earlier traditions, then revised by an orthodox hand. Thilo judged it a fragment of Leucius's Acts, cleared of most heresy.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -123,8 +127,8 @@
      "words": "probability is that the book was written by Leucius"
     },
     {
-     "line": 36283,
-     "words": "Innocentius I"
+     "line": 36290,
+     "words": "concludes that it is a fragment from the Acts of Leucius"
     }
    ]
   },
@@ -148,7 +152,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The translator reports an Acts of Andrew condemned under Gelasius and favoured, says Epiphanius, by Encratites and others; Augustine says Manichaeans valued Leucius's apostolic Acts.",
+   "statement": "The translator reports an Acts of Andrew condemned under Gelasius and favoured, says Epiphanius, by Encratites and others. Early writers generally named Leucius as author; Innocent I named two philosophers.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -161,12 +165,12 @@
      "words": "states that the Acts of Andrew were in"
     },
     {
-     "line": 36279,
-     "words": "mentions that the Acts of the Apostles"
+     "line": 36282,
+     "words": "estimation by the Manich"
     },
     {
-     "line": 36282,
-     "words": "estimation by the Manichæans"
+     "line": 36283,
+     "words": "Innocentius I"
     }
    ]
   },
@@ -216,6 +220,42 @@
      "words": "have been made from the critical edition of Tischendorf"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "A note to the English Eusebius calls the Acts of Andrew Gnostic in origin, and this martyrdom a later work than the oldest surviving portions, extant in a Catholic recension in Greek and Latin.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18291,
+     "words": "The Acts and Martyrdom of",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 18294,
+     "words": "the Passion of Andrew, is a later work",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The ending says Andrew's good deeds are kept in mind at Patras \"even to this day\". That suggests a teller looking back over time, which sits uneasily with the eyewitness claim.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50176,
+     "words": "good deeds are kept in mind even to this day"
+    },
+    {
+     "line": 49719,
+     "words": "beheld with our eyes"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -255,7 +295,8 @@
    "speaker": "The narrator; Andrew to the crowd",
    "questions": [
     "C9.S2",
-    "C3.S1"
+    "C3.S1",
+    "C3.S2"
    ],
    "establishes": "Andrew tells the crowd not to riot or hinder his martyrdom, and to fear everlasting torment more than passing suffering.",
    "limit": "One narrative's ideal of the martyr. It does not show how crowds or condemned Christians usually behaved."
@@ -315,7 +356,7 @@
     "C12.S5",
     "C8.S4"
    ],
-   "establishes": "Maximilla prepares the body with spices and lays it in her own tomb; she had parted from Aegeates for a holy, quiet life.",
+   "establishes": "Maximilla prepares the body with spices and lays it in her own tomb. She had parted from Aegeates over his brutality and lawless conduct, choosing a holy, quiet life; he falls to his death.",
    "limit": "A story's portrait of one woman. A note says one manuscript calls her the proconsul's wife."
   }
  ]

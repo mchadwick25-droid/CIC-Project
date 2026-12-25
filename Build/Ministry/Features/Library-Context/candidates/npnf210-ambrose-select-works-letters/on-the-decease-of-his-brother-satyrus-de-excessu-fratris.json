@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "The introduction says Satyrus died on 17 October 379, with the first address given at the funeral and the second a week later.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 16998,
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "A family death. The second address says they have returned to the grave on the seventh day, and turns from the brother to a general exhortation on resurrection.",
+   "statement": "Satyrus's death. The second address says they have returned to the grave on the seventh day, and turns from the brother to a general exhortation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -113,15 +113,15 @@
      "words": "my grief, if I allow myself to speak somewhat fully"
     },
     {
-     "line": 17774,
-     "words": "led by weak feelings, but by sound judgment"
+     "line": 17775,
+     "words": "moved by desire to do honour to his virtues"
     }
    ]
   },
   {
    "id": "c7",
    "field": "caution",
-   "statement": "The speaker writes amid fear of barbarian attack on Italy, and counts his brother happy to be spared the violence that he describes.",
+   "statement": "The first address was spoken amid fear of barbarian attack on Italy. Ambrose counts his brother happy to be spared the violence he describes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -219,14 +219,56 @@
      "words": "Satyrus had in his earlier years"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "transmission",
-   "looked_in": "the introduction, lines 16982-17025, and the survey of writings, lines 1326-1337, beyond the note that Ambrose revised the addresses"
+   "statement": "The introduction says the two addresses have come down as two books on the decease of Satyrus, some manuscripts adding \"and the resurrection of the dead\" to the title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17006,
+     "words": "they have come down to us as"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Ambrose says Satyrus was not yet initiated when shipwrecked. The editors' note takes this to mean a catechumen, who then resolved to be baptised as soon as he found a Catholic bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17642,
+     "words": "before being initiated in the"
+    },
+    {
+     "line": 17736,
+     "words": "when he undertook his voyage to"
+    },
+    {
+     "line": 17742,
+     "words": "determined to be at once baptized"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The volume's preliminary survey calls the received text of Ambrose's works very corrupt and says a critical edition is still wanted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "There is still room for a critical edition"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -246,7 +288,7 @@
     "C7.S1",
     "C6.S4"
    ],
-   "establishes": "Tells how Satyrus, not yet baptised, got the Sacrament from the initiated, tied it round his neck in shipwreck, and later sought baptism outside any schism.",
+   "establishes": "Tells how Satyrus, not yet initiated, got the Sacrament from the initiated, had it tied round his neck in shipwreck, and later would not receive grace where the bishop was in schism.",
    "limit": "A brother's funeral account of one man's conduct; it is praise, and not a rule about how the eucharist was to be used."
   },
   {
@@ -334,7 +376,7 @@
    "ref": "Book II, sections 58-60",
    "lines": [
     18974,
-    19040
+    19048
    ],
    "anchor": {
     "line": 18974,

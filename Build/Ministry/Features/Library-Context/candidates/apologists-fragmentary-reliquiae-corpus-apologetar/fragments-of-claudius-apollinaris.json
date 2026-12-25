@@ -1,0 +1,315 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-corpus-apologetar/fragments-of-claudius-apollinaris",
+ "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+ "title": "Fragments of Claudius Apollinaris of Hierapolis (Otto's edition)",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872--fragments-of-claudius-apollinaris-2",
+  "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872--fragments-of-claudius-apollinaris"
+ ],
+ "work_lines": [
+  24376,
+  25186
+ ],
+ "in_brief": "Very little survives of this bishop of Hierapolis, who wrote under Marcus Aurelius. There is a line about the 'thundering' legion, a report about Christ's soul, and two pieces on the date of the Pasch. Otto sets aside a story that belongs to another Apollinaris.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Otto presents Claudius Apollinaris as bishop of Hierapolis in Phrygia, flourishing about 170 to 180 under Marcus Aurelius.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24382,
+     "words": "Claudius Apolinarius vel Apollinaris"
+    },
+    {
+     "line": 24385,
+     "words": "Marco Aurelio Antonino"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Otto argues the defence to Marcus Aurelius was written after 170 and before 176, after the victory over the Germans of 172 or 173.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24472,
+     "words": "Scripta autem est oblataque Apologia post victoriam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The defence, which Otto says was Apollinaris's most famous work, was addressed to the emperor Marcus Aurelius.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24430,
+     "words": "lium Antoninum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The piece on the Pasch answers people who, he says, quarrel over it through ignorance and need teaching, not accusation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24761,
+     "words": "Sunt igitur qui ex ignorantia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The remains are short extracts: from the defence, a report about his teaching, and two from a work On the Pasch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24705,
+     "words": "Ex Apologia."
+    },
+    {
+     "line": 24750,
+     "words": "Ex libro De pascha."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The pieces survive in others: Eusebius for the legion, the historian Socrates for Christ's soul, and the Paschal Chronicle for the two on the Pasch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24846,
+     "words": "1. ἐξ ἐκείνου κτλ) Ex Eusebii Hist."
+    },
+    {
+     "line": 25003,
+     "words": "Fragmentum Il. 2. Eignvaiog"
+    },
+    {
+     "line": 25025,
+     "words": "Fragmentum Ill. 3."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Tillemont and Lardner denied him the Pasch work and Neander doubted it. Otto accepts it and quotes Scholten that the dispute is over.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24618,
+     "words": "libro silentium eum Apollinari abiudicarunt"
+    },
+    {
+     "line": 24631,
+     "words": "Ueber die Echtheit dieser Bruchstücke"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Otto excludes the story of Judas swollen and crushed by a wagon: it comes from Apollinaris of Laodicea, a fourth-century writer, not this one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24669,
+     "words": "referre quae de morte Iudae traduntur"
+    },
+    {
+     "line": 24673,
+     "words": "quippe quum sint desumta ex Apollinari Laodiceno"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The fragment says the emperor named the legion for the answered prayer. A scholar Otto quotes judges this mistaken, as the legion bore the name earlier.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24716,
+     "words": "ex 00 tempore legionem"
+    },
+    {
+     "line": 24899,
+     "words": "ist die Angabe ein historischer Irrthum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Otto, following Eusebius, lists other lost works, among them five books To the Greeks and writing against the Phrygian (Montanist) movement as it began.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24484,
+     "words": "(= gentiles) libri quinque"
+    },
+    {
+     "line": 24544,
+     "words": "linaris libros exaravit contra Cataphrygum sectam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "On the Pasch he writes as one side in a church quarrel: the fourteenth day is the Lord's true Pasch, and opponents misread Matthew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24768,
+     "words": "80 dicunt decima quarla agnum"
+    },
+    {
+     "line": 24821,
+     "words": "Decima quarta est verum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The surviving fragments are in Greek, printed by Otto beside a Latin version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24708,
+     "words": "zo. IE ἐκείνου τὴν δι’ εὐχῆς"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Otto's 1872 Jena volume prints the few fragments he counts as certainly his, with commentary. The scanned Greek has errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24682,
+     "words": "Equidem relinguo"
+    },
+    {
+     "line": 9,
+     "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Otto's Apollinaris section, lines 24376-25186: Hierapolis is his see; no place of writing is given for the fragments"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The thundering legion",
+   "ref": "Fragment I (from the Apology, via Eusebius)",
+   "lines": [
+    24699,
+    24721
+   ],
+   "anchor": {
+    "line": 24716,
+    "words": "ex 00 tempore legionem"
+   },
+   "speaker": "Apollinaris, as quoted by Eusebius",
+   "questions": [
+    "C13.S3",
+    "C9.S4"
+   ],
+   "establishes": "The legion through whose prayer the wonder happened received from the emperor a name meaning thunder-bearing.",
+   "limit": "One sentence, out of context; the lines themselves do not call the soldiers Christians. The name's origin is disputed.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Was the story of the legion true?",
+   "ref": "Otto's commentary on Fragment I",
+   "lines": [
+    24886,
+    24958
+   ],
+   "anchor": {
+    "line": 24899,
+    "words": "ist die Angabe ein historischer Irrthum"
+   },
+   "speaker": "Clossius, a modern scholar quoted by Otto",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "A nineteenth-century weighing: a real rescue by storm, pagan accounts crediting other gods, and doubts about a wholly Christian legion and its name.",
+   "limit": "Scholarly opinion of its time, in German. It is not ancient testimony about Apollinaris."
+  },
+  {
+   "id": "p3",
+   "label": "Quarrel over the day of the Passion",
+   "ref": "Fragment III (On the Pasch)",
+   "lines": [
+    24750,
+    24795
+   ],
+   "anchor": {
+    "line": 24787,
+    "words": "cum discipulis manducasse"
+   },
+   "speaker": "Apollinaris, stating his opponents' view in order to answer it",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Some held that the Lord ate the lamb on the fourteenth and suffered next day; Apollinaris says this conflicts with the law and sets the gospels at odds.",
+   "limit": "The view 'the Lord ate on the fourteenth' is his opponents', not his. One writer's side of a dispute.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "The fourteenth, the true Pasch",
+   "ref": "Fragment IV (On the Pasch)",
+   "lines": [
+    24800,
+    24838
+   ],
+   "anchor": {
+    "line": 24821,
+    "words": "Decima quarta est verum"
+   },
+   "speaker": "Apollinaris",
+   "questions": [
+    "C7.S6",
+    "C1.S3"
+   ],
+   "establishes": "The fourteenth is the Lord's true Pasch: the Son of God in place of the lamb, pierced, pouring out water and blood, buried that day.",
+   "limit": "A dense excerpt from a polemical work. Latin is Otto's translation; check the Greek against the page image.",
+   "read_with": "p3"
+  }
+ ]
+}

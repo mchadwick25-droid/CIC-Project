@@ -24,7 +24,7 @@
      "words": "While I was in the body in which I was snatched"
     },
     {
-     "line": 11154,
+     "line": 11155,
      "words": "Follow me, and I will show you"
     }
    ]
@@ -66,8 +66,8 @@
   },
   {
    "id": "c4",
-   "field": "perspective",
-   "statement": "The translator thinks the story of a copy sent to Jerusalem probably shows where it was composed or first circulated.",
+   "field": "place",
+   "statement": "The translator thinks the story of a copy sent to Jerusalem probably shows where the work was composed, or at least first circulated.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -110,13 +110,17 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "The translator says it is largely indebted to earlier apocalyptic writings.",
+   "statement": "The translator says it is largely indebted to earlier apocalyptic writings. The same volume's introduction to the Revelation of Peter names that work as one of its sources.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 10983,
      "words": "it is largely indebted to previous Apocalyptic writings"
+    },
+    {
+     "line": 10672,
+     "words": "certainly was one of"
     }
    ]
   },
@@ -181,7 +185,7 @@
      "words": "the chastity of their nuptials"
     },
     {
-     "line": 11485,
+     "line": 11486,
      "words": "seven times greater than these"
     }
    ]
@@ -196,6 +200,42 @@
     {
      "line": 12228,
      "words": "here breaks off abruptly"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Another held volume prints an English version of the Greek text. Its editor sees no doubt that this is the book Augustine and Sozomen mention.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 36484,
+     "words": "There seems to be no doubt that the"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 55025,
+     "words": "Revelation of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Sections 48 and 49 speak harshly of Israel: Moses tells Paul that the people hanged Jesus and that Israel has not entered God's promises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12130,
+     "words": "but Israel has not entered"
+    },
+    {
+     "line": 12131,
+     "words": "when the people hanged Jesus"
     }
    ]
   }
@@ -245,9 +285,10 @@
    "speaker": "Paul narrating; an angel, the souls and God",
    "questions": [
     "C3.S5",
-    "C3.S1"
+    "C3.S1",
+    "C13.S4"
    ],
-   "establishes": "Holy angels take the good soul up; the wicked soul is led to judgment, and repentance is treated as no longer possible.",
+   "establishes": "At death angels come for each soul, with the angel who watched it daily. The just soul goes to Paradise; the wicked soul, its time for repentance lost, is judged and handed to torment.",
    "limit": "A visionary drama of one apocryphal work. It is not a church's formal teaching."
   },
   {
@@ -259,7 +300,7 @@
     11527
    ],
    "anchor": {
-    "line": 11495,
+    "line": 11496,
     "words": "Michael and he baptizes him"
    },
    "speaker": "Paul narrating; the angel",
@@ -267,8 +308,8 @@
     "C3.S5",
     "C8.S5"
    ],
-   "establishes": "The just go to a land of promise; a penitent sinner is washed by Michael in the Acherousian Lake; virgins and ascetics are promised more.",
-   "limit": "Images of this vision only; the washing after death is not a church rite described here."
+   "establishes": "The just wait after death in a land of promise. A penitent sinner is baptized by Michael before entering Christ's city. Virgins and ascetics are promised seven times more than the married.",
+   "limit": "Images of this vision only; the baptism after death is Michael's act in the story, not a church rite."
   },
   {
    "id": "p4",
@@ -298,7 +339,7 @@
     11777
    ],
    "anchor": {
-    "line": 11752,
+    "line": 11754,
     "words": "see was a bishop, and did not perform well his episcopate"
    },
    "speaker": "Paul narrating; the angel",
@@ -311,7 +352,7 @@
   },
   {
    "id": "p6",
-   "label": "Punishments for usury, sexual sins and harm to infants",
+   "label": "Punishments for usury, sexual sins, harm to infants and more",
    "ref": "sections 37-40",
    "lines": [
     11778,
@@ -325,10 +366,11 @@
    "questions": [
     "C3.S1",
     "C10.S5",
+    "C8.S5",
     "C8.S6",
-    "C8.S7"
+    "C4.S6"
    ],
-   "establishes": "Lists punished sins, among them interest on interest, sex between men, and casting out newborn infants, with those infants led to mercy.",
+   "establishes": "Lists punished sins, among them interest on interest, sex between men, and casting out newborn infants, who are led to mercy. People who gave alms but did not know God are punished too.",
    "limit": "A vivid list from one apocryphal writer. Its wording on infants is obscure and should be read with the notes."
   },
   {
@@ -348,7 +390,7 @@
     "C6.S5",
     "C7.S2"
    ],
-   "establishes": "Those who deny that Christ came in flesh, that the Eucharist is his body and blood, or that flesh will rise are sent to severe torment.",
+   "establishes": "Those who deny Christ's coming in flesh, his birth from Mary, or that the Eucharist is his body and blood go into a sealed well; those who deny resurrection suffer cold and worms.",
    "limit": "The author's view of error. An angel speaks it within the vision."
   },
   {

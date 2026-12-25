@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The Edinburgh notice says it is now generally regarded as falsely ascribed to Clement, though the fifth-century Alexandrian manuscript names him.",
+   "statement": "The Edinburgh notice says it is now generally regarded as falsely ascribed to Clement, though the Alexandrian manuscript, not later than the fifth century, calls it an epistle and names him.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -42,14 +42,14 @@
     },
     {
      "line": 17836,
-     "words": "attributed to Clement"
+     "words": "it is both styled an Epistle"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Lightfoot put it between about 120 and 140. The editor says nothing fixes the exact time; Hilgenfeld's author, Clement of Alexandria, would mean the later second century.",
+   "statement": "Lightfoot dated it about 120 to 140. The editor favours the first half of that century, without an exact time; Hilgenfeld's view would mean the later second century; an editor of Eusebius says mid-century.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -60,13 +60,22 @@
     {
      "line": 17790,
      "words": "there is nothing to determine the exact time of composition"
+    },
+    {
+     "line": 17790,
+     "words": "the first half of the second century as the probable period"
+    },
+    {
+     "line": 20217,
+     "words": "about the middle of the second century",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
   {
    "id": "c4",
    "field": "place",
-   "statement": "Lightfoot thought it was preached at Corinth, citing its athletic images. Harnack's candidate author would place it at Rome.",
+   "statement": "Lightfoot thought it was preached at Corinth, citing its athletic images. Harnack gave it to a third Clement, who may have lived at Rome; an editor of Eusebius also says probably Rome.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -81,6 +90,11 @@
     {
      "line": 17798,
      "words": "a third Clement may have lived at Rome"
+    },
+    {
+     "line": 20217,
+     "words": "It was probably written in Rome",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -189,7 +203,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The earlier part is the Edinburgh translation with added notes; the newly recovered ending was translated anew. Chapter headings are the editor's.",
+   "statement": "The earlier part is the Edinburgh translation with added notes; the newly recovered ending was translated anew. A note at chapter 13, the first wholly new chapter, says the editor supplied the chapter headings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -247,6 +261,40 @@
     {
      "line": 17818,
      "words": "As the earliest example of its kind"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor ranks the Alexandrian manuscript most trustworthy, then usually the Syriac above Bryennios's copy. For the recovered ending he calls the Syriac very valuable for correcting that copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17780,
+     "words": "the first is most trustworthy"
+    },
+    {
+     "line": 17782,
+     "words": "correcting the obvious blunders of the Greek copy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The preacher urges holy and righteous works. He also tells hearers to keep the flesh as God's temple, because they will be judged in the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17973,
+     "words": "works of holiness and righteousness"
+    },
+    {
+     "line": 18015,
+     "words": "preserve the flesh as the temple of God"
     }
    ]
   }
@@ -308,10 +356,10 @@
    "speaker": "The preacher",
    "questions": [
     "C3.S5",
-    "C4.S5"
+    "C4.S4"
    ],
    "establishes": "Like clay before firing, a person can be remade only now; after leaving the world no further confession or repentance is possible.",
-   "limit": "One second-century sermon by the editor's dating; it speaks of repentance after death, not of others' prayers for the dead."
+   "limit": "One sermon, of the second century by the editor's dating. Its subject is a person's own repentance; it is a warning, not a full account of what follows death."
   },
   {
    "id": "p4",
@@ -348,7 +396,7 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "Outsiders admire the teaching on loving enemies, then mock when Christians do not even love their own, and the Name is blasphemed.",
+   "establishes": "Outsiders admire the teaching on loving enemies, then mock when they see Christians love neither those who hate them nor even those who love them, and the Name is blasphemed.",
    "limit": "A preacher's self-criticism of his community, not an outsider's report."
   },
   {
@@ -368,8 +416,8 @@
     "C10.S2",
     "C4.S7"
    ],
-   "establishes": "Almsgiving is ranked above fasting and prayer and is said to lighten the burden of sin.",
-   "limit": "The notes suspect the text may be corrupt here; the ranking is one sermon's."
+   "establishes": "Almsgiving is ranked above fasting and prayer and said to lighten the burden of sin; yet love covers many sins and prayer from a good conscience delivers from death.",
+   "limit": "One sermon's ranking. The editor finds it seemingly contradicted by the next sentence, and reports that Lightfoot seems to suspect a corrupt text."
   },
   {
    "id": "p7",
@@ -385,10 +433,9 @@
    },
    "speaker": "The preacher",
    "questions": [
-    "C3.S1",
-    "C6.S1"
+    "C3.S1"
    ],
-   "establishes": "Hearers should keep the presbyters' teaching at home; at Christ's appearing unbelievers and the disobedient face unquenchable fire.",
+   "establishes": "Hearers should heed at home too, remembering the Lord's commandments, not only while the presbyters admonish them. At Christ's appearing, unbelievers and those who denied Jesus by word or deed are punished in unquenchable fire.",
    "limit": "This is preaching meant to move hearers; it shows one preacher's picture of judgment."
   },
   {

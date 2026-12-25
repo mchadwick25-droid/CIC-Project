@@ -10,7 +10,7 @@
   56064,
   56462
  ],
- "in_brief": "A legend of Mary's last days, told partly in the voice of the apostle John. Apostles are gathered by clouds, Christ takes her soul, and her body is carried to paradise. It encourages calling on her and is hostile to Jews. Its authorship claim and date need care.",
+ "in_brief": "A legend of Mary's last days, told in the voice of the apostle John. Apostles are gathered by clouds, Christ takes her soul, and her body is carried to paradise. It encourages calling on her and is hostile to Jews. Some manuscripts name other authors. A nineteenth-century editor dates it no later than the fourth century.",
  "claims": [
   {
    "id": "c1",
@@ -367,11 +367,10 @@
    },
    "speaker": "the narrator speaking for the apostles",
    "questions": [
-    "C7.S7",
-    "C13.S5"
+    "C7.S7"
    ],
-   "establishes": "Christ receives her soul. A man who seizes her couch is maimed and restored, the body is buried at Gethsemane, and it is taken to paradise.",
-   "limit": "Some manuscripts tell the burial differently. This is narrative, not a historical record of her death or grave."
+   "establishes": "Christ receives her soul. A man who seizes her couch is maimed and restored. Her body is buried at Gethsemane and taken to paradise. The apostles close by asking for her prayers and protection.",
+   "limit": "Four manuscripts instead have clouds carry the body off before any burial. This is narrative, not a historical record of her death or grave."
   }
  ]
 }

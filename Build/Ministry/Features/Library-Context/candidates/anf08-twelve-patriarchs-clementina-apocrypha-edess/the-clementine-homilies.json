@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The introduction says the date cannot be definitely fixed: the present works may be as old as the early third century, their common basis from the late second.",
+   "statement": "The introduction says the date cannot be definitely fixed: the present works may be as old as the first half of the third century, their common basis from the late second.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -129,7 +129,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Peter teaches in one sermon that Moses and Jesus give one teaching, and God accepts one who believes either of them and does what God says.",
+   "statement": "Peter tells his companions that Moses and Jesus give one teaching, and God accepts one who believes either of them and does what God says.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -148,7 +148,7 @@
    "field": "perspective",
    "statement": "The introduction judges the whole literature to be of Jewish-Christian, or Ebionite, origin, pointing to the high place it gives James and its silence about Paul.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 6025,
@@ -163,24 +163,28 @@
   {
    "id": "c9",
    "field": "audience",
-   "statement": "The opening letter asks that Peter's books go only to tested, religious, circumcised men. This is the work's own frame, not proof of who actually read it.",
+   "statement": "In the opening letter Peter asks that his books go to no Gentile and no one untested. James then limits them to good, circumcised believers wishing to teach. This is the work's own frame.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 21058,
-     "words": "to one who is good and religious"
-    },
-    {
      "line": 20972,
      "words": "communicate to any one of the Gentiles the books"
+    },
+    {
+     "line": 21053,
+     "words": "Therefore James, having read the epistle"
+    },
+    {
+     "line": 21058,
+     "words": "to one who is good and religious"
     }
    ]
   },
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Notes read some attacks on Peter's enemy in this literature as aimed at Paul. The introduction says how far this goes is disputed.",
+   "statement": "Notes read some attacks here as aimed at Paul, and Baur and others thought Simon stands for him. The introduction says how far this goes is disputed.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -191,6 +195,10 @@
     {
      "line": 6124,
      "words": "How far the anti-Pauline tendency is carried"
+    },
+    {
+     "line": 6125,
+     "words": "Baur and many others think Simon is"
     }
    ]
   },
@@ -252,21 +260,17 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This is the Ante-Nicene Fathers English text, following the Edinburgh series, with Thomas Smith's introduction to the Homilies and added notes signed R.",
+   "statement": "This is the Ante-Nicene Fathers English text. Thomas Smith translated Books 1 to 5, Peter Peterson 6 to 12, and Dr. Donaldson 13 to 20. Added notes are signed R.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 20918,
-     "words": "By the Rev. Thomas Smith"
+     "line": 21640,
+     "words": "Books I. to V. have been translated by"
     },
     {
-     "line": 6010,
-     "words": "as in the Edinburgh series"
-    },
-    {
-     "line": 5995,
-     "words": "of the Edinburgh translator"
+     "line": 20931,
+     "words": "the reverse may be true.—R.]"
     }
    ]
   }
@@ -300,28 +304,28 @@
     "C5.S3c"
    ],
    "establishes": "Peter argues that Moses did not write down the law, that sayings ascribing evil or ignorance to God are false, and that Jesus teaches which scriptures are true.",
-   "limit": "A character's speech in a romance, with a view of scripture peculiar to this literature. It is not the common church's teaching."
+   "limit": "A character's speech in a romance, giving this work's own test of scripture. The passage does not show how widely the view was held; the volume's notes criticise it."
   },
   {
    "id": "p2",
    "label": "One teaching through Moses and through Jesus",
    "ref": "Homily VIII, chs. 5-7",
    "lines": [
-    27300,
+    27287,
     27348
    ],
    "anchor": {
     "line": 27332,
     "words": "Neither, therefore, are the Hebrews"
    },
-   "speaker": "Peter, preaching",
+   "speaker": "Peter, speaking to his companions before the crowd comes in",
    "questions": [
     "C4.S6",
     "C11.S1",
     "C11.S5"
    ],
    "establishes": "Jews are not condemned for not knowing Jesus, nor Gentiles for not knowing Moses, if each does what their own teacher says and does not hate the one unknown to them.",
-   "limit": "The speech belongs to this work's Peter. It should not be taken as a general early Christian view of Judaism."
+   "limit": "The speech belongs to this work's Peter. It should not be taken as a general early Christian view of Judaism. He holds that calling a teacher lord, without doing what he says, saves nobody."
   },
   {
    "id": "p3",
@@ -360,7 +364,7 @@
     "C1.S2"
    ],
    "establishes": "Peter says Jesus did not proclaim himself God but blessed the one who called him Son of God; the begotten differs from the unbegotten.",
-   "limit": "A distinctive position in this text, in a debate. It must not be presented as what early Christians generally held."
+   "limit": "A position argued in a debate within this story. A note calls it marked evidence of Ebionism. It must not be presented as what early Christians generally held."
   },
   {
    "id": "p5",
@@ -378,7 +382,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Peter says true revelation needs no dreams, doubts that a vision can fit anyone to teach, and calls himself a firm rock, the Church's foundation.",
+   "establishes": "Peter says true revelation comes without dreams or apparitions, questions whether visions can fit anyone for instruction, and calls himself a firm rock, the Church's foundation.",
    "limit": "Addressed to Simon in the story. The note reading it as a veiled attack on Paul is an interpretation."
   },
   {
@@ -436,7 +440,8 @@
    },
    "speaker": "Peter, speaking to Mattidia and others",
    "questions": [
-    "C8.S4"
+    "C8.S4",
+    "C8.S2"
    ],
    "establishes": "A wife's chastity rests on fear of God and includes obedience except against God; husbands must be chaste and kind; adultery is as bad as many murders.",
    "limit": "An ideal preached by a character. It shows expectations, not how marriages were actually lived."

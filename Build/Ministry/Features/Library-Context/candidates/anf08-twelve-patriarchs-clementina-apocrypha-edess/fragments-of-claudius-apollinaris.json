@@ -31,9 +31,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The American editor gives 160 to 180. McGiffert says he was dead at least before 202, and probably some years before 200.",
+   "statement": "The American editor gives 160 to 180. McGiffert says he was dead at least before 202, and probably some years before 200. A footnote to Jerome puts his death before 180.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 72433,
@@ -43,13 +43,18 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 26018,
      "words": "Apolinarius’ episcopate, or of his death."
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40044,
+     "words": "died before 180"
     }
    ]
   },
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Serapion of Antioch calls him most blessed; McGiffert takes Serapion's notice as showing Apollinaris had been a skilful opponent of Montanism.",
+   "statement": "Serapion of Antioch calls him most blessed; McGiffert takes this notice as showing a skilful opponent of Montanism. Jerome lists a work of his against the Cataphrygians, written as Montanus was beginning.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -61,6 +66,11 @@
     {
      "line": 72464,
      "words": "Serapion calls him"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40048,
+     "words": "Against the Cataphrygians"
     }
    ]
   },
@@ -84,13 +94,18 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "The first extract is mostly Eusebius speaking. Only the closing sentence about the legion's title is quoted as Apollinaris's own words.",
+   "statement": "The first extract is mostly Eusebius speaking. Only the last sentence, on the legion's title, is given as Apollinaris's words, and the other Eusebius translation held here reports it without quotation marks.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 72482,
      "words": "To this number Apollinaris must be considered as"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 27894,
+     "words": "who says that from that time the legion"
     }
    ]
   },
@@ -133,7 +148,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The first Passover extract answers people who, he says through ignorance, maintain that the Lord ate the lamb on the fourteenth and suffered on the great feast day.",
+   "statement": "The first Passover extract answers people who, he says through ignorance, hold that the Lord ate the lamb on the fourteenth and suffered on the great day of unleavened bread.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -159,7 +174,7 @@
   },
   {
    "id": "c10",
-   "field": "dependency",
+   "field": "relationship",
    "statement": "The held editors report other works by him, on truth and against the Greeks among them; a listed work against the Jews is judged an interpolation by McGiffert.",
    "basis": "editor",
    "confidence": "Contested",
@@ -222,6 +237,20 @@
      "words": "text, with notes, must be consulted"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "McGiffert thinks the work on the Passover was probably written in the seventies of the second century, before the controversy grew bitter under Victor of Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26053,
+     "words": "which it took when Victor became bishop of Rome"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,11 +279,10 @@
    "speaker": "Eusebius, quoting one sentence of Apollinaris",
    "questions": [
     "C13.S3",
-    "C7.S3",
     "C9.S4"
    ],
    "establishes": "Christians held that prayer brought rain to Marcus Aurelius's army and thunderbolts on the enemy, and that the legion received a title for it.",
-   "limit": "A Christian telling; Eusebius says outsiders record the marvel but not the prayer. McGiffert rejects the claim about the title."
+   "limit": "A Christian telling; Eusebius says outside historians record the marvel but not that it answered Christian prayer. McGiffert rejects the claim about the title and reports rival pagan explanations."
   },
   {
    "id": "p2",

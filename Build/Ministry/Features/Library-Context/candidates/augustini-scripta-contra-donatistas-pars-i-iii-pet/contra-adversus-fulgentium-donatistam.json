@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Petschenig prints it as spurious: the Maurist and Louvain editors had shown it cannot be Augustine's, though the oldest manuscript's title gives it his name.",
+   "statement": "Petschenig prints it as spurious: he holds that the Maurist and Louvain editors had shown it cannot be Augustine's, though the oldest manuscript's title gives it his name.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -71,8 +71,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 79008,
-     "words": "breuiter igitur dicam"
+     "line": 79063,
+     "words": "Catholicus respondit: Non habet"
     },
     {
      "line": 79969,
@@ -89,7 +89,7 @@
    "field": "caution",
    "statement": "Where the text says 'Augustine replied', that is the work's own label. The editor rejects Augustine's authorship, so do not cite those words as his.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 79978,
@@ -104,13 +104,17 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The Catholic side has the answer each time, and the Donatist statements appear only inside this opposing work.",
+   "statement": "The Catholic side has the answer each time, and the Donatist statements reach us here inside a work written against them.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 79015,
      "words": "contra haec mihi in adiutorio domini paranda"
+    },
+    {
+     "line": 79076,
+     "words": "Catholicus respondit: Haec utique"
     }
    ]
   },
@@ -216,6 +220,40 @@
      "words": "OCR quality: Raw, uncorrected OCR"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The reply mentions acts of Marcellinus, which the editor's note links to Augustine's digest of the conference held in 411. It was therefore written after that conference.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 80035,
+     "words": "quod tibi Marcellini"
+    },
+    {
+     "line": 80064,
+     "words": "14 cf. Breuic. I praef. 32 Matth. 23, 9"
+    },
+    {
+     "line": 60623,
+     "words": "Anno 411 mense hmio iussu Honorii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Petschenig's footnote refers readers to an article by P. Monceaux on a work of the Donatist Fulgentius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60858,
+     "words": "P. Monceaux, Un ouvrage de Donatiute"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -228,19 +266,19 @@
   {
    "id": "p1",
    "label": "One baptism, and are Catholics like the Samaritans?",
-   "ref": "Sections I-II",
+   "ref": "Sections I-III",
    "lines": [
     79002,
-    79200
+    79180
    ],
    "anchor": {
     "line": 79009,
     "words": "dixisti unum esse baptisma"
    },
-   "speaker": "Unnamed Catholic answering a Donatist's statements",
+   "speaker": "The writer, then speakers labelled Donatist and Catholic",
    "questions": [
     "C6.S4",
-    "C5.S2b"
+    "C5.S2a"
    ],
    "establishes": "The Donatist reads scripture images of water to claim true baptism; the Catholic answers that the Samaritan figure fits Donatists and that baptism must not be repeated.",
    "limit": "A polemical exchange by an unknown writer. It shows one way of arguing from scripture images, not Augustine's teaching."

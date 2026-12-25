@@ -12,7 +12,7 @@
   41825,
   43978
  ],
- "in_brief": "Gennadius adds short notices of church writers to Jerome's catalogue. He lists their books, often judges their teaching, and sometimes says whether he has read a work. The translator doubts or brackets some closing chapters, among them the one that calls Gennadius a presbyter of Marseilles.",
+ "in_brief": "Gennadius adds short notices of church writers to Jerome's catalogue. He lists their books, sometimes judges them, and sometimes says whether he has read a work. The translator doubts or brackets some closing chapters, among them the one that calls Gennadius a presbyter of Marseilles.",
  "claims": [
   {
    "id": "c1",
@@ -135,13 +135,17 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The translator says Gennadius often judges critically and shows his own \"semi-Pelagian\" point of view.",
+   "statement": "The translator says Gennadius passes critical judgment more often than Jerome does, and gives glimpses of his own \"semi-Pelagian\" point of view.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 38489,
      "words": "more irregular than Jerome’s but he more frequently expresses a"
+    },
+    {
+     "line": 38491,
+     "words": "own—the semi-Pelagian—point of view."
     }
    ]
   },
@@ -306,7 +310,7 @@
    },
    "speaker": "Gennadius",
    "questions": [],
-   "establishes": "He lists James's writings and Chronicle, explains Jerome's silence by language, and tells how James was buried within Nisibis and later removed by Julian.",
+   "establishes": "He lists James's writings and Chronicle, explains by language why Jerome, who praised James in his own Chronicle, omitted him from his catalogue, and tells of James's burial within Nisibis and later removal by Julian.",
    "limit": "Written well after James. The story of the burial and city is Gennadius' report, not a contemporary account."
   },
   {
@@ -432,7 +436,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Honoratus urged an exile to endure for Christ. Cerealis answered an Arian bishop from scripture. Eugenius, under King Huneric, wrote out the catholic faith and from exile urged his people to keep it.",
+   "establishes": "Honoratus urged an exile to endure for Christ. Cerealis answered an Arian bishop from scripture. Eugenius, under King Huneric, wrote out the catholic faith; exiled, he left behind works urging his people to remember it.",
    "limit": "These chapters are bracketed as absent from many manuscripts. They give one side of the conflict with the Arians."
   }
  ]

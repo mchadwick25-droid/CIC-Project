@@ -10,7 +10,7 @@
   47699,
   48208
  ],
- "in_brief": "A story of Thecla of Iconium, who hears Paul preach chastity, refuses marriage, survives fire and wild beasts, baptises herself and goes on to teach. Tertullian says an Asian presbyter composed a writing about her and lost his office. The story is legend, not a record of Paul.",
+ "in_brief": "A story of Thecla of Iconium, who hears Paul preach chastity, refuses marriage, survives fire and wild beasts, baptises herself and goes on to teach. Tertullian says a presbyter in Asia composed the writing about her and lost his office. Jerome counts it among the apocryphal writings.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Tertullian says a presbyter in Asia composed the writing, admitted he had done it out of love for Paul, and was removed from office.",
+   "statement": "Tertullian says a presbyter in Asia composed the writing that women cited for Thecla's example, confessed he had done it out of love for Paul, and was removed from office.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -55,7 +55,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Jerome repeats Tertullian's account and adds that John convicted the presbyter. He counts the Acts of Paul and Thecla among the apocryphal writings.",
+   "statement": "Jerome, citing Tertullian, says John convicted the presbyter, who then resigned his office. He counts the Acts of Paul and Thecla among the apocryphal writings.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -73,7 +73,7 @@
   },
   {
    "id": "c4",
-   "field": "dependency",
+   "field": "relationship",
    "statement": "Tertullian rejects appeals to Thecla as a warrant for women to teach and baptise, saying the writings that make them wrongly go under Paul's name.",
    "basis": "other_source",
    "confidence": "Documented",
@@ -93,7 +93,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The translator judges that it was written to glorify Paul and to support women teaching and baptising. Tertullian, as printed here, names only love of Paul as motive.",
+   "statement": "The translator, accepting Tertullian's account, says it was written to glorify Paul and to support women teaching and baptising. Tertullian gives the presbyter's own confessed motive as love of Paul.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -179,8 +179,8 @@
      "words": "for God, having compassion upon her"
     },
     {
-     "line": 48186,
-     "words": "Fear not, Thecla, my true servant"
+     "line": 48116,
+     "words": "And by the providence of God she entered"
     }
    ]
   },
@@ -218,14 +218,71 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "A note in another volume of this series says the Acts of Paul and Thecla was a different work from the Acts of Paul.",
+   "statement": "An editor's note in another volume of this old series says the Acts of Paul and Thecla was a different work from the Acts of Paul. This is a dated view.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 23066,
      "words": "was a different work from the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The story is held in Greek too, in Gebhardt's 1902 collection. He prints Lipsius's text, with some use of Tischendorf's edition and of the Syriac and old Latin translations.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-martyrum-selecta_gebhardt1902.txt",
+     "line": 9890,
+     "words": "Πράξεις Παύλου"
+    },
+    {
+     "file": "acta-martyrum-selecta_gebhardt1902.txt",
+     "line": 372,
+     "words": "für die Acta Pauli et Theclae"
+    },
+    {
+     "file": "acta-martyrum-selecta_gebhardt1902.txt",
+     "line": 404,
+     "words": "alten lateinischen Uebersetzungen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Tertullian's treatise On Baptism already answers people who appealed to a writing about Thecla, so some form of the story is older than that treatise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 57780,
+     "words": "But if the writings which wrongly go"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine quotes his Manichaean opponent Faustus using Thecla: betrothed, she was moved by Paul's preaching at Iconium to desire perpetual virginity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 8874,
+     "words": "when Thecla, after having been betrothed"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 8851,
+     "words": "You apply to us the words of Paul"
     }
    ]
   }
@@ -285,7 +342,7 @@
    "label": "Thecla prays for a dead girl",
    "ref": "Antioch",
    "lines": [
-    47957,
+    47942,
     47989
    ],
    "anchor": {
@@ -296,7 +353,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Tryphaena asks Thecla to pray so that her dead daughter Falconilla may pass to the place of the just, and Thecla does so.",
+   "establishes": "In a dream the dead Falconilla asks that Thecla pray for her to be moved to the place of the just. Her mother asks, and Thecla prays that she may live for ever.",
    "limit": "One scene in a legend; the manuscripts word the prayer differently. It is not a teaching statement about the dead."
   },
   {
@@ -316,7 +373,7 @@
     "C7.S1",
     "C8.S2"
    ],
-   "establishes": "Facing death without baptism, Thecla throws herself into a pool in Christ's name, is protected, is released and then instructs Tryphaena's household.",
+   "establishes": "Thrown to the beasts, Thecla throws herself into a ditch full of water, declaring herself baptised in Jesus Christ's name. She is protected and released, then instructs Tryphaena in the word of God.",
    "limit": "A story of an emergency act. Tertullian rejected using Thecla to justify women baptising."
   },
   {
@@ -335,7 +392,7 @@
    "questions": [
     "C8.S2"
    ],
-   "establishes": "Thecla reports her baptism, Paul accepts it and tells her to go and teach, and she enlightens many.",
+   "establishes": "Thecla tells Paul she has received baptism. He hears her story and tells her to go and teach the word of God, and she enlightens many.",
    "limit": "The story's Paul, not Paul's own letters. It shows how this legend imagines a woman sent to teach, not church practice.",
    "read_with": "p4"
   },
@@ -345,7 +402,7 @@
    "ref": "alternative ending",
    "lines": [
     48131,
-    48166
+    48148
    ],
    "anchor": {
     "line": 48139,
@@ -356,7 +413,7 @@
     "C8.S1"
    ],
    "establishes": "In this ending women of good birth join Thecla in an ascetic life, and the sick are brought to her for healing.",
-   "limit": "Found in a different manuscript from the main text. It is not writing by women, and may be later."
+   "limit": "Found in a different manuscript from the main text. The narrator is unnamed, so these are not known to be a woman's own words."
   }
  ]
 }

@@ -11,7 +11,7 @@
   132,
   250
  ],
- "in_brief": "Schodde's 1885 English of an Ethiopic monastic rule in three parts: an angel's ordinance, a second ordinance under Pachomius' name, and a symbolic homily. He judges them different in origin and date. The held edition gives no date for the Ethiopic translation.",
+ "in_brief": "Schodde's 1885 English of an Ethiopic monastic rule in three parts: an angel's ordinance, a second ordinance under Pachomius' name, and a symbolical homily. He judges them different in origin and date. The Ethiopic was printed in 1866 from one manuscript compared with a copy in the British Museum.",
  "claims": [
   {
    "id": "c1",
@@ -39,7 +39,7 @@
    "field": "authorship",
    "statement": "Schodde judges the three parts different in origin and date. He holds the first authentic enough, if not verbatim from Pachomius' pen.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 162,
@@ -54,7 +54,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Schodde says the first part's form reaches up almost to Pachomius' own days, and accepts Dillmann's opinion that the third is later, when the institution had begun to degenerate.",
+   "statement": "Schodde says the first part's form reaches up almost to Pachomius' days. He thinks Dillmann probably right that the third is later; Mangold, he reports, finds an ancient character in it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -64,11 +64,15 @@
     },
     {
      "line": 162,
-     "words": "the institution had already commenced to degenerate"
+     "words": "recentioris utique sed scite compositae"
     },
     {
      "line": 162,
      "words": "while Mangold says it has an"
+    },
+    {
+     "line": 162,
+     "words": "Dillmann's opinion concerning its age is probably correct"
     }
    ]
   },
@@ -109,10 +113,14 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "Schodde identifies Part I with a Greek form, reports a Greek and a Latin for Part II, and says no copy of Part III in another language is known.",
+   "statement": "Schodde translates from Ethiopic. He identifies Part I with a Greek form, reports a Greek and a Latin for Part II, and says no copy of Part III in another language is known.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 158,
+     "words": "The Ethiopic versions of the rules of Pachomius"
+    },
     {
      "line": 162,
      "words": "the same as the Greek form"
@@ -147,7 +155,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "Schodde says the long Latin rule cannot be Jerome's translation of Pachomius' original rules, naming pupils as helpers. A preface in Jerome's name says he translated precepts of Pachomius, Theodore and Orsiesius.",
+   "statement": "Schodde says the long Latin rule cannot be Jerome's translation of Pachomius' original rules, since it names two pupils as helpers. A preface in Jerome's name says he translated precepts of Pachomius, Theodore and Orsiesius.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -167,8 +175,8 @@
     },
     {
      "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
-     "line": 4432,
-     "words": "S. EUSEBII HIERONYMI"
+     "line": 4318,
+     "words": "TRANSLATIO LATINA"
     }
    ]
   },
@@ -192,7 +200,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Schodde writes as a historian of the church: he offers the rules to general readers and church historians as early documentary evidence of monastic inner life.",
+   "statement": "Schodde offers the rules to Christian readers in general and church historians in particular, as among the oldest documentary evidence of the inner life of monasticism.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -209,7 +217,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The scan is damaged or disordered in places; for example, one sentence about leaving the cloister is split, its ending printed several clauses later.",
+   "statement": "The scan is damaged or disordered in places; for example, one sentence about leaving the cloister is split, its ending printed two sentences into the next paragraph.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,6 +228,49 @@
     {
      "line": 200,
      "words": "cloister without the knowledge of the prior. And let no one converse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Schodde reports that some German scholars had tried to make these rules in substance a reproduction of the order kept by the priests of Serapis in Egypt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "the attempt has been made to make these very Rules of Pachomius in substance a reproduction"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Relying on Mangold's statements, not on the Latin itself, Schodde concludes that the long Latin rules are enlarged forms of the shorter list.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "The translator has not been able to consult these rules"
+    },
+    {
+     "line": 146,
+     "words": "they are evidently enlarged forms of the shorter list"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Schodde notes an earlier German translation from the Ethiopic by Dr. König, printed in 1878.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "A German translation from the Ethiopic was made by Dr. König"
     }
    ]
   }
@@ -285,18 +336,62 @@
    "ref": "Part III",
    "lines": [
     224,
-    246
+    250
    ],
    "anchor": {
     "line": 224,
     "words": "and I saw five associations of evil ones"
    },
-   "speaker": "A first-person voice reporting what was shown to him",
+   "speaker": "A first-person voice, and the one who appeared to him and explains the vision",
    "questions": [
     "C14.S5"
    ],
-   "establishes": "The homily sorts monks into animal likenesses, faulting secret sin, hoarding and slander, and praising unity, gentleness, psalm-singing and service.",
-   "limit": "A symbolic sermon that Schodde dates late; it shows ideals and feared failings, not how many monks did either."
+   "establishes": "The homily sorts monks into animal likenesses, faulting fornication, hoarding, slander and eating alone, and praising unity, gentleness, psalm-singing and service.",
+   "limit": "A symbolic sermon. Schodde thinks it late, and reports Mangold's view that it has an ancient character. It shows ideals and feared failings, not how many monks did either."
+  },
+  {
+   "id": "p4",
+   "label": "The tablet's rules for daily life",
+   "ref": "Part I, the ordinance",
+   "lines": [
+    174,
+    174
+   ],
+   "anchor": {
+    "line": 174,
+    "words": "Suffer each one to eat and to drink"
+   },
+   "speaker": "The angel's tablet, in the rule's story",
+   "questions": [
+    "C7.S1",
+    "C7.S3",
+    "C7.S5",
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "Work is fitted to each one's eating; neither fasting nor eating is forbidden. Rules follow on housing, sleep, dress, lettered groups, strangers, three years' service before entry, silent meals and daily prayers.",
+   "limit": "A rule saying what should be done, not a record of practice; one bracketed line comes from the Greek."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving a newcomer; what a monk owns",
+   "ref": "Part II",
+   "lines": [
+    196,
+    196
+   ],
+   "anchor": {
+    "line": 196,
+    "words": "any one who comes out of the world"
+   },
+   "speaker": "The second ordinance, under Pachomius' name",
+   "questions": [
+    "C7.S1",
+    "C10.S3",
+    "C12.S2"
+   ],
+   "establishes": "A newcomer learns the Gospel prayer and psalms, is tried in the vestibule, then hands over worldly clothes and goods. Monks may accumulate only listed clothing and what superiors give them.",
+   "limit": "A rule for entering a monastery, not for joining the church at large; it shows what was ordered, not what was done."
   }
  ]
 }

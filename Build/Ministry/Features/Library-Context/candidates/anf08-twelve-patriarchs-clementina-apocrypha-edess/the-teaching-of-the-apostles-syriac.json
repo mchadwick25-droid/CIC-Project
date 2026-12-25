@@ -252,6 +252,40 @@
      "words": "days after His"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "On the rule naming subdeacons, a translator's note reports the view that subdeacons were first appointed at the end of the third century or beginning of the fourth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62721,
+     "words": "it would seem that subdeacons were first"
+    },
+    {
+     "line": 62722,
+     "words": "appointed at the end of the third century"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The American editor's notice to these Syriac documents calls them interesting early relics, but neither wholly genuine nor authentic in detail, and says they have been interpolated and corrupted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60785,
+     "words": "of the primitive ages, but neither wholly genuine nor in details"
+    },
+    {
+     "line": 60786,
+     "words": "They have been interpolated and corrupted"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -347,8 +381,8 @@
     "C6.S4",
     "C9.S1"
    ],
-   "establishes": "Guides hand on the apostles' teaching; writings from James, Simon, John, Mark and others are read in churches; persecution is met with gladness and congregations grow.",
-   "limit": "An idealised account of a unified beginning. The list of writings reflects this text; an editor notes Paul's letters and Jude are not named in it."
+   "establishes": "Guides hand on the apostles' teaching; writings from James, Simon, John, Mark and others are to be read in churches; some confessors face the sword, others lose their goods, and congregations grow.",
+   "limit": "An idealised account of a unified beginning, hostile to Jews. The list of writings reflects this text; an editor notes Paul's letters and Jude are not named in it."
   },
   {
    "id": "p5",
@@ -368,7 +402,7 @@
     "C6.S2"
    ],
    "establishes": "Ten regions are each traced to a named founder: Rome to Simon Cephas, Edessa and Mesopotamia to Addaeus, Persia to Aggaeus, among others.",
-   "limit": "A claim of origins made by the text, not evidence of the missions. An editor treats the silence on Paul as a mark of a corrupt text."
+   "limit": "A claim of origins made by the text, not evidence of the missions. An editor treats the absence of Paul from the entry on Rome as a mark of a corrupt text."
   }
  ]
 }

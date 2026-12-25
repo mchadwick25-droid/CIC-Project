@@ -1,0 +1,280 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-corpus-apologetar/fragments-of-quadratus",
+ "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+ "title": "The surviving fragment of Quadratus's defence of the Christians (Otto's edition)",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872--fragments-of-quadratus"
+ ],
+ "work_lines": [
+  17465,
+  17855
+ ],
+ "in_brief": "One short piece survives of a defence of Christians that Quadratus gave to the emperor Hadrian. Eusebius preserves it. It says people whom the Saviour healed or raised lived on for a long while, some into the writer's own time. Otto adds Latin and commentary.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Otto's edition, following Eusebius, gives the defence to Quadratus, whom Eusebius's Chronicle calls a hearer of the apostles.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17515,
+     "words": "Huic imperatori Quadratus, vir ille apostolicus"
+    },
+    {
+     "line": 17509,
+     "words": "In Chronicis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Eusebius says Quadratus addressed his defence to the emperor Hadrian.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17517,
+     "words": "Τούτῳ, ait Kusebius 1. IV."
+    },
+    {
+     "line": 17515,
+     "words": "Huic imperatori Quadratus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Eusebius, quoted by Otto, says Quadratus wrote a defence of the Christians' religion because certain wicked men were trying to trouble them.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17519,
+     "words": "ὅτι δὴ πονηροί"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Otto concludes the defence was presented in AD 124, or 126 by Jerome's reckoning, in Greece. A footnote reports another scholar who puts it in 123.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17557,
+     "words": "Ex illis patet Apologiam Hadriano a Quadrato fuisse"
+    },
+    {
+     "line": 17584,
+     "words": "hanc spologiam anno"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Otto says the work is lost, though Eusebius says it was still read in his day. Eusebius preserved the one fragment that Otto prints.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17712,
+     "words": "Iam vero notum est Quadrati Magnetis Apologiam"
+    },
+    {
+     "line": 17719,
+     "words": "Unum tantummodo nobis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work is an apology, a written defence of Christianity. Otto prints the surviving Greek fragment beside his Latin version, with commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17746,
+     "words": "FRAGMENTUM APOLOGIAE QUADRATI"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The fragment argues from the Saviour's works: they were lasting because they were real, and people who had been healed or raised could still be found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17763,
+     "words": "Servatoris autem nostri opera"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Jerome reports that Quadratus says he saw many of those healed or raised. Otto notes the fragment does not say this, only that they survived to his times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17621,
+     "words": "plurimos a se visos"
+    },
+    {
+     "line": 17628,
+     "words": "Id non expresse ait"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Jerome treats the apologist and a later bishop of Athens named Quadratus as one man. Otto lists scholars who distinguish them and others who opposed that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17599,
+     "words": "Hieronymus minime diversum esse putavit ab illo"
+    },
+    {
+     "line": 17645,
+     "words": "distinguunt Quadratum Atheniensem episcopum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Dorner suggested Quadratus may have written part of the Epistle to Diognetus, chapter 11. Otto does not agree.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17727,
+     "words": "Caeterum Dornerus"
+    },
+    {
+     "line": 17740,
+     "words": "assentior. Cf. librum meum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A later martyrology says Quadratus ruled that Christians need reject no food. Otto reports Grabe's judgement that it wrongly moved a saying about a Roman bishop to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17850,
+     "words": "iam Grabius recte admonuit consarcinatorem istum ea"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The fragment survives in Greek, quoted by Eusebius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17784,
+     "words": "1. Τοῦ... ἀφίκοντο] Ex Ensebii Hist. eccl."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Otto's Jena edition of the apologists' remains, volume nine, with Latin translation and commentary. The scanned Greek has letter and accent errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "fectrice rerum omnium vetustate perierunt"
+    },
+    {
+     "line": 9,
+     "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Otto's Quadratus section, lines 17465-17855: Greece is argued for the presentation, not for the writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The fragment: the healed and raised lived on",
+   "ref": "Fragment (Eusebius, Church History 4.3.2)",
+   "lines": [
+    17746,
+    17781
+   ],
+   "anchor": {
+    "line": 17763,
+    "words": "Servatoris autem nostri opera"
+   },
+   "speaker": "Quadratus, as quoted by Eusebius",
+   "questions": [
+    "C1.S5",
+    "C13.S3"
+   ],
+   "establishes": "A Christian defence points to the lasting effect of the Saviour's healings and raisings, and says some of those people survived into the writer's times.",
+   "limit": "One short quotation, without its context. It does not say the writer saw them. Check the Greek against the page image."
+  },
+  {
+   "id": "p2",
+   "label": "Who Quadratus was and when he wrote",
+   "ref": "Otto's introduction",
+   "lines": [
+    17514,
+    17565
+   ],
+   "anchor": {
+    "line": 17515,
+    "words": "Huic imperatori Quadratus"
+   },
+   "speaker": "Otto, the editor, quoting Eusebius, Syncellus and Jerome",
+   "questions": [],
+   "establishes": "The reports that Quadratus gave Hadrian a defence of the Christians, and Otto's date for it.",
+   "limit": "An editor of 1872 weighing later chronicles. These are reports about the work, not the work itself."
+  },
+  {
+   "id": "p3",
+   "label": "Two men called Quadratus?",
+   "ref": "Otto's introduction",
+   "lines": [
+    17566,
+    17650
+   ],
+   "anchor": {
+    "line": 17599,
+    "words": "Hieronymus minime diversum esse putavit"
+   },
+   "speaker": "Otto, the editor, quoting Dionysius through Eusebius, and Jerome",
+   "questions": [],
+   "establishes": "The evidence for a bishop Quadratus of Athens, and Jerome's joining of him with the apologist.",
+   "limit": "A disputed identification. Jerome's account of the apology adds detail that the fragment itself does not give.",
+   "read_with": "p1"
+  }
+ ]
+}

@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume's introduction dates the preaching between 379 and 381.",
+   "statement": "The editors' introduction dates the preaching between 379 and 381.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -46,7 +46,7 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "They were preached in the church called Anastasia at Constantinople.",
+   "statement": "The editors say they were preached in the church called Anastasia at Constantinople.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -131,13 +131,17 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Gregory grants that Scripture does not very clearly or often call the Spirit God in express words, and argues from other grounds.",
+   "statement": "Gregory grants that Scripture does not very clearly or often call the Spirit God in express words, but argues that its testimonies still show his Godhead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 34517,
      "words": "fact, that Scripture does not very clearly or very often write Him God"
+    },
+    {
+     "line": 34738,
+     "words": "This, then, is what may be said by one who admits the silence of Scripture"
     }
    ]
   },
@@ -161,7 +165,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The original is Greek; a Greek text with the heading of the third oration is held in Migne's edition.",
+   "statement": "The original is Greek. Migne's Greek edition, held in a damaged scan, prints the third of these orations.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -190,6 +194,40 @@
     {
      "line": 30492,
      "words": "Nazianzus in the Dictionary of Christian Biography"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "On the Spirit's procession, the editors say Gregory gives no clear information about the Son's part; for him it is enough that the Spirit proceeds and is not begotten.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30877,
+     "words": "With regard to the doctrine of the Procession"
+    },
+    {
+     "line": 30879,
+     "words": "It is enough for him that the Spirit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Numbering can mislead: this file's heading tag marks the fifth oration as XXXII, while the editors' introduction cites it as oration 31.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33906,
+     "words": "The Fifth Theological Oration. On the Holy Spirit."
+    },
+    {
+     "line": 30860,
+     "words": "Orat. xxxi. 10"
     }
    ]
   }
@@ -231,7 +269,7 @@
     "C2.S6"
    ],
    "establishes": "He says sight and reason show that God exists and holds all things, but that no one can express or fully conceive what God is.",
-   "limit": "A philosophical and biblical argument by one theologian, partly drawing on a Greek teacher."
+   "limit": "A philosophical and biblical argument by one theologian. He quotes a Greek teacher on the difficulty of conceiving God, then goes further."
   },
   {
    "id": "p3",
@@ -286,11 +324,9 @@
    },
    "speaker": "Gregory",
    "questions": [
-    "C2.S4",
-    "C2.S5",
-    "C5.S2"
+    "C2.S4"
    ],
-   "establishes": "He says the Old Testament showed the Father, the New the Son, and that the Spirit now shows himself more clearly, step by step.",
+   "establishes": "He says the Old Testament showed the Father openly and the Son dimly, the New showed the Son and hinted at the Spirit's Godhead, and the Spirit now makes himself clearer.",
    "limit": "His own explanation of Scripture's reserve; he offers one part as his own thought."
   },
   {
@@ -329,8 +365,8 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "He tries spring, sun and light as likenesses, finds each misleading, and chooses to keep few words and worship Father, Son and Spirit as one Godhead.",
-   "limit": "His judgement about these comparisons; other writers used them."
+   "establishes": "He tries eye, fountain and river, then sun, ray and light, finds each misleading, and chooses to keep few words and worship Father, Son and Spirit as one Godhead.",
+   "limit": "His judgement about these comparisons, some of which he says others had used before him."
   }
  ]
 }

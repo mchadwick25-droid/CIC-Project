@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The ANF editor infers it was written before the middle of the second century, because the Muratorian list, which he dates to that century's third quarter, includes it.",
+   "statement": "The ANF editor infers it was written before the middle of the second century, because the Muratorian list, assigned to that century's third quarter, includes it.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 10574,
@@ -121,20 +121,20 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The Akhmim parchment that held this fragment probably carried it in Greek; a held introduction names it beside a Book of Enoch fragment 'in Greek'.",
+   "statement": "The Akhmim parchment that held this fragment may have carried it in Greek; a held introduction names it beside a Book of Enoch fragment \"in Greek\".",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 441,
-     "words": "fragment of the Revelation of Peter and a fragment of the Book of Enoch"
+     "line": 442,
+     "words": "of the Revelation of Peter and a fragment of the Book of Enoch"
     }
    ]
   },
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "The editor reports that Clement of Alexandria gave a short account of it, that Eusebius called it spurious, and that Sozomen knew it read yearly in certain Palestinian churches.",
+   "statement": "The editor cites Eusebius for Clement of Alexandria's short account of it and for his own verdict, spurious. He cites Sozomen for its yearly reading in certain Palestinian churches.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -155,7 +155,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "A list the editor quotes from the Muratorian fragment receives the apocalypses of John and Peter, while saying some would not have Peter's read in church.",
+   "statement": "The Muratorian fragment, as the editor quotes it, receives the apocalypses of John and Peter, but says some would not have the latter read in church.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -170,7 +170,7 @@
    "field": "dependency",
    "statement": "The editor finds its closest scriptural kinship in Second Peter and sees Greek ideas of the afterlife behind, perhaps as sources for, its pictures of reward and punishment.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 10666,
@@ -211,6 +211,36 @@
      "words": "is assigned by Harnack to Clement"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "From these early notices the editor gathers that the book circulated widely and was popular for a time, but was finally rejected from the canon and lost from knowledge.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10576,
+     "words": "it had a wide circulation"
+    },
+    {
+     "line": 10578,
+     "words": "but that it was ultimately rejected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor holds that the Vision of Paul drew on this book, and treats it as the direct or indirect parent of medieval visions of the other world.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10673,
+     "words": "the sources from which the writer of the Vision of Paul drew"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -224,11 +254,11 @@
   },
   {
    "field": "perspective",
-   "looked_in": "introduction and translation, lines 10470-10884; only the text's own first-person voice as a disciple"
+   "looked_in": "introduction and translation, lines 10470-10884"
   },
   {
    "field": "place",
-   "looked_in": "introduction, lines 10470-10700; only places of discovery and of later reading"
+   "looked_in": "introduction, lines 10470-10700"
   }
  ],
  "passages": [
@@ -310,12 +340,12 @@
     "C10.S5",
     "C8.S6"
    ],
-   "establishes": "Punishment falls on the pitiless rich, usurers, men and women in same-sex acts, idol makers and those leaving God's way.",
-   "limit": "Says nothing kinder or fuller on these matters; the fragment breaks off mid-list. It is one writing's vision."
+   "establishes": "Punishment falls on the pitiless rich, usurers, men who \"defiled their bodies acting as women\", women who lay with women, idol makers and those leaving God's way.",
+   "limit": "One writing's vision of punishment, in a fragment that breaks off mid-list. It is not a church rule or a record of how such people were treated."
   },
   {
    "id": "p5",
-   "label": "Infants who die early or are exposed",
+   "label": "Infants born untimely or exposed",
    "ref": "Fragments 1-5",
    "lines": [
     10886,
@@ -330,8 +360,8 @@
     "C3.S7",
     "C8.S5"
    ],
-   "establishes": "Quotations say infants born untimely or exposed are given to a care-taking angel and reach a better lot.",
-   "limit": "Known only through later writers' quotations; part of the first is assigned to Clement himself."
+   "establishes": "Quotations say infants born untimely or exposed go to a care-taking angel, with a better lot or upbringing after death. Another says the earth itself will be judged.",
+   "limit": "Known here only through later quotations. Harnack gives part of the first to Clement himself, and Methodius cites \"scriptures\" without naming Peter."
   }
  ]
 }

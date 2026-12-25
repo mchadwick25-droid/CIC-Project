@@ -62,7 +62,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Petschenig, the 1910 editor, thinks it likely that the work was written at the very end of the year 411.",
+   "statement": "Petschenig, the 1910 editor, thinks it likely that the work was written at the very end of 411.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -210,6 +210,19 @@
      "words": "still more one-sided and intolerant idea"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Petschenig places the conference itself at Carthage in 411, over three days and by order of the emperor Honorius. The month is garbled in the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60623,
+     "words": "Anno 411 mense hmio iussu Honorii"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -242,10 +255,10 @@
   {
    "id": "p2",
    "label": "Why a church holding bad members is still the church",
-   "ref": "Day 3, chapters 16-18",
+   "ref": "Day 3, chapters 16-20",
    "lines": [
-    64265,
-    64500
+    64264,
+    64507
    ],
    "anchor": {
     "line": 64268,
@@ -257,16 +270,16 @@
     "C5.S2a",
     "C6.S4"
    ],
-   "establishes": "Catholics argue that the bad are mixed with the good until the end, should be disciplined yet are sometimes tolerated for unity, and that separation is of heart and life.",
-   "limit": "The Catholic case in an opponent's digest. Donatist answers appear briefly and in Augustine's wording."
+   "establishes": "Catholics argue that good and bad stay mixed until the end, that the bad must be disciplined yet are often tolerated for the peace of unity, and that separation is of heart and life.",
+   "limit": "The Catholic case as told by a Catholic bishop. Donatist answers appear briefly and in Augustine's wording."
   },
   {
    "id": "p3",
    "label": "The judge, persecution and violence argued over",
-   "ref": "Day 3, chapters 21-22",
+   "ref": "Day 3, chapters 21-23",
    "lines": [
     64509,
-    64600
+    64609
    ],
    "anchor": {
     "line": 64524,
@@ -277,7 +290,7 @@
     "C9.S5",
     "C6.S7"
    ],
-   "establishes": "Donatists object to a human judge and speak of persecution; Catholics answer that Donatists first went to Constantine, and accuse their circumcellions and clergy of cruel attacks.",
+   "establishes": "Donatists object to a human judge and speak of persecution and of their dead at Bagai; Catholics answer that Donatists first went to Constantine, and accuse their circumcellions and clergy of cruel attacks.",
    "limit": "Charges and counter-charges as one party summarises them. The accusations of violence are not tested here."
   },
   {

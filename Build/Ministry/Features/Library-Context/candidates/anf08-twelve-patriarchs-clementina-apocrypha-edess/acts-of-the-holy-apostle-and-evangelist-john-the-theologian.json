@@ -55,7 +55,7 @@
    "field": "authorship",
    "statement": "The translator says it is doubtful whether the narrative part of the Acts of John is by the same hand as the discourses.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 36432,
@@ -68,7 +68,7 @@
    "field": "relationship",
    "statement": "McGiffert, annotating Eusebius, calls this piece a very much abridged Catholic extract from Acts of John that were of Gnostic origin, still showing clear Gnostic traits.",
    "basis": "other_source",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -166,7 +166,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The story makes some Jews the accusers: their petition to Domitian calls Christians a lawless nation, and it leads to his decree of death.",
+   "statement": "The story makes some Jews the accusers: their petition to Domitian calls Christians a lawless nation, and he then orders a decree that all who confess to being Christians be put to death.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -194,6 +194,47 @@
     {
      "line": 53951,
      "words": "And immediately John asked for a deadly poison"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The translator reports that Augustine tells at length of John going down alive into his grave, his breath stirring the dust. This text ends instead with sandals and a fountain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36417,
+     "words": "relates at length the story of John going down alive into his grave"
+    },
+    {
+     "line": 54162,
+     "words": "find him, but his sandals, and a fountain welling up"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Duchesne in 1907 describes the older Greek Acts of John as heretical and strongly docetic, seemingly in circulation from the early third century. That is a judgement on the older book, not on this text.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18543,
+     "words": "qui paraissent avoir été en circulation dès les premiè"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18565,
+     "words": "composé que les Actes de Jean. Ce dernier livre est"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18566,
+     "words": "sûrement hérétique, d'un docétisme très accentué"
     }
    ]
   }
@@ -227,10 +268,10 @@
    },
    "speaker": "the narrator, with Jewish petitioners, Domitian and John",
    "questions": [
-    "C9.S1",
-    "C11.S1"
+    "C11.S1",
+    "C13.S3"
    ],
-   "establishes": "Domitian orders Christians put to death. John drinks poison unharmed, raises the dead man, and Domitian banishes him instead.",
+   "establishes": "Domitian orders Christians put to death. John drinks poison unharmed; a condemned man dies of the dregs and John raises him, then a slave of the palace. Domitian banishes him instead.",
    "limit": "A legendary court scene with a hostile portrayal of Jews. It is no evidence for Domitian's actual policy."
   },
   {
@@ -253,7 +294,7 @@
     "C1.S2"
    ],
    "establishes": "John makes Polycarp bishop, warns that returning to old sins brings former offences back, calls Jesus Christ God, breaks bread and appoints a minister.",
-   "limit": "Words put in John's mouth by this later text. The footnote's 'deacon' is one rendering of the office."
+   "limit": "Words put in John's mouth by this text, which McGiffert thinks abridged from older Acts. The footnote gives 'deacon' as an alternative to 'minister'."
   },
   {
    "id": "p3",
@@ -272,7 +313,7 @@
     "C8.S5"
    ],
    "establishes": "John has a trench dug, thanks Christ for keeping him from marriage and women, and next day only sandals and a fountain are found.",
-   "limit": "It shows the ascetic ideal of this text. The disappearance is the story's claim about John, not an attested event."
+   "limit": "It shows the ascetic ideal of this text. The disappearance is the story's claim about John, not evidence of what happened."
   }
  ]
 }

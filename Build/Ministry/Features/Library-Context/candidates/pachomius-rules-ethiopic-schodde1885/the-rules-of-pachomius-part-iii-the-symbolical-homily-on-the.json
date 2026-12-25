@@ -10,7 +10,7 @@
   208,
   250
  ],
- "in_brief": "A third ordinance in the Ethiopic rules sets penances, rites for a dead brother, and a vision likening monks to five evil and five good kinds of animals. Schodde judges it late, while reporting another view, and knew no copy in any other language.",
+ "in_brief": "A third ordinance in the Ethiopic rules sets penances, rites for a dead brother, and a vision likening monks to five evil and five good kinds of animals. Schodde thinks it probably late, while reporting another view, and knew no copy in any other language.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "The part does set out penances, with days of fasting and counted prostrations, before turning to a vision.",
+   "statement": "The part does set out penances, with fasting and counted prostrations, and rites for a dead brother, before turning to a vision of five evil and five good companies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -37,17 +37,29 @@
      "words": "let him prostrate himself each day three hundred times"
     },
     {
+     "line": 220,
+     "words": "they shall absolve him from his sins on that day"
+    },
+    {
      "line": 224,
      "words": "the Lord in heaven showed to me"
+    },
+    {
+     "line": 224,
+     "words": "I saw five associations of evil ones"
+    },
+    {
+     "line": 224,
+     "words": "five other associations of good ones"
     }
    ]
   },
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The text speaks in the first person of what the Lord showed. Schodde treats the three parts as differing in origin, and vouches for Pachomian wording only regarding the first.",
+   "statement": "The text speaks in the first person of what the Lord showed. Schodde treats the three parts as differing in origin; his words about Pachomius' own pen are about the first.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 224,
@@ -60,13 +72,17 @@
     {
      "line": 162,
      "words": "The first part is, as we have seen, the same as the Greek form"
+    },
+    {
+     "line": 162,
+     "words": "if not verbatim from his pen, are yet authentic enough"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "Schodde accepts Dillmann's view that it is late, since its talk of false members suggests the institution had begun to degenerate; he also reports Mangold finding an ancient character in it.",
+   "statement": "Schodde thinks Dillmann probably right that it is later, since its talk of false members suggests the institution had begun to degenerate. He also reports Mangold finding an ancient character in it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -81,6 +97,10 @@
     {
      "line": 162,
      "words": "the institution had already commenced to degenerate"
+    },
+    {
+     "line": 162,
+     "words": "Dillmann's opinion concerning its age is probably correct"
     }
    ]
   },
@@ -134,7 +154,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Schodde translated it in 1885 from Dillmann's Ethiopic text; he suggests its keeping by the Ethiopic Church reflects that people's liking for ascetic and allegorical writing.",
+   "statement": "The English is Schodde's, printed in 1885 from Dillmann's Ethiopic text. He links the Ethiopic Church's keeping of this part to that people's traditional favour for ascetic and allegorical writing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +165,10 @@
     {
      "line": 158,
      "words": "which are here for the first time presented in an English dress"
+    },
+    {
+     "line": 8,
+     "words": "George H. Schodde.] The Presbyterian Review, vol. 6 (1885)"
     }
    ]
   },
@@ -162,6 +186,23 @@
     {
      "line": 220,
      "words": "prostrate themselves for him that is dead. according to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Dillmann published the Ethiopic in 1866 from a manuscript owned by d'Abbadi, compared with a copy in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "were published by Prof. Dillmann, in his Chrestomathia Aethiopica, 1866"
+    },
+    {
+     "line": 162,
+     "words": "compared with a copy in the British Museum"
     }
    ]
   }
@@ -195,7 +236,7 @@
     "C7.S2"
    ],
    "establishes": "Penances for quarrelling, leaving to eat without leave, missing night or ninth-hour church, and cursing a brother by his birth; some are barred from the Holy Supper.",
-   "limit": "A late homily's stated penalties, not Pachomius' rule and not a record that they were carried out."
+   "limit": "Stated penalties, not a record that they were carried out. Schodde thinks this part probably late, though he reports a view that it has an ancient character."
   },
   {
    "id": "p2",
@@ -214,8 +255,8 @@
     "C3.S5",
     "C12.S5"
    ],
-   "establishes": "A dead brother is absolved at the time of incense; on the fortieth day priests, deacons and holy men keep a night of prostration, tears and incense.",
-   "limit": "One late homily's prescription; the scan's punctuation is faulty here."
+   "establishes": "A dead brother is absolved that day at the time of incense. On the fortieth day priests, deacons and holy men gather in church for a night of prostration, tears and incense.",
+   "limit": "One homily's prescription, of disputed age; the scan's punctuation is faulty here."
   },
   {
    "id": "p3",
@@ -242,7 +283,7 @@
    "ref": "Part III, the vision",
    "lines": [
     240,
-    246
+    250
    ],
    "anchor": {
     "line": 242,
@@ -253,8 +294,8 @@
     "C7.S4",
     "C14.S5"
    ],
-   "establishes": "Sheep, doves, turtle-doves, bees and deer stand for monks who keep together, forgive revilers, sing psalms humbly, gather others' good deeds and serve tirelessly.",
-   "limit": "An ideal held up in a late homily, not a description of particular people."
+   "establishes": "Sheep, doves, turtle-doves, bees and deer stand for monks who keep together, love their revilers, sing psalms humbly, collect righteous deeds from the saints' struggles, and serve tirelessly.",
+   "limit": "An ideal held up in a homily of disputed age, not a description of particular people."
   },
   {
    "id": "p5",
@@ -268,7 +309,7 @@
     "line": 250,
     "words": "does not serve man, but serves God"
    },
-   "speaker": "The homily's voice",
+   "speaker": "The homily's closing voice, following the explanation of the deer",
    "questions": [],
    "establishes": "Service inside and outside the house is service to God, and Christ, called the Head of the association, is present among those at table.",
    "limit": "Closing exhortation and blessing; it promises the Lord's help to do the commandment and speaks of the coming judgment."

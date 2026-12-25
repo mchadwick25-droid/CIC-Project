@@ -10,7 +10,7 @@
   22241,
   44385
  ],
- "in_brief": "A selection of speeches and sermons by Gregory of Nazianzus, in English with editors' introductions. It includes funeral speeches, festival sermons, defences of his own conduct and the five Theological Orations. It gives one bishop's voice on ministry, grief, suffering, baptism and marriage.",
+ "in_brief": "A selection of speeches and sermons by Gregory of Nazianzus, in English with editors' introductions. It includes funeral speeches, festival sermons, defences of his own conduct and the five Theological Orations. Some may have been written up or enlarged rather than recorded as spoken.",
  "claims": [
   {
    "id": "c1",
@@ -102,6 +102,10 @@
     {
      "line": 27553,
      "words": "The people flocked to the church"
+    },
+    {
+     "line": 28191,
+     "words": "was present to hear the Oration"
     }
    ]
   },
@@ -140,13 +144,17 @@
     {
      "line": 23361,
      "words": "Funeral Orations on Eminent"
+    },
+    {
+     "line": 23299,
+     "words": "The Five Theological"
     }
    ]
   },
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "Not all are records of speaking. The editors say the long defence of his flight was probably not spoken, and was enlarged if it was.",
+   "statement": "Not all are records of speaking. The editors say the long defence of his flight was probably never spoken, and was much enlarged afterwards if it was.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -249,13 +257,26 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "The editors note that John Chrysostom and Gregory the Great used his defence of his flight in their own books on the priesthood.",
+   "statement": "The editors say John Chrysostom and Gregory the Great drew on his defence of his flight in their own books on the priestly office.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 23332,
      "words": "Priesthood, and was made use of by S. Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The introduction to the last Easter sermon quotes Benoît: two of its passages are taken word for word from Gregory's Nativity sermon at Constantinople.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43358,
+     "words": "Two passages are"
     }
    ]
   }
@@ -278,8 +299,8 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "He says many seize holy office unfit, treating it as a livelihood or as power, and that he did not think himself qualified to lead souls.",
-   "limit": "One man's charge, made while defending his own conduct; it names nobody and does not measure how common this was."
+   "establishes": "He says unfit men push into holy office, treating it as a livelihood or as power, and that he did not think himself qualified to lead souls.",
+   "limit": "One man's charge, made while defending his own conduct in a work the editors think was written rather than spoken. It does not measure how common the fault was."
   },
   {
    "id": "p2",
@@ -300,7 +321,7 @@
     "C12.S5"
    ],
    "establishes": "Gregory believes a God-loved soul enjoys bliss at once on death, later receives its body again, and that he will see his brother.",
-   "limit": "A consolation speech; he offers it as his belief and hope, leaning on 'the words of the wise'."
+   "limit": "A funeral speech. He offers it as his belief and hope, leaning on 'the words of the wise', and speaks also of his fear of punishment."
   },
   {
    "id": "p3",
@@ -316,6 +337,7 @@
    },
    "speaker": "Gregory, praising his dead sister",
    "questions": [
+    "C13.S3",
     "C2.S6",
     "C7.S2"
    ],
@@ -334,11 +356,11 @@
     "line": 27678,
     "words": "Tell us whence come such blows and scourges"
    },
-   "speaker": "Gregory, before his father and a stricken congregation",
+   "speaker": "Gregory, asking his father to explain the disaster to a stricken congregation",
    "questions": [
     "C14.S1"
    ],
-   "establishes": "He asks whether calamity is chance, test or chastisement, rejects a world without a ruler, and calls the loss a gentle warning inviting repentance.",
+   "establishes": "He asks whether the calamity is a test or a chastisement, calls it foolish to think the world has no ruler, and presents the loss as a gentle warning inviting repentance.",
    "limit": "A pastoral speech in one local disaster; the reasons for suffering are partly left as questions."
   },
   {
@@ -358,8 +380,8 @@
     "C8.S4",
     "C8.S2"
    ],
-   "establishes": "He rejects law and custom that punish a wife's adultery but not a husband's, says men made such law, and demands equal honour.",
-   "limit": "One preacher's protest against civil law and custom; he still speaks of wives reverencing husbands."
+   "establishes": "He rejects law and custom that punish a wife's adultery but not a husband's, says men made such law, and asks equal honour for both.",
+   "limit": "One preacher's protest against law and custom; he still speaks of the wife reverencing her husband."
   },
   {
    "id": "p6",
@@ -416,8 +438,8 @@
    "questions": [
     "C6.S7"
    ],
-   "establishes": "In this telling Basil refuses the emperor's religion, says a man with nothing cannot be threatened, and the emperor forbids violence against him.",
-   "limit": "Dialogue retold in praise by a friend; not a transcript of the hearing."
+   "establishes": "In this telling Basil refuses the emperor's religion and says confiscation, exile, torture and death cannot touch him; the emperor then forbids violence against him.",
+   "limit": "Dialogue retold in praise by a friend, not a transcript. The speech goes on to tell of a later order for Basil's banishment, which was then undone."
   }
  ]
 }

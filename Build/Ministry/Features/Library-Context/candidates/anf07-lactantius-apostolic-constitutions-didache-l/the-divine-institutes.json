@@ -10,7 +10,7 @@
   538,
   8478
  ],
- "in_brief": "Lactantius's seven books attack pagan worship and philosophy and set out Christian teaching, justice, worship and hope, followed by his own shorter Epitome. He wrote partly in answer to attacks made during persecution. Some passages, including addresses to Constantine, are missing from some manuscripts.",
+ "in_brief": "Lactantius's seven books attack pagan worship and philosophy and set out Christian teaching, justice, worship and hope; a shorter Epitome follows. He wrote partly in answer to attacks made during persecution. Some passages addressing Constantine are missing from some manuscripts.",
  "claims": [
   {
    "id": "c1",
@@ -114,10 +114,14 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Gibbon, quoted by the American editor, was almost convinced it was dedicated while other rulers still persecuted, between 306 and 311. The editor suggests a further edition after Constantine's conversion.",
+   "statement": "Gibbon, quoted by the American editor, thought two original editions probable and was almost convinced the dedication belongs between 306 and 311. The editor suggests a third edition after Constantine's conversion.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 9926,
+     "words": "the probable conjecture of two original editions"
+    },
     {
      "line": 9930,
      "words": "between the years a.d. 306 and a.d. 311"
@@ -241,7 +245,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The translator judges its claims as theology open to question, and the American editor says the author is not always to be depended on in statements of doctrine.",
+   "statement": "The translator calls the author's claims as a theologian open to question, and the American editor says he is not always to be depended on in statements of doctrine.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -265,6 +269,23 @@
     {
      "line": 8439,
      "words": "They are full of interpolations"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Book V speaks of persecution as still going on: opponents \"torture, put to death, and banish\" Christians. A closing address to Constantine, missing from some manuscripts, speaks of it as ended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4442,
+     "words": "And therefore they torture, put to death, and banish"
+    },
+    {
+     "line": 7072,
+     "words": "But all fictions have now been hushed, most holy Emperor"
     }
    ]
   }
@@ -292,7 +313,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "He describes violence to bodies, denial of burial, a man in Phrygia who burnt a whole assembly, and torturers who avoided killing, including a prefect's joy that he saw in Bithynia.",
+   "establishes": "He describes tortures, denied burial, a man in Phrygia who burnt a whole assembly, and judges who avoided killing. He saw a prefect in Bithynia overjoyed when one resister seemed to yield.",
    "limit": "A Christian's charged account, written to condemn the persecutors. He speaks as a witness to some things and in general terms about the rest."
   },
   {
@@ -309,9 +330,10 @@
    },
    "speaker": "Lactantius, challenging pagan priests and persecutors",
    "questions": [
-    "C9.S2"
+    "C9.S2",
+    "C11.S6"
    ],
-   "establishes": "He says religion must be taught by words, not forced by blows, and defended by dying and patient endurance, not by killing.",
+   "establishes": "He says religion must be taught by words, not forced by blows; that Christians teach and hold no one against his will; and that religion is defended by dying and patient endurance, not killing.",
    "limit": "The argument of a writer whose people were being persecuted. It states what he holds should be done about belief."
   },
   {
@@ -336,10 +358,10 @@
   {
    "id": "p4",
    "label": "Give to those who cannot repay",
-   "ref": "Book VI, ch. 11-12",
+   "ref": "Book VI, ch. 12-13",
    "lines": [
     5676,
-    5724
+    5737
    ],
    "anchor": {
     "line": 5696,
@@ -349,9 +371,10 @@
    "questions": [
     "C10.S4",
     "C10.S2",
-    "C12.S5"
+    "C12.S5",
+    "C4.S7"
    ],
-   "establishes": "He urges ransoming captives, care for orphans, widows and the sick, and burial of strangers and the poor, without hope of return.",
+   "establishes": "He urges ransoming captives, care for orphans, widows and the sick, and burial of strangers, without hope of return. God, he says, remits sins for mercy, but that is no licence.",
    "limit": "Moral teaching, much of it argued against Cicero. It says what should be done; it is not a report of what a particular church did."
   },
   {
@@ -360,7 +383,7 @@
    "ref": "Book VI, ch. 20",
    "lines": [
     5926,
-    5952
+    5956
    ],
    "anchor": {
     "line": 5942,
@@ -373,7 +396,7 @@
     "C12.S1"
    ],
    "establishes": "He rejects watching killing in the arena, says a just man may not wage war or bring capital charges, and condemns strangling or exposing newborns.",
-   "limit": "One writer's strict teaching; the volume's note judges that it goes further than Scripture warrants. It is teaching, not a report of what believers practised."
+   "limit": "One writer's strict teaching; the volume's note thinks his words on war and killing go further than Scripture seems to warrant. It is teaching, not a report of what believers practised."
   },
   {
    "id": "p6",

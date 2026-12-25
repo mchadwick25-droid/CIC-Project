@@ -36,7 +36,7 @@
    "field": "date",
    "statement": "The American editor gives about 170; McGiffert notes that Soter, to whom the Roman letter was addressed, was bishop from about 167 to 175.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 71718,
@@ -225,6 +225,39 @@
      "words": "Fragments of the Second and Third Centuries are grouped"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Eusebius says Dionysius told churches in Pontus to receive back those who return after any fall. McGiffert notes that Harnack doubts this report, and himself calls the doubt unwarranted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25033,
+     "words": "commands them to receive those who"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25044,
+     "words": "throws doubt upon the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "McGiffert sees in the complaint about corrupting the Lord's writings a probable, though not exclusive, reference to Marcion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25126,
+     "words": "probable, though not exclusive, reference to Marcion"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -253,7 +286,6 @@
    "speaker": "Dionysius, writing to the Roman church",
    "questions": [
     "C10.S4",
-    "C10.S2",
     "C6.S2"
    ],
    "establishes": "A Corinthian bishop praises Rome's custom of sending help to many churches and to brethren in the mines, which bishop Soter increased.",
@@ -295,8 +327,8 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "By about 170 one bishop said Peter and Paul had taught at Corinth and Italy and suffered martyrdom at the same time.",
-   "limit": "The text is noted as corrupt, and McGiffert rejects the claim about Corinth."
+   "establishes": "By about 170 one bishop of Corinth says Peter and Paul planted the churches of Rome and Corinth, taught in both places, and suffered martyrdom at the same time.",
+   "limit": "One bishop's report of earlier events. The translator calls the text corrupt, and McGiffert rejects the claim that Peter worked in Corinth."
   },
   {
    "id": "p4",
@@ -331,11 +363,9 @@
    },
    "speaker": "The American editor, summarising Eusebius",
    "questions": [
-    "C4.S4",
-    "C8.S4",
-    "C11.S7"
+    "C4.S4"
    ],
-   "establishes": "The lost letters, as summarised, dealt with Marcion, heresy, marriage and purity, and tenderness to the lapsed and backsliders.",
+   "establishes": "The other letters, as summarised, dealt with Marcion, heresy, marriage and purity, and tenderness to penitent lapsers and backsliders.",
    "limit": "A later editor's summary of Eusebius's summary, not Dionysius's words."
   }
  ]

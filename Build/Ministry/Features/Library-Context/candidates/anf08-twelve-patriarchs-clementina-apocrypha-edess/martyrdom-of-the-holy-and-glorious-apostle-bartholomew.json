@@ -10,18 +10,22 @@
   53299,
   53687
  ],
- "in_brief": "A Greek story of the apostle Bartholomew in India: he binds the demon behind a healing idol, converts King Polymius, and is beheaded by the king's brother. It is a legend with long teaching speeches, not a history of the apostle. The English was made from Tischendorf's Greek text.",
+ "in_brief": "A story, held here in Greek, of the apostle Bartholomew in India: he binds the demon of a healing idol, converts King Polymius, and is beheaded by order of the king's brother. It is a legend with long teaching speeches. The English follows Tischendorf's Greek text.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A narrative of an apostle's mission and death: exorcisms, a contest with an idol, speeches, a mass conversion, execution, then the fate of the persecutor and the church's new bishop.",
+   "statement": "A legend of the apostle's mission in India and his death: exorcisms, a contest with a healing idol, King Polymius's conversion, beheading by order of the king's brother, and the persecutors' deaths.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 53308,
      "words": "the holy Bartholomew the apostle of"
+    },
+    {
+     "line": 53618,
+     "words": "Then the king, and also the queen, with their two sons"
     },
     {
      "line": 53661,
@@ -95,7 +99,7 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "The notice says the Greek is probably a translation of Abdias, though its editor inclines to derive both from one common source.",
+   "statement": "The translator's notice says the Greek is probably a translation of Pseudo-Abdias, though its editor, Tischendorf, inclines to derive both from one common source.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -176,6 +180,19 @@
      "words": "Lord Jesus Christ, the Son of God, whom the Jews crucified"
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "An angel shows the crowd the demon \"like an Ethiopian, black as soot\". The story uses a dark-skinned people as its picture of evil; repeat that image only with care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53607,
+     "words": "Then he showed them the demon who dwelt in the temple"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -200,7 +217,7 @@
   {
    "id": "p1",
    "label": "Why sickness at the idol's temple: demons who seem to cure",
-   "ref": "Opening and the confrontation with the demon",
+   "ref": "Bartholomew's speech to the king, then the trial of the idol",
    "lines": [
     53500,
     53573
@@ -216,14 +233,14 @@
     "C13.S1"
    ],
    "establishes": "The story explains idol healing as demons causing sickness and then withdrawing, so that worshippers believe in them; the apostle expels the demon and the idols break.",
-   "limit": "A legend's polemic against pagan healing shrines. It is not evidence of how any temple worked or how all Christians explained illness."
+   "limit": "A legend's polemic against pagan healing shrines, not evidence of how any temple worked. The demon also blames the Jews for the crucifixion, a hostile charge."
   },
   {
    "id": "p2",
    "label": "Refusing the king's gold and teaching the virgin birth",
    "ref": "Conversation with King Polymius",
    "lines": [
-    53406,
+    53403,
     53454
    ],
    "anchor": {
@@ -275,7 +292,7 @@
     "C13.S4"
    ],
    "establishes": "The prayer confesses one God as Father, Son and Spirit, then an angel seals the temple and teaches the sign of the cross against evil spirits.",
-   "limit": "The wording is the story's and cannot be placed in the apostle's time. Its date of composition was not found."
+   "limit": "The words are the storyteller's, and a date for them was not found in this volume. The passage pictures the demon as an Ethiopian, a hostile image."
   },
   {
    "id": "p5",
@@ -289,13 +306,12 @@
     "line": 53662,
     "words": "to be beaten with rods; and after having been thus"
    },
-   "speaker": "The narrator",
+   "speaker": "The narrator, with King Astreges and the apostle",
    "questions": [
     "C9.S2",
-    "C13.S5",
-    "C7.S1"
+    "C13.S5"
    ],
-   "establishes": "The king's household and lands believe and are baptised; Bartholomew is beaten and beheaded, his remains honoured, then thrown into the sea and carried to Liparis, and Polymius becomes bishop.",
+   "establishes": "The king's household and lands believe and are baptised; Bartholomew is beaten and beheaded and laid in the royal tomb. His body is thrown into the sea and reaches Liparis; Polymius becomes bishop.",
    "limit": "Legendary narrative. The numbers, the miracles and the persecutors' deaths are the storyteller's and are not independently confirmed here."
   }
  ]

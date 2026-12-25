@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/fragments-of-pamphilus-exposition-on-the-acts-of-the-apostle",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "An outline of the chapters of Acts, attributed to Pamphilus",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--fragments-of-pamphilus-exposition-on-the-acts-of-the"
+ ],
+ "work_lines": [
+  16867,
+  17246
+ ],
+ "in_brief": "A short preface and a forty-chapter summary of the Acts of the Apostles, printed under Pamphilus of Caesarea. Who wrote it is doubtful: the edition also reports it under the name of Euthalius. It outlines what each part of Acts contains rather than arguing about it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator says many attribute this exposition to Pamphilus, while others ascribe it to Euthalius, bishop of Sulce. The attribution should not be treated as settled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16915,
+     "words": "is attributed by many to him, although others"
+    },
+    {
+     "line": 16917,
+     "words": "ascribe it to Euthalius, bishop of Sulce"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The translator reports a statement of Jerome that Pamphilus wrote no work of his own apart from some letters to friends, which counts against this attribution.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16911,
+     "words": "wrote no work of his own, with"
+    },
+    {
+     "line": 16913,
+     "words": "Proprii operis nihil omnino"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a chapter-by-chapter summary of Acts. Chapters are marked with letters of the alphabet, and their subdivisions with asterisks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16972,
+     "words": "indicated whole chapters by"
+    },
+    {
+     "line": 16979,
+     "words": "and their subdivisions into parts"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The preface says the exposition follows the history of Luke, and that its method and model were received from the writers' fathers and teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16955,
+     "words": "and model received from our fathers and teachers"
+    },
+    {
+     "line": 16971,
+     "words": "after the history of Luke, the evangelist"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer speaks as we, calls himself young in years and study, and asks readers' indulgence and prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16958,
+     "words": "who are young in point both of years"
+    },
+    {
+     "line": 16970,
+     "words": "reads this writing in prayer on our behalf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface addresses readers of the writing, asking forgiveness for the attempt and prayer on the writers' behalf. It speaks to whoever reads the writing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16957,
+     "words": "entreating your forgiveness for the rashness"
+    },
+    {
+     "line": 16970,
+     "words": "reads this writing in prayer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Held in the Ante-Nicene Fathers, volume 6. A note from Migne says it was published at Rome by Zacagni under Euthalius's name, and collated here with Montfaucon's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16946,
+     "words": "was edited under"
+    },
+    {
+     "line": 16947,
+     "words": "the name of Euthalius, Bishop of Sulce"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The footnotes record differences between the manuscripts and editions. The asterisks are wholly lacking in the Coislin manuscript but found in the Vatican one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16981,
+     "words": "wholly wanting in the Coislin Codex"
+    },
+    {
+     "line": 16982,
+     "words": "they are found in the Vatican"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Some footnotes give readings in the Euthalius text that change the sense, for example apostleship for reprobation in the chapter about Judas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16996,
+     "words": "subject of the death and reprobation"
+    },
+    {
+     "line": 16999,
+     "words": "ἀποστολῆς , apostleship. * in this"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held text is English; its footnotes repeatedly quote the Greek behind it and compare readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16959,
+     "words": "text is νέοι"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The translator says Pamphilus studied at Alexandria under Pierius, became a presbyter at Caesarea, founded a great library there and was devoted to Origen's writings.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16880,
+     "words": "to Alexandria and studied under Pierius"
+    },
+    {
+     "line": 16897,
+     "words": "a devoted follower"
+    },
+    {
+     "line": 16898,
+     "words": "public library"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The translator says Pamphilus was martyred at the beginning of 309. That dates the man, not this exposition.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16886,
+     "words": "year 309, when he suffered martyrdom"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "translator's notice and the whole exposition, lines 16867-17246"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date of composition: notice, preface, footnotes and closing lines, 16867-17246"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The writer's preface",
+   "ref": "Preface",
+   "lines": [
+    16943,
+    16983
+   ],
+   "anchor": {
+    "line": 16954,
+    "words": "Having had ourselves the advantage of the method"
+   },
+   "speaker": "The unnamed writer of the exposition",
+   "questions": [],
+   "establishes": "The writer presents the outline as a modest attempt, on an inherited method, following Luke, and explains how chapters and sections are marked.",
+   "limit": "A preface to a work of disputed authorship. The notes on manuscripts and variants are editorial."
+  },
+  {
+   "id": "p2",
+   "label": "Chapters on the ascension, Judas and Pentecost",
+   "ref": "Chapters A-C",
+   "lines": [
+    16984,
+    17010
+   ],
+   "anchor": {
+    "line": 17002,
+    "words": "Of the divine descent"
+   },
+   "speaker": "The writer of the exposition",
+   "questions": [],
+   "establishes": "How the first chapters are summarised, including Matthias chosen by lot with prayer, salvation by baptism, and a unity of spirit promoting the common good.",
+   "limit": "Headings restating Acts, not an explanation of it. They show how one outline divided the book."
+  },
+  {
+   "id": "p3",
+   "label": "The closing count of chapters",
+   "ref": "Chapters KK-NN and count",
+   "lines": [
+    17224,
+    17246
+   ],
+   "anchor": {
+    "line": 17239,
+    "words": "There are in all forty chapters"
+   },
+   "speaker": "The writer of the exposition",
+   "questions": [],
+   "establishes": "The last chapters cover Paul before Agrippa and his voyage to Rome, and the outline totals forty chapters and forty-eight marked sections.",
+   "limit": "A table of contents to Acts; it offers no interpretation of these events."
+  }
+ ]
+}

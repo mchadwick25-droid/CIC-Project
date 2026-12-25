@@ -53,23 +53,14 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Jacobs dates On Trading and Usury to some time before the end of June 1524.",
+   "statement": "Jacobs dates the trading treatise before the end of June 1524. The usury treatise, enlarged from a tract of autumn 1519, was finished in December 1519 and published early in 1520.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 192,
      "words": "some time before the end of June, 1524"
-    }
-   ]
-  },
-  {
-   "id": "c4",
-   "field": "date",
-   "statement": "Jacobs says a brief tract On Usury appeared in autumn 1519, and Luther's revision and expansion of it, completed in December 1519, was published early in 1520.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 221,
      "words": "In the Autumn of 1519 he had published"
@@ -77,6 +68,31 @@
     {
      "line": 249,
      "words": "lished early in 1520"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Luther calls for lending without charge, even to enemies and the needy, and for every town and village to care for its own poor so that begging ends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2582,
+     "words": "we willingly and gladly"
+    },
+    {
+     "line": 2681,
+     "words": "and lend to those who do not the same"
+    },
+    {
+     "line": 2474,
+     "words": "every town and village should build its own churches"
+    },
+    {
+     "line": 2475,
+     "words": "its own poor folk, so that beggary would cease"
     }
    ]
   },
@@ -100,7 +116,7 @@
   {
    "id": "c6",
    "field": "edition",
-   "statement": "An editor's note marks the closing passage on abuses in Saxony, Lueneburg and Holstein as an addition to the 1520 treatise.",
+   "statement": "An editor's note marks everything from the passage on abuses in Saxony, Lueneburg and Holstein to the end as an addition to the 1520 treatise.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -250,29 +266,29 @@
      "words": "companies are nothing else than mere monopolies"
     },
     {
-     "line": 754,
-     "words": "Why, then, is it condemned"
+     "line": 776,
+     "words": "man who becomes surety acts unchristianlike"
     }
    ]
   },
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "He calls for lending without charge, for every town to care for its own poor, and says buying income should be hated and opposed for many reasons.",
+   "statement": "He says buying income should be hated and opposed, yet allows it within the church-law limit of four to six gulden on the hundred when both parties need their property.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2582,
-     "words": "we willingly and gladly"
-    },
-    {
-     "line": 2474,
-     "words": "every town and village should build its own churches"
-    },
-    {
      "line": 2882,
      "words": "to be hated and opposed for many reasons"
+    },
+    {
+     "line": 3349,
+     "words": "If this is done without breaking the church-law"
+    },
+    {
+     "line": 3351,
+     "words": "it can be endured"
     }
    ]
   }
@@ -284,16 +300,16 @@
    "label": "What price may a merchant ask?",
    "ref": "On Trading, first error",
    "lines": [
-    527,
-    710
+    481,
+    709
    ],
    "anchor": {
     "line": 527,
     "words": "The rule ought to be, not : I may sell my"
    },
-   "speaker": "Luther",
+   "speaker": "Luther, first stating the merchants' rule",
    "questions": [],
-   "establishes": "A merchant may sell only as dear as is right, covering costs, trouble, labor and risk; ideally wise officials would fix prices.",
+   "establishes": "Against selling as dear as one can, Luther allows a price covering costs, trouble, labor and risk. Ideally wise officials would fix prices; failing that, follow the common market price.",
    "limit": "Luther's ethical advice for his own market; he grants that the exact profit cannot be fixed."
   },
   {
@@ -313,7 +329,7 @@
     "C10.S2",
     "C10.S5"
    ],
-   "establishes": "Luther lists suffering robbery, giving freely, lending without expecting more, and cash trade, and says the unchristian world still needs the sword.",
+   "establishes": "Luther lists letting goods be taken, giving freely, lending at the risk of no return, and trading for cash or in kind. The unchristian world, he says, still needs the sword.",
    "limit": "An ideal he himself says few keep; the government's force is for those who are not Christians."
   },
   {
@@ -332,7 +348,7 @@
    "questions": [
     "C10.S7"
    ],
-   "establishes": "He condemns the great trading companies as monopolies that ruin small merchants, and says rulers ought to forbid them but, as he hears, share an interest in them.",
+   "establishes": "He condemns the trading companies as monopolies that ruin small merchants and advises Christians to leave them alone. Rulers ought to forbid them but, he hears, have an interest in them.",
    "limit": "His polemic against companies of his day; the report that rulers have an interest is hearsay he passes on."
   },
   {
@@ -367,10 +383,11 @@
    "speaker": "Luther",
    "questions": [
     "C10.S2",
-    "C10.S4"
+    "C10.S4",
+    "C10.S6"
    ],
    "establishes": "Giving freely to need is required; lavish giving to church ornaments and endowments neglects the poor, and each town should care for its own poor and end begging.",
-   "limit": "A reform proposal by Luther, not a report of any town's practice."
+   "limit": "Luther's polemic and reform proposal; he says himself he expects nothing to come of it. It does not report any town's practice."
   },
   {
    "id": "p6",
@@ -397,7 +414,7 @@
    "ref": "Buying of income",
    "lines": [
     3379,
-    3484
+    3444
    ],
    "anchor": {
     "line": 3379,
@@ -408,7 +425,7 @@
     "C10.S5",
     "C10.S6"
    ],
-   "establishes": "He rejects the excuse that churches take such income for God's service: God's service is keeping commandments, giving and lending to the needy.",
+   "establishes": "He rejects the excuse that high charges serve God: true service is keeping commandments, giving and lending. Church endowments should keep to the law and take only four or five percent.",
    "limit": "His rebuke of church practice; the excuse is quoted to be refuted."
   },
   {
@@ -417,7 +434,7 @@
    "ref": "Addition of 1524",
    "lines": [
     3485,
-    3602
+    3590
    ],
    "anchor": {
     "line": 3517,
@@ -428,7 +445,7 @@
     "C10.S5"
    ],
    "establishes": "Luther proposes that charges on land be a share of the yield, such as a tithe, so that the lender shares the risk in bad years.",
-   "limit": "A proposal for rulers drawn from the law of Moses; no sign here that it was adopted."
+   "limit": "A proposal to rulers drawn from the law of Moses, not a report of an arrangement in force; his figures for ruin and abuse are polemical."
   }
  ]
 }

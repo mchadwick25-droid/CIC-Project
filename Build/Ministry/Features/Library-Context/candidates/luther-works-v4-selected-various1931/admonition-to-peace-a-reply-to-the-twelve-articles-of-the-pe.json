@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The reply speaks in turn to the princes and lords, to the peasants, and then to rulers and peasants together.",
+   "statement": "The reply speaks in turn to the princes and lords, to the peasants, and then to both together, whom he counsels to settle by agreement.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -85,13 +85,17 @@
     {
      "line": 11598,
      "words": "ADMONITION TO BOTH RULERS AND PEASANTS"
+    },
+    {
+     "line": 11758,
+     "words": "It would, therefore, be my faithful counsel to choose from"
     }
    ]
   },
   {
    "id": "c5",
    "field": "date",
-   "statement": "Jacobs dates it 1525: the Articles were in print before March 19, and by April 16 Melanchthon wrote of Luther's purpose to answer them.",
+   "statement": "Jacobs says the Articles were in print before March 19, 1525, and that on April 16 Melanchthon wrote of Luther's purpose to reply to them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -108,10 +112,14 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "Jacobs says that before the reply was published the Peasants' War was already in full sway, so it failed of its effect.",
+   "statement": "Jacobs says the reply was published early in May 1525, when the Peasants' War was already in full sway, so it failed of its intended effect.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 11815,
+     "words": "to Peace was published early in May"
+    },
     {
      "line": 9839,
      "words": "Admonition failed of its intended effect was due to the rapidity"
@@ -254,14 +262,22 @@
      "words": "The OCR is readable with occasional misreadings"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c16",
    "field": "place",
-   "looked_in": "introduction, lines 9579-9885, and the reply, lines 10303-11798"
+   "statement": "Jacobs says Luther began writing the reply on a journey into Thuringia, itself a centre of discontent; how far what he saw there influenced him remains uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9739,
+     "words": "writing this reply was begun during a journey which took Luther into"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -319,8 +335,8 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "He says rulers may not prevent anyone teaching or believing what he pleases, gospel or lies, but may prevent teaching of sedition.",
-   "limit": "One sentence in one 1525 treatise; it does not show how he or Lutheran rulers later treated dissenters."
+   "establishes": "He calls the article on preaching and the grievances over dues fair, and says rulers may not prevent anyone teaching or believing what he pleases, gospel or lies, but may prevent teaching of sedition.",
+   "limit": "A brief remark in one 1525 treatise; it does not show how he or Lutheran rulers later treated dissenters."
   },
   {
    "id": "p4",
@@ -411,9 +427,9 @@
    },
    "speaker": "Luther, to both parties",
    "questions": [
-    "C9.S4"
+    "C9.S6"
    ],
-   "establishes": "He warns both of God's judgment and proposes chosen counts, lords and councilmen to settle matters by human law and agreement.",
+   "establishes": "He tells both sides they are wrong and that those who die fighting are lost, and proposes chosen counts, lords and councilmen to settle matters by human law and agreement.",
    "limit": "A proposal made to both sides; the text shows the counsel, not whether anyone took it."
   }
  ]

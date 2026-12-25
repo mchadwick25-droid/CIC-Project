@@ -72,13 +72,23 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Benson dates it to the winter of 256; the English edition's heading also gives 256. The letter itself says winter was pressing and the messenger was eager to return.",
+   "statement": "Benson has the reply back in Carthage before the winter of 256; the English edition's heading also gives 256. The letter itself says winter was pressing and the messenger was eager to return.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
+     "line": 22133,
+     "words": "deacons,  who    brought    back    the    reply    before    the",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
      "line": 22172,
      "words": "the  winter  of  a.d.  256",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 22204,
+     "words": "be  back  in  Carthage",
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     },
     {
@@ -161,7 +171,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It is strongly partisan against Stephen and compares him with Judas; Stephen's words and acts appear here only as this opponent reports them.",
+   "statement": "It is strongly partisan against Stephen and compares him with Judas. Stephen's words and acts, including the report that he called Cyprian a false Christ and false apostle, come from an opponent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -172,6 +182,10 @@
     {
      "line": 15985,
      "words": "ne dum audaciae et insolentiae eius meminimus"
+    },
+    {
+     "line": 16709,
+     "words": "scindere, insuper et Cyprianum pseudochristum"
     }
    ]
   },
@@ -288,18 +302,15 @@
   },
   {
    "id": "c14",
-   "field": "caution",
-   "statement": "What the letter says about Rome's practice and Stephen's words is an opponent's account, including the report that Stephen called Cyprian a false Christ and false apostle.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "place",
+   "statement": "Benson supposes that Cyprian's deacon travelled to Caesarea for the reply, which would place its writing there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 16709,
-     "words": "scindere, insuper et Cyprianum pseudochristum"
-    },
-    {
-     "line": 16084,
-     "words": "Eos autem qui Romae sunt non ea in omnibus obseruare"
+     "line": 22203,
+     "words": "for  Rogatian  to  make  his  way  to  Caesarea",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     }
    ]
   },
@@ -342,12 +353,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "the letter, lines 15922-16718, for the town it was written from"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -410,7 +416,7 @@
     "C13.S2",
     "C8.S2"
    ],
-   "establishes": "He says that during a local persecution a woman claimed to prophesy and deceived many, clergy among them. An exorcist opposed the spirit in her. She celebrated a eucharist and baptised in the usual words.",
+   "establishes": "He says a woman claimed to prophesy during a persecution and deceived many, clergy included. An exorcist opposed her spirit. She made a show of consecrating the eucharist, and baptised many with the usual questions.",
    "limit": "Told some twenty-two years later, by a hostile witness, to argue about baptism; he ascribes her acts to a demon. Her own account is absent here."
   },
   {

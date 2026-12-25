@@ -106,9 +106,9 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "Later hands added matter too. Haussleiter identifies added portions in the chapter on the thousand years, related to Augustine, and says the Gothic name Genseric crept in after Jerome's time.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "Later hands added matter too. Haussleiter marks added portions in chapter 20, close to Augustine, and says the name Genseric crept in after Jerome's time. The English printed here carries both.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 3342,
@@ -124,6 +124,14 @@
      "line": 2894,
      "words": "post  Hieronyrai  aetatera  in  testes",
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 12029,
+     "words": "there is another name in Gothic of him"
+    },
+    {
+     "line": 12126,
+     "words": "Those years wherein Satan is bound"
     }
    ]
   },
@@ -219,7 +227,7 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "Haussleiter shows that Victorinus had Greek church writers before him, including Irenaeus, Hippolytus and especially Origen, whom Jerome often says he followed.",
+   "statement": "Haussleiter argues that Victorinus had Greek church writers before him, including Irenaeus, Hippolytus and especially Origen, whom Jerome often says he followed.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -330,8 +338,7 @@
    },
    "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
    "questions": [
-    "C1.S7",
-    "C9.S1"
+    "C1.S7"
    ],
    "establishes": "It says John saw the visions while condemned to the mines by Domitian, and later wrote his Gospel when bishops compelled him to testify against named heretics, giving a measure of faith.",
    "limit": "A later writer's account of John, not independent proof. It comes through a revised Latin text."
@@ -370,7 +377,8 @@
    "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
    "questions": [
     "C5.S1a",
-    "C5.S2c"
+    "C5.S2c",
+    "C1.S7"
    ],
    "establishes": "The creatures are the four Gospels; the New Testament gains no faith without the Old Testament's foretellings; the Old Testament books received are twenty-four.",
    "limit": "One reading of the imagery and one count of books. Its attack on heretics and Jews is polemic."
@@ -452,8 +460,8 @@
     "C3.S8",
     "C5.S5"
    ],
-   "establishes": "Satan's binding runs from Christ's first coming to the end of the age; the first resurrection is of souls by faith; the saints' reign is read of purity and obedience.",
-   "limit": "Haussleiter traces parts to later additions near Augustine and part to Jerome. Do not cite this as Victorinus's view."
+   "establishes": "Satan's binding runs from Christ's first coming to the end of the age; the first resurrection is of souls by faith; reigning with Christ is read of virginity and keeping the commandments.",
+   "limit": "Haussleiter traces parts to later additions that share a source with Augustine, and part to Jerome. Do not cite this as Victorinus's view."
   },
   {
    "id": "p8",
@@ -472,7 +480,7 @@
     "C3.S8",
     "C5.S5"
    ],
-   "establishes": "The city's squareness, gates and river are read as the saints, apostles and virtues; those expecting an earthly thousand-year reign, with Cerinthus, are rejected.",
+   "establishes": "The city's square shape, gates and river are read as the saints, the apostles and their virtues, and spiritual teaching; those expecting an earthly thousand-year reign, with Cerinthus, are rejected.",
    "limit": "The rejection is in Jerome's revision. Victorinus himself is reported to have expected the thousand years."
   }
  ]

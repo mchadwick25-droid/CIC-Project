@@ -10,7 +10,7 @@
   46777,
   53037
  ],
- "in_brief": "Ten Latin sermons on John's first letter, begun during the Easter festival days. Love is their great theme, and they often turn against the Donatists. The exposition stops before the letter ends. This is the old Maurist text in a rough scan.",
+ "in_brief": "Ten Latin sermons on John's first letter, begun during the Easter festival days. Love is their great theme, and they press the case against the Donatists. The exposition stops before the letter ends. This is the old Maurist text in a rough scan.",
  "claims": [
   {
    "id": "c1",
@@ -101,6 +101,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 46797,
+     "words": "De eo quod Joannes scribit, Quod erat ab initio"
+    },
+    {
      "line": 46885,
      "words": "in paucioribus Tractalus"
     },
@@ -113,7 +117,7 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "He speaks to a congregation, calling them your holiness and brothers, and recalls their usual course of Gospel readings.",
+   "statement": "He speaks to a congregation, calling them your holiness and brothers, and reminds them that he usually expounds John's Gospel in the order of the readings.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -238,7 +242,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Why the title says 'to the Parthians' is unsettled. The 1888 editor says Augustine nowhere explains it and reports several conjectures.",
+   "statement": "Why the title says 'to the Parthians' is unsettled. A note in the 1888 volume says Augustine nowhere explains it; the volume's editor calls it a mistake and prefers one conjecture among several.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -250,6 +254,51 @@
      "line": 13706,
      "words": "Tractates nor in any other of his extant works explains",
      "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    },
+    {
+     "line": 411,
+     "words": "is a mistake which is found also in some",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    },
+    {
+     "line": 13727,
+     "words": "Most recent critics and commentators adopt the",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Maurists compared manuscripts from many libraries, with variants from five Belgian ones. They note that Augustine's Retractations do not mention these sermons, because that work reviewed only his books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46823,
+     "words": "His Tractatibus casligandis subsidio fuerunt codices"
+    },
+    {
+     "line": 46827,
+     "words": "quasexquinqueBelgicisMss"
+    },
+    {
+     "line": 46878,
+     "words": "De his nulla meiitio"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "An English translation is held in the 1888 Nicene series volume: Browne's version from the Oxford Library of the Fathers, slightly revised and annotated by Myers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+     "line": 414,
+     "words": "The translation by Rev. H. Browne is taken from the Oxford Library"
     }
    ]
   }
@@ -259,9 +308,9 @@
   {
    "id": "p1",
    "label": "Those who went out: antichrists and the Donatists",
-   "ref": "Tractate III, 4-7",
+   "ref": "Tractate III, 3-7",
    "lines": [
-    48341,
+    48313,
     48545
    ],
    "anchor": {
@@ -270,10 +319,11 @@
    },
    "speaker": "Augustine to his congregation",
    "questions": [
+    "C3.S8",
     "C6.S4",
-    "C6.S5"
+    "C14.S7"
    ],
-   "establishes": "He reads 'they went out from us' of those who leave the Church's unity, allows that some antichrists are still inside, and asks why there are two altars and divided households in the city.",
+   "establishes": "He takes 'Antichrist' to mean one opposed to Christ, applies it to all who leave the Church's unity, allows that some are still inside, and asks why the city has two altars and divided households.",
    "limit": "His side of a live schism; the Donatists speak only as he voices them."
   },
   {
@@ -290,8 +340,7 @@
    },
    "speaker": "Augustine to his congregation",
    "questions": [
-    "C2.S4",
-    "C2.S6"
+    "C2.S4"
    ],
    "establishes": "Spoken words only strike the ears; unless the Spirit's anointing teaches within, hearers go away untaught, though outward teaching remains a help.",
    "limit": "Augustine's reading of one verse on anointing; it does not dismiss preaching."
@@ -310,10 +359,9 @@
    },
    "speaker": "Augustine to his congregation",
    "questions": [
-    "C4.S5",
-    "C7.S1"
+    "C4.S5"
    ],
-   "establishes": "A baptised person has a great sacrament, yet must have love to be born of God; without it he carries the mark like a deserter.",
+   "establishes": "Baptism is a great sacrament that makes a new person by forgiving all sins. Yet only those with love may claim to be born of God; others carry the mark like deserters.",
    "limit": "One bishop's teaching on baptism and love; the image of the deserter's mark is his own argument."
   },
   {
@@ -332,7 +380,7 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "Deeds are told apart by their root in love: love may strike to correct and wickedness may flatter, so he commands love and then do what you will.",
+   "establishes": "Deeds are told apart by their root in love: a father may strike and a slave dealer flatter. So he gives one short command, to love and do what you will.",
    "limit": "Said within an argument about motive, including stern discipline; the saying should not be quoted without that setting."
   },
   {

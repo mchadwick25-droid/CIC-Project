@@ -10,7 +10,7 @@
   12271,
   12735
  ],
- "in_brief": "Mary is shown the punishments of the dead by the archangel Michael, then pleads with God for sinful Christians until those punished are granted rest at Pentecost. Its editor reports a ninth-century date, conjectured, and calls it a late compilation.",
+ "in_brief": "Mary is shown the punishments of the dead by the archangel Michael, then pleads with God for sinners until those punished are granted rest at Pentecost. The introduction reports M. R. James's conjecture of a ninth-century date and his view that it is a late compilation.",
  "claims": [
   {
    "id": "c1",
@@ -68,7 +68,7 @@
    "field": "dependency",
    "statement": "James, as the introduction reports, regards it as a late and clumsy compilation based on the Assumption legends and the Apocalypse of Paul.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 12288,
@@ -143,7 +143,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "It is hostile to Jews: it places those \"who crucified our Lord\" in the outer fire, and Mary says she does not pray for unbelieving Jews.",
+   "statement": "It is hostile to Jews: it places \"the Jews who crucified our Lord\" in the outer fire, and Mary says she does not pray for \"the unbelieving Jews\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -154,6 +154,23 @@
     {
      "line": 12650,
      "words": "for the unbelieving Jews, but for the Christians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It gives great weight to Mary's intercession: because of her prayer, Michael's and the saints', the Lord grants those under punishment rest on the day of Pentecost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12719,
+     "words": "of the prayer"
+    },
+    {
+     "line": 12722,
+     "words": "grant you to have rest on the day of Pentecost"
     }
    ]
   }
@@ -169,7 +186,7 @@
   },
   {
    "field": "language",
-   "looked_in": "introduction and translation, lines 12271-12735; the introduction speaks of an original without naming its language"
+   "looked_in": "introduction and translation, lines 12271-12735"
   },
   {
    "field": "place",
@@ -195,7 +212,7 @@
     "C3.S7"
    ],
    "establishes": "Those who did not worship or believe in the Trinity, or confess Mary as Mother of God, are shown in torment and darkness.",
-   "limit": "A late visionary work's picture; it speaks for its own author's circle, not the whole church."
+   "limit": "One visionary work's picture, dated late by its introduction; it does not show what churches generally taught."
   },
   {
    "id": "p2",
@@ -216,7 +233,7 @@
     "C6.S6",
     "C8.S4"
    ],
-   "establishes": "Unworthy stewards, presbyters, a reader, patriarchs and bishops, presbyters' remarried widows and an unchaste archdeaconess are each punished.",
+   "establishes": "A greedy church steward, careless presbyters, an unworthy reader, unworthy patriarchs and bishops, presbyters' widows who remarried and an unchaste archdeaconess are each punished.",
    "limit": "A vision of punishment, not a record of discipline or of real cases; the text is often corrupt."
   },
   {
@@ -237,7 +254,7 @@
     "C3.S2",
     "C11.S1"
    ],
-   "establishes": "A black river holds Jews, those who refused baptism, adulterers, poisoners and killers; the fire is called everlasting, and those cast into darkness are forgotten.",
+   "establishes": "The black river holds \"the Jews who crucified our Lord\" and refused baptism, the sexually immoral, poisoners and killers. Mary calls the flame everlasting; those cast into its darkness are forgotten by God.",
    "limit": "Hostile anti-Jewish content in one late apocryphal work; never to be given as the church's general voice."
   },
   {
@@ -277,7 +294,8 @@
    "speaker": "Mary, the saints and the Lord",
    "questions": [
     "C3.S2",
-    "C13.S5"
+    "C13.S5",
+    "C7.S7"
    ],
    "establishes": "After Mary, Michael and the saints plead, the Son grants those under punishment rest at Pentecost.",
    "limit": "The grant is a rest at Pentecost; the lines do not say the punishments end."

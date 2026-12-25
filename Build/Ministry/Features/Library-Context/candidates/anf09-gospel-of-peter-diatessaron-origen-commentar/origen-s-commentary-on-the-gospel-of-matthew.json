@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor, following Eusebius, probably assigns it to 246 to 248, when Origen was over sixty, and says internal evidence confirms this.",
+   "statement": "The editor, following Eusebius, says Origen was over sixty and so thinks 246 to 248 probable. A note to Eusebius also places the work toward the close of his life.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 29576,
@@ -43,6 +43,11 @@
     {
      "line": 29578,
      "words": "sixty years of age, and may therefore be probably assigned to the"
+    },
+    {
+     "line": 37161,
+     "words": "The commentary on Matthew was written toward the close of",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -315,7 +320,8 @@
     "C6.S2"
    ],
    "establishes": "He applies the promise to every disciple who becomes like Peter, and says bishops' binding holds only if their lives fit the promise.",
-   "limit": "Origen's reading of Matthew 16; it is not a record of how churches or bishops actually understood their powers."
+   "limit": "Origen's own reading of Matthew 16. He reports that some bishops claimed the keys for their judgements, but we hear of it only through his answer. Book XIII gives Peter a higher place.",
+   "read_with": "p7"
   },
   {
    "id": "p6",
@@ -350,9 +356,10 @@
    },
    "speaker": "Origen",
    "questions": [
-    "C7.S5"
+    "C7.S5",
+    "C6.S2"
    ],
-   "establishes": "He questions both leniency toward great sins and expulsion for small ones, and leaves the final fate of the censured to God.",
+   "establishes": "He questions both leniency toward great sins and expulsion for small ones, and leaves the final fate of the censured to God. All who admonish three times may bind, but Peter's power is greater.",
    "limit": "An interpretation of Matthew 18, not a description of any church's actual procedure."
   },
   {

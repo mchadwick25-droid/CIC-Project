@@ -10,7 +10,7 @@
   7125,
   9713
  ],
- "in_brief": "Tertullian attacks an edict that promises pardon to repentant adulterers and fornicators. Writing as a supporter of the New Prophecy, he holds that such sins after baptism cannot be remitted by the church's leaders. He answers his opponents' texts one by one.",
+ "in_brief": "Tertullian attacks an edict that promises pardon to repentant adulterers and fornicators. Writing as a supporter of the New Prophecy, he holds that such sins after baptism can be forgiven by God alone, not by a bishop. He answers his opponents' arguments from Scripture in turn.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "A note in the 1885 edition says it was written not before 208, and probably very much later.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 7131,
@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The writer directs his case against those he calls Psychics, and often turns to address a leader of theirs directly.",
+   "statement": "The writer directs his case against those he calls Psychics, and at times turns to address a leader of theirs directly.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -113,20 +113,29 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "He writes for the New Prophecy: he quotes the Paraclete, speaking through new prophets, saying the Church can forgive sins, but 'I will not do it', lest others sin.",
+   "statement": "He writes for the New Prophecy. He quotes the Paraclete, speaking through new prophets: the Church can forgive sins, but 'I will not do it', lest those forgiven commit other sins.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 9470,
      "words": "I) who have the Paraclete Himself in the persons of the new prophets"
+    },
+    {
+     "line": 9472,
+     "words": "I will not do it, lest they commit others withal"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 15214,
+     "words": "ne  et  alia  delinquant"
     }
    ]
   },
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He divides sins into those that can be remitted and those that cannot, and argues that adultery and fornication after baptism belong to the second.",
+   "statement": "He divides sins into remissible and irremissible, and sets adultery and fornication after baptism in the second class. For these, he says, pardon can come from God only.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -135,8 +144,12 @@
      "words": "some will be remissible, some irremissible"
     },
     {
-     "line": 7389,
-     "words": "with regard to the position of adultery and fornication"
+     "line": 9278,
+     "words": "graver and destructive ones, such as are incapable of pardon"
+    },
+    {
+     "line": 9112,
+     "words": "for greater and irremissible ones, from God only"
     }
    ]
   },
@@ -212,11 +225,62 @@
      "words": "Translated by the Rev. S. Thelwall"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1890 Latin editors say no surviving manuscript contains this work. For its text they depend chiefly on the Paris edition of 1545, made from an old copy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 321,
+     "words": "de  baptismo,  de  pudicitia,  de  ieiunio"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 322,
+     "words": "neque  ullo traduntur  libro  manuscripto  nunc  quidem  superstite"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1885 editor calls Tertullian's words against the Shepherd here 'rabid', and says he speaks of it respectfully in On Prayer.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9667,
+     "words": "rabid utterances against the Shepherd may be balanced"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Jerome lists this among several books that Tertullian wrote 'directly against the church', after telling how he turned to the teaching of Montanus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40511,
+     "words": "directly against the church, volumes"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40507,
+     "words": "doctrine of Montanus, and mentions the new prophecy"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "transmission",
+   "field": "place",
    "looked_in": "the opening, closing and cited chapters and notes within lines 7125-9713"
   }
  ],
@@ -236,9 +300,9 @@
    "speaker": "Tertullian",
    "questions": [
     "C7.S5",
-    "C6.S1"
+    "C8.S4"
    ],
-   "establishes": "He quotes the edict of pardon, attacks it as staining the church, admits his change of mind, and says his side excommunicates the twice married.",
+   "establishes": "He quotes the edict of pardon and says it stains the church. He admits he has changed his mind, and says his side excommunicates those who marry twice.",
    "limit": "Sharp irony from an opponent. The notes read the titles he gives the issuer as irony."
   },
   {
@@ -268,7 +332,7 @@
    "ref": "ch. 13",
    "lines": [
     8266,
-    8333
+    8332
    ],
    "anchor": {
     "line": 8302,
@@ -286,8 +350,8 @@
    "label": "The lost sheep and the lapsed believer",
    "ref": "ch. 7",
    "lines": [
-    7768,
-    7826
+    7759,
+    7824
    ],
    "anchor": {
     "line": 7775,
@@ -298,7 +362,7 @@
     "C4.S4"
    ],
    "establishes": "He allows that a believer who lapses into games, pagan feasts, evasive denial or blasphemy can be sought back, but not an adulterer or fornicator.",
-   "limit": "His reading of the parable against opponents. The line he draws is his own."
+   "limit": "He grants, for argument's sake, that the lost sheep may be a Christian; his main view is that it means a heathen. The line between sins is his own."
   },
   {
    "id": "p5",
@@ -335,7 +399,8 @@
    "speaker": "Tertullian, quoting opponents",
    "questions": [
     "C6.S2",
-    "C6.S1"
+    "C7.S5",
+    "C2.S4"
    ],
    "establishes": "He argues the promise to Peter was personal, and that forgiving belongs to the Church of the Spirit through spiritual people, not to a body of bishops.",
    "limit": "A dissident argument against a claim he reports from the other side. It does not show how widely that claim was held."
@@ -357,8 +422,8 @@
     "C9.S2",
     "C13.S5"
    ],
-   "establishes": "He attacks the practice of adulterers and fornicators seeking peace from people in prison for the faith, and denies that a martyr's suffering covers another's sin.",
-   "limit": "An opponent's hostile and lurid account of the practice. The behaviour he alleges in prisons is not independently shown here."
+   "establishes": "He attacks adulterers and fornicators for seeking peace from people in prison for the faith. He denies that a martyr can cover another's sin, and thinks those broken by torture deserve pardon more.",
+   "limit": "An opponent's hostile and lurid account of the practice; what he alleges about the prisons is not independently shown. It concerns living prisoners, not prayer to dead martyrs."
   },
   {
    "id": "p8",

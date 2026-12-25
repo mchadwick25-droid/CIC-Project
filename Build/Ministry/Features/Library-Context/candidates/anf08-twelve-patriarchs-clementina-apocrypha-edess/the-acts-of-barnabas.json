@@ -10,7 +10,7 @@
   48213,
   48487
  ],
- "in_brief": "A story told in the voice of John Mark: his conversion, Paul's quarrel with Barnabas, a mission through Cyprus and Barnabas's death at Salamis. The translator thought it seems to have been written before 478.",
+ "in_brief": "A story told in the voice of John Mark: his conversion, Paul's quarrel with Barnabas, a mission through Cyprus and Barnabas's death at Salamis. The translator thought it was written before 478.",
  "claims": [
   {
    "id": "c1",
@@ -44,7 +44,7 @@
   },
   {
    "id": "c3",
-   "field": "perspective",
+   "field": "caution",
    "statement": "The translator judged it more believable than the other apocryphal Acts in the volume, with little extravagance and correct geography showing the writer knew Cyprus well.",
    "basis": "editor",
    "confidence": "Documented",
@@ -79,9 +79,9 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "It retells the split between Paul and Barnabas over John Mark that the footnote links to Acts 15:39, adding that Paul was angry about parchments kept in Pamphylia.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "It retells the split between Paul and Barnabas over John Mark, which the footnote links to Acts 15:39. Here Paul's great grievance is that John kept several parchments in Pamphylia.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 48273,
@@ -181,7 +181,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Manuscripts differ in places, for example on whether John stayed in Iconium or Jerusalem and in the exact date given for the death.",
+   "statement": "Manuscripts differ in places. One has John stay in Jerusalem, not Iconium, which the translator thinks suits the geography better; the Vatican one adds a calendar date to the hiding of Barnabas's ashes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -192,6 +192,27 @@
     {
      "line": 48461,
      "words": "adds: on the 17th of the month"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The narrator writes as a companion and servant of the apostles who stays with Barnabas when Paul rejects him. He calls local worship error and abomination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48227,
+     "words": "I John, accompanying the holy apostles Barnabas"
+    },
+    {
+     "line": 48288,
+     "words": "Barnabas urged me also to accompany them"
+    },
+    {
+     "line": 48395,
+     "words": "that a certain abominable race was"
     }
    ]
   }
@@ -260,7 +281,7 @@
    "questions": [
     "C11.S2"
    ],
-   "establishes": "Barnabas ordains Heracleides, rebukes a naked religious race so that part of the place falls and many die, and the party shakes off dust against temples.",
+   "establishes": "The party ordains Heracleides bishop over Cyprus, and Barnabas rebukes a naked religious race; part of the place falls and many die. They shake the dust off their feet against a temple.",
    "limit": "A hostile picture of local worship from a Christian story; it is not a description by those worshippers."
   },
   {

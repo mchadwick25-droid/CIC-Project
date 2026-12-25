@@ -10,7 +10,7 @@
   54706,
   55019
  ],
- "in_brief": "A Christian vision book in the name of Esdras. He argues with God for sinners, sees the punishments below and the Antichrist, and at last gives up his soul. The one Greek manuscript is late and badly damaged in places. No date of composition was found.",
+ "in_brief": "A Christian vision book in the name of Esdras. He argues with God for sinners, sees the punishments below and the Antichrist, and at last gives up his soul. The notice reports a late Greek manuscript, hard to read and corrupt in its earlier part. No date of composition was found.",
  "claims": [
   {
    "id": "c1",
@@ -91,7 +91,7 @@
   {
    "id": "c5",
    "field": "edition",
-   "statement": "Walker's translation is in this volume; the notice says Tischendorf's Greek text of this apocalypse is edited for the first time.",
+   "statement": "Alexander Walker's translation. The notice says Tischendorf's Greek text of this apocalypse is edited for the first time, though Dr Hase had already published portions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -106,6 +106,14 @@
     {
      "line": 36444,
      "words": "first three is edited for the first time"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 36474,
+     "words": "Portions of it were published by Dr. Hase"
     }
    ]
   },
@@ -222,10 +230,10 @@
    "questions": [
     "C3.S1",
     "C3.S2",
-    "C3.S7"
+    "C2.S2"
    ],
-   "establishes": "Esdras asks mercy for sinners in Gehenna; God refuses, and Esdras calls their judgment endless and the flame unquenchable.",
-   "limit": "One vision book's dramatised argument, from a damaged opening. Esdras's complaints are his, not a church's ruling."
+   "establishes": "Esdras asks mercy for sinners in Gehenna. God says he does not see how he can have mercy on them, and Esdras calls their judgment endless and the flame unquenchable.",
+   "limit": "One vision book's dramatised argument, from the part of the text the notice calls very corrupt. Esdras's complaints are his, not a church's ruling."
   },
   {
    "id": "p2",
@@ -233,7 +241,7 @@
    "ref": "Argument over Adam",
    "lines": [
     54771,
-    54799
+    54800
    ],
    "anchor": {
     "line": 54786,
@@ -242,10 +250,9 @@
    "speaker": "Esdras and God",
    "questions": [
     "C4.S3",
-    "C4.S2",
     "C2.S7"
    ],
-   "establishes": "God says the sinner should have lived like the righteous; Esdras points to Adam's fall, the gift of Eve, and God's will in saving.",
+   "establishes": "God says he made both righteous and sinner, and that Adam disobeyed. Esdras asks how Adam was deceived under angels' guard, blames the gift of Eve, and says God saves and destroys whom he will.",
    "limit": "The questions are left open in a dialogue with corrupt lines; it shows the struggle more than a worked-out doctrine."
   },
   {
@@ -254,7 +261,7 @@
    "ref": "Questions on the consummation",
    "lines": [
     54800,
-    54836
+    54837
    ],
    "anchor": {
     "line": 54830,
@@ -264,7 +271,7 @@
    "questions": [
     "C3.S8"
    ],
-   "establishes": "God will not tell the hour; the end is near when families turn against each other, nations war and the adversary comes up.",
+   "establishes": "God says no one will know the great day; he has told Esdras the day, but not the hour. The end nears when families betray each other, nations war and the adversary leaves Tartarus.",
    "limit": "An undated work reusing Gospel sayings; it is one imagined answer, not evidence of when anyone expected the end."
   },
   {
@@ -284,7 +291,7 @@
     "C3.S1",
     "C3.S8"
    ],
-   "establishes": "Esdras sees punishments for named sins, including Herod's, then the Antichrist, followed by the trumpet, the raising of the dead and the world's burning.",
+   "establishes": "Esdras sees Herod and other sinners punished, then the Antichrist in chains. God foretells the trumpet, the raising of the dead and the burning of heaven and earth.",
    "limit": "Vivid imagery from one vision book. It does not show how widely such pictures were preached."
   },
   {
@@ -293,7 +300,7 @@
    "ref": "Second vision",
    "lines": [
     54899,
-    54940
+    54941
    ],
    "anchor": {
     "line": 54930,
@@ -302,9 +309,10 @@
    "speaker": "Esdras, angels and God",
    "questions": [
     "C3.S1",
-    "C3.S6"
+    "C3.S6",
+    "C8.S5"
    ],
-   "establishes": "A woman is punished for casting out her infants; the tormented find a little relief; paradise holds Enoch, Moses, Peter, Paul and others.",
+   "establishes": "A woman who grudged her milk and threw her infants into rivers is punished; God says the unborn child receives life in the sixth month; paradise holds Enoch, Moses, Peter, Paul and all the righteous.",
    "limit": "A visionary's scenes; the account of the child's growth includes an odd phrase, which a note marks as standing so in the text."
   },
   {
@@ -338,7 +346,7 @@
     "line": 55015,
     "words": "psalms; and his precious and sacred body dispenses strength"
    },
-   "speaker": "Esdras, a voice and the narrator",
+   "speaker": "Esdras, a heavenly voice and the narrator",
    "questions": [
     "C13.S5",
     "C12.S5"

@@ -36,9 +36,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The editor gives ninety-seven bishops, all Eastern and most from the patriarchate of Antioch. Many were hostile to Athanasius; no Western bishop attended.",
+   "statement": "The editor gives ninety-seven bishops, as Sozomen roughly does; Socrates gives ninety. The editor says all were Eastern, most from the patriarchate of Antioch, and many hostile to Athanasius.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 9313,
@@ -47,6 +47,16 @@
     {
      "line": 9316,
      "words": "Not a single Western or Latin bishop was present"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 5907,
+     "words": "ninety bishops from various cities"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 30959,
+     "words": "their bishops were about ninety-seven in number"
     }
    ]
   },
@@ -179,9 +189,9 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Notes here say Canons IV, V, XVI and XVII were read at Chalcedon from a book of canons. The editor adds that three popes approved these canons as those of holy fathers.",
+   "statement": "Notes here say Canons IV, V, XVI and XVII were read at Chalcedon from a book of canons; the editor's introduction says two were. He adds that three popes approved these canons.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 9666,
@@ -192,6 +202,10 @@
      "words": "This, together with the following canon, was recited by"
     },
     {
+     "line": 9333,
+     "words": "that two of its"
+    },
+    {
      "line": 9335,
      "words": "and that Popes John II., Zacharias, and Leo. IV. all"
     }
@@ -200,13 +214,21 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "The editor finds an intimate connection between these canons and the Apostolic Canons, and notes it canon by canon.",
+   "statement": "The editor finds an evident and intimate connection between these canons and the Apostolic Canons, and gives the parallel under most of them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 9461,
      "words": "The connexion between these canons of Antioch and the"
+    },
+    {
+     "line": 9683,
+     "words": "Compare with this Apostolic Canon XXXI"
+    },
+    {
+     "line": 10448,
+     "words": "Compare with this canon Apostolic Canon number XLI"
     }
    ]
   },
@@ -335,7 +357,7 @@
     "C9.S5"
    ],
    "establishes": "A presbyter or deacon who forms a separate assembly and altar, and ignores his bishop's summons, is deposed. If he goes on troubling the church, he is to be corrected by the civil power.",
-   "limit": "A rule on paper. The later use against Chrysostom is the editor's report."
+   "limit": "These are rules; they do not show how often they were enforced. Van Espen reports Canons IV and V read at Chalcedon in a real case; the editor reports Canon IV used against Chrysostom."
   },
   {
    "id": "p3",
@@ -354,7 +376,7 @@
     "C6.S1"
    ],
    "establishes": "The metropolitan has precedence in his province and each bishop rules his own district. Chorepiscopi may appoint minor orders but not presbyters or deacons without the city bishop.",
-   "limit": "This synod's ordering of Eastern provinces. Whether chorepiscopi were true bishops is debated in the notes."
+   "limit": "This synod's ordering of Eastern provinces. Van Espen reports a scholarly dispute over whether chorepiscopi were true bishops, but holds that this synod took them to be so."
   },
   {
    "id": "p4",
@@ -391,8 +413,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Bishops are appointed by a synod with the metropolitan and a majority; synods meet twice yearly; bishops may not move see or name successors.",
-   "limit": "Canon XIX places the decision with the bishops' majority; Canon XXI refuses a move even when the people compel it."
+   "establishes": "Bishops are appointed by a synod with the metropolitan; the majority prevails over objectors. Synods meet twice yearly. Bishops may not move see, even if the people compel it, or name successors.",
+   "limit": "One synod's rules for provincial bishops. They show what was required, not how often it was followed. The editor's note on Canon XXIII says later practice seems to have found a way around it."
   },
   {
    "id": "p6",
@@ -410,7 +432,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "The bishop manages church property, with presbyters and deacons knowing what it is. If he uses it privately or hands it to relatives, or is accused of taking what is the church's, the synod judges.",
+   "establishes": "The bishop manages church funds, openly to his clergy. If he spends them privately and puts relatives in charge without the clergy's consent, or is accused of taking church goods, the synod judges.",
    "limit": "Rules that aim to prevent abuse; they do not show how common it was."
   }
  ]

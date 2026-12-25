@@ -97,10 +97,14 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "A treatise on the life that brings happiness: the chief good, the four virtues as love of God, love of neighbour, and examples from Catholic life.",
+   "statement": "A treatise on the moral life of the Church: God as the chief good, the four virtues as love of God, love of neighbour, and examples from Catholic life.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1375,
+     "words": "should be referred to the chief good of man, that is, God"
+    },
     {
      "line": 1375,
      "words": "The four virtues get their names from different forms of this love"
@@ -308,7 +312,7 @@
    "questions": [
     "C5.S3a"
    ],
-   "establishes": "Against charges of spurious passages he appeals to the books' long, wide circulation and the agreement of churches, and says accusers should bring a more correct manuscript.",
+   "establishes": "Against charges of spurious passages he appeals to the books' long, wide circulation and the churches' agreement, and asks accusers for a more correct manuscript, though he would distrust any the Manichaeans produced.",
    "limit": "Argued against Manichaeans; it shows how one Christian defended the text, not the state of manuscripts."
   },
   {

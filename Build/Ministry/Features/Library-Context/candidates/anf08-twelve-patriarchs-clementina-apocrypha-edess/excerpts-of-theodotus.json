@@ -11,7 +11,7 @@
   3846,
   4616
  ],
- "in_brief": "A string of short numbered notes on Scripture, baptism, fasting, knowledge and angels. This edition prints them under Theodotus's name. Its American editor rejects Clement as author, suggests perhaps a Montanist compiler, and calls the material disjointed and suspect.",
+ "in_brief": "A string of short numbered notes on Scripture, baptism, fasting, knowledge and angels, printed here under Theodotus's name. Who made it is disputed: this volume's American editor rejects Clement of Alexandria, while other held works count it as Clement's. It is distinct from the Epitomes of Theodotus.",
  "claims": [
   {
    "id": "c1",
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The American editor reports that Dupin appears to think Clement compiled it early; the editor himself thinks it a corrupt or forged work borrowing Clement's name.",
+   "statement": "The American editor reports that Dupin appears to think Clement may have compiled it; the editor himself thinks it a corrupt or forged work borrowing Clement's name.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -88,7 +88,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "The notes praise the \"Gnostic\" as a mature Christian with saving knowledge built on faith, while criticising some who call themselves Gnostics.",
+   "statement": "The notes praise the \"Gnostic\" as a believer whose life is pure and who joins knowledge to faith, while criticising some who call themselves Gnostics as envious.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -97,8 +97,12 @@
      "words": "There are those calling themselves"
     },
     {
-     "line": 4238,
+     "line": 4239,
      "words": "is no believing without elementary instruction"
+    },
+    {
+     "line": 4255,
+     "words": "The life of the Gnostic rule"
     }
    ]
   },
@@ -220,12 +224,88 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3854,
+     "line": 3855,
      "words": "extracts commonly called the Eclogues"
     },
     {
      "line": 3856,
      "words": "they do not contain certain passages"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The introduction to Clement in Ante-Nicene Fathers volume 2 lists The Selections from the Prophetic Scriptures among Clement's own works, like his Hypotyposes in character.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15030,
+     "words": "Of other numerous works of Clement"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15035,
+     "words": "The Selections from the Prophetic Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Harnack in 1904 says Clement's authorship cannot be proved with certainty, but nothing speaks against it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1403,
+     "words": "Ursprung  dieser  Exzerpte"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1404,
+     "words": "nichts  spricht  gegen  denselben"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Harnack in 1904 favours the view that these notes are Clement's preparatory extracts for a book he never published, perhaps because he died.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1415,
+     "words": "erhaltenen  drei  Stücken  Vorarbeiten"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1419,
+     "words": "der  Tod  ihm  die  Ausarbeitung  verwehrt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The title invites confusion. A separate work, Epitomes of the Writings of Theodotus, is described in the Clement volume as abridged extracts throwing light on Gnosticism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15057,
+     "words": "Preserved among Clement’s works is a fragment"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15058,
+     "words": "Epitomes of the Writings of Theodotus"
     }
    ]
   }
@@ -238,10 +318,6 @@
   {
    "field": "audience",
    "looked_in": "editor's introductory notice (lines 3805-3841) and the text's sections on writing and teaching (4189-4254)"
-  },
-  {
-   "field": "occasion",
-   "looked_in": "editor's introductory notice (lines 3805-3841) and the opening sections (3860-3916)"
   }
  ],
  "passages": [
@@ -261,8 +337,8 @@
    "questions": [
     "C4.S5"
    ],
-   "establishes": "Rebirth is by water and Spirit; the Saviour, needing no baptism, was baptised to consecrate the water, which cleanses body and soul.",
-   "limit": "One collection of uncertain authorship; the editor doubts its standing. It gives a theology of baptism, not a description of the rite."
+   "establishes": "Rebirth is by water and Spirit. The Saviour, needing no baptism, was baptised to consecrate the water. Earthly water cleanses the body; the Spirit cleanses the unseen part.",
+   "limit": "One collection of disputed authorship. It gives a theology of baptism, not a description of the rite."
   },
   {
    "id": "p2",
@@ -273,8 +349,8 @@
     3980
    ],
    "anchor": {
-    "line": 3953,
-    "words": "And the Lord"
+    "line": 3955,
+    "words": "then, the affliction is sent in the person of a righteous man"
    },
    "speaker": "Unnamed compiler",
    "questions": [
@@ -300,7 +376,7 @@
     "C7.S5"
    ],
    "establishes": "Food makes no one more or less righteous; fasting is read as fasting from worldly things. Prayer is called stronger than faith in casting out a demon.",
-   "limit": "An allegorical reading in one disputed collection; it does not say how often or when anyone fasted."
+   "limit": "An allegorical reading in one disputed collection. It explains what fasting means; it is not evidence of when or how often people fasted."
   },
   {
    "id": "p4",
@@ -360,7 +436,7 @@
     "C5.S2b"
    ],
    "establishes": "Scripture speaks in parables, so its words must be searched carefully until the hidden meaning comes to light; this knowledge is called divine wisdom.",
-   "limit": "One collection's approach to reading, tied to its ideal of the Gnostic; not a rule shown for ordinary believers."
+   "limit": "One collection's approach to reading, tied to its praise of knowledge (gnosis); it is not evidence of how believers in general read."
   },
   {
    "id": "p7",
@@ -377,10 +453,11 @@
    "speaker": "Unnamed compiler, citing Peter's Revelation and an ancient",
    "questions": [
     "C8.S5",
-    "C3.S7"
+    "C3.S7",
+    "C13.S4"
    ],
-   "establishes": "Exposed infants go to a guardian angel; aborted ones receive a better lot or salvation. An unnamed ancient holds the embryo is living.",
-   "limit": "Rests on what the compiler calls Scripture, a Revelation of Peter and an unnamed ancient. Its concern is exposed and aborted infants, not baptism."
+   "establishes": "Exposed infants are given to a guardian angel who rears them. Peter's Apocalypse is cited for aborted infants sharing \"the better fate\", others gaining salvation only. An unnamed ancient calls the embryo living.",
+   "limit": "Rests on what the compiler calls Scripture, a Revelation of Peter and an unnamed ancient. Sections XLII to XLVII turn to other matters. The infants meant are exposed or aborted ones."
   },
   {
    "id": "p8",
@@ -391,7 +468,7 @@
     4572
    ],
    "anchor": {
-    "line": 4563,
+    "line": 4564,
     "words": "is named,” are those from among"
    },
    "speaker": "Unnamed compiler",

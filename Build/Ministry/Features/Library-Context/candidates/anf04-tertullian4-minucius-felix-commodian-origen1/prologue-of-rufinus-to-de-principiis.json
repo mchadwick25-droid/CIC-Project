@@ -10,12 +10,12 @@
   22273,
   22372
  ],
- "in_brief": "Rufinus explains why he is putting Origen's On First Principles into Latin and how he handles it. He says heretics had corrupted the books, so he has left some passages out and added clarifications from Origen's other works. Jerome, whom he praises without naming, took this as aimed at him.",
+ "in_brief": "Rufinus explains why he is putting Origen's On First Principles into Latin and how he handles it. He says heretics had corrupted the books, so he omits or replaces some statements, and he fills out obscure places from Origen's other works. Jerome, whom he praises without naming, took this as aimed at him.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "This is Rufinus's preface; another volume of the series prints the same preface as his letter to Macarius.",
+   "statement": "This is Rufinus's preface; two other volumes of the series also print it, one as his letter to Macarius among Jerome's letters.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -27,6 +27,11 @@
      "file": "npnf206_jerome-principal-works.xml",
      "line": 18288,
      "words": "From Rufinus to Macarius."
+    },
+    {
+     "line": 45688,
+     "words": "Preface to the Translations of Origen",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     }
    ]
   },
@@ -67,14 +72,19 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor of Jerome's letters dates this preface to A.D. 398.",
+   "statement": "Held editors differ by a year: the editor of Jerome's letters dates the preface to A.D. 398, the editor of Rufinus's works to A.D. 397.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf206_jerome-principal-works.xml",
      "line": 18303,
      "words": "The date is 398"
+    },
+    {
+     "line": 45693,
+     "words": "Addressed to Macarius, at Pinetum",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     }
    ]
   },
@@ -177,7 +187,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "This volume's editor, comparing surviving Greek fragments, judges that Rufinus did alter many of Origen's expressions toward the orthodox views of his time.",
+   "statement": "This volume's introduction, comparing the few surviving Greek fragments, judges that Rufinus altered many of Origen's expressions to bring certain points closer to the orthodox views of his time.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -194,18 +204,56 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "Two English versions are held: this one in Ante-Nicene volume 4, and another among Jerome's letters.",
+   "statement": "This English version, headed as Frederick Crombie's, stands in Ante-Nicene volume 4. Two other English versions are held, among Jerome's letters and among Rufinus's works.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 22274,
-     "words": "Prologue of Rufinus."
+     "line": 21332,
+     "words": "[Translated by the Rev. Frederick Crombie, D.D.]"
     },
     {
      "file": "npnf206_jerome-principal-works.xml",
      "line": 18293,
      "words": "To this he prefixed the preface which is here printed"
+    },
+    {
+     "line": 45717,
+     "words": "I am aware that a great many of our brethren",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Two editors read Rufinus's praise of Jerome differently: the editor of Jerome's letters calls it insincere; the editor of Rufinus's works says it was no doubt sincere, though its use can hardly be justified.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18299,
+     "words": "This preface with its insincere praise of Jerome",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 45704,
+     "words": "The compliments paid to Jerome were no doubt sincere",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor of Rufinus's works says this preface, with the translation, was the most immediate cause of the violent controversy and final estrangement between Rufinus and Jerome.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 45711,
+     "words": "This Preface with the Translation",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     }
    ]
   }
@@ -227,7 +275,7 @@
    "speaker": "Rufinus",
    "questions": [],
    "establishes": "Rufinus recalls Jerome's preface praising Origen and promising translations, and presents his own work as continuing what Jerome began and approved.",
-   "limit": "His framing of Jerome, who objected to it. It is polite on the surface and was read as pointed."
+   "limit": "Rufinus's own framing of Jerome, who objected to it. Editors disagree about whether the praise is sincere."
   },
   {
    "id": "p2",
@@ -246,7 +294,7 @@
     "C16.S4",
     "C16.S2"
    ],
-   "establishes": "He says openly that he smoothed, omitted, substituted and supplemented, on the ground that the books had been tampered with.",
+   "establishes": "He follows Jerome's example of smoothing hard places: he omits or replaces Trinity statements he thinks corrupted, and fills out obscure passages from Origen's other books.",
    "limit": "His own account of his method. It cannot by itself show which changes restored Origen and which altered him."
   },
   {
@@ -266,7 +314,7 @@
     "C16.S4"
    ],
    "establishes": "He adjures copyists and readers to add, remove and alter nothing, and to correct their copies against the exemplar.",
-   "limit": "\"Scripture\" in this English means the writing being copied; the other held version reads \"what is written\"."
+   "limit": "\"Scripture\" in this English means the writing being copied; another held version reads \"what is written\". The charge shows his wish, not how copyists behaved."
   }
  ]
 }

@@ -89,8 +89,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 500,
-     "words": "When I give heed to what we have just read"
+     "line": 9970,
+     "words": "have just heard, brethren, these words of the Lord"
     },
     {
      "line": 1355,
@@ -264,7 +264,6 @@
    },
    "speaker": "Augustine preaching",
    "questions": [
-    "C4.S5",
     "C6.S8"
    ],
    "establishes": "The minister's worth does not change what is received in baptism, since Christ baptizes, whether the minister is a saint or a bad man.",

@@ -10,7 +10,7 @@
   4451,
   46774
  ],
- "in_brief": "Augustine's Latin sermons working through John's Gospel, addressed to a congregation. They often answer the Donatists. The editors date them to about 416 or later. This is the old Maurist text in a rough scan, so check any wording against a page image or clean witness.",
+ "in_brief": "Augustine's Latin sermons working through John's Gospel, addressed to a congregation. They argue against the Donatists. The editors date them to about 416 or later. This is the old Maurist text in a rough scan, so check any wording against a page image or clean witness.",
  "claims": [
   {
    "id": "c1",
@@ -37,6 +37,11 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 19753,
+     "words": "this subject in a sermon to be delivered in the ears of Christian"
+    },
+    {
      "line": 19809,
      "words": "Serm. in <i>Joh. Evang.",
      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml"
@@ -45,6 +50,10 @@
      "line": 19810,
      "words": "transferred this from that sermon into this book",
      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml"
+    },
+    {
+     "line": 4375,
+     "words": "signat Tractatum in Joan. xcix"
     }
    ]
   },
@@ -237,6 +246,27 @@
      "file": "npnf107_augustine-homilies-john-soliloquies.xml"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Maurists say Cassian and Pope Leo quoted from these tractates in support of doctrine, and that much of the work was excerpted in Bede's and Alcuin's commentaries on John.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4367,
+     "words": "Ex hoc opere decerpta quam mulla reperiesapud Bedam et Alcuinum"
+    },
+    {
+     "line": 4369,
+     "words": "a Cassiano, lib. 7 de Incarnalione"
+    },
+    {
+     "line": 4370,
+     "words": "a Leone papa in Epistola ad Leonem Augustum"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -255,10 +285,10 @@
    },
    "speaker": "Augustine to his congregation",
    "questions": [
-    "C5.S2"
+    "C7.S4"
    ],
-   "establishes": "He hesitates over how to explain John's opening, and says even John, inspired but still a man, spoke only as far as a man could.",
-   "limit": "One preacher opening a sermon; it shows his view of John's inspiration, not a full account of how scripture was read."
+   "establishes": "Preaching on a lesson just read, he hesitates before a mixed crowd over how to explain John's opening, and says even John, inspired but still a man, spoke only as far as a man could.",
+   "limit": "One preacher opening one sermon to one congregation; it shows his view of John's inspiration in passing."
   },
   {
    "id": "p2",
@@ -298,7 +328,7 @@
     "C13.S6",
     "C14.S1"
    ],
-   "establishes": "He rebukes Christians who run to enchanters and charms when ill, prefers a Gospel laid on an aching head, and urges laying it on the heart.",
+   "establishes": "He rebukes Christians who run to enchanters and charms when ill, prefers a Gospel laid on the head, and urges laying it on the heart. God may withhold healing for a person's good.",
    "limit": "A preacher's complaint; it shows the practices he says he met daily, not how common they were."
   },
   {
@@ -306,7 +336,7 @@
    "label": "Eating inwardly: the bread and the body",
    "ref": "Tractate XXVI, 12-14",
    "lines": [
-    20906,
+    20885,
     20991
    ],
    "anchor": {
@@ -335,10 +365,9 @@
    "speaker": "Augustine to his congregation",
    "questions": [
     "C4.S3",
-    "C4.S4",
-    "C6.S4"
+    "C4.S4"
    ],
-   "establishes": "By God's foreknowledge many now outside are sheep and many inside are wolves; the sheep's mark is hearing that whoever perseveres to the end is saved.",
+   "establishes": "By God's foreknowledge many now outside are sheep and many inside are wolves. The sheep heed the call to persevere to the end; one of the predestined may stray for a time but returns.",
    "limit": "Augustine's teaching on predestination in one sermon; he calls the question deep and offers his solution as far as he can."
   },
   {
@@ -379,7 +408,7 @@
     "C7.S1"
    ],
    "establishes": "Water cleanses by the word, believed and not merely spoken; the word added to the element makes a sacrament, even cleansing an infant who cannot yet believe.",
-   "limit": "Augustine's theology of baptism; it does not describe the rite's steps."
+   "limit": "Augustine's theology of baptism, argued from one verse on the cleansing word. In the scan, lines from the next column break into the passage near its end."
   },
   {
    "id": "p8",
@@ -397,8 +426,9 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "He reads the rock as Christ whom Peter confessed, says the Church received the keys in Peter, and makes Peter and John figures of two lives.",
-   "limit": "His reading of these verses here; it should not be taken as a full account of his view of Rome."
+   "establishes": "He reads the rock as Christ, whom Peter confessed. Peter, by his primacy among the apostles, stood for the whole Church, which received the keys in him. Peter and John also figure two lives.",
+   "limit": "His reading of these verses here; it should not be taken as a full account of his view of Peter or Rome.",
+   "read_with": "Tractate VII, 14 (lines 9034-9060), where he says the rock is the Church."
   }
  ]
 }

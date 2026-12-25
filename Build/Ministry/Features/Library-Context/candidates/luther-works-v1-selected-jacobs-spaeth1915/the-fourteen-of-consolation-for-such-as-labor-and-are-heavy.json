@@ -122,8 +122,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4228,
-     "words": "with a dangerous illness; but many desired that it be printed"
+     "line": 4230,
+     "words": "corrupted and mutilated that many passages are missing"
     },
     {
      "line": 4232,
@@ -132,6 +132,10 @@
     {
      "line": 4233,
      "words": "set down only such views as I held when the work was first"
+    },
+    {
+     "line": 6025,
+     "words": "Written by Luther for the last edition of 1535."
     }
    ]
   },
@@ -176,7 +180,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The 1915 translation by A. T. W. Steinhaeuser follows the Weimar Latin text; most Bible quotations are given in Authorised Version words unless sense would change.",
+   "statement": "The 1915 translation by A. T. W. Steinhaeuser follows the Weimar Latin text; Luther's Vulgate Bible quotations are given in Authorised Version words unless that would affect the sense.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -380,7 +384,7 @@
     "C14.S1"
    ],
    "establishes": "Christians share goods and evils: others' faith, fasting and prayer help the weak, so no one suffers or dies alone.",
-   "limit": "Devotional comfort for one sick man. The translator notes that Luther gives the phrase 'communion of saints' a different sense in other writings."
+   "limit": "Devotional comfort for one sick man. The translator notes that Luther uses 'communion of saints' differently in other writings. The held text is damaged at line 5855, where words are missing, and at line 5902."
   },
   {
    "id": "p8",

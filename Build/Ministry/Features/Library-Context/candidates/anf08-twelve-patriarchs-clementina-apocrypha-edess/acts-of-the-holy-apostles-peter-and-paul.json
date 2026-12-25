@@ -188,7 +188,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The story repeatedly casts Jews as enemies of the apostles, bribing Nero against Paul, and its Pilate letter lays Jesus' death on them.",
+   "statement": "The story repeatedly casts Jews as enemies of the apostles, bringing presents to Nero to keep Paul from Rome, and its Pilate letter lays Jesus' death on them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -199,6 +199,25 @@
     {
      "line": 47170,
      "words": "the Jews through envy have inflicted on themselves"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "McGiffert reports that Lipsius regards these Acts as a Catholic adaptation of a work that was originally Ebionite.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14516,
+     "words": "Lipsius, however, regards those"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14518,
+     "words": "as a Catholic adaptation of a work originally Ebionitic"
     }
    ]
   }
@@ -291,11 +310,10 @@
     "line": 47512,
     "words": "And Peter, looking stedfastly against Simon"
    },
-   "speaker": "the narrator, with Peter, Nero and Agrippa",
+   "speaker": "the narrator, with Simon, Peter, Paul, Nero and Agrippa",
    "questions": [
-    "C13.S1",
     "C13.S3",
-    "C9.S1"
+    "C13.S6"
    ],
    "establishes": "Peter commands the angels of Satan to drop Simon, who falls and dies; Nero orders the apostles executed, Paul by beheading and Peter by the cross.",
    "limit": "Legend. The contest with Simon is not a historical record of how or why the apostles died."
@@ -315,9 +333,7 @@
    "speaker": "the narrator, with Peter",
    "questions": [
     "C9.S2",
-    "C6.S2",
-    "C13.S5",
-    "C12.S5"
+    "C13.S5"
    ],
    "establishes": "Peter asks to be crucified head downward and tells of meeting the Lord on leaving. Men from the East try to take the relics; the saints are later laid in a built place.",
    "limit": "The story's account of martyrdom and graves. A later writer's witness to what was told and honoured, not proof of the events."
@@ -338,8 +354,8 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "A woman lends Paul a handkerchief for his execution; it returns with drops of blood, her eye is healed, and the soldiers and Perpetua are later put to death for Christ.",
-   "limit": "An addition found in three Greek manuscripts only, not in the Latin versions."
+   "establishes": "Perpetua, who has one eye, gives Paul her handkerchief on the way to his execution. It comes back with drops of blood and her eye is healed. Nero later has her and three soldiers killed.",
+   "limit": "A story found in three of the Greek manuscripts and not in the Latin versions. It shows what was told, not what happened."
   }
  ]
 }

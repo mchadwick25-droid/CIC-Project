@@ -10,7 +10,7 @@
   48488,
   49712
  ],
- "in_brief": "A legend of the apostle Philip in Hierapolis and Athens, told in three pieces. He heals, debates, curses his persecutors, is rebuked by Jesus, and dies. It strongly praises chastity and portrays Jews with hostility. The translator reports that only part of the book may survive.",
+ "in_brief": "A legend of the apostle Philip in Hierapolis and Athens, told in three pieces. He heals, debates, curses his persecutors, is rebuked by Jesus, and dies. It strongly praises chastity, and its Athens story is hostile to a Jewish high priest. The translator infers that only part of the book survives.",
  "claims": [
   {
    "id": "c1",
@@ -53,13 +53,17 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The translator judges the account of Philip in Hellas to be obviously later than the first part, though written in the same style.",
+   "statement": "The translator judges the account of Philip in Hellas to be obviously later than the first part, though written in the same style. He says it comes from an eleventh-century Paris manuscript.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 36271,
      "words": "It is obviously a later document than the preceding"
+    },
+    {
+     "line": 36272,
+     "words": "It is from a Parisian"
     }
    ]
   },
@@ -129,7 +133,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The translator describes the Greek text of these Acts, and the volume's translations were made from Tischendorf's critical edition.",
+   "statement": "These Acts were translated from Greek. The translator describes the Greek text, and the volume's translations were made from Tischendorf's critical edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -237,6 +241,23 @@
     {
      "line": 48509,
      "words": "And having come to the city of Ophioryma"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The volume's introduction says of these apocryphal books in general that their vocabulary mostly proves a late origin. It gives no date there for the Acts of Philip.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35881,
+     "words": "In most cases the"
+    },
+    {
+     "line": 35882,
+     "words": "vocabulary of the books furnishes positive evidence of the late"
     }
    ]
   }
@@ -361,21 +382,21 @@
   {
    "id": "p6",
    "label": "Warning about virginity and false virgins",
-   "ref": "Addition: a blank filled from a Bodleian manuscript",
+   "ref": "Addition: Philip's last instructions, after a gap in the text",
    "lines": [
     49635,
     49673
    ],
    "anchor": {
-    "line": 49646,
-    "words": "they shall observe virginity in"
+    "line": 49652,
+    "words": "are virgins in the members of their flesh"
    },
    "speaker": "Philip, speaking to Bartholomew",
    "questions": [
     "C8.S5"
    ],
-   "establishes": "Philip foresees people who keep virginity in body but not in heart, tells virgins to go out two by two, and says Peter prayed for his daughter to be paralysed.",
-   "limit": "The text here is broken and patched from another manuscript. It is one story's ascetic teaching."
+   "establishes": "Philip foresees people who are virgins in body but not in heart, and tells virgins to go out two by two. He says Peter prayed over scandal about his daughter, and she was paralysed.",
+   "limit": "Much of the text is missing just before this. The printed note fills part of the gap from another manuscript, in Oxford. It is one story's ascetic teaching."
   }
  ]
 }

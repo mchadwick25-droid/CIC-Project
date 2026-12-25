@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "Authorship has been disputed. A 1922 German handbook affirms Lactantius, noting that Brandt denied it, later changed his mind, and that Silomon had since challenged it again.",
+   "statement": "Authorship has been disputed. A 1922 German handbook affirms Lactantius. It says Brandt denied this, then changed his mind, and that Silomon had since argued for a writer of Julian's time.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -51,6 +51,11 @@
      "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
      "line": 40249,
      "words": "Wir glauben aufs entschie"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40405,
+     "words": "woraus er folgert, daß ein Zeitgenosse Julians"
     }
    ]
   },
@@ -194,6 +199,11 @@
      "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
      "line": 40146,
      "words": "wahrheitsgetreu niedergeschrieben"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40348,
+     "words": "ist eine gehässige Tendenzschrift"
     }
    ]
   },
@@ -287,6 +297,20 @@
      "words": "in reconciling Lactantius with himself"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The handbook suggests the author may also have hoped to deter Licinius, already showing signs of a changed attitude to Christians, from persecuting them.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40094,
+     "words": "Schriftchen auch noch das Ziel, Licinius"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -347,7 +371,7 @@
     "C9.S1"
    ],
    "establishes": "The author traces it to disrupted sacrifices and Galerius's urging, then describes the razing of the Nicomedia church and the first edict.",
-   "limit": "A hostile witness to both emperors. The author says no one else attended their councils, so what passed there is his report."
+   "limit": "A hostile witness to both emperors. The author says no one else attended their winter councils, so what passed there is his report."
   },
   {
    "id": "p4",
@@ -424,7 +448,7 @@
     "C9.S3"
    ],
    "establishes": "Licinius is told in sleep to have his army pray to the Supreme God, and he defeats Daia.",
-   "limit": "The author writes as Licinius's admirer. The prayer as quoted addresses the Supreme God and does not name Christ."
+   "limit": "The author favours Licinius in this scene. The prayer as quoted is addressed to the 'Supreme God' and 'Holy God'."
   },
   {
    "id": "p8",
@@ -442,7 +466,7 @@
    "questions": [
     "C9.S3"
    ],
-   "establishes": "Christians and all others may follow their religion, and confiscated church property is to be returned without payment.",
+   "establishes": "Christians and all others may follow their religion. Church property is to be returned without payment, and those who give it up may seek compensation from the emperors.",
    "limit": "An imperial document quoted as issued by Licinius to a provincial governor; it states policy, not how it was carried out."
   }
  ]

@@ -10,7 +10,7 @@
   50976,
   51138
  ],
- "in_brief": "A short Christian legend that follows on from Andrew's escape from the man-eaters. In a new city Peter sows a field, a rich man rebels at giving up everything, and Peter sends a camel through a needle's eye. The only copy used breaks off in mid-sentence, and one passage seems lost.",
+ "in_brief": "A short Christian legend that follows on from Andrew's visit to the man-eaters. In a new city Peter and Andrew sow a field, a rich man rebels at giving up everything, and Peter sends a camel through a needle's eye. The manuscript translated breaks off in mid-sentence, and one passage seems lost.",
  "claims": [
   {
    "id": "c1",
@@ -50,7 +50,7 @@
    "id": "c3",
    "field": "transmission",
    "statement": "The text is printed from a Bodleian manuscript. It stops partway through a sentence spoken by Onesiphorus, with a note that the manuscript ends there.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -147,7 +147,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "In this story following the apostles means leaving wife, children and goods. Andrew puts this to Onesiphorus as the condition for working miracles.",
+   "statement": "Andrew tells Onesiphorus that to work miracles he must forsake his goods, his wife and his children, as the apostles have done. Onesiphorus answers with rage and blows.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -160,17 +160,21 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The rich man Onesiphorus shares a name with a householder in the Acts of Paul and Thecla. This fragment, set in a barbarian city, gives no ground for treating them as one.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The names are unsteady. Andrew finds Peter with Matthew and Alexander, but Matthias is among those who then enter the city. The translator reports the same confusion of Matthew and Matthias in the companion story.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 51057,
-     "words": "And there was a certain rich man in the city, by"
+     "line": 50991,
+     "words": "where Peter and Matthew and Alexander were sitting"
     },
     {
-     "line": 47716,
-     "words": "And a certain man, by name Onesiphorus, hearing"
+     "line": 51013,
+     "words": "And Peter, and Andrew, and Alexander, and Rufus, and"
+    },
+    {
+     "line": 36317,
+     "words": "There is considerable doubt as to whether it is"
     }
    ]
   }
@@ -228,8 +232,27 @@
     "C10.S1",
     "C13.S3"
    ],
-   "establishes": "Peter quotes the camel saying to a rich man, proves it by a literal miracle, and the man offers his goods to the poor.",
+   "establishes": "Peter quotes the camel saying to a rich man and makes it a literal miracle, twice over. The man believes and gives his goods to the poor, hoping to work a miracle himself.",
    "limit": "The literal camel is the story's reading. The copy breaks off, so the outcome for the man is not preserved."
+  },
+  {
+   "id": "p3",
+   "label": "Jesus greets Peter as bishop of the whole Church",
+   "ref": "opening",
+   "lines": [
+    50988,
+    51012
+   ],
+   "anchor": {
+    "line": 51005,
+    "words": "Hail, Peter, bishop of the whole of my Church!"
+   },
+   "speaker": "the narrator, with Peter, Andrew and Jesus in the form of a child",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "In this story Jesus calls Peter bishop of his whole Church, greets Andrew too, and sends them together to the city of the barbarians.",
+   "limit": "A greeting in a legend. It shows how one storyteller honoured Peter, not what Peter was called in his lifetime."
   }
  ]
 }

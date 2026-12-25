@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Held editors differ on office: a Jerome footnote calls him bishop; McGiffert reports a fifth-century author naming him bishop of Ephesus, whose authority he rejects.",
+   "statement": "Held sources differ on office: a footnote to Jerome calls him bishop about 196; McGiffert reports that a fifth-century author calls him bishop of Ephesus, and gives that author's word no weight.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -111,13 +111,17 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The translator's notice gives probably 210. McGiffert says Montanism probably began before Eusebius's date of 172, so the forty years may count from earlier than that.",
+   "statement": "The translator's notice says probably 210, the headnote 211. McGiffert thinks Montanism began before Eusebius's date of 172, so the forty years may run from somewhat earlier.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 69993,
      "words": "Apollonius wrote a work against the"
+    },
+    {
+     "line": 72751,
+     "words": "211.]  He was a"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -207,6 +211,71 @@
      "words": "who made laws for"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Place and record words also differ: this translation prints \"Peruga\" and says the public treasury holds Alexander; the Eusebius translation prints \"Pepuza\" and says the archives hold the account of his deeds.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72770,
+     "words": "called Peruga and Tymius"
+    },
+    {
+     "line": 72807,
+     "words": "since the treasury"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30257,
+     "words": "Pepuza and Tymion"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30361,
+     "words": "but the archives"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "McGiffert says the charge about dissolving marriage does not show that Montanists forbade marriage, and calls the hints about hair dye, dice and usury baseless slanders.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30228,
+     "words": "are not to gather from this that the Montanists forbade marriage"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30447,
+     "words": "nothing better than baseless slanders"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Jerome says Apollonius's book told of Montanus and his prophetesses dying by hanging. McGiffert reports a suspicion that Jerome confused it with an anonymous writer's work.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40302,
+     "words": "volume, in which he asserts that Montanus and his mad prophetesses died"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30213,
+     "words": "contained in Apollonius"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -238,10 +307,10 @@
    },
    "speaker": "Apollonius, attacking Montanus",
    "questions": [
-    "C2.S4"
+    "C10.S6"
    ],
    "establishes": "One opponent charges that Montanus taught the dissolution of marriage, urged fasting, called two Phrygian towns Jerusalem, appointed money collectors and paid those who spread his teaching.",
-   "limit": "A hostile summary in brief form; the movement's own account is not given here."
+   "limit": "A hostile summary in brief form; the movement's own account is not given here. McGiffert doubts that Montanists forbade marriage, and thinks the inference of greed from paid preachers unjustified."
   },
   {
    "id": "p2",
@@ -281,7 +350,7 @@
     "C10.S6"
    ],
    "establishes": "Apollonius says Alexander was condemned for robbery, not for Christ's name, and that prophets and martyrs take money even from orphans and widows.",
-   "limit": "An opponent's charges, with an appeal to public records; the passage does not show the records."
+   "limit": "An opponent's charges. He points readers to the public treasury of Asia, or public records in the Eusebius translation, but the passage does not show what was held there."
   },
   {
    "id": "p4",
@@ -299,8 +368,8 @@
    "questions": [
     "C2.S4"
    ],
-   "establishes": "Apollonius asks whether a prophet may take gifts, dye his hair, play dice or lend at interest, and says he will prove these happened among them.",
-   "limit": "It shows the test one critic applied; his claim that the practices occurred is unproved here."
+   "establishes": "Apollonius argues that prophets proved to have taken gifts are no prophets. He asks whether prophets dye their hair, play dice or lend at interest, and says he can prove such practices among them.",
+   "limit": "It shows the test one critic applied. His claim that the practices occurred is unproved here, and McGiffert calls it slander."
   }
  ]
 }

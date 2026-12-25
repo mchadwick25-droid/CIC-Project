@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The deacon warns that none of the catechumens should be there for what follows; a note says a word such as \"remain\" has been left out of the sentence.",
+   "statement": "The deacon warns that none of the catechumens should be there for what follows; a note says a word such as \"remain\" is intentionally left out of the sentence.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -139,6 +139,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 20335,
+     "words": "Bless Thy faithful and orthodox people"
+    },
+    {
      "line": 20531,
      "words": "our orthodox and Christ-loving sovereign"
     },
@@ -151,7 +155,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "It survives in a single manuscript, usually dated to the twelfth century, the Codex Rossanensis; it was first published at Paris in 1583.",
+   "statement": "It rests on a single manuscript, the Codex Rossanensis, which the volume places in the twelfth century, one notice only as probable. It was first published at Paris in 1583.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -224,15 +228,19 @@
      "words": "The text here is defective"
     },
     {
-     "line": 20237,
-     "words": "Amen. Holy God"
+     "line": 20397,
+     "words": "I believe in one God, etc."
+    },
+    {
+     "line": 20743,
+     "words": "Our Father who art in heaven, etc."
     }
    ]
   },
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Notes mark some words as later, such as \"consubstantial\" and an inserted salutation of Mary. These are the editor's judgments.",
+   "statement": "Notes mark some words as later, such as \"consubstantial\". Words hailing and commemorating Mary are called interpolated and printed only in a footnote. These are the editor's judgments.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -243,6 +251,23 @@
     {
      "line": 20795,
      "words": "past finding out, consubstantial"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The American editor says Mark could not have written the prayer that commemorates \"our holy father Mark\", and that this commemoration would of itself attach his name to the liturgy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21561,
+     "words": "could not have written this"
+    },
+    {
+     "line": 21563,
+     "words": "would of itself attach his name to the liturgy"
     }
    ]
   }
@@ -283,15 +308,14 @@
    "speaker": "The priest",
    "questions": [
     "C7.S3",
-    "C10.S4",
     "C12.S4"
    ],
-   "establishes": "It asks healing for the sick, relief for prisoners and those in bondage, safety for travellers, rain and river flood, and provision for poor, widow, orphan and stranger.",
+   "establishes": "It asks healing for the sick, relief for prisoners and those in bondage, safety for travellers, rain and river flood, and a blessed harvest for the sake of poor, widow, orphan and stranger.",
    "limit": "Words of a set prayer in this rite. They show what was asked for, not what help was given."
   },
   {
    "id": "p3",
-   "label": "Remembering the departed, Mark and Mary",
+   "label": "Remembering the departed and Mark",
    "ref": "Commemorations",
    "lines": [
     20539,
@@ -303,11 +327,10 @@
    },
    "speaker": "The priest and deacon",
    "questions": [
-    "C3.S5",
-    "C7.S7"
+    "C3.S5"
    ],
-   "establishes": "The priest asks rest and the kingdom for those who died in the Lord, naming Mark and Mary among them, and the deacon reads the names of the dead.",
-   "limit": "The notes mark a salutation of Mary as interpolated. The prayers come from one late manuscript."
+   "establishes": "The priest asks peace and the kingdom of heaven for those who died in the Lord, naming Mark especially, and the deacon reads the record of the dead.",
+   "limit": "Words hailing and commemorating Mary stand only in a footnote, where the editor calls them interpolated. The prayers come from one late manuscript."
   },
   {
    "id": "p4",

@@ -10,36 +10,44 @@
   17675,
   18268
  ],
- "in_brief": "An early Christian sermon handed down as Clement's second letter. It urges hearers to think highly of Christ, keep baptism and the flesh pure, repent while they live and give alms. Its author, place and date are disputed.",
+ "in_brief": "An early Christian sermon handed down as Clement's second letter. It urges hearers to think of Christ as of God, keep baptism and the flesh pure, repent while they live and give alms. Its author, place and date are disputed.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Near its close the speaker asks hearers to heed the written words, so as to save themselves and the one who reads an address among them.",
-   "basis": "text",
+   "statement": "The introduction judges it a homily to be read in churches, not a letter. Near its close the speaker addresses brothers and sisters and mentions one who reads an address among them.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 17727,
+     "words": "discovered, that it is a homily to be read in churches"
+    },
     {
      "line": 18229,
      "words": "that ye may save both yourselves and him who"
     },
     {
-     "line": 18227,
-     "words": "I address to you an"
+     "line": 18224,
+     "words": "So then, brothers and sisters"
     }
    ]
   },
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "Professor Riddle reads it as a sermon delivered at public worship after the Scripture lesson, pointing to chapter 19.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "Professor Riddle holds that the author read it at public worship after the Scripture lesson, pointing to chapter 19. A note here says the words may mean the lesson or the homily itself.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
      "line": 17788,
      "words": "after the Scripture lesson"
+    },
+    {
+     "line": 18229,
+     "words": "Scripture-lesson or the homily"
     }
    ]
   },
@@ -51,11 +59,11 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 17690,
+     "line": 17691,
      "words": "generally regarded"
     },
     {
-     "line": 17692,
+     "line": 17693,
      "words": "the diversity of style"
     }
    ]
@@ -133,7 +141,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The speaker calls himself a sinner in every way, not yet free of temptation, who tries to follow righteousness in fear of the coming judgment.",
+   "statement": "The speaker calls himself a sinner in every way, not yet fleeing temptation, who tries to follow righteousness in fear of the coming judgment.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -146,7 +154,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The editors work from a Greek text, and a Syriac version was also found in 1876.",
+   "statement": "The work is known in Greek; Riddle reports one complete Greek copy, and a Syriac version bought by Cambridge in 1876.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -199,17 +207,22 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "The saying in chapter 12 about two becoming one is identified by the editor, following Clement of Alexandria, as from the Gospel according to the Egyptians.",
+   "statement": "The saying in chapter 12 about two becoming one comes, by the editor's note and Riddle's, from the Gospel according to the Egyptians. Clement of Alexandria is named as the authority for this.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 18057,
+     "line": 18058,
      "words": "according to the Egyptians, no longer extant"
     },
     {
-     "line": 17708,
+     "line": 17715,
      "words": "Gospel according to the"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 17794,
+     "words": "Even the citation from the Gospel of the Egyptians"
     }
    ]
   },
@@ -238,12 +251,54 @@
      "words": "The text is doubtful"
     },
     {
-     "line": 17875,
+     "line": 17876,
      "words": "translation are here doubtful"
     },
     {
-     "line": 18010,
+     "line": 18011,
      "words": "evidently corrupt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The preacher urges hearers to confess Christ by deeds, keep the flesh holy and the seal undefiled, repent while in this world, and give alms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17838,
+     "words": "let us confess Him by our works"
+    },
+    {
+     "line": 17966,
+     "words": "Keep the flesh holy and the seal undefiled"
+    },
+    {
+     "line": 17955,
+     "words": "while we are in this world"
+    },
+    {
+     "line": 18167,
+     "words": "alms as repentance from sin"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The introduction here argues that quoting an apocryphal gospel points to a time before the four gospels held sole authority, and that likeness to Hermas makes the two somewhat contemporary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17719,
+     "words": "quotation from the Apocryphal Gospel would not have been made after the"
+    },
+    {
+     "line": 17722,
+     "words": "similarity of idea and exposition"
     }
    ]
   }
@@ -268,7 +323,7 @@
     "C4.S1"
    ],
    "establishes": "The hearers are to think of Christ as of God and judge, and to confess him by doing what he says, not only by calling him Lord.",
-   "limit": "One preacher's exhortation. Some sayings he attributes to the Lord are not in the Gospels, as the editor notes."
+   "limit": "One preacher's exhortation. The editor notes that part of a saying he gives as the Lord's in chapter 4 is not found in Scripture."
   },
   {
    "id": "p2",
@@ -286,10 +341,11 @@
    "questions": [
     "C4.S4",
     "C4.S5",
-    "C3.S5"
+    "C3.S5",
+    "C3.S2"
    ],
-   "establishes": "The speaker urges keeping baptism undefiled and says that after leaving the world there is no further power to confess or repent.",
-   "limit": "One sermon's warning. It does not set out a church rule on penance, and 'the seal' as baptism is called probable by the editor."
+   "establishes": "The speaker urges keeping baptism undefiled, warns of eternal punishment for disobedience, and says that after leaving the world there is no further power to confess or repent.",
+   "limit": "One sermon's warning. It does not set out a church rule on penance, and the editor says only that 'the seal' probably means baptism."
   },
   {
    "id": "p3",
@@ -326,7 +382,7 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "Outsiders admire Christ's words on loving enemies, then scorn them when Christians do not love; the church is said to be spiritual and from the beginning.",
+   "establishes": "Outsiders admire the words Christians give as God's on loving enemies, then scorn them when Christians do not love even their friends. The church is said to be spiritual and from the beginning.",
    "limit": "The preacher's own reproach of his community. It is not an outsider's report."
   },
   {
@@ -348,12 +404,12 @@
     "C7.S5",
     "C3.S1"
    ],
-   "establishes": "Alms is ranked above fasting and prayer as repentance from sin; hearers are to remember the elders' admonition; the deniers are punished with unquenchable fire.",
-   "limit": "A sermon's ranking and warning, not a church rule. The chapter does not define the elders' office."
+   "establishes": "Fasting is ranked above prayer, and alms above both; alms lightens sin. Hearers admonished by the elders are to remember the Lord's commandments at home. Those who denied Jesus suffer unquenchable fire.",
+   "limit": "A sermon's ranking and warning, not a church rule."
   },
   {
    "id": "p6",
-   "label": "The reading in the assembly; riches and waiting",
+   "label": "The unrighteous rich, the righteous afflicted, and waiting",
    "ref": "chapters 19-20",
    "lines": [
     18222,
@@ -365,11 +421,10 @@
    },
    "speaker": "The preacher",
    "questions": [
-    "C14.S1",
-    "C5.S6a"
+    "C14.S1"
    ],
-   "establishes": "Hearers should not be troubled that the unrighteous are rich and God's servants straitened; reward comes later, and godliness is not trade.",
-   "limit": "A consolation to one audience within one sermon. It is not a general teaching about wealth."
+   "establishes": "Hearers are told not to grieve at present affliction, nor be troubled that the unrighteous are rich and God's servants straitened. Reward comes later; a quick one would make godliness a trade.",
+   "limit": "A consolation to one audience within one sermon. It speaks of waiting for a future reward and does not set out why God allows suffering."
   }
  ]
 }

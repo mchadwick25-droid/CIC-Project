@@ -110,7 +110,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "It is addressed to Cresconius. Augustine opens by saying he did not know whether his writing could reach him.",
+   "statement": "It is addressed to Cresconius. Augustine opens by saying he did not know when his writings could reach him, yet did not despair that they would.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -128,8 +128,8 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 41807,
-     "words": "quae Petiliano Cirtensi episcopo uestro iterationem"
+     "line": 41832,
+     "words": "In cuius primis partibus laborasti"
     },
     {
      "line": 24598,
@@ -168,6 +168,10 @@
     {
      "line": 41778,
      "words": "CONTRA CRESCONIVM"
+    },
+    {
+     "line": 24194,
+     "words": "SCRIPTORVM CONTRA DONATISTAS PARS II"
     }
    ]
   },
@@ -204,12 +208,33 @@
      "words": "in qua cum suis se Possidius"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig says all the surviving manuscripts are French and descend from one copy, perhaps written in Merovingian times. He ranks a ninth-century Boulogne manuscript oldest and best.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24607,
+     "words": "quotquot exstant Gallici sunt"
+    },
+    {
+     "line": 24610,
+     "words": "uetustissimus et optimus est"
+    },
+    {
+     "line": 24612,
+     "words": "Bononiensis (Boulogne-sur-Mer) 60"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "the opening, lines 41838-41900, Augustine's review, lines 56475-56495, and Petschenig's preface, lines 24560-24745"
+   "looked_in": "the opening, lines 41800-41900, Augustine's review, lines 56475-56495, and Petschenig's preface, lines 24560-24745"
   }
  ],
  "passages": [
@@ -248,15 +273,15 @@
     "C6.S4"
    ],
    "establishes": "Augustine honours Cyprian yet will not hold his letters as canon; he accepts what agrees with scripture and declines Cyprian's view on baptising heretics.",
-   "limit": "One bishop's rule for reading an earlier bishop, used in a dispute where opponents claimed Cyprian."
+   "limit": "One bishop's rule for reading an earlier bishop, used in a dispute where opponents claimed Cyprian. He also leaves some doubt whether the letters cited are Cyprian's."
   },
   {
    "id": "p3",
-   "label": "Violence, law and a bishop attacked near Calama",
-   "ref": "Book III, chapters 43-49",
+   "label": "Violence, new laws and bishops attacked",
+   "ref": "Book III, chapters 43-48",
    "lines": [
-    48736,
-    49075
+    48662,
+    49030
    ],
    "anchor": {
     "line": 48889,
@@ -267,7 +292,7 @@
     "C9.S5",
     "C14.S6"
    ],
-   "establishes": "He says circumcellion violence led to old laws being revived and new ones made, and tells of Crispinus's presbyter attacking Possidius and of a convert, Restitutus, seized and beaten.",
+   "establishes": "He says circumcellion violence led to old laws being revived and new ones made, and tells of attacks on Catholic bishops, among them Possidius, and of a convert, Restitutus, seized and beaten.",
    "limit": "Accusations by one side in a live quarrel. They show what Augustine charged, not an independent account."
   },
   {
@@ -289,6 +314,26 @@
    ],
    "establishes": "Augustine says Donatists used judges and imperial orders against the Maximianists and accepted baptisms given in that schism without repeating them, so their charges against Catholics fail.",
    "limit": "Augustine's argument from Donatist conduct, in which he chooses and frames the facts."
+  },
+  {
+   "id": "p5",
+   "label": "Should religion be left to free choice?",
+   "ref": "Book III, chapters 50-51",
+   "lines": [
+    49077,
+    49138
+   ],
+   "anchor": {
+    "line": 49118,
+    "words": "libero arbitrio. cur enim non"
+   },
+   "speaker": "Augustine, answering Cresconius",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Cresconius asks to be left to free choice. Augustine answers that kings serve God by forbidding wrongs against religion, but that good Catholics reject killing even heretics, and force must keep to humanity and love.",
+   "limit": "Augustine's defence of laws that favoured his own side. Cresconius's words are quoted only to be answered."
   }
  ]
 }

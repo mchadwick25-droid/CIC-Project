@@ -192,10 +192,14 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The text here is the English of the Ante-Nicene Fathers volume 4. The volume 6 editor regrets that the Edinburgh editors made this letter a mere preface to Origen's answer.",
+   "statement": "The English, headed as Crombie's translation, is that of the Ante-Nicene Fathers volume 4. The volume 6 editor regrets that the letter was made a mere preface to Origen's answer.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 21332,
+     "words": "Translated by the Rev. Frederick"
+    },
     {
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 12885,
@@ -253,6 +257,43 @@
      "words": "Moreover, the style is"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Whether Africanus was a bishop is disputed. The volume 6 translator notes that Dionysius Bar-Salibi calls him bishop of Emmaus; McGiffert thinks he was not a bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12903,
+     "words": "Dionysius Bar-Salibi speaks of Africanus as bishop of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36702,
+     "words": "does not appear to have been a clergyman, or at any rate not a bishop"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The volume 6 editor says the Church Catholic has sustained Africanus's judgment. Origen's reply says Susanna is found in every church in the Greek copy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12884,
+     "words": "with that great author, and the Church Catholic has sustained his"
+    },
+    {
+     "line": 35162,
+     "words": "Susanna, which is found in every Church of Christ in that Greek copy"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -268,7 +309,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "Susanna's prophecy and wordplay called a later forgery",
+   "label": "Daniel's prophecy in Susanna called a modern forgery",
    "ref": "Letter of Africanus, section 1",
    "lines": [
     35059,
@@ -283,8 +324,8 @@
     "C5.S3",
     "C5.S1"
    ],
-   "establishes": "One learned Christian argued from Daniel's manner of prophecy and from Greek wordplay that the Susanna story was a later addition to the book.",
-   "limit": "One man's argument in a private letter. It does not show what churches generally held; Origen's reply defends the story."
+   "establishes": "Africanus argues from Daniel's manner of prophesying, and from wordplay that works in Greek but not in Hebrew, that the Susanna story is a more modern forgery.",
+   "limit": "One man's argument in a letter. It does not show what churches generally held; Origen's reply defends the story."
   },
   {
    "id": "p2",

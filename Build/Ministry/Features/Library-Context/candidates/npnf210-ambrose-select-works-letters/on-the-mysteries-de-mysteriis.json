@@ -34,7 +34,7 @@
    "field": "uncertainty",
    "statement": "The volume's survey says modern writers impugned the work on doctrinal grounds; its editor answers that the same teaching can be paralleled elsewhere in Ambrose.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1177,
@@ -206,14 +206,43 @@
      "words": "3. Among works more or less doubtful are"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors read the \"seal of the Spirit\" as confirmation, and the introduction says the work sets out the doctrine of the Real Presence. Both are the editors' readings of Ambrose's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33066,
+     "words": "seal of the Spirit; the spirit of wisdom"
+    },
+    {
+     "line": 33073,
+     "words": "evidently refers to confirmation"
+    },
+    {
+     "line": 32490,
+     "words": "especially setting"
+    }
+   ]
+  },
+  {
+   "id": "c13",
    "field": "transmission",
-   "looked_in": "the work's introduction, lines 32467-32499, and the survey of writings, lines 1172-1181"
+   "statement": "The volume's preliminary survey calls the received text of Ambrose's works very corrupt and says a critical edition is still wanted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "There is still room for a critical edition"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -330,8 +359,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Answers the doubt that one sees something else: Christ's words of consecration change the elements, as prophets' blessings changed nature.",
-   "limit": "A clear statement of one bishop's teaching at Milan; later doctrinal terms and disputes should not be read into it."
+   "establishes": "Answers the doubt that one sees something else: Christ's words change the elements, as prophets' blessings changed nature. He says that after consecration the Body \"is signified\" and calls it true Flesh.",
+   "limit": "One bishop's teaching to his newly baptised. \"Real Presence\" is the introduction's reading of it; later doctrinal terms and disputes should not be read back into it."
   },
   {
    "id": "p7",
@@ -347,8 +376,7 @@
    },
    "speaker": "Ambrose",
    "questions": [
-    "C7.S2",
-    "C7.S7"
+    "C7.S2"
    ],
    "establishes": "Tells the baptised not to spread the mystery among unbelievers, to keep their lives clean, and calls the food of the sacrament spiritual, not bodily.",
    "limit": "The duty of silence is laid on these new members; the lines do not describe how outsiders were treated at worship."

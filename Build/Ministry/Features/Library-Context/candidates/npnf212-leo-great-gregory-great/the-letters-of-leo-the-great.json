@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf212-leo-great-gregory-great/the-letters-of-leo-the-great",
+ "file": "npnf212_leo-great-gregory-great.xml",
+ "title": "The Letters of Leo the Great (selected)",
+ "row_ids": [
+  "npnf212_leo-great-gregory-great--the-letters-of-leo-the-great",
+  "npnf212_leo-great-gregory-great--the-letters-of-leo-the-great-2"
+ ],
+ "work_lines": [
+  1226,
+  13176
+ ],
+ "in_brief": "A selection of the letters of Leo, bishop of Rome from 440 to 461, with some letters to him, translated by Charles Lett Feltoe. Most complete on the dispute over Eutyches, including the Tome, it also rules on discipline and claims authority for Rome. It is mostly Leo's side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Most letters here are Leo's, as bishop of Rome. The series also prints letters to him, such as from Flavian, Eutyches and the synod of Chalcedon, and imperial ordinances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1430,
+     "words": "Leo, bishop of the city of Rome, to all the bishops"
+    },
+    {
+     "line": 4492,
+     "words": "From Eutyches to Leo"
+    },
+    {
+     "line": 4663,
+     "words": "The first from Flavian, Bp. of"
+    },
+    {
+     "line": 8713,
+     "words": "From the Synod of Chalcedon to Leo"
+    },
+    {
+     "line": 2445,
+     "words": "An Ordinance of Valentinianus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Feltoe says Leo was ordained bishop of Rome in 440 and died late in 461; his earliest extant letter belongs to the first year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "and on Sept. 29 he was ordained both"
+    },
+    {
+     "line": 903,
+     "words": "Late in the year 461"
+    },
+    {
+     "line": 480,
+     "words": "His earliest extant letter belongs likewise"
+    },
+    {
+     "line": 462,
+     "words": "was a momentous one in the life of Leo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Feltoe calls the Eutychian controversy, over how Christ is one person in relation to Godhead and manhood, the chief occupation of Leo's time as bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "With regard to the Letters, the series connected with"
+    },
+    {
+     "line": 367,
+     "words": "the Eutychian controversy—the chief occupation of Leo’s"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Feltoe's selection: the Eutychian series is nearly complete, other matters appear only in specimens, mostly following the Ballerini text in Migne.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "is given nearly complete, whereas only specimens of"
+    },
+    {
+     "line": 375,
+     "words": "The text rendered is for the most part that of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Feltoe, drawing on a 1794 account he could not check, says manuscripts of the letters are mostly of about the 12th or 13th century, with some older.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1018,
+     "words": "these are mostly rather later"
+    },
+    {
+     "line": 1086,
+     "words": "and the translator has no means of knowing whether it is"
+    },
+    {
+     "line": 1084,
+     "words": "The foregoing account is taken from"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Feltoe calls Leo Latin-speaking and infers from his own admitted ignorance of Greek that his education was Christian and Latin. These are English translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 415,
+     "words": "ignorance of Greek, that his education was"
+    },
+    {
+     "line": 420,
+     "words": "Latin-speaking pope and bishop of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters go to bishops in Italy, Gaul, Africa, Spain and the East, to emperors and empresses, and to monks and clergy and people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2059,
+     "words": "To the beloved brothers, the whole body of bishops of"
+    },
+    {
+     "line": 3219,
+     "words": "To Turribius, Bishop of"
+    },
+    {
+     "line": 5676,
+     "words": "To Cæsar Theodosius, the most religious and"
+    },
+    {
+     "line": 5937,
+     "words": "To the Archimandrites of Constantinople"
+    },
+    {
+     "line": 1239,
+     "words": "To the Bishop of Aquileia."
+    },
+    {
+     "line": 2452,
+     "words": "To All the Bishops of Mauritania"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "They include a doctrinal statement (the Tome), rulings on church discipline, answers to a bishop's questions, rebukes, and appeals to rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5103,
+     "words": "To Flavian commonly called"
+    },
+    {
+     "line": 12590,
+     "words": "To Rusticus, Bishop of Gallia"
+    },
+    {
+     "line": 9288,
+     "words": "in rebuke of his self-seeking"
+    },
+    {
+     "line": 5676,
+     "words": "To Cæsar Theodosius, the most religious and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Feltoe says Leo's earliest acts show he understood his office as carrying authority over all Christendom as Peter's successor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 484,
+     "words": "Thus early did he give proof of his"
+    },
+    {
+     "line": 486,
+     "words": "extended over the whole of Christendom as the successor of S."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Feltoe, in 1894, says most English speakers will have little sympathy with Leo's theory of the Pope as universal ruler, though it can be admired.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 949,
+     "words": "of the Pope as universal Ruler of the Church"
+    },
+    {
+     "line": 951,
+     "words": "will have but little sympathy"
+    },
+    {
+     "line": 379,
+     "words": "Charles Lett Feltoe . Fornham All Saints"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Leo maintains that Chalcedon's canon on Constantinople violates Nicaea's decrees; Feltoe says Leo confused the canons of Nicaea with those of Sardica.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 805,
+     "words": "maintains, is in direct violation of the decrees of Nicæa"
+    },
+    {
+     "line": 812,
+     "words": "between the Nicene canons and those of Sardica"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Feltoe reports that the Tome was not read at Ephesus in 449, and that at Chalcedon in 451 it was received, objected to by some, then adopted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 649,
+     "words": "“Tome” was not read at all"
+    },
+    {
+     "line": 754,
+     "words": "At the second session (Oct. 10), the Tome was read by"
+    },
+    {
+     "line": 777,
+     "words": "in the interval, the Tome was adopted"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Feltoe's prefatory note and introduction, lines 338-992; letter headings and closings were only sampled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Slaves and serfs not to be ordained",
+   "ref": "Letter IV, chs. 1-2",
+   "lines": [
+    1424,
+    1499
+   ],
+   "anchor": {
+    "line": 1452,
+    "words": "Men are admitted commonly to the Sacred Order"
+   },
+   "speaker": "Leo, to the bishops of Campania, Picenum, Etruria and the provinces",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Leo forbids ordaining slaves and tied tenants without their masters' consent, saying it pollutes the ministry and infringes masters' rights.",
+   "limit": "One bishop's ruling for Italy, in harsh terms. The footnote's defence of it is the 1890s translator's, not Leo's."
+  },
+  {
+   "id": "p2",
+   "label": "Peter the rock and Rome's authority",
+   "ref": "Letter X, chs. 1-2",
+   "lines": [
+    2059,
+    2146
+   ],
+   "anchor": {
+    "line": 2081,
+    "words": "that He has placed the principal charge on the"
+   },
+   "speaker": "Leo, to the bishops of the province of Vienne",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Leo says Christ gave Peter chief charge, that Rome has long received appeals from Gaul, and that Hilary of Arles has broken from Peter.",
+   "limit": "Leo's case against an opponent he is deposing. Hilary's side is not given, and Gallic bishops need not have agreed."
+  },
+  {
+   "id": "p3",
+   "label": "How a bishop should be chosen",
+   "ref": "Letter X, ch. 6",
+   "lines": [
+    2293,
+    2342
+   ],
+   "anchor": {
+    "line": 2316,
+    "words": "He who is to govern all"
+   },
+   "speaker": "Leo, to the bishops of the province of Vienne",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Leo condemns forced ordinations and requires clergy consent, the testimony of leading people and the laity's approval, since one who governs all should be chosen by all.",
+   "limit": "A rule Leo lays down, prompted by Hilary's alleged use of soldiers. It does not show how elections usually went."
+  },
+  {
+   "id": "p4",
+   "label": "Praise for laws against Priscillian",
+   "ref": "Letter XV, ch. 1",
+   "lines": [
+    3229,
+    3290
+   ],
+   "anchor": {
+    "line": 3282,
+    "words": "help to the Church’s law of gentleness"
+   },
+   "speaker": "Leo, to Bishop Turribius of Astorga",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Leo approves that Priscillian and most of his followers were put to death by public law, saying the Church avoids bloodshed yet is helped by stern imperial decrees.",
+   "limit": "Leo's later judgement on an execution, from a letter against Priscillianists in Spain. It reports his view, not the trial itself."
+  },
+  {
+   "id": "p5",
+   "label": "One person, two natures",
+   "ref": "Letter XXVIII (the Tome), chs. 3-4",
+   "lines": [
+    5260,
+    5439
+   ],
+   "anchor": {
+    "line": 5367,
+    "words": "each nature is in equal reality present"
+   },
+   "speaker": "Leo, to Bishop Flavian of Constantinople",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Leo says Christ is one person who is truly God and truly man, each nature doing what is proper to it, and his manhood less than the Father.",
+   "limit": "A statement against Eutyches. A footnote says some bishops at Chalcedon objected to part of it as sounding like Nestorius."
+  },
+  {
+   "id": "p6",
+   "label": "Against Constantinople's claim",
+   "ref": "Letter CVI, chs. 1-3",
+   "lines": [
+    9285,
+    9394
+   ],
+   "anchor": {
+    "line": 9340,
+    "words": "grieve, beloved, that you have fallen into this too"
+   },
+   "speaker": "Leo, to Bishop Anatolius of Constantinople",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Leo welcomes the victory over error but rebukes Anatolius for seeking rank over Alexandria and Antioch, saying no synod can overrule Nicaea's canons.",
+   "limit": "One side of a dispute about rank. The translator argues that Leo confused Nicaea's canons with those of Sardica."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop who wants to resign",
+   "ref": "Letter CLXVII, ch. 2",
+   "lines": [
+    12630,
+    12677
+   ],
+   "anchor": {
+    "line": 12636,
+    "words": "live in quietness and ease than continue in the office"
+   },
+   "speaker": "Leo, to Bishop Rusticus of Narbonne",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Leo urges a discouraged bishop to stay in office, since a ship needs its helmsman, and to hate sins rather than people.",
+   "limit": "Encouragement to one bishop. We hear Rusticus's wish only through Leo's reply."
+  },
+  {
+   "id": "p8",
+   "label": "Clergy wives, concubines and daughters",
+   "ref": "Letter CLXVII, Questions 3-6",
+   "lines": [
+    12732,
+    12796
+   ],
+   "anchor": {
+    "line": 12759,
+    "words": "joined to a man is his wife, even as every son"
+   },
+   "speaker": "Leo, answering Bishop Rusticus's questions",
+   "questions": [
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "Leo tells higher clergy to keep their wives but end sexual relations, and holds that a concubine is not a wife, comparing the difference to that between bondwoman and freewoman.",
+   "limit": "Rulings for Gaul on one bishop's questions. They state church rules, not how clergy or households actually lived."
+  }
+ ]
+}

@@ -42,14 +42,14 @@
     },
     {
      "line": 78592,
-     "words": "diligentiusque respondens"
+     "words": "has mihi supra memoratus tribunus"
     }
    ]
   },
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is a point-by-point reply: Augustine sets out the words of each letter and then an answer under the headings 'words of the letter' and 'reply'.",
+   "statement": "Book one is a point-by-point reply: Augustine sets out the words of each letter and then his answer, under the headings 'words of the letter' and 'reply to this'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -83,20 +83,24 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The reply is shaped so that even slower readers will not doubt that every point has been answered.",
+   "statement": "Book one is shaped so that even slower readers will not doubt every point has been answered. Book two speaks to Gaudentius directly.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 73586,
      "words": "ut etiam qui sunt ingenio tardiores ad omnia me"
+    },
+    {
+     "line": 77169,
+     "words": "Accepi, Gaudenti, responsionem tuam"
     }
    ]
   },
   {
    "id": "c6",
    "field": "date",
-   "statement": "Both the Latin editor's preface and the 1887 English series date the work to about 420.",
+   "statement": "The Latin editor places Gaudentius's exchange with the tribune about 420; the 1887 English series dates Augustine's work to about 420.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -114,7 +118,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Augustine writes as a defender of the imperial laws; Gaudentius's voice survives only as quoted within the answers.",
+   "statement": "Augustine writes as a defender of the imperial laws. Gaudentius's words reach us here as Augustine sets them out to answer them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -174,6 +178,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 60486,
+     "words": "CONTRA GAVDENTIVM LIBRI II, APPENDLX"
+    },
+    {
      "line": 25,
      "words": "Vol. LIII (Pars III, MDCCCCX, title page at file"
     },
@@ -224,6 +232,25 @@
      "words": "CONTRA GAVDENTIVM DONATI"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A French translation, printed in 1869 in Raulx's edition of Augustine's works, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10454,
+     "words": "REFUTATION I>e la cloctriiao de Oaudentins",
+     "file": "augustine_oeuvres-completes-tome13-donatistes-slice-fra_raulx1869.txt"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1869",
+     "file": "augustine_oeuvres-completes-tome13-donatistes-slice-fra_raulx1869.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -258,19 +285,19 @@
    "ref": "Book I, ch. 18-19",
    "lines": [
     74178,
-    74250
+    74249
    ],
    "anchor": {
     "line": 74206,
     "words": "ciuitate, fugite in aliam? nempe hoc est quod paulo"
    },
-   "speaker": "Augustine answering Gaudentius",
+   "speaker": "Gaudentius quoted, then Augustine",
    "questions": [
     "C9.S2",
     "C9.S5"
    ],
-   "establishes": "Augustine argues that Christ told the persecuted to flee to another city, so Gaudentius's claim of having nowhere to go shows he is not Christ's hearer.",
-   "limit": "Augustine's argument against Gaudentius. It rests on his view that Catholic pressure is correction, not persecution of Christ's people."
+   "establishes": "Gaudentius says people who might shelter his side are frightened off by threatened confiscation. Augustine answers that Christ promised his hearers cities to flee to, so finding none shows Gaudentius is not one of them.",
+   "limit": "A hardship as Gaudentius reports it, and a hostile answer. Augustine holds that the tribune is pursuing the Donatists' error, not persecuting them."
   },
   {
    "id": "p3",
@@ -308,7 +335,7 @@
     "C9.S2",
     "C5.S1a"
    ],
-   "establishes": "Augustine rejects Razias, who took his own life, as a model: Scripture relates the death without praising it. The Jews, he says, do not hold Maccabees like the Law, but the church receives it.",
+   "establishes": "Augustine rejects Razias, who killed himself, as a model: Scripture relates the death without praising it. Jews do not rank Maccabees with the Law, he says, but the church receives it, to be read soberly.",
    "limit": "One side's reading, answering a Donatist example. This stretch is missing from the one manuscript, so the text rests on printed editions."
   },
   {
@@ -317,7 +344,7 @@
    "ref": "Book I, chs. 34-35",
    "lines": [
     76093,
-    76150
+    76148
    ],
    "anchor": {
     "line": 76097,
@@ -334,10 +361,10 @@
   {
    "id": "p6",
    "label": "What 'catholic' means, from Cyprian",
-   "ref": "Book II, chs. 2-3",
+   "ref": "Book II, ch. 2",
    "lines": [
-    77192,
-    77300
+    77201,
+    77243
    ],
    "anchor": {
     "line": 77205,
@@ -349,6 +376,25 @@
    ],
    "establishes": "Augustine says Cyprian's church spreads light and branches through the whole world, that this is what catholic means, and so Gaudentius's witness speaks against him.",
    "limit": "One side's reading of Cyprian, whom Gaudentius had cited for himself."
+  },
+  {
+   "id": "p7",
+   "label": "Are the persecuted always blessed?",
+   "ref": "Book I, ch. 20",
+   "lines": [
+    74886,
+    75040
+   ],
+   "anchor": {
+    "line": 74901,
+    "words": "Recte ista dicerentur a uobis quaerentibus martyrum gloriam"
+   },
+   "speaker": "Gaudentius quoted, then Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Gaudentius says persecution makes his people's faith most welcome to them, since Christ called the persecuted blessed. Augustine answers that this blessing belongs to those who suffer for righteousness, which he denies them.",
+   "limit": "One side's judgement on whose suffering counts. Most of this chapter is missing from the one manuscript and rests on printed editions."
   }
  ]
 }

@@ -219,7 +219,7 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "It speaks for Rome against the leaders of the sedition, telling them to submit to the presbyters. The Corinthians' side is not given in their own words.",
+   "statement": "It speaks for Rome against the leaders of the sedition, telling them to submit to the presbyters. What it reports of the Corinthian quarrel is Rome's account.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -258,6 +258,23 @@
      "words": "take the noble examples furnished in our own generation"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The translator says the meaning of chapter 44's words on the apostles' instructions about succession is much disputed. Many think the text corrupt, and he gives what seems the simplest sense.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17076,
+     "words": "The meaning of this"
+    },
+    {
+     "line": 17081,
+     "words": "deem the text corrupt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -280,7 +297,7 @@
     "C6.S4"
    ],
    "establishes": "Apostles appointed bishops and deacons and provided for successors; men so appointed, with the whole church's consent, should not be removed without fault.",
-   "limit": "Rome's argument in a dispute, not a neutral account of how every church was ordered.",
+   "limit": "Rome's argument in a dispute, not a neutral account of how every church was ordered. The translator says the wording about the apostles' instructions on succession is much disputed.",
    "read_with": "Chapter XLVII"
   },
   {
@@ -300,7 +317,7 @@
     "C9.S1"
    ],
    "establishes": "Recalls Peter's and Paul's martyrdoms and a great multitude, including women, who suffered tortures.",
-   "limit": "Told to warn against jealousy. It gives no place or number for the suffering beyond these words."
+   "limit": "Told to warn against jealousy, in a few general words. Which persecution is meant is the editor's inference, and he notes that gaps in this chapter's manuscript have been filled."
   },
   {
    "id": "p3",
@@ -354,11 +371,10 @@
    },
    "speaker": "The church at Rome",
    "questions": [
-    "C10.S4",
-    "C8.S3"
+    "C10.S4"
    ],
-   "establishes": "Some among them went into bonds to ransom others, or sold themselves into slavery to feed others.",
-   "limit": "Offered as examples of love to shame sedition; it does not say how common this was."
+   "establishes": "Says many 'among ourselves' gave themselves up to bonds to ransom others, or into slavery to buy food for others.",
+   "limit": "Rome's claim, offered with heathen and biblical examples of love to shame sedition. 'Many' is the letter's word, not a count."
   },
   {
    "id": "p6",
@@ -378,7 +394,7 @@
     "C9.S3"
    ],
    "establishes": "Prays for the needy, for forgiveness and peace, and asks health and stability for rulers to whom God gave power.",
-   "limit": "One church's written prayer in a letter. It is not shown to be a fixed form used at worship."
+   "limit": "One church's written prayer in a letter. These lines alone do not show whether it was used at worship. In this edition this part rests on the manuscript dated 1056."
   },
   {
    "id": "p7",
@@ -397,11 +413,11 @@
     "C6.S8"
    ],
    "establishes": "Calls the schism shameful, worse than the parties Paul faced, and says it has caused many to doubt.",
-   "limit": "Rome's judgment of Corinth; the other side is not heard here."
+   "limit": "Rome's judgment of Corinth, written to end the revolt."
   },
   {
    "id": "p8",
-   "label": "Order in household and church: elders, young, wives, children",
+   "label": "Order among elders, young men, wives and children",
    "ref": "Chapter XXI",
    "lines": [
     16398,
@@ -415,8 +431,8 @@
    "questions": [
     "C8.S7"
    ],
-   "establishes": "Asks reverence for rulers and the aged, training the young in fear of God, and Christian teaching for children.",
-   "limit": "General exhortation; it says what is urged, not what households did."
+   "establishes": "Asks esteem for those who have the rule, honour for the aged, training the young men in the fear of God, guiding wives to good, and Christian training for children.",
+   "limit": "General exhortation; it says what is urged, not what households did. A note allows 'presbyters' for 'the aged'."
   }
  ]
 }

@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-corpus-apologetar/fragments-of-melito-of-sardis",
+ "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+ "title": "Fragments of Melito of Sardis (Otto's edition)",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872--fragments-of-melito-of-sardis"
+ ],
+ "work_lines": [
+  19282,
+  24375
+ ],
+ "in_brief": "Scattered pieces of a second-century bishop of Sardis: a plea to the emperor, a list of Old Testament books, lines on Easter, on Christ and on Isaac. Some Syriac pieces are disputed, and Otto doubts that a whole Syriac defence under Melito's name is his.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Otto presents Melito as bishop of Sardis in Lydia, active under Marcus Aurelius, whose many books are lost apart from titles and a few fragments.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19301,
+     "words": "ecclesiae Sardium in Lydia"
+    },
+    {
+     "line": 19351,
+     "words": "Permultos Melito libros consceripsit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Otto holds that the defence to Marcus Aurelius was delivered late in AD 170. A footnote reports others who put it in 175 or later, or in 177.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19486,
+     "words": "Certe tra-\ndita est Apologia anno 170 exeunte"
+    },
+    {
+     "line": 19554,
+     "words": "anno 175 aut serius scriplam hanc Apologiam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The defence addresses the emperor, asking him to examine the accusers' targets himself and not to allow public plunder of Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21063,
+     "words": "Unum hoc a te"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says Christians in Asia suffer a new persecution under new decrees, with informers plundering them by day and night.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21006,
+     "words": "Quod enim nunquam antea"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The remains are of several kinds: an apology, a dedicatory letter to Onesimus with extracts, and lines from treatises and a sermon on the Passion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20994,
+     "words": "Ex Apologia."
+    },
+    {
+     "line": 21270,
+     "words": "Melito Onesimo fratri salutem"
+    },
+    {
+     "line": 21477,
+     "words": "Ex sermone De passione"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The pieces come through others: Eusebius, Origen and Anastasius of Sinai for Greek ones, and Syriac manuscripts in the British Museum for others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22572,
+     "words": "Servavit hoc fragmentum Eusebius"
+    },
+    {
+     "line": 23237,
+     "words": "Britannici Nitriaco n. 12,156"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Otto says no firm testimony shows that the Syriac oration to Antoninus under Melito's name is his. Others, including its first editor Cureton, accept it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19728,
+     "words": "Certa igitur non exstant firmaque testimonia"
+    },
+    {
+     "line": 19634,
+     "words": "toniana adhuc sub indice lis est"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Ewald denied that three Syriac fragments (XIV to XVI) are Melito's. Otto reports the dispute and ties XVI to the author of XV.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23325,
+     "words": "Fragmenta XIV. XV."
+    },
+    {
+     "line": 23430,
+     "words": "originem ab eodem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "One item printed as a fragment is another, unnamed writer speaking of the books of Irenaeus and Melito. It is testimony about Melito, not his words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21491,
+     "words": "Ex scriptis Melitonis"
+    },
+    {
+     "line": 22905,
+     "words": "Fragmentum Vlll. 47."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Melito speaks as a Christian to a ruler, calling the faith 'our philosophy' that grew up with the empire since Augustus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21091,
+     "words": "3. Nostra enim philosophia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Melito's works are preserved partly in Greek and partly only in Syriac; Otto gives Latin for both.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21718,
+     "words": "Fragmenta a Syro interprete servala"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "In the letter to Onesimus, Melito says he travelled east to the places where these things were preached and done, and learned the Old Testament books accurately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21331,
+     "words": "tem profectus et ad eum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Otto's 1872 Jena volume gives the fragments with Latin and commentary, and the Syriac ones in Syriac and Latin. The scanned Greek and Syriac are damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "et Melitonis quidem fragmenta (XIII—XVI)"
+    },
+    {
+     "line": 9,
+     "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Otto's Melito section, lines 19282-24375: Sardis is his see; where each piece was written is not stated for most"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Plea to the emperor against new decrees",
+   "ref": "Fragment I (from the Apology, via Eusebius)",
+   "lines": [
+    21003,
+    21232
+   ],
+   "anchor": {
+    "line": 21006,
+    "words": "Quod enim nunquam antea"
+   },
+   "speaker": "Melito, as quoted by Eusebius",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "Melito protests new decrees in Asia and informers, asks the emperor to judge for himself, and argues the faith has prospered alongside the empire since Augustus.",
+   "limit": "One bishop's plea, shaped to persuade the ruler. Its account of earlier emperors is advocacy. Latin here translates the Greek."
+  },
+  {
+   "id": "p2",
+   "label": "Christians worship God, not senseless stones",
+   "ref": "Fragment II (from the Apology)",
+   "lines": [
+    21233,
+    21258
+   ],
+   "anchor": {
+    "line": 21247,
+    "words": "Non sumus lapidum nullo"
+   },
+   "speaker": "Melito",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christians serve the one God and his Christ, who is God's Word before the ages.",
+   "limit": "A two-line excerpt from a defence addressed outward. It does not give the reasoning behind it."
+  },
+  {
+   "id": "p3",
+   "label": "Melito's list of Old Testament books",
+   "ref": "Fragment III (letter to Onesimus)",
+   "lines": [
+    21260,
+    21360
+   ],
+   "anchor": {
+    "line": 21338,
+    "words": "Mosis libri quinque, Genesis"
+   },
+   "speaker": "Melito, writing to Onesimus, as quoted by Eusebius",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "A second-century list of the old covenant books, drawn up after enquiry in the East, for a believer who wanted their number and order.",
+   "limit": "One bishop's list, answering one request. It concerns the Old Testament only; compare it book by book before drawing conclusions."
+  },
+  {
+   "id": "p4",
+   "label": "The quarrel at Laodicea about Easter",
+   "ref": "Fragment IV (On Pascha, opening)",
+   "lines": [
+    21363,
+    21388
+   ],
+   "anchor": {
+    "line": 21376,
+    "words": "Servilio Paulo proconsule"
+   },
+   "speaker": "Melito",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Melito says a great dispute about the Pasch arose at Laodicea when Sagaris was martyred, and that these things were written then.",
+   "limit": "An opening sentence only. It does not say here what either side held."
+  },
+  {
+   "id": "p5",
+   "label": "True God and true man",
+   "ref": "Fragment VI (On the Incarnation, book 3)",
+   "lines": [
+    21405,
+    21475
+   ],
+   "anchor": {
+    "line": 21424,
+    "words": "Minime est necessarium"
+   },
+   "speaker": "Melito, as quoted by Anastasius of Sinai",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Christ's miracles after baptism showed his deity, and the thirty years before showed his humanity; he is God and complete man.",
+   "limit": "Reaches us through a much later controversialist. Otto reports doubts some raised from its wording and length of ministry."
+  },
+  {
+   "id": "p6",
+   "label": "Isaac as a figure of Christ",
+   "ref": "Fragments IX and X",
+   "lines": [
+    21515,
+    21712
+   ],
+   "anchor": {
+    "line": 21525,
+    "words": "Nam sicut aries vinetus est,"
+   },
+   "speaker": "Melito",
+   "questions": [
+    "C5.S2c",
+    "C1.S3"
+   ],
+   "establishes": "The bound ram and Isaac are read as figures: Isaac did not suffer, Christ did; the ram redeemed Isaac as the Lord's death saved us.",
+   "limit": "Short excerpts of unnamed origin in Otto's heading. Read the Latin beside the Greek and check the page image."
+  },
+  {
+   "id": "p7",
+   "label": "The Jews blamed for the death of Christ",
+   "ref": "Fragment XVI (Syriac, in Otto's Latin)",
+   "lines": [
+    21838,
+    21912
+   ],
+   "anchor": {
+    "line": 21885,
+    "words": "Israelis mactatus est"
+   },
+   "speaker": "Sermon ascribed to Melito, addressing Israel",
+   "questions": [
+    "C11.S1",
+    "C1.S3"
+   ],
+   "establishes": "A sermon charges Israel with killing its Lord and Creator, saying God was slain by an Israelite hand.",
+   "limit": "Harsh anti-Jewish preaching. Its authorship is disputed. It survives in Syriac; this is Otto's Latin."
+  }
+ ]
+}

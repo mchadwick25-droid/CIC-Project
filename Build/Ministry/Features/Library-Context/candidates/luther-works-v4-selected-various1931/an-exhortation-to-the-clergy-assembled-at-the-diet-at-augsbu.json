@@ -117,24 +117,28 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Luther speaks for the Lutheran side to clergy of the pope's party, mixing sharp accusation with offers of peace.",
+   "statement": "Luther speaks for the Lutheran side to the bishops and clergy, mixing sharp accusation with offers of peace if the Gospel is left free.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16027,
-     "words": "But some will say here"
+     "line": 16252,
+     "words": "clergy are together to blame"
     },
     {
      "line": 17987,
      "words": "that in us you have not enemies, but friends"
+    },
+    {
+     "line": 17993,
+     "words": "not persecute us! We ask nothing more, and never have"
     }
    ]
   },
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "Jacobs says it may be regarded as Luther's own Augsburg Confession, written alongside the Confession and treating many of the same abuses.",
+   "statement": "Jacobs says it may be regarded as Luther's own Augsburg Confession, written at the same time as the Confession and treating many of the same subjects.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -252,6 +256,31 @@
     {
      "line": 9,
      "words": "The OCR is readable with occasional misreadings"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Among the practices Luther attacks are indulgences, private masses, the newer worship of saints, and the ban on clergy marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16168,
+     "words": "They sold the indulgence as the divine grace which"
+    },
+    {
+     "line": 16505,
+     "words": "You yourselves know, dear sirs, what a scandalous"
+    },
+    {
+     "line": 16603,
+     "words": "whole story of these new kinds of saint-worship"
+    },
+    {
+     "line": 17455,
+     "words": "Coelibatus, that is the unmarried state"
     }
    ]
   }
@@ -391,10 +420,9 @@
    },
    "speaker": "Luther, speaking for the Lutherans",
    "questions": [
-    "C6.S1",
-    "C6.S4"
+    "C6.S1"
    ],
-   "establishes": "He offers to do the bishops' preaching work without pay and leave them lordship and property, if the Gospel is left free.",
+   "establishes": "He offers that Lutherans do the bishops' preaching work without pay, leaving them lordship and property, and even help restore episcopal power, if the Gospel is left free.",
    "limit": "An offer on stated conditions from one side; he calls the opponents' cause utterly bad."
   },
   {

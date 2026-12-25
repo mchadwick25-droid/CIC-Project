@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/exegetical-fragments-of-dionysius-of-alexandria",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Fragments of scripture comment and doctrine under the name of Dionysius of Alexandria",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--exegetical-fragments-of-dionysius-of-alexandria"
+ ],
+ "work_lines": [
+  11706,
+  12784
+ ],
+ "in_brief": "Short pieces printed under Dionysius of Alexandria: comment on Ecclesiastes and on Christ's prayer in Gethsemane, notes on the Son's eternity and one substance, and a plea to receive penitents. They reach us through later collections and manuscripts, and not every attribution is equally firm.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints these as exegetical fragments of Dionysius of Alexandria. They are separate pieces drawn from different sources, and the attribution of each is not equally firm.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11700,
+     "words": "Exegetical Fragments of Dionysius"
+    },
+    {
+     "line": 12749,
+     "words": "fragment, probably by the Alexandrian Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The piece on receiving the lapsed is only probably by Dionysius of Alexandria, according to the note. It may come from a work On Penitence mentioned by Jerome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12749,
+     "words": "fragment, probably by the Alexandrian Dionysius"
+    },
+    {
+     "line": 12750,
+     "words": "an excerpt from his works On Penitence"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "One passage on Gethsemane argues from what 'the fathers' call a disposition and attacks talk of a 'gnomic will' in the Lord. This may be a later voice; treat it warily.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12311,
+     "words": "For if the fathers"
+    },
+    {
+     "line": 12319,
+     "words": "things, bears a gnomic will?"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The notes trace the pieces to later collections and manuscripts, among them Gallandi's library of the Fathers, Vatican codices, and a theological compilation by Euthymius Zigabenus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11713,
+     "words": "the Bibliotheca Veterum Patrum of Gallandi"
+    },
+    {
+     "line": 12615,
+     "words": "Vatican Codex 1611"
+    },
+    {
+     "line": 12732,
+     "words": "From the Panoplia of Euthymius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The note says the short comment on John 8:12 comes from a Vatican manuscript of about the tenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12694,
+     "words": "Edited from the Vatican Codex 1996"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The second and third pieces give two forms of comment on Christ's prayer about the cup. The note says the third is longer and fuller and comes from a complete codex.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12416,
+     "words": "fragment from the Vatican Codex, 1611, fol. 291."
+    },
+    {
+     "line": 12419,
+     "words": "longer and fuller form"
+    },
+    {
+     "line": 12422,
+     "words": "This text is taken from a complete codex."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The set holds verse-by-verse comment on Ecclesiastes and on Luke 22, short notes on John 8:12 and on one substance, and a plea about penitents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11718,
+     "words": "A Commentary on the Beginning"
+    },
+    {
+     "line": 12119,
+     "words": "The Gospel According"
+    },
+    {
+     "line": 12698,
+     "words": "Now this word"
+    },
+    {
+     "line": 12748,
+     "words": "On the Reception of the Lapsed to Penitence."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer reads Ecclesiastes as a Christian: he ties its words to Christ, the Church, the resurrection and the Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11948,
+     "words": "Christ is the head"
+    },
+    {
+     "line": 12071,
+     "words": "expect through the new Adam"
+    },
+    {
+     "line": 11783,
+     "words": "not the knowledge of the Holy Spirit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "On Gethsemane he holds together that the Saviour was truly man, not merely in appearance, and that the will of the Son is not different from the Father's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12254,
+     "words": "the Saviour was man by nature and in reality"
+    },
+    {
+     "line": 12300,
+     "words": "the will of the Son is not one thing"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The piece on penitence protests that Christians are harshly turning away wanderers who approach them, unlike Christ the good Shepherd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12756,
+     "words": "But now we are doing the opposite"
+    },
+    {
+     "line": 12760,
+     "words": "harshly spurn such a one"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The pieces were written in Greek; the notes quote Greek wording and compare a longer text with Gallandi's Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12419,
+     "words": "than in the Greek of Gallandi"
+    },
+    {
+     "line": 12128,
+     "words": "παρενεγκεῖν ."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English translation by S. D. F. Salmond in volume 6 of the Ante-Nicene Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7640,
+     "words": "[Translated by the Rev. S. D. F."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the headings and notes of each fragment, lines 11706-12784, and the introductory notices, lines 7636-7858"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the openings of the fragments, lines 11718-11730, 12119-12131, 12698-12700, 12736-12757"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What remains when pleasures and possessions pass",
+   "ref": "On Ecclesiastes 2:4-12",
+   "lines": [
+    11838,
+    11902
+   ],
+   "anchor": {
+    "line": 11897,
+    "words": "desire the righteously profitable"
+   },
+   "speaker": "The commentator, speaking partly in Solomon's voice",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "He reads Solomon's great works as profiting the soul nothing; only wisdom stays with its owner, so one should labour for what reaches beyond the sun.",
+   "limit": "One interpreter's comment on one passage, in a fragmentary commentary."
+  },
+  {
+   "id": "p2",
+   "label": "A time for everything, read in Christian terms",
+   "ref": "On Ecclesiastes 3:3-11",
+   "lines": [
+    12051,
+    12114
+   ],
+   "anchor": {
+    "line": 12081,
+    "words": "A time to keep the Scripture"
+   },
+   "speaker": "The commentator",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c"
+   ],
+   "establishes": "He applies the 'times' to sin, the resurrection, and scripture, saying that before the incarnation the law's letter was kept and cast away when truth came.",
+   "limit": "Brief glosses, offered sometimes as alternatives; not a full theory of interpretation."
+  },
+  {
+   "id": "p3",
+   "label": "Gethsemane: a real man, one will with the Father",
+   "ref": "On Luke 22:42-44",
+   "lines": [
+    12126,
+    12310
+   ],
+   "anchor": {
+    "line": 12254,
+    "words": "the Saviour was man by nature"
+   },
+   "speaker": "The commentator",
+   "questions": [
+    "C1.S6",
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "He reads the prayer as submission, not ignorance; takes the sweat as proof of a real body; and denies that the Son's will differs from the Father's.",
+   "limit": "The text's history is uncertain, and another, longer form of the comment on the cup follows it."
+  },
+  {
+   "id": "p4",
+   "label": "Being tested and falling into temptation",
+   "ref": "Exposition of Luke 22:46",
+   "lines": [
+    12619,
+    12688
+   ],
+   "anchor": {
+    "line": 12665,
+    "words": "should not be tempted, but really"
+   },
+   "speaker": "The commentator",
+   "questions": [
+    "C13.S1",
+    "C14.S1"
+   ],
+   "establishes": "Trouble comes to all, especially saints; to be tempted is not to fall. God tries people to train them, while the devil drives them toward destruction.",
+   "limit": "A fragment from one manuscript, expounding the prayer about temptation."
+  },
+  {
+   "id": "p5",
+   "label": "The eternal Son and one substance",
+   "ref": "On John 8:12 and Of the One Substance",
+   "lines": [
+    12698,
+    12743
+   ],
+   "anchor": {
+    "line": 12741,
+    "words": "they are both one according to nature"
+   },
+   "speaker": "The writer of the two notes",
+   "questions": [
+    "C2.S3",
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "Light and its reflection show the Son as eternal with the Father; root and plant, spring and river show two that are one in nature and substance.",
+   "limit": "Two short excerpts known from later sources; the arguments are by analogy."
+  },
+  {
+   "id": "p6",
+   "label": "Receive those who return",
+   "ref": "On the Reception of the Lapsed",
+   "lines": [
+    12756,
+    12782
+   ],
+   "anchor": {
+    "line": 12779,
+    "words": "Wherefore let us not thrust from us"
+   },
+   "speaker": "A writer probably Dionysius, addressing fellow Christians",
+   "questions": [
+    "C7.S5",
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "He urges gladly taking back those who seek a penitent return and counting them again with the steadfast, as the good Shepherd seeks the lost.",
+   "limit": "Attribution is only probable. The heading speaks of the lapsed; the lines themselves speak of wanderers in general terms."
+  }
+ ]
+}

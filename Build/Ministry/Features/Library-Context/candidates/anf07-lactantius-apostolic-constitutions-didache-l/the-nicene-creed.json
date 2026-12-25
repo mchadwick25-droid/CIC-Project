@@ -10,7 +10,7 @@
   18268,
   18358
  ],
- "in_brief": "The creed set out at Nicaea in 325, with its condemnations of Arian sayings, followed by the clauses the edition lists as authorised at Constantinople in 381. Held editors disagree about which older creed it was built from.",
+ "in_brief": "The creed set out at Nicaea in 325, with its condemnations of sayings about the Son, followed by the clauses the edition lists as authorised at Constantinople in 381. Held editors disagree about which older creed it was built from, and about that council's part in the added clauses.",
  "claims": [
   {
    "id": "c1",
@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The main text is dated 325. A separate list of added clauses is headed as authorised at Constantinople in 381.",
+   "statement": "The main text is dated 325. A separate list of added clauses is headed as authorised at Constantinople in 381; other held editors question that council's part in them.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 18278,
@@ -104,7 +104,7 @@
    "field": "occasion",
    "statement": "An editor of Athanasius says the added condemnations were aimed at all the leading Arian teachings.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2098,
@@ -116,7 +116,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The condemnations speak in the name of the Catholic and Apostolic Church. They state one side's verdict and do not report the opponents' own arguments.",
+   "statement": "The condemnations speak in the name of the Catholic and Apostolic Church, so the text gives the verdict of the side that prevailed at the council.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -128,7 +128,7 @@
   },
   {
    "id": "c8",
-   "field": "audience",
+   "field": "relationship",
    "statement": "This edition calls it the creed made the liturgical symbol of Christendom and the expression of catholic orthodoxy.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
@@ -201,12 +201,86 @@
      "file": "npnf214_seven-ecumenical-councils.xml"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Schaff finds it questionable whether the council of 381 adopted a new creed. He says the added clauses existed by 374 and were not generally received until 451.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2945,
+     "words": "questionable whether the Council of Constantinople adopted a new creed",
+     "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
+    },
+    {
+     "line": 2954,
+     "words": "not generally received till 451",
+     "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor of the council documents reports, and resists, Hort's view that the council of 381 set forth no creed and Harnack's that it did not accept this one.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13304,
+     "words": "the First Council of Constantinople never set forth",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+     "line": 13330,
+     "words": "the Council of 381 did not accept this creed",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "Schaff prints the creed of 325 in Greek, following Eusebius and the Acts of Chalcedon, beside a Latin form taken from Hilary of Poitiers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5915,
+     "words": "The Greek text after",
+     "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
+    },
+    {
+     "line": 5924,
+     "words": "The Latin form from",
+     "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "This edition says the enlarged creed was ratified at Ephesus in 431, with a decree against composing any other faith. The decree's own words name the faith defined at Nicaea.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18344,
+     "words": "solemnly ratified by the Council of Ephesus"
+    },
+    {
+     "line": 18350,
+     "words": "defined by the holy Fathers assembled in the city of Nice"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "language",
-   "looked_in": "creed and its notes, lines 18268-18358"
+   "field": "audience",
+   "looked_in": "whom the council first addressed: the creed and its notes, lines 18268-18358, and Eusebius's letter to his diocese in the Athanasius volume, lines 19546-19700"
   }
  ],
  "passages": [
@@ -225,8 +299,7 @@
    "speaker": "The council's confession",
    "questions": [
     "C1.S2",
-    "C2.S5",
-    "C2.S3"
+    "C2.S5"
    ],
    "establishes": "The Son is begotten not made, of one substance with the Father, came down, became man, suffered, rose and will come to judge.",
    "limit": "The printed English breaks off the Spirit clause with 'etc.'. It states belief and gives no argument for it."
@@ -268,10 +341,11 @@
    "questions": [
     "C2.S3",
     "C2.S4",
-    "C4.S5"
+    "C4.S5",
+    "C2.S5"
    ],
    "establishes": "Added clauses on the Spirit as Lord and giver of life, one catholic and apostolic church, one baptism and the coming life.",
-   "limit": "A list of additions only. The note on 'proceedeth from the Father' calls the western Filioque true but without authority here, the editor's view."
+   "limit": "A list of additions only. Other held editors question whether the council of 381 framed them. The note calling the western Filioque true but without authority here is the editor's view."
   }
  ]
 }

@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letters end by naming Clement, disciple of Peter. Professor Riddle judged the evidence against that claim conclusive; some scholars, the translator reports, defended it.",
+   "statement": "Headings and closing note name Clement, disciple of Peter. Professor Riddle judged the evidence against this conclusive; the translator reported able defenders of it and called the question still unsettled.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -30,6 +30,10 @@
     {
      "line": 4733,
      "words": "Both have argued strenuously for the genuineness"
+    },
+    {
+     "line": 4722,
+     "words": "question remained as far from positive settlement as ever"
     }
    ]
   },
@@ -74,7 +78,7 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "Jerome, writing against Jovinian, says Clement, successor of Peter, wrote letters almost wholly about virgin purity to those who held themselves eunuchs for the kingdom.",
+   "statement": "Jerome, against Jovinian, says Clement, successor of Peter, wrote letters almost wholly about virgin purity to those called eunuchs for the kingdom. Riddle takes this to show he knew these letters.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -87,6 +91,10 @@
      "file": "npnf206_jerome-principal-works.xml",
      "line": 34760,
      "words": "the whole of his discourse to the subject of virgin purity"
+    },
+    {
+     "line": 4665,
+     "words": "Jerome was acquainted with the writings"
     }
    ]
   },
@@ -159,7 +167,7 @@
    "field": "language",
    "statement": "It is generally admitted, the translator says, that the letters were first written in Greek; the text found and translated here is Syriac.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 4727,
@@ -225,14 +233,26 @@
      "words": "has probably mistaken the meaning"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "place",
-   "looked_in": "a place of writing: the introductory notices, lines 4645-4744; the translator elsewhere reports a suggested Eastern origin"
+   "statement": "Many, the translator reports, have argued from supposed references to celibates living with women that the letters were probably composed in the Eastern church in about the third century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4728,
+     "words": "argued that they contain plain references to the"
+    },
+    {
+     "line": 4730,
+     "words": "therefore they were probably composed in the Oriental"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -268,7 +288,7 @@
    },
    "speaker": "The writer",
    "questions": [],
-   "establishes": "Celibates living or travelling with maidens are condemned, as are idle people going house to house, teaching and exorcising for gain, and those eager to be teachers.",
+   "establishes": "Men who, claiming piety, live or travel alone with maidens are condemned, as are idle people going house to house, teaching and exorcising for gain, and those eager to be teachers.",
    "limit": "A polemic against behaviour the writer had heard of by report. It implies such practices existed but not how common they were."
   },
   {
@@ -325,8 +345,7 @@
    },
    "speaker": "The writer, speaking as \"we\"",
    "questions": [
-    "C11.S2",
-    "C7.S4"
+    "C11.S2"
    ],
    "establishes": "Among non-Christians they behave with restraint, do not minister during drunken feasts, and will not sing psalms or read Scripture to them, lest they resemble hired entertainers.",
    "limit": "One group's rule about performing sacred things for unbelievers; it does not describe all Christian dealings with outsiders."

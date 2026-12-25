@@ -219,6 +219,23 @@
      "words": "And this is Simon the"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The work twice lays Jesus' death on \"the Jews\": the child foretells that they will crucify him, and the narrator says they pierced his side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40969,
+     "words": "the Jews will crucify me at Jerusalem"
+    },
+    {
+     "line": 41205,
+     "words": "the Jews transfixed with a lance"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,8 +267,7 @@
    },
    "speaker": "the narrator, with the infant Jesus, Mary and an old woman",
    "questions": [
-    "C1.S2",
-    "C1.S7"
+    "C1.S2"
    ],
    "establishes": "The infant tells Mary from the cradle that he is Son of God and Logos. In the cave an old Hebrew woman is healed by touching him.",
    "limit": "A later legend that claims an old source. It shows what was told about Jesus, not what happened at his birth."
@@ -309,7 +325,6 @@
    },
    "speaker": "the narrator, with Mary and several women",
    "questions": [
-    "C7.S7",
     "C13.S3"
    ],
    "establishes": "Women appeal to Mary for sick children and for leprosy. Healing comes through Jesus' wash water or clothes, and Mary sometimes tells them to thank God.",

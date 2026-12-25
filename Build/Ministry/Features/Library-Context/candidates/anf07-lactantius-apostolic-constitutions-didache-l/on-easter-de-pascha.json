@@ -122,7 +122,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "It speaks as a churchman praising a particular bishop: Felix is shown winning pagans, guarding the flock and taming a fierce people.",
+   "statement": "The poet praises one bishop: Felix is shown drawing in people who wander in Gentile error, guarding the fold and taming the fierce Saxons.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -133,6 +133,10 @@
     {
      "line": 11192,
      "words": "a crop is produced from a briar"
+    },
+    {
+     "line": 11192,
+     "words": "The Saxon, a fierce nation"
     }
    ]
   },
@@ -159,8 +163,8 @@
    "id": "c8",
    "field": "edition",
    "statement": "This volume prints a prose English version with footnotes giving Latin words and variant readings. The held Latin edition by Leo prints it as Book III, poem 9.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 11102,
@@ -181,7 +185,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Brandt reports that printed editions had ascribed this poem to Lactantius, and he leaves it out of his Lactantius because it survives among Fortunatus's poems.",
+   "statement": "Brandt reports some twenty later manuscripts, and early printings, that give this poem to Lactantius. He leaves it out because it survives among Fortunatus's poems and does not read like Lactantius.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -194,6 +198,11 @@
      "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
      "line": 1394,
      "words": "Non recepi in haue editionem Carmen"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1403,
+     "words": "uiginti fere codicibus recentioribus"
     }
    ]
   },
@@ -244,7 +253,7 @@
     "C7.S6"
    ],
    "establishes": "Easter is praised as the day Christ conquered hell, with spring growth and birdsong joining the praise.",
-   "limit": "A poet's festal praise for one church setting, not an account of how an Easter service was ordered."
+   "limit": "A poet's festal praise, not an account of how an Easter service was ordered."
   },
   {
    "id": "p2",

@@ -190,6 +190,23 @@
      "words": "The iniquity here pointed at has become of"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "He says that some women were offended at veiled virgins, and cries out against hands that dragged off a covering a virgin had chosen to wear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2823,
+     "words": "We are scandalized"
+    },
+    {
+     "line": 2846,
+     "words": "sacrilegious hands, which have had the hardihood to drag off a dress"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -236,7 +253,7 @@
     "C6.S4",
     "C12.S2"
    ],
-   "establishes": "Churches differed: many in Greece veiled virgins, others did not. Tertullian says both sides share one faith and baptism and are one Church.",
+   "establishes": "Most churches in Greece covered their virgins; elsewhere customs differed. Tertullian calls both sides one Church, but says the earlier freedom to choose has broken down and veiled virgins are being uncovered.",
    "limit": "One partisan's report of the practice. The reasons he gives for those who refuse the veil are his account of them."
   },
   {

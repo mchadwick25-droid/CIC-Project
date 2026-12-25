@@ -15,10 +15,14 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The writer names himself Polycrates, says seven relatives were bishops and he is the eighth, and speaks as sixty-five years old in the Lord.",
+   "statement": "The heading names Polycrates, bishop of Ephesus. In the letter he names himself, says seven relatives were bishops and he is the eighth, and gives his age as sixty-five years in the Lord.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 72524,
+     "words": "Bishop of Ephesus"
+    },
     {
      "line": 72614,
      "words": "Moreover I also, Polycrates"
@@ -84,9 +88,9 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The American editor says Polycrates seems to have presided over a synod in 196; the translator says Polycrates died about 200.",
+   "statement": "The American editor says Polycrates seems to have presided over a synod in 196; the translator says he died about 200. The 1890 Eusebius translator dates the synods only to Victor's time as bishop.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 72563,
@@ -95,6 +99,11 @@
     {
      "line": 69986,
      "words": "about 200 a.d."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31246,
+     "words": "We can say only that the synods took place sometime"
     }
    ]
   },
@@ -137,13 +146,17 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "A letter written by a bishop in a dispute, appealing to the graves of respected leaders and to family custom.",
+   "statement": "A letter written by a bishop in a dispute, appealing to respected dead leaders, among them Philip, John and Polycarp, and to family custom.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 72586,
      "words": "saints.  I speak of Philip"
+    },
+    {
+     "line": 72601,
+     "words": "Polycarp, both bishop and martyr at Smyrna"
     },
     {
      "line": 72615,
@@ -188,13 +201,40 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The American editor says the translator of these Remains is B. P. Pratten.",
+   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 69936,
      "words": "collaborator, the Rev. B. P. Pratten"
+    },
+    {
+     "line": 73682,
+     "words": "be worth while to"
+    },
+    {
+     "line": 73691,
+     "words": "All the introductions in these"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Whether Victor actually cut off the Asian churches or only threatened to was debated. The 1890 Eusebius translator holds that Eusebius's Greek shows he did.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31419,
+     "words": "There has been considerable discussion as to whether Victor"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31424,
+     "words": "that he did actually cut off communion with them"
     }
    ]
   }
@@ -215,10 +255,11 @@
    },
    "speaker": "Polycrates, for the Asian churches",
    "questions": [
-    "C7.S6"
+    "C7.S6",
+    "C7.S8"
    ],
    "establishes": "Polycrates names Philip and his daughters, John, Polycarp, Thraseas, Sagaris, Papirius and Melito as keepers of the fourteenth day.",
-   "limit": "His side of a dispute, and his memory of past generations; the identity of Philip is questioned in the footnote."
+   "limit": "His side of a dispute, and his account of past generations. The footnote warns of great confusion around the name Philip."
   },
   {
    "id": "p2",
@@ -239,7 +280,7 @@
     "C6.S3"
    ],
    "establishes": "An Asian bishop answers Rome: he follows inherited custom, has read all Scripture, will obey God rather than men, and has his fellow bishops' approval.",
-   "limit": "One party to the quarrel. It does not record Victor's reply or how the matter ended."
+   "limit": "One party to the quarrel, in an extract. Eusebius tells Victor's response straight after it."
   }
  ]
 }

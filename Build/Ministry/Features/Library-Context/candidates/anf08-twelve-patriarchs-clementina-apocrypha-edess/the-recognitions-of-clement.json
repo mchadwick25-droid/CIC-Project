@@ -11,7 +11,7 @@
   6154,
   20910
  ],
- "in_brief": "A long religious novel in ten books, told as Clement of Rome's own story: his search for truth, Peter's teaching and contests with Simon the magician, and his lost family's reunion. It survives in Rufinus's Latin. Its author is unknown and its date and origins are disputed.",
+ "in_brief": "A long religious novel, told as Clement of Rome's own story: his search for truth, Peter's teaching and contests with Simon the magician, and his lost family's reunion. It survives in Rufinus's Latin. Its author is unknown and its date and origins are disputed.",
  "claims": [
   {
    "id": "c1",
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "perspective",
-   "statement": "The book speaks as Clement in the first person, a Roman troubled by questions about death and the soul who becomes Peter's companion.",
+   "statement": "The book speaks as Clement in the first person, a Roman troubled by questions about death and the soul who becomes Peter's companion and is reunited with his lost family.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 6885,
      "words": "and so clearly who that Prophet was"
+    },
+    {
+     "line": 20871,
+     "words": "with my brothers and our mother"
     }
    ]
   },
@@ -226,7 +230,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Whether Simon stands for Paul is disputed: Riddle reports Baur's view and doubts it; McGiffert says the writer of the Recognitions never thought of it.",
+   "statement": "Whether Simon stands for Paul is disputed: Riddle reports Baur's view and finds it difficult to believe; McGiffert says the thought seems never to have occurred to the writer of the Recognitions.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -261,7 +265,7 @@
   {
    "id": "c15",
    "field": "edition",
-   "statement": "An introduction by Rev. Thomas Smith presents the English; an editor calls the best Latin editions unsatisfactory in text.",
+   "statement": "Rev. Thomas Smith translated the book from Latin, with added notes signed R. by the American editor, Riddle. The introduction calls the text of the best Latin editions unsatisfactory.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -276,6 +280,23 @@
     {
      "line": 6287,
      "words": "but the text is not in a satisfactory"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The closing sentence, in which Peter ordains a follower as bishop at Antioch, stands in only one manuscript; the American editor thinks a scribe added it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20893,
+     "words": "Some scribe, zealous for the authority"
+    },
+    {
+     "line": 20905,
+     "words": "sentence occurs only in one"
     }
    ]
   }
@@ -297,7 +318,7 @@
    "ref": "Book I, chapters 36-43",
    "lines": [
     7502,
-    7672
+    7691
    ],
    "anchor": {
     "line": 7584,
@@ -326,11 +347,10 @@
    "speaker": "Peter narrating, with Gamaliel, Caiaphas, James and an enemy speaking",
    "questions": [
     "C11.S1",
-    "C4.S5",
-    "C6.S1"
+    "C4.S5"
    ],
    "establishes": "James argues from the law and prophets that Jesus is the Christ with two comings; an enemy then stirs violence and throws him down.",
-   "limit": "A story about James, not an eyewitness record. The attacker is identified with Paul only by a manuscript note and editor."
+   "limit": "A story about James, not an eyewitness record. The attacker is left unnamed, though he later gets letters for Damascus; a manuscript note and the American editor take him to be Saul."
   },
   {
    "id": "p3",
@@ -411,7 +431,7 @@
     "C13.S1"
    ],
    "establishes": "Demons enter people through excess and sin; faith, prayer and moderation drive them out in proportion to the believer's faith.",
-   "limit": "A teaching within the romance. It links possession with conduct, which should not be read as this world's general medicine."
+   "limit": "A teaching within the romance, linking possession with conduct; it is one author's view of demons and the body."
   },
   {
    "id": "p7",

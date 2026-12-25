@@ -104,7 +104,7 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "Origen cites a \"Book of James\" for Joseph's sons by a former wife. A note there points to this work, chapter 9; this volume's translator doubts that Origen meant it.",
+   "statement": "Origen says some base Joseph's earlier marriage on the Gospel of Peter or \"The Book of James\". A note there points to this work, chapter 9; this volume's translator doubts that Origen meant it.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -258,6 +258,23 @@
      "words": "he condemns it as Evangelium"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The American editor says none of the apocryphal writings in this collection ever gained general recognition among Christians, though the legends and traditions in them had lasting influence.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    },
+    {
+     "line": 35890,
+     "words": "The sacred legends, the ecclesiastical"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -306,7 +323,7 @@
    },
    "speaker": "The narrator, with Mary's parents, priests and an angel speaking",
    "questions": [],
-   "establishes": "The book has Mary kept from anything unclean, brought to the temple at three, fed by an angel, and at twelve assigned by a sign to a widower.",
+   "establishes": "The book has Mary kept from anything unclean, brought to the temple at three and fed by an angel; when she is twelve, a widower is to be chosen for her by a sign.",
    "limit": "Story, not a record of temple practice. The manuscripts differ on her ages."
   },
   {

@@ -137,7 +137,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "Rufinus says he left out statements on the Trinity he judged corrupt, and added fuller explanations from Origen's other works to clarify obscure places.",
+   "statement": "Rufinus says he left out or adjusted statements on the Trinity he judged corrupt, and added fuller explanations from Origen's other works to clarify obscure places.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -197,7 +197,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The Philocalia, a collection of Origen extracts held here in English, includes Greek passages on scripture taken from this work and from other writings.",
+   "statement": "The Philocalia, a collection of Origen extracts held in English, opens with a chapter on scripture drawn from this work and other writings.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +245,57 @@
      "words": "no adequate reason to doubt the substantial"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A note reports that where Rufinus has Origen ask whether the Spirit is \"born or innate\", Jerome has \"created or not\". Jerome adds that Origen later held only the Father uncreated.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22484,
+     "words": "words which Rufinus has rendered"
+    },
+    {
+     "line": 22489,
+     "words": "Origen declares the Holy Spirit to be third in dignity"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The volume's prefatory notice says the work was written in early life, and that it is fairer to judge Origen by Against Celsus and his homilies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22239,
+     "words": "as this was written in early life"
+    },
+    {
+     "line": 22240,
+     "words": "it is only fair and just"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Jerome, thinking Rufinus unfaithful, made his own translation of the work. The editor says only small portions of it survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22126,
+     "words": "Jerome undertook a new translation of the work"
+    },
+    {
+     "line": 22127,
+     "words": "only small portions of his version have reached our day"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -277,7 +328,7 @@
    "ref": "Book I, ch. 1",
    "lines": [
     22646,
-    22800
+    22811
    ],
    "anchor": {
     "line": 22765,
@@ -297,7 +348,7 @@
    "ref": "Book I, ch. 3",
    "lines": [
     23518,
-    23660
+    23662
    ],
    "anchor": {
     "line": 23587,
@@ -309,7 +360,7 @@
     "C2.S3"
    ],
    "establishes": "He holds that the Spirit is a person of great majesty, needed for saving baptism, and that he has found no scripture calling the Spirit created.",
-   "limit": "Rufinus says he removed or supplemented statements on the Trinity, so the wording of this Latin needs particular caution.",
+   "limit": "Known from Rufinus's Latin. He says he removed or adjusted statements on the Trinity, and Jerome reports that Origen held only the Father uncreated.",
    "read_with": "Rufinus's prologue on his changes."
   },
   {
@@ -358,7 +409,7 @@
    "ref": "Book II, ch. 10",
    "lines": [
     27161,
-    27352
+    27400
    ],
    "anchor": {
     "line": 27294,
@@ -370,7 +421,7 @@
     "C3.S2",
     "C3.S6"
    ],
-   "establishes": "He holds that bodies rise, that each sinner kindles his own fire from his sins, and that the torment of a disordered soul can end in restoration.",
+   "establishes": "He holds that bodies rise and that each sinner kindles his own fire from his sins. He compares God to a physician whose fire is meant to heal and restore souls.",
    "limit": "His own interpretation of the church's threats of eternal fire, not the reading of all believers; he himself mentions others who read the resurrection differently."
   },
   {
@@ -379,7 +430,7 @@
    "ref": "Book II, ch. 9",
    "lines": [
     26971,
-    27055
+    27154
    ],
    "anchor": {
     "line": 27037,
@@ -389,8 +440,8 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "He argues that God made all rational beings equal, and that differences in their condition arise from their own use of free will, not different natures.",
-   "limit": "A speculative answer that reaches back before this life; it belongs to the views later charged against him."
+   "establishes": "He argues that God made all rational beings equal, and that differences in their condition arise from their own free will. He explains Jacob and Esau by the deserts of a previous life.",
+   "limit": "A speculative answer, which he offers \"in my opinion\". The editor lists souls existing before bodies among the views charged against him."
   },
   {
    "id": "p8",

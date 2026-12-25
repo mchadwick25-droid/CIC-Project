@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "He first sets the peasants' sin before them, hoping some may repent, and then instructs the rulers how to act.",
+   "statement": "Luther first sets the peasants' sin before them, hoping some may repent, and then tells rulers how to act: a Christian ruler should pray, offer terms, and then use the sword.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -111,6 +111,10 @@
     {
      "line": 11910,
      "words": "Then I must instruc"
+    },
+    {
+     "line": 12109,
+     "words": "not help, then swiftly grasp the sword"
     }
    ]
   },
@@ -164,7 +168,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Jacobs says it gave great offence, even to friends, and that Luther answered the charge of harshness in an Open Letter.",
+   "statement": "Jacobs says it gave great offence, even to friends; Luther's later Open Letter upheld his views but condemned the lords' severity to those who had surrendered.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -179,6 +183,10 @@
     {
      "line": 12340,
      "words": "In the Open Letter Luther upholds the views"
+    },
+    {
+     "line": 12344,
+     "words": "severe treatment which the lords are inflicting"
     }
    ]
   },
@@ -202,7 +210,7 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "A translator's footnote gives Obrigkeit as the German behind the word for government or rulers.",
+   "statement": "A translator's footnote gives Obrigkeit as the German behind the Bible phrase 'higher powers', which could also be put as 'government' or 'rulers'.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -258,6 +266,27 @@
      "words": "The OCR is readable with occasional misreadings"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Luther charges the peasants with three sins: breaking their sworn obedience, starting a rebellion, and cloaking this with the Gospel, which he calls blasphemy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11914,
+     "words": "The peasants have taken on themselves the burden of three"
+    },
+    {
+     "line": 11945,
+     "words": "In the second place, they are starting a rebellion"
+    },
+    {
+     "line": 11965,
+     "words": "In the third place, they cloak this terrible and horrible sin"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -273,7 +302,7 @@
    "ref": "The three sins",
    "lines": [
     11892,
-    11969
+    12045
    ],
    "anchor": {
     "line": 11914,

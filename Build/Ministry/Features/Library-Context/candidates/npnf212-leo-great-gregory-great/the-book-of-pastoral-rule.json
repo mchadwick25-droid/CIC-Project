@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf212-leo-great-gregory-great/the-book-of-pastoral-rule",
+ "file": "npnf212_leo-great-gregory-great.xml",
+ "title": "The Book of Pastoral Rule, by Gregory the Great",
+ "row_ids": [
+  "npnf212_leo-great-gregory-great--the-book-of-pastoral-rule"
+ ],
+ "work_lines": [
+  23975,
+  30952
+ ],
+ "in_brief": "Gregory, bishop of Rome, wrote this guide for bishops to John of Ravenna at the start of his own time in office. It covers who should rule, how to live, how to teach different kinds of people, and how to guard against pride. It states ideals, not what bishops did.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as the Book of Pastoral Rule of Gregory, pontiff of Rome. Its title is Gregory's own name for it, from a letter to Leander of Seville.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24119,
+     "words": "The Book of Pastoral"
+    },
+    {
+     "line": 23990,
+     "words": "Gregory’s own designation of his work"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to John, bishop of Ravenna, whom Gregory calls brother and fellow-bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24136,
+     "words": "Gregory to his most reverend and most holy brother"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gregory says John reproved him for wishing to hide and escape the burdens of pastoral care, and that the book sets out how heavy he thinks them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24139,
+     "words": "With kind and humble intent"
+    },
+    {
+     "line": 24142,
+     "words": "should appear light, I express with my pen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Barmby dates it to the start of Gregory's time as bishop, from Gregory's letter sending it to Leander.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23998,
+     "words": "The book was issued (as appears from the passage"
+    },
+    {
+     "line": 23999,
+     "words": "at the commencement of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Barmby holds the plan was older: Gregory had sketched it, with part of Book III, in his commentary on Job, begun in Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24003,
+     "words": "further evident from the fact that in his Magna Moralia"
+    },
+    {
+     "line": 24007,
+     "words": "plan of such a treatise"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a treatise of advice in four parts: how to come to high office, how to live in it, how to teach, and how to stay aware of one's weakness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24145,
+     "words": "This book is divided"
+    },
+    {
+     "line": 24152,
+     "words": "teaching aright, with how great consideration"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Barmby says its subject is the office of a bishop, not priestly ministry in the wider modern sense, with preaching and care of souls prominent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24081,
+     "words": "treatises is the office of episcopacy; not the pastoral or priestly"
+    },
+    {
+     "line": 24083,
+     "words": "noteworthy how prominent in Gregory"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Barmby says Gregory Nazianzen's second oration suggested it. Gregory himself cites Nazianzen for the rule that one exhortation does not suit everyone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24071,
+     "words": "the two treatises, that the earlier had suggested the later one"
+    },
+    {
+     "line": 26314,
+     "words": "as long before us Gregory Nazianzen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Barmby reports that the emperor Maurice had it translated into Greek by Anastasius of Antioch, and that councils under Charlemagne in 813 told bishops to study it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24028,
+     "words": "had it translated into Greek"
+    },
+    {
+     "line": 24039,
+     "words": "Previously to this, there is evidence"
+    },
+    {
+     "line": 24045,
+     "words": "the study of it was specially enjoined on"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Barmby says Augustine appears to have taken it to England, on King Alfred's word, and that Alfred translated or paraphrased it into West Saxon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24030,
+     "words": "It appears to have"
+    },
+    {
+     "line": 24033,
+     "words": "made a translation, or rather paraphrase"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The title is Latin, and Barmby says Gregory knew Scripture only in Latin. The text here is Barmby's original English translation of the Benedictine text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23989,
+     "words": "is the one adopted by the Benedictine"
+    },
+    {
+     "line": 24103,
+     "words": "He knew it indeed through the Latin version only"
+    },
+    {
+     "line": 22126,
+     "words": "The Translation now given is an original one"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The volume takes its text from the Benedictine edition as given by Migne, in Patrologia volume 77.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22122,
+     "words": "these Translations is the Benedictine one, as given by Migne"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Barmby warns that Gregory's critical knowledge is often at fault and that far-fetched mystical readings of Scripture abound.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24104,
+     "words": "critical knowledge is frequently at fault; and far-fetched mystical"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Barmby's preface to the work, lines 23975-24111, and the dedication and Part I, lines 24114-24240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The government of souls is the art of arts",
+   "ref": "Part I, ch. 1",
+   "lines": [
+    24173,
+    24255
+   ],
+   "anchor": {
+    "line": 24181,
+    "words": "since the government of souls is the art of arts"
+   },
+   "speaker": "Gregory, to John of Ravenna",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Gregory says no one should take pastoral authority unskilled, and that some seek office for show and are not called by God.",
+   "limit": "A bishop's ideal of who should rule the church. It does not describe how bishops were actually chosen."
+  },
+  {
+   "id": "p2",
+   "label": "A ruler must not sink into worldly business",
+   "ref": "Part II, ch. 7",
+   "lines": [
+    25626,
+    25866
+   ],
+   "anchor": {
+    "line": 25644,
+    "words": "have been put over their"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Gregory faults rulers who forget souls for secular concerns, says earthly matters should be handled by others, and warns against neglecting outward needs too.",
+   "limit": "Moral instruction for church rulers. It shows what Gregory feared, not how common the fault was."
+  },
+  {
+   "id": "p3",
+   "label": "One exhortation does not suit everyone",
+   "ref": "Part III, Prologue and ch. 1",
+   "lines": [
+    26300,
+    26458
+   ],
+   "anchor": {
+    "line": 26314,
+    "words": "as long before us Gregory Nazianzen"
+   },
+   "speaker": "Gregory, citing Gregory Nazianzen",
+   "questions": [],
+   "establishes": "Gregory says teaching must fit the hearer and lists contrasting kinds of people, including men and women, on whom he would lay heavier and lighter demands.",
+   "limit": "A scheme for preachers, stated in pairs. The line on men and women is one brief remark, not a full teaching."
+  },
+  {
+   "id": "p4",
+   "label": "Judging bad superiors",
+   "ref": "Part III, ch. 4",
+   "lines": [
+    26574,
+    26716
+   ],
+   "anchor": {
+    "line": 26669,
+    "words": "rashly the lives of their superiors"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Gregory warns those in charge against bad example, and tells those under them not to attack blameworthy superiors but to keep the yoke of reverence.",
+   "limit": "Counsel to subordinates and superiors in general, using Saul and David. It is one writer's view and does not say what was done about offenders."
+  },
+  {
+   "id": "p5",
+   "label": "Servants and masters",
+   "ref": "Part III, ch. 5",
+   "lines": [
+    26717,
+    26749
+   ],
+   "anchor": {
+    "line": 26732,
+    "words": "they acknowledge not those whom they hold in subjection"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Gregory tells servants not to despise their masters, and masters that those they hold are their equals by nature and fellow-servants.",
+   "limit": "It affirms equal nature while upholding servants' obedience. It does not ask masters to free anyone."
+  },
+  {
+   "id": "p6",
+   "label": "Givers and grabbers",
+   "ref": "Part III, ch. 20",
+   "lines": [
+    28332,
+    28537
+   ],
+   "anchor": {
+    "line": 28448,
+    "words": "God to be saleable"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "Gregory says givers only dispense what is not their own, and that alms cannot buy freedom to go on sinning; he warns the covetous of judgment.",
+   "limit": "Exhortation to hearers, resting on quoted Scripture. It speaks of alms redeeming sins, and should be read with that sentence whole."
+  },
+  {
+   "id": "p7",
+   "label": "Married and single",
+   "ref": "Part III, ch. 27",
+   "lines": [
+    29428,
+    29600
+   ],
+   "anchor": {
+    "line": 29494,
+    "words": "remember that they are joined together for the sake of producing"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Gregory says marriage is for offspring, that pleasure beyond this is a fault readily forgiven, and that tempted single people may marry without blame unless they vowed otherwise.",
+   "limit": "One bishop's moral teaching. It does not show what married people did or what every church required."
+  },
+  {
+   "id": "p8",
+   "label": "The preacher returns to his own weakness",
+   "ref": "Part IV",
+   "lines": [
+    30837,
+    30952
+   ],
+   "anchor": {
+    "line": 30946,
+    "words": "while myself still"
+   },
+   "speaker": "Gregory, ending with an address to John",
+   "questions": [],
+   "establishes": "Gregory warns that success in preaching breeds pride, and ends by calling himself an ill-favoured painter of a handsome man, asking prayer.",
+   "limit": "Self-description in a closing address. It is a statement of humility, not evidence about his conduct."
+  }
+ ]
+}

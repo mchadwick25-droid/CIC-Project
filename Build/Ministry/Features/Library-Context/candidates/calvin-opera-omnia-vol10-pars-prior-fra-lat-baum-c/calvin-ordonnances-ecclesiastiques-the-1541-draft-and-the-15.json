@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-opera-omnia-vol10-pars-prior-fra-lat-baum-c/calvin-ordonnances-ecclesiastiques-the-1541-draft-and-the-15",
+ "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+ "title": "Calvin's Geneva church ordinances (1541 draft and 1561 text), school statutes and opinions (Opera X, part 1)",
+ "row_ids": [
+  "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871--ordonnances-ecclesiastiques-1541-and-1561"
+ ],
+ "work_lines": [
+  60,
+  20181
+ ],
+ "in_brief": "An 1871 edition of Geneva's church ordinances, school statutes and Calvin's replies to questions. The 1541 text is a draft, with official changes shown in footnotes. The file also continues into a volume of letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It holds church and civil ordinances, school statutes, legislative fragments, Calvin's Consilia (replies to questions) and a defence for Jacques de Bourgogne, which the editors say Calvin wrote in French and Balduin put into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "Les ordonnances ecclésiastiques de 1561"
+    },
+    {
+     "line": 455,
+     "words": "novam aliquam eamque ultimam classem Consiliorum"
+    },
+    {
+     "line": 689,
+     "words": "textum dicimus gallicum, deperditum"
+    },
+    {
+     "line": 611,
+     "words": "Medio enim mense Augusto"
+    },
+    {
+     "line": 9159,
+     "words": "FRAGMENTS DES TRAVAUX DE CALVIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1871 editors call Calvin author and promoter of the laws gathered here, and judge that from 1541 nearly everything in church matters depended on him, though city politics did not always follow him.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "autor et promotor fait Calvinus"
+    },
+    {
+     "line": 296,
+     "words": "fere omnia ex eo pependisse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editors identify the 1541 draft as drawn up by Calvin, fellow ministers and six appointed councillors. Another hand added much, articles were struck out, and Calvin added some words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1378,
+     "words": "minute originale du projet d'ordonnances"
+    },
+    {
+     "line": 1383,
+     "words": "Dans la rédaction primitive se trouvent"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The editors say a copyist wrote the 1537 Articles and that their wording is not directly Calvin's, yet hold that he is their real author.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "mais de celle d'un copiste"
+    },
+    {
+     "line": 744,
+     "words": "mais on ne saurait méconnaître qu'il en est"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Headings date the Articles to January 1537, the draft to September and October 1541, the rural church ordinances to February 1547, and the revised ordinances' confirmation to 13 November 1561.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 724,
+     "words": "LE 16. JANVIER 1537"
+    },
+    {
+     "line": 1365,
+     "words": "SEPTEMBRE ET OCTOBRE 1541"
+    },
+    {
+     "line": 4028,
+     "words": "3 FÉVRIER 1547"
+    },
+    {
+     "line": 6773,
+     "words": "le Jeudi 13 de"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editors quote the council register of 13 September 1541: Calvin asked that order be set for the church in writing, and councillors were chosen to confer with the preachers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1389,
+     "words": "Maystre Iehan Calvin nostre evangelique"
+    },
+    {
+     "line": 1394,
+     "words": "esleuz pour havoyer conference avecque les susdits predicans"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The 1561 ordinances speak as public law in the name of the Syndics, the councils and the assembled people, to be observed in the city and its territory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6782,
+     "words": "Nous Syndiques, petit et grand Conseil"
+    },
+    {
+     "line": 6785,
+     "words": "nostre peuple assemblé au son de la trompette"
+    },
+    {
+     "line": 6886,
+     "words": "estably de suivre et garder en nostre ville"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The church ordinances speak as lawmakers: ministers and councillors drafted them and magistrates enacted them, stating how church life ought to be ordered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1425,
+     "words": "Pourtant si nous voulons avoir esglise"
+    },
+    {
+     "line": 6785,
+     "words": "nostre peuple assemblé au son de la trompette"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The ordinances are in French; the school statutes appeared in Latin and French. The Consilia are in French and Latin, and the editors restore French originals they found behind some of Beza's Latin versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5050,
+     "words": "La premiere édition des Ordonnances du Collège"
+    },
+    {
+     "line": 460,
+     "words": "plura vero ex codicibus manuscriptis"
+    },
+    {
+     "line": 461,
+     "words": "nonnulla etiam a Beza in latinum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is volume X, first part, of Calvin's collected works (Corpus Reformatorum 38), edited by Baum, Cunitz and Reuss and printed at Braunschweig in 1871, held here as uncorrected OCR.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "VOLUMNIS XXXVIII. PARS PRIOR."
+    },
+    {
+     "line": 89,
+     "words": "YOLTTMINIS X. PARS PRIOR."
+    },
+    {
+     "line": 78,
+     "words": "EDIDERUNT GÜILIELMÜS BAUM EDUAEDUS"
+    },
+    {
+     "line": 95,
+     "words": "SCHWETSCHKE ET FILIUM."
+    },
+    {
+     "line": 102,
+     "words": "1 8 7 1."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors say the General Council passed the final 1541 text on 20 November; it survives in a copy in the Company of Pastors' registers, and its variants are printed under the draft.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1429,
+     "words": "ce fut le dimanche 20"
+    },
+    {
+     "line": 1437,
+     "words": "copie placée en tête des Registres"
+    },
+    {
+     "line": 1446,
+     "words": "Nous donnons sous le texte toutes les variantes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The main 1541 text is the draft, not the law as passed. Read the footnotes: on the Lord's Supper the draft asks monthly, and an addition in another hand orders four times a year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2240,
+     "words": "Parquoy sera bon que tousiours unesfois le"
+    },
+    {
+     "line": 2254,
+     "words": "Toutesfoys pour au present y avons advise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The editors say the 1541 ordinances were apparently never printed; later edicts and disputed changes led to one collected text, which the council register says Calvin reviewed in November 1561.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6788,
+     "words": "Les Ordonnances ecclésiastiques de 1541 ne furent pas"
+    },
+    {
+     "line": 6824,
+     "words": "qui les a revenz comme ilz sont reduiz par escript"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors took the Consilia partly from Beza's collection and partly from manuscripts, some printed for the first time; most reached them without date or the names of those asking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "et plerumque abaque die"
+    },
+    {
+     "line": 460,
+     "words": "plura vero ex codicibus manuscriptis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Not all words under Consilia are Calvin's: one item is a paper an inquisitor gave to prisoners at Lyon, to be passed to Calvin, arguing that the ban on images does not bind Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14095,
+     "words": "COPPIE D'UN PAPPIEK DE L'INQUISITEUR HORRYS"
+    },
+    {
+     "line": 14128,
+     "words": "Tiercement le précepte donne au vieil Israel"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This file runs on past the 1871 volume into the 1872 second part, a collection of letters to and from Calvin. Those letters are not part of this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20190,
+     "words": "PARS POSTERIOR"
+    },
+    {
+     "line": 20283,
+     "words": "EPISTOLICUS CALVINIANUS"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Four orders of office and the choosing of pastors",
+   "ref": "1541 draft, offices and pastors",
+   "lines": [
+    1362,
+    1603
+   ],
+   "anchor": {
+    "line": 1368,
+    "words": "seigneur a jnstitue pour le gouvernement"
+   },
+   "speaker": "Ministers and commission, in a draft with insertions by another hand",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Names pastors, doctors, elders and deacons; pastors are examined in doctrine and life, chosen by ministers, presented to the council and received by the faithful's common consent.",
+   "limit": "A 1541 proposal for Geneva; footnotes show the council's changes. It describes a rule, not how elections went."
+  },
+  {
+   "id": "p2",
+   "label": "How often the Lord's Supper, and who comes",
+   "ref": "1541 draft, De la cène",
+   "lines": [
+    2228,
+    2297
+   ],
+   "anchor": {
+    "line": 2231,
+    "words": "Puys que la cène a este jnstituee"
+   },
+   "speaker": "The draft of ministers and commission, with a council change noted",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The draft asks for the Supper monthly in the city; a note replaces this with four times a year. Children must first profess their faith; strangers and newcomers are urged to present themselves.",
+   "limit": "Read with footnote 2 at lines 2254-2258. It shows a proposal and its alteration, not attendance."
+  },
+  {
+   "id": "p3",
+   "label": "Elders, admonition and exclusion from the Supper",
+   "ref": "1541 draft, De l'ordre envers les grans",
+   "lines": [
+    2536,
+    2687
+   ],
+   "anchor": {
+    "line": 2561,
+    "words": "Sil y a quelqun qui dogmatise"
+   },
+   "speaker": "The draft of ministers and commission; final wording in note 1",
+   "questions": [
+    "C6.S5",
+    "C7.S2"
+   ],
+   "establishes": "Sets graded correction by elders and ministers, up to exclusion from the Supper and report to the magistrate; the added final article gives ministers no civil jurisdiction.",
+   "limit": "A rule on paper for Geneva and its villages. Whether it was applied so is not shown here."
+  },
+  {
+   "id": "p4",
+   "label": "Care of the poor, the hospital and begging",
+   "ref": "1541 draft, deacons",
+   "lines": [
+    2030,
+    2204
+   ],
+   "anchor": {
+    "line": 2034,
+    "words": "H y en a eu tousiours deux espèces"
+   },
+   "speaker": "The draft of ministers and commission",
+   "questions": [
+    "C10.S4",
+    "C6.S6"
+   ],
+   "establishes": "Describes two kinds of deacons, receivers of goods and carers for the sick; provides for a hospital, a doctor and surgeon for the poor, and a ban on begging.",
+   "limit": "A 1541 plan for one city; the notes show later wording. The deacons here are officers for the poor."
+  },
+  {
+   "id": "p5",
+   "label": "Children's catechism before the Supper",
+   "ref": "1541 draft, on little children",
+   "lines": [
+    2455,
+    2529
+   ],
+   "anchor": {
+    "line": 2458,
+    "words": "Que touz citoyens et habitans ayent"
+   },
+   "speaker": "The draft of ministers and commission",
+   "questions": [
+    "C8.S7",
+    "C7.S2"
+   ],
+   "establishes": "Parents must send children to Sunday noon catechism; a child recites the sum of it and professes faith before being admitted to the Supper.",
+   "limit": "A requirement set out in a draft, with footnoted changes. It states a rule, not a report of what children did or experienced."
+  },
+  {
+   "id": "p6",
+   "label": "Elders, syndics and the excommunicated: clarifications of 1560",
+   "ref": "1561 ordinances, edict of 9 February 1560",
+   "lines": [
+    8871,
+    9132
+   ],
+   "anchor": {
+    "line": 8872,
+    "words": "neuvième de Février 1560"
+   },
+   "speaker": "The Syndics and councils of Geneva, answering the ministers' requests",
+   "questions": [
+    "C6.S1",
+    "C7.S2"
+   ],
+   "establishes": "The councils rule that a syndic sits in Consistory as an elder without his baton, ministers are consulted in choosing elders, and obstinate excommunicates are declared in the churches.",
+   "limit": "A magistrates' edict, reprinted in the 1561 collection. It gives the council's account of the abuses it corrects."
+  },
+  {
+   "id": "p7",
+   "label": "A letter on lending at interest",
+   "ref": "Consilia, De usuris",
+   "lines": [
+    17398,
+    17683
+   ],
+   "anchor": {
+    "line": 17427,
+    "words": "escritures par lequel toute usure soit totallement"
+   },
+   "speaker": "Calvin, writing to a friend who asks for someone else",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Calvin argues Scripture does not condemn all interest, judges it by equity and charity, and sets limits, the first being that no interest be taken from the poor.",
+   "limit": "Private, hedged advice. The editors note that the French word usure does not carry today's sense of usury."
+  },
+  {
+   "id": "p8",
+   "label": "Leaving a spouse to escape persecution",
+   "ref": "Consilia, Response à cinq questions, article 1",
+   "lines": [
+    17990,
+    18052
+   ],
+   "anchor": {
+    "line": 17993,
+    "words": "Sur larticle premier où on demande"
+   },
+   "speaker": "A reply signed by Calvin, per the editors' note",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Advises that a believer should not leave a spouse lightly, only under pressing danger; such separation does not dissolve the marriage or permit remarrying without proven cause for divorce.",
+   "limit": "One reply to questions from a time of persecution; the editors say the minute bears no address."
+  }
+ ]
+}

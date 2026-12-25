@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Possidius is known as bishop of Calama; the 1919 editor adds that he succeeded Megalius there, probably in 397.",
+   "statement": "Possidius is known as bishop of Calama. The 1919 editor says he succeeded Megalius there in 397.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 325,
@@ -131,7 +131,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Possidius writes as a devoted Catholic ally: he calls the Donatist bishops unrighteous men and presents their condemnation at Carthage as an advance for the Church.",
+   "statement": "Possidius writes as a devoted Catholic ally: he calls the Donatist bishops unrighteous men and presents the Carthage conference, where they were judged defeated, as strengthening the Church's peace and unity.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -221,6 +221,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 741,
+     "words": "A Bibliotheque de Chartres 112"
+    },
+    {
      "line": 965,
      "words": "Accordingly A has been adopted"
     },
@@ -264,6 +268,23 @@
      "words": "aber mit Weglassung"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Possidius dismisses a Donatist complaint that the judge at Carthage favoured his own Catholic side. The 1919 editor calls the complaint valid, saying emperor and judge were committed in advance.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2602,
+     "words": "sect before the magistrate who heard the case, since the judge"
+    },
+    {
+     "line": 5498,
+     "words": "The objection of the Donatist bishops that they had"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -291,7 +312,7 @@
     "C10.S3"
    ],
    "establishes": "In Possidius's account the Hippo congregation seizes Augustine for ordination; as presbyter he founds a monastery holding all in common, and Valerius lets him preach before the bishop.",
-   "limit": "A disciple's account of one church. Possidius calls preaching by a presbyter before the bishop contrary to African custom."
+   "limit": "A friend's account of one church. The editor says the first four chapters cover the time before the two men met. Possidius calls preaching by a presbyter before the bishop contrary to African custom."
   },
   {
    "id": "p2",
@@ -311,7 +332,8 @@
     "C6.S5"
    ],
    "establishes": "Circumcellion ambushes, then a case declaring Bishop Crispinus a heretic; the Emperor applied the heresy laws to Donatists, and Catholic bishops got the resulting fines withdrawn.",
-   "limit": "The Catholic side's account of its opponents; Donatist protests appear only as Possidius reports them."
+   "limit": "The Catholic side's account of its opponents. The editor identifies the ambushed bishop, whom Possidius leaves unnamed, as Possidius himself, so he is a party to the case.",
+   "read_with": "Chapter XIV, lines 2597-2643, on the Donatist complaint about the later Carthage conference, with the editor's note at lines 5498-5510."
   },
   {
    "id": "p3",
@@ -347,7 +369,7 @@
     "C12.S1",
     "C12.S2"
    ],
-   "establishes": "A frugal table with vegetables, meat for guests or the weak, and wine; silver spoons only; reading and discussion; a verse forbidding gossip about the absent.",
+   "establishes": "Clothing neither fine nor mean; a frugal table with vegetables, sometimes meat for guests or the weaker, always wine; only the spoons silver; reading and discussion; a verse against speaking ill of the absent.",
    "limit": "One bishop's household, held up as a model by an admirer."
   },
   {
@@ -368,7 +390,7 @@
     "C10.S4"
    ],
    "establishes": "Clergy kept the accounts. Augustine bought no property, refused some legacies for heirs' sake, returned a regretted gift, and had church vessels melted down for captives and the needy.",
-   "limit": "Practice at Hippo under Augustine. The chapters also show clergy jealousy over church possessions and lay unwillingness to take them back."
+   "limit": "Practice at Hippo under Augustine, told by an admirer. The English has jealousy arising among the clergy over church possessions; the Latin (invidia clericis fieret) can also mean ill will towards the clergy."
   },
   {
    "id": "p6",
@@ -388,7 +410,7 @@
     "C13.S3"
    ],
    "establishes": "Augustine falls ill in the siege's third month. Possidius says demons left men when he prayed, and that a sick man was healed when he laid hands on him.",
-   "limit": "Possidius's testimony; the healing story includes the sick man's reported dream."
+   "limit": "Possidius's testimony. The dream that sent the sick man to Augustine is reported by the visitor who brought him."
   },
   {
    "id": "p7",
@@ -424,7 +446,7 @@
     "C7.S5",
     "C12.S5"
    ],
-   "establishes": "Augustine had penitential psalms hung by his bed and asked for solitude to pray; after his death a service was offered and he was buried; he left no will.",
+   "establishes": "Augustine had penitential psalms hung by his bed and spent about ten last days largely alone in prayer. A service (Latin sacrificium, sacrifice) was offered before his burial. He left no will.",
    "limit": "An eyewitness's account of one bishop's death. The stated view on repentance before death is Augustine's as Possidius reports it."
   }
  ]

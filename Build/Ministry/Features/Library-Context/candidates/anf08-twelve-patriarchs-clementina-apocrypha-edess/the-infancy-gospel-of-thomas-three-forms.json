@@ -80,7 +80,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The translator calls the book certainly ancient, citing Origen, Irenaeus and the author of the Philosophumena. He also says it cannot be shown any such book then had its present form.",
+   "statement": "The translator calls the book certainly ancient, citing Origen, Irenaeus and the author of the Philosophumena. He also says it cannot be shown that it already had its present form in the second century.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -151,7 +151,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The translator lists late witnesses, including a Sinai manuscript of the fourteenth or fifteenth century for the second Greek form and a Vatican manuscript for the Latin.",
+   "statement": "The second Greek form comes from a Sinai manuscript of the fourteenth or fifteenth century, the Latin from a Vatican one. The translator mentions another Latin text, which Tischendorf dated to the fifth century.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -162,6 +162,10 @@
     {
      "line": 36046,
      "words": "The Latin form is also published for the first"
+    },
+    {
+     "line": 36048,
+     "words": "Latin text existing in a palimpsest"
     }
    ]
   },
@@ -240,13 +244,18 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "The translator judged from the contents that the author was a Gnostic, a Docetist and a Marcosian. That is his reading, not a fact the book states.",
+   "statement": "The translator judged the author a Gnostic, a Docetist and a Marcosian. Eusebius' translator thinks the original Gnostic form is lost, and that what survives was revised to remove heretical traits.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 36051,
      "words": "It seems pretty clear, from the contents of the book"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 18263,
+     "words": "original Gnostic form is no"
     }
    ]
   },
@@ -279,6 +288,25 @@
      "words": "hopelessly corrupt"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Eusebius names a Gospel of Thomas among writings that heretics cite under apostles' names. His words alone do not show that he had these forms of the stories in view.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 18258,
+     "words": "know both these works and those that are cited by the heretics under"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 18260,
+     "words": "Gospels of Peter"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -306,7 +334,7 @@
     "C1.S7"
    ],
    "establishes": "The five-year-old Jesus makes clay sparrows fly, withers a boy, strikes another dead and blinds accusers; Joseph rebukes him.",
-   "limit": "A pseudonymous wonder tale about Jesus' childhood. It shows what some readers circulated, not what any church taught."
+   "limit": "A wonder tale told under Thomas' name. It shows how this book pictured the boy Jesus; these lines alone do not show who read it or accepted it."
   },
   {
    "id": "p2",
@@ -341,9 +369,7 @@
     "words": "cried with a loud voice"
    },
    "speaker": "The narrator",
-   "questions": [
-    "C1.S6"
-   ],
+   "questions": [],
    "establishes": "Jesus raises a fallen playmate, heals a woodcutter's foot and carries water to his mother in his cloak.",
    "limit": "Miracle stories of the same pseudonymous book, set beside its harsher episodes."
   },

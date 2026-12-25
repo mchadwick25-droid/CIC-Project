@@ -10,7 +10,7 @@
   35126,
   35733
  ],
- "in_brief": "Writing from Nicomedia, Origen answers Africanus point by point. He defends Susanna as Scripture used in the churches, although the Hebrew Daniel lacks it. He reports how the church's copies differ from the Hebrew, what Jews told him, and why he thinks the story true.",
+ "in_brief": "Writing from Nicomedia, Origen answers Africanus's objections one by one. He defends Susanna as Scripture used in the churches, although the Hebrew Daniel lacks it. He reports how the church's copies differ from the Hebrew, what Jews told him, and why he thinks the story was removed.",
  "claims": [
   {
    "id": "c1",
@@ -194,9 +194,9 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "A later editor, McGiffert, judges that Origen showed himself inferior to Africanus in critical judgment on this question.",
+   "statement": "Two old editors side with Africanus. McGiffert finds Origen inferior to him in critical judgment here; the volume 6 editor says the Church Catholic has sustained Africanus's judgment.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -207,16 +207,25 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 36746,
      "words": "thereby showing himself inferior to Africanus in critical judgment."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12884,
+     "words": "with that great author, and the Church Catholic has sustained his"
     }
    ]
   },
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The English is that of the Ante-Nicene Fathers volume 4. Its editorial note describes Origen's long work comparing the Septuagint with the Hebrew and other Greek versions.",
+   "statement": "The English, headed as Crombie's translation, is that of the Ante-Nicene Fathers volume 4. A note describes Origen's long work comparing the Septuagint with the Hebrew and other Greek versions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 21332,
+     "words": "Translated by the Rev. Frederick"
+    },
     {
      "line": 35263,
      "words": "Origen’s most"
@@ -264,6 +273,40 @@
      "words": "sometimes more in our copies than in the Hebrew, sometimes less."
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The volume's Life of Origen says only two of his many letters survive entire: this one and the letter to Gregory, which it suspects may be a fragment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22015,
+     "words": "letters only two have come down entire"
+    },
+    {
+     "line": 22023,
+     "words": "philosophy in the explanation of Scripture, although, from the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Origen says the Jews do not use Tobit or Judith, though the churches use Tobit; he then argues from Tobit that some captives were rich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35611,
+     "words": "Tobias (as also Judith), we ought to notice, the Jews"
+    },
+    {
+     "line": 35613,
+     "words": "However, since the Churches use"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -290,7 +333,7 @@
     "C5.S1"
    ],
    "establishes": "Origen says every church has Susanna in its Greek copy, though the Hebrew lacks it and two other passages at Daniel's end.",
-   "limit": "His report about churches he knew of, early third century. It concerns these additions to Daniel, not a full list of books."
+   "limit": "His report about the churches and the copies he had. It concerns these additions to Daniel, not a full list of books."
   },
   {
    "id": "p2",
@@ -317,7 +360,7 @@
    "label": "Keep the church's books, but know the Jews' readings",
    "ref": "Letter to Africanus, sections 4-5",
    "lines": [
-    35246,
+    35245,
     35290
    ],
    "anchor": {
@@ -344,7 +387,7 @@
     "line": 35363,
     "words": "is, that they hid from the knowledge of the people as many of the"
    },
-   "speaker": "Origen, answering an imagined objection",
+   "speaker": "Origen, answering an objection he expects from Africanus",
    "questions": [
     "C11.S1"
    ],
@@ -365,8 +408,28 @@
    },
    "speaker": "Origen, reporting what Jews told him",
    "questions": [],
-   "establishes": "Origen asked Jews for Hebrew names of the two trees; they could not give them with certainty, and he stays cautious about the Hebrew pun.",
-   "limit": "His own report of consultations. It leaves the question open."
+   "establishes": "Origen showed Jews pieces of the two trees; one could not name them with certainty in Hebrew. Origen stays cautious about whether the pun exists in Hebrew.",
+   "limit": "His own report of consultations. It leaves the question open.",
+   "read_with": "Section 12, lines 35568-35598, where Origen suggests that translators may have found Greek words to match a Hebrew wordplay."
+  },
+  {
+   "id": "p6",
+   "label": "Tobit: used by the churches, not by the Jews",
+   "ref": "Letter to Africanus, section 13",
+   "lines": [
+    35599,
+    35643
+   ],
+   "anchor": {
+    "line": 35611,
+    "words": "Tobias (as also Judith), we ought to notice, the Jews"
+   },
+   "speaker": "Origen; he first quotes Africanus's objection",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "Origen says Jews do not use Tobit or Judith, yet appeals to Tobit because the churches use it, to show that some captives had wealth.",
+   "limit": "Origen's report of church and Jewish use, made in passing. He speaks of the churches using Tobit; he gives no list or ruling."
   }
  ]
 }

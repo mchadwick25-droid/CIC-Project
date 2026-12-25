@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "Each part is dedicated to named readers: the first to Leontius and Helladius, the second to Honoratus and Eucherius, the third to Jovinianus, Minervius, Leontius and Theodore.",
+   "statement": "Each part is dedicated to named readers: first Leontius and Helladius; second Honoratus and Eucherius; third Jovinianus, Minervius, Theodore and a Leontius whom Gibson takes to be a different man.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -68,6 +68,10 @@
     {
      "line": 42296,
      "words": "you, O holy brothers, Jovinianus, Minervius, Leontius, and"
+    },
+    {
+     "line": 15557,
+     "words": "Leontius must, therefore, be a different person"
     }
    ]
   },
@@ -95,7 +99,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editor Gibson places the whole work between 426 and 428, reasoning from the titles given to the people named in the three prefaces.",
+   "statement": "The editor Gibson places the whole work between 426 and 428, reasoning from the deaths of Castor and Honoratus and from the title given to Honoratus in the second preface.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -106,6 +110,14 @@
     {
      "line": 15545,
      "words": "completed shortly after the death of Castor in 426"
+    },
+    {
+     "line": 15550,
+     "words": "volume must have been published not later than that year"
+    },
+    {
+     "line": 15565,
+     "words": "still living; and, therefore, its publication cannot be later than 428"
     }
    ]
   },
@@ -219,8 +231,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 25881,
-     "words": "promised to the blessed Pope Castor in the preface"
+     "line": 17358,
+     "words": "treatment of which we will however reserve for the Conferences of the"
     },
     {
      "line": 25924,
@@ -286,7 +298,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Gibson notes that Benedict's Rule had the Conferences read aloud to monks, while Cassiodorus recommended Cassian but warned readers to be careful wherever he touches on free will.",
+   "statement": "Gibson notes that Benedict's Rule names the Conferences among the books to be read aloud to monks after supper, while Cassiodorus recommended Cassian but warned readers to be careful wherever he touches on free will.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
