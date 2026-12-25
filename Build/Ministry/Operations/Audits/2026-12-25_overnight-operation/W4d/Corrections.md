@@ -63,7 +63,7 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 
 - **Now:** His letter is a plea. It does not tell us what came of it.
 - **Fault:** His next letter in the same collection does tell us. On 18 October 1526 Afonso wrote that he had made a law. White buyers could still take slaves away, but first they had to show them to three of his officials, who would see whether they were captives or stolen free people. So the plea to end the trade became a rule to police it, and the page says that nothing is known.
-- **Write:** His letter is a plea. By October he had settled for less. He made a law that three of his officials must look at every slave the white men bought, to see that no free person had been stolen. The trade went on.
+- **Write:** His letter is a plea. By October he had settled for less. He made a law about the slaves whom white men bought. Three of his officials had to look at each one, to see that no free person had been stolen. The trade went on.
 - **Source:** `cic/texts/paiva-manso_historia-do-congo-documentos-por_1877.txt`, 2430-2580 (no. XXIX, 18 October 1526): “possemos por ley que todo homem branco que em nossos reynos esteuer e conprara peças … primeiro ho fará saber a três fidalgos e oficiaes de nossa corte (OCR corrected)” (Documented; candidate_prepared)
 - **Still open:** “The trade went on” rests on the 1536 letter and on the law’s own words, which let approved captives be shipped.
 
@@ -162,7 +162,7 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 
 - **Now:** About 360, a soldier named Martin, later bishop of Tours, told Caesar he was now a soldier of Christ, and asked to leave the army.
 - **Fault:** Sulpicius sets the scene at Worms, before the Caesar Julian, as he gathered an army on the Rhine. Julian was in Gaul as Caesar from the end of 355, and Martin then spent time with Hilary before Hilary’s exile of 356. So the scene is about 356. The date 360 belongs to the next sentence, the companions near Poitiers.
-- **Write:** About 356, by the account of his Life, a soldier named Martin told the Caesar Julian that he was now a soldier of Christ, and asked to leave the army. About 360
+- **Write:** About 356 a soldier named Martin told the Caesar Julian that he was now a soldier of Christ. He asked to leave the army. So his Life tells it. About 360
 - **Source:** `cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml`, 833-845 (Life of Martin 4): “Julian Cæsar, bringing an army together at the city of the Vaugiones … “allow me now to become a soldier to God”” (Contested; candidate_prepared)
 - **Still open:** The Life’s own dates for Martin do not all agree. The new sentence must run on into “he gathered a few companions near Poitiers”.
 
@@ -194,8 +194,8 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Fault:** Egypt fell just after the decade and just after Heraclius. He died in February 641, and Alexandria was given up later that year.
 - **Write:** Heraclius recovered the True Cross from Persia in 630. Within a dozen years the empire had lost Syria, Palestine and Egypt to the Arab armies.
 - **Same fault elsewhere:** why: “Heraclius recovered the True Cross from Persia in 630 and within a decade had lost Syria, Palestine and Egypt to the Arab armies” Write: “Heraclius recovered the True Cross from Persia in 630, and within a dozen years the empire had lost Syria, Palestine and Egypt to the Arab armies”.
-- **Source:** none opened (Widely Accepted; examined)
-- **Still open:** From general knowledge. Theophanes and John of Nikiu are held and should be opened.
+- **Source:** `cic/texts/hefele_history-of-the-councils-v5-626-787_clark1896.txt`, 3754: “the Emperor Heraclius died of dropsy, February 11, 641” (Widely Accepted; examined)
+- **Still open:** The date of the fall of Alexandria is from general knowledge. John of Nikiu is held and should be opened.
 
 ### W4d-014 · era 5 · The Latin Church of Outremer (`latin-church-of-outremer`, longDescription)
 
@@ -320,7 +320,7 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 
 - **Now:** In 1972 the Rite of Christian Initiation of Adults restored the ancient catechumenate — a first-century pattern coming back after fifteen centuries.
 - **Fault:** The catechumenate is not known from the first century. It took shape in the second and third, and it faded as infant baptism became the rule, around the sixth.
-- **Write:** In 1972 the Rite of Christian Initiation of Adults restored the ancient catechumenate, the long training for baptism that churches had used from about the second century to the sixth.
+- **Write:** In 1972 the Rite of Christian Initiation of Adults brought back the ancient catechumenate. This was the long training for baptism that churches had used from about the second century to the sixth.
 - **Same fault elsewhere:** why: “bringing back a first-century pattern of preparing converts that had lain dormant for fifteen centuries” Write: “bringing back an ancient way of preparing converts, known from about the second century to the sixth”.
 - **Source:** none opened (Widely Accepted; examined)
 - **Still open:** From general knowledge. Justin and the Didascalia are held; neither was read through for this.
@@ -330,5 +330,5 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Now:** from their first Chinese bishops in 1926
 - **Fault:** Not the first. Luo Wenzao (Gregory López), a Dominican, was consecrated bishop at Canton in 1685. The six of 1926 were the first in more than two centuries. The entry’s own name repeats the slip (“the First Chinese Bishops to the Divided Church”).
 - **Write:** from the Chinese bishops of 1926, the first in more than two hundred years,
-- **Source:** none opened (Documented; examined)
-- **Still open:** From general knowledge. The main text does not say “first” and can stand.
+- **Source:** `cic/texts/launay_histoire-generale-de-la-societe-des-missions-etrangeres-t1-fra_1894.txt`, 17895, 22798: “elle préposa à la Chine septentrionale composée de six provinces le P. Grégoire Lopez, dominicain chinois, évêque de Basilée” (Documented; candidate_prepared)
+- **Still open:** Launay shows him named bishop. The date of his consecration (1685) and the number six in 1926 are from general knowledge. The main text does not say “first” and can stand.

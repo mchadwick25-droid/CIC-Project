@@ -40,10 +40,11 @@ for x in CO:
     if x['item'] not in TA: ERR.append('correct item without tally: ' + x['item'])
 def dump(p, rows): open(W + p, 'w').write(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows))
 dump('findings.jsonl', FN); dump('examined-correct.jsonl', CO)
+VER = {c['item'] for c in CO if c['status'] == 'source_verified'}
 rows = []
 for k, t in sorted(TA.items(), key=lambda kv: (kv[1]['era'], kv[0])):
     fs = by.get(k, []); worst = min((x['severity'] for x in fs), key=rank.get, default='')
-    rated = 'yes' if t['checked'] >= 1 else 'no'
+    rated = 'yes' if t['checked'] >= 1 and (fs or k in VER) else 'no'
     rows.append({**t, 'rated': rated, 'worst': worst, 'findings': ' '.join(x['id'][4:] for x in fs)})
 with open(W + 'tally.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, ['item', 'era', 'group', 'sentences', 'checked', 'rated', 'worst', 'findings', 'needs_source', 'note'], extrasaction='ignore'); w.writeheader(); w.writerows(rows)

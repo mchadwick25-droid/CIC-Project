@@ -1,12 +1,12 @@
 {
  "all": {
-  "examined": 303,
-  "rated": 187,
+  "examined": 329,
+  "rated": 180,
   "any_fault": 34,
-  "any_pct": 18,
+  "any_pct": 19,
   "any_range": [
-   13,
-   24
+   14,
+   25
   ],
   "serious": 15,
   "serious_pct": 8,
@@ -14,57 +14,63 @@
    5,
    13
   ],
-  "sentences": 2444,
-  "checked": 856
+  "sentences": 2896,
+  "checked": 465
  },
  "by_era": {
   "1": {
-   "examined": 0,
-   "rated": 0,
+   "examined": 19,
+   "rated": 9,
    "any_fault": 0,
-   "any_pct": null,
-   "any_range": null,
+   "any_pct": 0,
+   "any_range": [
+    0,
+    30
+   ],
    "serious": 0,
-   "serious_pct": null,
-   "serious_range": null,
-   "sentences": 0,
-   "checked": 0
+   "serious_pct": 0,
+   "serious_range": [
+    0,
+    30
+   ],
+   "sentences": 601,
+   "checked": 19
   },
   "2": {
    "examined": 21,
-   "rated": 19,
+   "rated": 18,
    "any_fault": 5,
-   "any_pct": 26,
+   "any_pct": 28,
    "any_range": [
     12,
-    49
+    51
    ],
    "serious": 2,
    "serious_pct": 11,
    "serious_range": [
     3,
-    31
+    33
    ],
-   "sentences": 285,
-   "checked": 139
+   "sentences": 274,
+   "checked": 68
   },
   "3": {
    "examined": 16,
-   "rated": 15,
+   "rated": 14,
    "any_fault": 5,
-   "any_pct": 33,
+   "any_pct": 36,
    "any_range": [
-    15,
-    58
+    16,
+    61
    ],
    "serious": 3,
-   "serious_pct": 20,
+   "serious_pct": 21,
    "serious_range": [
-    7,
-    45
+    8,
+    48
    ],
-   "sentences": 171,
-   "checked": 66
+   "sentences": 166,
+   "checked": 32
   },
   "4": {
    "examined": 19,
@@ -82,162 +88,180 @@
     52
    ],
    "sentences": 167,
-   "checked": 58
+   "checked": 30
   },
   "5": {
-   "examined": 20,
-   "rated": 13,
+   "examined": 25,
+   "rated": 16,
    "any_fault": 3,
-   "any_pct": 23,
+   "any_pct": 19,
    "any_range": [
-    8,
-    50
+    7,
+    43
    ],
    "serious": 0,
    "serious_pct": 0,
    "serious_range": [
     0,
-    23
+    19
    ],
-   "sentences": 113,
-   "checked": 43
+   "sentences": 127,
+   "checked": 29
   },
   "6": {
-   "examined": 21,
-   "rated": 17,
+   "examined": 22,
+   "rated": 16,
    "any_fault": 0,
    "any_pct": 0,
    "any_range": [
     0,
-    18
+    19
    ],
    "serious": 0,
    "serious_pct": 0,
    "serious_range": [
     0,
-    18
+    19
    ],
-   "sentences": 230,
-   "checked": 59
+   "sentences": 214,
+   "checked": 36
   },
   "7": {
    "examined": 33,
-   "rated": 28,
+   "rated": 24,
    "any_fault": 5,
-   "any_pct": 18,
+   "any_pct": 21,
    "any_range": [
-    8,
-    36
+    9,
+    40
    ],
    "serious": 2,
-   "serious_pct": 7,
+   "serious_pct": 8,
    "serious_range": [
     2,
-    23
+    26
    ],
-   "sentences": 304,
-   "checked": 173
+   "sentences": 282,
+   "checked": 95
   },
   "8": {
    "examined": 47,
-   "rated": 29,
+   "rated": 26,
    "any_fault": 4,
-   "any_pct": 14,
+   "any_pct": 15,
    "any_range": [
-    5,
-    31
+    6,
+    34
    ],
    "serious": 1,
-   "serious_pct": 3,
+   "serious_pct": 4,
    "serious_range": [
     1,
-    17
+    19
    ],
-   "sentences": 560,
-   "checked": 165
+   "sentences": 546,
+   "checked": 80
   },
   "9": {
-   "examined": 58,
-   "rated": 30,
+   "examined": 59,
+   "rated": 26,
    "any_fault": 3,
-   "any_pct": 10,
+   "any_pct": 12,
    "any_range": [
-    3,
-    26
+    4,
+    29
    ],
    "serious": 1,
-   "serious_pct": 3,
+   "serious_pct": 4,
    "serious_range": [
     1,
-    17
+    19
    ],
-   "sentences": 417,
-   "checked": 112
+   "sentences": 377,
+   "checked": 51
   },
   "10": {
    "examined": 68,
-   "rated": 21,
+   "rated": 16,
    "any_fault": 4,
-   "any_pct": 19,
+   "any_pct": 25,
    "any_range": [
-    8,
-    40
+    10,
+    49
    ],
    "serious": 2,
-   "serious_pct": 10,
+   "serious_pct": 12,
    "serious_range": [
     3,
-    29
+    36
    ],
-   "sentences": 197,
-   "checked": 41
+   "sentences": 142,
+   "checked": 25
   }
  },
  "by_group": {
+  "era 1": {
+   "examined": 19,
+   "rated": 9,
+   "any_fault": 0,
+   "any_pct": 0,
+   "any_range": [
+    0,
+    30
+   ],
+   "serious": 0,
+   "serious_pct": 0,
+   "serious_range": [
+    0,
+    30
+   ],
+   "sentences": 601,
+   "checked": 19
+  },
   "era 10": {
    "examined": 68,
-   "rated": 21,
+   "rated": 16,
    "any_fault": 4,
-   "any_pct": 19,
+   "any_pct": 25,
    "any_range": [
-    8,
-    40
+    10,
+    49
    ],
    "serious": 2,
-   "serious_pct": 10,
+   "serious_pct": 12,
    "serious_range": [
     3,
-    29
+    36
    ],
-   "sentences": 197,
-   "checked": 41
+   "sentences": 142,
+   "checked": 25
   },
   "no sources shown": {
-   "examined": 80,
-   "rated": 75,
+   "examined": 86,
+   "rated": 76,
    "any_fault": 17,
-   "any_pct": 23,
+   "any_pct": 22,
    "any_range": [
-    15,
+    14,
     33
    ],
    "serious": 8,
    "serious_pct": 11,
    "serious_range": [
-    6,
-    20
+    5,
+    19
    ],
-   "sentences": 931,
-   "checked": 474
+   "sentences": 929,
+   "checked": 260
   },
   "sensitive or remaining, eras 2 to 6": {
    "examined": 57,
-   "rated": 40,
+   "rated": 39,
    "any_fault": 6,
    "any_pct": 15,
    "any_range": [
     7,
-    29
+    30
    ],
    "serious": 3,
    "serious_pct": 8,
@@ -245,26 +269,26 @@
     3,
     20
    ],
-   "sentences": 508,
-   "checked": 146
+   "sentences": 492,
+   "checked": 75
   },
   "sensitive or remaining, eras 7 to 9": {
-   "examined": 98,
-   "rated": 51,
+   "examined": 99,
+   "rated": 40,
    "any_fault": 7,
-   "any_pct": 14,
+   "any_pct": 18,
    "any_range": [
-    7,
-    26
+    9,
+    32
    ],
    "serious": 2,
-   "serious_pct": 4,
+   "serious_pct": 5,
    "serious_range": [
     1,
-    13
+    17
    ],
-   "sentences": 808,
-   "checked": 195
+   "sentences": 732,
+   "checked": 86
   }
  },
  "severity": {
@@ -272,7 +296,7 @@
   "minor": 23
  },
  "finding_status": {
-  "candidate_prepared": 27,
-  "examined": 14
+  "candidate_prepared": 28,
+  "examined": 13
  }
 }
