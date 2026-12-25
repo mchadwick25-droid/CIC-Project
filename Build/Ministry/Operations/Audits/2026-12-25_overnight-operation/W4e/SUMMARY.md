@@ -27,7 +27,7 @@ In all four, the tree's own profile is right.
 - **Profiles:** Jovinian and Peter the Iberian are not "known only" through the people named. Zurich ended the Mass in April 1525, not within two years. Alcuin's death in 804 is made to look open. Ignatius's degree and the court at Milan in 374 have doubtful dates; both rest on general knowledge. Pliny's profile and its tradition disagree on whether he ordered deaths. One relations line, on Athanasius, is wrong.
 - **Stories:** Fabiola again, Jacob Baradaeus, Cranmer, Aksum, Martin of Tours, and Olympias, which is **not settled**.
 
-Jovinian's profile is still in the published data, though Mark ruled on 2026-11-11 that it comes down (Open-Gaps 207).
+**Withdrawn:** an earlier version said Jovinian's profile was due to come down (Open-Gaps 207). That was wrong. Mark replaced that ruling on 2026-11-21 ("Jovinian stays, and is rebuilt on the kit"; Open-Gaps 353 closes 207). The factual fault in his text stands.
 
 ## Counts by era
 

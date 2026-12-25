@@ -6,7 +6,7 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 
 ### W4e-006, minor: Jovinian (era 2)
 
-`jovinian`. Augustine also writes of him from his own time, so the “only” is untrue. The teaser’s “known only from the men who condemned him” can stand; the relations line repeats the fault. Mark ruled on 2026-11-11 that this profile comes down (Open-Gaps 207), and it is still in the published data.
+`jovinian`. Augustine also writes of him from his own time, so the “only” is untrue. The teaser’s “known only from the men who condemned him” can stand; the relations line repeats the fault. Withdrawn: this finding first said that the profile was due to come down (Open-Gaps 207). That was wrong. Mark replaced that ruling on 2026-11-21, and Open-Gaps 353 closes 207: Jovinian stays, and his story is to be rebuilt on the kit.
 
 - **Now:** Jovinian is known only through Jerome and Ambrose.
 - **Proposed:** Jovinian is known only through men who opposed him, above all Jerome and Ambrose.
