@@ -200,3 +200,131 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** The Gothic Bible does, in one purple codex at Uppsala.
 - **Proposed:** The Gothic Bible does, in part: Gospels in a purple codex at Uppsala, and letters of Paul under later writing in books now at Milan.
 - **Source:** `cic/texts/wulfila_gothic-bible-v1-got_streitberg1908.txt`, lines 1402-1450. “auf der ambrosianischen Bibliothek zu Mailand … sämt- liche paulinischen Briefe”
+
+## Era 3
+
+### W4b-025, major: The Bishop in the Horse-Blanket
+
+`syriac-orthodox-west-syriac-christianity#0`. John of Ephesus says nothing of a disguise. James already wore the patchwork cloak as an ascetic during his fifteen years in Constantinople. When pursuers met him, John says, he sent them the wrong way. The distance is also too low.
+
+- **Now:** He dressed in a ragged horse-cloth, the burd‘tha that gave him the nickname Baradaeus, so as to pass as a beggar; he covered twenty or thirty miles a day; he slept where he could;
+- **Proposed:** He wore a patchwork cloak, the same poor clothing he had worn as an ascetic in the capital, and it gave him the nickname Baradaeus. He would finish his work in a place in a day and a night, John says, and be thirty or forty miles away by the next. When men hunting him met him on the road and asked for news of James, he sent them back the way he had come;
+- **Source:** `cic/texts/john-ephesus_lives-eastern-saints-po18_brooks1924.txt`, lines 39564-39572; 39660-39670; 39480-39497. “would pass the next night thirty or forty miles or more farther … if you set out, perhaps you will catch him”
+- **Limit:** Read in Brooks’s English, in a poor scan. The title’s “horse-blanket” comes from a later, spurious Life, which likens the cloak to a pack-saddle (PO 19, line 14547).
+
+### W4b-026, major: The Ferry Across the Tigris
+
+`the-church-of-the-east-under-persia#0`. Aba hit him. The Life says he struck the student, threw his bag ashore and forced him out. He knew him by his dress for a consecrated Christian. The doubt whether he was a Jew or a Marcionite came later, on the bank, and led to the talk between them.
+
+- **Now:** In it sat a poorly dressed man whom Aba took for a Jew or a Christian; he ordered him out, and the man got out without a word.
+- **Proposed:** A student got in, and Aba knew by his clothes that he was a Christian. Aba struck him, threw his bag onto the bank and forced him out. The man got out without a word.
+- **Source:** `cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt`, lines 10714-10722. “schlug er ihn, nahm die Tasche, die er bei sich hatte, warf sie ans Land und zwang ihn, aus- zusteigen. Der Student antwortete darauf kein Wort”
+
+### W4b-027, minor: The Ferry Across the Tigris
+
+`the-church-of-the-east-under-persia#0`. The questions came on the bank, before the last crossing. After it Aba fell at the student’s feet and asked his pardon.
+
+- **Now:** Finally they sat together, and Aba asked who he was.
+- **Proposed:** On the bank Aba looked at him again and asked who he was.
+- **Source:** `cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt`, lines 10741-10800. “Wieder stieg er in das Schiff”
+
+### W4b-028, major: The Ferry Across the Tigris
+
+`the-church-of-the-east-under-persia#0`. The Life has him baptized in a village of his own country before he went to Nisibis. It also calls him not secretary to the governor of Beth Garmai but an official placed under the secretary of the finance director of Beth Aramaye.
+
+- **Now:** He went to Nisibis, was baptized, studied there and at Edessa,
+- **Proposed:** He was baptized in his own country, went to Nisibis to study, and taught there; he went on to Edessa,
+- **Source:** `cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt`, lines 10808-10850. “trat er zur hei- ligen Taufe hinzu”
+- **Limit:** The opening should also read “an official under the finance director of Beth Aramaye”. Read in Braun’s German; the Syriac was not read.
+
+### W4b-029, blocking: The Priests Who Were Marched East
+
+`armenian-christianity-after-avarayr#0`. No such officer exists. Both accounts name the man, Khoujig of Khuzistan, and both say he was already a Christian. In Elishe he is a soldier who believes in secret. In Lazar he is a Christian merchant who joins the party to save the relics. He did not tell the hostages where the graves were. He recovered the bones himself and brought them to the prisoners.
+
+- **Now:** that a Persian officer, moved by what he saw, later told the Armenian hostages where it was
+- **Proposed:** that a man named Khoujig, a Christian who kept his faith hidden, went along with the executioners, recovered the bones and brought them to the Armenian prisoners
+- **Source:** `cic/texts/langlois_collection-historiens-armenie-tome2-fra_1869.txt`, lines 33111-33120; 34041-34066; 42088-42112. “professait secrètement le chris- tianisme … ils les portèrent à l'armée, et les tinrent cachés … fils de parents fidèles et pieux chrétiens”
+- **Limit:** Read in the French of Langlois’s collection, not in Armenian.
+
+### W4b-030, major: Vasak Siwni, the Man the Tradition Needed to Blame
+
+`armenian-christianity-after-avarayr#1`. Lazar is as hostile as Elishe. He calls Vasak “the perfidious Vasak”, “the impious Vasak”, “the traitor Vasak”. He gives him a different end: some years at court in misery, striking his own face with remorse.
+
+- **Now:** Lazar’s version is drier and lets the political calculation show.
+- **Proposed:** Lazar is no kinder: he calls him ‘the perfidious Vasak’ again and again. But he gives him a different end, some years at the Persian court, weeping and striking his own face with remorse.
+- **Source:** `cic/texts/langlois_collection-historiens-armenie-tome2-fra_1869.txt`, lines 40080-40100; 40683-40840; 41386-41420. “vécut quelques années à la Porte, très-affligé et accablé de beaucoup de soufirances … il frappait son visage”
+- **Limit:** Read in French translation. The quotation “loved the world more than God” was looked for in Elishe’s chapters and not found; it needs a line reference or should lose its quotation marks.
+
+### W4b-031, major: Kaleb Crosses the Sea
+
+`aksumite-christianity#1`. Procopius says only that the king collected ships and an army, and he does not mention Justin. The ships from the ports of Roman Egypt and the Red Sea are in the Martyrdom of Arethas.
+
+- **Now:** assembled a fleet — Procopius says Justin sent ships from Egypt — and crossed in 525
+- **Proposed:** assembled a fleet — the Martyrdom of Arethas lists merchant ships from the ports of Egypt and the Red Sea — and crossed in 525
+- **Source:** `cic/texts/procopius_wars-1-2-persian_dewing1914.txt`, lines 2586-2596. “He therefore collected a fleet of ships and an army and came against them”
+
+### W4b-032, minor: Kaleb Crosses the Sea
+
+`aksumite-christianity#1`. The Greek account itself tells how he became a monk and sent the crown.
+
+- **Now:** vowing to become a monk afterwards, which Ethiopian tradition says he did, sending his crown to Jerusalem
+- **Proposed:** and says that afterwards he laid down his crown, sent it to Jerusalem and became a monk, as Ethiopian tradition also tells
+- **Source:** `cic/texts/acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt`, lines 149811-149836. “coronam regiam depo- neret et indueret vestem monasticam … obtulit Christo, eam mittens Hie- rosolymam”
+
+### W4b-033, blocking: Kyrion Answers the Armenians
+
+`georgian-christianity#1`. The Armenians did not want Movses deposed. He was their ally. Movses of Tsurtavi opposed Kyrion, was driven out and appealed to them. The man they told Kyrion to put out was another cleric, a “Khoujic” (a man from Khuzistan), whom they held to be a heretic.
+
+- **Now:** demanding that he condemn the council and depose a bishop, Movses of Tsurtavi, who had fled to Armenia complaining that Kyrion was introducing Chalcedonian usage into the very church where Shushanik was buried
+- **Proposed:** demanding that he condemn the council and put out a cleric from Khuzistan whom they called a heretic. They took the side of Movses, bishop of Tsurtavi, who had opposed Kyrion over the council, been driven out and fled to Armenia. His was the church where Shushanik was buried
+- **Source:** `cic/texts/brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt`, lines 28078-28092; 28628-28640. “Enjoignez très sévèrement que personne ne l'admette … je fus expulsé”
+- **Limit:** Read in Brosset’s French of Ukhtanes, a later Armenian historian who takes the Armenian side, in a poor scan. The Book of Letters itself was not found.
+
+### W4b-034, minor: Kyrion Answers the Armenians
+
+`georgian-christianity#1`. The first reply is submissive: Kyrion thanks Movses “as my master” and says the Khoujic has already been sent away. The firmness comes later, after Abraham writes.
+
+- **Now:** and they are patient and unyielding
+- **Proposed:** and they change: the first is humble and says he has done as he was told; the later ones do not give way
+- **Source:** `cic/texts/brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt`, lines 28199-28240; 28710-28745. “nons sommes en tout”
+
+### W4b-035, minor: The Deacon Who Could Not Sing
+
+`byzantine-imperial-church-justinianic#1`. The Synaxarion entry has no humiliation. In the edition held, a footnote takes it from a later writer, Nikephoros Kallistos Xanthopoulos, who says Romanos had no ear for music and was mocked for it.
+
+- **Now:** On the eve of the Nativity, humiliated in the service, he fell asleep in the church
+- **Proposed:** On the night of the Nativity he fell asleep in the church. A later writer adds that he had no ear for music and that many mocked him for it. He
+- **Source:** `cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt`, lines 13996-14050. “επάνω εις τόν”
+- **Limit:** Only Nikodemos’s modern retelling of the Synaxarion is held. The kontakia were not reread.
+
+### W4b-036, major: Hermenegild: Rebel to One Gregory, Martyr to the Other
+
+`nicene-visigothic-iberia#0`. Gregory of Tours blames the emperor’s army in Spain, which Leovigild bought off with thirty thousand gold pieces. After the killing the Frankish king Guntram was enraged and planned an army against Spain.
+
+- **Now:** Hermenegild had rebelled against his father, and the Franks who might have helped him did not;
+- **Proposed:** Hermenegild had plotted against his father, which was wrong ‘even if he be a heretic’, and the emperor’s army, which should have helped him, had been bought off;
+- **Source:** `cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt`, lines 9998-10012; 16508-16513. “The king gave thirty thousand pieces of gold to the imperial prefect to withdraw his help … King Guntram, enraged by these events, proposed to send an army into Spain”
+
+### W4b-037, minor: Hermenegild: Rebel to One Gregory, Martyr to the Other
+
+`nicene-visigothic-iberia#0`. Gregory says he had it from many people who came from Spain. He names Leander as the man who converted Hermenegild and as his friend, not as his informant.
+
+- **Now:** writing in Rome a decade later from what Leander had told him in Constantinople, makes him a martyr
+- **Proposed:** writing in Rome a decade later from what many travelers from Spain had told him, makes him a martyr
+- **Source:** `cic/texts/gregory-great_dialogues_gardner1911.txt`, lines 8012-8020. “as I have learned of many which came from Spain”
+
+### W4b-038, major: Gildas Names the Dragon of the Island
+
+`british-welsh-christianity#1`. Gildas charges him with two murders here, of the nephew and of his own wife.
+
+- **Now:** He had put away his wife and murdered his nephew in order to marry the nephew’s widow.
+- **Proposed:** He had murdered his nephew, and his own wife as well, in order to marry the nephew’s widow.
+- **Source:** `cic/texts/gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt`, lines 4995-5012. “a double daring murder, the killing of the husband above named, and the wife that was for a time regarded by thee as thine”
+
+### W4b-039, minor: Gildas Names the Dragon of the Island
+
+`british-welsh-christianity#1`. He was already king. Gildas says the vow came after his reign had turned out as he wished.
+
+- **Now:** and had left it again, ‘like a dog returning to its vomit’, to seize the throne
+- **Proposed:** and had left it again, ‘like a sick dog’ going back to its vomit, for his old life as king
+- **Source:** `cic/texts/gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt`, lines 4868-4915. “When the dream of thy oppressive reign turned out according 5 to thy wish”
