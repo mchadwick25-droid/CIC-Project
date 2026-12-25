@@ -160,9 +160,9 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The names are unsteady. Andrew finds Peter with Matthew and Alexander, but Matthias is among those who then enter the city. The translator reports the same confusion of Matthew and Matthias in the companion story.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Andrew finds Peter with Matthew and Alexander, yet Matthias, not Matthew, is listed entering the city. This may be the same confusion of names the translator reports in the companion story.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 50991,

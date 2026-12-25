@@ -10,7 +10,7 @@
   29592,
   34840
  ],
- "in_brief": "A Latin life of Oswald (bishop of Worcester, later archbishop of York), printed as anonymous; its editor assigns it to a Ramsey monk writing about 1000. It praises the monastic reform and tells of its troubles. The held scan is rough.",
+ "in_brief": "A Latin life of Archbishop Oswald, printed as anonymous; its editor assigns it to a Ramsey monk writing between 995 and 1005. It takes the reforming monks' side against married clergy and those who expelled monks. The held scan is rough.",
  "claims": [
   {
    "id": "c1",
@@ -151,7 +151,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The Life is in Latin, in a style Raine calls diffuse, stiff and full of long and obscure words.",
+   "statement": "The Life is in Latin. Raine calls its style diffuse and its language often stiff, with long and sometimes obscure words.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -241,7 +241,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Raine finds this Life and Eadmer's later account differ over whose bones Oswald found at Ripon and what became of them.",
+   "statement": "Raine finds this Life and Eadmer's later account differ over whose bones Oswald found at Ripon and what became of them. Raine trusts this Life more.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -252,6 +252,27 @@
     {
      "line": 2446,
      "words": "Nothing is said of any previous translation"
+    },
+    {
+     "line": 2424,
+     "words": "earliest Plography earlier than Eadmer"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Raine reports a note on the manuscript giving the Life to Senatus, a monk of Worcester, in 1170. Another hand answers that the script shows it is much older, from Archbishop Ælfric's time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3937,
+     "words": "Vita Sancti Oswaldi Ebo-"
+    },
+    {
+     "line": 3939,
+     "words": "monacho Wigorniensi"
     }
    ]
   }
@@ -269,7 +290,7 @@
    "ref": "Part II, pp. 410-413",
    "lines": [
     30955,
-    31140
+    31149
    ],
    "anchor": {
     "line": 30974,
@@ -287,8 +308,8 @@
    "label": "How Oswald became bishop and how he cared for people",
    "ref": "Part on Worcester, pp. 420-421",
    "lines": [
-    31604,
-    31665
+    31599,
+    31663
    ],
    "anchor": {
     "line": 31626,
@@ -315,9 +336,7 @@
     "words": "clericos a monasteriis expulit"
    },
    "speaker": "The author, narrating, with words he gives King Edgar",
-   "questions": [
-    "C6.S6"
-   ],
+   "questions": [],
    "establishes": "Edgar favours monks over clergy and orders more than forty monasteries. Bishop Æthelwold, his counsellor, chiefly moves him to expel clergy from monasteries and give these to monks.",
    "limit": "A monastic writer's account of royal support. He reports the king's words as something said, not as a document."
   },
@@ -326,8 +345,8 @@
    "label": "A dead abbot revives and tells what he saw",
    "ref": "pp. 439-441",
    "lines": [
-    32603,
-    32735
+    32599,
+    32734
    ],
    "anchor": {
     "line": 32677,
@@ -346,8 +365,8 @@
    "label": "The attack on the monasteries after Edgar's death",
    "ref": "pp. 443-446",
    "lines": [
-    32830,
-    33030
+    32826,
+    33014
    ],
    "anchor": {
     "line": 32840,
@@ -355,9 +374,10 @@
    },
    "speaker": "The author, with speeches by Æthelwine, Alfwold and Byrhtnoth",
    "questions": [
-    "C9.S6"
+    "C9.S6",
+    "C6.S6"
    ],
-   "establishes": "After Edgar dies, Ealdorman Ælfhere takes bribes and expels monks; Æthelwine, his brother Alfwold and Byrhtnoth defend them.",
+   "establishes": "Ælfhere takes bribes and expels monks; clergy come in with their wives. Æthelwine, his brother Alfwold and Byrhtnoth defend the monks. Alfwold has a claimant to monastery land killed, then goes barefoot to Bishop Æthelwold.",
    "limit": "Told wholly from the monks' side. The speeches are the writer's presentation and cannot be taken as recorded words."
   },
   {
@@ -375,9 +395,10 @@
    "speaker": "The author, with a heavenly voice in a vision",
    "questions": [
     "C13.S5",
-    "C13.S3"
+    "C13.S3",
+    "C3.S5"
    ],
-   "establishes": "Men zealous for his brother kill King Edward on a visit to him and the queen. A year later the body is found sound and reburied with honour; miracles follow.",
+   "establishes": "Men zealous for his brother kill King Edward on a visit. A year later his body is found sound and reburied. In a vision his soul is sent to paradise for five years; miracles follow.",
    "limit": "One account, hostile to the killers, written some years later. It calls him martyr; it names Ælfric as witness to the miracles."
   },
   {
@@ -396,7 +417,7 @@
    "questions": [
     "C14.S1"
    ],
-   "establishes": "Under Æthelred the Danes burn and kill; Byrhtnoth falls in battle; the writer applies Jeremiah's threat of an enemy from the north to his own people.",
+   "establishes": "Under Æthelred the Danes burn and kill. The English win in the west; then Byrhtnoth falls in the east. The writer applies Jeremiah's threat of an enemy from the north to his own people.",
    "limit": "One monk's reading of the disaster; it does not speak for all believers of the time."
   },
   {
@@ -404,19 +425,20 @@
    "label": "Oswald washes the feet of the poor and dies",
    "ref": "Last part, pp. 469-473",
    "lines": [
-    34465,
-    34720
+    34425,
+    34740
    ],
    "anchor": {
     "line": 34476,
     "words": "duodenorum pedes lavaret pauperum"
    },
-   "speaker": "The author, with words he gives Christ and Oswald's mourners",
+   "speaker": "The author, with words he gives Christ and women at the funeral, and an epitaph by a brother monk",
    "questions": [
     "C7.S6",
-    "C12.S5"
+    "C12.S5",
+    "C13.S3"
    ],
-   "establishes": "Each Lent Oswald washed twelve poor people's feet; he dies while doing so, saying the Gloria; he is washed, mourned by townspeople, watched over and buried.",
+   "establishes": "Through Lent Oswald used to wash twelve poor people's feet. He does so a last time, finishes the psalms, kneels, says the Gloria and dies. He is washed, mourned by townspeople, watched over and buried.",
    "limit": "A holy death shaped by a saint's life's conventions, including a light and a dove that women report seeing."
   }
  ]

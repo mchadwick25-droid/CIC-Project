@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-11-lat/sophronius-of-jerusalem-synodical-letter-634-as-read-at-cons",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-11-lat_welter-facsimile1901.txt",
+ "title": "Sophronius of Jerusalem's synodical letter to Sergius, as read at the Sixth Council",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-11-lat_welter-facsimile1901--sophronius-of-jerusalem-synodical-letter-634-as-read-at-constantinople"
+ ],
+ "work_lines": [
+  44623,
+  48848
+ ],
+ "in_brief": "Sophronius's letter on becoming bishop of Jerusalem, sent to Sergius of Constantinople. It sets out the faith, affirms two natural operations in the one Christ, lists councils and heretics, and asks correction and prayers. A later council read and approved it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is in the name of Sophronius, who calls himself useless servant of the holy city of Christ our God, addressing Sergius, archbishop and patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44650,
+     "words": "Domino in omnibus fan&iffimo"
+    },
+    {
+     "line": 44653,
+     "words": "Sophronius inutilis fervus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He writes after being raised to the bishop's throne. He longs for his former quiet, and says clergy, monks and lay people of the city forced him into office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44665,
+     "words": "folium pontificale afcen"
+    },
+    {
+     "line": 44777,
+     "words": "violenta| manu me compule"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "He calls it a synodical letter and asks Sergius to receive it as such, with fatherly eyes and brotherly ears.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45569,
+     "words": "fynodicam hane literam"
+    },
+    {
+     "line": 48542,
+     "words": "jure fynodico literas, paternis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Sergius, and near the end asks him to supply or correct whatever it lacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44650,
+     "words": "tifimo fratri, & confacerdoti Sergio"
+    },
+    {
+     "line": 48555,
+     "words": "tudine, & emendationibus corrigere"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "A note in Mansi's tenth volume argues that the synod at which he composed the letter could not have met before the end of 633, more likely early 634.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 68215,
+     "words": "Czterum Sophronius menfe Majo anni 633.",
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt"
+    },
+    {
+     "line": 68269,
+     "words": "non potuit Sophronius Synodum",
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "In the one incarnate Christ he confesses both natural operations, divine and human, so that the unmingled natures are not confused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46516,
+     "words": "utramque naturalem"
+    },
+    {
+     "line": 46519,
+     "words": "confitemur aperationem , ne naturas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He receives five general councils, Cyril's letters and Pope Leo's letter to Flavian, likening Leo's definitions to Peter's and Cyril's to Mark's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47911,
+     "words": "facra, & divina quinque beatifiimorum"
+    },
+    {
+     "line": 47921,
+     "words": "profanationem feripfit: hac quidem ut Pe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Harduin notes a Greek manuscript of this letter in the royal library; this printing sets Greek beside Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44715,
+     "words": "Synodica Epiftola Greca in Mf."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "George, representing the Jerusalem see, told the council that Sergius had not accepted the letter, and asked for it to be read and judged. The notary Agatho read it from a book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44032,
+     "words": "quaquam autem ab eodem fulcepia fant"
+    },
+    {
+     "line": 44623,
+     "words": "Georgius presby"
+    },
+    {
+     "line": 44645,
+     "words": "relegit ita continentem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The council later found it agreed with the true faith, received it, and judged it right to enter Sophronius's name in the churches' diptychs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53155,
+     "words": "doérinis paria, utpote que funt"
+    },
+    {
+     "line": 53164,
+     "words": "chis fanfarum ecclefiarum juftum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The same letter is also held in Migne's Greek and Latin edition of Sophronius's works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26353,
+     "words": "EPISTOLA SYNODICA AD SERGIUM",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He asks prayers for the emperors' victory over the barbarians, especially the Saracens, who through Christians' sins have now unexpectedly risen and are plundering everything.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48647,
+     "words": "ximeque Saracenorum fupercilia confringat"
+    },
+    {
+     "line": 48648,
+     "words": "qui ex noftris peccatis ex infperato nunc"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Mansi's eleventh volume, in the 1901 Welter facsimile; the scan is rough, Latin is readable with long-s noise and the Greek is poor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Columns of Latin and Greek are interleaved in the scan, so check any quotation against the page image before using it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46519,
+     "words": "confitemur aperationem , ne naturas"
+    },
+    {
+     "line": 8,
+     "words": "quote only after checking the passage"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A letter of Pope Honorius read at the same council says he told Sophronius's envoys that Sophronius should stop preaching two operations. They promised this if Cyrus stopped preaching one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55545,
+     "words": "hos, quos ad nos predictus frater"
+    },
+    {
+     "line": 55547,
+     "words": "ne duarum operationum vocabulum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Hefele, citing Theophanes and the Life of Maximus, says similar copies went to all the patriarchs; the copy sent to Sergius survives in these acts.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 2554,
+     "words": "similar  copies  were  sent  to  all  the"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 2555,
+     "words": "The  copy  which  was  sent  to  Sergius"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter's opening and closing (lines 44650-44760, 48530-48848)."
+  },
+  {
+   "field": "date",
+   "looked_in": "a date stated in the letter itself: opening and closing (lines 44650-44760, 48530-48848)."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From quiet to the bishop's throne",
+   "ref": "Opening of the letter",
+   "lines": [
+    44650,
+    44795
+   ],
+   "anchor": {
+    "line": 44665,
+    "words": "folium pontificale afcen"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A new bishop says he misses his former quiet, and that the city's clergy, monks and faithful lay people forced him into office.",
+   "limit": "His own account in a formal opening to a fellow patriarch. It shows how he presents his choice, not the steps by which it was made."
+  },
+  {
+   "id": "p2",
+   "label": "Two operations in the one Christ",
+   "ref": "Teaching on the Incarnation",
+   "lines": [
+    46430,
+    46660
+   ],
+   "anchor": {
+    "line": 46519,
+    "words": "confitemur aperationem , ne naturas"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "One and the same Son does both the divine and the human works, each nature working by its own operation; he grew, was nursed and walked.",
+   "limit": "One bishop's theology in a disputed matter; the Latin is a translation, and columns are interleaved in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Councils, Cyril and Leo as standards",
+   "ref": "Profession of the councils",
+   "lines": [
+    47500,
+    47960
+   ],
+   "anchor": {
+    "line": 47525,
+    "words": "verfalia concilia fufcipimus"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C6.S3",
+    "C6.S2",
+    "C2.S5"
+   ],
+   "establishes": "He receives five councils, from Nicaea to Justinian's, with what each condemned, holds to Nicaea's one creed, and accepts Leo's letters as if from Peter's mouth.",
+   "limit": "His own statement of which authorities he holds, written to Constantinople; not a definition by a council."
+  },
+  {
+   "id": "p4",
+   "label": "Anathemas on a long list of teachers",
+   "ref": "Condemnations",
+   "lines": [
+    47960,
+    48445
+   ],
+   "anchor": {
+    "line": 48405,
+    "words": "quotquot noftra fan&a"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He anathematizes those the catholic church condemns, and those who share their views and do not repent.",
+   "limit": "A formal condemnation in a synodical letter; it does not describe how those named lived or what they really held."
+  },
+  {
+   "id": "p5",
+   "label": "Asking correction, and prayers against the Saracens",
+   "ref": "Close of the letter",
+   "lines": [
+    48526,
+    48848
+   ],
+   "anchor": {
+    "line": 48647,
+    "words": "ximeque Saracenorum fupercilia confringat"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C11.S4",
+    "C9.S3"
+   ],
+   "establishes": "He asks Sergius to correct the letter and to pray for the emperors' victory, naming the Saracens as a sudden new danger.",
+   "limit": "One bishop's view of the invasion as it began; he puts it down to Christian sins. The lines speak of Saracen attacks, so they do not show what he thought of their beliefs."
+  },
+  {
+   "id": "p6",
+   "label": "The council's verdict on the letter",
+   "ref": "Sixth Council, later session",
+   "lines": [
+    53106,
+    53175
+   ],
+   "anchor": {
+    "line": 53155,
+    "words": "doérinis paria, utpote que funt"
+   },
+   "speaker": "The council of 680-681",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The council judges Sophronius's letter in line with the true faith and fathers, and orders his name entered in the diptychs.",
+   "limit": "A later council's judgment, in a session that also condemned Sergius and Honorius; not part of the letter."
+  }
+ ]
+}

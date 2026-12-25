@@ -233,17 +233,13 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Otto counts Apollinaris with the newer party in Asia, which had given up the old Passover observance. His phrase 'the fourteenth is the true Pasch' need not mean that he kept that day.",
+   "statement": "Quoting Scholten on the Pasch quarrel, Otto adds that Apollinaris sided with the newer party. Scholten says that party did away with the Passover feast, against the old Asian church.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 24657,
      "words": "quibuscum Apollinaris fa"
-    },
-    {
-     "line": 24821,
-     "words": "Decima quarta est verum"
     }
    ]
   }

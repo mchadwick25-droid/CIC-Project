@@ -229,7 +229,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The 1890 Latin editors say no surviving manuscript contains this work. For its text they depend chiefly on the Paris edition of 1545, made from an old copy.",
+   "statement": "The 1890 Latin editors say no surviving manuscript contains this work. They rely for its text on the Paris edition of 1545, whose editor used a second manuscript besides the Agobard one.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -242,6 +242,16 @@
      "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
      "line": 322,
      "words": "neque  ullo traduntur  libro  manuscripto  nunc  quidem  superstite"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 294,
+     "words": "Tertulliani  editio  ab  Ioanne  Gangneio"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 314,
+     "words": "alterum  praeterea  librum"
     }
    ]
   },
@@ -255,6 +265,10 @@
     {
      "line": 9667,
      "words": "rabid utterances against the Shepherd may be balanced"
+    },
+    {
+     "line": 9669,
+     "words": "where he speaks respectfully"
     }
    ]
   },

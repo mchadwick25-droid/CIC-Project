@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "libri-carolini-caroli-magni-capitulare-de-imaginib/libri-carolini-the-caroline-books-latin-bastgen-1924",
+ "file": "libri-carolini_caroli-magni-capitulare-de-imaginibus-mgh-concilia-2-suppl-lat_bastgen1924.txt",
+ "title": "The Caroline Books against the image council (Latin, Bastgen 1924)",
+ "row_ids": [
+  "libri-carolini_caroli-magni-capitulare-de-imaginibus-mgh-concilia-2-suppl-lat_bastgen1924--libri-carolini-the-caroline-books-latin-bastgen-1924"
+ ],
+ "work_lines": [
+  204,
+  15773
+ ],
+ "in_brief": "A four-book Latin refutation, issued in King Charles's name, of the Greek council of Nicaea on images. It rejects both breaking images and adoring them. It works from a Latin version of the council's acts, and at least once gives a bishop the opposite of his words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title calls it the work of Charles, king of the Franks, and the preface speaks as \"we\", to whom the government of the kingdom is committed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "INCIPIT  OPUS  ILLUSTRISSIMI"
+    },
+    {
+     "line": 294,
+     "words": "Cuius  quoniam  in  sinu  regni  gubernacula"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The preface says the work was undertaken with the consent of the bishops set over the Catholic flocks in the kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 473,
+     "words": "Quod  opus  adgressi  sumus  cum  conhibentia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface says the image council, which Bastgen identifies as Nicaea, 787, met about three years earlier. That points to a preface written about 790.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "Gesta  praeterea  est  ferme  ante  triennium"
+    },
+    {
+     "line": 244,
+     "words": "Gesta  est  haec  synodus  Nicaeae  a.  787"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A text of the Greek council's acts had reached the writers, and they say they were compelled to answer it so that its errors would not taint readers or hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "Cuius  scripturae  textus  eloquentia  sensuque  carens"
+    },
+    {
+     "line": 469,
+     "words": "Contra  cuius  errores  ideo  scribere"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a polemical refutation in four books, with numbered chapters that take up the council's statements and proof texts one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "I.  De  eo,  quod  Constantinus  et  Haerena"
+    },
+    {
+     "line": 11858,
+     "words": "Tribus    huius   nostrae    disputationis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It takes a middle line: images may serve for ornament and memory; God alone is adored and his saints receive fitting veneration; images are neither broken nor adored.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 531,
+     "words": "imagines  in  ornamentis  ecclesiarum"
+    },
+    {
+     "line": 535,
+     "words": "cum  illis  frangimus  nec  cum  istis  adoramus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Bastgen reads it as a state document: public letters of the western side, the Frankish king, against the eastern side, the Greek ruler.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 516,
+     "words": "Capitulare  hoc  essc  librum"
+    },
+    {
+     "line": 469,
+     "words": "Contra  cuius  errores  ideo  scribere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Bastgen says the author had before him the same Latin version of the council that Anastasius later criticised as so literal it could hardly be understood.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "Anastasius  bibliothecarius  Romanus"
+    },
+    {
+     "line": 512,
+     "words": "Anastasius  et  auctor  huius  Capitularis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Bastgen's notes set beside many chapters the matching parts of a reply by Pope Hadrian, which he describes as given to Charles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5716,
+     "words": "eiusdem  Carolo  data"
+    },
+    {
+     "line": 5783,
+     "words": "Responsio  Hadriani  MG"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin. This printing's apparatus sometimes adds Greek from the council's acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Latin is clean to fair; the Greek"
+    },
+    {
+     "line": 204,
+     "words": "INCIPIT  OPUS  ILLUSTRISSIMI"
+    },
+    {
+     "line": 9788,
+     "words": "Liceat  textum  Graecum  hic  ponere"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Hubert Bastgen's 1924 edition in the Monumenta Germaniae Historica. War and hard times delayed it, and it prints the text without his index.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "editio  textus  cum  aliis  difficultatibus"
+    },
+    {
+     "line": 158,
+     "words": "animum  induxi,  editione  indicis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Bastgen follows Vatican manuscript 7207 where it survives, and its Paris Arsenal copy for the opening and Book IV. He reports another manuscript once in the Vatican library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "cod.  lat.  Vatic.  7207  eiusque  apographo"
+    },
+    {
+     "line": 173,
+     "words": "Alium  praeterea  codicem  in  bibliotheca  Vaticana"
+    },
+    {
+     "line": 235,
+     "words": "codicem  authenticum  per  omnia  sequimur"
+    },
+    {
+     "line": 11875,
+     "words": "explicit  V;  abhinc  sequimur  A"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Bastgen notes scholarly controversy over whether the work is genuine, and leaves open whether a lost manuscript was the copy sent by Charles to Hadrian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "controversia  inter  viros  doctos"
+    },
+    {
+     "line": 186,
+     "words": "Fuitne  codex  iUe  perditus  liber"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Many chapter headings quote the other side's words in order to attack them; do not read a quoted sentence about adoring images as the author's view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9759,
+     "words": "XVII.  Q,  uod  infauste"
+    },
+    {
+     "line": 549,
+     "words": "I.  De  eo,  quod  Constantinus  et  Haerena"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is raw scan text, with marginal numbers and editor's notes mixed into the Latin and damaged Greek. Check quotations against the printed page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 8,
+     "words": "the Greek in the apparatus is poor"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "At III.17 Constantine of Cyprus is attacked for giving images the Trinity's worship. The Nicene and Post-Nicene Fathers editor says the acts show he said exactly the opposite.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 41886,
+     "words": "exactly the opposite of what Constantine did say"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 38975,
+     "words": "worship of adoration I reserve alone to the supersubstantial"
+    },
+    {
+     "line": 9788,
+     "words": "Liceat  textum  Graecum  hic  ponere"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "Who actually drafted it: Bastgen's preface (lines 150-200), which refers the question of the author to his articles in Neues Archiv; the work's preface (lines 204-546)."
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and editor's preface (lines 120-200); work's title and preface (lines 204-546)."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two Greek councils rejected, and the middle way",
+   "ref": "Preface to the whole work",
+   "lines": [
+    347,
+    546
+   ],
+   "anchor": {
+    "line": 447,
+    "words": "Nos    denique    propheticis"
+   },
+   "speaker": "The work's author, speaking as \"we\" for King Charles",
+   "questions": [
+    "C7.S4",
+    "C6.S3",
+    "C13.S5"
+   ],
+   "establishes": "The earlier council abolished images, the later compels their adoration; the author keeps six councils, keeps images for ornament and memory, and adores God alone.",
+   "limit": "A Frankish polemic's account of both Greek councils; its wording about what Nicaea compelled rests on a Latin version of the acts."
+  },
+  {
+   "id": "p2",
+   "label": "Rome is to be consulted in questions of faith",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    1536,
+    1672
+   ],
+   "anchor": {
+    "line": 1559,
+    "words": "Sicut  igitur  ceteris  discipulis  apostoli"
+   },
+   "speaker": "The work's author",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Rome stands first among churches by the Lord's own word to Peter, not by councils; the chapter also tells how Frankish churches took up Roman chant.",
+   "limit": "A Frankish royal statement of Rome's primacy in a work disputing a council; it shows this author's claim, not what all western Christians held."
+  },
+  {
+   "id": "p3",
+   "label": "God alone is adored; saints honoured; images optional",
+   "ref": "Book II, ch. 21",
+   "lines": [
+    5737,
+    5769
+   ],
+   "anchor": {
+    "line": 5759,
+    "words": "Solus  igitur  Deus  colendus"
+   },
+   "speaker": "The work's author",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Image worship has no place among the Christian religion's essentials; saints are owed veneration; whether churches have images or not does not harm the faith.",
+   "limit": "The author's theological argument against the Greek council, not a report of how ordinary Franks behaved before images."
+  },
+  {
+   "id": "p4",
+   "label": "Gregory's advice to Serenus: keep, do not adore",
+   "ref": "Book II, ch. 23",
+   "lines": [
+    5850,
+    5940
+   ],
+   "anchor": {
+    "line": 5894,
+    "words": "Frangi  ergo  non  debuit"
+   },
+   "speaker": "The work's author, quoting Pope Gregory I's letter to Serenus of Marseilles",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "The author appeals to Gregory: images teach those who cannot read, should not be broken, and must not be adored.",
+   "limit": "The letter is quoted to support the author's case; check Gregory's own register for his full wording."
+  },
+  {
+   "id": "p5",
+   "label": "A woman should not teach in a council",
+   "ref": "Book III, ch. 13",
+   "lines": [
+    9014,
+    9197
+   ],
+   "anchor": {
+    "line": 9017,
+    "words": "Cum  pene  in  onmibus  illa  synodus"
+   },
+   "speaker": "The work's author, attacking the empress Irene",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Irene's part in the council is condemned: women may not teach men or preside, though older women may instruct households privately.",
+   "limit": "A hostile argument aimed at one empress, using Paul and claims about female weakness; it does not show what women did in Frankish churches."
+  },
+  {
+   "id": "p6",
+   "label": "A council bishop's words on adoring images",
+   "ref": "Book III, ch. 17",
+   "lines": [
+    9759,
+    9901
+   ],
+   "anchor": {
+    "line": 9762,
+    "words": "secundum  servitium  adorationis"
+   },
+   "speaker": "The work's author, quoting Constantine of Cyprus from the Latin acts and answering",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "As quoted here, Constantine gives images the worship due the Trinity; the author calls this gross error against \"thou shalt serve him only\".",
+   "limit": "Not evidence of what Constantine said. In the acts as translated in the Nicene and Post-Nicene Fathers he keeps this worship for the Trinity alone. Bastgen's Greek note is damaged in this scan."
+  },
+  {
+   "id": "p7",
+   "label": "Why the council cannot be called universal",
+   "ref": "Book IV, ch. 28",
+   "lines": [
+    15706,
+    15773
+   ],
+   "anchor": {
+    "line": 15727,
+    "words": "faciunt,  et  fortasse  dici  potest  universale"
+   },
+   "speaker": "The work's author",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "A council is universal only if it agrees with the faith and tradition of the whole church; even a few provinces' council can be catholic on that test.",
+   "limit": "This author's test, used to deny Nicaea II the title; it is not a definition agreed by the churches."
+  }
+ ]
+}

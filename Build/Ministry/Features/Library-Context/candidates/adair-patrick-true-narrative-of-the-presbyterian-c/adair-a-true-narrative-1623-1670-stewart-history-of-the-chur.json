@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "adair-patrick-true-narrative-of-the-presbyterian-c/adair-a-true-narrative-1623-1670-stewart-history-of-the-chur",
+ "file": "adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt",
+ "title": "Two Ulster Presbyterian ministers' histories: Adair's narrative (1623 to 1670) and Stewart's fragment",
+ "row_ids": [
+  "adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866--adair-a-true-narrative-1623-1670-stewart-history-of-the"
+ ],
+ "work_lines": [
+  1223,
+  13590
+ ],
+ "in_brief": "Patrick Adair, a Presbyterian minister, tells how his church took root in the north of Ireland and what it suffered, up to about 1670. A shorter, unfinished history by his colleague Andrew Stewart follows. Both write from inside their own side. W. D. Killen edited them in 1866.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume holds Patrick Adair's narrative of the Ulster Presbyterians and Andrew Stewart's history of the church in Ireland since the Scots were naturalized, edited by W. D. Killen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "BY    THE    REV.    PATRICK    ADAIR"
+    },
+    {
+     "line": 65,
+     "words": "WERE    NATURALIZED,     BY    THE    REV,     ANDREW     STEWART"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Killen says Adair was a Scot, ordained at Cairncastle in 1646, moved to Belfast in 1674, ejected at the Restoration, and an actor in many events he describes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "May,  1646,  he  was  ordained  to  the  pastoral"
+    },
+    {
+     "line": 414,
+     "words": "In  1674  he  was  removed  from  Cairncastle"
+    },
+    {
+     "line": 424,
+     "words": "was  one  of  the  ministers  ejected  at  the  Restoration"
+    },
+    {
+     "line": 383,
+     "words": "he  was  himself  an  actor  in  many  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Killen says Adair wrote towards the close of the seventeenth century and died in 1694. The manuscript stops abruptly at about the end of 1670.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "HE  work  now  presented  to  the  public  was  written"
+    },
+    {
+     "line": 274,
+     "words": "died  in  1694;  and  either  death,  or"
+    },
+    {
+     "line": 276,
+     "words": "The  manuscript  ends,  somewhat  abruptly,  about  the  close"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Killen says Greg was asked in 1670 to write a history of the gospel in the North; after Greg died the task seems to have passed to Stewart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13101,
+     "words": "In  the  early  part  of  1670,  Mr.  Greg"
+    },
+    {
+     "line": 13105,
+     "words": "year,  and  the  task  seems  to  have  then  devolved"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Killen says Stewart died early in 1671, leaving his main third chapter unfinished; only that chapter fragment is printed in full, from a 1724 copy by Stewart's nephew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13125,
+     "words": "but  his  death,  in"
+    },
+    {
+     "line": 13132,
+     "words": "The  fragment  of  the"
+    },
+    {
+     "line": 13164,
+     "words": "of  some  papers  which  were  left  by  my  uncle"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Adair's title page calls it a narrative of the rise of Presbyterian government in the North and of the afflictions of those who held to it, planned in four parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1239,
+     "words": "True  Narrative  of  the  Rise  and  Progress"
+    },
+    {
+     "line": 1242,
+     "words": "Divided  into  four"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Adair's title page says the narrative was collected from the records of the Presbytery. He also reports John Livingston's testimony about the Northern ministers and their people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1246,
+     "words": "Faithfully  collected  from  the  records  of  the"
+    },
+    {
+     "line": 2798,
+     "words": "Mr.  Livingston's  testimony  to  these  ministers"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Killen says Adair evidently meant the work for the press. The title page promises an annexed account of how this church government was exercised, for those who wish to be informed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "This  Narrative  was  evidently  designed  by  its  author"
+    },
+    {
+     "line": 1247,
+     "words": "Whereunto  is  annexed"
+    },
+    {
+     "line": 1248,
+     "words": "for  the  information  of  such  as  desire"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Both histories speak for the Presbyterian side. Adair's title names opponents as adversaries, and Killen grants that he was not free from his party's prejudices or his age's superstitions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1240,
+     "words": "troubles  and  afflictions  which"
+    },
+    {
+     "line": 385,
+     "words": "He  was  not"
+    },
+    {
+     "line": 386,
+     "words": "free  either  from  the  prejudices  of  his  party"
+    },
+    {
+     "line": 13313,
+     "words": "in  violent  carrying  forward"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Killen's introduction argues sharply against Episcopal writers and Jeremy Taylor. Read it as an 1866 Presbyterian case, not a neutral survey.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1113,
+     "words": "It  is  very  painful  to  be  obliged  to  speak"
+    },
+    {
+     "line": 1063,
+     "words": "is  well  aware  that  the  tender  mercies"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Stewart says he had at least part of his account of the early preaching from Robert Blair, and says he saw hearers struck down himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13390,
+     "words": "I  had  from  Mr.  Blair"
+    },
+    {
+     "line": 13408,
+     "words": "I  have  seen  them  myself  stricken"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A footnote on Stewart's eyewitness words says that if he died at forty-six, he could have been no more than eight or nine at that time.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13437,
+     "words": "If  Mr.  Stewart  died  at  the  age  of  forty-six"
+    },
+    {
+     "line": 13438,
+     "words": "eight  or  nine  at  the  time"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Killen (1866) prints most of Adair from Dr. Reid's copy, which modernised spelling and punctuation and marked explanatory additions with brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "Dr.  Reid  has  modernized  the  spelling"
+    },
+    {
+     "line": 368,
+     "words": "preserved.  From  Dr.  Reid's  copy"
+    },
+    {
+     "line": 361,
+     "words": "When  anything  has  been  added"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Killen says Adair's manuscript was long missing until Dr. Stephenson found it about 1810. Reid copied most of it, and Killen checked that copy against it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "about  the  year  1810"
+    },
+    {
+     "line": 352,
+     "words": "compared  the  copy  made  by  Dr.  Reid"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The work is in English. Killen says Adair habitually spoke Scots and may phrase things differently from a native English writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "was  accustomed  to  speak  in  the"
+    },
+    {
+     "line": 398,
+     "words": "Scottish  dialect"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Killen corrects Adair's opening: Robert Blair reached Bangor early in 1623, not 1622, and was not the first of the Scottish ministers to settle, since Edward Brice came in 1613.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1254,
+     "words": "he  actually  arrived  there  early  in  1623"
+    },
+    {
+     "line": 1258,
+     "words": "but  he  was  not  the  first  in  point  of  time"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Killen's introduction, lines 262-1221, and the title page at line 1238; where Adair or Stewart wrote is not stated there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The awakening at the Six Mile Water",
+   "ref": "Stewart, chapter 3",
+   "lines": [
+    13350,
+    13446
+   ],
+   "anchor": {
+    "line": 13408,
+    "words": "I  have  seen  them  myself  stricken"
+   },
+   "speaker": "Andrew Stewart, minister of Donaghadee.",
+   "questions": [
+    "C4.S1",
+    "C7.S4"
+   ],
+   "establishes": "Glendinning's preaching of law and wrath, hearers overcome with terror and asking what to do, and the spread of the movement.",
+   "limit": "A minister's later account of his own side's revival; a footnote questions how much he could have seen.",
+   "read_with": "The footnote at lines 13437-13438."
+  },
+  {
+   "id": "p2",
+   "label": "Communions, night conference and meals among the settlers",
+   "ref": "Adair, chapter 3",
+   "lines": [
+    2798,
+    2840
+   ],
+   "anchor": {
+    "line": 2818,
+    "words": "own  houses  to  the  communion,  to  the  Saturday's  sermon,  and"
+   },
+   "speaker": "Adair, reporting John Livingston's testimony.",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Saturday and Monday sermons around communion, nights in conference and prayer, and religious talk at meals.",
+   "limit": "An admiring recollection by a participant about a particular revival time, not everyday practice everywhere."
+  },
+  {
+   "id": "p3",
+   "label": "Frequent communions and discipline at Bangor",
+   "ref": "Adair, chapter 1",
+   "lines": [
+    1694,
+    1740
+   ],
+   "anchor": {
+    "line": 1694,
+    "words": "Mr.  Blair  and  Mr.  Cunningham  resolved  to  celebrate  the"
+   },
+   "speaker": "Adair.",
+   "questions": [
+    "C7.S2",
+    "C7.S5",
+    "C6.S1"
+   ],
+   "establishes": "Communion four times a year in each parish, shared between two parishes, elders and deacons, public repentance, and the bishop's official overriding the session.",
+   "limit": "Two parishes in the 1620s, told decades later with sympathy for this discipline."
+  },
+  {
+   "id": "p4",
+   "label": "The Solemn League and Covenant taken in Ulster",
+   "ref": "Adair, chapter 7",
+   "lines": [
+    5240,
+    5332
+   ],
+   "anchor": {
+    "line": 5289,
+    "words": "The  covenant  was  taken  in  all  places"
+   },
+   "speaker": "Adair.",
+   "questions": [],
+   "establishes": "How army ministers gave the covenant in 1644, townspeople joined, takers of the Black Oath first repented, and Belfast was resistant.",
+   "limit": "A supporter's report of numbers and feelings; he says some 'went along' and that some refused."
+  },
+  {
+   "id": "p5",
+   "label": "Ejected ministers visit house to house and meet by night",
+   "ref": "Adair, end of chapter 15",
+   "lines": [
+    10990,
+    11034
+   ],
+   "anchor": {
+    "line": 11022,
+    "words": "They  did  also,  as  the  danger  and  difficulty  of  that  time"
+   },
+   "speaker": "Adair.",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "After the churches were declared vacant, ministers lost pulpits and houses, met people in small night gatherings, and were watched by informers.",
+   "limit": "Adair was one of the affected ministers, per Killen; one region after 1661."
+  },
+  {
+   "id": "p6",
+   "label": "Adair on the young field preachers",
+   "ref": "Adair, chapter 16",
+   "lines": [
+    11222,
+    11387
+   ],
+   "anchor": {
+    "line": 11231,
+    "words": "publickly  in  preaching  in  the  fields"
+   },
+   "speaker": "Adair.",
+   "questions": [],
+   "establishes": "Most ministers chose quiet work over open field preaching. Adair faults the young field preachers for defying magistrates and endangering the rest, yet clears their intentions and praises Michael Bruce.",
+   "limit": "Adair's side of a dispute among Presbyterians, written later and, he says, as a warning to ministers against acting apart from their brethren."
+  },
+  {
+   "id": "p7",
+   "label": "Preaching houses and night sacraments again",
+   "ref": "Adair, chapter 18",
+   "lines": [
+    12398,
+    12416
+   ],
+   "anchor": {
+    "line": 12405,
+    "words": "the  people  met,  and  did  in  the  night  administer"
+   },
+   "speaker": "Adair.",
+   "questions": [
+    "C7.S4",
+    "C7.S5"
+   ],
+   "establishes": "Ministers return, preach in barns, give the sacrament by night, build meeting houses from 1668 and revive discipline.",
+   "limit": "Adair's summary of recovery; the footnote on the 1665 penalty is Killen's."
+  }
+ ]
+}

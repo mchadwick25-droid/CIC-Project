@@ -245,7 +245,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The English \"fundamental human right\" is the translator's wording. The held Latin says it is a matter of human law and natural power for each person to worship what he thinks right.",
+   "statement": "Where the English has \"a fundamental human right, a privilege of nature\", the held Latin has \"humani iuris et naturalis potestatis\": of human law or right, and of natural power.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -263,7 +263,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Oehler's 1853 introduction lists copies in fifteenth-century manuscripts at Vienna and Florence. He rates the Vienna one a poorer copy, much corrected.",
+   "statement": "Oehler's 1853 introduction lists copies in fifteenth-century manuscripts at Vienna, Leiden and Florence, among others. He rates the Vienna one a poorer copy, much corrected.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -280,6 +280,16 @@
     {
      "line": 323,
      "words": "Liber  notae  peioris",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+     "line": 331,
+     "words": "Codex  MS.  Leidensis",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+     "line": 338,
+     "words": "10.  Ad  Scapdam",
      "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
     },
     {

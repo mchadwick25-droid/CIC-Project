@@ -193,13 +193,17 @@
   {
    "id": "c11",
    "field": "audience",
-   "statement": "The opening and closing prayers ask mercy for readers and copyists as Christians, so the Arabic copies were evidently made for Christians who honoured Pachomius.",
+   "statement": "The copyists' opening and the closing prayer ask mercy for the copyist, for \"us\" and for all the baptized, so the Arabic copies were evidently made for Christians who honoured Pachomius.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 20412,
      "words": "prenne pitié de nous, nous bénisse et pardonne nos péchés, ceux du copiste"
+    },
+    {
+     "line": 20414,
+     "words": "ceux de tous les enfants du baptême"
     },
     {
      "line": 38684,
@@ -210,8 +214,8 @@
   {
    "id": "c12",
    "field": "occasion",
-   "statement": "The opening says the history of Pachomius and his useful instructions is being copied, asking that God have mercy through his prayers.",
-   "basis": "text",
+   "statement": "The opening says the history of Pachomius and his useful instructions is being copied, with prayer for God's mercy. Amélineau's note calls this preamble the work of copyists.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -221,6 +225,10 @@
     {
      "line": 20411,
      "words": "ses instructions utiles"
+    },
+    {
+     "line": 20424,
+     "words": "Ce préambule est l’œuvre des copistes"
     }
    ]
   },
@@ -234,6 +242,10 @@
     {
      "line": 64,
      "words": "HISTOIRE DE SAINT PAKHÔME"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1889 (title page"
     },
     {
      "line": 38791,
@@ -278,6 +290,19 @@
      "words": "la mort de Pakhôme en l’an 348"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Library's note on the held file says only its French can be used. The Arabic printed beside it is scrambled by the scan and cannot be quoted or searched.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Arabic text is garbage"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -304,7 +329,7 @@
     "C8.S1",
     "C12.S5"
    ],
-   "establishes": "The women's monastery: written rules, a male elder over them, controlled visits and funerals. After two suicides following a false reproach, Pachomius forbids prayer and offering for both.",
+   "establishes": "The women's monastery: written rules, a male elder over them, controlled visits and funerals. After two suicides following a false reproach, Pachomius forbids prayer and offering for both, and the sisters are barred from communion.",
    "limit": "Told by monks about the women; no woman writes here. A late Arabic translation, in Amélineau's French."
   },
   {
@@ -347,11 +372,11 @@
   },
   {
    "id": "p4",
-   "label": "Pachomius's last words on how he led the brothers",
+   "label": "Shortly before his death, Pachomius tells the brothers how he led them",
    "ref": null,
    "lines": [
-    33164,
-    33266
+    33120,
+    33272
    ],
    "anchor": {
     "line": 33213,
@@ -361,16 +386,16 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "He asks them to keep his rules and says he never ruled harshly, moved anyone without need, or returned insult for insult.",
+   "establishes": "He asks them to keep his rules. He says he never treated anyone harshly, moved no one without knowing it would help them, and did not return evil for evil.",
    "limit": "A farewell speech in a Life written to honour him; it shows the ideal of leadership the narrator holds up."
   },
   {
    "id": "p5",
-   "label": "Pachomius hates Origen and orders his books thrown away",
+   "label": "Pachomius warns visiting monks against Origen's books",
    "ref": null,
    "lines": [
     33850,
-    33950
+    33940
    ],
    "anchor": {
     "line": 33899,
@@ -380,16 +405,16 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Pachomius perceives visitors' wrong beliefs by their foul smell and tells them to destroy Origen's books on pain of eternal torment.",
-   "limit": "The hostility to Origen is this narrative's; it may reflect later quarrels, which these lines cannot settle."
+   "establishes": "Pachomius notices a foul smell, and God shows him the visitors hold wrong beliefs. They deny reading Origen. He warns that readers of Origen face eternal torment and tells them to destroy the books.",
+   "limit": "A wonder story told against Origen, placed after the narrator turns to material from another volume. Whether it reflects later quarrels, these lines cannot settle."
   },
   {
    "id": "p6",
    "label": "The death, burial and secret reburial of Pachomius",
    "ref": null,
    "lines": [
-    35661,
-    35786
+    35616,
+    35823
    ],
    "anchor": {
     "line": 35673,
@@ -399,8 +424,8 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "The brothers kiss the body, read through the night, offer the eucharist and bury him; Theodore secretly moves the body.",
-   "limit": "Includes visions reported by old monks and praise of the saint; the custom described is this community's."
+   "establishes": "The brothers kiss the body, read through the night, offer the eucharist and bury him. Theodore then moves the body to a hidden place, as Pachomius had asked.",
+   "limit": "Includes visions reported by old monks and praise of the saint; the custom described is this community's. Amélineau judges that one line near the end is a later insertion."
   },
   {
    "id": "p7",
@@ -420,7 +445,7 @@
     "C3.S5"
    ],
    "establishes": "The letter urges the monks not to weep, says Theodore has lain down to await eternal life, and asks their prayers.",
-   "limit": "Amélineau says this Arabic form takes great liberty with the Coptic letter; do not quote it as Athanasius's own words."
+   "limit": "Amélineau says the Arabic translator abused his freedom here, and that Athanasius only perhaps wrote such a letter. Do not quote it as Athanasius's own words."
   }
  ]
 }

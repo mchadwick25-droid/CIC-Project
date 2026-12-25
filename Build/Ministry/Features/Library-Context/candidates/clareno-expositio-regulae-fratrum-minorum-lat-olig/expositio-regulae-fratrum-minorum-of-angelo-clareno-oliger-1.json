@@ -286,7 +286,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The editor says Clareno uses official rulings selectively. Of the popes' declarations on the Rule he cites only Quo elongati, where it favours him, and does not name the later bulls Exiit and Exivi.",
+   "statement": "The editor says Clareno cites only Quo elongati among the popes' declarations on the Rule, and where it favours him. He does not name the later bulls Exiit and Exivi, but seems to echo them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -297,6 +297,10 @@
     {
      "line": 4010,
      "words": "neque  nominat  bullas  Exiit"
+    },
+    {
+     "line": 4039,
+     "words": "quaedam    citationes   impiicitae"
     }
    ]
   }

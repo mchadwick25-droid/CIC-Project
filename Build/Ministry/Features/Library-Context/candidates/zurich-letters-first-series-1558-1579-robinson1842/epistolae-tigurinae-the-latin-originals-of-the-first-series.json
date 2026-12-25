@@ -1,0 +1,359 @@
+{
+ "schema_version": 1,
+ "work_key": "zurich-letters-first-series-1558-1579-robinson1842/epistolae-tigurinae-the-latin-originals-of-the-first-series",
+ "file": "zurich-letters_first-series-1558-1579_robinson1842.txt",
+ "title": "The Zurich Letters, first series: the Latin originals",
+ "row_ids": [
+  "zurich-letters_first-series-1558-1579_robinson1842--epistolae-tigurinae-the-latin-originals-of-the-first-series-zurich-let"
+ ],
+ "work_lines": [
+  20493,
+  31131
+ ],
+ "in_brief": "The Latin of letters from English bishops and divines to the Zurich reformers, with one from Queen Elizabeth to the Swiss cantons, printed after the English translation. Writers report and argue about the English church, and do not all agree.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters have many writers, among them Jewel, Sandys, Sampson, Parkhurst, Grindal, Horne, Cox and Humphrey; the last letter is Queen Elizabeth's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20882,
+     "words": "EDWINUS SANDUS AD HENRICUM BULLINGERUM."
+    },
+    {
+     "line": 20811,
+     "words": "THOMAS SAMPSON AD PETRUM MARTYREM."
+    },
+    {
+     "line": 21570,
+     "words": "COXUS AD WOLFGANGUM WEIDNERUM."
+    },
+    {
+     "line": 21652,
+     "words": "PARKHURSTUS AD HENRICUM BULLINGERUM."
+    },
+    {
+     "line": 25479,
+     "words": "LAURENTIUS HUMFREDUS AD HENRICUM"
+    },
+    {
+     "line": 20955,
+     "words": "JOHANNES JUELLUS AD PETRUM"
+    },
+    {
+     "line": 26237,
+     "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
+    },
+    {
+     "line": 31037,
+     "words": "ELIZABETHA REGINA AD TRESDECIM CANTONES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The writers address mainly Zurich reformers such as Bullinger, Peter Martyr, Gualter and Simler; the Queen writes to the thirteen Swiss cantons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20811,
+     "words": "THOMAS SAMPSON AD PETRUM MARTYREM."
+    },
+    {
+     "line": 20882,
+     "words": "SANDUS AD HENRICUM BULLINGERUM."
+    },
+    {
+     "line": 22187,
+     "words": "AD RODOLPHUM GUALTE"
+    },
+    {
+     "line": 22274,
+     "words": "JOHANNES JUELLUS AD JOSIAM SIMLERUM."
+    },
+    {
+     "line": 31037,
+     "words": "ELIZABETHA REGINA AD TRESDECIM CANTONES"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The series runs from Sampson's letter of 17 December, placed by the editor in 1558, to the Queen's of 18 July 1590.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 871,
+     "words": "Dated at STRASBURGH, December 17"
+    },
+    {
+     "line": 31126,
+     "words": "18 die mensis Julii, anno Domini"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are letters, printed in date order, which the editor says are written almost entirely on the public affairs of the period.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "The letters are printed in the order of their"
+    },
+    {
+     "line": 272,
+     "words": "exclusively, upon the public affairs of the period."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Each letter gives its own writer's view, and writers differ: Humphrey and Sampson dispute the prescribed vestments, which Grindal and Horne defend as usable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25669,
+     "words": "LAURENTIUS HUMFREDUS ET THOMAS SAMPSON"
+    },
+    {
+     "line": 26237,
+     "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The letters are printed here in Latin, the original from which the editor made the English translation in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "translation, which will be found to vary from the original Latin, owing"
+    },
+    {
+     "line": 864,
+     "words": "(The Original Latin Letters)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The Latin is printed after the English in the 1842 volume; the Zurich archivist attests copies collated with the autographs and transcribed word for word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20496,
+     "words": "Litteras has cum autographis collatas et accurate"
+    },
+    {
+     "line": 20493,
+     "words": "EPISTOL^E TIGURIN.E."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The editor prints an archivist's account: the originals lie in Zurich's state archive and city library, nearly all in their authors' handwriting; the Queen's is a copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "countrymen are to be found. The greater portion of them"
+    },
+    {
+     "line": 211,
+     "words": "bear a great resemblance. Almost all these letters are origi"
+    },
+    {
+     "line": 223,
+     "words": "That of queen Elizabeth is only a copy"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The copies used for printing were obtained from Zurich by the Rev. John Hunter of Bath, who placed them at the Parker Society's disposal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "and the translation made, were procured from Zurich, for"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that a few passages are uncertain, because the originals lack regular punctuation and the handwriting is not always easy to read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "In a few places the precise meaning is left uncertain by the want"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scanned Latin has recognition errors, such as 'tc' for 'te', so check words against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20817,
+     "words": "EGO tc per Christum rogo"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "editor's introduction, lines 101-290, for a single occasion covering the whole series; each letter has its own"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sampson asks whether he can accept a bishopric",
+   "ref": "Epistola I",
+   "lines": [
+    20811,
+    20881
+   ],
+   "anchor": {
+    "line": 20817,
+    "words": "EGO tc per Christum rogo"
+   },
+   "speaker": "Thomas Sampson, writing to Peter Martyr",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Sampson asks about the queen's title of head of the church and whether conscience allows him a bishopric, given discipline, burdens and the manner of election.",
+   "limit": "One man's questions before returning to England, not a settled position; no reply is included here."
+  },
+  {
+   "id": "p2",
+   "label": "Jewel reports the Westminster disputation",
+   "ref": "Epistola V",
+   "lines": [
+    21140,
+    21251
+   ],
+   "anchor": {
+    "line": 21143,
+    "words": "JOHANNES JUELLUS AD PETRUM MARTYREM."
+   },
+   "speaker": "John Jewel; he reports an opponent's arguments",
+   "questions": [
+    "C5.S6",
+    "C7.S4"
+   ],
+   "establishes": "Jewel describes the 1559 disputation, including Cole's case for worship in a foreign tongue and against the people understanding it.",
+   "limit": "A partisan's account; Cole's words come to us here only as Jewel reports and mocks them."
+  },
+  {
+   "id": "p3",
+   "label": "Sandys on images of the crucifix",
+   "ref": "Epistola XXXI",
+   "lines": [
+    22953,
+    23050
+   ],
+   "anchor": {
+    "line": 22953,
+    "words": "EPISTOLA XXXI."
+   },
+   "speaker": "Edwin Sandys, bishop of Worcester, to Peter Martyr",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Sandys reports that the Queen favoured a crucifix with Mary and John in churches, that he opposed it and risked his office, and that copes remain.",
+   "limit": "One bishop's account of a dispute in which he took a side."
+  },
+  {
+   "id": "p4",
+   "label": "Humphrey and Sampson against the vestments",
+   "ref": "Epistola LXXI",
+   "lines": [
+    25669,
+    25928
+   ],
+   "anchor": {
+    "line": 25669,
+    "words": "LAURENTIUS HUMFREDUS ET THOMAS SAMPSON"
+   },
+   "speaker": "Laurence Humphrey and Thomas Sampson to Bullinger",
+   "questions": [
+    "C7.S4",
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "They answer Bullinger on clerical dress and append a list of blemishes in the English church, from organs and kneeling to discipline.",
+   "limit": "The case of two objectors; their description of the church is a complaint, not a neutral survey."
+  },
+  {
+   "id": "p5",
+   "label": "Grindal and Horne answer for the bishops",
+   "ref": "Epistola LXXV",
+   "lines": [
+    26237,
+    26440
+   ],
+   "anchor": {
+    "line": 26237,
+    "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
+   },
+   "speaker": "Bishops Grindal and Horne to Bullinger and Gualter",
+   "questions": [
+    "C7.S4",
+    "C7.S2"
+   ],
+   "establishes": "They say the dispute is only about vestments, deny further articles are imposed, and quote the declaration that kneeling implies no adoration.",
+   "limit": "A defence by bishops enforcing the rule; read it against Epistola LXXI."
+  },
+  {
+   "id": "p6",
+   "label": "Grindal on the Paris massacre and new demands for reform",
+   "ref": "Epistola CXII",
+   "lines": [
+    29648,
+    29719
+   ],
+   "anchor": {
+    "line": 29648,
+    "words": "EDMUNDUS GKINDALLUS AD HENRICUM BULLINGERUM."
+   },
+   "speaker": "Edmund Grindal, archbishop of York, to Bullinger",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Grindal laments the Paris killings of Protestants and describes pamphlets demanding elected ministers, equality among them and consistories in each place.",
+   "limit": "The pamphlets are summarised by an opponent of them; the massacre report is from a distance."
+  }
+ ]
+}

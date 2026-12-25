@@ -213,7 +213,7 @@
    "field": "place",
    "statement": "The writer speaks of a recent event \"in this very city\", when graves were disturbed for the Odeum's foundations. A note identifies the city as Carthage.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 49280,

@@ -8,10 +8,10 @@
   "bellarmine_notes-of-the-church_1688--the-notes-of-the-church-de-notis-ecclesiae-examined-a-church"
  ],
  "work_lines": [
-  2400,
+  173,
   20774
  ],
- "in_brief": "A 1687 London series in which Church of England writers, unnamed in the file's own description, examine Cardinal Bellarmine's marks of the true Church one by one. It argues against Rome's claim to be the only true Church. It is not Bellarmine's work. The scan is badly damaged.",
+ "in_brief": "A London series of 1687-88 in which Church of England writers, unnamed in the file's own description, examine Cardinal Bellarmine's marks of the true Church one by one. It argues against Rome's claim to be the only true Church. It is not Bellarmine's work. The scan is badly damaged.",
  "claims": [
   {
    "id": "c1",
@@ -75,7 +75,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The parts carry London imprints and licences dated 1687, such as April 6 for the opening discourse and July 18 for the thirteenth note; one licence reads 1689 in the scan.",
+   "statement": "Parts carry London imprints and licences dated 1687, such as April 6 (opening discourse) and July 18 (thirteenth note); one licence reads 1689 in the scan. The file's description dates the series 1687-88.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,6 +90,10 @@
     {
      "line": 17558,
      "words": "Jaly 18. 1687, Guil. Needham."
+    },
+    {
+     "line": 8,
+     "words": "printed for Richard Chiswell, 1687-88"
     }
    ]
   },
@@ -277,7 +281,7 @@
    "ref": "First Note",
    "lines": [
     3146,
-    3300
+    3301
    ],
    "anchor": {
     "line": 3228,
@@ -295,7 +299,7 @@
    "label": "Bishops, succession and the being of a church",
    "ref": "Fifth Note",
    "lines": [
-    6878,
+    6877,
     6998
    ],
    "anchor": {

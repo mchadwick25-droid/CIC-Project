@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-15-lat/mansi-xv-councils-of-855-868",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-15-lat_welter-facsimile1902.txt",
+ "title": "Mansi's collection of councils, volume 15: councils of 855-868",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-15-lat_welter-facsimile1902--mansi-xv-councils-of-855-868"
+ ],
+ "work_lines": [
+  55,
+  95160
+ ],
+ "in_brief": "Church council records of 855 to 868, mostly in Latin, with popes' letters and editors' notes. It includes the Constantinople quarrel between Ignatius and Photius, largely through hostile witnesses, and long notes against the tale of a female pope. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A volume of council records: acts and canons from many councils, with popes' letters and lives, conciliar papers and editors' notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "EORUM, QU IN TOMO Xv."
+    },
+    {
+     "line": 372,
+     "words": "CONCILIUM VALENTINUM"
+    },
+    {
+     "line": 446,
+     "words": "Vita, Ertstoca, Er Decreta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts come from many hands. The collection builds on the editions of Labbe, Cossart and Coleti, with additions by Giovanni Domenico Mansi.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "PHIL. LABBEUS ET GABR. COSSARTIUS"
+    },
+    {
+     "line": 133,
+     "words": "TOANNES DOMINICUS MANSI"
+    },
+    {
+     "line": 189,
+     "words": "Labbeo Soc. fefu curante"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The printer Zatta says Mansi died before this volume was finished, but that he already held complete copies with all Mansi's additions in order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "trifte nuntinm allaium eff"
+    },
+    {
+     "line": 247,
+     "words": "babeo integra exemplaria una cum omnibus addistionibus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Welter's Paris facsimile, dated 1902 and printed by Geidel of Leipzig, of the Venice edition published by Antonio Zatta.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "EN FAC-SIMILE"
+    },
+    {
+     "line": 99,
+     "words": "F. M. GEIDEL, a Leipzic"
+    },
+    {
+     "line": 173,
+     "words": "APUD ANTONIUMZATTA"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title page covers 855 to 868, though the last synod printed is dated 869. The Venetian licence printed in the volume is dated December 1767.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "Ab Anno DCCCLYV."
+    },
+    {
+     "line": 202,
+     "words": "Data li 20. Decembre 1767"
+    },
+    {
+     "line": 95134,
+     "words": "Chrifti 869. celebrata"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The printer's notice addresses those who have subscribed to the venture, or will, to assure them the series will continue despite Mansi's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "qui buic Societati mee"
+    },
+    {
+     "line": 245,
+     "words": "neminem latere cupio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In a notice first printed in 1763 for the whole series and repeated here, Mansi says he added what he had promised and compared earlier printed texts with manuscripts and the oldest editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "recufo anno MDCCLXIII."
+    },
+    {
+     "line": 283,
+     "words": "Ego nihil omifi eorum, qua addenda mihi"
+    },
+    {
+     "line": 302,
+     "words": "manufcriptis, & antiquifflimis, ac primigeniis editionibus contuli"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Constantinople gatherings under Photius stand under hostile headings, with accounts from his opponents, for instance calling the council against Pope Nicholas a false synod.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85654,
+     "words": "E hace Pfeudo.Synodo Metrophanes in literis"
+    },
+    {
+     "line": 63828,
+     "words": "OECUMENICUM FALSO NUNCUPATUM"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume is mostly in Latin, with some documents also given in Greek beside a Latin version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55885,
+     "words": "Ex libello fynodico."
+    },
+    {
+     "line": 55908,
+     "words": "E@OAIOY 38 re rappanxoG@-"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat, grc"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "An editor's note, by Antoine Pagi, puts Patriarch Ignatius's deposition in 857, against Baronius and others who give 858.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55732,
+     "words": "Depofitio S. Ignatii, quam Baronius"
+    },
+    {
+     "line": 55733,
+     "words": "contigic anno 857. cum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text is uncorrected scan output: long s reads as f, two printed columns are sometimes interleaved, and margin notes break sentences. Check wording against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: long s"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A life of Pope Nicholas I printed here tells how Michael, king of the Bulgarians, was baptised and sent envoys asking the pope what to do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16795,
+     "words": "rex Bulgarorum Michael chriftianitatis"
+    },
+    {
+     "line": 16801,
+     "words": "prafulem orthodoxum legatos fuos menfe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Notes by Binius and Labbe reject the tale of a female pope, Joanna, between Leo IV and Benedict III. Binius says no writer before Marianus Scotus, two centuries later, mentions her.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4664,
+     "words": "quod ante Marianum Scotum, qui anno Do-"
+    },
+    {
+     "line": 4736,
+     "words": "Joannam, que inter Leonem & Beneditum"
+    },
+    {
+     "line": 4918,
+     "words": "De eadem Joannz papiffe fabula"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "For the Constantinople council of 861, the heading sends readers to a summary of its acts in Nicetas's life of Ignatius, a work Pagi uses as a leading witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63843,
+     "words": "bujus conciliabuli recitantur fummatin infra"
+    },
+    {
+     "line": 55735,
+     "words": "Nicetas enim in vira S. Ignatii refert"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of origin for the whole compilation beyond its Venice printing and Paris reprint: title pages and licence, lines 55-220"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Valence on predestination to life and to death",
+   "ref": "Council of Valence, 855, canon III",
+   "lines": [
+    1317,
+    1473
+   ],
+   "anchor": {
+    "line": 1356,
+    "words": "electione tamen falvandorum mifericordiam"
+   },
+   "speaker": "Bishops of the provinces of Lyon, Vienne and Arles, in council",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "They affirm predestination of the elect to life and the ungodly to death, deserved by the latter's sin, and condemn the idea that God predestines anyone to evil.",
+   "limit": "One synod's side in a live dispute. Two columns and variant notes are mixed in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Valence on baptised people who do not persevere",
+   "ref": "Council of Valence, 855, canon V",
+   "lines": [
+    1545,
+    1612
+   ],
+   "anchor": {
+    "line": 1579,
+    "words": "rum, alios falvari eterna falute"
+   },
+   "speaker": "Bishops at the Council of Valence",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "All the baptised are truly washed; some are saved by persevering, while others, unwilling to remain in the faith received, never reach eternal blessedness.",
+   "limit": "The same synod's teaching, in a dispute over grace. The scan carries sidebar debris."
+  },
+  {
+   "id": "p3",
+   "label": "Nicholas on weddings and consent",
+   "ref": "Nicholas I, Answers to the Bulgarians, ch. III",
+   "lines": [
+    42599,
+    42734
+   ],
+   "anchor": {
+    "line": 42732,
+    "words": "gno dogore teftante, qui ait: Matrimonium noa"
+   },
+   "speaker": "Pope Nicholas I, answering Bulgarian questions",
+   "questions": [
+    "C8.S4",
+    "C7.S7"
+   ],
+   "establishes": "He describes Roman betrothal, ring, church blessing and crowns, says omitting them is no sin, and that consent alone under the laws suffices.",
+   "limit": "Roman custom as one pope reports it to new converts; the Greek practice appears only as the Bulgarians' report."
+  },
+  {
+   "id": "p4",
+   "label": "No force to make pagans believe",
+   "ref": "Nicholas I, Answers to the Bulgarians, ch. XLI",
+   "lines": [
+    44138,
+    44258
+   ],
+   "anchor": {
+    "line": 44144,
+    "words": "qui non credunt, idolaque adorant"
+   },
+   "speaker": "Pope Nicholas I",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "He says those who refuse Christianity must be persuaded, not forced to believe, but that Christians should not eat or associate with them.",
+   "limit": "Advice about pagans in one newly converted kingdom. The scan interleaves this chapter with the one on marriage between relatives."
+  },
+  {
+   "id": "p5",
+   "label": "Torture to force confession is rejected",
+   "ref": "Nicholas I, Answers to the Bulgarians, ch. LXXXVI",
+   "lines": [
+    45769,
+    45889
+   ],
+   "anchor": {
+    "line": 45776,
+    "words": "humana prorfus admittit , cum non invita"
+   },
+   "speaker": "Pope Nicholas I",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "He says neither divine nor human law allows beating a suspected thief to get the truth; confession must be free, and guilt proved by earlier crimes or three witnesses, or cleared by oath.",
+   "limit": "Counsel to the Bulgarians on their courts; it does not show what courts did anywhere. Page breaks interrupt the text."
+  },
+  {
+   "id": "p6",
+   "label": "No prayer for parents who died unbelieving",
+   "ref": "Nicholas I, Answers to the Bulgarians, ch. LXXXVIII",
+   "lines": [
+    45943,
+    45949
+   ],
+   "anchor": {
+    "line": 45944,
+    "words": "Pro parentibus veftris, de quibus confulitis"
+   },
+   "speaker": "Pope Nicholas I",
+   "questions": [
+    "C3.S7",
+    "C3.S5"
+   ],
+   "establishes": "Asked about parents who died as unbelievers, he says it is not permitted to pray for them, citing the sin unto death.",
+   "limit": "One pope's short answer to new converts, not a general decree."
+  },
+  {
+   "id": "p7",
+   "label": "Which sees are truly patriarchal",
+   "ref": "Nicholas I, Answers to the Bulgarians, chs. XCII-XCIII",
+   "lines": [
+    45898,
+    46012
+   ],
+   "anchor": {
+    "line": 45900,
+    "words": "Defideratis noffe , quot fint veraciter"
+   },
+   "speaker": "Pope Nicholas I",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He names Rome, Alexandria and Antioch as apostolic patriarchates, ranks Constantinople and Jerusalem lower, and places Alexandria second after Rome.",
+   "limit": "A Roman claim made while Rome and Constantinople were in dispute."
+  },
+  {
+   "id": "p8",
+   "label": "Ignatius deposed again at a Constantinople synod",
+   "ref": "Libellus synodicus: synod in the church of the Apostles",
+   "lines": [
+    55993,
+    56059
+   ],
+   "anchor": {
+    "line": 56028,
+    "words": "ctorum & clarifimorum apottoloram Chrifti"
+   },
+   "speaker": "A compiler's account in the Libellus synodicus, hostile to Photius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "It says Photius had Ignatius brought before his synod, produced false witnesses, and deposed him under a canon against gaining a church through secular rulers.",
+   "limit": "One side's account of a contested event; the charges of false witnesses and pressure are the compiler's. Greek and Latin columns are mixed in the scan."
+  }
+ ]
+}

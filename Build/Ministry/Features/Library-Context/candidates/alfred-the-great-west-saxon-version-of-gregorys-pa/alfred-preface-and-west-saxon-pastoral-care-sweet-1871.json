@@ -185,7 +185,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Sweet, in 1871, uses Hatton 20 in the Bodleian and Cotton Tiberius B.xi, both judged written in Alfred's reign. The Cotton book was burnt, leaving charred fragments, and is supplemented by Junius's copy.",
+   "statement": "Sweet, in 1871, uses Hatton 20 and Cotton Tiberius B.xi, both judged of Alfred's reign. The Cotton book held only 49 chapters and is burnt; its text comes through Junius's later copy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -200,6 +200,14 @@
     {
      "line": 23696,
      "words": "were written during Alfred's reign is proved"
+    },
+    {
+     "line": 23636,
+     "words": "first forty -nine out of the sixty -five chapters"
+    },
+    {
+     "line": 23668,
+     "words": "A copy of the above, made by"
     }
    ]
   },
@@ -253,9 +261,9 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "A verse after the preface says Augustine brought this work over the sea as the pope had decreed, and that Alfred turned it into English and had copies made.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "A verse after the preface, probably Alfred's own in Sweet's view, says Augustine brought this work over the sea and that Alfred put it into English and had copies made.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 515,
@@ -264,6 +272,34 @@
     {
      "line": 558,
      "words": "king Alfred translated eveiy word of me into English"
+    },
+    {
+     "line": 21420,
+     "words": "probably Alfred's own composition"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Stevenson, in his 1904 Asser, finds no evidence that the version existed in 893. He thinks a date after the summer of 897 more probable than an earlier one.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+     "line": 4880,
+     "words": "in existence in 893"
+    },
+    {
+     "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+     "line": 4883,
+     "words": "a date subsequent to the final discomfiture of the Danes"
+    },
+    {
+     "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+     "line": 4885,
+     "words": "seems more probable than an earlier date"
     }
    ]
   }
@@ -410,7 +446,26 @@
    "speaker": "Gregory to John, then closing lines in Alfred's book",
    "questions": [],
    "establishes": "The author asks John for prayers, calling himself still tossed by his sins; closing lines then picture Gregory's teaching as water to be fetched with a sound pitcher.",
-   "limit": "The plea and the closing lines are different voices. These lines do not say who wrote the closing ones."
+   "limit": "The plea and the closing lines are different voices. Sweet, in 1871, thinks the closing piece probably Alfred's own composition; the lines themselves carry no name."
+  },
+  {
+   "id": "p8",
+   "label": "Confessing to a teacher, and the basin before the temple",
+   "ref": "Chapter XVI",
+   "lines": [
+    4950,
+    5058
+   ],
+   "anchor": {
+    "line": 5043,
+    "words": "must confess every temptation which has assailed him to the mind of his confessor"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Sinners should be able to open their secrets to the teacher like a child to its mother; whoever would enter eternal life must confess temptations to his confessor, who may be tempted by hearing them.",
+   "limit": "Counsel to those who hear confession, built on an image of the temple basin. It sets out what should be done; it is not a record of how often people confessed."
   }
  ]
 }

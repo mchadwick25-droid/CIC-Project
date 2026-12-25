@@ -102,7 +102,7 @@
    "field": "date",
    "statement": "Chapter XVII calls the Roman emperor Anastasius \"still reigning\", and a note explains this means at the time of composing, so that passage was first written then.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2950,
@@ -126,8 +126,8 @@
      "words": "the impure Chalcedonian Council,in the person of Proterius"
     },
     {
-     "line": 5885,
-     "words": "Theodosians, that is to say the Copts"
+     "line": 444,
+     "words": "was an opponent of the orthodox Theodosians"
     }
    ]
   },
@@ -202,13 +202,18 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The edition prints an Arabic text with an English translation by Evetts.",
-   "basis": "text",
+   "statement": "The edition prints an Arabic text with Evetts's English. In his first volume Evetts says some of the lives were written first in Coptic, without settling how many.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 141,
      "words": "ARABIC TBXT EDITED, TBAN8LATED AND ANNOTATED"
+    },
+    {
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+     "line": 159,
+     "words": "Quelques-unes de ces biographies ont ete ecrites d’abord en copte"
     }
    ]
   },
@@ -245,6 +250,44 @@
      "words": "AGATHON, THE TIIIRTY-NINTH PATRIARCH. A. D. GG1-G77."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Evetts says Severus, bishop of al-Ashmunein, compiled the first part late in the tenth century, but that later lives are real biographies by contemporaries, naming George the archdeacon and John the deacon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "La premiere partie est une compilation faite",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    },
+    {
+     "line": 154,
+     "words": "Nous avons ici une serie de vraies biographies ecrites",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    },
+    {
+     "line": 161,
+     "words": "patriarche Melchite d’Alexandrie, vivait vers",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Evetts says he based his Arabic text on two Paris manuscripts, 301 and 302, adding the main variants from other manuscripts in London, the Vatican and Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Le texte est base sur les mss. de la",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -255,14 +298,6 @@
   {
    "field": "date",
    "looked_in": "preface, lines 4416-4590, and ending, lines 10595-10707, for when John wrote his part"
-  },
-  {
-   "field": "language",
-   "looked_in": "lines 297-440 and 2490-2532, for the language of the documents before translation"
-  },
-  {
-   "field": "edition",
-   "looked_in": "lines 236-333, for an introduction by Evetts describing his manuscripts; none stands in this file before chapter XV"
   }
  ],
  "passages": [
@@ -412,7 +447,7 @@
    "ref": "Chapter XVIII, Michael I",
    "lines": [
     6807,
-    6857
+    6896
    ],
    "anchor": {
     "line": 6847,
@@ -422,8 +457,8 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "The writer says Michael healed the sick with the sign of the cross and cast out spirits while raising money in Upper Egypt.",
-   "limit": "A devoted companion's report of healings; no outside witness is offered in these lines."
+   "establishes": "The writer says Michael healed the sick with the sign of the cross and cast out spirits while raising money in Upper Egypt, and that an earthquake ruined cities across the East.",
+   "limit": "A devoted companion's report of healings, with no outside witness offered in these lines. He tells the earthquake as God's wrath, partly on an informant's word."
   }
  ]
 }

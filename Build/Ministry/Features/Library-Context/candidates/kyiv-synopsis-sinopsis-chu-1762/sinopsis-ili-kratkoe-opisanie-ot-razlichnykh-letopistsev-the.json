@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "kyiv-synopsis-sinopsis-chu-1762/sinopsis-ili-kratkoe-opisanie-ot-razlichnykh-letopistsev-the",
+ "file": "kyiv-synopsis_sinopsis-chu_1762.txt",
+ "title": "The Kyiv Synopsis: a short history of the Slavs and the princes of Kyiv (St Petersburg printing)",
+ "row_ids": [
+  "kyiv-synopsis_sinopsis-chu_1762--sinopsis-ili-kratkoe-opisanie-ot-razlichnykh-letopistsev-the",
+  "kyiv-synopsis_sinopsis-chu_1762--sinopsis-ili-kratkoe-opisanie-ot-razlichnykh-letopistsev-the-2"
+ ],
+ "work_lines": [
+  27,
+  9628
+ ],
+ "in_brief": "A short history, drawn from chronicles, of the Slavs, the baptism of Rus and the city of Kyiv down to Tsar Feodor's reign, held in a St Petersburg printing. It favours the Orthodox faith and the Moscow tsar. The scan is rough, and its opening dedication seems to belong to another book.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The attribution to Innokentii Gizel, archimandrite of the Kyiv Caves, comes from the host record reported in our file header, not from the title page as scanned.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "the host record attributes the work to Innokentii Gizel"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The history names Father Innokentii Gizel, archimandrite, in the third person, among the clergy who walked round Kyiv with an icon while the Turks threatened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8597,
+     "words": "господинь ошецЬ Инокенпй_ Гиз?.в"
+    },
+    {
+     "line": 8600,
+     "words": "Архиманарииь  Свашыя  Кевопеверски"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The title calls it a short account from various chroniclers about the origin of the Slavonic people and the first princes of Kyiv.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "КРАТКОЕ | Зы НО"
+    },
+    {
+     "line": 33,
+     "words": "отъ различныхь лЪТОписЦЕВЪ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The text cites earlier writers for its dates and facts, among them Nestor of the Caves, Kromer and Stryjkowski.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2986,
+     "words": "осмьдесятшь осмаго, а по Кромерову"
+    },
+    {
+     "line": 3170,
+     "words": "преподобный Несторь Печерскй"
+    },
+    {
+     "line": 3307,
+     "words": "преподобнаго , а по Стриковско"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The title page says it is published for the benefit of those who love history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "вр пользу любишелямЪ Истор!и"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The scanned title page reads as calling this the fifth printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "пяшымЬ шиснен1емЬ изданное"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The held copy is a St Petersburg printing, dated 1762 by the host. The scan shows no legible year on the title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1762 (host record date; the title-page OCR"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The history speaks of Feodor Alekseevich as the reigning tsar, so this account was probably composed or last extended in his reign.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "7 ОЕОДОРА АЛЕКСЕЕВИЧА"
+    },
+    {
+     "line": 8657,
+     "words": "даря Нашего Царя и Великаго Князя"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It takes the side of Orthodoxy and the tsar, praying for his army's victory over the Muslim powers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9526,
+     "words": "на одолБые бесурмановЬ"
+    },
+    {
+     "line": 9531,
+     "words": "Его Царскаго Пресвтлаго Величестива"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It presents Kyiv's passing to Tsar Alexei Mikhailovich in 1654 as the city's return to the ancient inheritance of his forefathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8379,
+     "words": "ва первое бышие возрашаяся"
+    },
+    {
+     "line": 8404,
+     "words": "отчину , Царственный шой градЪ. КлевЬ"
+    },
+    {
+     "line": 8417,
+     "words": "же Хустова Спасителя нашего 1654"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The language is a Slaveno-Russian form of Church Slavonic, printed in civil type.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Slaveno-Russian in civil type"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A dedication to Empress Catherine before the history is signed Alexander Khrapovitsky and speaks of his translation of the adventures of Neoptolemus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "ЕКАТЕРИНЪ АЛЕКСЪЕВНЪ"
+    },
+    {
+     "line": 148,
+     "words": "книги Неолтолемопа"
+    },
+    {
+     "line": 203,
+     "words": "Алексанарь храповицкой"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "So that dedication seems to come from another book. Do not read it as the Synopsis's own dedication, author or purpose.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "книги Неолтолемопа"
+    },
+    {
+     "line": 219,
+     "words": "ДРЕВНЯГО СЛАВЕНСКАГО НАРОДА"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough, with garbled headings and frequent errors. Check any quotation against the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "check every quotation against the page images"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title page (lines 27-80), the dedication (106-203), the closing prayer and the printers' note (9520-9628)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Where the Slavonic people came from",
+   "ref": "On the origin of the Slavonic people",
+   "lines": [
+    216,
+    302
+   ],
+   "anchor": {
+    "line": 222,
+    "words": "За Езначальна Родителя и Творца"
+   },
+   "speaker": "The unnamed compiler",
+   "questions": [],
+   "establishes": "It traces the Slavonic-Russian Christian people from Japheth, son of Noah, through the division of the earth.",
+   "limit": "A genealogy built on Genesis and chroniclers; it shows how the book frames its people, not what happened."
+  },
+  {
+   "id": "p2",
+   "label": "Vladimir's envoys see Greek worship",
+   "ref": "Envoys on the faiths, and their return",
+   "lines": [
+    2782,
+    2900
+   ],
+   "anchor": {
+    "line": 2866,
+    "words": "егда бо (рекоша) насЪ введоша"
+   },
+   "speaker": "The compiler, giving the envoys' report and the boyars' reply",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Envoys report unspeakable beauty and sweet singing in the Greek church, as if in heaven, and Vladimir resolves to receive the faith.",
+   "limit": "A later history's retelling of a conversion story; the envoys' words are not a record from the time."
+  },
+  {
+   "id": "p3",
+   "label": "The people of Kyiv are baptised in the river",
+   "ref": "On the baptism of all the people of Kyiv and Russia",
+   "lines": [
+    3059,
+    3147
+   ],
+   "anchor": {
+    "line": 3067,
+    "words": "на рВцЬ Почайной"
+   },
+   "speaker": "The unnamed compiler",
+   "questions": [
+    "C7.S1",
+    "C9.S5"
+   ],
+   "establishes": "Vladimir summons everyone to the Pochaina and priests baptise the crowd; later he orders all towns baptised, with a harsh penalty for the unwilling.",
+   "limit": "A later history's account of the tenth century, told with approval."
+  },
+  {
+   "id": "p4",
+   "label": "Five baptisms of Rus",
+   "ref": "How often the people of Rus were baptised",
+   "lines": [
+    3154,
+    3309
+   ],
+   "anchor": {
+    "line": 3218,
+    "words": "Впорое крестися Русь лБша"
+   },
+   "speaker": "The unnamed compiler",
+   "questions": [
+    "C6.S9",
+    "C13.S3"
+   ],
+   "establishes": "It counts five: from Andrew, under Cyril and Methodius, under Metropolitan Michael with an unburnt Gospel book, under Olga, and finally Vladimir.",
+   "limit": "The compiler's own scheme, partly resting on chroniclers he cites; dates and stories are his."
+  },
+  {
+   "id": "p5",
+   "label": "Two metropolitans, then a patriarch in Moscow",
+   "ref": "On the two metropolitans and the Moscow patriarchal throne",
+   "lines": [
+    8062,
+    8206
+   ],
+   "anchor": {
+    "line": 8149,
+    "words": "суди достойно быти `Пашрарху"
+   },
+   "speaker": "The unnamed compiler",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "Lithuania's prince had a separate Kyiv metropolitan chosen; later Patriarch Jeremiah installed Job in Moscow as patriarch, fifth patriarch in place of old Rome.",
+   "limit": "One Orthodox history, with its own view of Rome; its reason for the split is the prince's dislike of revenue going to Moscow."
+  },
+  {
+   "id": "p6",
+   "label": "Kyiv returns to the tsar",
+   "ref": "On the return of Kyiv to its first state",
+   "lines": [
+    8369,
+    8500
+   ],
+   "anchor": {
+    "line": 8404,
+    "words": "отчину , Царственный шой градЪ. КлевЬ"
+   },
+   "speaker": "The unnamed compiler",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "It praises the 1654 return of Kyiv with its churches, the Caves monastery and relics to Tsar Alexei, and Feodor's succession.",
+   "limit": "Court-style praise of the ruling house; it gives no other side of 1654."
+  },
+  {
+   "id": "p7",
+   "label": "An icon procession while the Turks besiege Chigirin",
+   "ref": "The first Muslim campaign against Chigirin",
+   "lines": [
+    8564,
+    8661
+   ],
+   "anchor": {
+    "line": 8567,
+    "words": "бысшь обхождене"
+   },
+   "speaker": "The unnamed compiler",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Kyiv's clergy and people carried the Caves icon of the Mother of God, a piece of the cross and relics; the book credits deliverance to heaven and the tsar.",
+   "limit": "A contemporary-sounding account with a religious reading of a military event; the scan is damaged in places."
+  }
+ ]
+}

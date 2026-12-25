@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "john-chrysostom-homiliae-in-matthaeum-t2-hom-45-90/homilies-on-the-gospel-of-matthew-45-90-field-1839-greek",
+ "file": "john-chrysostom_homiliae-in-matthaeum-t2-hom-45-90-grc_field1839.txt",
+ "title": "John Chrysostom, Homilies on Matthew 45 to 90 (Field's Greek text)",
+ "row_ids": [
+  "john-chrysostom_homiliae-in-matthaeum-t2-hom-45-90-grc_field1839--homilies-45-90-on-matthew-greek"
+ ],
+ "work_lines": [
+  262,
+  31160
+ ],
+ "in_brief": "Greek sermons by John Chrysostom on Matthew, probably preached at Antioch while he was a presbyter. Each comments on the Gospel and then presses hearers, often about the poor, the Lord's table and conduct. Field's 1839 text is held as a scan; check quotations against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Greek title page names John Chrysostom, there styled archbishop of Constantinople, as author of this commentary on Matthew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "ἈΡΧΙΕΠΙΣΚΟΠΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΩΣ"
+    },
+    {
+     "line": 275,
+     "words": "ὙΠΟΜΝΗΜΑ ΕΙΣ ΤΟΝ ΑΓΙΟΝ ΜΑΤΘΑΙΟΝ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The series was preached at Antioch: Homily 7 calls the hearers' city the first to take the Christian name, and the 1851 preface agrees it was Antioch.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 5302,
+     "words": "forasmuch as our city first"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 535,
+     "words": "on St. Matthew were undoubtedly delivered at Antioch"
+    },
+    {
+     "line": 16249,
+     "words": "Καὶ γὰρ αὕτη"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1851 editor places the series probably late in Chrysostom's years preaching as a presbyter. Schaff dates his ordination as presbyter to 386.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 536,
+     "words": "and probably in the latter part of the time"
+    },
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 1140,
+     "words": "presbyter by Flavian (386)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are sermons working through Matthew passage by passage. The 1851 editor says they usually close with an exhortation to some particular virtue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "ὙΠΟΜΝΗΜΑ ΕΙΣ ΤΟΝ ΑΓΙΟΝ ΜΑΤΘΑΙΟΝ"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 551,
+     "words": "usually concluding with an eloquent exhortation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preacher speaks straight to hearers in the church: clergy and laity, those who receive the sacrament and those who serve it, and people who give too sparingly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3748,
+     "words": "καὶ ἱερεῖς καὶ ἀρχόμενοι"
+    },
+    {
+     "line": 26561,
+     "words": "Ταῦτα πρὸς ὑμᾶς τοὺς μεταλαμβάνοντας λέγω"
+    },
+    {
+     "line": 15587,
+     "words": "σπείροντας ὑμᾶς, οὐ δαψιλεῖ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermons answer the hearers' conduct as well as the Gospel text. In Homily 66 he says he has often spoken about almsgiving, with less result than he wished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15583,
+     "words": "Καὶ γὰρ ἐγὼ λοιπὸν αἰσχύνομαι περὶ"
+    },
+    {
+     "line": 15586,
+     "words": "οὐ τοσοῦτον δὲ ὅσον ἐβουλόμην"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He argues for the Son's full equality with the Father, and speaks against those who lower the Son and against the followers of Marcion, Valentinus and Mani.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6161,
+     "words": "βουλομένους τοῦ νϊοῦ τὴν ἀξίαν"
+    },
+    {
+     "line": 26084,
+     "words": "Μαρκίωνα καὶ Οὐαλεντῖνον"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His speech about Jews can be harshly hostile. In Homily 90 he speaks of Jewish anger and calls those who bribed the guards shameless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30749,
+     "words": "Μὴ γὰρ οὐκ ἤδεσαν τὸν"
+    },
+    {
+     "line": 30764,
+     "words": "ἀναίσχυντοι καὶ πᾶντα τολμῶντες"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are in Greek; the edition's notes are in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Greek text with Field's Latin apparatus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is volume 2 of Frederick Field's critical Greek text (Cambridge, 1839), homilies 45 to 90, held as a scan with good to fair Greek and unusable Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Field's critical Greek text of Chrysostom's Homilies 45 to 90"
+    },
+    {
+     "line": 8,
+     "words": "the Latin title page, preface and notes are unusable"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Page heads, variant readings and manuscript sermon headings run into the text in this scan. Check every quotation against page images, and do not read the apparatus as Chrysostom.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3729,
+     "words": "Ὅτι δεῖ ὡς τῷ Χριστῳ προσέρχεσθαι"
+    },
+    {
+     "line": 8,
+     "words": "apparatus and the Benedictine page numbers are run into the text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The 1851 preface says Field's use of existing manuscript copies much improved on earlier editions. An 1888 American editor says few patristic works have better textual security.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 576,
+     "words": "affording a safe basis for the Translation"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 455,
+     "words": "various readings. But in few patristic works"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "He reads Matthew beside the other Gospels. Homily 45 uses Mark to show that the disciples asked Jesus privately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 291,
+     "words": "Καὶ ὅτι οὐ στοχασμὸς τὸ εἰρημένον"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The English translation of these homilies held here was made from Field's Greek text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 448,
+     "words": "The English translator of these Homilies was fortunate"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 449,
+     "words": "Greek text of Mr. Frederick Field"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "an exact year for homilies 45-90: the Oxford and American prefaces in npnf110 (lines 411-590) and Schaff's Antioch chapter in npnf109"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "Field's own account of his manuscripts: the Latin front matter of this scan, lines 40-260, which is unreadable"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Lord's table is the same supper",
+   "ref": "Homily 50, closing exhortation",
+   "lines": [
+    3662,
+    3790
+   ],
+   "anchor": {
+    "line": 3691,
+    "words": "Πιστεύσατε τοίνυν, ὅτι καὶ νῦν ἐκεῖνο τὸ δεῖπνόν"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He tells hearers this is that same supper: Christ himself acts, not merely the priest, as in baptism. Communicants must come with faith, free of greed and enmity.",
+   "limit": "One preacher's exhortation at Antioch. It urges belief and fit conduct; it is not a worked-out theory of how the presence happens.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Honour Christ's body by clothing the poor",
+   "ref": "Homily 50, closing exhortation",
+   "lines": [
+    3788,
+    3937
+   ],
+   "anchor": {
+    "line": 3805,
+    "words": "βούλει τιμῆσαι τοῦ Χριστοῦ τὸ"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C10.S4",
+    "C10.S6",
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "Gold vessels and silk coverings profit nothing while Christ goes hungry and naked in the poor. He does not forbid such gifts, but puts alms first; alms cleanses sins.",
+   "limit": "A sermon's appeal. It shows that costly church furnishings were being given and what this preacher urged, not how hearers responded.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "The rock is the faith Peter confessed",
+   "ref": "Homily 54, on Peter's confession",
+   "lines": [
+    6072,
+    6206
+   ],
+   "anchor": {
+    "line": 6115,
+    "words": "ἐπὶ ταυτ τῇ πέτρᾳ"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C6.S2",
+    "C1.S2"
+   ],
+   "establishes": "He reads the rock as the faith of Peter's confession, says Christ makes Peter a shepherd and gives him the keys, and argues from this that the Son equals the Father.",
+   "limit": "One preacher's exegesis, shaped by argument against those who lower the Son. These lines treat Peter himself; they do not by themselves settle claims about later Roman bishops."
+  },
+  {
+   "id": "p4",
+   "label": "What the church's income does for the poor",
+   "ref": "Homily 66, on almsgiving",
+   "lines": [
+    15580,
+    15712
+   ],
+   "anchor": {
+    "line": 15624,
+    "words": "τρισχιλίων ἀριθμὸν ὁ κατάλογος"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "He says the church, with a modest rich man's income, daily helps widows and virgins listed at three thousand, besides the sick, travellers and others; ten such givers would end poverty.",
+   "limit": "A preacher's figures, used to shame hearers; his tenth-rich, tenth-destitute split is offered as an example. One word in the list is damaged in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "The monks' morning in the hills",
+   "ref": "Homily 68, closing exhortation",
+   "lines": [
+    16842,
+    16985
+   ],
+   "anchor": {
+    "line": 16931,
+    "words": "ἅπαντες, ὥσπερ ἐξ"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C12.S1",
+    "C7.S3"
+   ],
+   "establishes": "Monks in the mountains rise before the sun, sing hymns together, kneel in prayer led by their father, then go to work, earning much for the needy. Their clothing is rough.",
+   "limit": "An admiring portrait held up to shame theatre-goers. It shows the ideal this preacher drew of mountain monks, not a rule or an eyewitness record of each day."
+  },
+  {
+   "id": "p6",
+   "label": "Keep the unworthy from the cup",
+   "ref": "Homily 82, closing exhortation",
+   "lines": [
+    26395,
+    26634
+   ],
+   "anchor": {
+    "line": 26561,
+    "words": "Ταῦτα πρὸς ὑμᾶς τοὺς μεταλαμβάνοντας λέγω"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Believers touch and eat Christ himself, he says. Those serving must turn away anyone known to be wicked, even a general or emperor, or bring the case to him.",
+   "limit": "One preacher's charge to his own communicants and those serving. It states what he demanded, not how often anyone was in fact refused."
+  },
+  {
+   "id": "p7",
+   "label": "Why the disciples did not steal the body",
+   "ref": "Homily 90, on the guards' report",
+   "lines": [
+    30637,
+    30800
+   ],
+   "anchor": {
+    "line": 30688,
+    "words": "οὐδὲ σχῆμα τὸ ψεῦδος εἶχε"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "He argues theft was implausible: timid, poor men; a sealed tomb, guards and a heavy stone; grave cloths stuck fast with myrrh. The theft story itself admits the body was gone.",
+   "limit": "An argument built on the Gospel accounts, not on outside evidence. It is polemic and speaks harshly of Jews."
+  }
+ ]
+}

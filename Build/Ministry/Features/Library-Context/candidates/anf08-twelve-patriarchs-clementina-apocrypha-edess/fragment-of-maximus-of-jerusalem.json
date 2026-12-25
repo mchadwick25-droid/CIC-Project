@@ -237,8 +237,8 @@
   {
    "id": "c13",
    "field": "date",
-   "statement": "If Harnack is right that Methodius wrote it, the text belongs later than Maximus's time; he says Methodius may already have been writing about 270.",
-   "basis": "other_source",
+   "statement": "If Harnack is right that Methodius wrote it, the text belongs later than the 185-196 this edition gives Maximus. Harnack says Methodius may already have been writing about 270.",
+   "basis": "inference",
    "confidence": "Contested",
    "anchors": [
     {
@@ -250,6 +250,10 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 8737,
      "words": "kann  schon  um  d.  J.  270  geschrieben"
+    },
+    {
+     "line": 71881,
+     "words": "185–196.]  He was a noted character among Christians"
     }
    ]
   },

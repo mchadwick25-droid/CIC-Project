@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "odo-cluny-opera-with-john-of-salerno-vita-odonis-p/odo-of-cluny-collationes-vita-geraldi-sermons-john-of-salern",
+ "file": "odo-cluny_opera-with-john-of-salerno-vita-odonis-pl133-lat_migne1853.txt",
+ "title": "Works of Odo of Cluny, with John's Life of Odo (Migne, volume 133)",
+ "row_ids": [
+  "odo-cluny_opera-with-john-of-salerno-vita-odonis-pl133-lat_migne1853--odo-of-cluny-collationes-vita-geraldi-sermons-john-of"
+ ],
+ "work_lines": [
+  2783,
+  65925
+ ],
+ "in_brief": "Latin works of Odo, abbot of Cluny, with a Life by his disciple John, in Migne's 1853 printing. Odo explains why he wrote on Scripture, questions witnesses before praising the count Gerald, and preaches on a burned church. A later Life and doubtful items also appear.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The range holds John's Life of Odo and a later Life by Nalgod, then Odo's abridgement of Gregory on Job, his Collationes, his Life of Gerald, sermons and music writings.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2783,
+     "words": "VITA SANCTI ODONIS"
+    },
+    {
+     "line": 6669,
+     "words": "Auctore NaLcono Cluniacensi monacho"
+    },
+    {
+     "line": 8857,
+     "words": "Cum juxta capacitatem parwitalis mez"
+    },
+    {
+     "line": 49553,
+     "words": "DE VITA SANCTI GERALDI"
+    },
+    {
+     "line": 55732,
+     "words": "IN CATHEDRA SANCT3 PETRI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first Life is headed as written by the monk John, Odo's disciple. John says brothers at Salerno are its recipients and that Odo brought him into monastic life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2789,
+     "words": "Scripta a Joanne monacho, ejus discipulo"
+    },
+    {
+     "line": 2800,
+     "words": "Dominis et in Christo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "An editor places John's writing not long after Odo's death on 18 November 942.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 69515,
+     "words": "anno 942, die 18 Novembris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Nalgod's Life, printed after John's, is headed as a work of the twelfth century. It is a later retelling, not a witness from Odo's time.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6669,
+     "words": "Auctore NaLcono Cluniacensi monacho 8@culi xn"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Odo sends the Collationes to Bishop Turpio, who had asked for them, and asks that the author's name be left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40365,
+     "words": "Domino et Patri Turrioxt ponlifici"
+    },
+    {
+     "line": 40514,
+     "words": "Auctoris vero nomen ob id snpprimatur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Odo says Turpio asked for extracts from the Fathers to console him in troubled times, and that the abbot gave him fifteen days to begin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40371,
+     "words": "ut scilicet quia turbato rerum statu"
+    },
+    {
+     "line": 40438,
+     "words": "quindecim, inquit, dies ad hoc"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Life of Gerald is addressed to an abbot who had pressed Odo to write it, and holds up Gerald, a lay count, as an example to the powerful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49572,
+     "words": "Libellum, venerabilis pater"
+    },
+    {
+     "line": 49714,
+     "words": "Quoniam vero"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Odo writes of Gerald after first doubting the miracle stories, then questioning people who had been raised by Gerald.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49598,
+     "words": "dudum audila"
+    },
+    {
+     "line": 49633,
+     "words": "accilis quatuor ex his, quos ipse"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A later editor holds that the sermon on the burning of Saint Martin's church was preached after the fire of 903.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57271,
+     "words": "quz contigit anno 903"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "One tract on Saint Martin's return from Burgundy is printed as only doubtfully ascribed to Odo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64098,
+     "words": "DUBITANTER ASCRIPTUS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The volume also prints other people's texts, including papal letters and a different Odo, of Canterbury. These are not Odo of Cluny's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70572,
+     "words": "EPISTOLA AGAPETI PAPE"
+    },
+    {
+     "line": 74254,
+     "words": "SANCTI ODONIS"
+    },
+    {
+     "line": 74257,
+     "words": "ARCHIEPISCOPI CANTUARIENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2800,
+     "words": "Dominis et in Christo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume 133 of Migne's Latin Patrology (Paris, 1853), largely reprinting older Cluniac and Benedictine editions. The held file is an uncorrected two-column scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, series Latina, tomus CXXXIII"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    },
+    {
+     "line": 2791,
+     "words": "Apud Mabill., Acta SS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "John's prologue (2795-2934), the Collationes dedication (40355-40522) and Gerald preface (49561-49790)"
+  },
+  {
+   "field": "date",
+   "looked_in": "the Collationes dedication (40355-40522) and Gerald preface (49561-49790), for when Odo wrote them"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "John says how he learned Odo's life",
+   "ref": "John, Life of Odo, prologue",
+   "lines": [
+    2795,
+    2934
+   ],
+   "anchor": {
+    "line": 2905,
+    "words": "multa de eo mihi prater hac"
+   },
+   "speaker": "John, monk and disciple of Odo",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "John says friends asked him to write; he records what he took from Odo and Hildebrand, leaving out three others' accounts because they did not eagerly follow Odo's way.",
+   "limit": "A disciple's own account of his sources. It tells what he chose to use, not that it was checked."
+  },
+  {
+   "id": "p2",
+   "label": "Odo's charity to the poor",
+   "ref": "John, Life of Odo, Book II, ch. 4",
+   "lines": [
+    4468,
+    4520
+   ],
+   "anchor": {
+    "line": 4475,
+    "words": "larel, et quod pavperibus largiretur"
+   },
+   "speaker": "John, including Odo's words to him",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "John says Odo always found something for the poor, repaid gifts from needy givers twofold, and answered John's worry about the house's poverty with a story.",
+   "limit": "A follower's praise of his abbot. It shows one house's ideal of giving."
+  },
+  {
+   "id": "p3",
+   "label": "Why Odo wrote, and why read Scripture",
+   "ref": "Odo, Collationes, dedication and Book I opening",
+   "lines": [
+    40355,
+    40640
+   ],
+   "anchor": {
+    "line": 40586,
+    "words": "Omnis vero ejusdem Scripture intentio es"
+   },
+   "speaker": "Odo of Cluny",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Odo tells Turpio how the book was asked for, then says Scripture aims to restrain us from this life's wrongs and recall us to God's judgment.",
+   "limit": "One abbot's opening view of Scripture, meant to console and correct. The scan is damaged in places."
+  },
+  {
+   "id": "p4",
+   "label": "Those who plunder or neglect the poor",
+   "ref": "Odo, Collationes, Book III, ch. 26",
+   "lines": [
+    47196,
+    47262
+   ],
+   "anchor": {
+    "line": 47208,
+    "words": "Raptores vero cogitent quia dum"
+   },
+   "speaker": "Odo, citing prophets, apostles and James",
+   "questions": [
+    "C10.S4",
+    "C10.S1"
+   ],
+   "establishes": "Odo says failing to defend the poor is grave sin, and harming them strikes God himself; he warns the rich with prophets and James.",
+   "limit": "Moral preaching to the powerful and the religious. It does not report how anyone behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Odo's doubts about Gerald's miracles",
+   "ref": "Odo, Life of Gerald of Aurillac, preface",
+   "lines": [
+    49598,
+    49790
+   ],
+   "anchor": {
+    "line": 49633,
+    "words": "accilis quatuor ex his, quos ipse"
+   },
+   "speaker": "Odo of Cluny",
+   "questions": [
+    "C13.S3",
+    "C16.S1"
+   ],
+   "establishes": "Odo admits doubting the stories, then questions four who knew Gerald, finds his way of life and mercy more telling than signs, and judges him holy.",
+   "limit": "The writer's own account of his method, written to defend Gerald's holiness. It is not an independent inquiry."
+  },
+  {
+   "id": "p6",
+   "label": "May a devout lay lord use the sword",
+   "ref": "Odo, Life of Gerald, Book I, ch. 7-8",
+   "lines": [
+    50196,
+    50335
+   ],
+   "anchor": {
+    "line": 50317,
+    "words": "Licuit igitur laico"
+   },
+   "speaker": "Odo of Cluny",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Odo argues that a lay fighter may bear arms to protect the unarmed, and says Gerald never wounded anyone and never stained his sword with blood.",
+   "limit": "An argument made for one lay saint. Odo himself notes that fighting seems unfitting to religion."
+  },
+  {
+   "id": "p7",
+   "label": "Why did Saint Martin not stop the fire",
+   "ref": "Odo, sermon on the burning of Saint Martin's church",
+   "lines": [
+    57179,
+    57760
+   ],
+   "anchor": {
+    "line": 57537,
+    "words": "doloris augmentum diceretur"
+   },
+   "speaker": "Odo of Cluny, answering talk he reports",
+   "questions": [
+    "C13.S5",
+    "C14.S1"
+   ],
+   "establishes": "Some said Martin could not save his church. Odo answers that the community's sins, lax ways and pride brought God's judgment.",
+   "limit": "A preacher's reading of one disaster. The complaints are reported in order to be answered."
+  }
+ ]
+}

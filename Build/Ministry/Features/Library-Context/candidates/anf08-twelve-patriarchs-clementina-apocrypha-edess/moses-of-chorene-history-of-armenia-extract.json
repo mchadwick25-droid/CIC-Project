@@ -248,13 +248,17 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The volume's translator also casts doubt on Abgar's conversion, because the cross is said to appear first on coins of a later king. He sees nothing to disprove the visit of Thaddaeus.",
+   "statement": "The volume's translator doubts Abgar's conversion, because the cross is said to appear first on a later king's coins; Cureton thought it established. The translator sees nothing in itself to disprove Thaddaeus's visit.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 60893,
      "words": "conversion of Abgar is a distinct matter of inquiry"
+    },
+    {
+     "line": 60868,
+     "words": "establish the fact of the early conversion of the inhabitants of that"
     },
     {
      "line": 60912,

@@ -296,7 +296,7 @@
   {
    "id": "c15",
    "field": "genre",
-   "statement": "Tertullian argues that eternal matter would be a second god, that it would not clear God of evil, and that scripture nowhere states such matter.",
+   "statement": "Tertullian argues that eternal matter would be a second god, that it would not clear God of evil, and that he has nowhere found it written that all things were made from matter.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -306,7 +306,7 @@
     },
     {
      "line": 41374,
-     "words": "it is by"
+     "words": "it is by means of Matter that God shows Himself"
     },
     {
      "line": 41719,

@@ -196,6 +196,11 @@
      "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
     },
     {
+     "line": 14813,
+     "words": "συνιδὼν δὲ ὁ Τατιανὸς",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    },
+    {
      "line": 14516,
      "words": "putativam carnem Christi introducens",
      "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
@@ -228,7 +233,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Otto points out that Jerome himself admits only the Address to the Greeks survived in his day, so Jerome's reports of other views may be second-hand.",
+   "statement": "Otto suggests Jerome may have drawn item IX, on foods, from a book written against Tatian, since Jerome himself says that only the Address to the Greeks survived in his day.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [

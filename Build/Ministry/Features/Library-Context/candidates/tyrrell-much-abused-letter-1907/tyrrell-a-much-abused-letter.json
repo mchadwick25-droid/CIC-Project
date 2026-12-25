@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "tyrrell-much-abused-letter-1907/tyrrell-a-much-abused-letter",
+ "file": "tyrrell_much-abused-letter_1907.txt",
+ "title": "A Much-Abused Letter (George Tyrrell)",
+ "row_ids": [
+  "tyrrell_much-abused-letter_1907--tyrrell-a-much-abused-letter"
+ ],
+ "work_lines": [
+  126,
+  3466
+ ],
+ "in_brief": "A private letter from Tyrrell, then a Jesuit, to a troubled Catholic professor, published with his introduction, notes and epilogue. He grants the force of historical and critical difficulties but argues against leaving the Church, since faith is not the same as theology. He was dismissed from the Jesuits after he would not repudiate newspaper extracts from it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is signed G. Tyrrell, s.j., and the introduction, notes and epilogue speak in his own person about why he publishes it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2895,
+     "words": "G. Tyrrell, s.j."
+    },
+    {
+     "line": 165,
+     "words": "IT is necessary to justify the present"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "In January 1906 Tyrrell says the Italian extracts rested on a letter he wrote two or three years earlier. The epilogue is dated 20 September 1906.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "founded on a letter written by me two or three"
+    },
+    {
+     "line": 3465,
+     "words": "20 September, 1906."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The held copy is a \"New Impression\" printed by Longmans, Green, and Co., dated 1907.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "NEW IMPRESSION"
+    },
+    {
+     "line": 124,
+     "words": "NEW YORK, BOMBAY, AND CALCUTTA 1907"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Jesuit General wrote to him in January 1906 after a Milan newspaper, the Corriere della Sera, printed extracts. Tyrrell would not repudiate them and was dismissed from the Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "On 7 January, 1906, I received a letter from the"
+    },
+    {
+     "line": 425,
+     "words": "send me a declaration, to be published in the"
+    },
+    {
+     "line": 518,
+     "words": "Rome severing my connexion with the Society"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says he published after an Italian journal, Lo Spettatore, printed a full translation, so that he could give the text with explanations before an English publisher did the same.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 744,
+     "words": "an Italian journal, '*Lo Spettatore,\" had solved"
+    },
+    {
+     "line": 751,
+     "words": "English publisher by publishing myself the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The letter answers a devout Catholic whose responsible office, in mid life, brought him up against the claims of science and criticism; Tyrrell addresses him as a teacher and professor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 983,
+     "words": "and devout Catholic at all times"
+    },
+    {
+     "line": 1261,
+     "words": "teacher and professor you will understand how"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The book has four parts: an introduction, the letter itself, numbered notes on it, and an epilogue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "IT is necessary to justify"
+    },
+    {
+     "line": 1252,
+     "words": "TO A UNIVERSITY PROFESSOR"
+    },
+    {
+     "line": 2898,
+     "words": "NOTES Note I. Page 43"
+    },
+    {
+     "line": 3335,
+     "words": "EPILOGUE I HAVE now perhaps said enough"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Tyrrell calls the letter medicine for extreme cases, argued from the recipient's assumptions and not his own, to be judged only as a whole and not by extracts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "as a whole it is a medicine for extreme cases"
+    },
+    {
+     "line": 470,
+     "words": "adapted throughout to the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He prints the answer without the question it answered, except where the question shows through or is quoted in the notes and comments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 792,
+     "words": "my design to alleviate. I therefore publish the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Tyrrell was told the Italian version had been freely adapted. He disclaims its changes, and says that in the newspaper only the first sentence misrepresented his meaning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "it, nor have I read the translation. I am told it"
+    },
+    {
+     "line": 357,
+     "words": "and for these adaptations of course I cannot"
+    },
+    {
+     "line": 498,
+     "words": "Only the first sentence"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In Note 6 he admits that one passage, as worded, is theologically unsound, because it confuses the Church with churchmen and lacks its explaining context. He holds that what he meant is sound.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3135,
+     "words": "It falls into the slipshod usage which confounds the Church"
+    },
+    {
+     "line": 3137,
+     "words": "What is meant is perfectly sound"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He writes as a Catholic who urges his reader to stay, separating faith in revelation, Christ and the Church from the theology that tries to express them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1062,
+     "words": "This is the reason of the stress which the"
+    },
+    {
+     "line": 2038,
+     "words": "We both see in the Catholic and Roman"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The letter's soundness was disputed. The Jesuit General said theologians he consulted found many inadmissible assertions in it; Tyrrell replied that few if any passages lack some theological defence.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "the receiver, yet, according to the opinion of"
+    },
+    {
+     "line": 3337,
+     "words": "I HAVE now perhaps said enough to show that"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The epilogue says there is perhaps as fair a case for the other side, and that he can hardly see what other order his superiors could have given.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3367,
+     "words": "But if there is a fair case for me"
+    },
+    {
+     "line": 3425,
+     "words": "honestly comply with the order of unqualified"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The letter and its apparatus are in English; the quotations from the newspaper in the introduction are Tyrrell's translation back from the Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "I re-transl.itc from the Italian"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Before publication the letter had already passed privately to others. Tyrrell says he often used it for similar cases and left its private distribution to other people's judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3349,
+     "words": "so far as I frequently applied the same plaster to"
+    },
+    {
+     "line": 3353,
+     "words": "was perhaps less exquisitely prudent to commit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, introduction and epilogue, lines 52-1250 and 3335-3466, for where the letter was written"
+  },
+  {
+   "field": "date",
+   "looked_in": "introduction and notes, lines 163-1250 and 2898-3334, for the exact year of the original letter"
+  },
+  {
+   "field": "audience",
+   "looked_in": "introduction, letter and notes, lines 163-3334, for the recipient's name"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Doubt is not by itself a moral failure",
+   "ref": "Letter, opening",
+   "lines": [
+    1251,
+    1585
+   ],
+   "anchor": {
+    "line": 1306,
+    "words": "As I am \"not surprised\" so neither am I"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "He is neither surprised nor shocked: loss of theological assent need not show bad faith, and facing difficulties could be a duty for a man in the professor's position.",
+   "limit": "Advice to one scholar. His distinction is between faith as moral and faith as assent to doctrines; he does not call every doubt blameless."
+  },
+  {
+   "id": "p2",
+   "label": "He grants the force of the difficulties",
+   "ref": "Letter, on the manuscript of objections",
+   "lines": [
+    1586,
+    1696
+   ],
+   "anchor": {
+    "line": 1586,
+    "words": "I have read very carefully the MS. which"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "He says he cannot solve the objections from Scripture criticism and history, that revolting features of Church practice add to them, and that nobody in the Church yet knows the solution.",
+   "limit": "An admission made for one case. Note 3 says the indirect method required him to admit all and more, not dispute details.",
+   "read_with": "Note 3, lines 2951-3035"
+  },
+  {
+   "id": "p3",
+   "label": "Why confusion need not mean leaving the Church",
+   "ref": "Letter, on Catholicism as a life",
+   "lines": [
+    1697,
+    2011
+   ],
+   "anchor": {
+    "line": 1697,
+    "words": "Let it be granted, for argument's sake, that"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [
+    "C14.S4",
+    "C14.S7",
+    "C6.S3"
+   ],
+   "establishes": "If Catholicism is first a life, theology may fail without destroying it, and the official voice of popes, bishops and theologians is not the whole Church.",
+   "limit": "His own theory, argued from analogy with the subconscious. It assumes the reader still feels drawn to the Church. Read Note 6 with it.",
+   "read_with": "Note 6, lines 3125-3178"
+  },
+  {
+   "id": "p4",
+   "label": "Schism, and the visible and invisible Church",
+   "ref": "Letter, on why communion matters",
+   "lines": [
+    2012,
+    2128
+   ],
+   "anchor": {
+    "line": 2038,
+    "words": "We both see in the Catholic and Roman"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [
+    "C6.S4",
+    "C14.S7"
+   ],
+   "establishes": "Schism loses living truth from the whole; communion with God and the Christ-like is the one thing needful, and the visible Catholic Church greatly helps it.",
+   "limit": "Addressed to someone who already shares the premise that the Roman Church continues the company around Jesus."
+  },
+  {
+   "id": "p5",
+   "label": "Faith is a seeing, not assent to a theology",
+   "ref": "Letter, on faith",
+   "lines": [
+    2130,
+    2330
+   ],
+   "anchor": {
+    "line": 2204,
+    "words": "And certainly faith is the very root"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "The truths one lives by are few and simple. Faith is not mere obedience or intellectual assent but a God-given vision that shapes action amid doubt.",
+   "limit": "A reforming theologian's account of faith, not the Church's official definition. The opening paragraph in quotation marks is the objection he expects from the professor, not his own view."
+  },
+  {
+   "id": "p6",
+   "label": "What the Eucharist and penance can still mean",
+   "ref": "Letter, on the sacraments",
+   "lines": [
+    2705,
+    2851
+   ],
+   "anchor": {
+    "line": 2732,
+    "words": "Dogma apart, and taken at its lowest, the"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "Setting theology aside and taking it at its lowest, the doubter can still receive the Eucharist as communion with a mystical \"Christ-crucified\", and use penance for reconciliation.",
+   "limit": "He says this is the Eucharist taken at its lowest for a troubled man; it is not his full account of the sacrament or the Church's doctrine."
+  },
+  {
+   "id": "p7",
+   "label": "Theologians' rule as a passing episode",
+   "ref": "Letter, close",
+   "lines": [
+    2819,
+    2897
+   ],
+   "anchor": {
+    "line": 2852,
+    "words": "For the most part, theologians are as sincere"
+   },
+   "speaker": "Tyrrell, to the professor",
+   "questions": [],
+   "establishes": "The professor's quarrel, he says, is with theologians, not the Church. Their domination is passing. He asks whether Catholicism, like Judaism, may have to die to live again in a greater form.",
+   "limit": "The future of Catholicism is put as open questions, and he asks who can answer them. Note 13 takes up the objection that this implies a new dispensation."
+  },
+  {
+   "id": "p8",
+   "label": "Outside the Church no salvation",
+   "ref": "Note 10",
+   "lines": [
+    3225,
+    3239
+   ],
+   "anchor": {
+    "line": 3227,
+    "words": "I cannot but suspect that the saying. Extra ecclesiam"
+   },
+   "speaker": "Tyrrell, in his notes",
+   "questions": [
+    "C11.S5",
+    "C6.S4"
+   ],
+   "establishes": "He suspects the saying once meant the invisible communion. Of the visible Church, not all inside are saved nor all outside lost, though belonging to it may normally be a condition of safety.",
+   "limit": "A historical suggestion offered without proof, in a short note."
+  }
+ ]
+}

@@ -221,8 +221,8 @@
      "words": "of every species of patience! Job."
     },
     {
-     "line": 60604,
-     "words": "commonished by the Lord"
+     "line": 60590,
+     "words": "while Christ says"
     }
    ]
   },
@@ -246,7 +246,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "It retells Scripture freely. A note finds no authority in Scripture for its statement that Job preferred to have his children restored \"in that day\".",
+   "statement": "A note finds no authority in Scripture for its statement that Job preferred to have his children restored \"in that day\"; a bracketed addition calls it Tertullian's inference.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,6 +257,10 @@
     {
      "line": 61095,
      "words": "There is no authority for this"
+    },
+    {
+     "line": 61095,
+     "words": "It is his inference"
     }
    ]
   },
@@ -426,7 +430,7 @@
     "C14.S1"
    ],
    "establishes": "Some troubles come from the Evil One, some from our own fault, and some, he says, from the Lord as chastening for those he loves. All should be met with patience, which is promised happiness.",
-   "limit": "One teacher's exhortation, read out of the Beatitudes. It urges endurance and is not a full account of why suffering happens."
+   "limit": "One teacher's exhortation, drawn from the Beatitudes and a verse on God chastening those he loves. It urges endurance and is not a full account of why suffering happens."
   },
   {
    "id": "p7",

@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "rabbath-documents-inedits-histoire-du-christianism/rabbath-ed-documents-in-dits-pour-servir-l-histoire-du-chris",
+ "file": "rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt",
+ "title": "Unpublished documents on Christianity in the East, volume 2 (Rabbath and Tournebize)",
+ "row_ids": [
+  "rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910--documents-inedits-chaldean-mission-1614"
+ ],
+ "work_lines": [
+  15,
+  33044
+ ],
+ "in_brief": "A 1910-1921 printed collection of documents on Eastern Christians, chiefly in French, Italian and Latin. It includes missionary registers and reports, a Jesuit mission to the Chaldean patriarch, and Maronite letters to Charles V. Much of it is Catholic missionary writing and gives that side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A printed collection of unpublished documents on Eastern Christians, among them a Carmelite mission register, Jesuit reports and letters of church leaders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "des Missionnaires Carmes d'Alep"
+    },
+    {
+     "line": 8883,
+     "words": "D'APRÈS LES RELATIONS DES MISSIONNAIRES"
+    },
+    {
+     "line": 28894,
+     "words": "Lettre du patriarche catholique"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Jesuit Antoine Rabbath gathered the documents. After his death in May 1913, François Tournebize continued publication and issued the third fascicle with notes and tables.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "par le Père ANTOINE RABBATH"
+    },
+    {
+     "line": 19505,
+     "words": "il se dégagea de ses liens mortels, le 11"
+    },
+    {
+     "line": 19511,
+     "words": "interrompue par le décès du très regretté Père Rab"
+    },
+    {
+     "line": 33014,
+     "words": "publié arec notes et tables"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The documents themselves come from many writers, such as Carmelites at Aleppo, the Jesuit Nicolas Poirresson and a Maronite patriarch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "RR. PP. Carmblitani scalzi nella missionb di âleppo"
+    },
+    {
+     "line": 8893,
+     "words": "Envoyée par le R. P. Nicolas Poirrbsson"
+    },
+    {
+     "line": 28911,
+     "words": "PetrusEpiscopusservus servorum Dei, patrîarcha Antiochenus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page dates the volume 1910; the third fascicle is dated Beirut 1921. The documents are described as running from the sixteenth to the nineteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "Qaerstrasse 14 1910"
+    },
+    {
+     "line": 33,
+     "words": "(XVI-XIX SIÈCLE)"
+    },
+    {
+     "line": 33022,
+     "words": "BEYROUTH 1921"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Tournebize signed his notice on continuing the work in Beirut in February 1914, although the fascicle's title leaf is dated 1921.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19580,
+     "words": "François Tournebizb, s. j."
+    },
+    {
+     "line": 19581,
+     "words": "Beyrouth, le 2& février 1914"
+    },
+    {
+     "line": 33022,
+     "words": "BEYROUTH 1921"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The documents and apparatus are in French, Italian and Latin. The preface speaks of hundreds of pages in old sixteenth-century Italian or in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "écrites en vieil italien du XVP"
+    },
+    {
+     "line": 20860,
+     "words": "Essendo questi anni addiettro venuto a Roma"
+    },
+    {
+     "line": 28912,
+     "words": "Mando ad tuam Cassaream"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The editors write for their readers and subscribers in East and West, and for anyone interested in the history of the Levant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "A nos nombreux lecteurs d'Orient et d'Occident"
+    },
+    {
+     "line": 19551,
+     "words": "que nous mettons à la disposition de tous ceux"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Rabbath calls his role that of a modest collector of texts serving history, not a historian. Tournebize likewise says he offers materials, not a history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "sortirions du modeste rôle de collecteur de textes"
+    },
+    {
+     "line": 19550,
+     "words": "une histoire que nous composons : ce sont des matériaux"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The documents are not printed in order of date. Rabbath says they are authentic and not arbitrarily cut, but some are only extracts; Tournebize adds that some are mere summaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Il aurait été préférable que les documents fussent publiés"
+    },
+    {
+     "line": 121,
+     "words": "quand ils ne sont que des extraits"
+    },
+    {
+     "line": 19522,
+     "words": "plusieurs extraits, ou même à une simple analyse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Rabbath leaves responsibility for each assertion to its author and says he has not examined them all critically.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "Nous laissons toujours aux"
+    },
+    {
+     "line": 135,
+     "words": "trop difficile de les soumettre toutes à un examen critique"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The editors are Jesuits, and much of the material is Catholic missionary writing. Writers call opposing Christians heretics, so it gives their side of church quarrels.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "DE LA COMPAGNIE DE JESUS"
+    },
+    {
+     "line": 1227,
+     "words": "il patriarca heretico accompagnato"
+    },
+    {
+     "line": 20793,
+     "words": "(Archives de la Compagnie de Jésus)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Headings name the sources of particular pieces, including Jesuit archives, the French national library and a Vienna archive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20793,
+     "words": "(Archives de la Compagnie de Jésus)"
+    },
+    {
+     "line": 8895,
+     "words": "collection Moreau, 842"
+    },
+    {
+     "line": 28899,
+     "words": "(Din Archiva ces. reg. dm Fiena)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Italian account of the 1614 mission to the Chaldean patriarch Elie is signed by the two Jesuits sent, Marietti and Metoscita, and addressed to the pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20854,
+     "words": "Della Missions fatta pbr ordinb di N. S. Papa Paolo V"
+    },
+    {
+     "line": 21644,
+     "words": "ai piedi di vostra Beatitù"
+    },
+    {
+     "line": 21655,
+     "words": "Gio. Ant. Marietti e Pietro Metoscita sacerdoti"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan jumps from printed page 449 to page 452 inside that Jesuit account, breaking a sentence; two pages appear to be missing from this file.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21426,
+     "words": "e che se il P. Adamo abiuro e mutô alcuna cosa"
+    },
+    {
+     "line": 21446,
+     "words": "luogo fuori délia Città, corne lor veniva detto"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor does not know whether the Maronite patriarch's letter to Charles V was still unpublished; he prints it because it is little known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28916,
+     "words": "Nous ignorons si cette lettre est restée inédite"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor dates the patriarch's letter 25 March 1527, but its printed dating line reads \"M. D. X. X.\" The companion letter from Syrian signers reads 1527.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 28897,
+     "words": "25 mars 1527"
+    },
+    {
+     "line": 29047,
+     "words": "M. D. X. X. die XXV Martij"
+    },
+    {
+     "line": 29210,
+     "words": "M. D. XXVII. Die XXV. Martij"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and preface, lines 15-145 and 32990-33044, for where the collection as a whole was made"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Missionaries serve plague victims at Aleppo, 1669",
+   "ref": "Carmelite register, entries for 1669",
+   "lines": [
+    297,
+    383
+   ],
+   "anchor": {
+    "line": 328,
+    "words": "li RR. PP. Missionarii risolsero di esporsi"
+   },
+   "speaker": "The Carmelite mission register at Aleppo",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "In the 1669 plague, one Carmelite, one Capuchin and one Jesuit move into the Christian quarter while other Europeans plan to shut themselves in. The Carmelite visits the sick, hearing confessions and giving communion.",
+   "limit": "A mission's own register, praising its members. It includes a reported vision; its death figures are its own and unchecked."
+  },
+  {
+   "id": "p2",
+   "label": "An Armenian Catholic burned alive at Aleppo, 1696",
+   "ref": "Carmelite register, no. 64",
+   "lines": [
+    1260,
+    1339
+   ],
+   "anchor": {
+    "line": 1261,
+    "words": "la gloriosa morte d'un giovane Armeno"
+   },
+   "speaker": "The Carmelite mission register at Aleppo",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C13.S5",
+    "C11.S4"
+   ],
+   "establishes": "Baali, ill-treated, angrily insulted Muhammad's law, then repeated it in court, refused a plea of madness or conversion, and was burned. Christians bought the ashes, and the register says some were healed of fever.",
+   "limit": "Told by missionaries whose disciple he was, as a martyrdom. One case; the register itself says his first words came in anger and that he insulted Islam."
+  },
+  {
+   "id": "p3",
+   "label": "The Chaldean patriarch explains why he sent to Rome",
+   "ref": "Jesuit relation, section I",
+   "lines": [
+    21408,
+    21442
+   ],
+   "anchor": {
+    "line": 21415,
+    "words": "triarca di cinquant* anni incirca"
+   },
+   "speaker": "The Jesuits Marietti and Metoscita reporting what Patriarch Elie said",
+   "questions": [],
+   "establishes": "Elie says he sent Adam only to win a place in Jerusalem and the Holy Sepulchre; matters of faith were not to change, and Adam's abjuration was to get money.",
+   "limit": "The patriarch's words as two Roman envoys report them. The sentence breaks off where the scan loses pages."
+  },
+  {
+   "id": "p4",
+   "label": "A patriarchal letter refusing to give up Nestorius",
+   "ref": "Jesuit relation, section K",
+   "lines": [
+    21500,
+    21556
+   ],
+   "anchor": {
+    "line": 21533,
+    "words": "Sappiate che mai vi ho scritto"
+   },
+   "speaker": "Jesuit account quoting a letter Archbishop Gabriel wrote for Patriarch Elie",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The letter refuses to drop Nestorius's name, confess one person in Christ or speak of Mary as its recipient does, holding to the faith of the patriarch's forefathers.",
+   "limit": "The Jesuits' printed copy; they say they keep the original, in Gabriel's hand. They also say it was never sent, because Adam arrived and turned the patriarch to other thoughts."
+  },
+  {
+   "id": "p5",
+   "label": "Adam argues he never condemned Nestorius outright",
+   "ref": "Jesuit relation, section L",
+   "lines": [
+    21579,
+    21626
+   ],
+   "anchor": {
+    "line": 21598,
+    "words": "io non negai Nestorio"
+   },
+   "speaker": "The Jesuits' report of a quarrel with the envoy Adam and others",
+   "questions": [],
+   "establishes": "Adam says he cursed Nestorius only if Nestorius had really said what was charged, which he denies; others present agree. The argument ends in anger before a reconciliation.",
+   "limit": "One side's report of a heated exchange. It shows disagreement over what a signed abjuration meant, not the whole church's mind."
+  },
+  {
+   "id": "p6",
+   "label": "A Maronite patriarch asks Charles V for help, 1527",
+   "ref": "Document 84",
+   "lines": [
+    28894,
+    29048
+   ],
+   "anchor": {
+    "line": 28942,
+    "words": "Tandem motus pietate et zelo Ghristianae religionis"
+   },
+   "speaker": "Patriarch Peter of Antioch, with his archbishops, to Emperor Charles V",
+   "questions": [
+    "C9.S4",
+    "C11.S4"
+   ],
+   "establishes": "The patriarch asks for a fleet and army against the Turks, promises armed help and obedience, and says he gave up church goods to redeem his stronghold of St Mary from being made a mosque.",
+   "limit": "A petition seeking military action, with its own figures and an old prophecy. The French summary, notes and the date 1527 are the editor's; the letter's own dating line, as printed, reads differently."
+  },
+  {
+   "id": "p7",
+   "label": "Syrian signers ask to expel Jews and spare the Moors",
+   "ref": "Second letter to Charles V, 1527",
+   "lines": [
+    29075,
+    29216
+   ],
+   "anchor": {
+    "line": 29128,
+    "words": "ut omnes Judei de Sorjra expellantur"
+   },
+   "speaker": "Twelve signers writing for the patriarch and the Christians of Syria",
+   "questions": [
+    "C11.S1",
+    "C11.S4",
+    "C9.S4"
+   ],
+   "establishes": "They ask the emperor to expel all Jews from Syria, accusing them of arming the Turks. The Moors are to be spared until he holds all Syria; then he may do as he sees fit.",
+   "limit": "One group's political demand and accusation, not evidence that the charge was true or that anything was done."
+  }
+ ]
+}

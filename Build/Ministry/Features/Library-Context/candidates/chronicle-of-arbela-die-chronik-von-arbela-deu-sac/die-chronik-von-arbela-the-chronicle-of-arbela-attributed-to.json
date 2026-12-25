@@ -10,7 +10,7 @@
   1770,
   4128
  ],
- "in_brief": "A Syriac history of Arbela's bishops and martyrs, attributed to Meshiha-zkha, in Sachau's 1915 German. Whether it is a sixth-century chronicle or a modern composition is disputed.",
+ "in_brief": "A Syriac history of Arbela's bishops and martyrs, attributed to Meshiha-zkha, in Sachau's 1915 German. Its beginning and end are lost. Sachau dates it to about the mid-sixth century. Whether it is that old or a modern composition is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -240,8 +240,8 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "It cites Abel the Teacher for the earliest bishops and points readers to Eusebius. Sachau supposes it also drew on council acts, probably from the Arbela archive, and on oral report.",
-   "basis": "editor",
+   "statement": "It cites Abel the Teacher for the first bishop and the date of the second bishop's death, and sends readers to Eusebius's church history.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -249,9 +249,22 @@
      "words": "wie der Lehrer Abel sagt"
     },
     {
-     "line": 198,
-     "words": "Der Hauptgewährsmann unseres Chronisten"
+     "line": 1919,
+     "words": "sagt der Lehrer Abel"
     },
+    {
+     "line": 2609,
+     "words": "kann man nachlesen in der"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Sachau supposes the writer also used council acts, probably from the archbishop's archive at Arbela, and notes that he several times appeals to oral report.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
     {
      "line": 204,
      "words": "Ferner hat Mesil.iäzekhä"
@@ -267,7 +280,7 @@
    "field": "caution",
    "statement": "Sachau finds the lengths given for the early bishops partly too high and partly too low against known events. He judges the dating from 316 onward trustworthy throughout.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 615,
@@ -286,13 +299,38 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The text has monasteries flourishing around the year 200. Sachau's note calls this a bad anachronism.",
+   "statement": "The text has monasteries flourishing under a bishop of about the year 200. Sachau's note calls this a bad anachronism.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 2603,
+     "words": "blühten die Klöster auf"
+    },
+    {
      "line": 2615,
      "words": "ist ein arger Anaclirdiiismus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "From this chronicle Sachau concludes that Christianity beyond the Tigris began about 100. He calls its date for the second bishop's death the oldest for that history and the only one of its kind.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 438,
+     "words": "in seiner Art einzige Datum"
+    },
+    {
+     "line": 630,
+     "words": "daß das Christentum jenseits des Tigris viel"
+    },
+    {
+     "line": 632,
+     "words": "Anfänge ungefähr bis zu dem"
     }
    ]
   }
@@ -325,7 +363,7 @@
     "C6.S9",
     "C12.S6"
    ],
-   "establishes": "The chronicle traces Arbela's first bishop to the apostle Addai's own laying on of hands, after a poor man's son saw a girl raised; his family shut him up for it.",
+   "establishes": "The chronicle says Adiabene's first bishop, a poor man's son, turned to the apostle Addai after seeing him raise a dead girl. His parents locked him up; he escaped, and Addai later ordained him.",
    "limit": "A later local account of origins, with a miracle, resting on a teacher Abel whom Sachau calls otherwise unknown. It is not independent evidence for Addai or for a church there around 100."
   },
   {
@@ -354,7 +392,7 @@
    "ref": "Translation, ch. VIII",
    "lines": [
     2626,
-    2778
+    2780
    ],
    "anchor": {
     "line": 2692,
@@ -364,7 +402,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The chronicle contrasts constant bloodshed in the Roman west with no such persecution in the writer's own lands, lists seventeen sees among more than twenty bishops, then tells of Ardashir's fire temples.",
+   "establishes": "The chronicle contrasts constant bloodshed in the Roman west with no such persecution yet in the writer's own lands. It names seventeen sees, then tells of Ardashir's fire temples and forced sun worship.",
    "limit": "The list rests on this disputed text and cannot show the church's spread by itself. The names in the scan are imperfect."
   },
   {
@@ -413,7 +451,7 @@
    "ref": "Translation, ch. XII",
    "lines": [
     3328,
-    3412
+    3429
    ],
    "anchor": {
     "line": 3351,
@@ -424,7 +462,7 @@
     "C9.S1",
     "C11.S1"
    ],
-   "establishes": "It reports the death order, a local official delaying killings until harvest, accusations that Christians spied for Rome, a double poll tax, and mockery by Jews and Manichaeans.",
+   "establishes": "It reports the death order, a local official delaying killings until harvest, accusations of spying for Rome, a double poll tax, and mockery by Jews and Manichaeans. Few died in Adiabene until his successor came.",
    "limit": "Its charge that Jews and Manichaeans stirred up the Magians is a hostile claim by one side, not established fact; Sachau writes of actual or supposed Jewish involvement."
   },
   {
@@ -433,7 +471,7 @@
    "ref": "Translation, ch. XIV",
    "lines": [
     3529,
-    3570
+    3564
    ],
    "anchor": {
     "line": 3545,
@@ -459,7 +497,7 @@
     "line": 4005,
     "words": "daß der Einsiedlerberuf nicht geeignet ist"
    },
-   "speaker": "Patriarch Silas, as quoted by the chronicle",
+   "speaker": "the chronicler, then Patriarch Silas in a letter the chronicle quotes",
    "questions": [
     "C6.S1",
     "C8.S5"

@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "caution",
-   "statement": "This volume is not Alcuin's collected letters. Its contents list gives doctrinal, liturgical, moral, saints' lives, poems and school works, doubtful works and appendices, with no letter collection of his.",
+   "statement": "This volume is not Alcuin's collected letters. Its contents list gives doctrinal, liturgical and moral works, saints' lives, poems, school works, doubtful and wrongly ascribed works, and appendices, including letters on the adoptionist dispute.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,14 @@
     {
      "line": 511,
      "words": "ÜvenuUM rARs OcTAVA"
+    },
+    {
+     "line": 525,
+     "words": "rARS NONA, — Opp. SUPPOSITA"
+    },
+    {
+     "line": 542,
+     "words": "ad pleniorem Ado"
     },
     {
      "line": 541,
@@ -82,7 +90,7 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "The letters greet in the name of Alcuin, or Albinus, a humble levite; the works in the doubtful section are ascribed to him only with hesitation.",
+   "statement": "The letters greet in the name of Alcuin, or Albinus. The volume also prints works ascribed to him only doubtfully, and others it classes as wrongly ascribed; check which part a text stands in.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -93,6 +101,14 @@
     {
      "line": 522,
      "words": "Seripta alia nonnulla Alcuino dubitanter"
+    },
+    {
+     "line": 525,
+     "words": "rARS NONA, — Opp. SUPPOSITA"
+    },
+    {
+     "line": 17438,
+     "words": "EPISTOLA ALBINI MAGISTRI"
     }
    ]
   },
@@ -135,6 +151,10 @@
     {
      "line": 51551,
      "words": "Desiderans vos, fitii charissimi"
+    },
+    {
+     "line": 48600,
+     "words": "AD ODUINUM PRESBYTERUM EPISTOLA"
     }
    ]
   },
@@ -200,14 +220,22 @@
   },
   {
    "id": "c11",
-   "field": "uncertainty",
-   "statement": "The general index, covering the works in parts I and II, cites a remark against burdening newly converted Saxons with tithes at 'I, 51'.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "caution",
+   "statement": "The general index cites a remark against burdening the Saxons with tithes at 'I, 51', meaning page 51 of Froben's first volume. This book opens at page 701, so the passage itself lies outside it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 121659,
      "words": "Non erat decimarum exactione et rigore poenarum"
+    },
+    {
+     "line": 115273,
+     "words": "numeri Romani"
+    },
+    {
+     "line": 956,
+     "words": "705-706 LIBER PRIMUS"
     }
    ]
   },
@@ -223,13 +251,43 @@
      "words": "NOTE ON THIS TRANSCRIPTION"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The letter to Elipandus is dated 799 in a dissertation printed here, which reports that other scholars placed it before, or just after, the council of Frankfurt in 794.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24804,
+     "words": "Alcuinus cohortatoriam epistolam ad Elipan"
+    },
+    {
+     "line": 24816,
+     "words": "et D. Rivet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editor places the Trinity treatise for Charlemagne at Tours near the end of Alcuin's life, and takes the great assembly it mentions to be that of 802.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "Scripsit Alcuinus"
+    },
+    {
+     "line": 616,
+     "words": "existimo de anno 802"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "uncertainty",
-   "looked_in": "the passage the index gives at I, 51 on tithes and the Saxons: searched decim and Saxon through the file; only the index entry matched"
-  },
   {
    "field": "place",
    "looked_in": "where the letters were written: the title pages and the letters cited here, lines 839-940, 8990-9110 and 48600-48745"
@@ -242,7 +300,7 @@
    "ref": "Epistola nuncupatoria, De fide",
    "lines": [
     839,
-    950
+    941
    ],
    "anchor": {
     "line": 847,
@@ -271,7 +329,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "He calls Felix brother and beloved bishop, pleads that care for a brother's salvation cannot be neglected, and asks him to leave the new teaching and keep the church's unity.",
+   "establishes": "He addresses Felix as brother and revered father, pleads that care for a brother's salvation cannot be neglected, and asks him to leave the new teaching and keep the church's unity.",
    "limit": "A persuasive appeal by an opponent, from one side; it shows his approach to Felix, not the dispute's outcome."
   },
   {
@@ -326,9 +384,7 @@
     "words": "Memor sum petitionis tux et promissionis"
    },
    "speaker": "Alcuin, to Count Wido",
-   "questions": [
-    "C10.S2"
-   ],
+   "questions": [],
    "establishes": "Wido asked for short exhortations amid his warfare; Alcuin urges generous alms, fair judges and judgments and mercy as preparation for heaven.",
    "limit": "Personal counsel to one nobleman, not a rule for all."
   },
@@ -346,8 +402,7 @@
    },
    "speaker": "Alcuin, to Count Wido",
    "questions": [
-    "C4.S1",
-    "C8.S2"
+    "C4.S1"
    ],
    "establishes": "He tells Wido his lay condition need not frighten him: entry to God's kingdom is open equally to every sex, age and person according to merit.",
    "limit": "A closing exhortation: entry and reward follow the merit of good work. It concerns the kingdom of God, not offices in church life."
@@ -358,7 +413,7 @@
    "ref": "De confessione peccatorum, ad pueros",
    "lines": [
     51519,
-    51660
+    51673
    ],
    "anchor": {
     "line": 51636,
@@ -370,6 +425,26 @@
    ],
    "establishes": "He asks their teachers to have them confess their sins, argues that God already knows them, and calls confession medicine for the soul's wounds.",
    "limit": "Pastoral instruction to boys in one monastery school."
+  },
+  {
+   "id": "p8",
+   "label": "Almsgiving and the forgiveness of sins",
+   "ref": "De virtutibus et vitiis, ch. 17",
+   "lines": [
+    49606,
+    49668
+   ],
+   "anchor": {
+    "line": 49654,
+    "words": "ita eleemosyna exstinguit peccatum"
+   },
+   "speaker": "Alcuin, to Count Wido",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "God's gifts are to be shared with those who have no land or wealth; alms and fasting win pardon for sins; alms also include forgiving an offender and correcting the erring.",
+   "limit": "Moral teaching in a handbook for one count. The editor says many sermons were later drawn from this book and wrongly credited to Augustine."
   }
  ]
 }

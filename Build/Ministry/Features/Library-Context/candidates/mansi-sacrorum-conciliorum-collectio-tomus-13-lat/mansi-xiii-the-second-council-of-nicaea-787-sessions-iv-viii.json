@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-13-lat/mansi-xiii-the-second-council-of-nicaea-787-sessions-iv-viii",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-13-lat_welter-facsimile1902.txt",
+ "title": "Second Council of Nicaea (787), sessions four to eight, definition and canons, in Mansi volume 13",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-13-lat_welter-facsimile1902--mansi-xiii-the-second-council-of-nicaea-787-sessions-iv-viii"
+ ],
+ "work_lines": [
+  756,
+  83075
+ ],
+ "in_brief": "The minutes of the council's later sessions, with its definition on images and its canons, followed by notes, an older Latin version and a papal letter. The acts speak for the side that restored images. The scan is rough, and italics marking quoted opponents are lost.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section opens with the acts of sessions four to eight, including the definition on images and the canons, and goes on to notes, another Latin version and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 756,
+     "words": "ACTIO QUARTA."
+    },
+    {
+     "line": 36522,
+     "words": "OPO THE ATIAY METAAHSE TERMINUS SANCTH MAGNE"
+    },
+    {
+     "line": 41371,
+     "words": "CANONES* ECCLESIASTICY & verione"
+    },
+    {
+     "line": 48828,
+     "words": "VULGATA ET ANTIQUA EDITIQO.*"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many hands speak: deacons read out texts, patriarch Tarasius and bishops comment, and bishops and others sign the definition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2761,
+     "words": "he Stephanus diaconus & note-"
+    },
+    {
+     "line": 3385,
+     "words": "verum etiam maximas gere"
+    },
+    {
+     "line": 36522,
+     "words": "OPO THE ATIAY METAAHSE TERMINUS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Latin dates the fourth session to the Kalends of October, the seventh to the third day before October's Ides, and the eighth to the tenth before November's Kalends, indiction 11.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 765,
+     "words": "eorum, Kalendas O&obris"
+    },
+    {
+     "line": 35834,
+     "words": "eorum, tertio * Tduum Odobriarum"
+    },
+    {
+     "line": 40885,
+     "words": "anno confulatus ipforum of&avo, x. Calendas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The seventh session met at Nicaea in the church of Holy Wisdom. The eighth was held in the Magnaura palace in the imperial city, with Irene and her son presiding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36522,
+     "words": "OPO THE ATIAY METAAHSE TERMINUS"
+    },
+    {
+     "line": 36503,
+     "words": "Refidentibufque ante ambonem"
+    },
+    {
+     "line": 36534,
+     "words": "fecundo in Nicenfium clara metropoli"
+    },
+    {
+     "line": 40971,
+     "words": "fa&tum eft in palatio quod Magnaura"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The sixth session takes the earlier image-condemning gathering's definition and refutes it, part by part.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20649,
+     "words": "TOMUS PRIMUS."
+    },
+    {
+     "line": 20893,
+     "words": "Gregorius ifte epifcopus Neocefariz legit"
+    },
+    {
+     "line": 20917,
+     "words": "JOANNES DIACONUS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "In that refutation the opponents' words are quoted before being answered. A note says they are printed in italics, which this scan does not show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20911,
+     "words": "hic curfivis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "At the eighth session the emperors have the definition read aloud so that they, those standing by and the people may hear it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40975,
+     "words": "rurfus imperatores ad tynodum"
+    },
+    {
+     "line": 40986,
+     "words": "edita a vobis definitio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The acts stand in Greek with Latin beside them; the canons are headed as following Anastasius's version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41371,
+     "words": "CANONES* ECCLESIASTICY & verione"
+    },
+    {
+     "line": 8,
+     "words": "the Greek is garbled"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Welter's 1902 facsimile of the Zatta printing. A note says the older Latin version is printed after the Greek and Anastasius's Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Expensis Antonii Zatta Veneti; reproduction en fac-similé pour H. Welter"
+    },
+    {
+     "line": 48931,
+     "words": "pendenti pre."
+    },
+    {
+     "line": 48932,
+     "words": "mific Regius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A note says the account under the eighth action's title appears here only in Greek manuscripts; apart from the canons, Anastasius and the older Latin lack it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41009,
+     "words": "Gracis tantum leguntur codicibus"
+    },
+    {
+     "line": 41013,
+     "words": "apud Anafta~ fium"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Latin creed here says the Spirit proceeds from Father and Son. A margin note reports a manuscript without the words 'and the Son'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36705,
+     "words": "qui ex Patre,"
+    },
+    {
+     "line": 36713,
+     "words": "ex Patre * Filioque pro-"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor Binius says the older Latin version is faulty at places in the fourth session, and that doubtful matter about an image by Nicodemus is mixed into the Beirut story.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 47881,
+     "words": "icierta. effle reperitur"
+    },
+    {
+     "line": 47882,
+     "words": "apocrypha de imagine Chrifti a Nicodemo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume also prints Pope Hadrian's letter to Charles, king of the Franks, answering a list of objections against this council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76538,
+     "words": "Domino excellentiffimo"
+    },
+    {
+     "line": 76607,
+     "words": "capitulare adverfum fynodum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Near the end stands a later text of thanksgiving and anathemas. A footnote cites Montfaucon: only its opening belongs to Nicaea, the rest being added in the eleventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82224,
+     "words": "Notandum eft, inquit P. Montfauconius"
+    },
+    {
+     "line": 82224,
+     "words": "effe fecunde Nicene fynodi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The acts speak for the side restoring images: the bishops anathematise those who call venerable images idols.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41077,
+     "words": "qui facras imagines idola vocant"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The image at Beirut that bled",
+   "ref": "Session IV, sermon read as Athanasius's",
+   "lines": [
+    2761,
+    3420
+   ],
+   "anchor": {
+    "line": 2771,
+    "words": "Sermo fanéte memorie patris noftvi Athanafi"
+   },
+   "speaker": "A deacon reading a text headed as Athanasius's, then council members",
+   "questions": [
+    "C13.S5",
+    "C13.S3",
+    "C11.S1"
+   ],
+   "establishes": "Jews in Beirut wound an image of Christ; blood and water heal the sick and they are baptised. Tarasius then answers why present images work no miracles.",
+   "limit": "A miracle tale hostile to Jews, read as evidence and received with tears. The reading's heading names Athanasius; these lines prove neither authorship nor event."
+  },
+  {
+   "id": "p2",
+   "label": "Is the eucharistic bread the only true image of Christ?",
+   "ref": "Session VI, refutation",
+   "lines": [
+    25913,
+    26180
+   ],
+   "anchor": {
+    "line": 26075,
+    "words": "Hac ergo demonfirata eft vera imago"
+   },
+   "speaker": "The earlier synod's definition, quoted, then Epiphanius the deacon answering",
+   "questions": [
+    "C7.S2",
+    "C2.S8"
+   ],
+   "establishes": "The quoted opponents call the consecrated bread the true image of Christ. The answer says no apostle or father called the offering an image of his body.",
+   "limit": "Two sides in one passage: the first part is quoted to be rejected. The italics marking it are lost in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "The council's definition on venerating images",
+   "ref": "Session VII, definition",
+   "lines": [
+    36522,
+    37150
+   ],
+   "anchor": {
+    "line": 37025,
+    "words": "honorariam his adorationem tribuendam"
+   },
+   "speaker": "The synod's definition, read by a bishop and signed",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5",
+    "C7.S8",
+    "C6.S3"
+   ],
+   "establishes": "Images of Christ, Mary, angels and saints are to be set up and honoured with kisses, incense and lights, but not the true worship due to God alone.",
+   "limit": "The council's official ruling, speaking for those gathered. It states what they taught should be done, not what every church did."
+  },
+  {
+   "id": "p4",
+   "label": "The definition is read before the empress and her son",
+   "ref": "Session VIII, at the Magnaura palace",
+   "lines": [
+    40880,
+    41110
+   ],
+   "anchor": {
+    "line": 40971,
+    "words": "fa&tum eft in palatio quod Magnaura"
+   },
+   "speaker": "The narrator of the acts, the emperors and the bishops",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The rulers summon the bishops to the capital, preside, have the definition read, ask whether all agreed, and the bishops acclaim it.",
+   "limit": "The acts' own account of imperial approval. A note says Anastasius and the older Latin lack this account."
+  },
+  {
+   "id": "p5",
+   "label": "Rules on relics, on converts from Judaism and on opponents' writings",
+   "ref": "Canons 7 to 9",
+   "lines": [
+    41897,
+    42100
+   ],
+   "anchor": {
+    "line": 41981,
+    "words": "Quod Hebreos non oporteat recipi"
+   },
+   "speaker": "The council's canons, in the Latin version headed as Anastasius's",
+   "questions": [
+    "C13.S5",
+    "C11.S1"
+   ],
+   "establishes": "Churches consecrated without relics are to receive them; Jews who only feign Christianity are not to be received; writings against images are to be surrendered.",
+   "limit": "Church law as enacted. The canon on Jews states suspicion and restriction from the council's side; it does not show how it was applied."
+  },
+  {
+   "id": "p6",
+   "label": "Why Hadrian accepted the council, and what he still wanted",
+   "ref": "Hadrian I to Charles, end",
+   "lines": [
+    82040,
+    82165
+   ],
+   "anchor": {
+    "line": 82050,
+    "words": "Et ideo ipfam fufcepimus fynodum"
+   },
+   "speaker": "Pope Hadrian I writing to Charles, king of the Franks",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "He says he accepted it lest the Greeks relapse, has not yet answered the emperor, and proposes pressing him to restore Rome's dioceses and patrimonies.",
+   "limit": "One pope's private case to a Frankish ruler who objected. It gives his stated reasons, not the whole of Rome's policy."
+  }
+ ]
+}

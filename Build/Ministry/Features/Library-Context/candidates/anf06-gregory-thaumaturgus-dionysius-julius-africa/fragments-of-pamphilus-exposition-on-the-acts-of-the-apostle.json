@@ -219,9 +219,9 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "The translator also reports, from Photius, that Pamphilus compiled the first five books of an Apology for Origen with Eusebius while in prison, and that Eusebius added the sixth.",
+   "statement": "The translator reports, from Photius, that Pamphilus and Eusebius compiled five books of an Apology for Origen and Eusebius added the sixth. Jerome, in a held text, insists all six were by Eusebius.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 16918,
@@ -230,6 +230,11 @@
     {
      "line": 16920,
      "words": "the first five books were compiled by"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 51381,
+     "words": "elaborate work in six books in defence of Origen"
     }
    ]
   },

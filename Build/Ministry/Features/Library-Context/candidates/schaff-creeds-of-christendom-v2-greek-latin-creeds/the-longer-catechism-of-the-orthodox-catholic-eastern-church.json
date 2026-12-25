@@ -10,7 +10,7 @@
   38371,
   43832
  ],
- "in_brief": "A question-and-answer manual of Orthodox teaching, approved by the Russian Holy Synod and printed at Moscow in 1839. It follows faith, hope and love through the Creed, the Lord's Prayer, the Beatitudes and the Commandments. Schaff prints R. W. Blackmore's English and calls Philaret its author.",
+ "in_brief": "A question-and-answer manual of Orthodox teaching, approved by the Russian Holy Synod and printed at Moscow in 1839. It teaches faith, hope and love through the Creed, the Beatitudes, the Lord's Prayer and the Ten Commandments. Schaff prints R. W. Blackmore's English and calls it Philaret's catechism.",
  "claims": [
   {
    "id": "c1",
@@ -105,10 +105,14 @@
   {
    "id": "c7",
    "field": "relationship",
-   "statement": "Writing in the 1870s, Schaff judged it the most authoritative Greco-Russian standard, having practically superseded Mogila's Orthodox Confession.",
+   "statement": "In this 1878 volume Schaff calls it the most authoritative doctrinal standard of the Greco-Russian Church, one that had practically superseded Mogila's older Orthodox Confession.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 38380,
+     "words": "most  authoritative"
+    },
     {
      "line": 38381,
      "words": "practically superseded the older"
@@ -182,13 +186,47 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "This printing is a scan with recognition errors, especially in question wording; check the page image before quoting exactly.",
+   "statement": "This printing is a scan with recognition errors in questions and answers alike; check the page image before quoting exactly.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 41310,
      "words": "How are we to understand the word Iransubslaiiliation?"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "It has three parts: faith, taught through the Creed; hope, through the Beatitudes and the Lord's Prayer; and love, through the Ten Commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38966,
+     "words": "What may wc take as a guide"
+    },
+    {
+     "line": 38968,
+     "words": "Our Lord's Beatitudes"
+    },
+    {
+     "line": 38972,
+     "words": "In the Ten Commandments of the Law of God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Blackmore's English lacks a sentence on predestination that Schaff found in the Greek and German editions; he gives it in a footnote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39542,
+     "words": "The Greek and the German edition have the following addition"
     }
    ]
   }
@@ -240,7 +278,7 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "The catechism counts twenty-two Old Testament books after the Hebrew reckoning, and leaves out Sirach and certain others as not in Hebrew; citing Athanasius, it says they were appointed for those preparing to join.",
+   "establishes": "Following Cyril, Athanasius and John of Damascus, it counts twenty-two Old Testament books like the Hebrews. Sirach and others are omitted as not in Hebrew; Athanasius says the Fathers appointed them for preparing converts.",
    "limit": "States the position of this 1839 catechism as printed; it does not show what every Orthodox church or earlier Russian teaching held about these books."
   },
   {
@@ -249,7 +287,7 @@
    "ref": "First Part, Q. 120-125",
    "lines": [
     39475,
-    39517
+    39545
    ],
    "anchor": {
     "line": 39515,
@@ -259,8 +297,8 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "God wills all to be happy and gives all sufficient preparatory grace; quoting the Eastern Patriarchs, he predestined to glory those he foresaw would use their free will well, and condemned the others.",
-   "limit": "A short doctrinal answer resting on the Patriarchs' exposition. It does not argue with opposing views or work through Romans 9."
+   "establishes": "God gives all people preparatory grace and sufficient means to happiness. Quoting the Eastern Patriarchs, it says God foresaw who would use free will well, predestined them to glory, and condemned the others.",
+   "limit": "A short doctrinal answer resting on Romans 8:29 and the Patriarchs. Schaff's footnote gives a further sentence found in the Greek and German editions."
   },
   {
    "id": "p4",
@@ -279,16 +317,16 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "Threefold immersion in the Trinity's name is the essential act; repentance and faith are required; children are baptized on the faith of parents and sponsors, as baptism replaces circumcision.",
+   "establishes": "Baptism is dying to sin and rebirth by the Spirit. Threefold immersion in the Trinity's name is most essential; repentance and faith are required; infants are baptized for the faith of parents and sponsors.",
    "limit": "The Orthodox rule as this catechism states it; not evidence of how baptisms were actually performed."
   },
   {
    "id": "p5",
-   "label": "The change of the bread and wine",
-   "ref": "Tenth Article, Q. 338-340",
+   "label": "The change of the bread and wine, and how often to receive",
+   "ref": "Tenth Article, Q. 338-343",
    "lines": [
     41296,
-    41334
+    41363
    ],
    "anchor": {
     "line": 41304,
@@ -298,8 +336,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "At Christ's words, the invocation of the Spirit and the blessing, bread and wine are changed into Christ's Body and Blood; 'transubstantiation' does not define the manner.",
-   "limit": "Doctrine of this church, citing the Eastern Patriarchs and John of Damascus. It does not say what worshippers experienced."
+   "establishes": "Bread and wine are changed into Christ's Body and Blood, in a manner only God understands. Communicants first examine themselves and repent; the Church urges communion four times yearly or monthly, and requires it once.",
+   "limit": "This church's doctrine and rule, citing the Eastern Patriarchs and John of Damascus; not a record of how often people came."
   },
   {
    "id": "p6",
@@ -318,7 +356,7 @@
     "C3.S5"
    ],
    "establishes": "Souls of the righteous have rest and a foretaste of bliss before the judgment; those who died in faith without fruits of repentance may be aided by prayer, the Eucharist and works of mercy.",
-   "limit": "An official teaching of prayer for the departed. The lines argue from tradition, Maccabees and the liturgy; they do not set out a comparison with Western teaching on purgatory."
+   "limit": "An official teaching on prayer for the departed, argued from tradition, 2 Maccabees, the liturgy, Cyril of Jerusalem and Basil as the catechism cites them."
   },
   {
    "id": "p7",
@@ -337,7 +375,7 @@
     "C4.S1"
    ],
    "establishes": "Faith without love and works cannot lead to eternal life; love and works without faith cannot save, since fallen man needs grace received through faith.",
-   "limit": "A compact official answer with proof texts, not a discussion of Western controversies."
+   "limit": "A compact official answer supported by proof texts, given in the words of one church."
   },
   {
    "id": "p8",

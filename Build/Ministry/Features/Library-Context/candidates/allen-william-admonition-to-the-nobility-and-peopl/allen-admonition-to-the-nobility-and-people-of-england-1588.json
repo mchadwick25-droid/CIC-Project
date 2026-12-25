@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "allen-william-admonition-to-the-nobility-and-peopl/allen-admonition-to-the-nobility-and-people-of-england-1588",
+ "file": "allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt",
+ "title": "Cardinal Allen's Admonition to the nobility and people of England and Ireland (1588)",
+ "row_ids": [
+  "allen-william_admonition-to-the-nobility-and-people-of-england_1588--allen-admonition-to-the-nobility-and-people-of-england-1588"
+ ],
+ "work_lines": [
+  21,
+  4707
+ ],
+ "in_brief": "Cardinal William Allen's 1588 call to the English and Irish to abandon Elizabeth and join the Spanish king's forces. It argues that the Pope may depose a ruler and that war for religion is just. It is fierce partisan writing, and this scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as the Cardinal of England, and the Latin heading names William, cardinal priest, called of England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "a the CARDINAL of Enelande,"
+    },
+    {
+     "line": 72,
+     "words": "Guliclows fora tion"
+    },
+    {
+     "line": 75,
+     "words": "una S.R.F. Tituli San Martini"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page carries the year 1588, and the text ends at Rome with the date 28 April 1588.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4706,
+     "words": "y lodyingein the Palgtt of .S, it Rome this 28.of April, 1588."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It addresses the people of England and Ireland, and especially the peers and nobility, whose swords, it says, the church and country chiefly depend on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 386,
+     "words": "Yr may pleaſe all my moſt deere"
+    },
+    {
+     "line": 389,
+     "words": "of our churche and cuntrie cheifely dependethe,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It was written for the Spanish expedition against Elizabeth: it says the Pope has entreated King Philip of Spain, who has ordered forces gathered by sea and land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3948,
+     "words": "intreated Philip the highe and mightie Kinge Catholtke of Spaiue"
+    },
+    {
+     "line": 3965,
+     "words": "name ofthe Jord Qod of Holtes , commaunded ſufficient royall and mayn forces bothe by ſea"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a public exhortation: a case against Elizabeth, arguments from scripture and church history for deposing rulers, then commands, promises and warnings to the readers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "To procede therfore brefely and plainely we will ett downe what manner of womi ſheys"
+    },
+    {
+     "line": 3316,
+     "words": "Byall which iris cleare, that what"
+    },
+    {
+     "line": 4558,
+     "words": "Thus much, my goodlordes and moſt deere frendes, I haue thought good to forwarne you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Allen writes as an exiled Catholic and a party to the enterprise: he says the King took it up partly at his own repeated plea and that of banished English Catholics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3927,
+     "words": "tation,as by his owne vnſpeakeable zeale and pictie, mouedalfo notalitle by my humble and"
+    },
+    {
+     "line": 3929,
+     "words": "continuall ſure rogerher with rhe afflicted and | baniſhed Catholkes'of our nation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He says he was preferred to his high office out of love for the nation, with the intention of sending him as legate with full commission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4026,
+     "words": "of our nation preferred me,"
+    },
+    {
+     "line": 4028,
+     "words": "ſend'meas his Legare, with full commiſcion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Butler, writing in 1821, says the Admonition went with a short Declaration of Sixtus V's sentence, also by Allen, which was to announce the Pope's bull to English Catholics.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11190,
+     "words": "dinal Allen was ordered to notify, in th nlean",
+     "file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt"
+    },
+    {
+     "line": 11287,
+     "words": "THE declaration of the sentence ofSixtus Quintus",
+     "file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt"
+    },
+    {
+     "line": 11289,
+     "words": "the nobility and people of England:\" this too",
+     "file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The body of the work is in English; its opening greeting, with the cardinal's titles, is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "Cardinals Presbyterde Anglia"
+    },
+    {
+     "line": 91,
+     "words": "ſte dearelic beloued in poopie ,no"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held copy is machine-read text from a microfilm of the 1588 print, which names no place or printer. Much of it is broken or garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "No imprint on the title page (place and printer not printed)"
+    },
+    {
+     "line": 8,
+     "words": "OCR poor (tesseract on microfilm frames"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Its charges against Elizabeth, including her birth, her sexual conduct and murders laid to her and her favourite, are an enemy's accusations made to justify invasion, not established fact.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "| her coplices inthe beginninge of herpretended"
+    },
+    {
+     "line": 1492,
+     "words": "ſhe hathe abuſed herbodie, againſtGods lawes,"
+    },
+    {
+     "line": 1397,
+     "words": "his ovvne vvite cruelly co be murthered"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Charles Butler, writing in 1821, judged that Allen here submitted his better judgement to authority, and says English Catholics paid the Admonition little heed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11398,
+     "words": "On this occasion, to repeat",
+     "file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt"
+    },
+    {
+     "line": 11403,
+     "words": "catholics for his talents and his virtues, so little diel",
+     "file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "file header (lines 1-10), title-page region and the closing leaves (lines 4558-4720); Butler vol. III, chapter XXXV"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why England's misery began, and the hope now offered",
+   "ref": "opening address",
+   "lines": [
+    86,
+    272
+   ],
+   "anchor": {
+    "line": 100,
+    "words": "deare yuto Vs, in daily dreade of deftructio and"
+   },
+   "speaker": "Allen, to the people of England and Ireland",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Allen traces the loss of the old religion to Henry VIII and Elizabeth, calls it also a punishment for English sins, and presents the Pope and princes as bringing the remedy.",
+   "limit": "One exiled leader's framing, written to win support for invasion; the scan is damaged and sidenotes break into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Priests above kings, and their power to depose",
+   "ref": "argument from the New Testament",
+   "lines": [
+    2700,
+    2871
+   ],
+   "anchor": {
+    "line": 2795,
+    "words": "Nowe we be commaundedeuery one,be we."
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "Allen argues that every Christian, kings included, is under Peter's successor and the pastors, and that priestly authority stands far above royal authority.",
+   "limit": "A polemical case for papal deposing power from one side of a disputed question, not a statement of what all Catholics held."
+  },
+  {
+   "id": "p3",
+   "label": "War for religion declared just, with old examples",
+   "ref": "argument for taking arms",
+   "lines": [
+    3150,
+    3350
+   ],
+   "anchor": {
+    "line": 3176,
+    "words": "There is no warre in the world ſo iuſte or hono"
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "Allen says no war is juster than war for religion, no crime deserves harsher punishment than leaving the faith, and subjects may take arms against a ruler the church declares rebellious.",
+   "limit": "His own argument for this campaign; the examples from scripture and history are chosen to support it."
+  },
+  {
+   "id": "p4",
+   "label": "Why Catholics obeyed Elizabeth until now",
+   "ref": "the sentence of Pius V and its suspension",
+   "lines": [
+    3736,
+    3861
+   ],
+   "anchor": {
+    "line": 3765,
+    "words": "dics & goodes alfo , haue hitherto tollerared in"
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Allen says the earlier sentence was not enforced because resistance was too dangerous, and popes tolerated civil obedience hoping Elizabeth would change; Sixtus V will wait no longer.",
+   "limit": "Allen's account of papal policy, given to explain a change of course.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "Assurances that no conquest is intended",
+   "ref": "the promises about the invasion",
+   "lines": [
+    3976,
+    4050
+   ],
+   "anchor": {
+    "line": 3994,
+    "words": "the CSqueſte of the lande, dilpoſlefinge ofthe"
+   },
+   "speaker": "Allen, pledging his word as a cardinal",
+   "questions": [],
+   "establishes": "Allen says no conquest, dispossession or loss of old laws is planned, only what the realm's estates agree with Pope and King to restore Catholicism and punish offenders.",
+   "limit": "A promise made to reassure; it is not evidence of what the invaders would have done."
+  },
+  {
+   "id": "p6",
+   "label": "The command to leave Elizabeth and join the army",
+   "ref": "the renewed sentence",
+   "lines": [
+    4153,
+    4235
+   ],
+   "anchor": {
+    "line": 4161,
+    "words": "your berrex information: bis Holmes cofirmeth,"
+   },
+   "speaker": "Allen, declaring the Pope's will",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "The sentence against Elizabeth is renewed, subjects are released from obedience, and all are ordered under pain of excommunication not to help her and to join the Spanish forces.",
+   "limit": "Allen's notification of a papal sentence, tied to an invasion that had not yet happened when he wrote."
+  },
+  {
+   "id": "p7",
+   "label": "Threats to those who stand aside, promises to fighters",
+   "ref": "closing appeal",
+   "lines": [
+    4235,
+    4336
+   ],
+   "anchor": {
+    "line": 4294,
+    "words": "eightnor,for Gods lous, feight not , in that"
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Allen warns that those who fight for Elizabeth or hold back face excommunication and damnation, and offers the Pope's pardon to those who take up arms or die in the cause.",
+   "limit": "War rhetoric addressed to England in 1588; it shows what was urged, not how Catholics answered."
+  }
+ ]
+}

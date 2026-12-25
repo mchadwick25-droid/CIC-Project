@@ -10,7 +10,7 @@
   44,
   21136
  ],
- "in_brief": "French writings of the Ursuline Marie de l'Incarnation from her years at Tours, before Quebec, edited by Albert Jamet. They tell of her prayer, her working life and her leaving her son. Many survive only as extracts inside her son's biography, among his narrative and Jamet's notes.",
+ "in_brief": "French writings of the Ursuline Marie de l'Incarnation from her years at Tours, edited by Albert Jamet. They include a life account of 1633, letters to her spiritual director and prayers. The life account survives only as extracts inside her son's biography of her, printed here among his narrative and Jamet's notes.",
  "claims": [
   {
    "id": "c1",
@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "The 1633 account was for a confessor. She added a confession of sins unasked; de la Haye removed that part and kept the account of graces.",
+   "statement": "The 1633 account was for a spiritual director. She added a confession of sins unasked; de la Haye removed that part and kept the account of graces.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "Jamet lists a life account of 1633, letters of conscience, spiritual notes and exclamations, an exposition of the Song of Songs, and records of prayer.",
+   "statement": "Jamet lists five kinds of Tours writing: a life account, letters of conscience, notes and exclamations, an exposition of the Song of Songs, and prayer accounts. This volume's contents page lists the first four.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -128,6 +128,10 @@
     {
      "line": 5762,
      "words": "d) une Exposition du Cantique des Cantiques"
+    },
+    {
+     "line": 21096,
+     "words": "ENTRETIEN SPIRITUEL SUR"
     }
    ]
   },
@@ -151,7 +155,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Jamet finds that Martin printed only the 1654 account whole. He cut, arranged and subordinated the other writings, adding much of his own.",
+   "statement": "Jamet finds that in the biography Martin gave only the 1654 account whole. He cut her other writings, placed them under it, and added much of his own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -185,7 +189,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Martin's third-person narrative and Jamet's notes surround Marie's own words. The farewell speech to her son is one Martin gives her; Jamet denies it historical value, though some traits ring true.",
+   "statement": "Martin's narrative and Jamet's notes surround Marie's own words. Martin supplies her farewell speech to her son; Jamet agrees with Bremond that it has no historical value, though some traits ring true.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -219,7 +223,7 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "Dom Raymond de Saint-Bernard, a Feuillant monk, was her most notable director at Tours; her surviving letters of conscience were addressed to him.",
+   "statement": "Jamet calls Dom Raymond de Saint-Bernard, a Feuillant monk, the most notable of her Tours directors, and takes the letters of conscience as written to him. Some extracts he places there only as possible.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -230,6 +234,23 @@
     {
      "line": 17361,
      "words": "Ce directeur était alors Dom Raymond"
+    },
+    {
+     "line": 17459,
+     "words": "Il est possible que"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Of all the Tours spiritual writings, Jamet says, only two survive whole: the prayer accounts and the exposition of the Song of Songs. Martin published them separately in 1682.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5774,
+     "words": "deux seulement nous sont parvenus en entier"
     }
    ]
   }
@@ -297,7 +318,7 @@
     "C12.S3",
     "C12.S1"
    ],
-   "establishes": "Running her brother's haulage business, she spends whole days in a stable used as a store, sometimes until midnight on the quay, and says this did not turn her from God.",
+   "establishes": "Running her brother's haulage business, she spends almost whole days in a stable used as a store, sometimes until midnight on the quay, and says this did not turn her from God.",
    "limit": "The narrative is her son's; the first-person lines are hers. It describes one household and one widow."
   },
   {
@@ -317,7 +338,7 @@
     "C11.S6"
    ],
    "establishes": "She joined blaspheming or coarse men to check them and spoke of judgement; she says they gave up forbidden meat, and a Huguenot among them became Catholic.",
-   "limit": "Her own account of her own influence, within one household. It does not give the workmen's view."
+   "limit": "Her own account of her influence in one household; the workmen's view is not heard here. The biography does not name the source; Jamet assigns these extracts to the 1633 account."
   },
   {
    "id": "p5",
@@ -371,13 +392,13 @@
     "line": 17510,
     "words": "vue de l’Etre infini de Dieu"
    },
-   "speaker": "Marie, in notes preserved from her writings to her director",
+   "speaker": "Marie, in fragments Jamet prints among the letters to her director",
    "questions": [
     "C7.S3",
     "C2.S6"
    ],
    "establishes": "She records a prayer of rejoicing that God is all and she nothing, grief at her faults, and a violent desire to die and be with God.",
-   "limit": "Selected fragments from a largely lost correspondence, from one contemplative; the wording differs between manuscript and print."
+   "limit": "Selected fragments of a largely lost correspondence, from one contemplative. The wording differs between manuscript and print, and Jamet places some fragments here only as possible."
   }
  ]
 }

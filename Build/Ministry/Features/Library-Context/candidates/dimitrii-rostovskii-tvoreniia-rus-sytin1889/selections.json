@@ -11,7 +11,7 @@
   1259,
   5248
  ],
- "in_brief": "A popular 1889 Moscow selection in Russian of Dimitrii of Rostov's meditations, sermons and counsels, printed after a life of him. It covers Christ's sufferings, judgement, love of enemies, wealth, communion, despair and daily discipline. The life is a separate witness.",
+ "in_brief": "A Moscow selection of 1889, in Russian, of meditations, sermons and counsels by Dimitrii of Rostov, printed after a Life of him. Several pieces are for days of the church year; others are devotions, rules of life and reflections on communion and despair. The Life is a separate, devotional witness.",
  "claims": [
   {
    "id": "c1",
@@ -74,7 +74,7 @@
   },
   {
    "id": "c4",
-   "field": "place",
+   "field": "transmission",
    "statement": "The Life says the Rostov cathedral book of his sermons holds mainly those preached in Great Russia, only five from Little Russia, and that not all were collected.",
    "basis": "editor",
    "confidence": "Documented",
@@ -130,7 +130,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "The selection mixes meditations and prayers on Christ's Passion, sermons, rules of life in short precepts, and reflections on communion and against despair.",
+   "statement": "The selection mixes meditations and prayers on Christ's Passion, sermons, a dialogue between a mourner and a comforter, short rules of life, and reflections on communion and against despair.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +145,10 @@
     {
      "line": 4999,
      "words": "Разсужден1е второе противъ отчаяния."
+    },
+    {
+     "line": 3816,
+     "words": "Удивительный старикъ, удивительная по"
     }
    ]
   },
@@ -185,7 +189,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is a popular Moscow edition by I. D. Sytin, dated 1889, with a Life of Dimitrii followed by selections and a table of contents.",
+   "statement": "This is I. D. Sytin's Moscow edition of 1889, with a Life of Dimitrii followed by selections and a table of contents. The Moscow church censorship committee passed it on 28 January 1889.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -196,6 +200,10 @@
     {
      "line": 5260,
      "words": "Жите св. Димитрия ростовекаго."
+    },
+    {
+     "line": 82,
+     "words": "Оть Московскаго духовно-цензурнаго Комитета печатать дозволяется"
     }
    ]
   },
@@ -232,20 +240,45 @@
      "words": "nothing else altered, no OCR error corrected, nothing retyped"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The Life says it is unknown when and where several shorter works were written, among them the thanksgiving reflection on Christ's sufferings and the lament at his burial. Both titles appear in this selection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 857,
+     "words": "„Влагодарственное’‘равмышле"
+    },
+    {
+     "line": 863,
+     "words": "когда'и ‘гдф написаны"
+    },
+    {
+     "line": 1268,
+     "words": "О страдатяхь Христовыхт благодарственное"
+    },
+    {
+     "line": 2324,
+     "words": "Плачь на, погребение Христово."
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "Headings and openings of the selections and the Life, lines 90-1262: no date found for most individual pieces"
+   "looked_in": "dates for individual sermons and reflections: their headings and openings, and the Life, lines 90-1262"
   },
   {
    "field": "language",
-   "looked_in": "Title pages, the Life and selection headings: no statement found on whether the pieces were translated or modernised for this edition"
+   "looked_in": "whether the pieces were translated or modernised for this edition: title pages, the Life and the selection headings"
   },
   {
    "field": "transmission",
-   "looked_in": "The Life, lines 90-1258, and the contents page: no statement found of what source texts this edition printed from"
+   "looked_in": "which source texts this edition printed from: the Life, lines 90-1258, and the contents page"
   }
  ],
  "passages": [
@@ -255,7 +288,7 @@
    "ref": "Opening meditation",
    "lines": [
     1259,
-    1330
+    1499
    ],
    "anchor": {
     "line": 1272,
@@ -265,8 +298,8 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "A prayer that follows the Passion step by step, thanking Christ, calling him the second Adam, and asking for matching graces.",
-   "limit": "A devotional prayer, not a doctrinal argument about the atonement; the passage continues beyond these lines."
+   "establishes": "A prayer that follows the Passion step by step, thanking Christ and asking for matching graces. It calls him the second Adam, who renewed human nature and offered a sacrifice for the whole world.",
+   "limit": "A devotional prayer, not a doctrinal argument about how Christ's death saves."
   },
   {
    "id": "p2",
@@ -282,8 +315,7 @@
    },
    "speaker": "Dimitrii, preaching",
    "questions": [
-    "C3.S1",
-    "C4.S7"
+    "C3.S1"
    ],
    "establishes": "Christ first came meekly and will return as judge; hearers should repent, weep and give alms before death to escape condemnation.",
    "limit": "A preacher's warning with vivid scenes, such as soul and body quarrelling; it shows how judgement was preached, not a formal doctrine."
@@ -324,7 +356,7 @@
    "questions": [
     "C10.S1"
    ],
-   "establishes": "He condemns merciless, unjust rich who live off the poor, praises generous and honest rich, tells the poor to bear wrongs patiently, and says not all rich are lost nor all poor saved.",
+   "establishes": "He condemns merciless, unjust rich who live off the poor, praises generous, honest rich, and tells the poor to bear wrongs patiently. Not all rich are lost; idle poor who live by theft are.",
    "limit": "A sermon's moral reading of the parable; social claims are its preaching, not a record of actual conditions."
   },
   {
@@ -404,7 +436,7 @@
    "questions": [
     "C12.S7"
    ],
-   "establishes": "Worldly glory, wealth and beauty pass and life is full of sorrow; joy and comfort are to be sought in the Lord alone.",
+   "establishes": "Worldly glory, wealth and beauty pass and life is full of sorrow; joy and comfort are to be sought in the Lord alone, with thanks for creation, Christ's saving work, pardon and eternal life.",
    "limit": "A devotional meditation with a dark view of earthly life; one voice, not the whole tradition."
   }
  ]

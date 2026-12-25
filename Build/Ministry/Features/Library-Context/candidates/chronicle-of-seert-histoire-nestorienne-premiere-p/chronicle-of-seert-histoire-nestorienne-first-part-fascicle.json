@@ -10,14 +10,14 @@
   10710,
   17363
  ],
- "in_brief": "A late Arabic church history by an unknown compiler, here in French, covering chapters on martyrs, teachers, rulers and heads of the church in Persia into the 420s. It summarises older accounts, legends included, from an East Syrian viewpoint, so it shows what that church later remembered.",
+ "in_brief": "A late Arabic church history by an unknown compiler, read here in French. This part tells of martyrs, teachers, rulers and heads of the church in Persia, into the 420s. It summarises older accounts, legends included, from an East Syrian viewpoint, so it shows what that church later remembered.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Addai Scher, editing the first fascicle in this same work, says the compiler of the chronicle is unknown.",
+   "statement": "Addai Scher, introducing the first fascicle of this same work in 1908, says its author is unknown to us.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
@@ -48,7 +48,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Scher suggests the compiler perhaps lived in the early thirteenth century, from a remark about \"our days\" in the second volume, but warns the remark may be a copyist's.",
+   "statement": "Scher suggests the compiler perhaps lived in the first half of the thirteenth century, from a remark about \"our days\" in the second volume, but warns the remark may be a copyist's.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -97,7 +97,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The fascicle holds chapters XXXI to LXXVI: lives of martyrs, monks, teachers and catholicoi (heads of the church in Persia), with chapters on Roman and Persian rulers.",
+   "statement": "The fascicle holds chapters XXXI to LXXVI: lives of martyrs, monks, teachers and catholicoi (heads of the church in Persia), with chapters on Roman and Persian rulers, reaching into the 420s.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -108,6 +108,10 @@
     {
      "line": 17360,
      "words": "Ilistoire  de  'Aqbalaha"
+    },
+    {
+     "line": 16155,
+     "words": "La  troisieme  annee  de  Bahram"
     }
    ]
   },
@@ -129,7 +133,7 @@
    "field": "dependency",
    "statement": "Nau says many chapters summarise acts of martyrs and saints, and that chapter LXIV comes from the Sayings of the Desert Fathers.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 10799,
@@ -163,7 +167,7 @@
    "field": "transmission",
    "statement": "Scher reports leaves lost between the two surviving volumes, which he says must have covered 422 to 484; Ma'na is the last patriarch named in the first.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
@@ -180,9 +184,9 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "The work speaks from the East Syrian church's side: Theodore of Mopsuestia, its great interpreter, is called the model of perfection, admirable and without rival.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The work speaks from the East Syrian church's side: it honours Theodore of Mopsuestia, \"interpreter of the divine books\", as the model of perfection, admirable and without rival.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 13836,
@@ -241,6 +245,47 @@
      "words": "Les  actes  du  Synode"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Scher says the opening part survives in a single manuscript at Mosul, with loose leaves at Seert. He put its misbound quires back in order and numbered the chapters himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12026,
+     "words": "nuscrit unique, conservé à la bibliothèque"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12073,
+     "words": "C’est nous qui avons numéroté les chapitres"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12093,
+     "words": "renverser, dans cette édition, l’ordre des cahiers"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The last chapter, on Aqbalaha, bishop of Beit Garmai, breaks off in mid-sentence as persecution resumes; the edition's note marks a gap in the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16232,
+     "words": "II  ne  restait  des  archeveques"
+    },
+    {
+     "line": 16237,
+     "words": "presente  ici  une  lacune"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -264,7 +309,7 @@
    "ref": "Ch. XXXI",
    "lines": [
     10822,
-    10988
+    10987
    ],
    "anchor": {
     "line": 10826,
@@ -275,7 +320,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "A later East Syrian account of a catholicos serving in hiding, arrested, refusing to worship the sun for release and office, and beheaded with others.",
+   "establishes": "A later East Syrian account of a catholicos serving in hiding, arrested, refusing to worship the sun for release and office, and beheaded. Thirteen others die as martyrs with him.",
    "limit": "Written centuries later. The figure of over 230,000 beheaded is introduced by 'it is said'; the editors' notes dispute the reign length and the length of the vacancy."
   },
   {
@@ -296,8 +341,7 @@
     "C6.S7"
    ],
    "establishes": "The chronicle's account: a Roman emperor's letter ends persecution; the Persian king has bishops gathered at Seleucia, where forty of them accept the western fathers' letter and twenty-two canons.",
-   "limit": "A late compilation's memory, not the synod's acts. Its date differs from the acts, as Scher's note says. The page includes unrecovered Arabic.",
-   "read_with": "p3"
+   "limit": "A late compilation's memory, not the synod's acts. Its date differs from the acts, as Scher's note says. The page includes unrecovered Arabic."
   },
   {
    "id": "p3",
@@ -316,7 +360,7 @@
     "C16.S1",
     "C13.S6"
    ],
-   "establishes": "Says the catholicos Ahai, on a mission in Persis, wrote down local traditions about martyrs of Shapur's time, then collected eastern martyr accounts; he also had houses with magical instruments burned.",
+   "establishes": "Says catholicos Ahai, sent by the king to the province of Persia, recorded traditions about Shapur's martyrs and collected eastern martyr accounts; he asked the Fathers to burn houses tainted with sorcery.",
    "limit": "It reports that Ahai wrote; it does not give his text. The gathering happened after the persecution it describes. Part of the page is unrecovered Arabic."
   },
   {
@@ -336,7 +380,7 @@
     "C6.S7",
     "C9.S1"
    ],
-   "establishes": "The king names the catholicos and sends him to the Roman court; tolerance then ends, pauses after a healing, and returns after a priest destroys a fire temple.",
+   "establishes": "The king has Jahbalaha named catholicos and sends him to the Roman court. Persecution follows, stops when Jahbalaha's prayer heals him, and resumes after Jahbalaha's death. A priest's destruction of a fire temple is blamed.",
    "limit": "A late church account with a healing story. It gives the causes as the chronicle tells them; no Persian source is shown here.",
    "read_with": "p5"
   },
@@ -379,8 +423,9 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The chronicle's picture: Yazdgerd at first favoured Christians and let them build churches, later turned, and his son Bahram destroyed churches, threw martyrs' bones into water and imprisoned Christians.",
-   "limit": "It explains the king's change by a demon taking hold of him: a religious reading of events, from a much later compiler."
+   "establishes": "The chronicle's picture: Yazdgerd curbed the magi, favoured Christians and let them build churches; after his death his son Bahram destroyed churches, threw martyrs' bones into water and imprisoned Christians.",
+   "limit": "It links the king's fatal illness to a demon seizing him after Jahbalaha died and Mana was exiled: a much later compiler's religious reading. Elsewhere the chronicle has Yazdgerd himself destroying churches.",
+   "read_with": "p4"
   },
   {
    "id": "p7",
@@ -394,7 +439,7 @@
     "line": 16188,
     "words": "Jacques  lut  la  lettre,  se  repentit"
    },
-   "speaker": "The compiler; James, his judges and his family speak within it",
+   "speaker": "The compiler; James and King Bahram speak within it",
    "questions": [
     "C9.S2",
     "C4.S4"

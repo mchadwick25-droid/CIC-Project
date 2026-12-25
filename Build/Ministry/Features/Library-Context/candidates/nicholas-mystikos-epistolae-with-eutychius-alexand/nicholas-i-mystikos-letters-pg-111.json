@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "nicholas-mystikos-epistolae-with-eutychius-alexand/nicholas-i-mystikos-letters-pg-111",
+ "file": "nicholas-mystikos_epistolae-with-eutychius-alexandrinus-pg111-grc-lat_migne1863.txt",
+ "title": "Letters of Patriarch Nicholas I Mystikos (Migne, Patrologia Graeca 111)",
+ "row_ids": [
+  "nicholas-mystikos_epistolae-with-eutychius-alexandrinus-pg111-grc-lat_migne1863--nicholas-i-mystikos-letters-pg-111"
+ ],
+ "work_lines": [
+  1131,
+  30760
+ ],
+ "in_brief": "One hundred and sixty-three letters of a patriarch of Constantinople to rulers, the pope, bishops, officials and monks, on war, church splits and Muslim powers. Mai's Greek comes with a modern Latin translation. The Greek is badly garbled in this scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of Nicholas, patriarch of Constantinople, called Mystikos after the court office he had held under the emperor Leo VI.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "Constantinopolitani mysticus fuerat S. Nicolaus"
+    },
+    {
+     "line": 203,
+     "words": "Nicolai Epixtole CLXIII"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editors in this volume say he became patriarch in 895, lost the see in the quarrel over Leo's marriages, and recovered it under Alexander.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 662,
+     "words": "Nicolaus nosler sub Leone Sapiente imp. ad patriarchalem sedem"
+    },
+    {
+     "line": 665,
+     "words": "quam nonnisi anno 911 sub Alexandro Leanis"
+    },
+    {
+     "line": 366,
+     "words": "provectus est anno 895"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The volume gives two death years. The reprinted life says 15 May 925; Angelo Mai's preface says 924.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 636,
+     "words": "Maii anni 925."
+    },
+    {
+     "line": 665,
+     "words": "donec anno 924 ohiit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Many letters grow out of a split over Leo's fourth marriage, which Nicholas opposed and was removed for.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "Cujus rei causa Nicolaus pa"
+    },
+    {
+     "line": 430,
+     "words": "triarcha ab ecelesia ejectus est"
+    },
+    {
+     "line": 862,
+     "words": "Propositum epistolæ est expostulatio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The collection holds 163 letters. Mai sorts them into seven rough groups: to Saracen rulers, Bulgaria, Rome, other rulers, bishops, officials, and monks and private people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 728,
+     "words": "Has invenimus centum et sexaginta tres in codice Vaticano"
+    },
+    {
+     "line": 754,
+     "words": "septem fere classes epistolorum harum videntur."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Mai printed them from a Vatican manuscript. He says only seven had appeared before, and those incomplete, so the collection was otherwise unpublished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 728,
+     "words": "Has invenimus centum et sexaginta tres in codice Vaticano"
+    },
+    {
+     "line": 734,
+     "words": "Manebat itaque inedita"
+    },
+    {
+     "line": 735,
+     "words": "antum, et quidem mutilæ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The letters stand in the manuscript's order, not by date or addressee, and many addressees are not named.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 753,
+     "words": "ita in nostro volumine sine ulla ordinis restitutione"
+    },
+    {
+     "line": 1069,
+     "words": "id est incerto. ego inscripsi, cum nullum aderat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Nicholas wrote in Greek. The Latin beside it is a modern editor's translation, not his own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "Grece ex editione card. Ang. Maii, Latine ex interprela"
+    },
+    {
+     "line": 737,
+     "words": "presertim addita interpretatione Latina"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is volume 111 of Migne's Greek Patrology (1863), taking Mai's Greek text and adding Latin. Eutychius of Alexandria's Annals follow in the same volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "Grece ex editione card. Ang. Maii"
+    },
+    {
+     "line": 9,
+     "words": "Eutychius of Alexandria's Annals follow"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "He writes to foreign and Christian rulers, a pope, bishops, officials and monks, including the emir of Crete and Symeon of Bulgaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1134,
+     "words": "I. Ad illus{rissimum et clarissimum alque dilectum"
+    },
+    {
+     "line": 5849,
+     "words": "XII. Ad Bulgarie archiepiscopum."
+    },
+    {
+     "line": 18276,
+     "words": "LI. Joanni sanctissimo antique Rome Pape."
+    },
+    {
+     "line": 794,
+     "words": "prolizæ ad Simeonem principem Bulgarorum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "These are one patriarch's letters, arguing his own side in church and state quarrels. To Symeon he presents himself as a father, whether Symeon wishes or not.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 828,
+     "words": "Pater tuus ego zum, velis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Mai counts twenty-six long letters to Symeon of Bulgaria, written during war, pressing him to make peace with the empire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 794,
+     "words": "prolizæ ad Simeonem principem Bulgarorum"
+    },
+    {
+     "line": 794,
+     "words": "Bulgarorum epistolæ viginti sex"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Mai, a cardinal, writes to defend Rome's primacy and judges one of Nicholas's complaints against Rome unjust. Read his summaries as a partisan guide, not as the letters themselves.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 888,
+     "words": "Jam nec Nicolai querela de appellatione"
+    },
+    {
+     "line": 889,
+     "words": "ventu, justa est; quandoquidem ipse Romanæ Ecclesiz primatum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan's Greek is badly garbled and its Latin has errors, with two columns mixed. Check quotations against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, the reprinted life and Mai's preface (lines 140-1100); no place of writing for individual letters checked"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To the emir of Crete on Christians in Cyprus",
+   "ref": "Letter I",
+   "lines": [
+    1134,
+    1731
+   ],
+   "anchor": {
+    "line": 1152,
+    "words": "quid sibi volunt dicta? Duz siquidem poleslates"
+   },
+   "speaker": "Nicholas, patriarch of Constantinople",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Nicholas says all power comes from God, asks Saracens and Romans to deal as brothers despite different worship, and pleads for tribute-paying Cypriots who were attacked.",
+   "limit": "A diplomatic appeal to a ruler, so its courtesy serves a request. It speaks for one patriarch; read in a modern Latin translation."
+  },
+  {
+   "id": "p2",
+   "label": "A bishop's duty to make peace in war",
+   "ref": "Letter XII, to the archbishop of Bulgaria",
+   "lines": [
+    5849,
+    6286
+   ],
+   "anchor": {
+    "line": 5852,
+    "words": "Non ignoramus vestram archiepiscopalem per"
+   },
+   "speaker": "Nicholas, patriarch of Constantinople",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Nicholas urges that altar ministers must work for peace, grounding it in Christ's sacrifice, and begs the archbishop to move his ruler to end a war between Christians.",
+   "limit": "One patriarch's appeal in a war that harmed his own side too. It asks for action; it does not show what followed."
+  },
+  {
+   "id": "p3",
+   "label": "Peace restored, and the pope's name",
+   "ref": "Letter to Pope John (numbered LI in this scan)",
+   "lines": [
+    18276,
+    18645
+   ],
+   "anchor": {
+    "line": 18276,
+    "words": "LI. Joanni sanctissimo antique Rome Pape."
+   },
+   "speaker": "Nicholas, patriarch of Constantinople",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Nicholas reports his church reunited, condemns fourth marriages, and asks that the pope's name return to the diptychs, on the understanding that the emperor's marriage was only an indulgence.",
+   "limit": "His own side of a long quarrel. It shows what he asked of Rome, not Rome's answer."
+  },
+  {
+   "id": "p4",
+   "label": "A treaty sealed with animal sacrifice",
+   "ref": "Letter LXVI, unnamed addressee",
+   "lines": [
+    19648,
+    19829
+   ],
+   "anchor": {
+    "line": 19650,
+    "words": "Dilecte nobis fili; res evenit, ut quidam aiunt,"
+   },
+   "speaker": "Nicholas, patriarch of Constantinople",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Nicholas calls a treaty sworn by burning and killing oxen, dogs and sheep a pagan sacrifice forbidden by canon, and asks for penance, while allowing it was done under necessity, caused by the Bulgarians' war.",
+   "limit": "One case, reported to him by others (\"as some say\"). It shows his ruling, not how common such acts were."
+  },
+  {
+   "id": "p5",
+   "label": "To the Saracen ruler on mosques and prisoners",
+   "ref": "Letter CII, to the Saracen ruler",
+   "lines": [
+    23270,
+    24015
+   ],
+   "anchor": {
+    "line": 23743,
+    "words": "Verum nullus ad negandam suam fidem"
+   },
+   "speaker": "Nicholas, patriarch of Constantinople",
+   "questions": [
+    "C11.S4",
+    "C9.S5"
+   ],
+   "establishes": "Answering a report, he denies that the Muslim prayer house in Constantinople was destroyed, or Muslims forced by order to give up faith, praises treatment of captives, and asks him to spare Christians.",
+   "limit": "A patriarch's defence of his own side to a foreign ruler; its claims about treatment of captives are not independently checked here."
+  },
+  {
+   "id": "p6",
+   "label": "Sending an archbishop for Khazaria",
+   "ref": "Letter LXVIII",
+   "lines": [
+    19930,
+    20030
+   ],
+   "anchor": {
+    "line": 19939,
+    "words": "a Chazaria deveneriat episcopum petentes"
+   },
+   "speaker": "Nicholas, patriarch of Constantinople",
+   "questions": [],
+   "establishes": "Nicholas says men came from Khazaria asking for a bishop, so he sent the archbishop of Cherson to go there and then return to his own see.",
+   "limit": "A single reply about one mission, in a damaged two-column scan. It says nothing about results."
+  }
+ ]
+}

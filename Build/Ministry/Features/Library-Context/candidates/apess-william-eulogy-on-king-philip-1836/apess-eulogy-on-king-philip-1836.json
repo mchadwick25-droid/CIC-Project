@@ -189,7 +189,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "He points hearers to his own book, Indian Nullification, along with court records, as proof that Indians seldom find justice in New England's courts.",
+   "statement": "He points hearers to his own book, Indian Nullification, along with legislature and court records, as proof that Indians seldom find justice in New England's courts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -272,7 +272,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The speech beginning 'You see, my red children' is Apess voicing what he takes the President to mean. It is satire, not a quotation.",
+   "statement": "The speech containing 'You see, my red children' is Apess voicing what he takes the President to mean. He introduces it with 'As if he had said', so it is not a quotation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

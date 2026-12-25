@@ -149,7 +149,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It honours fasting desert-dwellers. It condemns clergy who served after eating and drinking or neglected widows, and those denying that Mary is mother of God or that the eucharist is Christ's flesh and blood.",
+   "statement": "It honours fasting desert-dwellers. It condemns clergy who served after eating and drinking or neglected widows, and those denying that Mary is mother of God and that the eucharist is Christ's flesh and blood.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -305,14 +305,18 @@
   {
    "id": "c16",
    "field": "place",
-   "statement": "The introduction to the Latin version suggests Jerusalem: the story says the original was sent there, which probably shows where the book was composed or first circulated.",
+   "statement": "The Latin version's introduction thinks Jerusalem probably the place of composition or first circulation, because the story has a copy sent there. In the Greek story the original is sent.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 10986,
-     "words": "original to Jerusalem probably indicates the place where it was",
+     "line": 10985,
+     "words": "The alleged sending of a copy of the original to Jerusalem probably indicates the place where it was",
      "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 55050,
+     "words": "sent the original writing to Jerusalem"
     }
    ]
   }

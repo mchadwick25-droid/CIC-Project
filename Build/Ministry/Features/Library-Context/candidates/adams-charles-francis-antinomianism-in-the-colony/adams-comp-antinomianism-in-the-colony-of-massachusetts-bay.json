@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "adams-charles-francis-antinomianism-in-the-colony/adams-comp-antinomianism-in-the-colony-of-massachusetts-bay",
+ "file": "adams-charles-francis_antinomianism-in-the-colony-of-massachusetts-bay-1636-1638_prince-society1894.txt",
+ "title": "Antinomianism in the Colony of Massachusetts Bay, 1636-1638 (documents edited by Charles Francis Adams)",
+ "row_ids": [
+  "adams-charles-francis_antinomianism-in-the-colony-of-massachusetts-bay-1636-1638_prince-society1894--antinomianism-in-massachusetts-bay"
+ ],
+ "work_lines": [
+  119,
+  18154
+ ],
+ "in_brief": "Documents on the so-called Antinomian quarrel in Massachusetts and Anne Hutchinson, edited in 1894. They include a hostile contemporary narrative, her examination before the court, her trial before the Boston church, part of John Cotton's later defence, and a church report on the exiles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection: the Short Story, Anne Hutchinson's court examination and church trial, extracts from John Cotton's Way Cleared, and Robert Keayne's notes of the Boston church's report on the exiles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "The  Short  Story"
+    },
+    {
+     "line": 131,
+     "words": "The  Examination  of  Mrs.  Anne  Hutchinson"
+    },
+    {
+     "line": 17770,
+     "words": "by  Keayne  in  his  note-book"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Charles Francis Adams edited the volume, published in Boston by the Prince Society in 1894, with his own long introduction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "CHARLES  FRANCIS  ADAMS."
+    },
+    {
+     "line": 110,
+     "words": "PUBLISHED  BY  THE  PRINCE  SOCIETY."
+    },
+    {
+     "line": 124,
+     "words": "Preface  .  9"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Adams holds that Governor Winthrop wrote the Short Story; he reports that James Savage, editor of Winthrop's History, gave Winthrop only part and Welde the rest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 446,
+     "words": "manufcript  of  the  Short  Story  was  referred  to"
+    },
+    {
+     "line": 2383,
+     "words": "the  queftion  of  authorfhip"
+    },
+    {
+     "line": 2380,
+     "words": "poffible  limits,  concludes,  as  the  refult"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A note signed T. W. says its writer drew up the preface and some additions to a book newly printed; Adams identifies him as Thomas Welde.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2794,
+     "words": "have  drawne  up  this  following  Preface"
+    },
+    {
+     "line": 2375,
+     "words": "joint  authorfhip.  Starting  from  Welde"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The events fell between November 1636 and May 1638. Adams thinks the Short Story was finished in Boston by March 1638 and then lay unprinted; its title page is dated London, 1644.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "Story  all  took  place  during  the  eighteen  months  between"
+    },
+    {
+     "line": 523,
+     "words": "was  prepared  in  Bofton  between"
+    },
+    {
+     "line": 537,
+     "words": "Apparently  fix  years  then  elapfed"
+    },
+    {
+     "line": 2766,
+     "words": "Printed,  for  Ralph  S?nith"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Winthrop's journal says the account was sent to England to be published, so that godly friends would not be discouraged from coming. Adams adds that he wished to forestall hostile criticism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 442,
+     "words": "and  were  fent  into  England  to  be  publifhed  there"
+    },
+    {
+     "line": 453,
+     "words": "He  wifhed,  in  his  paternal  care  for  the  infant"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface speaks to English readers, warning that the same kind of teaching was taking hold in London and elsewhere in the kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2987,
+     "words": "this  kind  of  doctrine  takes  fo  well  here  in  London"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Short Story is the winning side's account. Adams calls the name Antinomian a misnomer, a label of reproach the defeated party refused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "As  a  defignation,"
+    },
+    {
+     "line": 234,
+     "words": "exiled,  which  ever  refufed  to  accept  it"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The examination is printed from Governor Hutchinson's History; Adams says it is unknown who made the report or how Hutchinson got it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10587,
+     "words": "having  been  preferved,  difcovers  noth"
+    },
+    {
+     "line": 10591,
+     "words": "whom  this  report  was  made,  or  how  it"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The church trial comes from a copy made by President Stiles of Yale in 1771; Stiles assumed Robert Keayne took the original down.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12920,
+     "words": "The  copy  of  the  original  manufcript"
+    },
+    {
+     "line": 12939,
+     "words": "2  The  report  is  affumed  by  Dr.  Stiles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Adams says the examination printed here differs in many essential respects from the report of it inside the Short Story.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10581,
+     "words": "in  November,  1637,  differs  in  many  ef"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "John Cotton's Way Cleared, printed in London in 1648, answers Robert Baillie's charges and gives Cotton's own account of the dispute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15271,
+     "words": "The  Diffwader  proceedeth  to  point  at"
+    },
+    {
+     "line": 15426,
+     "words": "Cleared,  publifhed  in  London  in  1648."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Cotton wrote years afterwards in his own defence; Adams reports he is said to have destroyed his papers on the subject.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15467,
+     "words": "matter.  The  fubjedt  was  one  not  agree"
+    },
+    {
+     "line": 15469,
+     "words": "life  he  is  reported  to  have  deftroyed"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The documents are in seventeenth-century English, with old spelling.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2794,
+     "words": "have  drawne  up  this  following  Preface"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This is a scan: long s reads as f, words are split and some are misread. Check any exact quotation against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The OCR reads long-s as f throughout"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opinions Welde charges against the party",
+   "ref": "Preface to the Short Story",
+   "lines": [
+    2845,
+    2950
+   ],
+   "anchor": {
+    "line": 2845,
+    "words": "What  thefe  opinions  were"
+   },
+   "speaker": "Thomas Welde, a hostile witness",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Welde lists twenty-nine charged opinions on law, faith, assurance, the Spirit and holiness, for example that sanctification is no evidence of a good estate.",
+   "limit": "An opponent's summary, written to warn readers; it is not the accused party's own statement of belief."
+  },
+  {
+   "id": "p2",
+   "label": "How Welde says the opinions spread",
+   "ref": "Preface to the Short Story",
+   "lines": [
+    2995,
+    3111
+   ],
+   "anchor": {
+    "line": 3070,
+    "words": "They  commonly  laboured  to  worke  firft"
+   },
+   "speaker": "Thomas Welde",
+   "questions": [],
+   "establishes": "He describes friendly visits, humble and devout manners, comfort offered to the doubting, work first among women, and undermining of ministers.",
+   "limit": "Polemic against the party, including a low view of women; it shows how opponents read their methods."
+  },
+  {
+   "id": "p3",
+   "label": "Women meeting in Hutchinson's house",
+   "ref": "Examination, November 1637",
+   "lines": [
+    10568,
+    10952
+   ],
+   "anchor": {
+    "line": 10753,
+    "words": "Why  do  you  keep  fuch  a  meeting  at  your  houfe"
+   },
+   "speaker": "Governor Winthrop and Anne Hutchinson",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "The governor challenges her household meetings. She cites Titus on elder women teaching the younger; he answers with Corinthians and says the court will stop them. Pressed, she says some meetings include men.",
+   "limit": "A court record of an accusation and defence, from a report whose maker is unknown."
+  },
+  {
+   "id": "p4",
+   "label": "Hutchinson's account of immediate revelation",
+   "ref": "Examination, November 1637",
+   "lines": [
+    12148,
+    12263
+   ],
+   "anchor": {
+    "line": 12192,
+    "words": "So  to  me  by  an  immediate  revelation"
+   },
+   "speaker": "Anne Hutchinson, questioned by the court",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "She tells how Scripture was brought to her mind, and, asked how she knew it was the Spirit, answers by the voice of the Spirit to her soul.",
+   "limit": "Her words under trial as written down by another; this statement was then turned against her."
+  },
+  {
+   "id": "p5",
+   "label": "The sentence of banishment",
+   "ref": "Examination, November 1637",
+   "lines": [
+    12832,
+    12866
+   ],
+   "anchor": {
+    "line": 12858,
+    "words": "hear  is  that  you  are  banifhed  from  out"
+   },
+   "speaker": "Governor Winthrop and the court",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The court votes, with two against and one not voting, to banish her; asking why, she is told the court knows and is satisfied.",
+   "limit": "One civil court's proceeding in one colony."
+  },
+  {
+   "id": "p6",
+   "label": "Excommunication by the Boston church",
+   "ref": "Church trial, March 1638",
+   "lines": [
+    15025,
+    15262
+   ],
+   "anchor": {
+    "line": 15246,
+    "words": "have  made  a  Lye"
+   },
+   "speaker": "Ministers, church members and Brother Willson, who pronounces the sentence",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Members debate delay and whether she is cut off for error or for lying; the church then excommunicates her.",
+   "limit": "A note-taker's report; the charge of lying is her judges' judgment."
+  },
+  {
+   "id": "p7",
+   "label": "Cotton answers the charge that he sided with her",
+   "ref": "Way Cleared, on the controversy",
+   "lines": [
+    15271,
+    15572
+   ],
+   "anchor": {
+    "line": 15443,
+    "words": "If  all  this  charge  were  true"
+   },
+   "speaker": "John Cotton",
+   "questions": [],
+   "establishes": "Cotton denies Baillie's charge, says Hutchinson and others denied the opinions when he asked, and that he bore witness against them.",
+   "limit": "His self-defence, written years later against a printed attack."
+  },
+  {
+   "id": "p8",
+   "label": "The Boston church's envoys to Rhode Island",
+   "ref": "Keayne's book, 1640",
+   "lines": [
+    17732,
+    18057
+   ],
+   "anchor": {
+    "line": 17974,
+    "words": "Mr.  Cotton  Time  beinge  farr  fpent"
+   },
+   "speaker": "Boston church envoys and Cotton",
+   "questions": [
+    "C14.S7",
+    "C6.S5"
+   ],
+   "establishes": "Envoys report that exiles at Portsmouth denied one church's power over another's members, and Hutchinson would not own Boston's church as Christ's. Others on the island gave satisfactory answers. Cotton weighs cutting off the refusers.",
+   "limit": "The envoys' report of the meeting; the exiles' words come through them."
+  }
+ ]
+}

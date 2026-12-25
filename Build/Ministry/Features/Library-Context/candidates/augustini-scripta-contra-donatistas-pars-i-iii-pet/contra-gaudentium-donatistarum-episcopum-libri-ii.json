@@ -281,8 +281,8 @@
   },
   {
    "id": "p2",
-   "label": "Flee to another city, or stay and burn",
-   "ref": "Book I, ch. 18-19",
+   "label": "Flee to another city: is there anywhere left to go?",
+   "ref": "Book I, ch. 18",
    "lines": [
     74178,
     74249
@@ -293,7 +293,6 @@
    },
    "speaker": "Gaudentius quoted, then Augustine",
    "questions": [
-    "C9.S2",
     "C9.S5"
    ],
    "establishes": "Gaudentius says people who might shelter his side are frightened off by threatened confiscation. Augustine answers that Christ promised his hearers cities to flee to, so finding none shows Gaudentius is not one of them.",

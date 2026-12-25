@@ -179,7 +179,7 @@
   },
   {
    "id": "c10",
-   "field": "transmission",
+   "field": "caution",
    "statement": "The extracts read aloud are Swedenborg's own first-person accounts of what he says he saw in the spiritual world; their 'I' is not the conference or its secretary.",
    "basis": "text",
    "confidence": "Documented",
@@ -236,31 +236,59 @@
      "words": "Held in Gurar Eazy Exits Leuben"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The resolutions are recorded as moved and unanimously agreed, and most are worded as the opinion of this conference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1819,
+     "words": "following RE SOLUTIONS were moved, and"
+    },
+    {
+     "line": 1828,
+     "words": "That it is the Opinion of this Conference, that the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The conference recommends that readers of Swedenborg in Britain and abroad form societies distinct from the Old Church and correspond with one another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2356,
+     "words": "That it be recommended to all the Readers"
+    },
+    {
+     "line": 2358,
+     "words": "both in this and other Countries, to form themselves"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The meeting says its resolutions are not meant to weaken civil authority in any country, only to free people from mental bondage to the Old Church's leaders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2384,
+     "words": "ſmalleſt Degree to annul the Civil Authority in any"
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Welcome and opening of the conference",
-   "ref": "Opening",
-   "lines": [
-    270,
-    443
-   ],
-   "anchor": {
-    "line": 273,
-    "words": "I am directed by the Members of the New Jeru"
-   },
-   "speaker": "A London member, then the president",
-   "questions": [
-    "C6.S9"
-   ],
-   "establishes": "How the meeting opened: thanks from the London members, election of officers, and the president's plea for humility and harmony in founding a distinct church.",
-   "limit": "Speeches as minuted at one meeting of 1789, by its own organisers."
-  },
-  {
-   "id": "p2",
    "label": "Opening of the circular letter calling the conference",
    "ref": "Circular letter, 7 December 1788",
    "lines": [
@@ -277,10 +305,10 @@
    ],
    "establishes": "Who was invited and why: readers of Swedenborg wishing to leave the established churches and form a New Church.",
    "limit": "An invitation from the London group; it states their aim, not what all readers of Swedenborg thought.",
-   "read_with": "p3"
+   "read_with": "p2"
   },
   {
-   "id": "p3",
+   "id": "p2",
    "label": "God, redemption and prayer",
    "ref": "Propositions I-VI",
    "lines": [
@@ -301,7 +329,7 @@
    "limit": "Propositions drafted for the meeting, in Swedenborg's terms; descriptions of other churches' belief are these writers'."
   },
   {
-   "id": "p4",
+   "id": "p3",
    "label": "Which books are the Word",
    "ref": "Propositions XI-XII",
    "lines": [
@@ -320,7 +348,7 @@
    "limit": "This New Church's own canon rule of 1788-89. A footnote to Resolution XVII calls other books still useful."
   },
   {
-   "id": "p5",
+   "id": "p4",
    "label": "Life after death, heaven, hell and devils",
    "ref": "Propositions XIV-XVI",
    "lines": [
@@ -334,11 +362,32 @@
    "speaker": "Propositions in the circular letter",
    "questions": [
     "C3.S5",
+    "C3.S6",
     "C3.S2",
     "C13.S1"
    ],
    "establishes": "The teaching that a person rises at once after death in a spiritual body, stays for ever in heaven or hell, and that no angel or devil was created as such.",
    "limit": "Summary statements with references to Swedenborg, not argued from scripture here."
+  },
+  {
+   "id": "p5",
+   "label": "The Last Judgment and Second Coming already begun",
+   "ref": "Propositions XXXVIII-XLII",
+   "lines": [
+    1705,
+    1752
+   ],
+   "anchor": {
+    "line": 1708,
+    "words": "That the Laſt Judgment was accompliſh"
+   },
+   "speaker": "Propositions in the circular letter",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "The teaching that the Last Judgment took place in the spiritual world in 1757, and that the Lord is now coming again, not in person but in the spiritual sense of his Word, through Swedenborg.",
+   "limit": "This group's own reading of Revelation, stated briefly with references to Swedenborg. Resolution XXV repeats the main points."
   },
   {
    "id": "p6",
@@ -354,7 +403,7 @@
    },
    "speaker": "The conference",
    "questions": [
-    "C6.S4"
+    "C6.S9"
    ],
    "establishes": "The resolve on complete separation, gradual and by personal conviction, without regard to the older clergy's authority or hopes of preferment.",
    "limit": "The resolutions of those present in 1789; they state intentions, not what members then did."
@@ -397,7 +446,7 @@
     "C4.S6",
     "C11.S5"
    ],
-   "establishes": "The claim that true Christianity is found only in the New Church, joined with the view that charitable people of every religion are saved after instruction.",
+   "establishes": "The claim that true Christianity is found only in the New Church, joined with the view that people of every religion who lived in charity are saved, after instruction in the spiritual world.",
    "limit": "The conference's own resolutions; the two claims need to be read together."
   }
  ]

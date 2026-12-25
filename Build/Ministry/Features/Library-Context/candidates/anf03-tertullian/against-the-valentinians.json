@@ -84,9 +84,9 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "He seems to write for fellow Christians, whom he calls the simple folk. He speaks of arming 'us' for an encounter, and tells the reader to take the book as a skirmish before the battle.",
+   "statement": "He seems to write for fellow Christians. He calls his own side the simple folk, says 'we' are armed for an encounter, and asks the reader to see the book as a skirmish before battle.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 43089,

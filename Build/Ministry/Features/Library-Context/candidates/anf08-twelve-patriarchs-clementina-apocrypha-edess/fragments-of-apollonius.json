@@ -242,7 +242,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "McGiffert says the charge about dissolving marriage does not show that Montanists forbade marriage, and calls the hints about hair dye, dice and usury baseless slanders.",
+   "statement": "McGiffert says the charge about dissolving marriage does not show that Montanists forbade marriage, and calls the hints about hair dye, dice and usury baseless slanders against Montanists in general.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -261,7 +261,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Jerome says Apollonius's book told of Montanus and his prophetesses dying by hanging. McGiffert reports a suspicion that Jerome confused it with an anonymous writer's work.",
+   "statement": "Jerome says Apollonius's book told of Montanus and his prophetesses dying by hanging. McGiffert thinks he is justly suspected of confusing it with an anonymous writer's work.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -273,7 +273,7 @@
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 30213,
-     "words": "contained in Apollonius"
+     "words": "but it has been justly suspected"
     }
    ]
   }

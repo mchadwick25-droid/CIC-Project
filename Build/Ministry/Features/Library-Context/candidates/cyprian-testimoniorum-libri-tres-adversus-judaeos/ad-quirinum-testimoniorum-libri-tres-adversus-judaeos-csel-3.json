@@ -262,7 +262,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The Schanz handbook reports that, because the collection was used as a Bible concordance, its quotations were revised in transmission to the Bible wording then current.",
+   "statement": "The Schanz handbook reports that, because the collection was used as a Bible concordance, its quotations were revised in transmission to the Bible wording then current. The held scan is damaged at this point.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -320,7 +320,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Koch (1926) says Hartel followed a line of copies whose Bible text had been systematically corrected, while Cyprian's own wording stands in the notes. Schanz's handbook likewise prefers manuscript L to A.",
+   "statement": "Koch (1926) says Hartel followed a line of copies whose Bible text had been systematically corrected, while Cyprian's own wording stands in the notes. Schanz's handbook (scan damaged here) likewise prefers manuscript L to A.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [

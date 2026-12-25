@@ -49,8 +49,12 @@
      "words": "како пр \"Кнесенв свмстъ"
     },
     {
-     "line": 8341,
-     "words": "съставимъ анкь, овмЕлв ракж"
+     "line": 8307,
+     "words": "прЕподовнаго Идартона въземь"
+    },
+    {
+     "line": 8354,
+     "words": "арувредиив оудоврен"
     }
    ]
   },
@@ -91,7 +95,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "A head of the church writes in praise of an earlier Orthodox bishop. Manichees, Armenians and Bogomils appear as heretics, and their speeches reach us only as he presents them.",
+   "statement": "A head of the church writes in praise of an earlier Orthodox bishop. Manichees, Armenians and Bogomils appear as heretics, and the speeches of the first two reach us only as he presents them.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -195,12 +199,16 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 7276,
-     "words": "Бъпрашаахж вм вго"
+     "line": 7540,
+     "words": "стоуда мншга исплънше"
     },
     {
-     "line": 7953,
-     "words": "Пакм въпрашаж вас"
+     "line": 7631,
+     "words": "Са оуво мни гако слъишавше"
+    },
+    {
+     "line": 8068,
+     "words": "стоуда исплънше см нуъга, везгласни"
     }
    ]
   },
@@ -271,7 +279,7 @@
    "ref": "Life of Hilarion, ch. VI",
    "lines": [
     7271,
-    7450
+    7427
    ],
    "anchor": {
     "line": 7277,
@@ -279,7 +287,6 @@
    },
    "speaker": "Manichees (as reported) and Hilarion",
    "questions": [
-    "C2.S7",
     "C11.S7"
    ],
    "establishes": "Opponents hold that a good God made heaven but another, evil maker the earth. Hilarion answers from the Gospels and Paul that one God made heaven, earth and every creature.",
@@ -288,10 +295,10 @@
   {
    "id": "p3",
    "label": "Why the cross is honoured",
-   "ref": "Life of Hilarion, ch. VI-VII",
+   "ref": "Life of Hilarion, ch. VI",
    "lines": [
-    7424,
-    7525
+    7428,
+    7524
    ],
    "anchor": {
     "line": 7467,
@@ -301,7 +308,7 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "The speech holds that through the cross death was abolished, sin destroyed and resurrection given, and that the cross is venerated as Christ's image.",
+   "establishes": "The speech holds that through the cross death was abolished, sin destroyed and resurrection given. What is venerated, it says, is not the material but the shape of the cross, as an image of Christ.",
    "limit": "A defence against opponents said to blaspheme the cross; it is one author's Orthodox case. The scan needs care."
   },
   {
@@ -328,7 +335,7 @@
    "label": "Leavened bread and water in the cup",
    "ref": "Life of Hilarion, ch. IX",
    "lines": [
-    7771,
+    7769,
     7916
    ],
    "anchor": {
@@ -340,16 +347,16 @@
     "C7.S2",
     "C7.S8"
    ],
-   "establishes": "Hilarion defends leavened bread as the apostles' practice and faults Armenians for unmixed wine, which he ties to their teaching of one nature in Christ.",
-   "limit": "Byzantine-side polemic of the writer's church. It does not give the Armenians' own reasons fairly, and its history of practice is argument."
+   "establishes": "Hilarion defends leavened bread from the practice of the apostles, even if Christ's own bread was unleavened. He faults Armenians for unmixed wine, which he ties to their teaching of one nature in Christ.",
+   "limit": "Polemic from the writer's own side. The Armenian replies come only as he words them, and the history of practice is part of his argument."
   },
   {
    "id": "p6",
    "label": "A hostile account of an Armenian fast",
    "ref": "Life of Hilarion, ch. IX",
    "lines": [
-    7950,
-    8065
+    7953,
+    8063
    ],
    "anchor": {
     "line": 7953,
@@ -367,7 +374,7 @@
    "label": "Emperor's order against Bogomils, and banishments",
    "ref": "Life of Hilarion, ch. X-XIII",
    "lines": [
-    8091,
+    8066,
     8201
    ],
    "anchor": {
@@ -380,7 +387,7 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "The Life praises an emperor's written order that Bogomils submit or be driven away, and says Hilarion removed the unyielding by banishments and confinements.",
+   "establishes": "An emperor, said to have nearly left the faith until Hilarion confirmed him, orders that Bogomils be received if they submit and driven away if not. Many convert; Hilarion banishes and confines the unyielding.",
    "limit": "Told with approval by a later churchman. It shows what he thought right; it is not an independent record of any decree."
   },
   {

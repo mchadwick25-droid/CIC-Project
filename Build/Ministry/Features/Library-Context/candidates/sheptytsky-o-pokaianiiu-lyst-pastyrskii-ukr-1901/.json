@@ -10,7 +10,7 @@
   83,
   2224
  ],
- "in_brief": "A Lenten pastoral letter in Ukrainian from Metropolitan Andrey Sheptytsky to the faithful of his eparchies, dated at Lviv in 1901. It asks who has fallen away from God through sin, and teaches in practical detail how to examine one's conscience, confess, do penance and not return.",
+ "in_brief": "A Lenten pastoral letter in Ukrainian from Metropolitan Andrey Sheptytsky to the faithful of his eparchies, dated at Lviv in 1901. It searches for those who have fallen away from God through sin, and teaches step by step how to confess.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "It is dated at Lviv, 16 February (3 March) 1901.",
+   "statement": "Its closing line, damaged in the scan, dates it at Lviv, 16 February (3 March) 1901.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He presents confession within Catholic church life: the letterhead invokes the blessing of the Holy Apostolic See of Rome.",
+   "statement": "His opening titles say he holds office by the mercy of God and the blessing of the Apostolic See of Rome.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Three kinds of sexual sin are reserved to the bishop in his eparchy; a penitent must come to him in Lviv or have him authorize a priest.",
+   "statement": "Three kinds of sexual sin are reserved to the bishop in his eparchy; for a reserved sin the penitent must come to him in Lviv, or write so that he can empower a priest.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -181,13 +181,55 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The held text is an uncorrected scan of a Zhovkva 1901 printing by the Basilian Fathers, with many misread letters; a list of printer's errors follows the letter.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The held text is an uncorrected scan, noisy in places, of a printing by the Basilian Fathers at Zhovkva in 1901. A list of printer's errors follows the letter.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 75,
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 78,
      "words": "ПЕЧАТНЯ 00. ВАСИЛІЯНЬ"
+    },
+    {
+     "line": 2240,
+     "words": "Похибки друкарскй"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "He says he is searching, like the shepherd for his one lost sheep, for any Christian soul that has fallen away from God through sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "лишає вь дома 99 овець"
+    },
+    {
+     "line": 173,
+     "words": "тою овечкою, що згинула"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He says drunkenness, more than anything else, draws people away from God, and that other sins follow it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 930,
+     "words": "Тьшмь способом"
+    },
+    {
+     "line": 934,
+     "words": "За піяньствомь йдуть"
     }
    ]
   }
@@ -262,7 +304,7 @@
    "label": "Preparing for confession, also without reading",
    "ref": "How to count one's sins",
    "lines": [
-    1240,
+    1238,
     1434
    ],
    "anchor": {
@@ -274,7 +316,7 @@
     "C7.S5"
    ],
    "establishes": "Penitents are to examine the whole law of God; those who cannot read should ask a reader to read them a devout book on confession, or go back over their life stage by stage.",
-   "limit": "Practical advice from 1901 that assumes some of his people could not read; it gives no numbers."
+   "limit": "One bishop's practical advice; it assumes that some of his people could not read."
   },
   {
    "id": "p5",
@@ -313,7 +355,7 @@
     "C7.S5"
    ],
    "establishes": "The penitent brings sorrow, resolve and accusation; the priest's words of absolution, resting on Christ's gift to the apostles, forgive; the penance is light beside the punishment deserved.",
-   "limit": "Describes the Greek Catholic rite as he explains it in 1901; do not assume other Eastern churches used the same formula."
+   "limit": "The rite and its meaning as this bishop explains them in 1901; other Eastern churches may have used another formula."
   },
   {
    "id": "p7",
@@ -334,6 +376,25 @@
    ],
    "establishes": "The returning sinner is met by God as the father met his son, given grace and love again; he warns that the old temptation will come back and must be refused.",
    "limit": "A retelling of the Gospel parable for his hearers; the details of the application are his."
+  },
+  {
+   "id": "p8",
+   "label": "What Adam's sin passed on to everyone",
+   "ref": "Teaching on mortal sin, before the call to confession",
+   "lines": [
+    1120,
+    1184
+   ],
+   "anchor": {
+    "line": 1147,
+    "words": "По тбмь грБсв Богь"
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Adam's disobedience brought death, sickness and misery on all his children. He lost God's grace for them as well as himself; people are born with a darkened mind and a will inclined to sin.",
+   "limit": "One bishop's popular explanation, using pictures of poison in the blood and a lost inheritance."
   }
  ]
 }

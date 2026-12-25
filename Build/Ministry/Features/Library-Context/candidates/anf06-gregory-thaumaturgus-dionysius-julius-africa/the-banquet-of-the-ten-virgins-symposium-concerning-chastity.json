@@ -257,13 +257,17 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Where Tusiane expects the resurrection in the seventh thousand years, an editorial note says Methodius did not adopt the errors of the Chiliasts but kept up witness to an early idea.",
+   "statement": "Tusiane expects resurrection in the seventh thousand years, then a millennium of rest with Christ. An editorial note says Methodius did not adopt the Chiliasts' errors, but kept up witness to an early idea.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 33473,
      "words": "the earth, which at length, in the seventh thousand of years"
+    },
+    {
+     "line": 33740,
+     "words": "millennium of rest"
     },
     {
      "line": 33478,

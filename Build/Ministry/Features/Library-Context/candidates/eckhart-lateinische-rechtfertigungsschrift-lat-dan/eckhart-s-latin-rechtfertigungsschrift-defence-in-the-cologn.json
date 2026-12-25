@@ -10,7 +10,7 @@
   841,
   4906
  ],
- "in_brief": "Eckhart's own Latin answers, dated 1326, to articles drawn from his books, sayings and sermons. He disputes his examiners' authority, defends some statements, rejects others as they sound, and says sermon reports are often faulty. Daniels published it from a Soest manuscript.",
+ "in_brief": "Eckhart's own Latin answers, dated 1326, to articles drawn from his books, sayings and sermons. He disputes his examiners' authority, stands by what he wrote, calls several sermon articles false as they sound, and says sermon reports are often faulty. Daniels edited it from one Soest manuscript.",
  "claims": [
   {
    "id": "c1",
@@ -41,7 +41,7 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "Daniels identifies the manuscript as a copy of the defence Eckhart handed to his judges in faith at Cologne in 1326.",
+   "statement": "Daniels identifies the manuscript as a copy of the document Eckhart handed to his heresy judges at Cologne in 1326 to defend himself.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -92,7 +92,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a point-by-point reply. The first set of 49 articles falls into four groups: his book Benedictus deus, an earlier response, his first Genesis exposition, and sermons ascribed to him.",
+   "statement": "It is a point-by-point reply, first to 49 articles in four groups, then to further articles from a roll shown to him after he had answered the first.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -101,25 +101,33 @@
      "words": "dum quod predicti articuli, cum sint 49, quadrifariam partiuntur"
     },
     {
+     "line": 2885,
+     "words": "Articuli qui sequuntur continentur in quodam rotulo michi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The 49 articles come from his book Benedictus deus, an earlier response, his first Genesis exposition and sermons ascribed to him. Baeumker finds nearly all the Benedictus passages in the German Book of Divine Consolation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 901,
+     "words": "scripsi qui incipit ,Benedictus deus"
+    },
+    {
      "line": 907,
      "words": "Tertio ponuntur 12 articuli excerpti de prima expositione"
     },
     {
      "line": 913,
      "words": "Quarto ponuntur articuli 16 extracti de sermonibus qui"
-    }
-   ]
-  },
-  {
-   "id": "c7",
-   "field": "genre",
-   "statement": "A further set of articles, from a roll shown to him after he had answered the first, is answered in turn.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
-     "line": 2885,
-     "words": "Articuli qui sequuntur continentur in quodam rotulo michi"
+     "line": 338,
+     "words": "Tat finden sich, wie Büttner sah, so gut wie alle in der Recht"
     }
    ]
   },
@@ -143,7 +151,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Article headings quote what was charged, not necessarily what Eckhart held. He says sermon reports, even by educated clergy, are often incomplete and false.",
+   "statement": "On the sermon articles, Eckhart says that what people hear is often reported incompletely and falsely, even by studious and learned clergy. The wording charged may not be his.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -194,7 +202,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The text rests on a copy in Soest city library, manuscript 33b, of fourteen parchment leaves, in a hand Daniels places in the fourteenth century.",
+   "statement": "The edition rests on one copy, manuscript 33b of the Soest city library, in a hand Daniels places in the fourteenth century. He could not establish with certainty where it came from.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -209,6 +217,10 @@
     {
      "line": 828,
      "words": "und leicht lesbar sind, weisen auf das XIV. Jahrhundert hin"
+    },
+    {
+     "line": 796,
+     "words": "Über die Herkunit derselben habe ich mit Gewißheit nichts"
     }
    ]
   },
@@ -253,7 +265,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The page feet carry editorial notes and marginal additions by a manuscript corrector as well as Latin from other authors. Keep them apart from Eckhart's running text.",
+   "statement": "The page feet mix the editor's notes with additions by a corrector of the scribe's own time. Daniels thinks one first-person addition was probably composed by Eckhart himself.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -262,8 +274,29 @@
      "words": "Schreibers, die ich mit S bezeichne, und jener des gleichzeitigen"
     },
     {
-     "line": 832,
-     "words": "Letzterer sind sowohl die Berichtigungen am Rand"
+     "line": 1581,
+     "words": "darum wahrscheinlich von Eckhart selbst verfaßte Bemerkung"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Eckhart admits the statements in the first three groups and thinks them all true, though rare, difficult and subtle. Several sermon articles he calls false or erroneous as they sound.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 917,
+     "words": "fateor me illa dixisse et scripsisse et estimo, sicut ex decla"
+    },
+    {
+     "line": 1786,
+     "words": "habet vnam operationem cum deo, error est sieut sonat"
+    },
+    {
+     "line": 3927,
+     "words": "Dicendum quod falsum est et error sieut sonat"
     }
    ]
   }
@@ -299,14 +332,12 @@
    ],
    "anchor": {
     "line": 925,
-    "words": "ait leronymus ad Eliodorum!. Errare enim possum"
+    "words": "Errare enim possum, | hereticus"
    },
-   "speaker": "Eckhart, quoting Jerome",
-   "questions": [
-    "C6.S5"
-   ],
-   "establishes": "He affirms what he said and wrote in three groups, offers to accept a better sense, and distinguishes error (intellect) from heresy (will).",
-   "limit": "His own self-defence, on his own statements; the sermon group is treated differently.",
+   "speaker": "Eckhart",
+   "questions": [],
+   "establishes": "He owns what he said and wrote in three groups and thinks it all true, offers to give way to a better understanding, and places error in the intellect but heresy in the will.",
+   "limit": "His own self-defence. The line on small minds and great matters is quoted from Jerome; 'I can err' is Eckhart's own. He treats the sermon group differently.",
    "read_with": "p3"
   },
   {
@@ -322,9 +353,7 @@
     "words": "audiunt reportantur Hoc vnum dico quod nullum eorum"
    },
    "speaker": "Eckhart",
-   "questions": [
-    "C6.S5"
-   ],
+   "questions": [],
    "establishes": "He says he held and preached none of the sermon articles in an erroneous sense, though some contain truth, and rejects errors they might breed.",
    "limit": "Concerns articles from sermons ascribed to him; it does not say which reports are accurate."
   },
@@ -367,20 +396,18 @@
   {
    "id": "p6",
    "label": "Emphatic language in preaching",
-   "ref": "Reply on a sermon article about the humble and God",
+   "ref": "Second list, article 11, on one who seeks nothing but God",
    "lines": [
-    3143,
-    3170
+    3112,
+    3165
    ],
    "anchor": {
     "line": 3158,
     "words": "enim quod scriptura, sancti et predicator frequenter vtitur et"
    },
    "speaker": "Eckhart",
-   "questions": [
-    "C5.S2b"
-   ],
-   "establishes": "He explains that scripture, saints and preachers often speak emphatically, as the heart prompts, to stir listeners to love virtue and God.",
+   "questions": [],
+   "establishes": "He calls the article true and devout. Its closing phrase, that God belongs to the godly person, is emphatic speech, which scripture, saints and preachers often use to stir hearers to love God.",
    "limit": "His defence of one challenged phrase; it is his claim about rhetoric, not a verdict on every bold saying."
   },
   {

@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "kebra-nagast-queen-of-sheba-and-her-only-son-menye/kebra-nagast-the-glory-of-kings-english-translation",
+ "file": "kebra-nagast_queen-of-sheba-and-her-only-son-menyelek_budge1922.txt",
+ "title": "The Kebra Nagast (The Glory of Kings)",
+ "row_ids": [
+  "kebra-nagast_queen-of-sheba-and-her-only-son-menyelek_budge1922--kebra-nagast-the-glory-of-kings-english-translation"
+ ],
+ "work_lines": [
+  4225,
+  15356
+ ],
+ "in_brief": "An Ethiopian book, translated by Budge in 1922, telling how the Queen of Sheba's son by Solomon brought the Tabernacle of Zion to Ethiopia. It glorifies Ethiopia's kings and is harshly hostile to Jews. Its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Budge says the manuscripts give no definite information about who compiled the work, when or in what circumstances, though it is certainly a compilation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1397,
+     "words": "Unfortunately, none of the Codices of the Kebra"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A closing colophon speaks as Isaac, who says he toiled with named companions to produce the book, for the glory of Ethiopia and its king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15318,
+     "words": "pray ye for me, your servant Isaac the poor"
+    },
+    {
+     "line": 15320,
+     "words": "For I have toiled"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The colophon reports an Arabic version made from a Coptic manuscript of the throne of Mark, and asks why it was not then put into Ethiopian speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15301,
+     "words": "In the Arabic text it is said"
+    },
+    {
+     "line": 15303,
+     "words": "the throne of Mark the Evangelist, the teacher,"
+    },
+    {
+     "line": 15309,
+     "words": "into the speech of Abyssinia. And when I"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The colophon's account is disputed: Budge reports that Dillmann rejected it as invention and Zotenberg saw no reason to doubt it generally; Budge accepts its opening statements.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1430,
+     "words": "that the whole Colophon"
+    },
+    {
+     "line": 1440,
+     "words": "Zotenberg ( Catalogue , p. 223, col. 1) a very competent"
+    },
+    {
+     "line": 1466,
+     "words": "the opening statements in the Colophon are substan"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Dates differ: Budge puts the earliest form in the sixth century; others, as he reports them, suggest around 1270 or the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "seems to me that we shall not be far wrong if we assign"
+    },
+    {
+     "line": 1414,
+     "words": "fourteenth century. Zotenberg ( Catalogue , p. 222)"
+    },
+    {
+     "line": 1461,
+     "words": "that it was a product of the fourteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Budge thinks the Ethiopic work we have is probably much as it was in the first half of the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1532,
+     "words": "The Ethiopic work as we know it now is probably in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The colophon calls the king of the translation Gabra Maskal, called Lalibala; Budge's introduction identifies this king as 'Amda Seyon I, between 1314 and 1344.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15307,
+     "words": "called Lalibala, in the days of Abba George"
+    },
+    {
+     "line": 1426,
+     "words": "409, during the reign of Gabra Maskal"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The book presents itself as an explanation by the 318 Orthodox Fathers of God's gift of greatness, above all of Zion, the Tabernacle of the Law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4242,
+     "words": "interpretation and explanation of the Three"
+    },
+    {
+     "line": 4565,
+     "words": "Three Hundred and Eighteen Orthodox Fathers"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Budge holds its aim was to glorify Ethiopia: to tell how Zion came there from Jerusalem and that Ethiopia's king descends from Solomon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1580,
+     "words": "The object of the author, or compiler, and the later"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Budge says it was meant to make the people of Ethiopia believe their country was chosen by God as Zion's new home.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1604,
+     "words": "and king to his people. The Kebra Nagast was intended"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Budge traces its legends to many sources, including the Old Testament, Syriac and Coptic writings, Qur'anic stories and apocryphal books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1563,
+     "words": "legends and traditions are derived from many sources"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The voice is Christian and Trinitarian; it counts Ethiopia as keeping the orthodox faith while the people of Rome fell into heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12061,
+     "words": "Christ, and they introduced heresy into the Church of"
+    },
+    {
+     "line": 12084,
+     "words": "And we believe thus and we adore the Holy Trinity."
+    },
+    {
+     "line": 15042,
+     "words": "shall continue in the orthodox faith until the coming of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is Ethiopic; Budge refers readers to the Ethiopic original, and the colophon apologises for incorrectness of speech.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "time or opportunity for perusing the Ethiopic original."
+    },
+    {
+     "line": 15318,
+     "words": "And chide ye me not because of the incorrect"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Budge translated Bezold's printed Ethiopic text, having compared much of it with a British Museum manuscript; the book was published in 1922.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1386,
+     "words": "his edition of that work. I have collated the greater"
+    },
+    {
+     "line": 1392,
+     "words": "scribe. As Bezold"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The book is harshly hostile to Jews; its last chapter foretells that the kings of Rome and Ethiopia are to destroy them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15170,
+     "words": "God will do by His Will so that He may destroy them"
+    },
+    {
+     "line": 15221,
+     "words": "determine that the Jews were no longer to live"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Budge warns that the book cannot be taken as a connected historical document, though he finds historical foundations for many of its statements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1558,
+     "words": "we are hardly justified in accepting it as a connected"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Zion's making and the world divided between Rome and Ethiopia",
+   "ref": "Chapters 17-20",
+   "lines": [
+    4801,
+    4974
+   ],
+   "anchor": {
+    "line": 4957,
+    "words": "the royal treasures a manuscript [which stated]"
+   },
+   "speaker": "The narrator, with the 318 Fathers and Archbishop Domitius",
+   "questions": [],
+   "establishes": "Zion is described as God's dwelling and the pattern of the Ark, and the earth as shared between the emperors of Rome and Ethiopia.",
+   "limit": "A claim the book makes for itself, resting on a manuscript Domitius is said to have found; not outside evidence."
+  },
+  {
+   "id": "p2",
+   "label": "The queen turns from the sun to the God of Israel",
+   "ref": "Chapter 28",
+   "lines": [
+    5524,
+    5665
+   ],
+   "anchor": {
+    "line": 5565,
+    "words": "From this moment I will not"
+   },
+   "speaker": "Solomon and Queen Makeda, as narrated",
+   "questions": [],
+   "establishes": "Solomon teaches that the Creator alone should be worshipped, and the queen says she will give up sun worship for the God of Israel.",
+   "limit": "Speeches in a legendary narrative, not a record of a conversion."
+  },
+  {
+   "id": "p3",
+   "label": "Solomon's oath, the water and the ring",
+   "ref": "Chapters 30-31",
+   "lines": [
+    5777,
+    5968
+   ],
+   "anchor": {
+    "line": 5862,
+    "words": "he worked his will with her and they slept together."
+   },
+   "speaker": "The narrator, with Solomon and the queen",
+   "questions": [],
+   "establishes": "Solomon traps the queen through an oath and her thirst and sleeps with her, dreams of a sun leaving Israel for Ethiopia, and gives her a ring.",
+   "limit": "A legendary narrative; the encounter follows a trick, after the queen had asked not to be taken by force."
+  },
+  {
+   "id": "p4",
+   "label": "How Zion was carried out of Jerusalem",
+   "ref": "Chapters 46-48",
+   "lines": [
+    7455,
+    7618
+   ],
+   "anchor": {
+    "line": 7606,
+    "words": "God willed it Zion could not have been taken away"
+   },
+   "speaker": "The narrator, with an angel's words to Azariah",
+   "questions": [],
+   "establishes": "An angel directs Azariah and his brothers to take the Tabernacle, and the narrator says it could not have gone unless God willed it.",
+   "limit": "The book's account of its founding claim, told to show the removal as God's will."
+  },
+  {
+   "id": "p5",
+   "label": "Rome corrupts the faith, Ethiopia holds it",
+   "ref": "Chapter 93",
+   "lines": [
+    12029,
+    12102
+   ],
+   "anchor": {
+    "line": 12061,
+    "words": "Christ, and they introduced heresy into the Church of"
+   },
+   "speaker": "The narrator, speaking as 'we'",
+   "questions": [
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "It blames Satan for heresy in Rome through Nestorius and Arius, confesses the Trinity and Christ's incarnation, and says Ethiopia kept the apostles' faith.",
+   "limit": "A polemical church history from one side; it is not a fair account of those it names."
+  },
+  {
+   "id": "p6",
+   "label": "The return of Zion and the judgement of Israel",
+   "ref": "Chapters 114-115",
+   "lines": [
+    15059,
+    15155
+   ],
+   "anchor": {
+    "line": 15085,
+    "words": "crucifiers, and they shall punish them and chide them"
+   },
+   "speaker": "Gregory, in answer to the Fathers, as narrated",
+   "questions": [
+    "C11.S1",
+    "C3.S1"
+   ],
+   "establishes": "It foretells Zion's appearing at the end, Jews condemned as crucifiers to everlasting punishment, and baptized believers who have sinned judged by fire according to their sins.",
+   "limit": "Hostile teaching against Jews, voiced through a character; it shows this book's view, not the Jews' own."
+  },
+  {
+   "id": "p7",
+   "label": "Two kings against the Jews",
+   "ref": "Chapter 117",
+   "lines": [
+    15174,
+    15298
+   ],
+   "anchor": {
+    "line": 15196,
+    "words": "Jews shall be made an end of and the Kingdom of Christ"
+   },
+   "speaker": "Gregory, as narrated, continuing his prophecy",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "It foretells that Justinus of Rome and Kaleb of Ethiopia will make war on the Jews, share the earth, settle the faith and decree that the Jews shall not live.",
+   "limit": "Violent prophecy set in the book's own frame; do not read it as a record of events."
+  },
+  {
+   "id": "p8",
+   "label": "The colophon: how the book says it was translated",
+   "ref": "Colophon",
+   "lines": [
+    15299,
+    15356
+   ],
+   "anchor": {
+    "line": 15303,
+    "words": "the throne of Mark the Evangelist, the teacher,"
+   },
+   "speaker": "A quoted Arabic note, then Isaac the Ethiopian",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "It gives a chain from a Coptic manuscript to Arabic, then tells of Isaac's work with a governor's approval.",
+   "limit": "The book's own claim about itself; scholars Budge cites disagree over whether to trust it."
+  }
+ ]
+}

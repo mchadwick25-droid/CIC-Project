@@ -156,7 +156,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "This volume heads the piece \"Bishop of Athens\", as Jerome holds, but points to Lightfoot against it. The Eusebius editor rejects the identification; J. Rendel Harris thought it might be right.",
+   "statement": "This volume heads the piece \"Bishop of Athens\", as Jerome holds, but refers to Lightfoot. The Eusebius editor rejects the identification. Harris concludes it hardly holds unless Quadratus's quoted words are exaggerated or misunderstood.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -176,8 +176,8 @@
     },
     {
      "file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt",
-     "line": 1000,
-     "words": "of the bishop Quadratus with the Apologist"
+     "line": 1041,
+     "words": "Quadratus is an exaggeration or a misunderstanding we can"
     }
    ]
   },

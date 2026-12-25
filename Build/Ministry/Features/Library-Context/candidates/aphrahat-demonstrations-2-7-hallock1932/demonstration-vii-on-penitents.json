@@ -290,7 +290,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Parisot's 1894 preface takes the 'physicians' to be priests and reads the work as proof of sacramental confession in the early church. That is his argument; the text speaks of physicians, wounds and medicine.",
+   "statement": "Parisot's 1894 preface takes the 'physicians' to be priests and uses the work to argue that the early church had sacramental confession. The text speaks of physicians, confessing, medicine, and those who hold heaven's keys.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -307,6 +307,10 @@
     {
      "line": 39,
      "words": "there is the medicine of penitence"
+    },
+    {
+     "line": 48,
+     "words": "ye who hold the keys of the gates of heaven"
     }
    ]
   },

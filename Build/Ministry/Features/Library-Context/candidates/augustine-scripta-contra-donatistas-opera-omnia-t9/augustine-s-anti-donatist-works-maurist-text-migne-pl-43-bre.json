@@ -164,7 +164,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "All five come from the Catholic side. Augustine, a party to the dispute, summarises or quotes Donatists in order to answer them. In the meeting record a notary takes down a few words from Emeritus.",
+   "statement": "All five come from the Catholic side. Augustine, a party to the dispute, chooses which Donatist words to summarise or quote. In the meeting record a notary takes down a few words from Emeritus.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -315,7 +315,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Petschenig found one manuscript of the sermon and meeting record, thirteenth-century, and one of Against Gaudentius, twelfth-century. The latter lacks a large part of Book I, from chapter 20 to chapter 36.",
+   "statement": "Petschenig knew one manuscript of the sermon and meeting record, thirteenth-century, and one of Against Gaudentius, twelfth-century. The latter lacks a large part of Book I, from chapter 20 to chapter 36.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

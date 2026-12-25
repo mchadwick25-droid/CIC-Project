@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-14-lat/mansi-xiv-councils-of-814-856-title-page-with-earlier-additi",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-14-lat_welter-facsimile1902.txt",
+ "title": "Mansi volume 14: councils from 814 to the 850s, with additions from 802",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-14-lat_welter-facsimile1902--mansi-xiv-councils-of-814-856-title-page-with-earlier"
+ ],
+ "work_lines": [
+  126,
+  108676
+ ],
+ "in_brief": "A large Latin volume of church councils, royal rules, letters and editors' notes from 802 into the 850s. It serves for Carolingian church reform, the Frankish argument about images, and preaching in common speech. Documents differ in author and audience. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers council acts and canons, royal capitularies, letters and popes' lives, with notes by several editors, listed year by year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "802 |CaroliMagniCapitularel."
+    },
+    {
+     "line": 557,
+     "words": "Nota Jacobi Sirmonds"
+    },
+    {
+     "line": 45046,
+     "words": "De cultu Imaginum habita"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page covers the years from 814, its closing numeral garbled in the scan, and adds what was lacking from 802.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "Ab Anno DCCCXIV. ufque ad An. DCCCLEV 1. inclufive"
+    },
+    {
+     "line": 216,
+     "words": "Additis que deerant ab Anno DCCCIL fucceffive."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Mansi's collection builds on the editions of Labbe, Cossart and Coleti; the documents themselves come from many authors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "PHIL. LABBEUS ET GABR., COSSARTIUS S. J."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Welter's 1902 facsimile, printed by Geidel, of Antonio Zatta's Venice printing, whose licence is dated December 1767.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "H. WELTER, Enrreur"
+    },
+    {
+     "line": 231,
+     "words": "APUD ANTONIUM ZATTA."
+    },
+    {
+     "line": 265,
+     "words": "Data li 20. Decembre 1767."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The texts are chiefly Latin; the contents list marks some items as Greek with Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "LITANUM G. L. 113"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat, grc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Audiences differ by document. The Paris report on images, for one, is addressed to the emperors Louis and Lothar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45049,
+     "words": "Excellentifimis ac vittoriofiffimis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Paris report says its authors met on the first of November, at the emperor's command, to consider the question of images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45054,
+     "words": "Os fervi ac fideliffimi oratores veftri qualiter"
+    },
+    {
+     "line": 45055,
+     "words": "proximis Kalendis Novembris apud"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Paris bishops fault both those who smashed images and those who ordered them adored, and judge Pope Hadrian's letter to have erred on the second point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45074,
+     "words": "nitus abolere prafumpferunt, fic indifcrete"
+    },
+    {
+     "line": 45079,
+     "words": "cum eas erigere licitum, adorare vero nefas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Mansi writes that earlier collectors left the Paris gathering out, and believes their motive was its rejection of the Second Council of Nicaea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44492,
+     "words": "Uid cauffe fuerit Colleétovibus ante me fere omnibus"
+    },
+    {
+     "line": 44499,
+     "words": "a Patribus silks factam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Mansi holds that the Frankish clergy erred, supposing Nicaea had allowed images the absolute worship due to God.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 44521,
+     "words": "opinabantur enim a Nicanis Patribus admiffum fuiffe"
+    },
+    {
+     "line": 44510,
+     "words": "oculum demonflvatum eft evrore"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Whether there was a Paris synod is disputed: a refutation printed here argues there was none, since the booklet shows no decrees, canons or bishops' signatures.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 50570,
+     "words": "Prise igitur non effe fynodum ullam Parifienfem"
+    },
+    {
+     "line": 50546,
+     "words": "REFUTATIO LIBELLI QUI FALSQ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A footnote warns that the chapters of 802 printed at the start are not the whole capitulary but excerpts from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 933,
+     "words": "Capitula hee non funt integrum Capiculare"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Mainz canons of 847 ask bishops to have homilies put into the rustic Roman or German tongue in nearly the words of Tours in 813.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95700,
+     "words": "Er ut eafdem homilias quifque aperte"
+    },
+    {
+     "line": 9341,
+     "words": "ftudeat in rufticam Romanam linguam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume also includes the Cordoba gathering, listed separately by the Library.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102256,
+     "words": "CONCILIABULUM CORDUBENSE"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, rated fair, with long s often read as f.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: long s."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Charlemagne's rules for clergy and monks in 802",
+   "ref": "Capitulary of 802, excerpts",
+   "lines": [
+    803,
+    1110
+   ],
+   "anchor": {
+    "line": 1039,
+    "words": "monachis fodomitas effe auditum"
+   },
+   "speaker": "The emperor's capitulary",
+   "questions": [
+    "C6.S8",
+    "C10.S4",
+    "C6.S1"
+   ],
+   "establishes": "Churches, widows, orphans and pilgrims are not to be wronged; bishops and abbots must not tyrannise; reports of sexual sin among monks draw threats; clergy may not hunt.",
+   "limit": "Excerpts only, stating what rulers required. They show concern and command, not how widely the faults occurred."
+  },
+  {
+   "id": "p2",
+   "label": "Sermons to be put into the people's own speech",
+   "ref": "Council of Tours III, 813",
+   "lines": [
+    9300,
+    9365
+   ],
+   "anchor": {
+    "line": 9341,
+    "words": "ftudeat in rufticam Romanam linguam"
+   },
+   "speaker": "Bishops of the Council of Tours",
+   "questions": [
+    "C5.S6a",
+    "C12.S2",
+    "C7.S4",
+    "C7.S5"
+   ],
+   "establishes": "Each bishop is to have homilies on faith, judgement and good works and render them into rustic Roman or German; penances are to be weighed carefully.",
+   "limit": "A Frankish council's rule in one reform year. It does not show that sermons were so preached."
+  },
+  {
+   "id": "p3",
+   "label": "A Byzantine emperor describes what people did with images",
+   "ref": "Letter of Michael and Theophilus to Louis, 824",
+   "lines": [
+    44880,
+    44975
+   ],
+   "anchor": {
+    "line": 44921,
+    "words": "cerdotum & clericorum colores de imaginibus"
+   },
+   "speaker": "Emperors Michael II and Theophilus",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "They allege people lit lamps to images, made them godparents, mixed scraped paint into communion wine and used panels as altars; high images were allowed to remain.",
+   "limit": "A hostile account by rulers explaining their restrictions to a Frankish emperor. These are their allegations, not observed fact."
+  },
+  {
+   "id": "p4",
+   "label": "Paris bishops: neither break images nor adore them",
+   "ref": "Paris report to Louis and Lothar, 825",
+   "lines": [
+    45049,
+    45110
+   ],
+   "anchor": {
+    "line": 45079,
+    "words": "cum eas erigere licitum, adorare vero nefas"
+   },
+   "speaker": "Frankish clergy gathered at Paris",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C7.S4",
+    "C6.S2"
+   ],
+   "establishes": "They blame both destroying images and superstitious adoration, fault Hadrian's letter and the synod that followed it, and hold that setting images up is lawful but adoring them wrong.",
+   "limit": "A report to the emperors by one gathering; whether it was a synod was later disputed. Their reading of the Greek position is their own."
+  },
+  {
+   "id": "p5",
+   "label": "Rabanus reports Gottschalk's teaching on predestination",
+   "ref": "Mainz synodal letter to Hincmar, 848",
+   "lines": [
+    96746,
+    96830
+   ],
+   "anchor": {
+    "line": 96765,
+    "words": "dicens quod predeftinatio Dei, ficut in"
+   },
+   "speaker": "Rabanus of Mainz writing to Hincmar of Rheims",
+   "questions": [
+    "C4.S3",
+    "C6.S5"
+   ],
+   "establishes": "Rabanus says the monk taught predestination to death as to life, so that some cannot turn; the synod condemned him and sent him to Hincmar.",
+   "limit": "An opponent's summary and sentence. These lines do not give Gottschalk in his own words."
+  },
+  {
+   "id": "p6",
+   "label": "Old church laws on Jews collected again",
+   "ref": "Meaux capitula, chapter 73",
+   "lines": [
+    88695,
+    89085
+   ],
+   "anchor": {
+    "line": 88699,
+    "words": "Ut erga Judzos"
+   },
+   "speaker": "Frankish bishops quoting earlier councils and Pope Gregory",
+   "questions": [
+    "C11.S1",
+    "C8.S3"
+   ],
+   "establishes": "The bishops ask that old restrictions be kept: on Christian slaves held by Jews, shared meals, office, mixed marriage, and children of Jews taken into Christian upbringing.",
+   "limit": "A dossier of older rules, pressed on rulers. It shows what bishops wanted enforced, not what was in force."
+  }
+ ]
+}

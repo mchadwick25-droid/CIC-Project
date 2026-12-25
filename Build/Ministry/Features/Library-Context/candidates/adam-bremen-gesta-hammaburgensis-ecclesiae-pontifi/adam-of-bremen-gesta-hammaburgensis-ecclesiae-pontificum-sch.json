@@ -274,17 +274,25 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "A marginal note has Poppo's ordeal convert the Danes under King Harald in the 960s, while the main text brings a Poppo to the pagans after Erik's conquest.",
-   "basis": "text",
+   "statement": "Adam sets Poppo's ordeal under King Erik; a marginal note found only in version C sets it under Harald. Schmeidler thinks an older Poppo's deed was wrongly given to a later one.",
+   "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 10183,
+     "words": "burgensis episcopi quidam^ Poppo"
+    },
     {
      "line": 9341,
      "words": "sunt per Popponem quendam conversi"
     },
     {
-     "line": 10183,
-     "words": "burgensis episcopi quidam^ Poppo"
+     "line": 9385,
+     "words": "Das nur in"
+    },
+    {
+     "line": 10231,
+     "words": "ist dann diese Tat des"
     }
    ]
   }
@@ -302,7 +310,7 @@
    "ref": "Preface to Liemar",
    "lines": [
     3676,
-    3893
+    3868
    ],
    "anchor": {
     "line": 3813,
@@ -321,8 +329,8 @@
    "label": "Saxons conquered, baptised and tithed",
    "ref": "Book I, ch. 12",
    "lines": [
-    4560,
-    4770
+    4574,
+    4777
    ],
    "anchor": {
     "line": 4587,
@@ -353,7 +361,7 @@
     "C13.S3"
    ],
    "establishes": "Asked for a sign, Poppo holds glowing iron unhurt and, in a waxed tunic set alight, stays unburnt; many thousands believe, and the Danes still honour his name.",
-   "limit": "A miracle report heard at second hand; Adam says some place it at Ribe, others at Haithabu. A marginal note tells it differently, under Harald."
+   "limit": "A miracle report heard at second hand; Adam says some place it at Ribe, others at Haithabu. A marginal note in one manuscript family sets it earlier, under Harald."
   },
   {
    "id": "p4",
@@ -399,8 +407,8 @@
    "label": "The temple and sacrifices at Uppsala",
    "ref": "Book IV, chs. 26-27",
    "lines": [
-    21027,
-    21180
+    20983,
+    21174
    ],
    "anchor": {
     "line": 21029,
@@ -419,7 +427,7 @@
    "ref": "Book IV, chs. 29-30",
    "lines": [
     21240,
-    21325
+    21310
    ],
    "anchor": {
     "line": 21305,
@@ -429,7 +437,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "Bishops want to destroy the Uppsala temple; King Stenkil warns they would die, he would be expelled and believers would lapse; they instead break idols elsewhere.",
+   "establishes": "Two bishops want to destroy the Uppsala temple; King Stenkil warns they would die, he would be expelled and believers would lapse; they instead break idols elsewhere.",
    "limit": "One case of restraint chosen on grounds of danger, as Adam reports it, not a principle against destroying temples."
   },
   {

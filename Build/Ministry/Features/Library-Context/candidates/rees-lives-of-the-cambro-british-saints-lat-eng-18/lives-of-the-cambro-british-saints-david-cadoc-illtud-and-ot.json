@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "rees-lives-of-the-cambro-british-saints-lat-eng-18/lives-of-the-cambro-british-saints-david-cadoc-illtud-and-ot",
+ "file": "rees_lives-of-the-cambro-british-saints-lat-eng_1853.txt",
+ "title": "Lives of the Welsh saints: David, Cadoc, Illtud and others (Rees, 1853)",
+ "row_ids": [
+  "rees_lives-of-the-cambro-british-saints-lat-eng_1853--cambro-british-saints",
+  "rees_lives-of-the-cambro-british-saints-lat-eng_1853--cambro-british-saints--voice"
+ ],
+ "work_lines": [
+  262,
+  27249
+ ],
+ "in_brief": "Medieval Lives of Welsh and related saints, in Latin or Welsh with Rees's 1853 English. The editor thinks they were probably compiled about the twelfth century. They hold legendary accounts and claims for particular saints' houses, and were written well after the early age they describe.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The editor calls these Lives legendary accounts of holy people of the early British Church. His volume adds an appendix with further lives, pedigrees, hymns and a short history of Britain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "following collection of \" Lives,\" consists of"
+    },
+    {
+     "line": 448,
+     "words": "that the Lives in the Appendix were placed therein"
+    },
+    {
+     "line": 1006,
+     "words": "VI. PEDIGREES OF THE SAINTS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1853 editor says the time of compiling is not known, but judges it was probably about the twelfth century, well after the early British Church in which he places the saints.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 322,
+     "words": "The time when these \"Lives\" were compiled,3 is not"
+    },
+    {
+     "line": 323,
+     "words": "known, but it was probably about the twelfth century"
+    },
+    {
+     "line": 270,
+     "words": "following collection of \" Lives,\" consists of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The writer of the Latin Life of David names himself Ricemarchus. He says he gathered it from very ancient, moth-eaten writings, chiefly from David's own city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19891,
+     "words": "with respect to myself, who am named Bicemarchus"
+    },
+    {
+     "line": 19873,
+     "words": "we have collected for the example of all"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A closing verse in the Life of Cadoc asks pardon for one named Lifris, who wrote a Life with faults. With Ricemarchus, this points to more than one writer behind the volume.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16815,
+     "words": "To him, who wrote a Life with faults, named Lifris."
+    },
+    {
+     "line": 19891,
+     "words": "with respect to myself, who am named Bicemarchus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor holds that the Lives were compiled to show how the saints lived, as examples to follow, and were read in worship on their feast days.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "compiled, was to give information how the holy persons"
+    },
+    {
+     "line": 292,
+     "words": "were appointed to be read in time of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The editor judges the Lives generally true in foundation, but written mainly to stir devotion, exalting and perhaps exaggerating the saints' deeds and dignity.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 403,
+     "words": "foundation was in general truth, although they were prin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Lives press claims for their saints' houses: David's Life ranks his refuge above all others, and Cadoc's records lands, rents and a refuge granted to Cadoc.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19744,
+     "words": "who observed not that decree"
+    },
+    {
+     "line": 17503,
+     "words": "It is to be made known that Gwidnerth"
+    },
+    {
+     "line": 17596,
+     "words": "a refuge should be given to him"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Most Lives here are from Latin and some from Welsh, each with English. The editor concludes all were first written in Latin, and calls the Welsh David an abridgement of the Latin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "whom they venerated. And it may be concluded that all those"
+    },
+    {
+     "line": 342,
+     "words": "abridgement of the latter in Latin"
+    },
+    {
+     "line": 620,
+     "words": "II. LIFE OF SAINT BEINO.— FROM THE WELSH."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "W. J. Rees's 1853 volume prints the originals with English translations and notes. Thomas Price had partly prepared the Lives; Rees recopied and collated them with the manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "MUSEUM AND ELSEWHERE, WITH ENGLISH"
+    },
+    {
+     "line": 506,
+     "words": "and elsewhere; and were partially prepared for the Press"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The footnotes trace many of the Lives to manuscripts of the Cotton collection in the British Museum, such as Vespasian A. XIV, with others from Oxford and private libraries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18682,
+     "words": "From the Cott. MSS. British Museum, VESPASIAN, A. XIV."
+    },
+    {
+     "line": 13414,
+     "words": "From a MS. in the Library of the Earl of Macclesfield"
+    },
+    {
+     "line": 17991,
+     "words": "From the MS. in the Cott. Library"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The editor concludes that the Lives, first in Latin for clergy, were later shortened and put into Welsh to be read in churches.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "Lives were originally written in Latin, it being a general"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Life of Cadoc tells David's synod at Brevi from Cadoc's side: David gathered it while Cadoc was away, and Cadoc was displeased until an angel calmed him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15018,
+     "words": "an universal synod had been assembled"
+    },
+    {
+     "line": 15022,
+     "words": "Saint David for inflicting such disgrace"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A note signed W. says the accounts of Cadoc have discrepancies and anachronisms, explained only by supposing that two or three people were confused together.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17682,
+     "words": "The discrepancies and anachronisms in all the accounts of St. Cadoc"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Latin Life of David has a Jerusalem patriarch complain that the power of the Jews prevails against Christians, and send David and his companions to preach against it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19537,
+     "words": "accomplished/the Patriarch spoke to them"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is raw, uncorrected scan text, with stray marks and broken words in places. Check names, numbers and wording against a page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Provenance note: Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 19122,
+     "words": "Themalice of enemies"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's preface, lines 270-540, and the opening and closing of the Lives of David, Cadoc and Illtud"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "David's rule of life for his monks",
+   "ref": "Latin Life of David (English)",
+   "lines": [
+    19122,
+    19241
+   ],
+   "anchor": {
+    "line": 19142,
+    "words": "and every one is an ox to himself"
+   },
+   "speaker": "The narrator of David's Life",
+   "questions": [
+    "C10.S3",
+    "C10.S7",
+    "C12.S1",
+    "C7.S3"
+   ],
+   "establishes": "Monks labour by hand without oxen, hold all things in common, read, write and pray, eat bread and herbs, keep long vigils, and test newcomers for ten days.",
+   "limit": "An idealised rule in a much later Life, likened to the Egyptian monks. It is not evidence of daily practice in David's own century."
+  },
+  {
+   "id": "p2",
+   "label": "The synod of Brevi against Pelagian teaching",
+   "ref": "Latin Life of David (English)",
+   "lines": [
+    19572,
+    19709
+   ],
+   "anchor": {
+    "line": 19576,
+    "words": "all the bishops of Britain was assembled"
+   },
+   "speaker": "The narrator of David's Life",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "A synod of bishops, clergy, kings, lay men and women meets against revived Pelagian teaching; David preaches, is acclaimed archbishop, and decrees are confirmed.",
+   "limit": "A story that raises David and his city over all others. The crowd, the signs and the archbishopric are this Life's claims.",
+   "read_with": "Cadoc's Life tells the same synod from Cadoc's side, around line 14801."
+  },
+  {
+   "id": "p3",
+   "label": "The death and burial of David",
+   "ref": "Latin Life of David (English)",
+   "lines": [
+    19760,
+    19862
+   ],
+   "anchor": {
+    "line": 19828,
+    "words": "Take me with thee"
+   },
+   "speaker": "The narrator, with David's words and mourners' laments",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "An angel foretells his day; David preaches, receives the Lord's body and blood, bids his people persevere, dies on 1 March and is mourned and buried in his city.",
+   "limit": "A saint's death told for his feast day, with angels and Christ present. It shows how the writer imagined holy dying and mourning."
+  },
+  {
+   "id": "p4",
+   "label": "Cadoc shares out corn in a famine",
+   "ref": "Life of Cadoc, ch. 8 (English)",
+   "lines": [
+    14655,
+    14720
+   ],
+   "anchor": {
+    "line": 14659,
+    "words": "a great famine in the district of Brecknock"
+   },
+   "speaker": "The narrator, with Cadoc and his teacher Bachan",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "In a famine a mouse leads Cadoc to stored corn; he treats it as God's gift and distributes it to the poor according to their need.",
+   "limit": "A miracle story. It also explains how Cadoc's house came to hold land at Llanspyddid."
+  },
+  {
+   "id": "p5",
+   "label": "Gifts of land for the soul and for a killing",
+   "ref": "Life of Cadoc, chs. 63-64 (English)",
+   "lines": [
+    17500,
+    17549
+   ],
+   "anchor": {
+    "line": 17503,
+    "words": "It is to be made known that Gwidnerth"
+   },
+   "speaker": "Records of grants, with named witnesses",
+   "questions": [
+    "C10.S6",
+    "C4.S7"
+   ],
+   "establishes": "One man gives land and yearly ale to God and Cadoc on account of killing his cousin; a king gives fields for his soul and his sister's.",
+   "limit": "Grant memoranda kept within a saint's Life, serving the house that received them. Their dates and genuineness are not settled here."
+  },
+  {
+   "id": "p6",
+   "label": "King Maelgon, a seized girl and Cadoc's refuge",
+   "ref": "Life of Cadoc, ch. 65 (English)",
+   "lines": [
+    17551,
+    17662
+   ],
+   "anchor": {
+    "line": 17552,
+    "words": "Maelgon the Great was king of the Britons"
+   },
+   "speaker": "The narrator, with Maelgon's and Cadoc's pledges",
+   "questions": [],
+   "establishes": "After the king's tax-gatherers seize a girl and are slain, the king is struck blind, and grants Cadoc a refuge with rules on payments for killing.",
+   "limit": "A story that supplies a warrant for rights of refuge and exemption claimed by Cadoc's community."
+  },
+  {
+   "id": "p7",
+   "label": "Illtud leaves his wife for the religious life",
+   "ref": "Life of Illtud, chs. 4-6 (English)",
+   "lines": [
+    20813,
+    20912
+   ],
+   "anchor": {
+    "line": 20897,
+    "words": "A woman now of little value"
+   },
+   "speaker": "An angel, Illtud and the narrator",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "An angel urges Illtud to prefer chastity to marriage; he sends his wife away despite her pleading, and the writer praises this as victory.",
+   "limit": "A hagiographer's ideal, harsh toward the wife. It is one Life's judgment, not a rule shown to bind married people.",
+   "read_with": "Her later visit, lines 21358-21406."
+  },
+  {
+   "id": "p8",
+   "label": "Trynihid's later life and her visit",
+   "ref": "Life of Illtud, ch. 16 (English)",
+   "lines": [
+    21358,
+    21406
+   ],
+   "anchor": {
+    "line": 21389,
+    "words": "had seen him before, an elegant soldier"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Trynihid lives apart in prayer, builds an oratory and comforts widows and poor nuns; visiting Illtud she loses her sight, regains it by his prayer, and never returns.",
+   "limit": "A male hagiographer's account of a woman, not her own words. It presents her visit as improper.",
+   "read_with": "Illtud's leaving her, lines 20813-20912."
+  }
+ ]
+}

@@ -275,7 +275,7 @@
    "field": "authorship",
    "statement": "The last extract may not be Alexander's alone. Eusebius says Alexander of Jerusalem and Theoctistus of Caesarea wrote it, defending themselves. The heading here places it among Alexander's letters.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 35372,
@@ -296,7 +296,7 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "McGiffert places the letter to the Antinoites between 212, when Alexander became Narcissus's fellow bishop, and 216, by which time he thinks Narcissus was dead.",
+   "statement": "McGiffert places the letter to the Antinoites between about 212, when Alexander became Narcissus's fellow bishop, and 216, by which time he thinks Narcissus was dead.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [

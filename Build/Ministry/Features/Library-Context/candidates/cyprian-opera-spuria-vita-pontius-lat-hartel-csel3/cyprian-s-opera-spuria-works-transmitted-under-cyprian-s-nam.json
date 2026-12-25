@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "On the Singleness of the Clergy: Bardenhewer (1914) finds it highly probable, following Morin and Harnack, that a Donatist bishop at Rome named Macrobius (363-375) wrote it; another scholar argued for Novatian.",
+   "statement": "On the Singleness of the Clergy: Bardenhewer (1914) finds it highly probable, following Morin and Harnack, that a Donatist bishop at Rome named Macrobius (363-375) wrote it. He calls another scholar's arguments for Novatian inadequate.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -106,7 +106,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "Hartel calls On Rebaptism a work against Cyprian by a friend of Stephen. Bardenhewer (1914) reports dispute over whether it came before or after the council of September 256, and from Africa or Italy.",
+   "statement": "Hartel calls On Rebaptism a work against Cyprian by a friend of Stephen. Bardenhewer (1914) favours Ernst, who puts it in Africa shortly before the council of September 256; others argued for later, or Italy.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -123,13 +123,18 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 3208,
      "words": "gelebt,  sondern  in  Italien"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3209,
+     "words": "nicht  minder  erfolgreich"
     }
    ]
   },
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "Hartel takes To Novatian as by a bishop on Cyprian's side, soon after the Decian persecution. Bardenhewer (1914) reports sharply conflicting views of its author and rejects Cyprian, Cornelius and Sixtus.",
+   "statement": "Hartel takes To Novatian as by a bishop on Cyprian's side, soon after the Decian persecution. Bardenhewer (1914) reports sharply conflicting views of its author; he rules out Cyprian and doubts Cornelius and Sixtus.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -141,6 +146,11 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 2940,
      "words": "sehr  widersprechende  Ansichten"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2943,
+     "words": "auch  an  Kornelius  oder  Sixtus  ist  schwerlich  zu  denken"
     }
    ]
   },

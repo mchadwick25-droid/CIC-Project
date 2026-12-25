@@ -57,7 +57,7 @@
    "field": "caution",
    "statement": "Christopher says rudis here means someone seeking admission as a catechumen, whether a countryman or an educated man. It does not describe the person's learning.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
@@ -408,8 +408,8 @@
     "C9.S3",
     "C8.S3"
    ],
-   "establishes": "Taking the Babylonian exile figuratively, he says the church serves earthly rulers until a set time, paying taxes and praying for kings. Christian slaves must serve faithfully but will judge masters who stay unjust.",
-   "limit": "Augustine's instruction to a new inquirer. It does not show how slaves or subjects themselves saw these duties."
+   "establishes": "As the Babylonian exile prefigured, the church serves earthly rulers for a time, paying taxes and praying for kings. Slaves must serve faithfully; they will judge unjust masters or reign equally with converted ones.",
+   "limit": "Augustine's model instruction for an imagined inquirer. It does not show how slaves or subjects themselves saw these duties."
   },
   {
    "id": "p7",

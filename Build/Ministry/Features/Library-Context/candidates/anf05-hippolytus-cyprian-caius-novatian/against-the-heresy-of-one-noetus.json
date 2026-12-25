@@ -240,17 +240,13 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "An editor's note infers from the words 'all these mighty heresies' that the treatise was the closing part of a book against heresies. The opening, 'Some others', also reads like a continuation.",
+   "statement": "An editor's note infers from the words 'all these mighty heresies' that the treatise was the closing part of a book against heresies.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 23527,
      "words": "it is apparent also that this treatise"
-    },
-    {
-     "line": 23116,
-     "words": "Some others are secretly introducing"
     }
    ]
   },
@@ -270,7 +266,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The author says the Word, before taking flesh, was perfect Word but not yet perfect Son. Read this on its own terms; the notes read him through later creeds.",
+   "statement": "The author says the Word, before taking flesh, was perfect Word but not yet perfect Son. Read this on its own terms; some of the printed notes measure him by later doctrine.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [

@@ -10,7 +10,7 @@
   18645,
   27249
  ],
- "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, such as dress, food, drink and sleep. Clement writes as a stern and often caustic moralist. Much of one chapter is left in Latin in this edition.",
+ "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, such as dress, food, drink and sleep. Clement exposes the luxury around him sternly and often with caustic wit. Much of one chapter is left in Latin in this edition.",
  "claims": [
   {
    "id": "c1",
@@ -245,7 +245,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The editor says Clement exposes the vice and luxury around him sternly and often with caustic wit. He values these disclosures as evidence for the period, but they are a moralist's rebukes.",
+   "statement": "The editor says Clement exposes the vice and luxury around him sternly and often with caustic wit. He values these disclosures as evidence for the period.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

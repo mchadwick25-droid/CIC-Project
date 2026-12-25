@@ -219,7 +219,7 @@
   {
    "id": "c11",
    "field": "date",
-   "statement": "Monceaux (1905) dates Genesis to the late fourth century, and Sodom and Jonah probably to the same time. He puts the Judgment poem at the end of the fifth.",
+   "statement": "Monceaux (1905) dates Genesis to the late fourth century, and Sodom and Jonah probably to the same time. He thinks the Judgment poem probably belongs to the end of the fifth.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -243,7 +243,7 @@
   {
    "id": "c12",
    "field": "date",
-   "statement": "The poem against Marcion is disputed in date. Monceaux argues for 325 to 350; he reports others who chose about 360, or no later than the third century.",
+   "statement": "The poem against Marcion is disputed in date. Monceaux argues for 325 to 350. He says nearly all scholars had lately chosen about 360, while some now put it no later than the third century.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -288,7 +288,7 @@
    "field": "relationship",
    "statement": "Dupin thought the Sodom and Jonah poems were by the same author. Monceaux agrees, calling the second a continuation of the first; he says Jonah survives incomplete.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 16966,
@@ -477,7 +477,7 @@
    "label": "Marcion and other rivals traced to the Evil One",
    "ref": "Against Marcion, Book I, part I",
    "lines": [
-    13817,
+    13792,
     14076
    ],
    "anchor": {
@@ -488,7 +488,7 @@
    "questions": [
     "C11.S7"
    ],
-   "establishes": "The poet says the Evil One set up two Fathers through Marcion, denying the Maker's goodness and the flesh's rising. He then lists Valentine, Basilides, Marcus and Hebion.",
+   "establishes": "The poet says the Evil One taught, through Marcion, that there are two Fathers, and denied the Maker's goodness and the flesh's rising. He then lists Valentine, Basilides, Marcus and Hebion.",
    "limit": "A hostile account in verse. It shows how one opponent described these groups, not how they described themselves."
   }
  ]

@@ -274,7 +274,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "The Statement's item on the Godhead runs through ten lettered paragraphs. It defends the words Trinity and Persons and calls it a transgression to deny an eternal Father and an eternal Son.",
+   "statement": "The Statement's item on the Godhead has ten lettered paragraphs. It defends the words Trinity and Persons, and says that denying an eternal Father and Son denies the distinction in God's being.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -283,12 +283,12 @@
      "words": "The terms \"Tr inity\" and \"Persons,\""
     },
     {
-     "line": 509,
-     "words": "it is a transgression of the Doctrine of Christ"
-    },
-    {
      "line": 514,
      "words": "fore, to deny that the Father is a r eal and eternal Father"
+    },
+    {
+     "line": 515,
+     "words": "is a real and eternal Son, is a clenial of the distinction and relationship in"
     }
    ]
   }

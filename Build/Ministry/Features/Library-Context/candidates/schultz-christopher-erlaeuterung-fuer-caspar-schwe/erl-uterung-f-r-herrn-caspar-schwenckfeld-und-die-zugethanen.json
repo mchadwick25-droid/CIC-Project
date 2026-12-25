@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "schultz-christopher-erlaeuterung-fuer-caspar-schwe/erl-uterung-f-r-herrn-caspar-schwenckfeld-und-die-zugethanen",
+ "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt",
+ "title": "Explanation for Caspar Schwenckfeld and the followers of his teaching (Pennsylvania Schwenkfelders, second edition 1830)",
+ "row_ids": [
+  "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830--erlaeuterung-1771-2nd-ed-1830"
+ ],
+ "work_lines": [
+  150,
+  24122
+ ],
+ "in_brief": "A German defence and history of the Schwenkfelders by emigrants to Pennsylvania, first printed in 1771 and revised in 1830. It tells of Schwenckfeld, persecution in Silesia and emigration, and explains disputed teaching from his writings. It is the community's own case.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page credits the work to some of the devout former emigrants from Silesia to Pennsylvania; it names no single author there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "Etliche der ehemaligen gottfeeligen Auswanderer"
+    },
+    {
+     "line": 186,
+     "words": "nad) Pennfylvanien in Nord = Amerifa."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The library catalogue cited in the held file's header names Christopher Schultz (1718-1789) as author; the book's own title page credits the emigrants together.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "the host catalogue names Christopher Schultz"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The appended address to the community's youth and parents is by Christoph Schultze, formerly a preacher, who set it before them in 1783.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23079,
+     "words": "Bon Sreund Chriftoph Schulze, ehemaliger Prediger,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This second edition was revised by a committee and printed at the subscribers' expense by E. Benner at Sumneytown in 1830.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "Bon einer dazu angeftelleen Committee revidirt"
+    },
+    {
+     "line": 219,
+     "words": "Gedruckt bey E. Benner."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The committee says it turned the first edition's Latin passages and words into German, made some sentences clearer without changing their sense, added notes and some changes, and added later community documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "die Deutsche Sprache, auch hat man"
+    },
+    {
+     "line": 515,
+     "words": "ungen beyaefügt, und andere Stellen"
+    },
+    {
+     "line": 527,
+     "words": "Erstens —Brundregeln"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The first edition was printed at Jauer in Lower Silesia in 1771, at the community's own cost, through friends and correspondents who had stayed in Germany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 481,
+     "words": "A. 1771, zu Jauer, in Nicder:"
+    },
+    {
+     "line": 479,
+     "words": "fle saͤmmtlich auf eigne Koften"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The 1830 committee says the first compilers' chief reason for writing was that hostile historians had misrepresented their forebears' conduct and beliefs, and Schwenckfeld's name, teaching and writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "Uuslande von denen widerwärtigen Geschicht-Schreiber"
+    },
+    {
+     "line": 474,
+     "words": "folches ven Verfaßern diefes Buchs"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The title page offers the book to all honest inquirers and lovers of truth; the 1830 committee urges the community's own young people to know it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "allen aufrichtigen Nachforfchern und Liebhabern"
+    },
+    {
+     "line": 606,
+     "words": "Darum ist es nothwendig fich in der Jugend"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "By the 1830 committee's account, it joins a history of the community from the Reformation to 1740 with extracts and summaries on disputed points of doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 443,
+     "words": "Ursprung von der Neformariong: Zeit ber, bis A, 1740."
+    },
+    {
+     "line": 464,
+     "words": "entdectt, und alles aus beitätigten, alaubhaften"
+    },
+    {
+     "line": 439,
+     "words": "verfchiedene lehrreiche Auszüge"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The voice is that of Schwenckfelders defending their own. They promise to assert only what they can document, and to mark conjecture as such.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "nichts einlaflen wird, wovon man nicht genügfamen Grund"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The compilers call their work no sufficient defence of the Schwenckfeld cause, partly because in America they lacked most of the relevant authors' books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 846,
+     "words": "zu Lande, gar bey weitem folcher Autoren"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The second edition's preface is signed by the revision committee in Montgomery County on 5 November; the scan reads the year as 1850 against the title page's 1830.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 629,
+     "words": "den 5. November, 1850."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The book draws on many printed works, Schwenckfeld's writings and letters among them, on written records and on the writers' own experience of the eighteenth-century mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2496,
+     "words": "und find mit Grundfihriften"
+    },
+    {
+     "line": 1259,
+     "words": "Bottfr. Arnolds Ordnung nachfolgen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The writers protest that they recount harsh words and deeds by people called Lutheran neither from hatred nor against the established Lutheran churches, and say many Lutherans disapproved of such violence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 865,
+     "words": "daß die Anregung und Erzählung folcher"
+    },
+    {
+     "line": 867,
+     "words": "vielmeniger der etablirten Lutherifchen"
+    },
+    {
+     "line": 874,
+     "words": "viele auftichtige, hriftfleißige"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is in German; the second edition put the first edition's Latin passages and words into German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "che Sateinifche Stellen und Wörter enthielt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening notice: why and how the writers speak",
+   "ref": "Vorbericht an den Leser",
+   "lines": [
+    226,
+    381
+   ],
+   "anchor": {
+    "line": 254,
+    "words": "wie ihnen ihre"
+   },
+   "speaker": "The emigrant compilers",
+   "questions": [],
+   "establishes": "They explain their plain style as emigrants in America, say criticisms of persons are not attacks on whole churches, and thank Görlitz's council and Count Zinzendorf for shelter.",
+   "limit": "The compilers' own framing of their motives and their fairness."
+  },
+  {
+   "id": "p2",
+   "label": "An imprisoned believer's letter about the galleys",
+   "ref": "Chapter 4, sections 4-6",
+   "lines": [
+    1666,
+    1789
+   ],
+   "anchor": {
+    "line": 1706,
+    "words": "Galeere St, Petri unter dem Hauptmann"
+   },
+   "speaker": "The compilers, quoting a 1595 letter of Antonius Oelßner from Vienna",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Oelßner reports chains at the oar, hunger and deaths among his companions, prays God to forgive the persecutors, and asks only that God's will be done.",
+   "limit": "One prisoner's own account, as the community preserved and printed it. The compilers interrupt the letter with a long note on other prisoners' letters."
+  },
+  {
+   "id": "p3",
+   "label": "Who the writers blame for persecution in Silesia",
+   "ref": "Chapter 4, sections 2-3",
+   "lines": [
+    1570,
+    1665
+   ],
+   "anchor": {
+    "line": 1592,
+    "words": "lediglich von den Unter ="
+   },
+   "speaker": "The emigrant compilers",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They say persecution came from local lords stirred up by some Lutheran preachers, not from the imperial court, and that Schwenckfelder sympathisers held back from those preachers for conscience' sake.",
+   "limit": "A persecuted party's account of its opponents. The next chapter tells of a later mission sent by the imperial court itself."
+  },
+  {
+   "id": "p4",
+   "label": "The 1740 order to conform and Prussia's toleration of 1742",
+   "ref": "Chapter 5, sections 17-19",
+   "lines": [
+    3443,
+    3527
+   ],
+   "anchor": {
+    "line": 3499,
+    "words": "Befehl, gegeben Selowig in Mahren"
+   },
+   "speaker": "The compilers, quoting the Prussian king's order",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "An imperial order gave a year to become Catholic; most then joined the Lutherans. After Prussia took Silesia, its king declared forcing consciences contrary to reason and Christianity and invited the Schwenckfelders back.",
+   "limit": "The community's account; the royal order is quoted with an omission marked in it."
+  },
+  {
+   "id": "p5",
+   "label": "Answers on Christ: not a creature, his suffering, his glory",
+   "ref": "Chapter 7, answers I-III to the missionaries",
+   "lines": [
+    4040,
+    4241
+   ],
+   "anchor": {
+    "line": 4049,
+    "words": "Bas den Namen Creatur"
+   },
+   "speaker": "Schwenckfelders answering a Catholic missionary in writing",
+   "questions": [
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "Christ's true human flesh, from Mary by the Spirit, is not created like Adam's; he died as payment for sins; his glory does not consume his humanity.",
+   "limit": "Written answers given to an imperial mission in the eighteenth century, on points then disputed."
+  },
+  {
+   "id": "p6",
+   "label": "Schwenckfeld's confession of faith sent to Dr Kneller",
+   "ref": "Chapter 8",
+   "lines": [
+    6989,
+    7498
+   ],
+   "anchor": {
+    "line": 6995,
+    "words": "Sch behaupte und bezeuge hiemit endlich"
+   },
+   "speaker": "Caspar Schwenckfeld, quoted by the compilers from his letters",
+   "questions": [
+    "C2.S3",
+    "C1.S3",
+    "C3.S1"
+   ],
+   "establishes": "He confesses Father, Son and Spirit, Christ's death to reconcile sinners, a church ruled directly by the Spirit, baptism and Supper, and a last judgment to eternal life or eternal pain.",
+   "limit": "One sixteenth-century confession chosen by the later compilers as representative."
+  },
+  {
+   "id": "p7",
+   "label": "Why hold back from the sacraments for a time",
+   "ref": "Chapter 11, section 16",
+   "lines": [
+    16573,
+    16800
+   ],
+   "anchor": {
+    "line": 16678,
+    "words": "4) Dom Stillftand bey den heiligen Sacramenten"
+   },
+   "speaker": "The compilers, summarising and quoting Schwenckfeld",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Schwenckfeld advised suspending the sacraments until the Gospel was preached and people taught and showed fruit, and refused to join any party while abuses and force over consciences remained.",
+   "limit": "A defence of the practice by its heirs. They date the advice to the time when people were leaving the papacy."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "brandt-history-of-the-reformation-in-the-low-count/brandt-s-history-of-the-reformation-in-the-low-countries-vol",
+ "file": "brandt_history-of-the-reformation-in-the-low-countries-v3_1722.txt",
+ "title": "Brandt's History of the Reformation in the Low Countries, volume III: the Synod of Dort and its year",
+ "row_ids": [
+  "brandt_history-of-the-reformation-in-the-low-countries-v3_1722--brandt-s-history-of-the-reformation-in-the-low-countries-vol"
+ ],
+ "work_lines": [
+  25,
+  71381
+ ],
+ "in_brief": "An English translation of the Dutch Remonstrant minister Brandt's history of the Synod of Dort and the fall of Oldenbarnevelt. It tells the story from the losing side, reproducing many documents. The scan is rough, so check page images before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page calls the author a late Professor of Divinity and Remonstrant minister at Amsterdam; the scan garbles his name. The son's dedication, signed Brandt, calls him father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "late Professor of Divinity, and Minister to"
+    },
+    {
+     "line": 1314,
+     "words": "last and best Labours of my late Father"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The translated dedication, signed John Brandt and dated at Amsterdam in 1703, offers these two volumes as the last labours of his late father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1311,
+     "words": "Take the liberty to dedicate to you these two Volumes"
+    },
+    {
+     "line": 1314,
+     "words": "last and best Labours of my late Father"
+    },
+    {
+     "line": 1374,
+     "words": "the 27th of Seproms"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The title page says this English version was faithfully translated from the original Low-Dutch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Faithfully Translated from 1 the Ori zginal"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The events fill 1618 and 1619. The title page's roman date is damaged in the scan; the library's catalogue record gives 1722 for this London printing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2263,
+     "words": "On Tuesday the 13th of November"
+    },
+    {
+     "line": 86,
+     "words": "Printed by T. Weed, for JOHN Nicks"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is volume III of the London translation, printed for John Nicks. In the scan several book headings, such as XXXVIII, are badly garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "Printed by T. Weed, for JOHN Nicks"
+    },
+    {
+     "line": 1596,
+     "words": "VOL. III. B The"
+    },
+    {
+     "line": 24892,
+     "words": "BOOK NXAXVIIL"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "A subscribers' list precedes the dedication. The book also speaks of leaving judgment of the Synod to the impartial reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "SUBSCRIBERS For Promoting this"
+    },
+    {
+     "line": 44636,
+     "words": "We shall here insert"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The son says the work was calculated and written only for the advantage of true Christianity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1362,
+     "words": "ot my late Father, which I trust will rend to the advantage"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A detailed narrative history that reproduces resolutions, letters, speeches and pamphlets at length, arranged by sessions and dates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56867,
+     "words": "About this time too, or a little later, some of the Remonstrants"
+    },
+    {
+     "line": 38938,
+     "words": "At the CXXXVHth Seiltion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The history is told from the Remonstrant side: the dedication calls its patrons friends of 'our good Cause', and the author ministered to a Remonstrant congregation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1318,
+     "words": "shewn yourselves the Friends of our"
+    },
+    {
+     "line": 69,
+     "words": "late Professor of Divinity, and Minister to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It also reports the other side's praise: learned foreign writers, such as Capellus and Du Moulin, are quoted speaking very highly of the Synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44636,
+     "words": "that the impartial Reader may likewise judge"
+    },
+    {
+     "line": 44640,
+     "words": "of this Synod and its proceedings. I shall only take notice"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Brandt draws on documents and eyewitness letters, among them those of John Hales and Walter Balcanqual, British witnesses at Dort who reported to Ambassador Carleton.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4263,
+     "words": "On the same day arrived at Dore Mr, John Hales"
+    },
+    {
+     "line": 29542,
+     "words": "The English Balcanqual prevailed with the Ambaslsidour Carlton"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He also copies Remonstrant letters and writings, such as Uitenbogaert's letter to the cited ministers, dated January 1619.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13446,
+     "words": "From Uitenbogart they received the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is rough: long s was normalised, many words are misread, and marginal dates run into the text. Check page images before quoting exact words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Faithfully Translated from 1 the Ori zginal"
+    },
+    {
+     "line": 13446,
+     "words": "From Uitenbogart they received the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and dedication, lines 25-90 and 1275-1380: no place of writing for the original is given"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "title page, lines 60-90: no translator is named there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Synod of Dort opens and seats its delegates",
+   "ref": "Book XXXIII, 13 November 1618",
+   "lines": [
+    2263,
+    2462
+   ],
+   "anchor": {
+    "line": 2263,
+    "words": "On Tuesday the 13th of November, the National Synod"
+   },
+   "speaker": "Brandt narrating, with Balthasar Lydius's opening prayer",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The Synod opens with sermons and Latin prayer; delegations from many Reformed churches take set places, and the Dutch members far outnumber the foreigners.",
+   "limit": "A Remonstrant historian's account. His remark that the home members could outvote the foreigners is his own point."
+  },
+  {
+   "id": "p2",
+   "label": "Episcopius and Bogerman clash over toleration and predestination",
+   "ref": "Book XXXVI, January 1619",
+   "lines": [
+    14705,
+    14812
+   ],
+   "anchor": {
+    "line": 14779,
+    "words": "Then Bogerman cry'd out"
+   },
+   "speaker": "Brandt reporting the Synod president Bogerman and the Remonstrant Episcopius",
+   "questions": [
+    "C4.S3",
+    "C6.S5"
+   ],
+   "establishes": "Bogerman presses the Remonstrants on toleration; Episcopius says theirs never stretched to Piscator's views; Bogerman cuts him off and they are ordered to withdraw.",
+   "limit": "A Remonstrant historian's telling of a heated exchange; it is not a full statement of either side's doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "Bogerman dismisses the cited Remonstrants from the Synod",
+   "ref": "Book XXXVI, January 1619",
+   "lines": [
+    17342,
+    17600
+   ],
+   "anchor": {
+    "line": 17486,
+    "words": "Thus were the Fifteen Remonstrants turned out"
+   },
+   "speaker": "Bogerman's speech, the Remonstrants' replies, and observers including Balcanqual and Crocius",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The president dismisses them as deceitful; two appeal to Christ's tribunal; some observers, even British and Bremen delegates, objected to his harshness and irregular procedure.",
+   "limit": "Speeches and letters reported by a Remonstrant historian; the objections quoted are about manner and form, not agreement with Remonstrant doctrine."
+  },
+  {
+   "id": "p4",
+   "label": "The delegates sign the Canons, with some reservations",
+   "ref": "Books XXXVII-XL, April 1619",
+   "lines": [
+    38560,
+    38960
+   ],
+   "anchor": {
+    "line": 38938,
+    "words": "the Canons of the Firft Article"
+   },
+   "speaker": "Brandt reporting the sessions, partly from Balcanqual",
+   "questions": [
+    "C4.S3",
+    "C6.S3"
+   ],
+   "establishes": "English delegates question a rejected error and say they speak for their King, not their church; Hessians and Swiss raise wording points; the Canons are signed.",
+   "limit": "A damaged scan of a partisan account; wording of the Canons and of each reservation needs checking against the page images."
+  },
+  {
+   "id": "p5",
+   "label": "Oldenbarnevelt is executed and Remonstrants and opponents react",
+   "ref": "Book XLIII, 13 May 1619",
+   "lines": [
+    53905,
+    54040
+   ],
+   "anchor": {
+    "line": 53915,
+    "words": "He suffered with"
+   },
+   "speaker": "Brandt, quoting the condemned man and describing both parties' reactions",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Oldenbarnevelt dies declaring himself no traitor; some clergy rejoice from the pulpit, while Remonstrants mourn him as a martyr for church and state.",
+   "limit": "Brandt is sympathetic to Oldenbarnevelt; the clergy's reactions and the Remonstrant view are both reported through him."
+  },
+  {
+   "id": "p6",
+   "label": "A Remonstrant consolation answers the banishment of ministers",
+   "ref": "Book XLIV, 1619",
+   "lines": [
+    57283,
+    57420
+   ],
+   "anchor": {
+    "line": 57360,
+    "words": "The second reason alledged for banishing them"
+   },
+   "speaker": "A Remonstrant writing, supposed to be by Barlaeus, reprinted by Brandt",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "It argues the true cause of banishment was refusal to sign a promise not to preach or minister; magistrates may assign churches, but God commands preaching.",
+   "limit": "A pamphlet for the writer's own side, privately printed; Brandt says Barlaeus's authorship was only supposed."
+  }
+ ]
+}

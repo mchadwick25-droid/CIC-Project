@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "erasmus-de-libero-arbitrio-diatribe-lat-von-walter/erasmus-de-libero-arbitrio-diatribe-1524",
+ "file": "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt",
+ "title": "Erasmus, A Discussion of Free Will (1524)",
+ "row_ids": [
+  "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910--erasmus-de-libero-arbitrio-diatribe-1524"
+ ],
+ "work_lines": [
+  1578,
+  6199
+ ],
+ "in_brief": "Erasmus's Latin discussion of free will, written against Luther in 1524, weighs scripture passages on both sides. He gives most of salvation to grace but keeps a real, small part for human choice, and says he speaks as a debater, not a judge.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Erasmus of Rotterdam writes in the first person and says he never swore allegiance to Luther's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "DESIDERIUM ERASMUM ROTERODAMUM"
+    },
+    {
+     "line": 1634,
+     "words": "praesentia quam id, quod res est, me num quam iurasse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor, von Walter, concludes from Erasmus's letters of 2 September 1524 that the book had already appeared, while on 31 August it was still being printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 746,
+     "words": "In mehreren vom 2. Sept. 1524 datierten"
+    },
+    {
+     "line": 759,
+     "words": "am 31. August sich noch im Druck befand"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Von Walter judges the Basel printing by Froben the first edition, while saying the result is not wholly satisfactory because two undated printings were not available to him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "stammt von Proben aus Basel"
+    },
+    {
+     "line": 785,
+     "words": "Unser Eesultat ist zwar nicht ganz zufriedenstellend"
+    },
+    {
+     "line": 789,
+     "words": "berechtigt zu sein, Fr. als die Urausgabe"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says princes, popes and others pressed Erasmus to write against Luther, and that he wished to clear himself of suspicion of being secretly Lutheran.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "daß E. von Fürsten (Heinrich VIII. von England, Georg von Sachsen)"
+    },
+    {
+     "line": 371,
+     "words": "sich endlich von dem Verdacht, ein"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Why Erasmus chose free will among the disputed points is debated; von Walter rejects other scholars' explanations and says only general reasons can be given.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "Aber warum hat E. das Thema vom freien Willen"
+    },
+    {
+     "line": 397,
+     "words": "darauf verzichten müssen , nach dem speziellen Anlaß"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a discussion that first sets out scripture passages supporting free will, then tries to answer those that seem to oppose it, and ends by weighing opinions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2494,
+     "words": "Prius igitur recensebimus ea, quae nostra confirmant"
+    },
+    {
+     "line": 5468,
+     "words": "Hactenus ex divinis libris loca contulimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Erasmus says he writes plainly for the less learned reader, yet warns that such questions should not be aired before a mixed crowd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3157,
+     "words": "lector imperitior, nam crassiilis scribimus"
+    },
+    {
+     "line": 2102,
+     "words": "ceterum hoc genus fabulas agere in theatro promiscuae"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He answers Luther, holding that the human will has some power, and says he submits his judgment to Scripture and the church's decrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1746,
+     "words": "aliquam liberi arbitrii vim"
+    },
+    {
+     "line": 1696,
+     "words": "inviolabilem auctoritatem et ecclesiae decreta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Von Walter, editing for a series on Protestant history, judges that Erasmus here defends Catholic teaching and did not really understand Luther's determinism.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "macht sich in der Diatrihe zum Anwalt"
+    },
+    {
+     "line": 399,
+     "words": "So wenig E. für den religiösen Determinismus Luthers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "It answers Luther's Assertion of his condemned articles, which Erasmus says he read with an open mind, even leaning in Luther's favour; Luther replied in On the Bondage of the Will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1746,
+     "words": "Legi quidem Martini Lutheri"
+    },
+    {
+     "line": 1747,
+     "words": "et integer legi, nisi quod illic favorem"
+    },
+    {
+     "line": 176,
+     "words": "Verständnis der demnächst heraus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor says it also targets Karlstadt, setting his view apart from Luther's. He thinks this not quite honest, since Erasmus knew the two really agreed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 512,
+     "words": "nicht nur gegen Luther, sondern auch gegen Kaiistadt"
+    },
+    {
+     "line": 515,
+     "words": "die eine gehe dahin, daß der freie Wille nur zum Sündigen"
+    },
+    {
+     "line": 520,
+     "words": "nicht ganz ehrlich gewesen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Erasmus follows Origen on Pharaoh's hardening. The editor says his treatment of Luther's proof texts depends heavily on John Fisher's refutation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3937,
+     "words": "Origenes libro"
+    },
+    {
+     "line": 975,
+     "words": "Es folgt eine von der Assertionis Lutheranae confutatio John Eishers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin, with some Greek words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1585,
+     "words": "Inter difficultates, quae non paucae occurrunt in"
+    },
+    {
+     "line": 2496,
+     "words": "Porro liberum"
+    },
+    {
+     "line": 139,
+     "words": "LIBERO ARBITRIO AIATPIBH"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is von Walter's 1910 Leipzig edition for students, with modernised spelling and punctuation and small numbered sections added; the German introduction and notes are his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "a, o. PROFESSOR IN BRESLAU"
+    },
+    {
+     "line": 181,
+     "words": "gäbe der Diatribe ist für die Bedürfnisse von Studenten"
+    },
+    {
+     "line": 185,
+     "words": "die Schrift ist in einzelne kleine Abschnitte zerlegt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Erasmus calls himself a debater and inquirer, not a judge, ready to learn from anyone who offers something better.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1785,
+     "words": "fieri potest, ut me mea fallat opinio"
+    },
+    {
+     "line": 6178,
+     "words": "Nec hic ago personam iudicis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Von Walter judges that Erasmus never got beyond wavering between the views of Thomas, Alexander and Duns Scotus on grace.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1436,
+     "words": "Schwanken zwischen Thomas, Alexander und Duns Scotus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Erasmus enters the quarrel",
+   "ref": "I a 1-6",
+   "lines": [
+    1578,
+    1791
+   ],
+   "anchor": {
+    "line": 1691,
+    "words": "naturae sensu abhorruerim"
+   },
+   "speaker": "Erasmus, introducing his discussion",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He calls free will a hard maze, dislikes firm assertions, submits to Scripture and church decrees, rejects Luther's authority as final, and admits some power of free choice.",
+   "limit": "Erasmus's own statement of his stance. It sets out how he argues more than what he concludes."
+  },
+  {
+   "id": "p2",
+   "label": "Some things are not for the crowd",
+   "ref": "I a 7-11",
+   "lines": [
+    1793,
+    2108
+   ],
+   "anchor": {
+    "line": 1884,
+    "words": "Sunt qnaedam, quae deus onmino voluit"
+   },
+   "speaker": "Erasmus",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God has hidden some things. Even if it were true in some sense that everything happens by necessity, spreading it could harm ordinary hearers, so preachers should adapt as Scripture does.",
+   "limit": "A view about prudent teaching from one scholar, argued with examples he offers as suppositions, not positions he holds."
+  },
+  {
+   "id": "p3",
+   "label": "Who can say what Scripture means?",
+   "ref": "I b 1-8",
+   "lines": [
+    2110,
+    2449
+   ],
+   "anchor": {
+    "line": 2243,
+    "words": "Utraque pars eandem"
+   },
+   "speaker": "Erasmus, arguing against appeals to the Spirit alone",
+   "questions": [
+    "C6.S4",
+    "C5.S1d",
+    "C6.S3"
+   ],
+   "establishes": "Both sides accept Scripture and dispute its meaning. He asks readers to weigh the long consensus of teachers, councils and popes against one or two private judgments.",
+   "limit": "One side of the dispute; opponents' replies appear only as Erasmus words them. He says numbers and rank alone do not settle truth."
+  },
+  {
+   "id": "p4",
+   "label": "Free will defined, and Adam's fall",
+   "ref": "Definition to II a 3",
+   "lines": [
+    2471,
+    2656
+   ],
+   "anchor": {
+    "line": 2496,
+    "words": "Porro liberum"
+   },
+   "speaker": "Erasmus",
+   "questions": [
+    "C4.S3",
+    "C4.S2"
+   ],
+   "establishes": "Free will is the power to turn toward or away from what leads to salvation. Sin darkened reason and enslaved the will until grace frees it; the tendency to sin passed to all.",
+   "limit": "Erasmus's working definition and reading of Sirach 15, which he accepts as Scripture; the account of Adam draws on earlier teachers."
+  },
+  {
+   "id": "p5",
+   "label": "Three opinions about grace and will",
+   "ref": "II a 12",
+   "lines": [
+    3084,
+    3118
+   ],
+   "anchor": {
+    "line": 3089,
+    "words": "Horum sententia satis videtur probabilis"
+   },
+   "speaker": "Erasmus, ranking the positions",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "He finds probable a view giving grace nearly everything yet leaving human effort, and says he will contend mainly with two harsher views that leave free will no power for good.",
+   "limit": "His summary of others' positions, which they might not accept; the editor links the last two to Karlstadt and Luther."
+  },
+  {
+   "id": "p6",
+   "label": "Pharaoh's hardened heart and God's foreknowledge",
+   "ref": "III a 1-6",
+   "lines": [
+    3920,
+    4098
+   ],
+   "anchor": {
+    "line": 3937,
+    "words": "Origenes libro"
+   },
+   "speaker": "Erasmus, drawing on Origen and Jerome",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "God gives the occasion of hardening while the blame stays with Pharaoh; foreknowing does not by itself compel, though God's will raises a harder question.",
+   "limit": "An interpretation of Romans 9 and Exodus by one side. He himself calls the matter of God's will more difficult."
+  },
+  {
+   "id": "p7",
+   "label": "Why a doctrine of pure necessity troubles him",
+   "ref": "IV 1-5",
+   "lines": [
+    5468,
+    5660
+   ],
+   "anchor": {
+    "line": 5542,
+    "words": "Cum enim audio adeo nullum esse hominis merit"
+   },
+   "speaker": "Erasmus, weighing the arguments",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "He praises the humility of trusting wholly in grace, then asks how commands, rewards and judgment are just if people can do nothing, using parables of kings and masters.",
+   "limit": "His objections to Luther and Karlstadt as he understands them; their answers are given only in his words."
+  },
+  {
+   "id": "p8",
+   "label": "A middle way: most to grace, something to choice",
+   "ref": "IV 16-17",
+   "lines": [
+    6069,
+    6199
+   ],
+   "anchor": {
+    "line": 6118,
+    "words": "illorum sententia, qui nonnihil tribuunt"
+   },
+   "speaker": "Erasmus, concluding",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "He blames both sides' exaggerations, gives free will something but grace most, so that the wicked are justly blamed, despair and complacency excluded, and leaves judgment to others.",
+   "limit": "Erasmus's own conclusion in 1524, offered as debate. He describes both sides' exaggerations in his own words, and the editor finds his view of grace unsteady."
+  }
+ ]
+}

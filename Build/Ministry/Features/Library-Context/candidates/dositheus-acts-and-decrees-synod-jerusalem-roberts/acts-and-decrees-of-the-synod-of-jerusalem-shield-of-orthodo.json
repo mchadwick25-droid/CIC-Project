@@ -114,10 +114,14 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It first argues about Cyril Lucar, then copies synod decrees against his chapters, then gives eighteen decrees and four questions.",
+   "statement": "It argues that Cyril Lucar's chapters were never the Eastern Church's confession, copies synod acts against them, then gives eighteen decrees and answers four questions.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 824,
+     "words": "Thirdly, That the Confession of Cyril is not"
+    },
     {
      "line": 809,
      "words": "Firstly. That the Eastern Church never"
@@ -152,7 +156,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The synod holds that the Eastern Church never admitted the chapters to be Cyril's, and says he swore he was not their author.",
+   "statement": "The synod denies that the Eastern Church ever admitted Cyril wrote the chapters. Yet the 1638 act it copies names him their writer, and Thomas Smith, in 1680, says he owned them.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -161,8 +165,8 @@
      "words": "regarded Cyril as being such an one as our"
     },
     {
-     "line": 2892,
-     "words": "that he was not the author of the chapters"
+     "line": 3447,
+     "words": "Lucar, and subject to anathema as well the"
     },
     {
      "line": 14153,
@@ -174,7 +178,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "It copies two Constantinople synod acts against the chapters, of 1638 under Cyril of Berrhoea and of 1642 under Parthenius, and agrees with them.",
+   "statement": "It copies two synods' acts against the chapters and agrees with them: Constantinople in 1638 under Cyril of Berrhoea, and Jassy, which signed a letter of Parthenius of Constantinople dated 1642.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -183,12 +187,33 @@
      "words": "In the year of salvation 1638, on the 24th"
     },
     {
+     "line": 4132,
+     "words": "These are the enactments of the two Synods"
+    },
+    {
      "line": 3894,
      "words": "In the year of salvation 1642, in the month"
     },
     {
      "line": 3015,
      "words": "with which we ourselves also agree"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The synod says it does not itself anathematise Cyril, unless he really was a Calvinist heretic who did not repent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4208,
+     "words": "Him, however, we do not anathematise, but"
+    },
+    {
+     "line": 4212,
+     "words": "really was a Calvinistic heretic, and did not"
     }
    ]
   },
@@ -206,6 +231,10 @@
     {
      "line": 758,
      "words": "politan, Peter of Kieff, compiled"
+    },
+    {
+     "line": 716,
+     "words": "And before this the Lord Jeremias"
     }
    ]
   },
@@ -285,7 +314,7 @@
     4402
    ],
    "anchor": {
-    "line": 4375,
+    "line": 4380,
     "words": "Wherefore, the witness also of the Catholic"
    },
    "speaker": "Dositheus's confession, issued by the Jerusalem synod",
@@ -305,7 +334,7 @@
     4512
    ],
    "anchor": {
-    "line": 4412,
+    "line": 4416,
     "words": "since He foreknew the one would make a right"
    },
    "speaker": "Dositheus's confession, issued by the Jerusalem synod",
@@ -335,7 +364,7 @@
     "C6.S2"
    ],
    "establishes": "No mortal can be head of the whole Church; Christ is. Bishops, successors of the apostles, are necessary and differ from priests.",
-   "limit": "The historical succession lists are the synod's claims; a footnote by another hand questions one citation. It argues against Calvinist church order."
+   "limit": "Its historical examples are the synod's own claims; a footnote reports that Kimmel knew no Tertullian letter it cites. It argues against Calvinist church order."
   },
   {
    "id": "p4",
@@ -353,7 +382,7 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "A person is justified not by faith alone but by faith working through love; works are fruits that, by God's promises, merit reward.",
+   "establishes": "A person is justified not by faith alone but by faith working through love; works make faith effective and, by God's promises, merit that each receive accordingly.",
    "limit": "A brief decree aimed at the Protestant teaching; it does not set out the whole Eastern account of salvation."
   },
   {
@@ -391,8 +420,8 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Souls go at once to joy or sorrow. Those who repented without fruits suffer in Hades and are released through prayers, good works and the Eucharist.",
-   "limit": "It does not use the word purgatory in these lines, and says the time of release is unknown."
+   "establishes": "Souls go at once to joy or sorrow. Those who repented of mortal sins but without fruits suffer in Hades, and are released through prayers, good works and the Eucharist.",
+   "limit": "The synod's own teaching in 1672. It says the time of release is unknown."
   },
   {
    "id": "p7",
@@ -420,7 +449,7 @@
    "ref": "Question IV",
    "lines": [
     5911,
-    6095
+    6120
    ],
    "anchor": {
     "line": 5981,

@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "mgh-ss-2-scriptores-tomus-2-with-vita-rimberti-vit/vita-rimberti-mgh-scriptores-ii-pertz-1829",
+ "file": "mgh-ss-2_scriptores-tomus-2-with-vita-rimberti-vita-anskarii-lat_pertz1829.txt",
+ "title": "The Life of Rimbert, archbishop of Hamburg-Bremen (Pertz, 1829)",
+ "row_ids": [
+  "mgh-ss-2_scriptores-tomus-2-with-vita-rimberti-vita-anskarii-lat_pertz1829--vita-rimberti-pertz-1829"
+ ],
+ "work_lines": [
+  63754,
+  64594
+ ],
+ "in_brief": "A Latin life of Rimbert, Anskar's successor as archbishop of Hamburg-Bremen, by an unnamed admirer. It tells of his training, election, charity, ransom of captives, visions and death. Pertz's 1829 edition prints all twenty-five chapters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pertz holds that the unnamed author was not Rimbert's successor Adalgar but a Bremen cleric or Corvey monk, probably a disciple or friend, who was absent when Rimbert died.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63706,
+     "words": "Opus hoc superstite Adalgario"
+    },
+    {
+     "line": 63708,
+     "words": "monacho Corbeiensi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The author writes after Rimbert's death and says that Adalgar, who succeeded him, is still living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64215,
+     "words": "adhuc hodie superost"
+    },
+    {
+     "line": 64561,
+     "words": "Adalgarius, de quo supra diximus, qui et sancto viro successit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Waitz's 1884 edition prints the year 888 in the margin where Rimbert's last illness begins. That date comes from the editor, not from the words of the Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt",
+     "line": 5400,
+     "words": "888. 23. Duodecimo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The opening says the author will tell faithfully, as far as he has learned them, how Rimbert came to his office, who formed him and how he lived afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63754,
+     "words": "Scripturi vitam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The author speaks to readers and offers Rimbert's virtues for their profit and imitation. He prints a letter to nuns so that it may edify other consecrated virgins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64005,
+     "words": "ad profectum simul et imitationem legentibus"
+    },
+    {
+     "line": 64292,
+     "words": "ad edifficationem sacris virginibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This is a saint's life in twenty-five chapters. It moves from Rimbert's boyhood through his work as archbishop to his death and a miracle at his tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63754,
+     "words": "Scripturi vitam"
+    },
+    {
+     "line": 64584,
+     "words": "Suspensa est etiam super sepulchrum eius lampas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author writes as an admirer. He declines to rank Anskar or Rimbert above the other, and holds that the two were equal in merit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64151,
+     "words": "set equales fuisse meritis credere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The author says Rimbert, with another disciple, wrote the Life of Anskar, and that its unnamed most faithful disciple is Rimbert himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64078,
+     "words": "ipsum sciat fuisse Rimbertum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The author sends readers to the Life of Anskar, quotes its account of Anskar's death, and draws on the Bible, Gregory, Jerome and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63871,
+     "words": "legat libellum vitae eius"
+    },
+    {
+     "line": 64098,
+     "words": "de transitu domni"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The miracle stories in chapter 20 are given as reports. The author allows that such deeds by a modern man are not easily believed, and rests Rimbert's holiness on his virtues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64468,
+     "words": "nec facile accipilur quenquc ex modernis viris talia fecisso"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Pertz judges that the author imitated the Life of Anskar with less success, leaving out worthier matter, such as what Rimbert did on his mission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63710,
+     "words": "Noverat vitam Anskarii"
+    },
+    {
+     "line": 63711,
+     "words": "quae in legatio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Pertz built his text mostly on the codex of Vicelin, using earlier printed editions, among them Philippus Caesar's of 1642 and the Bollandists'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63715,
+     "words": "Codex Vicelini supra"
+    },
+    {
+     "line": 63718,
+     "words": "Editio Philippi Caesaris"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Life is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63754,
+     "words": "Scripturi vitam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Pertz's 1829 printing in the Monumenta, Scriptores volume 2. In the held scan the footnotes are badly garbled, so read them against the printed page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "MDCCCXXVIIII"
+    },
+    {
+     "line": 63713,
+     "words": "Editionis nostrae subsidia fuerunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Pertz's preface (lines 63706-63750) and the opening and closing chapters of the Life; where it was written is only Pertz's Bremen-or-Corvey alternative"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A dead priest asks for a fast on his behalf",
+   "ref": "Chapter 8",
+   "lines": [
+    64036,
+    64072
+   ],
+   "anchor": {
+    "line": 64037,
+    "words": "presbiter Arnulfus iam diu defunctus"
+   },
+   "speaker": "The anonymous author, reporting visions told of Rimbert and a paralysed woman",
+   "questions": [
+    "C3.S5",
+    "C13.S7",
+    "C7.S5"
+   ],
+   "establishes": "A dead priest asks Rimbert to fast forty days on bread and water for him; afterwards a sick woman sees him, saying this opened the way to God.",
+   "limit": "A vision story told to honour Rimbert. It shows that the author expected a living person's penance to help the dead, not how widely this was held."
+  },
+  {
+   "id": "p2",
+   "label": "How Rimbert was chosen archbishop",
+   "ref": "Chapter 11",
+   "lines": [
+    64155,
+    64201
+   ],
+   "anchor": {
+    "line": 64178,
+    "words": "Rimbertum omnes"
+   },
+   "speaker": "The anonymous author, with words of Anskar and Rimbert",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Anskar names Rimbert privately; clergy and people elect him; King Louis gives him office with the pastoral staff; the archbishop of Mainz and two suffragans consecrate him.",
+   "limit": "One see in a special case, with no suffragan bishops of its own. It is the admiring author's account."
+  },
+  {
+   "id": "p3",
+   "label": "Care for the poor",
+   "ref": "Chapter 14",
+   "lines": [
+    64258,
+    64274
+   ],
+   "anchor": {
+    "line": 64262,
+    "words": "pro indigentium"
+   },
+   "speaker": "The anonymous author",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Rimbert kept up Anskar's provision for the poor, including a hospice, had people carry money to give, and carried a purse himself.",
+   "limit": "Praise of one bishop's charity by his admirer. It is not a record of accounts or of how far the help reached."
+  },
+  {
+   "id": "p4",
+   "label": "A letter to consecrated virgins",
+   "ref": "Chapter 15, Rimbert's letter",
+   "lines": [
+    64275,
+    64360
+   ],
+   "anchor": {
+    "line": 64296,
+    "words": "Karissimae filiae ceterisque virginibus"
+   },
+   "speaker": "The author, then Rimbert writing to a nun and her sisters, quoting Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Rimbert urges purity of body and spirit joined to humility, warning that pride can undo long-kept virginity.",
+   "limit": "One bishop's advice to one community, preserved by his biographer. The nuns' own voice is not heard here."
+  },
+  {
+   "id": "p5",
+   "label": "Selling altar vessels to free captives",
+   "ref": "Chapters 16-18",
+   "lines": [
+    64361,
+    64429
+   ],
+   "anchor": {
+    "line": 64392,
+    "words": "vasa ad redemptionem eorum"
+   },
+   "speaker": "The anonymous author, quoting Rimbert's answer to a questioner",
+   "questions": [
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "Rimbert spends nearly all, even altar vessels, to ransom Christian captives, and gives his own horse to free a nun at Schleswig.",
+   "limit": "The author's praise, with a broken chain told as a miracle. It shows one defence of selling church goods, which the author says some questioned."
+  },
+  {
+   "id": "p6",
+   "label": "Reports of miracles, and the author's reserve",
+   "ref": "Chapter 20",
+   "lines": [
+    64448,
+    64480
+   ],
+   "anchor": {
+    "line": 64448,
+    "words": "antiquorum more sanctorum quaedam fecisse miracula"
+   },
+   "speaker": "The anonymous author",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Reports of a calmed storm, a healed blind man and a freed demoniac; the author then puts weight on Rimbert's virtues and spiritual wonders.",
+   "limit": "The reports are hearsay by the author's own wording. The passage shows how one writer handled miracle claims about a near-contemporary."
+  },
+  {
+   "id": "p7",
+   "label": "Last illness, anointing and burial",
+   "ref": "Chapters 23-24",
+   "lines": [
+    64518,
+    64575
+   ],
+   "anchor": {
+    "line": 64538,
+    "words": "ministerium * sacrae unctionis"
+   },
+   "speaker": "The anonymous author, with the laments of the poor",
+   "questions": [
+    "C7.S7",
+    "C12.S5"
+   ],
+   "establishes": "Rimbert is anointed with holy oil, takes communion daily until death, seeks and grants pardon, and at his wish is buried outside the church.",
+   "limit": "The death of an archbishop told as a model. It does not show what ordinary believers received when dying."
+  }
+ ]
+}

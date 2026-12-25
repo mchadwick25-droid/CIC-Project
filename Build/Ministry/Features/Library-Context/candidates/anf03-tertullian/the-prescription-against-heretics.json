@@ -292,7 +292,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The volume explains the title in two ways. A note calls \"prescription\" a legal demurrer or formal objection; the American editor prefers \"the Rule of Faith asserted against Heresies\".",
+   "statement": "The title note calls \"prescription\" a legal demurrer or formal objection. The American editor finds \"demurrer\" little help, and explains the title as \"the Rule of Faith asserted against Heresies\".",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -301,8 +301,8 @@
      "words": "or formal objection. The genitive"
     },
     {
-     "line": 22145,
-     "words": "the Prescriptive Rule against Heresies"
+     "line": 22139,
+     "words": "when it is called a"
     },
     {
      "line": 22146,

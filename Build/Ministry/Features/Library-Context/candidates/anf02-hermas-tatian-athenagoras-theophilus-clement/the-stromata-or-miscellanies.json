@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Clement says he will set out the dogmas of notable sects and oppose them. Words of Basilides and Valentinus therefore reach the reader through an opponent.",
+   "statement": "Clement says he will set out the dogmas of notable sects and oppose them. Words of Basilides and Valentinus ('Valentinian' in Book IV, ch. 13) therefore reach the reader through an opponent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -338,7 +338,7 @@
    "ref": "Book IV, ch. 8",
    "lines": [
     38567,
-    38648
+    38696
    ],
    "anchor": {
     "line": 38581,
@@ -348,8 +348,8 @@
    "questions": [
     "C8.S2"
    ],
-   "establishes": "Clement says women and men share one human nature and virtue; slave, woman or boy may philosophize without learning. Yet women are for childbearing and housekeeping, and males are 'preferable at everything' unless effeminate.",
-   "limit": "Equal virtue is joined with different roles and a male preference in the same chapter; quoting only one side misleads."
+   "establishes": "Clement says women and men share one human nature and virtue, and women should philosophize too. Yet women are for childbearing and housekeeping, males are 'preferable at everything' unless effeminate, and man is woman's head.",
+   "limit": "Equal virtue is joined with different roles and a male preference in the same chapter; quoting only one side misleads. For the man as head he relies on Paul's letters."
   },
   {
    "id": "p4",

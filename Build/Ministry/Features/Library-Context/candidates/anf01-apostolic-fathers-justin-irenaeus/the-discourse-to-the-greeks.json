@@ -240,9 +240,9 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Otto lists a Syriac translation of it in a British Museum manuscript that he dates to the seventh century.",
+   "statement": "Otto treats the Syriac piece headed with Ambrose's name as a translation of this Discourse, though not a word-for-word one. He cites a seventh-century manuscript in the British Museum.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1060,
@@ -252,6 +252,16 @@
     {
      "line": 1064,
      "words": "culo exaratus septimo",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 1083,
+     "words": "which Ambrose, a chief man of Greece",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 1135,
+     "words": "Orationem non totidem verbis transtulit",
      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
     }
    ]

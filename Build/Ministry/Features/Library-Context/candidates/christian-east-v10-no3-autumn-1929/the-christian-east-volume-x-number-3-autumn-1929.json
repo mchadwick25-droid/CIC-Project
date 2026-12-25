@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v10-no3-autumn-1929/the-christian-east-volume-x-number-3-autumn-1929",
+ "file": "christian-east_v10-no3-autumn-1929.txt",
+ "title": "The Christian East, volume X, number 3 (Autumn 1929)",
+ "row_ids": [
+  "christian-east_v10-no3-autumn-1929--whole"
+ ],
+ "work_lines": [
+  13,
+  2303
+ ],
+ "in_brief": "One number of an English quarterly on Anglican and Eastern Christian relations. It holds a letter from an Orthodox metropolitan, essays on Orthodox history, desert monks, the Church under the Soviets and Russian icons, and Association news. It speaks from 1929.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This number of the quarterly gathers editorial notes, a reprinted letter, articles by several writers on Orthodox life, history, Soviet Russia and icons, and Association notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "CHRONICLE AND CAUSERIE."
+    },
+    {
+     "line": 576,
+     "words": "THE ORTHODOX CHURCH AND HER HISTORY."
+    },
+    {
+     "line": 2153,
+     "words": "A. AND E.C.A. NOTES."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This is the Autumn 1929 number. The scan misreads the masthead year as 1949; the library's header records 1929 from the page image, and the notes announce a meeting for 16 October 1929.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "masthead: 'Autumn 1929', read on the page image"
+    },
+    {
+     "line": 13,
+     "words": "AUTUMN 1949.]"
+    },
+    {
+     "line": 2155,
+     "words": "day, 16th October, 1929."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The editorial notes speak for the Anglican and Eastern Churches Association and insist that Anglican-Orthodox rapprochement is not the affair of one party within the Church of England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "speaking for the Anglican and Eastern Churches Association,"
+    },
+    {
+     "line": 245,
+     "words": "party affair within the Church of England."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editors reprint a letter from the Metropolitan Germanos to the editor of The Church Times, answering insults to the Orthodox Church printed in The English Churchman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "letter which the Metropolitan Germanos addressed"
+    },
+    {
+     "line": 108,
+     "words": "The English Churchmen profited by the occasion to make insulting"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "As the number goes to press, the editors report the death of the Ecumenical Patriarch Basil III and give an account of his career.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "learn with deep regret of the death of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The long article on the Orthodox Church and her history is signed Fedotov, who writes as one of the Orthodox explaining it to members of other communions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "By: FEDOTOV."
+    },
+    {
+     "line": 585,
+     "words": "for members of other Communions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The scan prints the author of the Jerusalem wilderness series as D. J. Curry. The summer number gives the series to the Reverend D. J. Chitty, then researching ancient Judean monasteries.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1243,
+     "words": "D. J. Curry."
+    },
+    {
+     "file": "christian-east_v10-no2-summer-1929.txt",
+     "line": 1911,
+     "words": "Chitty has been engaged during the last two"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The summer number of this volume gives Religion and the Soviets, concluded in this number, to Dr. C. A. Manning, reprinted from the American Church Monthly.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v10-no2-summer-1929.txt",
+     "line": 2383,
+     "words": "By Dr. C. A. MANNING."
+    },
+    {
+     "file": "christian-east_v10-no2-summer-1929.txt",
+     "line": 2386,
+     "words": "(Reprinted, with acknowledgments, from the American Church"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "St. George calls the icon article an amateur's notes, not the result of deep historical study, and repeatedly rests his points on Kondakov.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1844,
+     "words": "result of deep"
+    },
+    {
+     "line": 1864,
+     "words": "Kondakov tells us that among representational arts,"
+    },
+    {
+     "line": 1947,
+     "words": "Kondakov asserts that the Russian ikon, from first to last"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The notes on meetings, prayers and new officers point to readers who belong to or support the Anglican and Eastern Churches Association.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2154,
+     "words": "65th Anniversary of the Association will be held"
+    },
+    {
+     "line": 2184,
+     "words": "Prayers for the Reunion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The number is in English. It gives translations of Russian inscriptions on a chalice and dishes and of an Armenian inscription on a mitre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "Tereshchenko for the following translations of the very difficult"
+    },
+    {
+     "line": 387,
+     "words": "supplied us with the following transla-"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is an unaltered scan: running heads, page numbers and footnotes sit in the prose, Greek is garbled, and plate leaves leave junk lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "running heads, page numbers and footnotes sit in the text, Greek is garbled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Statements on the Russian Church are judgments of 1929. The Soviet article says the Church's struggle seems definitely won, while warning that arrests and executions will probably continue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1736,
+     "words": "Church has been making has been definitely won."
+    },
+    {
+     "line": 1743,
+     "words": "In fact the reverse is probably true."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Two articles are instalments. The Wilderness of Jerusalem continues from an earlier page and is to be continued; Religion and the Soviets is concluded here. Each should be read with the other numbers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1244,
+     "words": "(Continued from page 8"
+    },
+    {
+     "line": 1540,
+     "words": "[To be continued. ]"
+    },
+    {
+     "line": 1544,
+     "words": "(Concluded.)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "file header, the editorial notes (lines 13-575) and the Association notes, lines 2150-2303, for the editor's name"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Metropolitan Germanos answers The English Churchman",
+   "ref": "Chronicle and Causerie",
+   "lines": [
+    60,
+    238
+   ],
+   "anchor": {
+    "line": 103,
+    "words": "On the occasion of the cancellation of His Grace"
+   },
+   "speaker": "Metropolitan Germanos, introduced by the editors",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Germanos denies that courtesy hides doctrinal differences or that the Orthodox compromise, holds that his Church has preserved the apostolic tradition unaltered, and hopes for closer understanding.",
+   "limit": "A polemical reply by one Orthodox representative. The phrases 'corrupted' and 'degraded' are his opponent's, quoted to be refuted."
+  },
+  {
+   "id": "p2",
+   "label": "Orthodoxy, tradition and change",
+   "ref": "Fedotov, The Orthodox Church and Her History, opening",
+   "lines": [
+    576,
+    677
+   ],
+   "anchor": {
+    "line": 582,
+    "words": "it is necessary to point out that Ortho-"
+   },
+   "speaker": "G. P. Fedotov, as an Orthodox writer",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Fedotov presents Orthodoxy as the catholic Church, not one nation's, the most traditional form of Christianity, yet one where both decline and growth bring change.",
+   "limit": "One writer's 1929 account of his own church, aimed partly at correcting how outsiders see it."
+  },
+  {
+   "id": "p3",
+   "label": "The Eastern Church and social service",
+   "ref": "Fedotov, the second question",
+   "lines": [
+    881,
+    960
+   ],
+   "anchor": {
+    "line": 881,
+    "words": "second question to which I would call your attention"
+   },
+   "speaker": "G. P. Fedotov",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Fedotov traces present social weakness to Peter's reforms and the Turkish conquest, recalls Byzantine hospitals, hostels and common meals and old Russian almsgiving, and sees revival since the nineteenth century.",
+   "limit": "An apologetic survey in outline, not a study of the sources; the earlier examples are named briefly."
+  },
+  {
+   "id": "p4",
+   "label": "Emperor and church",
+   "ref": "Fedotov on church and state",
+   "lines": [
+    1011,
+    1082
+   ],
+   "anchor": {
+    "line": 1011,
+    "words": "visible representative of the unity of the Orthodox world"
+   },
+   "speaker": "G. P. Fedotov",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Fedotov says Byzantine emperors held great administrative and doctrinal authority, that Russian tsars claimed less, that Peter's reforms put the church under state bureaucracy, and that Orthodoxy has no dogma of the Tsar.",
+   "limit": "A Russian Orthodox writer's interpretation in 1929, given in broad strokes."
+  },
+  {
+   "id": "p5",
+   "label": "Holiness and the mystical life",
+   "ref": "Fedotov on spiritual life",
+   "lines": [
+    1083,
+    1240
+   ],
+   "anchor": {
+    "line": 1083,
+    "words": "Living holiness keeps and upholds the Orthodox"
+   },
+   "speaker": "G. P. Fedotov",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Fedotov describes Orthodox spiritual life as ascetic and mystical together, wary of visions and emotion, with contact with God as the end of purification; a special contemplative school also existed.",
+   "limit": "A summary of a long tradition by one writer; his judgments on Roman Catholic piety are his own."
+  },
+  {
+   "id": "p6",
+   "label": "The monks of the Judean desert and the Persian invasion",
+   "ref": "The Wilderness of Jerusalem (continued)",
+   "lines": [
+    1435,
+    1546
+   ],
+   "anchor": {
+    "line": 1457,
+    "words": "The terror which went before it set the monks"
+   },
+   "speaker": "D. J. Chitty (printed as Curry), retelling older accounts",
+   "questions": [],
+   "establishes": "The article tells how the Persian invasion of 614 scattered the desert monks, retells a hermit's vision of judgment on unworthy clergy, and follows the monks' partial return and the work of Modestus and Sophronius.",
+   "limit": "A modern retelling, not an eyewitness record. The article leads in with a Life of St. George of Choziba and later says an account of the Mar Saba massacre introduces Antiochus's Pandect."
+  },
+  {
+   "id": "p7",
+   "label": "Patriarch Tikhon submits to the government",
+   "ref": "Religion and the Soviets (concluded), section IV",
+   "lines": [
+    1669,
+    1760
+   ],
+   "anchor": {
+    "line": 1669,
+    "words": "the world was startled to hear that the Patriarch"
+   },
+   "speaker": "Dr. C. A. Manning (named in the summer number)",
+   "questions": [],
+   "establishes": "Manning argues that Tikhon's submission broke the Living Church, led his church to accept persecution, and was forced on him by the indifference of Christians abroad.",
+   "limit": "One writer's contemporary reading of events he admits are hard to know; he says the struggle seems won, yet that persecution has probably not stopped."
+  },
+  {
+   "id": "p8",
+   "label": "What a Russian icon is",
+   "ref": "St. George, The Development of Russian Ikon-Painting, opening",
+   "lines": [
+    1837,
+    1925
+   ],
+   "anchor": {
+    "line": 1874,
+    "words": "Prayer was a recognized part of the ikon-painter"
+   },
+   "speaker": "C. F. L. St. George",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "St. George says icon painting was treated as a religious exercise, that an icon expresses the whole Church's vision, and that it grew from portraits set on martyrs' tombs.",
+   "limit": "A self-described amateur's account of the origins, drawn from reading; the Egyptian and early links are his assertions."
+  }
+ ]
+}

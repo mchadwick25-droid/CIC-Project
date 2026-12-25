@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "shakers-millennial-praises-gospel-hymns-1813/millennial-praises-1813",
+ "file": "shakers_millennial-praises-gospel-hymns_1813.txt",
+ "title": "Millennial Praises, the Shaker hymnal of 1813",
+ "row_ids": [
+  "shakers_millennial-praises-gospel-hymns_1813--millennial-praises-1813"
+ ],
+ "work_lines": [
+  42,
+  13781
+ ],
+ "in_brief": "The Shakers' own hymnal, printed at Hancock in 1813, with a Preface and four parts of hymns by Believers from different places. One hymn names Ann Lee as the Bride of Jesus in the last dispensation. The Preface says the hymns are no rule for later Believers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Preface says the hymns were composed by Believers of different places and met the general approval of the church's Ministry and Elders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "with  a  collection  of  hymns,  which  have  been  composed  by  the"
+    },
+    {
+     "line": 82,
+     "words": "Believers  of  different  places,  and  which  have  met  the  general"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page shows Hancock, printed by Josiah Tallcott, Junior, in 1813.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "PRINTED  BY  JOSIAH  TALLCOTT,  JUNIOR,"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1813"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "One hymn says Christ made his appearance full sixty years ago. If it was written near 1813, that puts the appearing the singers celebrate around the middle of the 1700s.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1510,
+     "words": "Tlrat  Ci.rist  made  his  appearance"
+    },
+    {
+     "line": 1511,
+     "words": "Full  sixty  years  ago"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The book was made for Believers. Each family was expected to choose hymns suited to its own order and circumstances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "The  object  of  this  publication  is  to  furnish  Believers"
+    },
+    {
+     "line": 90,
+     "words": "every  family  will  select,  for  their  own  use"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Its stated aim is to give Believers a collection of hymns, most of them thought suitable to sing in worship at that time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "The  object  of  this  publication  is  to  furnish  Believers"
+    },
+    {
+     "line": 83,
+     "words": "approbation  of  the  Ministry  and  Elders"
+    },
+    {
+     "line": 84,
+     "words": "principal  part  of  ihem  ate  consiuertrd  as  suitable  to  be  sung"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a hymnal: a Preface followed by four parts of numbered hymns, with an index at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "A  COLLECTION  OF  GOSPEL  HYMNS,"
+    },
+    {
+     "line": 47,
+     "words": "IN  FOUlt  FARTS;"
+    },
+    {
+     "line": 10196,
+     "words": "PART    lY. IIYI^JN  L The  Seasons,"
+    },
+    {
+     "line": 13451,
+     "words": "SHOWING  WHERE    TO  FIND   ANY  HYMNT"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Preface presents the hymns as matching the present faith of Believers, expressing their sense of God's work and of the works of Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "The  general  sentiments  conveyed"
+    },
+    {
+     "line": 96,
+     "words": "conformable  to  the  present  faith  and  testimony"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "One hymn names Ann Lee as the Bride of Jesus, chosen for the last dispensation, when Christ is shown in union with his Bride.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3859,
+     "words": "the  last  dispensation"
+    },
+    {
+     "line": 3894,
+     "words": "Her  name  is  Anne  Lee"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Preface warns that these words are no rule for later Believers, since worship must change as God's work increases.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "they  can  be  no  rule"
+    },
+    {
+     "line": 140,
+     "words": "must  be  limited  to  the  period  of  their  usefulness"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Preface says no systematic order of ideas should be expected in a collection of this kind, though it holds that the faith of the gospel shows clearly throughout.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "no  system.atic  order  of  sentiments  is  to  be  expected"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The hymns and Preface are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "The  object  of  this  publication  is  to  furnish  Believers"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is uncorrected OCR of the 1813 printing from a Princeton Theological Seminary copy. Some letters are misread and verse layout is rough.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "usable OCR, the verse lines short and some letters misread"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A hymn tells how the movement began at Manchester in England, crossed the sea with Mother, and settled near Albany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4030,
+     "words": "At  Manchester,  in  England,"
+    },
+    {
+     "line": 4086,
+     "words": "Near  Albany  they  settled"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The library's note on this copy says the host catalogue names Seth Youngs Wells as compiler.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "the host catalogue names Seth Youngs Wells as compiler"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 42-58, and the Preface; where each hymn was composed was not found"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Preface, lines 61-143, and the hymns read for the passages"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Preface on why Believers sing",
+   "ref": "Preface",
+   "lines": [
+    61,
+    142
+   ],
+   "anchor": {
+    "line": 80,
+    "words": "The  object  of  this  publication  is  to  furnish  Believers"
+   },
+   "speaker": "An unsigned Preface, speaking for the Society",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Song is called a gift for shared joy and thanksgiving. The hymns are offered for worship, with selection left to families and no lasting rule intended.",
+   "limit": "The Society's own account of its hymnal in 1813. It states intentions, not how every community sang."
+  },
+  {
+   "id": "p2",
+   "label": "God as Father and Mother",
+   "ref": "Part I, Hymn I, The Testimony of Eternal Truth",
+   "lines": [
+    541,
+    736
+   ],
+   "anchor": {
+    "line": 569,
+    "words": "There  Wisdom  holds  the  Mother's  seat"
+   },
+   "speaker": "The hymn writer, for the Society",
+   "questions": [
+    "C2.S2",
+    "C2.S3"
+   ],
+   "establishes": "The hymn holds that the Father's throne was never filled by one alone, with Wisdom as Mother. It reads male and female creation from this, and rejects the 'co-eternal Three' for 'the everlasting Two'.",
+   "limit": "Poetry of one Shaker hymn in damaged scan; it shows a teaching sung, not a systematic doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "Ann Lee as the Bride, and how the movement began",
+   "ref": "Part II, Hymns I and II, The Everlasting Parents and Mother",
+   "lines": [
+    3756,
+    4144
+   ],
+   "anchor": {
+    "line": 3894,
+    "words": "Her  name  is  Anne  Lee."
+   },
+   "speaker": "The hymn writers, for the Society",
+   "questions": [
+    "C6.S9",
+    "C8.S2"
+   ],
+   "establishes": "The first hymn names Ann Lee as Jesus' Bride, prepared by the Holy Ghost and subject to him. The second tells of Manchester, rulers threatening jail, her arraignments, the crossing, and settling near Albany.",
+   "limit": "A confession in song by her followers, not evidence of her own words or of how outsiders saw her."
+  },
+  {
+   "id": "p4",
+   "label": "Confess, take up the cross",
+   "ref": "Part I, Hymn VII, The Restoration",
+   "lines": [
+    1365,
+    1444
+   ],
+   "anchor": {
+    "line": 1390,
+    "words": "she  tauglit  was,"
+   },
+   "speaker": "The hymn writer, for the Society",
+   "questions": [
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "Believers sing that Mother taught them to confess all sins, right all wrongs and follow Jesus. They say they purge the inherited sinful nature through mortification.",
+   "limit": "The Society's way as sung; it does not show how confession was actually heard."
+  },
+  {
+   "id": "p5",
+   "label": "Dancing as worship",
+   "ref": "Part I, Hymn IX, Typical Dancing",
+   "lines": [
+    1536,
+    1605
+   ],
+   "anchor": {
+    "line": 1559,
+    "words": "Why  should  our  dancing  no^v  orlcnd,"
+   },
+   "speaker": "The hymn writer, for the Society",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The hymn defends dancing in worship from Israel at the Red Sea, the virgins at Shiloh, David before the Ark and the crowds greeting Jesus.",
+   "limit": "A defence by insiders. It gives the reasons offered, not a description of the dance's form."
+  },
+  {
+   "id": "p6",
+   "label": "Celibacy against the duty to multiply",
+   "ref": "Part I, Hymn XXIV, Old Adam Disturbed",
+   "lines": [
+    2777,
+    2917
+   ],
+   "anchor": {
+    "line": 2911,
+    "words": "But  he  that  vvoidd  be  truly  good,"
+   },
+   "speaker": "The hymn writer; 'old Adam' objects within the hymn",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "The hymn answers the command to multiply and Paul's words on marriage, denies Shakers forbid civil marriage, and praises the one who does not touch a woman.",
+   "limit": "The objections are put in the mouth of 'old Adam'. Keep them apart from the Shakers' own answer."
+  },
+  {
+   "id": "p7",
+   "label": "Predestination and Christ's death",
+   "ref": "Part II, Hymn XVIII, A View of Predestination",
+   "lines": [
+    5519,
+    5623
+   ],
+   "anchor": {
+    "line": 5555,
+    "words": "4  Self  was  crucify'd  in  Jesus"
+   },
+   "speaker": "The hymn writer, for the Society",
+   "questions": [
+    "C4.S3",
+    "C1.S3"
+   ],
+   "establishes": "Esau and Pharaoh are read as figures of the sinful self, not persons rejected by partial will; Christ's death was not in our place.",
+   "limit": "A sung reading of Romans' themes; the scan is rough and the argument compressed."
+  },
+  {
+   "id": "p8",
+   "label": "Against a bodily resurrection, for us or for Christ",
+   "ref": "Part IV, Hymns XXII and XXIII",
+   "lines": [
+    12016,
+    12271
+   ],
+   "anchor": {
+    "line": 12113,
+    "words": "9  Ye  men  of  sense,  the  scheme  repel"
+   },
+   "speaker": "The hymn writer or writers, for the Society",
+   "questions": [
+    "C3.S6",
+    "C1.S4"
+   ],
+   "establishes": "One hymn mocks the raising of decayed bodies as heresy. The next doubts that Christ's buried body rose or went to heaven, and holds that resurrection begins in every soul that dies to sin.",
+   "limit": "Sharp polemic in verse against other churches' doctrine. It gives the Society's teaching as sung, not a reasoned treatise.",
+   "read_with": "Part IV, Hymn XXIV, The Resurrection of the Soul"
+  }
+ ]
+}

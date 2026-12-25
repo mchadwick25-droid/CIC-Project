@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v10-no3-autumn-1929/the-metropolitan-germanos-letter-to-the-editor-of-the-church",
+ "file": "christian-east_v10-no3-autumn-1929.txt",
+ "title": "Metropolitan Germanos's letter defending the Orthodox Church (1929)",
+ "row_ids": [
+  "christian-east_v10-no3-autumn-1929--metropolitan-germanos-letter-to-the-editor-of-the-church-times-1929"
+ ],
+ "work_lines": [
+  62,
+  236
+ ],
+ "in_brief": "Metropolitan Germanos answers a paper, The English Churchman, that had disparaged the Orthodox Churches when the Archbishop of Canterbury's Jerusalem visit was cancelled. He defends friendship with Anglicans, rejects any compromise of doctrine, and reports the Archbishop's welcome in Athens.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Christian East prints the letter as one which the Metropolitan Germanos addressed to the Editor of The Church Times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Weprint belowa letter which the Metropolitan Germanos addressed"
+    },
+    {
+     "line": 65,
+     "words": "to the Editor of The Church Times"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "He is the Germanos of Thyatira who came to London in 1922 as Exarch of the Ecumenical Patriarchate; both he and the letter's writer spoke at Cheltenham.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "christian-east_v10-no1-spring-1929.txt",
+     "line": 870,
+     "words": "Archbishop Germanos is no stranger to us"
+    },
+    {
+     "file": "christian-east_v10-no1-spring-1929.txt",
+     "line": 878,
+     "words": "witness the paper which he réad last autumn to our Church Congress"
+    },
+    {
+     "line": 126,
+     "words": "the declaration of the undersigned at"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The Archbishop of Canterbury's visit to Jerusalem was cancelled, and The English Churchman used the occasion to make what Germanos calls insulting references to the Orthodox Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "On the occasion of the cancellation of His Grace the Archbishop"
+    },
+    {
+     "line": 108,
+     "words": "The English Churchmen profited by the occasion to make insulting"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Germanos asks The Church Times for room to answer The English Churchman, as the representative of the Orthodox Church \"in this country\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "May I hope that you"
+    },
+    {
+     "line": 110,
+     "words": "representative of the Orthodox Church in this"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a letter of reply to a newspaper, refuting the other paper's remarks in four numbered points.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "room in your columns to reply to, and refute"
+    },
+    {
+     "line": 192,
+     "words": "(4) The joy of the Editor in question"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The letter is printed in The Christian East for Autumn 1929, a year the scanned masthead misreads; within it the coming Lambeth Conference is still ahead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "AUTUMN 1949.] | [VoL,"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1929"
+    },
+    {
+     "line": 222,
+     "words": "to the coming Conference of Lambeth"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Germanos writes as an Orthodox churchman who values friendship with Anglicans but says the courtesies neither hide the two churches' doctrinal differences nor involve compromise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "Fraternization in no way contributed to the"
+    },
+    {
+     "line": 179,
+     "words": "But that the Orthodox are the first to reject"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The journal introducing it takes Germanos's side, calling the letter unanswerable and regretting that an Anglican paper's attack made it necessary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "The letter is unanswerable"
+    },
+    {
+     "line": 92,
+     "words": "that it should ever have been"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Germanos points back to the Orthodox Declaration at Lausanne and to his own declaration at the Cheltenham Congress as proof that the Orthodox state their convictions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "The Declaration of the Orthodox at the"
+    },
+    {
+     "line": 127,
+     "words": "the Cheltenham Congress are sufficient"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letter is held here in English, as printed for readers of an Anglican quarterly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "On the occasion of the cancellation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The scan mixes lines from neighbouring text into the fourth point; the words on a \"particular section\" and on Macedonia do not continue the letter.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "the visit as an altogether exceptional"
+    },
+    {
+     "line": 207,
+     "words": "particular section of them"
+    },
+    {
+     "line": 219,
+     "words": "event, which, without doubt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scanned text speaks of the \"sixteenth anniversary\" of the Council of Nicaea, marked in Westminster Abbey four years before; check the page before quoting the number.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "the celebration of the"
+    },
+    {
+     "line": 121,
+     "words": "sixteenth anniversary of the First"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The Christian East, an Anglican quarterly, reprints the letter inside its Chronicle and follows it with a comment on the Anglo-Orthodox rapprochement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "letter is as follows"
+    },
+    {
+     "line": 242,
+     "words": "The opportunity may be taken to emphasize an important point"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the day the letter was written or first printed: lines 19-262 of the Autumn 1929 number"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Friendship without hiding differences",
+   "ref": "Points 1-2",
+   "lines": [
+    103,
+    162
+   ],
+   "anchor": {
+    "line": 136,
+    "words": "If the Orthodox Churches were delighted"
+   },
+   "speaker": "Metropolitan Germanos",
+   "questions": [],
+   "establishes": "Germanos says friendly meetings have not concealed doctrinal differences, and that outward hardship does not make a church \"degraded\".",
+   "limit": "One Orthodox representative's reply in a newspaper quarrel; it answers a hostile Anglican paper and does not list the differences."
+  },
+  {
+   "id": "p2",
+   "label": "Compromise, error and the apostolic tradition",
+   "ref": "Point 3",
+   "lines": [
+    164,
+    190
+   ],
+   "anchor": {
+    "line": 186,
+    "words": "allowed innovations"
+   },
+   "speaker": "Metropolitan Germanos",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He rejects compromise, denies that talks were an Anglo-Catholic party affair, and asks whether error lies with those who kept the apostolic tradition unaltered or those who departed.",
+   "limit": "A claim for his own Church, asserted rather than argued; the words about \"erroneous and corrupt systems\" are the opposing paper's, quoted."
+  },
+  {
+   "id": "p3",
+   "label": "The Archbishop's welcome at Athens",
+   "ref": "Point 4",
+   "lines": [
+    192,
+    236
+   ],
+   "anchor": {
+    "line": 193,
+    "words": "Sorrow when he learns"
+   },
+   "speaker": "Metropolitan Germanos",
+   "questions": [],
+   "establishes": "The Archbishop of Canterbury was received by the Church of Greece in Athens, and Germanos hopes attacks will make both churches work for closer understanding.",
+   "limit": "His hope and report in 1929 print; lines from another page intrude in the scan near lines 207-216."
+  }
+ ]
+}

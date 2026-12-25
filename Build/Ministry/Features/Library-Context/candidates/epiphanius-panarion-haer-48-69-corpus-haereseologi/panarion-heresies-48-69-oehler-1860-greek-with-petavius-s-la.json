@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "epiphanius-panarion-haer-48-69-corpus-haereseologi/panarion-heresies-48-69-oehler-1860-greek-with-petavius-s-la",
+ "file": "epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt",
+ "title": "Epiphanius's Panarion, heresies 47 to 69 (Greek with Petavius's Latin)",
+ "row_ids": [
+  "epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860--panarion-heresies-48-69-greek-and-latin"
+ ],
+ "work_lines": [
+  600,
+  55854
+ ],
+ "in_brief": "Oehler's 1860 printing of part of Epiphanius's Panarion, in Greek with a Latin translation. It describes and answers heresies from the Encratites to the Arians. Epiphanius writes as an opponent, and some opponents' writings survive in his quotations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Epiphanius's Panarion. A heading to a letter about it calls him an Eleutheropolitan of Palestine, once head of a monastery nearby, then bishop of Constantia in Cyprus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "S. EPIPHANII EPISCOPI CONSTANTIENSIS"
+    },
+    {
+     "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+     "line": 12215,
+     "words": "πρὸς ᾿Επιφάνιον Παλαιστινὸν"
+    },
+    {
+     "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+     "line": 12216,
+     "words": "γενόμενόν {ποτε πατέρα μοναστηρίου"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text dates itself as it goes: the twelfth year of Valentinian, Valens and Gratian in the section on the Phrygians, and Valens's thirteenth year in the section on the Manichaeans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1583,
+     "words": "Anni siquidem ad hoc tempus, qui est Valentiniani"
+    },
+    {
+     "line": 33087,
+     "words": "ad. hune annum, qui. est Valentis decimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Karl Holl, editing another volume of Epiphanius in 1915, dates the writing of the Panarion to 375 to 377.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+     "line": 12243,
+     "words": "über die Abfassungszeit des Panarion (375—77)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A heading says Acacius and Paul, presbyters and heads of monasteries in Coele Syria, asked Epiphanius to write against all heresies, and that many others urged him. An epitome Oehler quotes also says they asked.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+     "line": 12218,
+     "words": "παρὰ ᾿Ακακίου καὶ Παύλου"
+    },
+    {
+     "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+     "line": 12220,
+     "words": "περὶ τοῦ κατὰ αἱρέσεων πασῶν γράψαι"
+    },
+    {
+     "line": 494,
+     "words": "ἀξιώσει τινῶν ἀρχιμανδριτῶν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Closing this volume, he asks God that readers already bitten by these errors may be healed, and that those not yet fallen may be taught to avoid them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55852,
+     "words": "nostram lucubrationem legere voluerint"
+    },
+    {
+     "line": 55853,
+     "words": "ut et qui morsibus appeliti sunt persanentur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A numbered catalogue of heresies, each described and then answered. This volume opens with the Encratites, numbered 47, and runs to the Arians, numbered 69.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1010,
+     "words": "quae est haeresis XXVIL, sive XLVII."
+    },
+    {
+     "line": 45174,
+     "words": "quae est haeresis XLIX. sive LXIX."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Epiphanius writes as an opponent. He calls Hieracas a venomous serpent, and says Arius was shaped like a crafty serpent, to deceive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43100,
+     "words": "venenatum hune serpentem constringere"
+    },
+    {
+     "line": 45366,
+     "words": "subdoli serpentes inslar ad fraudem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Some opponents' writings survive here in his quotation. Of Arius he says one letter to Eusebius came into his hands, and he copies it out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45652,
+     "words": "Harum unam, quae ad nostras manus pervenit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Against Origen he says he is content with what Methodius wrote on the resurrection, and copies a long extract from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19233,
+     "words": "contentum me iis esse"
+    },
+    {
+     "line": 27050,
+     "words": "Atque liaec sunt e beati Methodii"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Epiphanius's text is Greek. The Latin printed beside it is the translation of Dionysius Petavius, not Epiphanius's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "AD VETERES LIBROS RECENSUIT ET CUM LATINA"
+    },
+    {
+     "line": 96,
+     "words": "DION. PETAVII INTERPRETATIONE ET INTEGRIS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Franciscus Oehler's Berlin edition of 1860. He revised the Greek but kept Petavius's Latin unchanged even where he corrected the Greek, so the two can disagree.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 509,
+     "words": "Petavii versionem Latinam servavi intactam"
+    },
+    {
+     "line": 510,
+     "words": "ubi Graeca scriptoris verba a me correcta sunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Oehler says the Venice manuscript, which he found by far the most useful, holds only the first book and the first volume of the second.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "Is solum librum Panarii primum et secundi tomum priorem"
+    },
+    {
+     "line": 266,
+     "words": "longe utilissimum fore"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "On Melitius the accounts differ. Epiphanius says he never left the church's faith and took the stricter line on the lapsed. Athanasius says he was convicted of offering sacrifice and other crimes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43668,
+     "words": "sinceramque fidem nihilominus adhaesit"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 24780,
+     "words": "sacrifice to idols, Peter deposed him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Check his sequence of events. He puts the Nicene condemnation of Arius's teaching after Arius's death. Athanasius, in the held volume, has Arius seeking communion after that council had condemned the heresy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 44083,
+     "words": "synodum in urbe Nicaea"
+    },
+    {
+     "line": 44084,
+     "words": "ubi Arii dogma post eius mortem damnatum est"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 24793,
+     "words": "But in the Council of Nicæa, while the heresy was"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 24812,
+     "words": "to me, urging me to admit Arius and his fellows to communion"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is uncorrected machine reading. Greek and Latin pages alternate, footnotes break in, and letters are often misread. Check any wording against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "with the usual Google-OCR errors in the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Oehler says the common text had two large gaps in the section on Origen, and disordered Methodius extracts. He filled the gaps and mended the order from the Venice manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "ampliores lacunas quibus laborant vulgati generis codices"
+    },
+    {
+     "line": 278,
+     "words": "in haeresi Origenianorum pag. 576."
+    },
+    {
+     "line": 283,
+     "words": "dini in eis quae de libro Methodii de Resurrectione excerpta"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Oehler's preface, lines 165-600; the opening and close of the volume; Holl 1915, lines 12205-12250"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "True prophets keep their understanding",
+   "ref": "Panarion 48, chs. 1-4",
+   "lines": [
+    1323,
+    1893
+   ],
+   "anchor": {
+    "line": 1612,
+    "words": "Verus quippe prophela eum sui"
+   },
+   "speaker": "Epiphanius, answering the followers of Montanus",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He holds that God's gifts remain in the church, but that true prophets spoke in possession of their minds. Montanus's sayings, he argues, are those of someone beside himself.",
+   "limit": "One opponent's test of prophecy. The sayings of Montanus and Maximilla are given as Epiphanius quotes them, in order to refute them."
+  },
+  {
+   "id": "p2",
+   "label": "Women as bishops and presbyters among the Pepuzians",
+   "ref": "Panarion 49",
+   "lines": [
+    3343,
+    3501
+   ],
+   "anchor": {
+    "line": 3378,
+    "words": "Apud eosdem mulieres episcopi"
+   },
+   "speaker": "Epiphanius, reporting and answering the Quintillians or Pepuzians",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He reports that this group made women bishops and presbyters, citing Eve, Moses's sister, Philip's daughters and Galatians 3:28. He answers from Genesis and Paul that women may not rule men.",
+   "limit": "A hostile report of one group, resting on what he says he could learn. His answer is one bishop's argument, not evidence of every church's practice."
+  },
+  {
+   "id": "p3",
+   "label": "When to keep the Pasch",
+   "ref": "Panarion 50",
+   "lines": [
+    3505,
+    3766
+   ],
+   "anchor": {
+    "line": 3524,
+    "words": "Sunt inler eos nonnulli qui unam eandemque diem observant"
+   },
+   "speaker": "Epiphanius, answering the Quartodecimans",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Some keep a fixed March date, others the fourteenth day of the moon. He says the church counts the fourteenth, the equinox and the week, and completes the feast on Sunday.",
+   "limit": "His account of the dispute and of church reckoning. It includes polemic against Judaism. The dates for the Passion he reports disagree among themselves."
+  },
+  {
+   "id": "p4",
+   "label": "Repentance after baptism and second marriage",
+   "ref": "Panarion 59",
+   "lines": [
+    13710,
+    14764
+   ],
+   "anchor": {
+    "line": 14007,
+    "words": "baptismum secundam uxorem duxerit, ab illis"
+   },
+   "speaker": "Epiphanius, answering the Cathari (followers of Novatus)",
+   "questions": [
+    "C4.S4",
+    "C4.S5",
+    "C8.S4",
+    "C9.S2",
+    "C6.S6"
+   ],
+   "establishes": "He holds there is one baptism, yet the penitent are received, including those who fell in persecution. Lay people may remarry after a spouse's death; clergy are held to stricter rules.",
+   "limit": "One bishop's view of church rule; he admits clergy in places still have children. He also seems to allow remarriage after a separation for adultery, but Oehler supplied words in that clause, so check it."
+  },
+  {
+   "id": "p5",
+   "label": "The church honours both renunciation and marriage",
+   "ref": "Panarion 61",
+   "lines": [
+    15582,
+    16037
+   ],
+   "anchor": {
+    "line": 15733,
+    "words": "Habet quidem renuntiationem ecclesia, sed non ideo detestandas"
+   },
+   "speaker": "Epiphanius, answering the Apostolics",
+   "questions": [
+    "C10.S1",
+    "C8.S5"
+   ],
+   "establishes": "He says the church has people who own nothing or stay virgins, but does not despise marriage or those who justly hold property and help the needy with it.",
+   "limit": "His ideal of the whole church, set against a small group in Phrygia, Cilicia and Pamphylia. It shows what he commends, not how Christians behaved."
+  },
+  {
+   "id": "p6",
+   "label": "Children who die, the body raised, and marriage",
+   "ref": "Panarion 67, from ch. 4",
+   "lines": [
+    43099,
+    43410
+   ],
+   "anchor": {
+    "line": 43121,
+    "words": "Sed ut de puerulis potissimum agamus"
+   },
+   "speaker": "Epiphanius, answering Hieracas",
+   "questions": [
+    "C3.S7",
+    "C3.S6",
+    "C8.S5"
+   ],
+   "establishes": "Against Hieracas's denial that young children reach the kingdom, he cites the infants of Bethlehem, Wisdom and Jesus blessing children. He then defends the raising of the flesh and honourable marriage.",
+   "limit": "An argument about children who die before understanding; do not read it as a ruling on baptism. Hieracas's position is known here through his opponent.",
+   "read_with": "Lines 42932-42944, where Epiphanius reports Hieracas's views on children, the body and marriage."
+  },
+  {
+   "id": "p7",
+   "label": "The quarrel over the lapsed that became the Melitian schism",
+   "ref": "Panarion 68, ch. 1-3",
+   "lines": [
+    43599,
+    44062
+   ],
+   "anchor": {
+    "line": 43926,
+    "words": "Qui mecum sentiunt, huc ad me veniant"
+   },
+   "speaker": "Epiphanius narrating; a plea and a summons attributed to Peter of Alexandria",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Imprisoned confessors split over receiving those who had sacrificed. Melitius wanted delay and no return to clerical rank; Peter urged mercy at once. Separate churches followed.",
+   "limit": "Told long after the events, and sympathetic to Melitius's motives. Athanasius gives a very different account of how the schism began."
+  },
+  {
+   "id": "p8",
+   "label": "Arius at Alexandria, with two of his letters",
+   "ref": "Panarion 69, ch. 1-8",
+   "lines": [
+    45163,
+    45984
+   ],
+   "anchor": {
+    "line": 45811,
+    "words": "qni antequam gignerelur, sive erearelur"
+   },
+   "speaker": "Epiphanius narrating; then Arius, writing to Eusebius and to Alexander",
+   "questions": [
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "Arius states that the Son is God's creature, made by the Father's will before all ages, and did not always exist. Epiphanius tells how Alexander examined and expelled him.",
+   "limit": "The letters give Arius's side in his words as copied by an opponent. The portrait of Arius's manner and motives is Epiphanius's, and hostile."
+  }
+ ]
+}

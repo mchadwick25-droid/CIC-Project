@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "blair-robertson-philippine-islands-v07-1903/the-philippine-islands-vol-vii-1588-1591-plasencia-s-customs",
+ "file": "blair-robertson_philippine-islands-v07_1903.txt",
+ "title": "The Philippine Islands, Volume VII (1588-1591), with Plasencia's Customs of the Tagalogs",
+ "row_ids": [
+  "blair-robertson_philippine-islands-v07_1903--plasencia-customs-of-the-tagalogs"
+ ],
+ "work_lines": [
+  10,
+  8473
+ ],
+ "in_brief": "Documents on the Philippines, 1588 to 1591, in English translation. They include the Franciscan Plasencia's two accounts of the Tagalogs, one on social customs drawn from elders he chose and one on worship and burial, and Bishop Salazar's petition for ministers, letters to the king and papers on tribute.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints documents of 1588 to 1591 in English: reports, letters, royal decrees and instructions, and Plasencia's two accounts of Tagalog life.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "Contents of Volume VII"
+    },
+    {
+     "line": 58,
+     "words": "Customs of the Tagalogs (two relations). Juan de"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Customs of the Tagalogs is by Juan de Plasencia, a Franciscan; the editors call him one of the first missionaries of his order in the islands.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4369,
+     "words": "Two Relations by Juan de Plasencia"
+    },
+    {
+     "line": 8356,
+     "words": "Juan de Plasencia, who entered the Franciscan"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first account is signed at Nagcarlán on 21 October 1589.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4704,
+     "words": "satisfaction and favor that I could receive. Nagcarlán,"
+    },
+    {
+     "line": 4707,
+     "words": "Fray Juan de Plasencia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Plasencia writes in reply to a letter asking for information about the people; he had held back to check it first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4372,
+     "words": "After receiving your Lordship's letter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "For the first account he says he gathered old and very capable men from different districts, all known to him, and drew it from them after weeding out what he judged foolishness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4376,
+     "words": "I collected Indians from"
+    },
+    {
+     "line": 4378,
+     "words": "the simple truth, after weeding"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He writes to an official he calls your Lordship, and urges that the account be given to the alcaldes-mayor, with an explanation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4372,
+     "words": "After receiving your Lordship's letter"
+    },
+    {
+     "line": 4696,
+     "words": "certainly important that it should be given"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The second account is a missionary's view: it calls the people's sacrifices offerings to the devil and their religious officers priests of the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4786,
+     "words": "to the devil what they had to eat"
+    },
+    {
+     "line": 4833,
+     "words": "The distinctions made among the priests of the devil"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The editors took Plasencia's two accounts from an appendix to Santa Inés's chronicle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8156,
+     "words": "Customs of the Tagalogs_.--This is one of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Blair and Robertson edited and annotated the volume. Frederic W. Morrison of Harvard translated the Customs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "Edited and annotated by Emma Helen Blair"
+    },
+    {
+     "line": 1854,
+     "words": "the sixth, by James A. Robertson; the seventh"
+    },
+    {
+     "line": 1855,
+     "words": "by Frederic W. Morrison, of Harvard"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Customs is read here in English translation; its original was evidently Spanish.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1848,
+     "words": "Plasencia's accounts of the Tagalogs"
+    },
+    {
+     "line": 1855,
+     "words": "by Frederic W. Morrison, of Harvard"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "Domingo de Salazar, bishop of the Philippines, wrote several of the volume's pieces, including a 1588 petition for more ministers, long letters to the king in 1590, and papers on tribute in 1591.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 585,
+     "words": "I, the bishop of the Philipinas, declare"
+    },
+    {
+     "line": 6004,
+     "words": "Fray Domingo_, Bishop of the Philipinas"
+    },
+    {
+     "line": 6976,
+     "words": "From our house, on the twelfth of January"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors summarise some of the 1591 tribute papers instead of printing them in full, and say the rest follows in Volume VIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 538,
+     "words": "we synopsize in our text, as being"
+    },
+    {
+     "line": 550,
+     "words": "document on tributes will be presented in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A footnote advises comparing the whole of the Customs with Miguel de Loarca's Relation in Volume V.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8353,
+     "words": "With this document cf., throughout"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The account describes customs partly altered under Spanish rule, which Plasencia notes himself, and it is a friar's report, not the Tagalogs' own writing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4427,
+     "words": "since the advent of the Spaniards"
+    },
+    {
+     "line": 4369,
+     "words": "Two Relations by Juan de Plasencia"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "for the name of the official Plasencia addresses: lines 4367-4708 and footnotes 25-26 (lines 8353-8367)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Chiefs, nobles, commoners and slaves",
+   "ref": "Customs of the Tagalogs",
+   "lines": [
+    4382,
+    4546
+   ],
+   "anchor": {
+    "line": 4470,
+    "words": "The difference between the _aliping namamahay_"
+   },
+   "speaker": "Juan de Plasencia",
+   "questions": [],
+   "establishes": "Tagalog society had chiefs and three classes; two kinds of dependants, one saleable and one not, which Plasencia says officials wrongly confuse.",
+   "limit": "A friar's summary of what chosen elders told him, for Laguna and the Tagalogs; it describes pre-Christian custom as reported."
+  },
+  {
+   "id": "p2",
+   "label": "Penalties, debt slavery and usury",
+   "ref": "Customs of the Tagalogs",
+   "lines": [
+    4548,
+    4583
+   ],
+   "anchor": {
+    "line": 4577,
+    "words": "usury, which is a great hindrance to baptism"
+   },
+   "speaker": "Juan de Plasencia",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Debts and fines could make people and their children slaves; Plasencia calls the usury a hindrance to baptism and confession that should be reformed.",
+   "limit": "His judgment on a local practice in 1589, not a general church teaching on lending."
+  },
+  {
+   "id": "p3",
+   "label": "Idols, sacrifice and the religious officers",
+   "ref": "Worship of the Tagalogs",
+   "lines": [
+    4710,
+    4907
+   ],
+   "anchor": {
+    "line": 4733,
+    "words": "Among their many idols there was one called"
+   },
+   "speaker": "Juan de Plasencia",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Tagalogs had no temples but feasted in chiefs' houses; worshipped Badhala, sun and moon; offered sacrifices through a catolonan, man or woman.",
+   "limit": "A missionary's account in hostile terms; he calls one tale a fable yet ascribes it to the devil, and reports others as real."
+  },
+  {
+   "id": "p4",
+   "label": "Burial, mourning and the life after death",
+   "ref": "Worship of the Tagalogs",
+   "lines": [
+    4909,
+    4963
+   ],
+   "anchor": {
+    "line": 4935,
+    "words": "These infidels said that they knew that there was another life"
+   },
+   "speaker": "Juan de Plasencia",
+   "questions": [],
+   "establishes": "The dead were buried beside the house and mourned; a living slave was tied beneath a dead warrior. A place of rest for the just and one of punishment were spoken of.",
+   "limit": "Plasencia's report, with Christian words such as paradise and hell; his claim that one belief has vanished is his own."
+  },
+  {
+   "id": "p5",
+   "label": "Bishop Salazar asks for ministers, 1588",
+   "ref": "Relation of the Philipinas Islands",
+   "lines": [
+    585,
+    628
+   ],
+   "anchor": {
+    "line": 602,
+    "words": "ministers fail them, they return to their rites"
+   },
+   "speaker": "Domingo de Salazar, bishop of the Philippines",
+   "questions": [],
+   "establishes": "Many natives are unconverted or uninstructed; without ministers, converts return to old rites, so he asks for more from Spain.",
+   "limit": "A petition to the crown seeking support; its claims about converts are the bishop's."
+  },
+  {
+   "id": "p6",
+   "label": "Chinese converts, cut hair and a mission to China",
+   "ref": "The Chinese and the Parián",
+   "lines": [
+    5818,
+    5906
+   ],
+   "anchor": {
+    "line": 5830,
+    "words": "they would not be allowed"
+   },
+   "speaker": "Domingo de Salazar",
+   "questions": [
+    "C7.S1",
+    "C12.S6"
+   ],
+   "establishes": "Converts had their hair cut and could not go home. Hoping to baptise without this, Dominicans left for China, taken by Chinese Christians, not soldiers.",
+   "limit": "The bishop's own telling to the king in 1590; the Chinese voices are reported by him."
+  },
+  {
+   "id": "p7",
+   "label": "Reason, not arms, for China",
+   "ref": "The Chinese and the Parián",
+   "lines": [
+    5981,
+    6004
+   ],
+   "anchor": {
+    "line": 5996,
+    "words": "we should enter by force of arms"
+   },
+   "speaker": "Domingo de Salazar",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "A Chinese book shows him the force of human reason; he calls it an error to think China should be entered by arms to preach.",
+   "limit": "Spoken of China and the Chinese in one letter; it is not a statement about all the islands."
+  },
+  {
+   "id": "p8",
+   "label": "Who may collect tribute from the uninstructed",
+   "ref": "Bishop's statement on tributes, 12 January 1591",
+   "lines": [
+    6762,
+    6979
+   ],
+   "anchor": {
+    "line": 6811,
+    "words": "thus far been collected from them we are under obligations to restore"
+   },
+   "speaker": "Domingo de Salazar, for himself and theologians of the bishopric",
+   "questions": [
+    "C9.S6",
+    "C10.S6"
+   ],
+   "establishes": "Tribute taken where encomenderos gave neither instruction nor benefit must be restored. Where they had made teaching possible, they may collect a third or a half, on condition of working to provide it.",
+   "limit": "The opinion of one bishop and his theologians, sent to the governor; the city and the encomenderos petitioned against such pressure.",
+   "read_with": "The bishop's fuller conclusions of 18 January 1591, lines 6983-7323"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "benedict-aniane-concordia-regularum-with-ardo-vita/benedict-of-aniane-concordia-regularum-ardo-vita-benedicti-p",
  "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
- "title": "Benedict of Aniane's Harmony of Monastic Rules, with Ardo's Life of Benedict",
+ "title": "Benedict of Aniane's Harmony of Monastic Rules and Book of Rules, with Ardo's Life of Benedict",
  "row_ids": [
   "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851--benedict-of-aniane-concordia-regularum-ardo-vita-benedicti"
  ],
@@ -10,7 +10,7 @@
   28357,
   125348
  ],
- "in_brief": "Two Latin works in one Migne volume: Benedict of Aniane's arrangement of monastic rules around Saint Benedict's, and his disciple Ardo's admiring Life of him. They show Carolingian monastic reform from inside. The held scan is rough.",
+ "in_brief": "Latin works in one Migne volume: Ardo's admiring Life of his teacher Benedict of Aniane, a collection of whole monastic rules, and Benedict's Concordia, which sets passages from other rules beside Saint Benedict's. The held scan is rough.",
  "claims": [
   {
    "id": "c1",
@@ -32,20 +32,28 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The Concordia's preface speaks as Benedict, calling himself last of abbots, and says he gathered the passages of the rules into one book.",
-   "basis": "text",
+   "statement": "The Concordia's preface speaks as Benedict, 'last of abbots'. Menard identifies him as Benedict of Aniane from Ardo's Life, though the Fleury manuscript's title named a Benedict, abbot of Fleury.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 59449,
      "words": "BexevdicTvVs ultimus abbatum"
+    },
+    {
+     "line": 58422,
+     "words": "sancto Benedicto abbati Anianz"
+    },
+    {
+     "line": 58444,
+     "words": "Liber patroni nostri beati Benedicti"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor says Ardo worked on the Life while Louis the Pious was still alive; monks' letter within it puts Benedict's death in February 821.",
+   "statement": "The editor says Ardo worked on the Life while Louis the Pious was still alive; a letter from the monks of Inde, printed at its end, puts Benedict's death in February 821.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -130,13 +138,25 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "The Concordia sets Benedict's Rule first and places beside it passages from other rules that agree with it.",
+   "statement": "Ardo says Benedict made three books: a collection of the Fathers' rules, the Concordia, and a book from the holy teachers' homilies. In the Concordia, Saint Benedict's words come first and agreeing passages follow.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 59478,
-     "words": "placuit omnes ex omnibus"
+     "line": 30897,
+     "words": "Fecit denique librum"
+    },
+    {
+     "line": 30907,
+     "words": "aliorum fultam esse Regulam"
+    },
+    {
+     "line": 30914,
+     "words": "ex sanctorum doctornm homiliis"
+    },
+    {
+     "line": 59486,
+     "words": "beati Benedicti praecederent"
     }
    ]
   },
@@ -156,7 +176,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "Both works are in Latin.",
+   "statement": "The Life, the collection of rules and the Concordia are printed in Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -167,6 +187,10 @@
     {
      "line": 59455,
      "words": "Dum communi utilitati"
+    },
+    {
+     "line": 32248,
+     "words": "CODEX REGULARUM"
     }
    ]
   },
@@ -236,18 +260,26 @@
   },
   {
    "id": "c15",
-   "field": "caution",
-   "statement": "The text dates the start of a new church to 772; an editorial note says 782 should be read.",
+   "field": "relationship",
+   "statement": "Between the Life and the Concordia the volume prints the Codex regularum, a collection of whole rules headed as gathered by Benedict of Aniane, from Holste's edition as reissued in 1759.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 29428,
-     "words": "Anno igitur 772"
+     "line": 32248,
+     "words": "CODEX REGULARUM"
     },
     {
-     "line": 29436,
-     "words": "potius anno 782"
+     "line": 32258,
+     "words": "COLLECTUS OLIM"
+    },
+    {
+     "line": 32261,
+     "words": "Lucz Holstenij"
+    },
+    {
+     "line": 30937,
+     "words": "Eo in cotlice Regulz"
     }
    ]
   },
@@ -272,7 +304,11 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "for when the Concordia was compiled: the editor's prolegomena, lines 58286-59440, and the preface, lines 59446-59600"
+   "looked_in": "for the year the Concordia was compiled: the editor's prolegomena, lines 58286-59440, and the preface with its notes, lines 59446-59640"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "whether Benedict himself gathered every rule printed in the Codex regularum: its title, the opening of its preface and its ending, lines 32248-32330 and 58240-58274"
   }
  ],
  "passages": [
@@ -290,14 +326,15 @@
    },
    "speaker": "Ardo, narrating",
    "questions": [
-    "C7.S5"
+    "C7.S5",
+    "C8.S5"
    ],
    "establishes": "Benedict fasts severely, weeps often from fear of hell, wears poor clothes and is mocked; he judges Benedict's Rule fit for beginners or the weak and aims at harsher ways.",
    "limit": "A disciple's praise of early zeal. Ardo later says Benedict relaxed this rigour as impossible to sustain."
   },
   {
    "id": "p2",
-   "label": "A poor community that refused to be given servants",
+   "label": "A poor community that refused enslaved people as gifts",
    "ref": "Life, ch. 14",
    "lines": [
     29049,
@@ -309,10 +346,9 @@
    },
    "speaker": "Ardo, narrating",
    "questions": [
-    "C8.S3",
-    "C10.S4"
+    "C8.S3"
    ],
-   "establishes": "The monastery grows with gifts and shared labour. Benedict accepts property, but refuses male and female servants offered to it, and orders that they be freed.",
+   "establishes": "The monastery grows with gifts and shared labour. Benedict accepts property, but refuses enslaved men and women (servos ancillasque) offered with it, and orders that they be freed.",
    "limit": "Ardo limits this to that time. It concerns one house's gifts and is not a judgment on slavery as a whole."
   },
   {
@@ -376,7 +412,7 @@
   {
    "id": "p6",
    "label": "The emperor makes one observance for the monasteries",
-   "ref": "Life, chs. 48-50",
+   "ref": "Life, chs. 47-50",
    "lines": [
     30535,
     30690
@@ -414,8 +450,8 @@
    "label": "Why Benedict made a harmony of the rules",
    "ref": "Concordia, preface",
    "lines": [
-    59446,
-    59600
+    59449,
+    59540
    ],
    "anchor": {
     "line": 59471,
@@ -424,7 +460,8 @@
    "speaker": "Benedict of Aniane, in the first person",
    "questions": [],
    "establishes": "He found in other rules the words or sense of Saint Benedict's, and gathered them to show the agreement to monks who thought other rules did not concern them.",
-   "limit": "The compiler's own stated aim. It does not show how the book was received."
+   "limit": "The compiler's own stated aim. It does not show how the book was received.",
+   "read_with": "Life, lines 30897-30919, where Ardo tells how the three books were made"
   }
  ]
 }

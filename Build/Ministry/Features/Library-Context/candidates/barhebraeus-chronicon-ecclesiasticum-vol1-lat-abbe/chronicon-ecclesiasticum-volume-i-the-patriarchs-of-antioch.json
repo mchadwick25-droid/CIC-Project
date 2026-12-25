@@ -309,7 +309,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "On the council of Chalcedon the editors say the chronicle puts events in the wrong order, gives a false reason for the change of place, and shortens the council's definition on purpose.",
+   "statement": "On the council of Chalcedon the editors say the chronicle reverses the order of events, gives a false reason for the change of place, and shortens the council's definition on purpose, though faithfully.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -499,7 +499,7 @@
     "C6.S3",
     "C6.S7"
    ],
-   "establishes": "Marcian summons the council; Dioscorus refuses to sign its definition and is deposed and exiled. The chronicle says the true faith was rejected, churches split, and bishops who gave way ruled by imperial force.",
+   "establishes": "Dioscorus refuses to sign the council's definition, is deposed for not obeying its summons, and is exiled. The chronicle says the true faith was rejected, churches split, and bishops who gave way ruled by force.",
    "limit": "One side's memory, written some eight centuries later. The Catholic editors, who favour the council, dispute its order of events, its date and its account of Dioscorus leaving."
   }
  ]

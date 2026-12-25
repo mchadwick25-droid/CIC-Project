@@ -8,10 +8,10 @@
   "stoglav_stoglav-chu_kozhanchikov1863--the-stoglav-hundred-chapters-the-moscow-church-council-of-2"
  ],
  "work_lines": [
-  889,
+  823,
   10207
  ],
- "in_brief": "Questions from Tsar Ivan and answers from a Moscow church council under Metropolitan Macarius, on worship, clergy, morals and customs. An 1863 Petersburg edition prints a shorter manuscript version with appended passages. Its own notes dispute some rulings.",
+ "in_brief": "Questions from Tsar Ivan and answers from a Moscow church council of 1551 under Metropolitan Macarius, on many church matters. This 1863 Petersburg edition prints a shorter manuscript version with added passages. Its preface leaves the text's genuineness open and its notes reject some rulings; the French translator of 1920 holds the text genuine.",
  "claims": [
   {
    "id": "c1",
@@ -40,6 +40,10 @@
     {
      "line": 826,
      "words": "Въ лта „зНю' мфеяца Февраля въ Кг день быша"
+    },
+    {
+     "line": 1,
+     "words": "в лето 7059), the Hundred Chapters of the Moscow church council"
     },
     {
      "line": 279,
@@ -81,8 +85,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 826,
-     "words": "мфеяца Февраля въ Кг день быша"
+     "line": 827,
+     "words": "вопросы и отвфты мнози о различныхъ многихъ"
     },
     {
      "line": 288,
@@ -97,6 +101,10 @@
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 4741,
+     "words": "Благочестивому царю въ царствующемъ"
+    },
     {
      "line": 4949,
      "words": "разослати къ попамъ свои грамоты съ по"
@@ -166,8 +174,8 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The preface leaves open whether this is the council's genuine act or was later altered to suit the schism, calling the latter not without foundation.",
-   "basis": "editor",
+   "statement": "The 1863 preface leaves open whether this is the council's genuine act or was altered to suit the schism, which it finds not baseless. Duchesne in 1920 concludes the text is authentic.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -177,14 +185,19 @@
     {
      "line": 307,
      "words": "предположене не лишено основательноети уже и пото"
+    },
+    {
+     "file": "stoglav_stoglav-fra_duchesne1920.txt",
+     "line": 471,
+     "words": "En  résumé,  et  c'est  l'opinion  qui  semble  prévaloir"
     }
    ]
   },
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The edition's notes argue that the rulings for crossing with two fingers and the double alleluia are later insertions, although the text states both as rules.",
-   "basis": "editor",
+   "statement": "The 1863 notes call the rulings for crossing with two fingers and for the double alleluia later insertions. Duchesne in 1920 treats both as the council's own decisions, and as mistakes.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -202,13 +215,18 @@
     {
      "line": 5203,
      "words": "православнымъ христяномъ говорити двоегубое ал"
+    },
+    {
+     "file": "stoglav_stoglav-fra_duchesne1920.txt",
+     "line": 1447,
+     "words": "La  réponse  du  concile  sur  le  triple  alléluia  procède  de  la"
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The footnotes argue against Old Believer positions, for instance on beards and the sign of the cross. They are the editors' voice, not the council's.",
+   "statement": "The footnotes argue against Old Believer positions, for instance on beards and the sign of the cross. They are the edition's voice, not the council's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -251,6 +269,29 @@
      "words": "игумена Тосиха Волоцкаго. бывшаго на томъ преж"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Duchesne says this edition follows a seventeenth-century manuscript, later than its preface supposed, and passes on Stephanovitch's finding that it was printed very carelessly, with many faulty readings.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "stoglav_stoglav-fra_duchesne1920.txt",
+     "line": 1676,
+     "words": "un  manuscrit  du  xvne  siècle  (rédaction  courte)"
+    },
+    {
+     "file": "stoglav_stoglav-fra_duchesne1920.txt",
+     "line": 1679,
+     "words": "a  été  faite  avec  uno  grande  négligence"
+    },
+    {
+     "line": 209,
+     "words": "Она — приблизительно можеть быть отнесона къ поло"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -291,7 +332,7 @@
     "C7.S4"
    ],
    "establishes": "It orders the sign of the cross with two fingers, on forehead, chest and shoulders, and curses those who sign otherwise or refuse to venerate icons.",
-   "limit": "The edition's footnote argues this is an insertion; treat the authenticity as disputed."
+   "limit": "The edition's footnote argues this is an insertion foreign to Macarius; Duchesne in 1920 treats it as the council's ruling. It shows a rule and a curse, not what people did."
   },
   {
    "id": "p3",
@@ -309,13 +350,13 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Children are to be baptised in churches by three immersions, not by pouring water, then anointed and clothed, with one godfather or godmother.",
+   "establishes": "Children are to be baptised in churches by three immersions, not by pouring water, then anointed and clothed, with no more than one godfather and one godmother.",
    "limit": "What the council ordered; it shows that pouring was to be stopped, not how common it was."
   },
   {
    "id": "p4",
    "label": "Schools for reading in every town",
-   "ref": "Question and ruling on clergy education",
+   "ref": "Chapters on ordinands and on schools",
    "lines": [
     3281,
     3375
@@ -324,12 +365,12 @@
     "line": 3287,
     "words": "а грамот$ мало ум$ютъ. и святите"
    },
-   "speaker": "The Tsar's question and the council's answer",
+   "speaker": "The council, reporting what ordinands answer",
    "questions": [
     "C12.S3",
     "C8.S7"
    ],
-   "establishes": "Ordinands who read poorly say no one can teach them; the council orders clergy in Moscow and all towns to run schools in their homes.",
+   "establishes": "Poorly lettered ordinands say they could learn only from fathers and masters. The council says Moscow, Novgorod and other towns once had schools, and orders chosen clergy in every town to teach children at home.",
    "limit": "An order for schools in clergy houses; it does not show how many opened."
   },
   {
@@ -346,10 +387,9 @@
    },
    "speaker": "The Tsar's questions and the council's answers",
    "questions": [
-    "C12.S5",
-    "C13.S6"
+    "C12.S5"
    ],
-   "establishes": "Wailing at graves turns to minstrels' games, and midsummer and Christmas-eve night revels are reported; the council orders priests to forbid them.",
+   "establishes": "Graveside wailing turns to dancing with minstrels; night revels occur at midsummer, Christmas and Epiphany eves. The council orders these stopped and the poor fed at commemorations.",
    "limit": "A hostile description of custom by those reforming it, not the villagers' own account."
   },
   {
@@ -358,7 +398,7 @@
    "ref": "Ruling on painters",
    "lines": [
     5276,
-    5400
+    5431
    ],
    "anchor": {
     "line": 5286,
@@ -368,7 +408,7 @@
    "questions": [
     "C2.S8"
    ],
-   "establishes": "Painters are to be humble, sober and chaste, follow good old models, confess often, and be honoured above ordinary people; careless or unworthy ones are barred.",
+   "establishes": "Painters are to be humble, sober and chaste, follow good old models and be honoured; careless ones are barred. They must not depict the Godhead by guesswork: Christ is pictured in the flesh.",
    "limit": "A rule for the craft as the council wished it, not a report of painters' actual conduct."
   },
   {
@@ -387,7 +427,7 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "Captives are to be ransomed from the royal treasury, the cost spread over the land, and almshouses set up in towns for lepers and the infirm.",
+   "establishes": "Captives are to be ransomed from the royal treasury, the cost then spread over the land. Almshouses are to be set up in every town for lepers and the old with nowhere to go.",
    "limit": "A decree and plan; the text does not report its carrying out."
   }
  ]

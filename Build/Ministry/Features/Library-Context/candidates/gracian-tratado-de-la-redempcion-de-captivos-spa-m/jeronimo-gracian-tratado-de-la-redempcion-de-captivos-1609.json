@@ -91,13 +91,21 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "He says he gave the treatise to Clement VIII when he came out of captivity. The printed volume is dated 1609.",
+   "statement": "He says he gave the treatise to Clement VIII on leaving captivity. The captivity account was finished later: it mentions that pope's death and coming to Flanders to print. The title page has 1609.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1849,
      "words": "pa Clemente VIII . luego que vine de"
+    },
+    {
+     "line": 2298,
+     "words": "ítro Señor paral! al Santo Papa Clemente VIII"
+    },
+    {
+     "line": 2301,
+     "words": "modidad, vine a ellos eílados de F1 andes"
     },
     {
      "line": 38,
@@ -108,7 +116,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The latest redemption it reports was in May 1595, so this part was probably written soon after, well before the printing.",
+   "statement": "The latest Trinitarian redemption it reports was in May 1595, so this part was probably written soon after, well before the printing.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -271,7 +279,7 @@
    "label": "The hardships of captives, in body and soul",
    "ref": "Chapter I",
    "lines": [
-    112,
+    115,
     380
    ],
    "anchor": {
@@ -309,8 +317,8 @@
    "label": "Selling church vessels to ransom captives",
    "ref": "Chapter V",
    "lines": [
-    1478,
-    1642
+    1427,
+    1637
    ],
    "anchor": {
     "line": 1570,
@@ -349,7 +357,7 @@
    "ref": "On the captivity of Father Gracián",
    "lines": [
     2049,
-    2108
+    2105
    ],
    "anchor": {
     "line": 2060,
@@ -360,14 +368,14 @@
     "C9.S2"
    ],
    "establishes": "A Spanish renegade confesses, publicly declares himself Christian again and expects death; captives reproach Gracián, who is then heavily ironed.",
-   "limit": "One case as the confessor tells it. It is early modern Tunis, not the early church."
+   "limit": "One case as the confessor tells it. The account stops with the man in irons."
   },
   {
    "id": "p6",
    "label": "Ransoming others, then being ransomed",
    "ref": "On the captivity of Father Gracián",
    "lines": [
-    2108,
+    2107,
     2223
    ],
    "anchor": {
@@ -378,7 +386,7 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "With money entrusted to him he ransoms others; a Jewish merchant, Simón Escanasi, then arranges his own release for 1,300 gold escudos.",
+   "establishes": "With money entrusted to him, and more given secretly by renegades, he ransoms others; a Jewish merchant, Simón Escanasi, then arranges his own release for 1,300 gold escudos.",
    "limit": "His recollection of the dealings and of others' speeches."
   }
  ]

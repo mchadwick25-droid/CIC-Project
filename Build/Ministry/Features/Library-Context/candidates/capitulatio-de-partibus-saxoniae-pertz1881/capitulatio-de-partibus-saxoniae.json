@@ -34,7 +34,7 @@
    "field": "authorship",
    "statement": "The rules speak in a ruler's voice, naming his ban, his envoy and the lord king. The editor treats it as a capitulary of Charles.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 5412,
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The 1883 editor leaves the year open, affirming only that it is older than the 797 Saxon capitulary and falls about 775 to 790.",
+   "statement": "The 1883 editor leaves the year open. He affirms only that it is older than the 797 Saxon capitulary and falls about 775 to 790, when Saxony was not yet subdued.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -77,6 +77,10 @@
     {
      "line": 5246,
      "words": "ipsam anteriorem esse altero Saxonico capitulari"
+    },
+    {
+     "line": 5247,
+     "words": "nondum esset debellata et pacificata"
     }
    ]
   },
@@ -244,7 +248,7 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "A eulogy of Alcuin in the held Migne volume says his letters show his view on relaxing tithes Charles wanted from new Saxon Christians.",
+   "statement": "A eulogy in the held Migne Alcuin says his letters show his view on relaxing new Saxon Christians' tithes. The index says Saxons were not to be harassed by tithes and harsh penalties.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -257,6 +261,11 @@
      "file": "alcuin_opera-omnia-letters_migne-pl100-101_1863.txt",
      "line": 114702,
      "words": "quas a novitiis Christianis Saxonici populi"
+    },
+    {
+     "file": "alcuin_opera-omnia-letters_migne-pl100-101_1863.txt",
+     "line": 121659,
+     "words": "Non erat decimarum exactione et rigore poenarum"
     }
    ]
   },
@@ -300,9 +309,10 @@
    "speaker": "The ruler's law",
    "questions": [
     "C9.S5",
-    "C7.S5"
+    "C7.S5",
+    "C13.S6"
    ],
-   "establishes": "Churches rank above pagan shrines and give asylum. Death is set for violent church robbery or burning, for scorning the Lent fast by eating meat, for killing clergy, and for burning a supposed witch.",
+   "establishes": "Churches rank above pagan shrines and give asylum. Death is set for violent church robbery, church burning, eating meat in Lent out of scorn, killing clergy, and burning or eating a supposed witch.",
    "limit": "Law as laid down, not a record of enforcement. The Lent rule lets a priest consider whether need caused the meat-eating."
   },
   {
@@ -321,14 +331,15 @@
    "questions": [
     "C9.S5",
     "C11.S2",
-    "C7.S5"
+    "C7.S5",
+    "C7.S1"
    ],
    "establishes": "Cremation, hiding to avoid baptism, human sacrifice, plotting with pagans and disloyalty carry death. For such capital crimes done in secret, voluntary confession to a priest and penance, on his testimony, excuse from death.",
    "limit": "It shows what the law threatens; it does not show how often it was applied. Chapters 12 and 13 also cover crimes against a lord."
   },
   {
    "id": "p3",
-   "label": "Land, servants and tithes for the churches",
+   "label": "Land, unfree servants and tithes for the churches",
    "ref": "chapters 15-17",
    "lines": [
     5324,
@@ -341,9 +352,10 @@
    "speaker": "The ruler's law, with a claim that all agreed to the lesser chapters",
    "questions": [
     "C10.S2",
-    "C10.S6"
+    "C10.S6",
+    "C8.S3"
    ],
-   "establishes": "Each church gets a court and two holdings from its people, and a male and female servant per 120. A tenth of fiscal income and of everyone's substance and labour goes to churches and priests.",
+   "establishes": "Each church gets a court and two holdings from its people, and an unfree man and woman per 120. A tenth of fiscal income and of everyone's substance and labour goes to churches and priests.",
    "limit": "A rule for Saxony under this king. It does not show what was collected or how people received it."
   },
   {
@@ -366,8 +378,8 @@
     "C12.S5",
     "C13.S6"
    ],
-   "establishes": "No Sunday assemblies except in need; infant baptism within a year, with fines by rank; fines for vows at springs, trees and groves; church burial for Christian Saxons; diviners and lot-casters handed to clergy.",
-   "limit": "Royal rules with money penalties or orders, showing what was required. They do not show what families actually did."
+   "establishes": "No public assemblies on Sundays except in need; infant baptism within a year; fines for delay, unlawful marriage and vows at springs or trees; church burial for Christian Saxons; diviners handed to churches.",
+   "limit": "Royal rules, showing what was required, not what families actually did. Those unable to pay are to serve the church until the fine is cleared."
   },
   {
    "id": "p5",

@@ -11,7 +11,7 @@
   31,
   17826
  ],
- "in_brief": "Carlo Bascapè, a religious superior who had followed Borromeo, wrote this admiring Latin Life and dedicated it to the Duke of Bavaria in 1592. It tells the archbishop's reforms, conflicts, plague care and death, then his habits. The held scan is badly garbled.",
+ "in_brief": "Carlo Bascapè, a religious superior who saw some of these events, wrote this admiring Latin Life and dedicated it to the Duke of Bavaria in 1592. It tells the archbishop's reforms, conflicts, plague care and death, then his habits. The held scan is badly garbled.",
  "claims": [
   {
    "id": "c1",
@@ -78,6 +78,10 @@
     {
      "line": 70,
      "words": "PALATINO RHENI, VTRIVSQVE"
+    },
+    {
+     "line": 110,
+     "words": "mutuavoluntatcobferuaftiplurimum"
     }
    ]
   },
@@ -131,7 +135,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Bascapè says he will not speak insultingly of anyone, and leaves out some names, even in public matters, for the sake of their descendants or families.",
+   "statement": "Bascapè says he will blame no one insultingly, will excuse where he can, and leaves out some names, even in public matters, for their descendants' or families' sake.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -160,7 +164,7 @@
   },
   {
    "id": "c10",
-   "field": "edition",
+   "field": "relationship",
    "statement": "The book carries an approval by Michael Eiselin, a Jesuit and dean of theology at Ingolstadt, who commends it above all to bishops as a mirror of virtues.",
    "basis": "text",
    "confidence": "Documented",
@@ -217,6 +221,36 @@
      "words": "Language: lat"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the 1592 print from the press of David Sartorius. The place of printing is not legible on the scanned title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "David Sartorius' press; the place of printing is not legible"
+    },
+    {
+     "line": 60,
+     "words": "DAVIDIS SARTORII"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "He was also at the deathbed. He says that he and others at Borromeo's side closed the dead man's eyes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12316,
+     "words": "clauIimus,quoniamcramus a latcrc"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -258,7 +292,7 @@
    "speaker": "Bascapè narrating; a letter of Borromeo is reported",
    "questions": [],
    "establishes": "Bascapè sets out quarrels with magistrates over the bishop's jurisdiction and armed officers, clergy appeals, and resistance to enclosing nuns; critics called Borromeo too severe.",
-   "limit": "A partisan of Borromeo tells both sides' quarrel. The magistrates' and critics' case reaches us only through him."
+   "limit": "A partisan of Borromeo tells both sides' quarrel. Here the magistrates' and critics' case comes only through him."
   },
   {
    "id": "p3",
@@ -273,9 +307,7 @@
     "words": "dimidia circiterhora poft noftisinitium"
    },
    "speaker": "Bascapè narrating",
-   "questions": [
-    "C6.S8"
-   ],
+   "questions": [],
    "establishes": "Members of the Humiliati, angry at reform, plot against Borromeo; one, Farina, fires on him at evening prayer in October 1569. Bascapè reports only a slight mark.",
    "limit": "Told by a devoted biographer. The account's sense of God's protection is his; the scan is rough on names and figures."
   },
@@ -301,22 +333,22 @@
   },
   {
    "id": "p5",
-   "label": "Spectacles, dancing and the city's complaint to Rome",
-   "ref": "Book V",
+   "label": "Carnival shows, games and dances, and what Borromeo put in their place",
+   "ref": "Book II, ch. 14",
    "lines": [
-    9484,
-    9539
+    4304,
+    4364
    ],
    "anchor": {
-    "line": 9511,
-    "words": "iucunditatc cceperunt. De faltationibus"
+    "line": 4308,
+    "words": "ludis,choreis,commcflationibus"
    },
    "speaker": "Bascapè narrating",
    "questions": [
     "C12.S1"
    ],
-   "establishes": "The pope approves Borromeo's disputed measures with some moderation, including limits on shows and feast-day dancing; city leaders then send envoys to Rome against him.",
-   "limit": "The complaint is told by Borromeo's supporter, who stresses the citizens' reluctance. The scan makes some details hard to read."
+   "establishes": "Bascapè deplores public shows, games, dances and feasting before Lent. In 1571 Borromeo set long services, processions and a general communion against them, and drew a very large crowd.",
+   "limit": "A critic's picture of the festivities, by Borromeo's admirer. The crowd's size and motives are his report of one year in Milan."
   },
   {
    "id": "p6",
@@ -339,11 +371,11 @@
   },
   {
    "id": "p7",
-   "label": "Training and keeping the clergy",
-   "ref": "Book VII, chapters on colleges",
+   "label": "Training clergy and choosing men for church posts",
+   "ref": "Book VII, chapters on colleges, clergy studies and benefices",
    "lines": [
     15800,
-    15927
+    16065
    ],
    "anchor": {
     "line": 15889,
@@ -353,15 +385,15 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "He describes colleges for clerics, admission ages and fees, the Oblates, monthly clergy meetings on sacraments, and the claim that ignorant priests gave way to learned ones.",
-   "limit": "The praise of the results is the biographer's judgement; the passage gives no independent measure of them."
+   "establishes": "He describes colleges for clerics, with ages and fees, monthly clergy meetings, and how Borromeo gave church posts: by merit, without favour or canvassing, one to each man.",
+   "limit": "One archbishop's practice, praised by his biographer. The passage gives no independent measure of the results."
   },
   {
    "id": "p8",
    "label": "Burial, public mourning and early veneration",
    "ref": "Book VI, chapter 9",
    "lines": [
-    12338,
+    12320,
     12576
    ],
    "anchor": {
@@ -374,7 +406,7 @@
     "C13.S5"
    ],
    "establishes": "Crowds came to the body and funeral; afterwards people kept his picture, visited the tomb, sought his help and made vows; some critics attacked him after death.",
-   "limit": "Reports of devotion and of benefits received are Bascapè's, written within eight years of the death; they record belief, not proof."
+   "limit": "Reports of devotion and of benefits received are Bascapè's, written some years after the death; they record belief, not proof."
   }
  ]
 }

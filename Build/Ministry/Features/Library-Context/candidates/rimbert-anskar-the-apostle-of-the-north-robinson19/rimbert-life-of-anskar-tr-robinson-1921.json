@@ -177,7 +177,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The miracle stories are told as the writer's witness. Robinson's note cites Kruse's view that Rimbert knew the Herigar episodes had natural causes and left credulous readers to think them miracles.",
+   "statement": "Robinson's note cites Kruse's view that Rimbert knew three of the Herigar stories had natural causes, but, writing for credulous readers, left them to be taken as miracles.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -190,13 +190,70 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The file is OCR of the printed book: page heads, footnotes and misreadings run into the text. Check wording against a page image before quoting.",
+   "statement": "The file is uncorrected scan text of the printed book: page heads and footnotes run into the text, and some letters are misread. Check wording against a page image before quoting.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 6000,
-     "words": "*;.e. 'The Greek word"
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 3919,
+     "words": "LIFE OF ANSKAR . 8s"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The early Latin Life of Rimbert says Rimbert and an unnamed fellow disciple produced the Life of Anskar. Waitz, the 1884 editor, accepts this, while finding one style and spirit throughout.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt",
+     "line": 4794,
+     "words": "pontificis ab ipso Rimberto alioque condiscipulo eius editus"
+    },
+    {
+     "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt",
+     "line": 169,
+     "words": "Rimbertum a condiscipulo esse"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "One manuscript form of the Latin Life was altered after Anskar's time. Robinson notes that names such as Greenland were added to its account of Anskar's papal commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 966,
+     "words": "the Codex archivipublici Monasteriensis"
+    },
+    {
+     "line": 2457,
+     "words": "The names mentioned must have been interpolated at a later"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Robinson identifies the Corbey addressed as the old monastery near Amiens, and says Adam of Bremen wrongly took it for New Corbey on the Weser.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1166,
+     "words": "Corbeja antiqua, which is situated about four miles from"
+    },
+    {
+     "line": 1170,
+     "words": "Adam of Bremen incorrectly identifies this"
     }
    ]
   }
@@ -225,7 +282,7 @@
     "C3.S5"
    ],
    "establishes": "A ninth-century account of a young monk's vision: he seems to die, passes through a fire of purification, then comes before the saints and God's light; a voice promises a martyr's crown.",
-   "limit": "One monk's vision as his disciples report it, not a doctrinal statement. 'Purgatory' renders the fire the Latin chapter list calls ignis purgatorius."
+   "limit": "One monk's vision as his disciples report it, not a doctrinal statement. The Latin text also names the place ignis purgatorius, the purging fire (Waitz's edition, line 1098)."
   },
   {
    "id": "p2",
@@ -233,7 +290,7 @@
    "ref": "Chapters XXVI-XXVIII",
    "lines": [
     4105,
-    4394
+    4391
    ],
    "anchor": {
     "line": 4261,
@@ -282,7 +339,7 @@
     "C4.S5",
     "C7.S1"
    ],
-   "establishes": "In the Schleswig mission many received the sign of the cross as catechumens, attending church, while deferring baptism to the end of life so as to die cleansed.",
+   "establishes": "In the Schleswig mission many were baptised. Many others took the sign of the cross as catechumens and attended church, but put off baptism to the end of life so as to die cleansed.",
    "limit": "One mission town as the writer describes it. It reports the converts' reasoning, not a rule for the wider church."
   },
   {
@@ -291,7 +348,7 @@
    "ref": "Chapter XXXVIII",
    "lines": [
     5442,
-    5546
+    5518
    ],
    "anchor": {
     "line": 5466,
@@ -302,7 +359,8 @@
     "C8.S3"
    ],
    "establishes": "Captives who fled from pagan owners were seized, enslaved and sold by Christians; Anskar, after a vision, had them sought out and freed, and treated the seizure as a great crime.",
-   "limit": "Concerns these Christian captives in the bishop's own diocese. It does not show a judgment on slavery as such."
+   "limit": "Concerns these Christian captives in the bishop's own diocese. It does not show a judgment on slavery as such.",
+   "read_with": "Chapter XV, lines 2598-2606, where Anskar buys Danish and Slav boys to train for God's service, and chapter XXXV, lines 5025-5028, on captives he redeemed."
   },
   {
    "id": "p6",
@@ -310,7 +368,7 @@
    "ref": "Chapters XL-XLI",
    "lines": [
     5565,
-    5830
+    5798
    ],
    "anchor": {
     "line": 5570,

@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "roman-missal-england1843/the-roman-missal-translated-into-the-english-language-for-th",
+ "file": "roman-missal_england1843.txt",
+ "title": "The Roman Missal in English for lay people, with Bishop England's explanation (1843)",
+ "row_ids": [
+  "roman-missal_england1843--the-roman-missal-translated-into-the-english-language-for-2",
+  "roman-missal_england1843--the-roman-missal-translated-into-the-english-language-for"
+ ],
+ "work_lines": [
+  119,
+  36687
+ ],
+ "in_brief": "An 1843 Philadelphia book for lay Catholics, under Bishop England's name: an explanation of church ceremonies, then the Roman Mass texts in English and some Latin, with Vespers. Its editor says he assumes Catholic doctrine and does not argue for it. The scan is often garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page sets 'by the Right Rev'd Doctor England, late bishop of Charleston' after an account of the contents and prefixed explanation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "RIGHT REV’D. DOCTOR ENGLAND,"
+    },
+    {
+     "line": 141,
+     "words": "LATE BISHOP OP CHARLESTON."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The title page and preface do not plainly settle how much of the English wording of the Missal itself is England's own work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "The next part of the work is the translation of the"
+    },
+    {
+     "line": 354,
+     "words": "of his own ; his labour has been to compress"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The book was published in Philadelphia by Eugene Cummiskey in 1843, the year of its copyright entry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "LISHED BY EUGENE CUMMISKEY,"
+    },
+    {
+     "line": 174,
+     "words": "Exrrar» acconding to the Act of Congress"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to lay Catholics, to instruct them about the Mass; the editor also hoped members of other churches would read it and be helped.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "object of the present publication, is to instruct"
+    },
+    {
+     "line": 269,
+     "words": "this work. He was also of opinion that many well"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor says he meant to obey Christ's charge to the apostles and the Council of Trent's order that pastors often explain the Mass to the people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "tops.* And the Council of Trent lays a solemn"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A layman's missal: an explanation of church buildings, vestments and ceremonies, then the Mass texts in English with some Latin, and added Vespers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "The work consists, first, of an historical and"
+    },
+    {
+     "line": 352,
+     "words": "The next part of the work is the translation of the"
+    },
+    {
+     "line": 148,
+     "words": "TOWHIOCN 18 ADDED"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor writes as a Catholic who assumes the Mass is a true propitiatory sacrifice for living and dead, and aims to show its ceremonies are meaningful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "The doctrine of the Roman Catholic Church is"
+    },
+    {
+     "line": 303,
+     "words": "monies are not only not ridiculous"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor says the explanation contains no argument in support of doctrine, and refers readers who want such proofs to other works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 350,
+     "words": "not contain a single argument in support of doctrine."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The explanation covers only the Roman rite, used in most of the western church; the editor notes other Catholic liturgies, some equally ancient, that share the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "The Liturgy in use in this country"
+    },
+    {
+     "line": 432,
+     "words": "others as those of St. Basil"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Mass texts are given in English, with Latin beside parts of them. The editor says the Mass itself is in Latin in the western church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 986,
+     "words": "which it is celebrated. In the Western Church"
+    },
+    {
+     "line": 7461,
+     "words": "mulorum famularumque"
+    },
+    {
+     "line": 7496,
+     "words": "Be mindful O Lord"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The scan is uncorrected: parallel Latin and English columns are often interleaved, words are cut or garbled, and the copyright notice and first page of the preface appear twice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "object of the present publication, is to instruct"
+    },
+    {
+     "line": 256,
+     "words": "object of the present publication, is to instruct"
+    },
+    {
+     "line": 7467,
+     "words": "WE therefore, huinb"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "On the disputed origin of the word Mass, the compiler favours Hebrew, while granting that writers of no less standing derive it from a Latin word for sending away.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 971,
+     "words": "means writers of inferior account, derive the Latin"
+    },
+    {
+     "line": 974,
+     "words": "the impression of the compiler of this essay"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the Canon, lines are lost as well as garbled. The scan jumps from the prayer over the offering to the words over the cup.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7590,
+     "words": "Spreading his Hands over the Oblation"
+    },
+    {
+     "line": 7619,
+     "words": "BIBITE EX EO OMNES"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title page, preface and calendar, lines 100-420 and 4600-5460, for which Latin revision of the Missal was translated"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the book was made and what it will not argue",
+   "ref": "Preface",
+   "lines": [
+    253,
+    398
+   ],
+   "anchor": {
+    "line": 266,
+    "words": "To discharge his duty by obeying those distinct"
+   },
+   "speaker": "The editor in his own voice",
+   "questions": [],
+   "establishes": "States the audience, the Council of Trent's charge to explain the Mass, the plan of explanation then translation, and that doctrine is assumed, not argued.",
+   "limit": "One editor's statement of purpose, printed in 1843; it does not show how laypeople actually used the book."
+  },
+  {
+   "id": "p2",
+   "label": "Altar, images, lights, incense: what the objects meant",
+   "ref": "Explanation, opening",
+   "lines": [
+    438,
+    568
+   ],
+   "anchor": {
+    "line": 527,
+    "words": "VThough God prohibited man from making idols"
+   },
+   "speaker": "The editor explaining the ceremonies",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Explains altar, eastward prayer, lights, statues and incense by literal, figurative and devotional meanings, answering the charge that incense came from pagans.",
+   "limit": "A nineteenth-century Catholic editor's account of origins. The historical claims are his and are not checked here."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Mass stays in Latin",
+   "ref": "Explanation, on the language",
+   "lines": [
+    985,
+    1131
+   ],
+   "anchor": {
+    "line": 1029,
+    "words": "living language be adopted ? With regard to the first,"
+   },
+   "speaker": "The editor explaining the ceremonies",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He says no particular language is needed for validity, but Latin keeps doctrine unchanged and joins nations; books like this and pastors' explanations serve those without it.",
+   "limit": "A defence of the practice by one Catholic editor, printed in 1843 (when he wrote it is not stated), not a record of what Catholics of earlier centuries thought."
+  },
+  {
+   "id": "p4",
+   "label": "The Canon: the offering, the cup, and the saints",
+   "ref": "Canon of the Mass",
+   "lines": [
+    7430,
+    7786
+   ],
+   "anchor": {
+    "line": 7494,
+    "words": "or THE Liviwa."
+   },
+   "speaker": "The priest's prayer in the Mass text",
+   "questions": [
+    "C7.S2",
+    "C7.S7"
+   ],
+   "establishes": "The priest offers for the church and the living, repeats Christ's words over the cup, offers bread and cup to God, and asks help through the saints' merits and prayers.",
+   "limit": "A liturgical text, not an explanation of what worshippers understood. Lines are missing, including words over the bread. Of the prayer for the dead only the Latin ending survives. Check the page."
+  },
+  {
+   "id": "p5",
+   "label": "Good Friday prayers for the church, heretics, Jews and pagans",
+   "ref": "Good Friday",
+   "lines": [
+    16345,
+    16545
+   ],
+   "anchor": {
+    "line": 16506,
+    "words": "ay also for the perfidious Jews"
+   },
+   "speaker": "The church's prayers, with an unsigned direction printed among them",
+   "questions": [
+    "C11.S1",
+    "C11.S2"
+   ],
+   "establishes": "Prayers ask God to recall heretics and schismatics, lift the veil from the hearts of the Jews, called perfidious, and turn pagans from idols. A direction explains why no one kneels for the Jews.",
+   "limit": "Liturgical wording of one translation; it shows what was prayed, not how neighbours were treated. The scan is broken here."
+  },
+  {
+   "id": "p6",
+   "label": "The Mass for the dead at burial",
+   "ref": "Masses for the Dead",
+   "lines": [
+    27594,
+    28135
+   ],
+   "anchor": {
+    "line": 27624,
+    "words": "servant N. which thou hast this day called out"
+   },
+   "speaker": "The church's prayers in the Mass for the Dead",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C12.S5"
+   ],
+   "establishes": "Asks rest and release for the soul; reads of the resurrection; the sequence pictures the day of wrath and pleads for mercy from the Judge.",
+   "limit": "Prayers set for the rite; they show what the liturgy asked, not what each mourner believed. Columns and words are damaged."
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "peter-of-sicily-historia-manichaeorum-seu-paulicia/peter-of-sicily-history-of-the-paulicians-gieseler-1846",
+ "file": "peter-of-sicily_historia-manichaeorum-seu-paulicianorum-grc-lat_gieseler1846.txt",
+ "title": "Peter of Sicily, History of the Paulicians (Gieseler's 1846 Greek and Latin edition)",
+ "row_ids": [
+  "peter-of-sicily_historia-manichaeorum-seu-paulicianorum-grc-lat_gieseler1846--peter-of-sicily-history-of-the-paulicians-gieseler-1846-2",
+  "peter-of-sicily_historia-manichaeorum-seu-paulicianorum-grc-lat_gieseler1846--peter-of-sicily-history-of-the-paulicians-gieseler-1846"
+ ],
+ "work_lines": [
+  703,
+  3861
+ ],
+ "in_brief": "A hostile Greek history of the Paulicians, addressed to the Archbishop of Bulgaria by an envoy who spent nine months at Tephrike. It sets out their teaching and leaders as their opponent saw them. Gieseler's 1846 edition adds a new Latin translation and judges that Peter leaned on Photius, a disputed point.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work carries the name of Peter of Sicily and is addressed to the Archbishop of Bulgaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 727,
+     "words": "PETRE SECULI"
+    },
+    {
+     "line": 732,
+     "words": "Archiepiscopo Bulgariae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Peter says the emperor sent him to Tephrike to exchange captives early in Basil's reign, and that he often talked with the Paulicians there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 788,
+     "words": "cessi, ipso exordio imperii Basilii"
+    },
+    {
+     "line": 794,
+     "words": "Imperata nobis erat captivorum permutatio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says he heard Paulicians boast that they would send some of their own to Bulgaria to draw people from the faith, and so he wrote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 837,
+     "words": "latenti adhue vero tritico se lolium suum superseminare posse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Gieseler dates the writing between 868 and 871, after the embassy and before Chrysocheres' death in 871, reasoning that Peter could not have left out that victory.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "nondum enarrat, ideoque, quum omittere illas"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Gieseler guesses that no archbishop's name appears because none had yet been chosen for Bulgaria when Peter wrote.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Quum enim Archiepiscopus nondum electus esset"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Peter writes as an opponent: he calls the sect most vile, identifies Paulicians with Manichaeans, and praises orthodox emperors for putting them to death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 782,
+     "words": "deterrima secta enarrare"
+    },
+    {
+     "line": 2325,
+     "words": "Quam ob rem religiosissimi et orthodoxi. nostri Imperatores"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a history of the sect's founders and teaching with arguments against them; it closes by promising to treat further teachings later, if God grants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 778,
+     "words": "constitui deinceps de Manichaeorum"
+    },
+    {
+     "line": 3857,
+     "words": "Atque de his quidem satis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "For Mani, Peter says he will set out what Cyril of Jerusalem said in his catecheses together with what he himself had found out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1560,
+     "words": "Caeterum jam tempus est enarrationis initium facere"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Whether Peter used Photius or Photius used Peter was argued: Montfaucon thought Photius drew on Peter; Gieseler judges that Peter followed Photius's first book without naming it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "Montefalconius, qui Photii"
+    },
+    {
+     "line": 320,
+     "words": "Usus igitur est libro, sed temporibus flagi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is Greek. Gieseler revised Matthaeus Rader's Greek text and added a new Latin translation of his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "TEXTUM GRAECUM MATTHAEI RADERI RECOGNOVIT"
+    },
+    {
+     "line": 95,
+     "words": "ET DE INTEGRO LATINE VERTIT"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Gieseler (Göttingen, 1846) says Rader's only earlier edition was very faulty; he corrected what he could and marked changed readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "et admodum mendose"
+    },
+    {
+     "line": 490,
+     "words": "Hac in editione adornanda equidem ita versatus sum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Gieseler knew of only one manuscript, in the Vatican library. Rader worked from a copy that he himself called unsound.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "uno tantum codice bibliothecae Vaticanae servata est"
+    },
+    {
+     "line": 477,
+     "words": "Codicem hune, qui procul dubio apographum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Gieseler holds that Peter is wrong to say the Paulicians really were the same as the Manichaeans.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3879,
+     "words": "neque aliud ex hac repugnantia sequi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Peter himself reports that the Paulicians readily anathematize Mani, though he says they had other, worse teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 959,
+     "words": "Manem et asseclas ejus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Gieseler's preface, lines 143-460, and the dedication and ending, lines 727-860 and 3825-3861, for where Peter wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Peter wrote: the embassy to Tephrike",
+   "ref": "dedication",
+   "lines": [
+    727,
+    862
+   ],
+   "anchor": {
+    "line": 788,
+    "words": "cessi, ipso exordio imperii Basilii"
+   },
+   "speaker": "Peter of Sicily",
+   "questions": [],
+   "establishes": "Peter's own account: sent to exchange captives, he talked with Paulicians and learned more from orthodox residents, then wrote to guard Bulgaria.",
+   "limit": "His own statement of his sources and purpose; an opponent's account addressed to a church leader."
+  },
+  {
+   "id": "p2",
+   "label": "How to meet Paulicians: do not argue unprepared",
+   "ref": "prologue",
+   "lines": [
+    885,
+    968
+   ],
+   "anchor": {
+    "line": 897,
+    "words": "Diaboli malitiis solerter obnititur"
+   },
+   "speaker": "Peter of Sicily",
+   "questions": [
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "Peter tells simple believers to avoid disputing with them, and says they affirm orthodox words while meaning something else.",
+   "limit": "One opponent's advice and description; it shows how he wanted them treated, not how they saw themselves."
+  },
+  {
+   "id": "p3",
+   "label": "Six marks of Paulician teaching, as Peter lists them",
+   "ref": "six heads",
+   "lines": [
+    1318,
+    1518
+   ],
+   "anchor": {
+    "line": 1318,
+    "words": "Primum indicium , quo illi cognoscuntur"
+   },
+   "speaker": "Peter of Sicily reporting the Paulicians",
+   "questions": [
+    "C11.S7",
+    "C7.S2",
+    "C5.S1a"
+   ],
+   "establishes": "Lists two gods, rejection of Mary's honour, of the eucharist, of the cross, of the Old Testament, and of presbyters, with books accepted.",
+   "limit": "A hostile summary, not a Paulician statement; Gieseler's margin notes and damaged print need care."
+  },
+  {
+   "id": "p4",
+   "label": "Constantine receives two books and calls himself Silvanus",
+   "ref": "on Constantine-Silvanus",
+   "lines": [
+    2421,
+    2548
+   ],
+   "anchor": {
+    "line": 2436,
+    "words": "alterum Apostoli, dono dedit Constantino"
+   },
+   "speaker": "Peter of Sicily",
+   "questions": [],
+   "establishes": "Tells how an Armenian, Constantine, got a Gospel and Apostle book from a returning captive and presented himself as Paul's Silvanus.",
+   "limit": "An opponent's origin story, set about six centuries after Paul by his reckoning; not checked here against other witnesses."
+  },
+  {
+   "id": "p5",
+   "label": "Symeon, the stoning of Constantine and later burnings",
+   "ref": "on Symeon-Titus",
+   "lines": [
+    2578,
+    2772
+   ],
+   "anchor": {
+    "line": 2589,
+    "words": "accessit ad locum, comprehendit omnes"
+   },
+   "speaker": "Peter of Sicily",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "An imperial official had Constantine stoned; Symeon later led the sect; an emperor had those who persisted burned.",
+   "limit": "Peter approves the punishments; the telling is his, from the side of the state."
+  },
+  {
+   "id": "p6",
+   "label": "The patriarch questions Gegnaesius-Timothy",
+   "ref": "on Gegnaesius",
+   "lines": [
+    2778,
+    2845
+   ],
+   "anchor": {
+    "line": 2781,
+    "words": "cur orthodoxam fidem abnegasti"
+   },
+   "speaker": "Peter of Sicily, with the patriarch's questions and Gegnaesius's answers",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Peter shows a leader accepting every orthodox formula in a private sense (faith, cross, Mary, communion, church) and being cleared.",
+   "limit": "A narrative told to expose deceit; the dialogue is not a record of the hearing."
+  },
+  {
+   "id": "p7",
+   "label": "A woman asks Sergius why he does not read the Gospels",
+   "ref": "on Sergius",
+   "lines": [
+    3005,
+    3245
+   ],
+   "anchor": {
+    "line": 3068,
+    "words": "non licet haec legere, sed solis sacerdotibus"
+   },
+   "speaker": "Peter narrating; a Paulician woman and the young Sergius speak",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "In Peter's story Sergius says laymen may not read the Gospels; the woman answers that priests hide them from people.",
+   "limit": "A dialogue inside a hostile biography; neither speaker's claim shows what the church's actual rule was."
+  },
+  {
+   "id": "p8",
+   "label": "Splits, imperial death orders, Karbeas and Tephrike",
+   "ref": "after Sergius's death",
+   "lines": [
+    3624,
+    3832
+   ],
+   "anchor": {
+    "line": 3686,
+    "words": "necari jusserunt. Pervenit igitur Imperatoris"
+   },
+   "speaker": "Peter of Sicily",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Tells of the sect's quarrel, emperors ordering adherents killed, violence in return, and the move to Tephrike under Karbeas.",
+   "limit": "A summary by an enemy of the sect; names and order are his."
+  }
+ ]
+}

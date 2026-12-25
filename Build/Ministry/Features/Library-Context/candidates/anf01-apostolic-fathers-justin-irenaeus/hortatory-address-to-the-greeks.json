@@ -257,7 +257,7 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "Harnack dates it between 221 and 302, more likely late in that span, because he finds it using Julius Africanus. He reports that Gaul placed it before 221.",
+   "statement": "Harnack dates it after 221, because he finds it using Julius Africanus, and probably before 302, more likely late in that span. He reports that Gaul placed it before 221.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -281,7 +281,7 @@
   {
    "id": "c16",
    "field": "place",
-   "statement": "Maran holds that Justin wrote it at Rome, early in Antoninus's reign. Harnack rules out Egypt, Rome and Italy, and points to Greece proper or Asia Minor.",
+   "statement": "Maran holds that Justin wrote it at Rome, probably early in Antoninus's reign. Harnack rules out Egypt, Rome and Italy, and points to Greece proper or Asia Minor.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [

@@ -72,7 +72,7 @@
    "field": "transmission",
    "statement": "Goodspeed (1914) says the text stands in the Arethas manuscript, Paris Greek 451, written by Baanes in 914 and corrected by Arethas, and that all other manuscripts of it go back to that one.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
@@ -188,7 +188,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "This is an advocate's case. He says no slave has made such charges against Christians, even falsely; the letter from Gaul in Eusebius reports heathen servants who, in fear of torture, did.",
+   "statement": "An advocate's case. He says no slave has accused Christians of murder or eating human flesh, even falsely; the letter from Gaul in Eusebius reports heathen servants who, fearing torture, falsely did so.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -454,7 +454,7 @@
     "C13.S4",
     "C2.S7"
    ],
-   "establishes": "God made angels free and gave them charge of parts of creation. The ruler of matter and others fell; giants came from angels and virgins; the giants' souls are wandering demons.",
+   "establishes": "God made angels free and gave them charge of parts of creation. The ruler of matter governed his charge wickedly; others desired virgins, and giants were born. The giants' souls are wandering demons.",
    "limit": "One writer's account, which he grounds in the prophets and sets beside poets and philosophers. His term here is \"ruler of matter\". It should not be taken as every Christian's view."
   },
   {

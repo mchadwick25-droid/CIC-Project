@@ -241,7 +241,7 @@
   {
    "id": "c14",
    "field": "dependency",
-   "statement": "The editors of the first part say the author summarises different, even contradictory, writers without working them into a new account. They judged that part's facts mostly known from elsewhere.",
+   "statement": "The editors of one fascicle of the first part say the author summarises different, even contradictory, writers without working them into a new account. They judged that fascicle's facts mostly known from elsewhere.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -422,7 +422,7 @@
     "C11.S4"
    ],
    "establishes": "Heraclius likens this people to evening, neither lit by Christ nor sunk in idolatry. The bishops recall Abraham's blessing of Ishmael and call their rule inevitable. He first orders defence or tribute, then resumes war.",
-   "limit": "Speeches about a Byzantine council, reported by a later eastern writer."
+   "limit": "Speeches at a Byzantine council, as a later eastern compiler reports them. They show how his church's history remembered the conquest, not the exact words spoken."
   },
   {
    "id": "p8",

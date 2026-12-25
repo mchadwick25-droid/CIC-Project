@@ -291,7 +291,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The Latin notice, taken from Gallandi's library, is badly scanned. It appears to say that Combefis printed eight orations under Amphilochius's name, and that only five were selected here.",
+   "statement": "The Latin notice, taken from Gallandi's library, is badly scanned. It appears to say that Combefis printed eight orations under Amphilochius's name, and that the notice's own editor chose only five.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

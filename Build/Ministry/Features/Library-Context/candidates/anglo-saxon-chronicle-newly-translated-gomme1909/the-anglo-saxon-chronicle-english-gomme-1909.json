@@ -10,7 +10,7 @@
   987,
   14202
  ],
- "in_brief": "Year-by-year annals of English affairs, translated by Gomme mainly from the Parker manuscript with extracts from others. Many hands wrote them, much of it long after the events. Gomme says the early dates cannot be trusted for exactness. The Peterborough copy runs to 1154.",
+ "in_brief": "Year-by-year annals of English affairs, translated by Gomme mainly from the Parker manuscript with extracts from others. Many hands wrote them, with later insertions in the earlier part. Gomme says the bare early annals cannot be trusted for exact dates. The Peterborough copy runs to 1154.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Gomme says the Parker manuscript is written in thirteen or fourteen hands, with later insertions in the earlier part, and that from 892 the entries are probably contemporary.",
+   "statement": "Gomme says the Parker manuscript is in thirteen or fourteen hands, with later insertions in the earlier part. Entries from 892, to an end year garbled in this scan, are probably contemporary.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -253,21 +253,21 @@
   {
    "id": "p1",
    "label": "Columba and the Picts, and Iona's abbot",
-   "ref": "Annal 565 (Parker MS)",
+   "ref": "Annal 565 (Parker MS, later hand)",
    "lines": [
     1814,
-    1846
+    1894
    ],
    "anchor": {
     "line": 1816,
     "words": "days Gregory sent us baptism"
    },
-   "speaker": "The annalist",
+   "speaker": "A later hand in the Parker manuscript",
    "questions": [
     "C6.S1"
    ],
    "establishes": "Columba converts the northern Picts and builds a monastery on Iona; the southern Picts had been baptised earlier by Ninias; Iona's abbot, not a bishop, stands over the Scottish bishops.",
-   "limit": "An entry written long after the events, in an annal that mixes a king's accession with church news."
+   "limit": "Gomme's note says this entry was added by a later hand. The first entry said only that Columba came from the Scots to teach the Picts and built a monastery on Iona."
   },
   {
    "id": "p2",
@@ -355,9 +355,7 @@
     "words": "If anyone wishes to know what kind of man he was"
    },
    "speaker": "A writer who says he had looked on the king and lived at his court",
-   "questions": [
-    "C16.S1"
-   ],
+   "questions": [],
    "establishes": "He sets wisdom, church building, monks and good peace beside sternness, imprisonments, heavy taking of money and forest laws, and prays for the king's soul.",
    "limit": "A single observer's judgement, with moral aim: the writer says good men should follow the good and flee the evil."
   },
@@ -370,8 +368,8 @@
     14005
    ],
    "anchor": {
-    "line": 13972,
-    "words": "and they said"
+    "line": 13974,
+    "words": "openly that Christ and his saints were asleep"
    },
    "speaker": "The Peterborough continuator",
    "questions": [

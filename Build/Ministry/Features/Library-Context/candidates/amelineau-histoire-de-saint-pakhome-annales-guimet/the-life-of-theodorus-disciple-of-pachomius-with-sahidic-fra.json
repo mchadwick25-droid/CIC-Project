@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "transmission",
-   "statement": "Amélineau knew the Bohairic Life from one Vatican manuscript. Its beginning is lost, and it stops inside a letter of Athanasius about Theodore's death.",
+   "statement": "Amélineau knew the Bohairic Life from one Vatican manuscript. Its beginning is lost, and it stops inside a letter of Athanasius about Theodore's death, only a leaf or two short, he thinks.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -206,6 +206,10 @@
      "words": "HISTOIRE DE SAINT PAKHÔME"
     },
     {
+     "line": 4,
+     "words": "Publication Date: 1889 (title page"
+    },
+    {
      "line": 435,
      "words": "1° une Vie de Pakhôme en copte memphitique"
     }
@@ -225,6 +229,36 @@
     {
      "line": 4787,
      "words": "les mœurs de ces célèbres"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Amélineau says that when Theodore had Pachomius's history written, he brought in as much of his own story as he could.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2356,
+     "words": "comme Théodore en faisant écrire l’histoire"
+    },
+    {
+     "line": 2357,
+     "words": "y avait fait entrer la sienne propre le plus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Library's note on the held file says only its French can be used. The Coptic printed beside it is scrambled by the scan and cannot be quoted or searched.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Coptic text is garbage"
     }
    ]
   }
@@ -249,8 +283,8 @@
    "label": "Duke Artemius surrounds Phbow looking for Athanasius",
    "ref": null,
    "lines": [
-    15194,
-    15431
+    15154,
+    15432
    ],
    "anchor": {
     "line": 15285,
@@ -270,7 +304,7 @@
    "ref": null,
    "lines": [
     15891,
-    16042
+    16046
    ],
    "anchor": {
     "line": 15892,
@@ -279,10 +313,9 @@
    "speaker": "Theodore, quoting Athanasius; then the narrator",
    "questions": [
     "C5.S1a",
-    "C5.S1c",
     "C5.S6b"
    ],
-   "establishes": "Theodore praises the letter on the number of the Scriptures, warns against heretics' invented books, and has it put into Egyptian for the monastery.",
+   "establishes": "Theodore praises the letter on the number of the Scriptures, warns against books made by heretics, says the Gospels are always in the brothers' hands, and has the letter put into Egyptian.",
    "limit": "The list of books is not given in these lines. It shows one monastery's reception of the letter."
   },
   {
@@ -290,7 +323,7 @@
    "label": "Theodore tells the brothers to write down Pachomius's life",
    "ref": null,
    "lines": [
-    16540,
+    16409,
     16881
    ],
    "anchor": {
@@ -300,10 +333,9 @@
    "speaker": "Theodore; then the narrator",
    "questions": [
     "C16.S2",
-    "C16.S1",
-    "C6.S9"
+    "C16.S1"
    ],
-   "establishes": "Theodore argues from Scripture that honouring Pachomius glorifies God's Spirit, and interpreter brothers write what they hear, so it is not lost.",
+   "establishes": "Theodore tells Pachomius's life, partly from Pachomius's own mouth, and argues from Scripture that it should be written. Brothers who interpreted for him write down what they heard.",
    "limit": "This is the community's own story of how its memory was written; it does not identify the surviving text with that writing."
   },
   {
@@ -312,7 +344,7 @@
    "ref": null,
    "lines": [
     16883,
-    17075
+    17104
    ],
    "anchor": {
     "line": 16886,
@@ -320,11 +352,10 @@
    },
    "speaker": "Narrator; Theodore and Horsiisi speak",
    "questions": [
-    "C10.S1",
-    "C10.S6"
+    "C10.S1"
    ],
-   "establishes": "Theodore fears property will make monks fall; Horsiisi answers that God blessed and enlarged the community; Theodore weeps and prays at Pachomius's tomb.",
-   "limit": "A tension inside one monastic community as its hagiography tells it, not a general teaching on wealth."
+   "establishes": "Theodore fears possessions will make many fall; Horsiisi answers that God enlarged the community and has power over its future; Theodore weeps and prays where Pachomius is buried.",
+   "limit": "A tension inside one monastic community as its hagiography tells it, not a general teaching on wealth. The translator was unsure how to read part of Horsiisi's answer."
   },
   {
    "id": "p5",
@@ -370,19 +401,19 @@
    "label": "Theodore calls the monastery heads to stop saying 'mine'",
    "ref": null,
    "lines": [
-    20149,
+    20148,
     20366
    ],
    "anchor": {
     "line": 20182,
     "words": "Ce couvent est à moi"
    },
-   "speaker": "A leader, evidently Theodore (inferred); the abbots reply",
+   "speaker": "Theodore, named in the vision scene; the abbots reply; then the narrator",
    "questions": [
     "C6.S1"
    ],
    "establishes": "He rebukes abbots who claim monasteries as their own; they submit, he visits their houses and, following a vision, moves leaders between them.",
-   "limit": "A Sahidic fragment with no full opening; that the speaker is Theodore rests on the context."
+   "limit": "A Sahidic fragment that breaks off, with words missing before the rebuke. It is one community's story of its leader, told by admirers."
   }
  ]
 }

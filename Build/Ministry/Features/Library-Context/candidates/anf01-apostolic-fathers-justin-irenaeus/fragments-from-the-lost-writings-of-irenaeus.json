@@ -246,7 +246,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "In fragment III the sentence on lengths of fasting is disputed. ANF reads one day, two, more, or forty; McGiffert reads a single day counted as forty hours.",
+   "statement": "In fragment III the sentence on lengths of fasting is disputed. ANF reads one day, two, more, or forty. McGiffert reads one, two or more, while some count forty hours as their day.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -327,7 +327,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Some pieces overlap, so they are not separate witnesses. XLII closely repeats IX, XLV is almost identical with XXV, and LIII is a shorter form of LIV, which seems interpolated in places.",
+   "statement": "Some pieces repeat others. XLII closely matches IX, XLV is almost identical with XXV, and LIII is a shorter form of LIV, which seems interpolated in places.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-10-lat/the-ecthesis-of-the-emperor-heraclius-638-latin-and-greek-as",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt",
+ "title": "The Ecthesis of the emperor Heraclius, as read at the Lateran Council of 649",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901--ecthesis-heraclii"
+ ],
+ "work_lines": [
+  100067,
+  100719
+ ],
+ "in_brief": "A statement of faith in Heraclius's name. It forbids teaching either one or two operations in Christ, yet confesses one will. It survives here in the acts of the 649 Lateran council, which condemned it, with Latin and damaged Greek printed together.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a formal exposition of the orthodox faith issued in the emperor's name, ending with the emperor's own subscription.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100125,
+     "words": "Expofitio orthodoxe fidei, fafa a Deo"
+    },
+    {
+     "line": 100713,
+     "words": "Heraclius fidelis in Jefu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "At the 649 council Bishop Deusdedit of Cagliari says it was written in the name of the then emperor Heraclius by opponents of the orthodox faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99709,
+     "words": "Deufdedit venerabilis epifcopus Caralitane"
+    },
+    {
+     "line": 100067,
+     "words": "memorata e&hefis, que in nomine tunc"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Pagi, printed in this volume, quotes Heraclius telling Pope John it was not his: Sergius composed it and asked him to issue it under his name, and he agreed. Hefele calls Sergius's authorship uncontested.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 73363,
+     "words": "Cum Sergius E&hefim non fuo"
+    },
+    {
+     "line": 73367,
+     "words": "inquits son eff meas neque enim ego"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 3465,
+     "words": "That  Sergius  was  its  composer  is  uncontested"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume heads Sergius's synod confirming it 639, but a note argues for late 638, before Sergius died.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71290,
+     "words": "domini pcxxxrx. (1) fub pontificatu"
+    },
+    {
+     "line": 71317,
+     "words": "Sergius oblit IndiQione XII."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It says it was issued because a dispute had arisen among some over the question of operation in Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100130,
+     "words": "propter emerfam ab"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It forbids anyone to say or teach one or two operations in Christ. \"One\", it says, was used by some fathers but alarms hearers; \"two\" offends many and was used by none.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100474,
+     "words": "nullo modoconcedentes"
+    },
+    {
+     "line": 100504,
+     "words": "unius quidem operationis vox licet"
+    },
+    {
+     "line": 100509,
+     "words": "Similiter au"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It nevertheless confesses one will of the Lord Jesus Christ, rejecting the idea of two opposed wills.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100526,
+     "words": "duas confiteamur voluntates"
+    },
+    {
+     "line": 100585,
+     "words": "voluntatem domini noftri Jefu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It claims the five general councils, cites Cyril for the one incarnate nature, and anathematizes Arius, Nestorius, Eutyches, Origen and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100447,
+     "words": "ficut Cyrillus magnus fapuit"
+    },
+    {
+     "line": 100609,
+     "words": "anathematizamus, precipue"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "It urges all Christians to think and glorify God in this way, adding and taking away nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100623,
+     "words": "hortamur omnes Chriftianos fic"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "At the 649 council a notary read it in Latin translated from Greek; this volume prints Greek and Latin together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100118,
+     "words": "de Graco in"
+    },
+    {
+     "line": 71275,
+     "words": "Extat Grace nunc primum"
+    },
+    {
+     "line": 100122,
+     "words": "relegit in bis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The copy here is in the Latin and Greek acts of the Lateran council under Pope Martin, which anathematized it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100115,
+     "words": "Exthefis quondam Heraclii imperatoris"
+    },
+    {
+     "line": 115954,
+     "words": "& impiam ecthefin vel impiifimum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The acts report that Sergius and Pyrrhus, once bishops of Constantinople, confirmed it, and Cyrus of Alexandria too, and that the papal archive held their documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100725,
+     "words": "& ea quz pro confirmatione memorate"
+    },
+    {
+     "line": 100759,
+     "words": "habere dignofcimur : fed & epiftolam Cyri"
+    },
+    {
+     "line": 100964,
+     "words": "Iphus & nos fufcepimus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Mansi's tenth volume in the 1901 Welter facsimile of the eighteenth-century collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Sacrorum conciliorum nova et amplissima collectio"
+    },
+    {
+     "line": 4,
+     "words": "Publisher: Paris, H. Welter (facsimile"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is rough, uncorrected scan; the Greek is garbled and columns are interleaved. Check any quotation against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Provenance note: Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Hefele places the Ecthesis between September and December 638, from Pope Martin's dating at the 649 council and Sergius's death that December.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 3499,
+     "words": "twelfth  year  of  indiction  was  declared  by  Pope  Martin"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 3503,
+     "words": "necessarily  be  placed  between  September  and  December  638"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The volume's notice says the Greek is now printed for the first time, from a Barberini manuscript sent from Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71275,
+     "words": "Extat Grace nunc primum ex MS.C"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Ecthesis text (lines 100125-100719) and the editors' notice (lines 71255-71345)."
+  },
+  {
+   "field": "audience",
+   "looked_in": "whom the emperor first addressed it to, beyond the exhortation: text and subscription (lines 100125-100719), editors' notice (lines 71255-71345)."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The faith in the Trinity and the one incarnate Christ",
+   "ref": "Opening confession",
+   "lines": [
+    100125,
+    100466
+   ],
+   "anchor": {
+    "line": 100164,
+    "words": "Credimus in Patrem & Filium"
+   },
+   "speaker": "The document, in the emperor's name (\"we\")",
+   "questions": [
+    "C2.S3",
+    "C6.S7"
+   ],
+   "establishes": "An emperor's document states the Trinity, then one Christ, perfect God and perfect man, with Mary as Mother of God.",
+   "limit": "An official statement, not ordinary belief; the Latin here is a translation read in 649, and the Greek column is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Silence on one or two operations, and one will",
+   "ref": "Central ruling",
+   "lines": [
+    100466,
+    100719
+   ],
+   "anchor": {
+    "line": 100504,
+    "words": "unius quidem operationis vox licet"
+   },
+   "speaker": "The document, in the emperor's name",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The emperor's ruling bans both \"one\" and \"two operations\", confesses one will, and anathematizes named teachers.",
+   "limit": "This shows what was ordered, not whether it was obeyed; the 649 council that preserves it condemned it.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Sergius's synod confirms it and sets penalties",
+   "ref": "Acts of the Constantinople synod under Sergius",
+   "lines": [
+    100857,
+    101080
+   ],
+   "anchor": {
+    "line": 100964,
+    "words": "ya: Iphus & nos fufcepimus"
+   },
+   "speaker": "Patriarch Sergius and his synod, as read at the 649 council",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The synod says it matches apostolic preaching and orders suspension or exclusion for anyone teaching one or two operations.",
+   "limit": "The synod's own decree, read in Rome by opponents who were preparing to condemn it."
+  }
+ ]
+}

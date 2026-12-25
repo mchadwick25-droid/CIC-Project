@@ -182,7 +182,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "The preface hopes others will go further in the footsteps of Abraham Rogerius and himself among Hindus. It says he searched many writings, including day registers and maps.",
+   "statement": "The preface hopes others will go further in the footsteps of Abraham Rogerius and himself among those he calls heathen. It says he searched many writings on religion, and also had day registers and maps.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -251,9 +251,9 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "School and attendance figures are not a measure of full membership: at Telipole he had often had 2,000 hearers, but communicants had risen only to about 30 when he left.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Attendance figures do not count communicants. At Telipole he had often had 2,000 hearers, while the communicants, fifteen in April 1661, had grown to some thirty when he left.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 54086,
@@ -419,7 +419,7 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "Fonseca asks whether Christ was then baptised in his own name. He is told that Christ was baptised as mediator, and that Father, Son and Spirit are one being with none greater or less.",
+   "establishes": "Fonseca objects that Christ, if baptised in the name of Father, Son and Spirit, was baptised in his own. The answer: he was baptised as mediator; the Father is first, but none is greater.",
    "limit": "The minister's own report of the exchange, including his statement that the questioner was satisfied."
   }
  ]

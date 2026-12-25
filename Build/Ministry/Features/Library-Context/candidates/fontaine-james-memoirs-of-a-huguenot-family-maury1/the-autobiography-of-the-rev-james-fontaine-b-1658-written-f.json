@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "fontaine-james-memoirs-of-a-huguenot-family-maury1/the-autobiography-of-the-rev-james-fontaine-b-1658-written-f",
+ "file": "fontaine-james_memoirs-of-a-huguenot-family_maury1853.txt",
+ "title": "The autobiography of the Rev. James Fontaine, written for his children",
+ "row_ids": [
+  "fontaine-james_memoirs-of-a-huguenot-family_maury1853--autobiography-of-the-rev-james-fontaine",
+  "fontaine-james_memoirs-of-a-huguenot-family_maury1853--autobiography-of-the-rev-james-fontaine-2"
+ ],
+ "work_lines": [
+  535,
+  9247
+ ],
+ "in_brief": "In 1722 a Huguenot refugee wrote for his children about their ancestors and his own life: preaching to neighbours, prison, the dragoons of 1685, escape by sea and years in England and Ireland. It is read here in Ann Maury's 1853 English version.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "James Fontaine, born at Jenouille on 7 April 1658, wrote this account of his family and his own life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 569,
+     "words": "I,  James  Fontaine,  have  commenced  writing"
+    },
+    {
+     "line": 1522,
+     "words": "I  was  born  at  Jenouille."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "He began writing on 26 March 1722, aged sixty-four, and finished a second handwritten copy on 21 June 1722.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 570,
+     "words": "for  the  use  of  all  my  children,  on  the  twenty-sixth"
+    },
+    {
+     "line": 9219,
+     "words": "finished  it  this  twenty-first  day  of  June"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He wrote for his children, hoping the examples of their forebears would move them to hold to the reformed religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 570,
+     "words": "for  the  use  of  all  my  children"
+    },
+    {
+     "line": 588,
+     "words": "whom  they  worshipped  at  the  risk  of  their  lives"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His children had shown deep interest when he told them of his adventures and ancestors, so he used his leisure to record them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "Whenever  I  have  1  (dated  my  own  adventures"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A family memoir: ancestors first, then his own life, with the meetings he led, prison, the dragoons of 1685, escape by sea, and years in England and Ireland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1513,
+     "words": "I  have  now  arrived  at  the  history  of  my  own  life"
+    },
+    {
+     "line": 2233,
+     "words": "duty  to  invite  them  to  join  me  in  my  family  devotions"
+    },
+    {
+     "line": 3825,
+     "words": "The  year  1685  opened  with  a  bitter  spirit"
+    },
+    {
+     "line": 4511,
+     "words": "That  very  evening,  the  30th  November,  1685"
+    },
+    {
+     "line": 8618,
+     "words": "I  determined  to  take  up  my  abode  for  the  future"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "For events before his time he relies on his mother, his older brothers and his aunt Bouquet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 601,
+     "words": "I  have  gained  the  knowledge  of  those  events"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The voice is a French Protestant refugee's, strongly opposed to Roman Catholic practice and to the French king's persecution.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4362,
+     "words": "In  the  month  of  October,  1685,  the  edict  of  Nantes"
+    },
+    {
+     "line": 5471,
+     "words": "I  held  in  abhorrence  all  the  practices"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Ann Maury's book, published in New York in 1853, says it is translated and compiled from Fontaine's autobiography and other family manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "TRANSLATED  AND  COMPILED  FROM  THE  ORIGINAL"
+    },
+    {
+     "line": 150,
+     "words": "NEW-YORK  :  GEORGE  P.  PUTNAM"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The 1853 preface says part of the book had been published earlier, was taken by many for fiction, and is drawn entirely from family manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "family,  part  of  which  was  published  some  years  ago"
+    },
+    {
+     "line": 287,
+     "words": "many  supposed  it  to  be  a  work  of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Fontaine says he made a second copy word for word in his own hand, because two sons wished to keep the copy written in his own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9212,
+     "words": "induced  me  to  write  a  second  copy"
+    },
+    {
+     "line": 9218,
+     "words": "I  have  copied  it  word  for  word  from  the  other"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Some notes at the foot of the pages are the 1853 editor's, not Fontaine's, including accounts of the dragoonings and of the Revocation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6515,
+     "words": "coincidence  that  my  father,  James  Maury"
+    },
+    {
+     "line": 4163,
+     "words": "The  last  measure  adopted  was  that  which  has  been"
+    },
+    {
+     "line": 4371,
+     "words": "*  Surely  this  act  has  been  incorrectly  termed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He writes in old age, decades after the events of 1685, with a strong sense of God's providence directing them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 570,
+     "words": "for  the  use  of  all  my  children,  on  the  twenty-sixth"
+    },
+    {
+     "line": 4527,
+     "words": "be  taken  alive.  Thanks  be  to  God"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "He probably wrote in Dublin: he settled there to keep a school, and gave the school up only in September 1721, some months before he began.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8623,
+     "words": "city  of  Dublin,  and  to  try  to  maintain  my  family"
+    },
+    {
+     "line": 9171,
+     "words": "school  until  the  month  of  September,  in  the  same  year"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "what language Fontaine wrote in: title page and preface, lines 115-305, and the opening and close of the memoir, lines 535-615 and 9180-9247"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "which of his two handwritten copies the English was made from: title page and preface, lines 115-305, and the close of the memoir, lines 9200-9247"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A neighbour recants and returns",
+   "ref": "Chapter IV",
+   "lines": [
+    2313,
+    2386
+   ],
+   "anchor": {
+    "line": 2356,
+    "words": "As  soon  as  he  heard  of  my  return  home"
+   },
+   "speaker": "Fontaine, with words of the archers who seized the mason",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "A mason, seized for leading worship and threatened with hanging on the way to prison, renounces Calvin's errors, falls into despair, is comforted by Fontaine with Peter's example, and abjures his abjuration.",
+   "limit": "One case as Fontaine tells it years later; the arguments put to the man are reported, and Fontaine was not there."
+  },
+  {
+   "id": "p2",
+   "label": "Prayer as armour in prison",
+   "ref": "Chapter V",
+   "lines": [
+    2701,
+    2746
+   ],
+   "anchor": {
+    "line": 2709,
+    "words": "I  soon  found  the  advantage  of  the  plan  of  praying"
+   },
+   "speaker": "Fontaine",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Held with country people, he prays aloud so as to answer the arguments that a bishop's chaplain uses on them.",
+   "limit": "His own account of his own method, in one prison."
+  },
+  {
+   "id": "p3",
+   "label": "Should Protestants take up arms?",
+   "ref": "Chapter VIII",
+   "lines": [
+    3836,
+    3901
+   ],
+   "anchor": {
+    "line": 3856,
+    "words": "I  pointed  out  to  them  what  I  considered"
+   },
+   "speaker": "Fontaine, with the ministers' rebuke reported",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The young Fontaine urges armed resistance; ministers and elders rebuke him, saying the Gospel permits at most flight.",
+   "limit": "A disagreement told by the dissenter. It shows both views, the other side only in his summary."
+  },
+  {
+   "id": "p4",
+   "label": "Dragoons, pressure to conform and a troubled Catholic priest",
+   "ref": "Chapter VIII",
+   "lines": [
+    3903,
+    3999
+   ],
+   "anchor": {
+    "line": 3972,
+    "words": "He  then  told  me  in  confidence"
+   },
+   "speaker": "Fontaine, with words of M. Certani, the Catholic curé at Royan",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "People recant as the dragoons come; the curé urges Fontaine to seem to change, yet grieves that forced converts must take the sacrament without faith.",
+   "limit": "The curé's words are Fontaine's recollection, written long after. The later fulfilment is Fontaine's reading."
+  },
+  {
+   "id": "p5",
+   "label": "Families who gave way and families who held",
+   "ref": "Chapter VIII",
+   "lines": [
+    4194,
+    4256
+   ],
+   "anchor": {
+    "line": 4236,
+    "words": "Wherever  I  went,  I  tried  to  do  some  good"
+   },
+   "speaker": "Fontaine",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Travelling in hiding, he finds two sisters and many others have recanted, while an aunt and another sister hold firm. He urges the fallen to reverse it, and falls ill with distress.",
+   "limit": "His judgement on those who conformed is harsh; they do not speak for themselves here."
+  },
+  {
+   "id": "p6",
+   "label": "Escape by sea",
+   "ref": "Chapter IX",
+   "lines": [
+    4511,
+    4703
+   ],
+   "anchor": {
+    "line": 4596,
+    "words": "All  at  once  I  thought  of  a  feint"
+   },
+   "speaker": "Fontaine",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "He and eleven others slip past a royal frigate hidden under a sail and reach an English ship; he reflects on property lost and blessing gained.",
+   "limit": "His own narrative of one escape, told with a providential reading."
+  },
+  {
+   "id": "p7",
+   "label": "Communion as the price of a pension",
+   "ref": "Chapter X",
+   "lines": [
+    5183,
+    5329
+   ],
+   "anchor": {
+    "line": 5203,
+    "words": "I,  who  had  but  just  escaped  from  the  Tempter"
+   },
+   "speaker": "Fontaine",
+   "questions": [
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "Refugee relief required a certificate of Church of England communion. He had taken it there before without scruple, but judges it wrong as the price of money and never sends the certificate.",
+   "limit": "His view and his account of the rule. Poverty later sent him to ask the committee in person, in vain. The editor's footnotes dispute part of what Presbyterians told him."
+  },
+  {
+   "id": "p8",
+   "label": "A congregation at Cork turns on its pastor",
+   "ref": "Chapter XIII",
+   "lines": [
+    6501,
+    6659
+   ],
+   "anchor": {
+    "line": 6579,
+    "words": "Mr.  de  la  Croix  kept  his  promise"
+   },
+   "speaker": "Fontaine, with the Cork congregation's letter, signed by its elders",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "After a sermon taken personally, a member stirs some to ask that Fontaine be ordained by the bishop. Fontaine refuses and in the end resigns; the congregation's letter reluctantly agrees and praises him.",
+   "limit": "One party's account of a quarrel; he admits he spoke too hotly. Opponents' motives are as he judged them. The footnote about Liverpool is the 1853 editor's."
+  }
+ ]
+}

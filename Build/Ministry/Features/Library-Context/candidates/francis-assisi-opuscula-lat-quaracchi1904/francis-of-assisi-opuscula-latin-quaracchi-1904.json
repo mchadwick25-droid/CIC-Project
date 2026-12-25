@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "francis-assisi-opuscula-lat-quaracchi1904/francis-of-assisi-opuscula-latin-quaracchi-1904",
+ "file": "francis-assisi_opuscula-lat_quaracchi1904.txt",
+ "title": "The Latin writings of Francis of Assisi (Quaracchi edition, 1904)",
+ "row_ids": [
+  "francis-assisi_opuscula-lat_quaracchi1904--opuscula"
+ ],
+ "work_lines": [
+  84,
+  7225
+ ],
+ "in_brief": "The Quaracchi Franciscans' Latin edition of Francis's rules, Testament, admonitions, letters and prayers, printing what manuscripts give as his. Their notes say when some were written and dispute rival views. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Quaracchi editors print only what manuscripts give as Francis's writings, while granting that sermons and sayings recorded elsewhere also show his ideas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "Hic  ea  sola  praebemus,  quae  codices  uti"
+    },
+    {
+     "line": 448,
+     "words": "doctrinam  et  ideas  S."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The editors' preface says the rules for Clare's sisters and for the third order, listed by an older chronicler, cannot be attributed to Francis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "Clarae  et  tertii  ordinis"
+    },
+    {
+     "line": 237,
+     "words": "quae  S.  Francisco  attribui  nequeunt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The volume gathers Francis's admonitions, two rules, his Testament, a rule for hermitages, letters, praises and prayers, and an office of the Lord's Passion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7193,
+     "words": "Pars  I.  Admonitiones  et  Eegnlae"
+    },
+    {
+     "line": 7209,
+     "words": "Pars  II.  Epistolae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "These are Latin works. The editors leave out the songs and praises in the vernacular that an older list names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "landes  in  vulgari  ad  sorores  sanctae  Clarae"
+    },
+    {
+     "line": 247,
+     "words": "haec  editio,  quae  respicit  sola  opera  latina"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is the Quaracchi edition of the Fathers of Saint Bonaventure's College; their preface is dated 19 November 1903, and critical notes on variant readings come at the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "Ad  Claras  Aquas,  die  19.  nov.  1903"
+    },
+    {
+     "line": 459,
+     "words": "Litterae  in  uncis  positae  lectorem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editors rank first an Assisi manuscript copied early in the fourteenth century, holding almost all the works but lacking four letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "Saeculo  XIV.  ineunte  scriptus  continet"
+    },
+    {
+     "line": 258,
+     "words": "Desunt  ibi  4  epislolae  S."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editors say no legend tells when the Admonitions arose or who collected them, though a thirteenth-century manuscript already has them in the usual order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5102,
+     "words": "De  tempore,  quo  ipsae  ortae  sunt"
+    },
+    {
+     "line": 5104,
+     "words": "quis  admonitiones  collegerit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editors hold the longer first rule is Innocent III's approved rule as it grew over years, against Müller and Sabatier, who call it a third rule of 1221.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5484,
+     "words": "Muller  et  Sahatier  tertiam  addunt"
+    },
+    {
+     "line": 5486,
+     "words": "At  inepte  loquuntur;  regula,  quam  anno  1221"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The editors give the second rule, confirmed by Pope Honorius, from the original bull and the Vatican register, and call it shorter but the same in substance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5610,
+     "words": "ferunt  eo,  quod  secunda  est  brevior  et  melius"
+    },
+    {
+     "line": 5675,
+     "words": "Eegulam  seeundam  ex  bulla  originali"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The editors place the Testament near the end of Francis's life and hold that nobody can prudently doubt it is his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5969,
+     "words": "Circa  ultimum  vitae  suae"
+    },
+    {
+     "line": 5975,
+     "words": "de  eius  authentia  prudenter  dubitare"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The Testament calls itself not another rule but a remembrance, admonition and exhortation, so that the brothers may keep their promised rule in a more catholic way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2961,
+     "words": "Haec  est  alia  regula"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The letters address all Christians, the brothers, an unnamed minister, rulers of peoples, the custodians and Brother Leo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3067,
+     "words": "Universis  christianis,  religiosis,  clericis  et  laicis"
+    },
+    {
+     "line": 7209,
+     "words": "Pars  II.  Epistolae"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writings speak from within the brotherhood: the Testament recalls that the first brothers were unlearned and subject to all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2887,
+     "words": "Et  eramus  idiotae"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The volume prints a form of life and a last wish that Francis wrote for Clare and her sisters, taken from their rule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2782,
+     "words": "Forma  vivendi,  quam  scripsit  S.  Franciscus"
+    },
+    {
+     "line": 5903,
+     "words": "In  cap.  VI.  huius  regulae  S.  Clara"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A note by Brother Leo on an Assisi autograph says Francis wrote the praises of God after the vision and stigmata at La Verna, two years before his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6972,
+     "words": "Autographum  huius  chartulae  magna  cum"
+    },
+    {
+     "line": 6978,
+     "words": "Beatus  Pranciscus  duobus  annis  ante"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan with widely spaced words and letter slips, so check any quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "readable  Latin  with  words  widely  spaced"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface lines 84-470 and apparatus notes on the rules, Testament and letters, lines 5440-6520"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "preface and apparatus, lines 84-470 and 5093-6520: the text cites scripture often, but no statement of other sources was found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The body and blood of Christ on the altar",
+   "ref": "Admonitions, ch. 1",
+   "lines": [
+    487,
+    566
+   ],
+   "anchor": {
+    "line": 493,
+    "words": "Dixit  Domiims  lesus  discipulis  suis"
+   },
+   "speaker": "Francis, to his brothers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread and wine seen with bodily eyes are to be believed with spiritual sight to be Christ's true, living body and blood.",
+   "limit": "A short admonition teaching reverent belief; it does not discuss how the change happens."
+  },
+  {
+   "id": "p2",
+   "label": "Brothers who go among Saracens and other unbelievers",
+   "ref": "First Rule, ch. 16",
+   "lines": [
+    1760,
+    1854
+   ],
+   "anchor": {
+    "line": 1760,
+    "words": "XVI.  —  De  euntibus  inter  saracenos"
+   },
+   "speaker": "Francis, in the first rule",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Two ways are allowed: live without quarrels, subject to all, owning they are Christians; or, when it pleases God, preach so hearers are baptised.",
+   "limit": "A rule for friars, stating intention, not a report of what happened; the second rule's chapter on this is much shorter.",
+   "read_with": "Second Rule, ch. 12, at lines 2740-2760."
+  },
+  {
+   "id": "p3",
+   "label": "Work, no money, and begging alms",
+   "ref": "First Rule, chs. 7-9",
+   "lines": [
+    1414,
+    1614
+   ],
+   "anchor": {
+    "line": 1486,
+    "words": "VIII.  —  Quod  fratres  non  recipiant  pecnniam"
+   },
+   "speaker": "Francis, in the first rule",
+   "questions": [
+    "C10.S7",
+    "C10.S4"
+   ],
+   "establishes": "Brothers work at honest trades, take necessities but no money, beg when needed, and are to rejoice among the poor, sick and lepers.",
+   "limit": "Binds members of this brotherhood; it does not say what other Christians must do with money."
+  },
+  {
+   "id": "p4",
+   "label": "Poverty and money in the confirmed rule",
+   "ref": "Second Rule, chs. 4-6",
+   "lines": [
+    2541,
+    2608
+   ],
+   "anchor": {
+    "line": 2541,
+    "words": "IV.  —  Quod  fratres  non  recipiant  pecuniam"
+   },
+   "speaker": "Francis, in the second rule",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Friars receive no coin, work faithfully, own no house or place, and beg as pilgrims, following the Lord who became poor.",
+   "limit": "A rule for friars; ministers may care for the sick and clothing through spiritual friends."
+  },
+  {
+   "id": "p5",
+   "label": "Francis remembers how his way began",
+   "ref": "Testament",
+   "lines": [
+    2823,
+    2996
+   ],
+   "anchor": {
+    "line": 2823,
+    "words": "Dominus  ita  dedit  inihi  fratri  Francisco"
+   },
+   "speaker": "Francis, near death",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "He tells of mercy among lepers, faith in churches and priests, brothers given him, life by the Gospel, manual work and no privileges from Rome.",
+   "limit": "His own late recollection, shaped to urge the brothers to keep the rule without glosses."
+  },
+  {
+   "id": "p6",
+   "label": "Letter to all the faithful on penance and death",
+   "ref": "Letter 1",
+   "lines": [
+    3067,
+    3450
+   ],
+   "anchor": {
+    "line": 3067,
+    "words": "Universis  christianis,  religiosis,  clericis  et  laicis"
+   },
+   "speaker": "Francis, to all Christians",
+   "questions": [
+    "C4.S1",
+    "C7.S5",
+    "C3.S1"
+   ],
+   "establishes": "He calls all to confess to a priest, receive the Eucharist, love neighbours and give alms, and warns that the impenitent dying man goes to endless torment.",
+   "limit": "An exhortation in his voice; the deathbed scene is a warning picture, not an account of a real person."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's Prayer opened line by line",
+   "ref": "Praises, before the hours",
+   "lines": [
+    4013,
+    4093
+   ],
+   "anchor": {
+    "line": 4020,
+    "words": "Sanctissime  Pater  noster"
+   },
+   "speaker": "Francis, as a prayer",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Each petition of the Our Father is widened into prayer for knowledge, love of God and neighbour, forgiveness and protection.",
+   "limit": "A prayer text the editors accept as his; it shows how he prayed this prayer, not a general teaching on prayer."
+  },
+  {
+   "id": "p8",
+   "label": "Confession to a priest, or else to a brother",
+   "ref": "First Rule, ch. 20",
+   "lines": [
+    1967,
+    1998
+   ],
+   "anchor": {
+    "line": 1967,
+    "words": "XX.  —  De  confessione  fratrum"
+   },
+   "speaker": "Francis, in the first rule",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Brothers confess to priests; lacking one they may confess to a brother but still go to a priest, who alone binds and looses.",
+   "limit": "A rule for the brotherhood of its time; it does not treat lay Christians outside it."
+  }
+ ]
+}

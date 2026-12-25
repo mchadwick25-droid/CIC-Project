@@ -10,12 +10,12 @@
   19885,
   20442
  ],
- "in_brief": "A short Latin life of Æthelwold, the monastic reformer and bishop of Winchester, by an abbot Ælfric who was his pupil. It praises him, tells of the clerics he expelled from Winchester, and reports wonders. Stevenson prints it from one manuscript.",
+ "in_brief": "A short Latin life of Æthelwold, monastic founder and bishop of Winchester, by an abbot Ælfric, a pupil of Winchester. It praises him, tells of the clerics he expelled, and reports wonders. Stevenson takes Ælfric for the archbishop of Canterbury, though he calls himself only an abbot. Stevenson prints one manuscript.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The prologue names the writer as Ælfric, abbot and pupil of Winchester.",
+   "statement": "The prologue names the writer as Ælfric, an abbot and a pupil ('alumnus') of Winchester.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -28,20 +28,29 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Stevenson notes it is assumed that this is Ælfric, Archbishop of Canterbury, although the writer calls himself only an abbot.",
+   "statement": "Stevenson accepts that this Ælfric was the archbishop of Canterbury, though the writer calls himself only an abbot. Mabillon thought him Ælfric of Abingdon, perhaps the same: Stevenson's index makes the archbishop an Abingdon monk.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 19820,
      "words": "It  is  assumed  that"
+    },
+    {
+     "line": 43675,
+     "words": "archbishop  of  Canterbury,  a  monk"
+    },
+    {
+     "line": 5813,
+     "words": "mus videtur Alfricus Abandoniensis",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The prologue says twenty years have passed since Æthelwold's death. Stevenson, placing Ælfric's death in 1006, concludes it was written that year.",
+   "statement": "The prologue says twenty years have passed since Æthelwold's death, which Stevenson puts in 984. Stevenson himself concludes it was written in 1006, the year he gives for Ælfric's death.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -101,7 +110,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The writer honours Æthelwold as his monastic father and teacher, and shows the Winchester clerics he expelled as proud and dissolute.",
+   "statement": "The writer honours Æthelwold as 'our father' and a great teacher, and shows the Winchester clerics he expelled as proud and dissolute.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -135,9 +144,9 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Stevenson says it shares much with a Life of Æthelwold ascribed to Wolstan, each holding details the other lacks.",
+   "statement": "Another Life, ascribed to Wolstan, shares much with this one. Mabillon thought Ælfric wrote first and that Wolstan repeats the same matter, often in the same words, with additions. Stevenson finds details peculiar to each.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 19799,
@@ -146,19 +155,34 @@
     {
      "line": 19840,
      "words": "Although  the  biography  by  Wolstan"
+    },
+    {
+     "line": 5814,
+     "words": "breviter mandavit",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
+    },
+    {
+     "line": 5843,
+     "words": "jdcirco pretulimus",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Stevenson prints it from a single Paris manuscript (Latin 5862), apparently written in France in the eleventh century, with errors in names.",
+   "statement": "Stevenson prints it from what he calls the unique manuscript, Paris Latin 5862, apparently written in France in the eleventh century, with errors in names. Mabillon had earlier found the work in a Fécamp manuscript.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 19845,
      "words": "from  the  unique  mnuscript"
+    },
+    {
+     "line": 5815,
+     "words": "ms. codice Fiscamnensi",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
     }
    ]
   },
@@ -204,6 +228,23 @@
      "words": "Dehinc  denique,  ex  inviclia  clericorum"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Stevenson notes that the writer does not stress personal acquaintance with Æthelwold, and that the remark about hearing something from him stands in nearly the same words in Wolstan's Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19864,
+     "words": "own  personal"
+    },
+    {
+     "line": 19875,
+     "words": "but  the  same  statement"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -227,10 +268,11 @@
    },
    "speaker": "Ælfric, narrating",
    "questions": [
-    "C13.S3"
+    "C13.S3",
+    "C10.S6"
    ],
-   "establishes": "Queen Eadgifu keeps Æthelwold from going abroad; King Eadred gives him neglected Abingdon and land; at a royal feast the mead does not run out.",
-   "limit": "A disciple's account of royal favour and a wonder, written some decades after the events."
+   "establishes": "Queen Eadgifu has King Eadred keep Æthelwold from going abroad; the king gives him neglected Abingdon, land and money; at a feast there for the king the mead hardly runs down.",
+   "limit": "An admiring account of royal favour and a wonder by a pupil of Winchester, written some decades after the events."
   },
   {
    "id": "p2",
@@ -247,7 +289,7 @@
    "speaker": "Ælfric, narrating",
    "questions": [
     "C6.S6",
-    "C9.S5"
+    "C6.S8"
    ],
    "establishes": "With King Edgar's leave Æthelwold drives out clerics accused of pride, gluttony and dropping unlawfully married wives for others; a royal officer orders them to become monks or go; three later conform.",
    "limit": "Told wholly from the reforming side. The clerics' own account is not given here."
@@ -285,10 +327,10 @@
    },
    "speaker": "Ælfric, narrating",
    "questions": [
-    "C6.S8",
-    "C9.S5"
+    "C10.S6",
+    "C6.S8"
    ],
-   "establishes": "Houses of monks and nuns are founded; Æthelwold visits them, correcting the foolish with blows, gentle to the humble; he rarely eats meat and explains books to youths in English.",
+   "establishes": "Æthelwold buys and endows sites for houses of monks and sets nuns under an abbess; he visits monasteries, correcting the foolish with blows but gentle to the humble; he explains books to youths in English.",
    "limit": "Praise by an admirer; 'blows' and 'terrible as a lion' are his words, offered as virtues."
   },
   {
@@ -308,7 +350,7 @@
     "C13.S3",
     "C13.S5"
    ],
-   "establishes": "Æthelwold dies on 1 August and is buried at his see; miracles are reported at the tomb, including a blind man healed and a thief released.",
+   "establishes": "Æthelwold dies on 1 August and is buried at his see. The writer has heard of tomb miracles and tells two wonders: a blind man healed there, and a thief freed after a vision.",
    "limit": "Reports the writer says he heard; one comes from Ælfheah, Æthelwold's successor."
   }
  ]

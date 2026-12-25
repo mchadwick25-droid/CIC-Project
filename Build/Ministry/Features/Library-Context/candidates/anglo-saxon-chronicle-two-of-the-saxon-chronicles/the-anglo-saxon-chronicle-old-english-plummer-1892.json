@@ -240,13 +240,18 @@
   {
    "id": "c14",
    "field": "occasion",
-   "statement": "The 1909 translator, E. E. C. Gomme, thinks King Alfred had scattered records gathered into one national chronicle. He says no definite judgement can be given on how much Alfred himself wrote.",
+   "statement": "The 1909 translator, E. E. C. Gomme, thinks King Alfred had scattered records gathered into one national chronicle and probably wrote the account of his own wars, though no definite judgement is possible.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 240,
      "words": "Alfred collected such scanty records together and",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    },
+    {
+     "line": 244,
+     "words": "probably from the pen",
      "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
     },
     {

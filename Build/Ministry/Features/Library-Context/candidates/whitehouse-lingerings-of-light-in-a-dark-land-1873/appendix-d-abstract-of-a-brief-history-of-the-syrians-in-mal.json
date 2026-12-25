@@ -10,7 +10,7 @@
   19012,
   19411
  ],
- "in_brief": "Two documents from Christians in Malabar, printed in English in Whitehouse's 1873 book. A short history runs from Saint Thomas to 1770. A declaration of 1787 rehearses grievances against Jesuits and Carmelites and demands bishops from their own people. Whitehouse links the declaration to Syrians then under Rome.",
+ "in_brief": "Two documents from Christians in Malabar, printed in English in Whitehouse's 1873 book. A short history runs from Saint Thomas to 1770. A declaration of 1787 rehearses grievances and demands bishops from their own people. Whitehouse, no friend of Rome, links the declaration to Syrians then under Rome.",
  "claims": [
   {
    "id": "c1",
@@ -62,13 +62,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Appendix D closes with A.D. 1770, and Whitehouse says the history professes to have been compiled in that year.",
+   "statement": "Appendix D runs from Saint Thomas's arrival, which it puts in the year 52, to A.D. 1770. Whitehouse says the history professes to have been compiled in 1770.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 19031,
+     "words": "Thomas arrived in the year 52"
+    },
+    {
      "line": 19280,
-     "words": "Mar Dionysius is now our Metropolitan"
+     "words": "A.D. 1770. Mar Dionysius is now our Metropolitan"
     },
     {
      "line": 4370,
@@ -173,7 +177,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The history says the Portuguese drowned Patriarch Ignatius. Whitehouse instead holds that he was taken to Goa and burnt in 1654, and reports a supposition that the Jesuits invented the drowning story.",
+   "statement": "The history says the Portuguese drowned Patriarch Ignatius. Whitehouse thinks he was taken to Goa and burnt in 1654, and reports a supposition that the Jesuits invented the drowning story.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -194,7 +198,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The appendices are printed in an 1873 book by an Anglican minister who had served in Cochin, so both documents reach readers in English through other hands.",
+   "statement": "Both documents reach readers in English, in an 1873 book by a Church of England minister who had served in Cochin.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -203,8 +207,72 @@
      "words": "1852, to a sphere of labour on the Malabar Coast"
     },
     {
-     "line": 19024,
-     "words": "Mr. Bailey has translated it"
+     "line": 254,
+     "words": "as a Minister of the Church of England unconnected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Whitehouse guesses that the writer of the brief history was probably a Jacobite priest, and so kept quiet about deeper theological differences.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11852,
+     "words": "the writer of this history was probably"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The declaration's signers say the Pope and Portugal's queen granted them their own Metropolitan, Cariatil, who died by treachery at Goa. They chose Paremakel to follow him and demanded bishops from among themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19373,
+     "words": "Pope and the faithful Queen were moved to grant the petition"
+    },
+    {
+     "line": 19376,
+     "words": "politan lost his life through treachery"
+    },
+    {
+     "line": 19383,
+     "words": "future we will have no Bishop but from among ourselves"
+    },
+    {
+     "line": 19387,
+     "words": "We have chosen Parem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Whitehouse quotes Paoli as saying the 1787 assembly drew up its reasons to lay before the Rajahs of Cochin and Travancore.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14146,
+     "words": "They drew up certain reasons for this secession to lay before the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Whitehouse is no neutral guide to these quarrels: his preface speaks of the doctrinal errors and usurping tyranny of Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "doctrinal errors, and usurping tyranny of Rome"
     }
    ]
   }
@@ -212,7 +280,7 @@
  "gaps": [
   {
    "field": "audience",
-   "looked_in": "Appendix D and Appendix E, lines 19012-19411"
+   "looked_in": "Appendix D, lines 19012-19281, for whom the brief history was written"
   },
   {
    "field": "occasion",
@@ -344,8 +412,8 @@
     "C6.S1",
     "C6.S2"
    ],
-   "establishes": "What the signers resolved: bishops only from among themselves, and, if Portugal refused, a turn to the Chaldean Patriarch.",
-   "limit": "One assembly's resolve on one day; it does not show what followed. Charges against the two religious orders are the signers'.",
+   "establishes": "What the signers resolved: bishops only from among themselves, Paremakel as their Metropolitan, and, if Portugal refused, a turn to the Chaldean Patriarch, whom they describe as subject to the Holy Church.",
+   "limit": "One assembly's resolve; it does not show what followed. Charges against the two religious orders are the signers'.",
    "read_with": "p5"
   }
  ]

@@ -118,7 +118,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The older notice says only that Tatian flourished about the mid-second century. An 1890 note dates the speech about 152; Goodspeed, in 1914, gives 152 to 155.",
+   "statement": "The older notice infers that Tatian flourished about the mid-second century. An 1890 note dates the speech about 152; Goodspeed, in 1914, gives 152 to 155.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -314,7 +314,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Goodspeed says the useful manuscripts are copies of a book made in 914 for Arethas, whose pages with this speech are now lost.",
+   "statement": "Goodspeed says the manuscripts worth naming are copies of the Arethas codex of 914. The part of that codex which held this speech is now lost.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

@@ -285,7 +285,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Jerome and Augustine both name Cyprian as the author of the work to Quirinus and cite headings from its third book. Both say Pelagius claimed to follow it in a work of his own.",
+   "statement": "Jerome and Augustine both name Cyprian as author of the work to Quirinus, and each cites a heading from its third book. Augustine says Pelagius claimed to imitate it; Jerome says so of his opponent.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -399,7 +399,7 @@
     "C10.S2"
    ],
    "establishes": "The collected texts include that sins are purged by alms-giving and faith, that alms-giving extinguishes sin, and that whoever pities the poor lends to the Lord.",
-   "limit": "Quotations gathered for one learner. The writer's own voice is only in the heading, the choice of texts and brief linking remarks."
+   "limit": "Quotations gathered at one learner's request. The writer's own voice is only in the heading, the choice of texts and brief linking remarks."
   },
   {
    "id": "p4",

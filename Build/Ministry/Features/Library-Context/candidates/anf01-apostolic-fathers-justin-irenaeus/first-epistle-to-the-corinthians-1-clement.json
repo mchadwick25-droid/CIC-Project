@@ -289,7 +289,7 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "Which Clement is meant is not certain, the original editors say. They think he was probably Paul's fellow worker named in Philippians 4:3, as Eusebius holds.",
+   "statement": "Which Clement is meant is not certain. The original editors think he was probably Paul's fellow worker named in Philippians 4:3, as Eusebius holds. McGiffert calls that very doubtful.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -305,6 +305,11 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 16637,
      "words": "Philippians informs us that this Clement was his fellow-worker"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 15160,
+     "words": "the identification is, to say the least, very doubtful"
     }
    ]
   }

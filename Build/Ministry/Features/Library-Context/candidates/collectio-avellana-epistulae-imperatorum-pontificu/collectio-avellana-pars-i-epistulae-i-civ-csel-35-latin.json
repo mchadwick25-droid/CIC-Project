@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "collectio-avellana-epistulae-imperatorum-pontificu/collectio-avellana-pars-i-epistulae-i-civ-csel-35-latin",
+ "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+ "title": "Avellana Collection, part I: letters and petitions 1-104, in Latin",
+ "row_ids": [
+  "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35--collectio-avellana-pars-i-imperial-and-papal-letters-latin"
+ ],
+ "work_lines": [
+  5039,
+  34136
+ ],
+ "in_brief": "The first part of a collection of Latin church and imperial papers. It opens with two partisan accounts of fourth-century quarrels: one on Rome's disputed succession, one by two presbyters petitioning the emperors. Letters from emperors, officials, popes and others follow, on church disputes including schisms and Pelagian affairs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The full collection holds about 244 letters, edicts and memoranda dated 367 to 553, from emperors and officials, popes, bishops, priests and synods.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 585,
+     "words": "continentur ea epistulae edicta indiculi circiter 244"
+    },
+    {
+     "line": 586,
+     "words": "annis 367—553 cum ab imperatoribus magistratibusque"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Guenther groups this part's letters: 1-40 on the schisms of Ursinus and Eulalius and other matters, 41-50 on Pelagian affairs, 51-55 from Leo, 56-104 on church affairs under Simplicius to Symmachus, except 82-93.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "sufficiat distinguendas"
+    },
+    {
+     "line": 611,
+     "words": "epp. 1—40 cum de alis rebus tum de schismatis"
+    },
+    {
+     "line": 615,
+     "words": "tertiam epp. 51—55 Leonis I aliunde ignotae"
+    },
+    {
+     "line": 616,
+     "words": "quae exceptis epp. 82—93 casu quodam hie insertis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The collection has many authors. It opens with an unsigned account of the Roman quarrel over bishop Liberius's succession, then a petition by the presbyters Marcellinus and Faustinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5040,
+     "words": "QUAE GESTA SUNT INTER LIBERIUM ET FELICEM EPISCOPOS."
+    },
+    {
+     "line": 7632,
+     "words": "ego Marcellinus presbyter optans"
+    },
+    {
+     "line": 7635,
+     "words": "Faustinus, qui non possum dignus uocari presbyter dei"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Guenther says the petition of Marcellinus and Faustinus was presented to the emperors at Constantinople in 383 or 384.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3419,
+     "words": "Libellum Marcellini et Faustini presbyterorum a. 383 uel"
+    },
+    {
+     "line": 3420,
+     "words": "384 Constantinopoli ad Ualentinianum Theodosium Arcadium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Because the latest letter is Vigilius's ruling of 553 on the Three Chapters, Guenther concludes the collection was probably made at Rome in the sixth century, not long afterwards.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 591,
+     "words": "recentissima cum sit ep. 83, Uigilii papae constitutum"
+    },
+    {
+     "line": 593,
+     "words": "concludendum uidetur collectionem saeculo etiam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Guenther judges it not a finished collection made for general use, but rather raw historical material that someone scraped together for private use.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 595,
+     "words": "obseruandum tamen Auellanam non esse collectionem"
+    },
+    {
+     "line": 599,
+     "words": "uidetur eam nihil esse nisi siluam quandam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The petition of Marcellinus and Faustinus is addressed to the emperors Valentinian, Theodosius and Arcadius. Other items have their own addressees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5279,
+     "words": "Deprecamur mansuetudinem uestram, piissimi imperatores"
+    },
+    {
+     "line": 5274,
+     "words": "TATI PRECES UALENTINIANO THEODOSIO ET ARCADIO"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The two presbyters say they are harshly treated as heretics though they are not. They write, they say, not from fear but to keep the blood of the faithful from burdening the emperors' rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5394,
+     "words": "non nos esse hàereticos et tamen quasi haereticos uehementer"
+    },
+    {
+     "line": 7607,
+     "words": "qui timeamus perpeti, ideo sumus ista prosecuti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The opening account takes Ursinus's side against Damasus. It calls Ursinus a venerable and blameless man and Damasus a murderer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5150,
+     "words": "Uiuentium et praefectum annonae Iulianum id egit, ut Ursinus"
+    },
+    {
+     "line": 5223,
+     "words": "collideret. tunc Ursinus episcopus uir sanctus et sine crimine"
+    },
+    {
+     "line": 5234,
+     "words": "scelerum et homicidam Damasum timuit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Marcellinus and Faustinus refuse communion with bishops who signed against the Nicene faith. They defend Lucifer of Cagliari and reject the name 'Luciferians', saying they are simply Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6760,
+     "words": "falsi cognomenti diseutiamus inuidiam, qua nos iactant esse"
+    },
+    {
+     "line": 6805,
+     "words": "illius doctrinam sequimur atque ideo cognomenti illius"
+    },
+    {
+     "line": 6143,
+     "words": "uigore decernunt nullo genere talibus episcopis posse communicari"
+    },
+    {
+     "line": 6312,
+     "words": "acceptandam pacem talium episcoporum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Guenther says more than two hundred letters of the whole collection survive only in it. His chief manuscript is Vatican Latin 3787, early eleventh century; another old Vatican copy descends from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 589,
+     "words": "earum epistularum plus"
+    },
+    {
+     "line": 639,
+     "words": "Uatie. lat. 3787 saec. XI ineuntis."
+    },
+    {
+     "line": 4982,
+     "words": "ex V descriptus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The petition also survives outside the collection, in seven manuscripts Guenther knew. They share two fairly large gaps that the collection's text does not have.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3421,
+     "words": "imperatores datum praeter Auellanam qui seruant, codices"
+    },
+    {
+     "line": 3463,
+     "words": "Faustini communes sunt duae lacunae admodum amplae, quae"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text printed here is Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5279,
+     "words": "Deprecamur mansuetudinem uestram, piissimi imperatores"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Otto Guenther's critical edition, CSEL 35 part I, 1895: introduction and letters 1-104. Another scan of the same volume is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "MDCCCLXXXXV."
+    },
+    {
+     "line": 465,
+     "words": "RECENSVIT COMMENTARIO CRITICO INSTRVXIT"
+    },
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895.txt",
+     "line": 4,
+     "words": "(edited by Otto Guenther, Corpus Scriptorum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is raw scan text. Page heads, line numbers and the editor's notes on manuscript readings run into the letters, and some words are misread. Check wording against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5070,
+     "words": "manae. de quo errore wide quae exposui Prolegom."
+    },
+    {
+     "line": 6646,
+     "words": "cum illo 2 perpetratis V"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Letters 27 and 28 stand among Honorius's letters, but Guenther reports Meyer's demonstration that they are by Galla Placidia, not Honorius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9395,
+     "words": "epp. 27 et 28 non Honorii sed Gallae"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the opening account (Ep. 1) was written: the introduction's overview, lines 578-622, and the account itself with its notes, lines 5040-5270"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the opening account was written: its text and editor's notes, lines 5040-5270"
+  },
+  {
+   "field": "audience",
+   "looked_in": "intended readers of the opening account and of the collection as a whole: lines 578-622 and 5040-5270"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two bishops of Rome and deadly street fighting",
+   "ref": "Ep. 1",
+   "lines": [
+    5040,
+    5256
+   ],
+   "anchor": {
+    "line": 5166,
+    "words": "centum sexaginta de plebe tam uiros quam mulieres occiderunt"
+   },
+   "speaker": "An unnamed writer who supports Ursinus",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "After Liberius died, rival groups chose Ursinus and Damasus. The writer says Damasus's party used bribes, clubs and fire, killing 160 men and women of the people in one assault.",
+   "limit": "A partisan account hostile to Damasus. The figures and charges are its own. A note in the chief manuscript's margin warns readers against what it says to discredit the Roman bishop."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops at Ariminum give way to the emperor",
+   "ref": "Ep. 2, the council of Ariminum",
+   "lines": [
+    5530,
+    5662
+   ],
+   "anchor": {
+    "line": 5612,
+    "words": "iram regis terreni timuerunt quam Christum uerum deum"
+   },
+   "speaker": "Marcellinus and Faustinus, petitioning the emperors",
+   "questions": [
+    "C6.S7",
+    "C2.S5",
+    "C6.S8"
+   ],
+   "establishes": "They say the bishops at Ariminum first upheld Nicaea, then, after Constantius wore down their envoys and sent them back, followed them in signing the Arian statement, fearing exile.",
+   "limit": "Written about a generation later by a party that rejected those bishops. It is their memory and verdict, not the council's own record."
+  },
+  {
+   "id": "p3",
+   "label": "Gregory of Elvira stands against Hosius",
+   "ref": "Ep. 2, Potamius, Hosius and Gregory",
+   "lines": [
+    5796,
+    6028
+   ],
+   "anchor": {
+    "line": 5909,
+    "words": "appellat ad uerum et potentem iudicem Christum"
+   },
+   "speaker": "Marcellinus and Faustinus",
+   "questions": [
+    "C6.S7",
+    "C13.S3",
+    "C9.S5"
+   ],
+   "establishes": "They tell how Hosius, having yielded, sought Gregory's exile; Gregory appealed to Christ, and Hosius collapsed, dying or, some say, struck dumb. They present it as God's judgement.",
+   "limit": "A story told by Gregory's admirers to warn against compromise. They say all Spain knows it is not made up, and admit two versions of Hosius's end. That is their claim, not independent proof."
+  },
+  {
+   "id": "p4",
+   "label": "A night vigil broken up in Rome",
+   "ref": "Ep. 2, Macarius and Ephesius",
+   "lines": [
+    6616,
+    6757
+   ],
+   "anchor": {
+    "line": 6669,
+    "words": "byter Macarius dat uigilias in quadam domo"
+   },
+   "speaker": "Marcellinus and Faustinus",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "They say Damasus's clergy and officials burst into a house vigil of readings; Macarius was dragged off, exiled and died. A judge later refused Damasus's charges against their bishop Ephesius.",
+   "limit": "The persecuted party's own account of what a rival Christian bishop did to them. It shows their charges, not Damasus's reply.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "The emperors answer the petition",
+   "ref": "Ep. 2a, the imperial reply to Cynegius",
+   "lines": [
+    7662,
+    7760
+   ],
+   "anchor": {
+    "line": 7755,
+    "words": "possumus, ita iubeat custodiri, ut Gregorium et Heraclidam"
+   },
+   "speaker": "The emperors, writing to Cynegius",
+   "questions": [
+    "C6.S7",
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The reply disclaims adding anything to the faith by imperial will, praises the petition, and orders that Gregory, Heraclida and like priests be protected from attack by wicked men and heretics.",
+   "limit": "A ruling on this one petition, preserved alongside it. It shows what was ordered, not whether officials carried it out.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Two Roman ordinations reach the emperor",
+   "ref": "Ep. 14-15",
+   "lines": [
+    8534,
+    8686
+   ],
+   "anchor": {
+    "line": 8546,
+    "words": "certum esset in eligendo episcopo"
+   },
+   "speaker": "Symmachus, prefect of Rome, then the emperor's reply",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "The prefect reports that Eulalius was brought to the Lateran to await ordination, while some presbyters moved to ordain Boniface. The emperor upholds Eulalius and orders Boniface out of the city.",
+   "limit": "The prefect's first report, favouring Eulalius, and a first ruling later reversed: a later letter (Ep. 35) says Boniface was confirmed and Eulalius expelled."
+  },
+  {
+   "id": "p7",
+   "label": "A western emperor protests John's exile",
+   "ref": "Ep. 38",
+   "lines": [
+    10116,
+    10300
+   ],
+   "anchor": {
+    "line": 10175,
+    "words": "episcopale oportuerit esse iudicium"
+   },
+   "speaker": "Emperor Honorius, writing to his brother Arcadius",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Honorius deplores violence in Constantinople's churches and says a dispute among bishops should have been judged by bishops, while emperors owe religion obedience. Envoys had gone to Rome and Italy.",
+   "limit": "One emperor's protest to another, in a letter that also complains about Illyricum. The heading names John of Constantinople; the account of events is Honorius's."
+  },
+  {
+   "id": "p8",
+   "label": "Gelasius forbids Christians to keep the Lupercalia",
+   "ref": "Ep. 100",
+   "lines": [
+    31837,
+    32416
+   ],
+   "anchor": {
+    "line": 32376,
+    "words": "nullus baptizatus, nullus Christianus hoc celebret"
+   },
+   "speaker": "Pope Gelasius, against Andromachus and others",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Some Romans who call themselves Christian want the old festival kept. Gelasius, in whose time it was stopped, says it did not prevent plague or war, and no baptized person may celebrate it.",
+   "limit": "A bishop's polemic in one Roman quarrel. It shows that some defended the rite, but their reasons come mostly through his answer."
+  }
+ ]
+}

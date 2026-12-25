@@ -222,7 +222,7 @@
   {
    "id": "c12",
    "field": "date",
-   "statement": "The closing summary gives Stephen sixty-nine years and his burial on 2 April, year of the world 6286. The editor converts the year to 794.",
+   "statement": "The Life dates Stephen's burial to 2 April, year of the world 6286, and then sums up his life as sixty-nine years. The editor converts the year to 794.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -235,8 +235,8 @@
      "words": "vixit enim solidas annorum sexaginta novem"
     },
     {
-     "line": 105153,
-     "words": "habebis annos xtatis 69, Christi dccxciv"
+     "line": 104918,
+     "words": "si annos octo adjunxeris, habebis"
     }
    ]
   },
@@ -258,7 +258,7 @@
    "field": "caution",
    "statement": "The editor holds this Leontius to be a different man from Leontius, abbot of a Saint Sabas monastery in Rome, who wrote a Life of Gregory of Agrigentum.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 105440,
@@ -267,6 +267,40 @@
     {
      "line": 105533,
      "words": "Leontii presbyteri et Idegumeni monasterii S. Sabas Romanas urbis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor distinguishes this Stephen from another Sabaite Stephen, a poet, who outlived him and seems to be the author of the Acts of the monks killed at Saint Sabas.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 104562,
+     "words": "Poetae cognomentum, quod ipsi"
+    },
+    {
+     "line": 104565,
+     "words": "nostri protractam, cum videatur idem esse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Leontius says the physician Thomas, then a deacon, has now taken up the government of the see of Jerusalem, so he is writing in that patriarch's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115453,
+     "words": "Erat tum diaconus, qui modo"
+    },
+    {
+     "line": 108889,
+     "words": "Hierosolymitanae Ecclesim throno"
     }
    ]
   }
@@ -284,7 +318,7 @@
    "ref": "ch. I, nn. 9-11",
    "lines": [
     105990,
-    106184
+    106133
    ],
    "anchor": {
     "line": 106105,
@@ -374,8 +408,8 @@
     "C13.S1",
     "C7.S5"
    ],
-   "establishes": "Tormented for about two years by blasphemous and obscene thoughts and urges to kill himself, Leontius is led by Stephen to speak them out, and is relieved after Stephen's night of prayer.",
-   "limit": "One disciple's own account, explaining the thoughts as demonic attack. It includes self-harm urges; it is no guide to care for such distress today."
+   "establishes": "Tormented for nearly two years by blasphemous and obscene thoughts and urges to kill himself, Leontius is led by Stephen to speak them out, and is relieved after Stephen's night of prayer.",
+   "limit": "One disciple's own account, explaining the thoughts as demonic attack; it goes on to say they soon returned in another form. It includes self-harm urges and is no guide to care for such distress today."
   },
   {
    "id": "p6",
@@ -393,7 +427,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "He tells a disciple not to heap up words or count psalms but to attend with a collected mind, and to stand in prayer as before God's throne among the angels.",
+   "establishes": "He tells a disciple not to heap up words or count psalms, but to keep a collected mind and rise in thought past the heavens and angelic orders to worship with awe before God's throne.",
    "limit": "Advice from a solitary to a monk under his care, not a rule for lay people or for a whole church."
   },
   {
@@ -432,8 +466,8 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "Stephen foretells his last Eucharist, falls ill, hears visitors only he sees, prays while monks gather, and is buried among the fathers and abbots of the Laura.",
-   "limit": "An eyewitness disciple's account shaped as a holy death; the angelic visitors are reported through a fellow disciple."
+   "establishes": "Stephen foretells his last Eucharist, falls ill, speaks with visitors his disciple cannot see, prays while monks gather, and is buried among the fathers and abbots of the Laura.",
+   "limit": "An eyewitness disciple's account shaped as a holy death; the unseen visitors, taken to be angels, are reported through a fellow disciple."
   }
  ]
 }

@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "almeida-historia-aethiopiae-liber-5-8-por-beccari1/historia-aethiopiae-books-v-to-viii-almeida-portuguese-text",
+ "file": "almeida_historia-aethiopiae-liber-5-8-por_beccari1907.txt",
+ "title": "Almeida's History of Ethiopia, Books V to VIII: a Jesuit's account of the mission (Portuguese)",
+ "row_ids": [
+  "almeida_historia-aethiopiae-liber-5-8-por_beccari1907--historia-aethiopiae-books-v-to-viii-2"
+ ],
+ "work_lines": [
+  584,
+  29561
+ ],
+ "in_brief": "Manuel de Almeida, a Jesuit, tells in Portuguese how his order worked in Ethiopia and how Emperor Seltan Sagad accepted Rome. He draws largely on Paez for much of it and on his own sight later. He writes as a partisan of the mission against Ethiopian teaching.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Beccari's edition gives the history to the Jesuit Emmanuel d'Almeida. He says that in 1622 he was ordered to Ethiopia, to greet the Emperor for the Father General and to visit the mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "p.  Emm.  d'Almeida"
+    },
+    {
+     "line": 21494,
+     "words": "digo  que  no  anno  de  1622  veo  ordem"
+    },
+    {
+     "line": 21523,
+     "words": "A  mym,  a  quem  nosso  muito  reverendo  padre"
+    },
+    {
+     "line": 21529,
+     "words": "que  nSo  somente  visitase  ao  Emperador"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Almeida says he was writing this history in August 1632. A later passage in Book VIII speaks of his journey from Aden in 1633.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15198,
+     "words": "que  vou  escrevendo  esta  historia"
+    },
+    {
+     "line": 23982,
+     "words": "spois  que  no  anno  de  1633  vim  de  Adem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Almeida calls his history more church history than political history, as fits his profession, and says Azage Tino's royal chronicle told only of wars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7478,
+     "words": "como  he  costume  de  sua  terra,  escreveo  somente  as  guerras"
+    },
+    {
+     "line": 7482,
+     "words": "como  ella  de  huns  foi  encontrada"
+    },
+    {
+     "line": 7484,
+     "words": "que  he  o  principal  intento  de  nossa  historia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "He writes as a Jesuit of the mission: he calls Ethiopian teaching errors and heresies and the Emperor's acceptance of Rome a rescue from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7510,
+     "words": "crros,  heregias,  maos  custumes"
+    },
+    {
+     "line": 7520,
+     "words": "se  derao  por  convencidos  e  reduzirao"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Beccari says Almeida took the greatest part of the matter from Paez's history, adding or correcting from his own experience, especially in describing places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "Tertium  denique,  quod  in  praesentibus  quatuor  libris"
+    },
+    {
+     "line": 225,
+     "words": "rerum  partem  ex  Historia  Paez  desumpserit"
+    },
+    {
+     "line": 229,
+     "words": "Et  hoc  maxime  habet  locum  cum  de  locorum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "From Book VIII, Almeida says, he mostly tells what he saw or could not miss nearby; before that he relied on others' reports, which he calls sure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21459,
+     "words": "Ate  aqui  contei  e  escrevi  as  cousas"
+    },
+    {
+     "line": 21468,
+     "words": "pela  mayor  parte  contarei  e  escreverei  o  que  vi  com   meus  olhos"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Beccari says the Chronicle of Azage Tino that Book VI promises is missing from the manuscript; he supposes the leaves were lost after Almeida's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Alterum,  et  hoc  quidem  maioris  momenti"
+    },
+    {
+     "line": 181,
+     "words": "Chronica  Tin6  atque  ab  A.  probata"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Beccari's 1907 edition reports six copyists' hands in the manuscript, with Almeida's own corrections in margin and text; the main ones are printed below the pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "Et  primo  quidem  lectorem  admonendum  censeo"
+    },
+    {
+     "line": 143,
+     "words": "sed  sex  amanuenses  in  his  transcribendis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The history is in Portuguese; Beccari's introduction and end index are in Latin, and the scan runs Latin margin headings into the Portuguese lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 591,
+     "words": "Como  os  pp.  Antonio  de  Monserrate"
+    },
+    {
+     "line": 29806,
+     "words": "INDEX  CAPITUM   LIBRI"
+    },
+    {
+     "line": 8405,
+     "words": "ceremonias  iudaicas  trouxe  a  x.  In"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "In the 1632 passage he speaks of a man living 'here' among the Amharas, so that part seems written in Ethiopia.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15198,
+     "words": "que  vou  escrevendo  esta  historia"
+    },
+    {
+     "line": 15204,
+     "words": "auzentado  de  sua  terra,  e  vivia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This volume stops with a locust plague and a missionary's death in 1627. Almeida wrote later: he mentions his 1633 journey from Aden and promises to tell it in its place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31240,
+     "words": "Capitulo  XXV.  —  Da  praga  de  gafanhotos"
+    },
+    {
+     "line": 29533,
+     "words": "perdiamos  a  nossa  jornada.  Isto  me  socedeo"
+    },
+    {
+     "line": 23982,
+     "words": "spois  que  no  anno  de  1633  vim  de  Adem"
+    },
+    {
+     "line": 23984,
+     "words": "largo  em  seu  lugar"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Beccari notes that Book VI's first chapter appears crossed out in the manuscript, by a hand other than Almeida's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7531,
+     "words": "Quae  in    hoc  capite    leguntur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "In Book VIII Almeida addresses the 'curious reader' of the history, asking him not to wonder at longer descriptions of kingdoms, lands and places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21476,
+     "words": "Polo  que  o  leitor  curioso  desta  historia"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Beccari's introduction, lines 132-566, and the openings of Books V, VI and VIII, for who asked Almeida to write and why"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Book VI sets out Ethiopian error before the Emperor's chronicle",
+   "ref": "Book VI, ch. 1",
+   "lines": [
+    7456,
+    7530
+   ],
+   "anchor": {
+    "line": 7484,
+    "words": "que  he  o  principal  intento  de  nossa  historia"
+   },
+   "speaker": "Almeida.",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "His plan and sources: what errors the fathers found, then the royal chronicle to 1619, with disputes over the faith as his own main aim.",
+   "limit": "His own statement of purpose. The promised chronicle is missing from this manuscript, and Beccari says the chapter was struck out by another hand."
+  },
+  {
+   "id": "p2",
+   "label": "Circumcision, two rest days and temple-like customs",
+   "ref": "Book VI, ch. 6",
+   "lines": [
+    8399,
+    8618
+   ],
+   "anchor": {
+    "line": 8405,
+    "words": "A  Circuncisao,  com  a  lei  e  mais  ceremonias"
+   },
+   "speaker": "Almeida.",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Ethiopian circumcision, Saturday and Sunday keeping, purity rules and ark-like altar tablets, all read by him as Jewish.",
+   "limit": "A hostile outsider's description of another church; not how Ethiopian Christians explain their practices."
+  },
+  {
+   "id": "p3",
+   "label": "The Damot rising over working on the Sabbath",
+   "ref": "Book VII, ch. 32",
+   "lines": [
+    20596,
+    20766
+   ],
+   "anchor": {
+    "line": 20603,
+    "words": "Estava  tam  introdusida  em  Ethiopia  a  gnarda"
+   },
+   "speaker": "Almeida.",
+   "questions": [
+    "C9.S5",
+    "C7.S6"
+   ],
+   "establishes": "Monks and Damot people rise against the order to work on Saturday; Ras Sela Christos refuses their demands and defeats them with heavy loss.",
+   "limit": "A supporter's account that reads victory as God's favour; he says he later passed the battlefield.",
+   "read_with": "Book VII, ch. 33, the royal address that follows."
+  },
+  {
+   "id": "p4",
+   "label": "The Emperor's address and threats for his new faith",
+   "ref": "Book VII, ch. 33",
+   "lines": [
+    20830,
+    21075
+   ],
+   "anchor": {
+    "line": 21040,
+    "words": "Minha  f6e  h6  que  em  Christo"
+   },
+   "speaker": "Speakers for Emperor Seltan Sagad, then the Emperor, as Almeida reports them.",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "The court's case against the monks, the two natures of Christ, and threats of death and loss of goods for dissent.",
+   "limit": "Speeches reported by a supporter of the policy; they show what was enforced, not how subjects received it."
+  },
+  {
+   "id": "p5",
+   "label": "Turning from reports to his own eyewitness",
+   "ref": "Book VIII, ch. 1",
+   "lines": [
+    21448,
+    21579
+   ],
+   "anchor": {
+    "line": 21468,
+    "words": "pela  mayor  parte  contarei  e  escreverei  o  que  vi"
+   },
+   "speaker": "Almeida.",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He marks where his account moves from others' information to what he saw, and how he came to be sent.",
+   "limit": "The author's own claim about himself. The break is not absolute: Beccari lists parts of Books VI and VII that also rest on Almeida's experience."
+  },
+  {
+   "id": "p6",
+   "label": "The public oath of obedience to Rome, 11 February 1626",
+   "ref": "Book VIII, ch. 22",
+   "lines": [
+    28117,
+    28756
+   ],
+   "anchor": {
+    "line": 28124,
+    "words": "Pera  este  acto  tam  sancto"
+   },
+   "speaker": "Almeida, giving the patriarch's sermon, an orator for the Emperor and the oath.",
+   "questions": [
+    "C6.S2",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The Emperor and great men swear obedience to Pope Urban VIII after a sermon on Peter. A proclamation then orders everyone into the Roman faith on pain of death.",
+   "limit": "A celebratory account by a Jesuit of the mission. He gives the sermon only in substance, and the Emperor's case through an orator."
+  },
+  {
+   "id": "p7",
+   "label": "Famine after the locusts, and what the fathers did",
+   "ref": "Book VIII, ch. 25",
+   "lines": [
+    29419,
+    29561
+   ],
+   "anchor": {
+    "line": 29511,
+    "words": "e  soubo  a  testemunha  de   vista"
+   },
+   "speaker": "Almeida, speaking partly as an eyewitness.",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Locusts and hunger, the Emperor's alms, the Jesuits' food, teaching and baptism of dying children.",
+   "limit": "One famine seen by the author, told to show God's work through the mission."
+  }
+ ]
+}

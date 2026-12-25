@@ -266,17 +266,21 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "Apart from those errors and weaknesses, Steinberg judges the work on the whole well balanced and fairly reliable, and says Adam almost always names his informants and weighs differing reports.",
+   "statement": "Steinberg judges the work on the whole well balanced and fairly reliable. He says Adam almost always names his informants and weighs differing reports, but accepted forged charters in good faith.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1871,
-     "words": "abgewogenes und ziemlich zuverläffiges Werk zufammen-"
+     "line": 1870,
+     "words": "ein im Ganzen wohl"
     },
     {
      "line": 1844,
-     "words": "höchfter Umficht"
+     "words": "iedene Berichte in"
+    },
+    {
+     "line": 1843,
+     "words": "menen Urkundenf"
     }
    ]
   }

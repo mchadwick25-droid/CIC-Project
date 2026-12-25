@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "dyer-revival-in-india-1907/dyer-compiler-revival-in-india",
+ "file": "dyer_revival-in-india_1907.txt",
+ "title": "Revival in India, compiled by Helen S. Dyer (1907)",
+ "row_ids": [
+  "dyer_revival-in-india_1907--dyer-compiler-revival-in-india"
+ ],
+ "work_lines": [
+  36,
+  6010
+ ],
+ "in_brief": "A compilation of eyewitness reports and letters about the revival in India around 1905 and 1906, from Mukti, the Khassi Hills, the Panjab and elsewhere. It is written to persuade readers the revival was God's work. Speakers change often, and the scan has errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A compilation on revival in India, arranged by region and mission, drawn from eyewitness accounts, with a preface and an introduction by a physician.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "met with in almost every account, written by"
+    },
+    {
+     "line": 202,
+     "words": "INTRODUCTION . . . . ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Helen S. Dyer compiled it; Alfred T. Schofield, M.D., wrote the introduction. Many other voices speak inside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "COMPILED BY HELEN S. DYER"
+    },
+    {
+     "line": 91,
+     "words": "A. T. SCHOFIELD, M.D."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page dates the London edition 1907.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "LONDON: MORGAN AND SCOTT"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "It was published in London by Morgan and Scott, from the office of The Christian. The held text is a scan with many reading errors.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "LONDON: MORGAN AND SCOTT"
+    },
+    {
+     "line": 39,
+     "words": "EARS OF THE RIGHT"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The book is in English. Some accounts quote Indian Christians, whose speech reaches the reader in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2040,
+     "words": "tried to lay down some rules for God"
+    },
+    {
+     "line": 1167,
+     "words": "as a Khassi described it"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface speaks to readers at home, asking them to compare their average churches with the scenes described.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "prayerfully enquire whether the spirit and tone of our"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The compiler writes so that doubters may read to the end before judging whether the experiences were real.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "To any inclined to doubt the reality of those"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The compiler holds that the revival is truly a Pentecostal outpouring of the Holy Spirit. The book argues for it and is not a neutral report.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "reports compel the attention and deepen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Schofield, writing as an old student of nervous and mental phenomena, accepts the accounts as sober and true, including cases he reads as demon possession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "I, therefore, am one who believes that such cases occur"
+    },
+    {
+     "line": 531,
+     "words": "merely give my testimony as an old student of nervous"
+    },
+    {
+     "line": 534,
+     "words": "I think this Introduction is"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The compiler thanks the Bombay Guardian, several other periodicals, J. Pengwern Jones for the Khassia story and mission society secretaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "The Compiler wishes to express indebtedness to"
+    },
+    {
+     "line": 192,
+     "words": "Echoes of Service; and to Rev. J. Pengwern Jones"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The title page names Dyer as author of a life of Pandita Ramabai, and an end notice invites readers to apply to her about a prayer union.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "AUTHOR OF SS PANDITA RAMABAIL"
+    },
+    {
+     "line": 6023,
+     "words": "Prayer Union, with a copy of its Occasional Paper"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Many testimonies reach the reader as quotations inside the compiler's narrative, some from unnamed writers such as a Mukti worker or one who was present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1683,
+     "words": "A letter written by one of the Mukti workers at this"
+    },
+    {
+     "line": 1185,
+     "words": "who was present said"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Speakers change often: compiler, missionaries, Indian Christians and Schofield. Check who is speaking before quoting; the introduction is a doctor's interpretation, not an eyewitness account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "INTRODUCTION"
+    },
+    {
+     "line": 1999,
+     "words": "By PANDITA RAMABAI AND OTHERS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The reports centre on 1905 and 1906. The compiler places the first signs in the Khassia Hills in March 1905 and quotes a Mukti letter of December 1906.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1085,
+     "words": "March 5, 1905, the first droppings of the shower fell"
+    },
+    {
+     "line": 5942,
+     "words": "In December, 1906, Miss Abrams"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The book does report criticism: of Mukti's methods, of loud praying, and over public confession at Sialkot. It reaches the reader through the revival's supporters, who sometimes blame Satan for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2025,
+     "words": "In doing this we have"
+    },
+    {
+     "line": 3781,
+     "words": "He tried to cause dissension over the confessions of sin"
+    },
+    {
+     "line": 5807,
+     "words": "The loud simultaneous praying so often mentioned has"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A doctor's reading of visions, cries and possession",
+   "ref": "Introduction",
+   "lines": [
+    286,
+    542
+   ],
+   "anchor": {
+    "line": 286,
+    "words": "In reading this book two things"
+   },
+   "speaker": "Alfred T. Schofield, M.D.",
+   "questions": [
+    "C2.S4",
+    "C2.S6",
+    "C13.S2"
+   ],
+   "establishes": "Schofield argues that unusual events usually accompany a sudden work of the Spirit, lists parallels in Scripture, says the real marvel is changed lives, and holds that some cases are actual demon possession.",
+   "limit": "His interpretation of reports he had read, with the views of his day on the mind and on Eastern peoples. It is comment, not eyewitness evidence."
+  },
+  {
+   "id": "p2",
+   "label": "The revival breaks out at Mukti",
+   "ref": "Chapter IV, The Revival at Mukti",
+   "lines": [
+    1607,
+    1681
+   ],
+   "anchor": {
+    "line": 1618,
+    "words": "Miss Abrams had been giving some definite teaching"
+   },
+   "speaker": "The compiler, quoting Miss Abrams",
+   "questions": [
+    "C2.S4",
+    "C8.S2"
+   ],
+   "establishes": "Thirty young women from the Bible school volunteered to preach in villages; in late June girls and young women prayed aloud and confessed sins, and some reported visions and receiving the Spirit.",
+   "limit": "Missionary report of events among girls in Ramabai's homes. The girls' own words appear only as others give them."
+  },
+  {
+   "id": "p3",
+   "label": "Ramabai on not laying down rules for God",
+   "ref": "Chapter VI, Lessons from the Revival",
+   "lines": [
+    1996,
+    2097
+   ],
+   "anchor": {
+    "line": 2040,
+    "words": "tried to lay down some rules for God"
+   },
+   "speaker": "Pandita Ramabai, with a Poona testimony she reports",
+   "questions": [
+    "C2.S4",
+    "C8.S1"
+   ],
+   "establishes": "She says she stopped trying to control meetings, defends loud prayer, shaking and dancing, and asks missionaries not to force Western etiquette on Indian revival.",
+   "limit": "One leader's defence of the movement against criticism, printed by a sympathetic compiler."
+  },
+  {
+   "id": "p4",
+   "label": "Crying, singing and confession in the Khassi churches",
+   "ref": "Chapter III, The Khassia Hills",
+   "lines": [
+    1193,
+    1300
+   ],
+   "anchor": {
+    "line": 1193,
+    "words": "At Cherrapoonjee, one of the stations"
+   },
+   "speaker": "The compiler, quoting unnamed witnesses and preachers",
+   "questions": [
+    "C7.S4",
+    "C7.S5"
+   ],
+   "establishes": "Accounts describe whole congregations crying for pardon, singing, dancing and confessing sins, including theft, and one man beginning to repay an old debt.",
+   "limit": "Second-hand reports from Welsh Presbyterian mission churches; no date or name for several of the voices."
+  },
+  {
+   "id": "p5",
+   "label": "Confession at the Sialkot conventions",
+   "ref": "Chapter XII, The Sialkot Convention",
+   "lines": [
+    3623,
+    3791
+   ],
+   "anchor": {
+    "line": 3666,
+    "words": "sins, that had never been owned as sins"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "At the August 1905 convention the planned programme largely gave way to prayer, and secret sins were confessed openly. After a dispute, leaders held that public confession must come from the Spirit's command, not pressure.",
+   "limit": "The compiler's summary; numbers and spiritual effects are not independently checked."
+  },
+  {
+   "id": "p6",
+   "label": "Looking back: a new sense of sin, and opposition",
+   "ref": "Chapter XX, Last Words",
+   "lines": [
+    5750,
+    5874
+   ],
+   "anchor": {
+    "line": 5793,
+    "words": "were to me the effect of excited nerves"
+   },
+   "speaker": "The compiler, quoting missionaries, among them Miss Abrams",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Missionaries report new hope and their own confessions. The compiler says revival vanished where one school stopped loud group prayer. Miss Abrams holds that the Spirit's fullness needs inward fire.",
+   "limit": "A closing assessment by supporters. The argument that changed lives prove divine origin is theirs."
+  }
+ ]
+}

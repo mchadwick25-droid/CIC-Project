@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "crespin-histoire-des-martyrs-t1-fra-benoit-lelievr/histoire-des-martyrs-1619-edition-tome-1-ceux-de-merindol-et",
+ "file": "crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885.txt",
+ "title": "The people of Mérindol and Cabrières: persecution and massacre in Provence (from Crespin's History of the Martyrs)",
+ "row_ids": [
+  "crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885--histoire-des-martyrs-1619-edition-tome-1-ceux-de-merindol-et"
+ ],
+ "work_lines": [
+  60043,
+  66240
+ ],
+ "in_brief": "A French account, in Crespin's Reformed book of martyrs, of the Vaudois of Provence: their origins, their confession of faith, the 1540 sentence against Mérindol, and the killings of 1545. It takes their side. It prints documents, speeches and a letter from a man who marched with the attackers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The section stands in Jean Crespin's martyrology, printed here from the 1619 edition that Simon Goulart revised. The 1885 editors mark some bracketed lines as Goulart's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "de l'édition de 1619, revisée par Goulart"
+    },
+    {
+     "line": 60196,
+     "words": "Les lignes que nous avons mises entre"
+    },
+    {
+     "line": 60198,
+     "words": "la dernière qu'ait surveillée Crespin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The events told run through the 1540s. The 1885 editors say the article stood abridged in the 1554 first edition and appeared more fully in 1556.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60059,
+     "words": "Cet article figure en abrégé"
+    },
+    {
+     "line": 60072,
+     "words": "Cette histoire plus complète parut"
+    },
+    {
+     "line": 60304,
+     "words": "Or est-il qu'en l'an m.d.xl."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The 1885 introduction says Crespin reached Geneva in 1548, settled there as an inhabitant in 1551 and printed Protestant books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 442,
+     "words": "Les voyageurs arrivèrent à Genève"
+    },
+    {
+     "line": 460,
+     "words": "Il ne s'établit toutefois à Genève"
+    },
+    {
+     "line": 523,
+     "words": "Crespin se remit d'un nouveau"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A narrative history built around documents. Crespin says it must be set out from judicial records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60136,
+     "words": "Et partant il eft befoin de"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Crespin says the story will serve every believer, and also the peoples and republics that have received the Gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60139,
+     "words": "elle feruira non seulement à tous"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Crespin calls the case memorable because it concerns not two or three martyrs but a whole people, men, women and children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60051,
+     "words": "de deux ou de trois Martyrs qui"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The account takes the Vaudois side. It calls them a people of a purer religion than the common one, hated by the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60145,
+     "words": "Vaudois (peuple d'vne religion plus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The account of the 1545 attack includes a letter by someone in the company of d'Oppede, the Parlement president who led it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65409,
+     "words": "la lettre d'vn perfonnagc qui"
+    },
+    {
+     "line": 65461,
+     "words": "Maiftre lean Menier , noftre"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The letter writer protests that he does not leave the Catholic faith, yet calls what he saw tyranny and cruelty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66191,
+     "words": "à fide calholica, ne dire chofe"
+    },
+    {
+     "line": 66197,
+     "words": "ne fut veuë fi grande tyrannie"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The section is in French of the period.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60043,
+     "words": "La Persecvtion et Saccagement de"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is volume one of the Toulouse edition by the Société des livres religieux, 1885 by the host catalogue, with notes. The title-page year is garbled in the scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1885 (host catalogue"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan often reads the old long s as f and damages words. Check any quotation against the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "long s is read as f throughout"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Mérindol petitioners deny being Vaudois or Lutherans in the sense of followers. They say they hold nothing from Valdo or Luther, only Christ's teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62761,
+     "words": "Vaudois & Luthériens , ce que ne"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The petitioners' side traces their teaching from father to son back to about 1200. The 1885 editors date Vaudois Protestantism from the 1530 visit to Oecolampadius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62480,
+     "words": "fils , voire mefme depuis l'an mille"
+    },
+    {
+     "line": 60263,
+     "words": "insu de documents falsifiés"
+    },
+    {
+     "line": 60264,
+     "words": "tendaient à faire remonter beaucoup trop"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The account reports that Cardinal Sadoleto, bishop of Carpentras, answered the Cabrières people with good will and in 1542 had an army against them withdrawn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63356,
+     "words": "moi, ie defire voftre bien"
+    },
+    {
+     "line": 63385,
+     "words": "le Gardinal Sadolet alla en"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Where the Provence Vaudois came from, and their turn to the reformers",
+   "ref": "Livre III, Mérindol and Cabrières, opening",
+   "lines": [
+    60186,
+    60302
+   ],
+   "anchor": {
+    "line": 60205,
+    "words": "ans eftoit venu de Piedmont habiter en"
+   },
+   "speaker": "The narrator of the martyrology (Goulart's insertion comes just before)",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Settlement from Piedmont two centuries earlier; study of Scripture; two envoys to Swiss and Strasbourg reformers; the one who returned told them their old ministers had not taught purely enough.",
+   "limit": "A Reformed history's account, written after the events; the 1885 footnote qualifies older claims about Vaudois origins."
+  },
+  {
+   "id": "p2",
+   "label": "The Mérindol confession of faith",
+   "ref": "Petition to the Parlement of Provence",
+   "lines": [
+    62558,
+    62701
+   ],
+   "anchor": {
+    "line": 62603,
+    "words": "nous nous accordons totalement. Car"
+   },
+   "speaker": "The inhabitants of Mérindol, in their petition to the Parlement",
+   "questions": [
+    "C4.S1",
+    "C4.S2",
+    "C5.S1d",
+    "C7.S1",
+    "C7.S2",
+    "C9.S3"
+   ],
+   "establishes": "Their stated faith: Scripture as sole rule, the Apostles' Creed, original sin, justification by faith working through love, two sacraments, obedience to magistrates.",
+   "limit": "A defence written to a court by accused people, reaching us through a Reformed martyrology."
+  },
+  {
+   "id": "p3",
+   "label": "Complaint against the inquisitor Jean de Roma and church officers",
+   "ref": "Same petition, after the confession",
+   "lines": [
+    62715,
+    62781
+   ],
+   "anchor": {
+    "line": 62715,
+    "words": "Premièrement vous fauez que frère"
+   },
+   "speaker": "The inhabitants of Mérindol, in their petition",
+   "questions": [
+    "C6.S8",
+    "C9.S5"
+   ],
+   "establishes": "They accuse the inquisitor Jean de Roma of plunder and abuse, say a royal commissioner removed him, and say church officers went on extorting them.",
+   "limit": "The accused people's own charges; these lines give no reply from those accused."
+  },
+  {
+   "id": "p4",
+   "label": "How neighbours described their way of life",
+   "ref": "Inquiry for the lord of Langey",
+   "lines": [
+    62005,
+    62124
+   ],
+   "anchor": {
+    "line": 62068,
+    "words": "tres perfecutez eftoyent gens paifibles"
+   },
+   "speaker": "The narrator, reporting what two envoys sent by Langey found",
+   "questions": [
+    "C10.S4",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Neighbours' reported view: hard-working, peaceable, charitable, not swearing; seldom at church, no reverence to crosses or images, no Masses for the dead, no holy water.",
+   "limit": "An inquiry summarised in a sympathetic history; the original report is not printed in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "The 1540 sentence against Mérindol",
+   "ref": "Arrêt of the Parlement of Aix, 18 November 1540",
+   "lines": [
+    60354,
+    60593
+   ],
+   "anchor": {
+    "line": 60484,
+    "words": "a condamné & con"
+   },
+   "speaker": "The Parlement of Provence, in the decree as printed",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Named people condemned in absence to be burnt alive, their families given up to arrest or banished, goods seized, and every house in Mérindol to be razed.",
+   "limit": "A court decree as copied into the martyrology; the scan is damaged in places."
+  },
+  {
+   "id": "p6",
+   "label": "A cardinal listens and an attack is turned back",
+   "ref": "Sadoleto, 1542",
+   "lines": [
+    63284,
+    63440
+   ],
+   "anchor": {
+    "line": 63329,
+    "words": "veu voflre requelle & ai leu les"
+   },
+   "speaker": "The narrator, quoting the gist of Sadoleto's letter",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Sadoleto reads their articles, says inquiry found the worst charges false, criticises some wording, and intervenes to have an army withdrawn from Cabrières.",
+   "limit": "One bishop in one episode, told by the other side; the footnote reports a later letter accusing him of cruelty."
+  },
+  {
+   "id": "p7",
+   "label": "The scattered community prepares to suffer",
+   "ref": "Assembly after prayers, 1545",
+   "lines": [
+    64943,
+    65394
+   ],
+   "anchor": {
+    "line": 65099,
+    "words": "Mourons pluftoft tous, que de laift'er"
+   },
+   "speaker": "Elders and young people of the Mérindol refugees, as Crespin reports them",
+   "questions": [
+    "C9.S2",
+    "C14.S1"
+   ],
+   "establishes": "Speakers urge one another to face death rather than pretend to conform, read affliction as God's testing and correction, and hope for the heavenly city.",
+   "limit": "Speeches reconstructed in a martyrology to edify; they are not a transcript known to be exact."
+  },
+  {
+   "id": "p8",
+   "label": "The killing at Cabrières",
+   "ref": "Letter from d'Oppede's company, April 1545",
+   "lines": [
+    65905,
+    66068
+   ],
+   "anchor": {
+    "line": 66047,
+    "words": "Le Prefident fe monftra"
+   },
+   "speaker": "An unnamed man in d'Oppede's company, writing to a Monsieur le Maistre",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "A promise of safety broken; peasants cut down, pregnant women burnt or slain, and women and children killed in the church on the president's order.",
+   "limit": "One witness's letter, printed by a hostile-to-the-attackers history; his figures are his own."
+  }
+ ]
+}

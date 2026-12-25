@@ -92,13 +92,13 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "That opening gives Greek-era and Christian-era years, both damaged in this scan. The legible parts fit 1643 of the Greeks and 1332 of the Christian era.",
+   "statement": "The opening of Sliba's manuscript gives a Greek-era year and a matching second year, both damaged in this scan. The legible parts fit 1643 of the Greeks, which would be 1332 of the Christian era.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 110,
-     "words": "فضل نعمته في شهور سنة الف Aus‏ وثلاثة وارعين بونانة"
+     "words": "فضل نعمته في شهور سنة الف Aus‏ وثلاثة وارعين بونانة الموافقة"
     },
     {
      "line": 115,
@@ -141,6 +141,10 @@
     {
      "line": 2208,
      "words": "ولا مخالف ولامن ادع بدعة في الددن او غير شمًا في الامانة"
+    },
+    {
+     "line": 2209,
+     "words": "على انها قديمة في الد"
     }
    ]
   },
@@ -202,7 +206,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "A Latin version by Gismondi, printed in 1897, is held in a separate file. It helps check the Arabic, whose scan is poor.",
+   "statement": "A Latin version by Gismondi, printed in 1897, is held in a separate file. It helps check the Arabic, whose scan is poor. Its pages also run backwards.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -220,6 +224,11 @@
      "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
      "line": 14965,
      "words": "EXCUDEBAT  C.  DE  LUIGI \n\niMDCCCXCVII"
+    },
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 6,
+     "words": "both parts are scanned in reverse page order"
     }
    ]
   },
@@ -280,12 +289,29 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 109,
-     "words": "اضعف عباده واحوجهم الى رحنته صلييا ابن يوحنا القسيس الموصلي"
+     "line": 2263,
+     "words": "سنة سبعة عشر وسبعأنة عرسة"
     },
     {
      "line": 5379,
      "words": "مار مارى 6د هذا a‏ الطاهرهو الذي اسس كرسي المشرق"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Gismondi thinks the old Amr manuscript looks like the author's own copy, since it is full of corrections in the same hand. A third copy, missing its beginning and end, helped with doubtful readings.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "lisque eodem calamo exaratis passim conspersus, autographi potius"
+    },
+    {
+     "line": 101,
+     "words": "Eiusdem operis exemplar initio et fine mancum extat"
     }
    ]
   }
@@ -331,7 +357,7 @@
    "ref": "Lives of the early patriarchs, the election of Ahadabuh and the letter of the western fathers",
    "lines": [
     5187,
-    5257
+    5283
    ],
    "anchor": {
     "line": 5246,
@@ -339,12 +365,10 @@
    },
    "speaker": "The narrator, then a letter in the name of the western patriarchs",
    "questions": [
-    "C6.S2",
-    "C6.S1",
-    "C6.S4"
+    "C6.S1"
    ],
-   "establishes": "Two candidates sent to Antioch are accused as spies; one is crucified with the Antiochene head. Western leaders rule that eastern patriarchs be consecrated at home, ranking that see after four named for evangelists.",
-   "limit": "The letter is as this collection gives it, inside Gismondi's brackets for Sliba's additions. It is no independent proof of such a decree. Read upward: lines 5236-5257, 5212-5232, then 5187-5210.",
+   "establishes": "Two candidates sent to Antioch are accused as spies; one is crucified along with Antioch's patriarch. Western leaders rule that eastern patriarchs be consecrated at home, ranking that see next after four named for evangelists.",
+   "limit": "The letter is as this collection gives it, inside Gismondi's brackets for Sliba's additions. It is no independent proof of such a decree. Read upward: lines 5280-5283, 5236-5257, 5212-5232, then 5187-5210.",
    "read_with": "Lines 5084-5182, the rest of the letter."
   },
   {
@@ -353,7 +377,7 @@
    "ref": "The western fathers' letter, its rules",
    "lines": [
     5095,
-    5182
+    5184
    ],
    "anchor": {
     "line": 5128,
@@ -363,8 +387,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Bishops, metropolitans and people choose and consecrate. A patriarch who judges unjustly is corrected before a Christian king and the bishops; under another king, judgement waits for Christ's coming.",
-   "limit": "Rules set out in one document the collection quotes; they do not show what was done in any case. Pages run upward in the file.",
+   "establishes": "Metropolitans, bishops and all who can gather choose the man and pray over him. An unjust patriarch is corrected before a Christian king and the bishops; under another king, judgement waits for Christ's coming.",
+   "limit": "Rules set out in one document the collection quotes; they do not show what was done in any case. Read upward: lines 5165-5184, 5142-5161, 5119-5138, then 5096-5104.",
    "read_with": "Lines 5187-5232, the opening of the letter."
   },
   {
@@ -385,11 +409,11 @@
     "C9.S2"
    ],
    "establishes": "Simeon refuses to turn Magian, urges his flock to stand, and dies with many clergy and faithful in al-Ahwaz. The text then counts 190,000 Christians killed in several regions.",
-   "limit": "A much later telling with set speeches. The figure is this text's own and is not checked here. Read upward from line 5030."
+   "limit": "A much later telling with set speeches. The figure is this text's own and is not checked here. Read upward: lines 5030-5044, 5001-5021, 4976-4995, 4953-4972, then 4927-4933."
   },
   {
    "id": "p5",
-   "label": "Qayuma steps forward, then steps down; Isaac and the synod",
+   "label": "Qayuma steps forward, then hands over to Isaac; the synod",
    "ref": "Lives of Qayuma and Isaac",
    "lines": [
     4775,
@@ -402,15 +426,14 @@
    "speaker": "The narrator, with words given to Qayuma and a letter of the Roman emperor",
    "questions": [
     "C6.S1",
-    "C6.S3",
-    "C9.S3"
+    "C6.S3"
    ],
-   "establishes": "Qayuma takes the empty see in danger and yields it in peace to Isaac. Marutha heals Yazdgard and brings the emperor's plea for Christians; forty bishops meet and twenty-two canons are made.",
+   "establishes": "Qayuma takes the see in danger; when peace comes he resigns despite protest and chooses and ordains Isaac. Marutha heals Yazdgard and brings the emperor's plea; forty bishops and metropolitans meet and make twenty-two canons.",
    "limit": "A much later account, not the synod's own record. Read upward: lines 4853-4873, then 4830-4850, 4806-4825 and 4777-4795."
   },
   {
    "id": "p6",
-   "label": "Dadisho deposed by the king's anger, resigning, begged back",
+   "label": "Dadisho flogged and jailed, resigning, begged back",
    "ref": "Life of Dadisho",
    "lines": [
     4676,
@@ -443,9 +466,9 @@
    "questions": [
     "C11.S4"
    ],
-   "establishes": "The patriarch sets out his faith to Heraclius. He then writes and sends gifts to the Arabs' lawgiver and obtains a written guarantee for Christians in lands he would rule.",
+   "establishes": "The patriarch sets out his faith to Heraclius. He writes early to the Arabs' lawgiver, sending gifts, and later obtains a covenant of protection for Christians in lands that ruler and his successors would govern.",
    "limit": "The church's later memory of a covenant; nothing here shows the document itself. Read upward: lines 4072-4092, then 4049-4068, then 4021-4029.",
-   "read_with": "The Latin version, lines 13235-13260 of its file, for the terms of the guarantee."
+   "read_with": "The Latin version, lines 13248-13256 of its file, for the terms of the covenant; and lines 4112-4118 here, the opening of this life."
   },
   {
    "id": "p8",

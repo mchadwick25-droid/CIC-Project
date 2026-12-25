@@ -10,7 +10,7 @@
   972,
   11840
  ],
- "in_brief": "Latin year-by-year annals of the Frankish kingdom from 741 to 829, by unnamed writers. Kurze places them among men close to the king. His edition also prints a later, polished revision called Einhard's. They report the Saxon wars, including mass killing and baptisms, from the Frankish side.",
+ "in_brief": "Latin year-by-year annals of the Frankish kingdom from 741 to 829, by unnamed writers. Kurze places them among men close to the king. His edition also prints a later, polished revision called Einhard's. They tell of wars with the Saxons, including mass killing, from the Frankish side.",
  "claims": [
   {
    "id": "c1",
@@ -236,6 +236,27 @@
      "words": "A.Laur. DCCLXXXII. Tunc domnus Oarolusa"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Kurze places the revision between about 831 and 840. It polished the style and added much new matter, but from about 801 it is only a copy of the older annals.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "septimo aut octavo saeculi noni lustro"
+    },
+    {
+     "line": 253,
+     "words": "circiter ab a. 801. vero nihil nisi"
+    },
+    {
+     "line": 258,
+     "words": "ac multa nova addidit"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -266,7 +287,7 @@
     "C9.S5"
    ],
    "establishes": "The king takes Eresburg, destroys the shrine of Irminsul, carries off its gold and silver, and water in a drought is taken as God's gift.",
-   "limit": "The victor's account. It does not say what the shrine meant to those who kept it."
+   "limit": "The victor's account, from the older version. The shrine's destruction is told as the king's deed, with no Saxon witness brought in here."
   },
   {
    "id": "p2",
@@ -274,7 +295,7 @@
    "ref": "Annal 777 (both versions)",
    "lines": [
     3845,
-    3945
+    3932
    ],
    "anchor": {
     "line": 3859,
@@ -285,7 +306,7 @@
     "C9.S5"
    ],
    "establishes": "Many Saxons are baptised and pledge their freedom and property against breaking faith with the Christian religion and the king; the reviser doubts their sincerity.",
-   "limit": "Two Frankish accounts. The doubt about sincerity belongs to the writers, not to any Saxon voice."
+   "limit": "Two Frankish accounts. The charge that the promises were false is the reviser's; the older entry gives only the pledge. No Saxon speaks here."
   },
   {
    "id": "p3",
@@ -303,15 +324,15 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "The older text calls the Suntel fight a Frankish win with two envoys dead; the revision tells a heavy defeat. The chief rebels are then handed over and 4,500 put to death.",
-   "limit": "Frankish accounts; the revision is later. The number and its extent were disputed when Kurze wrote."
+   "establishes": "The older text calls the Suntel fight a Frankish win with two envoys dead; the revision tells a heavy defeat. Widukind escapes; others held guilty are handed over and 4,500 put to death.",
+   "limit": "Frankish accounts; the revision is later. When Kurze wrote, some scholars denied that all were killed and one suspected an error in the number."
   },
   {
    "id": "p4",
    "label": "Widukind is baptised",
    "ref": "Annal 785 (both versions)",
    "lines": [
-    5140,
+    5151,
     5240
    ],
    "anchor": {
@@ -322,8 +343,8 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "The king sends hostages as surety; Widukind and Abbi come to Attigny and are baptised with their companions.",
-   "limit": "A political submission reported by the winning side. It tells nothing of Widukind's own mind."
+   "establishes": "The king sends hostages as surety; Widukind and Abbi come to Attigny and are baptised, and the older text counts all Saxony subdued. The reviser says the two had hesitated to trust the king.",
+   "limit": "A political submission reported by the winning side. What it says of Widukind's fears is the reviser's telling, not his own words."
   },
   {
    "id": "p5",
@@ -352,7 +373,7 @@
    "ref": "Annal 799 (both versions)",
    "lines": [
     7374,
-    7520
+    7485
    ],
    "anchor": {
     "line": 7378,
@@ -362,7 +383,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Romans seize Leo; the text says he was blinded and his tongue cut out, the revision says so only as it seemed to some; he reaches the king.",
+   "establishes": "Romans seize Leo. The older text says he was blinded and lost his tongue; the revision hedges the blinding, 'as it seemed to some'. Charles receives him with high honour as Peter's vicar.",
    "limit": "Reports of violence that differ in certainty. Kurze's note says he was not in fact deprived of eyes or tongue."
   },
   {
@@ -370,8 +391,8 @@
    "label": "Leo's oath and the crowning of Charles",
    "ref": "Annals 800-801 (both versions)",
    "lines": [
-    7700,
-    7865
+    7741,
+    7858
    ],
    "anchor": {
     "line": 7769,
@@ -381,8 +402,8 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "The pope clears himself by oath, and at Christmas crowns the king as he rises from prayer; the people acclaim him emperor.",
-   "limit": "A Frankish telling, not a papal or Greek one. It says little about why the pope crowned him."
+   "establishes": "With no one willing to prove the charges, the pope clears himself by oath. At Christmas he crowns the king, the people acclaim him emperor, and the pope honours him as emperors once were.",
+   "limit": "A Frankish telling, not a papal or Greek one. It reports what was done and acclaimed; it is not a statement of the pope's reasons."
   },
   {
    "id": "p8",
@@ -390,7 +411,7 @@
    "ref": "Annal 826",
    "lines": [
     11326,
-    11475
+    11468
    ],
    "anchor": {
     "line": 11347,
@@ -400,7 +421,7 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "Harald is baptised with his wife and many Danes at Mainz and given gifts and a county; Sebastian's bones brought from Rome are said to work many cures.",
+   "establishes": "Harald is baptised with his wife and many Danes at Mainz and given gifts and a county. Sebastian's bones, brought from Rome to Soissons, are said to work countless cures.",
    "limit": "The annalist vouches for the cures, saying they would pass belief were it not certain that Christ can do all things."
   }
  ]

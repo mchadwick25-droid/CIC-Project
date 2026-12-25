@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "work_key": "fosdick-shall-the-fundamentalists-win-in-christian/fosdick-shall-the-fundamentalists-win-the-christian-century",
+ "file": "fosdick_shall-the-fundamentalists-win-in-christian-century-v39-no23_1922.txt",
+ "title": "Shall the Fundamentalists Win? (Fosdick's sermon of 1922)",
+ "row_ids": [
+  "fosdick_shall-the-fundamentalists-win-in-christian-century-v39-no23_1922--fosdick-shall-the-fundamentalists-win-the-christian-century"
+ ],
+ "work_lines": [
+  1322,
+  2106
+ ],
+ "in_brief": "Harry Emerson Fosdick's sermon, as The Christian Century printed it in June 1922. Speaking as a liberal, he asks whether Fundamentalists may drive those who differ out of the churches, and pleads for tolerance.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermon is printed under the name of Harry Emerson Fosdick.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1322,
+     "words": "Shall the Fundamentalists Win?"
+    },
+    {
+     "line": 1325,
+     "words": "By Harry Emerson Fosdick"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A footnote dates the preaching to May 21, 1922. It appeared in The Christian Century's number dated June 8, 1922.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "Sermon preached in the First Presbyterian Church"
+    },
+    {
+     "line": 34,
+     "words": "Fifteen Cents a Copy—June 8, 1922"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The footnote places the preaching in the First Presbyterian Church, New York City.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "Sermon preached in the First Presbyterian Church, New"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Fosdick addresses a congregation. He says he has never caught one accent of intolerance in this church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2097,
+     "words": "Well, they are not going to do it; certainly not in this"
+    },
+    {
+     "line": 2099,
+     "words": "in this church have I caught one accent of intolerance"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He speaks to a controversy that threatens to divide the American churches, as people calling themselves Fundamentalists aim to drive liberals out of the evangelical churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1328,
+     "words": "controversy which threatens to divide the American"
+    },
+    {
+     "line": 1384,
+     "words": "lready all of us must have heard about the people who"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a sermon. It opens from Gamaliel's counsel in Acts 5 and applies that counsel to the Fundamentalist quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1332,
+     "words": "depicted in the fifth chapter of the Book of the Acts"
+    },
+    {
+     "line": 1514,
+     "words": "say to the Fundamentalists about the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Fosdick says he speaks from the viewpoint of liberal opinions. His account of Fundamentalists is an opponent's account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1883,
+     "words": "Speaking, as I do, from the"
+    },
+    {
+     "line": 1403,
+     "words": "spirit, but the Fundamentalist program is essentially"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The sermon is printed in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "morning we are to think of the Fundamentalist"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the text as the weekly printed it, within one whole issue that carries many other writers' pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1325,
+     "words": "By Harry Emerson Fosdick"
+    },
+    {
+     "line": 1469,
+     "words": "714 THE CHRISTIAN CENTURY"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan is uncorrected: drop capitals are lost or moved, letters are misread, and the opening sentence stands after the Acts passage.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "Tein morning we are to think of the Fundamentalist"
+    },
+    {
+     "line": 1381,
+     "words": "face today a situation too similar"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Fosdick names the Baptists and the Presbyterians as the two denominations most affected by the Fundamentalists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1388,
+     "words": "freely because there are no two denominations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He distinguishes Fundamentalists from conservatives: all Fundamentalists are conservatives, he says, but not all conservatives are Fundamentalists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1390,
+     "words": "We should not identify Fundamentalists"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the file header, the sermon at lines 1322-2106 and its footnote at line 1398; whether the printed text is complete or edited was not settled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who the Fundamentalists are and what liberals are trying to do",
+   "ref": "sermon, 'Who are the Fundamentalists?' and 'New blending needed'",
+   "lines": [
+    1378,
+    1456
+   ],
+   "anchor": {
+    "line": 1384,
+    "words": "lready all of us must have heard about the people who"
+   },
+   "speaker": "Fosdick",
+   "questions": [
+    "C15.S2"
+   ],
+   "establishes": "Fosdick's case that new knowledge of the universe, history and other religions must be blended with the old faith, as liberals are trying to do.",
+   "limit": "A liberal preacher's description of both parties in 1922; the Fundamentalists do not speak here."
+  },
+  {
+   "id": "p2",
+   "label": "The doctrines he says are made a test, and his plea",
+   "ref": "sermon, 'Some of the differences', opening",
+   "lines": [
+    1458,
+    1520
+   ],
+   "anchor": {
+    "line": 1461,
+    "words": "except on terms of agreement. They insist that we must"
+   },
+   "speaker": "Fosdick",
+   "questions": [
+    "C15.S2"
+   ],
+   "establishes": "Lists virgin birth, inerrant dictation, substitutionary atonement and a bodily second coming as the stakes, and reports an effort to outlaw teaching modern biology.",
+   "limit": "His summary of an opponent's demands, in his own wording; the state is not named in these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Two views of the virgin birth",
+   "ref": "sermon, on the virgin birth",
+   "lines": [
+    1533,
+    1623
+   ],
+   "anchor": {
+    "line": 1533,
+    "words": "We may as well begin with the vexed and mooted"
+   },
+   "speaker": "Fosdick, setting out two positions",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Sets side by side belief in a historical miracle and a view that the story is an ancient way of explaining greatness, and asks that both stay in the church.",
+   "limit": "The views are as Fosdick states them; his claims about other religions' birth stories and about Paul and John are his own."
+  },
+  {
+   "id": "p4",
+   "label": "Inspiration and progressive revelation",
+   "ref": "sermon, on the Bible and 'The Koran and the Bible'",
+   "lines": [
+    1625,
+    1761
+   ],
+   "anchor": {
+    "line": 1625,
+    "words": "Consider another matter on which there is a sincere"
+   },
+   "speaker": "Fosdick",
+   "questions": [
+    "C5.S3a",
+    "C5.S7a"
+   ],
+   "establishes": "Contrasts inerrant dictation with revelation as progressive, and says force against unbelievers, polygamy and slavery are in the Bible but are not its final word.",
+   "limit": "A liberal Protestant reading of 1922. His account of the Koran and of Muslim belief is an outsider's, used for argument."
+  },
+  {
+   "id": "p5",
+   "label": "Two readings of 'Christ is coming'",
+   "ref": "sermon, 'The second coming'",
+   "lines": [
+    1763,
+    1874
+   ],
+   "anchor": {
+    "line": 1765,
+    "words": "Christians: the second coming of our Lord. The second"
+   },
+   "speaker": "Fosdick",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Contrasts expecting a literal return on the clouds with reading the hope as God's will worked out through development.",
+   "limit": "One preacher's account of both views; the history he gives of the idea is his own."
+  },
+  {
+   "id": "p6",
+   "label": "Tolerance, asked of liberals too",
+   "ref": "sermon, 'Christian liberty' and the section after it",
+   "lines": [
+    1876,
+    1951
+   ],
+   "anchor": {
+    "line": 1883,
+    "words": "liberals also need to learn it. Speaking, as I do, from the"
+   },
+   "speaker": "Fosdick",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "Warns young liberals against scorn for older opinions, and says an intolerant church that allows no thinking will lose the new generation.",
+   "limit": "Exhortation to his own congregation; it shows what he urged, not what churches did."
+  },
+  {
+   "id": "p7",
+   "label": "Great needs against little quarrels",
+   "ref": "sermon, closing",
+   "lines": [
+    1953,
+    2106
+   ],
+   "anchor": {
+    "line": 1956,
+    "words": "tent shame that the Christian church should be quarreling"
+   },
+   "speaker": "Fosdick",
+   "questions": [],
+   "establishes": "Sets the quarrel against human need, including a friend's letter about killings of Armenians, and ends by asking for an open and tolerant fellowship.",
+   "limit": "The Armenian report is second hand through a friend's letter. The scan here has stray fragments from facing columns."
+  }
+ ]
+}

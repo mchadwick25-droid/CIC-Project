@@ -127,7 +127,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The author writes as an admirer of Tarasius and a defender of sacred images, at one point turning to argue directly with an opponent he calls heretic.",
+   "statement": "The author writes as an admirer of Tarasius and a defender of sacred images; at one point the Life turns to argue directly with an opponent it calls heretic.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -328,8 +328,7 @@
    },
    "speaker": "Ignatius, with speeches he gives Tarasius and the emperor",
    "questions": [
-    "C8.S4",
-    "C6.S7"
+    "C8.S4"
    ],
    "establishes": "Constantine accuses his wife of trying to poison him, to remarry. Tarasius refuses, citing the Lord's words on divorce; the emperor puts her away anyway and seeks another priest to crown the new bride.",
    "limit": "A defence of Tarasius with long speeches. The editor's notes show that others faulted how he dealt with the emperor afterwards."
@@ -370,8 +369,8 @@
     "C2.S8",
     "C7.S4"
    ],
-   "establishes": "He argues that painted scenes of martyrs' sufferings stir tears and courage in viewers, and that honouring an image of Christ is wholly unlike honouring an image of Jupiter.",
-   "limit": "One side's case in the dispute over images, aimed at an opponent it calls a heretic."
+   "establishes": "The passage argues that painted scenes of martyrs' sufferings stir tears and courage in viewers, and that honouring an image of Christ is wholly unlike honouring an image of Jupiter.",
+   "limit": "One side's case, against an opponent called a heretic. Written in the first person, yet closed as praises with which Tarasius stirred people; do not quote it as certainly either man's words."
   },
   {
    "id": "p8",

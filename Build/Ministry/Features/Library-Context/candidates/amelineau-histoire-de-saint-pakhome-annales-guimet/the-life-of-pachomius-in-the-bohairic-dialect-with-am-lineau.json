@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The writer is unnamed where the text opens and speaks as \"we\", setting out to tell each deed of Pachomius from childhood for God's glory.",
+   "statement": "The writer is unnamed where the surviving text opens and speaks as \"we\", setting out to tell each deed of Pachomius from childhood for God's glory.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -108,7 +108,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "For the first Life behind it, Amélineau argues that it was written while Theodore was alive, at Phbow, within about fifteen years of Pachomius's death.",
+   "statement": "For the first Life behind it, Amélineau argues that it was written at Phbow while Theodore was alive, about fifteen years after Pachomius's death. He calls that date provisional.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -121,8 +121,16 @@
      "words": "avant que Théodore n’ait été choisi"
     },
     {
+     "line": 1132,
+     "words": "environ quinze ans après la"
+    },
+    {
      "line": 1153,
      "words": "à savoir que la vie de Pakhôme fut écrite"
+    },
+    {
+     "line": 1161,
+     "words": "Je ne donne ici cette date que comme hypothétique"
     }
    ]
   },
@@ -157,6 +165,10 @@
     {
      "line": 4908,
      "words": "abba Amoun, le père des frères"
+    },
+    {
+     "line": 4958,
+     "words": "il faut maintenant que nous racontions chacune des actions"
     }
    ]
   },
@@ -240,6 +252,10 @@
      "words": "HISTOIRE DE SAINT PAKHÔME"
     },
     {
+     "line": 4,
+     "words": "Publication Date: 1889 (title page"
+    },
+    {
      "line": 4892,
      "words": "TEXTE MEMPHITIQUE ET TRADUCTION"
     }
@@ -259,6 +275,40 @@
     {
      "line": 4787,
      "words": "les mœurs de ces célèbres"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Vatican manuscript carries no date. From its handwriting Amélineau places it around the tenth or eleventh century, and says it came from a monastery of Scetis.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2133,
+     "words": "Le manuscrit d’où elle provient"
+    },
+    {
+     "line": 2301,
+     "words": "il ne porte aucune date"
+    },
+    {
+     "line": 2304,
+     "words": "placer la copie du manuscrit vers le"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Library's note on the held file says only its French can be used. The Coptic printed beside it is scrambled by the scan and cannot be quoted or searched.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Coptic text is garbage"
     }
    ]
   }
@@ -282,7 +332,7 @@
     "line": 5139,
     "words": "furent arrivés à Esneh"
    },
-   "speaker": "Narrator; Pachomius and townsmen speak",
+   "speaker": "Narrator; Pachomius and his fellow recruits speak",
    "questions": [
     "C6.S9",
     "C10.S4"
@@ -317,7 +367,7 @@
    "ref": null,
    "lines": [
     6346,
-    6445
+    6437
    ],
    "anchor": {
     "line": 6390,
@@ -347,7 +397,7 @@
     "C8.S1",
     "C12.S5"
    ],
-   "establishes": "Pachomius will not see her but offers a cell; other women join; an elder leads them, they learn the brothers' rules, and their dead are buried with psalms.",
+   "establishes": "Pachomius will not see her but offers a cell; other women join; an elder leads them, they learn the brothers' rules, and brothers sing at their burials.",
    "limit": "Told by monks about the women; the passage gives none of their own writing. It shows one community's arrangement."
   },
   {
@@ -375,7 +425,7 @@
    "ref": null,
    "lines": [
     10427,
-    10562
+    10566
    ],
    "anchor": {
     "line": 10510,
@@ -415,7 +465,7 @@
    "ref": null,
    "lines": [
     12890,
-    13071
+    13118
    ],
    "anchor": {
     "line": 12890,
@@ -423,10 +473,9 @@
    },
    "speaker": "Narrator; Pachomius speaks and prays",
    "questions": [
-    "C7.S3",
-    "C10.S4"
+    "C7.S3"
    ],
-   "establishes": "He fasts while others starve, prays for the Nile flood and bread, and intercedes for rulers, monks, virgins, the married and those led into error.",
+   "establishes": "He fasts while others starve, prays for the Nile flood and bread, and intercedes for monks, virgins, the married, those led into error, rulers and clergy.",
    "limit": "A portrait of the founder's compassion; the passage shows fasting and prayer, not an organised distribution of food."
   }
  ]

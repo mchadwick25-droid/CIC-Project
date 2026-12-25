@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "dutch-reformed-synods-acta-1568-1586-nld-rutgers18/acta-van-de-nederlandsche-synoden-der-zestiende-eeuw-wezel-1",
+ "file": "dutch-reformed-synods_acta-1568-1586-nld_rutgers1889.txt",
+ "title": "Acts of the Netherlands Reformed synods of the sixteenth century, from Wezel 1568 to The Hague 1586",
+ "row_ids": [
+  "dutch-reformed-synods_acta-1568-1586-nld_rutgers1889--acta-van-de-nederlandsche-synoden-der-zestiende-eeuw"
+ ],
+ "work_lines": [
+  334,
+  30161
+ ],
+ "in_brief": "Church-order articles and rulings of Netherlands Reformed assemblies, 1568 to 1586, in Latin and Dutch, edited by F. L. Rutgers in 1889. They show how these churches said ministers, sacraments, worship and discipline should be ordered. Some originals are lost and survive only in copies.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "F. L. Rutgers collected and published these synod records with their accompanying documents for the Marnix Society; his preface is dated Amsterdam, June 1889.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "een bij Dr. F, L, Rutgers"
+    },
+    {
+     "line": 329,
+     "words": "Amsterdam, 19 Juni 1889."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume runs from the Wezel articles of 3 November 1568, through Emden 1571, Dordrecht 1574 and 1578 and Middelburg 1581, to The Hague 1586.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "De Wezelsche artikelen van 3 Nov. 1568."
+    },
+    {
+     "line": 465,
+     "words": "De acta der Nat. Haagscbe Synode"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Wezel document presents its articles as judged partly necessary, partly useful by ministers of the Belgic (Netherlands) church; signatures follow, among them Petrus Dathenus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 909,
+     "words": "Cerla quaedam Capita seu articuli quos"
+    },
+    {
+     "line": 2086,
+     "words": "Petbcjs Dathenüs subscripsit."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Rutgers says the Wezel heading speaks of certain chapters, and calls an earlier print's enlargement to 'Acts of the Synod of Wezel' very inaccurate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 841,
+     "words": "drie woorden ^Certa quaedam Capita*' z^jn eenvoudig uitgebreid"
+    },
+    {
+     "line": 842,
+     "words": "tot de zeer onjuiste uitdrukking"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Wezel signers say a provincial synod of the whole Netherlands should be sought once the Lord opens a door there for preaching the gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 961,
+     "words": "Euangelii praedicationi ianuam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Emden acts are addressed to Netherlandish churches: those 'under the cross' and those scattered in Germany and East Friesland, meeting at Emden in October 1571.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2912,
+     "words": "Acta ofte Handelinghen der versamelinghe"
+    },
+    {
+     "line": 2916,
+     "words": "ende in Duytschlandt, ende Oost-Vrieslandt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The texts are in Latin and Dutch. Rutgers says Emden's original was soon put into Dutch by an unknown private person, with no official standing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2500,
+     "words": "Het is onbekend, van wien die vertaling afkomstig is."
+    },
+    {
+     "line": 2504,
+     "words": "lingen van Kerkenordeningen geenerlei authentiek of officieel"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Rutgers prints Wezel from the signed original. He warns that the long-used Dutch translation is unofficial, omits matter and sometimes says the opposite of the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "Officieel of gezaghebbend"
+    },
+    {
+     "line": 673,
+     "words": "juist het tegendeel uitdrukken van hetgeen er staan moest"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Rutgers reports that the signed original acts of Emden are entirely lost, and that at least two old copies of the Latin text survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2411,
+     "words": "ten slotte geheel"
+    },
+    {
+     "line": 2413,
+     "words": "er nog ten minste twee oude"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "For The Hague 1586 Rutgers says the authentic documents are lost, so copies give only the church order and answers to some particular questions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22472,
+     "words": "By ontstentenis van de authentieke stukken kunnen dus de"
+    },
+    {
+     "line": 22474,
+     "words": "en dan natuurlek alleen voor zoover"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Emden resolved that the brethren should subscribe the Belgic Confession, and also the French churches' confession, to show agreement between the two.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2955,
+     "words": "2. Ad testandum in docirina inter Ecclesias Belgicas"
+    },
+    {
+     "line": 2959,
+     "words": "fidei Ecclesiarum illius Regni"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "These are rulings by church assemblies on how congregations should be ordered. They show what was prescribed, and by themselves do not show what members did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2912,
+     "words": "Acta ofte Handelinghen der versamelinghe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned text garbles many letters in both Latin and Dutch, so quotations need checking against the printed page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1754,
+     "words": "Cioenae celebrandae tempus ad populum referri"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Inhoud lines 334-560 and the section headings; places are named for each meeting but no separate claim is made for every one"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Wezel on how ministers are called, chosen, examined and confirmed",
+   "ref": "Wezel articles, chapter II, arts 1-6",
+   "lines": [
+    1080,
+    1162
+   ],
+   "anchor": {
+    "line": 1082,
+    "words": "Ac primum, vt ad verbi Dei ministerium"
+   },
+   "speaker": "The Wezel signers",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No one is to be admitted to ministry without lawful calling and examination. Until classes exist, the article proposes that elders name twice as many candidates and the people choose half.",
+   "limit": "A proposal signed in 1568, before a full synod could meet. It states what these ministers judged best, not how congregations in fact chose."
+  },
+  {
+   "id": "p2",
+   "label": "Wezel on who may come to the Lord's Supper",
+   "ref": "Wezel articles, chapter VI, arts 6-17",
+   "lines": [
+    1753,
+    1831
+   ],
+   "anchor": {
+    "line": 1764,
+    "words": "Nemo aatem ad coenam dominicam admittatur"
+   },
+   "speaker": "The Wezel signers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Admission requires a prior confession of faith and submission to discipline, with inquiry into conduct and private examination. Ordinary bread broken is preferred; sitting or standing is left open.",
+   "limit": "Recommended order from 1568. The Latin scan is damaged in places; check wording against the page."
+  },
+  {
+   "id": "p3",
+   "label": "Emden: no church or officer over another, and the ladder of assemblies",
+   "ref": "Emden acts 1571, arts 1-9",
+   "lines": [
+    2912,
+    3086
+   ],
+   "anchor": {
+    "line": 2922,
+    "words": "Nulla Ecclesia in alias"
+   },
+   "speaker": "The Emden assembly",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "No church, minister, elder or deacon is to rule over another. Consistories, classis meetings and wider synods are set up, and the Belgic and French confessions are to be subscribed.",
+   "limit": "The assembly's rule for Netherlandish churches under persecution and abroad. The Dutch beside the Latin is, by Rutgers' account, a private translation."
+  },
+  {
+   "id": "p4",
+   "label": "Dordrecht 1574 on feast days and church song",
+   "ref": "Provincial synod of Dordrecht 1574, on feast days and art. 43",
+   "lines": [
+    6712,
+    6745
+   ],
+   "anchor": {
+    "line": 6715,
+    "words": "Aengaende de feestdaghen neffens den Sondach"
+   },
+   "speaker": "The provincial synod",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "The synod resolves to be content with Sunday alone, with Christ's birth preached the Sunday before Christmas, and to keep to Datheen's psalms with what accompanies them until a general synod decides.",
+   "limit": "One provincial synod in 1574. It also allows some preaching on the feast days, so this is not a ban on all mention of them."
+  },
+  {
+   "id": "p5",
+   "label": "Dordrecht 1574 on baptizing children and godparents",
+   "ref": "Provincial synod of Dordrecht 1574, baptism articles",
+   "lines": [
+    6840,
+    6912
+   ],
+   "anchor": {
+    "line": 6874,
+    "words": "Het verbondt Godts sal inden kinderen soo haest alsmen"
+   },
+   "speaker": "The provincial synod",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Children are to be sealed with baptism as soon as Christian baptism can be had. One sprinkling is judged best, threefold tolerated where used; godparents are not commanded but are an old, good custom.",
+   "limit": "A provincial ruling of 1574. It records the synod's preference and allowances, not actual parish practice."
+  },
+  {
+   "id": "p6",
+   "label": "Dordrecht 1578 on feast days, psalms and organs",
+   "ref": "National synod of Dordrecht 1578, church order arts 23-25",
+   "lines": [
+    12025,
+    12063
+   ],
+   "anchor": {
+    "line": 12058,
+    "words": "Het gbebruyck der Orgbelen in den Kercken"
+   },
+   "speaker": "The 1578 national synod",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "The synod wishes Sunday alone were kept, and wants feast days other than Christmas done away with. Datheen's psalms are to be sung; organs, tolerated for a time, are to be removed.",
+   "limit": "The synod's stated aim. Its own wording shows that organs and government-kept feast days were still in place."
+  },
+  {
+   "id": "p7",
+   "label": "Dordrecht 1578: whose children may be baptized",
+   "ref": "National synod of Dordrecht 1578, particular question 27",
+   "lines": [
+    12797,
+    12815
+   ],
+   "anchor": {
+    "line": 12800,
+    "words": "doop den kinderen die int verbont Gods staen toekoemt"
+   },
+   "speaker": "The 1578 national synod answering a question",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Asked about children of the sexually immoral, the excommunicated, papists and others, the synod says they are in the covenant and not to be refused, if properly presented by sponsors who answer the form.",
+   "limit": "An answer to one submitted question, on baptism only."
+  },
+  {
+   "id": "p8",
+   "label": "The Hague 1586 church order on calling a minister",
+   "ref": "National synod of The Hague 1586, church order arts 3-7",
+   "lines": [
+    22640,
+    22720
+   ],
+   "anchor": {
+    "line": 22646,
+    "words": "De Wettelijcke Beroepinge der ghener die te vooren"
+   },
+   "speaker": "The 1586 national synod",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A new minister's calling runs through election by consistory and deacons with classis advice, examination of doctrine and life, approval by the local government and congregation, and public confirmation with laying on of hands.",
+   "limit": "A church order known from copies. It prescribes a procedure; it does not show how far it was enforced."
+  }
+ ]
+}

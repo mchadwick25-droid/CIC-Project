@@ -10,7 +10,7 @@
   353,
   3564
  ],
- "in_brief": "An inscription of 781 in which Christians in China set out their teaching, tell how emperors favoured them since 635, and praise God and the throne. Legge translated it in 1888 with notes. It is their own account, and his English, not the Chinese.",
+ "in_brief": "An inscription of 781 in which Christians in China set out their teaching, tell how emperors favoured them, and praise God and the throne. Legge translated it in 1888 with notes. It is their own account, and his English, not the Chinese.",
  "claims": [
   {
    "id": "c1",
@@ -105,7 +105,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "This is the Christians' own account: it speaks of 'our' communities and 'our' Illustrious Religion, and praises the emperors who favoured them.",
+   "statement": "This is the Christians' own account: it speaks of what is given to 'our' communities and of 'our' Illustrious Religion, nouns Legge supplies in brackets, and praises the emperors who favoured them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -156,26 +156,34 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The stone's inscription is written mostly in Chinese characters, with others in Syriac. What can be read in this file is Legge's English.",
+   "statement": "The stone is written mostly in Chinese, with some Syriac. This file gives Legge's English; its header says the Chinese was lost in the scan, so the Chinese cannot be checked here.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3668,
      "words": "written mostly in Chinese characters"
+    },
+    {
+     "line": 7,
+     "words": "not in the OCR"
     }
    ]
   },
   {
    "id": "c16",
-   "field": "caution",
-   "statement": "The Library's file note says the Chinese characters did not survive the scan, so the Chinese wording cannot be checked or quoted from this file.",
-   "basis": "other_source",
+   "field": "relationship",
+   "statement": "Legge concludes that these Christians belonged to the Nestorian Church, pointing to the Syriac names and writing and to the mention of the patriarch Hanan-Yeshu'.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7,
-     "words": "not in the OCR"
+     "line": 3959,
+     "words": "to say nothing of the Syriac"
+    },
+    {
+     "line": 3966,
+     "words": "belonged to the Nestorian Church"
     }
    ]
   },
@@ -287,7 +295,7 @@
     "C4.S2"
    ],
    "establishes": "A Three-in-One Creator made man with a sound nature; Satan's devices corrupted it, and many forms of error followed.",
-   "limit": "A compressed Chinese summary read through Legge's English. It does not set out a doctrine of inherited guilt."
+   "limit": "A compressed Chinese summary read through Legge's English. It tells of a corrupted nature and spreading error; these lines alone do not settle whether guilt was thought to be inherited."
   },
   {
    "id": "p2",
@@ -308,7 +316,7 @@
     "C4.S5",
     "C5.S1a"
    ],
-   "establishes": "A virgin bore the Messiah; he fulfilled the Old Law, taught, defeated the devil, ascended, and left twenty-seven books and a washing by water and spirit.",
+   "establishes": "A virgin bore the Messiah; he fulfilled the Old Law, taught, defeated the devil and ascended. He left twenty-seven books, which institute a washing by water and the spirit.",
    "limit": "A brief summary for a public monument. Identifying the twenty-seven books as the New Testament is Legge's footnote."
   },
   {
@@ -329,7 +337,8 @@
     "C7.S6",
     "C3.S5",
     "C8.S3",
-    "C10.S3"
+    "C10.S3",
+    "C7.S5"
    ],
    "establishes": "It describes worship seven times daily for the living and dead, a weekly service, fasting, no slaves, and goods given to the communities.",
    "limit": "A self-description of an ideal; it does not show how widely it was kept. Legge's footnote takes the weekly service as communion."
@@ -372,7 +381,7 @@
     "C9.S1"
    ],
    "establishes": "It reports growth under Kao Tsung, Buddhist and official derision around 698 to 712, then repair by named priests and by Hsuan Tsung's order.",
-   "limit": "It names derision and broken meshes, not deaths. The writers' view of their opponents; Legge's notes add the history of Empress Wu."
+   "limit": "It names derision, damaged buildings and broken meshes; it reports no deaths here. This is the writers' view of their opponents. Legge's notes add the history of Empress Wu."
   },
   {
    "id": "p6",
@@ -396,7 +405,7 @@
   },
   {
    "id": "p7",
-   "label": "Date, patriarch and clergy who signed",
+   "label": "Date, patriarch and clergy named",
    "ref": "Colophon",
    "lines": [
     3444,
@@ -406,7 +415,7 @@
     "line": 3522,
     "words": "my lord Yezdbuzid, Presbyter and Chorepiscopos"
    },
-   "speaker": "The inscription's signers, in Legge's translation",
+   "speaker": "Notices added after the verses, in Legge's translation",
    "questions": [
     "C6.S1"
    ],

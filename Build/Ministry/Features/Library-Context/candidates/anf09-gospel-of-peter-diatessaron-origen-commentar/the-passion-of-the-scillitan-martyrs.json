@@ -220,7 +220,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The date was long disputed. Baronius set it in 202, and later Latin copies name Severus and Antoninus as emperors; Monceaux explains those names as copyists' changes.",
+   "statement": "The date was long disputed. Baronius set it in 202, and the Latin text he printed names Severus and Antoninus as emperors; Monceaux explains those names as copyists' additions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -243,7 +243,7 @@
   {
    "id": "c13",
    "field": "place",
-   "statement": "The introduction sets the martyrs' home, Scili, in Numidia. Monceaux says the Latin accounts leave it out except in titles, and calls the Greek text's mention of Numidia a later addition.",
+   "statement": "The introduction puts the martyrs' home, Scili, in the part of Numidia within proconsular Africa. Monceaux, following old tradition, puts it in the proconsular province; he thinks the Greek text's 'Numidia' was added.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -253,8 +253,8 @@
     },
     {
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
-     "line": 4954,
-     "words": "Quant à la patrie des martyrs, elle n'est pas"
+     "line": 4962,
+     "words": "était située en Proconsulaire"
     },
     {
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",

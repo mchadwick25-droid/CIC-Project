@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "nithard-historiarum-libri-iv-pertz-muller1907/historiarum-libri-iiii",
+ "file": "nithard_historiarum-libri-iv_pertz-muller1907.txt",
+ "title": "Nithard, Four Books of Histories (the war among the sons of Louis the Pious)",
+ "row_ids": [
+  "nithard_historiarum-libri-iv_pertz-muller1907--historiarum-libri-iiii"
+ ],
+ "work_lines": [
+  667,
+  3534
+ ],
+ "in_brief": "Nithard, a grandson of Charlemagne, tells in Latin how the sons of Louis the Pious fought over the empire, up to 843. He served Charles and writes from inside that camp. The book holds the Strasbourg oaths and shows bishops judging the war's outcome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Nithard names himself as son of Angilbert and of Bertha, a daughter of the great Charles, with a brother called Hartnid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3409,
+     "words": "Qui ex eiusdem magni regis filia"
+    },
+    {
+     "line": 3410,
+     "words": "fratrem meum et me Nithardum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says his lord ordered him, before they entered Chalons, to record what had happened in their time, while they were still suffering a brother's persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "res vestris temporibus gestas stili officio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The editor says Charles ordered the work and that Nithard wrote for Charles; in the text he addresses his lord directly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "quippe qui a Karolo iussus"
+    },
+    {
+     "line": 669,
+     "words": "mi domine, nosti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1907 editor says he began in May 841 and finished in spring 843, stopping before the treaty of Verdun.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "Karolo iuhente mense Maio a. 841"
+    },
+    {
+     "line": 168,
+     "words": "armis vere anni 843"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "He says that while he was writing his account of the days before the great battle of 841, an eclipse of the sun occurred on 18 October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2180,
+     "words": "Dum haec supcr Ligerim"
+    },
+    {
+     "line": 2182,
+     "words": "XV. Kal. Novembris in Scorpione contigit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a history of his own times in four books: how the quarrel arose under Louis, then the brothers' war and their dealings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1382,
+     "words": "Explicitis pro tempore ac viribus dissensionum"
+    },
+    {
+     "line": 2231,
+     "words": "res nostro in tempoi-e gestas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He wrote as a man of Charles's side: he went as his envoy to Lothar and brought no small help in the battle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1459,
+     "words": "Nithardum - et Adelgarium"
+    },
+    {
+     "line": 2197,
+     "words": "quibus haud modicum supplementum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He records that Bernard of Septimania, three leagues off, helped neither side in the battle, then sent his son William to Charles, to commend himself if granted certain honours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2302,
+     "words": "Nam Bernardus dux Septimaniae"
+    },
+    {
+     "line": 2305,
+     "words": "filium suum Willelmum ad illum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor reports that Nithard retired to Saint-Riquier, his father's monastery, ruled it briefly as lay abbot, and was soon killed fighting.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "monasterium S. Fiicharii Centu-"
+    },
+    {
+     "line": 173,
+     "words": "moxque 2»'oeIio fortiter"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The history is in Latin, and in it the oaths sworn at Strasbourg are also given in Romance and German tongues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2641,
+     "words": "Lodhuvicus Romana, Karolus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says one manuscript survives, at Paris, from Saint-Medard of Soissons, and that the monk who copied the history there added material of his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "Codex nnicns"
+    },
+    {
+     "line": 445,
+     "words": "in monasferio S. Medardi Suessionensi"
+    },
+    {
+     "line": 453,
+     "words": "ab eo interpolafa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the third school edition of the Monumenta Germaniae, prepared by Ernst Muller, signed at Berlin in 1907, with his preface and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "Cion tcrtiae cditionis Historiarum"
+    },
+    {
+     "line": 627,
+     "words": "Berolini pridie Notias Febriiarias"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The editor thinks the first book followed the anonymous Life of Louis, adding some details, though he notes that other scholars disputed this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "FA lihro primo"
+    },
+    {
+     "line": 324,
+     "words": "anomjmum secutus esse videtur"
+    },
+    {
+     "line": 347,
+     "words": "Qna de re quae Fo-iz dixerat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor's note says Nithard ran together what followed the rising against Louis in 830 and the one in 833.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Nithardus ea quae kanc primam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor praises his love of truth but notes that he wrote at Charles's order and for Charles, not without anger or partiality.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "non sine ira et stuctio"
+    },
+    {
+     "line": 281,
+     "words": "summoque veritatis amore"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The file is a raw scan of the printed book, with the editor's notes mixed into the pages and uncorrected misreadings. Check quotations against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "the source is a raw OCR"
+    },
+    {
+     "line": 23,
+     "words": "OCR misreads may remain"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface, lines 156-176; book prefaces, lines 669-691, 1382-1394, 2212-2233, 2890-2914 (no settled place of writing)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes: an order in a time of persecution",
+   "ref": "Book I, preface and chapter 1",
+   "lines": [
+    667,
+    727
+   ],
+   "anchor": {
+    "line": 674,
+    "words": "res vestris temporibus gestas stili officio"
+   },
+   "speaker": "Nithard, addressing Charles",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He says he writes by command, amid the same troubles, begins with Louis's reign for clarity, and opens by praising Charlemagne's rule.",
+   "limit": "A court writer's own preface; the praise of Charlemagne is retrospective and idealised."
+  },
+  {
+   "id": "p2",
+   "label": "Sons, a pope and an emperor taken captive",
+   "ref": "Book I, chapter 4",
+   "lines": [
+    902,
+    995
+   ],
+   "anchor": {
+    "line": 912,
+    "words": "insuper autem et Gregorium Romane summe"
+   },
+   "speaker": "Nithard",
+   "questions": [
+    "C6.S2",
+    "C9.S6"
+   ],
+   "establishes": "He says Lothar's party brought in Pope Gregory for his authority; Louis was captured, the pope went home regretting it, and Louis was later restored with bishops and clergy.",
+   "limit": "Told years later from the side opposed to Lothar; the editor says Nithard confuses the order of these risings."
+  },
+  {
+   "id": "p3",
+   "label": "Battle of Fontenoy and the bishops' verdict",
+   "ref": "Book II, chapter 10, to Book III, chapter 1",
+   "lines": [
+    2167,
+    2296
+   ],
+   "anchor": {
+    "line": 2259,
+    "words": "haec reges populique super fratre"
+   },
+   "speaker": "Nithard",
+   "questions": [
+    "C9.S4",
+    "C7.S5"
+   ],
+   "establishes": "After the victory the kings bury friend and foe, offer pardon, and the bishops judge it God's verdict, calling for private confession of wrong motives and a three-day fast.",
+   "limit": "A participant on the winning side; he reports the bishops' judgment as the victors received it."
+  },
+  {
+   "id": "p4",
+   "label": "The Strasbourg oaths",
+   "ref": "Book III, chapter 5",
+   "lines": [
+    2637,
+    2752
+   ],
+   "anchor": {
+    "line": 2641,
+    "words": "Lodhuvicus Romana, Karolus"
+   },
+   "speaker": "Nithard, quoting Louis and Charles",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "In 842 the two kings swore alliance before their armies, each in the other side's tongue, and each people swore in its own.",
+   "limit": "The oath texts are in a single manuscript read through a scan; check the vernacular words against page images."
+  },
+  {
+   "id": "p5",
+   "label": "The brothers' feasts and war games",
+   "ref": "Book III, chapter 6",
+   "lines": [
+    2778,
+    2836
+   ],
+   "anchor": {
+    "line": 2819,
+    "words": "Ludos etiam hoc ordine saepe"
+   },
+   "speaker": "Nithard",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He describes Louis and Charles eating and lodging together and holding mock battles for exercise before crowds, without anyone harming or insulting another.",
+   "limit": "Admiring picture of his own lord and ally, at royal courts and armies, not ordinary life."
+  },
+  {
+   "id": "p6",
+   "label": "Bishops declare that God has removed Lothar",
+   "ref": "Book IV, chapter 1",
+   "lines": [
+    2933,
+    2975
+   ],
+   "anchor": {
+    "line": 2941,
+    "words": "ut rem ad episcopos sacerdotesque"
+   },
+   "speaker": "Nithard, reporting the bishops",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "At Aachen the bishops judged Lothar's wrongs, declared that God had cast him out, asked the brothers to rule by God's will, and told them to.",
+   "limit": "The clergy of one side, reported by a man chosen among Charles's twelve dividers."
+  },
+  {
+   "id": "p7",
+   "label": "Saxon converts, the Stellinga rising and the Northmen",
+   "ref": "Book IV, chapter 2",
+   "lines": [
+    2988,
+    3075
+   ],
+   "anchor": {
+    "line": 3023,
+    "words": "misit frilingis lazzibusque"
+   },
+   "speaker": "Nithard",
+   "questions": [],
+   "establishes": "He says Lothar offered Saxon freemen and serfs the law of their idol-worshipping forefathers, and let Northmen plunder Christians; Louis feared for the Christian religion.",
+   "limit": "A hostile account of Lothar; the rebels' own aims are not heard."
+  },
+  {
+   "id": "p8",
+   "label": "A royal marriage and a lament for the public good",
+   "ref": "Book IV, chapters 6-7",
+   "lines": [
+    3417,
+    3534
+   ],
+   "anchor": {
+    "line": 3501,
+    "words": "pax illis atque concordia ubique erat"
+   },
+   "speaker": "Nithard",
+   "questions": [],
+   "establishes": "He says Charles married Ermentrude to win support through Adalhard, who had squandered public goods, and contrasts Charlemagne's peace with present greed, quarrels and bad weather.",
+   "limit": "A disillusioned moral reading of 842-843, linking public wrongs with signs in nature."
+  }
+ ]
+}

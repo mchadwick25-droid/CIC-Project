@@ -1,0 +1,472 @@
+{
+ "schema_version": 1,
+ "work_key": "medhurst-pamphlets-issued-by-the-chinese-insurgent/pamphlets-issued-by-the-chinese-insurgents-at-nan-king-to-wh",
+ "file": "medhurst_pamphlets-issued-by-the-chinese-insurgents-at-nan-king_1853.txt",
+ "title": "Pamphlets issued by the Chinese insurgents at Nan-king (Taiping books in English, 1853)",
+ "row_ids": [
+  "medhurst_pamphlets-issued-by-the-chinese-insurgents-at-nan-king_1853--pamphlets-issued-by-the-chinese-insurgents-at-nan-king-to"
+ ],
+ "work_lines": [
+  13,
+  19663
+ ],
+ "in_brief": "English translations of the Taiping movement's own printed books, with a government-gazette history of the rising, an account of missionary links and a missionary's critical review. It shows their prayers, commandments and claims of revelation. The scanned text has many errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume joins English translations of the insurgents' printed books with a history from the Peking Gazette, an account of missionary links, a critical review and a Hermes voyage report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10508,
+     "words": "HISTORY OF THE KWANG-SE REBELLION"
+    },
+    {
+     "line": 13065,
+     "words": "CONNECTION BETWEEN FOREIGN MISSIONARIES"
+    },
+    {
+     "line": 17122,
+     "words": "The Insurgents are Christians of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The file header names W. H. Medhurst as compiler; his name on the title page is garbled in this scan. Several translations and the critical review close with the initials W.H.M.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Compiled by W. H. Medhurst, Senr."
+    },
+    {
+     "line": 8,
+     "words": "title-page name garbled, read from image"
+    },
+    {
+     "line": 2731,
+     "words": "W. H. M."
+    },
+    {
+     "line": 17083,
+     "words": "e-Tceptiou. W.H.M."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translated pamphlets come from the insurgents' side. One book annexes royal proclamations, and a note says the Imperial Declaration purports to be from Hung-sew-tseuen's own pen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1922,
+     "words": "annexed to the same some of our royal"
+    },
+    {
+     "line": 3890,
+     "words": "This purports to be from the pen of the chief"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume was printed at Shanghae in 1853. Among the pamphlets, the Book of Celestial Decrees is headed 1852 and the New Calendar is for 1853.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "PRINTED AT THE OFFICE"
+    },
+    {
+     "line": 1887,
+     "words": "PUr-LISHED IN THE SECOND YEAR OF THE T'HAE-PING DYNASTY"
+    },
+    {
+     "line": 7556,
+     "words": "For the Kwei-iiaou"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The review reports that the insurgent books include some brought from Nanking by the Hermes, the ship that carried the British plenipotentiary up the river in 1853.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10347,
+     "words": "Among the books published by the insurgent"
+    },
+    {
+     "line": 17106,
+     "words": "The Hermes returned to this port"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The pamphlets are given in English translation. The compiler's review says he had the originals, and it discusses the Chinese terms they use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14506,
+     "words": "Having alreaiiy given a full translation of all"
+    },
+    {
+     "line": 14516,
+     "words": "more jiartieular exaniination of different paits"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The review is a missionary's judgement. It praises a hymn on redemption in the Book of Religious Precepts and faults its offerings and funeral prayer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14550,
+     "words": "sired by the most evangelical writer"
+    },
+    {
+     "line": 14710,
+     "words": "M e are disposed to find more fault with the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The history section is drawn from the government's Peking Gazette and calls early rebel bands bandits. It is not the insurgents' own account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10511,
+     "words": "Gathered from the Peking Gazette"
+    },
+    {
+     "line": 10518,
+     "words": "certain local banditti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The compiler's review argues that the insurgents took religious wording from Gutzlaff's translation of the Bible and from missionary tracts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10495,
+     "words": "So that they may be said to have"
+    },
+    {
+     "line": 14760,
+     "words": "'This doxology is of course of Christiati origin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "In the Trimetrical Classic, a footnote says the 'Son' God sends down means Hung-sew-tseuen, the insurrection's leader. The verse names Jesus separately, as the elder brother.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1269,
+     "words": "And lias sent liis Son"
+    },
+    {
+     "line": 1309,
+     "words": "By God’s Son is here meant"
+    },
+    {
+     "line": 1330,
+     "words": "together with the elder brother"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The review calls the pamphlet on the heavenly Father's descent a clumsy forgery and suspects Yang-sew-tsing played the part. This is the compiler's judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16146,
+     "words": "sew-tsing was behind the scenes"
+    },
+    {
+     "line": 16240,
+     "words": "We have called the whole a clumsy forgery"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scanned text has many letter errors, including in headings and names. Quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "THE BOOK OF liKLlGlOUS"
+    },
+    {
+     "line": 8,
+     "words": "occasional dropped letters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The Religious Precepts address brethren and sisters throughout the world. The Celestial Decrees were published so that the movement's whole host might read and remember them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "sisters throughout the world"
+    },
+    {
+     "line": 1917,
+     "words": "in order that our whole host"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The account of Hung's early life in the missionary-connection section is second-hand: an insurgent's written accounts given to a Hong Kong missionary, reported in a letter whose writer does not vouch for everything.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13080,
+     "words": "One of the party (engaged in tlie"
+    },
+    {
+     "line": 13084,
+     "words": "While I cannot vouch"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the Shanghae printing of 1853, a compilation with the compiler's own appendices; the pamphlets are read through his translation, not the Chinese printed books.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "PRINTED AT THE OFFICE"
+    },
+    {
+     "line": 14506,
+     "words": "Having alreaiiy given a full translation of all"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The volume's voices differ. An 1853 newspaper report calls the movement's leaders practical and spiritual Christians; Medhurst's review finds real gospel teaching in some books and fraud or error in others.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17147,
+     "words": "formal professors of a religious system"
+    },
+    {
+     "line": 16292,
+     "words": "truly evangelical"
+    },
+    {
+     "line": 15949,
+     "words": "upon this book as a clumsy forgery"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to seek forgiveness: confession, washing, daily worship",
+   "ref": "The Book of Religious Precepts, forgiveness of sins",
+   "lines": [
+    247,
+    279
+   ],
+   "anchor": {
+    "line": 250,
+    "words": "Let the suppliant kneel down"
+   },
+   "speaker": "The insurgents' rule of devotion (translated)",
+   "questions": [
+    "C4.S1",
+    "C7.S1"
+   ],
+   "establishes": "The rule asks for kneeling confession, washing with water, daily worship, grace at meals, a seventh-day worship and keeping the ten commandments, for men and women alike.",
+   "limit": "A printed rule in a missionary's English, not proof of practice. It calls for washing; that this alludes to baptism is the reviewer's suggestion.",
+   "read_with": "The review's comment on the washing, lines 15114-15165"
+  },
+  {
+   "id": "p2",
+   "label": "Set prayers for penitents, morning and evening, meals and sickness",
+   "ref": "The Book of Religious Precepts, forms of prayer",
+   "lines": [
+    280,
+    357
+   ],
+   "anchor": {
+    "line": 311,
+    "words": "A prayer to God foi morning or evening"
+   },
+   "speaker": "The insurgents' printed prayer forms (translated)",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Forms of prayer ask God as heavenly Father for pardon, the Holy Spirit and deliverance, through the merits of Jesus as Saviour and elder brother.",
+   "limit": "Printed forms, not reports of actual praying. Wording comes through a translator."
+  },
+  {
+   "id": "p3",
+   "label": "Funeral prayer and offerings for one who has died",
+   "ref": "The Book of Religious Precepts, funeral occasions",
+   "lines": [
+    425,
+    476
+   ],
+   "anchor": {
+    "line": 425,
+    "words": "On funeral occasions"
+   },
+   "speaker": "The insurgents' printed rite (translated)",
+   "questions": [
+    "C3.S5",
+    "C7.S7",
+    "C12.S5"
+   ],
+   "establishes": "No Buddhist rites are to be used; offerings of animals, wine, tea and rice go to God, with a prayer that he admit the dead person's soul into heaven.",
+   "limit": "A prescribed form only. The compiler's review objects to it; see the passage where a missionary weighs the funeral prayer."
+  },
+  {
+   "id": "p4",
+   "label": "Ten commandments with explanations and hymns",
+   "ref": "The Book of Religious Precepts, ten commandments",
+   "lines": [
+    529,
+    769
+   ],
+   "anchor": {
+    "line": 607,
+    "words": "The fourth command. On the seventh day"
+   },
+   "speaker": "The insurgents' catechetical book (translated)",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The movement's version of the commandments, each with comment and verse, including a seventh day of worship and a ban on worshipping other spirits.",
+   "limit": "Teaching text of the movement. The OCR is damaged in places, so check wording against the page."
+  },
+  {
+   "id": "p5",
+   "label": "Hung taken up to heaven and commissioned",
+   "ref": "The Trimetrical Classic",
+   "lines": [
+    1267,
+    1440
+   ],
+   "anchor": {
+    "line": 1274,
+    "words": "In the Ting-yew year"
+   },
+   "speaker": "The movement's verse primer; footnotes are the translator's",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The verse tells that in 1837 the Son was received into heaven, taught by God and given a seal and sword; he subdued the devil there and was sent back down to rule.",
+   "limit": "The movement's own story, not independent evidence. That the 'Son' is Hung is the footnote's reading."
+  },
+  {
+   "id": "p6",
+   "label": "Sayings given as the heavenly Father's and Jesus's",
+   "ref": "Book of Celestial Decrees, opening",
+   "lines": [
+    1894,
+    2000
+   ],
+   "anchor": {
+    "line": 1917,
+    "words": "in order that our whole host"
+   },
+   "speaker": "A proclamation of the celestial king, quoting the heavenly Father and the elder Brother",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The book presents dated speeches of God and Jesus from 1849 and 1851, commanding obedience to the celestial king, order in the ranks and no retreat in battle.",
+   "limit": "The movement's claim of revelation. The compiler's review puts such speeches down to the chief's imagination or deliberate invention."
+  },
+  {
+   "id": "p7",
+   "label": "Orders to the army, and the separation of men and women",
+   "ref": "Book of Celestial Decrees, closing proclamations",
+   "lines": [
+    2587,
+    2731
+   ],
+   "anchor": {
+    "line": 2680,
+    "words": "to make a distinction between males and"
+   },
+   "speaker": "Proclamations of the celestial king (translated)",
+   "questions": [
+    "C8.S2",
+    "C9.S4"
+   ],
+   "establishes": "The king orders soldiers beheaded for breaking the seventh command, calls male and female officers alike to take the sword, yet confines women to domestic concerns and closes his harem on pain of death.",
+   "limit": "Orders to the movement's own followers and army; they show what was commanded, not what was done."
+  },
+  {
+   "id": "p8",
+   "label": "A missionary weighs the funeral prayer and offerings",
+   "ref": "Critical Review, Book of Religious Precepts",
+   "lines": [
+    14710,
+    14746
+   ],
+   "anchor": {
+    "line": 14710,
+    "words": "M e are disposed to find more fault with the"
+   },
+   "speaker": "W.H.M., the compiler's review",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The reviewer faults the seeming prayer for the dead and the offerings, arguing that Christ's one offering ended the need for such offerings.",
+   "limit": "One Protestant missionary's verdict on the insurgents' practice, written in 1853."
+  }
+ ]
+}

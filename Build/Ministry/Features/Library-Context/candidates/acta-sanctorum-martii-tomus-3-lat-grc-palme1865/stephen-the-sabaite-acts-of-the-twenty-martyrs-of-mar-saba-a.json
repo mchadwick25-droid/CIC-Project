@@ -10,7 +10,7 @@
   50493,
   53478
  ],
- "in_brief": "Stephen, a monk of Saint Sabas near Jerusalem, tells as an eyewitness how raiders attacked the monastery in the late 790s and how twenty monks died, many by smoke in a cave. He argues they are martyrs. Some leaves are lost.",
+ "in_brief": "Stephen, a monk of Saint Sabas near Jerusalem, tells as an eyewitness how raiders attacked the monastery, in 796 by the editor's reckoning, and how twenty monks died, most by smoke in a cave. He argues they are martyrs. Some leaves are lost.",
  "claims": [
   {
    "id": "c1",
@@ -92,13 +92,17 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The Acts date the troubles to year 6288 of the world. The editor reckons this as 796 in his discussion, while a side note says 797.",
+   "statement": "The Acts date the troubles to year 6288 of the world, 788 from the Incarnation. The editor reckons this as 796, but his side note has Stephen writing just after Easter 797.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 50556,
      "words": "A nno, ab orbe condito, sexies millesimo"
+    },
+    {
+     "line": 50619,
+     "words": "septingentesimo octogesimo octavo"
     },
     {
      "line": 50455,
@@ -251,6 +255,48 @@
      "words": "OCTISTO ET ALIIS XIV."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The Acts count twenty dead: eighteen suffocated by smoke in a cave, Sergius beheaded, and an old monk who later died of his wounds after refusing treatment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52214,
+     "words": "commendarunt, numero decem et octo reperti"
+    },
+    {
+     "line": 52344,
+     "words": "adjunxerunt ad ipsos decimum nonum"
+    },
+    {
+     "line": 52752,
+     "words": "vit: sanctisque appositus Martyribus vicenarium"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The Greek service-book summary blames Ethiopians for the killings. The editor corrects it: Ethiopians took part, but under Arab masters who gave the orders.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50310,
+     "words": "contra ipsos suscitavit"
+    },
+    {
+     "line": 50323,
+     "words": "Fuere quidem"
+    },
+    {
+     "line": 50326,
+     "words": "quorum arbitrio et imperio"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -266,7 +312,7 @@
    "ref": "prologue and ch. I, nn. 1-6",
    "lines": [
     50495,
-    50752
+    50708
    ],
    "anchor": {
     "line": 50624,
@@ -275,8 +321,7 @@
    "speaker": "Stephen the monk",
    "questions": [
     "C11.S4",
-    "C9.S1",
-    "C12.S3"
+    "C9.S1"
    ],
    "establishes": "After explaining why he writes, Stephen tells how tribal war ruined towns and roads, how villagers fled to cities, and how Jerusalem walled and guarded itself against raiders.",
    "limit": "One monk's view of a civil war, told in religious and hostile language; its causes and sides are sketched, not studied."
@@ -293,12 +338,12 @@
     "line": 50955,
     "words": "Suscipiamus ergo, inquiebant, de manu"
    },
-   "speaker": "The monks, in a speech Stephen gives them",
+   "speaker": "Stephen the monk, with a speech he gives the monks",
    "questions": [
     "C9.S2"
    ],
    "establishes": "They refuse to return to the world, call Christ their wall, and stay partly to keep hostile neighbours from destroying the Laura, a place where many find salvation.",
-   "limit": "A speech shaped by the author, full of scripture. It gives the ideal of steadfastness held up afterwards, not a record of each monk's mind."
+   "limit": "Speech and motives are shaped by the author, full of scripture. They give the ideal of steadfastness held up afterwards, not a record of each monk's mind."
   },
   {
    "id": "p3",
@@ -306,7 +351,7 @@
    "ref": "ch. II, nn. 21-24",
    "lines": [
     51178,
-    51300
+    51268
    ],
    "anchor": {
     "line": 51210,
@@ -335,7 +380,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Sergius flees so as not to betray hidden church vessels under torture, refuses to turn back and is beheaded. Patricius gives himself up so the raiders will not find those hiding with him.",
+   "establishes": "Sergius flees so as not to betray hidden church vessels under torture, refuses to turn back and is beheaded. Patricius gives himself up and persuades the raider that no one else is hiding there.",
    "limit": "Held up as models of courage and love. Sergius's last words come through a brother who had been caught with him."
   },
   {
@@ -363,7 +408,7 @@
    "ref": "ch. VI, nn. 56-69",
    "lines": [
     52441,
-    52950
+    52933
    ],
    "anchor": {
     "line": 52521,
@@ -382,7 +427,7 @@
    "ref": "ch. VII, nn. 70-73",
    "lines": [
     52953,
-    53100
+    53092
    ],
    "anchor": {
     "line": 53023,
@@ -393,7 +438,7 @@
     "C13.S3",
     "C13.S7"
    ],
-   "establishes": "Monks see the dead Cosmas; heavy rain ends a drought and plague strikes the attackers, which Stephen credits to the martyrs and God; a priest gains ease in Greek through a dream.",
+   "establishes": "Monks see the dead Cosmas; heavy rain ends a drought and plague strikes the attackers and their inciters, which Stephen credits to God and the martyrs; a priest gains ease in Greek through a dream.",
    "limit": "Signs told to show the martyrs' standing with God. The links between events are the author's own reading."
   },
   {
@@ -402,7 +447,7 @@
    "ref": "epilogue, nn. 79-83",
    "lines": [
     53289,
-    53470
+    53460
    ],
    "anchor": {
     "line": 53420,

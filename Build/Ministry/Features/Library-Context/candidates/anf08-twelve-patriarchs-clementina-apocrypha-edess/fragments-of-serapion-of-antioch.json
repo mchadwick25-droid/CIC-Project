@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Editors date his time as bishop, not these pieces: about 190 to 211 here; 190 to 203, or 199 to 211, elsewhere. The Eusebius editor has him in office before the end of 192.",
+   "statement": "Editors date his time as bishop, not these pieces: \"circa 190–200–211\" here; 190 to 203, or 199 to 211, elsewhere. The Eusebius editor has him in office before the end of 192.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -295,7 +295,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The Eusebius editor argues that Serapion's Docetae were a Gnostic sect who held that Christ had a true body, so their use of this Gospel does not show it denied one.",
+   "statement": "The 1890 Eusebius editor argues that Serapion's Docetae held Christ had a true body, so this Gospel need not have denied it. Another editor finds features of the recovered fragment open to a Docetic reading.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -308,6 +308,11 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 33772,
      "words": "reason to conclude that the"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 614,
+     "words": "liable to a Docetic interpretation"
     }
    ]
   },

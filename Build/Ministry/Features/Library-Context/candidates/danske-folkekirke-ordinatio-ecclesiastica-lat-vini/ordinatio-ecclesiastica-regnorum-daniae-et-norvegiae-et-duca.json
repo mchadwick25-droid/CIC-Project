@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "The preface says the draft went to Martin Luther, who approved it with the theologians at Wittenberg, and that the king asked Elector John Frederick to send a doctor of theology.",
+   "statement": "The preface says the draft went to Martin Luther, who approved it with the theologians at Wittenberg.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -64,10 +64,6 @@
     {
      "line": 119,
      "words": "Wittenbergæ ſũt Theolo gis eam appꝛo⸗"
-    },
-    {
-     "line": 132,
-     "words": "vt mitteret ad nos Dilectum nobis Jo:"
     }
    ]
   },
@@ -125,7 +121,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The voice is royal and Reformation: it rejects indulgences, pilgrimages, purgatory, forced celibacy, withholding the cup and invoking saints, calling such things Antichrist's lies.",
+   "statement": "The voice is royal and Reformation: it rejects indulgences, pilgrimages, purgatory, clerical celibacy, withholding the cup and invoking saints, calling such things Antichrist's lies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -171,14 +167,18 @@
   },
   {
    "id": "c10",
-   "field": "transmission",
-   "statement": "For Norway the king promises superintendents and, with their advice, a separate settlement of whatever cannot be kept there, since much there needs a different order.",
+   "field": "place",
+   "statement": "For Norway the king promises superintendents, who are to apply what they can of this ordinance until he comes and, with their advice, orders separately what cannot be kept there.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4182,
      "words": "Vj Vorwegia / curabimus quam"
+    },
+    {
+     "line": 4196,
+     "words": "qua funt in bac noftra ordinatione"
     },
     {
      "line": 4200,
@@ -217,6 +217,57 @@
     {
      "line": 7374,
      "words": "(Colophon :) Ex officina literaria Joannis Vinitoris"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The king asked Elector John Frederick to send a doctor of theology, and says he used that man's counsel and work in completing the ordinance. The scan damages the name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "vt mitteret ad nos Dilectum nobis Jo:"
+    },
+    {
+     "line": 139,
+     "words": "filio ⁊ opera cum noſtris con ſiliarüs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Canons and preachers sign at the end, several in the name of a whole cathedral chapter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6945,
+     "words": "Ego Johannes Olaut canonicus"
+    },
+    {
+     "line": 6954,
+     "words": "Et ego Chꝛiſtophorus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The signature for the Viborg chapter carries a reservation: it accepts the articles until a general council defines something better to God's praise and honour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6930,
+     "words": "Ego Andreas Schowgordt"
+    },
+    {
+     "line": 6933,
+     "words": "Donet aliquid meliꝰ"
     }
    ]
   }
@@ -301,7 +352,7 @@
     "C7.S2",
     "C7.S4"
    ],
-   "establishes": "Private masses are abolished; the mass is kept only for communicants, without the Canon, with sermon, singing and the words of consecration in the common tongue.",
+   "establishes": "Private masses are abolished and mass kept for communicants, with sermon, singing and consecration in the common tongue. Priests without a parish who celebrate a Latin Sunday mass must omit the Canon.",
    "limit": "A prescribed rite; it shows what was ordered, not what each parish actually did."
   },
   {
@@ -309,8 +360,8 @@
    "label": "Choosing, examining and ordaining a pastor",
    "ref": "Rite of appointing ministers",
    "lines": [
-    1785,
-    2000
+    1779,
+    2008
    ],
    "anchor": {
     "line": 1809,
@@ -320,7 +371,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "No one takes the ministry uncalled. A parish or patron presents a man, the superintendent examines him, he swears loyalty to the king, and is ordained with prayer and laying on of hands.",
+   "establishes": "No one takes the ministry uncalled. The parish chooses a man, through its patron where one has that right; the superintendent examines him; he swears loyalty to the king and is ordained.",
    "limit": "The procedure as ordered in 1537 for these realms; patrons' old rights are kept alongside the parish's choice."
   },
   {
@@ -366,10 +417,10 @@
   {
    "id": "p8",
    "label": "Monks and nuns may leave or stay",
-   "ref": "On monks and nuns",
+   "ref": "On monks who are not mendicants, and on nuns",
    "lines": [
     4325,
-    4460
+    4474
    ],
    "anchor": {
     "line": 4376,
@@ -377,8 +428,8 @@
    },
    "speaker": "The ordinance, in the king's name",
    "questions": [],
-   "establishes": "Religious who wish to leave for conscience may go with some support; those who stay remain under a superior, hear scripture and preaching, and are given a preacher.",
-   "limit": "The crown's rules for the houses; the monks' and nuns' own voices are not in these lines."
+   "establishes": "Monks who leave for conscience should get clothing and some money; nuns may leave with friends' help or consent. Those who stay obey a superior, hear scripture and are given a preacher.",
+   "limit": "The crown's rules, not the monks' or nuns' own voices. The section on monks covers houses that were not mendicant; the begging friars are dealt with earlier."
   }
  ]
 }

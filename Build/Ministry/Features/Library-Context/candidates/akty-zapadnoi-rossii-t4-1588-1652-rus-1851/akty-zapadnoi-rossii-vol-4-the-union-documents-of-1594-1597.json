@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "akty-zapadnoi-rossii-t4-1588-1652-rus-1851/akty-zapadnoi-rossii-vol-4-the-union-documents-of-1594-1597",
+ "file": "akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt",
+ "title": "Documents on the Union of Brest, 1594-1597 (Acts relating to Western Russia, volume 4)",
+ "row_ids": [
+  "akty-zapadnoi-rossii_t4-1588-1652-rus_1851--akty-zapadnoi-rossii-vol-4-the-union-documents-of-1594-1597"
+ ],
+ "work_lines": [
+  6587,
+  16946
+ ],
+ "in_brief": "Letters, synod acts, royal grants and reports on the Ruthenian bishops' union with Rome and the split at Brest, 1594 to 1597. Both sides speak, in texts printed by a Russian imperial commission with headings that lean Orthodox.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A run of numbered, dated documents, among them church synod acts, private letters, royal grants and a 1597 inquiry, each headed by a Russian summary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9391,
+     "words": "68. — 1595 Іюня 12. Соборная грамо"
+    },
+    {
+     "line": 15794,
+     "words": "117. — 1597 Марта II. Слѣдственное"
+    },
+    {
+     "line": 6587,
+     "words": "47. — 1594 Января 28. Отрывокъ со"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writers differ from document to document: the Kyiv metropolitan and bishops, Prince Ostrozky, the royal chancery and unnamed reporters, among others. Check each heading before attributing words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9903,
+     "words": "Окружное посла"
+    },
+    {
+     "line": 14276,
+     "words": "Вѣстовыя отписки неизвѣстныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The Archaeographic Commission printed volume 4 at St Petersburg in 1851, under the supervision of Archpriest Ioann Grigorovich.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "приготовленъ къ изданію и напечатанъ подъ наблюденіемъ"
+    },
+    {
+     "line": 25,
+     "words": "Въ типографіи Эдуарда Ирана. 1851."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The editors frame the material from the Orthodox side: their preface calls the exarch Nikifor a defender of Orthodoxy, and a heading calls the turn to Union apostasy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "защитникѣ Православія на Брестскомъ Соборѣ"
+    },
+    {
+     "line": 8406,
+     "words": "объ отступничествѣ къ Уніи."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The headings date this group from January 1594 to March 1597. Writers often add that they follow the old calendar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6587,
+     "words": "47. — 1594 Января 28."
+    },
+    {
+     "line": 15794,
+     "words": "117. — 1597 Марта II."
+    },
+    {
+     "line": 9501,
+     "words": "по старому календару"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The documents arise from the move by the Kyiv metropolitan and bishops to unite with Rome, and from the rival gatherings at Brest in October 1596.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9391,
+     "words": "68. — 1595 Іюня 12. Соборная грамо"
+    },
+    {
+     "line": 14278,
+     "words": "бывшихъ на Брестскомъ Соборѣ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Readers differ by document: the pope, the king's officials, leading nobles, and Orthodox clergy and laity at large. Each piece argues for its own reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9403,
+     "words": "Пресвятѣйшій отче"
+    },
+    {
+     "line": 9903,
+     "words": "Окружное посла"
+    },
+    {
+     "line": 7815,
+     "words": "Злецевье отъ мене"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The commission's headings are in Russian, while the texts keep older usage. The editors describe one, Potij's letter to Ostrozky, as written in the West Russian dialect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9892,
+     "words": "Оно написано на Западнорусскомъ"
+    },
+    {
+     "line": 7815,
+     "words": "Злецевье отъ мене архіепископа"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Sources differ in quality and are noted after each document: some are signed or autograph originals, some contemporary copies, and Potij's letter comes from an old printed defence of the Union.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7860,
+     "words": "Подлинникъ писанъ весь рукою самаго митро"
+    },
+    {
+     "line": 9524,
+     "words": "Современный списокъ , писанный связною скоро"
+    },
+    {
+     "line": 9888,
+     "words": "Выписано изъ старопечатной"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The metropolitan's position in June 1595 is hard to fix: a letter to the pope dated 12 June carries his signature, yet on 14 June he writes that he has taken six weeks to consider.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9391,
+     "words": "68. — 1595 Іюня 12."
+    },
+    {
+     "line": 9594,
+     "words": "на розмышленье на"
+    },
+    {
+     "line": 9527,
+     "words": "69. — 1595 Іюня 14 и 29."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "An editor's note reports a Latin summary of the bishops' June 1595 letter to the pope in Baronius, agreeing throughout with the Russian original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53272,
+     "words": "перечень этой соборной грамоты на Латинскомъ языкѣ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In October 1596 each side declared bishops of the other deposed. The act proclaiming union and the Orthodox deposition of the metropolitan stand side by side as documents 103 and 104.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13821,
+     "words": "мы бачучи, яко"
+    },
+    {
+     "line": 14008,
+     "words": "1596 Октября 8, или позже."
+    },
+    {
+     "line": 14545,
+     "words": "Соборная гра"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The reports on Brest (number 106) are partisan and unsigned. The editors say their writers were present; the second mocks the Union bishops with nicknames.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53467,
+     "words": "Акты, напечатанные подъ симъ нумеромъ, писаны современниками,"
+    },
+    {
+     "line": 14276,
+     "words": "Вѣстовыя отписки неизвѣстныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text has gaps from damaged or incomplete originals, marked by dots or notes such as 'end missing', and scanning errors. Check the page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14476,
+     "words": "конца недостаетъ"
+    },
+    {
+     "line": 14008,
+     "words": "1596 Октября 8, или позже."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 41-210; headings of the documents cited; editors' notes, lines 53225-53500"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first terms for union",
+   "ref": "Nos. 54-55, December 1594",
+   "lines": [
+    7808,
+    8072
+   ],
+   "anchor": {
+    "line": 7815,
+    "words": "Злецевье отъ мене архіепископа"
+   },
+   "speaker": "Metropolitan Michael Rahoza (no. 54); the bishops instructing an envoy to the king (no. 55)",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Terms for accepting the pope as chief pastor: Eastern rites and church property kept, rights like the Latin clergy's, and an end to Greek visitors' authority. The bishops blame disorder under the patriarchs.",
+   "limit": "Proposals by the hierarchs to royal officials, not a concluded union. The complaint against the patriarchs is the case of those seeking to leave them."
+  },
+  {
+   "id": "p2",
+   "label": "The bishops write to Clement VIII",
+   "ref": "No. 68, 12 June 1595",
+   "lines": [
+    9391,
+    9526
+   ],
+   "anchor": {
+    "line": 9428,
+    "words": "Мы теды, зъ ласки Божое"
+   },
+   "speaker": "Metropolitan and bishops, addressing the pope",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "They recall Florence, say the patriarchs under Muslim rule cannot bring union about, and offer obedience to Rome if the Eastern faith, sacraments and rites are kept whole.",
+   "limit": "A conditional offer in the signers' own terms, surviving here as a contemporary copy. It does not show what clergy or people thought.",
+   "read_with": "No. 69"
+  },
+  {
+   "id": "p3",
+   "label": "The metropolitan and a nobleman before Brest",
+   "ref": "No. 69, 14 and 29 June 1595",
+   "lines": [
+    9527,
+    9682
+   ],
+   "anchor": {
+    "line": 9591,
+    "words": "А я безъ воли и рады"
+   },
+   "speaker": "Metropolitan Rahoza to Skumin, voivode of Novgorodok, and Skumin's reply",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Rahoza says other bishops have signed and he will not act without Skumin, his brethren and the people. Skumin declines to advise alone and says all the faithful should have been told first.",
+   "limit": "A private exchange of two men. Set Rahoza's account of himself beside the 12 June letter bearing his name.",
+   "read_with": "No. 68"
+  },
+  {
+   "id": "p4",
+   "label": "Ostrozky calls the Orthodox to stand firm",
+   "ref": "No. 71, 24 June 1595",
+   "lines": [
+    9903,
+    10322
+   ],
+   "anchor": {
+    "line": 9960,
+    "words": "въ волкы претворишася"
+   },
+   "speaker": "Prince Konstantin Ostrozky, circular to Orthodox clergy and laity",
+   "questions": [
+    "C6.S4",
+    "C6.S8"
+   ],
+   "establishes": "A lay magnate charges that the metropolitan and bishops have secretly deserted the patriarchs, calls them wolves, and urges clergy and people to hold the one faith from Jerusalem.",
+   "limit": "One powerful opponent's polemic. His charges about the bishops' motives are accusations, not findings.",
+   "read_with": "No. 70, Potij's letter to Ostrozky of 16 June"
+  },
+  {
+   "id": "p5",
+   "label": "Bishops bar the laity; the metropolitan denies",
+   "ref": "Nos. 82-83, 27 August and 1 September 1595",
+   "lines": [
+    11447,
+    11582
+   ],
+   "anchor": {
+    "line": 11495,
+    "words": "никтоже зъ мірскихъ"
+   },
+   "speaker": "Four bishops (no. 82); Metropolitan Rahoza (no. 83)",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Four bishops confirm the union and forbid lay interference under anathema. Days later the metropolitan tells the faithful he has had no thought of any such change and will defend their Church.",
+   "limit": "Two public statements at odds, each serving its moment. They show positions declared, not private intentions.",
+   "read_with": "Nos. 68-69"
+  },
+  {
+   "id": "p6",
+   "label": "Union proclaimed; the metropolitan deposed",
+   "ref": "Nos. 103-104, 8 October 1596",
+   "lines": [
+    13795,
+    14100
+   ],
+   "anchor": {
+    "line": 13821,
+    "words": "мы бачучи, яко"
+   },
+   "speaker": "Union metropolitan and bishops (no. 103); Orthodox church authorities (no. 104)",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "No. 103 grounds union in Peter's headship and Florence and reports obedience given to Clement VIII. No. 104 strips the metropolitan and his bishops of office as apostates.",
+   "limit": "Two opposed acts, each claiming to speak for the Church. No. 104 is damaged, with gaps, and unsigned in this copy.",
+   "read_with": "Nos. 105 and 107-109"
+  },
+  {
+   "id": "p7",
+   "label": "Eyewitness reports from Brest",
+   "ref": "No. 106, 6-9 October 1596",
+   "lines": [
+    14276,
+    14544
+   ],
+   "anchor": {
+    "line": 14340,
+    "words": "иныхъ обрать"
+   },
+   "speaker": "Unnamed writers on the Orthodox side",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Delegates of nobles, clergy and towns ask the metropolitan to meet them, and are to say they will seek other pastors if the bishops give no public account. A second report records the break.",
+   "limit": "Partisan, unsigned reports; the first breaks off unfinished and the second mocks opponents. Not a neutral record of proceedings."
+  },
+  {
+   "id": "p8",
+   "label": "The metropolitan explains the day after",
+   "ref": "No. 110, 10 October 1596",
+   "lines": [
+    14845,
+    15024
+   ],
+   "anchor": {
+    "line": 14950,
+    "words": "въ геретыцкомъ дому собравшися"
+   },
+   "speaker": "Metropolitan Rahoza to Skumin",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He blames the patriarchs' conduct, says royal summons rushed him, and says opponents met apart with Protestants and cursed the Union bishops. He assures Skumin that faith and rites stay unchanged.",
+   "limit": "Self-defence to an influential layman who had complained of not being told. Its account of the opponents is one side's.",
+   "read_with": "Nos. 106 and 69"
+  }
+ ]
+}

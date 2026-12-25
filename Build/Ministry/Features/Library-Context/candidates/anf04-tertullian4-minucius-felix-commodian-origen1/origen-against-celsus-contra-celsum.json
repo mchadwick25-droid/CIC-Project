@@ -246,9 +246,9 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Eusebius's editor says Origen usually gives Celsus's arguments in Celsus's own words, but in many places does not succeed in answering him.",
+   "statement": "Eusebius's editor says Origen usually gives Celsus's arguments in Celsus's own words. He finds the reply very able in parts, but says in many places it does not succeed.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 37145,
@@ -396,7 +396,7 @@
     "line": 61124,
     "words": "If it be objected to us on this subject that we"
    },
-   "speaker": "Origen",
+   "speaker": "Origen, quoting Celsus in order to answer him",
    "questions": [
     "C7.S6",
     "C11.S2",

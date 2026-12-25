@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "work_key": "francis-xavier-life-and-letters-v2-coleridge1872/the-life-and-letters-of-st-francis-xavier-vol-ii",
+  "file": "francis-xavier_life-and-letters-v2_coleridge1872.txt",
+  "title": "The Life and Letters of St. Francis Xavier, Volume II (Coleridge, 1872)",
+  "row_ids": [
+    "francis-xavier_life-and-letters-v2_coleridge1872--the-life-and-letters-of-st-francis-xavier-vol-ii-2",
+    "francis-xavier_life-and-letters-v2_coleridge1872--the-life-and-letters-of-st-francis-xavier-vol-ii-3",
+    "francis-xavier_life-and-letters-v2_coleridge1872--the-life-and-letters-of-st-francis-xavier-vol-ii"
+  ],
+  "work_lines": [
+    95,
+    30940
+  ],
+  "in_brief": "Henry James Coleridge's 1872 life of Francis Xavier, second volume, with Xavier's letters in English from India, Malacca, Japan and the island of San Chan. The narrative is an admiring Jesuit's; the letters judge other religions as a missionary opposing them.",
+  "claims": [
+    {
+      "id": "c1",
+      "field": "genre",
+      "statement": "A second volume of a life of Francis Xavier: Coleridge's narrative and notes, with Xavier's letters in English set inside it. It covers Books IV to VI.",
+      "basis": "inference",
+      "confidence": "Widely Accepted",
+      "anchors": [
+        {
+          "line": 136,
+          "words": "comprise  the  whole  matter  within"
+        },
+        {
+          "file": "francis-xavier_life-and-letters-v1_coleridge1872.txt",
+          "line": 272,
+          "words": "to illustrate the life and"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "authorship",
+      "statement": "Henry James Coleridge of the Society of Jesus wrote the life. The letters printed with their own numbers are presented as Xavier's.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 97,
+          "words": "HENRY  JAMES  COLERIDGE"
+        },
+        {
+          "line": 13229,
+          "words": "letter  which  he  had  an  opportunity  of  sending"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "edition",
+      "statement": "The volume was published in London by Burns and Oates in 1872. Coleridge's note to the reader says he omitted many documents to keep the work to two volumes.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 107,
+          "words": "BURNS  AND  OATES,  PORTMAN"
+        },
+        {
+          "line": 134,
+          "words": "been  obliged  to  omit  many  documents  illustrative"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "date",
+      "statement": "The letters from Japan and after run from Cagoxima in November 1549 to the island of San Chan in November 1552. Earlier letters in Book IV are from India and Malacca.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 16087,
+          "words": "Cagoxima,  Nov.  5,  1549."
+        },
+        {
+          "line": 29975,
+          "words": "Port  of  San  Chan,  November  12,  1552."
+        },
+        {
+          "line": 5856,
+          "words": "Cochin,  Jan.  14,  1549."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "audience",
+      "statement": "The letters go to different readers, among them fellow Jesuits at Goa and in Europe, Ignatius at Rome, the King of Portugal, and merchants.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 13292,
+          "words": "To  the  Society  at  Goa ."
+        },
+        {
+          "line": 18506,
+          "words": "To  the  Society  in  Europe."
+        },
+        {
+          "line": 20237,
+          "words": "Ignatius  at  Rome."
+        },
+        {
+          "line": 17421,
+          "words": "To  the  Merchants  at  the  Port  of  Figi"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "occasion",
+      "statement": "Coleridge reads the long first letter from Japan as also preparing companions to join Xavier there; it went with another letter summoning three Fathers.",
+      "basis": "editor",
+      "confidence": "Inferential-Thin",
+      "anchors": [
+        {
+          "line": 13270,
+          "words": "thinking  of  summoning  some  of  his  religious  brethren"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "transmission",
+      "statement": "Coleridge's preface praises Menchacha's two-volume collection of the letters, published at Bologna, and says Pagès had translated it into French.",
+      "basis": "other_source",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "file": "francis-xavier_life-and-letters-v1_coleridge1872.txt",
+          "line": 308,
+          "words": "published the letters in two volumes at"
+        },
+        {
+          "file": "francis-xavier_life-and-letters-v1_coleridge1872.txt",
+          "line": 322,
+          "words": "for some years in French, having been admirably translated by"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "transmission",
+      "statement": "One letter, to the merchants at Figi, reached Coleridge in differing forms: he follows a copy found at Macao and prints Mendez Pinto's version in a note.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 17464,
+          "words": "quotes  the  letter  rather  differently  from  the  text"
+        },
+        {
+          "line": 17469,
+          "words": "Mendez  Pinto  gives  it  as  follows"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "language",
+      "statement": "The volume gives the letters in English. Footnotes sometimes quote a Latin wording labelled as the original; these lines do not settle what language each letter was first written in.",
+      "basis": "inference",
+      "confidence": "Inferential-Thin",
+      "anchors": [
+        {
+          "line": 18987,
+          "words": "Lati  Orig.  In  inferno  nullam  esse  redemptionem."
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "perspective",
+      "statement": "Coleridge writes as a Jesuit admirer. He reports miracles as part of Xavier's preaching and says no reader of the life will be surprised by them.",
+      "basis": "inference",
+      "confidence": "Widely Accepted",
+      "anchors": [
+        {
+          "line": 99,
+          "words": "OF  THE  SOCIETY  OF  JESUS."
+        },
+        {
+          "line": 16173,
+          "words": "No  reader  of  his  life  will"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "perspective",
+      "statement": "Xavier's letters judge Japanese religion as a missionary opposing it, speaking of superstitions, the devil and abominable religions.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 17023,
+          "words": "and  so  to  attack,  these  abominable  religions"
+        },
+        {
+          "line": 14695,
+          "words": "darkness  of  their  superstitions  into  the"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "caution",
+      "statement": "Coleridge warns that Xavier's knowledge of Japanese religions was necessarily imperfect and superficial, a view from outside.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 13672,
+          "words": "was  necessarily  imperfect"
+        },
+        {
+          "line": 13676,
+          "words": "He  looked  upon  it  from  outside"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "dependency",
+      "statement": "Xavier says converts from different sects explained their rules and teaching to him, and that without their help he could not have learned these religions well enough to attack them.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 17021,
+          "words": "If  I had  not  had  the  work  of  these  converts  to"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "caution",
+      "statement": "The text is an uncorrected scan with reading errors, so names, numbers and quotations should be checked against the page.",
+      "basis": "inference",
+      "confidence": "Inferential-Thin",
+      "anchors": [
+        {
+          "line": 18,
+          "words": "Body text unaltered including its own OCR errors"
+        }
+      ]
+    }
+  ],
+  "gaps": [],
+  "passages": [
+    {
+      "id": "p1",
+      "label": "Rules for missioners on the Comorin Coast",
+      "ref": "Letter LIX, February 1548",
+      "lines": [
+        3263,
+        3688
+      ],
+      "anchor": {
+        "line": 3268,
+        "words": "watchfulness  as  to  the  baptism  of  little  children"
+      },
+      "speaker": "Francis Xavier, instructing Jesuits on the Comorin Coast",
+      "questions": [
+        "C7.S1",
+        "C7.S7",
+        "C8.S7",
+        "C9.S5"
+      ],
+      "establishes": "What he told missioners to do: baptise infants, teach children, visit the sick, bury the dead, handle disputes, treat converts gently, and banish idol carvers with a superior's assent.",
+      "limit": "One superior's instructions for one coast. They show what was ordered, not how far it was carried out. Coleridge's footnotes are mixed into the pages."
+    },
+    {
+      "id": "p2",
+      "label": "Cranganor and the Christians of St. Thomas",
+      "ref": "Letter LXIII, January 1549",
+      "lines": [
+        5774,
+        5830
+      ],
+      "anchor": {
+        "line": 5774,
+        "words": "There  is  a town  called  Cranganor"
+      },
+      "speaker": "Francis Xavier, writing to Ignatius",
+      "questions": [],
+      "establishes": "He reports a Franciscan's seminary at Cranganor, Christians in sixty villages nearby said to descend from St. Thomas's converts, two churches, and a request for indulgences.",
+      "limit": "A brief report by a newcomer to the community, passing on a Franciscan's wishes. It does not give the St. Thomas Christians' own account.",
+      "read_with": "A second letter about Cranganor follows at about line 6580."
+    },
+    {
+      "id": "p3",
+      "label": "First months at Cagoxima",
+      "ref": "Letter LXXIX (continued), November 1549",
+      "lines": [
+        14480,
+        14640
+      ],
+      "anchor": {
+        "line": 14484,
+        "words": "native  place  of  Paul  of  the  holy  Faith"
+      },
+      "speaker": "Francis Xavier, writing to the Society at Goa",
+      "questions": [],
+      "establishes": "Paul's townspeople and the prince received them kindly; Paul brought family and friends to the faith, while Xavier and others could not yet speak the language.",
+      "limit": "An early, hopeful report after a few months. The prince later forbade conversion (Letter LXXXIV).",
+      "read_with": "The edict passage in Letter LXXXIV."
+    },
+    {
+      "id": "p4",
+      "label": "The ban at Cagoxima and what converts were taught",
+      "ref": "Letter LXXXIV, to Goa",
+      "lines": [
+        16718,
+        16812
+      ],
+      "anchor": {
+        "line": 16760,
+        "words": "interval  after  this  was  spent"
+      },
+      "speaker": "Francis Xavier, writing to the Society at Goa",
+      "questions": [
+        "C7.S1",
+        "C9.S1"
+      ],
+      "establishes": "The bonzes persuaded the prince to forbid conversion on pain of death. Xavier describes translating creation, the life of Christ and the last judgment for converts.",
+      "limit": "Xavier's side of the dispute. These lines report the edict, not any punishment carried out under it."
+    },
+    {
+      "id": "p5",
+      "label": "Preaching at Amanguchi",
+      "ref": "Letter LXXXIV, to Goa",
+      "lines": [
+        16813,
+        17034
+      ],
+      "anchor": {
+        "line": 16816,
+        "words": "preach  twice a  day  in  the  streets"
+      },
+      "speaker": "Francis Xavier, writing to the Society at Goa",
+      "questions": [
+        "C11.S6"
+      ],
+      "establishes": "Street preaching, mockery, a king's hearing, a fruitless journey to Meaco, then permission, long disputes with bonzes and others, and his count of about five hundred baptised in two months.",
+      "limit": "The missionary's own account of his success, including the figure and the claim that opponents were silenced. No opponent speaks for himself here."
+    },
+    {
+      "id": "p6",
+      "label": "Japanese questions about creation, evil, hell and ancestors",
+      "ref": "Letter LXXXVI, to the Society in Europe",
+      "lines": [
+        18778,
+        18928
+      ],
+      "anchor": {
+        "line": 18778,
+        "words": "Japanese  doctrines  teach  absolutely  nothing"
+      },
+      "speaker": "Francis Xavier, reporting Japanese hearers' objections and his answers",
+      "questions": [
+        "C2.S7",
+        "C3.S2",
+        "C3.S7",
+        "C4.S6"
+      ],
+      "establishes": "Hearers asked how a good God could make devils and an endless hell, and leave their ancestors without knowledge of him; Xavier records his answers, including a law written by nature.",
+      "limit": "The objections reach us only through Xavier, who says all were satisfied. It is one missionary's apologetic, not a settled teaching of the whole church."
+    },
+    {
+      "id": "p7",
+      "label": "What kind of missionaries Japan needed",
+      "ref": "Letter LXXXVIII, to Ignatius, January 1552",
+      "lines": [
+        20236,
+        20723
+      ],
+      "anchor": {
+        "line": 20272,
+        "words": "No  words  can  express  all  that  I owe  to  the  Japanese"
+      },
+      "speaker": "Francis Xavier, writing to Ignatius",
+      "questions": [],
+      "establishes": "He asks for learned, tested men able to dispute with the bonzes, describes the hardships awaiting them, praises the Japanese, and states his hope to sail to China.",
+      "limit": "A request for personnel after about two years in Japan. Its judgments of Japanese, Chinese and European peoples are his own."
+    },
+    {
+      "id": "p8",
+      "label": "Waiting at San Chan to enter China",
+      "ref": "Letter to Francesco Perez, October 1552",
+      "lines": [
+        29421,
+        29567
+      ],
+      "anchor": {
+        "line": 29421,
+        "words": "we  have  reached  the  port  of  San  Chan"
+      },
+      "speaker": "Francis Xavier, writing to Francesco Perez",
+      "questions": [],
+      "establishes": "He describes his agreement with a Canton merchant to take him in secretly, the dangers of prison or death, and why he will still go.",
+      "limit": "A letter written before the outcome was known. The account of his death comes later in Coleridge's narrative, not from this letter."
+    }
+  ]
+}

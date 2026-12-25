@@ -219,7 +219,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The American editor thinks the words of institution belong to this liturgy and were left out of the copy from deep reverence. An earlier heading says only 'Here follow the words of institution'.",
+   "statement": "The American editor thinks the words of institution belong to this liturgy and were left out of the copy from deep reverence. A direction in the printed service reads 'Here follow the words of institution'.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -236,7 +236,7 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "The Edinburgh notice says of these ancient liturgies generally that they were hardly committed to writing until a comparatively late day, even in the view of those who think them apostolic in origin.",
+   "statement": "The Edinburgh notice says ancient liturgies in general were almost certainly not written down until a comparatively late day, and that those who think them apostolic in origin allow this.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

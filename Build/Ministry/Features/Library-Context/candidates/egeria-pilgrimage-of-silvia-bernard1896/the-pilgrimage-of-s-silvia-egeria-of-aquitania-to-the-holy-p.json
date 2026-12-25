@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "egeria-pilgrimage-of-silvia-bernard1896/the-pilgrimage-of-s-silvia-egeria-of-aquitania-to-the-holy-p",
+ "file": "egeria_pilgrimage-of-silvia_bernard1896.txt",
+ "title": "The pilgrimage of a woman to the holy places (called Silvia or Egeria)",
+ "row_ids": [
+  "egeria_pilgrimage-of-silvia_bernard1896--the-pilgrimage-of-s-silvia-egeria-of-aquitania-to-the-holy"
+ ],
+ "work_lines": [
+  7715,
+  14606
+ ],
+ "in_brief": "A woman pilgrim's Latin account, addressed to her sisters, of journeys to biblical places and of services at Jerusalem. The surviving text is incomplete. Her name, homeland and date are disputed: Bernard, its 1896 translator, provisionally calls her Silvia and dates the journey to 379-388, while the 1919 editors call her Etheria.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A first-person account of a woman's journeys to biblical and martyr sites, followed by a description of the services held at Jerusalem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9609,
+     "words": "whilst I prepare"
+    },
+    {
+     "line": 9637,
+     "words": "But that your affection may know what services are now"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "She addresses women she calls \"ladies, venerable sisters\", and says that when she comes home they too shall read the Abgar letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8221,
+     "words": "ladies, venerable sisters"
+    },
+    {
+     "line": 9330,
+     "words": "command it, when I come home you also shall read them"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Bernard argues, from her comparison with the Rhone and her Latin, that she came from Gaul and wrote to readers near that river. The 1919 editors argue for Gallaecia in north-west Spain.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7887,
+     "words": "neighbourhood of the Rhone"
+    },
+    {
+     "line": 7908,
+     "words": "our author came from Gaul"
+    },
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 191,
+     "words": "the inference that she was"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "She prepares this account for the sisters at Constantinople, after visiting Mesopotamia, and says she already means to go to Ephesus to pray at the apostle John's memorial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9609,
+     "words": "whilst I prepare"
+    },
+    {
+     "line": 9612,
+     "words": "to go to Asia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The writer is a woman speaking for herself. The bishop of Edessa calls her \"daughter\" and says she has come from distant lands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9202,
+     "words": "As I see, daughter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Bernard calls her Silvia of Aquitaine only provisionally, noting she shows no trace of Silvia's asceticism. The 1919 editors say probably no one now holds that view, and identify her as Etheria.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7947,
+     "words": "for convenience of reference"
+    },
+    {
+     "line": 7950,
+     "words": "S. Silvia was an ascetic of a very severe"
+    },
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 156,
+     "words": "No one probably now adheres to the theory"
+    },
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 159,
+     "words": "identified her with the abbess named Etheria"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Bernard dates the pilgrimage to 379-388, from church buildings, bishops and the Persian frontier. The 1919 editors also place it late in the fourth century, but report Karl Meister's case for about 534.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7868,
+     "words": "pilgrimage is from 379 to 388"
+    },
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 166,
+     "words": "end of the fourth century"
+    },
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 405,
+     "words": "he assigns it to 534, or thereabouts"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "She says that three full years had passed since she came to Jerusalem when she decided to return home, going by way of Mesopotamia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9117,
+     "words": "now three full years from the time that I had come"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "She sees the sites with monks, clergy and bishops as guides. At holy places she kept a custom of prayer, a reading from the book, a fitting psalm and another prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8766,
+     "words": "custom we always held to"
+    },
+    {
+     "line": 9468,
+     "words": "holy monks, all their accounts, however, being either from"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin, which Bernard calls very slipshod and tedious. He judges that she also understood at least a little Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7871,
+     "words": "Latin was her native tongue"
+    },
+    {
+     "line": 8047,
+     "words": "very slipshod and tedious"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Bernard's 1896 volume, with an introduction dated 1890, gives an English translation that aims to be literal, then the Latin text and an appendix on topography by Sir C. W. Wilson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7736,
+     "words": "AN APPENDIX BY MAJOR-GENERAL"
+    },
+    {
+     "line": 8044,
+     "words": "aims rather at being literal"
+    },
+    {
+     "line": 8051,
+     "words": "Trinitv College, Dublin, Novejftber, 1890."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Bernard says the text comes from a manuscript in an eleventh-century hand, found at Arezzo in 1883. It begins abruptly, has gaps, and breaks off during the dedication festival.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7777,
+     "words": "was discovered in 1883 at Arezzo"
+    },
+    {
+     "line": 7783,
+     "words": "eleventh-century hand"
+    },
+    {
+     "line": 8093,
+     "words": "The MS. begins thus abruptly"
+    },
+    {
+     "line": 9093,
+     "words": "A leaf waJtting"
+    },
+    {
+     "line": 11197,
+     "words": "And on the fourth"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Bernard, following Gamurrini, says Peter the Deacon of Monte Casino, in the twelfth century, seems to have used this text, taking its account of Sinai almost entire.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8012,
+     "words": "Peter the Deacon, a librarian"
+    },
+    {
+     "line": 8017,
+     "words": "almost entire in Peter's treatise"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This file is uncorrected scan text, with footnotes, page heads and side headings mixed into the translation. Check any wording against the page image before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "raw OCR (djvu) text layer"
+    },
+    {
+     "line": 9987,
+     "words": "When the days of Easter come"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Wilson, in his appendix, praises the great accuracy of her description of Sinai, but thinks her guides misinformed her about how far one can see from the summit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14005,
+     "words": "There can be little doubt that S. Silvia"
+    },
+    {
+     "line": 14198,
+     "words": "The great accuracy of S. Silvia"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "basis": "editor",
+   "confidence": "Documented",
+   "statement": "Bernard notes that the Latin word missa usually means dismissal but sometimes the Eucharist, which makes it hard to tell on which days communion was celebrated. Weigh \"Mass\" in his English accordingly.",
+   "anchors": [
+    {
+     "line": 10147,
+     "words": "The ambiguity in the word"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "her own name for herself: Bernard's introduction, lines 7773-8060, and the translation, lines 8066-11199"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prayer and reading at the holy places",
+   "ref": "Plain of Moab, MS p. 41",
+   "lines": [
+    8720,
+    8769
+   ],
+   "anchor": {
+    "line": 8766,
+    "words": "custom we always held to"
+   },
+   "speaker": "The pilgrim",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Her party prayed, read the matching Bible passage, said a fitting psalm and prayed again, and she says they always did this on reaching a desired place.",
+   "limit": "The custom of one pilgrim's party on its visits. It does not describe the regular services of a church."
+  },
+  {
+   "id": "p2",
+   "label": "Monks gather at Charrae for a martyr's day",
+   "ref": "Charrae, MS pp. 51-54",
+   "lines": [
+    9332,
+    9515
+   ],
+   "anchor": {
+    "line": 9367,
+    "words": "memorial of a holy monk, by name Elpidius"
+   },
+   "speaker": "The pilgrim, quoting the bishop of Charrae",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A church with a martyr's memorial draws monks from all Mesopotamia on his day. She saw no Christians in the city beyond a few clergy and monks; the rest were heathen.",
+   "limit": "One visitor's stay of a few days. Her remark on the townspeople is what she saw, not a count. The day also honoured Abraham, whose house was said to have stood there."
+  },
+  {
+   "id": "p3",
+   "label": "Abgar, the letter of Jesus, and Edessa",
+   "ref": "Edessa, MS pp. 48-51",
+   "lines": [
+    9186,
+    9331
+   ],
+   "anchor": {
+    "line": 9202,
+    "words": "As I see, daughter"
+   },
+   "speaker": "The pilgrim, reporting the bishop of Edessa",
+   "questions": [
+    "C1.S7",
+    "C13.S3"
+   ],
+   "establishes": "The bishop tells how the Lord's letter to King Abgar turned back the Persians, and reads the letters. She had copies at home but found this account fuller.",
+   "limit": "A local church's tradition as a bishop told it. Bernard notes that the letter as Eusebius preserves it says nothing of the city's immunity."
+  },
+  {
+   "id": "p4",
+   "label": "The deaconess Marthana at St Thecla's",
+   "ref": "Seleucia in Isauria, MS pp. 54-55",
+   "lines": [
+    9521,
+    9587
+   ],
+   "anchor": {
+    "line": 9550,
+    "words": "by name Marthana"
+   },
+   "speaker": "The pilgrim",
+   "questions": [
+    "C6.S6",
+    "C8.S1",
+    "C8.S2"
+   ],
+   "establishes": "At St Thecla's, among monasteries of men and women, she meets her friend Marthana, a deaconess who ruled the monasteries of Renuntiants and Virgins.",
+   "limit": "One woman at one shrine, briefly described. It does not by itself show what deaconesses did elsewhere."
+  },
+  {
+   "id": "p5",
+   "label": "Daily and Sunday services at Jerusalem",
+   "ref": "Jerusalem, MS pp. 55-58",
+   "lines": [
+    9637,
+    9837
+   ],
+   "anchor": {
+    "line": 9641,
+    "words": "Every day before cockcrow"
+   },
+   "speaker": "The pilgrim",
+   "questions": [
+    "C7.S3",
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "Monks, virgins and laity sing and pray from before cockcrow; clergy and bishop lead set hours. On Sundays the bishop reads the resurrection Gospel, incense is used, and priests and bishop preach.",
+   "limit": "Jerusalem's order as a western visitor saw it. The manuscript has a gap just after this, and other churches may have differed."
+  },
+  {
+   "id": "p6",
+   "label": "Eight weeks of Lent and how people fasted",
+   "ref": "Jerusalem, MS pp. 60-62",
+   "lines": [
+    9987,
+    10195
+   ],
+   "anchor": {
+    "line": 10186,
+    "words": "evening to the next. No one demands how much"
+   },
+   "speaker": "The pilgrim",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Jerusalem kept eight weeks, without fasting on Sundays or on Saturdays except Easter eve. Some ate only at the week's end; no one set how much each must do.",
+   "limit": "Local custom. Bernard remarks that no historian mentions an eight-week Lent, and that Sozomen gives Palestine six weeks. The strictest fasting describes some, not everyone."
+  },
+  {
+   "id": "p7",
+   "label": "Good Friday: the wood of the cross and the readings",
+   "ref": "Jerusalem, MS pp. 66-68",
+   "lines": [
+    10487,
+    10642
+   ],
+   "anchor": {
+    "line": 10526,
+    "words": "the holy wood of the cross"
+   },
+   "speaker": "The pilgrim",
+   "questions": [
+    "C13.S5",
+    "C7.S6",
+    "C7.S4",
+    "C5.S2c"
+   ],
+   "establishes": "People file past the wood of the cross and kiss it under the deacons' guard. Then three hours of readings from psalms, apostles, prophets and Gospels draw open weeping.",
+   "limit": "Jerusalem's own observance at its own sites. The story of someone biting off a piece is given as hearsay."
+  },
+  {
+   "id": "p8",
+   "label": "Preparing candidates for baptism",
+   "ref": "Jerusalem, MS pp. 72-74",
+   "lines": [
+    10935,
+    11133
+   ],
+   "anchor": {
+    "line": 10999,
+    "words": "first expounding"
+   },
+   "speaker": "The pilgrim",
+   "questions": [
+    "C7.S1",
+    "C5.S2b",
+    "C5.S6"
+   ],
+   "establishes": "Candidates are vetted, exorcised and taught for hours daily: the scriptures in a literal then a spiritual sense, and the Creed. The bishop speaks Greek, with Syriac and Latin interpretation.",
+   "limit": "One church's practice in this period, seen by a visitor. The explanation of the baptismal rites is given only after baptism."
+  }
+ ]
+}

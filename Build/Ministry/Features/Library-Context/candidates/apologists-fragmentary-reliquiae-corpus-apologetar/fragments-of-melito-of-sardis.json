@@ -285,9 +285,9 @@
   {
    "id": "c15",
    "field": "perspective",
-   "statement": "In the Easter dispute, Otto says, Melito taught that the Pasch should be kept on the fourteenth of Nisan. He draws this from Polycrates's letter in Eusebius.",
+   "statement": "Otto says Melito's lost books On the Pasch taught that it should be kept on the fourteenth of Nisan. He draws this from Polycrates's letter in Eusebius.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 20473,

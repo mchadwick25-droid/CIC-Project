@@ -302,7 +302,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "Beza argues that Job was a real man, an Edomite, most probably living about the time of the Exodus. He thinks it pointless to ask who wrote the book.",
+   "statement": "Beza argues that Job was a real man, an Edomite, most probably living about the time of the Exodus. He calls asking who wrote the book pointless, yet suggests Job, his friends or Moses.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -321,6 +321,10 @@
     {
      "line": 545,
      "words": "that it is to no purpofe to"
+    },
+    {
+     "line": 556,
+     "words": "cither by Job him felfc"
     }
    ]
   }

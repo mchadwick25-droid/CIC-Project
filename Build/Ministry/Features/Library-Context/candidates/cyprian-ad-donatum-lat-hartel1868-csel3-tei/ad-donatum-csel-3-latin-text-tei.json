@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "Pontius, the biographer, suggests Cyprian could not have written his works had he not fled in 250. Some inferred that he dated this one later; Bardenhewer says that goes too far.",
+   "statement": "Bardenhewer reports that Pontius, the biographer, says Cyprian's flight in 250 made his writing possible. Some inferred that Pontius dated this work after 250; Bardenhewer says that goes too far.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -167,7 +167,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The writer grants that he may seem to pick out the worse things to show. He turns next to what the world thinks good, and says that too must be shunned.",
+   "statement": "The writer grants that he may seem to pick out the worse things to show. He turns next to what the world in its ignorance thinks good, and says there too are things to shun.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

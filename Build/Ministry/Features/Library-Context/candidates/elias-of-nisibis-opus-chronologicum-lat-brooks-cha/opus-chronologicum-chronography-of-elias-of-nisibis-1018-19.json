@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "elias-of-nisibis-opus-chronologicum-lat-brooks-cha/opus-chronologicum-chronography-of-elias-of-nisibis-1018-19",
+ "file": "elias-of-nisibis_opus-chronologicum-lat_brooks-chabot-csco1910.txt",
+ "title": "Chronography of Elias of Nisibis, in Latin translation (both parts)",
+ "row_ids": [
+  "elias-of-nisibis_opus-chronologicum-lat_brooks-chabot-csco1910--opus-chronologicum-latin-translation"
+ ],
+ "work_lines": [
+  13,
+  60559
+ ],
+ "in_brief": "Elias, metropolitan of Nisibis, wrote this around 1019: lists and a year-by-year canon of past events, then a treatise on calendars and feasts. It often names its sources. This Latin translates a damaged Syriac and Arabic manuscript, and is held here as a rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The second part opens by naming its author as Elias, metropolitan of Nisibis, who calls himself a sinner.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8848,
+     "words": "NOGRAPHTAE  COMPOSITAE  A PECCATORE  ELIA,  METROPOLITA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The list of catholicoi gives the year of writing as 1330 of the Greeks, which the editor of the first part equates with AD 1019.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3903,
+     "words": "ad  annum  quo  hoc  opus  compositum  est,  qui  est  annus  1330us"
+    },
+    {
+     "line": 91,
+     "words": "vita  vide  p.  228,  229  l),  A.  S.  1330,  i.  e.  A.  C.  1019"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The second part addresses a \"beloved brother\" and says the first part set out what would suffice for him and those like him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8852,
+     "words": "In  parte  priore  huius  descriptionis,  o frater  noster  dilecte"
+    },
+    {
+     "line": 8855,
+     "words": "exposui  omnia  quae  existimo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Chabot thinks it not unlikely that al-Biruni's book, with errors about Nestorian reckoning and feasts, moved Elias to write, though Elias seems to take nothing from it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60340,
+     "words": "causam  fuisse  cur  Elias,  sua  sponte"
+    },
+    {
+     "line": 60341,
+     "words": "consilium  inierit  operis  scrihendi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The first part has lists of patriarchs and kings, a short history of the Nestorian catholicoi and a year-by-year canon. The second treats the reckoning of time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "in  duas  partes  divisa  est,  quarum  prior"
+    },
+    {
+     "line": 94,
+     "words": "catholicorum  Nestorianorum  subiuncta  est"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer is inside the church he lists: he prays for its bishops and patriarch, and says their sees, churches and monasteries are badly diminished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3942,
+     "words": "Verumtamen  sedes  eorum  et  ecclesiae  et  mo-"
+    },
+    {
+     "line": 3954,
+     "words": "Deus  stabiliat  eos  et  principem  eorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This Latin translates a Syriac text that also has an Arabic version. The editor of the first part gives variants mainly from one hand of the Arabic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "Scribas  quidem  A et  B"
+    },
+    {
+     "line": 275,
+     "words": "In  versione  latina  variationes  textus  arabici"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The Latin belongs to the Corpus of Eastern Christian writers, 1910: the first part by E. W. Brooks, the second by J.-B. Chabot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "SCRIPTORUM  CHRISTIANORUM  ORIENTALIUM"
+    },
+    {
+     "line": 64,
+     "words": "INTERPRETATUS  EST  E.  W.  RROOKS"
+    },
+    {
+     "line": 82,
+     "words": "OTTO  HARRASSOWITZ  MDCCCCX"
+    },
+    {
+     "line": 8830,
+     "words": "INTERPRETATUS  EST  I.-B.  CHABOT"
+    },
+    {
+     "line": 8843,
+     "words": "MDGGCCX. Ope  divinae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The canon names a source for nearly every year, in Greek, Syriac and Arabic. The editor says most of these works are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "annum  fontes  paene  ubique  citantur"
+    },
+    {
+     "line": 122,
+     "words": "syriaca  et  arabica,  quorum  maior  pars  periit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "After the last gap in the manuscript, the editor says, the canon cites no sources: the author tells what he remembered or had heard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "In  ea  parte  quae  ultimam  lacunam  sequitur  nullos  fontes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The canon's beginning is damaged, and leaves are lost inside it: four between Hijra years 168 and 265, one between 360 and 385. Leaves are also missing from the lists and the second part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "Inter  A.  H.  168  et  265  quattuor  folia"
+    },
+    {
+     "line": 93,
+     "words": "initio  mutilum  ad  auctoris  tempus"
+    },
+    {
+     "line": 3961,
+     "words": "Multa  folia  desiderantur"
+    },
+    {
+     "line": 50050,
+     "words": "Deest  initium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor of the first part no longer dares to say that the surviving manuscript is the original copy, as he had said in his edition of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "Codicem  archetypum  esse,  ut  in  praefatione  ad  textum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Notes after the canon, including an account of Elias's birth and ordinations, were added later by others, the editor says. They are not Elias's canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8601,
+     "words": "Hic  canon  Eliae  linitus  est.  Seqq.  serius  ab  aliis  addita  sunt"
+    },
+    {
+     "line": 8568,
+     "words": "Fuit  nativitas  Mar  Eliae  metropolitae  Nisibis  auctoris"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Elias says that, if God grants him life, he will write a church history, beginning where Bishop Elias of Piruz Shabur ended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3910,
+     "words": "usque  ad  - hoc  tempus  in  libro"
+    },
+    {
+     "line": 3912,
+     "words": "ubi  finem  fecit  Elias  episcopus  Plruzsabur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is rough. At the synod entry of 721 the year and the source heading are garbled, so wording and figures need checking against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5087,
+     "words": "[Historia Ecclesiastica  YesiiMdnablJ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The second part cites many authorities, from Josephus and Hippolytus to Jacob of Edessa. The editor of the first part strongly doubts that Elias used them all himself.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "sed  an  his"
+    },
+    {
+     "line": 263,
+     "words": "omnibus  ipse  usus  sit  valde  dubitandum  est"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface to the first part (lines 87-300), opening of the second part (lines 8846-8865) and the catalogue's closing notice (lines 3898-3960)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first catholicoi and the killings under Shapur",
+   "ref": "Catalogue of catholicoi, opening",
+   "lines": [
+    3402,
+    3484
+   ],
+   "anchor": {
+    "line": 3409,
+    "words": "Hic  Abris  genere  fuit  Hebraeus"
+   },
+   "speaker": "Elias, partly citing earlier historians",
+   "questions": [
+    "C6.S4",
+    "C6.S9",
+    "C9.S1"
+   ],
+   "establishes": "An eastern succession traced to Abris, sent in the days of Simeon of Jerusalem, and catholicoi Shapur killed, leaving the church long without one.",
+   "limit": "Written about 1019, far later than the events. Leaves are lost just before this point, and bracketed words are the editor's restorations. It shows what was remembered, not proof of the early line."
+  },
+  {
+   "id": "p2",
+   "label": "A deposed catholicos and a king's interference",
+   "ref": "Catalogue of catholicoi, Isaac to Dadyeshu",
+   "lines": [
+    3486,
+    3524
+   ],
+   "anchor": {
+    "line": 3502,
+    "words": "post  eius  obitum  Maene  metropolita  Persidis  catholicus"
+   },
+   "speaker": "Elias",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Entries on fifth-century heads: the king sent Maene home; Farokhbokht was made catholicos under compulsion and the fathers then deposed him.",
+   "limit": "Very brief entries by a much later writer. The deposition follows straight after the forced appointment, but the entry does not spell out the fathers' reasons."
+  },
+  {
+   "id": "p3",
+   "label": "Two catholicoi and a deposed one",
+   "ref": "Catalogue of catholicoi, Silas to Joseph",
+   "lines": [
+    3543,
+    3585
+   ],
+   "anchor": {
+    "line": 3549,
+    "words": "Et  post  obitum  eius , fuit  divisio  inter  Christianos"
+   },
+   "speaker": "Elias",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "After Silas, two rival catholicoi put two bishops in every see for twelve years; later metropolitans and bishops deposed Joseph, who had turned to taking gifts and treating the fathers arrogantly.",
+   "limit": "A later chronicler's summary, with judgements on those involved. The scan is damaged in places."
+  },
+  {
+   "id": "p4",
+   "label": "Synod of Isaac and Marutha, then Ephesus",
+   "ref": "Canon, years 719-742 of the Greeks",
+   "lines": [
+    5082,
+    5132
+   ],
+   "anchor": {
+    "line": 5089,
+    "words": "Eo  congregata  est’  synodus  Mar  Isaac  catholici"
+   },
+   "speaker": "Elias, from the sources he names",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Isaac and Marutha held a synod that confirmed church canons and made new ones; at Ephesus Cyril's and Nestorius's sides anathematized each other.",
+   "limit": "One-line entries taken from older works, here with a garbled scan. No record of debate or of the canons themselves."
+  },
+  {
+   "id": "p5",
+   "label": "Why Christians do not use the Jewish reckoning",
+   "ref": "Second part, end of the Jewish calendar",
+   "lines": [
+    50083,
+    50123
+   ],
+   "anchor": {
+    "line": 50116,
+    "words": "doctores  sancti  Christianorum  et  viderunt"
+   },
+   "speaker": "Elias",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Elias says Christian chronographers took their reckoning from Jewish teachers, who had it from pagan Greeks. Christian teachers rejected the present Jewish one, made after Jerusalem's destruction, following older Hebrew teachers like Aristobulus and Josephus.",
+   "limit": "One Church of the East metropolitan's account around 1019, giving the Christian side. It concerns the calendar only, not Christian views of Jews in general."
+  },
+  {
+   "id": "p6",
+   "label": "Fixed feasts and saints' days",
+   "ref": "Second part, reckoning of Christian feasts",
+   "lines": [
+    50131,
+    50178
+   ],
+   "anchor": {
+    "line": 50133,
+    "words": "E festis  Christianorum  alia  incidunt  in  dies  fixas"
+   },
+   "speaker": "Elias",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Feasts and commemorations by Syrian month: Nativity on 25 Kanun I, Epiphany on 6 Kanun II, the Transfiguration, the Cross, several saints and Mary. Some fall on a set weekday, not a set date.",
+   "limit": "A calendar list from one metropolitan about 1019. It gives dates, not how the days were kept, and not what earlier centuries did."
+  },
+  {
+   "id": "p7",
+   "label": "When the Pascha must fall",
+   "ref": "Second part, argument on the Pascha date",
+   "lines": [
+    50295,
+    50387
+   ],
+   "anchor": {
+    "line": 50305,
+    "words": "Pascha  enim  est  festum  quod ' praecepit  Deus"
+   },
+   "speaker": "Elias, quoting scripture and older authors",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He argues the Pascha belongs on the fourteenth of a lunar month, in the natural year's first month, which begins at the spring equinox. He cites the Law, Aristobulus, Josephus and an apostolic canon.",
+   "limit": "This is the Paschal fourteenth, not Easter Sunday: later (line 50727) he puts the Resurrection feast on the Sunday after it. The authorities are as he quotes them, more follow, and the scan is damaged."
+  },
+  {
+   "id": "p8",
+   "label": "Christians in the years around 1010",
+   "ref": "Canon, Hijra years 397-408",
+   "lines": [
+    8466,
+    8549
+   ],
+   "anchor": {
+    "line": 8485,
+    "words": "Eo  AI  Hakim  rex  Aegypti  ecclesiam  magnam  Hierosolymis"
+   },
+   "speaker": "Elias's canon, with at least one later hand",
+   "questions": [
+    "C9.S1",
+    "C11.S4"
+   ],
+   "establishes": "Entries record an East-West split over the fast and feasts, al-Hakim razing the Jerusalem church and persecuting Christians, a Jacobite metropolitan leaving Christianity, a Christian scribe killed, and one amir called blessed.",
+   "limit": "Short annals without sources named. A note marks the entry on Elias becoming metropolitan as a later hand. Reports about Egypt are at a distance."
+  }
+ ]
+}

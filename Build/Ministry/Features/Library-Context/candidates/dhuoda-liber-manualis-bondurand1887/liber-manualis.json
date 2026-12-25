@@ -10,7 +10,7 @@
   1868,
   12548
  ],
- "in_brief": "A Christian handbook in Latin that Dhuoda, wife of Duke Bernard, sent to her son William while kept apart from him at Uzès. It was begun on 30 November 841. Bondurand's 1887 edition adds a French translation and a long introduction.",
+ "in_brief": "A Christian handbook in Latin that Dhuoda, wife of Duke Bernard, sent to her son William while kept apart from him at Uzès. Bondurand dates its writing to 841-843. His 1887 edition adds French summaries, often close to a translation, and a long introduction.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Bondurand argues for completion on 2 February 843, not 842 as earlier scholars held, because a chapter near the end was written after William turned sixteen.",
+   "statement": "Bondurand dates the writing to 841-843. He puts completion on 2 February 843, not 842 as earlier scholars held, because a chapter near the end was written after William turned sixteen.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -60,6 +60,10 @@
     {
      "line": 1469,
      "words": "Manuel n'a pas pu être achevé le 2 février 842"
+    },
+    {
+     "line": 217,
+     "words": "écrit à Uzès, de 841 à 843"
     }
    ]
   },
@@ -167,24 +171,36 @@
   },
   {
    "id": "c10",
-   "field": "relationship",
-   "statement": "Bondurand identifies her husband as Bernard, duke of Septimania, son of William of Gellone.",
+   "field": "uncertainty",
+   "statement": "The Paris copy calls Emperor Louis her brother, so some scholars made her Charlemagne's daughter. The Nîmes manuscript reads only \"emperor\", and Bondurand, following Delisle, rejects the idea.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 289,
-     "words": "timanie, fils du fameux Guillaume de Gellone"
+     "line": 1672,
+     "words": "Ludovici quondam mei fralris. Plusieurs auteurs"
+    },
+    {
+     "line": 1676,
+     "words": "porte tout simplement : Ludovici aondam"
+    },
+    {
+     "line": 1682,
+     "words": "Dhuoda n'était pas fille de Charlemagne"
     }
    ]
   },
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Bondurand reports that Duke Bernard was condemned in 844, and that her son William was executed as a rebel in 850.",
+   "statement": "Bondurand identifies her husband as Bernard, duke of Septimania, son of William of Gellone. He reports Bernard condemned to death in 844 and her son William executed as a rebel in 850.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 289,
+     "words": "timanie, fils du fameux Guillaume de Gellone"
+    },
     {
      "line": 1800,
      "words": "en 844, il fut jugé par ses pairs"
@@ -211,7 +227,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Bondurand used a seventeenth-century copy in Paris and thirty-two leaves of a Carolingian manuscript at Nîmes, which preserve only a small part of the text.",
+   "statement": "Bondurand used a seventeenth-century Paris copy, made from an old La Grasse abbey manuscript since lost from view, and thirty-two Carolingian leaves at Nîmes holding a small part of the text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -222,13 +238,17 @@
     {
      "line": 228,
      "words": "Le ms. carolingien de Nimes se compose de 32 feuil"
+    },
+    {
+     "line": 224,
+     "words": "On ne sait ce qu'est"
     }
    ]
   },
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The 1887 edition rests on the Paris copy, prints the Nîmes text where it survives, gives a French translation, and brackets reworked chapter numbers and titles.",
+   "statement": "The 1887 edition rests on the Paris copy, prints the Nîmes text where it survives, and puts a French summary, often equal to a translation, before each chapter. Reworked chapter numbers and titles are bracketed.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -241,8 +261,8 @@
      "words": "j'ai mis entre crochets les modifications"
     },
     {
-     "line": 1885,
-     "words": "La plupart des parents ont, dans ce monde"
+     "line": 1768,
+     "words": "précéder chaque chapitre d'un sommaire détaillé qui équivaut souvent à une traduction"
     }
    ]
   },
@@ -266,23 +286,22 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The scan's Latin is often misread, even in headings; check quotations against a page image, and remember the French is the editor's translation.",
+   "statement": "The scan's Latin is often misread, even in headings; check quotations against a page image. The French is the editor's summary, so quote her from the Latin.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2147,
      "words": "Inoipit prolog^us."
+    },
+    {
+     "line": 1768,
+     "words": "précéder chaque chapitre d'un sommaire détaillé"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "transmission",
-   "looked_in": "introduction, lines 205-600 and 1640-1700, for what became of the old manuscript behind the Paris copy"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -299,7 +318,6 @@
    "speaker": "Dhuoda",
    "questions": [
     "C8.S1",
-    "C8.S4",
     "C12.S6"
    ],
    "establishes": "She dates her marriage and the births, tells how the baby was taken before baptism, and longs to see William.",
@@ -314,8 +332,8 @@
     2185
    ],
    "anchor": {
-    "line": 2127,
-    "words": "ligence, je t'adresse ce Manuel"
+    "line": 2167,
+    "words": "velut in speculis atque tabulis"
    },
    "speaker": "Dhuoda",
    "questions": [
@@ -334,8 +352,8 @@
     3647
    ],
    "anchor": {
-    "line": 3419,
-    "words": "La prière est dite oraison, parce qu'elle est la raison"
+    "line": 3509,
+    "words": "non solum in ecclesia, sed ubicumque tibi"
    },
    "speaker": "Dhuoda",
    "questions": [
@@ -363,8 +381,8 @@
     "C7.S2",
     "C7.S5"
    ],
-   "establishes": "Priests baptise and consecrate bread and wine; honour them though their conduct differs, and confess to them privately.",
-   "limit": "Her counsel to a young layman; it states respect and does not record how priests behaved."
+   "establishes": "Explains the names for priests and bishops. Priests baptise and consecrate bread and wine; honour them though their conduct differs, do not judge them rashly, and confess to them privately.",
+   "limit": "Her counsel to a young layman. It teaches respect for priests in general and reports no particular case; her word origins are, the editor warns, mistaken."
   },
   {
    "id": "p5",
@@ -375,8 +393,8 @@
     8135
    ],
    "anchor": {
-    "line": 7991,
-    "words": "Prête l'oreille au pauvre, même importun"
+    "line": 8025,
+    "words": "Pauperem (3) inportunè petenti , aures illi"
    },
    "speaker": "Dhuoda",
    "questions": [
@@ -384,7 +402,7 @@
     "C10.S4"
    ],
    "establishes": "She tells William to feed and clothe the needy himself, since rich and poor share one origin and return to dust.",
-   "limit": "Advice to an heir with means; it does not show what was actually given."
+   "limit": "Advice to a young nobleman; it shows what she urged, and is not evidence of what was given."
   },
   {
    "id": "p6",
@@ -395,8 +413,8 @@
     8974
    ],
    "anchor": {
-    "line": 8831,
-    "words": "Pour beaucoup, la maladie est un bienfait"
+    "line": 8878,
+    "words": "Disciplina enim Domini est"
    },
    "speaker": "Dhuoda",
    "questions": [
@@ -425,7 +443,7 @@
     "C3.S7"
    ],
    "establishes": "Asks prayers and alms for the dead; a quoted spirit says the unbaptised suffer less than the baptised who died unrepentant.",
-   "limit": "Her teaching with a borrowed story; the dialogue's source is not named in these lines."
+   "limit": "Her teaching with a borrowed story. Bondurand sees parts of the Lazarus parable behind the dialogue."
   },
   {
    "id": "p8",
@@ -443,8 +461,7 @@
    "questions": [
     "C8.S1",
     "C3.S5",
-    "C4.S4",
-    "C12.S6"
+    "C4.S4"
    ],
    "establishes": "She asks prayers for her salvation, is unsure of it yet does not despair, and asks William to repay debts to Christians and Jews.",
    "limit": "A mother expecting death, writing to her son; it shows her fears, not their outcome."

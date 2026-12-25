@@ -10,7 +10,7 @@
   8479,
   9284
  ],
- "in_brief": "Lactantius argues to Donatus, against Epicurean and Stoic views, that God is rightly angry. Whoever loves the good must hate evil, he says, and denying God's anger destroys religion. The work refers back to his Divine Institutes and is read here in Fletcher's English.",
+ "in_brief": "Lactantius argues to Donatus, against Epicurean and Stoic views, that God is rightly angry. Whoever loves the good must hate the wicked, he says, and denying God's anger destroys religion. The work refers back to his Divine Institutes and is read here in Fletcher's English.",
  "claims": [
   {
    "id": "c1",
@@ -258,7 +258,7 @@
   {
    "id": "c15",
    "field": "perspective",
-   "statement": "He argues that whoever loves the good must hate evil, so a kind God must also be angry; those who deny God's anger, he says, destroy all religion.",
+   "statement": "He argues that whoever loves the good must hate the wicked, so a kind God must also be angry; those who deny God's anger, he says, destroy all religion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

@@ -7,8 +7,8 @@
   "white_life-sketches-of-ellen-g-white_1915--life-sketches-of-ellen-g-white-being-a-narrative-of-her"
  ],
  "work_lines": [
-  585,
-  19981
+  35,
+  19918
  ],
  "in_brief": "Ellen G. White tells of her life up to her husband's death in 1881, including William Miller's preaching in Portland and her visions. From chapter forty-two C. C. Crisler and helpers continue the story to her death and funeral. It is an insider's account.",
  "claims": [
@@ -87,13 +87,17 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "She traces her Advent hope to William Miller's lectures on the second coming, which she heard in Portland, Maine, in March 1840.",
+   "statement": "She tells of hearing William Miller lecture on the second coming in Portland, Maine, in March 1840, and later says she had no doubt that his doctrine was the truth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 699,
      "words": "In  March,  1840,  William  Miller  visited  Portland"
+    },
+    {
+     "line": 1712,
+     "words": "I  have  not  a  doubt  but"
     }
    ]
   },
@@ -147,7 +151,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The book is in English, and the narrative is in her own first person.",
+   "statement": "The book is in English.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -203,13 +207,43 @@
      "words": "Reporting  this  service,  Elder  Uriah"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The publishers note that both earlier printings of her story had long been out of print. This volume closes with her last sickness and funeral; it reports her death on July 16, 1915.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "This,  as  well  as"
+    },
+    {
+     "line": 121,
+     "words": "The  final  pages  give"
+    },
+    {
+     "line": 18596,
+     "words": "July  16,  1915"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The publishers say the closing chapters pass briefly over many incidents, to leave room for quoting some of her most inspiring and instructive words. They are a selection, not a full record.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "In  the  closing  chapters  many  interesting  incidents"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "occasion",
-   "looked_in": "publishers' preface, lines 62-130"
-  },
   {
    "field": "date",
    "looked_in": "preface lines 62-130; when the narrative chapters in this volume were last written was not found"
@@ -234,7 +268,8 @@
     "C14.S8"
    ],
    "establishes": "She recalls vivid sermons on eternal torment, her despair and fear that God was a tyrant, and says a stress on God's love would have spared her sorrow.",
-   "limit": "One woman's memory of her youth, told from a later standpoint. It does not set out her later teaching on hell in these lines."
+   "limit": "One woman's memory of her youth, told from a later standpoint. It does not set out her later teaching on hell in these lines.",
+   "read_with": "Ch. V, The Immortality Question, where she tells how her view changed"
   },
   {
    "id": "p2",
@@ -242,19 +277,57 @@
    "ref": "Ch. V, Separation from the Church",
    "lines": [
     1636,
-    1745
+    1755
    ],
    "anchor": {
     "line": 1704,
     "words": "are  we  deceived?  Is  this  hope  of  Christ's"
    },
-   "speaker": "White, with words of her brother Robert and a presiding elder",
+   "speaker": "White, with words of her brother Robert and the presiding elder",
    "questions": [
-    "C3.S8",
+    "C3.S8"
+   ],
+   "establishes": "Testifying to Christ's soon coming drew coldness; the presiding elder looked for a temporal millennium. Her brother asked whether their hope was a heresy, and she answered that she had no doubt.",
+   "limit": "Her side of a local quarrel. The Methodists' views come only through her report."
+  },
+  {
+   "id": "p7",
+   "label": "Do the dead sleep, and does hell burn for ever?",
+   "ref": "Ch. V, The Immortality Question",
+   "lines": [
+    1863,
+    1944
+   ],
+   "anchor": {
+    "line": 1899,
+    "words": "The  Bible  gives  us  no  proof  that"
+   },
+   "speaker": "White, reporting a talk with her mother and her own later belief",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Her mother says the Bible gives no proof of an eternally burning hell. White is shocked, but months later accepts that the dead sleep in the grave until the resurrection.",
+   "limit": "A family conversation recalled long afterwards. The words against an eternal hell are her mother's; White's own stated belief here is the sleep of the dead."
+  },
+  {
+   "id": "p8",
+   "label": "Put out of the Methodist church",
+   "ref": "Ch. V, The Pastor's Visit and The Church Trial",
+   "lines": [
+    1946,
+    2100
+   ],
+   "anchor": {
+    "line": 2075,
+    "words": "The  next  Sunday,  at  the  commencement  of  the  love"
+   },
+   "speaker": "White, with words of her father, the minister and the presiding elder",
+   "questions": [
     "C14.S7"
    ],
-   "establishes": "Testifying to Christ's soon coming drew coldness; the presiding elder looked for a temporal millennium, and she and her brother asked whether their hope was heresy.",
-   "limit": "Her side of a local quarrel. The Methodists' views come only through her report."
+   "establishes": "The minister advises the family to withdraw quietly. They ask for a trial, refuse to give up their hope of Christ's soon coming, and seven names are read out as discontinued for breaking church rules.",
+   "limit": "One family's side of the case. The church's stated ground was broken rules and missed class meetings; that the real ground was their Advent belief is her reading."
   },
   {
    "id": "p3",
@@ -262,7 +335,7 @@
    "ref": "Ch. VI, The Passing of the Time",
    "lines": [
     2409,
-    2511
+    2509
    ],
    "anchor": {
     "line": 2448,
@@ -273,7 +346,8 @@
     "C3.S8"
    ],
    "establishes": "When Christ did not come, many gave up. She held that the preaching of a set time was of God, and that Daniel 8:14 pointed to Christ's work in heaven.",
-   "limit": "A believer's later explanation of the disappointment, not a record of how everyone then understood it."
+   "limit": "A believer's later explanation of the disappointment, not a record of how everyone then understood it.",
+   "read_with": "Ch. VI, Days of Perplexity and An Error in Reckoning, on the earlier disappointment"
   },
   {
    "id": "p4",
@@ -281,7 +355,7 @@
    "ref": "Ch. VII, My First Vision",
    "lines": [
     2512,
-    2695
+    2693
    ],
    "anchor": {
     "line": 2518,
@@ -300,7 +374,7 @@
    "ref": "Ch. XII, The Sabbath of the Lord",
    "lines": [
     3764,
-    3845
+    3843
    ],
    "anchor": {
     "line": 3784,
@@ -311,7 +385,7 @@
     "C7.S6"
    ],
    "establishes": "She first thought Joseph Bates wrong to stress Saturday, then reports a vision of the fourth commandment and blames the move to Sunday on 'the man of sin'.",
-   "limit": "A statement of her church's conviction, resting on vision and Scripture; it is not a historical study of when Sunday observance began."
+   "limit": "Her own conviction, resting on vision and Scripture; it is not a historical study of when Sunday observance began."
   },
   {
    "id": "p6",
@@ -319,7 +393,7 @@
    "ref": "Ch. XLI, The Death of Elder James White",
    "lines": [
     10055,
-    10377
+    10376
    ],
    "anchor": {
     "line": 10310,
@@ -330,7 +404,7 @@
     "C3.S6",
     "C12.S5"
    ],
-   "establishes": "The chapter closes with her account of her husband's last illness and death in 1881, his funeral, her grief and her hope of meeting again at the resurrection.",
+   "establishes": "She recounts her husband's last illness and death in August 1881, his funeral, her collapse and grief, and her hope of meeting the dead again at the resurrection.",
    "limit": "A widow's account of one death, shaped to encourage fellow believers to carry on the work."
   }
  ]

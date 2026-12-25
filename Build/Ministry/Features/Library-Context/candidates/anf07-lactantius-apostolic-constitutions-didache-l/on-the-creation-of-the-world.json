@@ -254,7 +254,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The English has the writer say he set forth Christ's humanity to the Jews. Haussleiter's Latin has Christ himself showing it to them. The sentence is no evidence of the writer's audience.",
+   "statement": "The English has the writer say he set forth Christ's humanity to the Jews. In Haussleiter's Latin it is Christ who showed them his humanity, by hunger, thirst, walking and sleep.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -274,7 +274,7 @@
    "field": "perspective",
    "statement": "Haussleiter counts Victorinus a believer in Christ's thousand-year reign. He adds that Victorinus drew no line between the pre-existent Christ and the Holy Spirit, and dates his theology before Nicaea.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",

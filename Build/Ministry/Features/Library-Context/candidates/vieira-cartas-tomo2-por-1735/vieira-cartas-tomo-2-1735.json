@@ -10,7 +10,7 @@
   35,
   16231
  ],
- "in_brief": "Portuguese letters by the Jesuit António Vieira to the king, nobles and fellow religious, printed in Lisbon in 1735. They include reports from the Maranhão missions, proposals on Indian slavery, his quarrels and a late farewell. They are his side of things, in uncorrected scan text.",
+ "in_brief": "Portuguese letters by the Jesuit António Vieira to the king, nobles and fellow religious, printed in Lisbon in 1735. They include a report on the Maranhão missions, proposals on Indian labour and slavery, his own defence, and a letter at eighty-eight. They are his side of things, in uncorrected scan text.",
  "claims": [
   {
    "id": "c1",
@@ -287,6 +287,44 @@
      "words": "Clàvis  Prophetarum-y"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Vieira attacks unjust enslavement, not all slavery. He reports captives examined and approved as slaves under royal law, and asks the crown to buy two hundred slaves from Angola for Maranhão settlers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 890,
+     "words": "tem trazido mais de feiscentos"
+    },
+    {
+     "line": 6094,
+     "words": "ao Maranhão duzentos efcravos"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The title page says 1735, but the closing licences are later. In June 1738 officials confirm that the print matches its original and allow it to circulate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "Oratório. M.DCC.XXXV."
+    },
+    {
+     "line": 371,
+     "words": "Oratório em 10. de Junho de 173 8."
+    },
+    {
+     "line": 384,
+     "words": "Ue poífa correr, e tayxaõ em féis centos"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -318,7 +356,7 @@
     "C9.S5"
    ],
    "establishes": "Missionaries examined each of over six hundred slaves brought downriver; Vieira says this new rule stopped great injustices. After a war, 240 prisoners were judged slaves for hindering preaching.",
-   "limit": "A missionary's own report to the crown that funded and regulated the missions. It defends the Jesuit role and gives no captive's voice."
+   "limit": "A missionary's own report to the king whose help he asks. It defends the Jesuit role and gives no captive's voice."
   },
   {
    "id": "p2",
@@ -334,10 +372,10 @@
    },
    "speaker": "Vieira narrating; he reports speeches by Indian leaders",
    "questions": [
-    "C8.S3"
+    "C9.S5"
    ],
    "establishes": "A promise that unjust enslavement had ended opens talks; leaders swear faith and vassalage, and one chief, Piyé, answers that the Portuguese are the ones who broke faith.",
-   "limit": "The speeches reach us only through Vieira's report, and interpreters are mentioned. It shows one peace as its broker told it."
+   "limit": "The speeches reach us only through Vieira's report, and interpreters are mentioned. War was being prepared while peace was offered. It shows one peace as its broker told it."
   },
   {
    "id": "p3",
@@ -345,7 +383,7 @@
    "ref": "Carta LVII and the answer after it, to the Duke of Cadaval",
    "lines": [
     5936,
-    6150
+    6343
    ],
    "anchor": {
     "line": 6006,
@@ -389,9 +427,9 @@
     "line": 10655,
     "words": "chamandome  claramente  Judeo"
    },
-   "speaker": "Vieira, complaining to a great noble",
+   "speaker": "Vieira, complaining to someone he addresses as Excellency",
    "questions": [],
-   "establishes": "He says the governor, hearing of a petition, shouted that he believed in God better than Vieira and called him a Jew; the king then took the governor's side.",
+   "establishes": "He says the governor, told of a petition, shouted that he believed in God better than Vieira and plainly called him a Jew. The king, hearing the governor's side, was displeased with Vieira.",
    "limit": "Vieira's side of a personal quarrel; the governor's account is not given. The recipient's heading is damaged in the scan."
   },
   {
@@ -411,7 +449,7 @@
     "C8.S3"
    ],
    "establishes": "He rejects comparing Indians violently seized by the São Paulo settlers with mission villagers who freely accepted faith and king, and says Indians are free.",
-   "limit": "One side of a live dispute, against an opposing paper not printed here. Vieira claims long experience that others lack."
+   "limit": "One side of a live dispute. He says he has not been able to see the Apology he answers and relies on what he is told of it."
   },
   {
    "id": "p7",
@@ -429,6 +467,26 @@
    "questions": [],
    "establishes": "After a dangerous fall he says he is eighty-eight, with few days left, and bound by royal and religious obedience to finish his prophetic book.",
    "limit": "His own account of his health and plans, meant also to excuse him to correspondents. The heading is badly damaged."
+  },
+  {
+   "id": "p8",
+   "label": "Indians born free, lords of their own lands",
+   "ref": "Carta XCIV, on the sermon of St Roch",
+   "lines": [
+    10894,
+    10962
+   ],
+   "anchor": {
+    "line": 10941,
+    "words": "que nafeeraõ mais livres que nòs , fenhores"
+   },
+   "speaker": "Vieira, writing from Bahia in August 1684",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "He says he was driven from Maranhão for opposing the unjust captivity of Indians, calls them born freer than the Portuguese and absolute lords of their lands, and asks for the laws to be enforced.",
+   "limit": "His own account of his cause. He accepts Portuguese rule where Indians have freely agreed to it on promised terms."
   }
  ]
 }

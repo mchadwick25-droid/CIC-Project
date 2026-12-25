@@ -295,7 +295,7 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "A 1911 handbook says a letter to Turibius condemning almost the same errors as the first Braga council, in nearly the same words, was wrongly handed down as Pope Leo's.",
+   "statement": "A letter to Turibius condemns the first Braga council's errors in almost the same words. A 1911 handbook says it was wrongly attributed to Pope Leo; a held English edition prints it as his.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -303,6 +303,11 @@
      "line": 8925,
      "words": "quae  hucusquc  non  recte",
      "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt"
+    },
+    {
+     "line": 3227,
+     "words": "Leo, bishop, to Turribius, bishop, greeting.",
+     "file": "npnf212_leo-great-gregory-great.xml"
     }
    ]
   }
@@ -462,7 +467,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "After one bishop unjustly deposed and exiled a priest, the council bars any bishop from removing a presbyter or deacon without a council's hearing. Many, it says, condemn men unheard, some from hatred.",
+   "establishes": "After one bishop unjustly deposed and exiled a priest, the council bars any bishop from removing a presbyter or deacon without a council's hearing. Many, it says, condemn men unheard, humbling some from hatred.",
    "limit": "Bishops regulating bishops after one case; it does not show that the rule was followed."
   }
  ]

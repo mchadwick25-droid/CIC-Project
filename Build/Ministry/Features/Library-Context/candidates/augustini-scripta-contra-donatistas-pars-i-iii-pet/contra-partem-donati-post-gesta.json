@@ -126,7 +126,7 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "It draws on public records: the conference proceedings, and an earlier answer given in writing to a Carthage magistrate, in which Primian, Donatist bishop there, called meeting 'the offspring of traitors' unworthy.",
+   "statement": "It draws on public records: the conference proceedings, and an earlier written answer to a Carthage magistrate, where Primian, Donatist bishop there, called it unworthy for 'sons of martyrs' to meet 'the offspring of traitors'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -377,11 +377,11 @@
    "label": "Does being persecuted prove a church true?",
    "ref": "Chapter 17",
    "lines": [
-    68363,
-    68439
+    67851,
+    67987
    ],
    "anchor": {
-    "line": 68385,
+    "line": 67899,
     "words": "facere persecutionem non est iniquitatis indicium"
    },
    "speaker": "Augustine to the Donatists",
