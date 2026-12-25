@@ -7,6 +7,7 @@
   - W1c: 013, 015, 022, 026, 033, 044, 049, 057, 060, 064
   - W4: 006, 010, 028, 036, 039, 043
 - **Majors, second draw:** seed 20261226, four of the 14 added at `b208c2d5` and `1e136645`: W1a-066, 067, 076, W1c-067. (The draw treated W1c-069, moved from W1c-066, as new.)
+- **Majors, third draw:** seed 20261227, two of the seven added at `0843163a`: W1a-084, 085.
 - **Worker controls:** seed 20261225, three from each `examined-correct.jsonl` (12).
 - **Unflagged W1 records:** seed 20261225, three from each W1 worker, each from a different world, among stories, witnesses, demonstrations and limits that no finding, control or candidate names (9). Blind-review records were excluded.
 - **Unflagged W4 stories:** seed 20261225 drew 21 stories of eras 1 to 7, three from each era, all marked "primary text not yet read" and not flagged. I tested the eight whose source I could open most easily. That second step was not random, so the result is a warning and not a rate.

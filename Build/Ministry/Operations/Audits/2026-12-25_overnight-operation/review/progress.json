@@ -3,7 +3,7 @@
  "updated_utc": "2026-12-25T06:19Z",
  "done": [
   "all 59 blocking findings in W1a, W1b, W1c and W4",
-  "36 sampled major findings",
+  "38 sampled major findings",
   "12 worker controls",
   "9 unflagged W1 records",
   "8 unflagged W4 stories",
@@ -15,13 +15,13 @@
  ],
  "blockers": [],
  "reviewed_commits": {
-  "W1a": "b208c2d5",
+  "W1a": "0843163a",
   "W1b": "94c8e949",
   "W1c": "1e136645",
   "W4": "607f76f1"
  },
  "counts": {
-  "independently_checked": 94,
+  "independently_checked": 96,
   "unresolved": 1,
   "controls": 29
  },

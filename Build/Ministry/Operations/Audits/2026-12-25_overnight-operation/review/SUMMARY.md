@@ -1,12 +1,12 @@
 # Independent review: summary
 
-Reviewed at W1a `b208c2d5`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W2 and W3 are not covered. Nothing here is approved.
+Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W2 and W3 are not covered. Nothing here is approved.
 
-**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I opened the source for all 59 blocking findings and 36 of the major ones. None was a false alarm. One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
+**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I opened the source for all 59 blocking findings and 38 of the major ones. None was a false alarm. One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
 
 | Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled |
 |---|---|---|---|---|---|
-| W1a (syr, alx, desert, cappadocian) | 29 | 21 | 6 | 2 | 0 |
+| W1a (syr, alx, desert, cappadocian) | 31 | 23 | 6 | 2 | 0 |
 | W1b (lpc, don, gallic) | 16 | 11 | 4 | 1 | 0 |
 | W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 |
 | W4 (Church Family Tree) | 16 | 13 | 1 | 1 | 1 |
