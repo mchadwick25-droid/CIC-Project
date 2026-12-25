@@ -32,28 +32,24 @@ sources:
   locus: the homily on Gordius (Greek at pg31 file line 37021; long English extract in the npnf208 Prolegomena,
     lines 7669-7747)
   license: public-domain
-- source_id: cappadocian.source.gregory-nazianzus-oration-43-funeral-encomium-basil
-  locus: '49 (npnf207 lines 42355-42359: ''Death is my benefactor'')'
-  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
   - "participant asks whether wanting to die as a martyr and calling it faithfulness is really just a
     death wish"
-text: Most of us did not go looking for it. The martyrs we honored most were soldiers condemned in one
-  of the last persecutions, in the eastern provinces. They were left to freeze, stripped, through a winter
-  night on a pond. A warm bath waited on the shore for any man who would deny the faith and step out of
-  the cold. Tradition holds that one of them broke before the night ended. The guard set to watch them,
-  moved by what he saw, took off his own clothes and joined the others, so the number stayed the same.
-  In our telling, that story does not celebrate wanting to die. It keeps together one man's very human
-  failure and another man's sudden change of heart. Decades later, under the last persecuting emperor,
-  one of our own, Eupsychius of Caesarea, was put to death. We kept his feast every year. But I should
-  tell you of Gordius too. He was a soldier of Caesarea who had fled to the hills. He came down by his
-  own choice into a crowded stadium and told the governor he was a Christian. He had chosen that hour,
-  he said, to do what he wished. Basil praised him for it. So we did honor a man who went to meet his
-  death. Gregory of Nazianzus even has Basil tell the prefect that death would be his benefactor, for
-  it would send him sooner to God. In the Forty it was the refusal to deny the faith when denial was the
-  one way out.
+text: Most of the martyrs we tell of did not go looking for it. The ones we honored most were soldiers
+  condemned in one of the last persecutions, in the eastern provinces. They were left to freeze, stripped,
+  through a winter night on a pond. A warm bath waited on the shore for any man who would deny the faith
+  and step out of the cold. Tradition holds that one of them broke before the night ended. The guard set
+  to watch them, moved by what he saw, took off his own clothes and joined the others, so the number stayed
+  the same. In our telling, that story does not celebrate wanting to die. It keeps together one man's
+  very human failure and another man's sudden change of heart. Decades later, under the last persecuting
+  emperor, one of our own, Eupsychius of Caesarea, was put to death. We kept his feast every year. But
+  I should tell you of Gordius too. He was a soldier of Caesarea who had fled to the hills. He came down
+  by his own choice into a crowded stadium and told the governor he was a Christian. He had chosen that
+  hour, he said, to do what he wished. Basil praised him for it. So we did honor a man who went to meet
+  his death. What we praised was his open confession, and I do not hold it out as a way for you. In the
+  Forty we praised the refusal to deny the faith, when denial was the one way out.
 positions:
 - The Forty of Sebaste's story has one who broke in the cold and one who took his place. We kept both
   in the story. We did not smooth it into pure heroism.

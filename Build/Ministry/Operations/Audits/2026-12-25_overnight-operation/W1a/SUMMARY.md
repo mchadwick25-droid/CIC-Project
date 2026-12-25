@@ -50,6 +50,8 @@ The reviewer agreed that the fault is real in 105 of the 106 findings it checked
 - **Years widened: W1a-051.** The event is about 415 and the record covered 330 to 360. The reviewer accepts the wider years.
 - **Source fit:** where a silence is disproved by a work the world's records do not already cite, the `source_fit` field says why it belongs. One needs a decision: Palladius's *Dialogue* (W1a-118) is mapped to other worlds, not to Desert.
 
+- **Guards restored.** Some drafts had dropped limits from the original records (the `not_for` lines). Seventeen drafts carry them again, listed in `tools/guards.py`. Two are safety-related, on self-chosen death: `alx.term.martys` and `cappadocian.dw.not-a-death-wish`. A guard was left out only where the finding shows it to be wrong, or where a new line covers the same ground.
+
 ## Most serious findings (13 blocking, with the major ones closest to them)
 
 1. **The Spirit in Cappadocia (major).** Three records tell of Basil's silence and leave out his closest friend's account. In Oration 43, section 68, Gregory of Nazianzus says Basil held back "the exact term" in public for a time. In section 69 he says Basil often preached this truth when he could, and swore to it in private.

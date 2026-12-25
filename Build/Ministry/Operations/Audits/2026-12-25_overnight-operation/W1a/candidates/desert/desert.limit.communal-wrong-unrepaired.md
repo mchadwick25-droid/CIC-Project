@@ -32,7 +32,8 @@ statement: 'We have stories of judgment refused: an elder walking to a gathering
   her with her fists. After that they honored her and begged her pardon. She could not bear it, and she
   went away. No one knows where she went. In the same house, some sisters had believed a slander against
   another sister, and it cost her her life. The priest kept them from communion for seven years. So we
-  do tell of wrong confessed, and of wrong punished. We tell of no one made whole again.'
+  do tell of wrong confessed, and of wrong punished. We tell of no one made whole again. Perhaps it happened
+  and no one wrote it. We cannot say.'
 why_sources_cannot_answer: Palladius tells of a community confessing and asking pardon (Lausiac History
   XXXIV) and of a community punished (XXXIII), but in neither case is the person harmed restored. No account
   of full repair was found.
