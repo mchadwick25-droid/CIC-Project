@@ -1,6 +1,6 @@
 # Second review: W1c, W2 and W4c (eras 6 to 10)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `f05a327d`, W4c to `668002b6`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `f05a327d`, W4c to `668002b6`, with its corrections at `2de8190d`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
 | | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
 |---|---|---|---|---|---|---|
@@ -14,25 +14,25 @@ Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W
 | W4c era 7, major | 19 of 19 | 14 | 1 | 2 | 1 | 1 |
 | W4c eras 8 and 9, blocking | 5 of 5 | 3 | 0 | 2 | 0 | 0 |
 | W4c eras 8 and 9, major | 22 of 27 | 14 | 3 | 5 | 0 | 0 |
-| W4c eras 6 and 10, blocking | 3 of 3 | 1 | 1 | 1 | 0 | 0 |
-| W4c eras 6 and 10, major | 14 of 14 | 10 | 4 | 0 | 0 | 0 |
+| W4c eras 6 and 10, blocking | 3 of 3 | 0 | 1 | 2 | 0 | 0 |
+| W4c eras 6 and 10, major | 14 of 14 | 11 | 3 | 0 | 0 | 0 |
 
 ## Church Family Tree stories: how many have a serious fault?
 | Era | Stories checked by W4c | It reported | I confirm | Not settled |
 |---|---|---|---|---|
-| 6 | 17 of 29 | 11 | 11 | 0 |
+| 6 | 19 of 29 | 12 | 11 | 1 (rests on a W4 finding, which the other reviewer has) |
 | 7 | 30 of 55 | 17 | 14 | 1 (Servetus and Castellio: neither book is held) |
 | 8 | 30 of 68 | 7 | 4 | 0 |
-| 9 | 36 of 103 | 16 | 15 | 0 |
+| 9 | 38 of 103 | 16 | 15 | 0 |
 | 10 | 11 of 85 | 2 | 2 | 0 |
-| **All** | **124 of 340** | **53** | **46** | **1** |
+| **All** | **128 of 340** | **54** | **46** | **2** |
 
-"Serious" means blocking or major. I looked at every story it called serious.
+"Serious" means blocking or major. I looked at every story it called serious, except the one in era 6. After my era 7 review W4c lowered its own total to 51.
 
 **These are not rates for all the stories, and the bias runs both ways.**
 - *Too high:* the worker took sensitive stories first, in era 7 above all.
-- *Too low:* many "correct" stories were checked only in part: 27 of the 42 with no finding, and all 8 of those in eras 6 and 10.
-- *Not covered:* 216 stories were not checked, mostly because no source is held or matched. Era 10 rests on 11 stories of 85, so its low count says little.
+- *Too low:* many "correct" stories were checked only in part: 28 of the 43 with no fault found, and all 8 of those in eras 6 and 10.
+- *Not covered:* 212 stories were not checked, mostly because no source is held or matched. Era 10 rests on 11 stories of 85, so its low count says little.
 
 I reopened 24 stories it called correct. Three should have been findings (Ethiopia, Korea, and Metropolitan Sergius, where the quotation drops "only" and "also"). All three are minor. In several others the heart of the story was never checked.
 
@@ -48,10 +48,9 @@ Correct these first, since they are live:
 9. **The three priests of Manila** (092, 093): the archbishop's letter of two days later calls them accomplices, and the accounts do not agree.
 10. **Yellow fever nurses** (107): a quotation given to Allen is not in his Narrative as printed here.
 11. **Gost Radin's will** (137, 138): most of the money went to family and friends, 600 of 5,640 ducats to charity, and there are no masses.
-12. **The return to Etchmiadzin** (139): Tovma backed the man elected; the story says that he was disappointed in him.
-13. **Bernardino in Siena** (132, 134): the words to the women were not found, and he told of two burnings, not one, and called for more.
-14. **William Thorpe** (118): Arundel's weary remark was not found.
-15. **Ambrosi of Georgia** (109): his famous answer was in print before the trial where the story sets it.
+12. **Bernardino in Siena** (132, 134): the words to the women were not found, and he told of two burnings, not one, and called for more.
+13. **William Thorpe** (118): Arundel's weary remark was not found.
+14. **Ambrosi of Georgia** (109): his famous answer was in print before the trial where the story sets it.
 
 ## W2: is "no answer found" safe?
 Not yet. I tested 5 of the 41 rows, and two do have something:
@@ -61,6 +60,7 @@ Not yet. I tested 5 of the 41 rows, and two do have something:
 The other rows that were searched and not read should be searched again, author by author. Of 10 rows called answered, 9 hold. Philosophy in the imperial church (C11.S3) is only partly answered. Many "answers" cover one part of a broad question.
 
 ## Do not apply
+- **W4c-139, the return to Etchmiadzin, not yet.** One study says that Tovma backed the man elected, against the story. His own notices on the election are not held.
 - **W4c-039, Hermogenes.** The live words are in the chronicle the story names, at chapter 262. The worker read chapter 286.
 - **W1c-008, the circus at Thessalonica.** Rufinus, about 402, has it.
 - **W1c-005, Augustine's baptism.** This world is not licensed to use that chapter.
@@ -88,4 +88,4 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - Whether to widen the licences named above.
 
 ## Limits
-Not reviewed: 13 major and all minor findings of W1c's third batch, 7 earlier minor W1c findings, 5 major W4c findings of eras 8 and 9 (in stories already confirmed as faulty), all minor W4c findings, 186 W2 passages (a script matched the wording of all 275 against the cited lines), and most W2 rows. One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors, for its third batch and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.
+Not reviewed: 13 major and all minor findings of W1c's third batch, 7 earlier minor W1c findings, 5 major W4c findings of eras 8 and 9 (in stories already confirmed as faulty), all minor W4c findings, five stories W4c added later as correct, 186 W2 passages (a script matched the wording of all 275 against the cited lines), and most W2 rows. One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors, for its third batch and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.

@@ -4,7 +4,7 @@
  "reviewed_commits": {
   "W1c": "1714166c (no new findings after d538184f)",
   "W2": "f05a327d",
-  "W4c": "668002b6"
+  "W4c": "668002b6, corrections at 2de8190d"
  },
  "done": [
   "W1c to 1e136645: 23 blocking, 39 major, licence check",
