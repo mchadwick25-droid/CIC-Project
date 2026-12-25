@@ -1,0 +1,13 @@
+{"file":"american-sunday-school-union_memoirs-of-francke_1831.txt","sha256":"14f8f7b19e01be10cc7014ba443226327d955409fbbb71ea3d4c5f453461d9d1","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",7,7,3038]],"evidence":{"words":35944,"covered":0.936,"families":{"chapter":{"n":9,"missing":1,"resets":0,"quality":0.99,"clean":1.0,"median_words":3134,"ok":true}},"contents_lines":[[126,163],[133,162]]},"sections":[
+["preface",1,"ADVERTISEMENT.",76,126,340,1,"b4ee5d0ef9dc"],
+["contents",1,"CONTENTS.",129,407,1678,1,"a5c745adbcea"],
+["chapter1",1,"CHAPTER I. / Early History.",410,703,1932,0,"bf5222192f1e"],
+["chapter2",1,"CHAPTER II. / His residence at Lunehnrg.",706,1174,3100,0,"d22b1f1b6e61"],
+["chapter3",1,"CHAPTER III.",1177,2159,6235,0,"fb027dc2f08f"],
+["chapter4",1,"CHAPTER IV.",2162,2422,1592,0,"b236c7f5f362"],
+["chapter5",1,"CHAPTER V.",2425,3035,4047,0,"b4ccb3ffb7c2"],
+["chapter6",1,"CHAPTER VI.",3038,4263,8145,0,"a171a6552b58"],
+["chapter8",1,"CHAPTER VIII.",4266,4739,3169,0,"33311eb7c9fa"],
+["chapter9",1,"CHAPTER IX.",4742,5017,1793,0,"14cf273b6344"],
+["chapter10",1,"CHAPTER X,",5020,5618,3648,0,"7218e4fc47aa"]
+]}

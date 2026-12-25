@@ -1,0 +1,17 @@
+{"file":"groen-van-prinsterer_ongeloof-en-revolutie-nld_2e-uitg1868.txt","sha256":"0a581cc29cd0e1c4eab820ec96fe0c8c056b0ea9a037d751af216e954e351ec9","extractor":"1.0","language":["nld"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",13,13,11507]],"evidence":{"words":148186,"covered":0.966,"families":{"bare-roman":{"n":14,"missing":1,"resets":0,"quality":0.88,"clean":0.86,"median_words":8239,"ok":true}},"contents_lines":[[6355,6358],[13138,13334]]},"sections":[
+["n1",1,"I. / INLEIDING.",465,855,2879,0,"5eb2938d7289"],
+["n2",1,"H",858,1920,8126,2,"08f0033b9e17"],
+["n3",1,"III. / ANTI-UEVOLUTIONAIRE BEGINSELS.",1923,2900,7876,0,"87676693a522"],
+["n4",1,"IV. / IIISTOniSClIE STAATSVORMEN.",2903,3798,6731,0,"90a8c300738a"],
+["n5",1,"V.",3801,4649,6799,0,"83d3213770ca"],
+["n6",1,"VI. / VERBASTERING VAN HET STAATSREGT.",4652,5855,9745,0,"b274a23a9505"],
+["n7",1,"VII. / HERVORMING. {')",5858,6933,8829,0,"4c4d28fc12c0"],
+["n8",1,"VIII. / ONGELOOF.",6936,7736,6418,0,"6a1e092edd0a"],
+["n9",1,"IX. / ONGELOOF.",7739,8723,8239,0,"d4316b56dbdf"],
+["n10",1,"X. / DE REVOLUTIE-LEER IN STRIJD MET NATUUR EN REGT.",8726,10099,11357,0,"5d75f7e789ef"],
+["n11",1,"XT. / EERSTE TIJDPERK. / VOORBEREIDING.",10102,11504,11485,0,"d7405cca317b"],
+["n12",1,"XII. / TWEEDE TIJDPERK. / ONTWIKKELING (1789—1794).",11507,14440,24037,0,"1926a708d7cb"],
+["n14",1,"XIV. / OVERZIGT.",14443,16187,14846,0,"83bd3288ad28"],
+["n15",1,"XV. / BESLUIT.",16190,18550,15793,0,"520a2099df82"],
+["index",1,"REGISTER.",18553,19289,1945,1,"e52ea56b35fd"]
+]}

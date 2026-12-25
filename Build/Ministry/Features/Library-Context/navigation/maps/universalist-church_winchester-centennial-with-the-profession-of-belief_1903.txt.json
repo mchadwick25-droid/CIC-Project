@@ -1,0 +1,16 @@
+{"file":"universalist-church_winchester-centennial-with-the-profession-of-belief_1903.txt","sha256":"436929bbc1b421b52a6eb4a29574561abdf76e886ca6e9062ba87a7612ea55c0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":65476,"covered":0.712,"families":{"heading":{"n":12,"missing":3,"resets":0,"quality":1.0,"clean":1.0,"median_words":3992,"ok":true}},"contents_lines":[[149,201],[151,249]]},"sections":[
+["contents",1,"CONTENTS.",145,205,180,1,"a9a5bc5956e0"],
+["introduction",1,"INTRODUCTION.",208,1769,12125,1,"b98f854d2f4e"],
+["the-new-test-of-our",1,"The New Test of Our Faith/",1772,2381,5469,0,"e54e452885b8"],
+["reuiewing-ministerial-ground",1,"Reviewing Ministerial Ground/",2384,3387,8325,0,"0ff710bda93a"],
+["uniuersalism-in-the-layman-life",1,"Universalism in the Layman's Life.'",3390,3986,4732,0,"f9ce147ebc45"],
+["history-of-the-winchester-church",1,"History of the Winchester Church/",3989,4352,2972,0,"6960eeb4432d"],
+["before-and-after-winchester",1,"Before and After Winchester.'",4355,4934,4595,0,"bdd0aa3f4118"],
+["the-winchester-of-to-day",1,"The Winchester of To-day.'",4937,5433,3992,0,"6dce93dc057c"],
+["exposition-of-uniuersalism",1,"Exposition of Universalism/",5436,5730,2229,0,"c8b4be2e8313"],
+["the-spiritual-side-of-uniuersalism",1,"The Spiritual Side of Universalism/",5733,6190,3711,0,"c1908428801a"],
+["the-genius-of-uniuersalism",1,"The Genius of Universalism/",6193,6706,4190,0,"3c411f6474e7"],
+["the-washington-commemoration",1,"The Washington Commemoration.",6709,7176,3116,0,"0c5ce2c261ff"],
+["letters-and-recollections",1,"Letters and Recollections/",7179,7592,3274,0,"1e25c5fdc110"],
+["appendix",1,"Appendix.",7595,8480,6329,1,"8d3a6ff890f1"]
+]}

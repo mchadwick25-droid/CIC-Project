@@ -1,0 +1,21 @@
+{"file":"ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881.txt","sha256":"29066aef76265f2584cadb140edcfee0c56c3d0b3af999e721f4a8d683281414","extractor":"1.0","language":["gle","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["sermon",7,7,8008]],"evidence":{"words":178838,"covered":0.841,"families":{"sermon":{"n":16,"missing":1,"resets":0,"quality":0.98,"clean":0.81,"median_words":7696,"ok":true}},"contents_lines":[[1624,1689]]},"sections":[
+["preface",1,"PREFACE.",287,445,1147,1,"b8bf4660bc9f"],
+["contents",1,"CONTENTS",448,3139,18226,1,"9ce61a34445f"],
+["sermon1",1,"SERMON L / AIR SUAS-ÍOGÉAIL AR M-BAN-TIGEARNA BEA^- / NUIGTE, NA MAIGDIJSTE MUIRB, MAtAR DE.",3142,4261,8815,2,"972d53548603"],
+["sermon2",1,"SEUMON II.",4264,5228,7696,0,"b75e77353fb5"],
+["sermon3",1,"SERMON III. / THAT IT IS NECESSARY TO LOVE OUR ENEMIES.",5231,6027,6310,0,"8cb3e97a2865"],
+["sermon4",1,"FOURTH SERMON. / ON CONFESSION AND ON THE CONDITIONS / NECESSARY.",6030,6921,7228,0,"9fdb9af8bb86"],
+["sermon5",1,"SERMON V. / ON THE NECESSITY AND EFFICACY OF PENANCE.",6924,8005,8498,0,"ee830471540f"],
+["sermon6",1,"SEEMON VI. / ON THE MISERABLE STATE OF A SINNER.",8008,10060,16656,0,"1823c2f7fd92"],
+["sermon8",1,"SERMON VIII. ' / ON THE DANGER OF MAKING AN UNWORTHY COM- / MUNION.",10063,11086,7866,0,"658c72f995a7"],
+["sermon9",1,"SERMON IX. / ON THE ADVANTAGES OF RECEIVING WORTHILY,",11089,12032,7333,0,"d29273f6ab53"],
+["sermon10",1,"SERMON X. / ON THE ADVANTAGES AND CONDITIONS OF PRAYER.",12035,12947,7288,0,"20d4413581b5"],
+["sermon11",1,"SERMON XI. / ON THE NECESSITY AND EFFICACY OF PRAYER.",12950,13839,7287,0,"c5c3be36f4de"],
+["sermon12",1,"SERMON XII. / ON THE NECESSITY OF WORKING OUT OUR SALVATION.",13842,14630,6364,0,"f44eab89ea50"],
+["sermon13",1,"SERMON XIII. / ON DEATH — FIRST DISCOURSE.",14633,15401,6091,0,"cc7bc401de77"],
+["sermon14",1,"SERMON XIV. / SECOND DISCOUESE ON DEATH.",15404,16651,10144,0,"1754c6c275b3"],
+["sermon15",1,"SERMON XY. / AGAINST STYEARING.",16654,17801,9110,0,"5c2a8f2a7551"],
+["sermon16",1,"SERMON XVL / ON THE PASSION.",17804,19092,10549,0,"ed56427d5d96"],
+["sermon17",1,"SERMON XVII. / ON THE JOYS OF HEAVEN.",19095,25922,23165,0,"b1c572eefa66"],
+["errata",1,"CORRIGENDA.",25925,27183,8253,1,"c8d6fa4741e5"]
+]}

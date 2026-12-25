@@ -1,0 +1,12 @@
+{"file":"ibn-khaldun_prolegomenes-pt1-fra_de-slane1863.txt","sha256":"174ad447045a2c288668a48cb4ccedd0edcbeb9308a5c4b42e8b59f7fa130249","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":228827,"covered":0.676,"families":{"oration":{"n":6,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":2538,"ok":true},"section":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":45254,"ok":true}},"contents_lines":[[26775,27103]]},"sections":[
+["introduction",1,"INTRODUCTION.",87,9358,74159,5,"e181c6bdec79"],
+["section1",2,"PREMIÈRE SECTION. / SDR LA CIVILISATION EN GÉNÉRAL. PLUSIEURS DISCOURS PRÉLIMINAIRES.",9360,9362,10,0,"c3bc2c78b6c1"],
+["oration1",1,"PREMIER DISCOURS PRÉLIMINAIRE.",9365,9567,1824,0,"4f23750df087"],
+["oration2",1,"SECOND DISCOURS PRÉLIMINAIRE,",9569,13175,30670,4,"64958a8b8452"],
+["oration3",1,"TROISIÈME DISCOURS PRÉLIMINAIRE,",13177,13436,2538,0,"19e93aa5a480"],
+["oration4",1,"QUATRIÈME DISCOURS PRÉLIMINAIRE,",13438,13548,941,0,"ef5edf6ade93"],
+["oration5",1,"CINQUIEME DISCOURS PRELIMINAIRE.",13551,13847,2801,0,"826e3445b7db"],
+["oration6",1,"SIXIÈME DISCOURS PRÉUMINAIRE,",13849,27168,115826,4,"ea045042635b"],
+["oration6/section2",2,"SECONDE SECTION.",17082,19766,24466,0,"97180c10a7b7"],
+["oration6/section3",2,"TROISIEME SECTION. / SDR LES DYNASTIES, LA ROYAUTÉ, LE KHALIFAT, ET L'ORDRE DES DIG»«1TÉS DANS LE SDLTANAT",19769,27168,64102,0,"07ac0de684fa"]
+]}

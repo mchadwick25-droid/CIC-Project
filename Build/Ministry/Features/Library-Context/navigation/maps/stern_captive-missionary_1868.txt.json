@@ -1,0 +1,22 @@
+{"file":"stern_captive-missionary_1868.txt","sha256":"ccf7341428c89d0b2b0bb33583477c4dfde2f6ee65e8e4a6f7410d74239c6fc8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":97523,"covered":0.976,"families":{"chapter":{"n":18,"missing":0,"resets":0,"quality":0.94,"clean":1.0,"median_words":5473,"ok":true}},"contents_lines":[[94,354],[196,393]]},"sections":[
+["contents",1,"CONTENTS.",91,426,1965,1,"6621415934df"],
+["preface",1,"PREFA CE.",429,467,218,1,"5d81b3af3a04"],
+["chapter1",1,"CHAPTER I.",470,1394,6119,0,"022970aef313"],
+["chapter2",1,"CHAPTEE II.",1397,1780,2591,0,"95b645dfdc2c"],
+["chapter3",1,"CHAPTER III.",1783,2685,6055,0,"dafe742631b8"],
+["chapter4",1,"CHAPTEE IV.",2688,3607,6319,0,"b09fa380022c"],
+["chapter5",1,"CHAPTER V.",3610,4726,7391,0,"9dc88b5dd679"],
+["chapter6",1,"CHAPTER VI.",4729,5578,5473,0,"6a62c68656fe"],
+["chapter7",1,"CHAPTEE VII.",5581,6535,6262,0,"0ddac1e10698"],
+["chapter8",1,"CHAPTER VIII.",6538,7386,5608,0,"52a755fef278"],
+["chapter9",1,"CHAPTER IX.",7389,8112,4687,0,"7d22f32241ff"],
+["chapter10",1,"CHAPTEE X.",8115,8735,3957,0,"bd4d452439d6"],
+["chapter11",1,"CHAPTEE XI.",8738,9281,3617,0,"3ebf7c409832"],
+["chapter12",1,"CHAPTER XII.",9284,9898,3960,0,"b22e3c216178"],
+["chapter13",1,"CHAPTEE XIII.",9901,10694,5239,0,"3b509e75bf40"],
+["chapter14",1,"CHAPTEE XIV.",10697,11164,2955,0,"713d72336e21"],
+["chapter15",1,"CHAPTER XV.",11167,11982,5267,0,"c800926a4e28"],
+["chapter16",1,"CHAPTER XVI.",11985,12920,5936,0,"2ba0e98f7dd2"],
+["chapter17",1,"CHAPTER XVII.",12923,13768,5517,0,"430b1486a377"],
+["chapter18",1,"CHAPTER XVIII.",13771,15027,8261,0,"cb4f84d6d947"]
+]}

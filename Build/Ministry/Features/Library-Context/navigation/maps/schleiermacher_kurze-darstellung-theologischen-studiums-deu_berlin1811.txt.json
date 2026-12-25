@@ -1,0 +1,9 @@
+{"file":"schleiermacher_kurze-darstellung-theologischen-studiums-deu_berlin1811.txt","sha256":"22885380aec0c4e5ba117985b5b8f3bd01b0f5da0014ab311b87182f179afd23","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":12826,"covered":0.643,"families":{"section":{"n":5,"missing":0,"resets":1,"quality":0.93,"clean":1.0,"median_words":1534,"ok":true}},"contents_lines":[[384,417],[537,575],[604,631],[687,726],[798,845],[1290,1338],[1454,1495],[1532,1577],[1587,1613],[1731,1802],[1829,1878],[1946,2013],[2380,2402],[2781,2846],[3270,3304]]},"sections":[
+["preface",1,"Vorrede.",65,112,249,1,"4a59cf58e4a7"],
+["introduction",1,"Einleitung.",115,1299,4250,1,"248e60dd2d38"],
+["section1",1,"Erſter Abſchnitt.",1302,1721,1538,0,"c5812f1b2967"],
+["section2",1,"Zweiter Abſchnitt.",1724,2176,1531,0,"81af9d14452c"],
+["section3",1,"Dritter Abſchnitt.",2179,2938,2779,0,"b49bd1359e2e"],
+["section1~2",1,"Erſter Abſchnitt. / Von der Theorie des Kirhenregiments. |",2941,3240,1109,0,"dfb86d8f2789"],
+["section2~2",1,"Zweiter Abſchnitt. / Von der Theorie des Kirchendienſtes.",3243,3606,1288,0,"c43c7d250e05"]
+]}

@@ -1,0 +1,16 @@
+{"file":"bazin_charles-de-foucauld-fra_1921.txt","sha256":"728fd557ec8791ec6fcb57d3086608936f0903134ed0b319350d7adf0faaae05","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":161111,"covered":0.988,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":0.83,"median_words":8724,"ok":true}},"contents_lines":[[20722,20746],[20724,20726]]},"sections":[
+["chapter1",1,"CHAPITRE PREMIER / JEUNESSE",190,992,6271,0,"b1650bbb0413"],
+["chapter2",1,"CHAPITRE II / LES PRÉLIMINAIRES DU VOYAGE",995,1997,8486,0,"2dd6be6dde7d"],
+["chapter3",1,"CHAPITRE m",2000,3456,12082,2,"9bc769ae3bfe"],
+["chapter4",1,"CHAPITRE IV / LA CONVERSION",3459,4339,6926,0,"558c504688ce"],
+["chapter5",1,"CHAPITRE V / LE TRAPPISTE",4342,6261,15220,0,"feca8f030522"],
+["chapter6",1,"CHAPITRE VI / NAZARETH ET JÉRUSALEM",6264,7749,11962,0,"a51fcf354ef0"],
+["chapter7",1,"CHAPITRE VII / CHARLES DE FOUCAULD PRÊTRE / LE CHEMIN DU DÉSERT",7752,8566,6013,0,"ad466bebe721"],
+["chapter8",1,"CHAPITRE VIII / BENI-ABBÈS",8569,12071,27569,0,"e4817d5c84ca"],
+["chapter9",1,"CHAPITRE IX / LES TOURNÉES d'APPRIVOISEMENT",12074,13149,8724,0,"b6dfbc732a99"],
+["chapter10",1,"CHAPITRE X",13152,15581,19439,2,"4a4a6dbc1083"],
+["chapter11",1,"CHAPITRE XI / POÉSIES ET PROVERBES",15584,16046,2435,0,"bc112a0deb55"],
+["chapter12",1,"CHAPITRE XII / TAMANRASSET",16049,20420,33980,0,"7d37471b8a73"],
+["appendix",1,"APPENDICE",20423,20712,1532,1,"54a9e1ab11f2"],
+["contents",1,"TABLE DES MATIÈRES",20715,20798,149,1,"eaeaed3b6ece"]
+]}

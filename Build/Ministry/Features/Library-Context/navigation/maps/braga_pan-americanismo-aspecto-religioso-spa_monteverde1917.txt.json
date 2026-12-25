@@ -1,0 +1,19 @@
+{"file":"braga_pan-americanismo-aspecto-religioso-spa_monteverde1917.txt","sha256":"7d1e7ff6ce32b553d2d92cb144c502ea57afe9b615205b2e6bf6d5b4488b684b","extractor":"1.0","language":["spa"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":48115,"covered":0.958,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":21795,"ok":true},"bare-roman":{"n":12,"missing":0,"resets":0,"quality":0.9,"clean":1.0,"median_words":2185,"ok":true}},"contents_lines":[[69,169],[72,177],[5370,5406],[5520,5528],[5534,5548],[5811,5828]]},"sections":[
+["contents",1,"ÍNDICE",60,396,1435,1,"1d6c8e621a88"],
+["introduction",1,"INTRODUCCIÓN",399,489,500,1,"8bc8d5c7c068"],
+["part1",1,"PRIMERA PARTE / ANTECEDENTES DEL CONGRESO DE / ACCIÓN CRISTIANA EN LA / AMÉRICA LATINA",492,2727,13928,0,"69cdb097c653"],
+["part1/n1",2,"I / OJEADA RELIGIOSA AL CONTINENTE",500,1016,3288,0,"9396df9b3097"],
+["part1/n2",2,"II / EL CONTACTO DE LAS CIVILIZACIONES / ANGLO-Y LATINO-AMERICANAS",1019,1153,855,0,"061bdce144f4"],
+["part1/n3",2,"III / MISIONES EVANGÉLICAS EN LA AMÉRICA / LATINA",1156,1892,4482,0,"98527502a163"],
+["part1/n4",2,"IV / CONSECUENCIAS Y PROBLEMAS DEL / EVANGELISMO EN AMÉRICA",1895,2727,5291,0,"8b9a6da2c54e"],
+["part2",1,"SEGUNDA PARTE / EL CONGRESO DE ACCIÓN CRISTIANA EN / LA AMÉRICA LATINA",2730,7649,29663,0,"ab091139d2aa"],
+["part2/n1",2,"I / LA TENDENCIA CENTRÍPETA DEL EVAN- / GELISMO DE NUESTROS DÍAS Y / EL CONGRESO",2735,3549,5215,0,"fda6f3112433"],
+["part2/n2",2,"II / EL CONGRESO EN SESIÓN",3552,6902,19833,4,"fd3d54900fbc"],
+["part2/n3",2,"III. / CONGRESOS REGIONALES",6905,7263,2185,0,"124638e4c04d"],
+["part2/n4",2,"IV. / RESULTADOS PRIMARIOS",7266,7469,1284,0,"888bf8d210eb"],
+["part2/n5",2,"V / RESULTADOS SECUNDARIOS",7472,7649,1135,0,"5a44197473b4"],
+["part3",1,"TERCERA PARTE / INTERPRETACIÓN CRÍTICA DEL / CONGRESO",7652,8068,2499,0,"f9ccb5e5af74"],
+["part3/n1",2,"I / PARALELO HISTÓRICO",7660,7770,714,0,"45cef833570b"],
+["part3/n2",2,"II / EL CONGRESO: SU ROL EN LA HISTORIA / DE AMÉRICA",7773,7952,1088,0,"746c86f173de"],
+["part3/n3",2,"III / DOS TESTIMONIOS",7955,8068,690,0,"33420e540d1c"]
+]}

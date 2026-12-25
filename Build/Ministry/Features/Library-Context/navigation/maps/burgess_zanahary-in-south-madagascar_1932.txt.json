@@ -1,0 +1,13 @@
+{"file":"burgess_zanahary-in-south-madagascar_1932.txt","sha256":"85880a359700a1168bec960f211fa6cc69f3ae360ee5f6ea1b53cdb65c15feec","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":68435,"covered":0.965,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":9246,"ok":true}},"contents_lines":[[175,191],[263,287],[372,478]]},"sections":[
+["contents",1,"Contents",148,151,7,1,"73c332fb105d"],
+["preface",1,"PREFACE ~ - - - -",154,554,1889,1,"1251ccfee934"],
+["chapter1",1,"CHAPTER I / Madagascar in Early Times",557,1089,3803,0,"d032f97bea50"],
+["chapter2",1,"CHAPTER II",1092,2746,11355,0,"9eb015f9922c"],
+["chapter3",1,"CHAPTER III / Malagasy Idolatry and Beliefs",2749,4684,13393,0,"d11da13b3bc0"],
+["chapter4",1,"CHAPTER IV / The Coming of the Missionaries",4687,6111,9246,0,"25bc94d70240"],
+["chapter5",1,"CHAPTER V / Our Missionaries Come to Madagascar",6114,6978,5639,0,"1f0a6699ee73"],
+["chapter6",1,"CHAPTER VI",6981,8481,9779,0,"b3155a945f07"],
+["chapter7",1,"CHAPTER VII",8484,9268,4747,0,"b92f1e9c6a7c"],
+["chapter8",1,"CHAPTER VIII",9271,10624,8087,0,"59bcde174176"],
+["bibliography",1,"Bibliography",10627,10748,318,1,"0be6008704a7"]
+]}

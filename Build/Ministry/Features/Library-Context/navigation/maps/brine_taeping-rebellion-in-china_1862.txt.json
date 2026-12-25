@@ -1,0 +1,17 @@
+{"file":"brine_taeping-rebellion-in-china_1862.txt","sha256":"5777e44bf5a09ba4626d2486b03ad48c9421e5c361b248f9f46a131b1a7c405d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":135442,"covered":0.98,"families":{"chapter":{"n":14,"missing":0,"resets":0,"quality":0.92,"clean":0.64,"median_words":8291,"ok":true}},"contents_lines":[[391,537],[399,430],[458,489],[13063,13099],[20731,20765]]},"sections":[
+["contents",1,"CONTENTS.",395,555,389,1,"ab781fd2ae10"],
+["chapter1",1,"CHAPTER I.",559,986,3053,0,"f8c786851ad9"],
+["chapter2",1,"CHAPTER 11.",990,2138,8291,2,"862e6fd6012c"],
+["chapter3",1,"CHAPTER IIL",2142,3053,6545,0,"50c9c3f77ac3"],
+["chapter4",1,"Chap. IV. ME. HAMBERG's NARRATIVE. (>3",3057,4403,10189,0,"26a2e2207be0"],
+["chapter5",1,"CHAPTER V. / Outbreak of the Bebellion — Triad Society.",4407,5256,6485,0,"ad1e8c2a2fb5"],
+["chapter6",1,"CHAPTEE VI.",5260,6033,5979,0,"0fd8dd267b17"],
+["chapter7",1,"CHAPTER VII. / Yang's Visions — March of the Taepings from Kwang-si to Yoh-chow —",6037,6895,7045,0,"4ff0618b3592"],
+["chapter8",1,"CHAPTEE VIIT.",6899,7994,8486,0,"b00228d1cbd7"],
+["chapter9",1,"CHAPTEE IX.",7998,9185,8628,0,"6a950d86c18a"],
+["chapter10",1,"CHAPTEE X.",9189,10551,8908,0,"f6b7992a1843"],
+["chapter11",1,"CHAPTEE XI.",10555,11807,9612,0,"19b8562b660b"],
+["chapter12",1,"CHAPTER XIL",11811,12836,8171,0,"dc26148f4a03"],
+["chapter13",1,"CHAPTER XIIL",12840,14827,12451,0,"0bd369293ed3"],
+["chapter14",1,"CHAPTEE XIV. / Eemarks on the Prospects of the Bebellion.",14831,21175,28926,0,"738aab482539"]
+]}

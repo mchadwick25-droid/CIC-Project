@@ -1,0 +1,12 @@
+{"file":"lutzow_hussite-wars_1914.txt","sha256":"657e16c8c4ceaa7684e1f380766ef21641bfe5b406676cf47b8c0b0018b489ad","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":141008,"covered":0.938,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":14716,"ok":true}},"contents_lines":[[2779,2792],[6847,6863],[10869,10893],[13441,13451]]},"sections":[
+["preface",1,"PREFACE",146,471,2612,1,"303b0eca7e82"],
+["chapter1",1,"CHAPTER I",474,1872,11957,0,"30e4d539a967"],
+["chapter2",1,"CHAPTER II",1875,3385,13103,0,"1a5b5d45d089"],
+["chapter3",1,"CHAPTER III",3388,5108,14312,0,"ad9f03b9c538"],
+["chapter4",1,"CHAPTER IV",5111,7816,23400,0,"56ea09924190"],
+["chapter5",1,"CHAPTER V",7819,9545,14716,0,"eee54aff59ac"],
+["chapter6",1,"CHAPTER VI",9548,11767,19006,0,"f357880caff3"],
+["chapter7",1,"CHAPTER VII",11770,14525,24030,0,"50eab015220b"],
+["chapter8",1,"CHAPTER VIII",14528,15964,11687,0,"97e75bc51b4c"],
+["index",1,"INDEX",15967,17500,6015,1,"d06d5c7a5b7c"]
+]}

@@ -1,0 +1,20 @@
+{"file":"grosvenor_shakers-covenant-with-a-brief-outline-of-shaker-history_1873.txt","sha256":"c602172d4bb09d75474ae3ff7f1690b927d846280d32dbf87a703dd74021c4d0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["section",4,4,825]],"evidence":{"words":11265,"covered":0.847,"families":{"article":{"n":7,"missing":0,"resets":0,"quality":0.91,"clean":0.71,"median_words":845,"ok":true},"section":{"n":10,"missing":1,"resets":0,"quality":0.82,"clean":1.0,"median_words":214,"ok":true}},"contents_lines":[]},"sections":[
+["introduction",1,"INTRODUCTION.",351,447,1071,1,"de5fc3014342"],
+["article1",1,"ARTICLE I.",450,539,883,0,"5ffd30dcee25"],
+["article2",1,"ARTICLE Ii.",542,619,820,0,"c0340ab55797"],
+["article2/section1",2,"Section 1. The object and design of Church relation.",544,558,112,0,"645170bc627d"],
+["article2/section2",2,"Section 2. Who are not admissible into Church relation.",560,569,130,0,"6e6b96c04fd2"],
+["article2/section3",2,"Section 3. Preparation for admission into Church relation.",572,590,264,0,"a3ba6b10b45a"],
+["article2/section4",2,"Section 4. Admission of new members.",593,606,214,0,"e65a65e09d29"],
+["article2/section5",2,"Section 5. Concerning youth and children.",609,619,93,0,"310557f3d6ce"],
+["article3",1,"ARTICLE IIT.",620,723,1153,0,"bb6eb50d6f63"],
+["article3/section6",2,"Section 6. Vacancies in certain cases ; how supplied.",709,723,155,0,"5d78a5030f8e"],
+["article4",1,"ARTICLE IV.",724,743,208,0,"7226d1348396"],
+["article4/section1",2,"Section 1. Choice and appointment of Elders.",727,735,114,0,"d2e3fb2992fe"],
+["article4/section2",2,"Section 2. Duties of the Elders. ; |",737,743,89,0,"9d0b88c1e14f"],
+["article5",1,"ARTICLE V.",745,776,316,0,"b3fb682f948b"],
+["article6",1,"| ARTICLE VI.",779,878,870,0,"329acfa823ed"],
+["article6/section3",2,"SEcTION 3. Obligation of the members.",825,850,311,0,"59318b75cf8b"],
+["article6/section5",2,"SECTION 5.",853,878,232,0,"787d55974248"],
+["article7",1,"ARTICLE VII.",879,1729,5295,0,"c46c33111833"]
+]}

@@ -1,0 +1,9 @@
+{"file":"stead_welsh-revival-narrative-of-facts_boston1905.txt","sha256":"c841f38b0c65740a175841cb6b5086285c9855bf1e3d6a81bf406dd9a1426dba","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":27088,"covered":0.983,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":4004,"ok":true}},"contents_lines":[[267,302],[286,296]]},"sections":[
+["contents",1,"Contents",278,312,77,1,"027f7bec6177"],
+["chapter1",1,"CHAPTER I / FROM THE AUTHOR TO THE READER",316,681,3272,0,"518fbf0ab41e"],
+["chapter2",1,"CHAPTER II / THE NATIONAL SIGNIFICANCE OF REVIVALS",685,1217,4004,0,"f6743ea97f30"],
+["chapter3",1,"CHAPTER III / WHAT I SAW IN WALES",1221,2036,6607,0,"5187af2291be"],
+["chapter4",1,"CHAPTER IV / EVAN ROBERTS",2040,2789,5699,0,"678f7fde9c2a"],
+["chapter5",1,"CHAPTER V / THE RISE AND PROGRESS OF THE REVIVAL",2793,3149,2919,0,"95cdc8eaa5df"],
+["chapter6",1,"CHAPTER VI / WHAT OUGHT I TO DO?",3153,3888,4117,0,"ca21713bbd5f"]
+]}

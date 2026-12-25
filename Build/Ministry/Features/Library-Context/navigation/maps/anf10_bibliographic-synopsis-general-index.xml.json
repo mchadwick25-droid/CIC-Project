@@ -1,0 +1,13 @@
+{"file":"anf10_bibliographic-synopsis-general-index.xml","sha256":"b7095d31dd115155ace60f92c8dc96a73670258928a54cfb5669a0e3cbe27a33","extractor":"1.0","language":["eng"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":299},"sections":[
+["i",1,"Title Page",78,86,0,1,"fb6459cb3d79"],
+["ii",1,"Preface",87,100,0,1,"0f31f645154f"],
+["iii",1,"Introductory Note",101,108,0,1,"40d91f1f0679"],
+["iv",1,"Preface",109,122,0,1,"fe247e543d88"],
+["v",1,"Table of Contents",123,130,0,1,"4eac11413555"],
+["vi",1,"Biographical Synopsis",131,534,0,1,"506d7ed78600"],
+["vii",1,"Index of Subjects",535,542,0,1,"506d7ed78600"],
+["viii",1,"A Comprehensive General Index to The Ante-Nicene Fathers",543,772,0,0,"506d7ed78600"],
+["ix",1,"Index of Texts",773,938,0,1,"506d7ed78600"],
+["x",1,"Indexes",939,1241,288,1,"506d7ed78600"],
+["x.i",2,"Index of Pages of the Print Edition",942,1241,287,1,"720e83a42a2c"]
+]}

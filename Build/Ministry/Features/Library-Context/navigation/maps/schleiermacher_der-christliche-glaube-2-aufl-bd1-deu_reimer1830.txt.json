@@ -1,0 +1,9 @@
+{"file":"schleiermacher_der-christliche-glaube-2-aufl-bd1-deu_reimer1830.txt","sha256":"7f7adcbabeb7398e9b08981ed4efe2a275bd4dac7e185f541f1bb87b0d82975d","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":150787,"covered":0.993,"families":{"section":{"n":6,"missing":0,"resets":1,"quality":0.82,"clean":1.0,"median_words":17415,"ok":true}},"contents_lines":[[17896,18659],[20529,20597],[20793,20903]]},"sections":[
+["contents",1,"Inhalt",210,262,189,1,"dd4835f2722e"],
+["section1",1,"Erſter Abſchnitt. Beſchreibung unſe⸗",263,354,333,0,"7c71e3297c70"],
+["section2",1,"Zweiter Abſchnitt. - Bon der Beſchaf⸗",357,14700,96032,0,"a19aa513db5c"],
+["section3",1,"Dritter Abſchnitt.",14703,17368,17415,0,"345a9675706b"],
+["section1~2",1,"Erſter Abſchnitt.",17374,20252,19099,0,"652aa34bfc25"],
+["section2~2",1,"Zweiter Abſchnitt.",20258,20924,4302,0,"ec841392d434"],
+["section3~2",1,"Dritter Abſchnitt.",20930,22815,12622,0,"c312dde0a31b"]
+]}

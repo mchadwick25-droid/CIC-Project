@@ -1,0 +1,23 @@
+{"file":"le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691.txt","sha256":"5b4e4578667d82c886e80c86bb7115130e4aefa2629ff37d675c98405421d05e","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":79253,"covered":0.966,"families":{"chapter":{"n":21,"missing":0,"resets":0,"quality":0.98,"clean":0.67,"median_words":2708,"ok":true}},"contents_lines":[]},"sections":[
+["chapter1",1,"CHAPITRE PREMIER. / De la Gafpejk en general.",756,1734,4430,0,"94a7bade2834"],
+["chapter2",1,"CHAPITRE IL / De l'Origine des Gafyeficn?.",1737,1987,1079,0,"e75202a1aefa"],
+["chapter3",1,"CHAPITRE III.",1990,2304,1294,0,"4b3b53e74ec5"],
+["chapter4",1,"CHAPITRE IV. / Des haUUemens & parures des",2307,2752,1952,0,"d89627dd6ca2"],
+["chapter5",1,"CHAPITRE V,",2755,3412,3038,0,"63031cafa8f2"],
+["chapter6",1,"CHAPITRE VI. / De la manière de vivre des",3415,4494,5011,0,"fd2b62c86c54"],
+["chapter7",1,"CHAPITRE VII.",4497,5459,4381,0,"e5c98d20b0e3"],
+["chapter8",1,"CHAPITRE VI1L",5462,5592,580,0,"4efc80d16bc5"],
+["chapter9",1,"CHAPITRE IX. / De la Religion des Gafpejtens.",5595,5797,860,0,"32dfcf974a75"],
+["chapter10",1,"CHAPITRE X. / De f origine du culte delà, Croix >",5800,6601,3578,0,"8a0c981e7421"],
+["chapter11",1,"CHAPITRE XL / Hehtïon du fenible Volage de",6604,9703,15030,2,"f0d62acdea8b"],
+["chapter12",1,"CHAPITRE &IL / T>e la croïance des Gafyejiens T:",9706,10314,2739,2,"85cefae885a8"],
+["chapter13",1,"CHAPITRE XIII.",10317,11695,6411,0,"b951e22e71f9"],
+["chapter14",1,"CHAPITRE XIV.",11698,12113,1896,0,"f300bad4fe33"],
+["chapter15",1,"CHPITRE XV,",12116,13438,6094,0,"869fe5eab17a"],
+["chapter16",1,"CHAPITRE XVI.",13441,13793,1726,0,"45a50532f397"],
+["chapter17",1,"CHAPITRE .XVII.",13796,14373,2677,0,"a1e1ae202c23"],
+["chapter18",1,"CHAPITRE XVHL / De la chaffe des Gafgefiens.",14376,15120,3532,0,"8b93e40e08b9"],
+["chapter19",1,"CHAPITRE XIX.",15123,15522,1866,2,"8123ed9e82d7"],
+["chapter20",1,"CHAPITRE XX.",15525,16034,2432,0,"b9b312ffdd45"],
+["chapter21",1,"CHAPITRE XXL",16037,17293,5928,0,"9e660b260f36"]
+]}

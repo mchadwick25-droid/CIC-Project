@@ -1,0 +1,13 @@
+{"file":"macedo-soares_a-guerra-de-canudos-por_1902.txt","sha256":"e8234562c1f91d902c3e0a38a6371b7e1f66da2c7ceb3b87a4e1397ab6a416ff","extractor":"1.0","language":["por"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",1,1,1289]],"evidence":{"words":75881,"covered":0.914,"families":{"bare-roman":{"n":11,"missing":1,"resets":0,"quality":0.89,"clean":1.0,"median_words":6728,"ok":true}},"contents_lines":[]},"sections":[
+["n2",1,"II",1289,2849,8608,0,"59410ba65dcd"],
+["n3",1,"III",2852,4074,6821,0,"30f8a0bffde4"],
+["n4",1,"IV",4077,5388,7298,0,"e48314d1ceff"],
+["n5",1,"V",5391,6212,4480,0,"2e9081b52190"],
+["n6",1,"VI",6215,7448,6635,0,"95889ad3ffe5"],
+["n7",1,"VII",7451,8476,5888,0,"b985639c4afd"],
+["n8",1,"VIII",8479,9625,6213,0,"7df8e2d1744c"],
+["n9",1,"IX",9628,11100,8017,0,"3f90f6b92dae"],
+["n10",1,"X",11103,12397,7203,0,"79cc2bdde4d7"],
+["n11",1,"XI",12400,13310,4876,0,"e6528681080a"],
+["n12",1,"XII",13313,13999,3326,0,"c10fe65782d1"]
+]}

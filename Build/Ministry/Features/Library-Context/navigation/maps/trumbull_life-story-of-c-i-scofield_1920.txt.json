@@ -1,0 +1,13 @@
+{"file":"trumbull_life-story-of-c-i-scofield_1920.txt","sha256":"aa5574c5d1c65fca1cdf1c1b1a1b8ca0c995933cf5e8011a4f8cd803747b2b58","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",1,1,502]],"evidence":{"words":30044,"covered":0.911,"families":{"bare-roman":{"n":10,"missing":1,"resets":0,"quality":0.9,"clean":0.9,"median_words":2334,"ok":true}},"contents_lines":[[41,107]]},"sections":[
+["contents",1,"CONTENTS",57,499,2602,1,"921f30d3b3ed"],
+["n2",1,"II / NAMING INGALLS FOR THE SENATE",502,892,2334,0,"cf7cb782b4be"],
+["n3",1,"Ill / WON TO CHRIST",895,1459,3405,0,"1e00fdac1d6e"],
+["n4",1,"IV / DARING TO BE A PASTOR",1462,1980,3130,0,"fd7980bd2a0b"],
+["n5",1,"V / REALLY STUDYING THE BIBLE",1983,2451,2720,0,"b1097b0bd2f0"],
+["n6",1,"VI / VICTORY AND MISSIONS",2454,2780,1967,0,"884dabe0b8ef"],
+["n7",1,"VII / THE REFERENCE BIBLE BEGUN",2783,3221,2793,0,"ea5573749afd"],
+["n8",1,"VIII / DRUDGERY AND GENIUS",3224,3531,1890,0,"2248c4361e31"],
+["n9",1,"IX / THE DEBT TO SCHOLARSHIP",3534,3882,2084,0,"6c91f3080b7e"],
+["n10",1,"X / SATAN'S ATTACKS DEFEATED",3885,4236,1878,0,"4700423ef944"],
+["n11",1,"XI / AS HIS FRIENDS KNOW HIM",4239,5052,5160,0,"6ba83b88016e"]
+]}

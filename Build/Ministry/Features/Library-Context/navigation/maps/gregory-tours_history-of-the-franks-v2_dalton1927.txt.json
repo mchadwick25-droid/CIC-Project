@@ -1,0 +1,23 @@
+{"file":"gregory-tours_history-of-the-franks-v2_dalton1927.txt","sha256":"ea772c8e2abc1a9f7c4c42bf0407435f249645c0fc3033e63f2422e01dddbe3e","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":288746,"covered":0.959,"families":{"book":{"n":20,"missing":0,"resets":1,"quality":1.0,"clean":0.95,"median_words":11502,"ok":true}},"contents_lines":[[22909,22931],[22942,22957],[24897,24911],[28475,28494],[29404,29413]]},"sections":[
+["book1",1,"[BOOK THE FIRST] / IN THE NAME OF CHRIST HERE BEGINS THE FIRST BOOK / OF THE CHURCH HISTORY OF GEORGIUS FLORENTIUS,",222,1593,11502,0,"07f0389fd1bf"],
+["book2",1,"-- BOOK II",1596,3959,21335,0,"01e8914ffd6c"],
+["book3",1,"BOOK III",3962,5394,12012,0,"d5d0ca01a4ea"],
+["book4",1,"BOOK IV",5397,7784,19923,0,"14030bf62da1"],
+["book5",1,"[BOOK THE FIFTH] / RE BEGIN THE CHAPTERS OF THE FIFTH BOOK",7787,10865,27281,0,"6fb703911ea7"],
+["book6",1,"BOOK VI",10868,13363,21058,0,"22d6ce4a096c"],
+["book7",1,"[BOOK THE SEVENTH] / HERE BEGIN THE CHAPTERS OF THE SEVENTH BOOK",13366,15407,17195,0,"bf8aa317eb38"],
+["book8",1,"BOOK VIII",15410,17394,16831,0,"f62c3240c10d"],
+["book9",1,"BOOK IX",17397,20043,22650,0,"561769a2f8d3"],
+["book10",1,"[BOOK THE TENTH] / HERE, IN THE NAME OF CHRIST, BEGIN THE CHAPTERS",20046,22769,23299,0,"a32b5348df31"],
+["book1~2",1,"BOOK I",22772,23293,4174,0,"89a72fe2a66f"],
+["book2~2",1,"BOOK II",23296,24248,7949,0,"93055dd061c3"],
+["book3~2",1,"BOOK III",24251,24927,5679,0,"bd711bfe730b"],
+["book4~2",1,"BOOK IV",24930,26080,9298,0,"3fbd600c322a"],
+["book5~2",1,"BOOK V",26083,27186,8969,0,"cd8b677ca12b"],
+["book6~2",1,"BOOK VI.",27189,27877,5426,0,"e145f36c171c"],
+["book7~2",1,"BOOK VII",27880,28544,5381,0,"79a76941fdc4"],
+["book8~2",1,"BOOK VIII",28547,29053,4187,0,"74d70cbe4c7b"],
+["book9~2",1,"BOOK Ix",29056,29626,4780,0,"8fb73005930a"],
+["book10~2",1,"BOOK X",29629,36276,27952,0,"7212f929c0bf"],
+["index",1,"GENERAL INDEX",36279,39816,10785,1,"d57f70043eff"]
+]}

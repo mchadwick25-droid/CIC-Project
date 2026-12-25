@@ -1,0 +1,9 @@
+{"file":"jewel_apology-of-the-church-of-england_bacon-morley1888.txt","sha256":"7dd3bd01aead33d4fde221e71659516bb3fb00807324e1eb6420b05fd6293dfd","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":42684,"covered":0.978,"families":{"part":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":5749,"ok":true}},"contents_lines":[]},"sections":[
+["introduction",1,"INTRODUCTION.",68,145,750,1,"18fe75722eda"],
+["part1",1,"PART I.",149,548,4714,0,"04c91d948b6a"],
+["part2",1,"PART II.",552,1042,5749,0,"33c595a804e1"],
+["part3",1,"PART III.",1046,1321,3279,0,"ffee779b8e0b"],
+["part4",1,"PART IV.",1325,2168,10093,0,"09cc54b9ce9f"],
+["part5",1,"PART V.",2172,2708,6225,0,"2741916e2947"],
+["part6",1,"PART VI.",2712,3691,11683,0,"a3e422f9af2b"]
+]}

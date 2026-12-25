@@ -1,0 +1,23 @@
+{"file":"hicks_journal-of-the-life-and-religious-labours_1832.txt","sha256":"8f5f456e15ba7edb659765e0ede03444b86f89f3f0963d32bc223ebac5503c84","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":173375,"covered":0.968,"families":{"chapter":{"n":18,"missing":0,"resets":0,"quality":1.0,"clean":0.89,"median_words":9113,"ok":true}},"contents_lines":[[113,135],[118,235],[151,204]]},"sections":[
+["preface",1,"PREFACE.",88,107,147,1,"0e8fd5e4639d"],
+["contents",1,"CONTENTS.",110,226,638,1,"6a3b833de71a"],
+["chapter1",1,"CHAPTER I.",229,967,7124,0,"0d6a72f0e8f7"],
+["chapter2",1,"CHAPTER II.",970,2275,12226,0,"d9014aaee774"],
+["chapter3",1,"CHAPTER III.",2278,3451,10984,0,"8507f100c134"],
+["chapter4",1,"CHAPTER IV.",3454,4377,8474,0,"2842214664ab"],
+["chapter5",1,"CHAPTER V.",4380,5503,10247,0,"d76a2c5a8114"],
+["chapter6",1,"CHAPTER VI.",5506,6714,10577,0,"601edd5c2a4f"],
+["chapter7",1,"CHAPTER VII. / Engagements at and about home, 1813 and 1814.",6717,7809,9745,0,"7188f9457efa"],
+["chapter8",1,"CHAPTER VIII. / Visit to Purchase, and engagements at and about home, 1814.",7812,8801,8337,0,"9568e593859f"],
+["chapter9",1,"CHAPTER IX.",8804,9831,9113,0,"899a716841de"],
+["chapter10",1,"CHAPTER X.",9834,10872,9280,0,"0ae0807c5749"],
+["chapter11",1,"CHAPTER XL / General visit to Friends in New England, 1816.",10875,11723,7543,2,"6a4460341fc0"],
+["chapter12",1,"CHAPTER XII.",11726,12656,8243,0,"1effdd706d70"],
+["chapter13",1,"CHAPTER XIII.",12659,13890,11073,0,"0d823db3efb6"],
+["chapter14",1,"CHAPTER XIV.",13893,15352,12929,0,"f1e9a8a1fc2d"],
+["chapter15",1,"CHAPTER XV. / General visit to Friends of the yearly meeting of New- York, 1819.",15355,16138,6989,0,"e6e505778954"],
+["chapter16",1,"CHAPTER XVI.",16141,17146,8935,0,"b5f188538807"],
+["chapter17",1,"CHAPTER XVII.",17149,17781,5407,0,"7c5562c93bc3"],
+["chapter18",1,"CHAPTER XVIIL",17784,19023,10654,0,"761d522661a4"],
+["appendix",1,"APPENDIX",19026,19573,4611,1,"661b2eb64ac2"]
+]}

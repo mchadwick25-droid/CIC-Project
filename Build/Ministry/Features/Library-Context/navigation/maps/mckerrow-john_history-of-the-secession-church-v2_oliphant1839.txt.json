@@ -1,0 +1,21 @@
+{"file":"mckerrow-john_history-of-the-secession-church-v2_oliphant1839.txt","sha256":"91a2610f51ed06720abd2e19cb7f5fd6f7523a8876918337e4a04247d6f658d9","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":206390,"covered":0.957,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":0.92,"median_words":14090,"ok":true},"article":{"n":6,"missing":0,"resets":0,"quality":0.7,"clean":0.83,"median_words":113,"ok":true}},"contents_lines":[[70,379],[4379,4393],[9010,9025],[9039,9063],[9092,9160],[10459,10491],[17132,17157]]},"sections":[
+["chapter1",1,"CHAPTER I.",422,1807,12009,0,"f9fd189fe720"],
+["chapter2",1,"CHAPTER II.",1810,3426,14090,0,"7742c54e0832"],
+["chapter3",1,"CHAPTER III.",3429,4959,13229,0,"81185698d563"],
+["chapter4",1,"CHAPTER JV.",4962,7510,22192,0,"675200fe17cc"],
+["chapter5",1,"CHAPTER V.",7513,8686,10230,0,"5ec1d9295288"],
+["chapter6",1,"CHAPTER VI.",8689,10727,17566,0,"0bf13bbfe16f"],
+["chapter7",1,"CHAPTER VII.",10730,13155,21028,0,"86da2d551826"],
+["chapter8",1,"CHAPTER VIII.",13158,15365,19039,0,"5932327e4617"],
+["chapter9",1,"CHAPTER IX.",15368,16900,12984,0,"40a00c05bde5"],
+["chapter10",1,"CHAPTER X.",16903,18060,9347,0,"84761f6ea0c6"],
+["chapter10/article1",2,"\" Art. I. We hold the Word of God, contained in the",17557,17559,27,0,"761733477ff2"],
+["chapter10/article2",2,"\" Art. IJ. We retain the Westminster Confession of",17561,17599,370,0,"a7708addc961"],
+["chapter10/article3",2,"\" Art. III. The Presbyterian form of church government,",17601,17608,72,0,"eb319b25478b"],
+["chapter10/article4",2,"\" Art. IV. We consider as valid those reasons of Secession",17610,17625,113,0,"0bfe4938c787"],
+["chapter10/article5",2,"\" Art. V. We cherish an unfeigned veneration for our re-",17627,17644,189,0,"7e633d69f239"],
+["chapter10/article6",2,"\" Art. VI. A Formula shall be made up from the For-",17646,18060,3309,4,"0b6f8b9a759d"],
+["chapter11",1,"CHAPTER XI.",18063,20560,21169,0,"e852c400d1ad"],
+["chapter12",1,"CHAPTER XII.",20563,23403,24564,0,"14d7b9fc2c87"],
+["appendix",1,"APPENDIX.",23406,24969,6396,1,"35191a1c7a2b"]
+]}

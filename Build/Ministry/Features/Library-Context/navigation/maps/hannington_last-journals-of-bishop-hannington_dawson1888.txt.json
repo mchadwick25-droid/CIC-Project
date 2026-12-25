@@ -1,0 +1,13 @@
+{"file":"hannington_last-journals-of-bishop-hannington_dawson1888.txt","sha256":"a9b12f4599381c66f9f46f5afc070fec171c8b73d2180a4f282f5df994760af2","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":49044,"covered":0.954,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4249,"ok":true}},"contents_lines":[[110,304]]},"sections":[
+["contents",1,"CONTENTS.",107,527,2151,1,"08e818f46ff2"],
+["chapter1",1,"CHAPTER I. / AT HOME.",530,1100,3160,0,"2cfb8f9a9b05"],
+["chapter2",1,"CHAPTER II. / THE PALESTINE JOURNAL.",1103,1838,4543,0,"e4426495c027"],
+["chapter3",1,"CHAPTER III. / (NOVEMBER 23rd— DECEMBER nth, 1884.)",1841,2961,7587,0,"2c21d5ef15ad"],
+["chapter4",1,"CHAPTER IV. / (DECEMBER 13th— 20th.)",2964,3593,4344,0,"7c93f974a50c"],
+["chapter5",1,"CHAPTER V. / (DECEMBER 20th— 24th).",3596,4025,3076,0,"070f5d3880b0"],
+["chapter6",1,"CHAPTER VI. / (DECEMBER 25th— JANUARY 5th, 1888.)",4028,4624,3954,0,"c37bcd67817b"],
+["chapter7",1,"CHAPTER VII. / THE LAST JOURNAL.",4627,5277,4081,0,"4d735300426f"],
+["chapter8",1,"CHAPTER VIII. / (AUGUST 25th— SEPTEMBER 14th.)",5280,6176,6090,0,"4880f1add677"],
+["chapter9",1,"CHAPTER IX. / Lake Nakuro to Kavirondo.",6179,6884,4249,0,"d2bbed104d0b"],
+["chapter10",1,"CHAPTER X. / (OCTOBER i2th— 29th.)",6887,7746,5686,0,"ae7a35905351"]
+]}

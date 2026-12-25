@@ -1,0 +1,11 @@
+{"file":"morga_sucesos-islas-filipinas-spa_rizal1890.txt","sha256":"bcab4b6908eb982119d5733634906fd240ad5ea6d1c9548945d4f9ad01472da5","extractor":"1.0","language":["spa"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":149582,"covered":0.943,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":5627,"ok":true}},"contents_lines":[[17726,17812]]},"sections":[
+["preface",1,"PROLOGO",157,1157,8177,1,"36b31f88a42b"],
+["chapter1",1,"CAPITULO PRIMERO",1160,1814,5627,0,"6be9824fd93a"],
+["chapter2",1,"CAPITULO SEGUNDO",1817,1882,499,0,"8c4f04f74ad7"],
+["chapter3",1,"CAPITULO TERCERO",1885,2091,1546,0,"6e9f21dcd117"],
+["chapter4",1,"CAPITULO CUARTO",2094,2273,1455,0,"c24b15d6dc30"],
+["chapter5",1,"CAPITULO QUINTO",2276,3585,10819,0,"623731587c9c"],
+["chapter6",1,"CAPÍTULO SEXTO",3588,9479,48798,0,"713e038bb757"],
+["chapter7",1,"CAPITULO SÉTIMO.",9482,12438,24409,0,"dde27106dc53"],
+["chapter8",1,"CAPITULO OCTAVO / RELACIÓN DE LAS ISLAS FILIPINAS Y DE SUS NATURA- / LES, ANTIGÜEDAD, COSTUMBRES Y GOBIERNO, ASI EN / TIEMPO DE SU GENTILIDAD, GOMO DESPUÉS QUE LOS ESPA-",12441,18534,47843,0,"09b93f123edd"]
+]}

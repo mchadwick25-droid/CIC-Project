@@ -1,0 +1,21 @@
+{"file":"bersier_histoire-du-synode-general-de-l-eglise-reformee-t1-fra_1872.txt","sha256":"a0e43d3f0258156f9463bb8dd8a8576aa8c712ccb54ec0b13b7cc9679cd736e5","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":127308,"covered":0.832,"families":{"session":{"n":16,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":6485,"ok":true}},"contents_lines":[[19852,19867]]},"sections":[
+["preface",1,"PRÉFACE",127,183,332,1,"0741803eefdf"],
+["introduction",1,"INTRODUCTION",186,3582,20692,1,"9665d515e0ff"],
+["session1",1,"PREMIÈRE SÉANCE",3585,3696,705,0,"27dc4b6cfd09"],
+["session2",1,"DEUXIÈME SÉANCE / VENDREDI 7 JUIN",3699,3974,1716,0,"90e40d959b97"],
+["session3",1,"TROISIÈME SÉANCE / SAMEDI 8 JUIN",3977,4389,1901,0,"344efdb6597e"],
+["session4",1,"QUATRIÈME SÉANCE / LUNDI 10 JUIN",4392,5794,9629,0,"11490ccd5d87"],
+["session5",1,"CINQUIÈME SÉANCE / MARDI 11 JUIN",5797,6830,6485,0,"913c3e491880"],
+["session6",1,"SIXIÈME SÉANCE / MERCREDI |12 JUIN",6833,7339,3288,0,"546e25b0bc1b"],
+["session7",1,"SEPTIÈME SÉANCE / JEUDI 13 JUIN",7342,8648,8656,0,"2d9492d222fd"],
+["session8",1,"HUITIÈME SÉANCE / VENDREDI l4 JuIx",8651,9985,8828,0,"4e3b51b65f20"],
+["session9",1,"NEUVIÈME SÉANCE / SAMEDI 19 JUIN",9988,11055,7353,0,"42d7ad050dfd"],
+["session10",1,"DIXIÈME SÉANCE / LUNDI 17 JUIN.",11058,12990,13569,0,"8075826645a4"],
+["session11",1,"ONZIÈME SÉANCE / MARDI 18 JUIN",12993,14922,13635,0,"440b2a01f5d7"],
+["session12",1,"DOUZIÈME SÉANCE / MERCREDI 19 JUIN.",14925,15772,5744,0,"96d2068fe7c7"],
+["session13",1,"TREIZIÈME SÉANCE / JEUDI 20 JUIN",15775,16825,6456,0,"3b606d3ed9e4"],
+["session14",1,"QUATORZIÈME SÉANCE / VENDREDI 2] JUIN",16828,17685,4727,0,"f27f94fa036d"],
+["session15",1,"QUINZIÈME SÉANCE / LUNDI 24 JUIN.",17688,18932,8235,0,"0648afb62147"],
+["session16",1,"SEIZIÈME SÉANCE / MARDI 2) JUIN.",18938,19826,4964,0,"b6b9e22be156"],
+["contents",1,"TABLE DES MATIÈRES",19832,19935,214,1,"d07dc9683c69"]
+]}

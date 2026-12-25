@@ -1,0 +1,21 @@
+{"file":"richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883.txt","sha256":"80fe78c3300809e28a5344dc67d97c3dc2e37727b4a027825bcb4f82133128f6","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":106816,"covered":0.93,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":0.94,"median_words":6080,"ok":true}},"contents_lines":[[14898,14945],[14903,15048],[14971,15039]]},"sections":[
+["preface",1,"AVANT-PROPOS",385,545,1009,1,"dbd8f39a8b8a"],
+["chapter1",1,"CHAPITRE I",548,1147,4555,0,"27370cc6dacf"],
+["chapter2",1,"CHAPITRE II",1150,1755,4323,0,"f4363e237800"],
+["chapter3",1,"CHAPITRE III",1758,2210,3284,0,"0d962cf6bd8f"],
+["chapter4",1,"CHAPITRE IV",2213,3053,6136,0,"bb5e34740708"],
+["chapter5",1,"CHAPITRE V",3056,3716,4721,0,"c6825ab466c4"],
+["chapter6",1,"CHAPITRE VI",3719,4935,8995,0,"f0db965946b0"],
+["chapter7",1,"CHAPITRE VII",4938,5988,7728,0,"c3bcc0429034"],
+["chapter8",1,"CHAPITRE VIII",5991,7188,8583,0,"7943e1f0818a"],
+["chapter9",1,"CHAPITRE IX",7191,7981,6024,0,"fc4ef9b2bd5b"],
+["chapter10",1,"CHAPITRE X",7984,8599,4582,0,"8f17a065b9c3"],
+["chapter11",1,"CHAPITRE XI",8602,9501,6499,0,"78f6258deb98"],
+["chapter12",1,"CHAPITRE XII",9504,10470,6942,0,"021650997fbc"],
+["chapter13",1,"CHAPITRE XIII",10473,11366,6386,0,"e44345e290ac"],
+["chapter14",1,"CHAPITRE XIV",11369,12288,6628,0,"122b8e12d068"],
+["chapter15",1,"CHAPITRE XV / 16S7-1659",12291,12820,3848,0,"a4b6214e86a4"],
+["chapter16",1,"CHAPITRE XVI",12823,13329,3708,2,"df4b9a5da1ee"],
+["chapter17",1,"CHAPITRE XVII",13332,14235,6344,0,"e04cf49936a0"],
+["appendix",1,"APPENDICE",14238,15090,5075,1,"5d593c0baa50"]
+]}

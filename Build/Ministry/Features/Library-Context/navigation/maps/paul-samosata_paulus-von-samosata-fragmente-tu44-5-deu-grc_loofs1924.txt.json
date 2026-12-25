@@ -1,0 +1,12 @@
+{"file":"paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt","sha256":"e70601cee144eb28b96f3025f4688b0567aec30de631db04eeaa9f005d1f6246","extractor":"1.0","language":["deu","grc"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":139136,"covered":0.962,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":0.74,"clean":0.57,"median_words":19529,"ok":true}},"contents_lines":[[323,382],[440,1051],[487,1042],[746,1005],[1039,1108],[2039,2083],[2168,2667],[4095,4242],[5758,5813],[6418,6545],[9955,10547],[10696,10947],[10981,11035],[13658,13867],[16185,16630],[16765,17487],[16813,16828],[16934,16946],[16949,16958],[17069,17078]]},"sections":[
+["preface",1,"Vorwort.",78,420,2640,1,"4c6aee839fd8"],
+["contents",1,"Inhaltsverzeichnis.",423,423,1,1,"21b2dc0344eb"],
+["chapter1",1,"Kap. I. Die Uberlieferung und das geschichtlich",426,4084,25680,0,"c15bed30674d"],
+["chapter2",1,"Kap. Il. Die Uberlieferung iiber die Lehre des",4087,5871,13799,0,"23f44147175c"],
+["chapter3",1,"Kap. Ill. Die zweifellos echten urkundlichen",5874,9192,26660,0,"7b7f052e2e79"],
+["chapter4",1,"Kap. [V. Kanon 19 von Nicaea und seine",9195,10970,13989,0,"96c510a943a9"],
+["chapter5",1,"Kap. V. Die Lehrweise des Paul von Samosata",10973,13991,25069,0,"fef9a873018d"],
+["chapter6",1,"Kap. VI.",13994,15339,10777,0,"f4d2b81b4fa5"],
+["chapter7",1,"Kap. VII. Zur dogmengeschichtlichen",15342,17890,17814,0,"0a11cf6c907c"],
+["index",1,"Register.",17893,18925,2601,1,"960811bf148d"]
+]}

@@ -1,0 +1,15 @@
+{"file":"schweitzer_on-the-edge-of-the-primeval-forest_campion1922.txt","sha256":"b1950c6cb8c3ba8d8e5e984e00f0a031efef6e3407679aac1af2bc39baf8e075","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":55376,"covered":0.966,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4863,"ok":true}},"contents_lines":[[257,302]]},"sections":[
+["contents",1,"CONTENTS",165,308,313,1,"8ffc1b650acb"],
+["chapter1",1,"CHAPTER I / HOW I CAME TO BE A DOCTOR IN THE FOREST. THE / LAND AND PEOPLE OF THE OGOWE",312,643,2410,0,"4d0af362ea63"],
+["chapter2",1,"CHAPTER II / THE JOURNEY",647,1407,5999,0,"b58f40acd993"],
+["chapter3",1,"CHAPTER III / FIRST IMPRESSIONS AND EXPERIENCES",1411,1788,2935,0,"aee3712190c4"],
+["chapter4",1,"CHAPTER IV / JULY, I913 — JANUARY, I9I4",1792,2976,9216,0,"4a7dbac5f1dc"],
+["chapter5",1,"CHAPTER V / JANUARY TO JUNE, 1914",2980,4049,7800,0,"c671c9c30f10"],
+["chapter6",1,"CHAPTER VI / LUMBERMEN AND RAFTSMEN IN THE / PRIMEVAL FOREST",4053,4695,5117,0,"93fb1c9d2879"],
+["chapter7",1,"CHAPTER VII / SOCIAL PROBLEMS IN THE FOREST",4699,5694,7836,0,"927d5625ce4d"],
+["chapter8",1,"CHAPTER VIII / CHRISTMAS, I914",5698,5909,1657,0,"b8832516d723"],
+["chapter9",1,"CHAPTER IX / CHRISTMAS, I915",5913,6314,3224,0,"8c2ddfcc52f7"],
+["chapter10",1,"CHAPTER X / THE MISSION",6318,6917,4609,0,"3112cf9d4c5e"],
+["chapter11",1,"CHAPTER XI / CONCLUSION",6921,7261,2700,0,"fa371c8f707d"],
+["index",1,"INDEX",7265,7896,1292,1,"56dfcf26c1d6"]
+]}

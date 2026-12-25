@@ -1,0 +1,10 @@
+{"file":"fedotoff_russian-church-since-the-revolution_1928.txt","sha256":"696a9e9a5f5180061ffc089c3634d62085a602d4a166d2ae30e8fcb2ef0c48e0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":24348,"covered":0.938,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4136,"ok":true}},"contents_lines":[[45,56],[48,58]]},"sections":[
+["contents",1,"CONTENTS",36,61,66,1,"be39797734dc"],
+["preface",1,"PREFACE",64,163,634,1,"86699fb0ce7d"],
+["chapter1",1,"CHAPTER I / THE REVOLUTION OF I917 AND THE / MOSCOW SOBOR",166,603,2951,0,"82f921738921"],
+["chapter2",1,"CHAPTER II / SEPARATION OF CHURCH AND STATE",606,1048,3046,0,"6d28034bcfa6"],
+["chapter3",1,"CHAPTER III / THE PERSECUTION OF RELIGION",1051,1841,5226,0,"074299cdcf6c"],
+["chapter4",1,"CHAPTER IV / THE “RENOVATION” SCHISM",1844,3004,7826,0,"b9ab03196996"],
+["chapter5",1,"CHAPTER V / THE INNER LIFE OF THE ORTHODOX CHURCH",3007,3560,3796,0,"56314ea3da88"],
+["appendix",1,"APPENDIX",3563,3677,764,1,"0b89f32ae9bf"]
+]}

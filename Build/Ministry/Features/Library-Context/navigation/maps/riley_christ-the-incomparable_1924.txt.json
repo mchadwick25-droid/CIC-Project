@@ -1,0 +1,21 @@
+{"file":"riley_christ-the-incomparable_1924.txt","sha256":"2fc3d4d77fce2025aa0b4b3a539d43fefe528eab84dafb0409fc61a65effb893","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":54514,"covered":0.841,"families":{"heading":{"n":5,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":14239,"ok":true},"title-roman":{"n":12,"missing":0,"resets":1,"quality":0.88,"clean":0.92,"median_words":906,"ok":true}},"contents_lines":[[152,166]]},"sections":[
+["preface",1,"Foreword",102,146,181,1,"64c573001391"],
+["contents",1,"Contents",149,224,325,1,"351f5a18384d"],
+["the-christ-of-prophecy",1,"10 THE CHRIST OF PROPHECY",227,2266,13493,0,"3143ef4239dc"],
+["the-christ-of-prophecy/n1",2,"I. THE COMING OF CHRIST.",277,452,1364,0,"b4caf4984bcd"],
+["the-christ-of-prophecy/n2",2,"II. THE CROWNING OF CHRIST.",455,581,906,0,"44858e571163"],
+["the-christ-of-prophecy/n3",2,"III. THE CHARACTER OF CHRIST.",584,742,995,0,"2c691189ed8f"],
+["the-christ-of-prophecy/n4",2,"IV. THE INCREASE OF CHRIST.",745,2266,9893,4,"ccf14a2e6350"],
+["n1",2,"I. HIS UTTERANCE WAS WITH AUTHORITY. / If we turn to Mark’s Gospel, first chapter,",2269,2358,583,0,"6b773951c750"],
+["n2",2,"II. HIS SENTENCES WERE SIMPLE AND / STRAIGHTFORWARD.",2361,2479,825,0,"a8bc4c8dd7aa"],
+["n3",2,"Ill. HIS SUBJECTS WERE THE GREAT ESSENTIALS.",2482,2533,335,0,"2c18a508d66e"],
+["n4",2,"IV. THE OBJECT OF HIS TEACHING WAS / EQUALLY SUPREME.",2536,3441,6306,0,"f4c7e6350e7c"],
+["the-miracles-of-christ",1,"THE MIRACLES OF CHRIST",3442,5486,14239,0,"33303963cc3b"],
+["the-miracles-of-christ/n1",2,"I. THE SPIRIT OF JESUS THE PREACHER.",4192,4313,843,0,"71533d1b64d1"],
+["the-miracles-of-christ/n2",2,"II. THE STYLE OF JESUS, THE PREACHER.",4316,4552,1675,0,"08ff717ae681"],
+["the-miracles-of-christ/n3",2,"III. THE SUBSTANCE OF HIS SERMONS.",4555,4570,83,0,"72914b59700c"],
+["the-miracles-of-christ/n4",2,"IV. THE SUCCESS OF HIS MINISTRY.",4573,5486,6439,0,"a7f967a7daf4"],
+["the-atonement-of-christ",1,"THE ATONEMENT OF CHRIST",5487,6572,7267,0,"1d32ad5cdfcd"],
+["christ-the-incomparable",1,"CHRIST, THE INCOMPARABLE",6573,7227,4627,0,"4b3f883308ef"],
+["xii-christ-and-the-changing",1,"XII / CHRIST AND THE CHANGING ORDER",7230,8494,6206,0,"9c90699744ad"]
+]}

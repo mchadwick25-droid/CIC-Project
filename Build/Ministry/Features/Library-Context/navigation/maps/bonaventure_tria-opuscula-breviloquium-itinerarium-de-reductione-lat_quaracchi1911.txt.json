@@ -1,0 +1,9 @@
+{"file":"bonaventure_tria-opuscula-breviloquium-itinerarium-de-reductione-lat_quaracchi1911.txt","sha256":"d9cd176a9a3497f5cd4c76d382e4a2b11de5ddda059f40b9669f70e00deb4b83","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":102983,"covered":0.921,"families":{"part":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":9193,"ok":true}},"contents_lines":[[1385,1567],[2354,2362],[5026,5280],[5733,5957],[6150,6551],[6570,6974],[7076,7186],[8260,8547],[9752,10035],[10053,10351],[11669,12766],[15403,16042],[16305,16467]]},"sections":[
+["part1",1,"PARS PRIMA. / De Trinitate Dei.",1591,2727,6982,0,"28ea765b6329"],
+["part2",1,"PARS SECUNDA. / De creatura mundi.",2730,4276,9557,0,"1490ae903b57"],
+["part3",1,"PARS TERTIA. / De corruptela peccati.",4279,5590,8015,0,"19a21e9f4a78"],
+["part4",1,"PARS QUARTA. / De incarnatione Verbi.",5593,7060,8830,0,"b13e832b1c13"],
+["part5",1,"PARS QUINTA. / De gratia Spiritus sancti.",7063,8730,10319,0,"1d6fdf5cccb2"],
+["part6",1,"PARS SEXTA. / De medicina sacramentali.",8733,10811,12417,0,"cbddde03c92a"],
+["part7",1,"PARS SEPTIMA. / De statu finalis iudicii.",10814,16742,38775,0,"f3ad22e21771"]
+]}

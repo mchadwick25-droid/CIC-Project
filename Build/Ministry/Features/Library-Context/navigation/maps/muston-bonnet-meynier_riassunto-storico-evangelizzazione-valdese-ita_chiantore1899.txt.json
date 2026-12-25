@@ -1,0 +1,10 @@
+{"file":"muston-bonnet-meynier_riassunto-storico-evangelizzazione-valdese-ita_chiantore1899.txt","sha256":"59443c4f49fc8cb0ee7860fb43974590680ccb6f92653eff9173bd9c459d3a37","extractor":"1.0","language":["ita"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":41631,"covered":0.989,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":6247,"ok":true},"chapter":{"n":5,"missing":0,"resets":0,"quality":0.93,"clean":1.0,"median_words":5733,"ok":true}},"contents_lines":[[5874,5938]]},"sections":[
+["preface",1,"PREFAZIONE.",109,165,370,1,"f613c16955ee"],
+["part1",1,"PARTE PRIMA / L' EVANGELIZZAZIONE D' ITALIA",168,1179,6247,0,"73d0b96d986b"],
+["part2",1,"PARTE SECONDA / STOMA DELLE CHIESE DELLA MISSIONE VALDESE",1182,6819,34917,0,"d51dd2b23c13"],
+["part2/chapter1",2,"Capo I. / DISTRETTO PIEMONTE-LIGURIA-NIZZA.",1188,2580,10184,0,"82356163e9f6"],
+["part2/chapter2",2,"Capo II. / DISTRETTO LOMBARDO-VENE TO-EMILIA.",2583,3499,6903,0,"1b021f719868"],
+["part2/chapter3",2,"Capo III. / DISTRETTO TOSCANA-SARDEGNA.",3502,4062,4192,0,"886e221fcab6"],
+["part2/chapter4",2,"Capo IV. / DISTRETTO ROMA-NAPOLI-MARCHE-ABRUZZI-PUGLIE-CALABRIA.",4065,4691,4563,0,"3d19e874a245"],
+["part2/chapter5",2,"Capo V. / DISTRETTO DELLA SICILIA.",4694,6819,9067,0,"591ac7cb7638"]
+]}

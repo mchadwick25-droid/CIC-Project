@@ -1,0 +1,14 @@
+{"file":"irish-church-acts-1869-and-1872_1876.txt","sha256":"73286a16d57bb6a54091eb836a15dd5e8e7ad7b332bc818ec0f0f0c3251f29d2","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":145684,"covered":0.956,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":0.92,"clean":1.0,"median_words":24534,"ok":true},"section":{"n":6,"missing":0,"resets":0,"quality":0.9,"clean":1.0,"median_words":3765,"ok":true}},"contents_lines":[[152,244],[178,226],[218,221],[232,240],[356,475],[7072,7148],[9664,9679],[11958,12020],[11987,12016],[12057,13605],[13438,15742],[16133,16157],[16772,16841],[16980,18053],[18140,18350],[18371,18404],[18407,18617],[18659,19553],[18890,18917],[19695,19756]]},"sections":[
+["preface",1,"PREFACE.",113,152,243,1,"77ae2ed8ccf6"],
+["contents",1,"CONTENTS.",156,422,790,1,"652b6225b838"],
+["part1",1,"Part I.",426,4323,27179,0,"5ab574259108"],
+["part2",1,"Part II.",4325,7061,21890,0,"4ffad9cb2703"],
+["part3",1,"Part III",7065,34977,90201,0,"5f92d21425ee"],
+["part3/section1",2,"Section 1.",12049,13649,3765,0,"260bdcd86016"],
+["part3/section2",2,"Section 2.",13653,13695,377,0,"a116425e3341"],
+["part3/section3",2,"Sectiok 3.",13699,13756,467,0,"a6df0b7a0590"],
+["part3/section4",2,"Section 4.",13760,16200,10450,0,"1474b8af2e89"],
+["part3/section5",2,"Section 5. / General Instructions issued by The Commissioners of",16202,29965,11474,0,"15dadab6817d"],
+["part3/section6",2,"Section 6.",29969,34977,18141,0,"06f754967574"],
+["index",1,"INDEX.",34981,36683,5207,1,"99b1cb8971bd"]
+]}

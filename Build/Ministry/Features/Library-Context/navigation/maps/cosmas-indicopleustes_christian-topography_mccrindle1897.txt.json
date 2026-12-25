@@ -1,0 +1,18 @@
+{"file":"cosmas-indicopleustes_christian-topography_mccrindle1897.txt","sha256":"e2d6806f8d5560b44f7a56b8a04c53e434f0184405ee76a6eb055c316301ba55","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":160311,"covered":0.865,"families":{"book":{"n":12,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":6139,"ok":true}},"contents_lines":[[151,234],[155,224],[19662,19684],[21022,21665]]},"sections":[
+["contents",1,"CONTENTS.",136,141,6,1,"afeaeaddc3b6"],
+["introduction",1,"Introduction :",143,1784,9837,1,"b38f5dd59780"],
+["book1",1,"BOOK I OF COSMAS, A MONK.1",1787,2482,5908,0,"541d979568ba"],
+["book2",1,"BOOK II.",2485,5893,27015,0,"6ffb6f9378f0"],
+["book3",1,"BOOK III.",5896,7678,14628,0,"364877923567"],
+["book4",1,"BOOK IV.",7681,8095,3257,0,"eac8a557e9c6"],
+["book5",1,"BOOK V.",8098,13217,38898,0,"5784e216f566"],
+["book6",1,"BOOK VI. SUPERADDED. / Regarding the Size of the Sun.",13220,14032,5957,0,"33fc206e0d1a"],
+["book7",1,"BOOK VII. / Concerning ihe Duration of the Heavens} 274",14035,15960,14982,0,"df550e464589"],
+["book8",1,"BOOK VIII. / On the Song of Hezekiah and the going back of the Sun.",15963,16696,5810,0,"fff5f6b24f8f"],
+["book9",1,"BOOK IX. / Concerning the course of the heavenly bodies.",16699,17130,3297,0,"563527c45674"],
+["book10",1,"BOOK X. / Passages from the Fathers.",17133,18362,9169,0,"2b317b6a9146"],
+["book11",1,"BOOK XI.",18365,19179,6139,0,"0c93ffa000a2"],
+["book12",1,"BOOK XII.",19182,19654,3646,0,"47b9b7a00660"],
+["appendix",1,"APPENDIX.",19657,19866,1415,1,"03882cc1f262"],
+["index",1,"INDEX.",19869,22498,10103,1,"d1c35d18d49f"]
+]}

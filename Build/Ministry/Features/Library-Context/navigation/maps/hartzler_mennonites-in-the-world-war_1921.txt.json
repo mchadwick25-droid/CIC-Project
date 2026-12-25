@@ -1,0 +1,22 @@
+{"file":"hartzler_mennonites-in-the-world-war_1921.txt","sha256":"65944bb12f1b5469b0b91a684694842328fbffb663283ca320f8d3ac2e3b9266","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":72209,"covered":0.947,"families":{"chapter":{"n":16,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":3926,"ok":true}},"contents_lines":[[127,181],[148,176],[2637,2662],[3467,3492],[4199,4218]]},"sections":[
+["preface",1,"PREFACE",55,136,578,1,"f6f5a6b1f20c"],
+["contents",1,"Table of Contents",139,181,112,1,"875b73f53824"],
+["introduction",1,"INTRODUCTION",184,291,795,1,"e7780235ff80"],
+["chapter1",1,"CHAPTER I / EARLY HISTORY OF THE CHURCH",294,677,2647,0,"f1b696e40de1"],
+["chapter2",1,"CHAPTER II / MENNONITES AND OTHER WARS",680,1398,5154,0,"18334870051a"],
+["chapter3",1,"CHAPTER III / THE WORLD WAR",1401,1768,2488,0,"8f5f4a5efce3"],
+["chapter4",1,"CHAPTER IV / THE ISSUES INVOLVED",1771,2007,1583,0,"bdfd2e8ea82e"],
+["chapter5",1,"CHAPTER V / IMPORTANT MEETINGS AND THEIR / RESULTS",2010,2750,5181,0,"23a260a6b530"],
+["chapter6",1,"CHAPTER VI / OUR BRETHREN IN CANADA",2753,3420,4572,0,"95e2e9bc108b"],
+["chapter7",1,"CHAPTER VII / OUR BRETHREN IN THE DRAFT",3423,3927,3546,0,"df41b5688b7f"],
+["chapter8",1,"CHAPTER VIII / OUR BRETHREN IN THE DRAFT (Continued)",3930,4458,3718,0,"c51e9a5b64c0"],
+["chapter9",1,"CHAPTER IX / OUR BRETHREN IN THE DRAFT (Continued)",4461,5038,3926,0,"16336a79ee4e"],
+["chapter10",1,"CHAPTER X / SOME EXPERIENCES IN CAMP",5041,5747,5075,0,"fffc094a14b6"],
+["chapter11",1,"CHAPTER XI / THE DISCIPLINARY BARRACKS",5750,6310,4053,0,"784167fb3350"],
+["chapter12",1,"CHAPTER XII / HOME EXPERIENCES WHICH GREW OUT OF / WAR MEASURES",6313,7162,6299,0,"fa3a11a7dae5"],
+["chapter13",1,"CHAPTER XIII / CAMP VISITATIONS",7165,7530,2696,0,"2bb27d10ea80"],
+["chapter14",1,"CHAPTER XIV / RELIEF WORK",7533,9023,10799,0,"676e62825302"],
+["chapter15",1,"CHAPTER XV / LESSONS TAUGHT BY THE WAR",9026,9436,3022,0,"c512fb165e20"],
+["chapter16",1,"CHAPTER XVI / PROBLEMS FOR THE CHURCH",9439,9947,3596,0,"53f834b12ab3"],
+["index",1,"Index",9950,11103,2315,1,"83634e053197"]
+]}

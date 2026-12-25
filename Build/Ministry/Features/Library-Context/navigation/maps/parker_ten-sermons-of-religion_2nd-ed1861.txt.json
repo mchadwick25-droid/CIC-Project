@@ -1,0 +1,14 @@
+{"file":"parker_ten-sermons-of-religion_2nd-ed1861.txt","sha256":"f0d9bee77b97d3be0f383cd34e9828e1f8083c1b52781dc5901ce269f2519e98","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":99460,"covered":0.988,"families":{"heading":{"n":10,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":9204,"ok":true}},"contents_lines":[[196,247],[208,245]]},"sections":[
+["preface",1,"PREFACE.",134,200,468,1,"765772ca1c43"],
+["contents",1,"CONTENTS.",204,267,108,1,"aa884cb9ea21"],
+["of-piety-and-the-eelation",1,"OF PIETY, AND THE EELATION THEEEOF TO / MANLY LIFE.",271,1419,7604,0,"a479633fbdf3"],
+["of-truth-and-the-intellect",1,"OF TRUTH AND THE INTELLECT.",1423,2668,8175,0,"63e0466d11b4"],
+["of-iustice-and-the-conscience",1,"OF JUSTICE AND THE CONSCIENCE.",2670,4012,8863,0,"fc7fb36e5c4f"],
+["of-loue-and-the-affections",1,"OF LOVE AND THE AFFECTIONS.",4014,5398,9204,0,"0ef26adc1937"],
+["of-conscious-religion-and-the",1,"OF CONSCIOUS RELIGION AND THE SOUL.",5402,7136,11607,0,"f32a9d0d3972"],
+["of-the-culture-of-the",1,"OF THE CULTURE OF THE RELIGIOUS POWERS.",7138,8646,10264,0,"6a1acf877d28"],
+["of-conscious-religion-as-source",1,"OF CONSCIOUS RELIGION AS A SOURCE OF / STRENGTH.",8648,9914,8471,0,"16bf85f656be"],
+["of-conscious-religion-as-source~2",1,"OF CONSCIOUS RELIGION AS A SOURCE OF JOY.",9916,11941,13558,0,"38ae97291516"],
+["of-conuentional-and-natural-sacraments",1,"OF CONVENTIONAL AND NATURAL SACRAMENTS.",11945,13913,13115,0,"a1eae03b9f02"],
+["of-communion-with-god",1,"OF COMMUNION WITH GOD",13917,15066,7422,0,"12e48b8e1664"]
+]}

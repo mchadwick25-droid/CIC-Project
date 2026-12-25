@@ -1,0 +1,15 @@
+{"file":"parry-richard-gwalchmai_adgofion-am-john-elias-cym_gee1859.txt","sha256":"b8edbf001746a0ea0ea861cdeba73d3f52a4404560bfdc0a62c447523319b1bc","extractor":"1.0","language":["cym"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":45663,"covered":0.908,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":2860,"ok":true}},"contents_lines":[[29,77]]},"sections":[
+["chapter1",1,"PENNOD I",127,168,3108,0,"978b6ccf33b3"],
+["chapter2",1,"PENNOD II. / JOHN ELIAS MEWN CYMDEITHASFA",170,206,2648,0,"f959fa8070e4"],
+["chapter3",1,"PENNOD III / JOHN ELIAS MEWN CYFARFOD O'R GYMDEITHAS FEIBLAU.",208,248,2702,0,"e2d2e4919941"],
+["chapter4",1,"PENNOD IV. / JOHN ELIAS, A CHYMDEITHAS GENADOL LLUNDAIN.",250,292,4048,0,"098785bc3545"],
+["chapter5",1,"PENNOD V. / JOHN ELIAS MEWN CYMMANFA.",294,340,3769,0,"13bc3628302c"],
+["chapter6",1,"PENNOD VI. / JOHN ELIAS YN DECHREU OEDFA, AR AGORIAD ADDOLDY.",342,376,2624,0,"73434049613c"],
+["chapter7",1,"PENNOD VII. / JOHN ELIAS YN BEDYDDIO.",378,410,3309,0,"8ae078e13213"],
+["chapter8",1,"PENNOD VIII. / JOHN ELIAS YN GWEINYDDU SWPER YR ARGLWYDD.",412,452,4766,0,"423121a95ed8"],
+["chapter9",1,"PENNOD IX. / JOHN ELIAS YN MYSG EI FRODYR MEWN CYMMANFA A CHYFARFOD MISOL.",454,476,2655,0,"bce5513b3ddd"],
+["chapter10",1,"PENNOD X. / JOHN ELIAS YN EI FYFYRGELL.",478,512,2624,0,"3e2c9918d8b0"],
+["chapter11",1,"PENNOD XI / JOHN ELIAS, WILLIAMS O'R WERN, A CHRISTMAS EVANS.",514,556,3019,0,"8859e1344047"],
+["chapter12",1,"PENNOD XII / SYLWADAU DIWEDDGLOAWL",558,586,2485,0,"05cbc443438b"],
+["chapter13",1,"PENNOD XIII / JOHN ELIAS, EI FARWOLAETH A'I GLADDEDIGAETH.",588,692,3709,0,"9974afe82076"]
+]}

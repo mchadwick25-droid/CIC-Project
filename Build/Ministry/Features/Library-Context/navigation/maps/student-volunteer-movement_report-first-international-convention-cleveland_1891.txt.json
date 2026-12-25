@@ -1,0 +1,23 @@
+{"file":"student-volunteer-movement_report-first-international-convention-cleveland_1891.txt","sha256":"c6ba09a0b0ef6d2bc48e6e4374c59b49ba2babd78b1ac6a59549e70a7f988525","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":99837,"covered":0.917,"families":{"title-roman":{"n":21,"missing":0,"resets":1,"quality":0.89,"clean":1.0,"median_words":382,"ok":true}},"contents_lines":[[1098,1141],[1177,1287],[1623,1677],[1774,1828],[1838,1852],[1865,2151],[4573,5726],[8633,8665],[10728,10750]]},"sections":[
+["n1",1,"I. ORIGIN OF THE MOVEMENT.",925,980,562,0,"6dd2ac2b2577"],
+["n2",1,"II. EXTENSION.",982,1039,495,0,"1878c6190f14"],
+["n3",1,"III. ORGANIZATION.",1041,1168,1049,0,"d10fdc82f246"],
+["n4",1,"IV. ACHIEVEMENTS.",1170,1294,1053,0,"195abf312014"],
+["n5",1,"V. PRESENT STATUS.",1296,1512,480,0,"e44f1a9af8db"],
+["n6",1,"VI. FINANCIAL STATEMENT.",1514,1613,216,0,"5bf8e07e6c16"],
+["n7",1,"VII. POLICY.",1616,10709,83195,4,"6482be940ded"],
+["n1~2",1,"I. GENERAL WORKS.",10712,10970,1403,0,"3b91a5b0fc4a"],
+["n2~2",1,"II. AFRICA.",10972,11048,389,0,"c0e0d86c3031"],
+["n3~2",1,"III. ALASKA.",11050,11063,69,0,"df6bb340bef8"],
+["n4~2",1,"IV. BURMAH.",11065,11078,67,0,"b3ba3fa821b1"],
+["n5~2",1,"V. CHINA.",11080,11155,382,0,"c2295bc56a3e"],
+["n6~2",1,"VI. COREA.",11157,11170,64,0,"c8ea0fa96a04"],
+["n7~2",1,"VII. INDIA.",11172,11251,399,0,"36588b75b359"],
+["n8",1,"VIII. JAPAN.",11253,11288,192,0,"45026728101a"],
+["n9",1,"IX. MEXICO.",11291,11295,28,0,"e0fffad86bfb"],
+["n10",1,"X. PERSIA.",11298,11324,133,0,"989eb3fed0de"],
+["n11",1,"XI. SIAM.",11327,11340,65,0,"3f9ae9f63a70"],
+["n12",1,"XII. SOUTH AMERICA.",11343,11358,61,0,"1fcb495a8c1f"],
+["n13",1,"XIII. SOUTH SEA ISLANDS",11359,11438,383,0,"8b203cb577f0"],
+["n14",1,"XIV. TURKEY.",11440,11616,915,0,"fcc9c9c26a53"]
+]}

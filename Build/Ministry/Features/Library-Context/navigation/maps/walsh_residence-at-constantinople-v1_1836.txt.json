@@ -1,0 +1,17 @@
+{"file":"walsh_residence-at-constantinople-v1_1836.txt","sha256":"5f3d5f5a53ddd9d59345449d34b2d998d255d5e1449950b8309fae17ed99336c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":142332,"covered":0.958,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":0.85,"median_words":9822,"ok":true}},"contents_lines":[[48,95],[449,469],[857,1131],[972,1108],[1166,1196]]},"sections":[
+["contents",1,"CONTENTS.",903,1202,1919,1,"50ea893b8e7f"],
+["preface",1,"P R E F A C E.",1204,1373,1023,1,"d7c4d97a634b"],
+["chapter1",1,"CHAPTER I.",1376,2485,8712,0,"57d5ec9fc83f"],
+["chapter2",1,"CHAPTER II.",2488,4345,14029,0,"cc82bea981cb"],
+["chapter3",1,"CHAPTER III.",4348,5913,12061,0,"6b552626c2fd"],
+["chapter4",1,"CHAPTER IV.",5916,6930,7652,0,"7811e77364e1"],
+["chapter5",1,"CHAPTER V.",6933,7697,5742,0,"310c47ea7e44"],
+["chapter6",1,"CHAPTER VI.",7700,8851,8668,0,"2695eed1fc11"],
+["chapter7",1,"CHAPTER VII.",8854,10263,10509,0,"e5a8e9a8fe5c"],
+["chapter8",1,"CHAPTER VIII.",10266,11353,8530,0,"f058dd006756"],
+["chapter9",1,"CHAPTER IX.",11356,13056,12837,0,"d555222b0ed7"],
+["chapter10",1,"CHAPTER XIII.",13059,14417,10218,2,"6c2e2c723628"],
+["chapter11",1,"CHAPTER XIII.",14420,17249,21557,2,"1cd44a2cf2d5"],
+["chapter12",1,"CHAPTER XII.",17252,18517,9426,0,"69ec19249f28"],
+["chapter13",1,"CHAPTER XIII.",18520,19592,6438,0,"82cea67d381f"]
+]}

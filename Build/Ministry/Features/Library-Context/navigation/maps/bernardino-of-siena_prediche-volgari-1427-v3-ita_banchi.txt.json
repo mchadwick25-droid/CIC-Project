@@ -1,0 +1,16 @@
+{"file":"bernardino-of-siena_prediche-volgari-1427-v3-ita_banchi.txt","sha256":"35753a399ca3b1e4a7e89da1e0090ff66afbf27097ea6b1b0a33889938ea2e01","extractor":"1.0","language":["ita"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":171937,"covered":0.999,"families":{"heading":{"n":13,"missing":2,"resets":0,"quality":1.0,"clean":1.0,"median_words":10165,"ok":true}},"contents_lines":[[22848,22864],[22870,22948],[22907,22917]]},"sections":[
+["come-si-de-perseuerare-insino",1,"Come si de' perseverare insino al fine chi vuole avere la corona.",87,1165,8142,0,"5018ec48e217"],
+["come-santo-giouanni-uidde-un",1,"Come santo Giovanni vidde un altro Angiolo venire^",1168,2257,7643,0,"74b23ba46d7b"],
+["dimostra-come-si-de-temere",1,"Dimostra come si de' temere Ideilo^ e come Lucifero",2260,3575,9789,0,"b1ad22914cdc"],
+["come-iddio-si-deha-temerei",1,"Come Iddìo si deha temerei",3578,4856,9638,0,"325d0230868d"],
+["qui-tratta-delli-tre-peccati",1,"Qui tratta dellì tre peccati capitali,",4859,7154,18033,0,"aab7d25e46f1"],
+["qui-tratta-de-iiagelli-di",1,"Qui tratta de' jìagelli di Dio e de le locuste.",7157,8364,9225,0,"2b809a84cc6b"],
+["come-ogni-cosa-di-questo",1,"Come ogni cosa di questo mondo è vanità, '",8367,9638,10165,0,"46a5c0950a33"],
+["dei-mercatanti-de-maestri",1,"Dei mercatanti e de' maestri^",9641,11364,13743,0,"58b0e69dc911"],
+["in-questa-reprende-abominabile-peccato",1,"In questa reprende V abominabile peccato",11366,15742,33363,0,"a2aae20078de"],
+["la-pace-non-la-pote",1,"la pace^ non la potè trovare, ì :",15744,17627,14268,0,"ac0dfeafce64"],
+["in-questa-predica-si-tratta",1,"In questa predica si tratta come Dio creò gli Angioli , e",17630,19789,15747,0,"78e551956bfe"],
+["qui-tratta-di-santo-francesco",1,"Qui tratta di santo Francesco",19792,21177,9773,0,"fea53f4ced1c"],
+["come-si-deba-amare-mio",1,"Come si deba amare Mio; e come s’ acomiatò dal popolo.",21180,22901,12200,0,"da498a54d7e1"],
+["contents",1,"INDICE",22904,22948,123,1,"c76d3d1c4e00"]
+]}

@@ -1,0 +1,14 @@
+{"file":"chauncy_mystery-hid-from-ages-and-generations_1784.txt","sha256":"80680e8d2cea575d1d90e75384f8a4f4514122fc0785d2ee6c0ba5902a8fb258","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":120132,"covered":0.873,"families":{"chapter":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":0.67,"median_words":36242,"ok":true},"proposition":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":603,"ok":true}},"contents_lines":[[7956,7991]]},"sections":[
+["preface",1,"PREFACE.",55,486,2424,1,"2d100749aadd"],
+["introduction",1,"INTRODUCTION.",489,689,1378,1,"d8c41d88b510"],
+["chapter1",1,"CHAPTER I. / Containing Preliminary Explanations.",692,1023,2435,0,"2a46fc74455f"],
+["chapter2",1,"CHAPTER IL",1026,10665,70050,0,"28eca7af6988"],
+["chapter2/proposition1",2,"PROPOSITION I.",1083,1142,428,0,"e1ddfe54ab43"],
+["chapter2/proposition2",2,"PROPOSITION II.",1144,1187,318,0,"560e91b698b5"],
+["chapter2/proposition3",2,"PROPOSITION III.",1189,1272,603,0,"36251a07e173"],
+["chapter2/proposition4",2,"PROPOSITION IV.",1274,7283,42828,4,"c2f87bbfe53a"],
+["chapter2/proposition5",2,"PROPOSITION V.",7285,9993,20466,0,"1d4a9fcd35eb"],
+["chapter2/proposition6",2,"PROPOSITION VI.",9995,10665,5025,0,"8658372f3dc5"],
+["chapter3",1,"CHAPTER III. / Stating and anfwering Objeu^iovj.",10668,15234,32346,0,"2c04d9c20691"],
+["appendix",1,"APPENDIX,",15237,17153,11431,1,"621ca6c50d63"]
+]}

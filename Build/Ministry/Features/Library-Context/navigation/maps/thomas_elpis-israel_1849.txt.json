@@ -1,0 +1,21 @@
+{"file":"thomas_elpis-israel_1849.txt","sha256":"31d130c1270c841136eeecf91fd6c06f19dbeca49693bbd2cc0725b543382e3e","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":250734,"covered":0.976,"families":{"chapter":{"n":17,"missing":0,"resets":2,"quality":1.0,"clean":1.0,"median_words":13051,"ok":true}},"contents_lines":[[69,154],[171,229],[227,314],[243,301],[2144,2185],[2498,2577],[3889,3961],[4244,4318],[7469,7496],[8420,10936],[8429,8449],[10913,10930],[10962,10982],[12240,12262],[12264,12304],[13371,13386],[13725,13735],[14362,14374],[16582,16588],[16655,16675]]},"sections":[
+["contents",1,"CONTENTS:",62,314,1978,1,"afad5f25c010"],
+["preface",1,"PREFACE.",327,774,3944,1,"2606d4a89644"],
+["chapter1",1,"CHAPTER I.",777,1243,4284,0,"7a076fcedb71"],
+["chapter2",1,"CHAPTER II.",1246,5206,35177,0,"e6a43e2639f8"],
+["chapter3",1,"CHAPTER III.",5209,7296,17858,0,"284cc8296896"],
+["chapter4",1,"CHAPTER IV.",7299,9525,19220,0,"02a687ab1369"],
+["chapter5",1,"CHAPTER V.",9528,11028,13091,0,"f4d3a4599f22"],
+["chapter6",1,"CHAPTER VI.",11031,12382,11027,0,"168945b10480"],
+["chapter1~2",1,"CHAPTER I.",12384,14180,16419,0,"43f992f75631"],
+["chapter2~2",1,"CHAPTER II.",14183,16717,23169,0,"c49661dde8d2"],
+["chapter3~2",1,"CHAPTER III.",16720,18311,12423,0,"bfde4eebae83"],
+["chapter4~2",1,"CHAPTER IV.",18314,19870,12464,0,"268ec4e55446"],
+["chapter5~2",1,"CHAPTER V.",19873,20693,7254,0,"2dfedf2338b4"],
+["chapter1~3",1,"CHAPTER I.",20696,22451,15160,0,"8a67d8f05e47"],
+["chapter2~3",1,"CHAPTER II.",22454,23192,6396,0,"4db5eb831498"],
+["chapter3~3",1,"CHAPTER III.",23195,24741,13301,0,"c5aeb99533fd"],
+["chapter4~3",1,"CHAPTER IV.",24744,26135,12026,0,"121ad9e668b5"],
+["chapter5~3",1,"CHAPTER V.",26138,27643,13012,0,"853f6bb4ccf8"],
+["chapter6~2",1,"CHAPTER VI.",27646,29660,12450,0,"f8b1caa28d7e"]
+]}

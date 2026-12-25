@@ -1,0 +1,8 @@
+{"file":"bradford-william_history-of-plymouth-plantation-v1_ford1912.txt","sha256":"b4860a0a7496001479316dee486b425c9f457441da138346b6c80781ccafe4d1","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":205106,"covered":0.99,"families":{"book":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":498,"ok":true},"chapter":{"n":3,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":8028,"ok":true}},"contents_lines":[[1038,1176],[1148,1156],[1304,1367],[7727,7742],[24740,24750],[25328,25393]]},"sections":[
+["contents",1,"Contents",677,683,23,1,"a9ec9e5d5a95"],
+["book1",1,"BOOK I",686,760,498,0,"2f22ae8f97e3"],
+["book2",1,"BOOK II",763,26273,202577,0,"d4383632a694"],
+["book2/chapter1",2,"-1- Chapter",1659,2976,10038,0,"bed468a57921"],
+["book2/chapter2",2,"-2* Chapter",2985,3903,6018,0,"5f7e7492990b"],
+["book2/chapter3",2,".3. Chapter",3909,26273,181854,0,"049d9ca53ade"]
+]}

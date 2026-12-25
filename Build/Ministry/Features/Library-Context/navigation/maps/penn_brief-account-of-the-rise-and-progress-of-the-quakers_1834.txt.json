@@ -1,0 +1,8 @@
+{"file":"penn_brief-account-of-the-rise-and-progress-of-the-quakers_1834.txt","sha256":"25ca20803b641a917be866b0a13639d2220d6abfc9eff6ca97a59c8a467af9a0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":26019,"covered":0.974,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":3638,"ok":true}},"contents_lines":[[2351,2369]]},"sections":[
+["chapter1",1,"CHAP. I.",125,446,3638,0,"a6e6729385a1"],
+["chapter2",1,"CHAP. II.",451,1024,6428,0,"ec65b588c4fd"],
+["chapter3",1,"CHAP. III.",1028,1188,1726,0,"c0bc22d45b27"],
+["chapter4",1,"CHAP. IV.",1193,1373,1916,0,"77c1c5d56405"],
+["chapter5",1,"CHAP. V.",1378,1744,4189,0,"56159a8b74a7"],
+["chapter6",1,"CHAP. VI.",1749,2456,7440,0,"4c062158eca4"]
+]}

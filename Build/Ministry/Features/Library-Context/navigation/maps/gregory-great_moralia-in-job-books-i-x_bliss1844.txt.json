@@ -1,0 +1,16 @@
+{"file":"gregory-great_moralia-in-job-books-i-x_bliss1844.txt","sha256":"7acae3048cba7712d2bf541c1a09d96e879a685b233114c9644fc7690908a9bd","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":279588,"covered":0.97,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":132702,"ok":true},"book":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":0.9,"median_words":27973,"ok":true}},"contents_lines":[[295,364],[297,336],[304,319],[328,360],[1482,1512],[2506,2544]]},"sections":[
+["preface",1,"PREFACE.",134,286,1222,1,"15d2df15c9f6"],
+["contents",1,"CONTENTS.",289,1237,7025,1,"6a97ff8bd79c"],
+["part1",1,"THE FIRST PART. / THE PREFACE,",1240,16525,132702,0,"84ea03a27f49"],
+["part1/book1",2,"BOOK I.",2113,3915,15458,0,"13b4f32c0e3c"],
+["part1/book2",2,"BOOK II.",3918,7132,27973,0,"064e74c7703d"],
+["part1/book3",2,"BOOK III.",7135,9630,20837,0,"b970cc8686e2"],
+["part1/book4",2,"BOOK IV.",9633,13012,29195,0,"20d65b63bf70"],
+["part1/book5",2,"BOOK V.",13015,16525,31510,0,"37213d3fe4b8"],
+["part2",1,"THE SECOND PART.",16528,32128,138470,0,"dd6d6b9e334f"],
+["part2/book6",2,"BOOK VI.",16531,19153,23133,0,"ccce4220f0d6"],
+["part2/book7",2,"BOOK VII.",19156,21684,22437,0,"6b6f3f8eb21c"],
+["part2/book8",2,"BOOK VIIL",21687,25618,35906,0,"2185abc7f597"],
+["part2/book9",2,"BOOK IX. / He explains the ninth Chapter, together with the whole of the tenth.",25621,29848,36281,0,"c5535fdedacb"],
+["part2/book10",2,"BOOK X.",29851,32128,20710,0,"e557d47d2300"]
+]}

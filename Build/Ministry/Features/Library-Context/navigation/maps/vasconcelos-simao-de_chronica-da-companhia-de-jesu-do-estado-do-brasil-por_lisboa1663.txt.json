@@ -1,0 +1,7 @@
+{"file":"vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663.txt","sha256":"a555502c784c452252814f12900d994c3f15859029a82ff618daa9b991f82522","extractor":"1.0","language":["por"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":257235,"covered":0.988,"families":{"book":{"n":5,"missing":0,"resets":1,"quality":0.92,"clean":0.6,"median_words":29974,"ok":true}},"contents_lines":[[147,664],[574,646],[21715,21759],[24367,24583],[31735,32782],[34511,34830],[37731,38177],[42780,44272],[49314,49369],[51160,51187],[53005,55317],[56701,65689],[67790,67830],[73626,73718],[82166,82184],[84962,85001],[85536,85601]]},"sections":[
+["book1",1,"LIVRO PRIMEIRO. / DAS NOTICIA / ANTECEDENTES, CVRIO S AS, E NE C E SSARI AS, / DAS COVSAS DO BRASIL.",864,11230,31448,0,"a1ea07b0e91c"],
+["book2",1,"LIVRO SEGVNDO. / DAS NOTICIA / CVRIOSAS, ANTECEDENTES, / DAS COVSAS DO BRASIL.",11233,20541,28500,0,"b2b5d5dff3eb"],
+["book1~2",1,"LIVRO PRIMEIRO",20544,37462,49585,0,"2babef67a517"],
+["book2~2",1,"Liuro Ij^ C^ronicõ da Compmhm de lefu",37465,40108,7557,0,"b7ee1763a64b"],
+["book3",1,"Liuro IIJ^ C^ronica dfp Cornpmbia de lefu",40111,86080,137054,0,"93f448d2734b"]
+]}

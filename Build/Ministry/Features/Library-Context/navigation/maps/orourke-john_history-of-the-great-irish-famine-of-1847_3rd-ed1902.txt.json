@@ -1,0 +1,18 @@
+{"file":"orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902.txt","sha256":"98386bb87d9af11935cf8dc2885f5b05700cd08c1ee9382754b4184d6cf5a838","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,3434]],"evidence":{"words":208731,"covered":0.885,"families":{"chapter":{"n":14,"missing":1,"resets":0,"quality":0.95,"clean":0.93,"median_words":11311,"ok":true}},"contents_lines":[[235,988],[1019,1057],[7100,7120],[7124,7153],[9415,9435],[11576,11586],[21658,21675]]},"sections":[
+["preface",1,"PREFACE.",116,229,696,1,"5206f2c043a9"],
+["contents",1,"CONTENTS",232,3431,23071,1,"2909b1ebe015"],
+["chapter2",1,"CHAPTEE II.",3434,4691,9366,0,"64eec40a81f4"],
+["chapter3",1,"CHAPTEE III.",4694,6016,10151,0,"f194a54701b5"],
+["chapter4",1,"CHAPTER IV.",6019,7543,11311,0,"bb98d84404de"],
+["chapter5",1,"CHAPTER V.",7546,9361,13310,0,"48b89b17aceb"],
+["chapter6",1,"CHAPTER VI.",9364,10665,10277,0,"01f4198bb638"],
+["chapter7",1,"CHAPTER VII.",10668,11811,8769,0,"e1352cead20e"],
+["chapter8",1,"CHAPTER VIII.",11814,12848,7851,0,"db0725792782"],
+["chapter9",1,"CHAPTER IX.",12851,14588,13196,2,"f19db3720ff1"],
+["chapter10",1,"CHAPTER X.",14591,17280,20116,0,"911a2945231d"],
+["chapter11",1,"CHAPTER XI. / Bentinck’s Railway Scheme; he thought the fimshing of",17283,18726,10228,0,"e195fa991a5c"],
+["chapter12",1,"CHAPTEE XII.",18729,21399,20290,0,"e4dd89dc7ad3"],
+["chapter13",1,"CHAPTEE XIII.",21402,24108,19445,0,"fe1ebc1586a7"],
+["chapter14",1,"CHAPTER XIV.",24111,25690,11754,0,"3dc0e3aeb248"],
+["chapter15",1,"CHAPTER XV.",25693,29003,18733,0,"96c4f1b97847"]
+]}

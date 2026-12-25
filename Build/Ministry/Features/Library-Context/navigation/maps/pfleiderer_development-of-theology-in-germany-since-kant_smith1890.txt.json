@@ -1,0 +1,18 @@
+{"file":"pfleiderer_development-of-theology-in-germany-since-kant_smith1890.txt","sha256":"e74edf2dfd10828cb7986210f61d21006b63dc96b3705709193686b74599b49c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":168323,"covered":0.981,"families":{"book":{"n":4,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":38919,"ok":true},"chapter":{"n":9,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":11311,"ok":true}},"contents_lines":[[486,567],[546,559]]},"sections":[
+["preface",1,"PREFACE.",345,480,986,1,"229f9a2f48f4"],
+["contents",1,"CONTENTS.",483,583,166,1,"e7396c1366e7"],
+["book1",1,"BOOK I. / THE BASIS OF MODERN THEOLOGY IN GERMAN / IDEALISTIC PHILOSOPHY,",586,4205,32996,0,"0963605eec5a"],
+["book2",1,"BOOK II. / THE EVOLUTION OF DOGMATIC THEOLOGY UNDER / THE INFLUENCE OF IDEALISTIC PHILOSOPHY,",4208,9844,50904,0,"504b1d03a5cb"],
+["book2/chapter1",2,"CHAPTER I. / THE THEOLOGY OF THE SCHOOL OF KANT.",4214,5042,7545,0,"07ddef593ac4"],
+["book2/chapter2",2,"CHAPTER II. / THE THEOLOGY OF SCHLEIERMACHERS \" GLAUBENSLEHRE \" / AND HIS SCHOOL.",5045,6365,11753,0,"8f2e012acd84"],
+["book2/chapter3",2,"CHAPTER III. / SPECULATIVE THEOLOGY.",6368,7408,9480,0,"8be7ca28ade2"],
+["book2/chapter4",2,"CHAPTER IV. / ECLECTIC MEDIATING THEOLOGIANS.",7411,9844,22113,0,"7da1ecee305a"],
+["book3",1,"BOOK III. / BIBLICAL AND HISTORICAL THEOLOGY.",9847,14107,38919,0,"7ac7ed8595ab"],
+["book3/chapter1",2,"CHAPTER I. / NEW TESTAMENT CRITICISM AND EXEGESIS.",9852,11863,18426,0,"ba65718696ca"],
+["book3/chapter2",2,"CHAPTER II. / OLD TESTAMENT CRITICISM AND EXEGESIS.",11866,13045,10870,0,"3ed47e7003e9"],
+["book3/chapter3",2,"CHAPTER III. / ECCLESIASTICAL HISTORY AND THE HISTORY OF DOGMA,",13048,14107,9617,0,"7a5938cbd000"],
+["book4",1,"BOOK IV. / THE PROGRESS OF THEOLOGY IN GREAT BRITAIN / SINCE 1825.",14110,18823,42350,0,"ce7f69958353"],
+["book4/chapter1",2,"CHAPTER I. / THE SCHOOLS OF PHILOSOPHY IN THEIR RELATION TO / THEOLOGY.",14120,16600,22310,0,"e49bf6996555"],
+["book4/chapter2",2,"CHAPTER II. / TARTIES AND MOVEMENTS IN THE THEOLOGY OF GREAT / BRITAIN.",16603,18823,20028,0,"6fa55d52d22c"],
+["index",1,"INDEX.",18826,19054,415,1,"8c04ad3cb67c"]
+]}

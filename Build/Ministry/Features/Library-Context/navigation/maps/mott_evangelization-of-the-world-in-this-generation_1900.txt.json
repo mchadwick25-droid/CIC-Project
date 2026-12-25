@@ -1,0 +1,13 @@
+{"file":"mott_evangelization-of-the-world-in-this-generation_1900.txt","sha256":"6c067e3519826e24b49a59db5a481f8496509a0301cc72fd95cf8374bba2e6db","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":54010,"covered":0.862,"families":{"heading":{"n":9,"missing":3,"resets":0,"quality":1.0,"clean":1.0,"median_words":6162,"ok":true}},"contents_lines":[[103,149],[111,135],[7494,9215],[8715,8726],[8772,8789],[8791,8803],[8823,8856],[8928,8937],[8941,8955],[8975,8997],[9072,9126],[9076,9116],[9135,9181],[9139,9212],[9248,9314],[9252,9436],[9384,9415],[9407,9434]]},"sections":[
+["contents",1,"CONTENTS",107,154,169,1,"0a5bdc1c7531"],
+["generation",1,"GENERATION",155,694,3466,0,"bd73693577d0"],
+["the-obligation-to-euangelize-the",1,"THE OBLIGATION TO EVANGELIZE THE / WORLD",698,1144,2928,0,"788a49185318"],
+["the-world",1,"THE WORLD",1145,1883,4506,0,"986a303eed33"],
+["world-in-this-generation-in",1,"WORLD IN THIS GENERATION IN VIEW OF / THE ACHIEVEMENTS OF THE FIRST GEN- / ERATION OF CHRISTIANS",1884,2901,6162,0,"341d28cd7fcc"],
+["some-modern-missionary-achieuements",1,"SOME MODERN MISSIONARY ACHIEVEMENTS",2902,3747,5267,0,"cd283cc8f6e9"],
+["sources-of-the-church",1,"SOURCES OF THE CHURCH",3748,4743,6183,0,"8b1693c2a152"],
+["by-leaders-in-the-church",1,"BY LEADERS IN THE CHURCH",4744,5725,6624,0,"af2108e2b819"],
+["factors-essentiax-to-the-euangelization",1,"FACTORS ESSENTIAX TO THE EVANGELIZATION / OP THE WORLD IN THIS GENERATION",5727,6971,8043,0,"73ae6db182ac"],
+["the-euangelization-of-the-world",1,"THE EVANGELIZATION OF THE WORLD IN THIS / GENERATION AS A WATCHWORD",6975,7483,3360,0,"987d183ca1cb"],
+["bibliography",1,"BIBLIOGRAPHY",7487,9440,7164,1,"4259c9bf720d"]
+]}

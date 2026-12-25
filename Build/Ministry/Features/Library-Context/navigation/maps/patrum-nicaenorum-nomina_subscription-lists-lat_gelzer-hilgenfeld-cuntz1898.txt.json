@@ -1,0 +1,14 @@
+{"file":"patrum-nicaenorum-nomina_subscription-lists-lat_gelzer-hilgenfeld-cuntz1898.txt","sha256":"bc98f3a36e71f0cdf0e80ab0946bccbaefdd02b2f20f2ab648b135754f4b0d04","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":67642,"covered":0.977,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":0.91,"clean":0.83,"median_words":1294,"ok":true}},"contents_lines":[[455,471],[1357,1411],[1822,1871],[2195,2239],[2205,2231],[3541,3675],[3861,3953],[4222,4287],[4230,10303],[4562,4630],[4722,4741],[5262,5306],[5375,10322],[5441,5629],[6625,6641],[6649,6662],[6729,6739],[7029,7052],[7224,7242],[7337,7355]]},"sections":[
+["chapter1",1,"Cap. I.",633,1167,2500,0,"0e2c81109a69"],
+["chapter2",1,"Cap. n. / De contexta Graeco,",1171,1313,845,2,"be45f15b5a12"],
+["chapter3",1,"Cap. III. / Dc versione Coptica.",1317,1376,391,0,"ea10955b5267"],
+["chapter4",1,"Cap. IV.",1380,1568,1327,0,"7fb4d6da1895"],
+["chapter5",1,"CAP. V. DE INDICE ARABICO. XXVH / Cap. V.",1572,1774,1294,0,"cebf23a3b953"],
+["chapter6",1,"Cap. VI.",1778,2067,1535,0,"14f43209d538"],
+["chapter7",1,"CAP. VII. DE RATIONE ETC. XXXVH",2071,2463,2215,0,"407c7396f648"],
+["chapter8",1,"CAP. Vin. DE PATRHM NICAENORUM NUMERO. XLV",2467,2572,739,0,"f258e99a8d8d"],
+["chapter9",1,"Cap. IX.",2576,2704,752,0,"a7d231333966"],
+["chapter10",1,"Cap. X. / Ordo patrnm Nicaenorum restitntns.",2708,3156,2925,0,"aa6abcb07b06"],
+["chapter11",1,"Cap. XI.",3160,3739,778,0,"e7ebc1d0744e"],
+["chapter12",1,"CAP. XII. NOM. PATE. NIC. EX ALHS FONT. DESUMPTA. LXV / Cap. xn.",3743,26461,50783,4,"4c82cda8d6ca"]
+]}

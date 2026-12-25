@@ -1,0 +1,12 @@
+{"file":"lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt","sha256":"4d31df32eb67925beb3c46007ab490965657c1ce011ec07a32344f8ab32fa477","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":349307,"covered":0.882,"families":{"book":{"n":7,"missing":0,"resets":0,"quality":0.93,"clean":1.0,"median_words":38156,"ok":true},"chapter":{"n":3,"missing":0,"resets":0,"quality":0.98,"clean":0.67,"median_words":14635,"ok":true}},"contents_lines":[[6004,6022],[6070,6082],[6244,6253],[6306,6333],[6383,6392],[6525,6534],[6718,6736],[6867,6891],[6923,6986],[7512,7521],[7809,7818],[7973,7982],[8097,8115],[8238,8259],[8509,8524],[8577,8592],[8867,8882],[8994,9003],[9063,9078],[9146,9161]]},"sections":[
+["chapter1",2,"CAPUT I. / DE CODICIBUS DIVINARUM INSTITUTIONUM ET DE / INSTITUTIONIBUS, LIBRIS DE IRA DEI ET DE OPI- / FICIO DEI, EPITOME INSTITUTIONUM IN UNUM COR-",436,3551,22907,0,"605bdbd32b68"],
+["chapter2",2,"CAPUT IL / DE CODICIBUS EPITOMAE.",3554,4350,6363,0,"bcfafa12d0f2"],
+["chapter3",2,"CAPUT III. / DE RATIONIBUS CRITICIS IN LOCIS ALIORUM APUD / LACTANTIUM SCRIPTORUM ADHIBENDIS ET DE AUC- / TORUM ET EXPILATORUM LACTANTI] AD VERBA",4353,5801,9880,0,"c0207cbda1e9"],
+["book1",1,"LIBER I / DE FALSA RELIGIONE.",5802,11956,36434,0,"53a713c8d10d"],
+["book2",1,"LIBER II / DE ORIGINE ERRORIS.",11959,17374,33332,0,"b7036e23d004"],
+["book3",1,"LIBER III / DE FALSA SAPIENTIA.",17377,23682,39879,0,"984a47a9c0a5"],
+["book4",1,"LIBER IV / DE VERA SAPIENTIA ET RELIGIONE.",23685,31282,52895,0,"0bb569d2ea6b"],
+["book5",1,"LIBER V - LEGENTI VITA IN CRISTO (sic) IESVM DNM NOSTRVM B;",31283,36365,32774,0,"bf41a822ba8d"],
+["book6",1,"LIBER VI / DE VERO CVLTVY.",36368,42979,42571,0,"95e9e15de68a"],
+["book7",1,"LIBER VII / DE VITA BEATA.",42982,54388,70092,0,"2f2d807b9d35"]
+]}

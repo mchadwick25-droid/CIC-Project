@@ -1,0 +1,12 @@
+{"file":"seipt_schwenkfelder-hymnology_1909.txt","sha256":"f557c7690e3ceeb4630a9ffd2003a10a252f60e4beadcafa2b8f76c1606a8acd","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":32483,"covered":0.973,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":4093,"ok":true}},"contents_lines":[[256,286],[261,284],[894,935],[970,1111],[1376,1443],[3405,3478],[4196,4306],[4715,4777],[4934,5068],[5191,5248],[5456,5540]]},"sections":[
+["preface",1,"PREFACE.",199,256,442,1,"504c9ec52819"],
+["contents",1,"TABLE OF CONTENTS.",259,288,92,1,"6ebc0b88350a"],
+["chapter1",1,"CHAPTER I.",291,520,1847,0,"9476062c7af2"],
+["chapter2",1,"CHAPTER II. / Descriptive Bibliography.1",523,1513,6707,0,"2ff73915bb04"],
+["chapter3",1,"CHAPTER III.",1516,2494,5633,0,"25e817c0d449"],
+["chapter4",1,"CHAPTER IV.",2497,2696,1544,0,"be1cc49f8ef7"],
+["chapter5",1,"CHAPTER V. / Caspar Weiss: The Originator of the Schwenkfelder",2699,3520,4093,0,"8ad94c203c1a"],
+["chapter6",1,"CHAPTER VI.",3523,3890,3149,0,"805542c763b8"],
+["chapter7",1,"CHAPTER VII.",3893,4510,4213,0,"4d6b5b6b2b48"],
+["chapter8",1,"CHAPTER VIII.",4513,5595,4407,0,"31d489ee3bff"]
+]}

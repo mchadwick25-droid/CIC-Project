@@ -1,0 +1,9 @@
+{"file":"austin_baqubah-refugee-camp_1920.txt","sha256":"7468abbdebb3a67f028fca6a153e1aea10791ba057dda4d10a4c73b21a09985c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":28912,"covered":0.966,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":0.96,"clean":0.83,"median_words":4394,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PREFACE",219,378,393,1,"27a442d67e2b"],
+["chapter1",1,"” CHAPTER 1 / The Camp ; ; and. events that led to its cia",381,1055,4394,0,"5bf78a6d08e3"],
+["chapter2",1,"CHAPTER II.",1058,1855,5093,0,"ae6237b712e7"],
+["chapter3",1,"CHAPTER III.",1858,2231,2446,0,"7061dd3b3637"],
+["chapter4",1,"| CHAPTER. IV. —",2234,2963,4693,2,"77e20ae9c60d"],
+["chapter5",1,". CHAPTER V.",2966,3547,4207,0,"61f461359352"],
+["chapter6",1,"| | CHAPTER VI.",3550,4678,7092,0,"7828cd6c0460"]
+]}

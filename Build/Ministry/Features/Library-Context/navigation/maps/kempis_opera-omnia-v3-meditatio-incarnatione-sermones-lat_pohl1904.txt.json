@@ -1,0 +1,19 @@
+{"file":"kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt","sha256":"f87213b2748accada462c9535c9780570f64e0af3300577e8dd244bcb8319a7f","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":83021,"covered":0.659,"families":{"heading":{"n":17,"missing":2,"resets":0,"quality":1.0,"clean":1.0,"median_words":1123,"ok":true}},"contents_lines":[[110,193],[232,316],[354,491],[799,824],[1198,1225],[2197,2230],[3338,3350],[3678,3687],[4247,4259],[5468,5477],[6909,6921]]},"sections":[
+["de-ascensu-moysi-in-montem",1,"15 DE ASCENSV MOYSI IN MONTEM / SINAI.",6416,6592,809,0,"be6ee9c4daed"],
+["de-uerbis-iesu-et-munditia",1,"25 DE VERBIS IESV, ET MVNDITIA / CORDIS.",6595,6769,732,0,"27c07ec18073"],
+["de-amore-iesu-et-abnegatione",1,"DE AMORE IESV ET ABNEGATIONE / SVI.",6772,7240,1966,0,"a506aa46fa2f"],
+["de-scriptura-iesu-et-miseri",1,"DE SCRIPTVRA IESV ET MISERI- / CORDIA EIVS IN PECCATRICEM.",7243,7423,816,0,"ff8c5aad41ba"],
+["de-custodia-humilitatis-ex-consideratione",1,"DE CVSTODIA HVMILITATIS EX / CONSIDERATIONE PROPRIAE / FRAGILITATIS. 15",7426,7534,531,0,"765be7d10785"],
+["dominica-in-passione-de-planctu",1,"5 DOMINICA IN PASSIONE. / DE PLANCTV SVPER PASSIONEM / DOMINI.",7537,8152,2956,0,"f60281727a1f"],
+["de-cruce-iesu-quam-pro",1,"DE CRVCE IESV, QVAM PRO NOBIS / IPSE PORTAVIT.",8155,8401,1133,0,"0a9712854ee2"],
+["de-merito-dominicae-passionis-et",1,"DE MERITO DOMINICAE PASSIONIS, / ET DIGNITATE SANCTAE CRVCIS.",8404,8990,2575,0,"9332249a20fc"],
+["de-utili-exercitio-in-christi",1,"DE VTILI EXERCITIO IN CHRISTI / PASSIONE.",8993,10794,8494,0,"31ce6c00f5bc"],
+["in-festo-palmarum-de-proces",1,"IN FESTO PALMARVM DE PROCES- / SIONE CHRISTI, ET SEX GENERIBVS / HOMINVM, OBSEQVENTIVM / 25 CHRISTO.",10797,11607,3856,0,"fbe5909272d7"],
+["de-resurrectione-christi-et-spirituali",1,"DE RESVRRECTIONE CHRISTI, ET / SPIRITVALI CONSOLATIONE / ANIMAE. / X [XXIX]",11610,11807,973,0,"374245da2fde"],
+["de-gaudio-dominicae-resurrectionis",1,"DE GAVDIO DOMINICAE / RESVRRECTIONIS. 25",11810,12073,1270,0,"644f7ba62604"],
+["de-mystico-paschae-nomine-et",1,"DE MYSTICO PASCHAE NOMINE, / ET NOVAE VITAE CONVERSA- / TIONE.",12076,12246,775,0,"480fb7c0e982"],
+["de-ascensione-iesu-in-caelum",1,"20DE ASCENSIONE IESV IN CAELVM. / [XXXII]",12249,12470,1013,0,"6cc33c58d8d3"],
+["in-festo-pentecostes-de-donis",1,"IN FESTO PENTECOSTES, DE DONIS / SPIRITVS SANCTI.",12473,12712,1000,0,"492679822b84"],
+["de-consolatione-spiritus-sancti",1,"DE CONSOLATIONE SPIRITVS / SANCTI. 20",12715,12986,1123,0,"6b1ed1643d90"],
+["de-sancta-et-unanimi-conuer",1,"DE SANCTA ET VNANIMI CONVER- / SATIONE PRIMITIVAE ECCLESIAE / IN HIEROSOLY MIS.",12989,19335,24709,4,"424546c6c24c"]
+]}

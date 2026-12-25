@@ -1,0 +1,12 @@
+{"file":"vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt","sha256":"20aaa14c4678815b432ef63d7ea9d3131c42413b4c9a162cfb1edcf79c0c5e57","extractor":"1.0","language":["deu"],"method":"curated","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":15901},"sections":[
+["front",1,"",12,56,382,1,"ee9a0878cbd6"],
+["text/line57",2,"",57,57,0,0,"da39a3ee5e6b"],
+["l58",1,"Dies Verzeichnis, in dem ich nllzu viel nicht hoffe übergangen zu haben,",58,80,222,0,"4e41e0154308"],
+["front2",1,"(Zu II) Prolegorcen.i und Annotationes der Cyprianausgaben, dazu von",82,92,85,1,"a1afcc35618e"],
+["text/line93",2,"",93,93,0,0,"da39a3ee5e6b"],
+["section1",1,"Der Verlauf des Streites und die Chronologie",95,345,2040,0,"632f9a380c67"],
+["section2",1,"2. Die Ouvertüre zum Streit der beiden grossen Bischöfe",348,1392,8130,0,"157d9e93b549"],
+["section3",1,"3. In diesem Zusammenhang darf ich nicht unterlassen, ein",1394,1566,1481,0,"3a3fc059a2a6"],
+["section4",1,"4. Man erfährt nicht recht, wie der Streit zwischen Rom",1568,1664,749,0,"21be353dbd56"],
+["section5",1,"5. Die Anerkennung der Ketzer- und Schismatikertaufe",1666,1979,2507,0,"779c404325fb"]
+]}

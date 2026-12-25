@@ -1,0 +1,13 @@
+{"file":"barratt_in-the-days-of-the-latter-rain_1909.txt","sha256":"243c3dc32dba4d513fb35247a66e89e48ccfff33089877c9ea97ee88ec3a3efa","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":61777,"covered":0.985,"families":{"heading":{"n":8,"missing":2,"resets":0,"quality":1.0,"clean":1.0,"median_words":5391,"ok":true}},"contents_lines":[[62,103],[7865,7923]]},"sections":[
+["contents",1,"CONTENTS:",65,106,121,1,"a0a4a010f74a"],
+["introduction",1,"INTRODUCTION.",109,185,467,1,"9ffc301c4a42"],
+["preface",1,"PREFACE.",188,244,285,1,"2b4a262a726d"],
+["call-to-pentecost",1,"A Call to Pentecost.",247,683,3136,0,"c16b36769794"],
+["friendly-talk",1,"A Friendly Talk",686,1449,5391,0,"0db7da007fde"],
+["tongues-of-fire",1,"Tongues of Fire.",1452,3051,10999,0,"f58cb679cab0"],
+["more-about-the-pentecostal-outpouring",1,"MORE ABOUT THE / PENTECOSTAL OUTPOURING.",3054,3560,3663,0,"001a8dd373ab"],
+["pentecost-with-tongues",1,"Pentecost with Tongues",3563,3736,1057,0,"cd47198cce5f"],
+["the-pentecostal-uisions-of-to",1,"THE PENTECOSTAL VISIONS / OF TO-DAY.",3739,7541,26271,0,"657ef83ddcf3"],
+["to-seekers-after-the-promise",1,"TO SEEKERS AFTER THE / “PROMISE OF THE FATHER.”",7544,8894,8996,0,"780e0e644446"],
+["spiritual-union-spiritual-union",1,"A SPIRITUAL UNION. / A Spiritual Union.",8897,9078,1315,0,"615eae86e0b7"]
+]}

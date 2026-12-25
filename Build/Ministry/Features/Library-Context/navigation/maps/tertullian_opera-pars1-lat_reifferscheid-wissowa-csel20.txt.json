@@ -1,0 +1,15 @@
+{"file":"tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt","sha256":"48e5972c83e62c614d3e4926467f5e5c3117a19dc5618c76007b79286c6ab6e9","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":145675,"covered":0.834,"families":{"book":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":12934,"ok":true},"bare-roman":{"n":10,"missing":0,"resets":0,"quality":0.86,"clean":1.0,"median_words":10236,"ok":true}},"contents_lines":[[125,456],[469,559],[599,605],[706,714],[824,835],[940,947],[949,955],[1055,1066],[1168,1179],[1374,1382],[1486,1494],[1601,1609],[1706,1714],[1717,1728],[1827,1838],[1939,1950],[2051,2059],[2152,2160],[2243,2253],[2256,2269]]},"sections":[
+["preface",1,"PRAEFATIO.",93,559,2956,1,"9c77aba1c7c9"],
+["n1",2,"I. / DE SPECTACVLIS.",562,2160,10942,0,"e20f15c69465"],
+["n2",2,"II. / DE IDOLOLATRIA.",2163,3691,10236,0,"4e5233074a2a"],
+["n3",2,"III. / AD NATIONES LIBRI DUO.",3694,3697,5,0,"5da982f71fed"],
+["book1",1,"LIBER PRIMUS.",3700,5635,12934,0,"3fd63d5e3b93"],
+["book2",1,"LIBER SECUNDUS.",5638,22330,108496,0,"0a565dd38461"],
+["book2/n4",2,"IV. / DE TESTIMONIO ANIMAE.",8009,8510,3493,0,"2a1beb7f8a19"],
+["book2/n5",2,"V. / SCORPIACE.",8513,10342,12903,0,"eeb754e8bcd8"],
+["book2/n6",2,"VI. / DE ORATIONE.",10345,11480,7198,0,"bd88d8d1df09"],
+["book2/n7",2,"VII. / DE BAPTISMO.",11483,12441,5980,0,"0b334cde6b6b"],
+["book2/n8",2,"VIII. / DE PUDICITIA.",12444,15469,19070,0,"2f988f83471f"],
+["book2/n9",2,"IX. / DE IEIUNIO ADUEESUS PSYCHICOS.",15472,16758,8162,0,"88f32f82353e"],
+["book2/n10",2,"X. / DE ANIMA.",16761,22330,35675,0,"3330e0ddf1cd"]
+]}

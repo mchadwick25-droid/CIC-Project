@@ -1,0 +1,13 @@
+{"file":"jesuit-relations_thwaites-v50-fra-eng_1896-1901.txt","sha256":"4daa06540e814bd25499236eda8ec121f28334f09b57790427788c8eca6f5b78","extractor":"1.0","language":["fra","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":79999,"covered":0.706,"families":{"chapter-eng":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":0.8,"median_words":7972,"ok":true},"chapter-fra":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":0.8,"median_words":7973,"ok":true}},"contents_lines":[[348,369],[12894,12993]]},"sections":[
+["contents",1,"Table des Chapitres.",4011,4116,420,1,"cabf9d56adc7"],
+["chapter-fra1",1,"CHAPITRE I. / DE CE QUI S’EST PASSE DE PLUS REMARQUABLE A / QUEBEC.",4119,4157,229,0,"1b4a63022756"],
+["chapter-eng1",1,"CHAPTER I. / OF WHAT OCCURRED MORE REMARKABLE AT / QUEBEC.",4160,4432,1931,0,"b8c72c141800"],
+["chapter-fra2",1,"CHAPITRE II. / DES MISSIONS HURONNES, ALGONQUINES & PAPINAKI- / OISES.",4435,4480,238,0,"7f1a307e1508"],
+["chapter-eng2",1,"CHAPTER II. / OF THE HURON, ALGONQUIN, AND PAPINAKIOIS MIS- / SIONS.",4483,4890,2792,0,"67f57ffb9c91"],
+["chapter-fra3",1,"CHAPITRE III / DE LA GUERRE & DES TRAITES DE PAIX DES FRAN- / COIS AVEC LES IROQUOIS.",4893,4930,235,0,"a13c45390e09"],
+["chapter-eng3",1,"CHAPTER III. / OF THE WAR AND THE TREATIES OF PEACE BETWEEN / THE FRENCH AND THE IROQUOIS.",4933,9831,25039,4,"da8852e19135"],
+["chapter-fra4",1,"CHAPITRE I. / DE L’ESTAT OU SE TROUUE LE CANADA DEPUIS DEUX / ANS.",9834,9884,229,2,"f523fcc50a53"],
+["chapter-eng4",1,"CHAPTER I. / OF THE CONDITION OF CANADA FOR THE PAST TWO / YEARS.",9887,11764,12688,6,"9127cef9e34b"],
+["chapter-fra5",1,"CHAPITRE V. / DES FAUX DIEUX, & DE QUELQUES COUSTUMES SU- / PERSTITIEUSES DES SAUUAGES DE CE PAIS.",11767,11810,229,0,"e5bf4efccb71"],
+["chapter-eng5",1,"CHAPTER V. / OF THE FALSE GODS AND SOME SUPERSTITIOUS CUS- / TOMS OF THE SAVAGES OF THAT COUNTRY.",11813,13749,12888,4,"82877a08f835"]
+]}

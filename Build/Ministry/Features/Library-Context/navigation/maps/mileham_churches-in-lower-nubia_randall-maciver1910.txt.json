@@ -1,0 +1,14 @@
+{"file":"mileham_churches-in-lower-nubia_randall-maciver1910.txt","sha256":"fbac62f56b1ff721ed01a18f620889116a1ca738ae47e502f7fbfe7cca881819","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":35467,"covered":0.92,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":3589,"ok":true}},"contents_lines":[[98,220],[154,179],[3965,4005],[4781,4846]]},"sections":[
+["preface",1,"PREFACE",119,145,271,1,"001a61b6bb71"],
+["contents",1,"CONTENTS",148,367,923,1,"4205d0916b16"],
+["chapter1",1,"CHAPTER I / GENERAL INTRODUCTION",370,784,4203,0,"c40efa5195f7"],
+["chapter2",1,"CHAPTER II / NUBIAN CHURCH CONSTRUCTION",787,1198,3729,0,"e4bb205ad98a"],
+["chapter3",1,"CHAPTER III / THE CHURCH NEAR DEBEREH",1201,1816,4740,0,"38fa75e991cb"],
+["chapter4",1,"CHAPTER IV / FARAS",1819,2112,3449,0,"10e0dcf0a663"],
+["chapter5",1,"CHAPTER V / THE NORTHERN CHURCH AT FARAS",2115,2405,2433,0,"0f32ee81ea11"],
+["chapter6",1,"CHAPTER VI / THE SOUTHERN CHURCH AT FARAS (F2)",2408,2906,3231,0,"bad5ff949b52"],
+["chapter7",1,"CHAPTER VII / THE TWO CHURCHES NEAR ADDENDAN",2909,3082,2223,0,"dde2234db98e"],
+["chapter8",1,"CHAPTER VIII / THE ANCIENT FORTRESS AND CHURCHES AT SERREH",3085,3609,5152,0,"fc674d40dadb"],
+["chapter9",1,"CHAPTER IX / THE CHURCH NEAR WADY HALFA",3612,4210,3456,0,"149a864c4477"],
+["index",1,"INDEX",4213,5363,1494,1,"0259325093a8"]
+]}

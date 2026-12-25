@@ -1,0 +1,14 @@
+{"file":"ashbridge_some-account-of-the-forepart-of-the-life_curtis1904.txt","sha256":"9032983ef691ce9ba7bcaa651a98a22854c8e0d16a59d734471352f884b2ccff","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":18259,"covered":0.819,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.99,"clean":0.89,"median_words":1522,"ok":true}},"contents_lines":[]},"sections":[
+["contents",1,"CONTENTS",83,85,2,1,"9b290c707157"],
+["introduction",1,"Introduction",87,391,1593,1,"c8d913f86582"],
+["chapter1",1,"CHAPTER I / EARLY DAYS",392,644,1717,0,"9e4563696498"],
+["chapter2",1,"CHAPTER II. / SHE GOES TO AMERICA.",647,976,2222,0,"afd815c79068"],
+["chapter3",1,"CHAPTER III. / HER SECOND MARRIAGE.",979,1169,1269,0,"f3043f9fe2c3"],
+["chapter4",1,"CHAPTER IV / THROUGH DEEP WATERS",1172,1367,1310,0,"63f9769f8d5d"],
+["chapter5",1,"CHAPTER V. / SHE GOES INTO PENSYLVANIA.",1370,1638,1772,0,"abcd3b7d4dae"],
+["chapter6",1,"CHAPTER VI. / HER PERSECUTION.",1641,1866,1417,0,"9ba46f164ecc"],
+["chapter7",1,"CHAPTER VII. / FURTHER HARDSHIPS.",1869,2130,1627,0,"d6222db43922"],
+["chapter8",1,"CHAPTER VIIL / HER DETERMINATION.",2133,2354,1345,0,"0a9223e7c8eb"],
+["chapter9",1,"CHAPTER IX / HER HUSBAND'S DEATH",2357,2715,2282,0,"a8afc48f3124"],
+["errata",1,"ADDENDA",2718,2990,1639,1,"fc8175616e9c"]
+]}

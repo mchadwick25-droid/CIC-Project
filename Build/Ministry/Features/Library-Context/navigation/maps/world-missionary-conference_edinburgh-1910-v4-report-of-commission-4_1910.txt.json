@@ -1,0 +1,11 @@
+{"file":"world-missionary-conference_edinburgh-1910-v4-report-of-commission-4_1910.txt","sha256":"3e452d35eef3d4342241f0472ea4c22fc8e5d985134d1fefb749e300b59978de","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":128766,"covered":0.95,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":12260,"ok":true}},"contents_lines":[[820,850],[3165,3206]]},"sections":[
+["contents",1,"CONTENTS",61,777,2406,1,"ff4a1a6ea258"],
+["chapter1",1,"CHAPTER I / INTRODUCTION",779,1007,1707,0,"9860ad064b99"],
+["chapter2",1,"CHAPTER II / ANIMISTIC RELIGIONS",1010,2396,11172,0,"977740399b6b"],
+["chapter3",1,"CHAPTER III / CHINESE RELIGIONS1",2399,3994,12345,0,"d70991fb5a36"],
+["chapter4",1,"CHAPTER IV / THE RELIGIONS OF JAPAN",3997,6210,17653,0,"94788dac01eb"],
+["chapter5",1,"CHAPTER V / ISLAM / THE VARIOUS TENDENCIES IN ISLAM",6213,7701,12175,0,"c3d3783cb366"],
+["chapter6",1,"CHAPTER VI / HINDUISM",7704,10293,21009,0,"fca2712f86b9"],
+["chapter7",1,"CHAPTER VII / GENERAL CONCLUSIONS",10296,15535,46284,0,"3bb460638ad2"],
+["index",1,"INDEX",15538,16732,3927,1,"0a20185d00fb"]
+]}

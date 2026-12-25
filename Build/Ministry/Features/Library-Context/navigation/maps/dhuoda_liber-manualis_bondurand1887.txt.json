@@ -1,0 +1,15 @@
+{"file":"dhuoda_liber-manualis_bondurand1887.txt","sha256":"eb0d505ac7f72bb11e3fa8fe7c2c997715250c0f59f691025e266431f895fc77","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":78931,"covered":0.8,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":0.88,"clean":0.9,"median_words":619,"ok":true}},"contents_lines":[[2346,2395],[11286,11444],[11717,11787],[12152,12508],[13153,13202],[13460,13615],[13579,13612]]},"sections":[
+["introduction",1,"INTRODUCTION",205,2184,13799,1,"a6abf10add75"],
+["preface",1,"Préface.",2186,2311,824,1,"f8bb68b69c21"],
+["contents",1,"Table des matières.",2313,2527,806,1,"3aa10fc5477d"],
+["chapter1",1,"CHAPITRE I.",2530,2612,496,0,"3fb7c4a9d8e7"],
+["chapter2",1,"CAPUT II.",2615,2693,440,0,"6208d5ec515f"],
+["chapter3",1,"GAPUT III.",2696,2729,198,0,"8fb00f385f26"],
+["chapter4",1,"CAPUT IIII. / De altitiidîue nei.",2731,2833,757,0,"efb7803aeaa3"],
+["chapter5",1,"OAPUT V. / Item ejugflciii. De Deo.",2836,3040,1298,0,"a02cd67d9629"],
+["chapter6",1,"OAPUT VL / [Item I moralis [ejusdem] .",3043,3134,619,0,"f057dfce44f9"],
+["chapter7",1,"GAPUT VII. / Item, admoiiifio ejusdeni.",3137,3227,598,0,"e140193d70bb"],
+["chapter8",1,"CAPUT VIII. / De [iSancta] Trinitate.",3230,3331,649,0,"01f178131787"],
+["chapter9",1,"OAPUT VIIII. / De flde, spe et charitate.",3334,3475,936,0,"dc2412afd6b1"],
+["chapter10",1,"CAPUT X. / De reverentia orationis.",3478,13675,57125,4,"b37f0c3fa1c0"]
+]}

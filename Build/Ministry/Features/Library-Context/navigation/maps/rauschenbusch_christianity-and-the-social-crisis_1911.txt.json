@@ -1,0 +1,12 @@
+{"file":"rauschenbusch_christianity-and-the-social-crisis_1911.txt","sha256":"4a3a14c66631c92976ccd44b7d05b13c13c79adf9939091947d57419999c8075","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":136829,"covered":0.959,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":16525,"ok":true}},"contents_lines":[[92,184],[116,193]]},"sections":[
+["contents",1,"CONTENTS",86,193,527,1,"a1282ace846d"],
+["introduction",1,"INTRODUCTION",196,377,1364,1,"faead04b191d"],
+["chapter1",1,"CHAPTER I / THE HISTORICAL ROOTS OF CHRISTIANITY: THE HEBREW / PROPHETS",379,1946,13089,0,"ecbaeef7f7f0"],
+["chapter2",1,"CHAPTER II / THE SOCIAL AIMS OF JESUS *",1949,3798,15671,0,"a5d0ed53e99c"],
+["chapter3",1,"CHAPTER III / THE SOCIAL IMPETUS OF PRIMITIVE CHRISTIANITY",3801,5676,15503,0,"fe52168f1bbe"],
+["chapter4",1,"CHAPTER IV / WHY HAS CHRISTIANITY NEVER UNDERTAKEN THE WORK / OF SOCIAL RECONSTRUCTION?",5679,8179,20627,0,"77a30cc7ac61"],
+["chapter5",1,"CHAPTER V / THE PRESENT CRISIS",8182,10965,23802,0,"3efe60d8d981"],
+["chapter6",1,"CHAPTER VI / THE STAKE OF THE CHURCH IN THE SOCIAL MOVEMENT",10968,13106,17380,0,"04d0b5bba2d2"],
+["chapter7",1,"CHAPTER VII / WHAT TO DO",13109,16069,25114,0,"9c3d9d495f05"],
+["index",1,"INDEX",16072,17356,3618,1,"d28e8e6f7822"]
+]}

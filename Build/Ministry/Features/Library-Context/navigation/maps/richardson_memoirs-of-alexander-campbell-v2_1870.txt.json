@@ -1,0 +1,23 @@
+{"file":"richardson_memoirs-of-alexander-campbell-v2_1870.txt","sha256":"316a4fae371a9ca680b23a894ab33c5023b85433916b54ba85421d13364e7876","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",6,6,5909]],"evidence":{"words":221573,"covered":0.972,"families":{"chapter":{"n":20,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":10155,"ok":true}},"contents_lines":[[154,484],[1610,1614],[17324,17353],[25194,25222]]},"sections":[
+["chapter1",1,"CHAPTER I.",504,1676,9276,0,"ac3098db808c"],
+["chapter2",1,"CHAPTER II.",1679,2940,10002,0,"c9fda0a01f65"],
+["chapter3",1,"CHAPTER III.",2943,4232,10627,0,"47ef2a319bbc"],
+["chapter4",1,"CHAPTER IV.",4235,5906,13918,0,"5bfe9c4ec309"],
+["chapter5",1,"CHAPTER V.",5909,9187,25075,0,"478f585057d9"],
+["chapter7",1,"CHAPTER VII,",9190,10655,10155,0,"e59ab1b8426f"],
+["chapter8",1,"CHAPTER VIII.",10658,12318,11324,0,"9fa735ab4ecc"],
+["chapter9",1,"CHAPTER IX. •",12321,14013,13056,0,"07aac839f90c"],
+["chapter10",1,"CHAPTER X.",14016,15115,8570,0,"470dcb56b950"],
+["chapter11",1,"CHAPTER XI.",15118,16227,8727,0,"fe701d848399"],
+["chapter12",1,"CHAPTER XII.",16230,17211,7984,0,"68c9eb5b3a60"],
+["chapter13",1,"CHAPTER XIII.",17214,17911,5386,0,"6fb5a65b16f3"],
+["chapter14",1,"CHAPTER XIV.",17914,19227,10596,0,"dade6f499eba"],
+["chapter15",1,"CHAPTER XV.",19230,20438,9769,0,"3ffcac4346e2"],
+["chapter16",1,"CHAPTER XVI.",20441,21670,10635,0,"f9acb49d2920"],
+["chapter17",1,"CHAPTER XVII.",21673,23161,12086,0,"dd8c72bf5cb9"],
+["chapter18",1,"CHAPTER XVIII.",23164,24643,11756,0,"78ffe1144719"],
+["chapter19",1,"CHAPTER XIX.",24646,25858,9804,0,"6cea9ff28d07"],
+["chapter20",1,"CHAPTER XX.",25861,26895,8418,0,"72caba348e23"],
+["chapter21",1,"CHAPTER XXI.",26898,27888,8212,0,"e574d3afd061"],
+["index",1,"INDEX.",27891,28680,3069,1,"0dab5f9534e2"]
+]}

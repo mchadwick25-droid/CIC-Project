@@ -1,0 +1,15 @@
+{"file":"klein_le-cardinal-lavigerie-et-ses-oeuvres-d-afrique-fra_1897.txt","sha256":"8ba1031bba0dbee7cadeb32eb87736938cf32087f335238e38dcc71c1b014b1a","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":105125,"covered":0.986,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":0.92,"median_words":8543,"ok":true}},"contents_lines":[[8042,8150],[8068,8098],[8103,8129],[14363,14391],[14367,14389]]},"sections":[
+["chapter1",1,"CHAPITRE I / AVANT L EPISGOPAT",294,1125,6279,0,"c2d545f6c56c"],
+["chapter2",1,"CHAPITRE II / EPISGOPAT DE NANCY",1128,1932,5808,0,"9ed44511de6b"],
+["chapter3",1,"CHAPITRE III",1935,3161,9330,2,"f65fb6e5a5e6"],
+["chapter4",1,"CHAPITRE IV / LES ORPHELINS ARABES ET LA QUESTION DU PROSÉLYTISME",3164,4673,11262,0,"48694958d66a"],
+["chapter5",1,"CHAPITRE V / LES PERES BLANCS",4676,5871,8525,0,"ee540f0b89e0"],
+["chapter6",1,"CHAPITRE VI / LES MISSIONS DE L AFRIQUE ÉQUATORIALE",5874,6704,6007,0,"83d96b9ef246"],
+["chapter7",1,"CHAPITRE VII / L'OUGANDA / (SUITE DES MISSIONS DE l'aFRIQUE ÉQUATORIALE)",6707,8162,9972,0,"0bd133d0009f"],
+["chapter8",1,"CHAPITRE VIII / L ANTIESCLAVAGISME",8165,9731,11522,0,"1336838f7d61"],
+["chapter9",1,"CHAPITRE IX / LA TUNISIE",9734,10988,9202,0,"2eba094c5d13"],
+["chapter10",1,"CHAPITRE X / LE CARDINAL LAVIGERIE ET LA FRANCE",10991,12125,8561,0,"a33ec33237d4"],
+["chapter11",1,"CHAPITRE XI / LE TOAST DE SAINT-EUGENE",12128,12867,5607,0,"eba4d882947e"],
+["chapter12",1,"CHAPITRE XII / LA PERSONNE DU CARDINAL",12870,13644,6337,0,"d1770ef2de0a"],
+["chapter13",1,"CHAPITRE XIII / LA MORT ET LE TRIOMPHE",13647,14430,5206,0,"1503920cabac"]
+]}

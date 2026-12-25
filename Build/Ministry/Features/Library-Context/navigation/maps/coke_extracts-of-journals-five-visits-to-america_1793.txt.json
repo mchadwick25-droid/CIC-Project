@@ -1,0 +1,10 @@
+{"file":"coke_extracts-of-journals-five-visits-to-america_1793.txt","sha256":"ee5da76a3ebee170ee7107e21a5bab59d7f72ea80f5c20bd43867da4e1eeea91","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":61878,"covered":0.786,"families":{"section":{"n":8,"missing":0,"resets":1,"quality":0.99,"clean":0.75,"median_words":2791,"ok":true}},"contents_lines":[]},"sections":[
+["section1",1,"SECTION I. / Antigudi Jan. 2, 1787.",2301,2760,3113,0,"607fabb9900e"],
+["section2",1,"SECTION II,",2764,3193,2791,0,"568521be81d4"],
+["section3",1,"SECTION III.",3197,3580,2452,0,"495cd8d5e617"],
+["section1~2",1,"SECTION I.",3584,3789,1380,0,"9e794a35ba41"],
+["section2~2",1,"SECTION II.",3793,3971,1182,0,"dcb81f5f26be"],
+["section3~2",1,"SECTION III,",3975,4475,2794,0,"efd06045a799"],
+["section4",1,"S E C T I O 1» IV.",4482,5865,8541,2,"e47698f07f7e"],
+["section5",1,"SECTION U / Qrcnada, NoVj «8^ tjS^",5869,9906,26396,6,"d3afa8df0fdb"]
+]}

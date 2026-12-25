@@ -1,0 +1,20 @@
+{"file":"bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt","sha256":"862fe440c6d323eaba04375965a870d76bb652f2d9268a9785c5d0c9ad8996a9","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":276483,"covered":0.955,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":100875,"ok":true},"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":0.92,"median_words":18827,"ok":true}},"contents_lines":[[33,245],[1147,1221],[16048,16822],[17467,17509],[19030,19047],[19060,19072],[20313,20347],[24522,24576],[25641,25956],[27540,27675],[27952,27975],[31915,33065],[32141,32835],[32713,33020],[32717,33001],[32721,32844],[32804,32879],[33024,33269],[33036,33506],[33083,33154]]},"sections":[
+["part1",1,"PREMIERE PARTIE / PIERRE DE BÉRULLE",240,13852,113811,0,"7dba180602a0"],
+["part1/chapter1",2,"CHAPITRE PREMIER / PIERRE DE BÉRULLE",251,1111,7213,0,"498f82e27274"],
+["part1/chapter2",2,"CHAPITRE II / LA DOCTRINE DE PIERRE DE BÉRULLE / ET DE L'ÉCOLE FRANÇAISE",1114,7678,55998,0,"2dcd53ed4c88"],
+["part1/chapter3",2,"CHAPITRE ïir / L'ORATOIRE",7681,11049,28255,2,"6b8fa9dfa8fe"],
+["part1/chapter4",2,"CHAPITRE IV / SÉRULLE ET VINCENT DE PAUL",11052,12719,13244,0,"de619a13725b"],
+["part1/chapter5",2,"CHAPITRE V / JÉSUITES BÉRULUENS",12722,13852,9094,0,"aadc719a3f88"],
+["part2",1,"DEUXIEME PARTIE / CHARLES DE CONDREN",13855,24504,87939,0,"35fe36f31fa1"],
+["part2/chapter1",2,"CHAPITRE PREMIERE / CHARLES DE C0N3REN",13863,16641,23783,0,"61946d8fc7fd"],
+["part2/chapter2",2,"CHAPITRE II / VERS LE BÉRULLISME",16644,17460,6979,0,"03bb706be934"],
+["part2/chapter3",2,"CHAPITRE III / LA DOCTRINE",17463,20305,22642,0,"d41a89102f60"],
+["part2/chapter4",2,"CHAPITRE IV / L'INITIATION DE JEAN JACQUES OLIEA",20308,22049,14425,0,"5edd6c6ad899"],
+["part2/chapter5",2,"CHAPITRE V / L'EXCELLENCE DE M OLIER",22052,24504,20104,0,"537e96dc26d6"],
+["part3",1,"TROISIEME PARTIE / LÉCOLE l'RANCAlSE ET LES DÉVOTIONS CATHOLIQUES",24507,32135,62316,0,"922891d3cda0"],
+["part3/chapter1",2,"CHAPITRE PREMIER / « ESPRIT D ENFANCE » ET LA DÉVOTION / DU XVII° SIÈCLE A L'ENFANT JÉSUS",24516,27944,27543,0,"a7b4a6adc926"],
+["part3/chapter2",2,"CHAPITRE II / LE PÈRE EUDES ET MARIE DES VALLÉES",27947,30059,17540,0,"945bfb37712b"],
+["part3/chapter3",2,"CHAPITRE III / LE PÈRE EUDES ET LA DÉVOTION AU SACRÉ CŒUR",30062,32135,17223,0,"a16b214929db"],
+["appendix",1,"APPENDICE",32138,32707,5238,1,"3d9bc46c6e96"],
+["contents",1,"TABLE DES MATIÈRES",32710,33523,6760,1,"08316372762f"]
+]}

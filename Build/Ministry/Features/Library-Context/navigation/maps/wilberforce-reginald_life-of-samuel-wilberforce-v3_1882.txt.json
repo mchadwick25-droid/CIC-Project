@@ -1,0 +1,21 @@
+{"file":"wilberforce-reginald_life-of-samuel-wilberforce-v3_1882.txt","sha256":"a0a2935c4ddbb977fae81e39d597a7498fecaf221d88b37ba881b0406e94db37","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":178218,"covered":0.862,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":9922,"ok":true}},"contents_lines":[[254,334],[340,366],[414,620],[532,691],[1021,1027],[1554,1692],[3288,3342],[5647,5676],[9284,9296],[9795,9808],[10351,10357],[10735,10772],[10744,10766],[14188,14201],[16367,16381]]},"sections":[
+["preface",1,"PREFACE.",85,410,1043,1,"86aaa4ed3fff"],
+["contents",1,"CONTENTS.",412,710,1558,1,"9726acaed4de"],
+["chapter1",1,"£ CHAPTER I.",713,2859,16044,0,"8ae39e4ee16e"],
+["chapter2",1,"CHAPTER II.",2862,4214,10707,0,"d2db4b03ecaa"],
+["chapter3",1,"CHAPTER III.",4217,5355,9326,0,"bb6621605519"],
+["chapter4",1,"CHAPTER IV.",5358,6617,9557,0,"28c7fb1d2a5d"],
+["chapter5",1,"CHAPTER V.",6620,7871,9994,0,"d9de85382da4"],
+["chapter6",1,"CHAPTER VI.",7874,9183,9762,0,"f6d93b2695c4"],
+["chapter7",1,"CHAPTER VII.",9186,10794,11616,0,"7b87f25a6c31"],
+["chapter8",1,"CHAPTER VIII.",10797,11712,7083,0,"0b22d043e890"],
+["chapter9",1,"CHAPTER IX.",11715,13342,12171,0,"3f5d01ef238a"],
+["chapter10",1,"CHAPTER X.",13345,14216,7034,0,"4e6128a68986"],
+["chapter11",1,"CHAPTER XI.",14219,15550,9851,0,"71ea56ae4ef6"],
+["chapter12",1,"CHAPTER XII. / INTRODUCTION OF SISTERHOODS INTO OXFORD DIOCESE — LETTER TO MR. / BUTLER — WANTAGE SISTERHOOD — CLEWER SISTERHOOD — LETTER TO THE / SUPERIOR — THE CHAPLAIN — THE SISTERS — PERPETUAL VOWS— SPEECH",15553,16223,5474,0,"5d1be2f1a50e"],
+["chapter13",1,"CHAPTER XIII.",16226,17797,11617,0,"ab1f98d93423"],
+["chapter14",1,"CHAPTER XIV.",17800,19359,11965,0,"8058fcea7cca"],
+["chapter15",1,"CHAPTER XV.",19362,20935,11475,0,"fe2248421a1c"],
+["appendix",1,"APPENDICES.",20938,21329,2054,1,"22397014060c"],
+["index",1,"INDEX.",21332,26888,19797,1,"7f69c73feea3"]
+]}

@@ -1,0 +1,16 @@
+{"file":"ashwell_life-of-samuel-wilberforce-v1_1880.txt","sha256":"63d911a4260c5ca479716c1f0b7550d2798b7aaeb24e87ce5c15833949cd061e","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":201929,"covered":0.947,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":14829,"ok":true}},"contents_lines":[[132,355],[11516,11523],[13641,13665],[13720,13736],[19862,19873],[19912,19930],[19934,19950],[24013,24030]]},"sections":[
+["preface",1,"PRE FA CE.",66,122,393,1,"d798e1725d97"],
+["contents",1,"CONTENTS.",125,396,1639,1,"58b085369dac"],
+["introduction",1,"INTRODUCTION.",399,1574,8658,1,"6092c19a700f"],
+["chapter1",1,"CHAPTER I.",1577,2748,9122,0,"013993582a25"],
+["chapter2",1,"CHAPTER II.",2751,3926,8796,0,"fb8686de3367"],
+["chapter3",1,"CHAPTER III.",3929,5850,14509,0,"2979a1d92945"],
+["chapter4",1,"CHAPTER IV.",5853,8106,17189,0,"fedc80ae0aa7"],
+["chapter5",1,"CHAPTER V.",8109,9595,11238,0,"3ea1fe6fdd7f"],
+["chapter6",1,"CHAPTER VI.",9598,13341,27771,0,"0d263eb3d4b0"],
+["chapter7",1,"CHAPTER VII. / (October 1844— October 1845.) / LAST DAYS A 7 ALVERSTOKE. DEANERY OF / WESTMINSTER.",13344,15907,19523,0,"79b46c2b94b9"],
+["chapter8",1,"CHAPTER VIII.",15910,17992,16387,0,"a53c1a847248"],
+["chapter9",1,"CHAPTER IX.",17995,20430,15149,0,"09c5db43e7a2"],
+["chapter10",1,"CHAPTER X.",20433,22128,13383,0,"1e6f7fa7bc23"],
+["chapter11",1,"CHAPTER XI.",22131,27416,38084,0,"92b2f6e26818"]
+]}

@@ -1,0 +1,15 @@
+{"file":"cell-of-self-knowledge_seven-early-english-mystical-treatises_gardner1910.txt","sha256":"8168bc2f75ad780e7920d5120138e18462ef04cd6a9854b9ab4c4629330d61fc","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":37346,"covered":0.811,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":0.9,"median_words":682,"ok":true}},"contents_lines":[[176,285],[178,209]]},"sections":[
+["contents",1,"CONTENTS",165,234,295,1,"66a89cf700fe"],
+["introduction",1,"INTRODUCTION",237,964,5390,1,"b921762b4695"],
+["chapter1",1,"CAPITULUM I / HOW THE VIRTUE OF DREAD RISETH IN THE AFFECTION",966,1000,260,0,"74d2e11d24df"],
+["chapter2",1,"CAPITULUM II / HOW SORROW RISETH IN THE AFFECTION",1003,1034,225,0,"7cdda9aafbfc"],
+["chapter3",1,"CAPITULUM HI / HOW HOPE RISETH IN THE AFFECTION",1037,1070,270,0,"5ed9b9a7ddf4"],
+["chapter4",1,"CAPITULUM IV / HOW LOVE RISETH IN THE AFFECTION",1073,1132,468,0,"2ad3346649a7"],
+["chapter5",1,"CAPITULUM V / HOW THE DOUBLE SIGHT OF PAIN AND JOY RISETH / IN THE IMAGINATION",1135,1243,938,0,"5e383203a7a9"],
+["chapter6",1,"CAPITULUM VI / HOW THE VIRTUES OF ABSTINENCE AND PATIENCE / RISE IN THE SENSUALITY",1246,1394,1140,0,"d3b20e9780f4"],
+["chapter7",1,"CAPITULUM VII / HOW JOY OF INWARD SWEETNESS RISETH IN THE AFFECTION",1396,1486,725,0,"1dead9fbe3ff"],
+["chapter8",1,"CAPITULUM VIII / HOW PERFECT HATRED OF SIN RISETH IN THE / AFFECTION",1489,1564,682,0,"66a526f34717"],
+["chapter9",1,"CAPITULUM IX / HOW ORDAINED SHAME RISETH AND GROWETH IN / THE AFFECTION",1567,1658,709,0,"13c0114dbca1"],
+["chapter10",1,"CAPITULUM X / HOW DISCRETION AND CONTEMPLATION RISE IN / THE REASON",1661,4730,24868,4,"ebf32516e7e4"],
+["index",1,"INDEX",4733,4973,1011,1,"2defd3a65930"]
+]}

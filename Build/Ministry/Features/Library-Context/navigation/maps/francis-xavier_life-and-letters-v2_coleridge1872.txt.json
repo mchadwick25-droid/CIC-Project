@@ -1,0 +1,13 @@
+{"file":"francis-xavier_life-and-letters-v2_coleridge1872.txt","sha256":"e42294654b5037b64fc5db7c02d57fa72706cf9392797c80f4f48cb924bcef1d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":246346,"covered":0.97,"families":{"chapter":{"n":10,"missing":0,"resets":2,"quality":1.0,"clean":1.0,"median_words":18601,"ok":true}},"contents_lines":[[181,652],[199,686],[650,684],[694,766],[773,807],[812,2093],[894,1281],[1400,1892]]},"sections":[
+["contents",1,"CONTENTS",187,2137,6840,1,"2bcb362c7678"],
+["chapter1",1,"CHAPTER I. / Francis revisiting the Paravas .",2140,3842,13902,0,"69b750bd552a"],
+["chapter2",1,"CHAPTER II. / Francis and Don Joam de Castro .",3845,4646,6836,0,"9d3fc7061427"],
+["chapter3",1,"CHAPTER III. / Francis Xavier and his Religious Brethren .",4649,7073,20295,0,"7a41ccd0e568"],
+["chapter4",1,"CHAPTER IV. / Arrangement of the Missions in India .",7076,13196,51575,0,"bb691a648c9b"],
+["chapter1~2",1,"CHAPTER I. / Voyage to Japan and stay at Cagoxima.",13199,16104,24616,0,"e56a57c1dd37"],
+["chapter2~2",1,"CHAPTER II. / Firando , Amangucln , and Meaco.",16107,17294,10090,0,"2d1d2bb9d17d"],
+["chapter3~2",1,"CHAPTER III. / The King of Boungo.",17297,19540,18601,0,"851395848eb5"],
+["chapter4~2",1,"CHAPTER IV. / Voyage from Japan to India .",19543,21330,14997,0,"e6d7aa31331f"],
+["chapter1~3",1,"CHAPTER I. / Last Stay of Francis at Cochin and Goa.",21333,27438,49331,0,"9c17a2c06f4e"],
+["chapter2~3",1,"CHAPTER II. / Francis and Don Alvaro d* At aide.",27441,30960,28700,0,"1bc88ce3b695"]
+]}

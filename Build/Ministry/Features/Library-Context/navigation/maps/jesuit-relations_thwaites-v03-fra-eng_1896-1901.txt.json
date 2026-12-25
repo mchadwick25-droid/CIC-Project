@@ -1,0 +1,20 @@
+{"file":"jesuit-relations_thwaites-v03-fra-eng_1896-1901.txt","sha256":"2432100f89ea2c938de1f744a74c8552374d77090886e3e5c7cceac6c29201aa","extractor":"1.0","language":["fra","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter-fra",1,1,1556],["chapter-eng",1,1,1592]],"evidence":{"words":81325,"covered":0.88,"families":{"chapter-fra":{"n":9,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":3373,"ok":true},"chapter-eng":{"n":9,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":3369,"ok":true}},"contents_lines":[]},"sections":[
+["chapter-fra2",1,"CHAPITRE II. / [9] DES TEMPS, SAISONS, & TEMPERATURE DE LA NOU- / UELLE FRANCE.",1556,1589,243,0,"3eae7651f3c7"],
+["chapter-eng2",1,"CHAPTER II. / [9] ON THE WEATHER, SEASONS, AND TEMPERATURE / OF NEW FRANCE.",1592,2163,4628,4,"27014699bf9b"],
+["chapter-fra3",1,"CHAPITRE III. / [26] DES TERRES, DE EEURS PEUPLES, & DE CE",2166,2200,241,0,"a097405312f4"],
+["chapter-eng3",1,"CHAPTER III. / [26] ON THE SOIL, TRIBES AND VEGETATION.",2203,2546,2783,0,"a380716bb56e"],
+["chapter-fra4",1,"CHAPITRE IV. / DU NATUREL DES SAUUAGES, 1)E LEURS HABITS, IIA- / BITATIONS, & VIURE.",2549,2581,252,0,"5f6da7fa700a"],
+["chapter-eng4",1,"CHAPTER IV. / ON THE CHARACTER, DRESS, DWELLINGS, AN'D FOOD / OF THE SAVAGES.",2584,3039,3693,4,"35c816f23729"],
+["chapter-fra5",1,"CHAPITRE V. / LA POLICE & GOUUERNEMENT DES SAUUAGES.",3042,3074,254,0,"f5b1cecb066a"],
+["chapter-eng5",1,"CHAPTER V. / THE POLITY AND GOVERNMENT OF THE SAVAGES.",3077,3439,2909,0,"a0160f1406e4"],
+["chapter-fra6",1,"CHAPITRE VI. / DE LEURS MARIAGES & PETIT NOMBRE DE PEUPLE.",3442,3475,252,0,"7eafca425a7c"],
+["chapter-eng6",1,"CHAPTER VI. / ON THEIR MARRIAGES, AND SPARSENESS OF I'OPU- / LATION.",3478,4008,4202,4,"49f8c7c163cc"],
+["chapter-fra7",1,"CHAPITRE VII. / [76] DE LA MEDECINE DES SAUUAGES.",4011,4045,256,0,"6eba8e5f5f04"],
+["chapter-eng7",1,"CHAPTER VII. / [76] ON THE MEDICINE OF THE SAVAGES.",4048,4450,3328,0,"ccd1c4758fd1"],
+["chapter-fra8",1,"CHAPITRE VIII. / DE LEUR TESTAMENT, LEURS OBSEQUES, & ENTERRE- / MENT, & DE LEUR RELIGION.",4453,4487,250,0,"899533d13bcc"],
+["chapter-eng8",1,"CHAPTER VIII. / ON THEIR WILLS, FUNERAL RITES, AND BURIALS, / AND ON THEIR RELIGION.",4490,4832,2694,0,"cfe90f7251dd"],
+["chapter-fra9",1,"CHAPITRE IX. / QUEL MOYEN IL Y PEUT AUOIR D' AIDER CES NATIONS / A LEUR SALUT ETERNEL.",4835,4868,235,0,"56b72cb5917b"],
+["chapter-eng9",1,"CHAPTER IX. / ON THE MEANS AVAILABLE TO AID THESE NATIONS / TO THEIR ETERNAL SALVATION.",4871,4960,642,0,"6a9433682f19"],
+["chapter-fra10",1,"CHAPITRE X. / DE LA NECESSITY, QU'lL Y A DE BIEN CATECHISER / CES PEUPLES AUANT QUE LES BAPTISER.",4963,4996,255,0,"add63502ae9a"],
+["chapter-eng10",1,"CHAPTER X. / ON THE NECESSITY OF THOROUGHLY CATECHIZING / THESE PEOPLE BEFORE BAPTIZING THEM.",4999,10912,44419,4,"d50a19dd9fbd"]
+]}

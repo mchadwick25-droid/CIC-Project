@@ -1,0 +1,17 @@
+{"file":"chelcicky_sit-viry-ces_smetanka1912.txt","sha256":"ffc50988b583874c48849d1c8bcd02a90c9f101ab009d1ba346a30fbac3561b9","extractor":"1.0","language":["ces"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,1275]],"evidence":{"words":143853,"covered":0.957,"families":{"chapter":{"n":15,"missing":1,"resets":1,"quality":0.95,"clean":0.8,"median_words":1395,"ok":true}},"contents_lines":[[84,180],[208,240]]},"sections":[
+["chapter2",1,"Kapitola druhá.",1275,1537,1883,0,"11a2a3957bea"],
+["chapter3",1,"Kapitola třetí.",1539,1634,733,0,"659fc09743b0"],
+["chapter4",1,"Kapitola čtvrtá.",1636,1712,505,0,"6b83f233f507"],
+["chapter5",1,"Kapitola pátá.",1714,1850,1104,0,"68c0f3d1e35e"],
+["chapter6",1,"Kapitola šestá.",1852,2129,1979,0,"a1ed89c9caa2"],
+["chapter7",1,"Kapitola sedmá.",2131,2200,402,0,"94f8e576b919"],
+["chapter8",1,"Kapitola osmá.",2202,12184,69853,4,"57cac6a1f60b"],
+["chapter1",1,"Kapitola první.",12186,12428,1687,0,"8b5f79bf201e"],
+["chapter2~2",1,"Kapitola druhá.",12431,12490,419,2,"4474752fb4cf"],
+["chapter3~2",1,"Kapitola třetie.",12493,12570,540,0,"248a5de28005"],
+["chapter4~2",1,"Kapitola čtvrtá.",12572,12879,2334,0,"913348961820"],
+["chapter5~2",1,"; Kapitola pátá.",12881,13106,1671,0,"a665bc427cf2"],
+["chapter6~2",1,"Kapitola šíestá.",13108,13536,2924,2,"390bc8e5bb84"],
+["chapter7~2",1,"Kapitola sedmá.",13538,13694,1120,0,"271f2aa0c25a"],
+["chapter8~2",1,"Kapitola osmá.",13697,20720,50549,4,"b2c6f23665f9"]
+]}

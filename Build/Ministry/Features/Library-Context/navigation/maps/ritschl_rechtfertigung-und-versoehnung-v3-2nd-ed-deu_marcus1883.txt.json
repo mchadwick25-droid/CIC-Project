@@ -1,0 +1,12 @@
+{"file":"ritschl_rechtfertigung-und-versoehnung-v3-2nd-ed-deu_marcus1883.txt","sha256":"2fdf66cfac86528db01110c58463760495dcea59c261e95a3f008d8c556041aa","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":223717,"covered":0.955,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.89,"clean":1.0,"median_words":19489,"ok":true}},"contents_lines":[[213,544],[219,235],[415,455],[2385,2391],[11747,11793]]},"sections":[
+["introduction",1,"Einleitung.",194,1766,9638,1,"f6d8bbbb5c4b"],
+["chapter1",1,"Erſtes Capitel. / Die Definition der Rechtfertigung.",1769,4345,19727,0,"496b912b457a"],
+["chapter2",1,"Zweites Capitel. / Die allgemeinen Nelationen der Rechtfertigung.",4348,6598,17373,0,"7e5c4cef8a7a"],
+["chapter3",1,"Drittes Capitel.",6601,8906,17726,0,"4b0842acf4a2"],
+["chapter4",1,"Viertes Capitel. / Die Lehre von Gott.",8909,14460,43353,0,"3cc6bcd1883e"],
+["chapter5",1,"Fünftes Gapitel.",14463,16891,19252,0,"94b6bc81c268"],
+["chapter6",1,"Sechstes Bapitel. / Die Lehre von der Perjon und dem Lebenswerke Chrifti.",16894,21048,32275,0,"1255b159836e"],
+["chapter7",1,"Siebentes Capitel.",21051,23260,17125,0,"3722d72bc492"],
+["chapter8",1,"Achtes Capitel.",23263,26384,23952,0,"c3d4f5d1209d"],
+["chapter9",1,"Neuntes Capitel.",26387,29907,22906,0,"28bfb943fcbf"]
+]}

@@ -1,0 +1,12 @@
+{"file":"launay_histoire-generale-de-la-societe-des-missions-etrangeres-t3-fra_1894.txt","sha256":"c1f5eb256fd48cfcdc4c29a2c5ccfa1206031595de8296de17f5d38c4ab24e94","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",8,8,28129]],"evidence":{"words":224892,"covered":0.871,"families":{"chapter":{"n":9,"missing":1,"resets":0,"quality":0.95,"clean":0.89,"median_words":20228,"ok":true}},"contents_lines":[[5136,5157],[7540,7577],[10410,10608],[43079,43084],[43995,44001],[47615,48011],[51269,51314]]},"sections":[
+["chapter1",1,"CHAPITRE I",205,5442,20797,0,"6de393e8188d"],
+["chapter2",1,"CHAPITRE Il",5445,10403,20815,0,"106418572e8a"],
+["chapter3",1,"CHAPITRE III",10406,14008,14861,0,"991cd3ae1edd"],
+["chapter4",1,"CHAPITRE IV",14011,18558,19232,0,"4b6db5b3e034"],
+["chapter5",1,"CHAPITRE V",18561,23437,19659,0,"c792b0ce1196"],
+["chapter6",1,"CHAPITRE VI",23440,28126,21602,0,"501187e9d4f4"],
+["chapter7",1,"CHAPITRE VII",28129,36348,34786,0,"5129f0dde404"],
+["chapter9",1,"CHAPITRE IX",36351,40025,16391,0,"87ae083cb0ed"],
+["chapter10",1,"CHAPITRE X",40028,47609,27768,0,"c65a3be238ec"],
+["contents",1,"TABLE DES MATIÈRES",47612,53224,28475,1,"01577b2ee344"]
+]}

@@ -1,0 +1,7 @@
+{"file":"wulfila_gothic-bible-v1-got_streitberg1908.txt","sha256":"48966ded3b95de8ec9beb2b92cbaea005a10f8b16027b79583627fc8fae99d9a","extractor":"1.0","language":["got"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":335511,"covered":0.997,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":238862,"ok":true},"chapter":{"n":3,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":3295,"ok":true}},"contents_lines":[[1063,1137],[1274,1288],[1348,1463],[1869,35166],[2065,2079],[2118,2134],[18242,19804],[30478,30730],[35243,35468],[41476,42262],[47739,48487]]},"sections":[
+["part1",1,"ERSTER TEIL / DER GOTISCHE TEXT UND SEINE GRIECHISCHE VORLAGE / MIT EINLEITUNG, LESARTEN UND QUELLEN NACHWEISEN / SOWIE DEN KLEINERN DENKMÄLERN ALS ANHANG",249,35752,238862,0,"d73ea28200d3"],
+["part1/chapter1",2,"Erstes Kapitel.",599,1338,4467,0,"116a7775af61"],
+["part1/chapter2",2,"Zweites Kapitel.",1341,1674,2123,0,"3dc87d7533ab"],
+["part1/chapter3",2,"Drittes Kapitel.",1677,35752,230831,0,"057c2469926d"],
+["part2",1,"ZWEITE ABTEILUNG / UNTERSUCHUNGEN UND TEXTE / HERAUSGEGEBEN VON",35755,61556,95567,0,"980e3155c498"]
+]}

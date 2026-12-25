@@ -1,0 +1,23 @@
+{"file":"norton-john_gospel-according-to-saint-john-mohawk-moh-eng_1804.txt","sha256":"6b7f033e96c3064c9cd9d46c2af8f33d892b0d9a1e84aea56b605dd6750053b0","extractor":"1.0","language":["moh","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":40122,"covered":0.999,"families":{"chapter":{"n":21,"missing":0,"resets":0,"quality":0.99,"clean":0.76,"median_words":1953,"ok":true}},"contents_lines":[[728,745],[3501,3509],[3582,3587]]},"sections":[
+["chapter1",1,"CHAP. L",61,532,2046,2,"747dba5d67f4"],
+["chapter2",1,"CHAP. II.",535,829,1168,0,"125afe08ef5f"],
+["chapter3",1,"CHAP. IIL",832,1208,1559,0,"30b6460e1bd5"],
+["chapter4",1,"CHAP. IV.",1211,1778,2242,0,"955c4abcdd9a"],
+["chapter5",1,"CHAP. V. / S'hcniuatfyeiidon ne Ronhrare.",1781,2322,2160,0,"de67e4719ef5"],
+["chapter6",1,"CHAP. VI.",2325,3051,2989,0,"f6e1d575913e"],
+["chapter7",1,"CHAP. VII.",3054,3605,2250,0,"3f2cacdfe5e1"],
+["chapter8",1,"CHAP, VIII. / Nene Onhegtycn lanaghkwa yorlgh-wanhiyon.",3607,4267,2639,0,"815353ffaaaf"],
+["chapter9",1,"CHAP. IX. / Neneteharannvegonjjonwatjer.don.",4270,4751,1907,0,"c512ee58f980"],
+["chapter10",1,"CHAP, X.",4754,5191,1791,0,"58b93899c49e"],
+["chapter11",1,"CHAP. XL / Shohet/kwen ne rawenheyon*",5194,5770,2339,2,"7bb9b4aad05b"],
+["chapter12",1,"CHAP. XII",5773,6304,2259,0,"f42b2d163eec"],
+["chapter13",1,"CHAP. XIIL / Jefus ranohharehha radighfige ne RaoPjonghhwa*",6307,6741,1646,0,"d79f6da6cfd8"],
+["chapter14",1,"CHAP. XIV.",6744,7144,1517,0,"baee5e6d0e77"],
+["chapter15",1,"CHAP, XV.",7145,7464,1290,0,"9ecca04d3e0a"],
+["chapter16",1,"CHAP. XVI.",7466,7861,1603,0,"dbd9be1435a3"],
+["chapter17",1,"CHAP. XVII.",7862,8175,1328,0,"9cf177c049ea"],
+["chapter18",1,"CHAP. XVIII.",8178,8668,1999,0,"8217618babf3"],
+["chapter19",1,"CHAP. XIX. / Ethone wahhonwawennotane.",8670,9137,2001,0,"807d1e0b923f"],
+["chapter20",1,"CHAP. XX. / Chriftus ihotketjkwen*",9140,9516,1640,0,"b2d1b417ee1c"],
+["chapter21",1,"CHAP. XXL",9519,9947,1702,0,"2bb3cd69b47b"]
+]}

@@ -1,0 +1,14 @@
+{"file":"cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt","sha256":"ec73fde7f1d4ca95c73628d97b8d08e8c3d9b3b99fd8502d36419978459b5fa6","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":96695,"covered":0.989,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":0.96,"clean":0.9,"median_words":9845,"ok":true}},"contents_lines":[[352,396]]},"sections":[
+["preface",1,"PREFACE.",224,329,656,1,"045816016d24"],
+["contents",1,"CONTENTS OF VOLUME I.",346,429,160,1,"5c043bef7727"],
+["chapter1",1,"CHAPTER I. / BIRTHPLACE. — PARENTAGE. — BOYHOOD.",435,2286,11997,0,"c889521a89f5"],
+["chapter2",1,"CHAPTER II. / COLLEGE-LIFE. — SCHOOL-KEEPING. — PROSPECTS.",2292,4173,12449,0,"50a5d4227671"],
+["chapter3",1,"CHAPTER IIL / PREPARATION FOR THE MINISTRY.— TRIP TO / THE SOUTH. — RETURN HOME.",4176,5973,11497,0,"8050debcfe6e"],
+["chapter4",1,"CHAPTER IV. / EMERSON AT THE SECOND CHURCH.— HIS MAR- / RIAGE. —- THE DEATH OF HIS WIFE. — RESIGNA- / TION OF HIS OFFICE. — VISIT TO EUROPE.",5976,7123,7529,0,"f92787ab59b4"],
+["chapter5",1,"CHAPTER V. / EUROPE.",7126,8231,7380,0,"d198c9ee644e"],
+["chapter6",1,"CHAPTER VI. / RETURN HOME.— THOUGHTS OF REFORM IN RE- / LIGIOUS TEACHING. — DEATH OF HIS BROTHER / EDWARD. — FIRST LECTURES. —SETTLES IN CON-",8234,9678,9845,0,"2e3534f331e9"],
+["chapter7",1,"CHAPTER VII. / TRANSCENDENTALISM.",9681,10556,5815,0,"092fd4e74ad0"],
+["chapter8",1,"CHAPTER VIII. / CONCORD.",10559,11692,7405,0,"ee15950f69a1"],
+["chapter9",1,"CHAPTER IX. / RELIGION.",11695,13615,12778,0,"8d90c0526420"],
+["chapter10",1,"CHAPTER X. / CONCORD. — VISITORS AND FRIENDS.",13618,14991,8930,0,"f4eacbc393cf"]
+]}
