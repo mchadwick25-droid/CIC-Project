@@ -1,15 +1,15 @@
 # Independent review: summary
 
-Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W2 and W3 are not covered. Nothing here is approved.
+Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W3 is not covered. A second reviewer now has W1c and W2; the W1c verdicts here were written before that and are kept. Nothing here is approved.
 
-**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I opened the source for all 59 blocking findings and 38 of the major ones. None was a false alarm. One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
+**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I opened the source for all 59 blocking findings and 38 of the major ones. One is a false alarm as argued (W1a-044). One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
 
-| Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled |
-|---|---|---|---|---|---|
-| W1a (syr, alx, desert, cappadocian) | 31 | 23 | 6 | 2 | 0 |
-| W1b (lpc, don, gallic) | 16 | 11 | 4 | 1 | 0 |
-| W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 |
-| W4 (Church Family Tree) | 16 | 13 | 1 | 1 | 1 |
+| Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled | Not a defect |
+|---|---|---|---|---|---|---|
+| W1a (syr, alx, desert, cappadocian) | 31 | 22 | 6 | 2 | 0 | 1 |
+| W1b (lpc, don, gallic) | 16 | 11 | 4 | 1 | 0 | 0 |
+| W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 | 0 |
+| W4 (Church Family Tree) | 16 | 13 | 1 | 1 | 1 | 0 |
 
 W1c-041 needed both a lower grade and a text change; it is counted once, under text.
 
@@ -24,6 +24,8 @@ W1c-041 needed both a lower grade and a text change; it is counted once, under t
 
 The common cause in W1 is one sentence type: "we have nothing on this". The search behind it was too narrow.
 
+**I tested that pattern on the W1a and W1b blocking findings: does the source belong to the world, and does it answer the question?** It holds, with one exception. The Macarian homilies come from a neighboring milieu, and the project's own rule says they may not be voiced as "one of us". W1a-044 rests on them alone, so it is not shown. Half of W1a-039 and half of W1a-040 rest on them too. I first confirmed W1a-044 and have corrected that.
+
 ## The broad claim about the 511 stories
 
 - **"463 of 511 say primary text not yet read": exact.**
@@ -34,10 +36,10 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 
 ## Faults in the replacement texts
 
-- **Three must not be used as they stand.** W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
+- **Four must not be used as they stand.** W1a-044, below. W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
 - **New untested claims of absence**, the same fault being repaired: W1b-002 ("Of pagans we can show you no answer"), W1a-053 ("Most of us left it there").
 - **Good lines cut without need**: W1a-024, W1a-039, W1c-020.
-- **A source made milder**: W1a-044 leaves out that "every man is inexcusable".
+- **A neighbor's text voiced as ours**: W1a-044 ("One of our homilies"). It also leaves out that "every man is inexcusable".
 - W1c's files also reformat whole records, so the real changes are hard to see in a comparison.
 
 ## Grading
@@ -57,4 +59,5 @@ Eight blocking findings are major on the brief's own scale, because they are omi
 - Twelve of the workers' "correct" items: eleven hold, one is only partly right (`don.limit.no-ordinary-day-survives`, already open as W1b-032).
 - Of nine unflagged W1 records, one was checked at source and eight were only read. No fault was seen.
 - Majors outside the sample and all minor findings are unreviewed. I did not rerun the gates.
+- Key "not in the source" results were searched again allowing for spacing, line breaks and hyphens. None changed.
 - Latin, French and German readings are mine, some from poor scans. Sabas rests on a later Latin retelling.
