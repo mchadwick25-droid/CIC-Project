@@ -44,3 +44,8 @@ Seed: `20261225` (Python `random.Random`), used once for W1c and once for W2.
 
 **W1c third batch, the rest**
 - The 13 major findings not yet reviewed, so all 27 are done.
+
+**W1c random sample** (at `5f5d8232`, seed 2026122508)
+- All 12 records called serious.
+- 5 of the 12 with a minor fault: hal.term.exegesis-as-practiced-authority, witt.force.confessional-territorial-transformation, rzg.term.heads-of-agreement, hal.force.jerome-arrival, witt.figure.luther.
+- 8 of the 36 found sound: witt.term.sacrament-of-the-altar, ijc.term.presbeia, witt.term.grace, ijc.term.nea-rhome, rzg.force.second-helvetic-confession-heidelberg-catechism, hal.figure.damasus, ijc.force.inherited-episcopal-church, pahc.figure.pliny.

@@ -1,8 +1,8 @@
 {
  "workstream": "review2",
- "updated_utc": "2026-12-25T07:44Z",
+ "updated_utc": "2026-12-25T07:52Z",
  "reviewed_commits": {
-  "W1c": "d538184f, corrections at 6c720ed7",
+  "W1c": "d538184f, corrections at 6c720ed7 and b407c2c3, random sample at 5f5d8232",
   "W2": "c66c2464",
   "W4c": "668002b6, corrections at 072ffce1"
  },
@@ -13,19 +13,18 @@
   "W4c eras 6 and 10: 3 blocking, 14 major, 8 stories called correct",
   "W1c batch 3: 4 blocking, 27 major",
   "W2: 116 of 311 passages, all 18 findings, 10 answered rows, 5 rows with no answer",
-  "W1c correction pass, checked against every change I had asked for"
+  "W1c correction pass, checked against every change I had asked for",
+  "W1c random sample: 12 serious, 5 of 12 minor, 8 of 36 sound"
  ],
- "in_progress": [
-  "waiting for the W1c random sample"
- ],
+ "in_progress": [],
  "remaining": [
-  "W1c: random sample, not yet pushed; minors",
+  "W1c: minors, and the rest of the random sample",
   "W2: 195 passages",
   "W4c: 5 major of eras 8 and 9, most minors"
  ],
  "blockers": [],
  "counts": {
-  "independently_checked": 321,
+  "independently_checked": 387,
   "examined": 3
  },
  "paths": [

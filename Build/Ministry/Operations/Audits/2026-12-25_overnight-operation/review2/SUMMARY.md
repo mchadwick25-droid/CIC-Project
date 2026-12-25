@@ -1,6 +1,6 @@
 # Second review: W1c, W2 and W4c (eras 6 to 10)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, with its corrections at `6c720ed7`, W2 to `c66c2464`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, with its corrections to `b407c2c3`, W2 to `c66c2464`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
 | | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
 |---|---|---|---|---|---|---|
@@ -8,6 +8,8 @@ Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, w
 | W1c major | 39 of 39 | 18 | 14 | 5 | 2 | 0 |
 | W1c third batch, blocking | 4 of 4 | 2 | 0 | 2 | 0 | 0 |
 | W1c third batch, major | 27 of 27 | 17 | 7 | 3 | 0 | 0 |
+| W1c random sample, serious | 12 of 12 | 9 | 0 | 3 | 0 | 0 |
+| W1c random sample, minor | 5 of 12 | 5 | 0 | 0 | 0 | 0 |
 | W2 passages | 116 of 311 | 99 | 17 | 0 | 0 | 0 |
 | W2 findings | 18 of 18 | 16 | 2 | 0 | 0 | 0 |
 | W4c era 7, blocking | 8 of 8 | 3 | 4 | 1 | 0 | 0 |
@@ -89,12 +91,25 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 
 **Most reliable W1c findings:** 001, 016, 017, 018, 035, 042, and the fault in 040 (its candidate needs work). `rzg.witness.triple-refusal` has the same fault as 040, and W1c missed it. From the third batch: 071 (Constantine "stopped hunting" a church he never hunted) and 097 (Zurich and Geneva did meet over church discipline).
 
-## W1c after its correction pass (`6c720ed7`)
-I checked each change against what I had asked for, and opened the sources for the new facts. Nearly all of it is right. The guards for grief, marriage, hell and the Jews are much better. Four things are left:
-- **`ijc.limit.later-questions` (012) was not corrected.** It still uses Chrysostom's Homily VII, which this world is not licensed to use.
-- **`ijc.story.altar-of-victory` (007)** says that Eugenius "gave way to a second request". Ambrose's Letter 57 says that he refused twice, and later granted it to the men who had asked.
-- **`ijc.story.emperor-penance` (008)** puts Rufinus "about twelve years later" in the text and "within a decade" in its tier note. Twelve is right.
-- **`hal.story.attack-416` (023)** has lost its punctuation: "Christian-on-Christian violence not an outside faith's assault".
+## How many records have a fault? (W1c's random sample)
+W1c drew 60 records at random from those it had not opened. **I would stand behind this:**
+
+| | W1c reported | I confirm | Likely range |
+|---|---|---|---|
+| Serious fault | 12 of 60 (20%) | **9 of 60 (15%)** | 8 to 26% |
+| Any fault | 24 of 60 (40%) | **about 40%, as a floor** | 29 to 53% |
+
+- I lowered three "serious" ones to minor (112, 127, 128). Four of the nine repeat a mistake already found elsewhere.
+- I checked 5 of its 12 minor faults, and all are real. Of 8 records it called sound, one has a small fault, so 40% is a floor.
+- Six of the 12 were in "force" records, which are analysis more than speech. Only 6 of the 60 were answers or witness records, the ones a visitor hears most, so this sample says little about those.
+
+**Is it worse than W1a's worlds (22% and 11%)? Not shown.**
+- *Serious:* 15% against 11% is within chance.
+- *Any fault:* the gap is mostly a difference in how closely each looked. W1a passed a record when its main claim held. W1c read the whole record. When 20 of W1a's "correct" records were read closely, 5 had a small fault. Carry that across, and W1a comes to about 40% as well.
+- W1a also graded stale notes about the Library as minor. W1c graded some as serious.
+
+## W1c after its corrections (`b407c2c3`)
+I checked each change against what I had asked for, and opened the sources for the new facts. The guards for grief, marriage, hell and the Jews are much better. The four things I found left over are all fixed.
 
 ## For Mark to decide
 - W1c-058: may the voice quote Luther's letters on banishing the Jews, given the ruling on the 1543 treatise?
@@ -105,4 +120,4 @@ I checked each change against what I had asked for, and opened the sources for t
 - Whether to widen the licences named above.
 
 ## Limits
-Not reviewed: the minor findings of W1c's third batch, 7 earlier minor W1c findings, 5 major W4c findings of eras 8 and 9 (in stories already confirmed as faulty), all minor W4c findings, five stories W4c added later as correct, 195 W2 passages (a script matched the wording of all 311 against the cited lines), and most W2 rows. One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors, for its third batch and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.
+Not reviewed: the minor findings of W1c's third batch, 7 minor faults and 28 sound records of its random sample, 7 earlier minor W1c findings, 5 major W4c findings of eras 8 and 9 (in stories already confirmed as faulty), all minor W4c findings, five stories W4c added later as correct, 195 W2 passages (a script matched the wording of all 311 against the cited lines), and most W2 rows. One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors, for its third batch and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.
