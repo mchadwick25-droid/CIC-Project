@@ -28,3 +28,8 @@ October also points to Origen, Homilies on Luke 35, as a link in this chain. The
 | gallic | John Cassian, Conferences VIII.17 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 34057-34062 | direct | W2-gallic-001 |
 | desert | John Cassian, Conferences VIII.17 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 34057-34062 | direct | W2-desert-001 |
 | alx | Origen, On First Principles I.8.1 | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 24660-24667 | direct | W2-alx-008 |
+| ijc | Ambrose of Milan, Concerning Virgins I.9.51 | `npnf210_ambrose-select-works-letters.xml` 37228-37234 | direct | W2-ijc-015 |
+| witt | Martin Luther, Small Catechism, morning blessing | `luther_small-catechism_smith1994.txt` 560-561 | direct | W2-witt-013 |
+| don | Anonymous Donatist, Passion of Marculus | `monumenta-vetera-donatistarum_migne-pl8.txt` 1019-1022 | complementary | W2-don-007 |
+| cappadocian | Basil of Caesarea, On the Holy Spirit 13 | `npnf208_basil-letters-select-works.xml` 10912-10914 | direct | W2-cappadocian-019 |
+| hal | Jerome, Letter 46, Paula and Eustochium to Marcella, 4 | `npnf206_jerome-principal-works.xml` 8867-8871 | complementary | W2-hal-015 |

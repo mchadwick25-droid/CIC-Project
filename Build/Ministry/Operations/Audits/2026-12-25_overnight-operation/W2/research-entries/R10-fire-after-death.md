@@ -28,3 +28,7 @@ In 1521 Luther still let people believe in purgatory. He changed later.
 | rcg | Gregory the Great, Dialogues IV.39 | `gregory-great_dialogues_gardner1911.txt` 11384-11391 | direct | W2-rcg-005 |
 | rcg | Gregory the Great, Dialogues IV.55 | `gregory-great_dialogues_gardner1911.txt` 12243-12249 | direct | W2-rcg-006 |
 | latap | Vibia Perpetua, The Passion of Perpetua and Felicity 2.3-4 | `anf03_tertullian.xml` 59756-59768 | direct | W2-latap-001 |
+| alx | Origen, On First Principles II.11.6 | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 27686-27692 | direct | W2-alx-013 |
+| cappadocian | Gregory of Nazianzus, Oration 7.21, on his brother Caesarius | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` 26623-26629 | direct | W2-cappadocian-012 |
+| pahc | Hermas, Shepherd of Hermas, Similitude 9.16 | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 4672-4676 | direct | W2-pahc-015 |
+| ijc | Ambrose of Milan, On the Death of His Brother Satyrus I.80 | `npnf210_ambrose-select-works-letters.xml` 18157-18159 | direct | W2-ijc-026 |

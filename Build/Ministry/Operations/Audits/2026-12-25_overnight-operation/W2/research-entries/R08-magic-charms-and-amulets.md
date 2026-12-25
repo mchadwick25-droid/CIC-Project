@@ -6,7 +6,7 @@ October found this rendered in no world.
 
 ## What the texts themselves link
 
-- A council forbids clergy to make amulets (Laodicea 36). Ephrem's city admits to using spells in secret. Luther lists what people wanted from magic: money, love, safe cattle, lost things. Jerome tells of a love charm under a doorstep.
+- A council forbids clergy to make amulets (Laodicea 36). Ephrem's city admits to using spells in secret. Luther lists what people wanted from magic: money, love, safe cattle, lost things. Jerome tells of a love charm under a doorstep. Clement of Alexandria and Gregory of Nazianzus both tell people to put down amulets and take Christ, or the Trinity, for a guard. Gregory says it to mothers, about their babies.
 
 ## Do not treat as the same
 
@@ -27,3 +27,8 @@ Missing: what was done to people accused of witchcraft in Wittenberg, Zurich and
 | syr | Ephrem the Syrian, Nisibene Hymn 9.12 | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 14491-14492 | direct | W2-syr-001 |
 | syr | Ephrem the Syrian, Prose Refutations, First Discourse to Hypatius | `ephraim_prose-refutations_mitchell1912-1921.txt` 905-905 | complementary | W2-syr-002 |
 | desert | Athanasius, Life of Antony 78-79 | `npnf204_athanasius-select-works-letters.xml` 33127-33135 | direct | W2-desert-005 |
+| lpc | Augustine, Exposition of Psalm 94 (93), section 15 | `npnf108_augustine-exposition-psalms.xml` 20319-20320 | direct | W2-lpc-007 |
+| alx | Clement of Alexandria, Exhortation to the Greeks 11 | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 18362-18367 | direct | W2-alx-020 |
+| alx | Origen, Against Celsus I.6 | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 36247-36250 | direct | W2-alx-021 |
+| cappadocian | Gregory of Nazianzus, Oration 40, on Holy Baptism, 17 | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` 38305-38308 | direct | W2-cappadocian-017 |
+| cappadocian | Basil of Caesarea, Letter 188, canon 8 | `npnf208_basil-letters-select-works.xml` 35160-35166 | direct | W2-cappadocian-018 |

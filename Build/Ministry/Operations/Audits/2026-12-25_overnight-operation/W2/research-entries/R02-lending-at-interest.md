@@ -2,7 +2,7 @@
 
 Sub-questions: C10.S5. Status: proposed; passages source_verified by W2, not independently checked.
 
-October found this rendered in one world only. lpc now has a quote as well. Text is held for eight more.
+October found this rendered in one world only. lpc now has a quote as well. Text is held for most of the others.
 
 ## What the texts themselves link
 
@@ -31,3 +31,7 @@ Luther's own writing on usury elsewhere uses an anti-Jewish proverb. A guard is 
 | alx | Clement of Alexandria, Stromateis II.18 | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 33747-33751 | direct | W2-alx-006 |
 | wsyr | Severus of Antioch, Select Letters VI, I.17 | `severus-of-antioch_select-letters-book6-part1_brooks1903.txt` 4158-4164 | direct | W2-wsyr-001 |
 | aec | John Chrysostom, Homilies on Matthew 5 | `npnf110_chrysostom-homilies-matthew.xml` 4123-4126 | direct | W2-aec-002 |
+| don | Augustine, Letter 185, to Boniface, 4.15 | `npnf104_augustine-anti-manichaean-anti-donatist.xml` 19482-19483 | complementary | W2-don-006 |
+| pahc | Anonymous, Didache 1.5 | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12728-12728 | complementary | W2-pahc-018 |
+| pahc | Tertullian, Against Marcion IV.17 | `anf03_tertullian.xml` 31330-31344 | direct | W2-pahc-020 |
+| gallic | Sulpicius Severus, Sacred History I.18 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 7714-7717 | complementary | W2-gallic-017 |

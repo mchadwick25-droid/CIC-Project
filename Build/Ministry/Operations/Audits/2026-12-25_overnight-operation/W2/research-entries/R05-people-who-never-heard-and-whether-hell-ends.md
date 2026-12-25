@@ -31,3 +31,13 @@ Zwingli and Xavier wrote 21 years apart. Setting them side by side is our choice
 | rzg | Huldrych Zwingli, Exposition of the Faith | `zwingli_latin-works-correspondence-vol2_hinke1922.txt` 13387-13395 | direct | W2-rzg-025 |
 | cappadocian | Gregory of Nyssa, Great Catechism 26 | `npnf205_gregory-nyssa-dogmatic-treatises.txt` 44413-44419 | direct | W2-cappadocian-006 |
 | pahc | Church of Smyrna, Martyrdom of Polycarp 11 | `anf01_apostolic-fathers-justin-irenaeus.xml` 4035-4037 | direct | W2-pahc-012 |
+| cappadocian | Basil of Caesarea, Letter 46, to a fallen virgin | `npnf208_basil-letters-select-works.xml` 26930-26936 | direct | W2-cappadocian-011 |
+| cappadocian | Gregory of Nazianzus, Oration 18.6, on his father | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` 28331-28336 | direct | W2-cappadocian-013 |
+| desert | Anonymous collector, Sayings in the Paradise of the Fathers, no. 138 | `anan-isho_paradise-v2-sayings_budge1907.txt` 336-336 | direct | W2-desert-008 |
+| lpc | Augustine, City of God XVIII.47 | `npnf102_augustine-city-of-god-christian-doctrine.xml` 37064-37071 | direct | W2-lpc-009 |
+| gallic | Salvian of Marseilles, On the Government of God V.2 | `salvian_on-the-government-of-god_sanford1930.txt` 6180-6188 | direct | W2-gallic-006 |
+| gallic | Salvian of Marseilles, On the Government of God III.8 | `salvian_on-the-government-of-god_sanford1930.txt` 4216-4223 | complementary | W2-gallic-008 |
+| syr | Aphrahat, Demonstration XXII.18, On Death and the Latter Times | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 28373-28392 | direct | W2-syr-006 |
+| syr | Aphrahat, Demonstration XXII.17, On Death and the Latter Times | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 28369-28372 | direct | W2-syr-007 |
+| witt | Martin Luther, Table Talk, on the golden rule | `luther_table-talk_bell1886.txt` 912-914 | complementary | W2-witt-014 |
+| rzg | John Calvin, Institutes III.25 | `calvin_institutes-christian-religion-vol2_beveridge1845.txt` 28202-28203 | direct | W2-rzg-045 |

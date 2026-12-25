@@ -32,3 +32,4 @@ The Didascalia is mapped only to a world nobody has built (see acquisition-prior
 | gallic | Council of Orange, Council of Orange (441), canon 26 | `hefele_history-of-the-councils-v3-431-451_clark1883.txt` 8858-8860 | direct | W2-gallic-005 |
 | hal | Jerome, Letter 69.2, to Oceanus | `npnf206_jerome-principal-works.xml` 15896-15901 | complementary | W2-hal-011 |
 | witt | Martin Luther, The Babylonian Captivity of the Church, on ordination | `luther_works-v2-selected_jacobs-spaeth1916.txt` 10056-10064 | direct | W2-witt-010 |
+| lpc | Augustine, On the Trinity XII.7.10 | `npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml` 14005-14022 | direct | W2-lpc-003 |

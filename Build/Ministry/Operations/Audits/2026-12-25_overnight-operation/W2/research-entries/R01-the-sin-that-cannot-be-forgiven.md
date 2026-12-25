@@ -2,7 +2,7 @@
 
 Sub-questions: C4.S8. Status: proposed; passages source_verified by W2, not independently checked.
 
-Eight built worlds have text on this in the Library and no record. Only lpc has one (`lpc.quote.all-sins-then-are-forgiven-to-them`).
+Most built worlds have text on this in the Library and no record. Only lpc has one (`lpc.quote.all-sins-then-are-forgiven-to-them`).
 
 ## What the texts themselves link
 
@@ -36,3 +36,6 @@ Visitors ask this from dread. The Facilitator rules decide who answers. These ar
 | rzg | John Calvin, Institutes III.3.22 | `calvin_institutes-christian-religion-vol2_beveridge1845.txt` 8380-8385 | direct | W2-rzg-002 |
 | witt | Martin Luther, Argument in Defense of All the Articles, on Article 37 | `luther_works-v3-selected_various1930.txt` 6071-6078 | complementary | W2-witt-001 |
 | meth | John Wesley, Journal, 21 July 1767, account of Katherine Murray | `wesley-j_journal-v5_curnock1909.txt` 12011-12015 | complementary | W2-meth-002 |
+| gallic | John Cassian, Conferences XX.7 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 44195-44201 | complementary | W2-gallic-013 |
+| syr | Aphrahat, Demonstration VII, On the Penitents, 8 | `aphrahat_demonstrations-2-7_hallock1932.txt` 45-45 | direct | W2-syr-016 |
+| desert | John Cassian, Conferences XX.7 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 44195-44201 | complementary | W2-desert-015 |

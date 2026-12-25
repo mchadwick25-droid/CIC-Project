@@ -1,27 +1,37 @@
 {
  "workstream": "W2",
- "updated_utc": "2026-12-25T06:13:00Z",
+ "updated_utc": "2026-12-25T06:41:51Z",
  "done": [
   "October baseline and record/text diff",
-  "144 passages read in context and proposed, 21 worlds",
+  "275 passages read in context and proposed, 21 worlds",
   "coverage inventory (2,730 rows)",
   "ten research entries",
   "acquisition priorities (26 sources)",
-  "14 findings and 36 confirmed October citations",
-  "second reading round"
+  "17 findings and 53 confirmed October citations",
+  "October searches run again with a tolerant matcher",
+  "218 held rows resolved, each with a result",
+  "W2-F01 and the ijc mapping corrected"
  ],
  "in_progress": [],
  "remaining": [
-  "218 held rows in built worlds have no passage read",
+  "30 of the 40 no-answer rows were searched, not read through",
   "unbuilt worlds beyond a few passages each are script-screened only",
   "texts not in English were not searched"
  ],
  "blockers": [],
  "counts": {
-  "source_verified_passages": 144,
-  "inventory_rows_source_verified": 195,
-  "inventory_rows_screened": 976,
-  "inventory_rows_not_examined": 1559
+  "source_verified_passages": 275,
+  "rows_resolved": 218,
+  "rows_answered": 87,
+  "rows_not_answered": 40,
+  "rows_partly_answered": 43,
+  "rows_held_for_ruling": 12,
+  "rows_modern_question": 32,
+  "rows_needs_translation": 1,
+  "rows_needs_mapping": 3,
+  "inventory_rows_not_examined": 1409,
+  "inventory_rows_source_verified": 345,
+  "inventory_rows_screened": 976
  },
  "paths": [
   "SUMMARY.md",
@@ -43,6 +53,13 @@
   "research-entries/R08-magic-charms-and-amulets.md",
   "research-entries/R09-soldiers-and-war.md",
   "research-entries/R10-fire-after-death.md",
-  "research-entries/README.md"
+  "research-entries/README.md",
+  "row-resolutions.csv",
+  "row-resolutions.md",
+  "tolerant-search/README.md",
+  "tolerant-search/cells-with-more-hits.csv",
+  "tolerant-search/files-with-first-hits.csv",
+  "tolerant-search/terms.py",
+  "tolerant-search/tolerant_search.py"
  ]
 }
