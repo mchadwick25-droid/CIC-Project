@@ -17,6 +17,7 @@
   - W4b, seed 20261232 on `24e945a5`, now numbered 009, 028, 030, 032, 047, 052, 057, 058, 060, 066, 070; then seed 20261234 on `df954cac`: 002, 018, 034, 081, 090, 093, 096, 103, 104, 105.
 - **W4b renumbered its findings at `df954cac`.** All W4b verdicts now use the new numbers. Seven older ones keep the old number in `earlier_id`; only 022 changed (now 023).
 - **W1a fault rate, seed 20261230:** 20 records marked correct and 15 marked faulty, drawn from records outside its first pass. One of the 20 touched a record under blind review; `syr.dw.unsettled` replaced it (seed 20261231). For the 20 I compared the main claims with the cited lines, not every sentence.
+- **W1b fault rates, seed 20261235:** 12 records marked correct and 12 marked faulty in don, 8 and 8 in lpc and gallic. The "correct" pool is `examined-correct.jsonl` less anything with a finding or an earlier control. For these I compared the whole record with the cited lines, but reopened other passages only where something looked doubtful. Every finding on the sampled faulty records now has a verdict, minors included.
 - **W4b stories marked clean, second draw:** seed 20261233, eight from 44 with no finding and no earlier control.
 - **Worker controls:** seed 20261225, three from each `examined-correct.jsonl` (12).
 - **Unflagged W1 records:** seed 20261225, three from each W1 worker, each from a different world, among stories, witnesses, demonstrations and limits that no finding, control or candidate names (9). Blind-review records were excluded.

@@ -1,26 +1,37 @@
 # Independent review: summary
 
-Reviewed at W1a `0fd77af3`, W1b `9a7e582d`, W1c `1e136645`, W4 `607f76f1`, W4b `df954cac`. W3 is not covered. A second reviewer has W2, W4c and the rest of W1c. Nothing here is approved.
+Reviewed at W1a `0fd77af3`, W1b `9a7e582d`, W1c `1e136645`, W4 `607f76f1`, W4b `df954cac`. W3 is not covered. A second reviewer has W2, W4c and the rest of W1c; a third now has W4b's newer work. Nothing here is approved.
 
-**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 299 findings: all 89 graded blocking, all or most majors in W1a, W1b and W4, half of W4b's and a sample of W1c's. One is a false alarm (W1a-044, now withdrawn). One could not be settled (W4-036).
+**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 311 findings: all 89 graded blocking, all or most majors in W1a, W1b and W4, half of W4b's and a sample of W1c's. One is a false alarm (W1a-044, now withdrawn). One could not be settled (W4-036).
 
 | Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled | Not a defect |
 |---|---|---|---|---|---|---|
 | W1a (syr, alx, desert, cappadocian) | 106 | 81 | 19 | 5 | 0 | 1 |
-| W1b (lpc, don, gallic) | 89 | 74 | 12 | 3 | 0 | 0 |
+| W1b (lpc, don, gallic) | 101 | 86 | 12 | 3 | 0 | 0 |
 | W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 | 0 |
 | W4 (Church Family Tree) | 31 | 27 | 2 | 1 | 1 | 0 |
 | W4b (stories, eras 1 to 5) | 39 | 33 | 5 | 1 | 0 | 0 |
 
 W1c-041 and W1a-138 needed both a lower grade and a text change; each is counted once, under text.
 
-## Does W1a's "one in five" stand?
+## Do the fault rates stand?
+
+### W1a: about one in five
 
 **Yes, as a count of records with any fault, and as a floor.** W1a now gives 65 of 314 (21%).
 
 - **15 records it marked faulty:** all 15 faults are real. I would grade three of them lower.
 - **20 it marked correct:** the main claim holds in all 20. None has a serious fault. Five have a small one, and three of those are stale notes that W1a counts as faults in other records.
 - **So it is not a rate of serious error.** About half of these faults are minor. Serious ones are nearer one record in ten (30 of the 53 records listed since my first pass are graded blocking or major). If small faults are counted the same way everywhere, the total is well above one in five, but 20 records are too few to give a number.
+
+### W1b: don 98 of 153, lpc 21 of 102, gallic 34 of 156
+
+**The don figure reflects real faults, not strict grading. But it counts the same mistakes many times.**
+
+- All 12 faulty don records I sampled have a real fault. So do all eight each in lpc and gallic.
+- The 98 come from 42 separate mistakes. 33 of those are blocking or major, so the world does need work. Say "42 mistakes, repeated across 98 records", not "two thirds of the world is wrong". Many repeats are one clause.
+- The count is not inflated by harshness. Of 12 don records marked correct, three have a small fault, and two of those repeat mistakes W1b counted elsewhere (`don.gravity.circumcellion-agonistici`, `don.demo.bagai-unresolved`). They need the same fixes.
+- Marked correct in lpc: one of eight has a small fault. In gallic: none of eight, though all eight drawn are term records, which rest mostly on quotations.
 
 ## What Mark can rely on most
 
@@ -50,7 +61,7 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 
 ## Faults in the replacement texts
 
-- **W1a corrected 17 texts after review** and I rechecked them. All are answered. W1a-040 still has a stale note saying no edition of the sayings is held. Three wait on the date of the Teaching of the Apostles (W1a-018, 071, 072).
+- **W1a corrected 17 texts after review** and I rechecked them. All are answered. W1a-040 still has a stale note saying no edition of the sayings is held. On W1a-051 I accept the wider years, with one change: "though not against them" is a new untested claim. Three wait on the date of the Teaching of the Apostles (W1a-018, 071, 072).
 - **Must not be used as they stand:** W1a-138 (above). W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
 - **Wrong detail in the new wording:** W4b-039 (the man was a bishop, not a cleric), W4b-030 (Aba taught in Arzon, not Nisibis), W4b-096 (nobody "sent" the metropolitan), W1a-123 (the letter "may" speak of Gregory), W1b-106 (not "his" faithful).
 - **A report told as plain fact:** W1b-104 and 105. Name Augustine.
