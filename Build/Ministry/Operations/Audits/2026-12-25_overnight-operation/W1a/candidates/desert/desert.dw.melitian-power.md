@@ -36,10 +36,10 @@ text: There was another community near us, holding to a different bishop after a
   at least in the writing we left. They are named only to be refused, never engaged as fellow participants.
   That silence may itself have been a judgment. We cannot say whether their daily life looked like ours.
   So far as we can tell, we did not give them the recognition we gave each other. And some of us did use
-  force, though not against them. Around the year 415 about five hundred monks came down from Nitria to
-  Alexandria to fight for Bishop Cyril. They surrounded the governor Orestes and called him a pagan. One
-  of them, Ammonius, threw a stone that cut his head. The governor had Ammonius tortured, and he died.
-  Cyril called him a martyr. The more sober Christians, the historian Socrates says, did not agree.
+  force, in another quarrel. Around the year 415 about five hundred monks came down from Nitria to Alexandria
+  to fight for Bishop Cyril. They surrounded the governor Orestes and called him a pagan. One of them,
+  Ammonius, threw a stone that cut his head. The governor had Ammonius tortured, and he died. Cyril called
+  him a martyr. The more sober Christians, the historian Socrates says, did not agree.
 positions:
 - "we refused Melitian ascetics recognition as fellow participants in the same formation logic"
 - "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down. It does not show as active persecution in anything we wrote"

@@ -93,7 +93,7 @@ SPECS = {
   'add_sources': [S(CO, 'Conference XXI.8-10 (npnf211 lines 44789-44950)')]},
 
 'desert.dw.melitian-power': {
-  'edit': {'text': [("So far as we can tell, we did not give them the recognition we gave each other.", "So far as we can tell, we did not give them the recognition we gave each other. And some of us did use force, though not against them. Around the year 415 about five hundred monks came down from Nitria to Alexandria to fight for Bishop Cyril. They surrounded the governor Orestes and called him a pagan. One of them, Ammonius, threw a stone that cut his head. The governor had Ammonius tortured, and he died. Cyril called him a martyr. The more sober Christians, the historian Socrates says, did not agree.")]},
+  'edit': {'text': [("So far as we can tell, we did not give them the recognition we gave each other.", "So far as we can tell, we did not give them the recognition we gave each other. And some of us did use force, in another quarrel. Around the year 415 about five hundred monks came down from Nitria to Alexandria to fight for Bishop Cyril. They surrounded the governor Orestes and called him a pagan. One of them, Ammonius, threw a stone that cut his head. The governor had Ammonius tortured, and he died. Cyril called him a martyr. The more sober Christians, the historian Socrates says, did not agree.")]},
   'add_sources': [S('socrates-historia-ecclesiastica', 'VII.14 (npnf202 lines 19483-19520: the monks of Nitria and the prefect Orestes)')],
   'note': {'means': "Monks of Antony's communion refused Melitian ascetics recognition; and about 415, Socrates says, some five hundred monks of Nitria attacked the governor Orestes for Bishop Cyril's sake.", 'years': {'from': 330, 'to': 415}}},
 

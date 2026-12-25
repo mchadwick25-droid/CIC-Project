@@ -47,7 +47,7 @@ The reviewer agreed that the fault is real in 105 of the 106 findings it checked
 - **Withdrawn: W1a-044** (Desert, outsiders condemned). It rested only on the Macarian homilies, which this world's own source record gives to a neighboring milieu. Half of W1a-039 and half of W1a-040 fell for the same reason. The old draft is in `withdrawn/`.
 - **On hold: W1a-018, 071 and 072**, until the date of the Teaching of the Apostles is checked. The drafts for 071 and 072 are in `on-hold/`. The draft for 018 no longer uses that text.
 - **Regraded:** W1a-041, 057, 137 and 138 are major, not blocking. W1a-092, 110 and 115 are minor.
-- **Two views kept: W1a-051.** The event is about 415 and the record covered 330 to 360. I widened the years; the other choice is a new record.
+- **Years widened: W1a-051.** The event is about 415 and the record covered 330 to 360. The reviewer accepts the wider years.
 - **Source fit:** where a silence is disproved by a work the world's records do not already cite, the `source_fit` field says why it belongs. One needs a decision: Palladius's *Dialogue* (W1a-118) is mapped to other worlds, not to Desert.
 
 ## Most serious findings (13 blocking, with the major ones closest to them)
