@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf208-basil-letters-select-works/the-hexaemeron",
+ "file": "npnf208_basil-letters-select-works.xml",
+ "title": "The Hexaemeron: nine sermons on the six days of creation (Basil of Caesarea)",
+ "row_ids": [
+  "npnf208_basil-letters-select-works--the-hexaemeron"
+ ],
+ "work_lines": [
+  15073,
+  22097
+ ],
+ "in_brief": "Basil's nine sermons on the creation account in Genesis, preached to a congregation that included working people. He mostly reads the text plainly, draws on the science of his day, argues with philosophers, astrologers, Jews and others, and turns creatures into moral lessons.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents the Hexaemeron as nine homilies preached by Basil on the opening chapters of Genesis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15083,
+     "words": "The Hexæmeron is the title of nine"
+    },
+    {
+     "line": 15084,
+     "words": "homilies delivered by St. Basil on the cosmogony"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says it is quite uncertain when, and where, the homilies were delivered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15085,
+     "words": "they were delivered is quite"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Basil says many artisans in mechanical trades are crowding round him, whose day's labour hardly maintains them, so he shortens his sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17088,
+     "words": "I know that many artisans, belonging to mechanical"
+    },
+    {
+     "line": 17089,
+     "words": "labour hardly"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are Lenten sermons, the editor says, given at morning and evening services. Basil speaks of giving food in the morning and joy in the evening.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15086,
+     "words": "They are Lenten sermons, delivered at both the morning"
+    },
+    {
+     "line": 17073,
+     "words": "of this day, and divided the narrative so as to give you food for"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The editor thinks the homilies were preached without a written text, pointing to words in Homily VIII and to their unwritten style.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15089,
+     "words": "have confirmed the opinion that they were preached extempore"
+    },
+    {
+     "line": 15096,
+     "words": "shews signs of being an unwritten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermons work through the creation account for a congregation; Basil says his only object is to make all he says build up the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20396,
+     "words": "object, to make all I say turn to the edification of the Church"
+    },
+    {
+     "line": 17883,
+     "words": "their soul; may they by careful meditation inwardly digest"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "In Homily IX Basil rejects readers who turn animals and plants into allegories and says he takes them in the literal sense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21345,
+     "words": "I know the laws of allegory, though"
+    },
+    {
+     "line": 21352,
+     "words": "For me grass is grass"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His literal reading here is not all of Basil: the editor notes that he studied Origen and uses allegory when he thinks fit, as in other works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4828,
+     "words": "But he was a student of Origen, and he well knows"
+    },
+    {
+     "line": 4854,
+     "words": "is an elaborate allegorisation of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor says Basil reads Genesis in the light of the science of his age. Basil himself argues against Greek philosophers' accounts of nature.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15195,
+     "words": "reads the Book of Genesis in the light of the scientific knowledge"
+    },
+    {
+     "line": 15270,
+     "words": "philosophers of Greece have made much ado to explain nature"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the Spirit moving on the waters, Basil says his explanation is not his own but that of a Syrian, whom he does not name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16728,
+     "words": "about to give you is not an original one, but that of a"
+    },
+    {
+     "line": 16734,
+     "words": "He said, then, that the Syriac word"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Who the Syrian was is disputed: the editor's note says Tillemont takes him for Eusebius of Samosata, while the Benedictine note prefers Ephrem.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16729,
+     "words": "understands Eusebius of Samosata. The Ben. note prefers Ephrem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Basil's brother Gregory wrote his own Hexaemeron and praised this one highly; the editor calls Ambrose's work of the same name an imitation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15118,
+     "words": "own Hexæmeron"
+    },
+    {
+     "line": 15123,
+     "words": "The Hexæmeron of Ambrose is rather an"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor notes that the ninth homily ends abruptly. Some other sermons on creation printed among Basil's works are not considered genuine by several scholars.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4759,
+     "words": "here. It may, however, be noted that the Ninth Homily ends"
+    },
+    {
+     "line": 4771,
+     "words": "but not considered genuine by Tillemont, Maran, Garnier, Ceillier"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The homilies were preached in Greek; this English is made from the Benedictine edition printed by Migne in his Greek Fathers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "The edition used has been that of the Benedictine"
+    },
+    {
+     "line": 8207,
+     "words": "Migne, in the Patrologia Græca"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Blomfield Jackson's translation with notes, in Nicene and Post-Nicene Fathers, second series, volume 8; its preface knew of no earlier English version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 476,
+     "words": "The Rev. Blomfield Jackson"
+    },
+    {
+     "line": 500,
+     "words": "have portions of the Letters , but I am not aware of an English"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Homily IX speaks of Jews in harshly hostile terms while arguing that 'Let us make man' is said to the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22023,
+     "words": "the Jews, race hostile to truth, when they find themselves pressed"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's introduction to the Hexaemeron, lines 15075-15200, and the openings of Homilies I and III"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The world had a beginning and will end",
+   "ref": "Homily I, sections 2-3",
+   "lines": [
+    15263,
+    15400
+   ],
+   "anchor": {
+    "line": 15362,
+    "words": "do not vainly imagine to yourselves that the world has neither"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Against philosophers who made the world eternal or ruled by chance, Basil argues that Genesis names a Creator, a beginning and therefore an end.",
+   "limit": "A preacher's argument against views as he sums them up, using the geometry and astronomy of his time."
+  },
+  {
+   "id": "p2",
+   "label": "The Spirit upon the waters",
+   "ref": "Homily II, section 6",
+   "lines": [
+    16713,
+    16800
+   ],
+   "anchor": {
+    "line": 16728,
+    "words": "about to give you is not an original one, but that of a"
+   },
+   "speaker": "Basil, passing on an unnamed Syrian's explanation",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Basil takes the spirit on the waters to be the Holy Spirit, and relays that the Syriac word means cherishing, as a bird broods over eggs.",
+   "limit": "One interpretation, credited to someone unnamed; it says nothing firm about who the Syrian was."
+  },
+  {
+   "id": "p3",
+   "label": "Artisans between work and sermon",
+   "ref": "Homily III, section 1",
+   "lines": [
+    17068,
+    17102
+   ],
+   "anchor": {
+    "line": 17088,
+    "words": "I know that many artisans, belonging to mechanical"
+   },
+   "speaker": "Basil, to the congregation",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Working people dependent on daily labour crowd round the preacher, who keeps the sermon short and promises that time given to God is repaid.",
+   "limit": "One gathering as the preacher sees it; it does not tell us who made up the whole church."
+  },
+  {
+   "id": "p4",
+   "label": "Against the casting of horoscopes",
+   "ref": "Homily VI, sections 5-7",
+   "lines": [
+    19226,
+    19410
+   ],
+   "anchor": {
+    "line": 19403,
+    "words": "As for us Christians, we shall see"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C4.S3",
+    "C13.S6"
+   ],
+   "establishes": "Basil attacks astrology: birth moments cannot be measured so finely, and fate would destroy free action, reward and punishment.",
+   "limit": "An argument against astrologers as he describes them; it shows the preacher's concern, not how many hearers consulted them."
+  },
+  {
+   "id": "p5",
+   "label": "Wives and husbands, and the lamprey lesson",
+   "ref": "Homily VII, sections 5-6",
+   "lines": [
+    20346,
+    20400
+   ],
+   "anchor": {
+    "line": 20381,
+    "words": "this mean? However hard, however fierce a husband may be, the"
+   },
+   "speaker": "Basil, to married hearers",
+   "questions": [
+    "C8.S8",
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "He tells a wife to bear even a husband who strikes her and not break the union, then tells husbands to put away brutality.",
+   "limit": "One preacher's counsel, drawn from an animal story of his day. It must not be passed on as advice to anyone at risk."
+  },
+  {
+   "id": "p6",
+   "label": "Why he keeps them: dice after church",
+   "ref": "Homily VIII, section 8",
+   "lines": [
+    21246,
+    21324
+   ],
+   "anchor": {
+    "line": 21269,
+    "words": "you go, and if I dismiss this assembly, some will run to the dice"
+   },
+   "speaker": "Basil, to the congregation",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Basil says that if dismissed some hearers will run to dice, with quarrels and lost money, and offers Scripture as better riches.",
+   "limit": "A preacher's warning about some hearers, coloured by his disapproval."
+  },
+  {
+   "id": "p7",
+   "label": "Grass is grass",
+   "ref": "Homily IX, section 1",
+   "lines": [
+    21345,
+    21412
+   ],
+   "anchor": {
+    "line": 21352,
+    "words": "For me grass is grass"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C5.S2b",
+    "C5.S2a"
+   ],
+   "establishes": "Basil refuses allegory for the creatures of Genesis, takes them literally, and says Scripture is ordered to perfect souls rather than to settle the earth's shape.",
+   "limit": "His stance in these sermons; the volume's editor notes he uses allegory elsewhere."
+  },
+  {
+   "id": "p8",
+   "label": "\"Let us make man\"",
+   "ref": "Homily IX, section 6",
+   "lines": [
+    21991,
+    22095
+   ],
+   "anchor": {
+    "line": 21996,
+    "words": "Where is the Jew"
+   },
+   "speaker": "Basil, answering Jews and Anomoeans as he presents them",
+   "questions": [
+    "C11.S1",
+    "C5.S2d",
+    "C2.S3"
+   ],
+   "establishes": "Basil reads the plural as the Father speaking to the Son, against a Jewish reading that angels are addressed, and against those calling the Son unlike.",
+   "limit": "Polemic with hostile language about Jews; the opposing reading reaches us only through his attack. He leaves the image of God for later."
+  }
+ ]
+}

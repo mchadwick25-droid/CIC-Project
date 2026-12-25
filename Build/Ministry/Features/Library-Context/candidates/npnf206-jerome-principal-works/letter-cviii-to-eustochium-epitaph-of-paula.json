@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/letter-cviii-to-eustochium-epitaph-of-paula",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Letter 108 to Eustochium: a memorial of Paula",
+ "row_ids": [
+  "npnf206_jerome-principal-works--letter-cviii-to-eustochium-epitaph-of-paula"
+ ],
+ "work_lines": [
+  20791,
+  22241
+ ],
+ "in_brief": "Jerome's long memorial of Paula, dated by the edition to 404, written to comfort her daughter. It tells of her giving, pilgrimage, life in Bethlehem, study, illnesses, death and funeral, as a devoted companion's account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome writes as Paula's companion and teacher. He says he dictated the piece over two nights because he could not write it with his own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22179,
+     "words": "I have spent the labour of two nights in dictating"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the letter to 404. The letter itself says Paula was buried in the sixth consulship of Honorius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20807,
+     "words": "The date of the letter is 404"
+    },
+    {
+     "line": 22236,
+     "words": "Kalends, in the sixth consulship of the Emperor Honorius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is written for Paula's daughter Eustochium, to comfort her, and Jerome also turns to a general reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20865,
+     "words": "her daughter Eustochium"
+    },
+    {
+     "line": 20860,
+     "words": "Would you know all her virtues,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jerome writes because Paula has died. He calls the piece a sketch made for Eustochium's comfort and ends with the inscriptions he composed for her tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20865,
+     "words": "her daughter Eustochium"
+    },
+    {
+     "line": 22193,
+     "words": "And I have cut an inscription on your tomb, which I here"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Jerome says he is writing a memoir and not a panegyric, and he records what he regards as her faults, above all severity to herself and overpowering grief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21817,
+     "words": "that I am writing a memoir and not a"
+    },
+    {
+     "line": 21770,
+     "words": "I admit that in this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is a devoted friend's account. Jerome swears he does not flatter, and calls on Jesus to witness that he tells the truth about her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21415,
+     "words": "and in setting forth this I call"
+    },
+    {
+     "line": 21813,
+     "words": "The careful reader may say that my words are an"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "It holds Paula up as a model of holiness, so its praise, numbers and wonders reach us through an admirer who shared her way of life.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20860,
+     "words": "Would you know all her virtues,"
+    },
+    {
+     "line": 21820,
+     "words": "feelings and the passionate regret of us her brothers and sisters, who"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Jerome says Paula and Eustochium read the Old and New Testaments under his guidance, and that he first refused out of modesty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22008,
+     "words": "guidance. Out of modesty I at first refused compliance, but as she"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The letter is woven with scripture quotations, including many that Jerome reports Paula saying during illness, loss and envy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21616,
+     "words": "In her frequent sicknesses and infirmities she used"
+    },
+    {
+     "line": 21682,
+     "words": "them she used as God"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Fremantle discusses Jerome as a writer of notably pure Latin, so the English here is a translation of a Latin author.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2083,
+     "words": "His Latinity is"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The edition's headnote calls it one of Jerome's longest letters and summarises it: Paula's birth and conversion, journey to the East, life at Bethlehem, and death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20796,
+     "words": "This, one of the longest of Jerome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's headnote and the letter, lines 20791-22240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Leaving her children to go east",
+   "ref": "Letter 108.6",
+   "lines": [
+    20949,
+    20994
+   ],
+   "anchor": {
+    "line": 20976,
+    "words": "eyes were dry as she turned them heavenwards; and"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S6",
+    "C8.S5"
+   ],
+   "establishes": "Paula sailed for the East leaving children on the shore, one still small; Jerome praises her love of God as overcoming a mother's love, while saying her heart was torn.",
+   "limit": "An admirer's telling that presents the parting as victory. The children's own view is not given beyond their gestures."
+  },
+  {
+   "id": "p2",
+   "label": "At the Cross and the tomb in Jerusalem",
+   "ref": "Letter 108.9",
+   "lines": [
+    21083,
+    21124
+   ],
+   "anchor": {
+    "line": 21098,
+    "words": "eager to visit the rest. Before the Cross she threw herself down in"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "Paula refused official lodging for a humble cell, prostrated herself before the Cross, kissed the tomb's stone and was shown the scourging column and the place of Pentecost.",
+   "limit": "One pilgrim's devotion as Jerome describes it. The identifications of sites are what was shown to her."
+  },
+  {
+   "id": "p3",
+   "label": "Demons at the tombs of the prophets",
+   "ref": "Letter 108.13",
+   "lines": [
+    21336,
+    21349
+   ],
+   "anchor": {
+    "line": 21340,
+    "words": "the marvels she beheld; for she saw demons screaming under different"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C13.S2",
+    "C13.S5"
+   ],
+   "establishes": "At Sebaste, by the tombs of Elisha, Obadiah and John the Baptist, Paula saw people possessed, crying out and contorted, and wept and prayed for them.",
+   "limit": "A wonder reported by Jerome in praise of Paula. It shows what such a writer expected at saints' tombs."
+  },
+  {
+   "id": "p4",
+   "label": "Austerity and giving on borrowed money",
+   "ref": "Letter 108.15-16",
+   "lines": [
+    21424,
+    21499
+   ],
+   "anchor": {
+    "line": 21457,
+    "words": "anxious was she to turn no needy person away that she borrowed money at"
+   },
+   "speaker": "Jerome, quoting Paula",
+   "questions": [
+    "C10.S2",
+    "C8.S5"
+   ],
+   "establishes": "Paula slept on the hard ground, wept over small faults, and borrowed at interest to give alms. Jerome says he rebuked her; she kept on and left Eustochium in heavy debt.",
+   "limit": "One wealthy woman's practice, which her own teacher thought excessive. It is not a rule for ordinary believers."
+  },
+  {
+   "id": "p5",
+   "label": "Life in Paula's monasteries",
+   "ref": "Letter 108.20",
+   "lines": [
+    21691,
+    21765
+   ],
+   "anchor": {
+    "line": 21710,
+    "words": "and ninth hours, at evening, and at midnight they recited the psalter"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S1",
+    "C7.S3",
+    "C10.S7",
+    "C12.S1"
+   ],
+   "establishes": "Three companies of women of differing rank worked apart and prayed together, recited the psalter at set hours, learned scripture daily, dressed alike, owned nothing and faced discipline.",
+   "limit": "One community's order, described by an admirer. It is not a description of all monasteries or of women's lives generally."
+  },
+  {
+   "id": "p6",
+   "label": "A questioner, the resurrection body and infants",
+   "ref": "Letter 108.23-25",
+   "lines": [
+    21853,
+    21986
+   ],
+   "anchor": {
+    "line": 21894,
+    "words": "from your premises. If the woman shall not rise again as a woman nor"
+   },
+   "speaker": "Jerome, reporting a teacher he calls a heretic",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "A man asks Paula about infants, resurrection ages and sexes; Jerome argues the same body and sex rise, without marriage, and leaves the infant question to God's judgments.",
+   "limit": "Jerome's account of his own debate, with the opponent's replies as he gives them. The man is not named."
+  },
+  {
+   "id": "p7",
+   "label": "Paula's study of scripture and Hebrew",
+   "ref": "Letter 108.26-27",
+   "lines": [
+    21997,
+    22028
+   ],
+   "anchor": {
+    "line": 22019,
+    "words": "succeeded so well that she could chant the psalms in Hebrew and could"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S1",
+    "C5.S6b"
+   ],
+   "establishes": "Paula knew scripture by heart, sought its spiritual meaning, pressed Jerome with questions and learned Hebrew well enough to chant the psalms in it.",
+   "limit": "A highly educated, high-born woman; it does not show what other women could read. It is Jerome's praise of his pupil."
+  },
+  {
+   "id": "p8",
+   "label": "Her death and funeral",
+   "ref": "Letter 108.29-30",
+   "lines": [
+    22079,
+    22140
+   ],
+   "anchor": {
+    "line": 22112,
+    "words": "No weeping or lamentation followed her death, such"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Paula died repeating psalms and signing her lips with the cross. Bishops carried her, psalms were sung in several languages, and widows and the poor showed the garments she gave.",
+   "limit": "An eyewitness's account of one celebrated funeral, shaped as a holy death. It is not the ordinary burial of the poor."
+  }
+ ]
+}

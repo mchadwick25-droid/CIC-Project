@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/prefaces-to-jerome-s-early-works-the-vulgate-old-testament-a",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's prefaces to his translations and commentaries",
+ "row_ids": [
+  "npnf206_jerome-principal-works--prefaces-to-jerome-s-early-works-the-vulgate-old-testament-a"
+ ],
+ "work_lines": [
+  46156,
+  48232
+ ],
+ "in_brief": "The 1892 edition's selection of Jerome's prefaces, with editorial summaries. In them he addresses friends and patrons, explains his translating from Greek and Hebrew, names earlier writers he draws on, and attacks his critics.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "This section is a selection: Jerome's prefaces stand beside the editor's introductions and summaries, so check whose words a sentence is.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46178,
+     "words": "We have had to make a selection, not only from want of"
+    },
+    {
+     "line": 46184,
+     "words": "it gives facts or interpretations which are well known or of no"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prefaces quoted are Jerome's own, written in the first person for his translations and commentaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46165,
+     "words": "The Prefaces to Jerome’s works have in many cases"
+    },
+    {
+     "line": 46182,
+     "words": "all which bears on the better understanding of the life"
+    },
+    {
+     "line": 46221,
+     "words": "It has long been the practice of learned men to"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates them across many years: the Chronicle translation to 381–82, the Gospels preface to 383, Old Testament translation to about 391–404, and the last commentary, on Jeremiah, to after 418.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 46208,
+     "words": "translated by Jerome in the years 381–82, at Constantinople,"
+    },
+    {
+     "line": 46629,
+     "words": "Damasus, a.d. 383."
+    },
+    {
+     "line": 46739,
+     "words": "Bethlehem, and was begun about"
+    },
+    {
+     "line": 47460,
+     "words": "Jeremiah. Commenced after the death of Eustochium in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "They are addressed to particular people, among them Pope Damasus, Paula and Eustochium, Chromatius and Heliodorus, and Pammachius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46343,
+     "words": "Jerome to the most holy Pope Damasus:"
+    },
+    {
+     "line": 47401,
+     "words": "The Preface is to Chromatius and Heliodorus."
+    },
+    {
+     "line": 48132,
+     "words": "Eustochium, her daughter, who are never weary;"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Many answer a request from friends or a patron, and many defend the work against critics of Jerome's new translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46631,
+     "words": "You urge me to revise the old Latin version, and, as it"
+    },
+    {
+     "line": 47012,
+     "words": "he added was deficient in the older version. My detractors must"
+    },
+    {
+     "line": 46943,
+     "words": "shields of your prayers the mad dogs who bark and rage against me, and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are prefaces: short statements set before a translation or commentary, on method, sources, opponents and the circumstances of the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46188,
+     "words": "The Prefaces fall under three heads: 1st. Those prefixed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Jerome writes as a translator who has studied Hebrew and holds that Latin copies are badly corrupted and need correcting from the Greek or Hebrew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46649,
+     "words": "for there are almost as many forms of texts as there are"
+    },
+    {
+     "line": 47073,
+     "words": "standard of the cross on my brow, and am zealous to recover what is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Jerome wrote these in Latin, translating into Latin from Greek, Hebrew and Aramaic, which the text calls Chaldee.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47082,
+     "words": "translate both the Greek versions of the Seventy, and the Hebrew which"
+    },
+    {
+     "line": 47404,
+     "words": "Inasmuch as the Chaldee is closely allied to the Hebrew, I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English of the Nicene and Post-Nicene Fathers: W. H. Fremantle's revision of a first draft by G. Lewis and W. G. Martley, preface dated 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Jerome says his commentaries draw on earlier writers, often Greek, and that readers may choose among the opinions he reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47890,
+     "words": "different writers, the authors’ names being either expressed or"
+    },
+    {
+     "line": 47523,
+     "words": "Alexandria, and of the Latins, Hilary, Victorinus, and Fortunatianus;"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The prefaces attack critics and opponents, including Rufinus, Jovinian and Pelagius, in harsh personal language; they give Jerome's side of these quarrels.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47852,
+     "words": "a bitter allusion to Rufinus"
+    },
+    {
+     "line": 47932,
+     "words": "devil, who once spoke through Jovinianus,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor's introduction to the Jeremiah commentary prints its dates as 317 to 319; his own list puts it in 419, so the printed figures are wrong.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47875,
+     "words": "did not live to finish it. It was written between the years 317 and"
+    },
+    {
+     "line": 47462,
+     "words": "stops short at chapter xxxii., was therefore written in"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Revising the Latin Gospels at Damasus' request",
+   "ref": "Preface to the Four Gospels",
+   "lines": [
+    46624,
+    46720
+   ],
+   "anchor": {
+    "line": 46631,
+    "words": "You urge me to revise the old Latin version, and, as it"
+   },
+   "speaker": "Jerome, to Damasus",
+   "questions": [
+    "C5.S6",
+    "C5.S3",
+    "C6.S2"
+   ],
+   "establishes": "Jerome describes many differing Latin copies, fears being called a forger, and says he revised the Gospels from early Greek manuscripts, changing only where the meaning differed.",
+   "limit": "His own account of method, addressed to the bishop of Rome who asked for the work; it concerns the Gospels only."
+  },
+  {
+   "id": "p2",
+   "label": "The books of the Old Testament and those outside the canon",
+   "ref": "Preface to Samuel and Kings ('Helmeted Preface')",
+   "lines": [
+    46807,
+    46948
+   ],
+   "anchor": {
+    "line": 46908,
+    "words": "This preface to the Scriptures may serve as a"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "Counts twenty-two books after the Hebrew, noting some reckon twenty-four, and places Wisdom, Sirach, Judith, Tobit and the Shepherd outside the canon.",
+   "limit": "Jerome's own position, argued against critics; it does not show what all churches of his time read or accepted."
+  },
+  {
+   "id": "p3",
+   "label": "Books read for edification but not for doctrine",
+   "ref": "Preface to Proverbs, Ecclesiastes and Song of Songs",
+   "lines": [
+    47134,
+    47148
+   ],
+   "anchor": {
+    "line": 47138,
+    "words": "As, then, the Church reads Judith, Tobit, and the books"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "Says the Church reads Judith, Tobit and Maccabees without counting them canonical, and applies the same to Wisdom and Sirach.",
+   "limit": "A short statement by one translator about church reading; other writers and churches may have judged differently."
+  },
+  {
+   "id": "p4",
+   "label": "Learning Chaldee for Daniel, and the additions to it",
+   "ref": "Preface to Daniel",
+   "lines": [
+    47184,
+    47272
+   ],
+   "anchor": {
+    "line": 47211,
+    "words": "you how hard it is to master the book of Daniel, which in Hebrew"
+   },
+   "speaker": "Jerome, reporting also a Jewish teacher's mockery",
+   "questions": [
+    "C5.S1",
+    "C5.S6"
+   ],
+   "establishes": "Explains his struggle with the language, and why Susanna, the hymn of the three youths and Bel and the Dragon are put in a marked appendix.",
+   "limit": "The mockery of Susanna is a teacher's view that Jerome reports and leaves the reader to judge."
+  },
+  {
+   "id": "p5",
+   "label": "Who wrote the four Gospels",
+   "ref": "Preface to the Commentary on Matthew",
+   "lines": [
+    47484,
+    47515
+   ],
+   "anchor": {
+    "line": 47484,
+    "words": "The first evangelist is Matthew, the publican, who was"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C1.S7"
+   ],
+   "establishes": "Gives the four evangelists in order, with Matthew writing in Hebrew, Mark relating Peter's preaching, Luke what he had heard, and John writing against early heresies.",
+   "limit": "Jerome's statement of the tradition known to him around 398; it is not evidence from the Gospel writers' own time."
+  },
+  {
+   "id": "p6",
+   "label": "Marcella, a student of Scripture who tested her teacher",
+   "ref": "Preface to Galatians, Book I",
+   "lines": [
+    47601,
+    47625
+   ],
+   "anchor": {
+    "line": 47612,
+    "words": "how she rises superior to her sex"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Praises Marcella for constant questions on Scripture and for weighing answers by reason, not authority; he says she rose above her sex.",
+   "limit": "A man's praise, not her own words; calling her superior to her sex shows his assumption about women too."
+  },
+  {
+   "id": "p7",
+   "label": "Preachers who play for applause",
+   "ref": "Preface to Galatians, Book III",
+   "lines": [
+    47713,
+    47732
+   ],
+   "anchor": {
+    "line": 47724,
+    "words": "to kindle the applause of the bystanders;"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Complains that even in churches, listeners now expect showy rhetoric and the simplicity of the apostles is neglected.",
+   "limit": "A critic's complaint, set against his own plain style; it does not describe every preacher."
+  },
+  {
+   "id": "p8",
+   "label": "Refugees from the sack of Rome arrive at Bethlehem",
+   "ref": "Prefaces to Ezekiel, Books I, III and VII",
+   "lines": [
+    47968,
+    48056
+   ],
+   "anchor": {
+    "line": 48013,
+    "words": "be receiving in this holy Bethlehem men and women who once were noble"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Jerome tells of his shock at the siege, of former nobles arriving poor, of crowds the monastery is relieving, and of dictating by night.",
+   "limit": "An eyewitness to the refugees at Bethlehem, not to the sack itself; written with strong rhetoric."
+  }
+ ]
+}

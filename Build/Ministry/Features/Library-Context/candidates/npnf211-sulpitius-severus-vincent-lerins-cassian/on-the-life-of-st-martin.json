@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-life-of-st-martin",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "On the Life of St. Martin",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--on-the-life-of-st-martin"
+ ],
+ "work_lines": [
+  497,
+  1979
+ ],
+ "in_brief": "Sulpitius Severus, Martin's admiring disciple, tells of Martin of Tours as soldier, monk and bishop, with many miracles. He says he questioned Martin and his companions. The book was written before news of Martin's death, and the translator thought its wonders very hard to judge.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself Severus in a preface to Desiderius, speaks of the little treatise as his own, and asks that it be published without his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "Severus to his dearest"
+    },
+    {
+     "line": 513,
+     "words": "brother, to keep private, and confine within the walls of my own house,"
+    },
+    {
+     "line": 553,
+     "words": "name suppressed. In order that this may be done, kindly erase the title"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "He sends it to Desiderius, who had repeatedly asked for it, asking him to show no one else but expecting it to spread. Chapter 1 addresses general readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "again presented. For what could there be which I would not grant in"
+    },
+    {
+     "line": 525,
+     "words": "effect. Nevertheless, I have my fears that you will become the means of"
+    },
+    {
+     "line": 615,
+     "words": "But I implore those who are to read what follows to give full faith to"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a life of Martin, covering what he did before he became a bishop and what he did as bishop, with many miracle stories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "shall therefore set about writing the life of St. Martin, and shall"
+    },
+    {
+     "line": 605,
+     "words": "narrate both what he did previous to his episcopate, and what he"
+    },
+    {
+     "line": 1542,
+     "words": "would be tedious to go through everything of this kind, let these"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Sulpitius says he writes so that a most holy man's life may serve others as an example and rouse them to virtue, seeking eternal reward rather than fame.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 595,
+     "words": "something well worth the necessary pains, if I write the life of a most"
+    },
+    {
+     "line": 599,
+     "words": "have regard also to our own advantage, so that we may look for, not a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author is a devoted admirer who travelled to see Martin, already wishing to write his life, and was received by him with great kindness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1831,
+     "words": "accounts of his faith, life and virtues, burned with a desire of"
+    },
+    {
+     "line": 1833,
+     "words": "purpose of seeing him. At the same time, because already my mind was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he took information partly from Martin himself and partly from those who had lived with him or knew the facts well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1835,
+     "words": "partly from himself, in so far as I could venture to question him, and"
+    },
+    {
+     "line": 1836,
+     "words": "partly from those who had lived with him, or well knew the facts of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Sulpitius says he chose only striking deeds, wrote nothing without certain knowledge, and warns that reading it in unbelief is sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "omitted a great number, because we have judged it enough if only the"
+    },
+    {
+     "line": 616,
+     "words": "the things narrated, and to believe that I have written nothing of"
+    },
+    {
+     "line": 1952,
+     "words": "shall only say further that, if any one read this narrative in an"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The translator calls the Life a puzzle of history: the author's good faith seems real, yet how far the miracle stories are invention or delusion is very hard to say.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1967,
+     "words": "and loved. Altogether, this Life of St. Martin seems to bring"
+    },
+    {
+     "line": 1971,
+     "words": "extremely hard to say how far the miraculous narratives, which enter so"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A letter of Sulpitius shows the book already written before news of Martin's death reached him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2171,
+     "words": "he held out in his right hand the small treatise which I had written"
+    },
+    {
+     "line": 2191,
+     "words": "Tours, and they have brought word that Martin is dead"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The book already reports that the emperor Maximus was slain at Aquileia, so it was finished after that event.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1608,
+     "words": "betake himself to flight but recovering his strength about a year"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original is Latin; the translator's notes discuss its Latin wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 722,
+     "words": "instead of the more common expression imperatores."
+    },
+    {
+     "line": 707,
+     "words": "uncertain, but the general meaning is plain to the above effect. Hahn"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "English translation with notes by Alexander Roberts in the Nicene and Post-Nicene Fathers, second series, volume 11, using the editions of Sigonius, Hornius, Vorstius and Halm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "Rev. Alexander Roberts, D.D.,"
+    },
+    {
+     "line": 405,
+     "words": "have had constantly before us the editions of Sigonius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "In Sulpitius's Dialogues, Postumianus says Paulinus first took the book to Rome and that he found it read in Carthage, Alexandria and Egypt.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3638,
+     "words": "as a well-known narrative. Paulinus, a man who has the strongest regard"
+    },
+    {
+     "line": 3643,
+     "words": "This same book, having got a long way before me in the course of my"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gennadius's catalogue lists, among the works of the presbyter Severus, a Life of the holy Martin, monk and bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42546,
+     "words": "profit of many, a"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The author says some who slandered Martin were reported to be bishops, and that people still attack the writer himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1939,
+     "words": "of deepest grief and groans!—some of his calumniators, although"
+    },
+    {
+     "line": 1941,
+     "words": "than bishops! Here, however, it is not necessary to name any one,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface and chapters 1 and 25-27, lines 507-620 and 1826-1960, for where the book was written"
+  },
+  {
+   "field": "date",
+   "looked_in": "the Life and its notes, lines 497-1980, and the volume's introduction, lines 343-495, for a year of writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The cloak divided at Amiens",
+   "ref": "Chapter 3",
+   "lines": [
+    766,
+    816
+   ],
+   "anchor": {
+    "line": 779,
+    "words": "the rest of his garments for similar purposes. Taking, therefore, his"
+   },
+   "speaker": "Sulpitius narrating",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "As a soldier and catechumen, Martin gives half his cloak to a freezing man, dreams of Christ wearing it, is baptized, and stays in the army for a time.",
+   "limit": "A disciple's story told as a model; the dream is part of it. It shows the ideal of giving held up to readers."
+  },
+  {
+   "id": "p2",
+   "label": "Leaving the army: 'I am the soldier of Christ'",
+   "ref": "Chapter 4",
+   "lines": [
+    827,
+    863
+   ],
+   "anchor": {
+    "line": 840,
+    "words": "you as a soldier: allow me now to become a soldier to God: let"
+   },
+   "speaker": "Sulpitius, with Martin and Julian speaking",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Martin refuses a gift before battle, says it is not lawful for him to fight, is jailed, offers to stand unarmed, and the enemy makes peace.",
+   "limit": "One man's refusal as told years later by an admirer. It is not a rule of the church about military service."
+  },
+  {
+   "id": "p3",
+   "label": "The people choose Martin as bishop",
+   "ref": "Chapter 9",
+   "lines": [
+    1058,
+    1108
+   ],
+   "anchor": {
+    "line": 1076,
+    "words": "who had been summoned to appoint a chief priest, were impiously"
+   },
+   "speaker": "Sulpitius narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Martin is drawn to Tours by a trick; crowds back him for bishop, while some bishops object to his looks, clothes and hair; a psalm verse is taken as God's sign.",
+   "limit": "One election as his admirer tells it, hostile to the objectors. It shows popular voice and summoned bishops both involved."
+  },
+  {
+   "id": "p4",
+   "label": "Martin's monastery outside Tours",
+   "ref": "Chapter 10",
+   "lines": [
+    1117,
+    1158
+   ],
+   "anchor": {
+    "line": 1139,
+    "words": "disciplined after the example of the saintly master. No one there had"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "About eighty disciples live in cells and caves, own nothing individually, neither buy nor sell, copy books when young, pray, eat together and dress roughly; many later became bishops.",
+   "limit": "An admiring description of one community. It states that many members were of noble rank."
+  },
+  {
+   "id": "p5",
+   "label": "Temples pulled down and the pine tree",
+   "ref": "Chapters 13-14",
+   "lines": [
+    1244,
+    1345
+   ],
+   "anchor": {
+    "line": 1297,
+    "words": "temples, there he used immediately to build either churches or"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Martin demolishes temples and builds churches or monasteries in their place; wonders are said to overcome resisting villagers, who then turn to Christ.",
+   "limit": "Told wholly from Martin's side and as triumph. It shows violence against temples praised; villagers' own views appear only through the story."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop before the emperor Maximus",
+   "ref": "Chapter 20",
+   "lines": [
+    1555,
+    1610
+   ],
+   "anchor": {
+    "line": 1591,
+    "words": "Martin, when he had drunk, handed the goblet to his own presbyter, as"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C9.S3",
+    "C6.S7"
+   ],
+   "establishes": "Martin refuses at first to dine with a usurper, later attends, and passes the cup to his presbyter before the emperor; other bishops are faulted for flattery.",
+   "limit": "Partisan contrast between Martin and other bishops. The warning of Maximus's fall is reported after the event."
+  },
+  {
+   "id": "p7",
+   "label": "Mercy for the fallen, even for the devil",
+   "ref": "Chapter 22",
+   "lines": [
+    1662,
+    1698
+   ],
+   "anchor": {
+    "line": 1682,
+    "words": "effect: “If thou, thyself, wretched being, wouldst but desist"
+   },
+   "speaker": "Sulpitius, reporting Martin and the devil",
+   "questions": [
+    "C3.S3",
+    "C4.S4"
+   ],
+   "establishes": "Martin answers the devil that sins are cleansed by a better life and the fallen may be pardoned; he says even the devil, if he repented, would find mercy.",
+   "limit": "Reported on brethren's witness and in words 'to the following effect'. A conditional saying to the devil, not a teaching that all will be saved."
+  },
+  {
+   "id": "p8",
+   "label": "How the author says he gathered his facts",
+   "ref": "Chapter 25",
+   "lines": [
+    1830,
+    1873
+   ],
+   "anchor": {
+    "line": 1833,
+    "words": "purpose of seeing him. At the same time, because already my mind was"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Sulpitius visited Martin, questioned him and those who knew him, was received warmly, and heard him urge readers toward Paulinus's example of selling all.",
+   "limit": "The author's own account of his sources, given to meet doubters. It cannot by itself confirm any particular story."
+  }
+ ]
+}

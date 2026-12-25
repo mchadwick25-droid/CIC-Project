@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Fragments from the lost writings of Irenaeus",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--fragments-from-the-lost-writings-of-irenaeus"
+ ],
+ "work_lines": [
+  54529,
+  55915
+ ],
+ "in_brief": "Fifty-five short pieces under Irenaeus's name, saved by later writers and in manuscripts. They include memories of Polycarp and a letter to Victor of Rome about Easter fasting. Some are summaries, and some are doubted.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The collection is numbered excerpts, not one work: quotations, summaries and manuscript extracts from letters, treatises and commentary on scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54542,
+     "words": "This fragment is quoted by Eusebius, Hist. Eccl."
+    },
+    {
+     "line": 55495,
+     "words": "They are apparently quoted from the homiletical"
+    },
+    {
+     "line": 54606,
+     "words": "the Epistle of Irenæus to Victor Bishop of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The notes report doubts about some: V, XIV, XX–XXI and LV. Editors disagree on V; Massuet would give XX and XXI to Apollinaris.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 54694,
+     "words": "causes Massuet to doubt the authenticity of the"
+    },
+    {
+     "line": 54873,
+     "words": "Harvey doubts as to this fragment being a genuine"
+    },
+    {
+     "line": 55037,
+     "words": "Massuet seems to more than doubt the genuineness"
+    },
+    {
+     "line": 55818,
+     "words": "fragment as of very doubtful authority."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Some pieces are not exact quotation. A note calls VII a summary by a writer after Nicaea, and quotes Grabe that XIII was condensed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54738,
+     "words": "It is evident that this is not an exact"
+    },
+    {
+     "line": 54848,
+     "words": "indicate, as Grabe has justly observed, that he only condensed a longer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Sources named include Eusebius, Maximus of Turin, Leontius, John of Damascus, scripture commentary chains, and Syriac and Armenian manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54557,
+     "words": "This interesting extract we also owe to"
+    },
+    {
+     "line": 54678,
+     "words": "Quoted by Maximus Bishop of Turin"
+    },
+    {
+     "line": 54762,
+     "words": "Cited by Leontius of"
+    },
+    {
+     "line": 54779,
+     "words": "are from the Parallela of John of"
+    },
+    {
+     "line": 55620,
+     "words": "derived from the Nitrian Collection of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Fragments XXXVI to XXXIX come from manuscripts Pfaff reported at Turin in 1715. They have since disappeared, and their source treatises cannot be told.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55350,
+     "words": "were discovered in the year 1715 by"
+    },
+    {
+     "line": 55353,
+     "words": "they were taken were neither catalogued nor classified, and have now"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The notes mention Greek, Latin, Syriac and Armenian witnesses. They say the Greek of fragment VI does not survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54713,
+     "words": "The Greek of the"
+    },
+    {
+     "line": 55641,
+     "words": "The Syriac ms. introduces"
+    },
+    {
+     "line": 55816,
+     "words": "From an Armenian ms. in the Library of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Readers vary: fragment I addresses a copyist, II speaks to Florinus, and III is from a letter to Victor, bishop of Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54542,
+     "words": "thee, who shalt transcribe this book"
+    },
+    {
+     "line": 54563,
+     "words": "opinions, Florinus, that I may speak"
+    },
+    {
+     "line": 54606,
+     "words": "the Epistle of Irenæus to Victor Bishop of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The pieces have no single occasion. Two that show one answer Florinus's teaching and the quarrel over the Easter fast.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54561,
+     "words": "evil, which sentiment Irenæus opposed"
+    },
+    {
+     "line": 54614,
+     "words": "the controversy is not merely as regards the day"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The translators place Irenaeus as bishop of Lyons in the late second century, and say Victor, to whom fragment III is addressed, became Rome's bishop in 189.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29695,
+     "words": "It is certain that Irenæus was bishop of Lyons"
+    },
+    {
+     "line": 29703,
+     "words": "for Victor succeeded to"
+    },
+    {
+     "line": 54606,
+     "words": "the Epistle of Irenæus to Victor Bishop of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In II and III one writer appeals to what earlier presbyters did or handed down, against a former friend and before a Roman bishop.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54567,
+     "words": "opinions, those presbyters who preceded us"
+    },
+    {
+     "line": 54636,
+     "words": "presbyters preceding Soter in the government"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Fragment II says the writer as a boy saw Florinus with Polycarp, and heard Polycarp speak of John and others who saw the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54569,
+     "words": "saw thee in Lower Asia with Polycarp"
+    },
+    {
+     "line": 54579,
+     "words": "to the people; also how he would speak of his familiar intercourse with"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "In fragment III the sentence on how long people fasted is disputed in both reading and punctuation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 54621,
+     "words": "Both reading and punctuation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The ANF text rests partly on editors' conjectures where manuscripts are corrupt or incomplete; square brackets mark words added for sense.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54833,
+     "words": "followed the conjectural restoration of Harvey."
+    },
+    {
+     "line": 55071,
+     "words": "emendation of Harvey has been adopted here"
+    },
+    {
+     "line": 55787,
+     "words": "Armenian text is confused here"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Remembering Polycarp, against Florinus",
+   "ref": "Fragment II",
+   "lines": [
+    54555,
+    54600
+   ],
+   "anchor": {
+    "line": 54569,
+    "words": "saw thee in Lower Asia with Polycarp"
+   },
+   "speaker": "Irenaeus, writing to Florinus",
+   "questions": [
+    "C1.S5",
+    "C6.S4",
+    "C11.S7"
+   ],
+   "establishes": "The writer recalls Polycarp's place, manner and teaching, and how Polycarp passed on what eyewitnesses said about the Lord.",
+   "limit": "A personal memory from boyhood, used in argument with Florinus. It reaches us through Eusebius."
+  },
+  {
+   "id": "p2",
+   "label": "Different fasts, one peace",
+   "ref": "Fragment III",
+   "lines": [
+    54602,
+    54673
+   ],
+   "anchor": {
+    "line": 54632,
+    "words": "And yet nevertheless all these lived in peace one with another"
+   },
+   "speaker": "Irenaeus, to Victor of Rome",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C6.S2"
+   ],
+   "establishes": "Christians differed over the fast and Easter observance; earlier Roman presbyters stayed in peace, and Polycarp and Anicetus parted in fellowship.",
+   "limit": "One side's plea to Victor, recounting earlier history. The sentence on fast lengths is textually disputed."
+  },
+  {
+   "id": "p3",
+   "label": "No kneeling on Sunday",
+   "ref": "Fragment VII",
+   "lines": [
+    54734,
+    54758
+   ],
+   "anchor": {
+    "line": 54742,
+    "words": "of not bending the knee upon Sunday"
+   },
+   "speaker": "A later writer, summarising Irenaeus",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Standing on Sunday is called a sign of resurrection, said to go back to apostolic times, and linked also with Pentecost.",
+   "limit": "A summary made after Nicaea, not Irenaeus's exact words. The origin claim is as reported."
+  },
+  {
+   "id": "p4",
+   "label": "The body that decays will rise",
+   "ref": "Fragment XII",
+   "lines": [
+    54814,
+    54842
+   ],
+   "anchor": {
+    "line": 54820,
+    "words": "is sown, and, germinating by the command of God"
+   },
+   "speaker": "Irenaeus (from John of Damascus's collection)",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Bodies buried are not lost; like sown grain they rise, each reunited with its own soul, and are judged.",
+   "limit": "One sentence is restored by conjecture. The extract is known through a much later collection."
+  },
+  {
+   "id": "p5",
+   "label": "Slaves, torture, and the meal",
+   "ref": "Fragment XIII",
+   "lines": [
+    54844,
+    54867
+   ],
+   "anchor": {
+    "line": 54857,
+    "words": "the case with regard to the practices of Christians, gave information"
+   },
+   "speaker": "Irenaeus, as condensed by Oecumenius",
+   "questions": [
+    "C7.S2",
+    "C8.S3",
+    "C9.S1"
+   ],
+   "establishes": "Tortured slaves reported that the communion was body and blood, taking it for literal flesh; Blandina denied the charge drawn from this.",
+   "limit": "A condensed account. It separates the pagans' literal reading from the Christians' practice but does not explain the meal."
+  },
+  {
+   "id": "p6",
+   "label": "Naaman as a sign of baptism",
+   "ref": "Fragment XXXIV",
+   "lines": [
+    55315,
+    55335
+   ],
+   "anchor": {
+    "line": 55326,
+    "words": "are made clean, by means of the sacred water"
+   },
+   "speaker": "Irenaeus (from a commentary chain on Kings)",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Naaman's washing points to lepers in sin being cleansed by water and the Lord's name, spiritually reborn like new-born babes.",
+   "limit": "A short comment on one passage. 'As new-born babes' is a comparison, not a statement about baptising infants."
+  },
+  {
+   "id": "p7",
+   "label": "The new offering of bread and cup",
+   "ref": "Fragment XXXVII",
+   "lines": [
+    55397,
+    55447
+   ],
+   "anchor": {
+    "line": 55424,
+    "words": "And therefore the oblation of the Eucharist is not a carnal one"
+   },
+   "speaker": "Attributed to Irenaeus (Pfaff's Turin manuscripts)",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The eucharist is called a spiritual offering of bread and cup, with thanks and an invocation of the Holy Spirit.",
+   "limit": "Its manuscripts have disappeared, so it cannot be checked. Do not rest a teaching of Irenaeus on it alone."
+  },
+  {
+   "id": "p8",
+   "label": "Both man and God",
+   "ref": "Fragment LII",
+   "lines": [
+    55707,
+    55749
+   ],
+   "anchor": {
+    "line": 55710,
+    "words": "books acknowledge with regard to Christ"
+   },
+   "speaker": "Attributed to Irenaeus (extract printed earlier by Pitra)",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "A chain of paired statements: Christ hungered and fed others, died and is the resurrection, is Son of man and God.",
+   "limit": "A hymn-like summary from a single extract; check its source before quoting it as Irenaeus's own wording."
+  }
+ ]
+}

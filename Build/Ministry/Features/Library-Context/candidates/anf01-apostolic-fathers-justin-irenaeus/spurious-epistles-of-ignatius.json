@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/spurious-epistles-of-ignatius",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Spurious letters printed under the name of Ignatius",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--spurious-epistles-of-ignatius"
+ ],
+ "work_lines": [
+  9612,
+  11324
+ ],
+ "in_brief": "Letters in Ignatius's name, with two written to him as from others, printed apart from his seven. The editors judge them later forgeries. They teach about Christ, church order, households and fasting, so they show a later writer's concerns, not Ignatius's own.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators judge the eight extra letters in Ignatius's name certainly not his, citing style and allusions to much later heresies and church arrangements.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9529,
+     "words": "eight out of the fifteen Epistles bearing the name"
+    },
+    {
+     "line": 9534,
+     "words": "render it perfectly certain that they are"
+    },
+    {
+     "line": 4499,
+     "words": "It is now the universal opinion of critics"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translators cannot tell who made them. They report that some suspect the hand behind the longer form of the seven letters, or the writer of the Apostolic Constitutions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9538,
+     "words": "We cannot tell when or by whom these Epistles were"
+    },
+    {
+     "line": 9539,
+     "words": "They have been thought to betray the same hand"
+    },
+    {
+     "line": 9541,
+     "words": "world the Apostolic Constitutions under the name of Clement"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translators point to later matter: Sabellian, Manichaean and Patripassian errors, and church officers unknown in Ignatius's time. They give no firm year.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9577,
+     "words": "plain allusion to the Sabellian heresy"
+    },
+    {
+     "line": 9581,
+     "words": "plainly alludes to Manich"
+    },
+    {
+     "line": 9584,
+     "words": "it contains to the Patripassian"
+    },
+    {
+     "line": 9579,
+     "words": "there is an enumeration of various Church"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The introductory notice says no ancient writer before the sixth century quotes these letters, and that neither Eusebius nor Jerome refers to them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9530,
+     "words": "None of them are"
+    },
+    {
+     "line": 4502,
+     "words": "Neither Eusebius nor Jerome makes the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The notice says that of the fifteen letters bearing his name, those to the Virgin Mary and to John survive only in Latin, the rest also in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4490,
+     "words": "There are, in all, fifteen Epistles which bear the name"
+    },
+    {
+     "line": 4496,
+     "words": "The first three exist only in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The pieces are letters to churches and individuals. Two are written as from others: one from Maria of Cassobelae, and a reply from the Virgin Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10910,
+     "words": "Mary of Cassobelæ to Ignatius"
+    },
+    {
+     "line": 11303,
+     "words": "Reply of the Blessed Virgin to this"
+    },
+    {
+     "line": 9620,
+     "words": "Ignatius, who is also"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "As framed, they go to churches at Tarsus, Antioch and Philippi, to the deacon Hero, to Mary at Neapolis, to John and to the Virgin Mary. These are the letters' stated addressees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9621,
+     "words": "called Theophorus, to the Church which is at Tarsus"
+    },
+    {
+     "line": 9878,
+     "words": "who is also called Theophorus, to the Church sojourning in Syria"
+    },
+    {
+     "line": 10196,
+     "words": "who is also called Theophorus, to Hero, the deacon"
+    },
+    {
+     "line": 10448,
+     "words": "Ignatius, who is also"
+    },
+    {
+     "line": 11195,
+     "words": "him, to John the holy presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Within the letters, the writer poses as a prisoner travelling to Rome, warning churches against false teaching. This setting is the letters' own claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9631,
+     "words": "Syria even unto Rome I fight with beasts"
+    },
+    {
+     "line": 9656,
+     "words": "I have learned that certain of the ministers of Satan"
+    },
+    {
+     "line": 10871,
+     "words": "whence also I as a prisoner am being led to Rome"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer insists Christ is truly God and truly born as man, and attacks those who say otherwise, including those who call him God over all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9660,
+     "words": "others that He is not the Son of the Creator"
+    },
+    {
+     "line": 9990,
+     "words": "God, only so as to take away the divinity of Christ"
+    },
+    {
+     "line": 10539,
+     "words": "He was then truly born, truly grew up"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Hero letter has Ignatius hand the church of Antioch to Hero. Eusebius's translator notes that Heros succeeded Ignatius there and that a spurious letter is addressed to him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10382,
+     "words": "I hand over to thee"
+    },
+    {
+     "line": 20106,
+     "words": "Of Heros himself we have no trustworthy",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 20108,
+     "words": "the spurious Ignatian epistles is addressed to him",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Ante-Nicene Fathers volume 1 prints them in an appendix for comparison. The translators call them confessedly spurious but of some interest; an added bracket says spurious writings witness later opinions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9594,
+     "words": "But though the additional Ignatian letters here given"
+    },
+    {
+     "line": 9596,
+     "words": "Spurious writings, if they can"
+    },
+    {
+     "line": 9604,
+     "words": "are in themselves not destitute of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Do not quote these as Ignatius or as evidence for his time. They contain harsh words about Jews and a ban on keeping Passover with them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9534,
+     "words": "render it perfectly certain that they are"
+    },
+    {
+     "line": 10875,
+     "words": "If any one celebrates the passover along with the"
+    },
+    {
+     "line": 10259,
+     "words": "that the Lord is a mere man, he"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ truly born, crucified and raised, yet not the Father",
+   "ref": "Tarsians, chs. 2-6",
+   "lines": [
+    9653,
+    9774
+   ],
+   "anchor": {
+    "line": 9683,
+    "words": "Mindful of him, do ye by all means know"
+   },
+   "speaker": "A later writer speaking as Ignatius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Rejects views that Christ only seemed to suffer, was mere man, or is God over all, arguing from Scripture that he is the Son and God the Word.",
+   "limit": "A forged letter. It shows a later writer's doctrine and opponents, not what Ignatius taught."
+  },
+  {
+   "id": "p2",
+   "label": "One Father, one Son, one Paraclete",
+   "ref": "Philippians, chs. 1-3",
+   "lines": [
+    10457,
+    10551
+   ],
+   "anchor": {
+    "line": 10515,
+    "words": "three Sons, or three Paracletes, but one Father"
+   },
+   "speaker": "A later writer speaking as Ignatius",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Argues from scriptural sayings for three of equal honour, not one with three names, and says only the Son became flesh.",
+   "limit": "A forged letter from a later period of dispute. It is no evidence for first-century or early second-century wording."
+  },
+  {
+   "id": "p3",
+   "label": "Festivals, the forty days, fasting and Passover",
+   "ref": "Philippians, chs. 13-14",
+   "lines": [
+    10845,
+    10877
+   ],
+   "anchor": {
+    "line": 10856,
+    "words": "Do not lightly esteem the festivals"
+   },
+   "speaker": "A later writer speaking as Ignatius",
+   "questions": [
+    "C7.S6",
+    "C7.S5",
+    "C11.S1"
+   ],
+   "establishes": "Urges keeping festivals and the forty days, fasting on fourth and sixth days, not fasting Sunday or Sabbath (the paschal Sabbath excepted), and not sharing Passover with Jews.",
+   "limit": "One writer's rules, given in a forged letter with harsh language about Jews. It does not show what all churches did."
+  },
+  {
+   "id": "p4",
+   "label": "Church order, households, virgins and obedience to Caesar",
+   "ref": "Antiochians, chs. 8-12",
+   "lines": [
+    10052,
+    10150
+   ],
+   "anchor": {
+    "line": 10072,
+    "words": "Let the husbands love their wives"
+   },
+   "speaker": "A later writer speaking as Ignatius",
+   "questions": [
+    "C6.S1",
+    "C8.S3",
+    "C8.S4",
+    "C9.S4"
+   ],
+   "establishes": "Gives duties to presbyters, deacons, spouses, masters and servants, limits obedience to Caesar, and greets many church ranks, deaconesses among them.",
+   "limit": "The list of ranks is one the translators judge later than Ignatius. It is a writer's ideal of order, not a record of one church."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops as priests, and honour for servants and women",
+   "ref": "Hero, chs. 3-4",
+   "lines": [
+    10266,
+    10320
+   ],
+   "anchor": {
+    "line": 10302,
+    "words": "Chapter IV.—Servants and women are"
+   },
+   "speaker": "A later writer speaking as Ignatius",
+   "questions": [
+    "C6.S1",
+    "C8.S2",
+    "C8.S3"
+   ],
+   "establishes": "Calls bishops priests who baptise, offer sacrifice and ordain; says servants share one nature and women are not to be held in abomination.",
+   "limit": "A forged letter's advice to a deacon. The same lines also rank the deacon under the bishops."
+  },
+  {
+   "id": "p6",
+   "label": "Letters to John and the Virgin, and her reply",
+   "ref": "Latin letters to John and Mary",
+   "lines": [
+    11183,
+    11321
+   ],
+   "anchor": {
+    "line": 11194,
+    "words": "Ignatius, and the brethren who are with"
+   },
+   "speaker": "Later writers speaking as Ignatius and as the Virgin Mary",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "Presents Ignatius asking to see Mary and James, repeats reports of Mary's virtue, and gives a short reply in her name.",
+   "limit": "The translators say these were rejected almost universally once published. They are not evidence about Mary herself."
+  }
+ ]
+}

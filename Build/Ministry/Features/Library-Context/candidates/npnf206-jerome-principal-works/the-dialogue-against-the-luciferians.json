@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-dialogue-against-the-luciferians",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Dialogue against the Luciferians",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-dialogue-against-the-luciferians"
+ ],
+ "work_lines": [
+  31403,
+  32892
+ ],
+ "in_brief": "A written debate, dated by the 1892 editor to about 379, between a follower of Lucifer of Cagliari and a churchman. It asks whether bishops who returned from Arianism may stay bishops, and retells the Council of Ariminum.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1892 edition gives the dialogue as Jerome's; both speakers' words are part of his composition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31405,
+     "words": "The Dialogue Against the Luciferians."
+    },
+    {
+     "line": 31416,
+     "words": "with Lucifer’s narrower views, as he shows plainly in this"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor dates it to about 379, seven years after Lucifer's death and soon after Jerome left the desert of Chalcis.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 31412,
+     "words": "This Dialogue was written about 379, seven years after"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a dialogue set as a public debate between Helladius, a follower of Lucifer, and Orthodoxus, a churchman, with reporters taking down their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31542,
+     "words": "previously made by the audience for a meeting in a quiet porch at"
+    },
+    {
+     "line": 31546,
+     "words": "2. When all were seated, Helladius the Luciferian said,"
+    },
+    {
+     "line": 31550,
+     "words": "I answer with another question, Are all"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The quarrel was whether bishops who had come over from Arianism could be received as bishops, when laymen baptised by them were accepted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31470,
+     "words": "Lucifer, in the earnestness of his anti-Arian opinion, refused to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Orthodoxus argues the case Jerome favours and the Luciferian gives way at the end, so the opponent's voice is Jerome's construction of it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 32179,
+     "words": "I drop my hands in token of submission. You are"
+    },
+    {
+     "line": 31416,
+     "words": "with Lucifer’s narrower views, as he shows plainly in this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The editor says Jerome was ordained by Paulinus, whom Lucifer had consecrated, yet did not share Lucifer's narrower views.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31414,
+     "words": "his hermit life in the desert of Chalcis. Though he received ordination"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Its account of the Council of Ariminum says it draws on that synod's acts and appeals to living witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32395,
+     "words": "will find the account in the acts of the Synod of Ariminum, the source"
+    },
+    {
+     "line": 32382,
+     "words": "Synod are still alive, and the Arians themselves"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Speeches under the Luciferian's name are put there by the author to be answered; do not quote them as Jerome's view or as a Luciferian document.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31602,
+     "words": "Does any one receive a penitent heathen?"
+    },
+    {
+     "line": 31546,
+     "words": "2. When all were seated, Helladius the Luciferian said,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English of the Nicene and Post-Nicene Fathers: W. H. Fremantle's revision of a first draft by G. Lewis and W. G. Martley, preface dated 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A footnote dates the Alexandrian synod that admitted penitents to 328; the debate and introduction place it after the exiles returned, so the note looks wrong.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 32523,
+     "words": "a.d. 328, when Athanasius"
+    },
+    {
+     "line": 32523,
+     "words": "it was determined, in a synod"
+    },
+    {
+     "line": 31433,
+     "words": "On the death of Constantius in 361, Julian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor says a passage about Christ's opponent and 'the serpent of Spain' has a doubtful allusion, probably to a Spanish province where Lucifer's views prevailed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32216,
+     "words": "The allusion is"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the dialogue and the editor's introduction, lines 31403-32892"
+  },
+  {
+   "field": "language",
+   "looked_in": "the dialogue, its notes and the editor's introduction, lines 31403-32892"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening debate: clergy and laity share one Christ",
+   "ref": "§§2–4",
+   "lines": [
+    31546,
+    31695
+   ],
+   "anchor": {
+    "line": 31615,
+    "words": "Don’t you know that the clergy and laity have"
+   },
+   "speaker": "Orthodoxus and Helladius the Luciferian",
+   "questions": [
+    "C6.S5",
+    "C6.S1"
+   ],
+   "establishes": "Argues that whoever receives a penitent layman from the Arians should receive a penitent bishop too, and so bring back his people.",
+   "limit": "One side of a written debate; the Luciferian lines state the objection only as the author frames it."
+  },
+  {
+   "id": "p2",
+   "label": "Laying on of hands, deacons and lay baptism, unwritten customs",
+   "ref": "§§8–9",
+   "lines": [
+    31917,
+    32016
+   ],
+   "anchor": {
+    "line": 31921,
+    "words": "the laying on of hands after"
+   },
+   "speaker": "Helladius the Luciferian, then Orthodoxus",
+   "questions": [
+    "C7.S1",
+    "C7.S4",
+    "C7.S8",
+    "C4.S5",
+    "C6.S1"
+   ],
+   "establishes": "Names customs held without Scripture, such as triple immersion; says presbyters and deacons baptise with a bishop's licence, and laymen may in necessity.",
+   "limit": "The list of customs is the opponent's speech; the account of bishops is Orthodoxus's argument, not a church rule."
+  },
+  {
+   "id": "p3",
+   "label": "How rare real faith is, even in prayer",
+   "ref": "§15",
+   "lines": [
+    32223,
+    32269
+   ],
+   "anchor": {
+    "line": 32256,
+    "words": "as it is, frequently in my prayers I am either"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Confesses that in prayer the mind wanders to arcades, interest and base thoughts, and that few act without love of praise.",
+   "limit": "A speaker's illustration in a debate about faith; the 'I' is the dialogue's Orthodoxus."
+  },
+  {
+   "id": "p4",
+   "label": "How the bishops were led to accept the creed of Ariminum",
+   "ref": "§§17–19",
+   "lines": [
+    32280,
+    32465
+   ],
+   "anchor": {
+    "line": 32411,
+    "words": "was abolished: the Nicene Faith stood condemned by acclamation. The"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C2.S5",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Tells how a creed that sounded orthodox was accepted, how Valens's condemnations reassured bishops, and how they later claimed they were deceived.",
+   "limit": "A defender's account written after the events, naming the acts of the synod; it argues for leniency to those bishops."
+  },
+  {
+   "id": "p5",
+   "label": "Arians taken back at Nicaea and after the exiles returned",
+   "ref": "§§19–20",
+   "lines": [
+    32449,
+    32548
+   ],
+   "anchor": {
+    "line": 32523,
+    "words": "it was determined, in a synod"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C6.S5",
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Says Nicaea received leading Arians, and a later synod at Alexandria admitted penitents but not the authors of the heresy.",
+   "limit": "Used as precedent by one side; its sketch of Nicaea is argument, not the council's record."
+  },
+  {
+   "id": "p6",
+   "label": "The Church as Noah's ark, with clean and unclean together",
+   "ref": "§22",
+   "lines": [
+    32586,
+    32652
+   ],
+   "anchor": {
+    "line": 32586,
+    "words": "Noah’s ark was a type of the Church, as the"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C6.S4",
+    "C14.S5"
+   ],
+   "establishes": "Holds that the Church contains sinners and righteous, like the ark's animals or wheat and weeds, and that no one may judge before the last day.",
+   "limit": "An allegory serving an argument against separation; it is this author's reading of these images."
+  },
+  {
+   "id": "p7",
+   "label": "Cyprian and Stephen on rebaptising heretics",
+   "ref": "§§23–25",
+   "lines": [
+    32654,
+    32802
+   ],
+   "anchor": {
+    "line": 32654,
+    "words": "Cyprian of blessed memory tried to avoid broken"
+   },
+   "speaker": "Orthodoxus, quoting Cyprian",
+   "questions": [
+    "C6.S2",
+    "C4.S5",
+    "C6.S3"
+   ],
+   "establishes": "Tells of Cyprian's synod against Stephen over heretical baptism and quotes Cyprian leaving each bishop free to decide for himself.",
+   "limit": "The quotations are chosen to support reconciliation; the outcome is told from that side."
+  },
+  {
+   "id": "p8",
+   "label": "Remain in the Church founded by the Apostles",
+   "ref": "§§27–28",
+   "lines": [
+    32857,
+    32882
+   ],
+   "anchor": {
+    "line": 32861,
+    "words": "will tell you my opinion briefly and without reserve. We ought to"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C6.S4",
+    "C5.S2"
+   ],
+   "establishes": "Says to stay in the apostolic Church, that groups named for a founder are not Christ's, and that Scripture's sense is its meaning, not the letter.",
+   "limit": "The closing judgment of one side in a debate over who is the Church."
+  }
+ ]
+}

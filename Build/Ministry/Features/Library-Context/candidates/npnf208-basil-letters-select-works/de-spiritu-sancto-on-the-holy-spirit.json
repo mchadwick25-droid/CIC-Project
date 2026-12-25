@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf208-basil-letters-select-works/de-spiritu-sancto-on-the-holy-spirit",
+ "file": "npnf208_basil-letters-select-works.xml",
+ "title": "On the Holy Spirit (Basil of Caesarea)",
+ "row_ids": [
+  "npnf208_basil-letters-select-works--de-spiritu-sancto-on-the-holy-spirit",
+  "npnf208_basil-letters-select-works--de-spiritu-sancto-on-the-holy-spirit-2"
+ ],
+ "work_lines": [
+  8580,
+  15072
+ ],
+ "in_brief": "Basil of Caesarea's treatise to Amphilochius, defending praise that names the Holy Spirit with the Father and the Son. It argues from Scripture, baptism and unwritten custom, and closes on a divided church. Opponents speak only through Basil.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Basil wrote the book in the first person. In a letter to Amphilochius he says the book on the Spirit has been written by him and is finished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40085,
+     "words": "book on the Spirit has been written by me"
+    },
+    {
+     "line": 8793,
+     "words": "Lately when praying with the people"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The editor's note reports that Erasmus doubted the latter part of the treatise on grounds of style, and that Casaubon and Johnston defended it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13753,
+     "words": "genuineness of this latter portion of the Treatise was objected to"
+    },
+    {
+     "line": 13756,
+     "words": "It was vindicated by"
+    },
+    {
+     "line": 13764,
+     "words": "make the forgery"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This volume dates the writing to 374, after Basil and Amphilochius discussed the doctrine of the Spirit on a visit that year.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "writes the \"De Spiritu Sancto.\""
+    },
+    {
+     "line": 2869,
+     "words": "On the occasion of the first of them, in 374"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Basil addresses his brother Amphilochius, who had asked about the force of small words used of God. Basil's letter about the book names Amphilochius as bishop of Iconium.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8685,
+     "words": "information, my right well-beloved and most deeply respected brother"
+    },
+    {
+     "line": 8819,
+     "words": "expressed the opinion that some clear instruction ought to be published"
+    },
+    {
+     "line": 40037,
+     "words": "To Amphilochius, bishop of Iconium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Basil says some attacked him for praising God \"with the Son together with the Holy Ghost\" as well as \"through the Son in the Holy Ghost\", calling the wording new and contradictory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8793,
+     "words": "Lately when praying with the people"
+    },
+    {
+     "line": 8798,
+     "words": "that I was introducing novel and at the same time mutually"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A treatise for one reader in thirty chapters, arguing from the prepositions used in praise, from Scripture, from baptism and from unwritten custom.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8820,
+     "words": "concerning the force underlying the syllables employed"
+    },
+    {
+     "line": 14337,
+     "words": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Basil's side of a quarrel. His opponents, who say the Spirit is ranked under the Father and Son, speak here only as he reports them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9492,
+     "words": "They further assert that the Spirit is not to"
+    },
+    {
+     "line": 9474,
+     "words": "they are annoyed with us for completing the doxology"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Basil says his account of the Spirit is gathered from Holy Scripture and from the unwritten tradition of the Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10393,
+     "words": "gathered by us from Holy Scripture"
+    },
+    {
+     "line": 10394,
+     "words": "from the unwritten"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "To defend his wording he quotes or cites earlier Christians, among them Irenaeus, Clement of Rome, both Dionysii, Eusebius, Origen, Africanus and Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14397,
+     "words": "There is the famous"
+    },
+    {
+     "line": 14476,
+     "words": "Origen, too, in many of his expositions"
+    },
+    {
+     "line": 14635,
+     "words": "But where shall I rank the great"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Basil says the doxology came to him from the man who baptized him and admitted him to ministry. The editor identifies that man as Dianius, bishop of Caesarea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14386,
+     "words": "and by him I was both baptized, and"
+    },
+    {
+     "line": 14381,
+     "words": "Dianius, bp. of the Cappadocian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Basil writes that brethren, citing Amphilochius's orders to have the book copied on parchment, stopped him sending it on paper; he would send it later by a suitable carrier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40086,
+     "words": "have prevented me from sending it"
+    },
+    {
+     "line": 40093,
+     "words": "Not, then, to appear to do anything"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The treatise was written in Greek; the volume heads this translation with its Greek title.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8585,
+     "words": "ΑΓΙΟΥ ΒΑΧΙΛΕΙΟΥ ΠΕΡΙ ΤΟΥ"
+    },
+    {
+     "line": 514,
+     "words": "editors as issued by Migne"
+    },
+    {
+     "line": 8207,
+     "words": "Migne, in the Patrologia Græca"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Blomfield Jackson's English translation with notes, in Nicene and Post-Nicene Fathers, second series, volume 8, from the Benedictine text in Migne, aided by Johnston's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 476,
+     "words": "The Rev. Blomfield Jackson"
+    },
+    {
+     "line": 513,
+     "words": "The edition used has been that of the Benedictine"
+    },
+    {
+     "line": 515,
+     "words": "of that published by Rev. C. F. H. Johnston"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Basil himself allows that some other passages of the older writers may be viewed with suspicion or have been altered; he says those quoted at length are safe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14586,
+     "words": "of the passages may peradventure be viewed with suspicion"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, chapters I and XXX, and the volume editor's preface to the treatise, lines 8580-8830 and 14790-15070"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The quarrel over two forms of praise",
+   "ref": "Chapter I, section 3",
+   "lines": [
+    8793,
+    8823
+   ],
+   "anchor": {
+    "line": 8793,
+    "words": "Lately when praying with the people"
+   },
+   "speaker": "Basil, to Amphilochius",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Basil used two forms of the doxology in public prayer, was attacked for it, and was asked to explain the force of the syllables.",
+   "limit": "One congregation incident told by the man accused; the opponents' complaint is his report."
+  },
+  {
+   "id": "p2",
+   "label": "What is believed about the Holy Spirit",
+   "ref": "Chapter IX, sections 22-23",
+   "lines": [
+    10391,
+    10522
+   ],
+   "anchor": {
+    "line": 10410,
+    "words": "proper and peculiar title is"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The Spirit is described as intelligent, unlimited source of holiness, shared without loss, who is received by purified souls and makes them spiritual.",
+   "limit": "Basil's doctrinal summary within a controversy. It draws on Scripture and tradition as he reads them."
+  },
+  {
+   "id": "p3",
+   "label": "Denying the Spirit breaks the baptismal confession",
+   "ref": "Chapters XI-XII",
+   "lines": [
+    10728,
+    10850
+   ],
+   "anchor": {
+    "line": 10842,
+    "words": "baptism are two kindred and inseparable ways of salvation"
+   },
+   "speaker": "Basil, against those he calls pneumatomachi",
+   "questions": [
+    "C2.S3",
+    "C4.S5"
+   ],
+   "establishes": "Basil holds that baptism in Father, Son and Spirit cannot be divided, and that faith and baptism are inseparable ways of salvation.",
+   "limit": "Polemic: his charges of transgression and godlessness state his view of opponents, not their own."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism as dying and rising",
+   "ref": "Chapter XV, sections 34-36",
+   "lines": [
+    11100,
+    11310
+   ],
+   "anchor": {
+    "line": 11213,
+    "words": "In three immersions"
+   },
+   "speaker": "Basil, answering an objection about water",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism figures burial in water and new life by the Spirit, with three immersions and three invocations; martyrs could be saved without water, baptised in blood.",
+   "limit": "Basil's theology of the rite, written to answer opponents; it is not a full order of service."
+  },
+  {
+   "id": "p5",
+   "label": "Counting Father, Son and Spirit without three gods",
+   "ref": "Chapter XVIII, sections 44-45",
+   "lines": [
+    11960,
+    12060
+   ],
+   "anchor": {
+    "line": 12013,
+    "words": "Worshipping as we do God of God"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Basil confesses distinct Persons and one rule: a king and his image are not two kings, and the Spirit is spoken of singly, not among creatures.",
+   "limit": "A compressed argument using his own technical terms, aimed at critics of the Spirit's rank. The image comparison is about the Son."
+  },
+  {
+   "id": "p6",
+   "label": "Practices received without writing",
+   "ref": "Chapter XXVII, sections 66-67",
+   "lines": [
+    13800,
+    14149
+   ],
+   "anchor": {
+    "line": 13942,
+    "words": "East at the prayer"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C6.S4",
+    "C7.S8",
+    "C7.S4",
+    "C5.S1d",
+    "C7.S1"
+   ],
+   "establishes": "Basil lists unwritten customs such as the sign of the cross, facing east, triple baptism and standing on Sunday, and gives them equal force with written teaching.",
+   "limit": "His claim of apostolic origin is his own argument. The editor notes this part's genuineness was once questioned."
+  },
+  {
+   "id": "p7",
+   "label": "Witnesses for praising God \"with\" the Spirit",
+   "ref": "Chapter XXIX, sections 71-75",
+   "lines": [
+    14342,
+    14736
+   ],
+   "anchor": {
+    "line": 14379,
+    "words": "this phrase as a legacy left me by my fathers"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C6.S4",
+    "C7.S8"
+   ],
+   "establishes": "Basil appeals to long usage: earlier writers, an evening lamp-lighting thanksgiving, Gregory, and customs of East and West.",
+   "limit": "An advocate's selection of witnesses; quotations reach us as Basil gives them, and wonders told of Gregory are reported tradition."
+  },
+  {
+   "id": "p8",
+   "label": "The churches as a sea battle",
+   "ref": "Chapter XXX, sections 76-79",
+   "lines": [
+    14790,
+    15069
+   ],
+   "anchor": {
+    "line": 14892,
+    "words": "storm at sea was ever so fierce and wild"
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C6.S8",
+    "C6.S5"
+   ],
+   "establishes": "Basil likens the church to fleets fighting in a storm, with rivalry, place-seeking, banished teachers and mutual hatred after the Arian split.",
+   "limit": "A vivid rhetorical picture by a party to the conflict, not a measured survey of the churches."
+  }
+ ]
+}

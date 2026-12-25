@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Letter to Diognetus",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--epistle-to-diognetus"
+ ],
+ "work_lines": [
+  2542,
+  3104
+ ],
+ "in_brief": "An unnamed Christian answers Diognetus, who wants to learn how Christians worship, what God they trust and how they live. The author and date are unsure. The text has gaps, and the last two chapters are suspected of being a separate piece.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 volume reprints translators who call the letter anonymous, with no clue to its author and no ancient statement about who wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2482,
+     "words": "following interesting and eloquent Epistle is anonymous"
+    },
+    {
+     "line": 2488,
+     "words": "with this question, we depend entirely upon the internal evidence"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letter was once generally ascribed to Justin Martyr, and Otto printed it among Justin's works. The translators say critics mostly now agree it is not Justin's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2485,
+     "words": "publication in 1592, it was generally ascribed to Justin Martyr"
+    },
+    {
+     "line": 2492,
+     "words": "other writer than Justin. Accordingly, critics are now for the most part"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's American editor puts it about AD 130. The translators say its author lived not later than the early second century, chiefly because it calls Christianity new.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2450,
+     "words": "a.d. 130.] The anonymous author"
+    },
+    {
+     "line": 2507,
+     "words": "to those passages in which the writer speaks of Christianity as still"
+    },
+    {
+     "line": 2513,
+     "words": "genuine production of some apostolic man who lived not later than the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letter is addressed to Diognetus, who is eager to learn about Christian worship. The translators say nothing can be said about who he was; the American editor assumes he was Marcus Aurelius's tutor.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2555,
+     "words": "Since I see thee, most excellent"
+    },
+    {
+     "line": 2518,
+     "words": "are pure fancies, which it is perhaps impossible to refute"
+    },
+    {
+     "line": 2468,
+     "words": "I assume that his correspondent"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer answers Diognetus's questions: what God Christians trust, why they reject Greek gods and Jewish observance, how they love one another, and why this way appeared only now.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2556,
+     "words": "desirous to learn the mode of worshipping God"
+    },
+    {
+     "line": 2563,
+     "words": "Greeks, nor hold to the superstition of the Jews"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a reply to an inquirer that argues for Christianity. The American editor calls its author perhaps the first of the apologists, the early defenders of the faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2460,
+     "words": "But, as a specimen of the persuasives against Gentilism"
+    },
+    {
+     "line": 2476,
+     "words": "it is practically clear as to argument and intent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A Christian speaks, and argues sharply: idols are lifeless objects, and Jewish food rules, Sabbath and circumcision are dismissed as ridiculous or foolish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2596,
+     "words": "Are not all these of corruptible matter?"
+    },
+    {
+     "line": 2679,
+     "words": "are utterly ridiculous and unworthy of notice"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "In chapter 11 the writer calls himself a disciple of the Apostles and a teacher of the Gentiles. The translators strongly suspect the last two chapters are spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3013,
+     "words": "but having been a disciple of the"
+    },
+    {
+     "line": 2497,
+     "words": "there is great suspicion that the two concluding chapters are spurious"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Harnack in 1904 judged chapters 11 and 12 very probably by Hippolytus, and no unity with the rest. That Hippolytus wrote the letter too he did not rate probable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13058,
+     "words": "Sind aber die Schlußkapitel des Briefs an den Diognet höchst",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 13060,
+     "words": "daß auch der Brief selbst von ihm herrührt",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 13063,
+     "words": "Vermutung nicht erheben",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The text has gaps, including a considerable one in chapter 7. The translators say readings are in many places defective and obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2848,
+     "words": "A considerable gap here occurs in the mss."
+    },
+    {
+     "line": 2525,
+     "words": "It is much to be regretted that the text is often so"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Otto reports that a Strasbourg manuscript, of about the thirteenth or fourteenth century, held the letter among works under Justin's name, and burned in 1870. The translators count three manuscripts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 495,
+     "words": "Codex Argentoratensis graec. IX",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 525,
+     "words": "Pars codieis antiquior saeculo tertio",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 545,
+     "words": "cum haec Bibliotheca isto incendio",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 2526,
+     "words": "very doubtful. Only three"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The letter is in Greek. Lake's Greek text of its twelve chapters is held alongside the English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The Greek of the Epistle (chapters 1-12)",
+     "file": "pseudo-justin_epistle-to-diognetus-grc_lake1917.txt"
+    },
+    {
+     "line": 759,
+     "words": "ἀποστόλων γενόμενος μαθητὴς",
+     "file": "pseudo-justin_epistle-to-diognetus-grc_lake1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 1, with a note by the American editor and the original translators' introduction. Bracketed words are supplied in the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2479,
+     "words": "The following is the original Introductory Notice"
+    },
+    {
+     "line": 2565,
+     "words": "kind or practice [of piety] has only now entered"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The letter draws on Christian scripture. Its last chapter quotes \"the Apostle\" that knowledge puffs up but love builds up, and reads the trees of Paradise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3073,
+     "words": "The Apostle, perceiving"
+    },
+    {
+     "line": 3077,
+     "words": "declares, “Knowledge puffeth up, but love"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory note and translators' notice, lines 2442-2541, and the letter, lines 2542-3104"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the pagan gods are made of",
+   "ref": "Chapter 2",
+   "lines": [
+    2576,
+    2637
+   ],
+   "anchor": {
+    "line": 2589,
+    "words": "of those whom ye declare and deem to be gods"
+   },
+   "speaker": "The anonymous writer, to Diognetus",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Idols are stone, metal, wood or clay made by craftsmen; the writer says this is why Christians refuse them and are hated.",
+   "limit": "A Christian's polemic against idol worship. It is not a pagan's own account of what the images meant."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians do not worship as Jews do",
+   "ref": "Chapters 3 and 4",
+   "lines": [
+    2643,
+    2714
+   ],
+   "anchor": {
+    "line": 2676,
+    "words": "But as to their scrupulosity concerning meats"
+   },
+   "speaker": "The anonymous writer, to Diognetus",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The writer rejects Jewish sacrifice, food rules, Sabbath practice, circumcision as a boast and calendar observances as folly.",
+   "limit": "A hostile outsider's picture of Jews, with scornful language. It is not evidence of what Jews themselves believed or did."
+  },
+  {
+   "id": "p3",
+   "label": "Christians are in the world as the soul in the body",
+   "ref": "Chapters 5 and 6",
+   "lines": [
+    2720,
+    2802
+   ],
+   "anchor": {
+    "line": 2774,
+    "words": "To sum up all"
+   },
+   "speaker": "The anonymous writer, to Diognetus",
+   "questions": [
+    "C12.S2",
+    "C8.S5",
+    "C9.S1"
+   ],
+   "establishes": "Christians share local dress, food and speech, live as sojourners, do not destroy their offspring, keep no common bed, and are persecuted.",
+   "limit": "An apologist's ideal portrait for an inquirer. It states how Christians are to be seen, and does not measure how all behaved."
+  },
+  {
+   "id": "p4",
+   "label": "God sent the Word himself, to persuade, not force",
+   "ref": "Chapter 7",
+   "lines": [
+    2808,
+    2857
+   ],
+   "anchor": {
+    "line": 2842,
+    "words": "as seeking to persuade, not to compel us"
+   },
+   "speaker": "The anonymous writer, to Diognetus",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "God sent no servant or angel but the Maker of all things, sent as God, to men, as Saviour; violence has no place in God's character.",
+   "limit": "One writer's theology. The manuscripts have a considerable gap before the closing lines about Christians facing wild beasts."
+  },
+  {
+   "id": "p5",
+   "label": "Why the Son came late, and the sweet exchange",
+   "ref": "Chapters 8 and 9",
+   "lines": [
+    2863,
+    2957
+   ],
+   "anchor": {
+    "line": 2936,
+    "words": "He Himself took on Him the burden of our iniquities"
+   },
+   "speaker": "The anonymous writer, to Diognetus",
+   "questions": [
+    "C2.S6",
+    "C1.S3",
+    "C4.S1"
+   ],
+   "establishes": "God is known through faith as he reveals himself; he waited until human inability was plain, then gave his Son as ransom to justify transgressors.",
+   "limit": "One writer's account of salvation. The translation supplies some words where the manuscript has gaps."
+  },
+  {
+   "id": "p6",
+   "label": "Imitating God by carrying a neighbour's burden",
+   "ref": "Chapter 10",
+   "lines": [
+    2965,
+    3002
+   ],
+   "anchor": {
+    "line": 2986,
+    "words": "On the contrary he who takes upon himself the burden"
+   },
+   "speaker": "The anonymous writer, to Diognetus",
+   "questions": [
+    "C10.S4",
+    "C3.S1"
+   ],
+   "establishes": "Happiness is not in ruling or riches; whoever gives to the needy imitates God. Eternal fire awaits the condemned.",
+   "limit": "An invitation addressed to an inquirer. It describes what faith should produce, not a church's practice of relief."
+  },
+  {
+   "id": "p7",
+   "label": "A disciple of the Apostles and the Church's grace",
+   "ref": "Chapters 11 and 12",
+   "lines": [
+    3008,
+    3101
+   ],
+   "anchor": {
+    "line": 3036,
+    "words": "by whom the limits of faith are not broken through"
+   },
+   "speaker": "A writer calling himself a disciple of the Apostles, perhaps not the letter's author",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Speaks of the tradition of the Apostles preserved, boundaries set by the fathers, and knowledge joined with life in Paradise.",
+   "limit": "The translators and Harnack question whether these chapters belong to the letter. Do not quote them as the same writer's voice without saying so."
+  }
+ ]
+}

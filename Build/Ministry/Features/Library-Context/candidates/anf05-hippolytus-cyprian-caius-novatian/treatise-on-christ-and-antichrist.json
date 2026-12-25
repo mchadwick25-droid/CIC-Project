@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/treatise-on-christ-and-antichrist",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Treatise on Christ and Antichrist (Hippolytus)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--treatise-on-christ-and-antichrist"
+ ],
+ "work_lines": [
+  21088,
+  22689
+ ],
+ "in_brief": "A short treatise for a brother named Theophilus, gathering scripture on who Antichrist will be, what he will do and how Christ will end his rule. It reads Daniel and Revelation about Rome, persecution and the last judgment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the treatise among the works of Hippolytus. Jerome's list of Hippolytus's writings includes one On the Antichrist.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40690,
+     "words": "bishop of some church",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 40700,
+     "words": "On the Antichrist, On the resurrection",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction to Hippolytus in this volume gives his dates as A.D. 170 to 236.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "a.d. 170–236."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The writer lives under Roman rule: he calls the Romans those who hold sovereignty at present, and the kingdoms after them are still to come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21722,
+     "words": "expressed the Romans, who hold the sovereignty at present"
+    },
+    {
+     "line": 21724,
+     "words": "emblems of the kingdoms that are yet to rise"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Theophilus, a beloved brother. He is told not to hand these things to unbelievers, only to pious and faithful people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21094,
+     "words": "As it was your desire, my beloved brother"
+    },
+    {
+     "line": 21125,
+     "words": "that you do not give these things over to unbelieving"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Theophilus wished to be fully informed on these topics. The writer says the material will also help him silence opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21100,
+     "words": "thoroughly informed on those topics"
+    },
+    {
+     "line": 21124,
+     "words": "silence those who oppose and gainsay"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short exposition built from scripture passages about Antichrist. An older scholar quoted in a note says the opening shows it is not a homily.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21098,
+     "words": "are in error who take this book to be a homily"
+    },
+    {
+     "line": 22676,
+     "words": "These things, then, I have set shortly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as one of a persecuted church, saying that those who hope for the Son of God are trodden down by unbelievers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22425,
+     "words": "But we who hope for the Son of God are"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The original was Greek: the editors' notes discuss Greek readings in the text they translate.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21104,
+     "words": "the text the reading is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 5. The section of Hippolytus's extant works is translated by S. D. F. Salmond.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16863,
+     "words": "[Translated by the Rev. S. D. F."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The notes show a faulty Greek text in places, with readings proposed by earlier scholars such as Combefisius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21164,
+     "words": "text is in confusion here. Combefisius corrects it"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "A note says that in weighing names for the number of the beast, Hippolytus follows his master Irenaeus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22236,
+     "words": "follows his master Irenæus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The names offered for 666 are guesses. The writer says he cannot explain the name exactly and that Latinus should not be given out as certain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22226,
+     "words": "it, but only to give a conjectural account"
+    },
+    {
+     "line": 22255,
+     "words": "ought neither to give it out as if this were certainly his name"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The treatise speaks harshly of Jews, calling them haters of God and betrayers of the truth. This is a Christian writer's polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22405,
+     "words": "enemies and betrayers of the truth, and were found to be"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "It quotes Daniel, Revelation and other scripture at length and treats the prophets as moved by the Word to foretell the future.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21160,
+     "words": "had they the Word always"
+    },
+    {
+     "line": 21571,
+     "words": "Now if we set Daniel’s own visions"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise's opening and close, lines 21088-21320 and 22580-22690, and the introductory notice, lines 571-700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the prophets knew and how to hand it on",
+   "ref": "chapters 1-2",
+   "lines": [
+    21094,
+    21211
+   ],
+   "anchor": {
+    "line": 21194,
+    "words": "speak not of our own capacity"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "The writer says prophets were instructed by the Word through visions, and that teachers read their words publicly without changing them.",
+   "limit": "One teacher's account of prophecy and of his own method, in a treatise addressed to one man."
+  },
+  {
+   "id": "p2",
+   "label": "The Word takes flesh to save all",
+   "ref": "chapters 3-4",
+   "lines": [
+    21212,
+    21271
+   ],
+   "anchor": {
+    "line": 21238,
+    "words": "and desires to save"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "God seeks all, rich and poor, male and female; the Word took flesh from the Virgin to save perishing humanity through the cross.",
+   "limit": "A short preface to the subject, in one writer's images of weaving; not a full treatment of salvation."
+  },
+  {
+   "id": "p3",
+   "label": "Antichrist as a mimic of Christ",
+   "ref": "chapters 5-6",
+   "lines": [
+    21272,
+    21315
+   ],
+   "anchor": {
+    "line": 21295,
+    "words": "Christ is a lion, so Antichrist is also a"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The writer lists the questions he will answer and says Antichrist will imitate Christ point by point.",
+   "limit": "His reading of scripture about a future figure; it describes expectation, not events."
+  },
+  {
+   "id": "p4",
+   "label": "Daniel's kingdoms and the Romans",
+   "ref": "chapters 27-28",
+   "lines": [
+    21706,
+    21728
+   ],
+   "anchor": {
+    "line": 21722,
+    "words": "expressed the Romans, who hold the sovereignty"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C3.S8",
+    "C9.S3"
+   ],
+   "establishes": "The image and beasts of Daniel are Babylon, Persians, Greeks and Romans, with ten kingdoms and Antichrist still to come, then Christ.",
+   "limit": "One Christian's reading of Daniel under Roman rule; it shows how he placed Rome, not how all Christians did."
+  },
+  {
+   "id": "p5",
+   "label": "The mark, the number and the name",
+   "ref": "chapters 49-50",
+   "lines": [
+    22160,
+    22260
+   ],
+   "anchor": {
+    "line": 22224,
+    "words": "With respect to his name, it"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C3.S8",
+    "C9.S3"
+   ],
+   "establishes": "The beast will demand sacrifice before anyone may buy or sell; names adding to 666 are offered, with Latinus weighed cautiously.",
+   "limit": "The writer calls his naming conjectural; the incense test is his interpretation of the mark."
+  },
+  {
+   "id": "p6",
+   "label": "Polemic against Jewish rejection",
+   "ref": "chapters 57-58",
+   "lines": [
+    22360,
+    22424
+   ],
+   "anchor": {
+    "line": 22403,
+    "words": "because they crucified the Saviour Himself"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The writer says Jerusalem and the people rejected Christ and will help Antichrist persecute Christians.",
+   "limit": "Hostile Christian polemic read out of prophecy; it is no evidence of what Jews did or believed."
+  },
+  {
+   "id": "p7",
+   "label": "The woman of Revelation as the church",
+   "ref": "chapters 60-61",
+   "lines": [
+    22460,
+    22529
+   ],
+   "anchor": {
+    "line": 22485,
+    "words": "By the woman then clothed with the"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "He reads the woman clothed with the sun as the church, the man-child as Christ, and the flight as future persecution.",
+   "limit": "One interpretation of Revelation 12; its persecution is what the writer expects, not what he reports."
+  },
+  {
+   "id": "p8",
+   "label": "Coming, resurrection, judgment and fire",
+   "ref": "chapters 64-67",
+   "lines": [
+    22581,
+    22689
+   ],
+   "anchor": {
+    "line": 22586,
+    "words": "who shall bring the conflagration and just judgment"
+   },
+   "speaker": "The writer (Hippolytus as printed)",
+   "questions": [
+    "C3.S1",
+    "C3.S6",
+    "C3.S8"
+   ],
+   "establishes": "Christ will come with conflagration and judgment, the righteous rise to the kingdom, and the wicked go into everlasting fire.",
+   "limit": "Mostly a chain of quotations arranged by the writer; no date for the end is given in these lines."
+  }
+ ]
+}

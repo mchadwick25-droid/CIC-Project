@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/the-doubtful-letters-of-sulpitius-severus",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "The doubtful letters of Sulpitius Severus",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--the-doubtful-letters-of-sulpitius-severus"
+ ],
+ "work_lines": [
+  5446,
+  6914
+ ],
+ "in_brief": "Seven letters printed under Severus's name whose authorship is in doubt. Two are long letters to Claudia, on the last judgment and on virginity. The rest are short notes to a bishop, to Salvius and to unnamed people.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The headings give Severus as writer of the first three letters, but the volume files all seven as doubtful. Its introduction reports that Halm judged most of the volume's letters spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5458,
+     "words": "A Letter of the Holy Presbyter Severus to His Sister"
+    },
+    {
+     "line": 435,
+     "words": "Most of the Letters here given are deemed"
+    },
+    {
+     "line": 421,
+     "words": "4. Letters (doubtful)."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The collection is mixed: an exhortation with an imagined judgment scene, a long treatise-like letter on virginity, and five short letters on personal and practical matters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5458,
+     "words": "A Letter of the Holy Presbyter Severus to His Sister"
+    },
+    {
+     "line": 5745,
+     "words": "A Letter of Sulpitius Severus to His Sister Claudia"
+    },
+    {
+     "line": 6813,
+     "words": "To Salvius: a Complaint that the Country People"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Two letters go to Claudia, called the writer's sister, two to the bishop Paul, one to Salvius, and two to persons not named.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5458,
+     "words": "to His Sister Claudia"
+    },
+    {
+     "line": 6664,
+     "words": "A Letter of Severus to Holy Paul the Bishop."
+    },
+    {
+     "line": 6813,
+     "words": "To Salvius: a Complaint"
+    },
+    {
+     "line": 6765,
+     "words": "To an Unknown Person, Entreating Him to Deal Gently"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The first letter answers letters from Claudia, who had asked for guidance for her life and faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5465,
+     "words": "On reading your letters"
+    },
+    {
+     "line": 5496,
+     "words": "But because you have"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The letter on virginity speaks for the view that consecrated virgins hold a merit above other believers, while warning that virginity without a clean life profits nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5755,
+     "words": "that a peculiar merit belongs to those"
+    },
+    {
+     "line": 6077,
+     "words": "Do you flatter yourself"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The translator's notes quote Latin words behind the English, so these letters are being translated from a Latin text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6717,
+     "words": "which, as Clericus remarks, must here be"
+    },
+    {
+     "line": 5488,
+     "words": "instead of the old reading"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is the English version in the Nicene and Post-Nicene Fathers. Its makers say they used the editions of Sigonius, Hornius, Vorstius and Halm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "this author (now for the first time, we believe,"
+    },
+    {
+     "line": 405,
+     "words": "we have had constantly before us the editions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Of the fifth letter, the notes say Clericus doubted it was by Sulpitius because its style differs. The translators agree with Clericus that the sixth is still further from his genuine letters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6802,
+     "words": "accepting most of the letters with which we are now"
+    },
+    {
+     "line": 6891,
+     "words": "We thoroughly agree"
+    },
+    {
+     "line": 6892,
+     "words": "with Clericus that this letter is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The text is damaged or unclear in places. The notes call one clause on virginity very doubtful and corrupt, and parts of the sixth letter obscure or unintelligible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6108,
+     "words": "this clause is very doubtful"
+    },
+    {
+     "line": 6857,
+     "words": "The text is"
+    },
+    {
+     "line": 6893,
+     "words": "preceding from the genuine epistles of Sulpitius. It is barbarous"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "introduction, lines 343-450, and the seven letters with their notes, lines 5446-6914"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The last judgment as warning and comfort",
+   "ref": "Doubtful Letter I, ch. 3-7",
+   "lines": [
+    5538,
+    5738
+   ],
+   "anchor": {
+    "line": 5711,
+    "words": "Then will the Evangelist"
+   },
+   "speaker": "The letter writer, voicing sinners, Noah, Abraham, Moses, David, Isaiah and Christ",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Sinners plead ignorance at the judgment; patriarchs, prophets and Christ answer them, and they are sent to outer darkness while the righteous are received.",
+   "limit": "An imagined scene in a letter of doubtful authorship. The speeches are the writer's inventions for exhortation."
+  },
+  {
+   "id": "p2",
+   "label": "Virginity set above the common state",
+   "ref": "Doubtful Letter II, ch. 1-3",
+   "lines": [
+    5750,
+    5838
+   ],
+   "anchor": {
+    "line": 5756,
+    "words": "who have devoted themselves to it by special consecration"
+   },
+   "speaker": "The letter writer",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Consecrated virgins are presented by the bishop, veiled and called brides of Christ, and are said to have a grace others lack and a great reward.",
+   "limit": "One writer's advice to a woman, of doubtful authorship. It is not a woman's own account."
+  },
+  {
+   "id": "p3",
+   "label": "A consecrated virgin's daily conduct",
+   "ref": "Doubtful Letter II, ch. 18-19",
+   "lines": [
+    6582,
+    6657
+   ],
+   "anchor": {
+    "line": 6592,
+    "words": "Flee from all kinds of flesh and wine"
+   },
+   "speaker": "The letter writer",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "The writer urges fasting, avoiding meat and wine, restraining anger, a fitting mind for prayer, and singing psalms with contrition more than a fine voice.",
+   "limit": "Counsel to a consecrated virgin, not a rule for all Christians, and of doubtful authorship."
+  },
+  {
+   "id": "p4",
+   "label": "A baptised performer and the theatre",
+   "ref": "Doubtful Letter V",
+   "lines": [
+    6763,
+    6806
+   ],
+   "anchor": {
+    "line": 6779,
+    "words": "a theatrical life was to be condemned"
+   },
+   "speaker": "The letter writer, adding the substance of another's petition",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "The writer asks a person addressed as your Excellency to see that Tutus, who had left the stage after turning to the Catholic religion, is not forced back into the theatre.",
+   "limit": "A single petition, hard to follow even in translation; the notes call part of it almost unintelligible and report doubt that Sulpitius wrote it."
+  }
+ ]
+}

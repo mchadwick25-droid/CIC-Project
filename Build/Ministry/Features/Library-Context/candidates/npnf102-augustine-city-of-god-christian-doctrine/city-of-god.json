@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf102-augustine-city-of-god-christian-doctrine/city-of-god",
+ "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+ "title": "City of God",
+ "row_ids": [
+  "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+  "npnf102_augustine-city-of-god-christian-doctrine--city-of-god-2"
+ ],
+ "work_lines": [
+  747,
+  48138
+ ],
+ "in_brief": "Augustine's long defence of Christianity, addressed to Marcellinus, answers those who blamed it for Rome's calamities. Twenty-two books answer opponents and then trace the earthly and heavenly cities. This English translation was mainly by Marcus Dods, with others; bracketed P.S. notes are the editor's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote the work; the translator quotes his own later account of why he undertook it and how he planned its twenty-two books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 766,
+     "words": "Rome having been stormed and sacked by the Goths"
+    },
+    {
+     "line": 808,
+     "words": "Augustin himself"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says the work was begun in 413, issued in detached portions and completed in 426.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 863,
+     "words": "It was begun the very year of Marcellinus"
+    },
+    {
+     "line": 864,
+     "words": "until its completion in the year 426"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A note where the second part begins, at Book XI, reads \"Written in the year 416 or 417\". The translator dates completion to 426; the note seems to cover an earlier stage.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20067,
+     "words": "Written in the year 416 or"
+    },
+    {
+     "line": 864,
+     "words": "until its completion in the year 426"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Augustine says that he had published the first three books, and they were reaching many readers, before he finished the first five.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11238,
+     "words": "of which books, when I had published the first three"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Augustine addresses Marcellinus, who suggested the work, and also offers it to others who wish to use it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1263,
+     "words": "my dearest son Marcellinus"
+    },
+    {
+     "line": 3462,
+     "words": "my son Marcellinus, nor by any of those others"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Augustine answers people who blame the Christian religion and Christ for the ills that befell Rome when it was sacked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "multitudes who now reproach the Christian religion"
+    },
+    {
+     "line": 1715,
+     "words": "All the spoiling, then, which Rome was exposed to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The translator reads in Augustine's letters that Marcellinus, an imperial official, pressed him to carry his defence of Christianity beyond a few letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 812,
+     "words": "we learn from the correspondence"
+    },
+    {
+     "line": 815,
+     "words": "importunity of his friend Marcellinus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a long defence: ten books answer opponents, then twelve treat the origin, history and destinies of the earthly and heavenly cities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34299,
+     "words": "this I have done in the first ten books"
+    },
+    {
+     "line": 796,
+     "words": "second part of this work, which comprises twelve books"
+    },
+    {
+     "line": 20112,
+     "words": "I will endeavor to treat of the origin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine writes as a defender of the city of God against those who prefer their own gods to its Founder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1273,
+     "words": "I have undertaken its defence against those who"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text here is an English translation; the editor who reissued it says he compared it with the Latin original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 707,
+     "words": "I have only added a few. Besides the Latin original"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Marcus Dods's translation, first issued by T. and T. Clark of Edinburgh, reissued by Philip Schaff, whose preface is dated December 1886. Schaff calls it little more than a careful reproduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "and T. Clark of Edinburgh"
+    },
+    {
+     "line": 714,
+     "words": "The present edition, therefore, is little more"
+    },
+    {
+     "line": 744,
+     "words": "December 10, 1886."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Dods did not translate it all: George Wilson translated Books IV, XVII and XVIII, and J. J. Smith Books V to VIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1220,
+     "words": "IV., XVII. and XVIII. have been translated"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Schaff calls Augustine's Scripture readings often profound but as often fanciful, since he knew very little Greek and no Hebrew; Dods grants him enough Greek to consult authors, if not to read easily.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 600,
+     "words": "are as often fanciful"
+    },
+    {
+     "line": 601,
+     "words": "for he knew very little Greek and no Hebrew"
+    },
+    {
+     "line": 1066,
+     "words": "at least he had only sufficient Greek"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The footnotes are not Augustine's. Bracketed notes signed P.S. are Schaff's few additions; Dods says the others are his own, or from the Benedictine edition and Vives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 707,
+     "words": "I have only added a few"
+    },
+    {
+     "line": 1249,
+     "words": "[Augustin uses the term"
+    },
+    {
+     "line": 1195,
+     "words": "Some are original, some from the Benedictine Augustin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Augustine sets out opposing opinions at length before answering them; in Book XXI several chapters state views he calls errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44199,
+     "words": "replied to all these errors, I shall conclude"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "In Book XXII Augustine tells of events in his own church at Hippo, including his preaching there about a healing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46162,
+     "words": "Hippo, a brother and a sister, Paulus"
+    },
+    {
+     "line": 46192,
+     "words": "when I came to my sermon"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why good and bad people suffer the same calamities",
+   "ref": "Book I, chs. 8-9",
+   "lines": [
+    1738,
+    1928
+   ],
+   "anchor": {
+    "line": 1761,
+    "words": "as for the good things of this life, and its ills"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Augustine argues that God lets good and bad share temporal goods and ills, that suffering tests them differently, and that good people are also chastised for failing to rebuke wrongdoers.",
+   "limit": "His answer to the calamities around the sack of Rome, written as defence and exhortation; it is one writer's theological account, not a report of how sufferers felt.",
+   "read_with": "Book I, ch. 10, on losing goods, torture and famine."
+  },
+  {
+   "id": "p2",
+   "label": "What makes a Christian emperor happy; Constantine and Theodosius",
+   "ref": "Book V, chs. 24-26",
+   "lines": [
+    11056,
+    11228
+   ],
+   "anchor": {
+    "line": 11074,
+    "words": "we say that they are happy if they rule justly"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C9.S3",
+    "C9.S5"
+   ],
+   "establishes": "Augustine measures emperors by justice, humility, mercy and worship. He says God gave Constantine great success, and praises Theodosius for laws helping the church \"against the impious\", overthrowing idols and doing penance.",
+   "limit": "A defender's praise of Christian rulers within an argument against pagan worship, including a report from soldiers of a helpful wind; it is not a neutral history of either reign."
+  },
+  {
+   "id": "p3",
+   "label": "Slavery as a result of sin; how masters should rule",
+   "ref": "Book XIX, chs. 15-16",
+   "lines": [
+    38898,
+    39006
+   ],
+   "anchor": {
+    "line": 38913,
+    "words": "we believe, that the condition of slavery is the result of sin"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Augustine says slavery comes not from nature but from sin, as a penalty under God's judgment. He cites the apostle telling slaves to serve willingly, and allows household correction by word or blow.",
+   "limit": "One bishop's teaching for households. These chapters give his reasoning and counsel, not the experience of enslaved people or how Christian masters actually behaved."
+  },
+  {
+   "id": "p4",
+   "label": "How the heavenly city uses earthly peace and laws",
+   "ref": "Book XIX, ch. 17",
+   "lines": [
+    39010,
+    39091
+   ],
+   "anchor": {
+    "line": 39030,
+    "words": "so long as it lives like a captive and a stranger"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C9.S3",
+    "C11.S2"
+   ],
+   "establishes": "Augustine says the heavenly city, living as a stranger, obeys earthly laws that sustain mortal life and keeps varied customs, but dissents where laws of religion would require worshipping other gods.",
+   "limit": "A statement of principle about two cities as Augustine defines them, not a set of rules for particular cases or a report of how Christians behaved."
+  },
+  {
+   "id": "p5",
+   "label": "The thousand years of Revelation read as the present age",
+   "ref": "Book XX, chs. 7-8",
+   "lines": [
+    40244,
+    40551
+   ],
+   "anchor": {
+    "line": 40271,
+    "words": "And this opinion would not be objectionable"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "Augustine says he once held a spiritual form of the thousand-year hope, rejects a feasting version, and reads the devil's binding as already under way, until a short loosing at the end.",
+   "limit": "His own interpretation, argued against other Christians. A note signed P.S. says he overturned the prevailing earlier view; that is the nineteenth-century editor's judgment.",
+   "read_with": "Book XX, ch. 9, on the saints reigning now in the church."
+  },
+  {
+   "id": "p6",
+   "label": "Against the idea that eternal punishment will end",
+   "ref": "Book XXI, ch. 23",
+   "lines": [
+    44205,
+    44268
+   ],
+   "anchor": {
+    "line": 44209,
+    "words": "why the Church has not been able to tolerate"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C3.S2",
+    "C3.S3"
+   ],
+   "establishes": "Augustine argues from Scripture that the punishment of the devil and of condemned people is endless, because eternal punishment and eternal life are spoken of in the same way.",
+   "limit": "His case against views that other Christians held, as he reports in the chapters before; it is his argument for the church's position, not proof that all agreed.",
+   "read_with": "Book XXI, ch. 17, on tender-hearted Christians and on Origen."
+  },
+  {
+   "id": "p7",
+   "label": "Miracles of his own time, especially at Stephen's relics",
+   "ref": "Book XXII, ch. 8",
+   "lines": [
+    45594,
+    46235
+   ],
+   "anchor": {
+    "line": 45631,
+    "words": "miracles are wrought in the name of Christ"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Augustine says miracles still happen but are less widely known. He recounts cures and people restored to life, some cures in his presence, and describes written accounts being read publicly to congregations.",
+   "limit": "A believer's testimony offered as argument; some he saw and others he reports. A footnote quotes a writer who treats the Milan healing as an imposture, and adds that Augustine was himself deceived."
+  },
+  {
+   "id": "p8",
+   "label": "Honouring martyrs without worshipping them",
+   "ref": "Book VIII, ch. 27",
+   "lines": [
+    16478,
+    16557
+   ],
+   "anchor": {
+    "line": 16482,
+    "words": "for they are not our gods, but their God is our God"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Augustine says Christians give martyrs no temples, priests or sacrifices; they honour their memory and relics, and sacrifice at their tombs is offered to God alone.",
+   "limit": "A defence of Christian practice against pagan comparison. He also mentions some who bring food to the shrines, which he says better Christians do not do."
+  }
+ ]
+}

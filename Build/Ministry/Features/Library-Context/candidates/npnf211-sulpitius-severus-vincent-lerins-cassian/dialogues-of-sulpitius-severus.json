@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/dialogues-of-sulpitius-severus",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "Dialogues of Sulpitius Severus",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--dialogues-of-sulpitius-severus",
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--dialogues-of-sulpitius-severus-2"
+ ],
+ "work_lines": [
+  2527,
+  5445
+ ],
+ "in_brief": "Sulpitius Severus reports conversations with two friends: a traveller's account of monks in the East, then stories of Martin of Tours told by one of his disciples. The work openly champions Martin, mixes eyewitness claims with reports, and looks back on his life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The speaker who writes as \"I\" is Sulpitius. He reports talk among himself, his friend Postumianus, lately back from the East, and a Gaul who had been Martin's disciple.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2545,
+     "words": "When I and a Gallic friend had"
+    },
+    {
+     "line": 2548,
+     "words": "disciples), and on account of his own merits, my friend Postumianus"
+    },
+    {
+     "line": 2654,
+     "words": "Sulpitius, at which time, leaving this neighborhood"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a set of dialogues. The first tells mainly of monks in the East; the second and third, continued on a following day, tell of Martin of Tours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2539,
+     "words": "Concerning the Virtues of the Monks of the East."
+    },
+    {
+     "line": 3850,
+     "words": "Concerning the Virtues of St."
+    },
+    {
+     "line": 4640,
+     "words": "It is daylight,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The work champions Martin. Its speakers rank him above the monks of the East, and Postumianus will not compare any monk or bishop to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3699,
+     "words": "this one particular undoubtedly, it must be owned that no one is to be"
+    },
+    {
+     "line": 3754,
+     "words": "admire the eremites; but I will place Martin in a position of his own"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In the dialogue, Postumianus says readers of Sulpitius's published Life of Martin want what it passed over, and Sulpitius's friends ask for those further stories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3650,
+     "words": "by a certain old man in the desert"
+    },
+    {
+     "line": 3653,
+     "words": "find you well, I should constrain you to supply those particulars which"
+    },
+    {
+     "line": 3835,
+     "words": "Then, after we had all kept silence for a little, the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The work looks beyond the friends present: Postumianus is asked to carry these accounts of Martin to Paulinus in Campania, to Carthage, Greece and Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5383,
+     "words": "see that you spread among the peoples the"
+    },
+    {
+     "line": 5387,
+     "words": "keep you from visiting in that quarter Paulinus"
+    },
+    {
+     "line": 5408,
+     "words": "as far as Egypt, although it is"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Martin's life is spoken of as over: the Gaul says Martin lived sixteen years after the affair at Treves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5217,
+     "words": "He lived sixteen years after this, but never again did"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin. The translator's notes quote the Latin wording, and a speaker apologizes for using a word that is hardly Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2659,
+     "words": "Ad sepulchrum"
+    },
+    {
+     "line": 4964,
+     "words": "distance (if I may, as a matter of necessity, make use of a word which"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "English translation by Alexander Roberts in the Nicene and Post-Nicene Fathers, second series, volume 11. The translator names the editions of Sigonius, Hornius, Vorstius and Halm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "Rev. Alexander Roberts, D.D.,"
+    },
+    {
+     "line": 405,
+     "words": "have had constantly before us the editions of Sigonius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Gennadius knows the work as a Conference between Postumianus and Gallus in two divisions; this edition prints three dialogues.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42548,
+     "words": "Conference between Postumianus and Gallus,"
+    },
+    {
+     "line": 4634,
+     "words": "The Virtues of Martin Continued."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Gennadius says the work reports an Alexandrian decree allowing careful reading of Origen. In this translation the bishops insist that even his whole works be condemned.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42551,
+     "words": "a sort of dialogue in two divisions. In the first of these"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42552,
+     "words": "mentions a decree of the bishops at the synod of Alexandria"
+    },
+    {
+     "line": 2819,
+     "words": "with the author himself, and even his whole works, be condemned,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The speakers admire Jerome and recall his attack on the faults of monks and clergy, which the Gaul says angered some in their own region.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2858,
+     "words": "This fact influenced me greatly, that Hieronymus, a man truly Catholic"
+    },
+    {
+     "line": 2903,
+     "words": "ago, I read a certain book of his, in which the whole tribe of our"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Gaul undertakes to tell only what he saw himself, yet later parts also rest on other people's reports, such as those of Refrigerius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3839,
+     "words": "reason, I shall pass over his early achievements"
+    },
+    {
+     "line": 3842,
+     "words": "from others, but only events of which I myself was an"
+    },
+    {
+     "line": 5017,
+     "words": "Again, the same Refrigerius is my witness that a"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1894 volume's introduction judges that Sulpitius is sincere but often seems over-credulous in accepting miracles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 390,
+     "words": "his acceptance of the miraculous; and we may lament his narrowness in"
+    },
+    {
+     "line": 389,
+     "words": "We may often feel that he is over-credulous in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The volume's introduction says Sulpitius Severus was born in Aquitania about 363, left a legal career for a secluded religious life, and attached himself to Martin of Tours.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 350,
+     "words": "Sulpitius (or Sulpicius)"
+    },
+    {
+     "line": 361,
+     "words": "acquired a high reputation at the bar"
+    },
+    {
+     "line": 370,
+     "words": "seclusion. Becoming a Presbyter of the Church, he attached himself to"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The conversation is set in Sulpitius's own remote cell.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2581,
+     "words": "while no one at all is admitted to our retirement, which this remote"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the dialogues and their notes, lines 2527-5445, and the volume's introduction, lines 343-495, for a year of writing"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the volume's introduction, lines 343-495, and the notes to the dialogues for the manuscripts"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A poor village church that refused gold",
+   "ref": "Dialogue I, ch. 3-5",
+   "lines": [
+    2653,
+    2791
+   ],
+   "anchor": {
+    "line": 2783,
+    "words": "them, nor do they desire to possess them. For when I offered that"
+   },
+   "speaker": "Postumianus, relating his voyage",
+   "questions": [
+    "C7.S4",
+    "C10.S1"
+   ],
+   "establishes": "In a remote Cyrenian settlement a presbyter lives by a hut, serves a low church built of poor wood, and refuses ten gold coins as harmful to the church.",
+   "limit": "One traveller's idealized picture of one community, told inside a literary dialogue with Gallic table jokes. He does accept a gift of clothing."
+  },
+  {
+   "id": "p2",
+   "label": "The quarrel over Origen at Alexandria",
+   "ref": "Dialogue I, ch. 6-7",
+   "lines": [
+    2795,
+    2878
+   ],
+   "anchor": {
+    "line": 2852,
+    "words": "of the city was called upon to regulate the discipline of the church by"
+   },
+   "speaker": "Postumianus",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Bishops condemn Origen's books; monks resist; the city governor is called in and the monks scatter. Postumianus finds faults in Origen but holds bishops should not have persecuted.",
+   "limit": "A visitor's account and opinion, not a record of the decrees. He calls the appeal to the governor a perverse precedent."
+  },
+  {
+   "id": "p3",
+   "label": "Jerome at Bethlehem and his enemies",
+   "ref": "Dialogue I, ch. 8-9",
+   "lines": [
+    2885,
+    2975
+   ],
+   "anchor": {
+    "line": 2954,
+    "words": "opposition to the deadly hatred of ungodly men. The heretics hate him,"
+   },
+   "speaker": "Postumianus, with interruptions from the Gaul and Sulpitius",
+   "questions": [],
+   "establishes": "Postumianus stayed six months with Jerome, praises his learning and sound doctrine, and says heretics and clerics hate him; the Gaul defends Gauls against Jerome's charge of gluttony.",
+   "limit": "An admirer's testimony about Jerome. It shows that Jerome was opposed, not who was right."
+  },
+  {
+   "id": "p4",
+   "label": "Obedience, pride and children in an Egyptian monastery",
+   "ref": "Dialogue I, ch. 10-11",
+   "lines": [
+    2980,
+    3056
+   ],
+   "anchor": {
+    "line": 3010,
+    "words": "the Abbot, with deeper insight, and to prevent them at"
+   },
+   "speaker": "Postumianus",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Monks obey the abbot in everything. Two boys, fifteen and twelve, who bring back a snake are punished to keep them from pride; a hermit is then fed, the story says, from heaven.",
+   "limit": "A wonder story told to teach humility. It shows the ideal the teller admires, including physical punishment of children, not common practice."
+  },
+  {
+   "id": "p5",
+   "label": "Charges that the Martin stories were lies",
+   "ref": "Dialogue I, ch. 26-27",
+   "lines": [
+    3749,
+    3843
+   ],
+   "anchor": {
+    "line": 3770,
+    "words": "heard, that a miserable man (I know him not), has said that you have"
+   },
+   "speaker": "Postumianus, then Sulpitius and the Gaul",
+   "questions": [
+    "C13.S3",
+    "C16.S2"
+   ],
+   "establishes": "Someone had said Sulpitius told many lies in his book. Postumianus answers that disbelieving Martin's deeds is disbelieving Christ; the Gaul promises only what he witnessed.",
+   "limit": "The defenders' side only; the doubter is not heard. The doubt shows that not all accepted these stories."
+  },
+  {
+   "id": "p6",
+   "label": "Martin, the emperor and communion with Ithacius",
+   "ref": "Dialogue III, ch. 11-13",
+   "lines": [
+    5072,
+    5219
+   ],
+   "anchor": {
+    "line": 5194,
+    "words": "of that day, judging it better to yield for the"
+   },
+   "speaker": "The Gaul",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C6.S5",
+    "C14.S6"
+   ],
+   "establishes": "After Priscillian's execution Martin opposes sending officers against heretics in Spain, joins the bishops' communion once to save lives, then grieves over it and stays away from synods.",
+   "limit": "A partisan of Martin telling it. The translator follows a conjecture where the text near Andethanna is very corrupt."
+  },
+  {
+   "id": "p7",
+   "label": "Brictio's attack on Martin",
+   "ref": "Dialogue III, ch. 15",
+   "lines": [
+    5289,
+    5339
+   ],
+   "anchor": {
+    "line": 5300,
+    "words": "the previous day, because he who had possessed nothing before he"
+   },
+   "speaker": "The Gaul",
+   "questions": [
+    "C6.S8",
+    "C8.S3"
+   ],
+   "establishes": "Martin rebukes a cleric he raised, accused of keeping horses and buying slaves, including girls; Brictio rages, then repents; Martin forgives him and will not remove him.",
+   "limit": "A story favouring Martin, with demons as its explanation. The buying of boys and girls is reported as an accusation made by many."
+  },
+  {
+   "id": "p8",
+   "label": "What Martin said about the end of the world",
+   "ref": "Dialogue II, ch. 14",
+   "lines": [
+    4589,
+    4610
+   ],
+   "anchor": {
+    "line": 4590,
+    "words": "and Antichrist have first to come; that Nero will rule in the Western"
+   },
+   "speaker": "The Gaul, reporting Martin",
+   "questions": [
+    "C5.S5"
+   ],
+   "establishes": "Martin is reported to have expected Nero in the West and Antichrist in the East, persecution, then Christ's coming, with Antichrist already born.",
+   "limit": "One report of one man's expectation, eight years after he said it, by the speaker's reckoning."
+  }
+ ]
+}

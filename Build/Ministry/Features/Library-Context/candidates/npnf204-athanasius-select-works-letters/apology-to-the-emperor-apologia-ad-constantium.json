@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/apology-to-the-emperor-apologia-ad-constantium",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Defence before the Emperor Constantius (Apologia ad Constantium)",
+ "row_ids": [
+  "npnf204_athanasius--apology-to-the-emperor-apologia-ad-constantium"
+ ],
+ "work_lines": [
+  34753,
+  36350
+ ],
+ "in_brief": "Athanasius answers four charges laid before the emperor Constantius: poisoning his brother's mind, writing to a usurper, using an unfinished church, and disobeying an order to leave. He then explains his flight and protests violence against bishops and virgins. It is an accused man's own defence.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is written in the first person as Athanasius's own defence against accusations, and the Robertson edition prints it as his work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34882,
+     "words": "cheerfully undertake to answer for myself at"
+    },
+    {
+     "line": 35549,
+     "words": "I am accused because the people prayed"
+    },
+    {
+     "line": 34762,
+     "words": "This address to the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says it was completed about the time George arrived in Alexandria, on 24 February 357, with the main defence probably composed somewhat earlier.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 34764,
+     "words": "completed about the time of the intrusion of George"
+    },
+    {
+     "line": 34765,
+     "words": "The main, or apologetic, part of the letter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It addresses the emperor Constantius directly as a Christian. The editor says it is quite uncertain whether it ever reached him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34876,
+     "words": "Knowing that you have been a Christian for"
+    },
+    {
+     "line": 34771,
+     "words": "is quite uncertain whether it ever reached"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A formal defence in the form of a speech before the emperor. The editor judges the oral form a rhetorical fiction by the end, and the work carefully written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34776,
+     "words": "although by a rhetorical"
+    },
+    {
+     "line": 34836,
+     "words": "The Apology is the most carefully"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He answers charges that he turned Constans against Constantius, wrote to the usurper Magnentius, held worship in an undedicated church, and disobeyed an order to leave.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34779,
+     "words": "The first 26 sections"
+    },
+    {
+     "line": 34796,
+     "words": "(4) That he had disobeyed"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Later sections explain why he turned back on his way to the emperor: reports of bishops banished, violence in Egypt, George's appointment, and imperial letters against him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35918,
+     "words": "my journey, and had passed through the desert"
+    },
+    {
+     "line": 36001,
+     "words": "behold a third report reached me"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The accused bishop's own case, addressed to the ruler he needs to persuade. He praises Constantius and lays the violence on Arians and officials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36200,
+     "words": "would make use of all possible means to accomplish my destruction"
+    },
+    {
+     "line": 36273,
+     "words": "reproached by every one for such extreme cruelty"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The editor notes that Gibbon charged Athanasius with feigning respect here while attacking the emperor elsewhere. The editor disputes that the writings were simultaneous and defends his hope.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34842,
+     "words": "But the violent contrast between its"
+    },
+    {
+     "line": 34849,
+     "words": "ground for making them simultaneous"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor says its charges differ from the earlier ones answered in the Defence against the Arians, and contrasts its respectful tone with the Arian History.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34780,
+     "words": "refutation of four personal charges"
+    },
+    {
+     "line": 34844,
+     "words": "or still more the furious invective of the Arian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It quotes imperial letters: one from Constantius to Athanasius, one to the Alexandrians against him, and one to the princes of Auxum about Bishop Frumentius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35764,
+     "words": "Constantius Victor Augustus to Athanasius"
+    },
+    {
+     "line": 36026,
+     "words": "Victor Constantius Maximus Augustus to the"
+    },
+    {
+     "line": 36108,
+     "words": "The following is the letter which was written to"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The letter Montanus brought, which Athanasius calls a forgery, is not printed here; a note says it is lost or was never inserted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35655,
+     "words": "This is as follows"
+    },
+    {
+     "line": 35666,
+     "words": "they have forged this"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Athanasius wrote in Greek. The volume's editor says he is fully sensitive to the fine points of Greek grammar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "nothing in patristic Greek has been steadily resisted"
+    },
+    {
+     "line": 928,
+     "words": "seems to fade away; but generally speaking, Athanasius is fully"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "English from Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson, who says much of its historical material revises the Oxford Library of the Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Edited, with Prolegomena"
+    },
+    {
+     "line": 907,
+     "words": "A great part of the volume, including the bulk of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction, lines 34755-34866, and the close of the work, lines 36181-36347: the desert is named as his refuge, but no place of writing is stated there"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the introduction, lines 34755-34866: no manuscript history found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A congregation prays for the emperor",
+   "ref": "§10",
+   "lines": [
+    35230,
+    35283
+   ],
+   "anchor": {
+    "line": 35272,
+    "words": "I had only to say"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He says that at his bidding the whole congregation prayed aloud for Constantius's safety, crying to Christ to help him, and continued for some time.",
+   "limit": "An accused man's proof of loyalty, told to the emperor himself. It calls witnesses but is his own account."
+  },
+  {
+   "id": "p2",
+   "label": "Easter in a church not yet dedicated",
+   "ref": "§§14-18",
+   "lines": [
+    35397,
+    35614
+   ],
+   "anchor": {
+    "line": 35416,
+    "words": "Every one knows how it happened"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "Crowds too large for the churches insisted on keeping Easter in the unfinished great church. He defends it as prayer, not dedication, citing Alexander, other cities and Israel's return.",
+   "limit": "A defence of his own decision. The crowding and the people's insistence are reported by the man charged."
+  },
+  {
+   "id": "p3",
+   "label": "Refusing to leave without a written order",
+   "ref": "§§24-26",
+   "lines": [
+    35786,
+    35903
+   ],
+   "anchor": {
+    "line": 35867,
+    "words": "Now why did they form this plot against me"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S7",
+    "C6.S1"
+   ],
+   "establishes": "He would not quit his church on a spoken claim of the emperor's will; Syrianus then broke into a night vigil. A bishop must not desert his flock.",
+   "limit": "His version of a contested event; the officials' side is not given. It accepts that a written imperial order would have moved him."
+  },
+  {
+   "id": "p4",
+   "label": "Bishops banished and others installed",
+   "ref": "§§27-28",
+   "lines": [
+    35908,
+    35984
+   ],
+   "anchor": {
+    "line": 35969,
+    "words": "For when the lawful Bishops, men of advanced age"
+   },
+   "speaker": "Athanasius, reporting what reached him",
+   "questions": [
+    "C9.S5",
+    "C10.S6"
+   ],
+   "establishes": "He reports bishops exiled for refusing to condemn him, soldiers attacking worshippers near a cemetery, and bishoprics given to whoever paid most.",
+   "limit": "Reports that reached him, told by an interested party. The charge of bought bishoprics is his accusation against opponents."
+  },
+  {
+   "id": "p5",
+   "label": "The emperor's letters against Athanasius and Frumentius",
+   "ref": "§§30-31",
+   "lines": [
+    36023,
+    36176
+   ],
+   "anchor": {
+    "line": 36143,
+    "words": "Romans, and desiring to shew equal regard for your welfare, we command"
+   },
+   "speaker": "Letters in Constantius's name, as Athanasius quotes them",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The emperor praises George, threatens Athanasius's followers, and tells the rulers of Auxum that their churches must profess the same doctrine as Roman ones.",
+   "limit": "Documents preserved inside Athanasius's defence, chosen by him. They show what was ordered, not whether it was carried out."
+  },
+  {
+   "id": "p6",
+   "label": "Why he fled instead of surrendering",
+   "ref": "§§32-35",
+   "lines": [
+    36181,
+    36347
+   ],
+   "anchor": {
+    "line": 36216,
+    "words": "from fear of death that I fled"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He argues flight obeys the Saviour: giving oneself to murderers is like self-murder, and fleeing keeps persecutors from bloodguilt. He asks the exiles' restoration.",
+   "limit": "A defence against an implied charge of cowardice, shaped for the emperor. It is one bishop's reasoning about his own case."
+  },
+  {
+   "id": "p7",
+   "label": "Consecrated virgins stripped and scourged",
+   "ref": "§33",
+   "lines": [
+    36236,
+    36283
+   ],
+   "anchor": {
+    "line": 36261,
+    "words": "the Bishops, having obtained the consent and cooperation of the"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He praises virginity as a picture of angelic holiness and accuses Arians, acting with magistrates, of stripping and scourging virgins while claiming imperial command.",
+   "limit": "An accusation by their opponent, in heated language; the accused give no account here."
+  }
+ ]
+}

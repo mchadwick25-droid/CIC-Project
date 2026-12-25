@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "On the Resurrection (under Justin's name)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--on-the-resurrection-fragments"
+ ],
+ "work_lines": [
+  28347,
+  28863
+ ],
+ "in_brief": "A defence of the resurrection of the flesh. It answers people who say the body cannot or should not be raised, from God's power, from philosophers and from Christ's own rising. Under Justin's name, its authorship is disputed, and the held texts differ on how complete it is.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators' introduction lists these fragments among works that some critics accept as Justin's and others reject. A bracketed note after them calls them probably genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13900,
+     "words": "The second class consists of those works which are regarded by some critics as Justin’s"
+    },
+    {
+     "line": 28846,
+     "words": "These fragments are probably genuine"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Otto's 1879 edition judges that this treatise should be denied to Justin, for good reasons and above all for the difference of style.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 212,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Otto says the treatise was preserved by John of Damascus in his Sacred Parallels and, apart from two slightly shortened places, is complete.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1740,
+     "words": "sceno in Parallelis sacris servatus"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1775,
+     "words": "a Damasceno servata"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translators' introduction in this volume says the disputed works under Justin's name are early, and that the latest of them was probably written no later than the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13906,
+     "words": "but one opinion as to their earliness. The latest of them, in all probability, was not written later"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The author writes because an adversary is drawing believers away, and he thinks it necessary to take up arms on behalf of the weak.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28393,
+     "words": "But since the adversary does not cease to resist many"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He argues with unbelievers by reasons of nature and the philosophers, and asks pardon of \"the children of the Church\" for using secular arguments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28556,
+     "words": "asking pardon of the children of the Church"
+    },
+    {
+     "line": 28564,
+     "words": "we are conducting our argument so as to meet unbelievers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a defence that states objections to a resurrection of the flesh and then answers them in order, showing that it is possible, fitting and promised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28433,
+     "words": "First, then, let us solve those things"
+    },
+    {
+     "line": 28521,
+     "words": "some assert that it is impossible"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author holds that the flesh was made in God's image, that a human being is soul and body together, and that both are saved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28668,
+     "words": "Is it not, then, absurd to say, that the flesh"
+    },
+    {
+     "line": 28717,
+     "words": "the reasonable animal composed of body and soul"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Many sentences state opponents' views in order to answer them, often introduced by \"they say\"; these are not the author's own teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28407,
+     "words": "They who maintain the wrong opinion say"
+    },
+    {
+     "line": 28683,
+     "words": "Quite true, say they; yet the flesh is a sinner"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Unlike Otto, this volume calls the text fragments of a lost work, and a footnote says part of it is thought to have dropped out after chapter 8.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 28351,
+     "words": "Fragments of the Lost Work of Justin on the Resurrection"
+    },
+    {
+     "line": 28761,
+     "words": "It is supposed that a part of the treatise has been here dropped out"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The author draws on the Gospels, Genesis and the Psalms, and also on the teaching of Plato, Epicurus and the Stoics about matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28484,
+     "words": "The children of this world marry, and are given in marriage"
+    },
+    {
+     "line": 28589,
+     "words": "And Plato says that all things are made from matter by God"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "It was written in Greek: Otto reports printings of the Greek text with a Latin version, and this volume's notes quote Greek words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1751,
+     "words": "illum graece cum latina versione typis deseribendum"
+    },
+    {
+     "line": 28561,
+     "words": "drawn from the laws by which the world is governed"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Marcus Dods's English translation in the Ante-Nicene Fathers, with footnotes that include proposed readings of the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28354,
+     "words": "Translated by the Rev. M. Dods, M.A."
+    },
+    {
+     "line": 28734,
+     "words": "Migne proposes to read here"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the 1885 introductory note, lines 13750-13933; the fragments, lines 28347-28863; Otto's 1879 account of this treatise, lines 1736-1821"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Truth needs no proof; the Word came in flesh",
+   "ref": "ch. 1",
+   "lines": [
+    28361,
+    28398
+   ],
+   "anchor": {
+    "line": 28387,
+    "words": "And the Word, being His Son, came to us"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The author says God is the truth, and that the Word, God's Son, came in flesh, revealed himself and the Father and gives resurrection and eternal life.",
+   "limit": "An opening statement of faith in a disputed work, not an argument for these claims."
+  },
+  {
+   "id": "p2",
+   "label": "The objections to a resurrection of the flesh",
+   "ref": "ch. 2",
+   "lines": [
+    28404,
+    28435
+   ],
+   "anchor": {
+    "line": 28407,
+    "words": "They who maintain the wrong opinion say"
+   },
+   "speaker": "The author, reporting opponents",
+   "questions": [
+    "C3.S6",
+    "C1.S6"
+   ],
+   "establishes": "The author reports that opponents call raising the flesh impossible and unwelcome, and that some say Jesus only appeared to have flesh.",
+   "limit": "The opponents' case in their critic's words. They are not named here, and their own writings are not quoted.",
+   "read_with": "Chapters 3 to 5, where he answers."
+  },
+  {
+   "id": "p3",
+   "label": "Bodies raised whole, without their old functions",
+   "ref": "chs. 3-4",
+   "lines": [
+    28441,
+    28511
+   ],
+   "anchor": {
+    "line": 28450,
+    "words": "Now it is indeed evident that the members"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C3.S6",
+    "C8.S5"
+   ],
+   "establishes": "He argues that raised members need not function as now, points to those who live as virgins, and argues from Christ's healings that the lame or blind will rise whole.",
+   "limit": "One author's reasoning about marriage, sex and the risen body. Its remarks on lawless desire are brief and serve the argument about resurrection."
+  },
+  {
+   "id": "p4",
+   "label": "God can remake the body, even on philosophers' terms",
+   "ref": "ch. 6",
+   "lines": [
+    28581,
+    28639
+   ],
+   "anchor": {
+    "line": 28599,
+    "words": "the regeneration of the flesh will, according to all these philosophers"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C3.S6",
+    "C11.S3"
+   ],
+   "establishes": "He argues that Plato, the Stoics and Epicurus all keep matter indestructible, so on each of their accounts God could make the same body again.",
+   "limit": "An argument made for unbelievers' ears. It shows possibility on their premises, not that the author shares them."
+  },
+  {
+   "id": "p5",
+   "label": "Soul and body together are the human being",
+   "ref": "chs. 7-8",
+   "lines": [
+    28645,
+    28762
+   ],
+   "anchor": {
+    "line": 28717,
+    "words": "the reasonable animal composed of body and soul"
+   },
+   "speaker": "The author, answering opponents",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He defends the flesh as God's image-bearing work, denies that it sins without the soul, and says God calls the whole person, soul and body.",
+   "limit": "The author's side of a dispute. A footnote says part of the treatise may be missing after these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Christ's bodily rising shows that flesh rises",
+   "ref": "ch. 9",
+   "lines": [
+    28768,
+    28798
+   ],
+   "anchor": {
+    "line": 28778,
+    "words": "Why did He rise in the flesh"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C1.S4",
+    "C3.S6"
+   ],
+   "establishes": "He argues that Christ raised the dead bodily, rose in the flesh, was handled, ate with the disciples and was taken up in the flesh.",
+   "limit": "A use of the Gospel accounts in argument, in the author's own wording of them. It is not independent evidence of the events."
+  },
+  {
+   "id": "p7",
+   "label": "A new hope beyond the immortal soul",
+   "ref": "ch. 10",
+   "lines": [
+    28804,
+    28846
+   ],
+   "anchor": {
+    "line": 28826,
+    "words": "what new thing, beyond what we heard from Pythagoras"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C3.S6",
+    "C11.S3"
+   ],
+   "establishes": "He says body, soul and spirit will all be saved for the faithful, and that a soul-only salvation would add nothing to Pythagoras and Plato.",
+   "limit": "It also attacks rival teachers as sent by the evil one, chosen from among those who crucified the Saviour: hostile polemic, not a description of them."
+  }
+ ]
+}

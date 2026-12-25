@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/on-baptism-against-the-donatists",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "On Baptism, Against the Donatists (Augustine, seven books)",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--on-baptism-against-the-donatists"
+ ],
+ "work_lines": [
+  10756,
+  15291
+ ],
+ "in_brief": "Augustine argues in seven books that baptism given outside the Catholic communion is real and is not repeated, though it brings no profit there. He answers the Donatists' appeal to Cyprian at length, quoting Cyprian's letter and council. Old editors date it about 400.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents these as seven books by Augustine, bishop of Hippo, on baptism against the Donatists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10763,
+     "words": "SEVEN BOOKS OF AUGUSTIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the treatise about 400; its introductory essay says Augustine issued the seven books in that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10796,
+     "words": "This treatise was written about 400"
+    },
+    {
+     "line": 10272,
+     "words": "so that in this same year"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Augustine says he had promised, in his work against Parmenian's letter, to treat baptism more fully, and that he also owed this to the brethren's prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10811,
+     "words": "In the treatise which we wrote against the published epistle of Parmenianus"
+    },
+    {
+     "line": 10817,
+     "words": "we promised that at some future time"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His stated aim is to refute Donatist objections about baptism and to show that Cyprian's authority, which they use as a support, counts against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10820,
+     "words": "not only to refute the objections which the Donatists"
+    },
+    {
+     "line": 10824,
+     "words": "Cyprian’s authority being in their favor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes for those not blinded by party spirit, and at times turns to address the Donatists directly, urging them to return to the Church's unity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10824,
+     "words": "all whose judgment is not blinded by party spirit"
+    },
+    {
+     "line": 11300,
+     "words": "Ye mad Donatists, whom we desire earnestly to return"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a long argument in seven books. The last two go through the judgments of the Council of Carthage held under Cyprian and answer them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13312,
+     "words": "In which is considered the Council of Carthage"
+    },
+    {
+     "line": 14308,
+     "words": "the remaining judgments of the Council of Carthage are examined"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine writes as a Catholic opponent of the Donatists: baptism exists among them, he holds, but is not rightly received there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10857,
+     "words": "that with them it is not rightly received"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was written in Latin; this is an English translation that the editors say was compared with the Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10771,
+     "words": "[DE BAPTISIMO CONTRA DONATISTAS.]"
+    },
+    {
+     "line": 555,
+     "words": "after a careful comparison with the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "J. R. King's English translation, slightly revised by Hartranft after comparison with the Latin, in the volume whose editor's preface is dated 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "These were well translated by the Rev. J. R. King"
+    },
+    {
+     "line": 565,
+     "words": "New York , June, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The work quotes and examines Cyprian's letter to Jubaianus and the opinions given at Cyprian's council, and tells readers to read the whole letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11641,
+     "words": "Next his colleagues proceed to deliver their several opinions"
+    },
+    {
+     "line": 11650,
+     "words": "I would have every one read it"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The edition quotes Augustine's later Retractations: Cyprian's letters and acts are what most effectively refute the Donatists, who defend themselves by Cyprian's authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10796,
+     "words": "I have written seven books on Baptism against the Donatists"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Augustine puts Donatist arguments into the work in order to answer them, for instance their claim from Cyprian's council that the baptised outside must be rebaptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11248,
+     "words": "What, then, do they venture to say"
+    },
+    {
+     "line": 11251,
+     "words": "decreed in a Council"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1870 translator judges that Augustine practically begs the question by assuming that he, not the Donatists, is in the Catholic communion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10717,
+     "words": "He practically begs the very point at issue"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Asked about baptism received as a jest, outside any church, Augustine says he would pray for God's judgment and defer to those deciding after him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15272,
+     "words": "we ought to pray for the declaration of God’s judgment"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "translator's preface (lines 10704-10752), title page and note (10758-10800), introductory essay around line 10272"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and note (lines 10758-10800), Book I opening (10805-10900), introductory essay around line 10272"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism outside the Church is real, though not yet profitable",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    10805,
+    10841
+   ],
+   "anchor": {
+    "line": 10826,
+    "words": "can be conferred outside the Catholic communion"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Augustine argues that baptism and the power to give it survive schism, so those returning are not rebaptised, any more than ordained men are ordained again.",
+   "limit": "His side of a live quarrel; it also uses the Donatists' own readmission of Maximian's followers against them."
+  },
+  {
+   "id": "p2",
+   "label": "Cyprian, Peter corrected, and whose word can be corrected",
+   "ref": "Book II, ch. 1-3",
+   "lines": [
+    11243,
+    11304
+   ],
+   "anchor": {
+    "line": 11301,
+    "words": "all the letters of bishops which have been"
+   },
+   "speaker": "Augustine, quoting Donatists and Cyprian",
+   "questions": [
+    "C6.S3",
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Scripture's canon stands above later bishops' letters; these can be corrected by wiser voices or councils, provincial councils yield to plenary ones, and earlier plenary councils are often corrected.",
+   "limit": "One writer's ordering of authority, argued to explain why Cyprian's opinion does not bind."
+  },
+  {
+   "id": "p3",
+   "label": "A custom older than the dispute, and why separate?",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    11394,
+    11426
+   ],
+   "anchor": {
+    "line": 11416,
+    "words": "cling with us to the example of Cyprian"
+   },
+   "speaker": "Augustine, quoting Donatist replies",
+   "questions": [
+    "C7.S8"
+   ],
+   "establishes": "Augustine supposes that the custom of not repeating baptism comes from apostolic tradition, though not found in the apostles' letters, and charges the Donatists with the heavier sin of schism.",
+   "limit": "He says 'I suppose' of the apostolic origin; polemic against opponents."
+  },
+  {
+   "id": "p4",
+   "label": "Catechumens, the thief on the cross, and infants",
+   "ref": "Book IV, ch. 21-24",
+   "lines": [
+    12570,
+    12645
+   ],
+   "anchor": {
+    "line": 12605,
+    "words": "faith and conversion of heart"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C7.S8"
+   ],
+   "establishes": "Faith and conversion of heart can supply baptism when necessity prevents it, never when it is despised; the whole Church's custom of baptising infants, not from councils, is rightly held apostolic.",
+   "limit": "Augustine's view, argued from Cyprian, Cornelius, the thief and circumcision."
+  },
+  {
+   "id": "p5",
+   "label": "Who is really inside the Church",
+   "ref": "Book V, ch. 27-28",
+   "lines": [
+    13251,
+    13303
+   ],
+   "anchor": {
+    "line": 13286,
+    "words": "many who seem to be without are in reality within"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C6.S4"
+   ],
+   "establishes": "In God's foreknowledge many who seem outside are within and the reverse; the enclosed garden is the fixed number of the predestined, and inside or outside is a matter of the heart.",
+   "limit": "His reading of the Song of Songs and Noah's ark; he still holds that those outside in heart perish."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism received deceitfully, or in a play",
+   "ref": "Book VII, ch. 53",
+   "lines": [
+    15257,
+    15276
+   ],
+   "anchor": {
+    "line": 15264,
+    "words": "the safe course for us is"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "He holds baptism is had by those receiving it anywhere in gospel words, undeceitfully with some faith, and even deceitfully within the Church; without charity it does not save.",
+   "limit": "His own opinion, offered without prejudice to higher authority; a baptism staged as a farce he leaves to God's revelation."
+  }
+ ]
+}

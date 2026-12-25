@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/letter-xxii-to-eustochium-on-virginity",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Letter 22 to Eustochium, on keeping virginity",
+ "row_ids": [
+  "npnf206_jerome-principal-works--letter-xxii-to-eustochium-on-virginity"
+ ],
+ "work_lines": [
+  5417,
+  6969
+ ],
+ "in_brief": "Jerome's long Latin letter to Eustochium, a noble Roman girl vowed to virginity, dated by the 1892 edition to Rome in 384. It warns and advises her, ranks virginity above marriage, recalls his desert temptations and a dream about Cicero, and sketches Egypt's monks.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome writes in the first person to Eustochium; the 1892 edition gives the letter as his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5420,
+     "words": "XXII. To Eustochium."
+    },
+    {
+     "line": 5422,
+     "words": "Perhaps the most famous of all the letters. In it Jerome"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 edition dates the letter to Rome in 384.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5432,
+     "words": "be compared. Written at Rome 384"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Eustochium, a high-born young woman under a vow of virginity, whom Jerome calls the first virgin of noble birth in Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5839,
+     "words": "all my speech to bear upon you who, as it is your lot to be the first"
+    },
+    {
+     "line": 5473,
+     "words": "I write to you thus, Lady Eustochium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jerome says his aim is to help her keep the virginity she has chosen: to warn and guard her, not to praise virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6145,
+     "words": "is not the praise of virginity but its preservation"
+    },
+    {
+     "line": 5474,
+     "words": "to show you by my"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a long letter of advice on living as a virgin, with rules of conduct, scripture, personal recollection, satire and an account of Egyptian monks.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5423,
+     "words": "lays down at great length (1) the motives which ought to actuate those"
+    },
+    {
+     "line": 5426,
+     "words": "vivid picture of Roman society as it then was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Jerome ranks virginity above marriage, while saying he does not condemn marriage and praises it because it gives virgins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5965,
+     "words": "wedlock, which is a state blessed by God?"
+    },
+    {
+     "line": 6021,
+     "words": "I praise wedlock, I praise marriage, but it is"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letter was written in Latin; the editor points to a Latin wordplay on virga (rod) and virgo (virgin) that the English loses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5999,
+     "words": "In the Latin there is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the English of the Nicene and Post-Nicene Fathers: W. H. Fremantle's revision of a first draft by G. Lewis and W. G. Martley, preface dated 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Jerome refers readers to his own treatise against Helvidius and to Tertullian, Cyprian, Damasus and Ambrose on virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6117,
+     "words": "How great inconveniences are involved in wedlock and"
+    },
+    {
+     "line": 6133,
+     "words": "you should read Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "In his letter to Pammachius, dated 393 or 394 by the editor, Jerome says this work used much harsher language about marriage, yet nobody was offended.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9256,
+     "words": "The date of the letter is 393 or 394"
+    },
+    {
+     "line": 10117,
+     "words": "Moreover, in the treatise which I addressed"
+    },
+    {
+     "line": 10119,
+     "words": "harsher language regarding marriage, and yet no one was offended at it."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The 1892 editor says Jerome's satire in this and other letters offended almost every class in Rome.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1185,
+     "words": "without sympathy for him: he had offended almost every class of the"
+    },
+    {
+     "line": 1186,
+     "words": "community by his unrestrained satire"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Jerome sets his famous dream of judgment on his way to Jerusalem; the 1892 editor places the illness and dream in 374 at Antioch.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1060,
+     "words": "illness belongs his anti-Ciceronian dream"
+    },
+    {
+     "line": 1054,
+     "words": "Cappadocia, and Cilicia, to Antioch, their haven of rest"
+    },
+    {
+     "line": 1058,
+     "words": "374. Jerome was in ill health"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "His sketch of Egyptian monks praises those in communities and hermits and attacks a third kind with open scorn; it is a partisan outline.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6623,
+     "words": "There are in Egypt three classes of monks"
+    },
+    {
+     "line": 6658,
+     "words": "Having then rid ourselves of these as of so many"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Temptation and prayer during his years in the desert",
+   "ref": "§7",
+   "lines": [
+    5614,
+    5643
+   ],
+   "anchor": {
+    "line": 5614,
+    "words": "How often, when I was living in the desert"
+   },
+   "speaker": "Jerome, about himself",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Jerome recalls fasting in the desert yet burning with desire, weeping at Jesus' feet, and at times feeling himself among angels.",
+   "limit": "His own later recollection, told to urge a young woman to caution; not a report of how desert monks in general lived."
+  },
+  {
+   "id": "p2",
+   "label": "The dream: a follower of Cicero, not of Christ",
+   "ref": "§§29–30",
+   "lines": [
+    6442,
+    6511
+   ],
+   "anchor": {
+    "line": 6460,
+    "words": "Many years ago, when for the kingdom of"
+   },
+   "speaker": "Jerome, about himself; within the dream, the Judge",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Jerome asks how Horace goes with the psalter, then tells of a fever dream where he was flogged and swore off worldly books.",
+   "limit": "One man's account of his own experience, which he insists was no idle dream; not a church rule on pagan books."
+  },
+  {
+   "id": "p3",
+   "label": "Virginity set above marriage, yet marriage praised",
+   "ref": "§§19–21",
+   "lines": [
+    5964,
+    6115
+   ],
+   "anchor": {
+    "line": 5964,
+    "words": "Some one may say, “Do you dare detract from"
+   },
+   "speaker": "Jerome, answering an imagined objector",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Virginity is placed above wedlock as the life of paradise; marriage is honoured for producing virgins; the Old Testament's praise of children is treated as belonging to an earlier age.",
+   "limit": "One ascetic writer's argument, made to a consecrated virgin; a reader should not take it as the view of all Christians then."
+  },
+  {
+   "id": "p4",
+   "label": "Three kinds of monks in Egypt",
+   "ref": "§§34–36",
+   "lines": [
+    6621,
+    6739
+   ],
+   "anchor": {
+    "line": 6623,
+    "words": "There are in Egypt three classes of monks"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Describes a communal monk's day (obedience, psalms, teaching, shared plain food, care of the sick), names hermits, and attacks a third, ruleless sort.",
+   "limit": "An outline for a Roman reader that praises some and discredits others; the letter itself says hermits will be explained another time."
+  },
+  {
+   "id": "p5",
+   "label": "Fixed hours of prayer and humble fasting",
+   "ref": "§37",
+   "lines": [
+    6741,
+    6774
+   ],
+   "anchor": {
+    "line": 6741,
+    "words": "Farther, although the apostle bids us to"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Advises prayer at set hours, before meals, at night and on leaving home, the sign of the cross, and fasting without looking down on others.",
+   "limit": "Advice to a vowed virgin; it shows what Jerome urged on her, not what ordinary Christians did."
+  },
+  {
+   "id": "p6",
+   "label": "The hoarded coins at Nitria and the sin of covetousness",
+   "ref": "§§31–33",
+   "lines": [
+    6513,
+    6619
+   ],
+   "anchor": {
+    "line": 6605,
+    "words": "what took place not very many years ago at Nitria"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Warns against keeping property and tells how monastic elders buried a dead monk's hundred coins with him.",
+   "limit": "A story Jerome relays as recent; the judgement belongs to monks who had renounced property, and he uses it to teach a virgin."
+  },
+  {
+   "id": "p7",
+   "label": "Clergy and ascetics who court wealthy women",
+   "ref": "§28",
+   "lines": [
+    6355,
+    6394
+   ],
+   "anchor": {
+    "line": 6367,
+    "words": "speak of those of my own order"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Jerome attacks some men with ascetic dress, and some seeking to be presbyter or deacon, as ways of getting access to women.",
+   "limit": "Satire by one presbyter about people he disliked; it shows a charge made, not how common the conduct was."
+  },
+  {
+   "id": "p8",
+   "label": "Fallen virgins, abortion and 'unwedded wives'",
+   "ref": "§§13–14",
+   "lines": [
+    5780,
+    5835
+   ],
+   "anchor": {
+    "line": 5788,
+    "words": "murder human beings almost before their conception"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Condemns drugs to prevent or end pregnancy as murder, and attacks virgins and men who share a house and bed under a spiritual claim.",
+   "limit": "Sharp polemic against named kinds of conduct; it cannot show how often these things happened."
+  }
+ ]
+}

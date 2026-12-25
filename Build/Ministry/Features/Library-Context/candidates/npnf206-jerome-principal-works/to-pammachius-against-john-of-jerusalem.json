@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/to-pammachius-against-john-of-jerusalem",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome, To Pammachius Against John of Jerusalem",
+ "row_ids": [
+  "npnf206_jerome-principal-works--to-pammachius-against-john-of-jerusalem"
+ ],
+ "work_lines": [
+  40428,
+  42430
+ ],
+ "in_brief": "Jerome attacks his own bishop, John of Jerusalem, during the quarrel over Origen's teaching. He says John's defence dodged most of the charges Epiphanius raised. The piece is fierce, one-sided and breaks off; the volume's introduction says it was probably never published.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is Jerome's. Its writer speaks as one of John's accused opponents and tells Pammachius that Pammachius's letters stirred him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40581,
+     "words": "Pammachius, you know that it is not enmity"
+    },
+    {
+     "line": 42230,
+     "words": "This “Jerome,” then, with his ragged herd and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is a letter to Pammachius, at Rome, yet long stretches address John directly as \"you\", and others speak to the reader.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40518,
+     "words": "The treatise is a letter to Pammachius"
+    },
+    {
+     "line": 40686,
+     "words": "And first, before I translate and insert in this book"
+    },
+    {
+     "line": 41395,
+     "words": "that relating to the resurrection of the flesh and of the body"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Jerome says he writes because Pammachius told him many were troubled by John's \"Apology\", the letter of defence that Jerome sets out to discuss.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40586,
+     "words": "In fact, if you had not told me that the minds of many are"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The volume's introduction traces the quarrel to Epiphanius's visit to Jerusalem in 394, where he preached against Origenism in words thought aimed at John.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40439,
+     "words": "Its immediate occasion was the visit of Epiphanius"
+    },
+    {
+     "line": 40441,
+     "words": "a pointed sermon against Origenism"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The introduction says Epiphanius then ordained Jerome's brother against his will. John tried to make that ordination the issue; Jerome insisted it was doctrine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40447,
+     "words": "Epiphanius, who took Jerome’s brother to the monastery"
+    },
+    {
+     "line": 40536,
+     "words": "tries to make out (10) that the question between him and Epiphanius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The date is disputed. The introduction gives 398 or 399 and also 397 or 398, weighs signs for different years, and notes that Vallarsi places it in 399.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40437,
+     "words": "The letter against John of Jerusalem was written about"
+    },
+    {
+     "line": 40462,
+     "words": "letter written to Pammachius at Rome, in 397 or 398"
+    },
+    {
+     "line": 40469,
+     "words": "The date of this treatise is the subject of controversy"
+    },
+    {
+     "line": 40507,
+     "words": "kept unpublished because the situation had changed. Vallarsi places it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The introduction's printed conclusion reads \"the end of 386 or the beginning of 387\", which does not fit its own argument; read that sentence with care.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40505,
+     "words": "the end of 386 or the beginning of 387"
+    },
+    {
+     "line": 40478,
+     "words": "All these statements point to the year 397"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The introduction says the letter was abruptly broken off and that it is almost certain it was never published in Jerome's lifetime.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40463,
+     "words": "abruptly broken off, and it is almost certain that it was never"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a polemical letter-treatise that takes John's defence piece by piece and tests it against eight heads of charge about teachings in Origen's On First Principles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40784,
+     "words": "The questions for you to answer were arranged"
+    },
+    {
+     "line": 40804,
+     "words": "The questions relate to the passages in the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Jerome is a party to the quarrel. The introduction calls the tone violent and contemptuous and says he assumes he holds the whole truth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40560,
+     "words": "The letter is, throughout, violent and contemptuous"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Jerome translates and quotes John's letter to Bishop Theophilus of Alexandria; John's words reach the reader inside Jerome's hostile commentary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40686,
+     "words": "And first, before I translate and insert in this book"
+    },
+    {
+     "line": 42302,
+     "words": "No one must blame the translator for this verbiage"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Jerome wrote in Latin, here put into English. The translator's preface calls Jerome a great Latin church-writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "altogether an unworthy presentment of the great Latin church-writer"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The volume's preface, signed W. H. Fremantle in 1892, says G. Lewis and W. G. Martley drafted the translation and most notes, and Fremantle revised every part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle"
+    },
+    {
+     "line": 529,
+     "words": "November , 1892."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Jerome had put Epiphanius's letter to John into Latin; it is printed in this volume as Letter LI.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10605,
+     "words": "From Epiphanius, Bishop of Salamis, in Cyprus, to John"
+    },
+    {
+     "line": 10628,
+     "words": "rendered into Latin by Jerome"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The eight charges drawn from Origen",
+   "ref": "sections 7-8",
+   "lines": [
+    40804,
+    40847
+   ],
+   "anchor": {
+    "line": 40804,
+    "words": "The questions relate to the passages in the"
+   },
+   "speaker": "Jerome, quoting Origen's book and Epiphanius's letter",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Jerome lists eight positions from Origen's On First Principles that John was asked to answer, and quotes Epiphanius begging John to forsake Origen.",
+   "limit": "Jerome's summary of Origen, made to convict John. It is not Origen's own text or John's admission."
+  },
+  {
+   "id": "p2",
+   "label": "The clash in the Jerusalem church",
+   "ref": "section 11",
+   "lines": [
+    40982,
+    41030
+   ],
+   "anchor": {
+    "line": 40982,
+    "words": "We were present (we know the whole case)"
+   },
+   "speaker": "Jerome, quoting John's letter and Epiphanius",
+   "questions": [
+    "C6.S8",
+    "C6.S5"
+   ],
+   "establishes": "Jerome, saying he was there, tells how John preached against the Anthropomorphites with Epiphanius in view, and Epiphanius answered by adding Origen.",
+   "limit": "A hostile eyewitness account, told to shame John. John's side appears only in the fragments Jerome quotes."
+  },
+  {
+   "id": "p3",
+   "label": "Where does each soul come from?",
+   "ref": "section 22",
+   "lines": [
+    41333,
+    41392
+   ],
+   "anchor": {
+    "line": 41353,
+    "words": "Church teaches in accordance with the Saviour"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Jerome presses John on the origin of souls and says the Church teaches that God makes souls daily, against souls sinking into bodies.",
+   "limit": "Jerome states his view as the Church's teaching; the introduction calls his pronouncement rash."
+  },
+  {
+   "id": "p4",
+   "label": "Origen's account of the resurrection body",
+   "ref": "sections 25-26",
+   "lines": [
+    41463,
+    41606
+   ],
+   "anchor": {
+    "line": 41475,
+    "words": "there is a double error common in the"
+   },
+   "speaker": "Origen, as quoted by Jerome; Jerome frames and comments",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Jerome quotes Origen as rejecting both a fleshly and a phantom resurrection, and holding that a seed in the body yields a spiritual, not identical, body.",
+   "limit": "Quoted by an opponent to expose it. Do not take these lines as Jerome's view, or as John's words."
+  },
+  {
+   "id": "p5",
+   "label": "The flesh will rise, male and female",
+   "ref": "sections 29-31",
+   "lines": [
+    41694,
+    41816
+   ],
+   "anchor": {
+    "line": 41787,
+    "words": "resurrection without flesh and bones, without blood and members"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Jerome argues from Paul, Enoch, Elijah and Job that the same flesh rises glorified, and that sex remains without its functions.",
+   "limit": "Jerome's position in a live dispute, argued against what he says John holds."
+  },
+  {
+   "id": "p6",
+   "label": "Who is splitting the church?",
+   "ref": "sections 42-43",
+   "lines": [
+    42345,
+    42386
+   ],
+   "anchor": {
+    "line": 42350,
+    "words": "Do we rend the Church, who, a few months"
+   },
+   "speaker": "Jerome, quoting John's letter",
+   "questions": [
+    "C7.S1",
+    "C6.S8"
+   ],
+   "establishes": "Jerome says John forbade his presbyters at Bethlehem to baptize the monks' candidates at Easter, so they were sent to Diospolis, and that the quarrel is over faith.",
+   "limit": "Jerome's grievances against his bishop, told by the injured party. They show how sharp the breach was, from one side.",
+   "read_with": "Section 40, where Jerome quotes John's complaint about the ordination."
+  }
+ ]
+}

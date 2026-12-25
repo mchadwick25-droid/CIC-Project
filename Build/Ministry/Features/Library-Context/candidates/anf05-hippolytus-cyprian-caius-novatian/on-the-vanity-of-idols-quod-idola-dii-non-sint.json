@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-vanity-of-idols-quod-idola-dii-non-sint",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Vanity of Idols (Quod Idola Dii Non Sint)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-vanity-of-idols-quod-idola-dii-non-sint",
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-vanity-of-idols-quod-idola-dii-non-sint-2"
+ ],
+ "work_lines": [
+  46328,
+  46654
+ ],
+ "in_brief": "A short argument that the pagan gods were dead kings, that there is one God, and that salvation comes through Christ. Ancient writers cite it as Cyprian's, but scholars disagree whether he wrote it. Much of it is copied from Minucius Felix and Tertullian.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome and Augustine treat it as Cyprian's: Jerome praises his treatment of the theme that idols are no gods, and Augustine quotes it under his name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 16730,
+     "words": "he touched the theme that idols are no Gods!"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 14294,
+     "words": "And the holy Cyprian uses similar evidence against the same heathens"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Harnack (1904) judged it very probably not Cyprian's, and Bardenhewer (1914) assigned it to a pseudo-Cyprian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20547,
+     "words": "Quod  idola\"  ist  nicht  aufgenommen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1755,
+     "words": "so  wird  auf  einen  Pseudo-Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Koch (1926) argued that Cyprian's mind and pen can still be recognised in it, and listed others who also held it genuine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 568,
+     "words": "Geist und Feder"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 490,
+     "words": "dahin, daß man sich Quod idola als echtes Produkt Cyprians"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Harnack reports that chapters 1-9 are copied, largely word for word, from the Octavius of Minucius Felix, and chapters 10-15 from Tertullian's Apology.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18920,
+     "words": "cc.  1 — 9  sind  aus"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1737,
+     "words": "des  Minucius  Felix"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The American edition's note says it was written in A.D. 247, and the Edinburgh editor places it before Cyprian became bishop.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46330,
+     "words": "[Written a.d. 247."
+    },
+    {
+     "line": 27551,
+     "words": "Before being advanced to the episcopate, Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The editor's summary divides it into three parts: the gods were men and not gods, God is one, and Christ brings salvation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46335,
+     "words": "This Heading Embraces the Three Leading Divisions"
+    },
+    {
+     "line": 46551,
+     "words": "that Christ is, and in what way salvation came to us through Him"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Harnack notes that it has no particular addressee. The writer refutes what \"the common people\" worship and speaks as \"we Christians\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18912,
+     "words": "ohne  bestimmte  Anrede"
+    },
+    {
+     "line": 46354,
+     "words": "1. That those are no gods whom the common people"
+    },
+    {
+     "line": 46650,
+     "words": "those who seek and believe. What Christ is, we Christians shall"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is a Christian attack on pagan religion and Roman greatness, and it also explains the Jews' loss of favour as the result of their sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46443,
+     "words": "as to the others. But if you recur to its origin"
+    },
+    {
+     "line": 46597,
+     "words": "the people of the Jews could not understand this, was the desert of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Harnack, drawing on von Soden, says it was inserted into the Cyprianic collection probably early in the fourth century and is absent from the Cheltenham list.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18866,
+     "words": "ungünstig:  Die  Schrift"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin, under the title Quod idola dii non sint. This record cites an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei.txt",
+     "line": 109,
+     "words": "Deos non esse, quos colit uulgus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is that of the Ante-Nicene Fathers series. Its translator says he used mainly the form of Migne's Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27622,
+     "words": "Migne’s text has been used in the following translation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and headnotes, lines 46328-46654"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the treatise, lines 46328-46654, and the Edinburgh introduction, lines 27511-27560"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The gods were once kings and men",
+   "ref": "ch. 1-5",
+   "lines": [
+    46354,
+    46465
+   ],
+   "anchor": {
+    "line": 46354,
+    "words": "1. That those are no gods whom the common people"
+   },
+   "speaker": "the treatise's writer (authorship disputed)",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "It argues that the gods were dead kings honoured in memory, and that Rome's rule came by chance and not by its gods.",
+   "limit": "A Christian polemic against pagan worship, largely taken from an earlier apologist; not a fair account of pagan belief."
+  },
+  {
+   "id": "p2",
+   "label": "Demons, exorcism and the one God",
+   "ref": "ch. 6-9",
+   "lines": [
+    46466,
+    46549
+   ],
+   "anchor": {
+    "line": 46499,
+    "words": "adjured by us through the true God"
+   },
+   "speaker": "the treatise's writer (authorship disputed)",
+   "questions": [
+    "C13.S2",
+    "C2.S1"
+   ],
+   "establishes": "Spirits lurk in images and cause disease; they are driven out when Christians adjure them; God is one, invisible and known even in common speech.",
+   "limit": "Claims made in argument. The exorcism account is asserted, and the chapters are largely copied from Minucius Felix."
+  },
+  {
+   "id": "p3",
+   "label": "Who Christ is and what he did",
+   "ref": "ch. 10-15",
+   "lines": [
+    46550,
+    46652
+   ],
+   "anchor": {
+    "line": 46576,
+    "words": "the Word and Son of God is sent as the"
+   },
+   "speaker": "the treatise's writer (authorship disputed)",
+   "questions": [
+    "C1.S2",
+    "C1.S4",
+    "C11.S1"
+   ],
+   "establishes": "Christ is God mingled with man, born of a virgin, crucified, risen and taken up; the Jews are said to have missed his first coming because of their sins.",
+   "limit": "A compressed statement for argument, drawn largely from Tertullian, with hostile claims about Jews."
+  }
+ ]
+}

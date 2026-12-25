@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/on-the-morals-of-the-catholic-church",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "On the Morals of the Catholic Church (Augustine)",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--on-the-morals-of-the-catholic-church"
+ ],
+ "work_lines": [
+  1341,
+  2238
+ ],
+ "in_brief": "Augustine sets out Catholic moral teaching against the Manichaeans: God is the chief good, the virtues are forms of love, and both Testaments agree. He holds up monks, ascetic women, clergy and city communities. A note dates it 388 and places its writing at Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it; a note quotes his later Retractations saying he wrote two books, on the morals of the Catholic Church and of the Manichaeans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "I wrote two books, one on the morals of the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's note says it was written in the year 388.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "Written in the year 388"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "In the Retractations, as the note quotes them, Augustine says he wrote these two books when he was at Rome after his baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "When I was at Rome after my baptism"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says there that he could not bear in silence the Manichaeans' boasting of a continence and abstinence that claimed superiority over true Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "could not bear in silence the vaunting of the Manichæans"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The book answers two Manichaean methods: finding fault with the Scriptures and making a show of chastity and abstinence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1392,
+     "words": "two tricks for catching the unwary"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "At points he speaks straight to Manichaeans, and early on says he wishes them cured rather than conquered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1393,
+     "words": "to be cured rather than conquered"
+    },
+    {
+     "line": 2029,
+     "words": "Attend, then, ye Manichæans"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A treatise on the life that brings happiness: the chief good, the four virtues as love of God, love of neighbour, and examples from Catholic life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "The four virtues get their names from different forms of this love"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Augustine writes as a former follower: he says he attended on the Manichaeans for nine years and now defends Catholic teaching against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1767,
+     "words": "when for nine years I attended on you"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He chooses New Testament passages that Manichaeans are bound to accept and sets an Old Testament statement beside each.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1394,
+     "words": "And for every testimony from apostolic teaching"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title De Moribus Ecclesiae Catholicae; the American editor compared this translation with the Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "de moribus ecclesiæ catholicæ"
+    },
+    {
+     "line": 551,
+     "words": "compared it sentence by sentence with the Latin original"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Richard Stothert's translation, from the Edinburgh edition of 1872, revised for the American edition by Albert H. Newman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "translated by the Rev. Richard Stothert"
+    },
+    {
+     "line": 1358,
+     "words": "rev. richard stothert"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "It ends by announcing that he will next set out the precepts of Manichaean life and their customs; that companion book follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2236,
+     "words": "will proceed at last to set forth the precepts of your life"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine later said a faulty manuscript misled him in one Scripture quotation here; the note reports the correction from his Retractations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1513,
+     "words": "the inaccuracy of my manuscript misled me"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The ascetics are described to shame Manichaean claims; Augustine also admits many Catholics who worship tombs and pictures or drink over the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2181,
+     "words": "Make objections against these, ye Manichæans"
+    },
+    {
+     "line": 2187,
+     "words": "many worshippers of tombs and pictures"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "editor's preface (lines 540-565), preface to the anti-Manichaean writings (1189-1333), title page, argument and notes at the start (1341-1400)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What makes a human being happy",
+   "ref": "ch. 3-6",
+   "lines": [
+    1408,
+    1458
+   ],
+   "anchor": {
+    "line": 1412,
+    "words": "We all certainly desire to live happily"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Happiness means loving and possessing the chief good, which cannot be lost against one's will; this is God, and following him is the happy life.",
+   "limit": "A reasoned argument he says he makes as a concession to opponents who insist on reason first."
+  },
+  {
+   "id": "p2",
+   "label": "The four virtues as four forms of love",
+   "ref": "ch. 15",
+   "lines": [
+    1619,
+    1625
+   ],
+   "anchor": {
+    "line": 1623,
+    "words": "virtue to be nothing else than perfect love of God"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Temperance, fortitude, justice and prudence are each defined as love of God in a particular aspect.",
+   "limit": "His own definitions, offered in an early work."
+  },
+  {
+   "id": "p3",
+   "label": "Can the Scriptures be called forged or corrupted?",
+   "ref": "ch. 29",
+   "lines": [
+    2025,
+    2045
+   ],
+   "anchor": {
+    "line": 2042,
+    "words": "sanctioned by the concordant testimony of churches"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3a",
+    "C16.S4"
+   ],
+   "establishes": "Against charges of spurious passages he appeals to wide public copying and the agreement of churches, and asks for a more correct manuscript.",
+   "limit": "Argued against Manichaeans; it shows how one Christian defended the text, not the state of manuscripts."
+  },
+  {
+   "id": "p4",
+   "label": "The Church's ordering of households, servants and peoples",
+   "ref": "ch. 30",
+   "lines": [
+    2049,
+    2062
+   ],
+   "anchor": {
+    "line": 2057,
+    "words": "Thou subjectest women to their husbands"
+   },
+   "speaker": "Augustine, addressing the Catholic Church",
+   "questions": [
+    "C8.S2",
+    "C8.S3",
+    "C8.S7"
+   ],
+   "establishes": "Wives are subject to husbands, children to parents, servants cleave to masters, masters are forbearing, kings seek their peoples' good and peoples obey.",
+   "limit": "Praise in rhetorical address: an ideal of what the Church teaches, not evidence of how households behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Hermits, common-life monks and ascetic women",
+   "ref": "ch. 31",
+   "lines": [
+    2087,
+    2111
+   ],
+   "anchor": {
+    "line": 2099,
+    "words": "No one possesses anything of his own"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S1",
+    "C10.S3",
+    "C10.S4",
+    "C12.S1"
+   ],
+   "establishes": "Describes solitaries and communities under fathers, working by hand, owning nothing, sending surplus to the poor, and women living apart who work in wool.",
+   "limit": "An admiring account used against Manichaeans, by a man; the women's own words are not given here.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p6",
+   "label": "City communities, fasting and food",
+   "ref": "ch. 33",
+   "lines": [
+    2124,
+    2175
+   ],
+   "anchor": {
+    "line": 2128,
+    "words": "I saw at Milan a lodging-house of saints"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S5",
+    "C10.S7"
+   ],
+   "establishes": "Men and women in Milan and Rome live on their own work; some fast for days; no one is forced, and food is limited for charity, not as unclean.",
+   "limit": "He saw or knew some houses; the long fasts he says he was told of."
+  },
+  {
+   "id": "p7",
+   "label": "Bad Christians: tombs, pictures and feasts for the dead",
+   "ref": "ch. 34",
+   "lines": [
+    2177,
+    2200
+   ],
+   "anchor": {
+    "line": 2187,
+    "words": "many worshippers of tombs and pictures"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S5",
+    "C13.S5"
+   ],
+   "establishes": "Augustine admits superstitious and drunken Christians, says the Church condemns them and seeks to correct them, and that the tares will be separated later.",
+   "limit": "A defence against Manichaean criticism; it names abuses without saying how widespread each was."
+  },
+  {
+   "id": "p8",
+   "label": "Marriage and property are allowed to the baptised",
+   "ref": "ch. 35",
+   "lines": [
+    2202,
+    2236
+   ],
+   "anchor": {
+    "line": 2225,
+    "words": "next to this highest is conjugal chastity"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5",
+    "C10.S1"
+   ],
+   "establishes": "Paul permits baptised believers marriage, money and property; not marrying ranks highest, faithful marriage next, and renewal after baptism is gradual.",
+   "limit": "Augustine's reading of Paul against a Manichaean demand for immediate perfection."
+  }
+ ]
+}

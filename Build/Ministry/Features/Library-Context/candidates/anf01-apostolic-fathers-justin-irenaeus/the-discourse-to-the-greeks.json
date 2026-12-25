@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-discourse-to-the-greeks",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "The Discourse to the Greeks (printed under Justin's name)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--the-discourse-to-the-greeks"
+ ],
+ "work_lines": [
+  25358,
+  25570
+ ],
+ "in_brief": "A short appeal to Greeks, explaining why its writer left their customs. It mocks the gods of Homer and Hesiod and the revelry of public gatherings, then invites readers to the divine Word. Whether Justin wrote it is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is printed among Justin's works, but the introductory notice lists it among treatises that some critics give to Justin and others deny him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13900,
+     "words": "The second class consists of those works which are"
+    },
+    {
+     "line": 13902,
+     "words": "They are: 1. An Address to the Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The note at its end says modern critics consider it not improbably by another author. McGiffert treats it as a later writer's, though Otto defends it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25553,
+     "words": "that modern critics consider this work as not"
+    },
+    {
+     "line": 24274,
+     "words": "are to be regarded as the productions of later writers",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24276,
+     "words": "defends them both, and Semisch defends the latter",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The notice on Justin's writings says the latest of the disputed treatises was probably not written later than the third century. No exact date is given there.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 13905,
+     "words": "Whatever difficulty there may be in settling"
+    },
+    {
+     "line": 13907,
+     "words": "them, in all probability, was not written later than the third"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "McGiffert says this extant work is not to be identified with the work against the Greeks that Eusebius lists among Justin's writings.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 24270,
+     "words": "are no longer extant, it is impossible to speak",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24275,
+     "words": "and are not to be identified with the two mentioned here",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses Greeks directly, as \"ye Greeks\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25374,
+     "words": "Do not suppose, ye Greeks, that"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says he is defending his break with Greek customs, because he found nothing in them holy or acceptable to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25375,
+     "words": "my separation from your customs is unreasonable"
+    },
+    {
+     "line": 25376,
+     "words": "found in them nothing that is holy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A short speech in five chapters: an attack on poets, gods and festivals, ending in a call to be taught by the divine Word.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25416,
+     "words": "But since, next to Homer, Hesiod"
+    },
+    {
+     "line": 25525,
+     "words": "Chapter V.—Closing appeal"
+    },
+    {
+     "line": 25527,
+     "words": "Henceforth, ye Greeks, come and partake of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The speaker presents himself as a former sharer in Greek ways who was won over by the teaching and the power of the Word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25540,
+     "words": "Come, be taught; become as I am"
+    },
+    {
+     "line": 25543,
+     "words": "the divinity of the instruction, and the power of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator's notes discuss the Greek wording behind the English, including a clause with no apodosis in the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25489,
+     "words": "There is no"
+    },
+    {
+     "line": 25386,
+     "words": "is defended by Sylburg, on the ground"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is M. Dods's English translation in Ante-Nicene Fathers volume 1.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25364,
+     "words": "[Translated by the Rev. M."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The treatment of the myths is polemic, selecting scandals to mock. It is not a fair report of how Greeks understood their gods.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25416,
+     "words": "But since, next to Homer, Hesiod"
+    },
+    {
+     "line": 25481,
+     "words": "your gods are convicted of intemperance"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The poets' heroes and gods held up for scorn",
+   "ref": "chs. 1-3",
+   "lines": [
+    25371,
+    25497
+   ],
+   "anchor": {
+    "line": 25481,
+    "words": "Since, therefore, ye Greeks, your gods are convicted"
+   },
+   "speaker": "The unnamed or disputed author, addressing Greeks",
+   "questions": [
+    "C11.S2",
+    "C11.S3"
+   ],
+   "establishes": "Argues that Homer, Hesiod and the tragedies show gods and heroes guilty of lust, violence and folly, so the writer will not learn virtue there.",
+   "limit": "A hostile reading of Greek stories by one Christian convert, of disputed authorship; not a balanced account of Greek religion."
+  },
+  {
+   "id": "p2",
+   "label": "Why he came to hate the public gatherings",
+   "ref": "ch. 4",
+   "lines": [
+    25503,
+    25519
+   ],
+   "anchor": {
+    "line": 25506,
+    "words": "And your public"
+   },
+   "speaker": "The writer, addressing Greeks",
+   "questions": [
+    "C11.S2",
+    "C12.S1"
+   ],
+   "establishes": "Objects to banquets, flutes, perfumes and garlands as feeding immorality, and asks why parents blame in sons what they worship in Jupiter.",
+   "limit": "One writer's judgment on Greek festivity. It does not show how other Christians behaved at feasts."
+  },
+  {
+   "id": "p3",
+   "label": "The call to be taught by the Word",
+   "ref": "ch. 5",
+   "lines": [
+    25525,
+    25557
+   ],
+   "anchor": {
+    "line": 25540,
+    "words": "Come, be taught; become as I am"
+   },
+   "speaker": "The writer, appealing to Greeks",
+   "questions": [],
+   "establishes": "Invites Greeks to the Word, who wants a pure soul and holy deeds, not strength or rank, and who drives passions from the soul.",
+   "limit": "Hortatory rhetoric ending a short appeal; it is not a full account of salvation or of Christian life."
+  }
+ ]
+}

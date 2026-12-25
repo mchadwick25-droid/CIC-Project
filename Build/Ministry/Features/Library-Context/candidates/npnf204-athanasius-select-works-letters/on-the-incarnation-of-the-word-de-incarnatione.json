@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/on-the-incarnation-of-the-word-de-incarnatione",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "On the Incarnation of the Word",
+ "row_ids": [
+  "npnf204_athanasius--on-the-incarnation-of-the-word-de-incarnatione"
+ ],
+ "work_lines": [
+  15145,
+  18895
+ ],
+ "in_brief": "Athanasius explains to one Macarius why the Word of God became man, died and rose, and argues against Jewish and Greek unbelief. The edition's translator dates it to about 318 at latest. The chapter headings are his, not ancient, and the case against Jews is hostile polemic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives this as Athanasius's treatise, the second of two parts of a single work with Against the Gentiles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12074,
+     "words": "This treatise and that"
+    },
+    {
+     "line": 12090,
+     "words": "Hence the date usually adopted"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Robertson gives the usual date, in or shortly before 318, partly because the Arian controversy leaves no trace in it. How long before, he says, cannot be known.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12082,
+     "words": "probably before his twenty-second year has left no"
+    },
+    {
+     "line": 12090,
+     "words": "Hence the date usually adopted"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The writer addresses one Macarius, whom he calls a true lover of Christ, and writes to increase his piety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16037,
+     "words": "(worthy of that name), and true lover"
+    },
+    {
+     "line": 16043,
+     "words": "your piety toward Him may be"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Its stated aim is to set out why the Word became man and appeared among us, which the writer says Jews slander and Greeks laugh at.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16040,
+     "words": "and set forth also what relates"
+    },
+    {
+     "line": 16042,
+     "words": "which Jews traduce and Greeks laugh"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A treatise of reasoned argument, which its writer calls at the end a rudimentary sketch and outline of the faith of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18835,
+     "words": "offering to you, just for a rudimentary sketch"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues as a believer against Jewish and Greek unbelief, first to the Jews from their own Scriptures, then to the Greeks by reason and by facts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17634,
+     "words": "These things being so, and the Resurrection of"
+    },
+    {
+     "line": 18356,
+     "words": "By these arguments, then, on grounds of reason"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Its treatment of Jews is hostile polemic. It says they are trifling, and takes Jerusalem's fall and the end of prophecy as proof that the Messiah has come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17982,
+     "words": "So the Jews are trifling"
+    },
+    {
+     "line": 17986,
+     "words": "that Jerusalem no longer stands, nor is any prophet"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It argues from Scripture and at one point quotes the Shepherd, calling it a most edifying book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16158,
+     "words": "most edifying book of the Shepherd"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Robertson warns that the treatise is so absorbed in its subject that it is very risky to draw conclusions from what it leaves unsaid.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15274,
+     "words": "in the subject under discussion"
+    },
+    {
+     "line": 15275,
+     "words": "infer anything from his silence"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Robertson notes it can seem to make reason and immortality gifts of grace only. He argues Athanasius held both as essential to the soul, citing Against the Gentiles.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15281,
+     "words": "point. It might appear"
+    },
+    {
+     "line": 15297,
+     "words": "But that Athanasius held the essential"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The English is translated from Greek, following the Benedictine editors' text with a few exceptions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15390,
+     "words": "of the present translator. The text followed"
+    },
+    {
+     "line": 15384,
+     "words": "edition of the translation, or appended to the Greek text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The translation is Robertson's own, first printed in 1885 and revised slightly for this volume; it began as material for Oxford lectures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15377,
+     "words": "The translation which follows is that"
+    },
+    {
+     "line": 15380,
+     "words": "it was originally made for the purpose of lectures"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The headings over each chapter are not part of the ancient text. They come from the translator's lecture notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15381,
+     "words": "and the analytical headings now prefixed to"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Robertson says the Longer Discourse on the Faith (Sermo Major de Fide) borrows wholesale from this treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15386,
+     "words": "including some references to the"
+    },
+    {
+     "line": 15387,
+     "words": "wholesale from the present treatise"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introductions to both treatises (lines 12066-12122, 15149-15400) and the opening and ending of the text (16017-16066, 18834-18895)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Creation from nothing, the fall and corruption",
+   "ref": "sections 3 to 5",
+   "lines": [
+    16144,
+    16294
+   ],
+   "anchor": {
+    "line": 16150,
+    "words": "Thus do they vainly speculate"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C4.S2",
+    "C2.S7"
+   ],
+   "establishes": "God made humanity from nothing, in his image and able to stay incorrupt; by transgression and the devil's counsel people fell into death and spreading wrongdoing.",
+   "limit": "One writer's account of the fall, speaking of death and corruption passed through the race. The headings are the translator's."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Word took a body and died",
+   "ref": "sections 6 to 9",
+   "lines": [
+    16296,
+    16489
+   ],
+   "anchor": {
+    "line": 16456,
+    "words": "For the Word, perceiving that no otherwise"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "God could neither break his word about death nor leave his work to perish, so the Word took a mortal body and offered it for all.",
+   "limit": "His theological argument, not a report of how ordinary believers explained the cross."
+  },
+  {
+   "id": "p3",
+   "label": "Knowing God through his image, creation and prophets",
+   "ref": "sections 11 to 13",
+   "lines": [
+    16556,
+    16700
+   ],
+   "anchor": {
+    "line": 16626,
+    "words": "For whereas the grace of the Divine Image"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God gave knowledge of himself through his image, the works of creation, the law and prophets; when people still turned to idols, the Word came.",
+   "limit": "A Christian argument that pagan worship is error; it does not let pagans speak for themselves."
+  },
+  {
+   "id": "p4",
+   "label": "A debt paid and a public death",
+   "ref": "sections 20 and 21",
+   "lines": [
+    16992,
+    17110
+   ],
+   "anchor": {
+    "line": 17012,
+    "words": "But since it was necessary also that the debt"
+   },
+   "speaker": "Athanasius, answering an imagined objection",
+   "questions": [
+    "C1.S3",
+    "C1.S4"
+   ],
+   "establishes": "Christ died in the place of all to pay the debt of death; believers now die only for a time and will rise. A private death would not have served.",
+   "limit": "The objection is one the writer raises to answer it. These lines give only part of his reply about the cross."
+  },
+  {
+   "id": "p5",
+   "label": "Christians who scorn death",
+   "ref": "sections 27 to 29",
+   "lines": [
+    17355,
+    17479
+   ],
+   "anchor": {
+    "line": 17375,
+    "words": "contempt for death is so great"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S2",
+    "C1.S4"
+   ],
+   "establishes": "Offers as proof of the resurrection that believers, including young people and women, no longer fear death and even hurry to martyrdom.",
+   "limit": "Apologetic praise, made to prove a point. It does not count the martyrs or say how all Christians behaved."
+  },
+  {
+   "id": "p6",
+   "label": "The living Christ known by his works",
+   "ref": "sections 30 to 32",
+   "lines": [
+    17482,
+    17624
+   ],
+   "anchor": {
+    "line": 17589,
+    "words": "But if, because He is not seen"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "Argues that Christ is alive because he still changes lives, ends idol worship and drives out demons, though he is not seen.",
+   "limit": "An argument from effects claimed in the writer's own day, not from eyewitness accounts of the first Easter."
+  },
+  {
+   "id": "p7",
+   "label": "Teaching that turns people from war",
+   "ref": "sections 51 and 52",
+   "lines": [
+    18607,
+    18686
+   ],
+   "anchor": {
+    "line": 18664,
+    "words": "when they hear the teaching of Christ"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Claims that warring peoples who come to Christ's school give up fighting for farming and prayer, and fight demons instead.",
+   "limit": "A sweeping apologetic claim about converts. It does not address Christians serving as soldiers in these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Made man that we might be made God; the judgment",
+   "ref": "sections 54 to 57",
+   "lines": [
+    18728,
+    18895
+   ],
+   "anchor": {
+    "line": 18744,
+    "words": "was made man that we might be made God"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2",
+    "C3.S1",
+    "C5.S2"
+   ],
+   "establishes": "States why the Word became man, promises a second coming with everlasting fire for evildoers, and says Scripture is understood only with a pure life.",
+   "limit": "His closing summary and exhortation to Macarius. \"Made God\" needs the whole treatise's argument, not the phrase alone."
+  }
+ ]
+}

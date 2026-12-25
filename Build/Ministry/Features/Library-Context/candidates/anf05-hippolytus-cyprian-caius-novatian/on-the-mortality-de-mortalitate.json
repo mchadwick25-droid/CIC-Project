@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-mortality-de-mortalitate",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Mortality (De Mortalitate)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-mortality-de-mortalitate"
+ ],
+ "work_lines": [
+  46655,
+  47306
+ ],
+ "in_brief": "A treatise ascribed to Cyprian, written while many were dying of plague. It urges Christians not to fear death or mourn as those without hope, and explains why believers die like others. It is pastoral exhortation from a church leader, not a record of how people behaved.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Treatise VII of Cyprian, and Augustine refers to it as Cyprian's work On the Mortality.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42094,
+     "words": "The Treatises of Cyprian."
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21307,
+     "words": "Cyprian wrote a work <i>On the Mortality</i>"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It was written amid a \"present mortality\" that disturbed some among the people, who saw Christians die like others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46698,
+     "words": "mortality, but, like a strong and stable rock"
+    },
+    {
+     "line": 46839,
+     "words": "8. But nevertheless it disturbs some that the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The American edition's note gives A.D. 252, citing Eusebius's Chronicle for the pestilence and for this treatise.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46658,
+     "words": "Eusebius in his Chronicon makes mention of the occasion on"
+    },
+    {
+     "line": 46662,
+     "words": "‘concerning the Mortality’ bears witness."
+    },
+    {
+     "line": 46663,
+     "words": "a.d. 252. Argument."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Harnack (1904) placed it between 252 and early 256, noting the plague raged several years. Bardenhewer (1914) thought 252 or 253 rightly usual.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20655,
+     "words": "(7)  De  mortalitate  und"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1294,
+     "words": "wohl  mit  Recht  ins  Jahr  252  oder  253"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses \"dearly beloved brethren\", among whom the writer sees some standing less steadily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46695,
+     "words": "1. Although in very many of you, dearly beloved"
+    },
+    {
+     "line": 46701,
+     "words": "yet because I observe that among the people some"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The writer calls it a discourse drawn from the Lord's lessons, meant to restrain slackness; in substance it is a pastoral exhortation and consolation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46708,
+     "words": "strength, and with a discourse gathered from the Lord’s lessons"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer says it has often been revealed to him that he should declare that believers who die are not to be lamented.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47140,
+     "words": "20. To myself also, the very least and last,"
+    },
+    {
+     "line": 47143,
+     "words": "bear witness and publicly declare that our brethren"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It urges how Christians ought to meet death. Its complaints show that some were shaken and grieved, so it is not evidence that all met the plague calmly.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46701,
+     "words": "yet because I observe that among the people some"
+    },
+    {
+     "line": 47069,
+     "words": "17. But perchance some one may object"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title De Mortalitate. This record cites an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt",
+     "line": 109,
+     "words": "Etsi aput plurimos uestrum, fratres dilectissimi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The English is that of the Ante-Nicene Fathers series. Its translator says he used mainly the form of Migne's Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27622,
+     "words": "Migne’s text has been used in the following translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Augustine quoted it against the Pelagians and said it was known with approval to nearly all lovers of church literature.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 18005,
+     "words": "For he says also this in the epistle whose title is inscribed"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21307,
+     "words": "Cyprian wrote a work <i>On the Mortality</i>"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Pontius's Life of Cyprian speaks of those grieving lost friends being consoled with the hope of the future; the edition's headnote applies this to the treatise.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27894,
+     "words": "loss of their friends, to be consoled with the hope of futurity?"
+    },
+    {
+     "line": 46664,
+     "words": "The Deacon Pontius in a Few Words Unfolds"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and headnotes, lines 46655-47306"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Plague foretold, and why not to fear",
+   "ref": "ch. 1-2",
+   "lines": [
+    46695,
+    46742
+   ],
+   "anchor": {
+    "line": 46724,
+    "words": "Behold, the very things occur which were spoken"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C14.S1",
+    "C3.S8"
+   ],
+   "establishes": "He reads the present troubles as things the Lord foretold, a sign that the kingdom is near, and says fear of death belongs to those without faith.",
+   "limit": "His interpretation of the plague for his own hearers, including an expectation of the end."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians die like everyone else",
+   "ref": "ch. 8-9",
+   "lines": [
+    46839,
+    46878
+   ],
+   "anchor": {
+    "line": 46839,
+    "words": "8. But nevertheless it disturbs some that the"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Believers share bodily ills with all people while in the flesh, and must expect to suffer more than others.",
+   "limit": "One leader's answer to a complaint he reports; the complainers do not speak for themselves."
+  },
+  {
+   "id": "p3",
+   "label": "The symptoms, and who should fear death",
+   "ref": "ch. 14",
+   "lines": [
+    46996,
+    47023
+   ],
+   "anchor": {
+    "line": 46996,
+    "words": "14. This trial, that now the bowels"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C12.S4",
+    "C3.S1"
+   ],
+   "establishes": "He lists bodily symptoms of the sickness as a test of faith, and says those not reborn may well fear death because of Gehenna and eternal flame.",
+   "limit": "A rhetorical account of symptoms inside an exhortation, not a medical report."
+  },
+  {
+   "id": "p4",
+   "label": "Tending the sick; death as a summons",
+   "ref": "ch. 15-16",
+   "lines": [
+    47024,
+    47068
+   ],
+   "anchor": {
+    "line": 47050,
+    "words": "16. And further, beloved brethren, what is"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "The plague, he says, tests whether the healthy tend the sick, relatives love kin, masters pity servants and doctors stay with patients.",
+   "limit": "It says what the plague examines. It does not report what Christians actually did."
+  },
+  {
+   "id": "p5",
+   "label": "Missing martyrdom",
+   "ref": "ch. 17",
+   "lines": [
+    47069,
+    47101
+   ],
+   "anchor": {
+    "line": 47074,
+    "words": "death.” In the first place, martyrdom is not in your power"
+   },
+   "speaker": "Cyprian, answering an imagined objector",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "To one saddened that plague will cheat him of martyrdom, he answers that God rewards the ready intention and asks for faith, not blood.",
+   "limit": "The objection is put in the words of \"some one\"; the answer is the writer's."
+  },
+  {
+   "id": "p6",
+   "label": "Do not mourn as those without hope",
+   "ref": "ch. 20-21",
+   "lines": [
+    47140,
+    47183
+   ],
+   "anchor": {
+    "line": 47149,
+    "words": "desired, but not bewailed"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Departed believers are sent before, not lost; black garments should not be worn for them, and Gentiles should not see grief that denies the hope.",
+   "limit": "What the writer urges, against mourning that his words suggest was happening."
+  },
+  {
+   "id": "p7",
+   "label": "The homeland of paradise",
+   "ref": "ch. 26",
+   "lines": [
+    47266,
+    47304
+   ],
+   "anchor": {
+    "line": 47276,
+    "words": "him? We regard paradise as our country"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Christians are strangers here; in paradise parents, brothers and children await them with apostles, prophets, martyrs, virgins and the merciful.",
+   "limit": "A hopeful picture offered as consolation; it is one writer's account of heaven."
+  }
+ ]
+}

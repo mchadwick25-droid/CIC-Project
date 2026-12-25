@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-justin-martyr",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "The Martyrdom of Justin Martyr and his companions",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--the-martyrdom-of-justin-martyr"
+ ],
+ "work_lines": [
+  29249,
+  29408
+ ],
+ "in_brief": "A short account of Justin and his companions before Rusticus, prefect of Rome. They say they are Christians, refuse to sacrifice, and are beheaded. The translator says nothing is known of its date or author, though it is generally reckoned trustworthy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is an account of an interrogation before the prefect, mostly in question and answer, followed by sentence, execution and the removal of the bodies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29270,
+     "words": "brought before the prefect of Rome, Rusticus by name"
+    },
+    {
+     "line": 29394,
+     "words": "Rusticus the prefect pronounced sentence"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator says nothing is known about the date or authorship of the narrative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29217,
+     "words": "nothing is known as to the date or authorship"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Eusebius's 1890 editor places Justin's death under Rusticus, prefect from 163, while noting a rival tradition of the reign of Antoninus Pius. He dates the Acts probably third century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23770,
+     "words": "probably the third century"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23774,
+     "words": "There are two lines of tradition"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23779,
+     "words": "under Rusticus, who, as we know"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The translator says it is generally reckoned among the most trustworthy martyr accounts; Eusebius's editor calls it comparatively truthful.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 29218,
+     "words": "generally reckoned"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23771,
+     "words": "comparatively truthful account"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The translator holds that this Justin is the second-century apologist, against a theory of two Justins built on a story of death by hemlock.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 29220,
+     "words": "on account of this story"
+    },
+    {
+     "line": 29225,
+     "words": "compels us to refer it to the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The volume editor's note and Eusebius link Justin's death to the Cynic Crescens. Eusebius's editor says the Acts do not mention Crescens in connection with it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29210,
+     "words": "has the ill-renown of stirring up the persecution"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23787,
+     "words": "Crescens is not mentioned in"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23782,
+     "words": "a plot laid against him by Crescens"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The account says decrees had been passed to force Christians to pour libations to idols, and so these people were arrested and brought before Rusticus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29267,
+     "words": "wicked decrees were passed against the godly"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The narrator sides with the accused, calling the officials' party lawless partisans of idolatry and the Christians holy martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29266,
+     "words": "lawless partisans of idolatry"
+    },
+    {
+     "line": 29400,
+     "words": "The holy martyrs having glorified God"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The English heading names five martyrs, but the text also examines Euelpistus and Hierax. The Greek heading in Gebhardt names seven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29254,
+     "words": "Justin, Chariton, Charites"
+    },
+    {
+     "line": 29328,
+     "words": "Euelpistus, a servant of Cæsar"
+    },
+    {
+     "file": "acta-martyrum-selecta_gebhardt1902.txt",
+     "line": 1294,
+     "words": "᾿Ιουστένου, Χαρέτωνος, Χαριτοῦς"
+    },
+    {
+     "file": "acta-martyrum-selecta_gebhardt1902.txt",
+     "line": 1295,
+     "words": "Ιέραχος, Παέωνος xal Πιβεριανοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Gebhardt's 1902 collection prints this martyrdom in Greek, using Otto's edition. The English here is translated by M. Dods.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-martyrum-selecta_gebhardt1902.txt",
+     "line": 209,
+     "words": "Justin's (III) Otto5)"
+    },
+    {
+     "line": 29256,
+     "words": "Translated by the Rev. M."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is M. Dods's English translation in Ante-Nicene Fathers, volume 1, whose preface is dated 1885.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29256,
+     "words": "Translated by the Rev. M."
+    },
+    {
+     "line": 193,
+     "words": "January</span>, 6, 1885."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A note says one sentence, on being saved through punishment, admits another rendering: Lord Hailes, following the Latin, reads it as a wish to suffer and so be saved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29380,
+     "words": "This passage admits of another"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introductory note, lines 29200-29230, and the whole narrative, lines 29249-29408: looked for named readers"
+  },
+  {
+   "field": "place",
+   "looked_in": "the heading and narrative, lines 29249-29408: the events are at Rome, but no place of writing found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justin's teaching, meetings and companions before the prefect",
+   "ref": "chs. 1-3",
+   "lines": [
+    29261,
+    29355
+   ],
+   "anchor": {
+    "line": 29301,
+    "words": "do you fancy that we all meet in the very same place"
+   },
+   "speaker": "Rusticus, Justin and his companions, as the narrative reports them",
+   "questions": [
+    "C7.S4",
+    "C8.S3",
+    "C8.S7"
+   ],
+   "establishes": "Justin states belief in one Creator and in Christ, says Christians meet where each can, and companions, one a servant of Caesar, say where they learned the faith.",
+   "limit": "A trial account by sympathisers, answering a hostile questioner. It reports Justin's own circle and does not describe all Roman Christians."
+  },
+  {
+   "id": "p2",
+   "label": "Heaven, sacrifice and the threat of punishment",
+   "ref": "ch. 4",
+   "lines": [
+    29357,
+    29389
+   ],
+   "anchor": {
+    "line": 29364,
+    "words": "do you believe you will ascend into heaven"
+   },
+   "speaker": "Rusticus and Justin, then the other accused together",
+   "questions": [
+    "C3.S6",
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "Justin says he knows he will receive a reward in heaven, expects a final judgment, and with the others refuses to sacrifice to the gods.",
+   "limit": "Answers under threat of death, as the narrative gives them. The note on one sentence offers a different rendering."
+  },
+  {
+   "id": "p3",
+   "label": "Sentence, beheading and burial",
+   "ref": "ch. 5",
+   "lines": [
+    29391,
+    29408
+   ],
+   "anchor": {
+    "line": 29405,
+    "words": "faithful having secretly"
+   },
+   "speaker": "The narrator, with the prefect's sentence",
+   "questions": [
+    "C9.S1",
+    "C12.S5"
+   ],
+   "establishes": "The penalty for refusing to sacrifice and obey the emperor's command was scourging and beheading; some believers secretly removed and laid the bodies.",
+   "limit": "One Roman case. It does not show how often this happened or what was done elsewhere."
+  }
+ ]
+}

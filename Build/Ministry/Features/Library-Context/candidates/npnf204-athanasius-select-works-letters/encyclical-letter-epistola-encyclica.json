@@ -1,0 +1,353 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/encyclical-letter-epistola-encyclica",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Athanasius's circular letter to the bishops after Gregory took his see",
+ "row_ids": [
+  "npnf204_athanasius--encyclical-letter-epistola-encyclica",
+  "npnf204_athanasius--encyclical-letter-epistola-encyclica-2"
+ ],
+ "work_lines": [
+  21059,
+  21579
+ ],
+ "in_brief": "Athanasius appeals to bishops everywhere after a government edict installs Gregory in his place at Alexandria. He describes violence in the churches and his own withdrawal, and asks them to reject Gregory. The 1892 edition dates it to 339.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter opens in Athanasius's own name, greeting fellow bishops, and speaks in the first person as the bishop whom Gregory has been sent to replace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21136,
+     "words": "Athanasius sends health in the Lord"
+    },
+    {
+     "line": 21225,
+     "words": "declaring that one Gregory from Cappadocia was coming to be my"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 edition dates the letter to 339, just before Athanasius left Alexandria for Rome. It reports that Dr. Bright argued for 340, and rejects that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21070,
+     "words": "following Epistle in the year 339"
+    },
+    {
+     "line": 9335,
+     "words": "that of Dr. Bright"
+    },
+    {
+     "line": 9344,
+     "words": "arguments in favour of 340"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to fellow ministers everywhere. The editor says Athanasius sent it to all the bishops of the Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21135,
+     "words": "To his fellow-ministers in every place"
+    },
+    {
+     "line": 21081,
+     "words": "to all the Bishops of the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A public edict from the Prefect of Egypt announced that Gregory of Cappadocia was coming from the court as Athanasius's successor, and violence in the Alexandrian churches followed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21223,
+     "words": "on a sudden the Prefect of"
+    },
+    {
+     "line": 21281,
+     "words": "the people were offended at such an unusual proceeding"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor says the Eusebians, Athanasius's opponents, held a council at Antioch in the winter opening 339 and there appointed Gregory to the see of Alexandria in his place.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21071,
+     "words": "the Eusebians held a Council at Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a circular appeal. It opens with the Levite of Judges who sent word to every tribe, and asks the bishops to reply and condemn those responsible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21145,
+     "words": "It happened that a certain Levite"
+    },
+    {
+     "line": 21572,
+     "words": "send me a reply, and condemn these impious men"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side of a live quarrel, written by the displaced bishop. He calls his opponents Arian madmen and asks the readers to take up his cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21243,
+     "words": "associates of the impious heresy of the Arian madmen"
+    },
+    {
+     "line": 21186,
+     "words": "as feeling that he is himself a sufferer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Athanasius wrote in Greek. The editor, discussing his style, notes a Latin loanword in this Encyclical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7716,
+     "words": "style is not free from Latinisms"
+    },
+    {
+     "line": 7712,
+     "words": "with all the feebleness of the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English in Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson, much of which revises older Oxford translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    },
+    {
+     "line": 907,
+     "words": "A great part of the volume"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor quotes Newman: editions before the Benedictine one read George for Gregory, and Montfaucon used manuscripts to correct this and restore the true title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21088,
+     "words": "Editions previous to the"
+    },
+    {
+     "line": 21085,
+     "words": "Montfaucon has been able to restore the true title"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor thinks the confusion of Gregory with George affected the copying from very early. He rejects Sievers's view that it caused much of sections 3 to 5 to be inserted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21118,
+     "words": "The confusion of Gregory with George"
+    },
+    {
+     "line": 21122,
+     "words": "But Sievers (p. 104) goes too far"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Athanasius says Eusebius and his party earlier appointed Pistus over the Arians, and that the bishops excommunicated Pistus after Athanasius wrote to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21483,
+     "words": "since Pistus, whom Eusebius and his"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "He says the brethren at Rome had already written to call a council over his opponents' earlier misdeeds, before these events happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21536,
+     "words": "If the brethren at Rome"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He calls the letter a brief account and sends readers to its bearers and to visitors from Alexandria for more. Its charges are an injured party's own, not a neutral inquiry.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21204,
+     "words": "condition you will learn from the bearers of our letters"
+    },
+    {
+     "line": 21280,
+     "words": "by enquiry of those who are sojourning among you"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 21063-21123, and Prolegomena account of the flight, lines 5117-5141; the exact place of writing is not fixed there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One church's injury belongs to all",
+   "ref": "§1",
+   "lines": [
+    21138,
+    21213
+   ],
+   "anchor": {
+    "line": 21186,
+    "words": "as feeling that he is himself a sufferer"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He asks all bishops to treat the wrong as their own, to guard canons and faith received from forefathers and from the Lord through his disciples.",
+   "limit": "A plea for support. The claim that canons and faith are inherited is made to win the readers to his side."
+  },
+  {
+   "id": "p2",
+   "label": "How a bishop ought not, and ought, to be replaced",
+   "ref": "§2",
+   "lines": [
+    21216,
+    21268
+   ],
+   "anchor": {
+    "line": 21257,
+    "words": "all things ought to have been enquired"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He argues that even a justified replacement needs charges from churchmen and a canonical inquiry with the laity and clergy who sought the change, not imposition by officials.",
+   "limit": "One bishop's account of right procedure, argued in his own defence."
+  },
+  {
+   "id": "p3",
+   "label": "Violence in the churches on Gregory's arrival",
+   "ref": "§§3-4",
+   "lines": [
+    21272,
+    21396
+   ],
+   "anchor": {
+    "line": 21392,
+    "words": "there was one virgin, who, being fond of study"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5",
+    "C11.S1",
+    "C5.S6"
+   ],
+   "establishes": "He reports arson, assaults on virgins and monks, plunder, and public scourging, including a studious virgin holding a Psalter, and blames Gregory, the prefect and their supporters.",
+   "limit": "His opponents are accused, not heard. The language about Jews and pagans is hostile and polemical."
+  },
+  {
+   "id": "p4",
+   "label": "Athanasius withdraws; his people refuse communion",
+   "ref": "§5",
+   "lines": [
+    21400,
+    21470
+   ],
+   "anchor": {
+    "line": 21419,
+    "words": "I withdrew myself from among them"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says he left to spare the church further violence, and that many went without baptism or visits rather than accept Arian ministers.",
+   "limit": "His own explanation of his flight and of his followers' choices."
+  },
+  {
+   "id": "p5",
+   "label": "Refuse Gregory's letters",
+   "ref": "§7",
+   "lines": [
+    21522,
+    21579
+   ],
+   "anchor": {
+    "line": 21552,
+    "words": "If therefore Gregory shall write unto you"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "He asks the bishops to reject any letter from Gregory, even a friendly one, to shame its bearers, and to answer by condemning the men responsible.",
+   "limit": "A request to other bishops; these lines do not show how they responded."
+  }
+ ]
+}

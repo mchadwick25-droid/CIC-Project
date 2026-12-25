@@ -1,0 +1,134 @@
+{
+ "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-polycarp": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "npnf201_eusebius-church-history-life-of-constantine.xml, the note beginning about line 23047: 'the date is now almost universally accepted (for example, by Renan, Ewald, Hilgenfeld, Lightfoot, Harnack, &c.)'; the 166-167 date 'was commonly accepted until Waddington proved it false'. The ANF note at anf01 line 39863 gives 167 with no argument.",
+     "fix": "Replace the statement with: 'The year of death is disputed: an ANF note says about 167; McGiffert says probably 155, a date he calls almost universally accepted. The translators' notice says some date the letter much later than mid-century.' Add an npnf201 anchor on the words 'and the date is now almost universally accepted'. Keep the confidence at Contested.",
+     "item": "c9",
+     "kind": "missed nuance",
+     "severity": "minor",
+     "what": "The claim sets 'about 167' and '154-156' side by side as an even dispute. It leaves out that McGiffert, the later and fuller witness, says the earlier date had already won near-general acceptance and that 167 was the older view resting on Eusebius's Chronicle. A writer could take the two dates as equally weighted in the held texts."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it tells a writer who speaks, what is disputed (year, later additions, the dove, the copyists' notes) and where the hostile charges against Jews stand, and its eight passages lead straight to the scenes that answer real questions."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 11,
+   "note": "Serious: c9 and c14 dated the original translators' Introductory Notice to 1885. The 1885 editor reprints it from the earlier Edinburgh series, so both now call it the translators' notice. Added from the held notes: McGiffert's report that some critics deny the letter's genuineness while he upholds it (c14); the translators' caution that the chapter 21 chronology is obscure, and that Eusebius does not quote the passage naming the proconsul (c8); the notice's remark that some of the most startling wonders are absent from Eusebius (c15). Minor: c6 now follows the wording of ch. 1; c11 names the Edinburgh series translation; in_brief trimmed to what the claims say; p1, p2, p3, p4, p6 and p8 wording tightened or completed. Question C3.S1 added to p3 for ch. 11 on coming judgment and eternal punishment. No question links removed.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "anf05-hippolytus-cyprian-caius-novatian/on-the-unity-of-the-church-de-unitate": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 56364-56376, under the heading 'Interpolated.': 56369 'Et primatus Petro datur.'; 56375 'Qui cathedram Petri, super quem fundata est ecclesia deserit'. The English chair sentence is in the footnote at 42276-42279: 'Who deserts the chair of Peter, upon whom the Church is founded.'",
+     "fix": "Change 'and gives them only in footnotes' to 'and keeps them out of the main text, printing them in footnotes and in his Elucidation II'. Add an anchor at line 42277 with the words 'Who deserts the chair of Peter, upon'.",
+     "item": "c10",
+     "kind": "loose wording and incomplete anchor",
+     "severity": "minor",
+     "what": "The claim says the American editor gives the rejected sentences 'only in footnotes'. He also prints them, in Latin, in Elucidation II under the heading 'Interpolated'. In addition, the claim speaks of Peter's chair, but the anchor at 42264 quotes only the primacy note."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it tells a writer that this is one side of a schism quarrel, warns about the disputed Peter sentences and the editor's anti-Roman bias, and points accurately to the main passages on unity, martyrdom, schismatic baptism, the lapsed, confessors and giving."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 11,
+   "note": "Serious: p4 was linked to C9.S2 (seeking martyrdom, the lapsed), which it does not answer; p8 was linked to C4.S5 (is baptism needed, new birth), which it does not answer. Both now link to C6.S4. The p2 limit said the lines do not discuss people outside who never heard, but the ark comparison is worded for anyone outside; reworded. Minor: in_brief tied the disputed sentences to Rome; c6 attached 'because of Novatus' to the wrong clause; wording tightened in c10, c14, p5, p7 and p8. c15 now gives the 1 John 5:7 dispute as the editor reports it. The p1 limit now notes that 'Feed my sheep' stands in the text though Elucidation II lists it among the additions. The p3 limit now notes the odd printed reading 'discordant prayer of a few'. Added c16, the editor's account of Baluzius and the unnamed monk who altered his edition. The record now has 16 claims and 8 passages, and the check passes.",
+   "passed_check": true,
+   "serious_fixed": 3,
+   "unusable": false
+  }
+ },
+ "npnf102-augustine-city-of-god-christian-doctrine/city-of-god": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Line 1195: 'Some are original, some from the Benedictine Augustin, and the rest from the elaborate commentary of Vives.' Bracketed note just before line 1220: 'Dr. Dods indicates his associates in the work of translation and annotation as follows'. Notes citing or signed Coquaeus are at lines 23426, 23819 and 43994.",
+     "fix": "Replace the second sentence with: 'Bracketed notes signed P.S. are Schaff's few additions; Dods calls some of the others original and says the rest come from the Benedictine edition and Vives.'",
+     "item": "c14",
+     "kind": "small addition",
+     "severity": "minor",
+     "what": "The claim has Dods say the remaining notes are 'his own, or from the Benedictine edition and Vives'. Dods says only that some are 'original', and Schaff's bracketed note says Dods had associates in the annotation as well as the translation. Some notes are also signed with another commentator's name, Coquaeus, which the claim's list leaves out."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it tells a writer plainly who wrote, translated and annotated the work, how its twenty-two books are arranged and why it was written, and it points to eight well-bounded passages on suffering, emperors, slavery, earthly peace, the millennium, hell, miracles and martyrs, with question links that fit."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 10,
+   "note": "Serious: c3 dated the whole second part of the work to 416-417, against the translator's 426 completion date; it is now an Inferential-Thin inference. p5 had the devil's binding last until the end, dropping the short loosing. Minor: c8 (anchor added for the twelve books), c11 (1886 is the preface date, not a stated reissue date), c13 (now says what each editor holds, and gives Schaff's caution on fanciful Scripture readings), c14 (sources of the unsigned notes, better anchors), p2 (Constantine is given success, not praised; laws quoted), p3 (penalty under God's judgment, and the apostle as the speaker), p4 (risky absence wording), p5 limit (P.S. note on the earlier view), p7 (the editors' footnote doubting the Milan healing), p8 (range extended to the chapter end). All question links kept.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "optatus-libri-vii-critical-ziwsa1893/decem-monumenta-vetera-ad-donatistarum-historiam-pertinentia": {
+  "audit": {
+   "errors": [],
+   "items_read": 24,
+   "useful": "Yes: it tells a writer what the ten documents are, how sound and complete the text is, and where to find the Cirta search, the hush-up letters, the disputed election, the Felix forgery, the Arles rulings and Constantine's shifting policy."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 11,
+   "note": "Serious: p3's limit said the Zenophilus record breaks off before any judgement, but the judge declares the charges shown true partway through. It now says only the closing sentence is missing. Minor: c3 (Ziwsa's caution that the ten do not wholly belong with Optatus's work), c5 (separate Gallic transmission of the Arles letter), c6 (second anchor), c8 (narrowed to Ziwsa's report of Duchesne), c11 (Silvanus handed over church goods, not only scriptures), c13 (basis, confidence and wording), p4 (Ingentius was hung up for questioning; Caecilianus here is a former magistrate, not the bishop), p5, p7 and p8 wording, and the place gap. Added c16 on the objections to two of Constantine's letters. No question links needed changing.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "palladius-paradise-v1-syriac-budge1907/the-life-of-saint-anthony-by-athanasius-syriac-recension": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "A count of palladius_paradise-v1-syriac_budge1907.txt lines 607-713 gives 14,781 words, with the prologue at 609-615 and the narrative starting at 617 ('Now, by race the blessed Anthony was an Egyptian'). In npnf204, section 1 begins at line 31214, after the prologue ('You have entered upon a noble rivalry'). With notes removed, sections 1-38 come to about 10,110 words; with the heading and prologue added, about 10,570.",
+     "fix": "Change the end of the statement to: 'cover what the Greek-based English tells in about 10,600 (prologue and sections 1 to 38).' Move the npnf204 start anchor to line 31151, 'in foreign parts by our Father among the Saints'.",
+     "item": "c14",
+     "kind": "unlike quantities compared",
+     "severity": "minor",
+     "what": "The 14,800 Syriac words are counted over lines 607-713, which include the writer's prologue (lines 609-615). The 10,100 Greek-based words are counted from section 1 only and leave the matching prologue out. So the 14,800 words do not cover only 'sections 1 to 38'. The conclusion still holds."
+    },
+    {
+     "evidence": "Line 639: 'Thou hast done well to appear in the form of an Indian, for thou art black in thy nature, and thou art as pitiably weak as a boy who hath been brought low by punishment.'",
+     "fix": "Replace the sentence with: 'Antony's words tie the black form to the devil's nature and the boy's form to his weakness; that is this text's imagery.'",
+     "item": "p3",
+     "kind": "loose paraphrase in limit",
+     "severity": "minor",
+     "what": "The limit says Antony ties the devil's black appearance to 'evil and weakness'. In the text the blackness is tied to the devil's nature, and the weakness is tied to his looking like a punished boy."
+    },
+    {
+     "evidence": "Line 675: 'And he began to increase from that time with Christ in simple-mindedness, and in love towards strangers'. The first direct address to monks is at line 677: 'Let us continue to be strenuous then, O children of our profession'.",
+     "fix": "Either set lines to [677, 679], or set speaker to 'Narrator at the opening of line 675, then Antony addressing monks'.",
+     "item": "p6",
+     "kind": "speaker",
+     "severity": "minor",
+     "what": "The passage starts at line 675, whose opening words are the narrator describing Antony, but the speaker field gives only Antony."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it tells a writer that the held Syriac Life breaks off partway through Antony's address, that its authorship and the attendant claim are disputed, and where to find the main scenes and teachings."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 12,
+   "note": "Serious: p5 said the devils terrify Antony, but the text says he was not frightened; c8 rated Budge's lone view of the Greek original Widely Accepted, now Dominant Modern Reconstruction, and an anchor that did not bear on it was removed. Minor: wording or limits mended in in_brief, c3, c4, c11, c14, p2, p3, p6 (read_with), p7 and p8 (scan damage now stated). Added c16, the NPNF note that the 'I was his attendant' reading is textually uncertain, with a pointer in p1, and a gap for the date of the Syriac version. c14 word counts were re-run: about 14,780 Syriac and 10,110 Greek-based, so the record now says 10,100. The text file's own header calls the Life abridged; c14 says why the counts do not bear that out.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ }
+}

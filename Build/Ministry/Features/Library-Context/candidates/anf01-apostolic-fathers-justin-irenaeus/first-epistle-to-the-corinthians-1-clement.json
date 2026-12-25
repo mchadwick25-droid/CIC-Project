@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/first-epistle-to-the-corinthians-1-clement",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "First letter of Clement to the Corinthians (1 Clement)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--first-epistle-to-the-corinthians-1-clement"
+ ],
+ "work_lines": [
+  502,
+  2420
+ ],
+ "in_brief": "A long letter from the church at Rome to the church at Corinth, where some presbyters had been removed. Tradition gives it to Clement. It urges humility, order and peace. This translation lacks the passages recovered from a later-found manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter speaks as the church at Rome. The original editors note that the writings themselves contain no statement of their author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "at Rome, to the Church of God sojourning at Corinth"
+    },
+    {
+     "line": 430,
+     "words": "contain no statement as to their author."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Eusebius says Clement wrote it in the Roman church's name. McGiffert reports unanimous ancient tradition and almost unanimous scholarly acceptance of his time.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16678,
+     "words": "He wrote it in the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16656,
+     "words": "but bears the name of no author. Unanimous tradition"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Dates differ: about 68 or about 97, according to which persecution is meant. Roberts and Donaldson favour about 97; McGiffert, after Domitian's persecution.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "persecution under Nero or Domitian. If the former, the date will be about"
+    },
+    {
+     "line": 461,
+     "words": "so that the Epistle may be dated about"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16659,
+     "words": "It was, in all probability, written immediately"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to the church of God at Corinth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "to the Church of God sojourning at Corinth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers a sedition at Corinth: the writers say the Corinthians removed some well-behaved men from a ministry they had fulfilled blamelessly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 531,
+     "words": "and especially to that"
+    },
+    {
+     "line": 1941,
+     "words": "But we see that ye have"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A letter of exhortation that argues from scripture examples, then tells the authors of the sedition to submit to the presbyters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "These things, beloved, we write"
+    },
+    {
+     "line": 2335,
+     "words": "Ye therefore, who laid the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It takes a side in the quarrel, calling the removed men blameless and those who stirred it rash and self-confident. Weigh its account accordingly.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 533,
+     "words": "which a few rash and self-confident persons"
+    },
+    {
+     "line": 1942,
+     "words": "removed some men of excellent behaviour from the ministry"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "McGiffert says the letter survives in two Greek manuscripts and a Syriac version. This edition prints English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16653,
+     "words": "epistle of Clement, which is still extant in two Greek"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "ANF volume 1 prints Roberts and Donaldson's translation in chapters I–LIX, with bracketed additions. It leaves out the newly recovered portions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "The following is the Introductory Notice of the"
+    },
+    {
+     "line": 395,
+     "words": "The plan of this publication does not permit the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "ANF volume 9 reprints it, completed by John Keith from the Constantinople manuscript, with a long prayer including prayer for rulers (chapters 59–61).",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 15625,
+     "words": "Reprinted from the translation given in"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 17588,
+     "words": "To our rulers and governors on the earth"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 15745,
+     "words": "The lacuna of the first Epistle consists mainly"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The older editors knew one manuscript, Codex Alexandrinus, with small gaps and a lost leaf. Bryennius published a complete text in 1875 from another.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 15641,
+     "words": "name of Clement, has been preserved to us in a single manuscript"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 15720,
+     "words": "Towards the close of 1875, at Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The sentence on who succeeds the first ministers, in chapter 44, is much disputed; the translators note that many think the text corrupt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1924,
+     "words": "The meaning of this passage"
+    },
+    {
+     "line": 1927,
+     "words": "others deem the text corrupt."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The writers point the Corinthians to Paul's letter to them about parties around himself, Cephas and Apollos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2036,
+     "words": "Take up the epistle"
+    },
+    {
+     "line": 2042,
+     "words": "concerning himself, and Cephas, and Apollos,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Eusebius reports that the letter was publicly read in very many churches, both in former times and in his own day.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16683,
+     "words": "this epistle also has been publicly used in a great many churches both"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The letter offers the phoenix, a bird said to rise from its own remains, as a sign of resurrection; a note calls this a fable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1333,
+     "words": "that is, in Arabia and the countries round about. There is a certain bird"
+    },
+    {
+     "line": 1346,
+     "words": "This fable respecting the phœnix is mentioned by"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Greeting, praise of Corinth, and the sedition",
+   "ref": "ch. 1",
+   "lines": [
+    516,
+    551
+   ],
+   "anchor": {
+    "line": 525,
+    "words": "Owing, dear brethren, to the sudden and successive"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Rome writes, late because of its own troubles, about a sedition against Corinth's good name, and recalls the order of its earlier life.",
+   "limit": "The praise sets up the rebuke. It describes an ideal of household and church order as the writers saw it."
+  },
+  {
+   "id": "p2",
+   "label": "Peter, Paul and many others who suffered",
+   "ref": "chs. 5–6",
+   "lines": [
+    671,
+    730
+   ],
+   "anchor": {
+    "line": 674,
+    "words": "not to dwell upon ancient examples"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Peter and Paul are named as having suffered through envy, with a great multitude of the elect, including women, who endured torture.",
+   "limit": "Told as examples against envy. It gives no numbers or dates, and does not say where Peter died."
+  },
+  {
+   "id": "p3",
+   "label": "Signs of the resurrection, including the phoenix",
+   "ref": "chs. 24–26",
+   "lines": [
+    1300,
+    1369
+   ],
+   "anchor": {
+    "line": 1304,
+    "words": "consider, beloved, how the Lord continually proves to us that there"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Christ's raising is the first-fruits; day and night, seed and the phoenix are offered as signs that God will raise the faithful.",
+   "limit": "The phoenix is accepted as fact here. This is persuasion by example, not an account of how resurrection happens."
+  },
+  {
+   "id": "p4",
+   "label": "Justified by faith, yet zealous for good works",
+   "ref": "chs. 32–33",
+   "lines": [
+    1509,
+    1571
+   ],
+   "anchor": {
+    "line": 1529,
+    "words": "And we, too, being called by His will in Christ Jesus, are not"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The writers say people are justified by faith, not their own works, and at once insist believers must not give up good works and love.",
+   "limit": "Read both chapters together. Chapter 30 also speaks of being justified by works rather than words."
+  },
+  {
+   "id": "p5",
+   "label": "How ministers were appointed and why some cannot be removed",
+   "ref": "chs. 42–44",
+   "lines": [
+    1842,
+    1943
+   ],
+   "anchor": {
+    "line": 1856,
+    "words": "proclaiming that the kingdom of God was at hand. And thus preaching"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "Apostles appointed bishops and deacons and arranged succession; blameless men appointed with the whole church's consent cannot justly be removed.",
+   "limit": "One church's argument in a live dispute. A key sentence on succession is textually and linguistically disputed."
+  },
+  {
+   "id": "p6",
+   "label": "Let whoever caused strife offer to leave",
+   "ref": "ch. 54",
+   "lines": [
+    2224,
+    2243
+   ],
+   "anchor": {
+    "line": 2229,
+    "words": "arisen, I will depart"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A generous person in the quarrel is urged to leave and do as the majority commands, so that the flock may live at peace with its presbyters.",
+   "limit": "Counsel for this dispute, not a general rule of church discipline."
+  },
+  {
+   "id": "p7",
+   "label": "Christ gave his flesh for our flesh",
+   "ref": "ch. 49",
+   "lines": [
+    2093,
+    2109
+   ],
+   "anchor": {
+    "line": 2106,
+    "words": "perfect; without love nothing is well-pleasing to God"
+   },
+   "speaker": "The church of Rome",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "In praising love, the letter says Christ gave his blood for us by God's will, his flesh for our flesh and his soul for ours.",
+   "limit": "A brief statement inside an appeal for unity, not a worked-out teaching on the death of Christ."
+  }
+ ]
+}

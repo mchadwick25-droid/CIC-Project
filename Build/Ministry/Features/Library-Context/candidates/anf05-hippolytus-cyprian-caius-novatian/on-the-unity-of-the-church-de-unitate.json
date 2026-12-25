@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-unity-of-the-church-de-unitate",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Unity of the Church",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-unity-of-the-church-de-unitate",
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-unity-of-the-church-de-unitate-2",
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-unity-of-the-church-de-unitate-3"
+ ],
+ "work_lines": [
+  42097,
+  42952
+ ],
+ "in_brief": "A treatise of Cyprian, written after persecution, urging Christians to hold to the unity of the one Church against schism. It argues from scripture and speaks for one side of a quarrel. Some sentences about Peter's primacy and chair are disputed, and the American editor argues against Roman claims.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Treatise I of Cyprian. Its writer counts himself among the bishops who preside in the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42099,
+     "words": "Treatises of Cyprian."
+    },
+    {
+     "line": 42284,
+     "words": "especially those of us that are bishops"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American edition's note dates it to A.D. 251. It places the treatise first for its importance, though counting it third in order of time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 42105,
+     "words": "[Written a.d. 251. Although, in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text speaks of lapsed people now doing penance and of confessors who have joined in schism, so it follows a time of persecution.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42737,
+     "words": "nevertheless, standing as penitents for their crime"
+    },
+    {
+     "line": 42753,
+     "words": "Nor let any one marvel, beloved"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses \"beloved brethren\" and urges unity on them, with a particular duty laid on bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42144,
+     "words": "beloved brethren, befits us"
+    },
+    {
+     "line": 42284,
+     "words": "5. And this unity we ought firmly to hold"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says an old evil has lately grown: heresies and schisms are springing up and shooting anew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42640,
+     "words": "This evil, most faithful brethren, had"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The edition's prefixed summary says it was written on Novatian's schism, to keep back from him Carthaginians who were already not averse to him because of Novatus and some other presbyters.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 42116,
+     "words": "On the Occasion of the Schism of Novatian"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an exhortation that argues for one Church mainly from scripture sayings and scripture figures, offering a short proof rather than lengthy debate.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42237,
+     "words": "If any one consider and examine these"
+    },
+    {
+     "line": 42340,
+     "words": "This sacrament of unity, this bond of a"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It gives one side of a live quarrel. The writer holds that those in separate gatherings left his side, not his side them, and calls them outside the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42520,
+     "words": "For we have not withdrawn from them, but they"
+    },
+    {
+     "line": 42691,
+     "words": "whosoever he may be, that is separated from the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "On Peter and Rome, the American editor argues it gives Peter a primacy of honour but no power over the other apostles. He says Roman controversialists quote Cyprian against his own principles.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 56305,
+     "words": "exposition of a curious point"
+    },
+    {
+     "line": 56348,
+     "words": "Cyprian is often innocently quoted by Romanist"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The American editor calls sentences on Peter's primacy and chair spurious additions and gives them only in footnotes. He says the Benedictine edition prints the interpolated reading.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42264,
+     "words": "is interpolated]: “And the primacy is given to Peter"
+    },
+    {
+     "line": 56380,
+     "words": "edition reads as the interpolated column does"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The footnotes and bracketed remarks belong to the edition, not to Cyprian. Its American editor writes openly against Roman claims, so weigh those remarks as argument.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42209,
+     "words": "[Here note that our author’s entire ignorance"
+    },
+    {
+     "line": 27489,
+     "words": "If ever American Romanism becomes sufficiently"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work was written in Latin, which the editor quotes beside the added sentences; what is read here is an English translation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56354,
+     "words": "Loquitur Dominus ad Petrum"
+    },
+    {
+     "line": 27634,
+     "words": "to give exact expression in another language"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English by Ernest Wallis. The translator says he generally followed Migne's text and sometimes preferred exactness to fluent English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 27621,
+     "words": "For a similar reason, the general form of"
+    },
+    {
+     "line": 27628,
+     "words": "exact rendering has been sought after"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In a letter to confessors who had returned from schism, Cyprian says he sent them tracts he had lately read, among them his own on the Church's unity. The edition's notes identify this treatise.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33376,
+     "words": "thoroughly, if you will read the tracts"
+    },
+    {
+     "line": 33380,
+     "words": "Moreover, my feeble"
+    },
+    {
+     "line": 33383,
+     "words": "“Of the Unity of the Church.”"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "It quotes \"these three are one\" as written of Father, Son and Holy Spirit. The edition cites 1 John v. 7; its editor quotes Scrivener that Cyprian read this disputed verse in his copies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42330,
+     "words": "and again it is written of the Father"
+    },
+    {
+     "line": 41953,
+     "words": "surely safer and more candid to admit that Cyprian read it"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The American editor says Baluzius rejected the additions but died with his edition unfinished, and that an unnamed monk who completed it altered his work. He cites Burgon for this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 56382,
+     "words": "Now note, Baluzius rejected these interpolations"
+    },
+    {
+     "line": 56387,
+     "words": "Letters from Rome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 42097-42952, and Epistle L section 4, lines 33375-33392"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "manuscript history beyond the editor's account: the treatise's footnotes and the Elucidations, lines 56270-56405"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter, the one episcopate, and images of unity",
+   "ref": "chs. 4-5",
+   "lines": [
+    42237,
+    42312
+   ],
+   "anchor": {
+    "line": 42261,
+    "words": "Assuredly the rest of the apostles were also"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C6.S2",
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "Cyprian says the other apostles shared Peter's honour and power, that beginning from one shows unity, and that the episcopate is one and undivided.",
+   "limit": "One side's argument in a schism. The editor puts sentences he rejects in footnotes. \"Feed my sheep\" stands in the text here, though his Elucidation II lists it among the additions.",
+   "read_with": "The editor's Elucidations I and II, lines 56270-56405."
+  },
+  {
+   "id": "p2",
+   "label": "No salvation for those outside the one Church",
+   "ref": "chs. 6-8",
+   "lines": [
+    42313,
+    42414
+   ],
+   "anchor": {
+    "line": 42321,
+    "words": "can no longer have God for his Father"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Cyprian teaches that whoever leaves the Church loses its promises and cannot have God as Father without the Church as mother.",
+   "limit": "Aimed at people who separate from the Church, though the comparison with Noah's ark is worded for anyone outside. It is one bishop's exhortation against schism."
+  },
+  {
+   "id": "p3",
+   "label": "\"Two or three gathered\" used by those who separated",
+   "ref": "ch. 12",
+   "lines": [
+    42494,
+    42549
+   ],
+   "anchor": {
+    "line": 42498,
+    "words": "Corrupters and false interpreters"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Cyprian answers an appeal to Matthew 18: the promise belongs to those who agree within the Church, not to a group that has left it.",
+   "limit": "The other side is heard only through Cyprian's reply, which calls them corrupters of the Gospel. The last sentence prints \"discordant prayer of a few\", which does not fit its argument."
+  },
+  {
+   "id": "p4",
+   "label": "Martyrdom outside the Church gains nothing",
+   "ref": "chs. 14-15",
+   "lines": [
+    42565,
+    42639
+   ],
+   "anchor": {
+    "line": 42568,
+    "words": "He cannot be a martyr who is not in the Church"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Cyprian holds that death for the Name does not wash away schism, since a martyr must keep brotherly love.",
+   "limit": "A polemical judgement on separated Christians who might suffer. It states what Cyprian taught, not what all Christians then held."
+  },
+  {
+   "id": "p5",
+   "label": "Shun schismatics; their fault is worse than lapsing",
+   "ref": "chs. 17-19",
+   "lines": [
+    42671,
+    42752
+   ],
+   "anchor": {
+    "line": 42736,
+    "words": "worse crime than that which the lapsed"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C14.S7",
+    "C6.S5",
+    "C9.S2"
+   ],
+   "establishes": "Cyprian tells the brethren to avoid those who separate, warns of divine punishment, and ranks schism as worse than lapsing under persecution.",
+   "limit": "His counsel about those who set up a rival altar. It is one bishop's view in the dispute, not a record of what was done to them."
+  },
+  {
+   "id": "p6",
+   "label": "Confessors can fall; confession is only a beginning",
+   "ref": "chs. 20-22",
+   "lines": [
+    42753,
+    42841
+   ],
+   "anchor": {
+    "line": 42776,
+    "words": "Confession is the beginning of glory"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Cyprian says confessing Christ under trial does not secure the crown; a confessor can still fall, and must endure to the end.",
+   "limit": "Written to explain why some confessors joined the schism; he also says the greater and better part stand firm."
+  },
+  {
+   "id": "p7",
+   "label": "Faith has weakened: no longer selling or even tithing",
+   "ref": "chs. 25-27",
+   "lines": [
+    42895,
+    42950
+   ],
+   "anchor": {
+    "line": 42915,
+    "words": "not even give the tenths from our patrimony"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C10.S2",
+    "C10.S3"
+   ],
+   "establishes": "Cyprian contrasts the apostles' church, which sold property for the poor, with his own, which does not even give tenths.",
+   "limit": "A moral reproach, general and rhetorical. It is not a measure of what members actually gave."
+  },
+  {
+   "id": "p8",
+   "label": "Baptism given by the separated",
+   "ref": "ch. 11",
+   "lines": [
+    42468,
+    42493
+   ],
+   "anchor": {
+    "line": 42484,
+    "words": "Although there can be no other"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Cyprian says those separated from the Church think they can baptize, but their washing makes people foul rather than clean and does not make children of God.",
+   "limit": "His own claim about schismatic baptism, stated briefly within an attack on false teachers, not argued in full here."
+  }
+ ]
+}

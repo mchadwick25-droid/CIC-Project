@@ -15,3 +15,17 @@ Context and navigation for the texts the Library already holds, so that story wr
 | `Sandbox/library-context/`, `Sandbox/library-search/`, `Sandbox/library-navigation/` | The code. |
 
 `python Sandbox/library-context/sheets.py show <record>` prints the readable sheet. Sheets are generated and never edited.
+
+## Three layers, kept apart
+
+| Layer | Where | How to replace it |
+|---|---|---|
+| Source text | `cic/texts/` only. A record copies no more than the few words of each anchor. | The Library's own intake. |
+| Generated context | `candidates/`, `navigation/`. `Manifest.json` stamps each record and each text with its sha256. | Rewrite one record; nothing else depends on its file. |
+| Machine translation | None here. Any the search tries is a labelled, rebuildable index layer outside the repository, never shown or quoted. | Drop the layer and rebuild. |
+
+**Identity.** A work is its `work_key`, with the corpus map's own `row_ids`. A passage is `<work_key>#<passage id>`. Line numbers are locations: `manifest.py stale` lists records whose text has changed, and `manifest.py refind` moves their anchors to where the same words now stand, reporting any it cannot find.
+
+**Review states** in `Manifest.json`: *draft* (the script's check only), *checked* (an Opus reader opened every item against the text and corrected it), *checked and audited* (a second Opus reader then tried to refute it). A draft is never counted as finished.
+
+**Rerun.** `packs.py` gathers the evidence, `production.workflow.js` runs write, check, audit and mend, `manifest.py collect` and `build` record the result.

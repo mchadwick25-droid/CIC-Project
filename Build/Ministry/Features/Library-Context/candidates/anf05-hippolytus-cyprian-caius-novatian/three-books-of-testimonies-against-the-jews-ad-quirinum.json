@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Three books of scripture testimonies for Quirinus, against the Jews (Cyprian)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--three-books-of-testimonies-against-the-jews-ad-quirinum"
+ ],
+ "work_lines": [
+  50416,
+  56266
+ ],
+ "in_brief": "A handbook of scripture quotations under headings, written in Cyprian's name for Quirinus. The first book argues that Christians have replaced the Jews, the second that Christ came as foretold, and the third collects rules for Christian conduct.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work speaks in Cyprian's name. Its prefaces greet Quirinus, whom the writer calls his son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50426,
+     "words": "Cyprian to his son Quirinus, greeting."
+    },
+    {
+     "line": 52836,
+     "words": "Cyprian to his son Quirinus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note in this edition dates the work to A.D. 248.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50421,
+     "words": "Addressed to Quirinus, and dated a.d."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's introduction to Cyprian says he wrote the three books of Testimonies before he became a bishop.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27551,
+     "words": "Before being advanced to the episcopate, Cyprian"
+    },
+    {
+     "line": 27554,
+     "words": "three books of Testimonies"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Quirinus. The writer also says it may give other people material to develop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50426,
+     "words": "Cyprian to his son Quirinus"
+    },
+    {
+     "line": 50437,
+     "words": "have afforded material for others to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Quirinus asked for teaching from scripture. For the third book he asked for a short course of sacred reading, so he need not face many large volumes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50427,
+     "words": "that I should obey your spiritual"
+    },
+    {
+     "line": 52838,
+     "words": "beloved son, you asked me"
+    },
+    {
+     "line": 52841,
+     "words": "seeking for a succinct course of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a compendium of scripture quotations set out under numbered headings. The writer calls it an abridged collection, meant to be brief enough to remember.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50434,
+     "words": "treatise has been ordered in an abridged compendium"
+    },
+    {
+     "line": 50441,
+     "words": "tenacious memory keeps that which is read"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The first book is meant to show that the Jews had lost God's favour and that Christians had taken their place. This is a Christian argument about Jews, not their own account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50445,
+     "words": "that the Jews, according to what had before been foretold, had departed"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The second book argues that Christ came as scripture announced. The third gathers precepts and divine teachings for the reader's conduct and memory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50450,
+     "words": "The second book likewise contains the sacrament of Christ"
+    },
+    {
+     "line": 52851,
+     "words": "I have collected certain"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer presents the work as a first outline of faith and urges Quirinus to read the complete scriptures, old and new.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50456,
+     "words": "advantage to you meanwhile, as you read"
+    },
+    {
+     "line": 50459,
+     "words": "examine more fully the Scriptures, old and new"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original was most likely Latin. The translators' notes quote Latin words from the text behind their English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 51304,
+     "words": "I will whiten “Exalbabo.”"
+    },
+    {
+     "line": 53020,
+     "words": "Cirrum in capite non habendum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 5, translated by Ernest Wallis. Its introduction says the general form of Migne's text was used for Cyprian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "Translated by the Rev. Ernest Wallis"
+    },
+    {
+     "line": 27622,
+     "words": "text has been used in the following translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The notes report readings that differ between editions. For instance, some words quoted from Matthew on swearing are lacking in the Oxford text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53815,
+     "words": "passages are wanting in the Oxford text"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The proof texts include Tobit and Ecclesiasticus alongside books such as Isaiah and the Gospels.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53134,
+     "words": "Tobit: “And I said to Tobias"
+    },
+    {
+     "line": 51409,
+     "words": "Ecclesiasticus: “I went forth out of the mouth"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The quotations should be checked with care: a note warns of a singular confusion in the reading of one from 2 Corinthians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50702,
+     "words": "singular confusion in the reading of this quotation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the three prefaces and headings, lines 50416-50540 and 52830-52870, and the introduction to Cyprian, lines 27540-27630"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Headings of the case against the Jews",
+   "ref": "Book I, heads",
+   "lines": [
+    50475,
+    50537
+   ],
+   "anchor": {
+    "line": 50530,
+    "words": "That by this alone the Jews could obtain"
+   },
+   "speaker": "Cyprian, in his own headings",
+   "questions": [
+    "C11.S1",
+    "C5.S2d"
+   ],
+   "establishes": "The twenty-four propositions of Book I, ending that Jews could be pardoned only through Christ's baptism and by passing into the Church.",
+   "limit": "One Christian teacher's polemic in summary headings; it reports nothing of what Jews themselves held."
+  },
+  {
+   "id": "p2",
+   "label": "Proof texts that Christ is God",
+   "ref": "Book II, testimony 6",
+   "lines": [
+    51626,
+    51732
+   ],
+   "anchor": {
+    "line": 51715,
+    "words": "they who have been righteous, and have obeyed the divine precepts"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C1.S2",
+    "C5.S2c"
+   ],
+   "establishes": "Cyprian gathers Old and New Testament texts to show Christ is God, arguing that if the righteous are called gods, Christ is all the more.",
+   "limit": "A proof-text list in one writer's teaching book; it is not a worked-out doctrine of the Trinity."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture on good works and alms",
+   "ref": "Book III, testimony 1",
+   "lines": [
+    53095,
+    53326
+   ],
+   "anchor": {
+    "line": 53169,
+    "words": "As water extinguishes fire, so alms-giving extinguishes"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "The collected texts include that alms purge or extinguish sin and that giving to the poor is giving to the Lord.",
+   "limit": "Quotations gathered for one learner; the heading and choice are the writer's, without his own commentary here."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism, keeping grace, unforgivable sin",
+   "ref": "Book III, testimonies 25-28",
+   "lines": [
+    54388,
+    54464
+   ],
+   "anchor": {
+    "line": 54429,
+    "words": "loses the grace that he has attained, unless he keep innocency"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C4.S5",
+    "C4.S4",
+    "C4.S8"
+   ],
+   "establishes": "Headings state that the unbaptised cannot enter God's kingdom, that baptism must bear fruit, can be lost, and that sin against the Holy Ghost is not forgiven.",
+   "limit": "Short headings with proof texts; the words naming the Holy Ghost in heading 28 do not appear in the list of heads."
+  },
+  {
+   "id": "p5",
+   "label": "Women to be silent in church",
+   "ref": "Book III, testimony 46",
+   "lines": [
+    54864,
+    54880
+   ],
+   "anchor": {
+    "line": 54866,
+    "words": "That a woman ought to be silent in the church"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "The writer lays down that a woman should be silent in church, citing 1 Corinthians and 1 Timothy.",
+   "limit": "A rule stated by one writer through quotation; it shows nothing of what women did or thought."
+  },
+  {
+   "id": "p6",
+   "label": "No lending at usury",
+   "ref": "Book III, testimony 48",
+   "lines": [
+    54917,
+    54934
+   ],
+   "anchor": {
+    "line": 54917,
+    "words": "That we must not take usury"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "The writer's precept that usury must not be taken, supported from a Psalm, Ezekiel and Deuteronomy.",
+   "limit": "A precept for believers from one teacher; it does not show how far it was kept."
+  },
+  {
+   "id": "p7",
+   "label": "No marriage with Gentiles",
+   "ref": "Book III, testimony 62",
+   "lines": [
+    55404,
+    55436
+   ],
+   "anchor": {
+    "line": 55405,
+    "words": "contracted with Gentiles"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The writer forbids marriage with Gentiles, citing Tobit, Genesis, Esdras, Paul and Solomon's foreign wives.",
+   "limit": "One teacher's rule; it does not show how mixed marriages were treated in practice. The closing bracket is an editor's remark."
+  },
+  {
+   "id": "p8",
+   "label": "Duties of slaves and masters",
+   "ref": "Book III, testimonies 72-73",
+   "lines": [
+    55593,
+    55610
+   ],
+   "anchor": {
+    "line": 55603,
+    "words": "that masters should be the"
+   },
+   "speaker": "Cyprian, quoting scripture under his own heading",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Believing slaves are to serve their masters the better, and masters to be gentler, on the words of Ephesians.",
+   "limit": "Assumes slavery among believers; it gives a teacher's rule, not the experience of the enslaved."
+  }
+ ]
+}

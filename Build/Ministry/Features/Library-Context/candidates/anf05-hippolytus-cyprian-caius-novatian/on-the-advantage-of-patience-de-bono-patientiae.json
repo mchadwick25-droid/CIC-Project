@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-advantage-of-patience-de-bono-patientiae",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Advantage of Patience (Cyprian)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-advantage-of-patience-de-bono-patientiae"
+ ],
+ "work_lines": [
+  48087,
+  48782
+ ],
+ "in_brief": "Cyprian urges patience as something learned from God and Christ. He shows it in the righteous of scripture, in suffering and in keeping peace, blames impatience for many evils, and asks Christians to leave vengeance to God's coming judgment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Cyprian's letter to Jubaianus says \"we\" have written a treatise on the benefit of patience and sent it to him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38415,
+     "words": "To Jubaianus, Concerning the Baptism of"
+    },
+    {
+     "line": 39041,
+     "words": "have with the best of our poor abilities"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's notes date it to 256.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48111,
+     "words": "We Have Transmitted to You.” a.d. 256."
+    },
+    {
+     "line": 39042,
+     "words": "[See this volume,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A letter on the baptism of heretics says concord is kept by patience, and that for this reason its writer wrote the treatise.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39040,
+     "words": "by us with patience and gentleness. For this reason"
+    },
+    {
+     "line": 39023,
+     "words": "do not contend on behalf of heretics with our"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks to \"beloved brethren\" as listeners, remarking that even hearing him takes patience, which suggests an address to a congregation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 48113,
+     "words": "As I am about to speak, beloved brethren,"
+    },
+    {
+     "line": 48116,
+     "words": "for your audience of me"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an exhortation on one virtue: its source in God, Christ's example, scripture's examples, its uses, the harm of impatience, and waiting for judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48119,
+     "words": "Nor do I find, beloved brethren,"
+    },
+    {
+     "line": 48636,
+     "words": "Wherefore, beloved brethren, having diligently"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The American editor says that if Cyprian imitates Tertullian anywhere, it is here, in following Tertullian's treatise On Patience.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48101,
+     "words": "If in any writing Cyprian is an imitator of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer sets Christian patience against the philosophers', which he calls false because they do not know God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48128,
+     "words": "Philosophers also profess that they"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It speaks harshly of Jews and heretics, blaming Jewish unbelief on impatience and likening heretics to Jews. Neither group speaks for itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48616,
+     "words": "Why was the Jewish people"
+    },
+    {
+     "line": 48625,
+     "words": "Moreover, impatience makes heretics in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It assumes a church under pressure: it names property losses, prison and death to be borne, and persecutions from Jews, Gentiles and heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48429,
+     "words": "patrimonies, undergo imprisonment, bear chains"
+    },
+    {
+     "line": 48671,
+     "words": "of a jarring world, and, moreover, the persecutions"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The notes show that copies and editions differ, for example whether the Eucharist in the hand is \"carried\" or \"tasted\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48500,
+     "words": "The older editions have “gustatam,”"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The translator's notes quote Latin words as the original, which points to a Latin original.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 48190,
+     "words": "original here is read variously"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Ernest Wallis's English translation in Ante-Nicene Fathers volume 5. The summaries at its head are not Cyprian's treatise itself.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 48091,
+     "words": "Having at the outset distinguished true patience"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 48087-48782, and the letter to Jubaianus, lines 38415-38440 and 39015-39048"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's own patience, the model for his children",
+   "ref": "ch. 3-5",
+   "lines": [
+    48162,
+    48251
+   ],
+   "anchor": {
+    "line": 48176,
+    "words": "But what and how great is the patience in God,"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C2.S2",
+    "C11.S3"
+   ],
+   "establishes": "God bears insult and gives sun and rain to all, waiting for conversion; those who love enemies become like their Father.",
+   "limit": "It presents patience with a set day of judgment; it is not a promise that God will never punish."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's patience in his life and death",
+   "ref": "ch. 6-9",
+   "lines": [
+    48252,
+    48355
+   ],
+   "anchor": {
+    "line": 48321,
+    "words": "And after all these things, He still"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C1.S3",
+    "C11.S1"
+   ],
+   "establishes": "Christ bore Judas, opponents, mockery and the cross, died for the guilty, and receives even his killers if they repent.",
+   "limit": "A preacher's portrait for imitation; its remarks on Jews are hostile."
+  },
+  {
+   "id": "p3",
+   "label": "Toil and persecution: why endurance is needed",
+   "ref": "ch. 11-13",
+   "lines": [
+    48389,
+    48487
+   ],
+   "anchor": {
+    "line": 48411,
+    "words": "Whence every one of us, when he is born"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C14.S1",
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "Toil comes from Adam's sentence; Christians suffer more, from the devil and in persecution, and must endure to the end.",
+   "limit": "A theological account of suffering; the list of torments is general, not a report of particular events."
+  },
+  {
+   "id": "p4",
+   "label": "Patience against great sins and for unity",
+   "ref": "ch. 14-16",
+   "lines": [
+    48488,
+    48560
+   ],
+   "anchor": {
+    "line": 48505,
+    "words": "Charity is the bond of brotherhood, the"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Patience guards against adultery, fraud and killing, keeps charity and unity, and forgives rather than seeking vengeance, as Stephen did.",
+   "limit": "An ideal urged on hearers; it does not show how they behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Sickness, loss and the example of Job",
+   "ref": "ch. 17-18",
+   "lines": [
+    48561,
+    48598
+   ],
+   "anchor": {
+    "line": 48580,
+    "words": "Thus Job was searched out and proved"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Illness, fevers, wounds and bereavement test people; the righteous show themselves by enduring, as Job and Tobias did.",
+   "limit": "Counsel to endure; it does not promise healing."
+  },
+  {
+   "id": "p6",
+   "label": "Impatience as the devil's mischief",
+   "ref": "ch. 19-20",
+   "lines": [
+    48599,
+    48661
+   ],
+   "anchor": {
+    "line": 48606,
+    "words": "The devil suffered with impatience that man was made"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "The devil's impatience at man in God's image began the ruin; Adam, Cain, Esau and others fell through impatience.",
+   "limit": "One writer's moral reading of these stories, turned also against Jews and heretics."
+  },
+  {
+   "id": "p7",
+   "label": "Leave vengeance to God's day",
+   "ref": "ch. 21-24",
+   "lines": [
+    48662,
+    48780
+   ],
+   "anchor": {
+    "line": 48751,
+    "words": "Let us wait for Him, beloved brethren, our"
+   },
+   "speaker": "Cyprian (as the edition assigns it), urging his hearers",
+   "questions": [
+    "C3.S1",
+    "C2.S2"
+   ],
+   "establishes": "Wronged believers should not hurry to avenge themselves; Christ, silent in his passion, will come to judge and avenge.",
+   "limit": "It holds back revenge by expecting severe divine judgment on enemies."
+  }
+ ]
+}

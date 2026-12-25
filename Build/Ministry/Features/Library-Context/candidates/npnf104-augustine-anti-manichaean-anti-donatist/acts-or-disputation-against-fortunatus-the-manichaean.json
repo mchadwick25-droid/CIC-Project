@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/acts-or-disputation-against-fortunatus-the-manichaean",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "Record of the debate with Fortunatus the Manichaean",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--acts-or-disputation-against-fortunatus-the-manichaean",
+  "npnf104_augustine-anti-manichaean-anti-donatist--acts-or-disputation-against-fortunatus-the-manichaean-2"
+ ],
+ "work_lines": [
+  3181,
+  3581
+ ],
+ "in_brief": "A record of a two-day public debate at Hippo in 392 between the presbyter Augustine and Fortunatus, a Manichaean presbyter. They argue about God, the soul and where evil comes from. Both men speak in turn, but Augustine is the one who had the record made into a book.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a record of speeches in turn over two days. Augustine says shorthand writers took it down, like official proceedings, with its day and consul.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6001,
+     "words": "disputatio nobis altercantibus"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6002,
+     "words": "excepta est a notariis, ueluti gesta conficerentur"
+    },
+    {
+     "line": 3403,
+     "words": "Disputation of the Second Day."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The speeches are Augustine's and Fortunatus's. Augustine says he took care to have the record put into a book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6003,
+     "words": "hanc in librum memoriae mandandum"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6004,
+     "words": "conferre curaui"
+    },
+    {
+     "line": 3223,
+     "words": "a disputation against Fortunatus, an elder of the Manichæans"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The record dates the first day to 5 September in the consulship of Arcadius and Rufinus; the NPNF preface gives 28 and 29 August 392.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3223,
+     "words": "On the fifth of September, the most renowned men Arcadius Augustus"
+    },
+    {
+     "line": 1292,
+     "words": "The first was held on the 28th and 29th of August, 392"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The debate was held at Hippo Regius, in the baths of Sossius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3223,
+     "words": "was held in the city of Hippo Regius, in the baths of Sossius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It was held before the people, who at the end of the first day clamoured for rational argument and then broke into side discussions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3223,
+     "words": "in the presence of the people."
+    },
+    {
+     "line": 3392,
+     "words": "Here a clamor was made by the audience who wished the argument to be conducted on rational grounds"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Possidius says the Christians of Hippo, Catholics and even Donatists, asked Augustine to meet Fortunatus, whose teaching had won many there.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 1939,
+     "words": "came to the presbyter Augustine and demanded that he should"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 1938,
+     "words": "Catholics and even Donatists"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Augustine says in the debate that he had been among the Manichaeans as a Hearer, not one of their Elect, and so could not know the Elect's conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3239,
+     "words": "But you know that I was not your Elect, but an Auditor."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Fortunatus speaks for the Manichaeans in his own turns, professing a God nothing can harm, a Saviour sent by him, and two substances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3249,
+     "words": "And our profession is this very thing"
+    },
+    {
+     "line": 3372,
+     "words": "I submit, that there were two substances."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Newman, the translator, judges that Fortunatus was fairly beaten and was far from saying the best that can be said for dualism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3216,
+     "words": "he is far from saying the best that can be said in favor of dualism"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator warns that Fortunatus may not use Christian language in its ordinary sense, though Manichaeans in the West stood closer to Christianity than Mani had.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3261,
+     "words": "sustained a far more intimate relation to Christianity than did Mani"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "At the end Fortunatus says he may look into the matter after consulting his superiors. Augustine later reports that he did not become Catholic but left Hippo.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3575,
+     "words": "when I shall have reconsidered with my superiors"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6007,
+     "words": "sed consequenti die tandem confessus est nihil se ad"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6009,
+     "words": "sed tamen ab Hippone discessit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The translator's note shows that the debate is translated from a Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3218,
+     "words": "equally so in the Latin."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Albert H. Newman's English translation in the Nicene and Post-Nicene Fathers series, with his notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3200,
+     "words": "albert h. newman, d.d., ll.d.,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the work, its headnote and the preface, lines 1186-1340 and 3181-3581; Retractations on this work"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges against Manichaean conduct, and what Augustine saw",
+   "ref": "First day, sections 1-3",
+   "lines": [
+    3223,
+    3247
+   ],
+   "anchor": {
+    "line": 3242,
+    "words": "yet in your prayer meetings where I have been present"
+   },
+   "speaker": "Fortunatus and Augustine in turn",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Fortunatus asks Augustine to witness against charges about Manichaean life. Augustine says he saw nothing shameful in their prayers, and cannot know what the Elect do.",
+   "limit": "One former Hearer's word about meetings he attended. He neither confirms nor clears the Elect. The translator's note on the Eucharist charge is separate."
+  },
+  {
+   "id": "p2",
+   "label": "Fortunatus states the Manichaean profession",
+   "ref": "First day, section 3",
+   "lines": [
+    3249,
+    3261
+   ],
+   "anchor": {
+    "line": 3249,
+    "words": "And our profession is this very thing"
+   },
+   "speaker": "Fortunatus, Manichaean presbyter",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "A Manichaean states his faith: God incorruptible in his own lights, a Saviour like him sent to chosen souls, who return to God's kingdom through Christ.",
+   "limit": "Fortunatus's own public statement, preserved in a record his opponent published. It is a short summary shaped for this hearing, not the whole Manichaean system."
+  },
+  {
+   "id": "p3",
+   "label": "Augustine: two kinds of evil and the gift of free will",
+   "ref": "First day, section 15",
+   "lines": [
+    3335,
+    3338
+   ],
+   "anchor": {
+    "line": 3336,
+    "words": "God gave free will to the rational soul"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Augustine says God made all things good and did not make sin. Evil is voluntary sin or its penalty, and free will was given so that goodness could be willing.",
+   "limit": "Augustine as presbyter, answering a Manichaean. The translator says Augustine is more guarded here about free will than in the preceding treatise."
+  },
+  {
+   "id": "p4",
+   "label": "Augustine on habit, necessity and grace",
+   "ref": "Second day, section 22",
+   "lines": [
+    3459,
+    3490
+   ],
+   "anchor": {
+    "line": 3459,
+    "words": "after he voluntarily sinned, we who have descended from his stock"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S2"
+   ],
+   "establishes": "The first man willed freely; his descendants were plunged into necessity. Habit binds the will until God's grace breathes love into us and sets us free.",
+   "limit": "Augustine's argument in a debate in 392. It should not be read as the full form of anything he taught later."
+  },
+  {
+   "id": "p5",
+   "label": "The question Fortunatus could not answer",
+   "ref": "Second day, sections 33-37",
+   "lines": [
+    3555,
+    3578
+   ],
+   "anchor": {
+    "line": 3570,
+    "words": "What then am I to say?"
+   },
+   "speaker": "Augustine and Fortunatus in turn",
+   "questions": [
+    "C11.S7",
+    "C2.S7"
+   ],
+   "establishes": "Pressed on why an unharmable God sent souls into evil, Fortunatus says he will take the question to his superiors. Augustine says this question turned him from Manichaeism.",
+   "limit": "The end as this record gives it. That Fortunatus was beaten is the reading of Augustine, Possidius and the translator; Fortunatus reserves his profession."
+  }
+ ]
+}

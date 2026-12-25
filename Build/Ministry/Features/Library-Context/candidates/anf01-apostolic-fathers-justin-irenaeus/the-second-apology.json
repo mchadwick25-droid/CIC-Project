@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-second-apology",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "The Second Apology of Justin",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--the-second-apology"
+ ],
+ "work_lines": [
+  16723,
+  17289
+ ],
+ "in_brief": "A Christian appeal to Roman authorities, prompted by recent condemnations in Rome under Urbicus. It defends Christians who die for the name, and speaks of demons, free choice, judgment and the Word shared partly by all people. Its relation to the First Apology is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume's translators, Dods and Reith, count both Apologies as unquestionably Justin's.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13895,
+     "words": "unquestionably genuine, viz. the two Apologies"
+    },
+    {
+     "line": 13848,
+     "words": "Messrs. Dods and Reith"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It was prompted by recent events in the city under Urbicus, and by what governors were doing everywhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16736,
+     "words": "the things which have"
+    },
+    {
+     "line": 16739,
+     "words": "the things which are likewise being everywhere unreasonably"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A protest within it names the Emperor Pius and the philosopher son of Caesar. Eusebius's editor also places the work under Antoninus Pius, with Ptolemaeus's death probably about 152.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16832,
+     "words": "does not become the Emperor Pius"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24139,
+     "words": "was at any"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24141,
+     "words": "written during the reign of Antoninus Pius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Eusebius speaks of a second Apology to Marcus Aurelius. The translators record a dispute about it; Eusebius's editor argues our two were originally one work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13923,
+     "words": "Critics have disputed"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24241,
+     "words": "What, then, has become of the second Apology"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24239,
+     "words": "that the two were originally one"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The writer refers back to things he has already said, about what pleases God and about Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16894,
+     "words": "and we have"
+    },
+    {
+     "line": 16961,
+     "words": "as we before said"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Eusebius's editor says the work survives in two late and very faulty manuscripts, where it is divided into First and Second Apologies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24219,
+     "words": "two late and very faulty"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24220,
+     "words": "divided into two"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It addresses \"Romans\" and at one point the Emperor directly. The edition's heading says it is addressed to the Roman Senate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16736,
+     "words": "the things which have"
+    },
+    {
+     "line": 16799,
+     "words": "she presented a paper to thee"
+    },
+    {
+     "line": 16728,
+     "words": "Addressed to the Roman Senate"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a defence and petition. It asks the rulers to publish it, adding what they think right, so that others may know Christian opinions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17252,
+     "words": "we therefore pray you to publish this little book"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author argues as a Christian under threat: he expects to be plotted against, perhaps by the Cynic Crescens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16849,
+     "words": "therefore, expect to be plotted against"
+    },
+    {
+     "line": 16851,
+     "words": "or perhaps by Crescens"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His account of Crescens is an opponent's portrait. Eusebius's editor notes that Crescens is known only from Justin and Tatian, both hostile.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 23783,
+     "words": "cynic philosopher Crescens we know only what is told us by Justin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The edition is an English translation; its notes quote the Greek wording, for example on the husband's dissolute life and the bill of divorce.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16770,
+     "words": "which word includes unchastity"
+    },
+    {
+     "line": 16791,
+     "words": "a bill of repudiation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers text, volume 1, with a shared introductory note by the translators Dods and Reith; its preface is dated 1885.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13848,
+     "words": "Messrs. Dods and Reith"
+    },
+    {
+     "line": 193,
+     "words": "January</span>, 6, 1885."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A note says editors place the passage on Crescens differently: Grabe's text has it in chapter 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16854,
+     "words": "passage is found elsewhere"
+    },
+    {
+     "line": 17049,
+     "words": "comes in the passage about"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "It draws on Greek writing, retelling Xenophon's tale of Hercules choosing between Virtue and Vice and citing Plato on Socrates and truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17137,
+     "words": "what is related"
+    },
+    {
+     "line": 16871,
+     "words": "Socratic and most admirable saying"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A divorce, an accusation and three condemnations",
+   "ref": "chs. 1-2",
+   "lines": [
+    16732,
+    16842
+   ],
+   "anchor": {
+    "line": 16832,
+    "words": "does not become the Emperor Pius"
+   },
+   "speaker": "Justin narrating, with words of Urbicus and Lucius",
+   "questions": [
+    "C9.S1",
+    "C8.S4"
+   ],
+   "establishes": "A Christian wife divorced a dissolute husband; he accused her; her teacher Ptolemaeus was condemned for confessing Christ, then Lucius, who objected, and a third.",
+   "limit": "A Christian advocate's account of one case in Rome, written to protest it."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians do not kill themselves",
+   "ref": "ch. 4",
+   "lines": [
+    16885,
+    16910
+   ],
+   "anchor": {
+    "line": 16891,
+    "words": "all of you and kill yourselves"
+   },
+   "speaker": "Justin, answering an imagined taunt",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "God made the world for humanity, so self-killing would oppose his will; yet when examined Christians confess fearlessly rather than deny.",
+   "limit": "Justin's own argument to outsiders. It addresses suicide and confession, not volunteering for arrest."
+  },
+  {
+   "id": "p3",
+   "label": "Fallen angels, demons and exorcism in Jesus' name",
+   "ref": "chs. 5-6",
+   "lines": [
+    16912,
+    16972
+   ],
+   "anchor": {
+    "line": 16924,
+    "words": "But the angels transgressed this appointment"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C13.S2",
+    "C2.S7",
+    "C14.S1"
+   ],
+   "establishes": "Justin explains persecution and evil by angels who fell and begot demons, and says Christians in Rome drive out demons in Jesus' name.",
+   "limit": "One apologist's explanation and claim. The healings are asserted, not documented case by case."
+  },
+  {
+   "id": "p4",
+   "label": "Why God delays; free choice and fire",
+   "ref": "chs. 7-9",
+   "lines": [
+    16974,
+    17082
+   ],
+   "anchor": {
+    "line": 16993,
+    "words": "by free choice acts rightly or"
+   },
+   "speaker": "Justin, against Stoic fate and philosophers' objections",
+   "questions": [
+    "C4.S3",
+    "C3.S1",
+    "C14.S1"
+   ],
+   "establishes": "God delays the world's end for the Christians' sake; people and angels choose freely; eternal fire is real punishment, not a scare.",
+   "limit": "Justin's argument to a pagan audience. It does not settle later debates on grace or the length of punishment."
+  },
+  {
+   "id": "p5",
+   "label": "Christ the whole Word, and Socrates",
+   "ref": "ch. 10",
+   "lines": [
+    17084,
+    17126
+   ],
+   "anchor": {
+    "line": 17091,
+    "words": "who appeared for our sakes"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C11.S3",
+    "C4.S6"
+   ],
+   "establishes": "Philosophers and lawgivers grasped part of the Word; Christ is the whole Word, and ordinary uneducated people die for him as none did for Socrates.",
+   "limit": "A claim for Christianity's superiority made to Romans. It does not say here whether such philosophers are saved."
+  },
+  {
+   "id": "p6",
+   "label": "Contempt of death and the torture of household members",
+   "ref": "ch. 12",
+   "lines": [
+    17167,
+    17211
+   ],
+   "anchor": {
+    "line": 17173,
+    "words": "the doctrines of Plato"
+   },
+   "speaker": "Justin, speaking of himself",
+   "questions": [
+    "C9.S1",
+    "C8.S3"
+   ],
+   "establishes": "Christians' fearlessness convinced Justin they were not vicious; he says their domestics, children or weak women, were tortured into admitting the alleged crimes.",
+   "limit": "An advocate's account, including what he says about the torture of others; he calls the accusations false."
+  },
+  {
+   "id": "p7",
+   "label": "Truth wherever it is spoken belongs to Christians",
+   "ref": "ch. 13",
+   "lines": [
+    17213,
+    17245
+   ],
+   "anchor": {
+    "line": 17231,
+    "words": "Whatever things were"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C11.S3",
+    "C4.S6"
+   ],
+   "establishes": "Plato, Stoics and poets spoke well according to their share of the seed-like Word; Christians claim whatever was rightly said, and worship the Word.",
+   "limit": "Justin's theology of partial knowledge. It is not a statement that pagan worship is acceptable."
+  }
+ ]
+}

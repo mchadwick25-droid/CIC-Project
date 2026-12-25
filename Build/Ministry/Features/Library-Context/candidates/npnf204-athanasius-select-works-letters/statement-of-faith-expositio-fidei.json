@@ -1,0 +1,300 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/statement-of-faith-expositio-fidei",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Statement of Faith (Expositio Fidei)",
+ "row_ids": [
+  "npnf204_athanasius--statement-of-faith-expositio-fidei"
+ ],
+ "work_lines": [
+  20447,
+  20690
+ ],
+ "in_brief": "A short confession of faith in Father, Son and Spirit, with comment insisting the Son is not a creature. The edition gives it as Athanasius's, though the editor reports one scholar's doubt. Its date is uncertain; he would place it early, before the anti-Arian treatises.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives this as Athanasius's. It reports that Swainson doubted this; the editor, Robertson, finds no cogent reason for the doubt and argues the tract is genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20482,
+     "words": "expresses doubts as to the Athanasian authorship"
+    },
+    {
+     "line": 20483,
+     "words": "but without any cogent reason"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Robertson calls the date quite uncertain but sees grounds for placing it before the explicitly anti-Arian treatises.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20457,
+     "words": "The date of this highly"
+    },
+    {
+     "line": 20459,
+     "words": "placing it earlier than the explicitly anti-Arian treatises"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "As a conjecture only, Robertson suggests Athanasius published it on becoming bishop in 328.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20470,
+     "words": "If we are to hazard a conjecture"
+    },
+    {
+     "line": 20472,
+     "words": "his accession to the Episcopate"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A short confession in the voice of \"we\", with explanation after it. Robertson takes section 1 as the statement proper and sections 2 to 4 as comment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20472,
+     "words": "The statement proper"
+    },
+    {
+     "line": 20474,
+     "words": "are an explanatory comment insisting on the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It insists the Son is not a creature, and rejects a \"Son-Father\" as held by those it calls Sabellians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20590,
+     "words": "For neither do we hold a Son-Father"
+    },
+    {
+     "line": 20615,
+     "words": "But we do not regard God the Creator"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "It argues from Scripture, and for Jeremiah 31:22 it cites both the Seventy translators' version and Aquila's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20638,
+     "words": "according to the edition of"
+    },
+    {
+     "line": 20643,
+     "words": "but according to Aquila the same text runs"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The English is a translation from Greek; Robertson discusses the tract's wording in Greek terms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20477,
+     "words": "The translation which follows has been carefully"
+    },
+    {
+     "line": 20499,
+     "words": "these Greek Fathers the phrase"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the English text in Robertson's volume of Athanasius (preface dated 1891). It was carefully compared with a translation by Swainson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20477,
+     "words": "The translation which follows has been carefully"
+    },
+    {
+     "line": 20478,
+     "words": "the late Prof. Swainson in his work"
+    },
+    {
+     "line": 1065,
+     "words": "The University, Durham,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Robertson says Facundus of Hermiane quotes its phrase for the Lord's manhood from this work, and Rufinus quotes it from an unnamed one, probably this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20494,
+     "words": "It is quoted by Facundus of Hermiane"
+    },
+    {
+     "line": 20496,
+     "words": "probably the present one"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It calls the Son \"like\" the Father. Robertson notes this word later became a rival party's watchword, and that Athanasius later rejected it as misleading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20556,
+     "words": "which became the watchword of the Acacian party"
+    },
+    {
+     "line": 20559,
+     "words": "later still, rejected the Word"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Its unusual Greek phrase kyriakos anthropos, \"humanity of the Lord\", means his manhood, Robertson says. Used carelessly it could bear a Nestorian sense, but he holds Athanasius uses it carefully.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20504,
+     "words": "In fact (2) it is founded upon"
+    },
+    {
+     "line": 20517,
+     "words": "if carelessly"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Robertson finds it close to the \"Longer Discourse on the Faith\" (Sermo Major de Fide), which he links with Athanasius's writings from before the Arian dispute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20465,
+     "words": "the close affinity of"
+    },
+    {
+     "line": 20466,
+     "words": "this Statement to the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Robertson's introduction (lines 20452-20523) and the whole text (20528-20688)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction (20452-20523), text (20528-20688) and Prolegomena list of writings (7282-7295)"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction and text, lines 20452-20688"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The confession of Father, Son and Holy Spirit",
+   "ref": "section 1",
+   "lines": [
+    20528,
+    20588
+   ],
+   "anchor": {
+    "line": 20533,
+    "words": "We believe in one"
+   },
+   "speaker": "The tract, speaking as \"we\"",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "A compact confession: one God the Father; the Son begotten eternally, very God, who took humanity, died, rose and will judge; and the Holy Spirit.",
+   "limit": "One author's statement as translated, not a council's creed. Its date is uncertain, and it uses \"like\" language its author is said to have later dropped."
+  },
+  {
+   "id": "p2",
+   "label": "Neither one person with two names, nor separate gods",
+   "ref": "section 2",
+   "lines": [
+    20590,
+    20626
+   ],
+   "anchor": {
+    "line": 20604,
+    "words": "just as a river, produced from a well"
+   },
+   "speaker": "The tract, speaking as \"we\"",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Rejects a Son-Father and three separated subsistences, and uses well and river to picture the Father's deity passing to the Son without division.",
+   "limit": "The author's own analogy and argument. It deals chiefly with Father and Son, not the Spirit."
+  },
+  {
+   "id": "p3",
+   "label": "Texts that speak of the Son as created",
+   "ref": "sections 3 and 4",
+   "lines": [
+    20628,
+    20688
+   ],
+   "anchor": {
+    "line": 20662,
+    "words": "Each text then which refers to the creature is"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Reads Proverbs 8:22 and Jeremiah 31:22 as speaking of the body or humanity the Lord took, so that the Word himself is not a creature.",
+   "limit": "One writer's rule for reading disputed texts, part of his own argument. Section 4 also turns briefly to the Holy Spirit."
+  }
+ ]
+}

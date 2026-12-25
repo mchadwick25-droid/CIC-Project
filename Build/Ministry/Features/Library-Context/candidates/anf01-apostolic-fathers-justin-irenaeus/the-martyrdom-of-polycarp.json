@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-polycarp",
+  "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+  "title": "The Martyrdom of Polycarp",
+  "row_ids": [
+    "anf01_apostolic-fathers-justin-irenaeus--the-martyrdom-of-polycarp"
+  ],
+  "work_lines": [
+    3740,
+    4334
+  ],
+  "in_brief": "A letter in the name of the church at Smyrna, telling how Polycarp was martyred. Its writers admire him, report a miracle, and make hostile charges against Jews. The year of his death, and how much was added to the text later, are disputed.",
+  "claims": [
+    {
+      "id": "c1",
+      "field": "authorship",
+      "statement": "The letter speaks for the church at Smyrna. Its closing greetings name Evarestus as the one who wrote it, and say it was sent through Marcus.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 3750,
+          "words": "at Smyrna, to the Church of God sojourning in Philomelium"
+        },
+        {
+          "line": 4264,
+          "words": "this summary account through our brother Marcus"
+        },
+        {
+          "line": 4274,
+          "words": "and Evarestus, who wrote this Epistle"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "audience",
+      "statement": "It is addressed to the church at Philomelium and to all congregations of the Holy and Catholic Church, and asks its readers to pass it on to more distant Christians.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 3750,
+          "words": "sojourning in Philomelium"
+        },
+        {
+          "line": 4267,
+          "words": "be pleased to send it to the brethren at a"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "occasion",
+      "statement": "The recipients had asked for a full account of what happened. The writers send this summary in reply.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 4263,
+          "words": "ye requested that we would at large make"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "genre",
+      "statement": "A letter between churches that narrates martyrdoms, above all Polycarp's, with a greeting, praise of God and closing salutations.",
+      "basis": "inference",
+      "confidence": "Widely Accepted",
+      "anchors": [
+        {
+          "line": 3763,
+          "words": "as to what relates to the martyrs, and especially to the"
+        },
+        {
+          "line": 4238,
+          "words": "is the account of the blessed Polycarp"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "perspective",
+      "statement": "The writers admire Polycarp and speak in places as eyewitnesses, saying they were allowed to see a miracle in the fire and report it.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 4140,
+          "words": "whom it was given to witness it, beheld a great miracle"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "perspective",
+      "statement": "The writers say almost all the earlier events happened so that the Lord might show \"a martyrdom becoming the Gospel\". Polycarp waited to be handed over, as the Lord had done.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 3767,
+          "words": "from above a martyrdom becoming the Gospel"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "caution",
+      "statement": "The writers single out Jews as eager helpers with the firewood and as urging that the body be withheld. This is their charge, in a hostile telling.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 4081,
+          "words": "the Jews especially, according to"
+        },
+        {
+          "line": 4196,
+          "words": "suggestion and urgent persuasion of the Jews"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "date",
+      "statement": "Chapter 21 gives the day, hour and officials of the death, naming Philip as high priest and Statius Quadratus as proconsul. The translators find its chronology obscure; Eusebius does not quote the proconsul passage.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 4284,
+          "words": "Polycarp suffered martyrdom on the"
+        },
+        {
+          "line": 4297,
+          "words": "Philip the Trallian being high priest"
+        },
+        {
+          "line": 4288,
+          "words": "Great obscurity hangs over the"
+        },
+        {
+          "line": 23170,
+          "words": "in a passage which Eusebius does not quote",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "date",
+      "statement": "The year of death is disputed: an ANF note says about 167; McGiffert says 154-156, probably 155. The translators' notice says the letter is commonly placed mid-century, but some date it much later.",
+      "basis": "editor",
+      "confidence": "Contested",
+      "anchors": [
+        {
+          "line": 39863,
+          "words": "Polycarp suffered about the year 167"
+        },
+        {
+          "line": 23049,
+          "words": "between 154 and 156 (probably in 155)",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        },
+        {
+          "line": 3708,
+          "words": "it to a much later date than the"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "language",
+      "statement": "The editors treat Greek as the original; McGiffert reports four Greek manuscripts and a poor Latin version preserved in many manuscripts.",
+      "basis": "other_source",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 3752,
+          "words": "The word in the original is"
+        },
+        {
+          "line": 23079,
+          "words": "is still extant in four Greek mss",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "edition",
+      "statement": "This is the Edinburgh series translation, reprinted in Ante-Nicene Fathers volume 1 (1885). Roberts and Donaldson edited it; A. Cleveland Coxe, the American editor, added introductions and bracketed notes.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 126,
+          "words": "Alexander Roberts, D.D."
+        },
+        {
+          "line": 132,
+          "words": "A. Cleveland Coxe, D.D."
+        },
+        {
+          "line": 156,
+          "words": "presented with the Edinburgh series"
+        },
+        {
+          "line": 178,
+          "words": "he has bracketed all his own notes"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "transmission",
+      "statement": "Eusebius preserves much of the letter in his Church History (IV.15), partly retold and partly quoted, in a text that differs from the one translated here.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 4124,
+          "words": "has preserved a great portion of this Martyrium"
+        },
+        {
+          "line": 23079,
+          "words": "the greater part of which",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "transmission",
+      "statement": "Appended notes trace copies from Irenaeus's copy through Caius and Socrates to Pionius, who claims Polycarp revealed them to him. The editor says these are not original.",
+      "basis": "text",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 4315,
+          "words": "What follows is, of course, no part of the original"
+        },
+        {
+          "line": 4321,
+          "words": "I again, Pionius, wrote them from the previously"
+        },
+        {
+          "line": 4327,
+          "words": "manifested them to me through a revelation"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "uncertainty",
+      "statement": "Coxe says later additions can hardly be doubted; the translators' notice says not a few suspect several passages. McGiffert reports that some critics deny the letter is genuine, but calls its genuineness well established.",
+      "basis": "editor",
+      "confidence": "Contested",
+      "anchors": [
+        {
+          "line": 3677,
+          "words": "That this Epistle has been interpolated can hardly be"
+        },
+        {
+          "line": 3707,
+          "words": "a few, however, deem it interpolated in several passages"
+        },
+        {
+          "line": 23129,
+          "words": "has caused some critics to",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        },
+        {
+          "line": 23130,
+          "words": "its genuineness is too well",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "uncertainty",
+      "statement": "The translators' notice says some of the most startling wonders have no place in Eusebius. The dove from the wound (ch. 16) is one; editors suspect a corrupted or altered text there.",
+      "basis": "editor",
+      "confidence": "Contested",
+      "anchors": [
+        {
+          "line": 3717,
+          "words": "most startling miraculous phenomena recorded in the text"
+        },
+        {
+          "line": 4160,
+          "words": "Eusebius omits all mention of"
+        },
+        {
+          "line": 23501,
+          "words": "Before the words",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "relationship",
+      "statement": "Irenaeus, in Against Heresies III.3.4, says he saw Polycarp in his youth, and that Polycarp was taught by apostles and died a martyr when very old.",
+      "basis": "other_source",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 39857,
+          "words": "not only instructed by apostles, and conversed with many"
+        },
+        {
+          "line": 39860,
+          "words": "whom I also saw in my early youth"
+        }
+      ]
+    }
+  ],
+  "gaps": [],
+  "passages": [
+    {
+      "id": "p1",
+      "label": "The martyrs' endurance, Germanicus, and the cry for Polycarp",
+      "ref": "chs. 2-3",
+      "lines": [
+        3776,
+        3837
+      ],
+      "anchor": {
+        "line": 3821,
+        "words": "with the wild beasts. For, when"
+      },
+      "speaker": "The church at Smyrna, narrating in its letter",
+      "questions": [
+        "C9.S1",
+        "C3.S1"
+      ],
+      "establishes": "Describes martyrs under scourging, fire and beasts, enduring in order to escape eternal fire; Germanicus provoking the beast; and a crowd shouting \"Away with the Atheists\".",
+      "limit": "An admiring account by fellow Christians of one local persecution, in heightened language; it is not a general history of persecution."
+    },
+    {
+      "id": "p2",
+      "label": "Volunteering condemned; Polycarp withdraws from the city",
+      "ref": "chs. 4-6",
+      "lines": [
+        3839,
+        3892
+      ],
+      "anchor": {
+        "line": 3848,
+        "words": "do not commend those who give themselves up"
+      },
+      "speaker": "The church at Smyrna, narrating in its letter",
+      "questions": [
+        "C9.S2"
+      ],
+      "establishes": "Quintus volunteers, then gives way; the writers disapprove of giving oneself up. Polycarp, urged by many, withdraws and is later betrayed.",
+      "limit": "One church's judgement, drawn from one case and from its reading of the Gospel; it does not show what all Christians thought about seeking martyrdom."
+    },
+    {
+      "id": "p3",
+      "label": "The arrest ride and the exchange with the proconsul",
+      "ref": "chs. 8-11",
+      "lines": [
+        3930,
+        4040
+      ],
+      "anchor": {
+        "line": 3990,
+        "words": "Eighty and six years have I served Him"
+      },
+      "speaker": "The church at Smyrna, reporting Polycarp, Herod, Nicetes and the proconsul",
+      "questions": [
+        "C9.S1",
+        "C9.S4",
+        "C3.S1"
+      ],
+      "establishes": "Officials press Polycarp to call Caesar lord, sacrifice and swear by Caesar's fortune. He refuses to revile Christ, says Christians honour God-ordained authorities, and warns of eternal punishment.",
+      "limit": "Speeches as the writers report them, including officials' words. Polycarp limits that honour to what does Christians no injury."
+    },
+    {
+      "id": "p4",
+      "label": "The crowd's accusation and the building of the pyre",
+      "ref": "chs. 12-13",
+      "lines": [
+        4042,
+        4098
+      ],
+      "anchor": {
+        "line": 4055,
+        "words": "This is the teacher of Asia"
+      },
+      "speaker": "The church at Smyrna, quoting the crowd and Polycarp",
+      "questions": [
+        "C9.S1",
+        "C11.S1"
+      ],
+      "establishes": "A crowd of heathens and Jews accuses Polycarp of teaching many not to sacrifice to the gods and demands that he be burnt alive. Jews are singled out as helping with the wood.",
+      "limit": "The writers' account of hostile voices. Its statements about Jews are their charges, in polemical form."
+    },
+    {
+      "id": "p5",
+      "label": "Polycarp's prayer on the pyre",
+      "ref": "ch. 14",
+      "lines": [
+        4100,
+        4129
+      ],
+      "anchor": {
+        "line": 4111,
+        "words": "whole race of the righteous who live before thee"
+      },
+      "speaker": "Polycarp, as reported by the Smyrnaean writers",
+      "questions": [
+        "C7.S3",
+        "C3.S6"
+      ],
+      "establishes": "Gives thanks to be counted among the martyrs, hopes for resurrection of soul and body, and ends glorifying Father, Son and Holy Ghost.",
+      "limit": "One prayer at a death, as this letter reports it; Eusebius's wording differs. It does not show a fixed form for ordinary worship."
+    },
+    {
+      "id": "p6",
+      "label": "The fire, the fragrance and the dagger",
+      "ref": "chs. 15-16",
+      "lines": [
+        4131,
+        4172
+      ],
+      "anchor": {
+        "line": 4143,
+        "words": "shaping itself into the form of an arch"
+      },
+      "speaker": "The church at Smyrna, narrating in its letter",
+      "questions": [
+        "C13.S3"
+      ],
+      "establishes": "The writers say they saw the fire arch round the body and smelled a sweet odour. They tell of a dove and much blood coming from the wound, putting out the fire.",
+      "limit": "A claimed eyewitness report of wonders by admirers. Editors suspect the dove was not in the original text; Coxe finds nothing else in the story incredible and suggests burning wood explains the smell."
+    },
+    {
+      "id": "p7",
+      "label": "The body, the bones, and worship of Christ alone",
+      "ref": "chs. 17-19",
+      "lines": [
+        4174,
+        4256
+      ],
+      "anchor": {
+        "line": 4203,
+        "words": "as being the Son of God, we adore"
+      },
+      "speaker": "The church at Smyrna, narrating in its letter",
+      "questions": [
+        "C13.S5",
+        "C11.S1"
+      ],
+      "establishes": "Christians adore Christ and love the martyrs as disciples; they gather Polycarp's bones and hope to keep the anniversary of his martyrdom there.",
+      "limit": "Shows how one church explained its honour for a martyr's remains and memory. Its charges against Jews are polemic."
+    },
+    {
+      "id": "p8",
+      "label": "Sending the letter, its date, and the copyists' notes",
+      "ref": "chs. 20-22",
+      "lines": [
+        4258,
+        4334
+      ],
+      "anchor": {
+        "line": 4315,
+        "words": "What follows is, of course, no part of the original"
+      },
+      "speaker": "The Smyrnaean writers, then later copyists and the editor's notes",
+      "questions": [
+        "C16.S4"
+      ],
+      "establishes": "Gives the bearer and writer, the day and officials of the death, and a chain of later copyists ending with Pionius.",
+      "limit": "The copyists' notes are not part of the original letter, by the editors' note; Pionius appeals to a revelation. The translators call the chronology in chapter 21 obscure."
+    }
+  ]
+}

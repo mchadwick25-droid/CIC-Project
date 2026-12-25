@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-life-of-s-hilarion",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Life of Hilarion",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-life-of-s-hilarion"
+ ],
+ "work_lines": [
+  30080,
+  31097
+ ],
+ "in_brief": "Jerome tells the life of Hilarion of Gaza, a disciple of Antony whom he presents as founder of monastic life in Palestine. It follows his fasting, miracles, flights from fame, death in Cyprus and reburial. Its editor finds much legend and some history.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome is the author. His catalogue of writers lists a Life of the blessed Hilarion among his works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41808,
+     "words": "On the captive Monk, The Life of the blessed"
+    },
+    {
+     "line": 30098,
+     "words": "Before I begin to write the life of the blessed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's headnote and its chronology date the Life to 390.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30088,
+     "words": "written by Jerome in 390 at"
+    },
+    {
+     "line": 2988,
+     "words": "Lives of Malchus and Hilarion, hermits"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The headnote says Jerome wrote it at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30088,
+     "words": "written by Jerome in 390 at"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jerome says Epiphanius of Salamis had praised Hilarion in a short letter, and that he goes further by relating the saint's particular virtues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30110,
+     "words": "that holy man Epiphanius, bishop of Salamis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The volume's editor says the aim was to further the ascetic life to which Jerome was devoted.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30089,
+     "words": "Its object was to further the ascetic life"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A saint's life in broadly time order, from birth near Gaza to death and reburial, filled with stories of healings and struggles with demons.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 30129,
+     "words": "The birth place of Hilarion was the village Thabatha"
+    },
+    {
+     "line": 30587,
+     "words": "Time would fail me if I wished to relate all the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Jerome writes as an admirer. He asks the Holy Spirit for words equal to Hilarion's deeds and expects some to disparage his subject.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30098,
+     "words": "Before I begin to write the life of the blessed"
+    },
+    {
+     "line": 30117,
+     "words": "will now perhaps disparage Hilarion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Jerome knew Epiphanius's letter on Hilarion. For the demon voices near Hilarion's last dwelling he appeals to Hilarion's own telling and his disciples' testimony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30112,
+     "words": "in a short but widely circulated letter"
+    },
+    {
+     "line": 31030,
+     "words": "ruins of an ancient temple from which, as"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The volume's editor says the Life holds much that is legendary, with some statements that tie it to real history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30090,
+     "words": "It contains, amidst much that is legendary"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The volume's editor reports a German theory that the work is a religious romance, and judges it without foundation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30092,
+     "words": "A theory started in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Jerome states that before Hilarion there were no monasteries in Palestine and no one had known a monk in Syria. This is his claim for his hero.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30347,
+     "words": "were no monasteries in Palestine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Jerome links Hilarion closely to Antony: Hilarion stayed about two months with him as a youth, and later Antony wrote to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30141,
+     "words": "At that time he heard of the famous name of Antony"
+    },
+    {
+     "line": 30589,
+     "words": "the blessed Antony among the rest hearing of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Jerome wrote in Latin. What is cited here is a nineteenth-century English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 523,
+     "words": "the great Latin church-writer"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 450,
+     "words": "Vita S. Hilarionis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is from the volume whose preface W. H. Fremantle signs. A Latin text is also held, in an uncorrected scan of Migne's Patrologia Latina 23.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 450,
+     "words": "Vita S. Hilarionis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "a named reader or dedication: the headnote and preface, lines 30086-30127, and the closing chapters, lines 31055-31097"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jerome's preface: why he writes",
+   "ref": "ch. 1",
+   "lines": [
+    30098,
+    30127
+   ],
+   "anchor": {
+    "line": 30107,
+    "words": "I, however, have to"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Jerome invokes the Spirit, names Epiphanius's earlier letter, and answers critics who had disparaged his Life of Paul.",
+   "limit": "The author's own framing of his aim and his quarrel. Critics appear only as he describes them."
+  },
+  {
+   "id": "p2",
+   "label": "A youth meets Antony and gives everything away",
+   "ref": "ch. 2-4",
+   "lines": [
+    30129,
+    30185
+   ],
+   "anchor": {
+    "line": 30155,
+    "words": "and, his parents being now dead, gave part of his property"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Hilarion studies with Antony, returns home, gives his property to brothers and the poor, and goes to live in the wilderness.",
+   "limit": "Jerome's account of one ascetic's choice, told with scripture as its warrant. It is not a rule for all Christians."
+  },
+  {
+   "id": "p3",
+   "label": "Temptations and demons in the wilderness",
+   "ref": "ch. 5-8",
+   "lines": [
+    30187,
+    30237
+   ],
+   "anchor": {
+    "line": 30207,
+    "words": "One night he began to hear the wailing of infants"
+   },
+   "speaker": "Jerome, with words given to Hilarion",
+   "questions": [
+    "C13.S1",
+    "C13.S2"
+   ],
+   "establishes": "Lust, noises, visions and a mocking tormentor are treated as the devil's attacks, met by fasting, labour, prayer and the sign of the cross.",
+   "limit": "Stylised temptation narrative by an admirer; it shows how such experiences were understood, not what can be verified."
+  },
+  {
+   "id": "p4",
+   "label": "Hilarion's diet by stages of life",
+   "ref": "ch. 9-11",
+   "lines": [
+    30239,
+    30277
+   ],
+   "anchor": {
+    "line": 30258,
+    "words": "From his twentieth to his twenty-seventh year"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Jerome lists ever stricter food rules, their damage to eyes and body, the oil then added, and renewed severity in old age.",
+   "limit": "One exceptional ascetic's practice as Jerome reports it, held up for admiration; not ordinary Christian fasting."
+  },
+  {
+   "id": "p5",
+   "label": "Healing three sons; monks spread through Palestine",
+   "ref": "ch. 14",
+   "lines": [
+    30312,
+    30351
+   ],
+   "anchor": {
+    "line": 30327,
+    "words": "On reaching the"
+   },
+   "speaker": "Jerome, with Aristaenete's plea",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "After a mother's pleading Hilarion heals her sons at Gaza; Jerome says crowds then came and many became monks.",
+   "limit": "A miracle story and a founding claim from the same admiring author."
+  },
+  {
+   "id": "p6",
+   "label": "A chariot race and a love charm",
+   "ref": "ch. 20-21",
+   "lines": [
+    30439,
+    30515
+   ],
+   "anchor": {
+    "line": 30479,
+    "words": "There was a youth in the neighbourhood of the same"
+   },
+   "speaker": "Jerome, with speeches by Hilarion and a demon",
+   "questions": [
+    "C13.S6",
+    "C13.S2"
+   ],
+   "establishes": "Hilarion counters a rival's magician with blessed water, and drives out a demon bound to a girl by buried charms, refusing to search for them first.",
+   "limit": "Stories told to show Christ's power over magic. The demon's speech is part of the narrative."
+  },
+  {
+   "id": "p7",
+   "label": "Gaza's petition under Julian",
+   "ref": "ch. 33",
+   "lines": [
+    30808,
+    30830
+   ],
+   "anchor": {
+    "line": 30825,
+    "words": "Gaza on Julian"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Jerome says that after Julian's accession Gaza asked for Hilarion and Hesychius to be put to death, and a search was proclaimed.",
+   "limit": "A brief notice about one city and two men within a saint's life; it needs other evidence before wider use."
+  },
+  {
+   "id": "p8",
+   "label": "Death, burial and the taking of the body",
+   "ref": "ch. 44-47",
+   "lines": [
+    31055,
+    31097
+   ],
+   "anchor": {
+    "line": 31075,
+    "words": "When the holy man Hesychius heard of his decease"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Hilarion asks for immediate burial; Hesychius later carries the body to Majuma; Palestine and Cyprus then contend, one for the body, the other for the spirit, with miracles claimed at both.",
+   "limit": "Jerome's report of veneration at two sites. The miracles are his claim."
+  }
+ ]
+}

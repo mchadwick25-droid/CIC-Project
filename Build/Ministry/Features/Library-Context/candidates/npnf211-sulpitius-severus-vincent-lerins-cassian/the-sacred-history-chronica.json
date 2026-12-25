@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/the-sacred-history-chronica",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "The Sacred History (Chronicle) of Sulpitius Severus",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--the-sacred-history-chronica"
+ ],
+ "work_lines": [
+  6915,
+  11741
+ ],
+ "in_brief": "Two short books telling sacred history from creation to the writer's own day. Much retells the Bible; the later part covers persecutions, the Arian conflict and the execution of Priscillian. The writer takes sides openly, and the edition warns of errors in the early part.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this work as Sulpitius Severus's. Its writer speaks in the first person as the author of a condensed history in two short books.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6919,
+     "words": "The Sacred History Of Sulpitius Severus."
+    },
+    {
+     "line": 6943,
+     "words": "succeeded in comprising in two short books"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The writer reckons dates down to the consulship of Stilicho. The introduction says the history runs down to the year 400.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10599,
+     "words": "from which date up to the consulship of Stilico"
+    },
+    {
+     "line": 9778,
+     "words": "I have made the entire reckoning down to the time of Stilico."
+    },
+    {
+     "line": 442,
+     "words": "of the world from the Creation"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He writes for readers who wanted sacred things in brief form, meaning both to instruct the ignorant and to convince the learned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6940,
+     "words": "anxious to become acquainted with divine things by means"
+    },
+    {
+     "line": 6955,
+     "words": "that I might both instruct the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says many had eagerly asked him to undertake the work, and that he wants readers not to neglect the Scriptures for his summary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6941,
+     "words": "have eagerly entreated me to undertake this work"
+    },
+    {
+     "line": 6956,
+     "words": "things which I have condensed from"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a condensed history: first the biblical narrative with dates, then Jerusalem's fall, the persecutions, times of peace and the churches' internal quarrels.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6931,
+     "words": "I address myself to give"
+    },
+    {
+     "line": 6949,
+     "words": "tell of the destruction of Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he used non-Christian historians to fix dates and fill gaps. A translator's note says he follows the Greek version of the Bible in his reckoning of years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6953,
+     "words": "made use of profane historians to fix dates"
+    },
+    {
+     "line": 6972,
+     "words": "Sulpitius follows"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer is no neutral observer. He calls the anti-Arian party our friends, speaks of Gaul as his own country and judges both sides in the Priscillian affair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11093,
+     "words": "when our friends did not accept of the judgment"
+    },
+    {
+     "line": 11176,
+     "words": "harassed our country of Gaul"
+    },
+    {
+     "line": 11643,
+     "words": "accusers were as distasteful to me as the accused"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The translators' notes quote the Latin behind the English, so the history is translated from a Latin text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6935,
+     "words": "carptim”: such seems to be the meaning of the word here,"
+    },
+    {
+     "line": 11454,
+     "words": "the very words which Tacitus employs"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English version in the Nicene and Post-Nicene Fathers. Its makers list Halm's 1866 edition among those they used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 405,
+     "words": "we have had constantly before us the editions"
+    },
+    {
+     "line": 406,
+     "words": "and of Halm (1866)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The introduction says the writer is not always a trustworthy authority and that the first part, which abridges Scripture, has very many inaccuracies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "Unfortunately, however, Sulpitius is not always a trustworthy"
+    },
+    {
+     "line": 449,
+     "words": "His inaccuracies in the first part of his work are very"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He presents Martin of Tours as pleading that a secular ruler should not judge a church case and that the accused heretics' blood should not be shed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11653,
+     "words": "should give up his accusations"
+    },
+    {
+     "line": 11658,
+     "words": "indignity, that a secular ruler should be judge"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "introduction, lines 343-450, and the opening and ending of the history, lines 6915-6965 and 11679-11741"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nero and the first persecution",
+   "ref": "Book II, ch. 29",
+   "lines": [
+    10649,
+    10689
+   ],
+   "anchor": {
+    "line": 10659,
+    "words": "He therefore turned the accusation against"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He says Nero blamed the Christians for Rome's fire, had them cruelly killed, later outlawed the religion, and that Paul and Peter died then.",
+   "limit": "Written more than three centuries after the events. He also reports a belief that Nero would return near the world's end."
+  },
+  {
+   "id": "p2",
+   "label": "The persecutions and their end",
+   "ref": "Book II, ch. 32-33",
+   "lines": [
+    10792,
+    10843
+   ],
+   "anchor": {
+    "line": 10813,
+    "words": "Never more than at that time was the world exhausted"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C9.S2"
+   ],
+   "establishes": "He counts persecutions up to Diocletian's, says martyrdom was then eagerly sought, and dates lasting peace from Constantine, expecting only Antichrist's persecution still to come.",
+   "limit": "His scheme of numbered persecutions and his outlook at the time of writing; the count and the eagerness are his claims."
+  },
+  {
+   "id": "p3",
+   "label": "Helena and the finding of the cross",
+   "ref": "Book II, ch. 33-34",
+   "lines": [
+    10845,
+    10904
+   ],
+   "anchor": {
+    "line": 10877,
+    "words": "covered over by the rubbish"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He tells how Helena cleared Jerusalem's ruins, found three crosses, and knew Christ's cross when a dead man touched by it stood up.",
+   "limit": "A story told as fact decades after the event; it shows what this writer believed and passed on."
+  },
+  {
+   "id": "p4",
+   "label": "The council at Ariminum",
+   "ref": "Book II, ch. 41-44",
+   "lines": [
+    11196,
+    11380
+   ],
+   "anchor": {
+    "line": 11347,
+    "words": "began to yield, and at the last was overcome"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C2.S5",
+    "C6.S7"
+   ],
+   "establishes": "The emperor orders some four hundred Western bishops held until they agree; worn down and misled, the last holdouts accept a formula with a hidden weakness.",
+   "limit": "Told from the Nicene side. Motives and trickery ascribed to the Arians are the writer's judgments."
+  },
+  {
+   "id": "p5",
+   "label": "The trial and execution of Priscillian",
+   "ref": "Book II, ch. 49-51",
+   "lines": [
+    11580,
+    11739
+   ],
+   "anchor": {
+    "line": 11657,
+    "words": "heretics by a sentence of the bishops"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Bishops bring the case before secular power; Martin objects; Priscillian and others are executed, and the movement grows, honouring him as a martyr.",
+   "limit": "The writer condemns both Priscillian and his chief accuser. The charges against Priscillian come from a hostile account.",
+   "read_with": "Book II, ch. 46-48"
+  }
+ ]
+}

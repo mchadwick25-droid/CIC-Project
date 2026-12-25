@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Letters 7 to 10, to friends in Aquileia and Concordia",
+ "row_ids": [
+  "npnf206_jerome-principal-works--letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t"
+ ],
+ "work_lines": [
+  4143,
+  4494
+ ],
+ "in_brief": "Four short letters Jerome sent in 374, by the 1892 editor's dating, to friends around Aquileia. He writes from the desert, misses them, asks help for his sister, criticises Lupicinus, and asks an old man in Concordia to lend him books.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome writes the four letters in the first person; the 1892 edition gives them as his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4145,
+     "words": "Letter VII. To Chromatius,"
+    },
+    {
+     "line": 4150,
+     "words": "three of his former"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 editor dates all four letters to 374.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4150,
+     "words": "This letter (written like the preceding in 374"
+    },
+    {
+     "line": 4312,
+     "words": "Aquileia in succession to Chromatius. The date of the letter is 374"
+    },
+    {
+     "line": 4354,
+     "words": "A bantering letter to an indifferent correspondent. Of"
+    },
+    {
+     "line": 4396,
+     "words": "in this volume. The date of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "They go to Aquileian friends Chromatius, Jovinus and Eusebius, to the sub-deacon Niceas, to the monk Chrysogonus, and to Paul, an aged man of Concordia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4145,
+     "words": "Letter VII. To Chromatius,"
+    },
+    {
+     "line": 4308,
+     "words": "Letter VIII. To Niceas, Sub-Deacon of Aquileia."
+    },
+    {
+     "line": 4352,
+     "words": "Letter IX. To Chrysogonus, a Monk of Aquileia."
+    },
+    {
+     "line": 4390,
+     "words": "Letter X. To Paul, an Old Man of Concordia."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Three letters answer or ask for letters from friends far away; the fourth asks Paul to lend books and sends him a Life of Paul the hermit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4184,
+     "words": "you have sent me so short a letter?"
+    },
+    {
+     "line": 4346,
+     "words": "My longing soul much comforted when I receive a letter"
+    },
+    {
+     "line": 4463,
+     "words": "You are asked to give me the pearl of the Gospel,"
+    },
+    {
+     "line": 4477,
+     "words": "have sent to you, that is to say, to Paul the aged, a Paul that is"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are personal letters, with affection, complaint and banter, scripture and classical quotations, and in Letter VII family requests and criticism of Lupicinus, whom the editor identifies as bishop of Stridon.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4174,
+     "words": "I converse with your letter, I embrace it, it talks"
+    },
+    {
+     "line": 4269,
+     "words": "well-worn proverb, the dish has a cover worthy of it"
+    },
+    {
+     "line": 4271,
+     "words": "Lupicinus held the see of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Writing from the desert, Jerome presents himself as a sinner far behind his friends, above all behind the newly baptised Bonosus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4211,
+     "words": "As for me who am still"
+    },
+    {
+     "line": 4214,
+     "words": "serpent’s head, whilst I am still as food to the same serpent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The editor places these correspondents in an Aquileian circle of 370 to 373 that was not a monastery and had no rule.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1015,
+     "words": "370–73. A society of congenial minds gathered"
+    },
+    {
+     "line": 1024,
+     "words": "These ascetics did not form a monastery."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Jerome wrote in Latin: he says the friends' letter is the only thing around him that speaks Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4175,
+     "words": "to me; it alone of those here speaks Latin."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English of the Nicene and Post-Nicene Fathers: W. H. Fremantle's revision of a first draft by G. Lewis and W. G. Martley, preface dated 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The charge that his homeland lives only for the present and that Lupicinus is an unfit guide is one side only; the editor calls it an attack.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4153,
+     "words": "conduct of Lupicinus, Bishop of Stridon"
+    },
+    {
+     "line": 4266,
+     "words": "The fact is that my native land is a prey to"
+    },
+    {
+     "line": 4276,
+     "words": "What I mean is that an unstable pilot steers a leaking ship,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The word translated 'Pope' here refers to Valerian, bishop of Aquileia; the editor notes it was then a title of respect for bishops generally.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4256,
+     "words": "I beg you to get from Pope"
+    },
+    {
+     "line": 4257,
+     "words": "was at this time used as a name of respect"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A letter received in the Syrian desert",
+   "ref": "Letter VII, §§1–2",
+   "lines": [
+    4155,
+    4199
+   ],
+   "anchor": {
+    "line": 4164,
+    "words": "When the reverend Evagrius transmitted it to me in the"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Jerome, in the desert between Syrians and Saracens, gets a letter through Evagrius, finds it the only Latin voice there, and complains it is short.",
+   "limit": "One man's situation and feelings, in warm rhetorical language; it says little about how others in the desert lived."
+  },
+  {
+   "id": "p2",
+   "label": "His sister, and a complaint against his home town and its priest",
+   "ref": "Letter VII, §§4–5",
+   "lines": [
+    4240,
+    4278
+   ],
+   "anchor": {
+    "line": 4240,
+    "words": "My sister’s conversion is the fruit of the"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Asks his friends to write to his sister and get a letter from Valerian for her, and calls his homeland worldly and Lupicinus, printed as 'their priest', unfit.",
+   "limit": "A sharp personal charge by one side; the editor's note says Lupicinus held the see of Stridon."
+  },
+  {
+   "id": "p3",
+   "label": "A household in a holy life at Aquileia",
+   "ref": "Letter VII, §6",
+   "lines": [
+    4280,
+    4296
+   ],
+   "anchor": {
+    "line": 4280,
+    "words": "I salute your mother and mine with the respect which,"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Greets the addressees' mother and sisters, likens their home to one of a widow, virgin prophetesses and young Samuels, and says Arianism was once banished from the city through them.",
+   "limit": "Affectionate praise from a friend; it gives no detail of what the family did or how they lived day to day."
+  },
+  {
+   "id": "p4",
+   "label": "Asking a man of nearly a hundred for books",
+   "ref": "Letter X, §§2–3",
+   "lines": [
+    4421,
+    4492
+   ],
+   "anchor": {
+    "line": 4463,
+    "words": "You are asked to give me the pearl of the Gospel,"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Praises Paul of Concordia's health in his hundredth year and asks for Fortunatian's commentaries, Aurelius Victor's history and Novatian's letters.",
+   "limit": "It shows what one scholar asked to borrow from one old man's shelves, not what Christians generally read."
+  }
+ ]
+}

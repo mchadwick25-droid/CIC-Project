@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/dialogue-with-trypho",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Justin Martyr, Dialogue with Trypho",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--dialogue-with-trypho"
+ ],
+ "work_lines": [
+  17304,
+  25332
+ ],
+ "in_brief": "Justin, a Christian who had studied philosophy, reports a long debate with Trypho, a Jew, and his companions. They argue about the Law of Moses, who Christ is, and who God's people are. It is Justin's telling of the debate, addressed to Marcus Pompeius.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators count the Dialogue among Justin's unquestionably genuine works. They say some critics had objected, but the objections are now regarded as having no weight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13894,
+     "words": "The first class embraces those which are"
+    },
+    {
+     "line": 13896,
+     "words": "Some critics have urged objections against Justin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translators say Justin was born at Flavia Neapolis in Samaria and studied philosophy before becoming a Christian. In the work he calls the Samaritans his people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13850,
+     "words": "Justin Martyr was born in Flavia Neapolis"
+    },
+    {
+     "line": 24249,
+     "words": "For I gave no thought to any of my people"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Chapter 120 mentions Justin's written address to Caesar. A later editor of Eusebius says the Dialogue therefore follows the Apology, in the reign of Antoninus Pius (137-161), exact date uncertain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24250,
+     "words": "when I had a communication in writing with C"
+    },
+    {
+     "line": 24303,
+     "words": "is uncertain, but it was written after the",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24304,
+     "words": "refers in chap. 120), and during the reign of Antoninus Pius",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Eusebius says the conversation took place at Ephesus. In the work Trypho says he escaped the recent war and was living in Greece, chiefly at Corinth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24311,
+     "words": "in the city of Ephesus with Trypho",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 17348,
+     "words": "and having escaped from the war"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "At its close Justin addresses someone he calls dearest Marcus Pompeius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25299,
+     "words": "When I had said this, dearest Marcus Pompeius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Justin tells Trypho he will draw up an account of all the arguments that passed between them, admitting there what he admits in person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22119,
+     "words": "may know that I do not say this before you alone"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a dialogue: Justin's report of a debate with Trypho and his companions that runs into a second day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17319,
+     "words": "a certain man,"
+    },
+    {
+     "line": 22917,
+     "words": "another of those who came on the second day"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Justin narrates in the first person, so Trypho's words and replies reach the reader only through a Christian's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17339,
+     "words": "But who are you, most excellent man?"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The work argues sharply against Jews, charging that they sent men out to slander Christians, killed Christ without repenting, and hate Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18320,
+     "words": "but at that time you selected and"
+    },
+    {
+     "line": 24937,
+     "words": "For verily your hand is high to commit evil"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Justin says Jewish teachers removed passages from the Greek scriptures. One editorial note says a phrase Justin cites was added by some Christian, while another remarks this is not proved.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21630,
+     "words": "away many Scriptures from the translations"
+    },
+    {
+     "line": 21700,
+     "words": "by some Christian."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Justin argues from the scriptures, using the Greek translation of the Seventy, and at times quotes Trypho's own reading to meet him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25099,
+     "words": "as they kept silence, I continued"
+    },
+    {
+     "line": 25101,
+     "words": "for when I quoted them formerly as you possess them"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Something is wanting in chapter 74. Editors disagree whether more is lost between chapters 74 and 75; the Benedictine editors saw no proof of it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21777,
+     "words": "Something is here wanting"
+    },
+    {
+     "line": 21778,
+     "words": "As to omissions between this"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Dialogue was written in Greek. A Greek text of chapters 1 to 142 is held beside the English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The Greek text of the Dialogue with Trypho, chapters 1-142",
+     "file": "justin-martyr_dialogue-with-trypho-grc_archambault1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 1, with notes drawing on earlier editors such as Otto and Maranus. Bracketed words are editorial additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13847,
+     "words": "Introductory Note of the"
+    },
+    {
+     "line": 21765,
+     "words": "Maranus suggests, as far better"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Eusebius lists this dialogue among Justin's works, calls Trypho a most distinguished Hebrew, and quotes it. An editor says nothing else is known of Trypho.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24300,
+     "words": "6. He composed also a dialogue",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24311,
+     "words": "a most distinguished man among the",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24307,
+     "words": "of Trypho, whom Eusebius",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justin's road through philosophy to Christ",
+   "ref": "Chapters 2 to 8",
+   "lines": [
+    17388,
+    17873
+   ],
+   "anchor": {
+    "line": 17464,
+    "words": "Chapter III.—Justin narrates the"
+   },
+   "speaker": "Justin, telling Trypho of his own past and an old man's questions",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Justin passes from Stoic, Peripatetic, Pythagorean and Platonist teachers to an old man who points him to the prophets, and finds this the safe philosophy.",
+   "limit": "A conversion story told by its subject to win a hearer. It is shaped as argument as well as memory."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians do not keep the Law",
+   "ref": "Chapters 10 and 11",
+   "lines": [
+    17938,
+    18035
+   ],
+   "anchor": {
+    "line": 17944,
+    "words": "Is there any other matter, my friends"
+   },
+   "speaker": "Justin and Trypho",
+   "questions": [
+    "C11.S1",
+    "C9.S1"
+   ],
+   "establishes": "Justin names rumours of cannibalism and promiscuity; Trypho dismisses them and objects to Christians ignoring the Law; Justin answers with a new covenant in Christ.",
+   "limit": "Trypho's objection is given as Justin reports it. The claim that the Law is ended is Justin's side of the debate."
+  },
+  {
+   "id": "p3",
+   "label": "The Word begotten like fire from fire",
+   "ref": "Chapter 61",
+   "lines": [
+    20876,
+    20937
+   ],
+   "anchor": {
+    "line": 20881,
+    "words": "give you another testimony, my friends"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "God begot from himself a rational power, called Son, Wisdom, Angel, God and Logos, as fire kindles fire without being lessened.",
+   "limit": "One second-century writer's way of speaking of the Son and the Father, before later creeds."
+  },
+  {
+   "id": "p4",
+   "label": "May a believer in Christ keep the Law of Moses?",
+   "ref": "Chapters 46 and 47",
+   "lines": [
+    19808,
+    19954
+   ],
+   "anchor": {
+    "line": 19899,
+    "words": "In my opinion, Trypho, such an one will"
+   },
+   "speaker": "Justin answering Trypho",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Justin thinks Law-keeping believers will be saved if they do not press it on Gentiles; he admits other Christians refuse them fellowship.",
+   "limit": "His own opinion, stated as such. He also says Jews who keep the Law and do not believe in Christ before death will not be saved."
+  },
+  {
+   "id": "p5",
+   "label": "The bread and cup, and the first day",
+   "ref": "Chapter 41",
+   "lines": [
+    19546,
+    19583
+   ],
+   "anchor": {
+    "line": 19553,
+    "words": "Eucharist, the celebration of which our Lord"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C7.S2",
+    "C7.S6"
+   ],
+   "establishes": "Justin reads the flour offering as a type of the Eucharist, kept in memory of Christ's suffering with thanks; the first day after the Sabbath is also the eighth.",
+   "limit": "An argument from Old Testament figures, not a description of how a service was held."
+  },
+  {
+   "id": "p6",
+   "label": "A thousand years in Jerusalem, and Christians who differ",
+   "ref": "Chapters 80 and 81",
+   "lines": [
+    22090,
+    22224
+   ],
+   "anchor": {
+    "line": 22115,
+    "words": "to you that many who belong to the pure and pious faith"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C3.S8",
+    "C3.S6",
+    "C5.S5"
+   ],
+   "establishes": "Justin expects a resurrection and a thousand years in a rebuilt Jerusalem, says many true Christians think otherwise, and calls deniers of resurrection no Christians.",
+   "limit": "He separates those who merely disagree about the thousand years from those who deny resurrection. He cites John's Revelation and Isaiah."
+  },
+  {
+   "id": "p7",
+   "label": "Swords into ploughshares, and faith under torture",
+   "ref": "Chapter 110",
+   "lines": [
+    23626,
+    23688
+   ],
+   "anchor": {
+    "line": 23652,
+    "words": "who were filled with war, and mutual slaughter"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C9.S4",
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Justin says believers have turned from war to piety, and that beheading, crosses, beasts and fire only make more people believe.",
+   "limit": "An apologetic claim about Christians as a whole; it is not a record of what every believer did."
+  },
+  {
+   "id": "p8",
+   "label": "Free will, repentance, and a friendly parting",
+   "ref": "Chapters 141 and 142",
+   "lines": [
+    25255,
+    25332
+   ],
+   "anchor": {
+    "line": 25267,
+    "words": "that God, wishing men and angels to follow His will"
+   },
+   "speaker": "Justin, then Trypho",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Justin says God made people and angels free and pardons the repentant; Trypho says he enjoyed the talk, and they part with good wishes.",
+   "limit": "The parting is told by Justin, who ends by praying that Trypho's company may come to believe."
+  }
+ ]
+}

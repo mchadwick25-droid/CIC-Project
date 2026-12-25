@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/anonymous-treatise-on-re-baptism-de-rebaptismate",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "A treatise on re-baptism by an unnamed writer (De Rebaptismate)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--anonymous-treatise-on-re-baptism-de-rebaptismate"
+ ],
+ "work_lines": [
+  64961,
+  66030
+ ],
+ "in_brief": "An unnamed writer argues that people baptised in heresy in the name of Jesus should not be washed again. A bishop's laying on of hands is enough. He answers an opponent directly. The notice printed with it thinks the writer was probably a bishop of Cyprian's time. It reports another attribution too.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is unsigned here. The notice says some have given it to a monk, Ursinus, said to be of the fourth century, but thinks internal evidence points to a bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64973,
+     "words": "attributed by some authorities to the pen of one"
+    },
+    {
+     "line": 64975,
+     "words": "a monk, who"
+    },
+    {
+     "line": 64976,
+     "words": "evidence seems to point to a bishop as having been the writer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer seems to count himself among the bishops: baptism given by a lesser cleric may, he says, be completed \"by us\", which an editor's note explains as the bishop.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65540,
+     "words": "it may either be supplied by us"
+    },
+    {
+     "line": 65541,
+     "words": "the bishop. [The plural of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Rigaltius, its first editor, placed it about Cyprian's time, and others agreed. The notice finds it very probably written while the baptism dispute still ran, before Cyprian's martyrdom.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64988,
+     "words": "notes to the works of Cyprian, judged that it was written about the"
+    },
+    {
+     "line": 64979,
+     "words": "very probable that it was written while the baptismal controversy was"
+    },
+    {
+     "line": 64975,
+     "words": "a monk, who is said to have written in the fourth century"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It takes up what to do with people baptised in heresy in Jesus's name who come to the Church: whether the bishop's laying on of hands is enough, or baptism must be repeated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65010,
+     "words": "have yet been baptized in the name of our Lord Jesus Christ"
+    },
+    {
+     "line": 65021,
+     "words": "should be laid upon them by the bishop"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer means to recommend one peaceful custom to all the brethren, and often speaks directly to an opponent, whom he calls \"my brother\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65092,
+     "words": "that we may recommend to all"
+    },
+    {
+     "line": 65183,
+     "words": "thinkest thou, my brother?"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He opposes repeating such baptism. He appeals to ancient custom and the authority of all the churches, and calls the other side an innovation that breeds strife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65031,
+     "words": "with the venerable authority of all the"
+    },
+    {
+     "line": 65044,
+     "words": "will result in nothing but discords, and strifes, and schisms."
+    },
+    {
+     "line": 65069,
+     "words": "that which was innovated"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an argument from Scripture: he says he will gather the relevant passages, harmonise those that seem to differ, and weigh both practices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65088,
+     "words": "collect into one mass whatever passages of the Holy Scriptures"
+    },
+    {
+     "line": 65092,
+     "words": "the utility and advantage of each method"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The notice thinks the bitter attack in the first chapter was probably aimed at Cyprian. It reports that Tillemont and Galland guessed the treatise was meant against him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64982,
+     "words": "was probably levelled against Cyprian"
+    },
+    {
+     "line": 64990,
+     "words": "conjecture that it was actually intended against Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A translator's note points to letters of Cyprian and of Firmilian, printed earlier in the volume, on the same baptism question.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65999,
+     "words": "Letters of Cyprian to"
+    },
+    {
+     "line": 66006,
+     "words": "to Cyprian against the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator warns of a loose, rambling style, very involved argument and a singularly uncertain text. At one point a note says the original has an extra \"not\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64992,
+     "words": "The difficulty arising to the translator from a loose"
+    },
+    {
+     "line": 65595,
+     "words": "The original interpolates"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "A note in this edition says the writer quotes a Latin form of a verse in 1 John, not the Greek one. The text held here is English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65976,
+     "words": "the Latin formula, and not that"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English in volume 5 of the Ante-Nicene Fathers, with a notice credited to Dr. Wallis. The notice says Rigaltius first edited the treatise, among notes to Cyprian's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64966,
+     "words": "[By Dr. Wallis, as before, p. 655.]"
+    },
+    {
+     "line": 64987,
+     "words": "Rigaltius, who first edited the treatise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Benson, writing in 1897, holds that the author was plainly a bishop, not the monk Ursinus whom Gennadius describes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23296,
+     "words": "He is plainly not a monk but a bishop."
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23253,
+     "words": "Such a writer, I entertain no doubt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Benson puts the treatise in the first years of the controversy, partly because it never refers to Cyprian's doctrine of unity.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23409,
+     "words": "absence of any allusion to the doctrine of Unity assigns the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Benson says Sirmond copied it from a very old Rheims manuscript, no longer there, where it followed a letter of Cyprian, and Rigaut printed it in 1648.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23256,
+     "words": "His pamphlet was found and copied"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 23260,
+     "words": "Rigaut first printed it in 1648"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The question, and the case for old custom",
+   "ref": "ch. 1",
+   "lines": [
+    65007,
+    65094
+   ],
+   "anchor": {
+    "line": 65031,
+    "words": "with the venerable authority of all the"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C6.S4",
+    "C7.S1"
+   ],
+   "establishes": "He states the dispute over converts baptised in heresy, says the churches' ancient custom should have settled it, and blames those, bishops among them, who innovate against it.",
+   "limit": "One side's polemic. His claim that the custom was that of all churches is disputed by an editor's note here, which calls it only local."
+  },
+  {
+   "id": "p2",
+   "label": "Salvation when water and the Spirit come apart",
+   "ref": "chs. 3-5",
+   "lines": [
+    65151,
+    65268
+   ],
+   "anchor": {
+    "line": 65184,
+    "words": "so as even at once to have the imposition of hands"
+   },
+   "speaker": "The writer, answering an objection he puts in his opponent's mouth",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He argues that laying on of hands can complete an earlier baptism, since many die without it yet count as believers, and the Spirit has come without water.",
+   "limit": "His argument from Acts for one practice. The opponent's position is known here only as he reports or imagines it."
+  },
+  {
+   "id": "p3",
+   "label": "Baptisms by bad or ignorant bishops",
+   "ref": "ch. 10",
+   "lines": [
+    65512,
+    65568
+   ],
+   "anchor": {
+    "line": 65513,
+    "words": "in many cases baptized by bishops of very bad character"
+   },
+   "speaker": "The unnamed writer to his opponent",
+   "questions": [
+    "C6.S8",
+    "C7.S1"
+   ],
+   "establishes": "Faults in the minister do not greatly injure the faith. Those baptised outside the Church lack the Spirit and should receive it by the bishop's hands, not fresh water.",
+   "limit": "One writer's view of how flawed baptism is mended. He still wants baptism given in full where the Church gives it."
+  },
+  {
+   "id": "p4",
+   "label": "The catechumen killed before baptism",
+   "ref": "ch. 11",
+   "lines": [
+    65569,
+    65611
+   ],
+   "anchor": {
+    "line": 65575,
+    "words": "granted him to be baptized with water?"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "A hearer of the word who confesses Christ and is punished before water baptism is not lost: the Lord confesses him and honours him with martyrdom.",
+   "limit": "He limits this at once: it does not stretch to a heretic who confesses the name while denying Christ himself."
+  },
+  {
+   "id": "p5",
+   "label": "A heretic's death for the name",
+   "ref": "ch. 13",
+   "lines": [
+    65683,
+    65737
+   ],
+   "anchor": {
+    "line": 65702,
+    "words": "that heretic who, by confessing Christ"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "Whatever is found last in a person is what is judged. A heretic killed for the name, believing in another God or Christ and lacking love, gains nothing.",
+   "limit": "A severe judgement from within the Church on those he counts as heretics, argued from Scripture."
+  },
+  {
+   "id": "p6",
+   "label": "One baptism in water, Spirit and blood",
+   "ref": "chs. 14-15",
+   "lines": [
+    65738,
+    65858
+   ],
+   "anchor": {
+    "line": 65790,
+    "words": "spiritual baptism in a threefold manner"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He sets out one baptism of different kinds, water, a person's own blood and the Spirit, and holds that a baptism in Jesus's name should be completed, not repeated.",
+   "limit": "A theological scheme built to support his side of the dispute; it is not a description of a rite."
+  },
+  {
+   "id": "p7",
+   "label": "A rival rite with fire on the water",
+   "ref": "chs. 16-17",
+   "lines": [
+    65859,
+    65932
+   ],
+   "anchor": {
+    "line": 65880,
+    "words": "fire at once appears"
+   },
+   "speaker": "The unnamed writer, reporting opponents",
+   "questions": [],
+   "establishes": "Some claim a perfect baptism in which fire appears on the water. He calls it a deceit, rejects the book called The Preaching of Paul, and reads the fire as the Spirit.",
+   "limit": "Hostile report of a group he does not name. It is not their own account of what they did or meant."
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-perpetual-virginity-of-blessed-mary-against-helvidius",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome, The Perpetual Virginity of Blessed Mary (Against Helvidius)",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-perpetual-virginity-of-blessed-mary-against-helvidius"
+ ],
+ "work_lines": [
+  32893,
+  33868
+ ],
+ "in_brief": "Jerome answers a pamphlet by Helvidius, who argued from the Gospels that Mary had other children after Jesus. Jerome defends her lasting virginity, explains the Lord's \"brethren\" as kin, and ranks virginity above marriage. It is sharp, one-sided polemic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome writes in the first person against a pamphlet by one Helvidius; this volume prints the work among Jerome's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32953,
+     "words": "ago to reply to a pamphlet written by one Helvidius"
+    },
+    {
+     "line": 33647,
+     "words": "For myself who am your opponent"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's introduction to the tract dates it about 383, when Jerome and Helvidius were at Rome and Damasus was pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32903,
+     "words": "This tract appeared about"
+    },
+    {
+     "line": 32916,
+     "words": "When Jerome wrote this treatise both he and Helvidius were at Rome"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Jerome later says in Letter XLVIII that he wrote this book while Damasus was still alive.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10111,
+     "words": "holy memory was still living, I wrote a book against Helvidius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jerome says some brethren asked him to reply. He had held back, he says, but their disgust at Helvidius moved him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32952,
+     "words": "I was requested by certain of the brethren not long"
+    },
+    {
+     "line": 32969,
+     "words": "ceased to influence me, because of the scandal caused to the brethren"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a controversial treatise that answers Helvidius point by point from Scripture, mixed with mockery of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32983,
+     "words": "We shall adduce the actual words of"
+    },
+    {
+     "line": 33008,
+     "words": "Let us take the points one by one"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The volume's introduction says the only contemporary notice of Helvidius is Jerome's. His words here come as Jerome, his opponent, quotes and arranges them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32917,
+     "words": "The only contemporary notice preserved of Helvidius"
+    },
+    {
+     "line": 33261,
+     "words": "Helvidius will answer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Helvidius, Jerome reports, appealed to Tertullian and Victorinus. Jerome rejects Tertullian as outside the Church and reads Victorinus as meaning kinsmen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33678,
+     "words": "to be a smatterer, he there produces Tertullian as a witness"
+    },
+    {
+     "line": 33680,
+     "words": "Of Tertullian I say no more"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Jerome names Ignatius, Polycarp, Irenaeus and Justin as holding his view, against other opponents. Here he quotes none of their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33687,
+     "words": "Might I not array against you the whole series of"
+    },
+    {
+     "line": 33688,
+     "words": "Ignatius, Polycarp, Irenæus, Justin Martyr"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Jerome identifies the mother of James the less with Mary of Clopas, but says he will not argue whether Mary of Clopas and the mother of James and Joses differ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33472,
+     "words": "The only conclusion is that the Mary who is described as the"
+    },
+    {
+     "line": 33505,
+     "words": "impression. But at this stage I do not wish to argue for or against the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "In Letter XXII, to Eustochium, Jerome refers readers to this book for the troubles of marriage.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6117,
+     "words": "How great inconveniences are involved in wedlock"
+    },
+    {
+     "line": 6119,
+     "words": "my treatise—published against Helvidius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Jerome wrote in Latin; this is an English translation. The translator's preface calls Jerome a great Latin church-writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "altogether an unworthy presentment of the great Latin church-writer"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The preface, signed W. H. Fremantle in 1892, says G. Lewis and W. G. Martley drafted the translation and most notes, and Fremantle revised every part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle"
+    },
+    {
+     "line": 529,
+     "words": "November , 1892."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The work speaks to Helvidius directly, but also turns to readers, asking them not to think that praise of virginity disparages marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33740,
+     "words": "between virginity and marriage, I beseech my readers not to suppose"
+    },
+    {
+     "line": 33857,
+     "words": "You compelled me, Helvidius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume's summary says Jerome explains the brethren as either Joseph's earlier children or cousins, but in section 21 Jerome claims Joseph remained a virgin.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32912,
+     "words": "were either children of Joseph by a"
+    },
+    {
+     "line": 33731,
+     "words": "Joseph himself on account of Mary was a virgin"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the volume's short introduction to the tract (lines 32903-32950) and the translator's preface (lines 479-531)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Jerome answers, and how he means to argue",
+   "ref": "sections 1-2",
+   "lines": [
+    32952,
+    32987
+   ],
+   "anchor": {
+    "line": 32983,
+    "words": "We shall adduce the actual words of"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Jerome says brethren asked him to reply, and that he will answer Helvidius from the words of Scripture, not from logic or Aristotle.",
+   "limit": "Jerome's own statement of purpose, with heavy abuse of his opponent. It gives his side only."
+  },
+  {
+   "id": "p2",
+   "label": "Does \"knew her not till\" mean that he knew her afterwards?",
+   "ref": "sections 5-7",
+   "lines": [
+    33117,
+    33212
+   ],
+   "anchor": {
+    "line": 33136,
+    "words": "Our reply is briefly this"
+   },
+   "speaker": "Jerome, quoting Helvidius to answer him",
+   "questions": [
+    "C5.S8",
+    "C5.S2a"
+   ],
+   "establishes": "Jerome argues from other biblical uses of \"till\" that the word need not mean a change afterwards, and applies this to Matthew's words about Joseph.",
+   "limit": "One side of a dispute over a verse. Helvidius's case appears only as Jerome reports it."
+  },
+  {
+   "id": "p3",
+   "label": "What \"first-born\" means",
+   "ref": "sections 11-12",
+   "lines": [
+    33299,
+    33371
+   ],
+   "anchor": {
+    "line": 33313,
+    "words": "Our position is this: Every only begotten son"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S8"
+   ],
+   "establishes": "Jerome argues from the law of the firstborn that the title belongs to whoever opens the womb, whether or not brothers follow.",
+   "limit": "Jerome's argument against Helvidius's reading of Luke. It settles nothing for his opponent's side."
+  },
+  {
+   "id": "p4",
+   "label": "Four kinds of brethren in Scripture",
+   "ref": "sections 16-17",
+   "lines": [
+    33494,
+    33624
+   ],
+   "anchor": {
+    "line": 33511,
+    "words": "In Holy Scripture there are four kinds of"
+   },
+   "speaker": "Jerome, quoting Helvidius at one point",
+   "questions": [
+    "C5.S8",
+    "C5.S2a"
+   ],
+   "establishes": "Jerome sorts biblical \"brethren\" into nature, race, kindred and love, and argues the Lord's brethren were called so by kindred.",
+   "limit": "This is Jerome's explanation, that they were sons of another Mary. The volume's summary also allows Joseph's earlier children, which section 21 speaks against.",
+   "read_with": "Sections 13-15, on the Gospel passages and the women at the cross."
+  },
+  {
+   "id": "p5",
+   "label": "Appeal to earlier writers",
+   "ref": "section 19",
+   "lines": [
+    33676,
+    33693
+   ],
+   "anchor": {
+    "line": 33687,
+    "words": "Might I not array against you the whole series of"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Jerome answers Helvidius's two witnesses, names earlier writers for his own side, and calls Scripture the fountain and opinions its streams.",
+   "limit": "His claim about what those writers held; this passage quotes none of them."
+  },
+  {
+   "id": "p6",
+   "label": "What is written, and Joseph's virginity",
+   "ref": "section 21",
+   "lines": [
+    33720,
+    33737
+   ],
+   "anchor": {
+    "line": 33720,
+    "words": "But as we do not deny what is written, so we do"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S1d",
+    "C8.S5"
+   ],
+   "establishes": "Jerome says he believes what is read and rejects what is not, then claims that Joseph too remained a virgin, saying this does not condemn marriage.",
+   "limit": "Jerome's inference about Joseph, argued from what is not written. It is his position against Helvidius."
+  },
+  {
+   "id": "p7",
+   "label": "Virginity set above married life",
+   "ref": "sections 22-23",
+   "lines": [
+    33739,
+    33855
+   ],
+   "anchor": {
+    "line": 33775,
+    "words": "is no difference between one who spends her time in prayer and fasting"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Jerome ranks virginity above marriage, paints a busy household as crowding out prayer, and allows holiness in wives and widows who no longer live as wives or who imitate virgin chastity.",
+   "limit": "A polemicist's picture of marriage, not a description of actual households. Jerome says he does not disparage marriage.",
+   "read_with": "His later defence of this book in Letter XLVIII (line 10108)."
+  }
+ ]
+}

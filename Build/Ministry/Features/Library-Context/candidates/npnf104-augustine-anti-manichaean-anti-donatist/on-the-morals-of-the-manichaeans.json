@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/on-the-morals-of-the-manichaeans",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "On the Morals of the Manichaeans (Augustine)",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--on-the-morals-of-the-manichaeans"
+ ],
+ "work_lines": [
+  2240,
+  2796
+ ],
+ "in_brief": "Augustine attacks Manichaean teaching and practice: their account of evil, their three symbols of mouth, hands and breast, their food rules and their conduct. He speaks as a former follower of nine years. It is hostile testimony, partly his own observation and partly report.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it, one of two books on the morals of the Catholic Church and of the Manichaeans, according to his Retractations as quoted in a note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "I wrote two books, one on the morals of the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the book to the year 388.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2268,
+     "words": "[De Moribus Manichæorum.] a.d. 388."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "In the Retractations, as quoted in the note to the companion book, Augustine says he wrote the two books when he was at Rome after his baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "When I was at Rome after my baptism"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says there that he could not bear in silence the Manichaeans' boasting of continence and abstinence, used to deceive the inexperienced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "could not bear in silence the vaunting of the Manichæans"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The argument is addressed directly to Manichaeans, whom he questions and urges to leave the sect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2292,
+     "words": "You Manichæans often, if not in every case, ask"
+    },
+    {
+     "line": 2468,
+     "words": "Better still, leave the sect"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A polemic in argument form: the nature of evil, then the symbols of mouth, hands and breast, abstinence, and crimes brought to light.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2270,
+     "words": "Containing a particular refutation of the doctrine of these heretics"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine writes as a former follower: he says he attended the Manichaeans for nine full years and was once their zealous disciple.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2743,
+     "words": "During nine full years that I attended you"
+    },
+    {
+     "line": 2479,
+     "words": "even when we were your zealous disciples"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His charges mix what he says he saw, such as conduct in a square in Carthage, with things he says he only heard by report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2743,
+     "words": "but this we only heard by report"
+    },
+    {
+     "line": 2744,
+     "words": "we saw, I say, in a square in Carthage"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The American editor judges that Augustine doubtless exaggerates Manichaean immorality, though there must have been a considerable basis of fact.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2764,
+     "words": "Doubtless Augustin exaggerates the immorality of the Manichæans"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The same editor's preface warns that Manichaean teaching is known only through quotations and hostile criticism by its adversaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1238,
+     "words": "the fragmentary quotations and hostile criticism"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Augustine appeals to what Manichaean books say and to the founder's words and rule of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2480,
+     "words": "This is not what we find in the Manichæan books"
+    },
+    {
+     "line": 2787,
+     "words": "The rule of life in the epistle of Manichæus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "It is the companion announced at the end of On the Morals of the Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2236,
+     "words": "will proceed at last to set forth the precepts of your life"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work was written in Latin, as De Moribus Manichaeorum; the American editor compared this translation with the Latin original.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2251,
+     "words": "de moribus manichæorum"
+    },
+    {
+     "line": 551,
+     "words": "compared it sentence by sentence with the Latin original"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Richard Stothert's translation, from the Edinburgh edition of 1872, revised for the American edition by Albert H. Newman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "translated by the Rev. Richard Stothert"
+    },
+    {
+     "line": 2257,
+     "words": "rev. richard stothert"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "editor's preface (lines 540-565), preface to the anti-Manichaean writings (1189-1333), title page, argument and ending (2242-2300, 2738-2796)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What is evil? Against a substance of evil",
+   "ref": "ch. 2",
+   "lines": [
+    2290,
+    2298
+   ],
+   "anchor": {
+    "line": 2297,
+    "words": "God is not the author of evil"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7",
+    "C11.S7"
+   ],
+   "establishes": "Evil is what is against nature and tends to non-existence, so it is no nature or substance; God, author of all natures, is not its author.",
+   "limit": "A philosophical argument against Manichaean dualism in an early work.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Evil as disagreement, not a substance",
+   "ref": "ch. 8",
+   "lines": [
+    2381,
+    2395
+   ],
+   "anchor": {
+    "line": 2386,
+    "words": "This evil is the disagreement"
+   },
+   "speaker": "Augustine, quoting a Manichaean leader",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Answering a Manichaean's scorpion example, Augustine argues that what harms does so by disagreement, which is not a substance but hostile to substance.",
+   "limit": "One argument with examples from natural things; the Manichaean's saying comes through Augustine."
+  },
+  {
+   "id": "p3",
+   "label": "What could the race of darkness have done to God?",
+   "ref": "ch. 12",
+   "lines": [
+    2477,
+    2486
+   ],
+   "anchor": {
+    "line": 2479,
+    "words": "what the race of darkness would have done to God"
+   },
+   "speaker": "Augustine, reporting Manichaean replies",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "A dilemma against the Manichaean war story: if God could not be harmed, why fight; if he could, he is not incorruptible.",
+   "limit": "Augustine reports the answers given, including one he heard at Carthage, in order to defeat them."
+  },
+  {
+   "id": "p4",
+   "label": "Good reasons for giving up meat and wine",
+   "ref": "ch. 14",
+   "lines": [
+    2514,
+    2569
+   ],
+   "anchor": {
+    "line": 2560,
+    "words": "The end is threefold"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "Christians may abstain to check appetite, to protect the weak where food had been offered to idols, and from love; no food is unclean in itself.",
+   "limit": "Argued from Paul against Manichaean food rules."
+  },
+  {
+   "id": "p5",
+   "label": "Why Manichaeans refuse flesh, and food to beggars",
+   "ref": "ch. 15",
+   "lines": [
+    2571,
+    2578
+   ],
+   "anchor": {
+    "line": 2575,
+    "words": "even water, which would cost nobody anything"
+   },
+   "speaker": "Augustine, describing Manichaean teaching",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Says Manichaeans hold that a divine part is mixed with evil, freed through the food of their saints, so they forbid giving food to non-Manichaean beggars.",
+   "limit": "An opponent's account of their teaching, though by a former member."
+  },
+  {
+   "id": "p6",
+   "label": "The symbol of the breast: marriage and children",
+   "ref": "ch. 18",
+   "lines": [
+    2719,
+    2732
+   ],
+   "anchor": {
+    "line": 2723,
+    "words": "In marriage, as the marriage law declares"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5",
+    "C11.S7"
+   ],
+   "establishes": "Augustine argues that counting procreation worse than intercourse forbids marriage, since marriage is for children; he adds a suspicion about secret rites he hopes is untrue.",
+   "limit": "Polemic; the editor's note thinks the ritual charges probably unfounded."
+  },
+  {
+   "id": "p7",
+   "label": "What he says he saw among the elect",
+   "ref": "ch. 19",
+   "lines": [
+    2738,
+    2769
+   ],
+   "anchor": {
+    "line": 2743,
+    "words": "During nine full years that I attended you"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Recounts elect accosting women in Carthage, a woman's complaint of assault at a vigil, quarrels and a scandal, saying some things were witnessed and others only reported.",
+   "limit": "A former member turned opponent; the editor judges he exaggerates, on a basis of fact."
+  },
+  {
+   "id": "p8",
+   "label": "The attempt to keep the rule in one house at Rome",
+   "ref": "ch. 20",
+   "lines": [
+    2782,
+    2796
+   ],
+   "anchor": {
+    "line": 2785,
+    "words": "One of your followers, then"
+   },
+   "speaker": "Augustine, from an eyewitness",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "A wealthy follower gathered the elect at Rome to live by Mani's rule; the experiment broke up in quarrels, flight and rebellion.",
+   "limit": "Absent at the time, he relies on a trusted eyewitness and later checking in Rome; told to discredit the sect."
+  }
+ ]
+}

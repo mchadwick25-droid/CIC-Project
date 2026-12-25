@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "The Refutation of All Heresies (Philosophumena)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--the-refutation-of-all-heresies-philosophumena",
+  "anf05_hippolytus-cyprian-caius-novatian--the-refutation-of-all-heresies-philosophumena-2",
+  "anf05_hippolytus-cyprian-caius-novatian--the-refutation-of-all-heresies-philosophumena-3"
+ ],
+ "work_lines": [
+  974,
+  16211
+ ],
+ "in_brief": "A long Greek work against heresies, taken by the edition to be by Hippolytus of Rome. It argues that they borrow from Greek philosophy, attacks Callistus, a church leader at Rome,, and ends with the writer's own faith. Read it as an opponent's account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's introduction takes the work to be Hippolytus's and says most modern scholars of its day had so decided.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 804,
+     "words": "in favour of whose authorship the majority of modern"
+    },
+    {
+     "line": 648,
+     "words": "It is now sufficiently established as the work of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The rediscovered manuscript had Origen's name written on it, and it was first published as his; the edition rejects that attribution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "published it at Oxford under the name of Origen"
+    },
+    {
+     "line": 755,
+     "words": "Miller in ascribing the work to Origen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The writer counts himself a successor of the apostles, sharing their high-priesthood and office of teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1129,
+     "words": "their successors, and as participators in this grace"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A note to Eusebius argues the writer was probably a Roman presbyter leading a party that rejected Callistus; the Refutation's edition calls him bishop of Portus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35669,
+     "words": "It seems probable that he was a presbyter of"
+    },
+    {
+     "line": 829,
+     "words": "There can be no reasonable doubt but that he"
+    },
+    {
+     "line": 852,
+     "words": "question of Hippolytus being bishop of Portus near Rome would also"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The edition's introduction says it was written after the death of Callistus, which it puts in A.D. 222.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 878,
+     "words": "as the work itself was written after the death of Callistus in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It ends by addressing people of many nations, Greeks and barbarians, and urges them to learn who the true God is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16095,
+     "words": "nature, O ye men, Greeks and Barbarians"
+    },
+    {
+     "line": 16105,
+     "words": "in order that you may hasten"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The writer says an earlier brief refutation had not shamed the heretics, so he must now expose their secret teachings in detail.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1074,
+     "words": "expounded the doctrines of these briefly"
+    },
+    {
+     "line": 1090,
+     "words": "proceed in my intention of exposing those secret mysteries of theirs"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a long work against heresies that sets out to show their ideas come from Greek philosophy, mysteries and astrology, not from scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1162,
+     "words": "In order, then, as we have already stated, that we"
+    },
+    {
+     "line": 1170,
+     "words": "from the wisdom of the Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer is a party to the quarrels at Rome: he says he and others opposed Zephyrinus and Callistus, who he says aided Noetus's followers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13300,
+     "words": "Zephyrinus and Callistus helped them to prevail"
+    },
+    {
+     "line": 13302,
+     "words": "been guilty of collusion with them; but we have frequently offered them"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A note to Eusebius calls the account of Callistus that of a very bitter opponent, greatly overdrawn, though its groundwork is probably true.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35510,
+     "words": "from the pen of a very bitter"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35521,
+     "words": "cannot doubt that it is greatly overdrawn"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work was written in Greek; Wendland's Greek edition is also held. This record uses an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 766,
+     "words": "work is in Greek"
+    },
+    {
+     "file": "hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt",
+     "line": 281,
+     "words": "REFUTATIO OMNIUM HAERESIUM"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English here is the Ante-Nicene Fathers translation by J. H. MacMahon, with bracketed additions and notes from the American editor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 980,
+     "words": "[Translated by the Rev. J. H. MacMahon,"
+    },
+    {
+     "line": 16099,
+     "words": "translator’s excessive interpolations sometimes needlessly dilute"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Apart from Book I, the text came from a manuscript brought from Mount Athos in 1842; Books II and III and the start of IV are missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "The entire of The"
+    },
+    {
+     "line": 884,
+     "words": "have) contained an account of the different schools of ancient"
+    },
+    {
+     "line": 888,
+     "words": "beginning of which is"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "On some heresies it draws openly on Irenaeus, for example in its account of Marcus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10028,
+     "words": "For also the blessed presbyter Irenæus,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "It quotes or cites writings of the groups it attacks, such as Justinus's Book of Baruch and Simon's Great Announcement.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8136,
+     "words": "System Expounded in the Work, Great"
+    },
+    {
+     "line": 7423,
+     "words": "Justinian Heresy Unfolded in the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The writer refers readers to another work of his own, on the substance of the universe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15828,
+     "words": "should they peruse a work of ours comprised"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notice, the Proœmium and Books IX and X of the Refutation, lines 578-1208 and 13213-16210, for where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how the writer will refute heresies",
+   "ref": "Book I, Proœmium",
+   "lines": [
+    1055,
+    1208
+   ],
+   "anchor": {
+    "line": 1127,
+    "words": "none will refute these, save the Holy Spirit bequeathed unto the"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S5",
+    "C11.S3",
+    "C6.S4"
+   ],
+   "establishes": "Says the Holy Spirit, handed on from the apostles, refutes heresy, and that heretics draw their teaching from Greek philosophy rather than scripture or any saint's succession.",
+   "limit": "The writer's own programme and claim to authority, stated against opponents. It is an argument, not proof of where their ideas came from."
+  },
+  {
+   "id": "p2",
+   "label": "Noetus's teaching reaches Rome, and its helpers",
+   "ref": "Book IX, ch. 2",
+   "lines": [
+    13266,
+    13313
+   ],
+   "anchor": {
+    "line": 13285,
+    "words": "Zephyrinus imagines that he administers"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S5",
+    "C6.S8"
+   ],
+   "establishes": "Traces Noetus's teaching to Rome and charges the bishops Zephyrinus and Callistus with helping it prevail, though the writer's side opposed and refuted them.",
+   "limit": "A hostile account by a participant; the charges of bribery and corruption are an opponent's."
+  },
+  {
+   "id": "p3",
+   "label": "Callistus's own words about one God",
+   "ref": "Book IX, ch. 7",
+   "lines": [
+    13842,
+    13869
+   ],
+   "anchor": {
+    "line": 13842,
+    "words": "Callistus alleges that the Logos Himself is Son"
+   },
+   "speaker": "The writer, reporting Callistus",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Reports Callistus teaching that Father and Son are one indivisible spirit, one God, and that the Father suffered along with the Son.",
+   "limit": "His words come through an opponent who calls them blasphemy and a mix of two heresies."
+  },
+  {
+   "id": "p4",
+   "label": "Forgiveness, clergy, marriage and the ark",
+   "ref": "Book IX, ch. 7",
+   "lines": [
+    13870,
+    13964
+   ],
+   "anchor": {
+    "line": 13889,
+    "words": "was guilty of any sin, if even a sin unto death"
+   },
+   "speaker": "The writer, attacking Callistus",
+   "questions": [
+    "C6.S1",
+    "C7.S5",
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Attacks Callistus for receiving sinners, keeping sinful or remarried clergy, allowing certain unmarried unions, and comparing the Church to Noah's ark with clean and unclean.",
+   "limit": "An opponent's indictment. It shows what was disputed at Rome, not Callistus's own account of his rules or their results."
+  },
+  {
+   "id": "p5",
+   "label": "Callistus's life: slave, banker, prisoner",
+   "ref": "Book IX, ch. 7",
+   "lines": [
+    13661,
+    13825
+   ],
+   "anchor": {
+    "line": 13672,
+    "words": "Callistus happened to be a domestic of one"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Tells of Callistus as a Christian's household slave given banking work, later flogged, sent to Sardinian mines, released, and placed over the cemetery by Zephyrinus.",
+   "limit": "A story told to discredit him, though it incidentally shows slave business, deposits by widows and prisoners in the mines."
+  },
+  {
+   "id": "p6",
+   "label": "Creation, evil and free will",
+   "ref": "Book X, ch. 29",
+   "lines": [
+    15861,
+    15987
+   ],
+   "anchor": {
+    "line": 15943,
+    "words": "admits of dissolution whenever the Creator so wishes"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Teaches that God made the world from nothing through the Logos and made no evil; humans have self-determination, do evil by their choice, and are given law.",
+   "limit": "The writer's own summary of the truth, one theologian's statement."
+  },
+  {
+   "id": "p7",
+   "label": "The Word made man, and the closing appeal",
+   "ref": "Book X, chs. 29-30",
+   "lines": [
+    16029,
+    16210
+   ],
+   "anchor": {
+    "line": 16062,
+    "words": "Man we know to have been made out of the compound of our"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C1.S6",
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Says the Logos took real human nature, toiled, hungered and suffered; those who learn the true God escape judgment fire and receive immortality and deification.",
+   "limit": "A preacher's appeal closing a polemical work; its images of punishment and reward are his own."
+  },
+  {
+   "id": "p8",
+   "label": "The Montanists (Phrygians)",
+   "ref": "Book VIII, ch. 12",
+   "lines": [
+    13099,
+    13146
+   ],
+   "anchor": {
+    "line": 13115,
+    "words": "they assert that into these the Paraclete"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Says they hold Priscilla and Maximilla prophetesses, rank these women above the apostles, and add new fasts, while agreeing with the Church about God and Christ.",
+   "limit": "An outside and scornful description of a rival group; their books are not quoted here."
+  }
+ ]
+}

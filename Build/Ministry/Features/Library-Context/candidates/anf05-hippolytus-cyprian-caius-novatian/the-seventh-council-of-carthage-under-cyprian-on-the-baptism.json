@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/the-seventh-council-of-carthage-under-cyprian-on-the-baptism",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "The Council of Carthage under Cyprian on the baptism of heretics",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--the-seventh-council-of-carthage-under-cyprian-on-the-baptism",
+  "anf05_hippolytus-cyprian-caius-novatian--the-seventh-council-of-carthage-under-cyprian-on-the-baptism-2"
+ ],
+ "work_lines": [
+  56820,
+  57669
+ ],
+ "in_brief": "A record of African bishops meeting at Carthage under Cyprian, each giving his judgment on whether people coming from heresy must be baptized. The judgments recorded say yes. It shows one side of a dispute in the bishops' own words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is a record of judgments given by many bishops, each named with his town, meeting under Cyprian; the edition's heading counts eighty-seven.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56835,
+     "words": "Lost No Time in Holding Another Council at Carthage"
+    },
+    {
+     "line": 56835,
+     "words": "Number of Bishops. Having Therefore Summoned Eighty-Seven Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Natalis of Oea speaks for himself and also gives the judgment of two absent bishops, Pompey of Sabrata and Dioga of Leptis Magna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57598,
+     "words": "said: As well I who am present,"
+    },
+    {
+     "line": 57605,
+     "words": "absent indeed in body, but present in spirit, have given me"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text says the bishops met on the kalends, the first day, of September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56851,
+     "words": "in the kalends of"
+    },
+    {
+     "line": 56852,
+     "words": "September, a great many bishops"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The year is given differently: the edition's heading says A.D. 258, while a note in the Augustine volume and Benson say 256.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 56838,
+     "words": "September, a.d. 258, This Third"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 11253,
+     "words": "The Council of Carthage,"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 745,
+     "words": "on  the  First  of  September,  A. D.  256"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The bishops met at Carthage, having come from the provinces of Africa, Numidia and Mauritania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56852,
+     "words": "a great many bishops from the provinces of Africa, Numidia,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Cyprian addresses fellow bishops. Presbyters, deacons and a considerable part of the congregation were also present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56853,
+     "words": "had met together at Carthage, together with the"
+    },
+    {
+     "line": 56858,
+     "words": "Cyprian said: You have heard, my"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "After letters between Jubaianus and Cyprian were read, Cyprian asked each bishop to say what he thought about baptizing heretics who come to the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56855,
+     "words": "the letter of Jubaianus written to Cyprian"
+    },
+    {
+     "line": 56869,
+     "words": "upon this same matter each of us should bring forward what we"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The edition's heading says the council was called after Stephen, bishop of Rome, had condemned the African decrees on baptism.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56833,
+     "words": "When Stephen, Bishop of Rome, Had by His Letters Condemned"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a council record set out as short opinions, one speaker after another, ending with Cyprian's own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56917,
+     "words": "Primus of Misgirpa"
+    },
+    {
+     "line": 57614,
+     "words": "Cyprian of Carthage said: The letter which"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "An edition note says the sources hold nothing but the eighty-seven judgments that baptism given by heretics is void, so this is one side of the dispute.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56845,
+     "words": "in these nothing else is contained than the"
+    },
+    {
+     "line": 56847,
+     "words": "administered by heretics. If any one desires to see these"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Augustine quotes these bishops' opinions and answers them one by one in Books VI and VII of On Baptism, Against the Donatists.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 11253,
+     "words": "The opinions of the bishops are quoted and answered by Augustin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Cyprian says no one is judging others or making himself bishop of bishops. A note in the edition reads this as a rebuke to Stephen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56871,
+     "words": "does any of us set himself up as a bishop of bishops"
+    },
+    {
+     "line": 56873,
+     "words": "Of course this implies a rebuke to the assumption of Stephen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The footnotes are not the council's words. The bracketed ones argue the American editor's case, including against claims made for the see of Rome.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57100,
+     "words": "[Evidently he never suspects that Stephen is the rock.]"
+    },
+    {
+     "line": 57419,
+     "words": "[The bearings of this simple statement upon the later claims of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The council record survives in Latin, printed in Hartel's edition; what is read here is an English translation.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+     "line": 107,
+     "words": "Cum in unum Cartaginem conuenissent kalendis Septembribus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English in the Cyprian volume, translated under the name of Ernest Wallis, with notes that sometimes cite the Oxford translation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 56826,
+     "words": "[On councils, see Oxford trans."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the council text and its notes, lines 56820-57660; the opening note cites only Cyprian and Augustine as sources"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyprian opens: speak freely, judging no one",
+   "ref": "opening address",
+   "lines": [
+    56851,
+    56884
+   ],
+   "anchor": {
+    "line": 56869,
+    "words": "upon this same matter each of us should bring forward what we"
+   },
+   "speaker": "The record, then Cyprian",
+   "questions": [
+    "C6.S3",
+    "C6.S1"
+   ],
+   "establishes": "Describes who was present and shows Cyprian asking each bishop for his own view, saying none may compel another, while still stating his own position.",
+   "limit": "Cyprian's account of the freedom of the meeting. Only bishops' judgments follow, not words from the clergy or people present."
+  },
+  {
+   "id": "p2",
+   "label": "Born of water and the Spirit",
+   "ref": "Nemesianus of Thubunae",
+   "lines": [
+    56943,
+    56992
+   ],
+   "anchor": {
+    "line": 56965,
+    "words": "Certain people therefore interpret for themselves ill"
+   },
+   "speaker": "Nemesianus, bishop of Thubunae",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Argues from scripture that laying on of hands is not enough: converts from heresy need both water and Spirit in the Catholic Church to be saved.",
+   "limit": "One bishop's argument. It answers others who received converts by laying on of hands, known here only through this reply."
+  },
+  {
+   "id": "p3",
+   "label": "Heretics who return, and members who had left",
+   "ref": "Crescens of Cirta and Cassius of Macomadae",
+   "lines": [
+    57025,
+    57144
+   ],
+   "anchor": {
+    "line": 57135,
+    "words": "I judge therefore that heretics, lamentable and corrupt,"
+   },
+   "speaker": "Crescens, Cassius and the bishops speaking between them",
+   "questions": [
+    "C14.S7",
+    "C7.S1"
+   ],
+   "establishes": "Shows bishops requiring exorcism and baptism for heretics, but the laying on of hands for those once baptized in the Catholic Church who left and returned.",
+   "limit": "Judgments by individual bishops about how to receive people. They do not show how often this happened."
+  },
+  {
+   "id": "p4",
+   "label": "Is this rebaptism?",
+   "ref": "Adelphius and Demetrius",
+   "lines": [
+    57259,
+    57271
+   ],
+   "anchor": {
+    "line": 57261,
+    "words": "reason impugn the truth by false and envious words"
+   },
+   "speaker": "Adelphius of Thasvalte and Demetrius of Leptiminus",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Two bishops say they do not rebaptize: the Church has one baptism, and those baptized by heretics are being baptized, not baptized again.",
+   "limit": "Their answer to critics. It depends on their view that heretics' washing was no baptism."
+  },
+  {
+   "id": "p5",
+   "label": "Truth over custom",
+   "ref": "Libosus of Vaga",
+   "lines": [
+    57216,
+    57225
+   ],
+   "anchor": {
+    "line": 57219,
+    "words": "He said not, “I am the"
+   },
+   "speaker": "Libosus, bishop of Vaga",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Libosus says custom must yield to truth, and concedes that some had not been in the habit of baptizing heretics.",
+   "limit": "One bishop's judgment. It shows practice had varied, without saying where or how widely."
+  },
+  {
+   "id": "p6",
+   "label": "Bishops as successors of the apostles",
+   "ref": "Clarus of Mascula",
+   "lines": [
+    57557,
+    57567
+   ],
+   "anchor": {
+    "line": 57560,
+    "words": "alone the power given to Him by His Father; and to them we have"
+   },
+   "speaker": "Clarus, bishop of Mascula",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "Says Christ gave power to the apostles alone, that bishops have succeeded them with the same power, and that heretics cannot baptize.",
+   "limit": "One bishop's statement, made to decide the baptism question."
+  },
+  {
+   "id": "p7",
+   "label": "Cyprian's closing judgment",
+   "ref": "final sentence",
+   "lines": [
+    57614,
+    57623
+   ],
+   "anchor": {
+    "line": 57616,
+    "words": "that, according to evangelical and apostolic testimony, heretics,"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Cyprian gives his judgment last: heretics coming to the Church must be baptized, so that enemies become friends and Christians.",
+   "limit": "His own judgment in one council. The edition's heading says the bishop of Rome had condemned the African position."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-life-of-malchus-the-captive-monk",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Life of Malchus, the captive monk",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-life-of-malchus-the-captive-monk"
+ ],
+ "work_lines": [
+  31100,
+  31400
+ ],
+ "in_brief": "Jerome retells what an old Syrian monk, Malchus, told him: how he left his monastery, was captured and enslaved, was forced into a marriage that both partners kept chaste, and escaped. Jerome offers it as a lesson in chastity.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome's catalogue of writers lists a work on the captive monk, and the narrator tells how Malchus gave him the story in his youth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41808,
+     "words": "On the captive Monk, The Life of the blessed"
+    },
+    {
+     "line": 31394,
+     "words": "Malchus was an old man, I a youth"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's headnote says it was written in 391, while its chronology and list of writings give 390.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31108,
+     "words": "The life of Malchus was written at Bethlehem"
+    },
+    {
+     "line": 2988,
+     "words": "Lives of Malchus and Hilarion, hermits"
+    },
+    {
+     "line": 1858,
+     "words": "Lives of the Hermits: Paulus, Desert, 374; Malchus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The headnote says Jerome wrote it at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31108,
+     "words": "The life of Malchus was written at Bethlehem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jerome says that after long silence he is practising on this small work before writing a history of the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31117,
+     "words": "I have long held my peace"
+    },
+    {
+     "line": 31119,
+     "words": "in preparing to write history on a wider scale"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Jerome closes by addressing virgins, urging them to guard their chastity and pass the story on; he calls it a history of chastity for the chaste.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31396,
+     "words": "history of chastity for the chaste"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A short narrative: Jerome's own frame around a first-person tale of capture, enslaved life, chaste marriage and escape, ending in a moral.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31159,
+     "words": "My son, said he, I used to farm a bit of ground at"
+    },
+    {
+     "line": 31394,
+     "words": "Malchus was an old man, I a youth"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Jerome says he heard the story from Malchus himself at Maronia near Antioch, on land of his friend Bishop Evagrius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31137,
+     "words": "Maronia is a little hamlet"
+    },
+    {
+     "line": 31143,
+     "words": "my intimate friend, the Bishop Evagrius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Malchus speaks as \"I\", but Jerome sets the tale down long after hearing it, to commend chastity. The wording is Jerome's presentation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31395,
+     "words": "I who have related them to you am now old"
+    },
+    {
+     "line": 31145,
+     "words": "an old man by name Malchus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The escape turns on a lioness that kills both pursuers and spares the fugitives; the narrator himself asks who would ever believe it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31366,
+     "words": "Who ever would believe that"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jerome says his planned church history would run from the apostles to his own age. The volume's note that he never carried it out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31128,
+     "words": "from the advent of our Saviour up"
+    },
+    {
+     "line": 31124,
+     "words": "This purpose was"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Jerome wrote in Latin, but calls Malchus a Syrian by race and speech, so the old man's words reach us through Jerome's Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31146,
+     "words": "a Syrian by race and speech"
+    },
+    {
+     "line": 523,
+     "words": "the great Latin church-writer"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 451,
+     "words": "Vita Malchi monachi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is from the volume whose preface W. H. Fremantle signs. A Latin text is also held, in an uncorrected scan of Migne's Patrologia Latina 23.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 451,
+     "words": "Vita Malchi monachi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Jerome met the old man",
+   "ref": "ch. 2",
+   "lines": [
+    31137,
+    31157
+   ],
+   "anchor": {
+    "line": 31152,
+    "words": "With some curiosity I asked the neighbours"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Jerome describes Malchus and an aged woman, devout church-goers whom neighbours called holy, and says he questioned Malchus himself.",
+   "limit": "The author's account of his source, given to support the tale."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing marriage, then leaving the monastery",
+   "ref": "ch. 3",
+   "lines": [
+    31159,
+    31196
+   ],
+   "anchor": {
+    "line": 31162,
+    "words": "force me into marriage"
+   },
+   "speaker": "Malchus, as Jerome tells it; the abbot is quoted",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Malchus flees parents who press him to marry, joins monks, and later leaves for home against his abbot's pleading and warning.",
+   "limit": "One story shaped to show the danger of turning back. It does not show how common forced marriage or such departures were."
+  },
+  {
+   "id": "p3",
+   "label": "Captured and put to work as a slave",
+   "ref": "ch. 4-5",
+   "lines": [
+    31198,
+    31232
+   ],
+   "anchor": {
+    "line": 31210,
+    "words": "We were seized, dispersed, and"
+   },
+   "speaker": "Malchus, as Jerome tells it",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Raiders seize travellers and divide them; Malchus tends his master's sheep and finds in solitude a monk's life of prayer and psalms.",
+   "limit": "A single narrative with a moral aim. Its picture of the captors is hostile and not an independent description."
+  },
+  {
+   "id": "p4",
+   "label": "A forced union kept chaste",
+   "ref": "ch. 6",
+   "lines": [
+    31234,
+    31283
+   ],
+   "anchor": {
+    "line": 31240,
+    "words": "On my refusing and saying I"
+   },
+   "speaker": "Malchus, as Jerome tells it; his companion's plea is quoted",
+   "questions": [
+    "C8.S4",
+    "C8.S5",
+    "C8.S3"
+   ],
+   "establishes": "Ordered at sword point to take a fellow captive whose husband lives, Malchus nearly kills himself; she proposes a chaste, pretended marriage.",
+   "limit": "Told to exalt chastity. It shows the writer's ideal and is not a ruling on enslaved people's marriages."
+  },
+  {
+   "id": "p5",
+   "label": "The ants and the common life",
+   "ref": "ch. 7",
+   "lines": [
+    31285,
+    31306
+   ],
+   "anchor": {
+    "line": 31303,
+    "words": "I began to tire of captivity"
+   },
+   "speaker": "Malchus, as Jerome tells it",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Watching ants share labour, Malchus longs for the monks' cell, where work is for the community and all things belong to all.",
+   "limit": "An ideal of monastic common life drawn from a remembered scene; it does not describe ordinary congregations."
+  },
+  {
+   "id": "p6",
+   "label": "Return, and the closing lesson",
+   "ref": "ch. 10",
+   "lines": [
+    31381,
+    31400
+   ],
+   "anchor": {
+    "line": 31388,
+    "words": "My dear old abbot was now sleeping in the Lord"
+   },
+   "speaker": "Malchus, then Jerome",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Malchus returns to monastic life and entrusts his companion to the virgins; Jerome turns the story into an exhortation on chastity.",
+   "limit": "Jerome's moral for readers vowed to chastity, not instruction for married Christians."
+  }
+ ]
+}

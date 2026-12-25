@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-first-apology",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Justin Martyr, The First Apology",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--the-first-apology"
+ ],
+ "work_lines": [
+  13949,
+  16722
+ ],
+ "in_brief": "Justin petitions the emperor Antoninus Pius, his sons and the senate, asking that Christians be judged by their deeds, not their name. He defends their beliefs and conduct and describes baptism, the shared meal and Sunday worship. Some documents appended at the end are spurious.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself as Justin, son of Priscus, of Flavia Neapolis in Palestine, and counts himself among those he defends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13965,
+     "words": "I, Justin, the son of"
+    },
+    {
+     "line": 13968,
+     "words": "nations who are unjustly hated"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to the emperor Antoninus Pius, his sons Verissimus and Lucius, the senate and the whole Roman people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13961,
+     "words": "To the Emperor Titus"
+    },
+    {
+     "line": 13964,
+     "words": "and to the sacred"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Justin petitions against punishing people for the name Christian without proof of wrongdoing, and asks for an investigation of the charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14003,
+     "words": "But lest any one think that this is an unreasonable"
+    },
+    {
+     "line": 14061,
+     "words": "before they are convicted; but in our case you receive the name"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "An address and petition: a defence of Christians that answers accusations, argues from prophecy and describes their rites, with documents appended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13967,
+     "words": "present this address and petition"
+    },
+    {
+     "line": 16551,
+     "words": "And we have subjoined the copy"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Justin speaks of Christ's birth as 150 years ago, under Cyrenius, and addresses a reigning Antoninus Pius. This points to the middle of the second century.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15680,
+     "words": "perversion of what we teach, maintain that we say that Christ was born"
+    },
+    {
+     "line": 13962,
+     "words": "Adrianus Antoninus Pius Augustus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "McGiffert reports that Eusebius's Chronicle dates it to 141, while most critics of his day put it ten or more years later, and before 161.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 24222,
+     "words": "places the date of its composition as 141",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24224,
+     "words": "critics are now agreed in putting it ten or more years later",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "McGiffert says it survives in two late, faulty manuscripts, which divide one work into the First and Second Apologies; the ANF notice reports the question as disputed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24218,
+     "words": "is the genuine work of Justin",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24219,
+     "words": "extant in two late and very faulty",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 13923,
+     "words": "in the reign of Marcus Aurelius. Critics have disputed much"
+    },
+    {
+     "line": 13924,
+     "words": "have these two Apologies in those now extant"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Justin explains the Hebrew word Amen with a Greek equivalent, which indicates he wrote in Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16430,
+     "words": "This word Amen answers in the Hebrew language to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a Christian for Christians under threat, urging that they are loyal, pay taxes and worship God alone, while warning rulers of judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14582,
+     "words": "and extraordinary"
+    },
+    {
+     "line": 14592,
+     "words": "Whence to God alone we render worship"
+    },
+    {
+     "line": 16545,
+     "words": "escape the coming judgment of God"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He names Simon and Menander of Samaria and Marcion of Pontus as teachers he holds to be moved by demons, and says he has written against all heresies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14915,
+     "words": "There was a Samaritan, Simon"
+    },
+    {
+     "line": 14943,
+     "words": "there is Marcion, a man of Pontus"
+    },
+    {
+     "line": 14961,
+     "words": "But I have a treatise against all the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He draws on Christ's sayings, the Hebrew prophets and \"the memoirs\" of the apostles, which he says are called Gospels; he argues Plato borrowed from Moses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14439,
+     "words": "Chapter XV.—What Christ himself"
+    },
+    {
+     "line": 16477,
+     "words": "For the apostles, in the memoirs composed by them"
+    },
+    {
+     "line": 16154,
+     "words": "And that you may learn that it was from our"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "ANF notes call Marcus Aurelius's appended letter spurious and Antoninus's regarded as spurious. Hadrian's is printed as generally credited, but McGiffert judges it forged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16628,
+     "words": "victory. [Spurious, no"
+    },
+    {
+     "line": 16585,
+     "words": "[Regarded as spurious.]"
+    },
+    {
+     "line": 16560,
+     "words": "Addressed to Minucius Fundanus. [Generally credited as genuine.]"
+    },
+    {
+     "line": 21975,
+     "words": "reasons presented by Keim and Overbeck",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "It says Christ's sufferings were stirred up by devils through \"senseless Jews\", and faults Jews for not knowing the Father or Son. This is polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16334,
+     "words": "He endured all the sufferings which the devils instigated"
+    },
+    {
+     "line": 16345,
+     "words": "The Jews, accordingly, being throughout of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Justin reports a statue at Rome to Simon as a god. An ANF note says many think he misread a dedication to a Sabine deity; the note doubts this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14921,
+     "words": "language of Rome"
+    },
+    {
+     "line": 14921,
+     "words": "It is very generally supposed"
+    },
+    {
+     "line": 14928,
+     "words": "above. This has always seemed to us very slight evidence"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the English version in Ante-Nicene Fathers volume 1; the introductory notice on Justin's writings is by Dods and Reith, with a preface by Coxe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13847,
+     "words": "Introductory Note of the"
+    },
+    {
+     "line": 13848,
+     "words": "able translators, Messrs. Dods and Reith"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He places the Son second and the prophetic Spirit third after God the Father in Christian worship.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14392,
+     "words": "and holding Him in the second place"
+    },
+    {
+     "line": 14393,
+     "words": "prophetic Spirit in the third, we will prove"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christians punished for the name alone",
+   "ref": "chs. 4-5",
+   "lines": [
+    14034,
+    14132
+   ],
+   "anchor": {
+    "line": 14063,
+    "words": "to punish our accusers. For we are accused of being Christians"
+   },
+   "speaker": "Justin, addressing the rulers",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Says admitting the name brings punishment while denial brings release, and answers the charge of atheism by blaming demons.",
+   "limit": "A defender's account addressed to the authorities; it does not give numbers or show how often this happened."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's teaching, changed lives and obedience to rulers",
+   "ref": "chs. 14-17",
+   "lines": [
+    14403,
+    14601
+   ],
+   "anchor": {
+    "line": 14417,
+    "words": "acquisition of wealth and possessions, now bring"
+   },
+   "speaker": "Justin, quoting Christ's sayings",
+   "questions": [
+    "C10.S3",
+    "C8.S4",
+    "C9.S4",
+    "C4.S1"
+   ],
+   "establishes": "Describes converts giving up vices and pooling goods; quotes teaching on chastity, patience and taxes; says only doers are Christians.",
+   "limit": "Apologetic description aimed at rulers, presenting the community at its best; the sayings are quoted as Justin gives them."
+  },
+  {
+   "id": "p3",
+   "label": "Resurrection and punishment after death",
+   "ref": "chs. 18-19",
+   "lines": [
+    14607,
+    14701
+   ],
+   "anchor": {
+    "line": 14659,
+    "words": "since we expect to receive again our own"
+   },
+   "speaker": "Justin, arguing with the rulers",
+   "questions": [
+    "C3.S6",
+    "C3.S1"
+   ],
+   "establishes": "Argues that the dead remain conscious, that the wicked face eternal punishment, and that God can raise the same bodies.",
+   "limit": "One apologist's case, using pagan practices and writers as support; not a full map of early Christian views."
+  },
+  {
+   "id": "p4",
+   "label": "Exposing infants, marriage and continence",
+   "ref": "chs. 27-29",
+   "lines": [
+    14969,
+    15052
+   ],
+   "anchor": {
+    "line": 14972,
+    "words": "But as for us, we"
+   },
+   "speaker": "Justin, speaking for Christians",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Says Christians hold exposure of infants wicked, marry only to raise children or live continently, and tells of a youth seeking to be made a eunuch.",
+   "limit": "A stated ideal in a defence; its picture of pagan practice is polemic, and it does not show how every Christian lived."
+  },
+  {
+   "id": "p5",
+   "label": "Free choice, not fate",
+   "ref": "chs. 43-44",
+   "lines": [
+    15540,
+    15637
+   ],
+   "anchor": {
+    "line": 15553,
+    "words": "it is by free choice they both walk uprightly"
+   },
+   "speaker": "Justin, explaining prophecy",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Argues that foretelling is not fate: people choose good or evil freely and are rewarded by their deeds.",
+   "limit": "Justin's answer to a fatalist objection, not a response to later debates on grace and predestination."
+  },
+  {
+   "id": "p6",
+   "label": "Those who lived by reason before Christ",
+   "ref": "ch. 46",
+   "lines": [
+    15676,
+    15704
+   ],
+   "anchor": {
+    "line": 15686,
+    "words": "every race of men were partakers"
+   },
+   "speaker": "Justin, answering an objection",
+   "questions": [
+    "C4.S6",
+    "C11.S3"
+   ],
+   "establishes": "Says all shared in the Word, and that those who lived reasonably, such as Socrates and Heraclitus and Abraham, are Christians.",
+   "limit": "A short answer to one objection. It does not say how this applies to each person or settle who is saved."
+  },
+  {
+   "id": "p7",
+   "label": "Becoming a Christian through washing",
+   "ref": "ch. 61",
+   "lines": [
+    16227,
+    16269
+   ],
+   "anchor": {
+    "line": 16236,
+    "words": "Then they are brought by us where there is water"
+   },
+   "speaker": "Justin, describing the community",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Describes belief, prayer and fasting, then washing in the name of Father, Son and Holy Spirit, as new birth and forgiveness.",
+   "limit": "Justin's description of practice known to him; these lines speak of people who choose and repent, and do not show custom everywhere."
+  },
+  {
+   "id": "p8",
+   "label": "The shared meal and Sunday gathering",
+   "ref": "chs. 65-67",
+   "lines": [
+    16403,
+    16533
+   ],
+   "anchor": {
+    "line": 16502,
+    "words": "And on the day called Sunday"
+   },
+   "speaker": "Justin, describing the community",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C7.S6",
+    "C10.S4"
+   ],
+   "establishes": "Describes prayers, bread and mixed wine, its meaning, who may share, readings and teaching on Sunday, and collections for those in need.",
+   "limit": "An account for outsiders of worship as Justin knew it; it is not a rule laid down for every church."
+  }
+ ]
+}

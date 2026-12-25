@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/against-the-heresy-of-one-noetus",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Hippolytus, Against the Heresy of One Noetus",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--against-noetus-modalist",
+  "anf05_hippolytus-cyprian-caius-novatian--against-the-heresy-of-one-noetus"
+ ],
+ "work_lines": [
+  23112,
+  24035
+ ],
+ "in_brief": "A Greek homily under Hippolytus's name against the followers of Noetus of Smyrna, who said Christ is the Father himself and that the Father suffered. It tells how presbyters expelled Noetus, then argues from Scripture that Father and Son are two persons but one God.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work stands under Hippolytus's name: the Ante-Nicene Fathers prints it among his writings, and the Greek heading in Lagarde's 1858 edition names him as author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21089,
+     "words": "Part II.—Dogmatical and Historical."
+    },
+    {
+     "file": "hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858.txt",
+     "line": 3180,
+     "words": "Ἱππολύτου εἰς τὴν"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The Greek heading calls it a homily. The speaker addresses his hearers as brethren, argues from Scripture, and closes with praise and Amen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858.txt",
+     "line": 9,
+     "words": "The homily Against the heresy of one Noetus begins"
+    },
+    {
+     "line": 23246,
+     "words": "See, brethren,"
+    },
+    {
+     "line": 24032,
+     "words": "To Him be the glory and the power"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The speaker addresses brethren who share his faith, answering people who are bringing in another teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23926,
+     "words": "Let us believe then, dear"
+    },
+    {
+     "line": 23116,
+     "words": "Some others are secretly introducing"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It answers disciples of Noetus of Smyrna. Noetus, it says, alleged that Christ is the Father himself, and that the Father was born, suffered and died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23117,
+     "words": "who have become disciples of one Noetus"
+    },
+    {
+     "line": 23142,
+     "words": "He alleged that Christ was the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The text says Noetus lived not very long ago.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23125,
+     "words": "lived not very long ago."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The editors' notes reckon from Epiphanius a date about 245 for Noetus, yet the introductory notice puts Hippolytus's death about 235-39.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23137,
+     "words": "in the year 375, that would make the date of Noetus about 245"
+    },
+    {
+     "line": 874,
+     "words": "somewhere about a.d. 235–39"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is one opponent's polemic: it calls Noetus proud and inspired by a strange spirit, and gives his followers' arguments in order to refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23141,
+     "words": "person was greatly puffed up and inflated with pride"
+    },
+    {
+     "line": 23255,
+     "words": "The proper way, therefore, to deal with the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The author takes Scripture as the sole source for knowing God, and also appeals to the tradition of the apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23531,
+     "words": "9. There is, brethren, one God, the"
+    },
+    {
+     "line": 23928,
+     "words": "according to the tradition of the apostles"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "An editor's note says the presbyters' reply to Noetus uses words of the creed as found in Irenaeus and Tertullian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23164,
+     "words": "The following words are the words of the Symbolum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858.txt",
+     "line": 9,
+     "words": "Lagarde's Greek of the works under Hippolytus's name"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English version in volume five of the Ante-Nicene Fathers, with editors' footnotes; the Greek is held in Lagarde's 1858 edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23113,
+     "words": "Against the Heresy of One"
+    },
+    {
+     "file": "hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858.txt",
+     "line": 2,
+     "words": "edited by Paul Anton de Lagarde"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Refutation of All Heresies, printed in the same volume, also attacks Noetus and says his teaching reached Rome through Epigonus and Cleomenes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13281,
+     "words": "man called Epigonus becomes his minister and pupil"
+    },
+    {
+     "line": 15531,
+     "words": "from one Epigonus. It reached Rome"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Photius describes a tract by Hippolytus against thirty-two heresies that ends with Noetus and the Noetians.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11633,
+     "words": "entitled Against the Thirty-two Heresies"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11634,
+     "words": "and goes down to the heresies of Noetus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The opening words, 'Some others' and 'another doctrine', suggest it may have followed a discussion of other teachings.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23116,
+     "words": "Some others are secretly introducing"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work itself, XML lines 23112-24035; Hippolytus introductory notice, lines 578-900; Lagarde heading, lines 3178-3186"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The presbyters examine and expel Noetus",
+   "ref": "sections 1",
+   "lines": [
+    23116,
+    23175
+   ],
+   "anchor": {
+    "line": 23152,
+    "words": "When the blessed presbyters heard"
+   },
+   "speaker": "Hippolytus, narrating; Noetus and the presbyters are quoted",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Presbyters twice summon Noetus before the church; he asks what evil there is in glorifying Christ; they state their faith and expel him, and he founds a school.",
+   "limit": "An opponent's brief account of one case; Noetus's side appears only as Hippolytus reports it."
+  },
+  {
+   "id": "p2",
+   "label": "The Noetians' case that the Father suffered",
+   "ref": "sections 2-3",
+   "lines": [
+    23176,
+    23262
+   ],
+   "anchor": {
+    "line": 23186,
+    "words": "therefore I acknowledge Christ to be God, He is the Father"
+   },
+   "speaker": "Hippolytus, quoting his opponents before answering",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "The opponents cite texts that God is one and conclude that Christ is the Father; he replies that they use only one kind of passage.",
+   "limit": "The opposing argument is reported by its critic; it shows the shape of the dispute, not a Noetian's own writing."
+  },
+  {
+   "id": "p3",
+   "label": "Father and Son are two persons, one power",
+   "ref": "sections 6-8",
+   "lines": [
+    23389,
+    23530
+   ],
+   "anchor": {
+    "line": 23449,
+    "words": "is not said of one person, but it refers to two persons"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He reads 'I and the Father are one' and the words to Philip as showing two persons with one power, the Son as image through whom the Father is known.",
+   "limit": "One writer's reading of disputed verses in controversy; he says he will set out the positive doctrine afterwards."
+  },
+  {
+   "id": "p4",
+   "label": "Scripture as source; God alone, and the Word begotten",
+   "ref": "sections 9-11",
+   "lines": [
+    23531,
+    23643
+   ],
+   "anchor": {
+    "line": 23532,
+    "words": "knowledge of whom we gain from the Holy Scriptures"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C2.S3",
+    "C5.S1d"
+   ],
+   "establishes": "God is learned only from Scripture. Before creation nothing existed beside him; he begot the Word, another beside him yet not a second God, as light from light.",
+   "limit": "His remark on Scripture concerns knowing God; later in the same work he also appeals to the apostles' tradition."
+  },
+  {
+   "id": "p5",
+   "label": "Father, Word and Holy Spirit in one economy",
+   "ref": "section 14",
+   "lines": [
+    23706,
+    23781
+   ],
+   "anchor": {
+    "line": 23729,
+    "words": "not indeed speak of two Gods, but of one"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He speaks of one God, two persons, Father and Son, and a third economy, the grace of the Spirit, and points to baptism in the threefold name.",
+   "limit": "One early writer's wording: he counts two persons and speaks of the Spirit as a third economy, the grace of the Holy Ghost."
+  },
+  {
+   "id": "p6",
+   "label": "God who became truly man for our sake",
+   "ref": "sections 17-18",
+   "lines": [
+    23914,
+    24035
+   ],
+   "anchor": {
+    "line": 23961,
+    "words": "and toils and thirsts in weariness"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C1.S2",
+    "C1.S6",
+    "C1.S3"
+   ],
+   "establishes": "The Word took flesh and a rational soul from the Virgin, truly man except for sin; he hungers, fears, dies and rises to save fallen people.",
+   "limit": "A closing confession in rhetorical form by one author; it recalls gospel events rather than arguing each."
+  }
+ ]
+}
