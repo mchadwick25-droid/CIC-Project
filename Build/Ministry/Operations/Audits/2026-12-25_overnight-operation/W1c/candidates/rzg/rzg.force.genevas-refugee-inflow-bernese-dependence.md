@@ -14,18 +14,14 @@ confidence:
   divergence_note: null
 sources:
 - source_id: rzg.source.ecclesiastical-ordinances-1541
-  locus: Calvin's draft of September and October 1541 (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt,
-    from line 1362; the elders at 1945-1976)
+  locus: Calvin's draft of September and October 1541 (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, from line 1362; the elders at 1945-1976)
   license: public-domain
 relations:
 - type: associated-with
   target: rzg.gravity.consistorial-church-discipline
 name: Geneva's refugee inflow and Bernese dependence
 kind: ongoing
-description: Geneva became a center of printing and a haven for refugees in these years. It took in French
-  Huguenots. Under Mary I, it took in English Marian exiles. It also depended on Bernese support. This
-  both strained the city and opened it to the wider world. The Consistory was older than the great wave
-  of refugees. It was planned in 1541, and the English exiles came only in Mary's reign, after 1553.
+description: 'Geneva became a center of printing and a haven for refugees in these years. It took in French Huguenots. Under Mary I, it took in English Marian exiles. It also depended on Bernese support. This both strained the city and opened it to the wider world. The Consistory was older than the great wave of refugees. It was planned in 1541, and the English exiles came only in Mary''s reign, after 1553.'
 manifestations:
 - every new household arriving under threat is one more soul this city's own discipline must answer for
 matrix_cell: 2A

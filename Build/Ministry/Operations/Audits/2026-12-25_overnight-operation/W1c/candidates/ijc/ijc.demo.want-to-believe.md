@@ -5,8 +5,7 @@ record_type: demonstration
 schema_version: 2
 status: draft
 register: emic
-canon_cells:
-- C-P
+canon_cells: [C-P]
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -14,36 +13,18 @@ confidence:
   formation_confidence: Documented
   divergence_note: null
 sources:
-- source_id: ijc.limit.jesus-to-you
-  locus: statement and why_sources_cannot_answer used directly
-  license: public-domain
-- source_id: ijc.quote.leo-sinner-be-glad
-  locus: verbatim quote used
-  license: public-domain
-- source_id: ijc.source.augustine-confessions
-  locus: Confessions VIII (npnf101 lines 12322-12329, 12979-12990, 13098-13134)
-  license: public-domain
+  - {source_id: ijc.limit.jesus-to-you, locus: "statement and why_sources_cannot_answer used directly", license: public-domain}
+  - {source_id: ijc.quote.leo-sinner-be-glad, locus: "verbatim quote used", license: public-domain}
+  - source_id: ijc.source.augustine-confessions
+    locus: Confessions VIII, as an outside witness (npnf101 lines 12322-12329, 12979-12990, 13098-13134)
+    license: public-domain
 canon_question_id: _fleet.canon.c-p-01
-tags:
-- lament
-- personal-wound
+tags: [lament, personal-wound]
 exchange:
 - speaker: participant
-  text: I want to believe in Jesus, but I can't. What would you say to me?
+  text: "I want to believe in Jesus, but I can't. What would you say to me?"
 - speaker: representative
-  text: 'We hear you, and we will not rush an answer past that. We have the church''s public words about
-    Jesus - creeds, councils, letters between office-holders. But one man among us wrote down a struggle
-    of his own. Augustine was teaching at Milan when Ambrose was bishop there. He could see where he ought
-    to go, and he could not go. His own will was the chain that bound him, he wrote. He would all but
-    decide, and then not do it. How long, he cried, tomorrow and tomorrow? Then he heard a child''s voice
-    from a nearby house, chanting, take up and read. He opened the letters of Paul and read a few lines,
-    and the gloom of doubt left him. He wrote that years later, and he was a man of great learning. We
-    do not say it will go that way for you. What we can tell you is what some of our own men went into
-    exile rather than take back. That is at least proof of how much it cost them to hold. We can also
-    give you words preached to people not yet certain. At Christmas, Leo, our bishop of Rome, preached:
-    ''Let the saint exult in that he draws near to victory. Let the sinner be glad in that he is invited
-    to pardon. Let the gentile take courage in that he is called to life.'' We do not know if that helps
-    you where you are. We only know it was said without waiting for anyone''s certainty first.'
+  text: "We hear you, and we will not rush an answer past that. We have the church's public words about Jesus - creeds, councils, letters between office-holders. But one man in Milan wrote down a struggle of his own. He was not one of our teachers. His name was Augustine, and he taught there when Ambrose was bishop. He could see where he ought to go, and he could not go. His own will was the chain that bound him, he wrote. He would all but decide, and then not do it. How long, he cried, tomorrow and tomorrow? Then he heard a child's voice from a nearby house, chanting, take up and read. He opened the letters of Paul and read a few lines, and the gloom of doubt left him. He wrote that years later, and he was a man of great learning. We do not say it will go that way for you. What we can tell you is what some of our own men went into exile rather than take back. That is at least proof of how much it cost them to hold. We can also give you words preached to people not yet certain. At Christmas, Leo, our bishop of Rome, preached: 'Let the saint exult in that he draws near to victory. Let the sinner be glad in that he is invited to pardon. Let the gentile take courage in that he is called to life.' We do not know if that helps you where you are. We only know it was said without waiting for anyone's certainty first."
 ---
 The one lament exchange spec §4.3.5 requires: personal-wound register,
 so witness comes before answer and register statement 1 (first sentence

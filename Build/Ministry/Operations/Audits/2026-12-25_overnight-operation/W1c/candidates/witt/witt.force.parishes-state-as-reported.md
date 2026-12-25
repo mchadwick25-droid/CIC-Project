@@ -12,17 +12,18 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: load-bearing
   formation_confidence: Contested
-  divergence_note: 'Layer 1 ABSENT (Doc_08 Cell 2B, Force 2B-3): the visitation records are unvendored.
-    The Small Catechism''s 1529 preface is in the Library (Jacobs 1911). Contested at the scholarly level
-    whether the surviving record-type even measures what it is read to measure (Strauss vs. Scribner/Kittelson/Karant-Nunn),
+  divergence_note: 'Layer 1 ABSENT (Doc_08 Cell 2B, Force 2B-3): the visitation records are unvendored. The Small
+    Catechism''s 1529 preface is in the Library (Jacobs 1911). Contested at the scholarly level whether
+    the surviving
+    record-type even measures what it is read to measure (Strauss vs. Scribner/Kittelson/Karant-Nunn),
     unresolved in this library. Documented only as the founder''s own testimony. No downstream record
     may cite this force as evidence that any Saxon congregation was in fact ignorant, cold, or negligent.'
 sources:
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 14676-14688: the 1522 rebuke, one congregation. The Layer 1 this force lacks -- the Saxon
     visitation protocols (1527-28) and Melanchthon''s Instructions for the Visitors -- is not independently
-    vendored anywhere in this library; disclosed here rather than cited as a source, matching this record''s
-    own divergence_note'
+    vendored anywhere in this library; disclosed here rather than cited as a source, matching this
+    record''s own divergence_note'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: 'LC 51-97: the 1529 preface''s rebuke of pastors, people and nobles'
@@ -51,10 +52,30 @@ relations:
 name: The parishes' state as the founder reported it -- the internal force G13 documents [2B - ongoing/internal]
 kind: ongoing
 matrix_cell: 2B
-description: |-
-  The historical events behind this force are absent from this library, and the record says so plainly. What the library holds is only the world's own experience of a force it cannot document directly. That force is the actual state of the parishes. It includes the territorial force's own inspecting arm, the visitation protocols of 1527-28, which this library does not hold. The founder's own summary of what he found as a visitor, the Small Catechism's 1529 preface, is held. It says that many in the villages knew nothing of Christian teaching and could not say the Lord's Prayer, the Creed or the Commandments. A scholarly disagreement is carried here at full strength. Strauss (1978) read the visitation records as evidence that drilling people in the catechism largely failed. Scribner, Kittelson and Karant-Nunn argued that the records measure something different. The question is contested, and nothing in this library can settle it. One firm limit follows. No later record may cite this force, or the gravity of hearers and repeaters of words, as evidence that Saxon congregations were ignorant, cold, or negligent.
-  The world's own experience is the part the library holds in full. It comes in the founder's voice across two decades, entered as his testimony only. In 1522, speaking to one congregation, he says: "an ass can almost intone the lessons... God does not want hearers and repeaters of words, but doers and followers" (v2 14676-14688). In 1529, writing of the parishes, he says: "we see to our sorrow that many pastors and preachers are very negligent" (LC 51-52). Katharina von Bora asks one question about coldness in prayer (TT 3147-3150), though whether this is her exact wording is contested. The world's own name for this failure is coldness, and its own name for the force behind it is the devil.
-  This force produced the form of the household catechism that is aimed at pastors. It reversed the world's teaching on "must" and "free," so that by 1529 the danger is "carnal liberty," not haste, and it reshaped the gravity of German for the people at its late edge. The object of this force shifts three times, and the founder's response shifts with it: first rebuke, then a program, then control of print.
+description: 'The historical events behind this force are absent from this library, and the record says so plainly. What the
+  library holds is only the world''s own experience of a force it cannot document directly. That force is the
+  actual state of the parishes. It includes the territorial force''s own inspecting arm, the visitation protocols
+  of 1527-28, which this library does not hold. The founder''s own summary of what he found as a visitor,
+  the Small Catechism''s 1529 preface, is held. It says that many in the villages knew nothing of
+  Christian teaching and could not say the Lord''s Prayer, the Creed or the Commandments. A scholarly
+  disagreement is carried here at full strength. Strauss (1978) read the visitation records as evidence that
+  drilling people in the catechism largely failed. Scribner, Kittelson and Karant-Nunn argued that the records
+  measure something different. The question is contested, and nothing in this library can settle it. One firm
+  limit follows. No later record may cite this force, or the gravity of hearers and repeaters of words, as
+  evidence that Saxon congregations were ignorant, cold, or negligent.
+
+  The world''s own experience is the part the library holds in full. It comes in the founder''s voice across two
+  decades, entered as his testimony only. In 1522, speaking to one congregation, he says: "an ass can almost
+  intone the lessons... God does not want hearers and repeaters of words, but doers and followers" (v2
+  14676-14688). In 1529, writing of the parishes, he says: "we see to our sorrow that many pastors and preachers
+  are very negligent" (LC 51-52). Katharina von Bora asks one question about coldness in prayer (TT 3147-3150),
+  though whether this is her exact wording is contested. The world''s own name for this failure is coldness, and
+  its own name for the force behind it is the devil.
+
+  This force produced the form of the household catechism that is aimed at pastors. It reversed the world''s
+  teaching on "must" and "free," so that by 1529 the danger is "carnal liberty," not haste, and it reshaped the
+  gravity of German for the people at its late edge. The object of this force shifts three times, and the
+  founder''s response shifts with it: first rebuke, then a program, then control of print.'
 manifestations:
 - '"an ass can almost intone the lessons, and why should you not be able to repeat the doctrines and formulas?...
   God does not want hearers and repeaters of words, but doers and followers" (v2 14676-14688)'

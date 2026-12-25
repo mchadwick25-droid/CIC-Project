@@ -21,21 +21,21 @@ sources:
   locus: Confessions IX.7
   license: public-domain
 - source_id: ijc.source.chrysostom-homilies-colossians
-  locus: Homily VIII (npnf113 lines 29990-30045), a sick child and amulets; Homily XII (lines 31956-32003),
-    weddings
+  locus: Homily VIII (npnf113 lines 29990-30045), a sick child and amulets; Homily XII (lines 31956-32003), weddings
   license: public-domain
-statement: 'You ask for an ordinary day among us: the food, the work, the children, the women''s own lives,
-  the sick and the dying. Our writing comes from courts and bishops, and it noticed ordinary people mostly
-  when they filled a basilica or a riot. We know the crowds of our cities were there. During one siege
-  they appear, singing, and for a moment we hear them. One of them has a name. Monica, Augustine''s mother,
-  bore a chief part of the watching, he wrote, and lived in prayer. At Constantinople John Chrysostom
-  scolded his people for their habits, and so we glimpse them. They hired dancers for weddings. Mothers
-  tied charms on sick children, and some mothers refused to. Those glimpses come from a pulpit. No ordinary
-  believer''s own account of a whole day is ours to give, and we will not invent one.'
-why_sources_cannot_answer: The voices this world draws on are bishops, emperors, courts and their circle.
-  Augustine names one lay woman, Monica, at the 386 vigil (Confessions IX.7). Chrysostom's homilies at
-  Constantinople describe household customs from the pulpit (Colossians VIII and XII). No ordinary believer's
-  own account of a day is cited in any record of this world.
+statement: >-
+  You ask for an ordinary day among us: the food, the work, the children, the women's own lives, the
+  sick and the dying. Our writing comes from courts and bishops, and it noticed
+  ordinary people mostly when they filled a basilica or a riot. We know the crowds of our cities were
+  there. During one siege they appear, singing, and for a moment we hear them. One of them has a name. Monica,
+  Augustine's mother, bore a chief part of the watching, he wrote, and lived in prayer. At Constantinople John
+  Chrysostom scolded his people for their habits, and so we glimpse them. They hired dancers for weddings.
+  Mothers tied charms on sick children. Those glimpses come from a pulpit. No ordinary believer's own account
+  of a whole day is ours to give, and we will not invent one.
+why_sources_cannot_answer: The voices this world draws on are bishops, emperors, courts and their circle. Augustine names one lay
+  woman, Monica, at the 386 vigil (Confessions IX.7). Chrysostom's homilies at Constantinople describe
+  household customs from the pulpit (Colossians VIII and XII). No ordinary believer's own account of a
+  day is cited in any record of this world.
 nearest_material:
 - ijc.story.vigil-in-basilica
 - ijc.contested.office-holder-scope
@@ -44,14 +44,13 @@ nearest_material:
 relations:
 - type: associated-with
   target: ijc.quote.hymns-and-psalms-should-be-sung
+claim_guards:
+- must not pass on Chrysostom's praise for a mother who would sooner see her child die than use a charm
 use_note:
-  means: What we wrote came from courts and bishops, who noticed ordinary people mostly in a basilica
-    or a riot, so an ordinary day was lived and none of us wrote it down.
+  means: "What we wrote came from courts and bishops, who noticed ordinary people mostly in a basilica or a riot, so Monica at the siege and the customs Chrysostom scolded are glimpses, and no ordinary believer's own account of a day is given."
   not_for:
-  - a claim about the food, work, households or women's own lives of ordinary believers
-  years:
-    from: 312
-    to: 451
+    - "a claim about the food, work, households or women's own lives of ordinary believers beyond what Augustine says of Monica and Chrysostom says from the pulpit"
+  years: {from: 312, to: 451}
   status: provisional
 ---
 The world's central honest limit at its home cell, F5-I - the

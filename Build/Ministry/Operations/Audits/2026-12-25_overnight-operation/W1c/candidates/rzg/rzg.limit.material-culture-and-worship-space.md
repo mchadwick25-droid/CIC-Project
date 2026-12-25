@@ -27,15 +27,18 @@ sources:
 relations: []
 statement: 'If you walked into one of our worship spaces, what would you actually see? We can tell you
   what we refused: no image to bow to, no altar built for a sacrifice we no longer offer. Zwingli''s own
-  order for the Supper of 1525 shows part of the room. Bread and wine were set on a table on the floor
-  of the nave. The plates and cups were wooden, to keep out any show. Men were on the right and women
-  on the left. What we cannot give you is the size of the space, or what its walls looked like.'
+  order for the Supper of 1525 shows part of the room. Bread and wine were set on a table on the floor of
+  the nave. The plates and cups were wooden, to keep out any show. Men were on the right and women on the
+  left. What we cannot
+  give you is the size of the space, or what its walls looked like.'
 why_sources_cannot_answer: 'Doc_07_Integrated_Ecology_Analysis.md SS2G states this limit plainly: ''no
   vendored source in this world''s corpus directly describes physical worship spaces, furnishings, or
   dress... What is stated above is inferred from the doctrine''s own logical entailments... not from a
   material-culture source itself -- Inferential-Thin, disclosed as such, not elevated to a Documented
   finding it cannot support.'' Doc_02_Source_Ecology.md SS5 independently confirms no material-culture
-  source is vendored for this world at all. This record''s own confidence is set lower than the other
+  source is vendored for this world at all. Zwingli''s order for the Supper of 1525 (Kidd No. 206) was
+  read later and gives the table, the plates and the seating, and nothing more. This record''s own
+  confidence is set lower than the other
   six honest_limit records in this script for exactly this reason: the underlying gap here is not a lost
   or unmediated witness but an entire evidentiary category (material culture) this world''s own Registry
   does not currently hold.'
@@ -43,10 +46,11 @@ nearest_material:
 - rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
 - rzg.ambient.emptied-worship-space
 use_note:
-  means: We can state what the cities refused in worship, such as images and sacrificial altars, but none
-    of our texts describes the worship space, its furnishing or its appearance.
+  means: We can state what the cities refused in worship, such as images and sacrificial altars, and Zwingli's
+    order of 1525 shows the table, the plates and the seating, but not the size or look
+    of the space.
   not_for:
-  - a claim that we hold a written description of the look, size or furnishing of a worship space
+  - a claim that we hold a written description of the look or size of a worship space, or of its furnishing beyond the Supper of 1525
   years:
     from: 1519
     to: 1650

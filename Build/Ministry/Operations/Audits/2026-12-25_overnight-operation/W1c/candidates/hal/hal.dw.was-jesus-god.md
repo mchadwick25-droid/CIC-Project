@@ -29,34 +29,35 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
-text: 'Jesus is God the Son, of one being with the Father; and the Trinity - Father, Son, and Holy Spirit,
-  one God - is simply the faith of the church, which we defended against every heresy we fought. The great
-  council had met before we were born, and we never treated its faith as negotiable. But it had not been
-  safe. In 359 the bishops at Ariminum were led to drop the council''s word. Jerome wrote that the whole
-  world groaned, and was astonished to find itself Arian. We spoke of his death as redemption: the blood
-  by which we were bought back. We gave no exact formula for how that blood bought us. What you call a
-  personal Lord and Savior, we did not say in those words. But our scholar told a virgin to speak to him
-  as her Bridegroom, and a widow greeted his birthplace by name. The devotion in those words was personal.'
+text: >-
+  Jesus is God the Son, of one being with the Father; and the Trinity -
+  Father, Son, and Holy Spirit, one God - is simply the faith of the
+  church, which we defended against every heresy we fought. The great council had met before we were born, and
+  we never treated its faith as
+  negotiable. But it had not been safe. In 359 the bishops at Ariminum were led to drop the council's word.
+  Jerome wrote that the whole world groaned, and was astonished to find itself Arian. We spoke of his death as
+  redemption: the blood by which we
+  were bought back. We gave no exact formula for how that blood bought us. What you call a personal Lord and Savior, we did not say in those words.
+  But our scholar told a virgin to speak to him as her Bridegroom, and a
+  widow greeted his birthplace by name. The devotion in those words was personal.
 positions:
 - fully Nicene - Jesus is God the Son; the Trinity is the church's settled faith
 - his death was seen as redemption and healing, and no exact formula was given for how it worked
 - personal devotion to Christ fills our letters, in our own ways of speaking
 tensions:
-- this world's trinitarian faith is held as inheritance and defended in polemic; it wrote no treatise
-  of its own on the doctrine - its witness is practice and profession, not system
+- this world's trinitarian faith is held as inheritance and defended in polemic; it wrote
+  no treatise of its own on the doctrine - its witness is practice and profession, not
+  system
 relations:
 - type: associated-with
   target: hal.quote.ever-let-the-bridegroom-sport-with-you
 use_note:
-  means: This witness holds that the community confessed Jesus as God the Son and the Trinity as settled
-    Nicene faith, understanding his death as redemption and healing.
+  means: "This witness holds that the community confessed Jesus as God the Son and the Trinity as settled Nicene faith, understanding his death as redemption and healing."
   not_for:
-  - a claim that this world gave an exact formula for how his death redeemed us
-  - a claim that this world wrote its own treatise on the Trinity
-  - a claim that 'personal Lord and Savior' was this world's own phrase
-  years:
-    from: 384
-    to: 403
+    - "a claim that this world gave an exact formula for how his death redeemed us"
+    - "a claim that this world wrote its own treatise on the Trinity"
+    - "a claim that 'personal Lord and Savior' was this world's own phrase"
+  years: {from: 384, to: 403}
   status: provisional
 ---
 The translational discipline: near

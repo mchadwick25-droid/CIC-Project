@@ -43,17 +43,17 @@ positions:
   presence at Fribourg from 1580 faced us directly; the 1590s reconquest of the Chablais was fought on
   Geneva's own doorstep. We were watched, and accused, through all these years.
 tensions:
-- We cannot describe our own worship spaces to you in the detail a visitor's own eyes would give -- Zwingli's
-  order for the Supper of 1525 shows the table, the plates and the seating. The rest is reasoned from
-  our own doctrine.
+- We cannot describe our own worship spaces to you in the detail a visitor's own eyes would give --
+  Zwingli's order for the Supper
+  of 1525 shows the table, the plates and the seating. The rest is reasoned from our own doctrine.
 text: 'A stranger who walked in expecting Rome''s own church would have noticed first what was not there.
   We reason, from what we held about the Mass, that there was no image to bow to and no altar built for
   a sacrifice we no longer offered. A table stood in its place. In June 1524 Zurich''s council ordered
   that no organ should be played in its churches. For the Supper of 1525 we have Zwingli''s own order.
   Bread and wine were set on a table on the floor of the nave, with men on the right and women on the
-  left. Servers carried the bread from seat to seat on wooden plates. Catholic pressure bore on us through
-  all those years: Jesuits at Fribourg from 1580, and a reconquest fought on Geneva''s own doorstep in
-  the 1590s.'
+  left. Servers carried the bread from seat to seat on wooden plates. Catholic pressure bore on us
+  through all those
+  years: Jesuits at Fribourg from 1580, and a reconquest fought on Geneva''s own doorstep in the 1590s.'
 use_note:
   means: Our doctrine implies worship marked by absence, no images and a table instead of an altar, watched
     throughout by Catholic neighbors.

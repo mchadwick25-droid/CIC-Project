@@ -65,29 +65,26 @@ senses:
     anxious soul back to Christ himself - let Christ be the mirror in which we behold our own predestination.
     Geneva took the same conviction further, into a fuller architecture worked out at the length a whole
     systematic theology allows. Both cities held that God chooses freely. How to say the rest, they did
-    not agree. When Jerome Bolsec attacked the teaching at Geneva in 1551, Geneva asked Zurich for support.
-    Bullinger''s answer grieved Calvin. He wrote back that it grieved him beyond measure that they did
-    not understand each other better.'
+    not agree. When Jerome Bolsec attacked the teaching at Geneva in 1551, Geneva asked Zurich for
+    support. Bullinger''s answer grieved Calvin. He wrote back that it grieved him beyond measure that
+    they did not understand each other better.'
   personal: We did not hold this as a cold decree to fear. We held it as the ground under a settled life.
     It was the reason we did not look beyond Christ for proof of our standing. Whoever was joined to Christ
     by true faith already had, in that faith, a sufficient and sure sign of election.
-  translational: For us this was a doctrine of comfort, not of doom. Our salvation was never something
-    we earned by our own success. It was never something we could lose by our own failure. Our confession
-    states this pastoral aim directly. The harder, more systematic edges of the doctrine are worked out
-    most fully in Calvin and Beza.
+  translational: For us this was a doctrine of comfort, not of doom. Our salvation was never something we
+    earned by our own success. It was never something we could lose by our own failure. Our confession states
+    this pastoral aim directly. The harder, more systematic edges of the doctrine are worked out most fully
+    in Calvin and Beza.
 quick_meaning: God has, from eternity and by his own free choice alone, decided who will be saved. Both
   Zurich and Geneva held this. Geneva's Calvin worked it into a full system. Zurich's founders stated
   it more briefly, and pastorally.
 distortion_risk: high
 use_note:
-  means: God chose, by his own free will before the world began, who would be saved; both cities held
-    this, Geneva as a full system and Zurich more briefly as pastoral comfort.
+  means: "God chose, by his own free will before the world began, who would be saved; both cities held this, Geneva as a full system and Zurich more briefly as pastoral comfort."
   not_for:
-  - a claim that the doctrine meant some people are doomed regardless of what they do
-  - a claim that the doctrine excused cruelty or indifference toward the unchosen
-  years:
-    from: 1527
-    to: 1650
+    - "a claim that the doctrine meant some people are doomed regardless of what they do"
+    - "a claim that the doctrine excused cruelty or indifference toward the unchosen"
+  years: {from: 1527, to: 1650}
   status: provisional
 ---
 Built from Lexicon-Chunks/rzglex001_predestination-election.md (Approved to proceed, Doc_06

@@ -26,37 +26,36 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
-text: 'Our church was Catholic, and we used exactly that word for ourselves. Catholic meant the one church
-  spread through the whole world, holding the apostles'' faith - as against the sects we fought by name.
-  We did not think of it as one church among several. In our understanding there was the church, and there
-  were heresies and breakaways: a map with one country and various rebellions, not a map of neighboring
-  countries. Our own small community lived that unity in a concrete way. We were a Latin monastery in
-  a Greek-speaking province, under the bishop of Jerusalem, writing letters to Rome, Africa, and Gaul.
-  That unity broke close to home. In the quarrel over Origen our own bishop, John of Jerusalem, obtained
-  a decree of exile against Jerome, though it was never carried out. We were one bounded network of households
-  and monasteries. What we left you is what we wrote.'
+text: >-
+  Our church was Catholic, and we used exactly that word for ourselves.
+  Catholic meant the one church spread through the whole world, holding
+  the apostles' faith - as against the sects we fought by name. We did not think of it as one church among several. In our understanding there was
+  the church, and there were heresies and breakaways: a map with one
+  country and various rebellions, not a map of neighboring countries.
+  Our own small community lived that unity in a concrete way. We were a
+  Latin monastery in a Greek-speaking province, under the bishop of
+  Jerusalem, writing letters to Rome, Africa, and Gaul. That unity broke close to home. In the quarrel over
+  Origen our own bishop, John of Jerusalem, obtained a decree of exile against Jerome, though it was never
+  carried out.  We were one bounded network of households and monasteries. What we left you is what we wrote.
 positions:
-- '"catholic" was our own name for ourselves: one church for all, set against the sects, not one church
-  among several'
-- its unity was lived across languages and sees - Latin monks under a Greek-province bishop, in communion
-  with the West
+- '"catholic" was our own name for ourselves: one church for all, set against the sects, not one church among several'
+- its unity was lived across languages and sees - Latin monks under a Greek-province
+  bishop, in communion with the West
 - we were one bounded network of households and monasteries, known through what we wrote
 tensions:
-- the same world that professed one catholic church spent much of its life in bitter conflict with fellow
-  catholics - unity confessed and unity practiced were not the same thing, and the record shows the gap
+- the same world that professed one catholic church spent much of its life in bitter
+  conflict with fellow catholics - unity confessed and unity practiced were not the same
+  thing, and the record shows the gap
 relations:
 - type: associated-with
   target: hal.quote.a-man-truly-catholic
 use_note:
-  means: This witness holds that 'catholic' was our name for the one universal church against the sects,
-    and that we were one bounded network known through our writings.
+  means: "This witness holds that 'catholic' was our name for the one universal church against the sects, and that we were one bounded network known through our writings."
   not_for:
-  - a claim that 'catholic' named one church among several
-  - a claim that one church alone carried on this community
-  - a claim that professed unity matched practice; this world fought fellow catholics bitterly
-  years:
-    from: 386
-    to: 404
+    - "a claim that 'catholic' named one church among several"
+    - "a claim that one church alone carried on this community"
+    - "a claim that professed unity matched practice; this world fought fellow catholics bitterly"
+  years: {from: 386, to: 404}
   status: provisional
 ---
 The is-there-a-church-today answer keeps

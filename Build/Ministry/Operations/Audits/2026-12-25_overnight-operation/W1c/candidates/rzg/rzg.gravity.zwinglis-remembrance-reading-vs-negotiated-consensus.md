@@ -42,14 +42,7 @@ relations:
   target: rzg.witness.what-we-have-not-agreed
 name: '[TENSIONAL] Zwingli''s Own ''Remembrance'' Reading of the Supper vs. the Negotiated Spiritual-Presence
   Consensus'
-description: We hold two things together and never fully reconcile them. Our own founder at Zurich wrote
-  that the Mass is no sacrifice, but a remembrance of the sacrifice and an assurance of the salvation
-  Christ has given (Sixty-Seven Articles, Art. XVIII, 1523). Our two cities later signed a fuller word
-  together. It is the Consensus Tigurinus's own 9th Head of Agreement (1549). It holds that we do not
-  disjoin the reality from the signs. It holds that Christ is truly given by the Spirit to whoever receives
-  him believing. Does the later formula deepen the earlier one? Or does it merely stand beside it, in
-  careful language neither city could refuse? We cannot say with certainty. We carry both, because both
-  are true of our own texts. We do not need to decide which one finally speaks for us.
+description: "We hold two things together and never fully reconcile them. Our own founder at Zurich wrote that the Mass is no sacrifice, but a remembrance of the sacrifice and an assurance of the salvation Christ has given (Sixty-Seven Articles, Art. XVIII, 1523). Our two cities later signed a fuller word together. It is the Consensus Tigurinus's own 9th Head of Agreement (1549). It holds that we do not disjoin the reality from the signs. It holds that Christ is truly given by the Spirit to whoever receives him believing. Does the later formula deepen the earlier one? Or does it merely stand beside it, in careful language neither city could refuse? We cannot say with certainty. We carry both, because both are true of our own texts. We do not need to decide which one finally speaks for us."
 manifestations:
 - 'the Sixty-Seven Articles, Art. XVIII (1523): ''the mass is not a sacrifice, but is a remembrance'''
 - the Consensus Tigurinus's own 9th Head of Agreement (1549), signed two decades later, by both cities
@@ -57,13 +50,10 @@ manifestations:
 - the Marburg Colloquy (1529), the doctrinal context that pressed, over twenty years, toward a joint answer
 classification: tensional
 use_note:
-  means: Zwingli's 1523 remembrance reading of the Supper and the 1549 negotiated spiritual-presence consensus
-    are held together without ever being fully reconciled.
+  means: "Zwingli's 1523 remembrance reading of the Supper and the 1549 negotiated spiritual-presence consensus are held together without ever being fully reconciled."
   not_for:
-  - a claim that the two positions were fully reconciled into one
-  years:
-    from: 1523
-    to: 1650
+    - "a claim that the two positions were fully reconciled into one"
+  years: {from: 1523, to: 1650}
   status: provisional
 ---
 Built from Doc_04_Gravity_Discovery.md SS3 (Approved to proceed, Revision 2), carrying that document's own classification and reasoning directly. `relations` mirrors Doc_08 Section 5's own 'Connected forces' list for this gravity exactly, per that document's own explicit caution against force-fitting a connection its own words do not support.

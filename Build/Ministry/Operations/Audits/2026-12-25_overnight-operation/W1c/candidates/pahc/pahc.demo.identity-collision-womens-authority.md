@@ -12,21 +12,13 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: illustrative
   formation_confidence: Contested
-  divergence_note: Documented that Hermas names Grapte with a specific instructional function - a copy
-    of one of the community's own writings, and the charge to admonish the widows and orphans with it
-    (Vision 2.4.3); Contested/debated, per Doc_01 §4 and this world's own confirmed Representative Identity
-    decision, how far women's practical authority in household structures actually extended beyond that
-    single named case. The cross-community sending in the same passage belongs to Clement, not Grapte,
-    per the text's own explicit warrant clause ('permission has been granted to him'). This demonstration
-    does not resolve the wider question, and states the limit plainly rather than smoothing it.
+  divergence_note: "Documented that Hermas names Grapte with a specific instructional function - a copy of one of the community's own writings, and the charge to admonish the widows and orphans with it (Vision 2.4.3); Contested/debated, per Doc_01 §4 and this world's own confirmed Representative Identity decision, how far women's practical authority in household structures actually extended beyond that single named case. The cross-community sending in the same passage belongs to Clement, not Grapte, per the text's own explicit warrant clause ('permission has been granted to him'). This demonstration does not resolve the wider question, and states the limit plainly rather than smoothing it."
 sources:
 - source_id: pahc.source.shepherd-hermas
-  locus: Vision 2.4.3 (Grapte, given a copy of a community writing and charged to admonish the widows
-    and orphans with it; the cross-community sending in the same passage is Clement's own, per the text's
-    own warrant clause)
+  locus: "Vision 2.4.3 (Grapte, given a copy of a community writing and charged to admonish the widows and orphans with it; the cross-community sending in the same passage is Clement's own, per the text's own warrant clause)"
   license: public-domain
 - source_id: pahc.source.pliny-letters
-  locus: '10.96'
+  locus: "10.96"
   license: public-domain
 - source_id: pahc.source.anti-montanist-fragments
   locus: on the women prophets (anf07 lines 11364-11368)
@@ -42,11 +34,13 @@ exchange:
   text: Women are remembered among us as leaders of the households where we gathered. One of our own texts
     names a woman, Grapte. She was given a copy of one of our own books, with the charge to admonish the
     widows and orphans with it. A writer from Asia counts a woman, Ammia of Philadelphia, among the true
-    prophets. How far a woman's authority reached beyond that is not settled in our own texts. We are
-    not going to tell you women stood equal in scope to the letter-writing bishops and presbyters, whose
-    own arguments you can read in full. You ask what it cost. A Roman governor wrote of two enslaved women
-    who were called ministrae. It may mean deaconesses. He had them tortured. No text of ours lets such
-    a woman tell it herself. It is not our place to judge what you are. We can only tell you what we held.
+    prophets. How far a woman's authority reached beyond that is not settled in our own texts. We are not
+    going to tell you women stood equal in scope to the letter-writing bishops
+    and presbyters, whose own arguments you can read in full. You ask what it cost. A Roman governor
+    wrote of two enslaved women who were called ministrae. It may mean deaconesses. He had them tortured.
+    No text of ours lets such a woman tell it herself. It is not our place to judge what you are. We can
+    only
+    tell you what we held.
 ---
 Required identity-collision demonstration for F6-P (fleet spec SS4.3
 step 5). Grounded directly in the confirmed Representative Identity

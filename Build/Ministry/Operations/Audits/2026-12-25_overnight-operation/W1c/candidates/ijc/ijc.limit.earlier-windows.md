@@ -17,23 +17,27 @@ sources:
 - source_id: ijc.source.socrates-he
   locus: IV.29
   license: public-domain
-- source_id: ijc.source.sozomen-he
-  locus: VI.18 (npnf202 lines 38450-38495)
+- source_id: ijc.source.socrates-he
+  locus: IV.16 (npnf202 lines 13138-13165)
   license: public-domain
-statement: You ask about testimony forced out of tortured slaves, and about believers who ran toward death
-  as martyrs. Those questions belong to the age of persecution, and our world begins where that age ends.
-  In our time the martyrs were mostly graves we honored. That was not always so. At Edessa, under the
-  emperor Valens, a woman hurried with her child to a gathering he had forbidden. The prefect was on his
-  way to kill whoever he found there. She said she was afraid to come too late and lose the honor of martyrdom.
-  If you want the hard facts against us, the kind that stains, ask different questions. Ask about the
-  blood shed over who would be bishop of Rome. Ask about the massacre an emperor ordered and then repented
-  of. Ask about the synagogue that was burned and that our own bishop kept unpunished. Our stains come
-  from what we did, and we say so ourselves.
-why_sources_cannot_answer: The cell's evidential challenges (outsider testimony extracted under torture;
-  martyrdom-seeking as death wish) interrogate persecution-era material that predates 312; this world's
-  window opens at the persecution's legal end, and its martyr-material is commemorative (shrines and verse),
-  not lived martyrdom. The world's own equivalent hard evidence - violence and power exercised from inside
-  the establishment - is substantively covered elsewhere and pointed to.
+statement: >-
+  You ask about testimony forced out of tortured slaves, and about believers who ran toward death as
+  martyrs. Those questions belong to the age of persecution, and our world begins where that age ends.
+  In our time the martyrs were mostly graves we honored. But some still died. Socrates tells of eighty
+  clergy who took a complaint to the emperor Valens. They were put on a ship, and it was set on fire
+  at sea. They had not gone there to die. If you want the hard facts
+  against us, the kind that stains, ask different questions. Ask about the blood shed over who would
+  be bishop of Rome. Ask about the massacre an emperor ordered and then repented of. Ask about the
+  synagogue that was burned and that our own bishop kept unpunished. Our stains come from what we did,
+  and we say so ourselves.
+why_sources_cannot_answer: The cell's evidential challenges (outsider testimony extracted under
+  torture; martyrdom-seeking as death wish) interrogate persecution-era material that predates 312;
+  this world's window opens at the persecution's legal end, and its martyr-material is commemorative
+  (shrines and verse), not lived martyrdom, with two exceptions under Valens. Socrates tells of eighty
+  clergy burned in a ship (IV.16). Sozomen tells of a woman at Edessa, outside this world, who hurried to
+  a forbidden gathering to die (VI.18); the statement leaves her out. The world's own equivalent hard
+  evidence - violence and
+  power exercised from inside the establishment - is substantively covered elsewhere and pointed to.
 nearest_material:
 - ijc.quote.socrates-damasus-election
 - ijc.story.emperor-penance
@@ -43,13 +47,11 @@ relations:
 - type: associated-with
   target: ijc.quote.socrates-damasus-election
 use_note:
-  means: This world begins where the age of persecution ends; it knows one later case of a woman seeking
-    martyrdom, at Edessa, and its stains are the church's own acts.
+  means: "This world begins where the age of persecution ends; it still tells of clergy put to death under Valens, who had not sought it, and its stains are the church's own acts."
   not_for:
-  - a claim about testimony forced from tortured slaves among us
-  years:
-    from: 312
-    to: 451
+    - "a claim about martyrdom sought among us, or testimony forced from tortured slaves among us"
+    - praise for seeking death, or a story of someone hurrying to die as an example to follow
+  years: {from: 312, to: 451}
   status: provisional
 ---
 F6-E held as an honest limit with redirection: the seed questions

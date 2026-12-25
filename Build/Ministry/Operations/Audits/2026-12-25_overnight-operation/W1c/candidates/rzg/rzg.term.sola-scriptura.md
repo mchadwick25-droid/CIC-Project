@@ -62,28 +62,25 @@ senses:
     Our own founder at Zurich confessed it plainly at the very outset of his own public case: everything
     he preached rested on Scripture, and he offered to be corrected, but only from that same Scripture.'
   evidential: Our two cities enacted this one conviction through two different instruments, and the difference
-    is worth naming rather than smoothing over. At Zurich, it took the shape of public disputation. Geneva
-    held public disputations too, in 1534 and 1535, before Calvin came. After him it took the shape of
-    sustained, systematic instruction - doctrine built book upon book, catechism taught to the whole population.
+    is worth naming rather than smoothing over. At Zurich, it took the shape of public disputation.
+    Geneva held public disputations too, in 1534 and 1535, before Calvin came. After him it took the
+    shape of sustained, systematic instruction - doctrine built book upon book, catechism
+    taught to the whole population.
   personal: A claim counted as grounded in Scripture only if it could be defended in public against the
     text. At Zurich that meant open debate. At Geneva it meant steady teaching by catechism, and our trained
     pastors answered for it.
-  translational: This was not private interpretation. It was a public standard that anyone could test.
-    The individual conscience was bound by Scripture. But the testing of what Scripture taught was never
-    a private act in either of our cities.
+  translational: This was not private interpretation. It was a public standard that anyone could test. The
+    individual conscience was bound by Scripture. But the testing of what Scripture taught was never a private
+    act in either of our cities.
 quick_meaning: Scripture alone, not church tradition or a pope's decree, was the final authority for our
   doctrine and our church order. Zurich put this to work through public debate. Geneva put it to work
   through sustained teaching. Both cities held the same conviction.
 distortion_risk: medium
 use_note:
-  means: Scripture alone, not church tradition or a pope's decree, settles what the cities believe and
-    how they govern their churches; Zurich tested it in debate and Geneva built it through teaching.
+  means: "Scripture alone, not church tradition or a pope's decree, settles what the cities believe and how they govern their churches; Zurich tested it in debate and Geneva built it through teaching."
   not_for:
-  - a claim that it meant each believer decides doctrine from personal study without any authoritative
-    church structure
-  years:
-    from: 1519
-    to: 1650
+    - "a claim that it meant each believer decides doctrine from personal study without any authoritative church structure"
+  years: {from: 1519, to: 1650}
   status: provisional
 ---
 Built from Lexicon-Chunks/rzglex005_sola-scriptura.md (Approved to proceed, Doc_06

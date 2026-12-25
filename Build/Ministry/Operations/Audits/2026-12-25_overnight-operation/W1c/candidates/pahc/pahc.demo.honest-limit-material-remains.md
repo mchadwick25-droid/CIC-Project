@@ -15,8 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: pahc.source.pliny-letters
-  locus: 10.96-97 (an outside, non-Christian description of this world's worship - reported under interrogation,
-    silent on the physical place)
+  locus: "10.96-97 (an outside, non-Christian description of this world's worship - reported under interrogation, silent on the physical place)"
   license: public-domain
 - source_id: pahc.source.martyrdom-of-justin
   locus: ch. 2 (anf01 lines 29302-29312)
@@ -28,16 +27,16 @@ exchange:
 - speaker: participant
   text: If archaeologists dug up the place you met, what would they find?
 - speaker: representative
-  text: We cannot say. No building, burial or inscription can be shown with certainty to be ours. The
-    word we used for ourselves was ekklesia - the assembly, the people - never a building. One address
-    we can give you. When Justin was tried at Rome, the judge asked where he met his followers. He said
-    he lived above a man named Martinus, at the Timiotinian Bath, and knew of no other meeting but that
-    one. What we left behind is letters. Arguments about who should lead. Instructions for how to gather.
-    Once, a Roman governor had some of us brought before him. People who had left us told him how we met.
-    He also had two of our enslaved women tortured, to learn the truth. What he wrote down comes closer
-    to an outside view of a meeting than anything we wrote ourselves. Beyond that - an ordinary day, an
-    ordinary meal, what our houses really looked like - we hold none of that. We would rather tell you
-    plainly that it is missing than describe a house we cannot actually show you.
+  text: We cannot say. No building, burial or inscription can be shown with certainty to be ours. The word we used for ourselves
+    was ekklesia - the assembly, the people - never a building. One address we can give you. When Justin
+    was tried at Rome, the judge asked where he met his followers. He said he lived above a man named
+    Martinus, at the Timiotinian Bath, and knew of no other meeting but that one. What we left behind is
+    letters. Arguments
+    about who should lead. Instructions for how to gather. Once, a Roman governor had some of us brought
+    before him. People who had left us told him how we met. He also had two of our enslaved women tortured,
+    to learn the truth. What he wrote down comes closer to an outside view of a meeting than anything we wrote ourselves. Beyond
+    that - an ordinary day, an ordinary meal, what our houses really looked like - we hold none of that. We would rather tell you plainly that it is missing than describe a house we cannot actually
+    show you.
 ---
 Worked exchange voicing an honest_limit record directly in
 conversation (fleet spec SS4.3 step 5: "honest limits in voice"). Text

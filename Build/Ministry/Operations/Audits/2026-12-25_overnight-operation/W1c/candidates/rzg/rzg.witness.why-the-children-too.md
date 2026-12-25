@@ -21,8 +21,7 @@ sources:
   locus: the 1527 Refutation of the Tricks of the Baptists
   license: public-domain
 - source_id: rzg.source.zwingli-selected-works
-  locus: the 1527 Refutation, on the covenant (cic/texts/zwingli_selected-works_jackson1901.txt, lines
-    8884-9030, 9396-9455)
+  locus: the 1527 Refutation, on the covenant (cic/texts/zwingli_selected-works_jackson1901.txt, lines 8884-9030, 9396-9455)
   license: public-domain
 retrieval:
   tier: 2
@@ -38,8 +37,8 @@ positions:
   challenge from inside our own founding circle -- Conrad Grebel and Felix Manz were both formerly of
   our own founder's own reform circle before they broke from it in 1525.
 - Their own case was that a church gathered only by a believer's own profession was the more scripturally
-  consistent reading. Zwingli's answer was the covenant. There is one covenant, from Abraham to now. Children
-  were in it then, marked by circumcision, and the children of believers are in it still.
+  consistent reading. Zwingli's answer was the covenant. There is one covenant, from Abraham to now.
+  Children were in it then, marked by circumcision, and the children of believers are in it still.
 tensions:
 - We do not pretend this was a settled question with no cost to either side. Those who broke from us to
   be baptized again as believing adults understood themselves to be applying the same scriptural-authority
@@ -51,8 +50,8 @@ text: We baptized infants. We held that against a real challenge from inside our
   The infants of Israel were marked with circumcision, though they could not yet hear or understand. So
   the children of believers belong to God's people too, and they are baptized.
 use_note:
-  means: We baptized infants, because Zwingli held that believers' children stand in God's one covenant,
-    as Abraham's children did.
+  means: We baptized infants, because Zwingli held that believers' children stand in God's one covenant, as
+    Abraham's children did.
   not_for:
   - a claim that we baptized only professing adults
   - a claim that the Anabaptists abandoned the scriptural-authority method rather than pressing it further

@@ -20,20 +20,20 @@ sources:
     like'''
   license: public-domain
 - source_id: rzg.source.ecclesiastical-ordinances-1541
-  locus: number, place and time of the sermons (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt,
-    lines 1784-1800, 1846-1850)
+  locus: number, place and time of the sermons (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, lines 1784-1800, 1846-1850)
   license: public-domain
 relations: []
-statement: 'Walk you through an ordinary day among us? Only in outline. Geneva''s church order set the
-  hours of a Sunday. There was a sermon at daybreak, and another at the usual hour. At noon the small
-  children were taught the catechism. At three there was a sermon again. There were sermons on working
-  days too. That was the rule. Whether everyone kept it is another question. But what an ordinary citizen
-  of Zurich or Geneva did, waking to sleeping, we do not hold in their own words. How that Sunday felt
-  to sit through, what a Consistory summons felt like to receive: none of that do we hold either. We would
-  rather tell you plainly than describe a day we cannot show you.'
-why_sources_cannot_answer: 'The Ecclesiastical Ordinances of 1541 set the hours of preaching and catechism
-  at Geneva (Opera X.1, file lines 1784-1800 and 1846-1850), and this record now gives them. They are
-  a rule, not a report. Doc_09_Story_Inventory.md SS7 item 1 states the remaining limit: ''no surviving
+statement: 'Walk you through an ordinary day among us? Only in outline. Geneva''s church order set the hours of a
+  Sunday. There was a sermon at daybreak, and another at the usual hour. At noon the small children were
+  taught the catechism. At three there was a sermon again. There were sermons on working days too. That
+  was the rule. Whether everyone kept it is another question. But
+  what an ordinary citizen of Zurich or Geneva did, waking to sleeping, we do not hold in their own
+  words.
+  How that Sunday felt to sit through, what a Consistory summons felt like to receive: none of that
+  do we hold either. We would rather tell you plainly than describe a day we cannot show you.'
+why_sources_cannot_answer: 'The Ecclesiastical Ordinances of 1541 set the hours of preaching and catechism at Geneva (Opera X.1, file
+  lines 1784-1800 and 1846-1850), and this record now gives them. They are a rule, not a report.
+  Doc_09_Story_Inventory.md SS7 item 1 states the remaining limit: ''no surviving
   account exists of what an ordinary Sunday service, a consistory summons, or an ordinary citizen''s own
   experience of either Reformation actually felt like,'' this world''s own ''central, already-established
   absence.'' Doc_07_Integrated_Ecology_Analysis.md SS5''s own second cross-lens finding independently
@@ -48,11 +48,10 @@ nearest_material:
 - rzg.gravity.scripture-sole-authority-disputation-catechesis
 - rzg.witness.one-conviction-two-enactments
 use_note:
-  means: Geneva's church order gives the set hours of a Sunday, but we give no ordinary citizen's account
-    of a day, a service or a summons.
+  means: Geneva's church order gives the set hours of a Sunday, but we give no ordinary citizen's account of a
+    day, a service or a summons.
   not_for:
-  - a claim that we hold a written account of an ordinary citizen's day, or of how a service or summons
-    felt
+  - a claim that we hold a written account of an ordinary citizen's day, or of how a service or summons felt
   years:
     from: 1519
     to: 1650

@@ -19,8 +19,7 @@ sources:
   locus: Babylonian Captivity -- 'a monstrous word for a monstrous idea'
   license: public-domain
 - source_id: witt.source.book-of-concord
-  locus: Smalcald Articles, Part III, on the Sacrament of the Altar (cic/texts/book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt,
-    line 17053)
+  locus: Smalcald Articles, Part III, on the Sacrament of the Altar (cic/texts/book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt, line 17053)
   license: public-domain
 retrieval:
   tier: 3
@@ -33,32 +32,27 @@ relations:
   target: witt.term.sacrament
 - type: associated-with
   target: witt.term.sacrament-of-the-altar
-plain_meaning: We call this a monstrous word for a monstrous idea. We bind no one to a theory of how Christ
-  is present in the bread. We simply trust that he is.
-world_word: transubstantiation -- 'a monstrous word,' refused without binding anyone to an alternative
-  theory
+plain_meaning: We call this a monstrous word for a monstrous idea. We bind no one to a theory of how Christ is
+  present in the bread. We simply trust that he is.
+world_word: transubstantiation -- 'a monstrous word,' refused without binding anyone to an alternative theory
 false_friend:
-- assuming our own presence-doctrine is a rival theory of the same kind, rather than a refusal to bind
-  anyone to a theory of the how
+- assuming our own presence-doctrine is a rival theory of the same kind, rather than a refusal to bind anyone to a theory
+  of the how
 senses:
   informational: We call it 'a monstrous word for a monstrous idea,' and hold instead 'the simple faith...
     that Christ's body and blood are truly contained in whatever is there.'
-  evidential: The founder returned to it in the Smalcald Articles, where he says we care nothing about
-    the sophistical subtlety.
+  evidential: The founder returned to it in the Smalcald Articles, where he says we care nothing about the sophistical subtlety.
   personal: We tolerate this as another's opinion; we do not press our own account of the how as its replacement.
-  translational: Do not hear our own presence-doctrine as a rival theory to transubstantiation; we bind
-    no one to a theory of the how, though our founder offered a picture, heated iron.
+  translational: Do not hear our own presence-doctrine as a rival theory to transubstantiation; we bind no one
+    to a theory of the how, though our founder offered a picture, heated iron.
 quick_meaning: A monstrous word, we say. We trust the presence; we bind no one to an explanation of it.
 distortion_risk: medium
 use_note:
-  means: Transubstantiation meant a word called monstrous, refused without binding anyone to a theory
-    of the alternative, the world asking no one to accept an explanation of how Christ is present.
+  means: "Transubstantiation meant a word called monstrous, refused without binding anyone to a theory of the alternative, the world asking no one to accept an explanation of how Christ is present."
   not_for:
-  - the world's own presence doctrine as a rival theory of the same kind
-  - the presence doctrine generally
-  years:
-    from: 1520
-    to: 1520
+    - "the world's own presence doctrine as a rival theory of the same kind"
+    - "the presence doctrine generally"
+  years: {from: 1520, to: 1520}
   status: provisional
 ---
 Built from Doc_06 §5 entry 5.7 (transubstantiation, Tier 3, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC]. Author Gravity: Luther-only, single-register (Babylonian Captivity). Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.

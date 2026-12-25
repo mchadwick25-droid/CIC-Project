@@ -12,27 +12,23 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: Widely Accepted that the journey and its basic circumstances are genuine; Contested
-    on specific dating and authenticity - a serious minority position (Huebner, Lechner) holds these letters
-    may be mid-to-late 2nd century Roman pseudepigraphy rather than an authentic early Antiochene journey
-    at all. Carried forward at full strength, not smoothed - see pahc.contested.ignatius-dating.
+  divergence_note: "Widely Accepted that the journey and its basic circumstances are genuine; Contested on specific dating and authenticity - a serious minority position (Huebner, Lechner) holds these letters may be mid-to-late 2nd century Roman pseudepigraphy rather than an authentic early Antiochene journey at all. Carried forward at full strength, not smoothed - see pahc.contested.ignatius-dating."
 sources:
 - source_id: pahc.source.ignatius-letters
-  locus: Romans 4-5 ('food for wild beasts'; 'ten leopards'); passim (the journey, the delegations, the
-    seven letters)
+  locus: "Romans 4-5 ('food for wild beasts'; 'ten leopards'); passim (the journey, the delegations, the seven letters)"
   license: public-domain
 - source_id: pahc.source.polycarp-philippians
-  locus: 9 ('with whom also they suffered'); 13 (request for 'more certain information' about Ignatius)
+  locus: "9 ('with whom also they suffered'); 13 (request for 'more certain information' about Ignatius)"
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
-  - participant asks about martyrdom or facing death for faith
-  - participant asks how early leaders understood church authority
-  - participant wants a concrete example of the correspondence network in action
+  - "participant asks about martyrdom or facing death for faith"
+  - "participant asks how early leaders understood church authority"
+  - "participant wants a concrete example of the correspondence network in action"
   prefer_instead:
-  - participant is in acute personal crisis around death, dying, or grief
-  - encounter is too early-stage to responsibly hold the authenticity dispute
+  - "participant is in acute personal crisis around death, dying, or grief"
+  - "encounter is too early-stage to responsibly hold the authenticity dispute"
 relations:
 - type: associated-with
   target: pahc.gravity.translocal-network
@@ -45,11 +41,7 @@ relations:
 - type: associated-with
   target: pahc.gravity.liturgical-practice
 narrative_tier: 1
-narrative_tier_justification: 'Direct textual attestation: these are Ignatius''s own surviving letters,
-  not a later account about him. Named author, identifiable social location (bishop of a major see, in
-  Roman custody), datable horizon under the majority Trajanic reading (c. 107-117 CE). The minority pseudepigraphic/redated
-  positions are genuine and carried at full strength (pahc.contested.ignatius-dating), not erased by this
-  Tier 1 classification.'
+narrative_tier_justification: "Direct textual attestation: these are Ignatius's own surviving letters, not a later account about him. Named author, identifiable social location (bishop of a major see, in Roman custody), datable horizon under the majority Trajanic reading (c. 107-117 CE). The minority pseudepigraphic/redated positions are genuine and carried at full strength (pahc.contested.ignatius-dating), not erased by this Tier 1 classification."
 tellable_as: A condemned bishop is marched under guard toward death in Rome. On the way he writes seven
   letters. He urges unity around one bishop, and he sees his death as the finishing of his formation.
 text: 'In his letters, Ignatius, bishop of Antioch, records that he was condemned and sent under armed
@@ -67,32 +59,23 @@ text: 'In his letters, Ignatius, bishop of Antioch, records that he was condemne
   he thanks the church at Smyrna for welcoming his companions and for not being ashamed of his chains.
   This is a condemned man''s own account, written on the road. It tells what he believed his death would
   mean - and what he believed the churches receiving his letters needed to hear before it happened.'
-telling: |-
-  In the letters that carry his name, Ignatius, bishop of Antioch, says that he was condemned. He was sent under armed guard on the long road to Rome. There he expected to be thrown to the beasts in the arena. We cannot be sure he wrote them himself.
-
-  He says he was bound to ten leopards, by which he means his band of soldiers. They only grew worse, he says, when they were treated kindly. Churches came out to meet him along the way, and at Smyrna he was met by delegations from Ephesus, Magnesia and Tralles.
-
-  On the road he wrote at least seven letters, which we have. He urged each community to gather around one bishop and one eucharist. He pressed the point hard because that unity was still being argued over. He believed his coming death gave his words unusual weight.
-
-  He asked Polycarp, bishop of Smyrna, to write for him to the nearby churches. He thanked the church at Smyrna for welcoming his companions and for not being ashamed of his chains. He sent a letter ahead to the church at Rome, asking them not to step in to save his life. He called himself the wheat of God. He asked to be ground by the teeth of the wild beasts, so that he might be found the pure bread of Christ.
-absent_detail: The letters end before Ignatius reaches Rome. A later work, the Martyrdom of Ignatius,
-  tells of his death there. We do not tell it, because its age and its worth are doubted. Polycarp's own
-  letter to the Philippians speaks of Ignatius, alongside Zosimus and Rufus, as already 'in their due
-  place in the presence of the Lord, with whom also they suffered' (ch. 9) - implying his death had already
-  happened - while that same letter's ch. 13 asks for 'more certain information... respecting both Ignatius
-  himself, and those that were with him,' as if his fate were not yet known. We cannot resolve that tension.
-modern_contrast: |
-  A modern reader often hears a condemned man's eagerness to die as a death wish - a psychological warning sign, not a formation ideal. This world's own record frames it differently: Ignatius reads his own coming death as the completion of a life already given over, an argument he is actively making because the "one bishop" unity he urges was itself still contested, not a settled teaching he is simply restating.
+telling: "In the letters that carry his name, Ignatius, bishop of Antioch, says that he was condemned. He was sent under armed guard on the long road to Rome. There he expected to be thrown to the beasts in the arena. We cannot be sure he wrote them himself.\n\nHe says he was bound to ten leopards, by which he means his band of soldiers. They only grew worse, he says, when they were treated kindly. Churches came out to meet him along the way, and at Smyrna he was met by delegations from Ephesus, Magnesia and Tralles.\n\nOn the road he wrote at least seven letters, which we have. He urged each community to gather around one bishop and one eucharist. He pressed the point hard because that unity was still being argued over. He believed his coming death gave his words unusual weight.\n\nHe asked Polycarp, bishop of Smyrna, to write for him to the nearby churches. He thanked the church at Smyrna for welcoming his companions and for not being ashamed of his chains. He sent a letter ahead to the church at Rome, asking them not to step in to save his life. He called himself the wheat of God. He asked to be ground by the teeth of the wild beasts, so that he might be found the pure bread of Christ."
+absent_detail: "The letters end before Ignatius reaches Rome. A later work, the Martyrdom of Ignatius, tells of his death there. We do not tell it, because its age and its worth are doubted. Polycarp's own letter to the Philippians speaks of Ignatius, alongside Zosimus and Rufus, as already 'in their due place in the presence of the Lord, with whom also they suffered' (ch. 9) - implying his death had already happened - while that same letter's ch. 13 asks for 'more certain information... respecting both Ignatius himself, and those that were with him,' as if his fate were not yet known. We cannot resolve that tension."
+modern_contrast: >
+  A modern reader often hears a condemned man's eagerness to die as a
+  death wish - a psychological warning sign, not a formation ideal.
+  This world's own record frames it differently: Ignatius reads his own
+  coming death as the completion of a life already given over, an
+  argument he is actively making because the "one bishop" unity he
+  urges was itself still contested, not a settled teaching he is simply
+  restating.
 use_note:
-  means: A condemned bishop marched under armed guard toward Rome writes seven letters urging one-bishop
-    unity and reading his coming death as the completion of his formation.
+  means: "A condemned bishop marched under armed guard toward Rome writes seven letters urging one-bishop unity and reading his coming death as the completion of his formation."
   not_for:
-  - a death wish or psychological warning sign
-  - one-bishop unity as a settled teaching he merely restates
-  - an account of his arrival or execution in Rome
-  years:
-    from: 107
-    to: 117
+    - "a death wish or psychological warning sign"
+    - "one-bishop unity as a settled teaching he merely restates"
+    - "an account of his arrival or execution in Rome"
+  years: {from: 107, to: 117}
   status: provisional
 ---
 Re-derived from the approved Doc_09 Story 001 (World-Builds/01-Post-

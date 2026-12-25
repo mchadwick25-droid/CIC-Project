@@ -33,27 +33,26 @@ retrieval:
 claim_guards:
 - must not say that Calvin passed the sentence; the city's Council did
 - must not say that Calvin opposed the sentence of death; he asked only for a less cruel form of it
-relations:
-- type: associated-with
-  target: rzg.witness.defending-the-anabaptist-suppression
+relations: []
 narrative_tier: 1
 narrative_tier_justification: Calvin's own letters, written while the case was open, tell his part. The
   Council's register gives the sentence of 27 October 1553.
 tellable_as: In 1553 Geneva burned a man for his teaching on the Trinity. Calvin had him arrested and
   wanted him to die.
 text: Michael Servetus was a Spanish doctor who wrote against the church's teaching on the Trinity. He
-  had written to Calvin for years. In February 1546 Calvin told his friend Farel that if Servetus came
-  to Geneva, he would never let him leave alive, if his own word counted for anything. In August 1553
-  Servetus came to Geneva. Calvin had him recognized and arrested. He did not hide it, he wrote; he thought
-  it his duty to stop this man's teaching from spreading. He hoped for a sentence of death, and he wanted
-  the punishment made less cruel. The Council asked the other Swiss churches. All of them condemned the
-  teaching, and Calvin wrote that Zurich's ministers were the most vehement of all. The Council sentenced
-  Servetus to be burned. Calvin and his colleagues asked for another way of death, and the Council would
-  not change it. Servetus was burned at Champel on 27 October 1553.
+  wrote to Calvin and sent him a long manuscript. In February 1546 Calvin told his friend Farel that if
+  Servetus came to Geneva, he would never let him leave alive, if his own word counted for anything. In
+  August 1553 Servetus came to Geneva. He was recognized, and at Calvin's urging he was put in prison.
+  Calvin did not hide it, he wrote; he thought it his duty to stop this man's teaching from spreading.
+  He hoped for a sentence of death, and he wanted the punishment made less cruel. The Council asked the
+  other Swiss churches. All of them condemned the teaching, and Calvin wrote that Zurich's ministers were
+  the most vehement of all. The Council sentenced Servetus to be burned. Calvin and his colleagues asked
+  for another way of death, and the Council would not change it. Servetus was burned at Champel on 27
+  October 1553.
 telling: |-
-  Michael Servetus was a Spanish doctor who wrote against the church's teaching on the Trinity. He had written to Calvin for years. In February 1546 Calvin told his friend Farel that if Servetus came to Geneva, he would never let him leave alive, if his own word counted for anything.
+  Michael Servetus was a Spanish doctor who wrote against the church's teaching on the Trinity. He wrote to Calvin and sent him a long manuscript. In February 1546 Calvin told his friend Farel that if Servetus came to Geneva, he would never let him leave alive, if his own word counted for anything.
 
-  In August 1553 Servetus came to Geneva. Calvin had him recognized and arrested. He did not hide it, he wrote. He thought it his duty to stop this man's teaching from spreading. He hoped for a sentence of death, and he wanted the punishment made less cruel.
+  In August 1553 Servetus came to Geneva. He was recognized, and at Calvin's urging he was put in prison. Calvin did not hide it, he wrote. He thought it his duty to stop this man's teaching from spreading. He hoped for a sentence of death, and he wanted the punishment made less cruel.
 
   The Council asked the other Swiss churches what they thought. All of them condemned the teaching. Calvin wrote that Zurich's ministers were the most vehement of all.
 

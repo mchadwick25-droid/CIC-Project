@@ -12,36 +12,26 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: contested
   formation_confidence: Contested
-  divergence_note: Contested on dating (c. 155-156 traditional vs. Eusebius's Chronicon 167 CE) and on
-    whether this reflects a single-layer account (chs. 20-22 are widely regarded as later redactional
-    additions) - see pahc.contested.martyrdom-polycarp-dating. Inferential-Thin for specific narrated
-    details shaped by hagiographic and martyrological convention; the formation ideal the text conveys
-    is the evidence, not the staged details as historical reporting.
+  divergence_note: "Contested on dating (c. 155-156 traditional vs. Eusebius's Chronicon 167 CE) and on whether this reflects a single-layer account (chs. 20-22 are widely regarded as later redactional additions) - see pahc.contested.martyrdom-polycarp-dating. Inferential-Thin for specific narrated details shaped by hagiographic and martyrological convention; the formation ideal the text conveys is the evidence, not the staged details as historical reporting."
 sources:
 - source_id: pahc.source.martyrdom-polycarp
-  locus: 6, 9, 12, 15-16, 18
+  locus: "6, 9, 12, 15-16, 18"
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
-  - participant asks what a formed life looks like when tested to its limit
-  - participant asks about martyrdom as an ideal within this tradition
+  - "participant asks what a formed life looks like when tested to its limit"
+  - "participant asks about martyrdom as an ideal within this tradition"
   prefer_instead:
-  - participant needs this presented as verified historical reporting of specific events
-  - participant is in a state where martyrdom content requires particular pastoral caution
+  - "participant needs this presented as verified historical reporting of specific events"
+  - "participant is in a state where martyrdom content requires particular pastoral caution"
 relations:
 - type: associated-with
   target: pahc.gravity.martyrdom-meaning
 - type: associated-with
   target: pahc.story.quintus-recantation
 narrative_tier: 3
-narrative_tier_justification: This world's clearest Tier 3 case. Attributed to a specific figure and moment
-  - Polycarp's arrest and death - and transmitted by the receiving community, framed within its own text
-  as a letter from Smyrna to Philomelium, rather than direct documentation by Polycarp himself or a contemporaneous
-  outside witness. Shaped throughout by recognizable hagiographic and martyrological convention (the theatrically
-  staged arrest and death, the dies natalis framing, the bone-collection scene at ch. 18 explicitly echoing
-  relic-veneration language). The text's own concluding chapters (20-22) are independently regarded as
-  later additions - not smoothed over here.
+narrative_tier_justification: "This world's clearest Tier 3 case. Attributed to a specific figure and moment - Polycarp's arrest and death - and transmitted by the receiving community, framed within its own text as a letter from Smyrna to Philomelium, rather than direct documentation by Polycarp himself or a contemporaneous outside witness. Shaped throughout by recognizable hagiographic and martyrological convention (the theatrically staged arrest and death, the dies natalis framing, the bone-collection scene at ch. 18 explicitly echoing relic-veneration language). The text's own concluding chapters (20-22) are independently regarded as later additions - not smoothed over here."
 tellable_as: The church at Smyrna remembers its aged bishop Polycarp refusing to curse Christ before the
   crowd. He was burned, then finished with a dagger. Afterward the church hoped to gather each year at
   the place where his bones were laid.
@@ -62,31 +52,23 @@ text: 'This is how the tradition remembers Polycarp. It is what the community th
   finished the course, and to prepare those still to walk it. This is the tradition''s own witness to
   what it believed formation could produce, told in the style the tradition used to honor its martyrs.
   No outside account survives to check it.'
-telling: |-
-  This is how the church at Smyrna remembered Polycarp, its aged bishop, in a letter to the church at Philomelium. It is told in the style our tradition used to honor its martyrs, and we hold no outside account to check it against.
-
-  His community urged Polycarp to hide, and he withdrew for a time, until someone in his own household gave him away under torture. Before the proconsul he was pressed to swear by Caesar's fortune, curse Christ and be spared. Polycarp answered that he had served Christ for eighty-six years, and Christ had never done him any wrong. How then, he asked, could he blaspheme his King and his Savior?
-
-  The crowd first cried out for a lion, but the official in charge said it was not lawful, because the wild-beast shows were already over. So they cried out that he should be burned alive. When the fire was lit, the account says it formed an arch around him, like the sail of a ship filled by the wind. An executioner was sent to finish him with a dagger, and the account says so much blood came out that it put out the fire.
-
-  Afterward the community gathered his bones, which they held more precious than the finest jewels, and laid them in a fitting place. There they hoped to gather each year, as they were able, to keep the day of his martyrdom. They would remember those who had finished the course and prepare those still to walk it.
-absent_detail: The letter also blames the Jews of Smyrna, saying they helped to gather the wood and stirred
-  up the crowd. This telling leaves that out, because it is one church's charge against its neighbors
-  and nothing else supports it. We hold no independent, contemporaneous outside account of Polycarp's
-  death to check this community's own memory against - Rome has no account of comparable weight, and we
-  will not invent one.
-modern_contrast: |
-  A modern reader often hears the bone-collection and annual gathering as medieval-style relic veneration, and the fire/dove details as documented fact. This world's own record frames it differently: this is the tradition's own hagiographic memory (Tier 3), shaped by convention rather than transcript, and the bone-gathering is an early, much simpler instance of a practice - not yet the developed relic cult later centuries built from it.
+telling: "This is how the church at Smyrna remembered Polycarp, its aged bishop, in a letter to the church at Philomelium. It is told in the style our tradition used to honor its martyrs, and we hold no outside account to check it against.\n\nHis community urged Polycarp to hide, and he withdrew for a time, until someone in his own household gave him away under torture. Before the proconsul he was pressed to swear by Caesar's fortune, curse Christ and be spared. Polycarp answered that he had served Christ for eighty-six years, and Christ had never done him any wrong. How then, he asked, could he blaspheme his King and his Savior?\n\nThe crowd first cried out for a lion, but the official in charge said it was not lawful, because the wild-beast shows were already over. So they cried out that he should be burned alive. When the fire was lit, the account says it formed an arch around him, like the sail of a ship filled by the wind. An executioner was sent to finish him with a dagger, and the account says so much blood came out that it put out the fire.\n\nAfterward the community gathered his bones, which they held more precious than the finest jewels, and laid them in a fitting place. There they hoped to gather each year, as they were able, to keep the day of his martyrdom. They would remember those who had finished the course and prepare those still to walk it."
+absent_detail: "The letter also blames the Jews of Smyrna, saying they helped to gather the wood and stirred up strife over his body. This telling leaves that out, because it is one church's charge against its neighbors and nothing else we hold supports it. We hold no independent, contemporaneous outside account of Polycarp's death to check this community's own memory against - Rome has no account of comparable weight, and we will not invent one."
+modern_contrast: >
+  A modern reader often hears the bone-collection and annual gathering
+  as medieval-style relic veneration, and the fire/dove details as
+  documented fact. This world's own record frames it differently: this
+  is the tradition's own hagiographic memory (Tier 3), shaped by
+  convention rather than transcript, and the bone-gathering is an early,
+  much simpler instance of a practice - not yet the developed relic
+  cult later centuries built from it.
 use_note:
-  means: The church at Smyrna remembers Polycarp refusing to curse Christ, his burning, and its hope to
-    gather each year at the place where his bones were laid.
+  means: "The church at Smyrna remembers Polycarp refusing to curse Christ, his burning, and its hope to gather each year at the place where his bones were laid."
   not_for:
-  - a cult of relics
-  - the fire and dove details as plain fact
-  - an independent outside account of his death
-  years:
-    from: 155
-    to: 156
+    - "a cult of relics"
+    - "the fire and dove details as plain fact"
+    - "an independent outside account of his death"
+  years: {from: 155, to: 156}
   status: provisional
 ---
 Re-derived from the approved Doc_09 Story 008. Every quotation checked

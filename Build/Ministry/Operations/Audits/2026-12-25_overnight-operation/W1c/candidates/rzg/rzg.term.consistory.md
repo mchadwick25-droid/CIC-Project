@@ -19,8 +19,7 @@ sources:
   locus: lines 10503-10504 and IV.3.8 (lines 2831-2832)
   license: public-domain
 - source_id: rzg.source.ecclesiastical-ordinances-1541
-  locus: the third order, of elders (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt,
-    lines 1945-1976)
+  locus: the third order, of elders (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, lines 1945-1976)
   license: public-domain
 retrieval:
   tier: 1
@@ -53,33 +52,29 @@ senses:
   informational: Doctrine rightly taught still leaves open whether a professed believer's own daily conduct
     answers to what has been professed. At Geneva, someone had to ask that question directly - not the
     magistrate, whose office is for the body and its property, but a body of pastors and lay elders together,
-    seniors who joined the pastors in pronouncing censures and exercising discipline. The elders were
-    drawn from the city's three councils, so the Consistory was never wholly apart from the city's government.
+    seniors who joined the pastors in pronouncing censures and exercising
+    discipline. The elders were drawn from the city's three councils, so the Consistory was never wholly
+    apart from the city's government.
   evidential: 'This body, established under the 1541 Ecclesiastical Ordinances, is what made our own church
     government presbyterian rather than purely clerical: laypeople, not only ordained ministers, hold
     real disciplinary standing in it. The council itself tried, at points, to claim the authority to judge
     who might come to the Lord''s own table - and we did not yield that judgment, because a discipline
     answerable to shifting civic politics is no discipline at all.'
   personal: We did not fight for this independence to gain power. We judged that a discipline that bent
-    with the council's mood was no real discipline. The fight was substantially won in our favor only
-    by 1555, fourteen years after Calvin's recall in 1541.
-  translational: We cannot yet describe how the Consistory worked from day to day. We can tell you one
-    case, Philibert Berthelier's, as Calvin told it. It reached the Council, and it does not show what
-    an ordinary summons was like.
+    with the council's mood was no real discipline. The fight was substantially won in our favor only by
+    1555, fourteen years after Calvin's recall in 1541.
+  translational: We cannot yet describe how the Consistory worked from day to day. We can tell you one case, Philibert
+    Berthelier's, as Calvin told it. It reached the Council, and it does not show what an ordinary
+    summons was like.
 quick_meaning: Geneva's own body of pastors and lay elders. It held our whole population's daily conduct
-  to account. We can state the general doctrine plainly. We cannot yet supply our own day-to-day case
-  history.
+  to account. We can state the general doctrine plainly. We cannot yet supply our own day-to-day case history.
 distortion_risk: high
 use_note:
-  means: At Geneva the Consistory is a body of pastors and lay elders that holds the whole population's
-    daily conduct to account, while Zurich's council governs church and city directly.
+  means: "At Geneva the Consistory is a body of pastors and lay elders that holds the whole population's daily conduct to account, while Zurich's council governs church and city directly."
   not_for:
-  - a claim that the Consistory was a harsh surveillance body that summoned households and enforced conformity
-    street by street
-  - a claim that Zurich had an equivalent body to Geneva's Consistory
-  years:
-    from: 1541
-    to: 1650
+    - "a claim that the Consistory was a harsh surveillance body that summoned households and enforced conformity street by street"
+    - "a claim that Zurich had an equivalent body to Geneva's Consistory"
+  years: {from: 1541, to: 1650}
   status: provisional
 ---
 Built from Lexicon-Chunks/rzglex012_consistory.md (Approved to proceed, Doc_06

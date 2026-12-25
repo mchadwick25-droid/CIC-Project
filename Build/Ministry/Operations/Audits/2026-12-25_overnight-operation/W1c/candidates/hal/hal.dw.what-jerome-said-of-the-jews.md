@@ -38,8 +38,8 @@ positions:
 - Jerome openly defended learning Hebrew from Jewish teachers
 - in the same letter he wrote of the Jews as a people with contempt
 tensions:
-- he needed Jewish learning for his life's work and despised the people who gave it
-- some of this was written to answer critics, and we cannot measure how much of it was for show
+- he needed Jewish learning for his life's work and wrote with contempt of the people who gave it
+- he wrote the harshest of this while answering critics who blamed him for a Jewish teacher
 relations: []
 use_note:
   means: Jerome learned Hebrew from Jewish teachers and defended it, and in the same letter he wrote of
@@ -52,4 +52,6 @@ use_note:
     from: 384
     to: 400
   status: provisional
+claim_guards:
+- must not repeat Jerome's words against the Jews as true or as this world's counsel
 ---
