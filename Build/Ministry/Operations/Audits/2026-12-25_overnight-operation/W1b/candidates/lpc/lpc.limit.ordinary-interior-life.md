@@ -25,6 +25,9 @@ sources:
 - source_id: lpc.source.cyprian-epistles
   locus: 'Epistle XX (Celerinus to Lucian), section 2: "weeping day and night, have spent the days in tears, in sackcloth, and ashes" -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30569-30590'
   license: public-domain
+- source_id: lpc.source.augustine-general-correspondence
+  locus: 'Letter XLVI, Publicola, a layman and landowner, to Augustine, asking about oaths, crops, wells, baths and food touched by pagan rites -- cic/texts/npnf101_augustine-confessions-letters.xml, lines 28861-28960'
+  license: public-domain
 - source_id: lpc.core.latin-pastoral-congregational-christianity
   locus: 'this world''s own thin_topics field: ''No source anywhere in this world''s own vendored corpus
     is authored by an ordinary lay believer writing about ordinary congregational life as such'''

@@ -939,3 +939,143 @@ rec('don/honest_limit/don.limit.womens-own-voice.md',
  ("We have neither woman''s own words. Everything we know of either of them,", "We have neither woman''s own words. One woman does speak in the acts of the martyrs of 304. The church had not yet split then, and both sides later claimed them. Her name was Victoria. Her brother told the proconsul she was out of her mind. \"My mind is my own,\" she said. \"I have never changed.\" She would not go home with him. Her brothers, she said, were those who keep God''s commands. Everything we know of Lucilla and the other woman,"),
  ("but a woman''s own voice, in her own words, is attested nowhere in this world''s vendored record.", "but neither woman''s own voice is attested. The answers of Victoria, in the Acts of Saturninus, are the nearest thing to a woman''s own words; the acts come down in a form the Donatists kept, and whose they first were is disputed."),
  sources=[VIC])
+
+# ---------------------------------------------------------------- fifth batch: gallic, lpc and don groups 2 and 3
+P33G='cic/texts/augustine_epistulae-maurist-order-lat_migne-pl33.txt'
+E56='gallic.source.augustine-letters-221-226-absence'
+rec('gallic/term/gallic.term.combat-athlete.md',
+ ('challenged him to single combat" - an athlete who fights "not with his own strength, but with the grace of God alone."',
+  'challenged him to single combat." Chaeremon\'s point is that Job truly fought. Had he gone out "not with his own strength, but solely with the protection of God\'s grace," the devil could have said the victory was not his. Yet grace was not "altogether wanting to him" either.'),
+ ("gluttony first, by an athlete who never wins alone.", "gluttony first, by an athlete who truly fights and never without God's help."),
+ sources=[('gallic.source.cassian-conferences-part-ii', f"XIII.14, Job's combat: the clause on fighting \"solely with the protection of God's grace\" is a case Chaeremon supposes and sets aside -- {G}, lines 38251-38285")])
+rec('gallic/term/gallic.term.possessed-exorcism.md',
+ ("and his daily ministry - done without touch or words, until the demon named itself.",
+  "and part of his work as bishop. One friend says he did it by prayer, touching no one. The Life also tells of a boy he freed by laying his hand on him."),
+ ("prayed on the ground in sackcloth and ashes, and questioned the demons, who confessed their crimes and \"revealed their names, too, of their own accord.\"",
+  "and prayed on the ground in sackcloth and ashes. \"Without any question being addressed to them,\" the demons confessed their crimes and \"revealed their names, too, of their own accord.\" The Life does not always match this. There Martin frees the servant of Tetradius by \"laying his hand upon the boy.\""),
+ ("and his daily work, done in silence and sackcloth.", "and part of his work as bishop, done mostly by prayer in sackcloth."),
+ ("Martin's first church office and daily work, done in silence, which Cassian warns monks not to seek.", "Martin's first church office and part of his work as bishop, which Cassian warns monks not to boast of."),
+ sources=[('gallic.source.sulpitius-vita-martini', f'ch. XVII, the servant of Tetradius: "Martin, then, laying his hand upon the boy, cast the evil spirit out of him" -- {G}, lines 1431-1450')])
+rec('gallic/force/gallic.force.power-displayed-disowned.md',
+ ("When he cast out demons, he did it face-down in sackcloth, the door bolted, without touching or scolding anyone (Dial. III.6).",
+  "When he cast out demons in the church, Gallus says, he did it face-down in sackcloth, the door bolted, without touching or scolding anyone (Dial. III.6). In the Life he also frees a boy by laying a hand on him (Vita XVII)."))
+rec('gallic/term/gallic.term.massilians.md',
+ ("What a hostile outsider called the monks and clergy of Marseilles who held that grace and effort work together. Never a name we used of ourselves.",
+  "A later heading's name for the monks and clergy of Marseilles who held that grace and effort work together. It comes from letters their critics wrote. Never a name we used of ourselves."),
+ ("The word belongs to the reporters:", "The word comes from the reporters:"),
+ ('so that Prosper called them "the remnants of the Pelagians" - a hostile phrase, and a geographical one that by its own letters does not reach Lerins, let alone Tours.',
+  'where Prosper found them. He wrote to Augustine of "many of the servants of Christ who live in the city of Marseilles." He praised their lives, and he also saw in them "remnants" of the Pelagian error. Hilary, writing with him, said the same things were being aired at Marseilles "and in some other places in Gaul." Neither says a word of Tours.'),
+ ("The label is attested only in Augustine's chapter heading (Praed. ch. 2, context only) and in the editors' apparatus (Warfield, Gibson, Heurtley). No ancient text of ours uses it. Prosper's letter itself is unvendored.",
+  "The noun stands only in a chapter heading to Augustine's treatise (Praed. ch. 2, context only) and in the editors' apparatus (Warfield, Gibson, Heurtley). Behind it are two letters of 428/429 that are in the Library in Latin. Prosper (Ep. 225.2, 225.7) writes of servants of Christ \"qui in Massiliensi urbe consistunt\" and of \"pelagianae pravitatis reliquiis\". Hilary (Ep. 226.2) writes of what is aired \"Massiliae, vel aliis etiam locis in Gallia\". No text by the brethren themselves uses the name."),
+ sources=[(E56, f"Epp. 225.2, 225.7 and 226.2, read in Latin -- {P33G}, lines 73512-73513, 73756-73757 and 73858-73859 (OCR corrected)")],
+ note="The English of the two letters is this record's own rendering from a rough Latin scan and needs a second Latin reader.")
+rec('gallic/term/gallic.term.perseverance.md',
+ ("which is context only; Hilary's own letter is unvendored.", "which is context only. Hilary's own letter (Ep. 226.4) is in the Library in Latin and says the same."),
+ sources=[(E56, f"Ep. 226.4, Hilary's own words on perseverance -- {P33G}, lines 73984-73996")])
+rec('gallic/force/gallic.force.transmission-in-ending.md',
+ ("The letters that reported the Marseilles teaching to Augustine were left out of the first NPNF volume of Augustine, under its stated policy.",
+  "The letters that reported the Marseilles teaching to Augustine were left out of the first NPNF volume of Augustine, under its stated policy. They survive in Latin among Augustine's own letters."),
+ ("They include the reports on Marseilles in the reporters' own words, and the Lérins writers in their own words. They include the body of Faustus's treatise and the Commonitory's second book.",
+  "They include the Commonitory's second book. Other works were never lost, only left untranslated in those editions: the two reports on Marseilles, the Lérins writers' own Latin, and the body of Faustus's treatise."),
+ ("women's own voices, the ordinary Gallic Christian, worship at Marmoutier, and daily life at Lérins.",
+  "women's own voices, the ordinary Gallic Christian, and worship at Marmoutier. Daily life at Lérins is thin but not silent. Hilary's sermon tells of a church and dwellings built, of monks from many nations, and of Honoratus watching who was sad, cold or sick."),
+ sources=[(E56, f"Epp. 225 and 226 are extant in Latin -- {P33G}, lines 73480-74010")])
+rec('gallic/force/gallic.force.contest-over-antiquity.md',
+ ("Prosper's Ep. 225, unvendored - its 'they defend their obstinacy by antiquity' reaching this build only as Heurtley's Latin quotation",
+  f"Prosper's Ep. 225.3, read in Latin: 'obstinationem suam vetustate defendunt' -- {P33G}, lines 73600-73604"))
+rec('gallic/term/gallic.term.council-synod.md',
+ ("At Tours, the assembly of bishops that handed heretics to the sword, and that Martin never entered again.",
+  "At Tours, the place where bishops judged heretics and then let the case pass to an emperor. After Trier, Martin never entered one again."),
+ ("At Saragossa the Priscillianists were condemned in their absence; the affair ended at Trier with an emperor's sword.",
+  "At Saragossa the Priscillianists were condemned in their absence. At Bordeaux Priscillian himself appealed to the emperor. Sulpitius blames the bishops there for allowing it. They \"should not have transferred to the emperor a cause\" that was theirs to judge. Two bishops followed as accusers, and the affair ended at Trier with an emperor's sword."),
+ ("For Martin, the assembly that handed heretics to the sword, and which he never attended again.",
+  "For Martin, bishops who had let an emperor judge heretics. After Trier he never went to one again."),
+ ("(the assembly of bishops that handed the Priscillianists to the sword;", "(the bishops who let Priscillian's appeal go to the emperor, and the accusers who pressed it;"),
+ sources=[('gallic.source.sulpitius-sacred-history', f'II.49-50, the synod at Bordeaux: Priscillian "appealed to the emperor," and "that was permitted to be done through the want of resolution on the part of our friends" -- {G}, lines 11615-11640')])
+rec('gallic/term/gallic.term.antichrist.md',
+ ("From the false Christs in Spain and the East, Martin infers \"that the coming of Antichrist is at hand;", "From the false Christs in Spain and the East, Sulpitius himself infers \"that the coming of Antichrist is at hand;"),
+ ("Asked about the end, \"he said to us", "Asked about the end, Martin \"said to us"),
+ ("reached the years of boyhood. Now, this is the eighth year", "reached the years of boyhood ... Now, this is the eighth year"),
+ ("Martin gave a dated, near-term calculation - \"this is the eighth year\" -", "Martin said Antichrist was already a boy, and Gallus counted the years since - \"this is the eighth year\" -"))
+rec('gallic/term/gallic.term.apostolic-see-pope.md',
+ ("Sulpitius's one reference calls Liberius \"bishop of the city of Rome,\" one bishop among those the Arians exiled.",
+  "Sulpitius does not use the title \"Pope.\" He calls Liberius \"bishop of the city of Rome,\" one of the bishops exiled in the Arian conflict. When he tells how Priscillian went to Rome and then to Milan, he calls Damasus and Ambrose \"the two bishops, who were at that time possessed of the highest authority\" (Sacred History II.48)."),
+ ("Leontius (Marseilles)", "Leontius (see uncertain, possibly Fréjus)"),
+ sources=[('gallic.source.sulpitius-sacred-history', f'II.48, Damasus and Ambrose -- {G}, lines 11544-11568')])
+rec('gallic/term/gallic.term.elder-senior-abbot.md',
+ ("No Gallic superior is called Abbot in what was read.", "So one Gallic superior is called abbot, by a writer at Marseilles about 495. Cassian, Sulpitius and Vincent give no Gallic superior the title."),
+ ("is the honorific of an Egyptian father, never applied in what survives to a Gallic superior;", "is the honorific of an Egyptian father, and he gives it to no Gallic superior (Gennadius later calls Faustus abbot at Lerins);"),
+ ("is Cassian's Egyptian usage, never applied in what survives to a Gallic superior", "is Cassian's Egyptian usage, which Cassian never applies to a Gallic superior"))
+rec('gallic/term/gallic.term.bagaudae.md',
+ ('and "the very lifeblood of widows and orphans is not drained by the leading men of their states" alone but by the whole apparatus beneath them.',
+  'and he asks what place there is "where the very lifeblood of widows and orphans is not drained by the leading men of their states." He means that there is none.'),
+ ('"the very lifeblood of widows and orphans is not drained by the leading men of their states";', '"what place is there ... where the very lifeblood of widows and orphans is not drained by the leading men of their states";'))
+rec('gallic/term/gallic.term.humility.md', ("or even of his thoughts from his senior,\"", "or even of his thoughts from his superior,\""))
+rec('gallic/term/gallic.term.sackcloth-and-ashes.md', ("abstains from meat and drink.\"", "abstains from food and drink.\""))
+rec('gallic/term/gallic.term.obedience.md', ("at once snatched him up and carried him in his arms to the river's bank,\"", "at once snatched up the child as quickly as possible, and carried him in his arms to the river's bank,\""))
+rec('gallic/term/gallic.term.monk-solitary.md', ("could be \"regarded as a monk,\"", "could be \"regarded not so much as being a soldier as a monk,\""))
+rec('gallic/term/gallic.term.anchorite-hermit.md', ("For no one of them ... like Martin, ruled over deaths of all kinds.\"", "For no one of them, like your friend, or rather our friend, Martin, ruled over deaths of all kinds.\""))
+rec('gallic/term/gallic.term.soldier-of-christ.md', ("what he has left, \"the tempests of secular warfare,\"", "what he has left, the \"tempests of secular warfare,\""))
+rec('gallic/term/gallic.term.the-devil-demons.md', ("one acknowledged that he was Jupiter, another Mercury", "one acknowledged that he was Jupiter, and another that he was Mercury"))
+rec('gallic/term/gallic.term.monk-bishop.md', ("\"escorted under guard,\"", "taken to the city \"under a kind of guard,\""))
+
+lc='lpc/world_core/lpc.core.latin-pastoral-congregational-christianity.md'
+PUB=('lpc.source.augustine-general-correspondence', f'Letter XLVI, Publicola, a layman and landowner, to Augustine, asking about oaths, crops, wells, baths and food touched by pagan rites -- {L}, lines 28861-28960')
+rec(lc,
+ ("First, by his own later account,\\ \\ he held an early opinion against any coercion.", "First he was against any coercion. He said so at the time, in Letters\\\n  \\ 23 and 34, and again in his later account."),
+ ("What remains true is this. No writing of ours is by an ordinary lay believer about ordinary congregational life as such.",
+  "One more layman writes to Augustine. Publicola owned land, and his scruples were daily ones. May a Christian use crops guarded by a man who swore by false gods? May he eat meat if he is not sure where it came from? He wanted a bishop's answer to each.\n\n\n  What remains true is this. No writing of ours is by an ordinary lay believer about ordinary congregational life as such."),
+ ("What we have is about a specific crisis, one that drew a bishop's attention, and so we have it.", "What we have was sent to a bishop or drew a bishop's attention, and so we have it."),
+ ("No writing of ours is by an ordinary lay believer about ordinary congregational life as such, rather than about a specific crisis that drew a bishop's own attention.",
+  "No writing of ours is by an ordinary lay believer about ordinary congregational life as such. The nearest is Letter 46, where the landowner Publicola asks Augustine about oaths, crops and food."),
+ sources=[PUB])
+more('lpc/honest_limit/lpc.limit.ordinary-interior-life.md', sources=[PUB])
+rec('lpc/term/lpc.term.compel-them-to-come-in.md',
+ ("an early opinion, by later account, against any coercion at all;", "an early opinion against any coercion at all, stated at the time in Letters 23 and 34 and again in a later account;"),
+ sources=[('lpc.source.augustine-donatist-correspondence', f'Letters XXIII.7 and XXXIV, the earlier opinion stated at the time -- {L}, lines 24472-24483 and 26179-26188')])
+PELD="Pelagius''s own letter to Demetrias is in the Library in Latin, and Augustine quotes other sentences of his, including one that condemns anyone who says grace is not needed for every act"
+rec('lpc/term/lpc.term.grace.md',
+ ("No Pelagian first-person answer survives in our own record.", PELD+"; neither is carried in this term."),
+ ("No Pelagian first-person answer survives in our own Native record.", PELD.replace("''","'")+"."),
+ sources=[('lpc.source.augustine-anti-pelagian-corpus' if (ROOT/'records/lpc/source/lpc.source.augustine-anti-pelagian-corpus.md').exists() else 'lpc.source.augustine-general-correspondence', f'Pelagius quoted on grace as needed "for every act of our lives" -- {P5}, lines 10648-10661')])
+
+rec('don/term/don.term.schisma.md',
+ ("Both African hierarchies hold the same Trinitarian and Christological confession, so neither can call the other heretical; schism is the available charge, and it is made in both directions.",
+  "Both African hierarchies hold the same Trinitarian and Christological confession, so schism is the natural charge, and it is made in both directions. Their rivals went further. Petilian complains that they \"call us by the false title of heretics.\" Augustine answers that \"dissension and division\" make them so."),
+ sources=[('don.source.augustine-answer-to-petilian', f'II.96.218-219, "you call us by the false title of heretics" and the reply -- {D}, lines 17831-17833')])
+PENO=('don.source.optatus-against-the-donatists', f'II.24-26, penance laid on boys, old men, married women and virgins who came over, for a year, a month or a day -- {OP}, lines 1233-1319')
+PENI='sources:\n  - {source_id: %s, locus: "%s"}\n  - {source_id: don.dw.walking-to-' % PENO
+rec('don/demonstration/don.demo.someone-like-me.md',
+ ("At our font, it was never the comer's record that was examined. It was the giver's.", "At our font, the question that decided a baptism was never the comer's record. It was the giver's."),
+ ("The question we asked was whose hand was going into the water with you. We did not ask you for an account of yourself first.",
+  "The question we asked was whose hand was going into the water with you.\n\n\n    You might have been asked for more than that. Optatus, who wrote against us, says our bishops laid penance on people who had been with the other side: boys, old men, married women. One served a year of it, he says, another a month, another hardly a day."),
+ ("The washing was not a hurdle you cleared to earn a place with us. It was the entry itself.", "The washing was the entry itself."),
+ ("actually did: it washed people without asking them to account for themselves first, and it took back men it had cursed in the harshest words it owned.",
+  "actually did: it washed people whom others called baptized already, and it took back men it had cursed in the harshest words it owned."),
+ ("sources: - {source_id: don.dw.walking-to-", PENI))
+rec('don/demonstration/don.demo.came-to-believe.md',
+ ("We did not examine the person coming. We examined the hand.", "What made a baptism true, for us, was not the person coming. It was the hand."),
+ ("sources: - {source_id: don.dw.walking-to-", PENI))
+rec('don/force/don.force.caecilianist-victory-selects-survivors.md',
+ ("It includes Tyconius's Liber Regularum, the Passio Marculi, the Passio Isaac et Maximiani, and the commemorative sermon.",
+  "It includes Tyconius's Liber Regularum, the Passio Marculi, the Passio Isaac et Maximiani, and the commemorative sermon. There is also a long letter by the Donatist bishops. They read it out at Carthage in 411 to argue their own case."),
+ sources=[JAN], note=JANN)
+rec('don/honest_limit/don.limit.no-ordinary-day-survives.md',
+ ("We know both of them only from our opponents' pages, written to blame them for a split.",
+  "We know both of them only from our opponents' pages, written to blame them for a split. One woman does speak, in the acts of the martyrs of 304, from before the split. Her name was Victoria. \"My mind is my own,\" she told the proconsul. \"I have never changed.\""),
+ sources=[VIC])
+rec('gallic/force/gallic.force.synodal-commission.md',
+ ("fitly and wholesomely joins to it the obedience of labor's servant.", "fitly and wholesomely joins to it the obedience of its servant, labor."),
+ ("who joins to it the obedience of labor's servant'", "who joins to it the obedience of its servant, labor'"),
+ note="Faustus calls grace the patron and labor the attendant who never leaves its side (lines 3569-3576). The English is this record's own rendering from rough OCR and needs a second Latin reader.")
+rec('don/force/don.force.transmission-caecilianist-victory.md',
+ ("It is the commemorative sermon.", "It is the commemorative sermon. It is also a long letter by the Donatist bishops. They read it out at Carthage in 411 to argue their own case."),
+ sources=[JAN], note=JANN)
+rec('gallic/voice_craft/gallic.voice.craft.md',
+ ("No text of ours tells the island's day-to-day. None of us", "Of the island's day-to-day we have two short pictures, Hilary's and Eucherius's, both written to praise. None of us"),
+ ("The island's day was never told. We hold no woman's word from women's houses. The rustics converted in crowds never speak.",
+  "The island's day is told only in glimpses, by men who loved it. We hold no woman's word from women's houses. The rustics speak only a line or two, as Sulpitius tells it."),
+ ("Of the island we have the serpents that gave way before its founder, his departure to a see, and Vincent's rule.",
+  "Of the island we have the serpents that gave way before its founder, his departure to a see, and Vincent's rule. Hilary adds the church and dwellings built there, the monks from many nations, and Honoratus watching who was sad, cold or sick. Eucherius adds old men in separate cells."),
+ ("None of us set down what an ordinary day on the island contained, and those rustics never speak in our writings.",
+  "None of us set down the order of a whole day on the island. Those rustics speak only a line or two in our writings, as Sulpitius tells it."))

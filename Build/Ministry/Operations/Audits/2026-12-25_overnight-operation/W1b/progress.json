@@ -1,35 +1,59 @@
 {
  "workstream": "W1b",
- "updated_utc": "2026-12-25T06:07Z",
+ "updated_utc": "2026-12-25T06:41Z",
  "done": [
   "screening of 412 claim records",
-  "reading of the claim records in lpc, don and gallic (gallic terms: plain meaning and personal sense only for most)",
-  "43 findings",
-  "40 candidate records",
-  "29 examined-correct entries",
+  "source opened for 411 of 412",
+  "155 findings (154 in the 412, one on gallic.voice.craft)",
+  "153 candidate records",
+  "261 examined-correct entries (3 of them concern a sound claim in a record that also has a finding)",
   "gate comparison and quotation check"
  ],
  "in_progress": [],
  "remaining": [
-  "source checks for the 345 records whose sources were not opened",
-  "candidates for don.demo.undiscovered-traditor, gallic.voice.craft, gallic.force.transmission-in-ending and gallic.gravity records that repeat a corrected claim",
-  "a second Latin reading of W1b-001",
-  "the literature for W1b-031 and W1b-032"
+  "independent review of every finding (none done in this workstream)",
+  "second Latin reading of W1b-001 and of the renderings listed in validation.md",
+  "the modern literature for W1b-031 (lpc.figure.pontius)"
  ],
  "blockers": [],
  "counts": {
   "screened": 412,
   "examined": 412,
-  "source_opened_records": 67,
-  "source_verified": 1,
-  "candidate_prepared": 40,
+  "source_opened_records": 411,
   "independently_checked": 0,
-  "unresolved": 2,
+  "candidate_prepared": 153,
+  "source_verified": 1,
+  "unresolved": 1,
   "not_examined": 0,
-  "findings": 43,
-  "blocking": 10,
-  "major": 22,
-  "minor": 11
+  "findings": 155,
+  "blocking": 25,
+  "major": 78,
+  "minor": 52,
+  "root_faults": 72,
+  "per_world": {
+   "lpc": {
+    "records": 103,
+    "source_opened": 102,
+    "correct": 81,
+    "faulty": 21,
+    "unresolved": 1,
+    "root_faults": 15
+   },
+   "don": {
+    "records": 153,
+    "source_opened": 153,
+    "correct": 55,
+    "faulty": 98,
+    "root_faults": 42
+   },
+   "gallic": {
+    "records": 156,
+    "source_opened": 156,
+    "correct": 122,
+    "faulty": 34,
+    "root_faults": 15
+   }
+  }
  },
  "paths": [
   "screening.csv",

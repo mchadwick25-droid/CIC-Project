@@ -1,42 +1,117 @@
 
-== lpc: 12 candidates; findings baseline 56, candidate 68
-  [status-ready] new 12, cleared 0
+== lpc: 21 candidates; findings baseline 56, candidate 76
+  [status-ready] new 20, cleared 0
      + lpc.contested.compel-coercion-development: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.contested.grace-pelagius-characterization: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.core.latin-pastoral-congregational-christianity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.demo.compel-three-phase: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.force.donatist-schism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.force.plague-of-cyprian: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.gravity.collegial-communion-preserved: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.gravity.preaching-and-catechesis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.limit.411-gesta-unread: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.limit.apostolic-origin-undefended: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.limit.ordinary-interior-life: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.limit.rural-punic-berber-life: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.limit.the-lapsed-own-account: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.limit.the-outsiders-own-view: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.term.compel-them-to-come-in: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.term.grace: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.witness.blamed-for-the-worlds-troubles: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.witness.infants-and-the-sin-of-another: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.witness.the-pattern-we-are-modelled-on: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.witness.tradition-tested-by-apostolic-warrant: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
 
-== don: 18 candidates; findings baseline 239, candidate 251
-  [readability] new 0, cleared 4
-  [status-ready] new 16, cleared 0
+== don: 98 candidates; findings baseline 239, candidate 302
+  [readability] new 2, cleared 18
+     + don.force.caecilianist-victory-selects-survivors: description scores FRE 48.9, below the floor of 60
+     + don.core.donatism: formation_logic scores FRE 51.2, below the floor of 60
+  [status-ready] new 79, cleared 0
+     + don.contested.bishop-count-411-conference: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.church-of-the-martyrs: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.contested.circumcellion-agonistici: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.ministerial-purity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.parallel-hierarchy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.rebaptism-boundary: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.refusal-against-recourse: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.refusal-of-imperial-legitimacy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.contested.rigor-against-reception: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.core.donatism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.demo.born-again: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.came-to-believe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.death-wish: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.did-the-empire-change-you: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.demo.never-settled: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.power-against-dissenters: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.woman-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.becoming-one-of-us: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.forgiving-a-man-and-trusting-a-hand: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.how-we-read-and-heard: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.hypocrites-and-those-who-left: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.not-a-death-wish: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.older-than-the-schism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.room-for-dissent: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.silver-and-the-goods-of-the-poor: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.the-emperor-and-the-church: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.the-line-we-actually-drew: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.the-test-we-took-from-the-text: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.the-word-catholic-and-no-door-today: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.two-churches-in-one-town: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.walking-to-one-font: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.washed-for-the-first-time: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.what-belonging-cost: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.what-we-argued-among-ourselves: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.what-we-never-settled: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.dw.who-decides-a-disputed-case: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.written-by-our-opponents: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.axido-and-fasir: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.constantine: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.isaac: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.lucilla: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.macrobius: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.maximian-of-cebarsussi: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.maximianus-martyr: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.figure.silvanus-of-cirta: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.force.conference-of-411-verdict: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.force.cyprianic-rigorist-inheritance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.force.maximianist-fracture: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.force.oscillating-imperial-policy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.force.sustained-purity-and-rebaptism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.ministerial-purity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.parallel-hierarchy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.rebaptism-boundary: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.refusal-against-recourse: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.refusal-of-imperial-legitimacy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.rigor-against-reception: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.limit.doubt-and-reception: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.limit.fate-of-those-who-end-their-own-lives: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.limit.no-ordinary-day-survives: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.limit.questions-we-never-argued: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.acta-purgationis-felicis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.story.bagai-reconciliation: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.story.council-of-cirta: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.gesta-apud-zenophilum: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.lucilla-affair: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.macrobius-letter: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.catholicus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.concilium: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.episcopus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.martyr-martyrdom: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.pars-donati: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.persecutio: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.primas: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.rebaptism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.term.reception-without-reordination: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.refusal-of-imperial-legitimacy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.schisma: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.witness.refusal-and-recourse: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
 
-== gallic: 10 candidates; findings baseline 172, candidate 180
-  [readability] new 0, cleared 2
-  [status-ready] new 10, cleared 0
+== gallic: 34 candidates; findings baseline 172, candidate 200
+  [readability] new 0, cleared 3
+  [status-ready] new 31, cleared 0
+     + gallic.contested.beginning-of-good-will: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.contested.who-holds-antiquity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.core.gallic: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.demo.record-thinnest: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
@@ -44,6 +119,25 @@
      + gallic.dw.laughed-at-and-reported: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.dw.one-person-two-substances: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.force.africa-and-rome-pressure: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.force.contest-over-antiquity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.force.power-displayed-disowned: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.limit.only-on-paper: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.story.honoratus-and-the-island: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.anchorite-hermit: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.antichrist: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.apostolic-see-pope: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.combat-athlete: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.council-synod: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.elder-senior-abbot: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + gallic.term.heathen-rustics: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.humility: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.massilians: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.monk-bishop: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.monk-solitary: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.obedience: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.perseverance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.possessed-exorcism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.sackcloth-and-ashes: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.soldier-of-christ: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.the-devil-demons: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.voice.craft: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic

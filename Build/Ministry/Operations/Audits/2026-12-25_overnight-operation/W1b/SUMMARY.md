@@ -1,31 +1,35 @@
 # W1b summary: lpc, don, gallic
 
-Proposed work for Mark's review. Nothing here is approved, and no live record was changed.
+Proposed work for Mark's review. Nothing here is approved, no independent reviewer has checked it yet, and no live record was changed.
 
-I read all 412 claim records in the three worlds and opened a cited source for 67 of them. That gave 43 findings: 10 blocking, 22 major and 11 minor. Sixteen of the 43 are the same fault repeated in a related record. There are 40 candidate records, and 29 checks that found the record right.
+I checked 411 of the 412 claim records in these three worlds against a cited source. One is unresolved (`lpc.figure.pontius`): its question turns on a modern literature I did not open.
 
-| World | Status | Claim records | Screened | Examined | Source opened | Defects | Candidates |
-|---|---|---|---|---|---|---|---|
-| lpc | built, not public | 103 | 103 | 103 | 28 | 13 | 12 |
-| don | admitted, public | 153 | 153 | 153 | 24 | 19 | 18 |
-| gallic | admitted, public | 156 | 156 | 156 | 15 | 11 | 10 |
+| World | Records | Source opened | Correct | Faulty | Faulty, blocking or major | Root faults |
+|---|---|---|---|---|---|---|
+| lpc | 103 | 102 | 81 | 21 (21%) | 14 (14%) | 15 |
+| don | 153 | 153 | 55 | 98 (64%) | 73 (48%) | 42 |
+| gallic | 156 | 156 | 122 | 34 (22%) | 15 (10%) | 15 |
 
-## The main pattern
-Quotations are sound. The weak point is the sentence that says "we have nothing on this". Most of the serious findings are of that kind, and the Library contradicts them.
+"Faulty" means at least one claim needs a change, so a record with one wrong clause counts. A root fault is counted once, however many records repeat it. There are 155 findings in all: 154 from these records, plus the gallic voice instructions (W1b-155), which were outside the 412. There are 153 candidates.
+
+## What the numbers mean
+- **Don is high because its records come in twins and chains.** 42 root faults became 98 faulty records. Eleven records repeat one mistake about who appealed to the emperor at Arles, and nine repeat one about the council of Bagai.
+- **The commonest root fault, 28 of 72, is a false "we have nothing on this".** The Library holds the evidence. Quotations are mostly sound. The exceptions are eight gallic terms whose quoted words were altered (W1b-145 to 152) and the reversed one below.
 
 ## Most serious first
-1. **Gallic: life on the island of Lerins** (W1b-025 to 028). The voice says it has nothing. Hilary's sermon, which the world already cites, describes it right after the passage used. The same sermon holds Hilary's first-person story of his turning to God, which the voice says nobody wrote (W1b-033).
-2. **Don: Bishop Adeodatus** (W1b-001). He charged that his people gave way through terror. The record has him boasting that they feared him. An earlier build review accepted the old reading, so this one needs a second Latin reader.
-3. **Don: the fate of the rival church** (W1b-002). The voice says no Donatist text speaks of it. Petilian says they ought to burn with the tares at the last judgment.
-4. **Don: the council of Cirta** (W1b-008, 009). The record calls the facts undisputed. The Donatists called the document false in 411. Five more records that build on it have candidates.
-5. **Lpc: the lapsed** (W1b-013). The voice cannot say why people gave way. Cyprian reports their pleas and their letters.
-6. **Lpc: what Jesus taught** (W1b-014). The voice says its church kept no account. Augustine wrote two books on the Sermon on the Mount.
-7. **Also major:** Donatists did baptize infants (W1b-003, 004). Letter 185's defense of force is described only as "a pastor's tone" (W1b-018). Augustine's own delayed baptism is missing (W1b-015).
+1. **Gallic, grace** (W1b-133). The record says Job fought "with the grace of God alone". Cassian raises that idea in order to reject it, so the world's teacher is made to say the reverse on its central question.
+2. **Gallic, life at Lerins** (W1b-025 to 028, 138, 155). The voice says it has nothing. Hilary's sermon, already cited, describes it. The voice's own instructions repeat the claim.
+3. **Don, the 411 letter** (W1b-089 to 093, 128, 154). The records say no written Donatist self-defence exists. The bishops' long letter stands in the acts of 411.
+4. **Don, rebaptism** (W1b-096 to 101). Tyconius reports a council of 270 Donatist bishops that let people in without it. The records call the practice constant.
+5. **Don, Bishop Adeodatus** (W1b-001). A complaint of terror is translated as a boast. This needs a second Latin reader.
+6. **Don, the fate of rivals** (W1b-002). The voice says no text speaks of it. Petilian does.
+7. **Lpc, the lapsed** (W1b-013), **what Jesus taught** (W1b-014) and **the outsiders' view** (W1b-081). All three are false silences.
+
+The other blocking findings, and every repeat, are in `findings.jsonl` (`severity`, `dependencies`).
 
 ## Limits
-- "Examined" means read with judgment, not checked at source. For 345 records no source was opened. For most of the 83 gallic terms I read the plain meaning and the personal sense, not every field.
-- Gallic had the fewest sources opened, so its low count is not a clean result.
-- Three Latin scans are poor (the 411 acts, Hilary, Eucherius). The English from them is mine. The Adeodatus reading should be checked against a page image.
-- Hilary's sermon was read closely to line 1260 and skimmed after that.
-- A few records that repeat a corrected claim still have no candidate. `progress.json` lists them.
-- Two findings (W1b-031, 032) are unresolved because I did not open the literature.
+- The depth varies. For the gallic terms I located each quotation, then read its passage and the record's sense. I searched for contrary evidence where a claim invited it, not for every sentence.
+- For lpc forces and gravities, whose own source lines are often placeholders (already in that world's gaps file), I supplied the lines myself.
+- English from poor Latin scans (the 411 acts, Hilary, Eucherius, Prosper, Faustus, Victoria's trial) is mine and needs a second Latin reader.
+- Modern scholarship in copyright was not opened.
+- Two candidates still miss the readability floor: `don.core.donatism` and `don.force.caecilianist-victory-selects-survivors`. See `validation.md`.
