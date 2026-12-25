@@ -121,4 +121,99 @@ SPECS = {
 'desert.demo.identity-collision-someone-like-me': {
   'edit': {'exchange': [("His struggle with his old habits was long and real, not erased in a moment. We also remember Paul", "His struggle with his old habits was long and real, not erased in a moment. You should know the other side too. Moses was a black man from Ethiopia, and more than once he was insulted for it in front of everyone, once by order of a bishop who wanted to test him. We tell that story to praise his patience, not to blame ourselves. We also remember Paul")]},
   'add_sources': [SY('sayings 55 and 477', '164 and 1028', 'the fathers test Moses with contempt for being Ethiopian')]},
+
+'desert.source.pachomian-rule-latin': {'new': {'id': 'desert.source.pachomian-rule-latin', 'world_id': 'desert-monasticism', 'record_type': 'source', 'schema_version': 2, 'status': 'draft', 'register': 'emic', 'canon_cells': [],
+  'confidence': {'citation_specificity': 'A', 'verification_state': 'verified-direct', 'evidentiary_weight': 'load-bearing', 'formation_confidence': 'Widely Accepted', 'divergence_note': "Three translation stages from the Coptic: Coptic, Greek, Jerome's Latin of 404."},
+  'sources': [], 'author': "The Pachomian federation, in the Latin of Jerome", 'work': "The Rule of Pachomius (Praecepta and companion collections), with the letters of Pachomius and Theodore",
+  'edition': "Patrologia Latina 23, ed. Migne (1883); vendored as cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt (Jerome's preface from file line 4300, the Rule from 4506, the companion collections 5655-7200)",
+  'citation': "The Rule of Pachomius, Jerome's Latin translation, PL 23 (1883)", 'kind': 'vendored', 'rights_status': 'public-domain',
+  'attribution_status': "Pachomian in origin, edited across transmission; Latin only, so any English is our own rendering", 'discovery_channel': 'found in the Library 2026-12-25 during the overnight check'}, 'body': "The fullest surviving form of the federation's own rule. The scan is poor in places; check wording against the page before quoting.\n"},
+
+'desert.dw.writings': {
+  'edit': {'text': [("Most of us did not study it in a school, argue over a text, or explain it line by line. We took it up a verse at a time, as counsel for whatever a person was actually struggling with that day.",
+      "In the houses of Pachomius everyone had to learn to read. Each man learned at least the Psalms and the New Testament. Palladius says some of our people knew the whole of Scripture by heart. But we did not read in order to win arguments. We took up a verse as counsel for whatever a person was actually struggling with that day."),
+     ("We lived inside a small number of verses, returned to again and again, until they had shaped how we saw everything else.", "Some of our elders did explain hard passages, and Cassian wrote down how they did it. Whether a man knew one verse or the whole book, he said the words over and over, until they had shaped how he saw everything else.")],
+   'positions': [("scripture used as direct, applied counsel for one person's one situation, not studied systematically", "scripture was used above all as counsel for one person in one situation. In the houses of Pachomius it was also learned by heart, by everyone"),
+     ("a small number of verses (Matthew 19:21 chief among them) carried disproportionate formative weight", "a few verses, Matthew 19:21 chief among them, carried great weight. Many of us knew whole books by heart")]},
+  'add_sources': [S('pachomian-rule-latin', "Precepts CXXXIX-CXL (file lines 5632-5647: everyone learns letters, and at the least the New Testament and the Psalter)"), S(HL, 'XI, XVIII, XXXII, XXXVII and LVIII (vendored lines 251, 319, 405, 439, 559: whole Scriptures learned by heart)'), S(CO, 'XIV (Abbot Nesteros on spiritual knowledge)')],
+  'note': {'means': "This witness says desert monks held the common Scriptures, learned them by heart, in Pachomius's houses as a rule, and used single verses as applied counsel and as weapons against tempting thoughts."}},
+
+'desert.demo.center-how-we-know': {
+  'edit': {'exchange': [("Most of us did not study it in a school or argue over a text line by line. We took it up a verse at a time, as counsel for whatever a person was actually struggling with that day.",
+      "In the houses of Pachomius everyone had to learn to read. Each man learned at least the Psalms and the New Testament. Palladius says some of our people knew the whole of Scripture by heart. But we did not read in order to win arguments. We took up a verse as counsel for whatever a person was actually struggling with that day."),
+     ("Even there, it stayed applied - answering a struggle, not explaining a passage. We lived inside a small number of verses, returned to again and again, until they had shaped how we saw everything else. That is what we have to give you: an account of a few verses, taken seriously.",
+      "We said the words over and over, at work and at prayer, until they had shaped how we saw everything else. That is what we have to give you: the common Scriptures, learned by heart and taken seriously.")]},
+  'add_sources': [S('pachomian-rule-latin', 'Precepts CXXXIX-CXL (file lines 5632-5647)'), S(HL, 'XI, XVIII and XXXII (vendored lines 251, 319 and 405)')]},
+
+'desert.gravity.scriptural-engagement': {
+  'edit': {'description': [("It holds across every part of this world, though what we have is thinner for the Pachomian federation.", "It holds across every part of this world. The houses of Pachomius had more than this: by rule everyone learned to read, and learned at least the Psalms and the New Testament.")]},
+  'add_sources': [S('pachomian-rule-latin', 'Precepts CXXXIX-CXL (file lines 5632-5647)'), S(HL, 'XXXII.12 (vendored line 405)')]},
+
+'desert.term.koinonia': {
+  'edit': {'senses': [("The Rule survives complete only in Jerome's Latin translation; no English of it can be quoted here directly. What can be told directly are the reports of it - Palladius's and Sozomen's rule summaries, both wrapped in the angel-tablet legend - alongside modern scholarship on the Latin.",
+     "The Rule survives complete in Jerome's Latin translation, which the Library holds. Its preface describes houses of about forty brothers under a housemaster, thirty or forty houses to a monastery, and stewards and weekly servers. An English version of a shorter Ethiopic form can be quoted. Palladius and Sozomen summarize the rule from outside.")]},
+  'add_sources': [S('pachomian-rule-latin', "Jerome's preface 2 (file lines 4386-4397)")]},
+
+'desert.term.apotage': {
+  'edit': {'senses': [("For the Pachomian rule-form, this specific condition rests on modern scholarship on the Latin Rule tradition - itself two stages removed from the Coptic, through a Greek intermediary before Jerome's Latin - not on Palladius's or Sozomen's own reports, which give the community's tablet-rule and its three-year probation but not this condition by name.",
+     "For the Pachomian houses the condition stands in the Rule itself, in Jerome's Latin: the newcomer waits some days outside the door and is asked whether he can renounce his parents and despise his own property. Cassian adds that the houses would not take a newcomer's money at all, even for good use.")]},
+  'add_sources': [S('pachomian-rule-latin', 'Precept XLIX (file lines 4898-4915)'), S('cassian-institutes', 'IV.3-4 (npnf211 lines 18566-18633)')]},
+
+'desert.force.authority-tension-ongoing': {
+  'edit': {'description': [("We know the offices as the tradition hands them down.", "The Rule itself names them. Jerome put it into Latin, and he tells how they worked.")]},
+  'add_sources': [S('pachomian-rule-latin', "Jerome's preface 2 and Precept I (file lines 4388-4402 and 4527-4536)")]},
+
+'desert.core.desert': {
+  'edit': {'thinness': [("We do not know whether those who lived this life read the biblical wilderness-and-exile pattern into it. And we have no single preserved scene that shows a person facing personal and institutional authority head on. That tension shows only in the structure and is never acted out.",
+      "Some of us did see the prophets of the wilderness in this life. Antony said a hermit should look at the life of Elijah as in a mirror. Whether many of us read Israel's wilderness and exile into it, we cannot say. The tension between personal and official authority shows mostly in the structure. One scene acts it out: Macarius of Alexandria came in disguise to the house of Pachomius and fasted so hard that the brothers revolted against their superior.")],
+   'thin_topics': [("We do not say whether the biblical pattern of wilderness and exile was read into this life by those who lived it.", "Antony held up Elijah as the hermit's mirror, and Abbot Piamun said the hermits imitated John, Elijah and Elisha. Whether Israel's own wilderness and exile was read into this life is told less clearly."),
+      ("The tension between personal and institutional authority shows in how we were organized, but no single preserved scene dramatizes it.", "The tension between personal and institutional authority shows mostly in how we were organized. Palladius tells one scene of it: Macarius of Alexandria in disguise at Tabennisi, out-fasting the brothers until they revolted against Pachomius.")]},
+  'add_sources': [S('athanasius-vita-antonii', "7 (npnf204 lines 31440-31450: 'from the life of the great Elias the hermit ought to see his own as in a mirror')"), S(CO, 'XVIII.6 (npnf211 lines 42570-42580)'), S(HL, 'XVIII.12-16 (vendored line 309)')]},
+
+'desert.story.virgin-who-hid-athanasius': {
+  'edit': {'absent_detail': [("Athanasius' own writings do not mention it, nor does any other writing.", "Athanasius' own writings do not mention it. Sozomen, writing later, tells the same story and may have it from Palladius.")]},
+  'add_sources': [S('sozomen-historia-ecclesiastica', 'V.6 (npnf202 lines 35621-35670)')],
+  'note': {'means': "Palladius reports that an unnamed Alexandrian virgin hid Athanasius from his enemies; Sozomen repeats the story later, and Athanasius himself never mentions it."}},
+
+'desert.story.kellia-day': {
+  'edit': {'absent_detail': [("No passage we have supports a general note about spare or limited meals, so none is given.", "Meals are left out of this telling, though they are told elsewhere: Cassian's Abbot Moses gives two small loaves a day as the elders' measure, and Palladius says Evagrius, at Kellia, ate a pound of bread a day.")]},
+  'add_sources': [S(CO, 'II.19 (npnf211 lines 27986-27994: two biscuits, scarcely a pound)'), S(HL, "XXXVIII.10 (vendored line 459: 'he used to eat a pound of bread, and in three months a pint of oil')")]},
+
+'desert.force.economic-embeddedness-ongoing': {
+  'edit': {'description': [("This is the force whose felt side we can speak of least confidently. Our own accounts, Athanasius and the sayings, stress total withdrawal and do not, in their own words, dwell on these ties. Whether that silence was a choice of how to speak, what people really felt, or only what was kept, we cannot say.",
+      "The sayings speak of it plainly, and in passing. Agathon goes to the city to sell his handiwork. Brothers hire themselves out to bring in a harvest. Two others go to market, and one of them falls into sin there. So the market was a place of need and of danger. But no one among us stopped to say what these ties meant, beside all our talk of leaving the world.")],
+   'manifestations': [("the near-total silence of this world's own preserved literary voice on this same economic entanglement", "the sayings' many passing scenes of markets, harvests and wages, told without comment on what they meant for withdrawal")]},
+  'add_sources': [SY('sayings 194, 394, 416 and 422', '452, 858, 902 and 914', 'work for hire at harvest, selling in the market and the city')]},
+
+'desert.force.oral-to-written-shift': {
+  'edit': {'description': [("That occasion-bound character meant our teaching, by its own logic, did not make an archive. Nothing in how we taught provided for keeping it.",
+      "It was not made to be kept in a book. Yet some of us began to keep it, even while we lived. Evagrius ended one of his books with sayings of the monks who had gone before him, because, he said, there was much in them to learn from. After that, others gathered more.")]},
+  'add_sources': [S('evagrius-praktikos', "91-100 ('Sayings of Holy Monks')", 'CC BY 4.0')]},
+
+'desert.dw.councils': {
+  'edit': {'text': [("We were not the ones who sat in council and decided what the church would hold. That happened elsewhere, among the bishops.", "As monks, we did not sit in council. The bishops did that, and they ruled on what the church would hold. Yet some of us were made bishops. Athanasius names them when he writes to Dracontius, a monk who did not want the office. He tells him he is not the only one chosen from among the monks.")],
+    'positions': [("desert participants did not sit in council or cast a vote", "monks did not sit in council as monks. But some of us were made bishops, and the bishops did sit there")]},
+  'add_sources': [S('athanasius-letter-to-dracontius', "7 (npnf204 lines 69524-69535: 'you are not the only one who has been elected from among monks')")],
+  'note': {'means': "This witness says monks did not sit in councils as monks, though some were made bishops, and that bishops summoned Antony to Alexandria to denounce the Arians.",
+     'not_for': ["a claim that desert monks voted in councils as monks", "routine monastic doctrinal authority, generalized from Antony's one summoned visit", "the Vita's portrait of Antony's anti-Arian stance as uncontested history"]}},
+
+'desert.gravity.withdrawal': {
+  'edit': {'description': [("how the three patterns differ, and why our writings say so little of our common prayer.", "and how the three patterns differ.")]}},
+
+'desert.term.apatheia': {
+  'edit': {'senses': [("no English of them can be quoted here directly, though his works are named and described by the historian Socrates, who quotes some of his sentences.", "his Praktikos can be quoted here in English, and its prologue and chapters 2, 64 and 81 speak of apatheia directly.")]}},
+
+'desert.source.athanasius-letter-to-dracontius': {'new': {'id': 'desert.source.athanasius-letter-to-dracontius', 'world_id': 'desert-monasticism', 'record_type': 'source', 'schema_version': 2, 'status': 'draft', 'register': 'emic', 'canon_cells': [],
+  'confidence': {'citation_specificity': 'A', 'verification_state': 'verified-direct', 'evidentiary_weight': 'corroborating', 'formation_confidence': 'Documented', 'divergence_note': None},
+  'sources': [], 'author': 'Athanasius of Alexandria', 'work': 'Letter to Dracontius (about 354-355)', 'edition': 'NPNF series 2 vol. 4, ed. Robertson (1892), Personal Letter 49, vendored as cic/texts/npnf204_athanasius-select-works-letters.xml (from about line 69400)',
+  'citation': 'Athanasius, Letter 49, to Dracontius, NPNF ser. 2 vol. 4 (1892)', 'kind': 'vendored', 'rights_status': 'public-domain', 'attribution_status': 'attributed; a bishop urging a monk to accept office', 'discovery_channel': 'already in the Library; opened 2026-12-25'}, 'body': "The bishop answers monks who told Dracontius to refuse the office, and names monks who accepted it.\n"},
+
+'desert.source.palladius-dialogue-chrysostom': {'new': {'id': 'desert.source.palladius-dialogue-chrysostom', 'world_id': 'desert-monasticism', 'record_type': 'source', 'schema_version': 2, 'status': 'draft', 'register': 'emic', 'canon_cells': [],
+  'confidence': {'citation_specificity': 'A', 'verification_state': 'verified-direct', 'evidentiary_weight': 'load-bearing', 'formation_confidence': 'Widely Accepted', 'divergence_note': None},
+  'sources': [], 'author': 'Palladius, once a monk at Kellia (the authorship is the translator\'s argued identification)', 'work': 'Dialogue concerning the Life of Chrysostom (about 408)', 'edition': 'trans. Herbert Moore (SPCK, 1921), vendored as cic/texts/palladius_dialogue-life-of-chrysostom_moore1921.txt',
+  'citation': 'Palladius, The Dialogue concerning the Life of Chrysostom, trans. Herbert Moore (1921)', 'kind': 'vendored', 'rights_status': 'public-domain', 'attribution_status': 'attributed; a partisan of Chrysostom and an enemy of Theophilus', 'discovery_channel': 'already in the Library, mapped to other worlds; opened 2026-12-25'}, 'body': "Tells the raid on Nitria from the monks' side, by a writer who had lived nine years at Kellia.\n"},
+
+'desert.force.origenist-controversy': {
+  'edit': {'description': [("We have no first-hand account from anyone in the semi-anchoritic strand of how they lived through this break.", "One account comes from very near. Palladius had lived nine years at Kellia. He tells how the bishop came to Nitria by night with soldiers and a drunken crowd. They burned the cells of three leaders, with all their books. Three hundred monks fled to Palestine. He was no neutral witness, for he was the bishop's enemy.")]},
+  'add_sources': [S('palladius-dialogue-chrysostom', 'VII (vendored lines 4245-4400)')]},
 }

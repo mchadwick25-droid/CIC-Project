@@ -1,32 +1,53 @@
 {
- "candidates": 17,
+ "candidates": 35,
  "baseline_findings": 77,
- "overlay_findings": 92,
+ "overlay_findings": 101,
  "diff": {
   "readability": {
    "new": [],
    "gone": [
-    "desert.dw.marriage-ending: positions[1] scores FK grade 10.3, above the ceiling of 10"
+    "desert.dw.councils: positions[0] scores FK grade 13.9, above the ceiling of 10",
+    "desert.dw.councils: positions[0] scores FRE 25.4, below the floor of 60",
+    "desert.dw.marriage-ending: positions[1] scores FK grade 10.3, above the ceiling of 10",
+    "desert.dw.writings: positions[1] scores FK grade 13.5, above the ceiling of 10",
+    "desert.dw.writings: positions[1] scores FRE 23.4, below the floor of 60",
+    "desert.dw.writings: positions[3] scores FK grade 11.3, above the ceiling of 10",
+    "desert.dw.writings: positions[3] scores FRE 37.5, below the floor of 60"
    ]
   },
   "status-ready": {
    "new": [
+    "desert.core.desert: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.demo.center-coming-to-belief: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.demo.center-how-we-know: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.demo.honest-limit-scripture-difficulty: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.demo.identity-collision-divorce: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.demo.identity-collision-someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.demo.identity-collision-womens-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.demo.lament-suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.dw.apostolic: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.dw.councils: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.dw.judgment-and-resurrection: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.dw.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.dw.melitian-power: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.dw.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.dw.writings: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.force.authority-tension-ongoing: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.force.economic-embeddedness-ongoing: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.force.oral-to-written-shift: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.force.origenist-controversy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.gravity.scriptural-engagement: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.gravity.withdrawal: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.doubt-and-doctrine: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.f2-scripture-detail: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.original-sin-eucharist-faith: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.outsiders-condemned: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
-    "desert.limit.tithe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+    "desert.limit.tithe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.story.kellia-day: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.story.virgin-who-hid-athanasius: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.term.apatheia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.term.apotage: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.term.koinonia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
    ],
    "gone": []
   }

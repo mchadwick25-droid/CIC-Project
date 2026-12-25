@@ -1,0 +1,57 @@
+desert.dw.god	correct	npnf204_athanasius-select-works-letters.xml	32925-32936	
+desert.dw.grace-and-effort	correct	npnf211_sulpitius-severus-vincent-lerins-cassian.xml	38396, 38524, 38572-38590	
+desert.dw.never-settled	correct	palladius_lausiac-history_clarke1918.txt	309, 405	
+desert.dw.strangest	correct	npnf204_athanasius-select-works-letters.xml	31555-31570	
+desert.dw.only-true-religion	correct	npnf204_athanasius-select-works-letters.xml	32983-33160	
+desert.dw.born-again	correct	palladius_lausiac-history_clarke1918.txt	495	
+desert.dw.death-wish	correct	npnf204_athanasius-select-works-letters.xml	31450-31525, 32399	
+desert.story.antony-secret-burial	correct	npnf204_athanasius-select-works-letters.xml	33472-33545	
+desert.story.antony-tomb-combat	correct	npnf204_athanasius-select-works-letters.xml	31450-31525	
+desert.story.antony-withdrawal	correct	npnf204_athanasius-select-works-letters.xml	31555-31570, 32455-32472	
+desert.story.antony-call	correct	npnf204_athanasius-select-works-letters.xml	31214-31260	
+desert.story.pachomius-founding	correct	palladius_lausiac-history_clarke1918.txt	393-405	
+desert.story.sarapion-anthropomorphite	correct	npnf211_sulpitius-severus-vincent-lerins-cassian.xml	35963-36055	
+desert.story.arsenius-flee	correct	anan-isho_paradise-v2-sayings_budge1907.txt	54-56	
+desert.story.angel-hands-the-tablet	correct	pachomius_rules-ethiopic_schodde1885.txt	168-175	
+desert.limit.origins-no-single-founder	correct	npnf211_sulpitius-severus-vincent-lerins-cassian.xml	42486-42580	
+desert.contested.antony-literacy	correct	npnf204_athanasius-select-works-letters.xml	32983-33004	The letters of Antony are not in the Library
+desert.contested.strand-porousness	correct	palladius_lausiac-history_clarke1918.txt	309	A story of one man crossing two strands; the record could use it
+desert.contested.alexandria-continuity	uncheckable			Rests on in-copyright studies
+desert.figure.antony	correct	npnf204_athanasius-select-works-letters.xml	31214-33545	
+desert.figure.pachomius	correct	jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt	4386-4397	The Latin Rule could be cited
+desert.figure.evagrius	correct	palladius_lausiac-history_clarke1918.txt	455-459	
+desert.figure.sarah	correct	anan-isho_paradise-v2-sayings_budge1907.txt	604, 620, 926, 1126, 1210	
+desert.demo.center-who-was-jesus	correct	npnf204_athanasius-select-works-letters.xml	31214-31260, 32399	
+desert.demo.center-jesus-as-god	correct	npnf204_athanasius-select-works-letters.xml	32925-32936	
+desert.demo.quiet-head	correct	evagrius_praktikos_dysinger.txt	Praktikos 6; Macarian Homily XXVI	
+desert.force.authority-tension-vulnerability	uncheckable			A statement about what is not told; only the scene in Palladius bears on it
+desert.force.centralization-trend	uncheckable			After this world's years; marked so
+desert.force.evagrian-intensification	correct	palladius_lausiac-history_clarke1918.txt	455-459	Source note repeats the fault reported at desert.term.apatheia
+desert.force.melitian-rivalry	correct	npnf204_athanasius-select-works-letters.xml	32917-32936	No saying in Budge names a Melitian (flexible search)
+desert.force.formation-at-scale	correct	jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt	4386-4397	Source note repeats the fault reported at desert.term.koinonia
+desert.force.martyrdom-unavailable	correct	npnf204_athanasius-select-works-letters.xml	32399	
+desert.gravity.authority-tension	correct	jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt	4386-4397	
+desert.gravity.diakrisis	correct	npnf211_sulpitius-severus-vincent-lerins-cassian.xml	27980-28010	
+desert.gravity.economic-embeddedness	correct	palladius_lausiac-history_clarke1918.txt	225	
+desert.gravity.elder-authority	correct	palladius_lausiac-history_clarke1918.txt	309	
+desert.gravity.evagrian-systematization	correct	evagrius_praktikos_dysinger.txt	Praktikos 1-6	
+desert.gravity.koinonia	correct	jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt	4386-4397	
+desert.gravity.manual-labor	correct	palladius_lausiac-history_clarke1918.txt	225, 405	
+desert.gravity.spiritual-combat	correct	npnf204_athanasius-select-works-letters.xml	31330-31525	
+desert.term.anachoresis	correct	npnf204_athanasius-select-works-letters.xml	31555-31570, 32455-32472	
+desert.term.antirrhesis	correct	npnf202_socrates-sozomen-ecclesiastical-histories.xml	13540	
+desert.term.apophthegma	correct	anan-isho_paradise-v2-sayings_budge1907.txt	54-56, 544-572	
+desert.term.diakrisis	correct	npnf211_sulpitius-severus-vincent-lerins-cassian.xml	27980-28010	
+desert.term.geron-abba-amma	correct	anan-isho_paradise-v2-sayings_budge1907.txt	604, 1126	
+desert.term.hesychia	correct	anan-isho_paradise-v2-sayings_budge1907.txt	56	
+desert.term.kellion	correct	palladius_lausiac-history_clarke1918.txt	225, 305	The count of buildings rests on an in-copyright report
+desert.term.logismoi	correct	evagrius_praktikos_dysinger.txt	Praktikos 6	
+desert.term.nepsis	correct	evagrius_praktikos_dysinger.txt	Praktikos 6	
+desert.term.penthos	uncheckable			Only 'passim' is cited; no passage named to test
+desert.term.puritas-cordis	correct	npnf211_sulpitius-severus-vincent-lerins-cassian.xml	26109, 20072	
+desert.term.theoria	correct	evagrius_praktikos_dysinger.txt	Praktikos 1 and prologue	
+desert.term.xeniteia	uncheckable			Only scattered sayings are cited; no passage named to test
+desert.term.synaxis	correct	palladius_lausiac-history_clarke1918.txt	225	Also npnf211 17105-17420
+desert.term.cheironaxia	correct	palladius_lausiac-history_clarke1918.txt	225	Also npnf204 31285-31290
+desert.force.village-ascetic-culture	correct	npnf204_athanasius-select-works-letters.xml	31261-31290	
+desert.force.scriptural-address	correct	npnf204_athanasius-select-works-letters.xml	31238-31260	
