@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "zachariah-rhetor-chronicle-hamiltonbrooks1899/the-syriac-chronicle-known-as-that-of-zachariah-of-mitylene",
+ "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+ "title": "The Syriac Chronicle known as that of Zachariah of Mitylene",
+ "row_ids": [
+  "zachariah-rhetor_chronicle_hamiltonbrooks1899--the-syriac-chronicle-known-as-that-of-zachariah-of-mitylene"
+ ],
+ "work_lines": [
+  727,
+  16568
+ ],
+ "in_brief": "An anonymous compiler's Syriac history in twelve Books, partly lost, finished in 569 on Brooks's reckoning. Books III to VI shorten Zachariah's Greek history. Books VII to IX add much on Rome and Persia. The work sides against Chalcedon.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The manuscript names no author. Brooks says the name Zachariah belongs only to the source of Books III to VI and was wrongly given to the whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "In the MS. the Chronicle bears no"
+    },
+    {
+     "line": 311,
+     "words": "and that he was only one of the authorities used"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Brooks judges that one anonymous compiler deliberately composed the whole work from mixed material.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "position of one man, not a mere collection of extracts"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The plan runs to the year 880 of the Greeks. Brooks takes this as 569, the date of completion, with parts written at different times.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "The date of writing is given in 1. 1"
+    },
+    {
+     "line": 985,
+     "words": "dosius the son of Arcadius to the year 880 of the Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Brooks infers that the compiler lived at Amida, or at least in Mesopotamia.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 453,
+     "words": "of an event which happened at Amida as happening"
+    },
+    {
+     "line": 454,
+     "words": "from which it may be inferred"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The compiler writes at someone's request, for the brethren, for lovers of doctrine and for believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1067,
+     "words": "beginning to write, as you asked me, for the instruction of"
+    },
+    {
+     "line": 1069,
+     "words": "and for the confirmation of believers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He wants events after the histories of Eusebius, Socrates and Theodoret, still scattered, gathered from letters, manuscripts and trustworthy reports for the benefit of believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 935,
+     "words": "are scattered about and not collected in one book"
+    },
+    {
+     "line": 936,
+     "words": "is possible, collected together from epistles or manuscripts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a compilation in twelve Books: legends at the start, mainly church history in Books II to VI, and much secular history in Books VII to IX, particularly on Rome and Persia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "ecclesiastical, but bks. 7—9 contain much valuable information"
+    },
+    {
+     "line": 675,
+     "words": "The legendary matter at the beginning, though of great"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The compiler says he relates facts and will not flatter rulers or insult those who believe differently, unless his sources do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 991,
+     "words": "because it is our object to relate"
+    },
+    {
+     "line": 994,
+     "words": "or to revile and insult with rebuke those who believe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The work sides against Chalcedon: in Book X it calls Severus and Anthimus, both driven out by the king, the believing chief priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14745,
+     "words": "Severus and Anthimus, the believing chief priests,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The compiler's work is in Syriac. This English is by Hamilton and Brooks, who note places where the Syriac is corrupt or uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "Syriac, which has been published by Dr, Land"
+    },
+    {
+     "line": 681,
+     "words": "translation of 1. 9, bk. 2 (omitting ch. 1), and bks. 3-7 is the"
+    },
+    {
+     "line": 690,
+     "words": "The MS. itself, however, is considerably"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1899 translation omits most of Book I and the first chapter of Book II, the Seven Sleepers. It also omits a geography in Book XII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 678,
+     "words": "not contain anything which does not exist in Greek or Latin,"
+    },
+    {
+     "line": 680,
+     "words": "translating it, and is therefore omitted. Of the remainder"
+    },
+    {
+     "line": 709,
+     "words": "The epitome of Ptolemy"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Book XI is lost and Books X and XII are fragmentary. Brooks restored some of Book X from Michael the Syrian and other writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "remaining books are unfortunately fragmentary. Of bk. 10,"
+    },
+    {
+     "line": 667,
+     "words": "themselves ;1 the lost chapters I have been able in part to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Books III to VI shorten Zachariah's Greek history. Brooks holds that the compiler also used John of Ephesus, though the dates make this difficult.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "John of Ephesus, which use seems to be proved by the facts"
+    },
+    {
+     "line": 2040,
+     "words": "have been taken for the most part from the"
+    },
+    {
+     "line": 403,
+     "words": "Zachariah in full but epitomated him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Scholars cited here disagree on Book VII: Land ascribes it to Zachariah, while Brooks says its different character shows another source.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "In spite of these facts Land ascribes bk. 7 to Zachariah"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This is a scanned text: footnotes break into the narrative, Syriac in the notes is garbled, and the manuscript has gaps the translators fill or mark.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 690,
+     "words": "The MS. itself, however, is considerably"
+    },
+    {
+     "line": 16557,
+     "words": "At this point the MS. breaks off"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Brooks says the London manuscript is considerably corrupted. A later Roman manuscript, which holds extracts, gives a better text, and he corrects from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 690,
+     "words": "The MS. itself, however, is considerably"
+    },
+    {
+     "line": 691,
+     "words": "corrupted, and supplies a text inferior to that of"
+    },
+    {
+     "line": 256,
+     "words": "same work are contained (also anonymously) in Cod. Syr. Vat."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The compiler states his purpose and plan",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    931,
+    1025
+   ],
+   "anchor": {
+    "line": 991,
+    "words": "because it is our object to relate"
+   },
+   "speaker": "The anonymous compiler",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "What he set out to collect, from letters, manuscripts and reports, and his stated aim of relating facts without flattery or insult.",
+   "limit": "A statement of intention. It does not show that the rest of the book is even-handed."
+  },
+  {
+   "id": "p2",
+   "label": "Amida taken by the Persians, and famine after",
+   "ref": "Book VII, chs. 4-5",
+   "lines": [
+    7690,
+    8123
+   ],
+   "anchor": {
+    "line": 7940,
+    "words": "there were eating one another."
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [],
+   "establishes": "A siege, the slaughter after the city fell, captivity, and later starvation inside the city, as told in this chronicle.",
+   "limit": "Brooks is unsure whether these chapters are the compiler's own. Figures such as the count of dead are the source's."
+  },
+  {
+   "id": "p3",
+   "label": "Letter on the Christians killed at Nagrin",
+   "ref": "Book VIII, ch. 3",
+   "lines": [
+    9496,
+    10025
+   ],
+   "anchor": {
+    "line": 9499,
+    "words": "THE THIRD CHAPTER OF THE BOOK TREATS OF THE"
+   },
+   "speaker": "Simeon of Beth Arsham's letter, quoting a Jewish king's own letter",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "How eastern Christians heard of men and women killed at Nagrin by a Jewish king of the Homerites, and of a small child's defiance, and sought help.",
+   "limit": "A partisan Christian letter; the king's words reach us inside it. Brooks says this is a shortened version, apparently taken from John of Ephesus. It asks that Jewish leaders at Tiberias be arrested."
+  },
+  {
+   "id": "p4",
+   "label": "Eastern bishops banished or in hiding",
+   "ref": "Book VIII, ch. 5",
+   "lines": [
+    10165,
+    10511
+   ],
+   "anchor": {
+    "line": 10221,
+    "words": "Now of the bishops of the East, and especially those in"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Which bishops opposed to Chalcedon were exiled, withdrew or hid under Justin, the story of Moro of Amida, and Justinian's later recall of the exiles.",
+   "limit": "Written by a sympathiser of the exiled. It records their side of the enforcement."
+  },
+  {
+   "id": "p5",
+   "label": "Ephraim of Antioch forces acceptance of Chalcedon",
+   "ref": "Book X, ch. 1",
+   "lines": [
+    14741,
+    14897
+   ],
+   "anchor": {
+    "line": 14745,
+    "words": "Severus and Anthimus, the believing chief priests,"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Threats, promises, exile and loss of goods used to make eastern cities accept the council; later, a killing by Paul of Alexandria and his removal.",
+   "limit": "An opponents' account. The manuscript is badly torn here, and several names and sentences are restored by conjecture."
+  },
+  {
+   "id": "p6",
+   "label": "Rabbula's letter on abusing the sacrament as food",
+   "ref": "Book X, ch. 4",
+   "lines": [
+    14934,
+    15427
+   ],
+   "anchor": {
+    "line": 14937,
+    "words": "BISHOP OF PERRHE, ABOUT THOSE WHO INSULT"
+   },
+   "speaker": "Rabbula of Edessa, in a letter copied into the chronicle",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "One bishop's alarm at reports that some monks ate and drank the consecrated bread and wine to satisfy hunger, and his teaching that those who eat in faith eat God's living body.",
+   "limit": "He says he reports hearsay he is unsure of. Part of it is supplied from Michael where a leaf is lost."
+  },
+  {
+   "id": "p7",
+   "label": "Christian teaching among the Huns",
+   "ref": "Book XII, ch. 7, closing account",
+   "lines": [
+    16398,
+    16558
+   ],
+   "anchor": {
+    "line": 16400,
+    "words": "more ago some men translated some books into the native"
+   },
+   "speaker": "The compiler, reporting what returned captives told him",
+   "questions": [],
+   "establishes": "A story of clergy from Arran baptising captives and Huns, translating books into Hunnic, later help from the emperor, and a Persian hospital.",
+   "limit": "Partly heard from former captives, and told with an angel's command. The manuscript breaks off at the end."
+  },
+  {
+   "id": "p8",
+   "label": "A picture of Christ not made with hands",
+   "ref": "Book XII, ch. 4",
+   "lines": [
+    15932,
+    16035
+   ],
+   "anchor": {
+    "line": 15978,
+    "words": "that country men call it"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "A story of an image appearing in water, a copy carried round cities to raise money, and the writer's reading of it.",
+   "limit": "The opening is damaged. It reports local legend and one writer's interpretation, not a church ruling."
+  }
+ ]
+}

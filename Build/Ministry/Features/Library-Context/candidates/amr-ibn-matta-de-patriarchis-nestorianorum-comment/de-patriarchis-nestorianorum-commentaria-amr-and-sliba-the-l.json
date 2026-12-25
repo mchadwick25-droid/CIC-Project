@@ -1,0 +1,511 @@
+{
+ "schema_version": 1,
+ "work_key": "amr-ibn-matta-de-patriarchis-nestorianorum-comment/de-patriarchis-nestorianorum-commentaria-amr-and-sliba-the-l",
+ "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+ "title": "Lives of the patriarchs of the Church of the East, by Amr and Sliba (Latin version)",
+ "row_ids": [
+  "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897--lives-of-the-patriarchs-latin-version"
+ ],
+ "work_lines": [
+  11146,
+  14916
+ ],
+ "in_brief": "Short lives of the heads of the Church of the East from the apostle Mari to Yaballaha III, compiled in Arabic in the fourteenth century and read here in Gismondi's Latin. It is that church's own remembered story. The scan is rough and its pages run backwards.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gismondi reports the accepted account: Amr son of Matthew of Tirhan reworked the patriarch histories in Mari's Book of the Tower, and his contemporary Sliba of Mosul arranged Amr's work somewhat differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6435,
+     "words": "de Patriarchis Nestorianorum Mares filius"
+    },
+    {
+     "line": 6436,
+     "words": "Salomonis suo libro Turris intexuit"
+    },
+    {
+     "line": 6437,
+     "words": "nec non illud Amri opus Slibam"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The printed text is Sliba's fuller one under Amr's name. Square brackets mark what Sliba has beyond Amr; some of Amr's differing readings are gathered in an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6398,
+     "words": "Slibae nempe textum protuli, quae ei prae Amro"
+    },
+    {
+     "line": 6400,
+     "words": "uncinis inclusa repraesentans, opus tamen Amro inscripsi"
+    },
+    {
+     "line": 6404,
+     "words": "seorsim collecta in appendice recensui"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Who took over whose work is not settled by the editor. He prints Amr as first author, following opinion, but keeps open the doubt which of the two made the other's book his own.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6402,
+     "words": "auctori scilicet primo, ut fert opinio"
+    },
+    {
+     "line": 6365,
+     "words": "de Amro ac Sliba dubitationem, uter opus alterius fecerit suum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Editing Mari's part in 1899, Gismondi judged that careful comparison of the two books shows that Sliba did not rely on Mari's work alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9170,
+     "words": "non uno enim Maris opere illum usum esse",
+     "file": "mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The text names earlier sources in places, among them the Ecclesiastical History of Daniel son of Mary, a history of the fathers, and Greek books rendered into Arabic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14209,
+     "words": "de quibus .scrip.sit eliam Daniel filius Mariae"
+    },
+    {
+     "line": 13635,
+     "words": "qualem eani reperimus in libris"
+    },
+    {
+     "line": 13638,
+     "words": "syriaca in hisloria patrum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The account reaches the death of Yaballaha III in November 1317 (Greek era 1629, Arab year 717), so the printed form cannot be earlier than that.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11219,
+     "words": "Diu vitam produxil hic pater, et obiit"
+    },
+    {
+     "line": 11221,
+     "words": "idest 7 ramadan anni arabum 717"
+    },
+    {
+     "line": 11228,
+     "words": "sedis usque ad lioc tempus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Amr's work survives, in the editor's description, in a very old Vatican Arabic manuscript (110) with wrongly sewn leaves. Corrections in the same pen made him think it rather the author's own copy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6439,
+     "words": "Opus quod Amro"
+    },
+    {
+     "line": 6441,
+     "words": "foliis perperam ac temere assutis"
+    },
+    {
+     "line": 6442,
+     "words": "autographi potius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Sliba's fuller version comes from another Vatican manuscript, formerly in the library of the Neophytes. A Borgia copy, damaged at both ends, helped the editor read doubtful places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6443,
+     "words": "Uberiorem Slibae"
+    },
+    {
+     "line": 6449,
+     "words": "Eiusdem operis exemplar initio el tine mancum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a chain of short lives of the heads of the Church of the East: character and looks, election, ordination, robe colour, deeds, holy people of the time, death, burial and vacancy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14216,
+     "words": "Jaballalia (I). Eral hic pater senex"
+    },
+    {
+     "line": 14218,
+     "words": "Modainae ordinatus, indutus pallio rubri"
+    },
+    {
+     "line": 14142,
+     "words": "Vacavit post eum sedos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks from inside the Church of the East. It says its patriarchs held one faith received from the apostles, and that no Arian, Manichee or new heretic entered among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11162,
+     "words": "chae unius fuerunl sententiae"
+    },
+    {
+     "line": 11165,
+     "words": "traverit apud eos nec arianus"
+    },
+    {
+     "line": 11173,
+     "words": "Thoma, Mar Mari. Mar Adaeo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The text offers the unbroken handing on of this faith as its strongest proof that the faith is true, apostolic and old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11168,
+     "words": "Hoc autem nobis validissimum argumentum est veritatis lidei nostrae"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is Arabic. This file gives Gismondi's Latin version; the Arabic of the same part is held as a separate file, with frequent scan errors.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: ara (the Arabic text recovered",
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-pars-altera-textus-ara_gismondi1896.txt"
+    },
+    {
+     "line": 6440,
+     "words": "codex inter arabicos CX pervetustus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Gismondi printed the Arabic in Rome in 1896 and the Latin in 1897. In this scan the Latin pages run backwards: after one page, read the block of lines above it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14961,
+     "words": "VERSIO LATINA"
+    },
+    {
+     "line": 14965,
+     "words": "EXCUDEBAT C. DE LUIGI"
+    },
+    {
+     "line": 9,
+     "words": "read the Latin pages in descending file order"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text. Names, figures and dates are often garbled, so check any of them against a page image before using them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The book was shaped in the fourteenth century but starts with the apostles. Its early stories show what was then remembered; alone they do not prove what happened.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14888,
+     "words": "Mar Mdres apostolus sanctissimus sedem Orientis fundavit"
+    },
+    {
+     "line": 6436,
+     "words": "Salomonis suo libro Turris intexuit"
+    },
+    {
+     "line": 11228,
+     "words": "sedis usque ad lioc tempus"
+    },
+    {
+     "line": 2,
+     "words": "Amr ibn Matta of Tirhan (fourteenth century)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The frequent three-part figures marked as paschal reckoning are Easter calculations. The editor explains them as golden number, date of the paschal full moon, and weekday letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10849,
+     "words": "subiiciuntur oslendcnt in suppulationibus paschalibus"
+    },
+    {
+     "line": 10851,
+     "words": "merum exhibere Numerum Aureuni"
+    },
+    {
+     "line": 10852,
+     "words": "qua hebdomadis feria"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Gismondi's preface, lines 6357-6451; the opening, lines 14884-14916; the close of the lives, lines 11146-11236"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why Amr or Sliba compiled it: Gismondi's preface, lines 6357-6451; the opening, lines 14884-14916; the close, lines 11146-11236"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year for Amr's or Sliba's own writing: Gismondi's preface, lines 6357-6451; Sliba's damaged Arabic preamble, Arabic file lines 105-118"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the work was written: Gismondi's preface, lines 6429-6451; the close of the lives, lines 11146-11236"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mari founds the see, and Abres is chosen to follow him",
+   "ref": "Latin version, lives of Mari and Abres",
+   "lines": [
+    14824,
+    14916
+   ],
+   "anchor": {
+    "line": 14888,
+    "words": "Mar Mdres apostolus sanctissimus sedem Orientis fundavit"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C6.S9",
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "Tradition told here: Mari preaches in Persia and beyond, fixes the chief see at al-Mada'in, and Abres is found through prayer and dreams and ordained at Jerusalem.",
+   "limit": "A fourteenth-century compilation telling of the first and second centuries. It shows how this church remembered its start, not proof of the events.",
+   "read_with": "Read lines 14884-14916 first, then 14824-14855."
+  },
+  {
+   "id": "p2",
+   "label": "A crucifixion at Antioch ends ordination there",
+   "ref": "Latin version, lives of Jacob and Ahadabues",
+   "lines": [
+    14725,
+    14821
+   ],
+   "anchor": {
+    "line": 14737,
+    "words": "quatuor reliquae ecclesiae primatibus unum"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C6.S1",
+    "C9.S1"
+   ],
+   "establishes": "Two candidates sent to Antioch are accused as spies; one is crucified there with its patriarch, the other escapes. The other chief churches then decide the eastern patriarch is to be ordained at al-Mada'in.",
+   "limit": "A later account of why this church ordained its own head. It is this church's claim; the passage offers no outside witness.",
+   "read_with": "Read lines 14818-14821 first, then 14725-14752."
+  },
+  {
+   "id": "p3",
+   "label": "Simeon bar Sabbae and his flock die under Shapur",
+   "ref": "Latin version, life of Simeon Barsabbae",
+   "lines": [
+    14386,
+    14527
+   ],
+   "anchor": {
+    "line": 14458,
+    "words": "Scito, rex, non esse membrum"
+   },
+   "speaker": "The compiler, with speeches given to Simeon and Shapur",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Simeon refuses to become a Magian, strengthens his people, rejects the king's offer of honour, sees his companions beheaded and offers his own neck.",
+   "limit": "A martyr story set centuries before the writing. The speeches and the very large death figures cannot be taken as records.",
+   "read_with": "Read lines 14500-14527, then 14435-14480, then 14386-14415."
+  },
+  {
+   "id": "p4",
+   "label": "Marutha's embassy and the synod under Isaac",
+   "ref": "Latin version, life of Isaac",
+   "lines": [
+    14178,
+    14279
+   ],
+   "anchor": {
+    "line": 14262,
+    "words": "Synodum quadraginta episcoporum et"
+   },
+   "speaker": "The compiler, with a letter given to the Roman emperor",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Marutha, sent by the Roman emperor, heals the Persian king and wins relief for Christians; Isaac gathers forty bishops in the king's eleventh year, who pass twenty-two canons.",
+   "limit": "A fourteenth-century memory of the synod, not its acts. Do not use it alone to fix what was decided or when.",
+   "read_with": "Read lines 14231-14279 first, then 14178-14186."
+  },
+  {
+   "id": "p5",
+   "label": "Babuaeus is betrayed and killed; Barsauma states his faith",
+   "ref": "Latin version, life of Babuaeus",
+   "lines": [
+    13972,
+    14063
+   ],
+   "anchor": {
+    "line": 14050,
+    "words": "Epislola ad Barsuinam dolala est"
+   },
+   "speaker": "The compiler, with speeches by the kings, Babuaeus, Zeno and Barsauma",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C6.S8"
+   ],
+   "establishes": "Barsauma passes the patriarch's intercepted letter to the king, and Babuaeus, refusing to turn Magian, is hung by a finger until dead. Later Barsauma sets out his faith to Emperor Zeno.",
+   "limit": "One side's later account of a bitter church quarrel. Motives and speeches are as the compiler tells them.",
+   "read_with": "Read lines 14020-14063 first, then 13972-14016."
+  },
+  {
+   "id": "p6",
+   "label": "Babai's synod requires clergy to marry; bodies will rise",
+   "ref": "Latin version, life of Babai",
+   "lines": [
+    13811,
+    13912
+   ],
+   "anchor": {
+    "line": 13889,
+    "words": "sanxit, ut ecclesiae ministri univer.si nuberent"
+   },
+   "speaker": "The compiler; Babai answering the Persian king",
+   "questions": [
+    "C6.S6",
+    "C3.S6"
+   ],
+   "establishes": "Babai's synod orders priests and deacons to have wives. Asked why Christians honour bones, he answers that bodies will rise, comparing seed sown and human birth.",
+   "limit": "A later report of one synod's rule; the text says elsewhere that Mar Aba afterwards forbade married bishops. The speech is the compiler's telling.",
+   "read_with": "Read lines 13878-13912 first, then 13811-13819."
+  },
+  {
+   "id": "p7",
+   "label": "Patriarch Ishoyahb of Gdala seeks a covenant with the Arab leader",
+   "ref": "Latin version, life of Jesujabus of Gadala",
+   "lines": [
+    13248,
+    13389
+   ],
+   "anchor": {
+    "line": 13251,
+    "words": "foedus cum ipso inivit"
+   },
+   "speaker": "The compiler, with Sliba's bracketed additions",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "The patriarch foresees Arab power, writes to the leader of their religion and makes an agreement so Christians may live by their customs, pray and build churches and monasteries.",
+   "limit": "The church's own later memory of an agreement; no text of it is given here. Gifts and prediction are in brackets, Sliba's additions.",
+   "read_with": "Read lines 13374-13389 first, then 13248-13265."
+  },
+  {
+   "id": "p8",
+   "label": "Timothy wins by a trick and debates with caliphs",
+   "ref": "Latin version, life of Timothy",
+   "lines": [
+    12935,
+    13029
+   ],
+   "anchor": {
+    "line": 13015,
+    "words": "sacculos saxis et iapidibus repletos"
+   },
+   "speaker": "The compiler; a question from Harun al-Rashid and Timothy's answer",
+   "questions": [
+    "C11.S4",
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Timothy lets the archdeacon and scholars believe sacks of stones hold money; later, honoured by caliphs, he answers which religion God approves without naming either one.",
+   "limit": "Admiring and frank by turns, written centuries later. The caliph's private remark is a story the compiler tells.",
+   "read_with": "Read lines 13008-13029 first, then 12935-12962."
+  }
+ ]
+}

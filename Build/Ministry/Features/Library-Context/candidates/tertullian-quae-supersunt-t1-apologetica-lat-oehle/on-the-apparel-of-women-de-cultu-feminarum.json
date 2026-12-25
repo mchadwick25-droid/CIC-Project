@@ -10,7 +10,7 @@
   64413,
   67376
  ],
- "in_brief": "Two Latin books urging Christian women to dress simply and leave aside gold, gems, dyes and face paint. The writer roots his case in Eve's sin, the fallen angels of Enoch, modesty, humility and readiness for martyrdom.",
+ "in_brief": "Two Latin books urging Christian women to dress modestly and leave aside gold, jewels, dyes and face paint. The writer roots his case in Eve's sin, in the story of the fallen angels that he takes from Enoch, and in readiness for martyrdom.",
  "claims": [
   {
    "id": "c1",
@@ -131,7 +131,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The note Oehler prints suggests the occasion was the sense that the end was near, under very harsh imperial edicts against Christians.",
+   "statement": "The note Oehler prints suggests the occasion was the sense that Christians had little time left to live, under very harsh imperial edicts.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -197,6 +197,23 @@
      "words": "Si tanta in terris moraretur fides"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He traces jewels, gold, dyed wool and eye paint to the fallen angels, and fears that necks used to pearls will not make room for the sword.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64639,
+     "words": "lapillorum quibus monilia"
+    },
+    {
+     "line": 67265,
+     "words": "Timeo ceryicem , ne margaril"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,7 +267,7 @@
    "ref": "Book II, chs. 4-5",
    "lines": [
     66022,
-    66190
+    66173
    ],
    "anchor": {
     "line": 66024,
@@ -260,8 +277,8 @@
    "questions": [
     "C12.S2"
    ],
-   "establishes": "He says wives need please only their husbands, that neither believing nor unbelieving husbands require beauty, and that painting the face offends the Creator.",
-   "limit": "His advice to married women; it does not show how women actually dressed."
+   "establishes": "He says wives need please only their husbands, that believing husbands do not require beauty and unbelieving ones suspect it, and that painting the face sins against the Creator.",
+   "limit": "His advice, mostly to married women; it does not show how women actually dressed. He adds that he is not recommending squalor."
   },
   {
    "id": "p4",
@@ -280,7 +297,7 @@
     "C12.S2",
     "C10.S1"
    ],
-   "establishes": "He faults men's own grooming too, and asks women of wealth, birth or rank to limit display and use riches as though not using them.",
+   "establishes": "He faults men's own grooming too, and asks women whom wealth, birth or former rank compels to dress grandly to limit display and use riches as though not using them.",
    "limit": "He allows that some must dress richly; he asks for limits, not one plain garment for all."
   },
   {
@@ -289,7 +306,7 @@
    "ref": "Book II, ch. 11",
    "lines": [
     67008,
-    67140
+    67111
    ],
    "anchor": {
     "line": 67080,
@@ -299,16 +316,16 @@
    "questions": [
     "C12.S1"
    ],
-   "establishes": "He says she has no temples or shows to attend, and goes out to visit a sick brother, for the sacrifice, or to hear God's word.",
-   "limit": "An ideal of conduct that he argues for; it lists serious reasons only, not every errand."
+   "establishes": "He says she has no temples or shows to attend, and goes out to visit the sick, for the sacrifice, or for God's word. If pagan friendships call, she should go as an example.",
+   "limit": "An ideal of conduct that he argues for, not a record of what women did. The scan cuts off the ends of some lines here."
   },
   {
    "id": "p6",
    "label": "Dress and readiness for martyrdom",
    "ref": "Book II, ch. 13",
    "lines": [
-    67208,
-    67376
+    67197,
+    67330
    ],
    "anchor": {
     "line": 67265,
@@ -320,7 +337,7 @@
     "C12.S2"
    ],
    "establishes": "He argues that soft luxury unfits women for chains and sword, and that Christians are to prepare for hardship, now more than ever.",
-   "limit": "An exhortation using images of chains and sword in a time he sees as dangerous; not a report of events."
+   "limit": "An exhortation using images of chains and sword in a time he sees as dangerous; not a report of events. The scan cuts off the ends of some lines here."
   }
  ]
 }

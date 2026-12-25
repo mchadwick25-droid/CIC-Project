@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The edition gives the work to Quintus Septimius Florens Tertullian of Carthage, under the heading De anima liber.",
+   "statement": "Oehler prints it among Tertullian's works; his notes give the heading of two early editions, a book on the soul by Quintus Septimius Florens Tertullian of Carthage.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -60,8 +60,8 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 39141,
-     "words": "Inesse autem nobis"
+     "line": 39142,
+     "words": "liter iam et Marcioni ostendimus"
     },
     {
      "file": "anf03_tertullian.xml",
@@ -210,6 +210,30 @@
      "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 1885 English volume reports that Neander and Kaye both placed it among Tertullian's Montanist writings, Kaye as certainly so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1077,
+     "words": "22. De Anima"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "Montanist (certainly)"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1122,
+     "words": "12. De Anima"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -269,7 +293,7 @@
    "ref": "De anima 22",
    "lines": [
     39153,
-    39177
+    39193
    ],
    "anchor": {
     "line": 39167,
@@ -277,7 +301,7 @@
    },
    "speaker": "Tertullian",
    "questions": [],
-   "establishes": "He defines the soul as born of God's breath, immortal, bodily, shaped, simple, free in choice, changeable in its states, rational, and passed on from one source.",
+   "establishes": "He defines the soul as born of God's breath, immortal, bodily, shaped, simple, free in choice, changeable, rational, ruling, able to divine, and spreading from one first soul.",
    "limit": "His own summary of the argument so far, not a shared church formula."
   },
   {
@@ -317,7 +341,7 @@
     "C4.S5",
     "C13.S2"
    ],
-   "establishes": "Birth rites expose infants to demons. Every soul counts as in Adam and unclean until reborn in Christ; some good from God remains; water and power from above renew it.",
+   "establishes": "Pagan birth rites hand infants to demons, though believers' children are marked for holiness. Every soul is in Adam, unclean until reborn; some good remains; water and power renew it.",
    "limit": "His theology and his reading of pagan birth customs. Scan lines and notes interrupt the text."
   },
   {
@@ -356,7 +380,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "He argues that souls already taste punishment or comfort below while they await judgment, since the soul can sin, suffer and rejoice without the flesh.",
+   "establishes": "He argues that souls already taste punishment or comfort below before the judgment, since the soul can suffer and rejoice without the flesh. Even small faults are paid for there, by a delay in rising.",
    "limit": "His closing argument. Some sentences voice the objector; read the answers with them."
   }
  ]

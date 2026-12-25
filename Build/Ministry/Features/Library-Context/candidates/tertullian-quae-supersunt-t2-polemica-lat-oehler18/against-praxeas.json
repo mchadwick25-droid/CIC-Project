@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/against-praxeas",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "Against Praxeas",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--against-praxeas"
+ ],
+ "work_lines": [
+  43030,
+  48905
+ ],
+ "in_brief": "Tertullian's Latin reply to the teaching that the Father himself was born and suffered as Jesus Christ. He argues that the one God has a Son and Spirit, distinct yet undivided. The held 1853 scan is uncorrected and repeats some pages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler prints it as a work of Tertullian, eighth in the volume's list of contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Tertulliani quae supersunt omnia, Tomus II"
+    },
+    {
+     "line": 126,
+     "words": "Adrersus Praxean"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It answers the teaching, linked to Praxeas, that the Father himself came down into the Virgin, was born, suffered and was Jesus Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43054,
+     "words": "it patrem descendisse in Wirginem"
+    },
+    {
+     "line": 43067,
+     "words": "em hominem de suo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Tertullian says Praxeas brought this teaching to Rome from Asia, and pressed its bishop to recall letters of peace already sent in favour of the new prophecy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43068,
+     "words": "ex Asia hoc genus perversitatis intulit"
+    },
+    {
+     "line": 43098,
+     "words": "rcTOcare iani emissas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The text speaks of the bishop of Rome without naming him here. Oehler's note and the English volume take him to be Victor, the latter only as probable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43135,
+     "words": "episcopiim Romannm] Victorem"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51044,
+     "words": "Probably Victor."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "He says Praxeas once corrected his teaching, leaving a written undertaking, but the teaching later broke out again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43105,
+     "words": "Denique caverat pristinum doctor"
+    },
+    {
+     "line": 43109,
+     "words": "per ^hypocrisin subdola"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a follower of the Paraclete, and says recognising it separated his side from those he calls merely natural Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43107,
+     "words": "Et nos qnidem postea agnitio paracleti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "A bracketed note in the 1885 English volume gives a probable date not earlier than 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51001,
+     "words": "Probable date not earlier than"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "The English volume quotes Neander: the wording suggests Tertullian wrote where the trouble had spread after Rome, which he takes to be Carthage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51061,
+     "words": "Tertullian expresses himself as if he had written from the very spot"
+    },
+    {
+     "line": 43101,
+     "words": "Praxeanae hic quoqoe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He says he takes up the arguments, beyond simply ruling them out as new, for the instruction and warning of certain people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43169,
+     "words": "men propter instructionem et"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "A controversial treatise that states a rule of faith and then argues the point from scripture, much of it from John's gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43162,
+     "words": "ab initio evangdii decucurrisse"
+    },
+    {
+     "line": 44857,
+     "words": "ego et pater, ostendit duos esse"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Oehler's variant readings come from a handwritten Vienna book, marked A, and printed editions beginning with Beatus Rhenanus's. His notes also cite Leiden and Florence manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43035,
+     "words": "codicem scriplom VindoboDeosem"
+    },
+    {
+     "line": 43037,
+     "words": "priocipem Beati Rbeoaoi"
+    },
+    {
+     "line": 43071,
+     "words": "eodex Leidensis"
+    },
+    {
+     "line": 43072,
+     "words": "codex Florenlinus bibl. Laurenl"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin, and discusses the Greek word oikonomia, which he uses for the ordered arrangement within the one God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43226,
+     "words": "ego, si quid utriusque linguae"
+    },
+    {
+     "line": 43225,
+     "words": "intellegere nolunt etiam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Oehler's Leipzig edition of 1853, held as an uncorrected scan with notes and variants mixed into the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan repeats some stretches of this work more than once. Check that a line is not a duplicate copy before citing or counting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44851,
+     "words": "pluraliter dictum est; tum, quod Unum sumus"
+    },
+    {
+     "line": 46073,
+     "words": "pluraliter dictum est; tum, quod Unum sumus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "A bracketed note in the English volume says his words about separating may mean only leaving communion with the bishop of Rome, not a final break with his own church.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51076,
+     "words": "This statement may"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51080,
+     "words": "define his ultimate separation from his own"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the teaching reached Rome and spread",
+   "ref": "Against Praxeas 1",
+   "lines": [
+    43048,
+    43114
+   ],
+   "anchor": {
+    "line": 43068,
+    "words": "ex Asia hoc genus perversitatis intulit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S2",
+    "C2.S4",
+    "C6.S5"
+   ],
+   "establishes": "He tells how Praxeas opposed the new prophecy at Rome, turning its bishop against it, and spread his teaching about the Father; later it was checked, then revived.",
+   "limit": "A partisan's account of an opponent, with attacks on his character. It is one side of the story."
+  },
+  {
+   "id": "p2",
+   "label": "One God in an ordered three",
+   "ref": "Against Praxeas 2",
+   "lines": [
+    43116,
+    43181
+   ],
+   "anchor": {
+    "line": 43178,
+    "words": "tres autem non statu, sed gradu"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He sets out the faith in one God who has a Son, who sent the Spirit, and explains three not in status but degree, of one substance and power.",
+   "limit": "His own wording of the rule of faith, shaped to this dispute. Later creeds should not be read into it."
+  },
+  {
+   "id": "p3",
+   "label": "Ordinary believers uneasy at talk of three",
+   "ref": "Against Praxeas 3",
+   "lines": [
+    43212,
+    43287
+   ],
+   "anchor": {
+    "line": 43212,
+    "words": "Simpiices enim quique"
+   },
+   "speaker": "Tertullian, quoting his opponents' watchword, monarchy",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He says the simple, always the majority of believers, are alarmed at the ordering within God, and argues that a single rule can be shared with a Son.",
+   "limit": "A critic's view of what most believers thought, given while arguing with them."
+  },
+  {
+   "id": "p4",
+   "label": "Root and shoot, spring and river, sun and ray",
+   "ref": "Against Praxeas 8",
+   "lines": [
+    43518,
+    43602
+   ],
+   "anchor": {
+    "line": 43562,
+    "words": "Protulit enim deus sermonem"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "God brought forth the Word as a root a shoot, a spring a river, the sun a ray: joined, not separated, with the Spirit third. He cites the Paraclete.",
+   "limit": "Comparisons offered in argument; he distinguishes them from the Valentinians' idea of emanation."
+  },
+  {
+   "id": "p5",
+   "label": "Two substances in one person",
+   "ref": "Against Praxeas 27",
+   "lines": [
+    45236,
+    45368
+   ],
+   "anchor": {
+    "line": 45311,
+    "words": "duplicem statum , non confusum"
+   },
+   "speaker": "Tertullian, answering opponents who divide Jesus and Christ",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He says Jesus is God and man in one person, the two not mixed into a third thing: the Spirit does the mighty works and the flesh hungers, weeps and dies.",
+   "limit": "One writer's argument. This part of the scan is repeated further on, and line numbers from the margin interrupt it."
+  },
+  {
+   "id": "p6",
+   "label": "Who suffered on the cross",
+   "ref": "Against Praxeas 29-30",
+   "lines": [
+    48705,
+    48832
+   ],
+   "anchor": {
+    "line": 48802,
+    "words": "Habes ipsum exclamantem in passione"
+   },
+   "speaker": "Tertullian, answering an objection",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He holds that the Son died in his flesh, that the Father did not suffer with him, and that the cry of being forsaken shows the Son and Father distinct.",
+   "limit": "An argument aimed at one opposing teaching. It touches on why Christ died only in passing, quoting that he became a curse for us and was given up for our sins."
+  },
+  {
+   "id": "p7",
+   "label": "What he says sets Christians apart from Jews",
+   "ref": "Against Praxeas 31",
+   "lines": [
+    48880,
+    48895
+   ],
+   "anchor": {
+    "line": 48880,
+    "words": "Ceterum ludaicae fidei ista res"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S1",
+    "C2.S3"
+   ],
+   "establishes": "He says that believing in one God without counting the Son and Spirit is the Jewish faith, and that the gospel's newness is one God known through three.",
+   "limit": "A Christian polemicist's description of Jewish faith, used against Praxeas. It is not a Jewish voice."
+  }
+ ]
+}

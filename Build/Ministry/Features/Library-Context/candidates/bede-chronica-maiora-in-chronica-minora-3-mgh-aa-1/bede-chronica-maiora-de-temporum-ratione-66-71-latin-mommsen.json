@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "bede-chronica-maiora-in-chronica-minora-3-mgh-aa-1/bede-chronica-maiora-de-temporum-ratione-66-71-latin-mommsen",
+ "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+ "title": "Bede's Greater Chronicle of the world, chapters 66-71 of The Reckoning of Time (Latin, Mommsen 1898)",
+ "row_ids": [
+  "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898--bede-chronica-maiora-de-temporum-ratione-66-71-latin-mommsen"
+ ],
+ "work_lines": [
+  20019,
+  26729
+ ],
+ "in_brief": "Bede's Latin chronicle of the world by six ages, which Mommsen dates to 725. It follows the Hebrew reckoning for early ages, draws on older chronicles and histories, and runs to events of Bede's own time. It ends with chapters on the Antichrist, the judgment and the life to come.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Mommsen prints it as Bede's greater chronicle, part of the longer book on times that Bede lists among his own works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18399,
+     "words": "BEDAE CHRONICA MAIORA"
+    },
+    {
+     "line": 18679,
+     "words": "De femporibus librum uniim maiorem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Mommsen says Bede published the longer book, with this chronicle, in 725.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18684,
+     "words": "fecit id a. 725"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Mommsen quotes Bede's preface: some brothers complained that his short book of 703 was too brief and urged him to treat times more fully.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18679,
+     "words": "ut ait in praefatione, querentibus fratribus"
+    },
+    {
+     "line": 18682,
+     "words": "ac fme disserere"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "At the end Bede addresses whoever judges the little book worth reading and asks them to commend him to the Lord in their prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26723,
+     "words": "rogo si qui lectionc dignum rati fuerint"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A chronicle of the world in six ages from Adam, followed by chapters on what Bede expects still to come: Antichrist, the judgment and an unending age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18687,
+     "words": "chronica maiora cum us quae pius auctor addit de aetatibus futuris"
+    },
+    {
+     "line": 20021,
+     "words": "LXVI. DE SEX HVIYS SAECVLI AETATIBVS"
+    },
+    {
+     "line": 26443,
+     "words": "De temporibus Antichristi"
+    },
+    {
+     "line": 26513,
+     "words": "De die iudicii"
+    },
+    {
+     "line": 26599,
+     "words": "De septima ct VIII aetate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Bede places himself in the sixth age, which has no fixed count of generations or years and will end with the death of the whole world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20097,
+     "words": "Sexta, que nunc agitur, aetas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The chronicle is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20030,
+     "words": "Prima est ergo niundi huius aetas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Mommsen traces its sources to earlier chronicles by Eusebius-Jerome, Prosper, Marcellinus and Isidore, the lives of the popes, Eutropius, Orosius and Gildas, among others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18730,
+     "words": "Inter auctores, quos in chronicis his Beda compilavit"
+    },
+    {
+     "line": 18748,
+     "words": "in maiore opere a. 725 edito Isidoriana maiora adhibuit"
+    },
+    {
+     "line": 18772,
+     "words": "Ex libro pontificali multa sumpsit Bcda"
+    },
+    {
+     "line": 18831,
+     "words": "10. Gildae de excidio Britanniae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Bede reckons past ages by the Hebrew text as Jerome translated it, giving 1656 years from Adam to Noah where the Greek Septuagint gives 2242.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20030,
+     "words": "Prima est ergo niundi huius aetas ab Adam"
+    },
+    {
+     "line": 26294,
+     "words": "beati interpretis Hieronimi industriam puro Hebraicae veritatis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Mommsen says Bede gives Justin II and Tiberius one year too many, so the chronicle's sums cannot be turned exactly into modern years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18968,
+     "words": "erravit scilicct in annis lustini II"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "From Bede's longer book on times, Mommsen's 1898 edition prints only the chronicle and the chapters on ages to come, 66 to 71.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18687,
+     "words": "integrum ne hunc quidem librum admisimus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The shorter chronicle of 703 is printed on the same pages, with variant readings and notes, so the scan mixes them into the greater chronicle. It also has OCR errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20056,
+     "words": "1 XVI. De mundi aetatibus."
+    },
+    {
+     "line": 20138,
+     "words": "9 XVII. Cursus et ordo temporum."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Mommsen says the chronicle was often copied apart from the rest of the book. He compared three manuscripts in full, two for the chronicle only, and sampled many others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18984,
+     "words": "Chronica Bcdao inaiora"
+    },
+    {
+     "line": 18987,
+     "words": "eorum integros contuli tres"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In a late entry Bede calls abbot Ceolfrid his own abbot and records his death on the way to Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26212,
+     "words": "meus Ceolfridus annos natus LXXIIII"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Mommsen says nearly all medieval writers of universal history used the chronicle or built on it, among them Paul the Deacon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18910,
+     "words": "Omnes fere qui medio aevo historiae universali"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Mommsen says nearly all the later British entries, from King Aethelberht's conversion on, return more fully told in Bede's Ecclesiastical History of the English People.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18903,
+     "words": "Britannica recentiora, scilicet quae narrantur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Mommsen's introduction, lines 18610-19000, and the chapters cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The six ages of the world and of human life",
+   "ref": "chapter 66, opening",
+   "lines": [
+    20019,
+    20102
+   ],
+   "anchor": {
+    "line": 20023,
+    "words": "De sex huius mundi aetatibus"
+   },
+   "speaker": "Bede",
+   "questions": [],
+   "establishes": "Bede sets the six ages beside the ages of a human life; the sixth, now running, ends with the world, and the saints who have died rest in a seventh and await an eighth.",
+   "limit": "Bede's scheme for reading history. The shorter chronicle's summary of the ages is mixed into these lines."
+  },
+  {
+   "id": "p8",
+   "label": "The six days of creation, dated",
+   "ref": "chapter 66, entry 9",
+   "lines": [
+    20105,
+    20190
+   ],
+   "anchor": {
+    "line": 20105,
+    "words": "prima huius die fecit deus lucem"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C5.S4",
+    "C5.S2c"
+   ],
+   "establishes": "Bede retells creation day by day and calculates calendar dates for it. He thinks Adam was made on the date Christ was crucified, and sees the church's birth in Eve's making.",
+   "limit": "Bede's own reckoning, partly from Theophilus on Easter; he allows that a truer opinion may win. Variants and the shorter chronicle interrupt the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Gregory sends missionaries to the English",
+   "ref": "chapter 66, entries 530-534",
+   "lines": [
+    25331,
+    25363
+   ],
+   "anchor": {
+    "line": 25342,
+    "words": "Idem missis Briitaninm Augustino"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Bede records Gregory sending Augustine, Mellitus, John and monks, the conversion of King Aethelberht and his people, and plans for bishops at London and York.",
+   "limit": "A brief annal written well over a century after the mission. Bede notes that the peoples north of the Humber had not yet heard."
+  },
+  {
+   "id": "p3",
+   "label": "The six general councils listed",
+   "ref": "chapter 66, under the sixth council",
+   "lines": [
+    25773,
+    25826
+   ],
+   "anchor": {
+    "line": 25810,
+    "words": "Prima enim universalis synodus"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Bede lists six general councils: Nicaea, Constantinople, Ephesus, Chalcedon, and two more at Constantinople. For the first five he names whom each opposed.",
+   "limit": "A summary list by a western monk, with popes and emperors as he gives them. Variant readings interrupt it, and some figures are damaged in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "English pilgrims, and Ceolfrid's last journey",
+   "ref": "chapter 66, entry 590",
+   "lines": [
+    26209,
+    26217
+   ],
+   "anchor": {
+    "line": 26209,
+    "words": "His temporibus multi Anglorum gentis nobiles"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Many English men and women of every rank went to Rome; Ceolfrid died at Langres on the way; among gifts he meant to bring, he sent St Peter's a complete Latin Bible.",
+   "limit": "Bede's note on pilgrims of his own people and on his own abbot. It gives no numbers."
+  },
+  {
+   "id": "p5",
+   "label": "No one knows how long the world will last",
+   "ref": "chapter 67",
+   "lines": [
+    26290,
+    26395
+   ],
+   "anchor": {
+    "line": 26360,
+    "words": "nemo scit neque angeli caelorum nisi pater solus"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C3.S8",
+    "C5.S4",
+    "C5.S5"
+   ],
+   "establishes": "Bede defends his Hebrew-based dates and rejects fixing the world at six thousand years. He calls an earthly thousand-year reign heretical, reading the six days of creation as ages.",
+   "limit": "One scholar's argument against views he reports others hold or have held; their side is known here only through him."
+  },
+  {
+   "id": "p6",
+   "label": "Waiting for the Lord, and the Antichrist",
+   "ref": "chapters 68-69",
+   "lines": [
+    26397,
+    26511
+   ],
+   "anchor": {
+    "line": 26399,
+    "words": "Cuius quidem adventus horam"
+   },
+   "speaker": "Bede, drawing on Augustine",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Bede calls it dangerous to preach the coming as near or far. He expects Israel's conversion through Enoch and Elijah, then three and a half years of persecution under Antichrist.",
+   "limit": "His reading of Scripture and earlier writers. How long after that persecution the judgment comes, he says, no one is allowed to know."
+  },
+  {
+   "id": "p7",
+   "label": "Judgment, the new heaven and earth, and the eighth age",
+   "ref": "chapters 70-71",
+   "lines": [
+    26513,
+    26729
+   ],
+   "anchor": {
+    "line": 26515,
+    "words": "Adveniet autem dies domini sicut fur"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C3.S1",
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "Bede describes fire renewing the lower heaven and earth, holy souls resting with Christ until they receive bodies, and an unending eighth age.",
+   "limit": "Learned exegesis closing a book on time. It does not show what ordinary people believed."
+  }
+ ]
+}

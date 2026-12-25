@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "byrhtferth-vita-s-oswaldi-in-historians-of-the-chu/vita-s-oswaldi-raine-historians-of-york-i",
+ "file": "byrhtferth_vita-s-oswaldi-in-historians-of-the-church-of-york-v1-lat_raine1879.txt",
+ "title": "The Life of Saint Oswald, Archbishop of York",
+ "row_ids": [
+  "byrhtferth_vita-s-oswaldi-in-historians-of-the-church-of-york-v1-lat_raine1879--vita-s-oswaldi-raine-historians-of-york-i"
+ ],
+ "work_lines": [
+  29592,
+  34840
+ ],
+ "in_brief": "A Latin life of Oswald (bishop of Worcester, later archbishop of York), printed as anonymous; its editor assigns it to a Ramsey monk writing about 1000. It praises the monastic reform and tells of its troubles. The held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1879 edition prints this Life as anonymous. The name Byrhtferth, under which this Library files it, is not that edition's attribution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3854,
+     "words": "The last biography in this volume"
+    },
+    {
+     "line": 29701,
+     "words": "AUCTORE ANONYMO."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor, Raine, concludes that the author was a monk of Ramsey who knew the house well and learned some things from Oswald himself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3863,
+     "words": "the author must have been a monk"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Raine dates it between 995 and 1005, because it cites Archbishop Ælfric as witness to a miracle; he gives Oswald's death as 992.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3869,
+     "words": "places the date of this biography between A.D. 995 and"
+    },
+    {
+     "line": 33358,
+     "words": "hujus rei testis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A saint's life in Latin prose with verse quotations, biblical echoes, miracle stories and a closing account of Oswald's death and burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29596,
+     "words": "Incipit Prologus de Vita et Virtute gloriosissimi"
+    },
+    {
+     "line": 34422,
+     "words": "WIGORNENSI, ET DE EPITAPHIO"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The author writes so that Oswald's life and deeds should not be passed over in silence, and so that his followers may rejoice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29602,
+     "words": "cur nos, fideles, piissimi Salvatoris servuli"
+    },
+    {
+     "line": 29608,
+     "words": "magnopere convenit suis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue speaks of Oswald's followers rejoicing, and the writer speaks as one of the faithful, which points to a monastic readership.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29608,
+     "words": "magnopere convenit suis"
+    },
+    {
+     "line": 33046,
+     "words": "mansit nobiscum plurimis mensibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer counts himself among the monks Oswald visited, and Raine calls the Life a sympathising friend's work that tends to magnify events at Ramsey.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33046,
+     "words": "mansit nobiscum plurimis mensibus"
+    },
+    {
+     "line": 3899,
+     "words": "the work of a sympathising"
+    },
+    {
+     "line": 3901,
+     "words": "magnify events which occurred within the precincts of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It takes the side of the reforming monks: married clergy and those who expelled monks are shown as wrong.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30978,
+     "words": "suis dare solebant uxoribus"
+    },
+    {
+     "line": 32841,
+     "words": "introducuntur clerici cum uxoribus suis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Life is in Latin, in a style Raine calls diffuse, stiff and full of long and obscure words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3909,
+     "words": "style of the writer is diffuse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Raine finds that the author knew the Christian poets, quotes the historians of Fleury at length, and quotes one of the Lives of Dunstan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3914,
+     "words": "poets. He quotes the historians of Fleury so largely"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Raine says the text is found only in one eleventh-century manuscript, Cotton Nero E. i, which has some imperfections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3931,
+     "words": "alone it has been found"
+    },
+    {
+     "line": 3954,
+     "words": "are occasional imperfections in the MS."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "James Raine edited it in The Historians of the Church of York, volume 1, Rolls Series, 1879, printing it for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Edited by James Raine"
+    },
+    {
+     "line": 2423,
+     "words": "with that Life of Oswald, now for the first time published"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The first part is mostly about Archbishop Oda of Canterbury, Oswald's uncle, as an introduction to Oswald.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3907,
+     "words": "work is devoted to Odo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan is rough, repeats the opening pages of the Life, and mixes margin notes and interlinear glosses into the Latin. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29596,
+     "words": "Incipit Prologus de Vita et Virtute"
+    },
+    {
+     "line": 30292,
+     "words": "Incipit Prologus de Vita e Virtute"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Raine finds this Life and Eadmer's later account differ over whose bones Oswald found at Ripon and what became of them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2423,
+     "words": "with that Life of Oswald, now for the first time published"
+    },
+    {
+     "line": 2446,
+     "words": "Nothing is said of any previous translation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "for a named author, including Byrhtferth: the editor's preface, lines 3849-3970, and the Life's running heads"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "No monks in England: Oswald leaves for Fleury",
+   "ref": "Part II, pp. 410-413",
+   "lines": [
+    30955,
+    31140
+   ],
+   "anchor": {
+    "line": 30974,
+    "words": "In diebus illis non monastici"
+   },
+   "speaker": "The author, narrating",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The writer says England then had no monks under the rule, only worthy clergy who gave their gathered wealth to their wives. Oswald sought a stricter life and went to Fleury.",
+   "limit": "A reforming monk's judgement of the older clergy. It is one side, written after the reform."
+  },
+  {
+   "id": "p2",
+   "label": "How Oswald became bishop and how he cared for people",
+   "ref": "Part on Worcester, pp. 420-421",
+   "lines": [
+    31604,
+    31665
+   ],
+   "anchor": {
+    "line": 31626,
+    "words": "Electus est postmodum"
+   },
+   "speaker": "The author, narrating",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "Dunstan obtains the see of Worcester for Oswald from King Edgar; Oswald is elected and consecrated, tours his villages, gives alms, corrects sinners in fatherly fashion and is loved by the poor.",
+   "limit": "Praise of its hero in a saint's life. It does not show how ordinary bishops acted."
+  },
+  {
+   "id": "p3",
+   "label": "King Edgar founds monasteries and clergy are expelled",
+   "ref": "pp. 425-427",
+   "lines": [
+    31870,
+    31998
+   ],
+   "anchor": {
+    "line": 31986,
+    "words": "clericos a monasteriis expulit"
+   },
+   "speaker": "The author, narrating, with words he gives King Edgar",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Edgar favours monks over clergy and orders more than forty monasteries. Bishop Æthelwold, his counsellor, chiefly moves him to expel clergy from monasteries and give these to monks.",
+   "limit": "A monastic writer's account of royal support. He reports the king's words as something said, not as a document."
+  },
+  {
+   "id": "p4",
+   "label": "A dead abbot revives and tells what he saw",
+   "ref": "pp. 439-441",
+   "lines": [
+    32603,
+    32735
+   ],
+   "anchor": {
+    "line": 32677,
+    "words": "Abbas Foldbirhtus vivit"
+   },
+   "speaker": "The author, with Abbot Foldbriht's words to Abbot Germanus",
+   "questions": [
+    "C3.S5",
+    "C13.S3"
+   ],
+   "establishes": "Abbot Foldbriht of Pershore is anointed, dies and revives; he says he saw Christ, who forgave his sins, with Benedict as guide, and lives a little longer before dying.",
+   "limit": "A miracle story told to edify. It shows how this writer pictured what follows death."
+  },
+  {
+   "id": "p5",
+   "label": "The attack on the monasteries after Edgar's death",
+   "ref": "pp. 443-446",
+   "lines": [
+    32830,
+    33030
+   ],
+   "anchor": {
+    "line": 32840,
+    "words": "Expelluntur abbates cum"
+   },
+   "speaker": "The author, with speeches by Æthelwine, Alfwold and Byrhtnoth",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "After Edgar dies, Ealdorman Ælfhere takes bribes and expels monks; Æthelwine, his brother Alfwold and Byrhtnoth defend them.",
+   "limit": "Told wholly from the monks' side. The speeches are the writer's presentation and cannot be taken as recorded words."
+  },
+  {
+   "id": "p6",
+   "label": "The killing of the young King Edward and the miracles after",
+   "ref": "Part IV, pp. 448-452",
+   "lines": [
+    33120,
+    33365
+   ],
+   "anchor": {
+    "line": 33224,
+    "words": "facitis frangentes dexteram meam"
+   },
+   "speaker": "The author, with a heavenly voice in a vision",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "Men zealous for his brother kill King Edward on a visit to him and the queen. A year later the body is found sound and reburied with honour; miracles follow.",
+   "limit": "One account, hostile to the killers, written some years later. It calls him martyr; it names Ælfric as witness to the miracles."
+  },
+  {
+   "id": "p7",
+   "label": "Viking raids and Byrhtnoth's fall read as judgement",
+   "ref": "pp. 455-457",
+   "lines": [
+    33555,
+    33660
+   ],
+   "anchor": {
+    "line": 33626,
+    "words": "Byrihtnothus cecidit"
+   },
+   "speaker": "The author, quoting Jeremiah",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Under Æthelred the Danes burn and kill; Byrhtnoth falls in battle; the writer applies Jeremiah's threat of an enemy from the north to his own people.",
+   "limit": "One monk's reading of the disaster; it does not speak for all believers of the time."
+  },
+  {
+   "id": "p8",
+   "label": "Oswald washes the feet of the poor and dies",
+   "ref": "Last part, pp. 469-473",
+   "lines": [
+    34465,
+    34720
+   ],
+   "anchor": {
+    "line": 34476,
+    "words": "duodenorum pedes lavaret pauperum"
+   },
+   "speaker": "The author, with words he gives Christ and Oswald's mourners",
+   "questions": [
+    "C7.S6",
+    "C12.S5"
+   ],
+   "establishes": "Each Lent Oswald washed twelve poor people's feet; he dies while doing so, saying the Gloria; he is washed, mourned by townspeople, watched over and buried.",
+   "limit": "A holy death shaped by a saint's life's conventions, including a light and a dove that women report seeing."
+  }
+ ]
+}

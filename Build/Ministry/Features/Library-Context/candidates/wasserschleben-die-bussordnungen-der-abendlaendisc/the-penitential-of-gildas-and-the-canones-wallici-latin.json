@@ -10,7 +10,7 @@
   5972,
   8279
  ],
- "in_brief": "Two British Latin texts. Gildas's short rule sets penances mostly for monks and clergy. The Welsh canons are largely a tariff of payments and oaths for killing, injury and property. Other penance texts are printed between them in this edition.",
+ "in_brief": "Two Latin texts. A short rule under Gildas's name sets penances mostly for monks and clergy. The Welsh canons, as Wasserschleben classes them, are largely a tariff of payments and oaths for killing, injury and property. Other penance texts are printed between them in this edition.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Wasserschleben says Gildas died in 583 and that his fragment is somewhat younger than the other Irish and British penance rules.",
+   "statement": "Wasserschleben says Gildas, a British monk, died in 583 at Bangor in Wales, and that this work is somewhat younger than the other Irish and British penance rules he goes on to discuss.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "The Gildas rules speak from inside a monastery under an abbot, who may ease penances and to whom brothers report offences.",
+   "statement": "The Gildas rules speak from inside a monastery under an abbot, who may ease penances. A brother who sees a fault must not hide it, but first urges the sinner to confess to the abbot.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The so-called Welsh canons read largely as compensation law: payments in slaves, silver or cattle, proof by sworn witnesses, and rulings on trade and animals.",
+   "statement": "The so-called Welsh canons read largely as compensation law: payments in slaves or silver, proof by sworn men, and rulings on trade and animals.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -111,6 +111,10 @@
     {
      "line": 7376,
      "words": "argenti libras tres noverit se rediturum"
+    },
+    {
+     "line": 7278,
+     "words": "in ecclesja jurent"
     }
    ]
   },
@@ -134,7 +138,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "Wasserschleben prints the Welsh canons from a St-Germain manuscript of the eighth century and records a related copy in Paris, whose heading calls them extracts from Roman and Frankish books.",
+   "statement": "Wasserschleben prints the Welsh canons from an eighth-century St-Germain manuscript. He notes a closely related Paris copy, and one at Lyon, whose headings call them extracts from books of the Romans and Franks.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +149,10 @@
     {
      "line": 7232,
      "words": "Incipiunt excerpta de libris Romanorum"
+    },
+    {
+     "line": 7229,
+     "words": "in der Bibliothek von Lyon"
     }
    ]
   },
@@ -262,7 +270,7 @@
    "ref": "Gildas, paragraphs 7-10 and 19-24",
    "lines": [
     6037,
-    6134
+    6150
    ],
    "anchor": {
     "line": 6129,
@@ -273,7 +281,7 @@
     "C7.S2"
    ],
    "establishes": "Penances cover vomiting or dropping the sacrament and errors in the sacred words; the offering is to be made for good kings, never for bad ones.",
-   "limit": "A monastic rule-book's line on kings. It does not say who judged a king good or bad."
+   "limit": "A monastic rule-book's line on kings; it does not say who judged a king good or bad. Wasserschleben's note says two later penance books read \"things\", not \"kings\", here."
   },
   {
    "id": "p3",
@@ -291,7 +299,7 @@
    "questions": [
     "C8.S3"
    ],
-   "establishes": "Slaves are handed over as payment for killing; a slave who kills a free man can be given to the relatives; a suspect may clear himself by sworn men in church.",
+   "establishes": "Slaves are handed over as payment for killing; a slave who kills a free man can be given to the relatives; a suspect may be cleared by sworn men in church.",
    "limit": "Legal tariff, not church teaching as such. The clause on the slave who kills is unclear in this text."
   },
   {
@@ -317,7 +325,7 @@
   {
    "id": "p5",
    "label": "A slave concubine beside a marriage, and marrying a slave woman",
-   "ref": "Welsh canons, chapters 59-60 (Bigot manuscript only)",
+   "ref": "Welsh canons, chapters 59-60 (as in the Bigot manuscript)",
    "lines": [
     8220,
     8267
@@ -326,13 +334,13 @@
     "line": 8223,
     "words": "Si quis legitimae legis voluntate patrum nuptam"
    },
-   "speaker": "Additions found only in the Bigot manuscript",
+   "speaker": "Chapters the Bigot manuscript adds after the St-Germain text ends",
    "questions": [
     "C8.S4",
     "C8.S3"
    ],
    "establishes": "Keeping a slave concubine alongside a marriage made by the parents' will brings exclusion from church and Christian tables until penance; one who married his slave woman may not sell her.",
-   "limit": "Only one of the manuscripts has these chapters, and the first is awkwardly worded. They say nothing about how often this happened."
+   "limit": "The St-Germain manuscript ends before these chapters; Wasserschleben takes them from the Bigot copy. The first is awkwardly worded. They are rules, not a record of how often this happened."
   }
  ]
 }

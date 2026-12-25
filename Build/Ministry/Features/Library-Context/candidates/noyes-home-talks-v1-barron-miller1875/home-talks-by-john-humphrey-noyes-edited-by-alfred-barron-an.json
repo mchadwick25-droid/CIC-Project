@@ -10,7 +10,7 @@
   133,
   13551
  ],
- "in_brief": "Talks John Humphrey Noyes gave to his community, chosen by two editors and published at Oneida in 1875. The editors say they were informal home discourses, most later revised by Noyes. They treat the Bible, salvation from sin, prayer, and life held in common.",
+ "in_brief": "Talks John Humphrey Noyes gave to his community, chosen and published at Oneida by two editors, whose preface is dated 1875. They describe informal home talks, mostly revised by Noyes. Subjects include the Bible, salvation from sin, prayer, life held in common and a challenge to marriage in pairs.",
  "claims": [
   {
    "id": "c1",
@@ -125,7 +125,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "The editors say Noyes did not initiate the publication, and that the selection is a small part of all the talks.",
+   "statement": "The editors say the publication is in no way due to Noyes, and that the revised talks they mostly drew on are a small part of the whole.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -155,7 +155,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The editors write as members and admirers: they say the spirit of the Home-Talks has always been the life of the Oneida Community.",
+   "statement": "The editors write from inside the community: they say the spirit of the Home-Talks has always been the life and breath of the Oneida Community.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -166,6 +166,10 @@
     {
      "line": 335,
      "words": "of the Oneida Community."
+    },
+    {
+     "line": 357,
+     "words": "Community, February 30, 1875."
     }
    ]
   },
@@ -253,6 +257,48 @@
      "words": "same source we call it Volume I."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The talks are short pieces with their own titles, among them 'The Bible a Live Book', 'Salvation from Sin', 'How and Where to Pray' and 'Family Communism'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2951,
+     "words": "THE BIBLE A LIVE BOOK."
+    },
+    {
+     "line": 8969,
+     "words": "SALVATION FROM SIN."
+    },
+    {
+     "line": 9518,
+     "words": "HOW AND WHERE TO PRAV."
+    },
+    {
+     "line": 11072,
+     "words": "FAMILY COMMUNISM."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The community was under attack over marriage. Noyes expects to 'take the thrashing of the whole world' for questioning marriage in pairs, so he speaks here in his own defence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13315,
+     "words": "produced by families in pairs, or by larger"
+    },
+    {
+     "line": 13356,
+     "words": "stand and take the thrashing of the whole world"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -268,7 +314,7 @@
    "ref": "Talk 'Our Party'",
    "lines": [
     1000,
-    1180
+    1142
    ],
    "anchor": {
     "line": 1011,
@@ -353,7 +399,7 @@
     "C7.S3"
    ],
    "establishes": "Noyes describes prayer as meditation and watching on the Lord more than petition, and recommends the bed as the place for it.",
-   "limit": "He offers it as his own experience, not as an example others must copy; it is not evidence of members' practice."
+   "limit": "He offers it as his own experience, not as an example, though he goes on to recommend it. It is not evidence of members' practice."
   },
   {
    "id": "p6",
@@ -371,8 +417,46 @@
    "questions": [
     "C10.S3"
    ],
-   "establishes": "Noyes argues that every family lives by holding in common, that love between non-relatives founds it, and that in the spirit of Pentecost, science and inspiration can organize such communism on the grandest scale.",
+   "establishes": "Noyes argues that every family holds in common, that it begins in love between a man and woman not kin by blood, and that science and inspiration can organise such communism on the grandest scale.",
    "limit": "An argument for his community's way of life. It does not describe how property or households were arranged there."
+  },
+  {
+   "id": "p7",
+   "label": "Love for all set above marriage",
+   "ref": "Talk 'The Superior Affection'",
+   "lines": [
+    12440,
+    12621
+   ],
+   "anchor": {
+    "line": 12578,
+    "words": "might just as well stop in the childish state of"
+   },
+   "speaker": "John Humphrey Noyes, answering objectors he quotes",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Noyes sets universal friendship above the love of parents and of spouses, says God has provided for the ultimate displacing of marriage, and makes sexual love the servant of love for all.",
+   "limit": "His argument from the Bible and nature, not a description of how members lived. A few lines are badly damaged in the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Questioning marriage in pairs",
+   "ref": "Talk 'Our Contribution'",
+   "lines": [
+    13278,
+    13368
+   ],
+   "anchor": {
+    "line": 13315,
+    "words": "produced by families in pairs, or by larger"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Noyes claims for the world the liberty to discuss marriage, and believes larger groups could produce more family happiness than couples, while allowing that there may not have been experiment enough to settle it.",
+   "limit": "A defence of his community by its own leader. It gives his hopes and his view of the critics, not the critics' own words or members' accounts."
   }
  ]
 }

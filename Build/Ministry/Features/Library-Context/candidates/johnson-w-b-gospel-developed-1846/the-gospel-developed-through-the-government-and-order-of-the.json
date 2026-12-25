@@ -10,12 +10,12 @@
   62,
   7564
  ],
- "in_brief": "William Bullein Johnson, a Baptist, argues from the New Testament how churches should be governed and ordered: independent and democratic under Christ, with several equal bishops, with deacons, and with weekly observances. Published at Richmond in 1846.",
+ "in_brief": "William Bullein Johnson, a Baptist, argues from the New Testament how churches should be governed and ordered: independent and democratic under Christ, with several equal bishops, with deacons, and with weekly observances. Published at Richmond in 1846, from lectures first printed in a newspaper.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title page names William Bullein Johnson as author. He dedicates the essay to the Holy Spirit, by whose influence he believes he was taught its truth.",
+   "statement": "The title page names William Bullein Johnson as author. He dedicates the essay to the Holy Spirit, by whose influence he believes he was taught whatever truth is in it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -39,13 +39,17 @@
     {
      "line": 83,
      "words": "H. K. ELLYSON, 176, MAIN ST."
+    },
+    {
+     "line": 84,
+     "words": "MAIN ST. 1846."
     }
    ]
   },
   {
    "id": "c3",
    "field": "edition",
-   "statement": "Johnson says he first published these lectures in the Carolina Baptist and now issues them with corrections and additions.",
+   "statement": "Johnson says these lectures were first published in the Carolina Baptist, a newspaper, and that he now issues them with corrections and additions.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -56,6 +60,10 @@
     {
      "line": 471,
      "words": "complied with this request also."
+    },
+    {
+     "line": 472,
+     "words": "publish my views with corrections and additions"
     }
    ]
   },
@@ -105,7 +113,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is an essay in twenty-three chapters on the church, its government, baptism, officers, ordinances, ordination, discipline and sending the gospel.",
+   "statement": "It is an essay in twenty-three chapters on the church, its government, baptism, officers, ordinances, ordination, discipline and the sending of the gospel.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -152,10 +160,14 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "He argues that only a church's own members govern it, under Christ, and that the New Testament knows no councils or conventions with authority over churches.",
+   "statement": "He argues that each church governs itself by its members' vote, answerable to Christ alone, and that the New Testament knows no councils or conventions with authority over churches.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 951,
+     "words": "The government of a church is sometimes"
+    },
     {
      "line": 1029,
      "words": "is a stranger to associations, synods,"
@@ -208,17 +220,34 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The held text is uncorrected scan output rated fair; it has garbled words and letters, so check the page before quoting.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Our file header says the scan text is uncorrected and of fair quality. Words and letters are garbled in places, so check the page before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 573,
-     "words": "be my text-book and my commentary. Of “the"
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
     },
     {
      "line": 531,
      "words": "nobly exclaimed, “the Bible, THe BrBxe, is the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "He admits that sincere Christians differ. Some hold that the New Testament gives only general principles of church order; he argues that it lays down a binding pattern.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7358,
+     "words": "I am aware that difference of opinion on"
+    },
+    {
+     "line": 7421,
+     "words": "It cannot be true, then, that general"
     }
    ]
   }
@@ -260,10 +289,9 @@
    "speaker": "Johnson",
    "questions": [
     "C6.S1",
-    "C6.S3",
-    "C6.S4"
+    "C6.S3"
    ],
-   "establishes": "Argues each church governs itself by members' vote under Christ, rejects councils with authority, and reads Acts 15 as no model for them.",
+   "establishes": "Argues that each church governs itself by its members' vote under Christ, rejects councils with authority over churches, and finds no model for them in Acts 15.",
    "limit": "One Baptist's reading of the New Testament in 1846; other views of Acts 15 appear only as he reports them."
   },
   {
@@ -284,7 +312,7 @@
     "C10.S6"
    ],
    "establishes": "Argues each apostolic church had several rulers, called elder, bishop, overseer or pastor, equal in rank, with different gifts, and owed support; compares them with a temporal overseer of laborers.",
-   "limit": "His proposal for church order; the number and division of duties he gives are illustrations, not a report of practice.",
+   "limit": "His reading of the New Testament and his proposal for church order. The number of bishops and the division of duties he gives are illustrations, not a report of practice.",
    "read_with": "p2"
   },
   {
@@ -305,7 +333,7 @@
     "C8.S2"
    ],
    "establishes": "Argues deacons serve temporal needs, not teaching or ruling, and that women may serve as deaconesses, citing Phebe.",
-   "limit": "The women's service he describes is visiting the female poor and care of the meeting house; the argument is his own.",
+   "limit": "The women's service he describes is visiting the female poor and caring for the inside of the meeting house; the argument is his own.",
    "read_with": "p3"
   },
   {
@@ -313,8 +341,8 @@
    "label": "A Lord's day meeting, and his own church's practice",
    "ref": "Chapter XI",
    "lines": [
-    3960,
-    4098
+    3973,
+    4097
    ],
    "anchor": {
     "line": 4055,
@@ -324,11 +352,10 @@
    "questions": [
     "C7.S4",
     "C7.S2",
-    "C7.S6",
-    "C8.S3"
+    "C7.S6"
    ],
-   "establishes": "Sets out the order of a weekly meeting, then says his church keeps the supper and contribution monthly, teaches the negroes in the afternoon and has its colored members attend.",
-   "limit": "A description of one congregation by its own writer; it gives the arrangement from the writer's side only, not the voice of the Black members."
+   "establishes": "Sets out a weekly meeting's order. His church meets every Lord's day, keeps the supper and contribution once a month, teaches \"the negroes\" in the afternoon, and has its colored members attend.",
+   "limit": "One congregation described by its own writer, from his side only; the Black members do not speak here."
   },
   {
    "id": "p6",
@@ -336,7 +363,7 @@
    "ref": "Chapter XX",
    "lines": [
     6338,
-    6650
+    6643
    ],
    "anchor": {
     "line": 6571,
@@ -345,6 +372,7 @@
    "speaker": "Johnson",
    "questions": [
     "C5.S1d",
+    "C6.S3",
     "C6.S4"
    ],
    "establishes": "Argues members are equal in the church whatever social distinctions remain, that no human compilation should be a standard of faith, and that each church should conform to Christ alone.",
@@ -368,6 +396,26 @@
    ],
    "establishes": "States that the Greek word always means immersion and that a believer's immersion pictures death and resurrection with Christ.",
    "limit": "The opening of his argument; the difficulties he answers continue beyond these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Is the New Testament order binding on every church?",
+   "ref": "Chapter XXIII, Conclusion",
+   "lines": [
+    7358,
+    7444
+   ],
+   "anchor": {
+    "line": 7421,
+    "words": "It cannot be true, then, that general"
+   },
+   "speaker": "Johnson, reporting other views and answering them",
+   "questions": [
+    "C7.S8"
+   ],
+   "establishes": "He reports the view that only general principles are laid down, quotes an unnamed writer from memory, and argues from Paul's instructions that the apostles' order was meant for all later churches.",
+   "limit": "One side's answer in a dispute among Christians; the other view appears only as he states it. He leaves his success to the reader's judgement.",
+   "read_with": "p6"
   }
  ]
 }

@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-maii-tomus-3-lat-grc-palme1866/paralipomena-on-ss-pachomius-and-theodorus-in-latin-acta-san",
+ "file": "acta-sanctorum_maii-tomus-3-lat-grc_palme1866.txt",
+ "title": "Further stories of Pachomius and Theodore (Paralipomena), with precepts and Ammon's letter, in Latin",
+ "row_ids": [
+  "acta-sanctorum_maii-tomus-3-lat-grc_palme1866--paralipomena-on-pachomius-and-theodorus"
+ ],
+ "work_lines": [
+  88527,
+  94030
+ ],
+ "in_brief": "Latin translations of added stories about the Egyptian abbots Pachomius and Theodore, a list of precepts, and Ammon's letter to Theophilus with his reply. They come from monastic admirers. Part of the Latin is another translator's, and the editor has altered one story.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The pages hold four titled chapters of stories about Pachomius and Theodore, fifty numbered precepts, a letter by Ammon and Theophilus's reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88559,
+     "words": "Variis varie delinquentes utiliter"
+    },
+    {
+     "line": 91631,
+     "words": "Ex Graco MS. Florentino."
+    },
+    {
+     "line": 91905,
+     "words": "EPISTOLA AMMONIS EPISC."
+    },
+    {
+     "line": 93886,
+     "words": "THEOPHILI PAP:E ALEXANDRINI AD AM-"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Bollandist editor holds that the monk who wrote the Life afterwards took up his pen again and collected these Paralipomena.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78904,
+     "words": "manum iterum scriptiont"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The long letter is Ammon's own account: Theophilus charged him to write what he heard, or saw himself, during three years in the monks' community.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91929,
+     "words": "eam mihi imposuisti curam"
+    },
+    {
+     "line": 91930,
+     "words": "per integri triennii spatium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor dates Ammon's letter by when Theophilus became bishop of Alexandria: no earlier than 388, as the scan seems to read, though his later note puts that ordination in 387.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78916,
+     "words": "non enim ante annum CCCLXXXVIU sedere"
+    },
+    {
+     "line": 93999,
+     "words": "eujus ammo 9, Christi 387"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Paralipomena open by offering a few matters akin to what was already written about Pachomius, because returning to such accounts helps the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88542,
+     "words": "exponam pauca prioribus aflinia"
+    },
+    {
+     "line": 88535,
+     "words": "ad. utilitatem legentium sufficere quidem posse"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The teller writes as a member of the community: of the gardener Jonas he says we lived in his last days, and knows other details from others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90450,
+     "words": "Hujusnos extremis temporibus viximus"
+    },
+    {
+     "line": 90382,
+     "words": "quemadmodum narrationibus aliorum cognovimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "These are Latin translations from Greek manuscripts, mostly headed as by the same translator as the Life, Daniel Cardon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88531,
+     "words": "Ex iisdem. MSS. eodem interprete."
+    },
+    {
+     "line": 91915,
+     "words": "Ex MS. Florentino, eodem Interprete."
+    },
+    {
+     "line": 80687,
+     "words": "niele Cardono S. J."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan repeats some pages: the story of the leprous brother, for one, appears twice, so check which copy a line comes from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90715,
+     "words": "Sed necesse est, antequam ad finem"
+    },
+    {
+     "line": 91174,
+     "words": "Sed necesse est, antequam ad finem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the Bollandists' Acta Sanctorum, May volume three, in Palme's 1866 reprint. The scan runs columns together in places and its Greek is poor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Maii tomus tertius, quo dies XII"
+    },
+    {
+     "line": 8,
+     "words": "the two columns are run together in places"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors took the Paralipomena from a very old Florence manuscript, a few pages from Vatican and Milan copies; the Milan copy places them straight after the Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78910,
+     "words": "in antiquissimo codice plutei"
+    },
+    {
+     "line": 78911,
+     "words": "paucis exceptis paginis, quas partim ex F'alicano"
+    },
+    {
+     "line": 88544,
+     "words": "Ambrosiano inveniebantur priorihistorize immediate subjuncta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Latin of the vision of the monks in a dark valley is Possinus's, from an old Roman manuscript, with a few additions from the Florence one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89920,
+     "words": "Sequentem visionem etiam in antiquissimo Domus"
+    },
+    {
+     "line": 89923,
+     "words": "cujus verbis eam. exibemus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In the story of the unsung funeral the editor strikes out words about recalling the dead to life above, judging them contrary to Catholic meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89074,
+     "words": "quare expungo, tamquam prater mentem auctoris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In the fourth chapter the editor left some lines of the Greek untranslated because he could draw no good sense from them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91622,
+     "words": "ez quibus commodum sensum ezxtundere non valens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor says the precepts printed here differ in no few points from the published rules, though they share much with them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88517,
+     "words": "quedam ex przeceptis S. Pachomii"
+    },
+    {
+     "line": 88519,
+     "words": "ab editis differant in. mon. paucis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Ammon says he heard Theodore's first talks late in the year Gallus was named Caesar. The editor reckons this as 351, two years after Pachomius died, so the letter looks back over decades.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 92183,
+     "words": "Hec autem dieta sunt anno eo non"
+    },
+    {
+     "line": 78925,
+     "words": "quo renuntiatus C:sar est Gallus"
+    },
+    {
+     "line": 79790,
+     "words": "inter Pachomii mortem et renuntiationem Orsiesii solum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The editor gives Ammon no less authority than the Life's writer, perhaps more, because he tells almost only what he was present for or heard from those who were.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78930,
+     "words": "minoris, si non et majoris auctoritatis"
+    },
+    {
+     "line": 78932,
+     "words": "quibus interfuit, cum gererentur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the Paralipomena themselves: the editors' commentary (lines 78843-79200), the opening (88527-88565) and the notes"
+  },
+  {
+   "field": "place",
+   "looked_in": "editors' commentary (78843-79200) and the opening of the Paralipomena (88527-88565), for where the collection was written."
+  },
+  {
+   "field": "audience",
+   "looked_in": "For the Paralipomena and precepts: their openings (88527-88565, 91628-91660)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A monk who sought martyrdom and then sacrificed",
+   "ref": "Paralipomena ch. II, sections 8-11",
+   "lines": [
+    89163,
+    89306
+   ],
+   "anchor": {
+    "line": 89173,
+    "words": "Deum pro me, 0 Ahba, deprecare"
+   },
+   "speaker": "the narrator, reporting Pachomius and a monk",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Pachomius warns a monk against craving martyrdom; captured, the man sacrifices to idols from fear, then lives ten years in penance.",
+   "limit": "A moral story told in the community, set in Constantine's peaceful reign; it shows one abbot's handling of one case."
+  },
+  {
+   "id": "p2",
+   "label": "A monk buried without psalms",
+   "ref": "Paralipomena ch. I, sections 5-6",
+   "lines": [
+    88856,
+    89010
+   ],
+   "anchor": {
+    "line": 88936,
+    "words": "ut ne amplius psalmos pro"
+   },
+   "speaker": "the narrator, with Pachomius and the kin speaking",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Pachomius forbids the usual psalms and burns the clothes of a monk who ignored correction; the dead man's family protests.",
+   "limit": "An exceptional act against custom; the story shows psalms were the usual rite. The editor deleted some words from Pachomius's explanation."
+  },
+  {
+   "id": "p3",
+   "label": "Visiting hermits and Origen's books",
+   "ref": "Paralipomena ch. I, section 7",
+   "lines": [
+    89012,
+    89068
+   ],
+   "anchor": {
+    "line": 89056,
+    "words": "Origenis seripta lectitat"
+   },
+   "speaker": "the narrator, with Pachomius speaking",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Pachomius, told by an angel that visitors hold Origen's teaching, warns that whoever reads Origen and accepts his views faces hell. The visitors deny reading him; he tells them to discard the books.",
+   "limit": "A hostile portrayal from Pachomius's own circle; it is not evidence of what these visitors taught or what Origen wrote."
+  },
+  {
+   "id": "p4",
+   "label": "Vision of later monks lost in a dark valley",
+   "ref": "Paralipomena ch. II, sections 17-18",
+   "lines": [
+    89629,
+    89734
+   ],
+   "anchor": {
+    "line": 89642,
+    "words": "in valle profundissima et squallida"
+   },
+   "speaker": "the narrator, reporting Pachomius's vision",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Pachomius is shown future monks in darkness, with careless men ruling over good ones, and is promised that his line will last.",
+   "limit": "A vision report set down after Pachomius's death; this Latin is Possinus's, not Cardon's."
+  },
+  {
+   "id": "p5",
+   "label": "Buying grain in a famine",
+   "ref": "Paralipomena ch. III, sections 21-22",
+   "lines": [
+    89938,
+    90093
+   ],
+   "anchor": {
+    "line": 90064,
+    "words": "haud recte profecto munus suum"
+   },
+   "speaker": "the narrator, with Pachomius speaking",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "In a famine Pachomius refuses cheap grain, half of it got on credit, has it sold at cost, buys less at the going price and removes the buyer from that duty.",
+   "limit": "One episode showing how this community was supplied and its dread of debt; prices and figures come from the story."
+  },
+  {
+   "id": "p6",
+   "label": "A sick brother's bleeding hands",
+   "ref": "Paralipomena ch. IV, sections 35-36",
+   "lines": [
+    90715,
+    90780
+   ],
+   "anchor": {
+    "line": 90720,
+    "words": "cum lepra esset infectus"
+   },
+   "speaker": "the narrator, with Pachomius speaking",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "A brother with leprosy keeps weaving mats; Pachomius rebukes him for trusting oil above God, saying God keeps him ill for his good.",
+   "limit": "One abbot's counsel to one sick monk in an edifying story; it is not a rule about medicine. The editor argues that the Greek word means leprosy; Hervetus translated it as maimed."
+  },
+  {
+   "id": "p7",
+   "label": "Pachomius on idols and Christ",
+   "ref": "Paralipomena ch. IV, sections 37-39",
+   "lines": [
+    91241,
+    91474
+   ],
+   "anchor": {
+    "line": 91242,
+    "words": "ut eam Atheismo haud absimilem esse"
+   },
+   "speaker": "Pachomius's discourse as the narrator gives it",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Pachomius answers an imagined pagan who says idols only carry worship to God, traces idolatry to Adam's fall and calls hearers to Christ.",
+   "limit": "A speech in the collector's wording, translated into Latin, with some unclear Greek lines left out by the editor. It gives the community's case against idols, not a pagan's own account."
+  },
+  {
+   "id": "p8",
+   "label": "Forgiveness of sins after baptism",
+   "ref": "Letter of Ammon, sections 19-20",
+   "lines": [
+    93453,
+    93607
+   ],
+   "anchor": {
+    "line": 93578,
+    "words": "post susceptum rite baptismum in peccata prolabuntur"
+   },
+   "speaker": "Ammon, quoting Theodore and a letter of Antony",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "Theodore tells monks that sins after baptism, truly mourned, are forgiven, and a letter from Antony, read aloud, says the same.",
+   "limit": "Ammon's memory, written decades later by the editor's dating; the Antony letter is known here through his report."
+  }
+ ]
+}

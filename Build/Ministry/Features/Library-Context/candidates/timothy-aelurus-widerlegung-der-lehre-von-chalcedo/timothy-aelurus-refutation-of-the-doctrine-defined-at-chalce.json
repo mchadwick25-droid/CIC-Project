@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "timothy-aelurus-widerlegung-der-lehre-von-chalcedo/timothy-aelurus-refutation-of-the-doctrine-defined-at-chalce",
+ "file": "timothy-aelurus_widerlegung-der-lehre-von-chalcedon-xcl_ter-mekerttschian-ter-minassiantz1908.txt",
+ "title": "Timothy Aelurus, Refutation of the teaching defined at Chalcedon (old Armenian version)",
+ "row_ids": [
+  "timothy-aelurus_widerlegung-der-lehre-von-chalcedon-xcl_ter-mekerttschian-ter-minassiantz1908--timothy-aelurus-refutation-miaphysite"
+ ],
+ "work_lines": [
+  1707,
+  21498
+ ],
+ "in_brief": "Timothy, writing from exile, attacks Chalcedon's definition and Leo of Rome's Tome. He gathers earlier teachers and Scripture and answers statements point by point. It survives here in an old Armenian translation, edited in 1908. The scan is rough, so check quotations against the printed pages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author names himself Timothy. He says Jesus helped him write first a book of God's words, then, when opponents held out, two books chosen from holy writings and orthodox bishops' teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20883,
+     "words": "այսվունեւտն Տի/ոթնոսի"
+    },
+    {
+     "line": 20887,
+     "words": "եկբյաց զիմս միտս ինքն Յիսուս"
+    },
+    {
+     "line": 20934,
+     "words": "շբեցի նե այժմ յերկուս մատնանո"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The opening says the work answers blasphemies it finds in Leo's Tome and in the definition of faith made at the council of Chalcedon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1724,
+     "words": "ընդդեմ ասել ձայճոյութնանյը, որոց"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The opening says the testimonies were set out briefly to give the writer's own side assurance and caution, and also for others who come upon these writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1734,
+     "words": "զայսոսիկ լաոսցագոյն կարդելաք"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The author says he writes in exile. Zachariah's chronicle says Timothy, banished to Gangra and then Cherson, kept sending out censures of the council and the Tome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20884,
+     "words": "յաքտասաճմանութեան պլարառղաւղի"
+    },
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 4033,
+     "words": "But the hatred which the Nestorian party entertained"
+    },
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 4028,
+     "words": "yet he reached Cherson without danger"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1908 editors put Timothy's removal in 460 and count this book among the long refutations of Chalcedon he wrote during his exile.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "460 քոււտսկանի"
+    },
+    {
+     "line": 373,
+     "words": "իչր ժամանակը դործ Է դրել"
+    },
+    {
+     "line": 375,
+     "words": "այղ ղործունեութեան արդիւնքներից մեկն"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It gathers testimonies of earlier teachers, then argues from Scripture. A second part takes statements from Leo's letter and Chalcedon's definition and refutes them, with further testimonies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "բերի ընդարձակ վկայութիւններից յետոյ"
+    },
+    {
+     "line": 4775,
+     "words": "Հակաձառական եւկբուդ զտոմսէն Ղեւոնի"
+    },
+    {
+     "line": 12462,
+     "words": "Հականառութիւն առ ասացեալսն"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author anathematizes the council of Chalcedon, Leo's letter, all heresies, and those who do not confess that the Lord is consubstantial with us according to the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20952,
+     "words": "Ֆավանվութ եան ռբբոցն իմոց ճարանց"
+    },
+    {
+     "line": 20954,
+     "words": "ճումագոյ մեղ լինել բոտ մարմնոյ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editors note that Timothy also rejects the far wing of his own side: he names Eutyches, anathematizes him and refuses him communion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 474,
+     "words": "օրինակ եւտիքեսը» որին Տիմոլժէոսը"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an old Classical Armenian translation. The editors conclude from its Greek turns of phrase, Bible quotations and style that it was made from a Greek original.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1027,
+     "words": "հացի վերեն յիշուած յունաբանութիւններից"
+    },
+    {
+     "line": 1033,
+     "words": "թիւնը կառուարուած Է յունարէն բնագրից"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors date the Armenian translation to the mid-sixth century, under catholicos Nerses II, leaning on a letter of Photius. They call his remark about the translating itself obscure.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 652,
+     "words": "լու հ որոշ կերպով աղլացուցանելու"
+    },
+    {
+     "line": 654,
+     "words": "կաթուղիկոսի օրերում, պայքարի"
+    },
+    {
+     "line": 656,
+     "words": "Թիւն է տալիս մեղ"
+    },
+    {
+     "line": 1069,
+     "words": "միչառուկութիւնն էլ Տիմոթքոռսի"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Karapet Ter-Mekerttschian and Erwand Ter-Minassiantz edited it in 1908 from an Etchmiadzin parchment manuscript, once taken for a collection of testimonies lacking beginning and end. Excerpts from a second manuscript follow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "ձեռագիրը «Վկայութիւնների մի ընդարձակ ժողովածու»"
+    },
+    {
+     "line": 226,
+     "words": "1906 թուականին ապա րնկերացաւ Երուանդ"
+    },
+    {
+     "line": 1,
+     "words": "herausgegeben von Karapet Ter-Mekerttschian und Erwand Ter-Minassiantz"
+    },
+    {
+     "line": 21128,
+     "words": "ՄԱՏՐ ԱԹՈՌՈՑ ՄԱՏԵՆԱԴԱՐԱՆԻ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say a two-part work by Timothy, lost until then, is printed here for the first time. A Syriac collection in the British Museum is related in ways they find hard to state.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "Թարգմանութեամբ ն որը մինչն այժմ կորած էր"
+    },
+    {
+     "line": 490,
+     "words": "Մուզէումի ասորերեն մի ձեռագիր կայ"
+    },
+    {
+     "line": 495,
+     "words": "ինչ կապ ունի այդ ասորերէն"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Gennadius says he put into Latin Timothy's book to the emperor Leo. The 1908 editors take that book to be this work; Lietzmann (1904) had identified it with a treatise in the Syriac collection.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43451,
+     "words": "wrote a very persuasive book to the Emperor"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43459,
+     "words": "book of his for learning"
+    },
+    {
+     "line": 463,
+     "words": "գրուածքը»չ որ գոյութիւն Է ունեցել"
+    },
+    {
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 4872,
+     "words": "Es ist die schrift an kaiser Leo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some testimonies travel under the names of Julius and Felix of Rome. Lietzmann (1904) treats writings under those names as Apollinarian works; the first Felix excerpt here matches one he prints.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 4154,
+     "words": "werke des meisters mit rechtgläubig"
+    },
+    {
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 16294,
+     "words": "DB f. 30u Vom heiligen Felix bischof von Rom"
+    },
+    {
+     "line": 1124,
+     "words": "Ցուղեայ Հոռովխնայ առ"
+    },
+    {
+     "line": 1768,
+     "words": "ճաւատամթ ի Տէրս մեր Յիսուս Քրիոտոս"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editors say the manuscript is unreadable in many places. They think it very old, among the oldest Armenian manuscripts, though nothing in it fixes its date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1000,
+     "words": "անում հնք այս ճրառտտարակութիւնըչ ամենայն"
+    },
+    {
+     "line": 1003,
+     "words": "Դժբախտաբար նրա դրութեան ժամանակը"
+    },
+    {
+     "line": 1012,
+     "words": "շատ տեղ նոյն իսկ տնվերծանելի Է"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is rough: Latin-script pages come out as nonsense in Armenian letters and the text has many misread words. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "ԴԱԼՕՊՔՔՍՏ ՃՆՄՔՍՏ"
+    },
+    {
+     "line": 8,
+     "words": "verify any quotation against the page image"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Armenian editors' preface (lines 183-1090), the opening (1707-1744), the closing pages (20883-20975) and Zachariah's chronicle, lines 3900-4045, for where this work was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The work's own statement of its aim",
+   "ref": "Printed page 1",
+   "lines": [
+    1707,
+    1744
+   ],
+   "anchor": {
+    "line": 1721,
+    "words": "Մրո, վարգասլնտութնանը խաւօնցելոյ"
+   },
+   "speaker": "The author, in the first person plural, at the head of the work",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "The writer sets fathers' testimonies against Chalcedon's definition and Leo's Tome, to show one Lord with his flesh, not divided into two natures.",
+   "limit": "One party's statement of its case, in Armenian translation; the scan needs checking against page images."
+  },
+  {
+   "id": "p2",
+   "label": "An excerpt under the name of Felix of Rome",
+   "ref": "Testimonies, letter to Maximus of Alexandria",
+   "lines": [
+    1759,
+    1775
+   ],
+   "anchor": {
+    "line": 1768,
+    "words": "ճաւատամթ ի Տէրս մեր Յիսուս Քրիոտոս"
+   },
+   "speaker": "A letter quoted under the name of Felix, bishop of Rome and martyr; not Timothy's own words",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The first testimony quoted, under Felix of Rome's name, says the one born of Mary is God's eternal Son and Word, not a man God took up.",
+   "limit": "Lietzmann (1904) treats writings under Felix's name as Apollinarian. Do not cite it as Felix's own teaching."
+  },
+  {
+   "id": "p3",
+   "label": "First statement from Leo's letter, and the answer",
+   "ref": "Part two, opening and chapter 1, printed pages 52-60",
+   "lines": [
+    4775,
+    5295
+   ],
+   "anchor": {
+    "line": 4932,
+    "words": "Հականառութիւն աո ասացեալսն"
+   },
+   "speaker": "Timothy, with Leo, Paul of Samosata, Nestorius and Theodoret quoted in order to be refuted",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Timothy sets a line from Leo's letter beside lines from men he calls heretics, then answers that God the Word himself became flesh rather than dwelling in a separate man.",
+   "limit": "Hostile presentation of Leo and of the others quoted. The quotations sit beside the reply; keep speakers apart."
+  },
+  {
+   "id": "p4",
+   "label": "Answer to the Chalcedonian definition",
+   "ref": "Printed pages 180-186",
+   "lines": [
+    12454,
+    12801
+   ],
+   "anchor": {
+    "line": 12462,
+    "words": "Հականառութիւն առ ասացեալսն"
+   },
+   "speaker": "Timothy, after quoting a line of the definition and calling it blasphemy",
+   "questions": [
+    "C6.S3",
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "He rejects two natures after the union, and also rejects those who deny that Christ became consubstantial with us according to the flesh.",
+   "limit": "Timothy's polemic; it gives no neutral account of what the council's supporters meant. Dense theological argument in translation."
+  },
+  {
+   "id": "p5",
+   "label": "Timothy on why he wrote, from exile",
+   "ref": "Printed pages 329-331",
+   "lines": [
+    20883,
+    20975
+   ],
+   "anchor": {
+    "line": 20884,
+    "words": "ամենայն մարդոյ, յաքտասաճմանութեան պլարառղաւղի"
+   },
+   "speaker": "Timothy in the first person",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "He writes in exile, ready to die, to win back those who divide the Lord and to steady the orthodox, and anathematizes Chalcedon and Leo's letter.",
+   "limit": "His own account of his motives and his side. The pages are torn or damaged, with words missing."
+  },
+  {
+   "id": "p6",
+   "label": "Timothy's closing words on exile and force",
+   "ref": "Printed pages 331-333",
+   "lines": [
+    20976,
+    21105
+   ],
+   "anchor": {
+    "line": 21099,
+    "words": "իսկ ես Տիմոթնոս"
+   },
+   "speaker": "Timothy in the first person",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He refuses to bow to Leo's letter, says true worshippers were handed over to death and exile and kept from worship in Alexandria, and ends that God must be obeyed rather than people.",
+   "limit": "One exile's charge against his opponents. The editors say the last leaf is a later paper addition, worn, with one whole line unreadable."
+  }
+ ]
+}

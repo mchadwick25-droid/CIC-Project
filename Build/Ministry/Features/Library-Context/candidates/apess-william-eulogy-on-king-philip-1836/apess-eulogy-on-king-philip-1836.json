@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a eulogy that mixes praise of Philip with dated history, argument, direct appeals to hearers, some verse and a closing Lord's Prayer in Philip's language.",
+   "statement": "It is a eulogy that mixes praise of Philip with dated history, argument, direct appeals to hearers and some verse, and gives the Lord's Prayer in Philip's language.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -179,13 +179,17 @@
     {
      "line": 1841,
      "words": "As  Mr.  Gooking,  in"
+    },
+    {
+     "line": 979,
+     "words": "Pious  Dr.  Mather  says,  that  Philip  was  appointed  to"
     }
    ]
   },
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "He refers hearers to his own earlier book, Indian Nullification, on Indians and the New England courts.",
+   "statement": "He points hearers to his own book, Indian Nullification, along with court records, as proof that Indians seldom find justice in New England's courts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -234,7 +238,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Apess gives a long speech of Philip to his chiefs, introduced only with 'it appears'; treat its wording as his report, not a verified record.",
+   "statement": "Apess gives a long speech of Philip to his chiefs, introduced with 'it appears'; treat its wording as his report, not a verified record.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -247,7 +251,7 @@
   {
    "id": "c15",
    "field": "edition",
-   "statement": "This held text is an uncorrected scan of the 1836 Boston printing, with a short errata leaf at the end.",
+   "statement": "This held text is an uncorrected scan of the 1836 Boston printing, with errata at the end. The file header notes a second edition of 1837, not used here.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -258,6 +262,27 @@
     {
      "line": 7,
      "words": "The item's own djvu.txt is reproduced after this header unaltered"
+    },
+    {
+     "line": 6,
+     "words": "the 1837 second edition"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The speech beginning 'You see, my red children' is Apess voicing what he takes the President to mean. It is satire, not a quotation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1897,
+     "words": "As  if  he"
+    },
+    {
+     "line": 1902,
+     "words": "You  see,  my  red  children,  that  our  fathers  carried  on"
     }
    ]
   }
@@ -279,7 +304,7 @@
    "ref": "Opening",
    "lines": [
     47,
-    135
+    133
    ],
    "anchor": {
     "line": 87,
@@ -295,7 +320,7 @@
    "label": "Days of mourning, and a challenge to Christians",
    "ref": "On the Pilgrims' landing",
    "lines": [
-    599,
+    594,
     652
    ],
    "anchor": {
@@ -307,14 +332,14 @@
     "C9.S6"
    ],
    "establishes": "He calls 22 December and 4 July days of mourning, and asks Christians to answer for those destroyed, whose Saviour is the same as theirs.",
-   "limit": "One Native Christian's address of 1836. His charge that diseases were spread on purpose rests on what he reports here, not on proof."
+   "limit": "One Native Christian's address of 1836. His charge that diseases were spread on purpose is asserted here, not proved."
   },
   {
    "id": "p3",
    "label": "What missionaries have done to Indians",
    "ref": "On a western minister's report",
    "lines": [
-    654,
+    652,
     706
    ],
    "anchor": {

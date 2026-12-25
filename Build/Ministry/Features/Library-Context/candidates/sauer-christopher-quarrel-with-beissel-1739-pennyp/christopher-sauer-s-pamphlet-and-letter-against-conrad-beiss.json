@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "sauer-christopher-quarrel-with-beissel-1739-pennyp/christopher-sauer-s-pamphlet-and-letter-against-conrad-beiss",
+ "file": "sauer-christopher_quarrel-with-beissel-1739_pennypacker1888.txt",
+ "title": "Christopher Sauer's statement against Conrad Beissel (1739)",
+ "row_ids": [
+  "sauer-christopher_quarrel-with-beissel-1739_pennypacker1888--christopher-sauer-s-pamphlet-and-letter-against-conrad"
+ ],
+ "work_lines": [
+  12,
+  1243
+ ],
+ "in_brief": "The Germantown printer Christopher Sauer explains his break with Conrad Beissel of Ephrata over a hymn he was printing. He gives the hymn, his letter of protest, Beissel's sharp reply and his own comment. It is one side of the quarrel, in an 1888 English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The pamphlet is Christoph Sauer's own statement: he printed it at Germantown and signed its preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "germantown. printed by"
+    },
+    {
+     "line": 220,
+     "words": "Cheistoph Saub."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated at Germantown, 24 September 1739.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "Germantowh, Sep. 24, 1739."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface addresses those who had often asked, aloud and by letter, why there were two writings about a recently printed hymn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "To those who have so often, as well verbally as through"
+    },
+    {
+     "line": 145,
+     "words": "writings about a hymn lately printed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The quarrel arose while Sauer was printing a hymn-book: he objected that one long hymn exalted Beissel, above all in its 37th to 39th verses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 710,
+     "words": "The objections which I had to this hymn were as follows"
+    },
+    {
+     "line": 727,
+     "words": "the 37th, 38th, and 39th verses,"
+    },
+    {
+     "line": 728,
+     "words": "Mercury springs to the front"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a self-justifying pamphlet that sets out the hymn, Sauer's letter to Beissel, the reply he received, and Sauer's thoughts on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "have determined to publish untouched and unchanged first"
+    },
+    {
+     "line": 216,
+     "words": "and then the answer which I thereupon received from Conrad"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is one side of the quarrel. Sauer says he could not stay silent, since his support would have increased and confirmed spiritual harlotry and idolatry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1221,
+     "words": "concerned the love of God that I"
+    },
+    {
+     "line": 1222,
+     "words": "The spiritual harlotry and idolatry"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The reply printed in the pamphlet is not Sauer's: he says he received it from Conrad Beissel without a signature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "and then the answer which I thereupon received from Conrad"
+    },
+    {
+     "line": 217,
+     "words": "rad Beissel without his signature"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The Ephrata chronicle, quoted by Pennypacker, also gives a private grievance: Beissel had taken Sauer's separated wife under his protection. Sauer's statement gives love of God as his reason.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "addition, Sower was secretly displeased with the Vorsteher"
+    },
+    {
+     "line": 54,
+     "words": "had taken the former's wife, who had separated from her husband"
+    },
+    {
+     "line": 1221,
+     "words": "concerned the love of God that I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The same chronicle extract says relations stayed broken for many years, until Sauer's wife returned to him, and that he afterwards lived on good terms with Beissel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "tween the printer and the community at Ephrata were for many years"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The pamphlet was written in German; the held text is Pennypacker's English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "seen and unheard-of little publication whose full title is"
+    },
+    {
+     "line": 119,
+     "words": "I have translated it entire,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Pennypacker's 1888 English leaves out an appendix on other matters and renders the hymn in English verse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "except the appendix relating to other matters"
+    },
+    {
+     "line": 121,
+     "words": "render the hymn in English verse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Pennypacker says he had come into possession of the little German publication, which until then had been unseen and unheard of.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "come into the possession of a hitherto unseen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English hymn is a verse rendering, so an argument resting on a single word of it should be checked against the German printed with it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "render the hymn in English verse, preserving as correctly as possible"
+    },
+    {
+     "line": 229,
+     "words": "Weil die Wolcken-Seul aufbricht,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Sauer places Beissel near the lamb-horned beast of Revelation 13:11 and says he is not the first great beast, yet writes his name to total 666.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1188,
+     "words": "still closer to the little beast, described in Revelations 13"
+    },
+    {
+     "line": 1192,
+     "words": "is indeed not to be regarded as"
+    },
+    {
+     "line": 1195,
+     "words": "CVnraDVs BelseLVs."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Pennypacker judges that the hymn's words alone hardly justify Sauer's criticism, but that Beissel's influence and mysticism suggest it had some foundation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "The text alone would hardly"
+    },
+    {
+     "line": 126,
+     "words": "there was some foundation"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Sauer treats the hymn as Beissel's own. The Ephrata chronicle's writer says Beissel let some of his priest-like position appear in it, so veiled that no one could be sure whom he meant.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 726,
+     "words": "he who has made this little hymn"
+    },
+    {
+     "line": 130,
+     "words": "he let some of his hard priest-like position appear in this hymn"
+    },
+    {
+     "line": 132,
+     "words": "no one could know for sure whom he meant"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Sauer's letter and Beissel's reply, lines 733-1064, for their dates"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the hymn-book affair began",
+   "ref": "Sauer's preface",
+   "lines": [
+    143,
+    221
+   ],
+   "anchor": {
+    "line": 147,
+    "words": "respondence. The affair happened in this way"
+   },
+   "speaker": "Christopher Sauer",
+   "questions": [],
+   "establishes": "Sauer tells how he took up printing to serve God, began a hymn-book for a publisher, was told to set one hymn first in its section, and why he publishes the letters.",
+   "limit": "His own account of his motives, written after the break."
+  },
+  {
+   "id": "p7",
+   "label": "The hymn verses in dispute",
+   "ref": "The hymn, verses 27 to 39",
+   "lines": [
+    518,
+    681
+   ],
+   "anchor": {
+    "line": 668,
+    "words": "Look and look and look intent"
+   },
+   "speaker": "The hymn's writer, whom Sauer takes to be Beissel",
+   "questions": [],
+   "establishes": "The verses praise one who bears the people's burdens and pleads for them, then call them to look on the man God has raised, \"our Lord and Christ\".",
+   "limit": "German with Pennypacker's English verse. Whether the man meant is Christ or Beissel is the point in dispute.",
+   "read_with": "Sauer's objections, lines 710-731"
+  },
+  {
+   "id": "p2",
+   "label": "What Sauer found wrong in the hymn",
+   "ref": "Objections to the hymn",
+   "lines": [
+    710,
+    731
+   ],
+   "anchor": {
+    "line": 727,
+    "words": "the 37th, 38th, and 39th verses,"
+   },
+   "speaker": "Christopher Sauer",
+   "questions": [],
+   "establishes": "He reads the hymn verse by verse as its writer demanding obedience and putting himself forward as the one to look to, and calls this blasphemy.",
+   "limit": "A hostile reading. The hymn itself, printed before it, should be read alongside."
+  },
+  {
+   "id": "p3",
+   "label": "Sauer's letter to Beissel on idolatry and titles",
+   "ref": "Sauer's letter",
+   "lines": [
+    735,
+    949
+   ],
+   "anchor": {
+    "line": 878,
+    "words": "you suffer yourself to be called"
+   },
+   "speaker": "Christopher Sauer, to Conrad Beissel",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He warns Beissel against accepting honour due to God, objects to his being called Father, and asks to replace the hymn's pages at his own expense.",
+   "limit": "One critic's charges to a leader. What he reports others saying is his report."
+  },
+  {
+   "id": "p4",
+   "label": "Beissel's answer",
+   "ref": "Reply quoted in the pamphlet",
+   "lines": [
+    956,
+    1064
+   ],
+   "anchor": {
+    "line": 966,
+    "words": "wast not fit for our community."
+   },
+   "speaker": "Conrad Beissel, as printed by Sauer",
+   "questions": [],
+   "establishes": "Beissel refuses further dealings, calls Sauer a sophist unfit for their community, and tells him to repent and learn the lowly way of the cross.",
+   "limit": "Beissel's words as his opponent printed them in 1739, in Pennypacker's English translation. Sauer says the letter came without a signature."
+  },
+  {
+   "id": "p5",
+   "label": "Sauer's verdict on Beissel's character and power",
+   "ref": "Comment",
+   "lines": [
+    1066,
+    1197
+   ],
+   "anchor": {
+    "line": 1140,
+    "words": "the power to torture a deserter"
+   },
+   "speaker": "Christopher Sauer",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He grants good in Beissel but charges spiritual pride, warns that a deserter may be tormented in body and soul through spirits, and advises against opposing this spirit without higher strength.",
+   "limit": "An opponent's charges, framed in astrological and magical terms; not independent evidence of what Beissel did."
+  },
+  {
+   "id": "p6",
+   "label": "Why Sauer would not stay silent",
+   "ref": "Closing",
+   "lines": [
+    1198,
+    1243
+   ],
+   "anchor": {
+    "line": 1221,
+    "words": "concerned the love of God that I"
+   },
+   "speaker": "Christopher Sauer",
+   "questions": [],
+   "establishes": "He says he would rather go hungry than earn bread by supporting idolatry, and describes himself as a sentry whose watchword is love and humility.",
+   "limit": "His self-description at the end of a polemic."
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "amelineau-histoire-de-saint-pakhome-annales-guimet/the-arabic-life-of-pachomius-with-am-lineau-s-french-transla",
+ "file": "amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889.txt",
+ "title": "The Arabic Life of Pachomius, in Amélineau's French (1889)",
+ "row_ids": [
+  "amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889--arabic-life-of-pachomius-with-french"
+ ],
+ "work_lines": [
+  20374,
+  38789
+ ],
+ "in_brief": "An Arabic Life of Pachomius and his followers, read here in Amélineau's French of 1889. Amélineau holds that it was translated late from Coptic and ranks it above the other Lives. Its compiler honours Pachomius, and the part after his death is much shortened.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is an Arabic Life of Pachomius, founder of communal monasteries, going on to Theodore and others. Amélineau prints it with his French translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20374,
+     "words": "TEXTE ARABE ET TRADUCTION"
+    },
+    {
+     "line": 20410,
+     "words": "à copier l’histoire du père vertueux, grand parmi les saints"
+    },
+    {
+     "line": 38637,
+     "words": "de l’histoire de ses disciples"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "No author is named where the text opens or closes. The closing speaks as \"we\", calls the account small, found after much searching, and says it tells only what \"we\" saw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38637,
+     "words": "Voici ce que nous avons découvert de l’histoire du père Pakhôme"
+    },
+    {
+     "line": 38642,
+     "words": "raconté seulement les traits que nous avons vus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Amélineau holds that the Arabic was translated from Coptic, probably in Upper Egypt as Coptic was passing out of use.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2526,
+     "words": "vraisemblablement la traduction fut faite"
+    },
+    {
+     "line": 2527,
+     "words": "au moment où l’usage de la langue copte"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Amélineau thinks the Arabic translation was made around the thirteenth or fourteenth century, but says he has no precise fact to fix it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2523,
+     "words": "nous n’avons pas une seule donnée précise"
+    },
+    {
+     "line": 2531,
+     "words": "c’est vers le treizième"
+    },
+    {
+     "line": 2533,
+     "words": "ce doit être"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Amélineau used a Cairo patriarchate copy dated 22 September 1816, one of three near-identical manuscripts he had. Its closing note traces it to a copy at Saint Antony's monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2396,
+     "words": "tous les trois étaient"
+    },
+    {
+     "line": 2405,
+     "words": "du 22 septembre 1816"
+    },
+    {
+     "line": 38738,
+     "words": "il en a pris la copie dans le monastère de Saint-Antoine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Amélineau argues the Pachomius part was not translated from the shortened Bohairic Life, because the Arabic has many events and speeches the Bohairic lacks.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2553,
+     "words": "la traduction ne doit pas avoir été faite"
+    },
+    {
+     "line": 2554,
+     "words": "car la version arabe contient un grand"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Amélineau ranks the Arabic as the most important of the documents on Pachomius, above the Coptic and then the Greek. This is his own 1889 judgment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3007,
+     "words": "considérer le document arabe comme le plus important"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The text is partly compiled: its narrator adds a further story found in another volume. Amélineau takes this to show a Life made of pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33273,
+     "words": "que je vous raconterai une autre histoire de notre père que j’ai trouvée"
+    },
+    {
+     "line": 33284,
+     "words": "prouve que cette vie de Pakhôme a été faite un peu de pièces"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Amélineau warns that after Pachomius's death the Arabic is a much shorter summary of Theodore's life, omitting many events and adding some found nowhere else.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2983,
+     "words": "la mort de Pakhôme les événements sont écourtés"
+    },
+    {
+     "line": 2985,
+     "words": "Nombre d’événements sont omis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The narrator venerates \"our father Pachomius\" and is fiercely hostile to Origen, saying Pachomius hated him for his heresies and forbade his books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33276,
+     "words": "Notre père haïssait Origène"
+    },
+    {
+     "line": 33315,
+     "words": "aux frères de son monastère de ne pas lire"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The opening and closing prayers ask mercy for readers and copyists as Christians, so the Arabic copies were evidently made for Christians who honoured Pachomius.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20412,
+     "words": "prenne pitié de nous, nous bénisse et pardonne nos péchés, ceux du copiste"
+    },
+    {
+     "line": 38684,
+     "words": "afin qu’il éveille nos esprits"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The opening says the history of Pachomius and his useful instructions is being copied, asking that God have mercy through his prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20410,
+     "words": "à copier l’histoire du père vertueux"
+    },
+    {
+     "line": 20411,
+     "words": "ses instructions utiles"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Amélineau published it in Paris in 1889, in a volume on Pachomius and his communities that ends with a list of corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "HISTOIRE DE SAINT PAKHÔME"
+    },
+    {
+     "line": 38791,
+     "words": "CORRIGENDA ET ADDENDA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Amélineau's introduction passes sweeping, hostile judgments on Egyptians as a people and on the monks' morals. Read his assessments apart from his translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4542,
+     "words": "elle a toujours été bestiale"
+    },
+    {
+     "line": 4787,
+     "words": "les mœurs de ces célèbres"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The Arabic gives Pachomius sixty years of life. Amélineau puts his death in 348 but says the evidence is contradictory and 346 is also possible.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35734,
+     "words": "La somme des jours"
+    },
+    {
+     "line": 3346,
+     "words": "données du problème sont contradictoires"
+    },
+    {
+     "line": 3360,
+     "words": "la mort de Pakhôme en l’an 348"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction on the Arabic source, lines 2382-2560; opening, lines 20374-20520; closing and colophon, lines 38637-38789"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mary, Pachomius's sister, and the rules for the women's community",
+   "ref": null,
+   "lines": [
+    22564,
+    22755
+   ],
+   "anchor": {
+    "line": 22564,
+    "words": "Marie, sœur du père Pakhôme"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C8.S1",
+    "C12.S5"
+   ],
+   "establishes": "The women's monastery: written rules, a male elder over them, controlled visits and funerals. After two suicides following a false reproach, Pachomius forbids prayer and offering for both.",
+   "limit": "Told by monks about the women; no woman writes here. A late Arabic translation, in Amélineau's French."
+  },
+  {
+   "id": "p2",
+   "label": "Pachomius is shown paradise and the places of punishment",
+   "ref": null,
+   "lines": [
+    30709,
+    30953
+   ],
+   "anchor": {
+    "line": 30763,
+    "words": "le Paradis et"
+   },
+   "speaker": "Narrator reporting Pachomius's vision; an Angel and a brother speak",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "A detailed picture of fire, punishing angels and monks punished for slander and idleness, told to the brothers so that they would fear sin.",
+   "limit": "A vision story inside this Life, from a late Arabic witness. It shows this text's picture of judgment, not what all monks held."
+  },
+  {
+   "id": "p3",
+   "label": "Bishops question Pachomius at Esneh about his visions",
+   "ref": null,
+   "lines": [
+    32859,
+    33075
+   ],
+   "anchor": {
+    "line": 32859,
+    "words": "quelques évêques et des moines portèrent envie"
+   },
+   "speaker": "Narrator; bishops and Pachomius speak",
+   "questions": [
+    "C14.S6"
+   ],
+   "establishes": "Bishops and monks move to expel the brothers; Pachomius answers for claims of seeing into hearts; violence breaks out and a layman protects him.",
+   "limit": "The story takes Pachomius's side wholly and calls the opponents envious and cunning. Their own account is not given here."
+  },
+  {
+   "id": "p4",
+   "label": "Pachomius's last words on how he led the brothers",
+   "ref": null,
+   "lines": [
+    33164,
+    33266
+   ],
+   "anchor": {
+    "line": 33213,
+    "words": "Vous savez quelles"
+   },
+   "speaker": "Pachomius, as the narrator reports him",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He asks them to keep his rules and says he never ruled harshly, moved anyone without need, or returned insult for insult.",
+   "limit": "A farewell speech in a Life written to honour him; it shows the ideal of leadership the narrator holds up."
+  },
+  {
+   "id": "p5",
+   "label": "Pachomius hates Origen and orders his books thrown away",
+   "ref": null,
+   "lines": [
+    33850,
+    33950
+   ],
+   "anchor": {
+    "line": 33899,
+    "words": "est-ce que vous n’êtes point de ceux qui lisent Origène"
+   },
+   "speaker": "Narrator and Pachomius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Pachomius perceives visitors' wrong beliefs by their foul smell and tells them to destroy Origen's books on pain of eternal torment.",
+   "limit": "The hostility to Origen is this narrative's; it may reflect later quarrels, which these lines cannot settle."
+  },
+  {
+   "id": "p6",
+   "label": "The death, burial and secret reburial of Pachomius",
+   "ref": null,
+   "lines": [
+    35661,
+    35786
+   ],
+   "anchor": {
+    "line": 35673,
+    "words": "rendit l’âme entre les mains du Seigneur"
+   },
+   "speaker": "Narrator; Pachomius and Theodore speak",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The brothers kiss the body, read through the night, offer the eucharist and bury him; Theodore secretly moves the body.",
+   "limit": "Includes visions reported by old monks and praise of the saint; the custom described is this community's."
+  },
+  {
+   "id": "p7",
+   "label": "Athanasius's letter of comfort on the death of Theodore",
+   "ref": null,
+   "lines": [
+    38439,
+    38636
+   ],
+   "anchor": {
+    "line": 38439,
+    "words": "la mort de notre père Théodore"
+   },
+   "speaker": "Narrator, then the letter given in Athanasius's name",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "The letter urges the monks not to weep, says Theodore has lain down to await eternal life, and asks their prayers.",
+   "limit": "Amélineau says this Arabic form takes great liberty with the Coptic letter; do not quote it as Athanasius's own words."
+  }
+ ]
+}

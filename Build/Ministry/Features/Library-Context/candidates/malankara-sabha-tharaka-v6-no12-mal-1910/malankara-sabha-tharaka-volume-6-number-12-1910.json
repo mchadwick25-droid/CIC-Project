@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "malankara-sabha-tharaka-v6-no12-mal-1910/malankara-sabha-tharaka-volume-6-number-12-1910",
+ "file": "malankara-sabha-tharaka_v6-no12-mal_1910.txt",
+ "title": "Malankara Sabha Tharaka, volume 6, number 12 (Malayalam church monthly, 1910)",
+ "row_ids": [
+  "malankara-sabha-tharaka_v6-no12-mal_1910--malankara-sabha-tharaka-volume-6-number-12-1910"
+ ],
+ "work_lines": [
+  13,
+  2065
+ ],
+ "in_brief": "One 1910 number of a Malayalam church monthly from Kottayam. It carries a translated sermon on the Lord's coming, a serial story, pieces on preaching the gospel, and rival arguments over the Patriarch of Antioch's worldly authority in Malankara. The scan is poor, so check any wording against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a periodical number: a translated sermon, a serial story, letters and articles, reprinted newspaper pieces, an editorial notice and lists of subscribers who paid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "കത്താവിന്‍െറ വരവി ന്‍െറ ഫലങ്ങര--റവഃ ഹൃബേർട്ടു ബക്ക എം. എ. ൨൬൫"
+    },
+    {
+     "line": 33,
+     "words": "ഒരു പൌരാണിക കഥ--കന്ധ കുഴിയില്‍ കൊച്ചുതൊമമ൯"
+    },
+    {
+     "line": 37,
+     "words": "ലേഖനങ്ങ --അന്ത്തോഖ്യാപാത്രിയക്കിസിന്‍െറ ലൌകികാധികാരം--൨൭൨."
+    },
+    {
+     "line": 1733,
+     "words": "ഭിരഹിചച പോയതിനാല്‍ ഈ പ്രാവശ്യം പത്രാധിപക്കുറിപ്പകഠക്കു സ്ഥലമില്ലാതെ"
+    },
+    {
+     "line": 1741,
+     "words": "പത്ര പരി അടച്ചവരുടെ പേരുപിചരം."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It is by several hands. The contents and headings name writers including P. O. Philip and P. S. Mathai; K. N. Daniel is named as manager.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "സുവിശേഷവേല--പി. ഒ. പിലിപ്പ്‌ ബി. എ. ലം ൨൭൫"
+    },
+    {
+     "line": 913,
+     "words": "(പിം എസ. മത്തായി)"
+    },
+    {
+     "line": 54,
+     "words": "സഭാതാരക മാനേജുര കെ. എന്‍. ദാനിയേല്‍ കോട്ടയം"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The cover imprint, as the file header reports it from the page image, is 1910. One article speaks of the missionary conference at Edinburgh 'this past June'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1910 (the cover imprint, read on the page image"
+    },
+    {
+     "line": 829,
+     "words": "റ എഡി൯ബറൊ പട്ടണത്തില്‍ രം കഴിഞ്ഞ ജൂണ്‍മാസം പത്താം തീയരി ആ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Payments for the monthly are to go to the manager at Kottayam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "സഭാതാരക മാനേജുര കെ. എന്‍. ദാനിയേല്‍ കോട്ടയം"
+    },
+    {
+     "line": 55,
+     "words": "ഏന്ന മേല്‍വിലാസത്തില്‍ ല്ലത്രവരി അടക്കേണ്ടതാകുന്നു."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It writes for readers within the Syrian church community: one article asks what 'we Syrians', ancient Christians, should do about preaching to others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 897,
+     "words": "ലഭാഗങ്ങളിത ചെയ്തുവരുന്ന പ്രയത്ന ഇങ്ങനെയൊക്കെയിരിക്കെ പുരാതന ക്രി"
+    },
+    {
+     "line": 898,
+     "words": "സ്ത്രാനികട്ധായ സുറരിയാനീിക്കാരായ നാമും നമ്മുടെ ചുരുങ്ങിയ €താലമ്മുകഠ്ധിക്കനുസ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Much of the number turns on a dispute during the Patriarch of Antioch's visit: his worldly authority, and a written agreement a newly consecrated metropolitan gave him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 592,
+     "words": "ആന്ത്യോഖ്യാപാത്രിയക്കിസ്‌നെഠ ലൌ.കികാഠപി കാരം."
+    },
+    {
+     "line": 1123,
+     "words": "മിവ്ൃയമഹിമശ്രി പാത്രിയക്കിസുബാവാ അവ൪കഠം മലങ്കരെ എഴിന്നളുന്ന അവസര"
+    },
+    {
+     "line": 1184,
+     "words": "യകീസ്‌ ബാവാ അവരകമക്ക്‌ എഴുതിക്കൊടുത്ത ഉടമ്പടിയില്‍ ഒരു ഭാഗം ഇപ്രകാര"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It prints a letter against granting the Patriarch worldly authority, and also the Jacobite Patriarch party's case, which the editors say they condensed from that party's articles and conversation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 645,
+     "words": "൪ബന്ധം ? ഇവിടെയാണു കലശലായ അടിപ്രായവ്ൃ തൃ സമുഭ്മ ത്‌ . ബാവായ്യു, ലൌ"
+    },
+    {
+     "line": 1473,
+     "words": "ഇതിനെ സംബന്ധിച്ചു യാക്കോബായ ബാവാക്കക്ഷികഠ അയച്ചുതന്നിട്ടുള്മ ചി"
+    },
+    {
+     "line": 1474,
+     "words": "ല ലേഖനങ്ങള.ം ആ കക്ഷിയില്‍പെട്ട ചിലര ഞങ്ങ"
+    },
+    {
+     "line": 1475,
+     "words": "ഉം |ൂട്ടിച്ചേത്ു സംക്ഷേപിച്ചിട്ടുമ്ള, ഒരുപഡ്ലാസം ആണ്‌ താഴെ ചേക്കുന്നത്‌ ."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Writers here disagree on the royal courts. One side says their rulings deny Antioch worldly authority; the Patriarch's party says the judges' opinion fell outside the issue being tried.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1216,
+     "words": "അത്ത്ോഖ്യാക്കാക്കു നമ്മുടെ സഭയുടെ ലൌകികങ്ങളിന്മേര/ യാതൊരധികാരവുമില്ലെ"
+    },
+    {
+     "line": 1511,
+     "words": "സിന്‌ മലങ്കര യാക്കോബായ സഭയുടെ മേല്‍ ലൌകികാധികാരം ഇല്ലെന്നു റോയ"
+    },
+    {
+     "line": 1518,
+     "words": "രസഭയുടെ മേല്‍ ലൌകികാധികാരമുണ്ടൊ എന്നു ഒരു പായ൯റു സിമ്മനാരികെ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The dispute centres on the visiting Patriarch of Antioch, and on Mar Paulose Athanasios, a new metropolitan who signed the disputed agreement. The Malankara Metropolitan is said to oppose granting worldly authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 659,
+     "words": "മാര പൌലൃസ്‌ അത്താനാസ്ത്യോസിനെറ സ്ഥാനാഥിഷേകത്തെക്കുറിച്ചു നിങ്ങള്‍"
+    },
+    {
+     "line": 1183,
+     "words": "ര:, മാര്‍പൌമൃസ്‌ അത്താനാസ്ോസു മെത്രാപ്പോലീത്താ അവ൪കഠ്‌ പാരത്രി"
+    },
+    {
+     "line": 708,
+     "words": "പക്ഷം ഏന്നു പറയുന്നത തന്നെ മുഴുവനും ശരിയല്ല. ഇപ്പോഴത്തെ മലങ്കരമെത്രാ"
+    },
+    {
+     "line": 709,
+     "words": "പ്പോലിത്താ, ലെരകികാധികാരം ബാവായ്യു, കൊടുത്തുക"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Some matter is taken from the newspaper Malayala Manorama. The opening sermon, on the Lord's coming, is given as a translation of an address at the Keswick convention.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "സമുഭായത്തിനന്‍െറയും പയ്യാലോചനസദ്യയ--മലയാളമനോരമ ... ൨൮൦"
+    },
+    {
+     "line": 1153,
+     "words": "1] ചാ൮൫ ഥിമുനം ൨൫ ൯-യിലെ മനോരമയില്‍നിന്ന്‌."
+    },
+    {
+     "line": 135,
+     "words": "(റവ. ഹൂബേര്‍ട്ടു ബ്രൃക്കു എം. എ. കെസ്പിക്കു മഹായോഗത്തില്‍ പറഞ്ഞ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The sermon and the story are instalments of longer series: each is headed as a continuation and ends 'to be continued', so this number gives neither whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "കത്താപിരെറഠ വരവീിരെറ ഫലങ്ങം. (തടച്ച)"
+    },
+    {
+     "line": 276,
+     "words": "രുടെ അവരുടെ ക്രടത്തിത കാണപ്പെടണമെന്നു ജൂ തായിരിക്കേണ്ടതാണ്‌ . തുടരും."
+    },
+    {
+     "line": 282,
+     "words": "ഒരു പൌരാനീക കഥ (തടച്ചൂ"
+    },
+    {
+     "line": 584,
+     "words": "ശട്ടം കെട്ടുന്നതാണു ം (തുടരും)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The file header says the host record calls this a Mar Thoma Church paper, but adds that it could not read any church's name in the print.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "The host record names the Mar Thoma Church"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The number is in Malayalam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: mal"
+    },
+    {
+     "line": 32,
+     "words": "കത്താവിന്‍െറ വരവി ന്‍െറ ഫലങ്ങര--റവഃ ഹൃബേർട്ടു ബക്ക എം. എ. ൨൬൫"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan rated poor for quotation: it serves for finding a place, and wording and numerals need checking against the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Poor OCR: it serves for finding a place, not for quotation."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The editor was perhaps Mr Daniel. The number denies a rival paper's report that P. O. Philip had called him unequal to the editor's work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1452,
+     "words": "റ്റര മാനിയേലിനെകൊണ്ടു പത്രാധിചജോലിക്കു പോരെന്"
+    },
+    {
+     "line": 1454,
+     "words": "കാലേഖകന്‍ പറഞ്ഞത്‌ കട വാണെന്നു. താരക പറഞ്ഞിരു"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "One article answers accusations made against the monthly and its editor, some of them printed in another church paper, the Edavaka Patrika.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1387,
+     "words": "കഴിഞ്ഞ മേടത്തിലെ ഇടവകപ്പത്രിക പുറപ്"
+    },
+    {
+     "line": 1424,
+     "words": "ഇദ്ദേഹം ഇതിനുമുമ്പു സഭാതാരക പത്രാധിപരുടെ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how this copy was preserved and digitised: the file header, lines 1-9, the cover, lines 13-61, and the closing pages, lines 1729-2065"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Will every believer be taken at the Lord's coming?",
+   "ref": "Opening sermon, continued",
+   "lines": [
+    132,
+    276
+   ],
+   "anchor": {
+    "line": 139,
+    "words": "സത്ൃക്രിസ്ധ്യാനികക്രായുള്ള വരുടെ ഇടയില്‍ ഇനിയും മറെറാരു വേരപിരിവു"
+   },
+   "speaker": "The Rev. Hubert Brooke, in translation (surname uncertain in the scan)",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "It weighs whether unready believers will be taken up when Christ comes, gives no firm answer for them, and urges watchfulness.",
+   "limit": "A convention address from outside India, printed in part. It shows what the monthly chose to print, not a church teaching."
+  },
+  {
+   "id": "p2",
+   "label": "A story: why this church has no images",
+   "ref": "An ancient story, continued",
+   "lines": [
+    332,
+    454
+   ],
+   "anchor": {
+    "line": 391,
+    "words": "പമുണ്ടാക്കി വന്ദിക്കുന്നതു അത്ഞത്വമെന്നാണ മെങ്ങദ്‌ ഖെച്ചിരിക്കുന്നതു. ഞങ്ങടെ"
+   },
+   "speaker": "A ruler and a church deacon (apparently the archdeacon) in a story by Kochuthomman",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "The deacon says God is formless, their churches set up no images, offerings are not laid before any, and Europeans differ on this.",
+   "limit": "A story printed in 1910 about an earlier time. Its dialogue is the storyteller's, not evidence of what was said then."
+  },
+  {
+   "id": "p3",
+   "label": "A letter against the Patriarch's worldly authority",
+   "ref": "Letters",
+   "lines": [
+    592,
+    775
+   ],
+   "anchor": {
+    "line": 645,
+    "words": "൪ബന്ധം ? ഇവിടെയാണു കലശലായ അടിപ്രായവ്ൃ തൃ സമുഭ്മ ത്‌ . ബാവായ്യു, ലൌ"
+   },
+   "speaker": "A correspondent signing as a lover of the community",
+   "questions": [
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "He fears the Patriarch would use worldly authority to ruin the Malankara church, faults foreign prelates for greed, and says consent was wrongly signed.",
+   "limit": "One partisan's letter; the editors' own footnotes question two of his points. Charges against persons are his, and scan damage makes names and places uncertain."
+  },
+  {
+   "id": "p4",
+   "label": "A church that does not preach declines",
+   "ref": "On gospel work",
+   "lines": [
+    782,
+    905
+   ],
+   "anchor": {
+    "line": 800,
+    "words": "ഒന്നാ തെളിപായി കാണിക്കുന്ന ഒരൊററ സംഗതി ആ സഭ രാതികഠക്ക്‌ സുവിശേ"
+   },
+   "speaker": "P. O. Philip",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He argues that preaching to other peoples is the test of a church's life, reports the Edinburgh conference, and calls Syrians to the task.",
+   "limit": "One writer's appeal in 1910, using Western missionary voices. It shows what he urged, not what the church then did."
+  },
+  {
+   "id": "p5",
+   "label": "The duty to evangelise India",
+   "ref": "On the gospel in India",
+   "lines": [
+    912,
+    1109
+   ],
+   "anchor": {
+    "line": 975,
+    "words": "ഇന്‍ഡ്യയെ ക്രിസൂവികകലേക്കു കൊണ്ടുവരിക എന്നുളള ചുമതല നാട്ടുകാരില്‍വ"
+   },
+   "speaker": "P. S. Mathai",
+   "questions": [],
+   "establishes": "He says the task now falls on Indian Christians, above all Syrians, as foreign missions strain and national feeling turns many from Western preachers.",
+   "limit": "A single contributor's argument. Figures in the scan need checking against the page."
+  },
+  {
+   "id": "p6",
+   "label": "Questions about the agreement given to the Patriarch",
+   "ref": "From Malayala Manorama",
+   "lines": [
+    1116,
+    1275
+   ],
+   "anchor": {
+    "line": 1205,
+    "words": "൫. ഇര (മലങ്കര) സഭമേലും സ്വത്തുക്കളിന്മേലും ബാവാ അവര്‍"
+   },
+   "speaker": "A correspondent from Kollam, reprinted from Malayala Manorama",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "A numbered set of questions asks whether the written agreement binds the church, accords with court rulings and synod resolutions, and needs community consent.",
+   "limit": "One side's pointed questions, reprinted. They argue a case and do not report how the matter was decided."
+  },
+  {
+   "id": "p7",
+   "label": "The Patriarch party's case for his authority",
+   "ref": "The Jacobite Patriarch party's view",
+   "lines": [
+    1467,
+    1723
+   ],
+   "anchor": {
+    "line": 1528,
+    "words": "പാത്രിയക്കീസു ബാവായ്ക്ക്‌ ആത്ഥിയവും ലൌക്ധികവുമായ എല്ലാ അധികാരവും"
+   },
+   "speaker": "The Patriarch's party, condensed by the editors",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "It argues the Patriarch holds spiritual and worldly authority, citing court testimony, a canon book, earlier agreements and the consecration oath. It says the opposing leader has broken that oath and lost his office.",
+   "limit": "A partisan case as the editors condensed it. Its report of testimony and documents is unverified here."
+  }
+ ]
+}

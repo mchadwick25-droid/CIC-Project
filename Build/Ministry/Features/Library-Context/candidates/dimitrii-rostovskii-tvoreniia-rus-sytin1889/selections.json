@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "dimitrii-rostovskii-tvoreniia-rus-sytin1889/selections",
+ "file": "dimitrii-rostovskii_tvoreniia-rus_sytin1889.txt",
+ "title": "Selections from the works of Saint Dimitrii, Metropolitan of Rostov (Sytin edition, 1889)",
+ "row_ids": [
+  "dimitrii-rostovskii_tvoreniia-rus_sytin1889--selections",
+  "dimitrii-rostovskii_tvoreniia-rus_sytin1889--selections-2"
+ ],
+ "work_lines": [
+  1259,
+  5248
+ ],
+ "in_brief": "A popular 1889 Moscow selection in Russian of Dimitrii of Rostov's meditations, sermons and counsels, printed after a life of him. It covers Christ's sufferings, judgement, love of enemies, wealth, communion, despair and daily discipline. The life is a separate witness.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The part headed 'from the works of Saint Dimitrii, Metropolitan of Rostov' presents these pieces as his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "ИЗЪ ТВОРЕНТЙ"
+    },
+    {
+     "line": 1262,
+     "words": "СВЯТАГО ДИМИТРИЯ,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Life says Dimitrii was born in December 1651, was appointed to Rostov in January 1702, and died in late October 1709.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "ростовемй, родился въ 1651 году, въ декабрВ мЪсяць"
+    },
+    {
+     "line": 609,
+     "words": "4-го января 1702’ года. Прибывши’ въ Ростовъ, перваго"
+    },
+    {
+     "line": 1069,
+     "words": "няя осень 1709 года, онъ чрезвычайно изнемогаль и"
+    },
+    {
+     "line": 1176,
+     "words": "Въ тоть же день; ‘то-есть 28-го октябряу тёло почив"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Life says Dimitrii wrote the Spiritual Alphabet while still in Little Russia, before Rostov, and that it was printed only after his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 818,
+     "words": "первая— „Алфавить духовный“, т.е. духовныя ‘наетав"
+    },
+    {
+     "line": 816,
+     "words": "Прежде же. переЪзда» въ .Ростовъ, въ бытность свою"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The Life says the Rostov cathedral book of his sermons holds mainly those preached in Great Russia, only five from Little Russia, and that not all were collected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 842,
+     "words": "многочисленными ‘слушателями: `К»ъ величайшему сожа"
+    },
+    {
+     "line": 845,
+     "words": "Въ хранящейся ' при Ростовской соборной ' церкви"
+    },
+    {
+     "line": 849,
+     "words": "ней помбщено всего: нять."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The sermons address a listening congregation as beloved hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2516,
+     "words": "Не вфрьте’имъ, возлюбленные слушатели! Если желаете"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Several pieces are sermons for days of the church year, such as the Sunday of the Last Judgement, weeks of Great Lent and Palm Sunday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2021,
+     "words": "Поучене въ нодёлю стралинаго суда."
+    },
+    {
+     "line": 5277,
+     "words": "Слово въ субботу четвертой"
+    },
+    {
+     "line": 5284,
+     "words": "Слово на Вербное воскресенье"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The selection mixes meditations and prayers on Christ's Passion, sermons, rules of life in short precepts, and reflections on communion and against despair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1268,
+     "words": "О страдатяхь Христовыхт благодарственное"
+    },
+    {
+     "line": 4049,
+     "words": "Адама потомокъ-—и теб, всяюй потомокъ Адама"
+    },
+    {
+     "line": 4999,
+     "words": "Разсужден1е второе противъ отчаяния."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher speaks as one of the sinners he warns, and urges tears, repentance and almsgiving before death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2305,
+     "words": "Будемъ. же. паматовать,. грёшные. люди"
+    },
+    {
+     "line": 2317,
+     "words": "Заслужимъ ‘же милость"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This edition prints the selections in Russian in the old spelling, with some Scripture headings in Church Slavonic forms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3853,
+     "words": "Въ притч евангельской говорится о двухь челов"
+    },
+    {
+     "line": 3846,
+     "words": "Человъкь же нёкШ 06 богать. Нищь"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is a popular Moscow edition by I. D. Sytin, dated 1889, with a Life of Dimitrii followed by selections and a table of contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "Ткпограйм И. Д. Сытниа м К’."
+    },
+    {
+     "line": 5260,
+     "words": "Жите св. Димитрия ростовекаго."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Life honours him as a saint and reports visions, relics and his canonisation in 1757. Treat it as a devotional witness, separate from his own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "митр:й ‘видфль два видфния,"
+    },
+    {
+     "line": 1248,
+     "words": "четыре дня послЬ смерти, именно 21-го сентября 1752"
+    },
+    {
+     "line": 1251,
+     "words": "Димитр1я, а въ 1757 году онъ причиеленъ былъ къ лику"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output with many misread letters; quotations need checking against the page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing else altered, no OCR error corrected, nothing retyped"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Headings and openings of the selections and the Life, lines 90-1262: no date found for most individual pieces"
+  },
+  {
+   "field": "language",
+   "looked_in": "Title pages, the Life and selection headings: no statement found on whether the pieces were translated or modernised for this edition"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "The Life, lines 90-1258, and the contents page: no statement found of what source texts this edition printed from"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Thanksgiving meditation on Christ's sufferings",
+   "ref": "Opening meditation",
+   "lines": [
+    1259,
+    1330
+   ],
+   "anchor": {
+    "line": 1272,
+    "words": "О, какъ прекраено шествле Твое, Сыне Божий"
+   },
+   "speaker": "Dimitrii, as this edition presents it",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "A prayer that follows the Passion step by step, thanking Christ, calling him the second Adam, and asking for matching graces.",
+   "limit": "A devotional prayer, not a doctrinal argument about the atonement; the passage continues beyond these lines."
+  },
+  {
+   "id": "p2",
+   "label": "The terrible judgement",
+   "ref": "Sermon for the Sunday of the Last Judgement",
+   "lines": [
+    2021,
+    2323
+   ],
+   "anchor": {
+    "line": 2021,
+    "words": "Поучене въ нодёлю стралинаго суда."
+   },
+   "speaker": "Dimitrii, preaching",
+   "questions": [
+    "C3.S1",
+    "C4.S7"
+   ],
+   "establishes": "Christ first came meekly and will return as judge; hearers should repent, weep and give alms before death to escape condemnation.",
+   "limit": "A preacher's warning with vivid scenes, such as soul and body quarrelling; it shows how judgement was preached, not a formal doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "Love of enemies, and war against outside foes",
+   "ref": "Sermon 'The wonderful working of love'",
+   "lines": [
+    2505,
+    2723
+   ],
+   "anchor": {
+    "line": 2554,
+    "words": "Таковъ быль отвЪть святаго Константина. Въ настоя"
+   },
+   "speaker": "Dimitrii, preaching",
+   "questions": [
+    "C9.S4",
+    "C14.S5"
+   ],
+   "establishes": "Those who love enemies are wonderworkers; he separates outside foes of fatherland and Orthodox faith, to be fought, from personal enemies, to be loved.",
+   "limit": "One sermon's distinction, supported by an answer he ascribes to Saint Constantine-Cyril; not a full teaching on war."
+  },
+  {
+   "id": "p4",
+   "label": "The rich man and Lazarus",
+   "ref": "On the rich man and Lazarus (Luke 16)",
+   "lines": [
+    3843,
+    4045
+   ],
+   "anchor": {
+    "line": 3853,
+    "words": "Въ притч евангельской говорится о двухь челов"
+   },
+   "speaker": "Dimitrii, preaching",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He condemns merciless, unjust rich who live off the poor, praises generous and honest rich, tells the poor to bear wrongs patiently, and says not all rich are lost nor all poor saved.",
+   "limit": "A sermon's moral reading of the parable; social claims are its preaching, not a record of actual conditions."
+  },
+  {
+   "id": "p5",
+   "label": "Why not to stay away from communion",
+   "ref": "Sermon for the fifth Sunday of Great Lent",
+   "lines": [
+    4605,
+    4891
+   ],
+   "anchor": {
+    "line": 4654,
+    "words": "Сегодняшнее слово обращено будеть къ тфмь, кто"
+   },
+   "speaker": "Dimitrii, preaching",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Many go years without communion; the sincerely repentant are worthy however sinful they feel, while insincere confession should keep a person back.",
+   "limit": "One preacher's appeal to reluctant hearers; its count of years is rhetorical, not a survey."
+  },
+  {
+   "id": "p6",
+   "label": "Against despair of God's mercy",
+   "ref": "Second reflection against despair",
+   "lines": [
+    4999,
+    5027
+   ],
+   "anchor": {
+    "line": 5002,
+    "words": "Что значать грзхи мои предъ милосердлемъ Твоимъ"
+   },
+   "speaker": "Dimitrii, as this edition presents it",
+   "questions": [
+    "C4.S4",
+    "C14.S8"
+   ],
+   "establishes": "Addressed to the Lord, it says all sins, even the world's, cannot overcome divine mercy, so he will not despair.",
+   "limit": "A short devotional meditation on sin and pardon; it does not discuss illness or modern depression."
+  },
+  {
+   "id": "p7",
+   "label": "Spiritual alphabet: rules of daily life",
+   "ref": "Spiritual Alphabet and works pleasing to God",
+   "lines": [
+    4046,
+    4253
+   ],
+   "anchor": {
+    "line": 4049,
+    "words": "Адама потомокъ-—и теб, всяюй потомокъ Адама"
+   },
+   "speaker": "Dimitrii, as this edition presents it",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Short counsels on humility, unceasing prayer, fasting, alms, love of enemies, confession to a spiritual father and readiness for death.",
+   "limit": "Counsels of an ascetic teacher; they show what was urged, not what ordinary believers did."
+  },
+  {
+   "id": "p8",
+   "label": "Rejoice only in the Lord",
+   "ref": "'Rejoice in the Lord'",
+   "lines": [
+    4254,
+    4391
+   ],
+   "anchor": {
+    "line": 4257,
+    "words": "Объ одномъ Господ$ радоваться слдуетъ."
+   },
+   "speaker": "Dimitrii, as this edition presents it",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Worldly glory, wealth and beauty pass and life is full of sorrow; joy and comfort are to be sought in the Lord alone.",
+   "limit": "A devotional meditation with a dark view of earthly life; one voice, not the whole tradition."
+  }
+ ]
+}

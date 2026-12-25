@@ -7,18 +7,22 @@
   "sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865--grand-voyage-1865"
  ],
  "work_lines": [
-  271,
+  76,
   20630
  ],
- "in_brief": "A French Recollect friar tells of his journey to the Hurons, begun in 1624, and describes their life, beliefs and his mission, with a Huron dictionary. He writes as a missionary who judges Huron religion harshly. This copy is a nineteenth-century reprint of the 1632 book.",
+ "in_brief": "A French Recollect friar tells of his journey to the Hurons and describes their life, beliefs and his mission, with a Huron dictionary. He dates his departure to 1624, but other held texts point to 1623. He judges Huron religion harshly. This copy is an 1865 reprint of the 1632 book.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title page names the author as Brother Gabriel Sagard-Théodat, a Recollect of Saint Francis of the province of Saint Denis in France.",
+   "statement": "The book names its author as Brother Gabriel Sagard-Théodat, a Recollect of Saint Francis of the province of Saint Denis in France.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 8318,
+     "words": "GABRIEL SAGARD THEODAT"
+    },
     {
      "line": 598,
      "words": "composé  par  Fr.  Gabriel  Sagard  Theodat"
@@ -32,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Sagard signs the dedication at Paris in July 1632 (the scan reads 51, evidently 31); the book says it was first printed off on 10 August 1632.",
+   "statement": "Sagard signs the dedication at Paris in July 1632 (the day is misread in the scan). The book says its first printing was finished on 10 August 1632.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -49,20 +53,30 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "He says he left Paris for New France on 18 March 1624, sent to help the Fathers on the mission.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "This book says he left Paris on 18 March 1624. An 1890s editor notes that Sagard's later Histoire gives 1623, and that Champlain has him reach Quebec in June 1623.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 772,
      "words": "de  Mars  mil  six  cens  vingt-quatre"
+    },
+    {
+     "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
+     "line": 11083,
+     "words": "There is some confusion among historians in regard to the dates"
+    },
+    {
+     "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
+     "line": 11091,
+     "words": "Champlain, however, says that Sa"
     }
    ]
   },
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Sagard says many religious and lay people urged him to publish his account, and that he did so with his superiors' licence.",
+   "statement": "Sagard says many ladies, both nuns and laywomen, pressed him to publish his account. He hesitated, then wrote with his superiors' licence.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -79,10 +93,14 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "He writes for readers of all conditions, including those who may go to convert the Hurons or settle there.",
+   "statement": "He writes for readers of all conditions: the devout, the merely curious, and those who may go there to convert the native peoples or to settle.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 306,
+     "words": "toutes  conditions  de  personnes"
+    },
     {
      "line": 350,
      "words": "De  mesme  ,  ceux  qui  poussez"
@@ -143,8 +161,8 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is a Paris reprint by Tross, a title leaf calling it a new edition published by Emile Chevalier; the host record dates it 1865.",
-   "basis": "editor",
+   "statement": "This is a Paris reprint by the bookseller Tross. A title leaf inside the scan calls it a new edition published by Emile Chevalier, dated 1865.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -156,14 +174,14 @@
      "words": "rURLIKE     l'AR     M.     EMILE     CHEVALIER"
     },
     {
-     "line": 4,
-     "words": "1865 (host record"
+     "line": 8328,
+     "words": "M  .  D  C  C  C  l  X  V"
     }
    ]
   },
   {
    "id": "c10",
-   "field": "dependency",
+   "field": "caution",
    "statement": "Sagard says he composed his memoirs and dictionary in little time, among other duties, and asks pardon for slips and repetitions.",
    "basis": "text",
    "confidence": "Documented",
@@ -177,14 +195,19 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The same friar's Histoire du Canada (1636), also held, tells the Recollects' mission more widely; it is a separate work.",
+   "statement": "In his later Histoire du Canada, also held, Sagard says readers of this book asked him to enlarge it into a full history of events in Canada.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "file": "sagard-theodat_histoire-du-canada-fra_sonnius1636.txt",
-     "line": 34,
-     "words": "VOYAGES    QVE    LÈS   FRERES"
+     "line": 305,
+     "words": "mon  voyage  des  Murons  dédié  au"
+    },
+    {
+     "file": "sagard-theodat_histoire-du-canada-fra_sonnius1636.txt",
+     "line": 317,
+     "words": "contraire  ils  mont  fupplié"
     }
    ]
   },
@@ -214,7 +237,7 @@
    "label": "Why he publishes, and how little the mission had achieved",
    "ref": "To the reader",
    "lines": [
-    281,
+    283,
     416
    ],
    "anchor": {
@@ -228,11 +251,11 @@
   },
   {
    "id": "p2",
-   "label": "Daily life in a Huron village and words for Christian things",
+   "label": "A friar's day in a Huron village, and words for Christian things",
    "ref": "Part I, chapter 5",
    "lines": [
-    2785,
-    2874
+    2790,
+    2848
    ],
    "anchor": {
     "line": 2829,
@@ -240,9 +263,10 @@
    },
    "speaker": "Sagard",
    "questions": [
+    "C12.S1",
     "C12.S2"
    ],
-   "establishes": "Sagard describes prayer and language study, says Huron lacked ready words for Christian mysteries, and that patient, charitable people were what the work first needed.",
+   "establishes": "Sagard describes his day of prayer, plain food and language study. He says Huron lacked words for Christian mysteries, and that the work first needed patient, charitable people rather than learned ones.",
    "limit": "His judgement of a language he was still learning; it is one friar's experience in one village."
   },
   {
@@ -250,7 +274,7 @@
    "label": "Huron beliefs about the creator, spirits and the dead",
    "ref": "Part I, chapter 18",
    "lines": [
-    6411,
+    6500,
     6668
    ],
    "anchor": {
@@ -262,7 +286,7 @@
     "C11.S2"
    ],
    "establishes": "He reports Yoscaha and his grandmother, spirits called Oki, the soul's journey by the stars to the other life, and goods buried for the dead.",
-   "limit": "A hostile missionary's summary; he says the Hurons spoke of these things very differently and he frames spirits as devilry."
+   "limit": "A hostile missionary's summary. He says the Hurons spoke of these things very differently from one another, and he frames the spirits as devilry."
   },
   {
    "id": "p4",
@@ -270,7 +294,7 @@
    "ref": "Part I, chapter 18",
    "lines": [
     6751,
-    6877
+    6856
    ],
    "anchor": {
     "line": 6780,
@@ -289,8 +313,8 @@
    "label": "Praying for the rain to stop",
    "ref": "Part I, chapter 18",
    "lines": [
-    6878,
-    7015
+    6858,
+    7010
    ],
    "anchor": {
     "line": 6943,
@@ -298,9 +322,10 @@
    },
    "speaker": "Sagard, with a Huron captain's words",
    "questions": [
-    "C14.S2"
+    "C14.S2",
+    "C13.S3"
    ],
-   "establishes": "A captain asks the friars to pray away ruinous rain; Sagard says God may hear or refuse like a father, the captain objects, and the rain stops.",
+   "establishes": "Hurons ask the friars to pray away ruinous rain. Sagard says God may grant or refuse, like a father; the captain objects; the rain stops. Sagard then warns that God does not always work miracles.",
    "limit": "Sagard's own telling, offered as a marvel; the captain's speech reaches us only through him."
   },
   {
@@ -309,7 +334,7 @@
    "ref": "Part I, chapter 21",
    "lines": [
     7891,
-    8107
+    8103
    ],
    "anchor": {
     "line": 7912,
@@ -319,8 +344,8 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "He describes wrapping the body, funeral feasts, women's ordered weeping, raised coffin burial with goods, mourning paint, and a neighbouring nation's rite of 'raising' a dead leader in another man.",
-   "limit": "An outside observer's account; he compares it to Christian practice to urge his readers."
+   "establishes": "He describes wrapping the body, funeral feasts, women's ordered weeping and raised coffins with goods. He adds black face paint in some nations, and the Attiuoindarons' rite of 'raising' a dead leader in another man.",
+   "limit": "An outside observer's account. It mixes Huron customs with those of other nations, so check which people each detail concerns."
   },
   {
    "id": "p7",
@@ -328,7 +353,7 @@
    "ref": "Part I, chapter 22",
    "lines": [
     8110,
-    8306
+    8232
    ],
    "anchor": {
     "line": 8187,
@@ -338,8 +363,8 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "About every ten years the bones are gathered into one great pit with gifts; he says it makes new friendship, and shames Christians who neglect their dead.",
-   "limit": "He says the Feast happens about every ten years; he interprets it against Catholic care for souls."
+   "establishes": "About every ten years the bones are gathered into one great pit with gifts. He says it makes new friendship, and shames Christians who neglect their dead.",
+   "limit": "An outsider's general description of the feast, not a record of one occasion. He uses it to rebuke Catholic neglect of the dead."
   },
   {
    "id": "p8",
@@ -347,16 +372,14 @@
    "ref": "Part II, chapter 5",
    "lines": [
     9396,
-    9492
+    9476
    ],
    "anchor": {
     "line": 9458,
     "words": "et  nous  faict  bien  du  mal"
    },
    "speaker": "Sagard, quoting Hurons who spoke to him",
-   "questions": [
-    "C11.S6"
-   ],
+   "questions": [],
    "establishes": "Departing, he reports Hurons sad at his going who asked him to teach the way to heaven and to bring gifts from France.",
    "limit": "Speeches as the friar recalls them; requests for goods stand beside the religious ones."
   }

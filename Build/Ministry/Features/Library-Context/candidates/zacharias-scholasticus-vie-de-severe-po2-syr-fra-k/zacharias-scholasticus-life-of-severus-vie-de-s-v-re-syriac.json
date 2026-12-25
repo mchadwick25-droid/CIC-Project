@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "A friend has read a pamphlet bought in the Royal Portico that attacks Severus, saying among other things that he was caught offering pagan sacrifices in Phoenicia. Zacharias writes in answer.",
+   "statement": "A bookseller in the Royal Portico gave a friend a pamphlet attacking Severus, which said among other things that he was caught offering pagan sacrifices in Phoenicia. Zacharias writes in answer.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a Life told in answer to a friend's request, and it stops at Severus's becoming patriarch. The narrator leaves later events to others.",
+   "statement": "A Life told at a friend's request: it follows Severus's studies, baptism and monastic life, stops when he becomes patriarch, and leaves later events to others.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -92,7 +92,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The narrator stands against Chalcedon's side in his church: in Beirut he did not share communion with the bishops of Phoenicia, but with the fathers of Egypt and Palestine.",
+   "statement": "The narrator sides with the fathers of Egypt and Palestine: in Beirut he did not share communion with the bishops of Phoenicia. He faults a speech that divided Christ into two natures.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -103,6 +103,10 @@
     {
      "line": 5005,
      "words": "mais avec les saints Peres d’Egypte et de Palestine"
+    },
+    {
+     "line": 6705,
+     "words": "il partageait en deux natures Notre-Seigneur"
     }
    ]
   },
@@ -162,15 +166,36 @@
    ]
   },
   {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The narrator took part in actions he describes: guarding idols seized at Menouthis, and burning books of magic at Beirut.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1923,
+     "words": "Nous passons done toute la nuit"
+    },
+    {
+     "line": 4393,
+     "words": "brüler les livres de magie"
+    }
+   ]
+  },
+  {
    "id": "c10",
    "field": "place",
-   "statement": "The narrator says a trial that befell his father forced him to come to \"this imperial city\" and practise as an advocate there.",
+   "statement": "The narrator says a hardship that befell his father forced him to come to \"this imperial city\", which Kugener's note identifies as Constantinople, and practise there as an advocate.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 6189,
      "words": "me forca de venir dans cette ville"
+    },
+    {
+     "line": 6200,
+     "words": "Constantinople"
     }
    ]
   },
@@ -220,12 +245,25 @@
      "words": "Ge n’est pas que toutes les diffieultes du texte"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This file is raw scan text of the volume. The Syriac pages are garbled and only the French, itself full of scanning errors, can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "Raw djvu OCR of a whole PO volume"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "Kugener's notice (lines 166-232) and the start and end of the Life: no year of writing found; the introduction Kugener announces for a third part is not in the notice's part of this file"
+   "looked_in": "Kugener's notice (lines 166-232) and the start and end of the Life, for a stated year of writing; the file's headings, for the introduction Kugener announces"
   }
  ],
  "passages": [
@@ -263,8 +301,8 @@
     "C9.S5",
     "C11.S2"
    ],
-   "establishes": "How students, clergy and monks, backed by the patriarch Peter, uncovered a hidden shrine, demolished the house, burned idols and paraded others in Alexandria.",
-   "limit": "A participant on the attacking side tells it, with hostility to the pagans. It is one episode at Alexandria, as he presents it.",
+   "establishes": "How students, clergy and monks, backed by the patriarch Peter, uncovered a hidden shrine, demolished the house, burned idols and displayed others in Alexandria.",
+   "limit": "A participant on the attacking side tells it, with hostility to the pagans. It is one episode at Menouthis and Alexandria, as he presents it.",
    "read_with": "The beating of Paralios and the appeal to the prefect, lines 1396-1648."
   },
   {
@@ -273,7 +311,7 @@
    "ref": "Beirut section",
    "lines": [
     2978,
-    3262
+    3264
    ],
    "anchor": {
     "line": 2978,
@@ -290,11 +328,11 @@
   },
   {
    "id": "p4",
-   "label": "A law students' circle for reading and prayer",
+   "label": "Law students who read church writers and prayed together",
    "ref": "Beirut section",
    "lines": [
     3266,
-    3625
+    3624
    ],
    "anchor": {
     "line": 3541,
@@ -305,7 +343,7 @@
     "C7.S3",
     "C7.S5"
    ],
-   "establishes": "How students set weekly times to read church writers, met for evening prayer, and admired their leader's daily fasting and vigils.",
+   "establishes": "Zacharias and Severus set aside Saturday afternoons and Sundays to read church writers. A wider group met for evening prayer and admired their leader's near-daily fasting and vigils.",
    "limit": "Describes one circle of devout students in Beirut, praised by a member; its leader's austerity is not shown as ordinary practice."
   },
   {

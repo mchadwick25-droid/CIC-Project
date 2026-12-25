@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "marie-de-l-incarnation-quebec-ecrits-spirituels-et/marie-de-l-incarnation-crits-spirituels-et-historiques-ed-ja",
+ "file": "marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929.txt",
+ "title": "Marie de l'Incarnation, Spiritual and Historical Writings, volume 1: the Tours writings (Jamet, 1929)",
+ "row_ids": [
+  "marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929--ecrits-spirituels-t1"
+ ],
+ "work_lines": [
+  44,
+  21136
+ ],
+ "in_brief": "French writings of the Ursuline Marie de l'Incarnation from her years at Tours, before Quebec, edited by Albert Jamet. They tell of her prayer, her working life and her leaving her son. Many survive only as extracts inside her son's biography, among his narrative and Jamet's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writings are Marie de l'Incarnation's. Her son, the Benedictine Claude Martin, published them soon after her death in 1672; Jamet re-edits them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "par son propre fils, Dom Claude Martin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume one of Albert Jamet's edition, dated 1929: introductions, Martin's preface and the Tours writings, with notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "SAINTE -ANNE , 1 03 MCMXX IX"
+    },
+    {
+     "line": 5697,
+     "words": "LES ÉCRITS SPIRITUELS DE TOURS"
+    },
+    {
+     "line": 4824,
+     "words": "Deux principes ont présidé au travail"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The writings are in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: fra"
+    },
+    {
+     "line": 7880,
+     "words": "divine Majesté. On eût jugé à me voir"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Jamet places the Tours writings between 1625 and 1638. The first account of her life was written in April 1633, when she was a professed Ursuline at Tours.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4864,
+     "words": "lieu, ils se partagent tout naturellement"
+    },
+    {
+     "line": 5796,
+     "words": "écrivit la première rela"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Jesuit Georges de la Haye, hearing of her inner trials, asked her to write down the graces received since childhood and her use of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5841,
+     "words": "encore qu elle mît par écrit toutes les grâces"
+    },
+    {
+     "line": 5848,
+     "words": "Première Relation de sa vénérable Mère"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The 1633 account was for a confessor. She added a confession of sins unasked; de la Haye removed that part and kept the account of graces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5876,
+     "words": "le mémoire contenait deux"
+    },
+    {
+     "line": 5886,
+     "words": "le P. de la Haye supprima"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Jamet lists a life account of 1633, letters of conscience, spiritual notes and exclamations, an exposition of the Song of Songs, and records of prayer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5755,
+     "words": "une Relation autobiographique écrite en 1633"
+    },
+    {
+     "line": 5762,
+     "words": "d) une Exposition du Cantique des Cantiques"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Jamet says the 1633 account now exists only as 86 fragments scattered through Martin's biography of 1677; the document itself is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6001,
+     "words": "la Relation de 1633 n’existe plus que"
+    },
+    {
+     "line": 5928,
+     "words": "il n’est plus représenté que par les extraits"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Jamet finds that Martin printed only the 1654 account whole. He cut, arranged and subordinated the other writings, adding much of his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4749,
+     "words": "il n'en publia qu’un seul en"
+    },
+    {
+     "line": 4736,
+     "words": "Il y a mis beaucoup plus du sien"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Martin wrote as her son, saying he worked with her as an echo. Jamet says Martin aimed above all at edification.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5461,
+     "words": "J’y ai donc travaillé avec elle"
+    },
+    {
+     "line": 4682,
+     "words": "Avant tout, il visait à l’édification"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Martin's third-person narrative and Jamet's notes surround Marie's own words. The farewell speech to her son is one Martin gives her; Jamet denies it historical value, though some traits ring true.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13838,
+     "words": "lui refuse toute valeur"
+    },
+    {
+     "line": 13850,
+     "words": "Tout cependant n’est pas inventé"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Jamet argues that the 1633 and 1654 accounts agree in substance, which supports her sincerity and the reality of her mystical experience. This is his judgement.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5018,
+     "words": "Les deux Relations autobiographiques"
+    },
+    {
+     "line": 5025,
+     "words": "un premier jugement motivé sur l’existence"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Dom Raymond de Saint-Bernard, a Feuillant monk, was her most notable director at Tours; her surviving letters of conscience were addressed to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5749,
+     "words": "Vénérable Mère, Dom Raymond de Saint-Bernard est le"
+    },
+    {
+     "line": 17361,
+     "words": "Ce directeur était alors Dom Raymond"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each extract was written apart from Tours: introduction to the Tours writings, lines 5694-6010, and preface to the letters of conscience, lines 17351-17500"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jamet on how her son reshaped her writings",
+   "ref": "General introduction to the spiritual writings",
+   "lines": [
+    4543,
+    4772
+   ],
+   "anchor": {
+    "line": 4732,
+    "words": "Mais tant s’en faut que la Vie"
+   },
+   "speaker": "Albert Jamet, quoting Claude Martin's preface",
+   "questions": [
+    "C16.S4",
+    "C16.S2"
+   ],
+   "establishes": "Martin names his sources and says he gives her memoirs in the original; Jamet shows that he cut and rearranged them.",
+   "limit": "An editor's account in 1929 of a 1677 book. The quoted preface is Martin's; the criticism is Jamet's."
+  },
+  {
+   "id": "p2",
+   "label": "God shown to her as a sea of purity",
+   "ref": "Relation of 1633, fragment after p. 42 of the Life",
+   "lines": [
+    7452,
+    7482
+   ],
+   "anchor": {
+    "line": 7454,
+    "words": "que Dieu était comme une grande mer"
+   },
+   "speaker": "Marie, in an extract from the 1633 account",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "In recollection she is shown God as a great sea that rejects anything impure, and keeps this awareness through cooking and her brother's business.",
+   "limit": "One woman's own report of her prayer, preserved as an extract chosen by her son."
+  },
+  {
+   "id": "p3",
+   "label": "Among porters and carters without leaving God",
+   "ref": "Relation of 1633; her years in her brother's household",
+   "lines": [
+    7830,
+    7937
+   ],
+   "anchor": {
+    "line": 7887,
+    "words": "que j’étais sur le port à"
+   },
+   "speaker": "Martin's narrative, then Marie in an extract",
+   "questions": [
+    "C12.S3",
+    "C12.S1"
+   ],
+   "establishes": "Running her brother's haulage business, she spends whole days in a stable used as a store, sometimes until midnight on the quay, and says this did not turn her from God.",
+   "limit": "The narrative is her son's; the first-person lines are hers. It describes one household and one widow."
+  },
+  {
+   "id": "p4",
+   "label": "Speaking of God to her brother's workmen",
+   "ref": "Relation of 1633, fragments 17 and 18",
+   "lines": [
+    8716,
+    8765
+   ],
+   "anchor": {
+    "line": 8733,
+    "words": "Quand ils étaient à table"
+   },
+   "speaker": "Marie, in extracts from the 1633 account",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "She joined blaspheming or coarse men to check them and spoke of judgement; she says they gave up forbidden meat, and a Huguenot among them became Catholic.",
+   "limit": "Her own account of her own influence, within one household. It does not give the workmen's view."
+  },
+  {
+   "id": "p5",
+   "label": "Losing her son, then leaving him for the convent",
+   "ref": "Relation of 1633 with Martin's narrative",
+   "lines": [
+    13544,
+    14036
+   ],
+   "anchor": {
+    "line": 13550,
+    "words": "Quinze jours avant mon entrée"
+   },
+   "speaker": "Marie in extracts; Claude Martin narrating, with a speech he gives her",
+   "questions": [
+    "C12.S6",
+    "C8.S7"
+   ],
+   "establishes": "Her son, not yet twelve, ran away before her entry; blamed by others, she left him to her sister's care and entered, citing Matthew 10:37.",
+   "limit": "The farewell speech is Martin's composition in large part, as Jamet warns. The account of her distress is in her own extracts."
+  },
+  {
+   "id": "p6",
+   "label": "The child and his schoolfellows at the convent doors",
+   "ref": "Life, pp. 184-187, with fragments 63 and 64",
+   "lines": [
+    14589,
+    14855
+   ],
+   "anchor": {
+    "line": 14760,
+    "words": "elle entendit distinctement la voix de son fils"
+   },
+   "speaker": "Claude Martin narrating, with Marie's own extracts",
+   "questions": [
+    "C12.S6",
+    "C8.S7"
+   ],
+   "establishes": "People urged the boy to demand her back; children besieged the convent; she feared being sent out and that she had ruined him.",
+   "limit": "Martin was the child in question, writing long after. The narrative and her extracts should be kept apart."
+  },
+  {
+   "id": "p7",
+   "label": "Short letters of love and longing to God",
+   "ref": "Letters of conscience, I",
+   "lines": [
+    17502,
+    17682
+   ],
+   "anchor": {
+    "line": 17510,
+    "words": "vue de l’Etre infini de Dieu"
+   },
+   "speaker": "Marie, in notes preserved from her writings to her director",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "She records a prayer of rejoicing that God is all and she nothing, grief at her faults, and a violent desire to die and be with God.",
+   "limit": "Selected fragments from a largely lost correspondence, from one contemplative; the wording differs between manuscript and print."
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "amelineau-histoire-de-saint-pakhome-annales-guimet/the-life-of-theodorus-disciple-of-pachomius-with-sahidic-fra",
+ "file": "amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889.txt",
+ "title": "The Life of Theodore, disciple of Pachomius, with Sahidic fragments (Amélineau, 1889)",
+ "row_ids": [
+  "amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889--life-of-theodorus-with-sahidic-fragments"
+ ],
+ "work_lines": [
+  14805,
+  20371
+ ],
+ "in_brief": "An anonymous Coptic Life of Theodore, Pachomius's disciple, read here in Amélineau's French, with loose Sahidic fragments. He judges the Bohairic a shortened translation. It tells of Theodore's leadership, Athanasius, the writing of Pachomius's life and Theodore's death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Life of Theodore, Pachomius's disciple, in Bohairic Coptic with Amélineau's French, followed by separate fragments in the Sahidic (Theban) dialect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14805,
+     "words": "VIE DE THÉODORE"
+    },
+    {
+     "line": 18527,
+     "words": "Premier fragment Cod. n°"
+    },
+    {
+     "line": 19590,
+     "words": "Cinquième fragment (Bibliothèque Nationale)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Amélineau knew the Bohairic Life from one Vatican manuscript. Its beginning is lost, and it stops inside a letter of Athanasius about Theodore's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2311,
+     "words": "Cette vie est conservée en exemplaire"
+    },
+    {
+     "line": 2323,
+     "words": "qu’il manque seulement"
+    },
+    {
+     "line": 2325,
+     "words": "manuscrit finit au milieu de la lettre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Amélineau finds from the Sahidic fragments that the Bohairic Life is both a translation and an abridgement of a fuller Sahidic one.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2363,
+     "words": "Les fragments thébains nous montrent aussi"
+    },
+    {
+     "line": 2364,
+     "words": "est un abrégé en même temps qu’une traduction"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Amélineau thinks a monk of Scetis translated and shortened it, probably at the same period as the Pachomius Life, which he puts in the early fifth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2294,
+     "words": "dans la première moitié"
+    },
+    {
+     "line": 2366,
+     "words": "Traduction et abréviation durent être faites"
+    },
+    {
+     "line": 2368,
+     "words": "sans doute aussi à la même époque"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Amélineau argues from page numbers in a Sahidic fragment that Theodore's Life was at first a separate work from the Life of Pachomius.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2094,
+     "words": "Ce dernier fragment me permet même"
+    },
+    {
+     "line": 2101,
+     "words": "que la vie de Pakhôme ne précédait pas celle de Théodore"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The narrator is unnamed where the printed text opens and breaks off, and calls Theodore and Pachomius \"our father\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14878,
+     "words": "Notre père Théodore était un jour à travailler"
+    },
+    {
+     "line": 16041,
+     "words": "père Pakhôme, comme notre père Théodore"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It honours Theodore as Pachomius's true heir; brothers say no other son had matched Pachomius's sufferings and practices as he did.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16040,
+     "words": "il n’y a eu, parmi les anciens"
+    },
+    {
+     "line": 16041,
+     "words": "pas un autre fils qui ait accompli"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "One passage tells how brothers who translated Theodore's words into Greek wrote down what they heard about Pachomius's way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16837,
+     "words": "Et quand les frères qui"
+    },
+    {
+     "line": 16877,
+     "words": "ils l’écrivirent, parce qu’après avoir fini"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Sahidic pieces are disconnected fragments from Naples and Paris manuscripts, and some tell of Pachomius, not Theodore, such as his conscription.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18527,
+     "words": "Premier fragment Cod. n°"
+    },
+    {
+     "line": 19445,
+     "words": "Quatrième fragment (Bibliothèque Nationale"
+    },
+    {
+     "line": 19598,
+     "words": "qu’on avait enrôlés à manger"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Amélineau notes that the end of the Bohairic manuscript is incorrect and badly written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18481,
+     "words": "Toute la fin de ce manuscrit est incorrecte"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Amélineau published the Coptic with his own French in Paris in 1889, in his volume on Pachomius and his communities.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "HISTOIRE DE SAINT PAKHÔME"
+    },
+    {
+     "line": 435,
+     "words": "1° une Vie de Pakhôme en copte memphitique"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Amélineau's introduction passes sweeping, hostile judgments on Egyptians as a people and on the monks' morals. Read his assessments apart from his translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4542,
+     "words": "elle a toujours été bestiale"
+    },
+    {
+     "line": 4787,
+     "words": "les mœurs de ces célèbres"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction on the Coptic sources, lines 2037-2368; opening, lines 14805-14900; end of the Bohairic text, lines 18380-18510"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction on the Coptic sources, lines 2037-2368; opening, lines 14805-14900; end of the Bohairic text, lines 18380-18510"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction on the Coptic sources, lines 2037-2368"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Duke Artemius surrounds Phbow looking for Athanasius",
+   "ref": null,
+   "lines": [
+    15194,
+    15431
+   ],
+   "anchor": {
+    "line": 15285,
+    "words": "Je suis venu ici pour accomplir un ordre du roi"
+   },
+   "speaker": "Narrator; the duke and the elder Pesahref speak",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Soldiers surround and search the monastery for the hunted archbishop; the monks swear he is absent and will not pray with the duke because of the Arians.",
+   "limit": "Told by admirers of the monks and Athanasius; it is not an official record of the search."
+  },
+  {
+   "id": "p2",
+   "label": "Theodore has Athanasius's festal letter translated and kept as law",
+   "ref": null,
+   "lines": [
+    15891,
+    16042
+   ],
+   "anchor": {
+    "line": 15892,
+    "words": "écrite cette année dans sa lettre pascale"
+   },
+   "speaker": "Theodore, quoting Athanasius; then the narrator",
+   "questions": [
+    "C5.S1a",
+    "C5.S1c",
+    "C5.S6b"
+   ],
+   "establishes": "Theodore praises the letter on the number of the Scriptures, warns against heretics' invented books, and has it put into Egyptian for the monastery.",
+   "limit": "The list of books is not given in these lines. It shows one monastery's reception of the letter."
+  },
+  {
+   "id": "p3",
+   "label": "Theodore tells the brothers to write down Pachomius's life",
+   "ref": null,
+   "lines": [
+    16540,
+    16881
+   ],
+   "anchor": {
+    "line": 16592,
+    "words": "je vous dis qu’il est nécessaire"
+   },
+   "speaker": "Theodore; then the narrator",
+   "questions": [
+    "C16.S2",
+    "C16.S1",
+    "C6.S9"
+   ],
+   "establishes": "Theodore argues from Scripture that honouring Pachomius glorifies God's Spirit, and interpreter brothers write what they hear, so it is not lost.",
+   "limit": "This is the community's own story of how its memory was written; it does not identify the surviving text with that writing."
+  },
+  {
+   "id": "p4",
+   "label": "Theodore grieves over the monasteries' growing fields, animals and boats",
+   "ref": null,
+   "lines": [
+    16883,
+    17075
+   ],
+   "anchor": {
+    "line": 16886,
+    "words": "Lorsqu’il vit qu’à cause de leur"
+   },
+   "speaker": "Narrator; Theodore and Horsiisi speak",
+   "questions": [
+    "C10.S1",
+    "C10.S6"
+   ],
+   "establishes": "Theodore fears property will make monks fall; Horsiisi answers that God blessed and enlarged the community; Theodore weeps and prays at Pachomius's tomb.",
+   "limit": "A tension inside one monastic community as its hagiography tells it, not a general teaching on wealth."
+  },
+  {
+   "id": "p5",
+   "label": "Theodore's last illness, death and secret burial beside Pachomius",
+   "ref": null,
+   "lines": [
+    17940,
+    18135
+   ],
+   "anchor": {
+    "line": 18076,
+    "words": "Et lorsque notre père Théodore eut dit ces paroles"
+   },
+   "speaker": "Narrator; Theodore, Horsiisi and brothers speak",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The community prays for healing; Theodore tells the brothers to obey Horsiisi, dies, is buried with the eucharist and psalms, and is secretly moved beside Pachomius.",
+   "limit": "It tells how this community mourned its leader; the French follows a Coptic text the translator found faulty near the end."
+  },
+  {
+   "id": "p6",
+   "label": "Athanasius's letter of comfort after Theodore's death",
+   "ref": null,
+   "lines": [
+    18462,
+    18510
+   ],
+   "anchor": {
+    "line": 18462,
+    "words": "Lorsque abba Athanase, l’archevêque de Rakoti"
+   },
+   "speaker": "Narrator, then the letter in Athanasius's name",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "The letter tells the monks not to weep, since Theodore rests with his fathers where tears and grief have fled.",
+   "limit": "The text breaks off before the end. It is the letter as this Life gives it, and the ending of the manuscript is faulty."
+  },
+  {
+   "id": "p7",
+   "label": "Theodore calls the monastery heads to stop saying 'mine'",
+   "ref": null,
+   "lines": [
+    20149,
+    20366
+   ],
+   "anchor": {
+    "line": 20182,
+    "words": "Ce couvent est à moi"
+   },
+   "speaker": "A leader, evidently Theodore (inferred); the abbots reply",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He rebukes abbots who claim monasteries as their own; they submit, he visits their houses and, following a vision, moves leaders between them.",
+   "limit": "A Sahidic fragment with no full opening; that the speaker is Theodore rests on the context."
+  }
+ ]
+}

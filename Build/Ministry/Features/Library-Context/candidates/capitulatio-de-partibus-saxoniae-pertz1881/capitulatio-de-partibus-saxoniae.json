@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "capitulatio-de-partibus-saxoniae-pertz1881/capitulatio-de-partibus-saxoniae",
+ "file": "capitulatio-de-partibus-saxoniae_pertz1881.txt",
+ "title": "The Capitulary for the Regions of Saxony",
+ "row_ids": [
+  "capitulatio-de-partibus-saxoniae_pertz1881--capitulatio-de-partibus-saxoniae"
+ ],
+ "work_lines": [
+  5233,
+  5423
+ ],
+ "in_brief": "A Latin royal law for Saxony, listing death penalties and fines around churches, baptism and pagan rites, and ordering support for churches through land and tithes. Its year and place of issue are disputed. The held edition reports one manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A royal capitulary set out as numbered rules in two groups, the greater chapters and then the lesser ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5254,
+     "words": "primum de maioribus capitulis"
+    },
+    {
+     "line": 5324,
+     "words": "De minoribus capitulis consenserunt omnes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The rules speak in a ruler's voice, naming his ban, his envoy and the lord king. The editor treats it as a capitulary of Charles.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5412,
+     "words": "Interdixiraus ut oranes Saxones generaUter conventus pubUcos nec faciant"
+    },
+    {
+     "line": 5402,
+     "words": "Dedimus potestatem comitibus"
+    },
+    {
+     "line": 5243,
+     "words": "alterum illud Karoli capitulare Saxonicum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor reports that scholars strongly disagree on the year, proposing 777, 780, 782, 785 or 788.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5239,
+     "words": "inter viros doctos minime constat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1883 editor leaves the year open, affirming only that it is older than the 797 Saxon capitulary and falls about 775 to 790.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5245,
+     "words": "in incerto relinquendum esse duco"
+    },
+    {
+     "line": 5246,
+     "words": "ipsam anteriorem esse altero Saxonico capitulari"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The editor sees no need to hold that it was issued in Saxony; it may have arisen there or elsewhere in the Frankish realm.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5242,
+     "words": "capitulare in ipsa Saxonia ortum esse"
+    },
+    {
+     "line": 5247,
+     "words": "vel in Saxonia vel in alia Francorum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editor reports that the capitulary is handed down in a single Vatican manuscript, Palatine 289, folio 60.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5237,
+     "words": "unico codice Vaticano"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is the Monumenta edition of the Frankish capitularies, volume 1, edited by Alfred Boretius. His preface is dated 1883; the file header says 1881.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "ALIKEDVS BORETIVS"
+    },
+    {
+     "line": 145,
+     "words": "MDCCCLXXXIII"
+    },
+    {
+     "line": 8,
+     "words": "Print Basis: Hannover: MGH, Leges I, 1881"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The capitulary is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5254,
+     "words": "primum de maioribus capitulis. Hoc placuit"
+    },
+    {
+     "line": 5335,
+     "words": "Similiter secundum Dei mandatura praecipiraus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "It is headed for the regions of Saxony and lays rules on Saxon nobles, free people and liti, with duties for counts and priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5252,
+     "words": "de partibus Saxonie"
+    },
+    {
+     "line": 5348,
+     "words": "si de nobile.generi"
+    },
+    {
+     "line": 5414,
+     "words": "Et hoc a sacerdotibus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The text speaks of churches now being built in Saxony, and legislates against people there who keep pagan rites or refuse baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5255,
+     "words": "modo construuntur in Saxonia"
+    },
+    {
+     "line": 5305,
+     "words": "ad baptismum venire contempserit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It is the law of a Christian king. Pagan worship appears in it through words such as idols, the devil and demons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5256,
+     "words": "vana habuissent"
+    },
+    {
+     "line": 5308,
+     "words": "diabulo sacrificaverit"
+    },
+    {
+     "line": 5355,
+     "words": "ad honorem daemonum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The words that all agreed are the law's own formula. By themselves they do not show that the Saxon people freely consented.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5254,
+     "words": "primum de maioribus capitulis. Hoc placuit"
+    },
+    {
+     "line": 5324,
+     "words": "consenserunt omnes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume next prints a Saxon capitulary of 797, issued at Aachen, saying Saxons gathered there agreed to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5452,
+     "words": "convenientibus in unum Aquis palatii"
+    },
+    {
+     "line": 5456,
+     "words": "consenserunt et apti"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A eulogy of Alcuin in the held Migne volume says his letters show his view on relaxing tithes Charles wanted from new Saxon Christians.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "alcuin_opera-omnia-letters_migne-pl100-101_1863.txt",
+     "line": 114701,
+     "words": "Quid de relaxandis deCimis"
+    },
+    {
+     "file": "alcuin_opera-omnia-letters_migne-pl100-101_1863.txt",
+     "line": 114702,
+     "words": "quas a novitiis Christianis Saxonici populi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text in places, with damaged words and footnote marks inside the Latin. Check any quotation against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5254,
+     "words": "V^onstitute^ sunf"
+    },
+    {
+     "line": 5402,
+     "words": "Dedimus potestatem comitibus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "for a tie to any particular event of the Saxon war: the editor's note and chapters 1-34, lines 5233-5423"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Churches honoured and guarded by the death penalty",
+   "ref": "chapters 1-6",
+   "lines": [
+    5252,
+    5299
+   ],
+   "anchor": {
+    "line": 5268,
+    "words": "sanctum quadragensimale ieiunium"
+   },
+   "speaker": "The ruler's law",
+   "questions": [
+    "C9.S5",
+    "C7.S5"
+   ],
+   "establishes": "Churches rank above pagan shrines and give asylum. Death is set for violent church robbery or burning, for scorning the Lent fast by eating meat, for killing clergy, and for burning a supposed witch.",
+   "limit": "Law as laid down, not a record of enforcement. The Lent rule lets a priest consider whether need caused the meat-eating."
+  },
+  {
+   "id": "p2",
+   "label": "Death for pagan rites and refusing baptism, with a way out through confession",
+   "ref": "chapters 7-14",
+   "lines": [
+    5301,
+    5322
+   ],
+   "anchor": {
+    "line": 5303,
+    "words": "Si quis deinceps in gente Saxonorum"
+   },
+   "speaker": "The ruler's law",
+   "questions": [
+    "C9.S5",
+    "C11.S2",
+    "C7.S5"
+   ],
+   "establishes": "Cremation, hiding to avoid baptism, human sacrifice, plotting with pagans and disloyalty carry death. For such capital crimes done in secret, voluntary confession to a priest and penance, on his testimony, excuse from death.",
+   "limit": "It shows what the law threatens; it does not show how often it was applied. Chapters 12 and 13 also cover crimes against a lord."
+  },
+  {
+   "id": "p3",
+   "label": "Land, servants and tithes for the churches",
+   "ref": "chapters 15-17",
+   "lines": [
+    5324,
+    5337
+   ],
+   "anchor": {
+    "line": 5335,
+    "words": "Similiter secundum Dei mandatura praecipiraus"
+   },
+   "speaker": "The ruler's law, with a claim that all agreed to the lesser chapters",
+   "questions": [
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "Each church gets a court and two holdings from its people, and a male and female servant per 120. A tenth of fiscal income and of everyone's substance and labour goes to churches and priests.",
+   "limit": "A rule for Saxony under this king. It does not show what was collected or how people received it."
+  },
+  {
+   "id": "p4",
+   "label": "Sunday, infant baptism, marriage, holy springs and burial",
+   "ref": "chapters 18-23",
+   "lines": [
+    5339,
+    5363
+   ],
+   "anchor": {
+    "line": 5345,
+    "words": "omnes infantes infra annum"
+   },
+   "speaker": "The ruler's law",
+   "questions": [
+    "C7.S1",
+    "C7.S6",
+    "C11.S2",
+    "C12.S5",
+    "C13.S6"
+   ],
+   "establishes": "No Sunday assemblies except in need; infant baptism within a year, with fines by rank; fines for vows at springs, trees and groves; church burial for Christian Saxons; diviners and lot-casters handed to clergy.",
+   "limit": "Royal rules with money penalties or orders, showing what was required. They do not show what families actually did."
+  },
+  {
+   "id": "p5",
+   "label": "The editor on the manuscript and the disputed date",
+   "ref": "editor's note before chapter 1",
+   "lines": [
+    5233,
+    5250
+   ],
+   "anchor": {
+    "line": 5239,
+    "words": "inter viros doctos minime constat"
+   },
+   "speaker": "The editor, Boretius",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The text is known to the editor from one manuscript, and scholars he names disagree on the year; he also leaves the place open.",
+   "limit": "An 1883 editor's account; later study is not represented here."
+  }
+ ]
+}

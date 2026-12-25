@@ -10,7 +10,7 @@
   87,
   48575
  ],
- "in_brief": "Lives of Alexandria's patriarchs, translated into Arabic from Coptic and Greek histories and compiled by Severus. It takes the side that rejected the council of Chalcedon. This file holds Mark to Theonas and Peter I to Benjamin I.",
+ "in_brief": "Lives of Alexandria's patriarchs, translated into Arabic from Coptic and Greek histories and compiled by Severus. It takes the side that rejected the council of Chalcedon. This file runs from Mark to Benjamin I, with a separate work, the Life of Isaac, bound into the middle.",
  "claims": [
   {
    "id": "c1",
@@ -55,7 +55,7 @@
    "field": "date",
    "statement": "Evetts places Severus towards the end of the tenth century, and says the series of patriarchs' lives was continued to the twelfth, with appendices reaching the nineteenth.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 163,
@@ -66,9 +66,9 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "Evetts says Severus, bishop of El-Eschmounein in Upper Egypt, wrote to refute the rival historian Eutychius, the Melkite patriarch of Alexandria.",
+   "statement": "Evetts identifies the compiler as Severus, bishop of El-Eschmounein in Upper Egypt, and says he wrote to refute the rival historian Eutychius, the Melkite patriarch of Alexandria.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 144,
@@ -83,13 +83,17 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "Evetts says the history of the first centuries rests above all on Eusebius and some early Acts.",
+   "statement": "Evetts says the history of the first centuries rests above all on Eusebius and some early Acts, and that Crum had found Coptic fragments which seem to be the original behind Severus's Arabic.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 147,
      "words": "C’est surtout sur Eusebe et sur quelques Actes"
+    },
+    {
+     "line": 149,
+     "words": "decouvert a la Bibliotheque Nationale de Paris des fragments"
     }
    ]
   },
@@ -98,7 +102,7 @@
    "field": "genre",
    "statement": "Evetts calls it the Coptic book of pontiffs, with lives by contemporaries from the seventh century on, naming John the Deacon (under Michael I) and the archdeacon George (under Simon).",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 135,
@@ -120,6 +124,10 @@
     {
      "line": 2135,
      "words": "lating the histories that we found written in the Coptic and Greek languages"
+    },
+    {
+     "line": 2137,
+     "words": "most of whom are ignorant of ihe Coptic and the Greek"
     }
    ]
   },
@@ -139,7 +147,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The second preface prays that its readers may understand the histories, obey the holy patriarchs, follow in their footsteps and stay attached to their faith.",
+   "statement": "The first preface closes with a prayer that shows its aim: that 'we' may understand what we read, obey the holy patriarchs, follow in their footsteps and stay attached to their faith.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -154,7 +162,7 @@
    "field": "uncertainty",
    "statement": "Evetts says some lives were first written in Coptic, but that one cannot know how far the translating Severus speaks of extends.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 160,
@@ -165,7 +173,7 @@
   {
    "id": "c11",
    "field": "authorship",
-   "statement": "The second preface says a 'poor brother' put the documents into one volume, completed only at the end of his eightieth year. Whether this brother is Severus or a later hand is unclear.",
+   "statement": "The first preface says a 'poor brother' put the documents into one volume, completed only at the end of his eightieth year. Whether this brother is Severus or a later hand is unclear.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -199,7 +207,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "Evetts prints the Arabic with English in the Patrologia Orientalis, basing it on two Paris manuscripts with variants from others; he notes that two manuscripts have an abridged text.",
+   "statement": "Evetts prints the Arabic with English in the Patrologia Orientalis, from two Paris manuscripts with the main variants of others. In the second part he notes that manuscripts C and E have an abridged text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -216,13 +224,17 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "This file joins two parts, Mark to Theonas and Peter I to Benjamin I. Bound between them is a different work, Mina's Life of Isaac, in Coptic and French.",
-   "basis": "other_source",
+   "statement": "This file holds only the first half of the book's first part: Mark to Benjamin I, counted as thirty-eight patriarchs. Bound into the middle is another work, Mina's Life of Isaac, in Coptic and French.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 87,
      "words": "SAINT MARK TO THEONAS (300)"
+    },
+    {
+     "line": 48572,
+     "words": "is finished the lirst half of the first part of the book"
     },
     {
      "line": 19055,
@@ -317,8 +329,8 @@
    "label": "Why a married patriarch, Demetrius, is defended",
    "ref": "Life of Demetrius",
    "lines": [
-    8523,
-    9350
+    8515,
+    9490
    ],
    "anchor": {
     "line": 8526,
@@ -328,9 +340,10 @@
    "questions": [
     "C6.S6",
     "C6.S1",
-    "C7.S2"
+    "C7.S2",
+    "C8.S5"
    ],
-   "establishes": "The history defends a married bishop by the apostles' canons and by a story that he and his wife lived as virgins; it also tells of him refusing communion to sinners.",
+   "establishes": "An angel names Demetrius patriarch. The history defends his marriage by the apostles' canons and by a story that he and his wife lived as virgins; it also tells of him refusing communion to sinners.",
    "limit": "A later telling with fire miracle and visions. The defence shows that some thought a married patriarch needed explaining."
   },
   {
@@ -338,27 +351,27 @@
    "label": "Demetrius casts out Origen",
    "ref": "Life of Demetrius",
    "lines": [
-    10035,
+    9760,
     10102
    ],
    "anchor": {
-    "line": 10035,
-    "words": "And when Origen, whom Demetrius had cut off"
+    "line": 9843,
+    "words": "leard of this man, and saw that some of the people"
    },
    "speaker": "The narrator, hostile to Origen; Demetrius speaks briefly",
    "questions": [
     "C6.S5"
    ],
-   "establishes": "How this history remembers Origen: cut off by Demetrius, accused of magic books and of teaching that the Son and Spirit were created, and refused on return.",
+   "establishes": "How this history remembers Origen: removed by Demetrius, accused of magic books and of teaching that the Father created the Son and the Son the Spirit, then ordained in Palestine and refused on return.",
    "limit": "Hostile account from the side that rejected him. It is not evidence of what Origen himself taught."
   },
   {
    "id": "p5",
-   "label": "A mother baptizes her children in a storm with her blood",
+   "label": "A mother baptizes her children at sea in a storm",
    "ref": "Life of Peter I",
    "lines": [
     25050,
-    25976
+    26131
    ],
    "anchor": {
     "line": 25394,
@@ -369,16 +382,16 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "In this story the patriarch holds that the mother's faith and act at sea were a true baptism that cannot be repeated; she is later burnt with her children.",
-   "limit": "A miracle story, told to explain Peter's martyrdom. It is not a rule for practice beyond what the patriarch says within it."
+   "establishes": "The mother signs her children with her blood and dips them in the sea. The patriarch holds this a true baptism that cannot be repeated. She and the children are later burnt.",
+   "limit": "A miracle story, told to explain why Diocletian ordered Peter's death. The ruling is the patriarch's word within the story."
   },
   {
    "id": "p6",
    "label": "Benjamin goes into hiding as Cyrus presses Chalcedon",
    "ref": "Life of Benjamin I",
    "lines": [
-    43420,
-    43760
+    43232,
+    43761
    ],
    "anchor": {
     "line": 43573,
@@ -390,7 +403,7 @@
     "C9.S2"
    ],
    "establishes": "The narrator says Benjamin fled for ten years, many gave way through persecution, bribes or persuasion, and his brother Mennas was tortured and drowned for refusing Chalcedon.",
-   "limit": "One side's account of a church conflict, told wholly from the side that rejected Chalcedon."
+   "limit": "One side's account of a church conflict, told wholly from the side that rejected Chalcedon. It calls Cyrus 'the Colchian'."
   },
   {
    "id": "p7",
@@ -414,8 +427,8 @@
   },
   {
    "id": "p8",
-   "label": "Why lives of the patriarchs stop after Dioscorus",
-   "ref": "After the life of Dioscorus",
+   "label": "Why histories of the patriarchs broke off after Chalcedon",
+   "ref": "Life of Dioscorus I",
    "lines": [
     35095,
     35111
@@ -427,9 +440,10 @@
    "speaker": "The writer of the lives, reflecting on earlier historians",
    "questions": [
     "C16.S3",
-    "C16.S1"
+    "C16.S1",
+    "C16.S4"
    ],
-   "establishes": "The writer says the split over Chalcedon interrupted the writing of patriarchs' histories, and that no life of Dioscorus after his banishment has been found.",
+   "establishes": "The writer names earlier historians, says the split over Chalcedon interrupted the writing of patriarchs' histories, and says no life of Dioscorus after his banishment has been found.",
    "limit": "An admission by the writer about one gap. It gives the writer's explanation of the gap, not independent proof of it."
   }
  ]

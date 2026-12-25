@@ -188,7 +188,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The Greek printed with the Gothic is the editor's own reconstruction of the translator's source, built on principles he sets out and checked through an apparatus. It is not one manuscript.",
+   "statement": "The Greek printed with the Gothic is the editor's own reconstruction of the translator's source, not one manuscript. An apparatus lets readers check it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -199,23 +199,31 @@
     {
      "line": 384,
      "words": "Hierzu gehört vor allen Dingen der Wortlaut des griechischen"
+    },
+    {
+     "line": 402,
+     "words": "Apparat gestattet die Nach"
     }
    ]
   },
   {
    "id": "c11",
-   "field": "caution",
-   "statement": "The printed edition marks letters no longer surely readable by switching type, and marks additions to and deletions from the manuscript text with two kinds of brackets.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Sources printed here disagree about Wulfila's faith. Socrates says he held the Nicene faith until a later council; in the creed Auxentius quotes, Wulfila says he always believed the Son subject to the Father.",
+   "basis": "text",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 565,
-     "words": "Kursivsatz im Antiquatext, Antiquasatz im Kursivtext deuten an"
+     "line": 1067,
+     "words": "τὸν γὰρ ἔμπροςθεν χρόνον τὴν ἐν Νικαίᾳ πίςτιν ἠςπάζετο"
     },
     {
-     "line": 570,
-     "words": "bezeichnen Zusätze zum Text der Handschrift"
+     "line": 881,
+     "words": "semper sic credidi"
+    },
+    {
+     "line": 902,
+     "words": "et filium subditum et oboedieniem suo in omnibus deo patri"
     }
    ]
   },
@@ -252,9 +260,9 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The editor says the author of the Skeireins, a fragmentary Gothic commentary on John printed in the appendix, is unknown, and its date cannot be fixed with any certainty.",
+   "statement": "The editor calls the author of the Skeireins, a fragmentary Gothic commentary on John in the appendix, unknown and its date uncertain. Dietrich chose Wulfila, without compelling reasons in the editor's view.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1560,
@@ -267,6 +275,10 @@
     {
      "line": 1618,
      "words": "Die Zeit der Abfassung ist nicht"
+    },
+    {
+     "line": 1616,
+     "words": "entscheidet sich für Wulfila, ohne zwingende Gründe"
     }
    ]
   },
@@ -303,8 +315,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 252,
-     "words": "DER GOTISCHE TEXT UND SEINE GRIECHISCHE VORLAGE"
+     "line": 2833,
+     "words": "πάτερ ἡμῶν ὃ ἐν τοῖς οὐρανοῖς"
+    },
+    {
+     "line": 2886,
+     "words": "atta unsar Pu in"
     },
     {
      "line": 662,
@@ -340,7 +356,8 @@
    "questions": [
     "C2.S3",
     "C1.S2",
-    "C2.S4"
+    "C2.S4",
+    "C2.S5"
    ],
    "establishes": "A pupil reports that Wulfila held the Father alone unbegotten, the Son begotten and second, and the Spirit made through the Son in third rank; he attacked both the Homoousian and Homoeousian parties.",
    "limit": "A devoted pupil's partisan account, copied into an Arian polemic. It reports Wulfila's teaching and is not the Bible translation. The scan has errors.",
@@ -364,8 +381,8 @@
     "C9.S1",
     "C2.S3"
    ],
-   "establishes": "Auxentius says Wulfila was made bishop at thirty, was driven with many confessors by a Gothic judge's persecution into Roman land, served forty years, and left a creed subordinating Son and Spirit.",
-   "limit": "Praise by a disciple, with biblical parallels (David, Joseph, Moses) that may shape the numbers. The creed reaches us only through this letter. Gaps and scan errors remain.",
+   "establishes": "Auxentius says Wulfila became bishop at thirty, was driven with many confessors into Roman land by a Gothic judge's persecution after seven years, served forty, and left a creed subordinating Son and Spirit.",
+   "limit": "Praise by a disciple, with biblical parallels (David, Joseph, Moses) that may shape the numbers. The creed is given as Auxentius quotes it. Gaps and scan errors remain.",
    "read_with": "p1"
   },
   {
@@ -405,7 +422,7 @@
     "C7.S3"
    ],
    "establishes": "The Gothic text of Matthew 6:1-15: giving alms and praying in secret, the prayer to 'our Father', its closing praise of kingdom, power and glory, and forgiving others.",
-   "limit": "A translation of a gospel, not a Goth's own prayer or teaching about prayer. Gothic letters are garbled by the scan; check the printed page before quoting."
+   "limit": "A translation of a gospel, not an account of how Goths prayed. Gothic letters are garbled by the scan; check the printed page before quoting."
   },
   {
    "id": "p5",
@@ -424,7 +441,7 @@
     "C1.S3",
     "C4.S3"
    ],
-   "establishes": "The writer says Christ gave himself for the world's redemption; he did not free people by divine power alone, so that those who willingly obeyed the devil might willingly follow the Saviour.",
+   "establishes": "Christ, says the writer, gave himself to God as a sacrifice for us. He did not save people by compulsion through divine power alone; those who willingly obeyed the devil should willingly follow him.",
    "limit": "Our reading of the Gothic, to be checked by a Gothic reader. A fragment by an unknown author of uncertain date; one commentator, not a church's formal teaching."
   },
   {
@@ -444,8 +461,8 @@
     "C7.S6",
     "C9.S1"
    ],
-   "establishes": "A fragment of a church calendar commemorates martyrs with Wereka and Batwin and a burned church among the Goths; the editor reads it as a congregation burned there, between 367 and 378.",
-   "limit": "Only part of the calendar survives. Identifications, dates and the reading of names rest on the editor. The scan jumbles the day numbers."
+   "establishes": "A calendar for late October and November marks Gothic martyrs, apostles and an emperor. The editor puts Wereka and Batwin's martyrdom between 367 and 378, and thinks fasts before Christmas and Easter likely.",
+   "limit": "Only part of the calendar survives. Identifications, dates and the fasts rest on the editor, who notes that others construed the burned-church entry differently. The scan jumbles the day numbers."
   },
   {
    "id": "p7",

@@ -227,7 +227,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The editor's note says manuscripts lack the preface heading and chapter division; he thinks a later copyist first added them, and he kept them.",
+   "statement": "The editor's note says the preface heading and chapter division are missing in the manuscripts, though two recent copies list chapters. He thinks an early copyist added them, and he kept them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -268,6 +268,31 @@
     {
      "line": 12680,
      "words": "seculorum. Amen."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Whole phrases about Masona and his Arian enemies also stand in King Sisebut's Life of Desiderius, printed in the same volume. One writer probably drew on the other; these texts do not show which.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10788,
+     "words": "non illum cunctis inimica elatio"
+    },
+    {
+     "line": 30407,
+     "words": "inimica elatio virtutibus extulit"
+    },
+    {
+     "line": 10892,
+     "words": "cujus erat frons torva, truces oculi"
+    },
+    {
+     "line": 30773,
+     "words": "erat frons torva, truces oculi"
     }
    ]
   }
@@ -351,7 +376,7 @@
     "C10.S6"
    ],
    "establishes": "A bishop trained as a physician hesitates because a priest's hands serve the altar, prays, cuts out a dead child to save the mother, and receives great gifts.",
-   "limit": "Hagiography about one bishop; the writer says he has it by report. The wealth that follows is told as God's favour."
+   "limit": "Hagiography about one bishop; the writer says such stories reached him by report. He adds that Paul first refused the gift and ordered it spent more on the needy than himself."
   },
   {
    "id": "p5",
@@ -390,7 +415,7 @@
     "C10.S4",
     "C12.S4"
    ],
-   "establishes": "Masona founded a house for travellers and the sick, had doctors bring in slave or free, Christian or Jew, gave it half of certain church income, and funded loans.",
+   "establishes": "Masona founded a house for travellers and the sick, had doctors bring in slave or free, Christian or Jew, assigned it half of the gifts reaching the bishop's house, and funded loans.",
    "limit": "Praise of the bishop in a saint's life; it describes what was ordered, not how long it lasted."
   },
   {
@@ -430,7 +455,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "Once a catholic king reigned, conspirators lost property and were exiled; the Arian bishop was offered conversion, refused and was expelled; one man was bound to serve Eulalia's church.",
+   "establishes": "A catholic king ordered plotters stripped of property and exiled. The Arian bishop was offered conversion, refused and was expelled. Another man was bound to serve Eulalia's church, but Masona soon freed him.",
    "limit": "One plot's punishment, as a catholic writer tells it; the plotters are accused of planning murder."
   }
  ]

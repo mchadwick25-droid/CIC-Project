@@ -62,8 +62,8 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "An introduction dated June 1906 says Mrs. Clark, after sharing the perils of the frontier, is detained in America while her husband continues his ministry in Assam.",
-   "basis": "other_source",
+   "statement": "William Ellsworth Witter's introduction, dated June 1906, says Mrs. Clark, after long sharing the perils of the frontier, is detained in America while her husband continues his ministry in Assam.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -73,6 +73,10 @@
     {
      "line": 167,
      "words": "While  Doctor  Clark  continues  his  personal  ministry"
+    },
+    {
+     "line": 192,
+     "words": "William  Ellsworth  Witter"
     }
    ]
   },
@@ -105,23 +109,23 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 5242,
-     "words": "Every  form  of  demon"
-    },
-    {
      "line": 135,
      "words": "in  behalf  of  the  savage"
     },
     {
+     "line": 3605,
+     "words": "demon  worship  and  heathen  rites"
+    },
+    {
      "line": 1197,
-     "words": "ceremonies  to  propitiate  demons"
+     "words": "heathen  ceremonies  to  propitiate  demons"
     }
    ]
   },
   {
    "id": "c7",
-   "field": "transmission",
-   "statement": "The Assamese evangelist Godhula made the first venture into the hills. She was at Sibsagor then and says they seldom heard from him during the rains.",
+   "field": "caution",
+   "statement": "Some of the early story is not her own eyewitness. The Assamese evangelist Godhula went into the hills ahead of the missionaries. She says they seldom heard from him and his wife during the rains.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -211,6 +215,44 @@
      "words": "some  twenty  of  the  fifty  or  more  villages"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In October 1876 her husband and fifteen families left Dekha Haimong, amid the villagers' threats, and settled at Molung. It was to be known as a peaceable, Christian village.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1042,
+     "words": "fifteen  families"
+    },
+    {
+     "line": 1054,
+     "words": "of  October  24,  1876"
+    },
+    {
+     "line": 1198,
+     "words": "It  was  determined  to"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "She tells of British rule reaching the Ao Nagas in 1885 by a strong military force. She welcomes the officers' coming as preparing the way for the gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4596,
+     "words": "1885  the  English  government  assumed  suzerainty"
+    },
+    {
+     "line": 4711,
+     "words": "meant  so  much  in  preparing  the  highway"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -232,7 +274,7 @@
     "C6.S9",
     "C7.S1"
    ],
-   "establishes": "Her account of how an Assamese evangelist gained entry to Dekha Haimong village, and how nine men told their faith and were baptised by immersion at Sibsagor.",
+   "establishes": "Her account of how an Assamese evangelist gained entry to Dekha Haimong village, and how nine Nagas told their faith at Sibsagor and were baptised in the river there.",
    "limit": "A missionary wife's telling; Godhula's time in the village is secondhand. It shows one beginning, among one Ao village, not Naga Christianity as a whole."
   },
   {
@@ -240,8 +282,8 @@
    "label": "A new Christian village under threat",
    "ref": "Ch. IV",
    "lines": [
-    1083,
-    1210
+    1003,
+    1217
    ],
    "anchor": {
     "line": 1198,
@@ -252,7 +294,7 @@
     "C9.S1",
     "C9.S4"
    ],
-   "establishes": "Hostility to the new settlement, the Christians' refusal to go back, their appeal to Sungdia, and the choice to give up aggressive war while forcing no one to become Christian.",
+   "establishes": "Why the Christians left, the hostility they met, their refusal to go back, their appeal to Sungdia, and the choice to give up aggressive war without forcing Christianity by law.",
    "limit": "She was not yet there: she says she joined her husband on returning from America after this. The speeches are her report.",
    "read_with": "p1"
   },
@@ -286,14 +328,14 @@
     2735
    ],
    "anchor": {
-    "line": 2662,
+    "line": 2664,
     "words": "The  body  of  Seezing,  by  his  own  request"
    },
    "speaker": "Mary Mead Clark, narrating",
    "questions": [
     "C12.S5"
    ],
-   "establishes": "Sacrifices in a last illness, the display of a dead man's goods and skulls, smoke-drying of bodies, coffins and wailing, set beside a Christian family's prayer and reading.",
+   "establishes": "Sacrifices in a last illness, the display of a dead man's goods and skulls, smoke-drying of bodies, coffins and wailing, set beside Scripture reading and prayer in a Christian home where a child had died.",
    "limit": "An outsider's description, shaped to contrast 'darkness' with Christian hope. It is not a Naga account of what the rites meant."
   },
   {
@@ -313,7 +355,7 @@
     "C11.S2"
    ],
    "establishes": "Her summary of Ao belief: the soul survives, three chief deities, village sacrifice, sacred rocks, and ideas of sin as uncleanness, with her husband's walk past a feared boulder.",
-   "limit": "A missionary's summary of another religion, including mocking remarks. The passage does not name her informants for these beliefs."
+   "limit": "A missionary's summary of another religion, in places mocking. It is not a Naga account, and it should not be read as one."
   },
   {
    "id": "p6",
@@ -321,7 +363,7 @@
    "ref": "Ch. XXIV",
    "lines": [
     5232,
-    5343
+    5346
    ],
    "anchor": {
     "line": 5313,
@@ -333,7 +375,7 @@
     "C11.S2"
    ],
    "establishes": "Young Christians at Molung gave up rice beer, built their own dormitory, ate apart at harvest work and would have no pig killed in the field; abstinence was required.",
-   "limit": "The letter is from the mission side and praises the movement. It shows what was asked in one church at one period."
+   "limit": "The letter is from the mission side and praises the movement. It describes one village church at one period."
   },
   {
    "id": "p7",
@@ -353,7 +395,7 @@
     "C9.S6"
    ],
    "establishes": "A village forced to give up killers under threat of destruction, villages seen burning, and Mr. Clark travelling with the military, whom the mission welcomed and fed.",
-   "limit": "Her view approves British rule as opening the way for the gospel. It gives no Naga voice on the burnings.",
+   "limit": "Her view, which welcomes British rule as opening the way for the gospel. She watched the burning villages from the mission's hilltop; the villagers' side must be sought elsewhere.",
    "read_with": "p2"
   }
  ]

@@ -130,6 +130,14 @@
      "words": "SUR SON RETOUR QUI SUIVIT LA VISITE"
     },
     {
+     "line": 22036,
+     "words": "SUR LA NATIVITÉ OU L'ÉPIPHANIE"
+    },
+    {
+     "line": 24880,
+     "words": "SUR L'ÉPIPHANIE"
+    },
+    {
      "line": 27118,
      "words": "SUR LE DEVOIR DU JEUNE"
     },
@@ -210,7 +218,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "What opponents hold is given here by Severus in order to refute it; these sermons are not a fair statement of the two-natures side.",
+   "statement": "What opponents hold is given here by Severus in order to refute it; read these sermons for his view of the two-natures side, not for that side's own case.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -238,6 +246,10 @@
     {
      "line": 17680,
      "words": "μμ.» y-le οι o9. Los Jas [05 ooo"
+    },
+    {
+     "line": 6,
+     "words": "the facing Syriac text was NOT recovered"
     }
    ]
   }
@@ -245,7 +257,7 @@
  "gaps": [
   {
    "field": "language",
-   "looked_in": "Brière's foreword, lines 17427-17500, for the language Severus preached in; it speaks only of the Syriac version and the French"
+   "looked_in": "the language Severus preached in: Brière's foreword, lines 17427-17500"
   }
  ],
  "passages": [
@@ -282,9 +294,10 @@
    },
    "speaker": "Severus of Antioch",
    "questions": [
-    "C13.S2"
+    "C13.S2",
+    "C3.S1"
    ],
-   "establishes": "He reports letters from Palestine about possessed people vomiting coals and glass, shows the objects to the congregation and reads them as a warning of judgment.",
+   "establishes": "He reports letters from Palestine about possessed people vomiting coals and glass, has shown the congregation what was sent, and takes it as proof of the endless fire to come and a call to repent.",
    "limit": "The account rests on letters and objects sent to him; it is a preacher's use of them."
   },
   {
@@ -303,7 +316,7 @@
    "questions": [
     "C8.S7"
    ],
-   "establishes": "He faults parents who take pains over letters and trade but do not speak to their children of the resurrection, the kingdom or Scripture.",
+   "establishes": "Speaking as 'we', he faults parents who take pains to teach children writing and sharp trading but do not speak to them of the resurrection, the kingdom or a commandment of Scripture.",
    "limit": "A rebuke in a sermon; it shows what he wished for, and his complaint about practice, not how all families lived."
   },
   {
@@ -323,7 +336,7 @@
     "C10.S2",
     "C10.S5"
    ],
-   "establishes": "He asks for alms from surplus clothes and jewels for the hungry and a debt-laden church, and rebukes some who took heavy interest on money lent to the church.",
+   "establishes": "He asks for alms from surplus clothes and jewels for the hungry and a debt-laden church. He rebukes some who take heavy interest through the church, then asks their pardon, fearing they will stop lending.",
    "limit": "One bishop's appeal in one emergency."
   },
   {

@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "asser-life-of-king-alfred-lat-stevenson1904/asser-life-of-king-alfred-stevenson-1904",
+ "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+ "title": "Asser's Life of King Alfred, Stevenson's Latin edition (1904)",
+ "row_ids": [
+  "asser_life-of-king-alfred-lat_stevenson1904--asser-life-of-king-alfred-stevenson-1904"
+ ],
+ "work_lines": [
+  6108,
+  10907
+ ],
+ "in_brief": "The Latin life of Alfred dedicated to him in Asser's name, with Stevenson's long introduction. It mixes annals with personal matter from a Welsh cleric at court. The only manuscript burned in 1731, and Parker's printing added material, so read the apparatus. Its authenticity was once disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication is to Alfred, king of the Anglo-Saxons, from Asser, who calls himself least of all God's servants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6115,
+     "words": "Domino meo venerabili piissimoque"
+    },
+    {
+     "line": 6117,
+     "words": "Asser, omnium servorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Stevenson found no very definite proof that Bishop Asser wrote it in Alfred's lifetime. Finding no anachronism or other proof of later forgery, he judged it really a work of its time.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "net  result  has  been  to  convince  me"
+    },
+    {
+     "line": 202,
+     "words": "was  written  by  Bishop  Asser  in  the  lifetime"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Stevenson records and rejects attacks on authenticity by Wright in 1841, Howorth in 1876-77 and an anonymous writer in 1898.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4417,
+     "words": "In  1 841  Thomas  Wright"
+    },
+    {
+     "line": 5095,
+     "words": "In  1876-7  Mr."
+    },
+    {
+     "line": 5750,
+     "words": "anonymous article against"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Stevenson dates the writing to 893, from the king's age given in the work, although the annals stop at 887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3344,
+     "words": "This  would  fix  the  date  of  the  composition"
+    },
+    {
+     "line": 3750,
+     "words": "The  fact  that  the  Life  relates  nothing  later"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author says he was brought up, taught, tonsured and ordained in western Wales, and that he came into Alfred's service.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9327,
+     "words": "ego quoque a rege advocatus de"
+    },
+    {
+     "line": 9370,
+     "words": "sancta loca, in quibus nutritus et doctus ac coronatus"
+    },
+    {
+     "line": 9418,
+     "words": "regiy ut promiseram"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Stevenson says there can be no doubt the work is encomiastic, praising its hero, whether it is genuine or not.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3793,
+     "words": "Of  the  encomiastic  nature  of  the  work"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Stevenson finds the purpose stated twice, not quite alike: to record Alfred's infancy and boyhood, and later his life, manners and conduct.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3549,
+     "words": "The  object  of  the  work  is  referred  to"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Stevenson notes that, though dedicated to the king, the work speaks of the English as another people, as if the author addressed his own countrymen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3575,
+     "words": "work  is  dedicated  to  the  king."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "Stevenson describes a mixture of chronicle and biography: the Old English Chronicle turned into Latin, broken by personal chapters not from any known source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3589,
+     "words": "form  chosen  by  the  author  for  his  work"
+    },
+    {
+     "line": 3630,
+     "words": "remaining  twenty  chapters  are  biographical"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin. Stevenson calls its style highly rhetorical, its meaning often obscured by verbiage, and its sentences sometimes so involved that scribes were puzzled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4111,
+     "words": "style  of  the  work  is  highly  rhetorical"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The only manuscript on record, Cotton Otho A xii, was destroyed by fire in 1731. The work is known only through printed texts and transcripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1286,
+     "words": "formed  the  first  tract"
+    },
+    {
+     "line": 333,
+     "words": "by  the  total  destruction"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Stevenson says Parker's 1574 edition altered and interpolated the text, including passages from the Annals of St Neots that Parker thought were Asser's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 425,
+     "words": "Parker  was  so  struck  with  this  agreement"
+    },
+    {
+     "line": 552,
+     "words": "Parker  claims  that  in  this"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Stevenson marks interpolations by smaller type. What Florence of Worcester copied is in roman type, and what he left out is in italic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 370,
+     "words": "first  time  unmistakably"
+    },
+    {
+     "line": 416,
+     "words": "the  portions  copied  by  him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The Annals of St Neots, printed after the Life, copied largely from it; Parker wrongly attributed them to Asser.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2515,
+     "words": "compiler  of  the  Annals  of"
+    },
+    {
+     "line": 11968,
+     "words": "ANNALES, QUI DICUNTUR, ASSERII"
+    },
+    {
+     "line": 425,
+     "words": "Parker  was  so  struck  with  this  agreement"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This plain-text scan loses type styles and runs text, variant readings and page heads together, with OCR errors. Check a quotation against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8425,
+     "words": "5 debellavit Flor"
+    },
+    {
+     "line": 8452,
+     "words": "46 ASSERIUS [56"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Stevenson finds the account of Alfred's illnesses and prayers in chapter 74 hard to believe literally, and says it must shake confidence in the author's strict veracity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6005,
+     "words": "account  of  Alfred's  early"
+    },
+    {
+     "line": 6010,
+     "words": "are  hard  to  believe"
+    },
+    {
+     "line": 6024,
+     "words": "the  result  must  be  to  shake  our  confidence"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction sections 1-5 and 43-52, lines 285-3810, and the Latin text passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Childhood: Saxon poems, the book and the prayer book",
+   "ref": "chapters 22-25",
+   "lines": [
+    7041,
+    7176
+   ],
+   "anchor": {
+    "line": 7091,
+    "words": "Cum ergo quodam die mater"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C8.S7",
+    "C7.S3"
+   ],
+   "establishes": "Asser says Alfred was unlettered to his twelfth year or later, memorised Saxon poems by hearing, and later carried psalms and prayers in one book.",
+   "limit": "One admirer's account of a royal child. The Latin is interleaved with apparatus."
+  },
+  {
+   "id": "p2",
+   "label": "Guthrum's surrender and baptism",
+   "ref": "chapter 56",
+   "lines": [
+    8418,
+    8509
+   ],
+   "anchor": {
+    "line": 8472,
+    "words": "necnon et Godrum, rex eorum"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C9.S5",
+    "C7.S1"
+   ],
+   "establishes": "After a fourteen-day siege the Danes swore to leave, and Godrum promised baptism at Alfred's hand; Alfred raised him from the font as his adopted son.",
+   "limit": "Terms after military defeat. It does not show what Godrum believed."
+  },
+  {
+   "id": "p3",
+   "label": "Alfred asks Asser to enter his service",
+   "ref": "chapter 79",
+   "lines": [
+    9327,
+    9454
+   ],
+   "anchor": {
+    "line": 9360,
+    "words": "me obnixe rogabat"
+   },
+   "speaker": "Asser",
+   "questions": [],
+   "establishes": "Asser would not leave Wales outright; after consulting his people he agreed to spend six months a year with Alfred. They hoped the king's friendship would shield St Davids from King Hemeid.",
+   "limit": "Asser's own account of his recruitment, told in his involved Latin."
+  },
+  {
+   "id": "p4",
+   "label": "The king's booklet of Scripture quotations",
+   "ref": "chapters 87-89",
+   "lines": [
+    9786,
+    9901
+   ],
+   "anchor": {
+    "line": 9798,
+    "words": "sedulo poriabat"
+   },
+   "speaker": "Asser, reporting a talk with Alfred",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Asser copied quotations into a new quire at the king's request. It grew toward the size of a psalter, and Alfred called it his enchiridion.",
+   "limit": "Asser's story about one king and his own part in it."
+  },
+  {
+   "id": "p5",
+   "label": "The second half of the revenues, given to God",
+   "ref": "chapter 102",
+   "lines": [
+    10554,
+    10606
+   ],
+   "anchor": {
+    "line": 10560,
+    "words": "ut prima pars illius divisionis pauperibus"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "A quarter each went to the poor of every people who came to him, to two monasteries, to a school, and to neighbouring and distant churches.",
+   "limit": "Royal policy as an admirer describes it, with no external check here."
+  },
+  {
+   "id": "p6",
+   "label": "The king reviews judgments and corrects officials",
+   "ref": "chapters 105-106",
+   "lines": [
+    10711,
+    10907
+   ],
+   "anchor": {
+    "line": 10799,
+    "words": "Vantiam aut propter aliam quamlibet"
+   },
+   "speaker": "Asser, with a quoted speech of Alfred",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Alfred examined judgments, asked whether judges erred through ignorance or through favour, fear, hatred or greed, and ordered the ignorant to study or surrender office.",
+   "limit": "Praise of one king. Lines after 10907 are interpolations from other sources, not Asser."
+  }
+ ]
+}

@@ -10,12 +10,12 @@
   67405,
   68750
  ],
- "in_brief": "A Latin letter of advice to a man whose wife has died. The writer urges him not to marry again, argues from scripture and examples, holds lay people to the clergy's rule of one marriage, and quotes the prophetess Prisca.",
+ "in_brief": "A Latin treatise of advice to a man whose wife has died. The writer urges him not to marry again, works through scripture, and holds lay people to the clergy's rule of one marriage. A saying of the prophetess Prisca stands in one manuscript only.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Oehler's 1853 edition prints the Exhortation to Chastity among the works of Tertullian.",
+   "statement": "Oehler's 1853 edition prints the work as Tertullian's. Several of its witnesses, though not the Agobard manuscript, end by asking the reader to remember Tertullian in prayer.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -24,8 +24,12 @@
      "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus I"
     },
     {
-     "line": 8,
-     "words": "Contents per the volume's own Index"
+     "line": 68748,
+     "words": "baec.  Memento  in"
+    },
+    {
+     "line": 68749,
+     "words": "orationibos  tois  Tertolliani"
     }
    ]
   },
@@ -166,19 +170,97 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The English edition's note calls Prisca a Marcionite prophetess, but elsewhere the same edition speaks of this author's Montanist writing. Treat the label with caution.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The English edition's note calls Prisca a Marcionite prophetess. Rigaltius, quoted in Oehler's note, calls her a Montanist woman. The two held editions disagree, so do not rely on the English label.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 5505,
-     "words": "the holy prophetess Prisca"
+     "words": "A Marcionite prophetess"
     },
     {
-     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 10890,
-     "words": "designed to justify the extremes of Montanistic fasts"
+     "line": 68442,
+     "words": "illias  Montaoicac"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Prisca saying in chapter 10 stands only in the Agobard manuscript, Paris 1622, which Oehler thinks the best. Rigaltius supposed it was cut elsewhere for its praise of her; the scan is damaged here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "Prisca  prophetide"
+    },
+    {
+     "line": 68427,
+     "words": "Item  per  sanctam"
+    },
+    {
+     "line": 68437,
+     "words": "Heoc  reieda"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Elsewhere too the Agobard manuscript and the other witnesses often read differently. Oehler puts this down to separate recensions, so his notes on variant readings matter before a line is quoted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "scripturae  discrepantiae  praecipua"
+    },
+    {
+     "line": 302,
+     "words": "atque  recensiones"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The writer says lay people are priests too, and that what is not lawful for priests is not lawful for them. So the rule of one marriage binds them as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68079,
+     "words": "putaverimus  quod  sacerdotibus"
+    },
+    {
+     "line": 68080,
+     "words": "laici  sacerdotes  sumus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The English volume's table shows both Neander and Kaye placing the work in the writer's Montanist period; Kaye counts this certain.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1082,
+     "words": "De Ex. Cast."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "Montanist (certainly)"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1137,
+     "words": "De Exhortatione Castitatis"
     }
    ]
   }
@@ -207,16 +289,16 @@
     "C8.S5",
     "C8.S4"
    ],
-   "establishes": "Holiness is ranked in three kinds: virginity from birth, virginity from baptism, and a single marriage followed after a death by giving up sex.",
+   "establishes": "Holiness is ranked in three kinds: virginity from birth; virginity from baptism, kept by agreement in marriage or by choice in widowhood; and one marriage, with sex given up after a spouse's death.",
    "limit": "One writer's ranking, given to a widower as advice."
   },
   {
    "id": "p2",
    "label": "God's will and our choice",
-   "ref": "chs. 2-3",
+   "ref": "ch. 2",
    "lines": [
     67494,
-    67743
+    67635
    ],
    "anchor": {
     "line": 67561,
@@ -235,7 +317,7 @@
    "ref": "ch. 7",
    "lines": [
     68067,
-    68160
+    68161
    ],
    "anchor": {
     "line": 68080,
@@ -246,7 +328,7 @@
     "C6.S1",
     "C6.S6"
    ],
-   "establishes": "Clergy must be once married, and lay people are priests too: where no order of clergy is present, a layman offers, baptises and is priest for himself.",
+   "establishes": "Clergy must be once married, and lay people are priests too: where no order of clergy is present, a layman offers, baptises and is priest for himself, and three together are a church.",
    "limit": "A pointed argument for holding laity to the clergy's marriage rule; one writer's view of church order."
   },
   {
@@ -268,7 +350,7 @@
     "C2.S4"
    ],
    "establishes": "A second marriage is likened to fornication, even first marriage shares its bodily act, and abstaining is said to help prayer and spiritual perception.",
-   "limit": "A very strict position, stated by one writer to persuade one reader."
+   "limit": "A very strict position, stated by one writer to persuade one reader. The Prisca saying stands in only one of Oehler's manuscripts."
   },
   {
    "id": "p5",
@@ -307,8 +389,8 @@
     "C8.S4",
     "C8.S5"
    ],
-   "establishes": "The writer answers pleas about running a house and having heirs, and says ending a pregnancy by drugs is no more lawful than killing a child already born.",
-   "limit": "An opponent's reasons are voiced in order to be rejected. The page is rough in this scan."
+   "establishes": "The writer answers pleas about running a house and having heirs, and says it is no more lawful to harm a child coming to birth, by drugs that end a pregnancy, than one already born.",
+   "limit": "An opponent's reasons are voiced in order to be rejected. Manuscripts vary: some read 'kill' for 'harm'. The page is rough in this scan."
   }
  ]
 }

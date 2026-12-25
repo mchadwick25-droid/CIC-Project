@@ -1,0 +1,347 @@
+{
+ "schema_version": 1,
+ "work_key": "basilian-order-codex-constitutionum-ordinis-s-basi/codex-constitutionum-ordinis-s-basilii-m-1791",
+ "file": "basilian-order_codex-constitutionum-ordinis-s-basilii-lat_1791.txt",
+ "title": "Code of Constitutions of the Ruthenian Basilian Order (Pochaiv, 1791)",
+ "row_ids": [
+  "basilian-order_codex-constitutionum-ordinis-s-basilii-lat_1791--codex-constitutionum-ordinis-s-basilii-m-1791"
+ ],
+ "work_lines": [
+  25,
+  20855
+ ],
+ "in_brief": "The Latin rule book of the Ruthenian Basilian monks, printed at Pochaiv in 1791. It sets passages from Saint Basil's rules beside the order's own constitutions on vows, prayer, worship, offices, preaching, schools and discipline. It shows what was required of the monks, not how they lived.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a body of constitutions: prologue, common constitutions on vows and daily life, then particular rules for offices, studies, novices, chapters and penalties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20517,
+     "words": "Complectens Conftitutiones Communes"
+    },
+    {
+     "line": 20580,
+     "words": "Continens Conflitutiones particu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page says it was collected from decisions of earlier chapters of the Ruthenian Congregation and decrees of the Holy See.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "eX Sancitis antiquiorum Capitulorum Congregationis"
+    },
+    {
+     "line": 47,
+     "words": "DECRETORUM SANC"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page dates the printing 1791, at the order's press at Pochaiv.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Typis S. Reg: M. Monfte"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Many sections open with texts from Saint Basil, to which the order's constitutions are fitted; the title page says it was conformed to the Rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "ad textum Repule"
+    },
+    {
+     "line": 820,
+     "words": "Qa et Afcetam , qui eam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to the order's own monks and superiors, who are told to learn and keep the rules and constitutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "Hinc Monachi noftri ita ad fines suos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The order places itself in the Catholic Church while keeping the rites of the Eastern Church: missionaries count those brought back to the Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9979,
+     "words": "numcrum hominum ad Ecclefiam Catholicam"
+    },
+    {
+     "line": 3532,
+     "words": "Typicorum Orientalis Ecclefi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The rites, ceremonies and incensings of the Eastern Church's Typika received in their church are to be kept exactly in the Divine Office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3531,
+     "words": "Praeterea Ritus, Ceremonie , & incenfationes"
+    },
+    {
+     "line": 3532,
+     "words": "Typicorum Orientalis Ecclefi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A fourth vow, not to seek church or monastic offices, is credited to Metropolitan Joseph Velamin Rutsky, and the text says Benedict XIV commended its observance in 1753.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1402,
+     "words": "Jofephus Welamin Rutlki Metropolita"
+    },
+    {
+     "line": 1440,
+     "words": "Vicarius Benedidus XIV."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "In rules for abbots it directs that what the Synod of Zamość and the order's constitutions prescribe about dress be carefully observed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9229,
+     "words": "Decretis Synodi Zamofcian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is written in Latin, and it also requires each monastery to have someone skilled in Slavonic to instruct younger monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3598,
+     "words": "qui linguæ Sl"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan with long s read as f and many broken words; Latin wording should be checked against the page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1402,
+     "words": "Rutlki Metropolita Ru"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "For why the code was compiled in 1791: the title page, lines 25-85, the opening of the prologue, lines 126-200, and the index, lines 20500-20855."
+  },
+  {
+   "field": "authorship",
+   "looked_in": "For a named compiler or an approving chapter: the title page, lines 25-85, and the index, lines 20500-20855."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the monks are there",
+   "ref": "Prologue, the order's declaration on its ends",
+   "lines": [
+    335,
+    478
+   ],
+   "anchor": {
+    "line": 452,
+    "words": "Hinc Monachi noftri ita ad fines suos"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [],
+   "establishes": "Monks and lay people share one final end, salvation; the order aims at perfect charity through contemplation, held first, and through teaching, preaching, confessions and manual work.",
+   "limit": "A statement of the order's ideal. It speaks of monks' obligations, and is not teaching on what lay Christians must do."
+  },
+  {
+   "id": "p2",
+   "label": "Obedience and appeal",
+   "ref": "Common constitutions, on obedience",
+   "lines": [
+    720,
+    816
+   ],
+   "anchor": {
+    "line": 720,
+    "words": "Ne eft virtus quam nobis commendet magis"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [],
+   "establishes": "Monks must obey superiors promptly and without grumbling; one with a solid ground in the constitutions or canons may state it and appeal to the visitor.",
+   "limit": "Rules for monks under vows, with no bearing by itself on how lay people or parishes stood toward clergy."
+  },
+  {
+   "id": "p3",
+   "label": "Not seeking offices",
+   "ref": "Fourth vow, not to seek dignities",
+   "lines": [
+    1383,
+    1470
+   ],
+   "anchor": {
+    "line": 1435,
+    "words": "Il. Quia itaque quartum votum iftud"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Since custom drew bishops and archimandrites from these monks, a vow against seeking office was added; acceptance needs the order's leaders' judgment and nomination through the Metropolitan.",
+   "limit": "The order's own account of its history and rule, as printed in 1791; it does not show how appointments actually went."
+  },
+  {
+   "id": "p4",
+   "label": "Choir, lay brothers and the Sacrament",
+   "ref": "Divine Office and the altar mysteries",
+   "lines": [
+    3484,
+    3712
+   ],
+   "anchor": {
+    "line": 3576,
+    "words": "chori precum Laici, qui legere nefciunt"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [
+    "C7.S3",
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Office is sung in Eastern rite; brothers who cannot read say Our Fathers and angelic salutations with the Creed; the Sacrament is reserved with a burning lamp, and visited daily.",
+   "limit": "Monastic prescriptions; they do not show what was done in parish churches."
+  },
+  {
+   "id": "p5",
+   "label": "Guests, the poor and pilgrims",
+   "ref": "Hospitality",
+   "lines": [
+    5110,
+    5170
+   ],
+   "anchor": {
+    "line": 5163,
+    "words": "Pauperes quoque & peregrini"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Guests are to have a modest table without luxury, and the poor and pilgrims who come are to receive charity according to the house's means.",
+   "limit": "A short rule; it gives no figures or record of relief actually given."
+  },
+  {
+   "id": "p6",
+   "label": "Preachers and missionaries",
+   "ref": "Rules for preachers and missionaries",
+   "lines": [
+    9757,
+    10006
+   ],
+   "anchor": {
+    "line": 9880,
+    "words": "VIII. In Concionibus neminem in particulari"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [
+    "C7.S4",
+    "C11.S6"
+   ],
+   "establishes": "Sermons suit the hearers, rebuke nobody in particular, last at most an hour and urge obedience; missionaries catechize the simple, reconcile quarrels, may aid prisoners, and record converts to the Catholic Church.",
+   "limit": "What the order asked of its preachers; it does not show how hearers, Orthodox or Jewish, received them."
+  },
+  {
+   "id": "p7",
+   "label": "Schools for outsiders",
+   "ref": "Schools and teaching of those outside the order",
+   "lines": [
+    11945,
+    12053
+   ],
+   "anchor": {
+    "line": 11961,
+    "words": "etiam Filios pauperum mobilium libenter"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "The provincial is to foster public schools for lay youth, especially of the nobility; parish monasteries keep schools in Christian doctrine and teach sons of poor nobles reading, writing and arithmetic.",
+   "limit": "A directive to superiors, not a count of schools. The scan reads 'mobilium' where 'nobilium', noble, seems meant."
+  },
+  {
+   "id": "p8",
+   "label": "Communion and opening the heart",
+   "ref": "Sacramental communion and revelation of the heart",
+   "lines": [
+    2815,
+    2872
+   ],
+   "anchor": {
+    "line": 2816,
+    "words": "& Dominicis ad Divinam menfam accedant"
+   },
+   "speaker": "The Ruthenian Basilian order's constitutions",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Monks who are not priests are to receive communion at least on solemn feasts and Sundays; opening one's inner thoughts to the superior or spiritual guide is strongly advised.",
+   "limit": "A monastic minimum, not the practice expected of lay people."
+  }
+ ]
+}

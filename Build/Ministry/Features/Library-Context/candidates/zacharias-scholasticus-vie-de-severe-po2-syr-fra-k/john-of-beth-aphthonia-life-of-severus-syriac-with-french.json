@@ -10,7 +10,7 @@
   13112,
   17121
  ],
- "in_brief": "A Life of Severus of Antioch from birth to death, written for Dometius by John, a monastery superior. It praises his learning, austerity and fight against Chalcedon, and tells of prophecies and cures. The heading's John is a superior of Beth Aphthonia; the Life itself reports Bar Aphthonia's death.",
+ "in_brief": "A Life of Severus of Antioch from birth to death, written for Dometius by John, a monastery superior. It presents him as a holy opponent of Chalcedon and tells of prophecies and cures. The heading's John is a superior of Beth Aphthonia; the Life itself reports Bar Aphthonia's death.",
  "claims": [
   {
    "id": "c1",
@@ -31,10 +31,10 @@
   },
   {
    "id": "c2",
-   "field": "authorship",
-   "statement": "This John is not to be taken for John bar Aphthonia: the Life reports that the archimandrite bar Aphthonia died fifteen days after receiving Severus's last letter, before Severus.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "field": "relationship",
+   "statement": "The Life reports that Severus wrote a last long letter to the archimandrite John bar Aphthonia, who lived fifteen days after it and then died.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 16610,
@@ -113,7 +113,7 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "It was finished after Severus's death, since it narrates his death and speaks of cures still happening at his tomb.",
+   "statement": "The author writes after Severus's death: he recounts it, and says that cures happen even now at his tomb.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The author writes as an opponent of Chalcedon and admirer of Severus: he calls Leo's Tome impious and presents Severus as an intercessor with God after death.",
+   "statement": "The author writes as an opponent of Chalcedon and admirer of Severus: he calls the Leo of the Tome impious and presents Severus as an intercessor with God after death.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -203,12 +203,63 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 12941,
+     "words": "TRADUITS ET ANNOTES"
+    },
+    {
      "line": 12993,
      "words": "Nous reproduisons"
     },
     {
      "line": 12995,
      "words": "Le manuserit de Londres a beaucoup soulfert"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Kugener says the Berlin manuscript is the older. Sachau had dated it to 741; Kugener thinks it probably ninth-century, and reports Wright's eleventh-century date for the London one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13017,
+     "words": "Sachau avait cru pouvoir dater de 741"
+    },
+    {
+     "line": 13018,
+     "words": "Wright le date du"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Kugener also used extracts of this Life in later Syriac chronicles: one by Pseudo-Dionysius, who does not name his source, and one by Michael the Syrian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13040,
+     "words": "Le premier (J) fait partie de la Chronique de Pseudo-Denys"
+    },
+    {
+     "line": 13045,
+     "words": "figure dans la Chronique de Michel le Syrien"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This file is raw scan text of the volume. The Syriac pages are garbled and only the French, itself full of scanning errors, can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "Raw djvu OCR of a whole PO volume"
     }
    ]
   }
@@ -237,7 +288,7 @@
     "C4.S5",
     "C7.S1"
    ],
-   "establishes": "Basil's and Gregory's sermons pressing delayed baptism, a home custom of not baptising before the beard grew, Severus's baptism at a martyr's shrine and journey to Jerusalem.",
+   "establishes": "Basil's and Gregory's sermons urging the unbaptised not to delay, a home custom of waiting until the beard grew unless death threatened, Severus's baptism at a martyr's shrine and journey to Jerusalem.",
    "limit": "Told by a later admirer. The custom is stated for Severus's own country only.",
    "read_with": "Zacharias's account of the same baptism, lines 4869-5306."
   },
@@ -247,7 +298,7 @@
    "ref": "Digression on Peter",
    "lines": [
     13985,
-    14145
+    14282
    ],
    "anchor": {
     "line": 14070,
@@ -258,7 +309,7 @@
     "C13.S2"
    ],
    "establishes": "The story of an Iberian prince turned monk and bishop near Gaza, including his foresight and his casting a demon out of a girl.",
-   "limit": "Hagiography about a revered forerunner, told to set him beside Severus."
+   "limit": "Hagiography, told as a digression in praise of the man whose monastery Severus later joined and who is said to have foretold him."
   },
   {
    "id": "p3",
@@ -297,7 +348,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "Severus keeps his monk's diet, removes the palace baths, and trains singers and composes penitential hymns to draw people from the theatre to church.",
+   "establishes": "Severus keeps his monk's diet, removes the palace baths, and trains singers and composes hymns to draw people from the theatre to church.",
    "limit": "An admirer's portrait of one patriarch; the effects he claims are his own judgment."
   },
   {
@@ -332,9 +383,7 @@
     "words": "Le grand docteur Severe montra"
    },
    "speaker": "John, reporting an opponent and then Severus",
-   "questions": [
-    "C1.S6"
-   ],
+   "questions": [],
    "establishes": "The author reports a bishop's view that Christ only seemed to suffer and die, and Severus's answer that the body was passible and mortal until the resurrection.",
    "limit": "The opponent is quoted by a hostile writer in order to be refuted; read his own position elsewhere before judging it."
   },
@@ -343,8 +392,8 @@
    "label": "Anthimus of Constantinople comes over to Severus",
    "ref": "Last visit to the capital",
    "lines": [
-    16404,
-    16560
+    16342,
+    16597
    ],
    "anchor": {
     "line": 16467,
@@ -352,7 +401,7 @@
    },
    "speaker": "John, with speeches by Anthimus and Severus",
    "questions": [
-    "C6.S4"
+    "C6.S3"
    ],
    "establishes": "Severus argues that accepting a council's condemnations means accepting its faith, and that a council rejecting Peter's faith has no power to bind or loose.",
    "limit": "Speeches written by a partisan of Severus; they give one side's argument about which councils bind."
@@ -373,7 +422,7 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "Severus's refusal of baths, his last words, belief that he now intercedes, and cures at the stone he lay on and at his tomb.",
+   "establishes": "Severus resists a bath and is carried in clothed; his last words; belief that he now intercedes; and cures at the stone he lay on and at his tomb.",
    "limit": "Devotional testimony from his own side about miracles; it shows how he was venerated, not independent evidence of cures."
   }
  ]

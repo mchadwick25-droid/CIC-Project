@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Oehler's 1853 edition prints this short address to imprisoned Christians among the works of Tertullian and lists it first in the volume.",
+   "statement": "Oehler's 1853 edition, which lists it first in the volume, and the held English edition both print this short address to imprisoned Christians among Tertullian's works.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -26,6 +26,11 @@
     {
      "line": 1199,
      "words": "1.  Ad  Martyras 3"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 59175,
+     "words": "Blessed Martyrs Designate"
     }
    ]
   },
@@ -140,7 +145,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Some who lack peace in the church have been used to seek it from martyrs in prison. The writer urges the prisoners to keep peace among themselves.",
+   "statement": "Some who lack peace in the church have been used to seek it from martyrs in prison. So the prisoners must keep peace among themselves, to be able perhaps to give it to others.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -151,6 +156,10 @@
     {
      "line": 1374,
      "words": "concordia  armatos,  quia  pax  vestra"
+    },
+    {
+     "line": 1495,
+     "words": "debetis,  ut,  si  forte"
     }
    ]
   },
@@ -192,6 +201,49 @@
      "words": "Chapter VI. Passing, too"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The held English prints a chapter 6 that points to many people of rank lately killed in one man's cause. Its editor links this to the defeat and suicide of Albinus at Lyons.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 59411,
+     "words": "when so many persons of rank have met with death"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 59408,
+     "words": "After the defeat and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The English volume's table shows Neander placing the work before the writer's Montanist period, and Kaye placing it there as probable.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1065,
+     "words": "6. Ad Martyres."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1095,
+     "words": "Pre-Montanist (probably)"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1102,
+     "words": "6. Ad Martyres."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -207,7 +259,7 @@
    "ref": "ch. 1",
    "lines": [
     1289,
-    1430
+    1498
    ],
    "anchor": {
     "line": 1375,
@@ -215,10 +267,9 @@
    },
    "speaker": "Tertullian, to Christians in prison",
    "questions": [
-    "C9.S2",
-    "C7.S5"
+    "C9.S2"
    ],
-   "establishes": "Imprisoned Christians are fed by the church and by individuals, and some who lack peace in the church have been used to seek it from them.",
+   "establishes": "Imprisoned Christians are fed by the church and by individuals. Some who lack peace in the church have sought it from martyrs, so they must keep peace, perhaps to give it to others.",
    "limit": "One writer's exhortation. It mentions the custom briefly and does not set out how it worked or who approved it. The scan is rough."
   },
   {
@@ -278,7 +329,7 @@
     "C9.S2"
    ],
    "establishes": "The writer names sword, cross, beasts, fire and torture as things the flesh may dread, and argues that others have borne such things for fame or glory.",
-   "limit": "An argument of persuasion using well-known stories from Greek and Roman history and custom. The Latin breaks off in chapter 5 in this scan."
+   "limit": "An argument of persuasion using well-known stories from Greek and Roman history and custom, several of them about people who took their own lives. The Latin breaks off in chapter 5 in this scan."
   }
  ]
 }

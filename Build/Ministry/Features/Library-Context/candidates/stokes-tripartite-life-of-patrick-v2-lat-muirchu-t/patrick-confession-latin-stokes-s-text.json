@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The writer calls himself Patrick, a sinner, son of the deacon Calpornus, who was son of Potitus; this text then adds Odissus, a presbyter.",
+   "statement": "The writer calls himself Patrick, a sinner, son of the deacon Calpornus, son of Potitus. This text adds 'son of Odissus', which White says stands in the margin of the Book of Armagh.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,13 +26,18 @@
     {
      "line": 5948,
      "words": "patrem habui Calpornum diaconum filium quendam"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 5714,
+     "words": "great-grandfather, Odissus, is inserted"
     }
    ]
   },
   {
    "id": "c2",
-   "field": "relationship",
-   "statement": "He says he was taken captive to Ireland at about sixteen, from near the village of Bannauem Taberniae, where his father had a small estate.",
+   "field": "place",
+   "statement": "He says he was captured, at about sixteen, at his father's small estate near the village of Bannauem Taberniae, and taken to Ireland.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -66,7 +71,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Dates differ. White, following Bury, gives Patrick's life as 389 to 461 and writing after 454; Duchesne finds nothing closer than the fifth century for the mission.",
+   "statement": "White gives Patrick's life as 389 to 461 and thinks the work was written probably not before 454. Duchesne finds no precise date possible for the mission, only the fifth century.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -128,7 +133,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "White says 'confession' here carries no sense of penitence: it is a grateful acknowledgment of God's goodness.",
+   "statement": "White says 'confession' here carries no sense of penitence: it is a thankful acknowledgment of God's goodness. As addressed to men, he adds, it is a defence of Patrick's own life.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -136,6 +141,11 @@
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
      "line": 1621,
      "words": "confession has not here any penitential association"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1629,
+     "words": "the Confession is an Apologia pro vita sua"
     }
    ]
   },
@@ -176,7 +186,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Stokes prints the Book of Armagh's text and supplies what it omits from the Cotton manuscript Nero E.I, marking it in the margin and noting variant readings below.",
+   "statement": "Stokes prints the Book of Armagh's text and supplies what it omits from the Cotton manuscript Nero E.I, which White dates to the early eleventh century, marking this in the margin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -187,6 +197,11 @@
     {
      "line": 5985,
      "words": "(/.<•., Cotton MS."
+    },
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 129,
+     "words": "It is of the first half of the eleventh century"
     }
    ]
   },
@@ -219,7 +234,7 @@
    "field": "dependency",
    "statement": "White finds the creed passage near the start unmistakably borrowed from Victorinus of Pettau's commentary on the Apocalypse.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
@@ -231,7 +246,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Where this text says the one praying within him was the Spirit, a footnote records that the Book of Armagh reads 'bishop', and cites Todd that the abbreviations were easily confused.",
+   "statement": "Where this text says the one praying within him was the Spirit, a footnote gives 'bishop' as the Book of Armagh's reading, and cites Todd that the abbreviations were easily confused.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -272,6 +287,25 @@
     {
      "line": 13,
      "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "White says the Confession and the Letter bear the stamp of genuineness. Duchesne likewise treats both as contemporary documents that came from Patrick himself.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 240,
+     "words": "These documents bear the stamp of genuineness upon"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22823,
+     "words": "émanés  de  Patrice  lui  même"
     }
    ]
   }
@@ -335,7 +369,7 @@
     "C7.S3",
     "C6.S9"
    ],
-   "establishes": "He prayed up to a hundred times a day while herding, heard in sleep that a ship was ready, fled, was first refused passage and then taken aboard.",
+   "establishes": "He prayed up to a hundred times a day while herding, heard in sleep that he would soon go home and that his ship was ready, fled, was first refused passage and then taken aboard.",
    "limit": "His own account of dreams and prayer; it cannot be checked from outside."
   },
   {
@@ -364,7 +398,7 @@
    "ref": "Confession (Stokes pp. 365-366)",
    "lines": [
     6538,
-    6640
+    6643
    ],
    "anchor": {
     "line": 6549,
@@ -376,7 +410,7 @@
     "C6.S8"
    ],
    "establishes": "He was attacked by elders over his episcopate for a boyhood fault told years before to a friend, who had earlier favoured his being made bishop and then disgraced him publicly.",
-   "limit": "Only Patrick's side. He does not give his critics' own words. Part comes from the Cotton manuscript because the Book of Armagh omits it."
+   "limit": "Only Patrick's side of the quarrel, told in his own defence. Part comes from the Cotton manuscript because the Book of Armagh omits it."
   },
   {
    "id": "p6",
@@ -384,7 +418,7 @@
    "ref": "Confession (Stokes pp. 369-370)",
    "lines": [
     6842,
-    6912
+    6904
    ],
    "anchor": {
     "line": 6847,
@@ -393,11 +427,10 @@
    "speaker": "Patrick",
    "questions": [
     "C8.S3",
-    "C8.S4",
     "C8.S5"
    ],
    "establishes": "Sons of the Irish and daughters of petty kings became monks and virgins of Christ, some against their fathers' wishes; women held in slavery suffered most, yet kept on.",
-   "limit": "A missionary's report of his own converts, with no figures for how many."
+   "limit": "A missionary's report of his own converts, whose number he says he does not know. The women's experience comes to us through him."
   },
   {
    "id": "p7",
@@ -415,7 +448,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "He returned gifts laid on the altar, asked nothing for baptisms or ordinations, paid kings and judges, was seized, bound and freed after fourteen days.",
+   "establishes": "He returned gifts laid on the altar, asks whether he ever took payment for baptisms or ordinations, gave to kings and judges, and was seized, bound and freed on the fourteenth day.",
    "limit": "His own defence against suspicion about money, so it argues a case."
   },
   {

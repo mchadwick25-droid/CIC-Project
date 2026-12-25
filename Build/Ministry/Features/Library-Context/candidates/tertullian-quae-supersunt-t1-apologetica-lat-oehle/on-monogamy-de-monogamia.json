@@ -105,7 +105,7 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The seventeenth-century editor Rigault, whose note Oehler reprints, says the book openly defends Montanus's teaching and was rightly condemned by the church.",
+   "statement": "The seventeenth-century editor Rigault, whose note Oehler reprints, says the book openly defends Montanus's teaching, and that the church rightly condemned its counsel.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -232,6 +232,27 @@
      "words": "Certe sacerdotes sumus a"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He argues from the one marriage of Adam and Eve, from the Lord's words on divorce and from Paul that even a spouse's death does not free a Christian to marry again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69145,
+     "words": "costa eius decerpta"
+    },
+    {
+     "line": 69763,
+     "words": "ut quos deus separavit morte, homo non coniungat matrimonio"
+    },
+    {
+     "line": 69871,
+     "words": "Video iam binc"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -298,8 +319,8 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "Opponents say Paul bound only the clergy to one marriage. He replies that clergy come from the laity, whom he calls priests too.",
-   "limit": "The opening quotation is the opponents' argument. His remarks about twice-married leaders are a polemical charge."
+   "establishes": "Opponents say Paul bound only the clergy to one marriage. He replies that clergy come from everyone, and mocks people who claim priesthood against the clergy but drop it when priestly discipline is asked.",
+   "limit": "The opening quotation is the opponents' argument. The line about all being priests is spoken in irony here. His remarks about twice-married leaders are a polemical charge."
   },
   {
    "id": "p4",
@@ -328,7 +349,7 @@
    "ref": "chs. 15-16",
    "lines": [
     70556,
-    70662
+    70636
    ],
    "anchor": {
     "line": 70569,

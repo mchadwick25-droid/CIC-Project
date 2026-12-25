@@ -1,0 +1,327 @@
+{
+ "schema_version": 1,
+ "work_key": "rimbert-anskar-the-apostle-of-the-north-robinson19/rimbert-life-of-anskar-tr-robinson-1921",
+ "file": "rimbert_anskar-the-apostle-of-the-north_robinson1921.txt",
+ "title": "Rimbert, Life of Anskar (English translation by Charles H. Robinson, 1921)",
+ "row_ids": [
+  "rimbert_anskar-the-apostle-of-the-north_robinson1921--rimbert-life-of-anskar-tr-robinson-1921"
+ ],
+ "work_lines": [
+  1127,
+  5998
+ ],
+ "in_brief": "A life of Anskar, missionary to Denmark and Sweden, addressed to the monks of Corbey by his sons and disciples after his death. The translator names Rimbert as author. It admires its subject, relates his visions, and argues that his hardships amounted to martyrdom.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator names Bishop Rimbert, Anskar's companion and successor, as author. The work itself opens in the name of Anskar's sons and disciples.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "The Life of Anskar, written by his companion and"
+    },
+    {
+     "line": 1136,
+     "words": "The sons and disciples* of the most reverend"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work greets the holy fathers and brethren of the monastery of Corbey.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1138,
+     "words": "salute the holy fathers and brethren who"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Having lost their pastor, the writers decided to write down his memorials, to tell Corbey how he lived among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1242,
+     "words": "We have decided to write down the memorials of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Robinson's note reasons that the Life must have been written soon after Anskar's death, while a fellow worker was still living. The translator puts that death in February 865.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2156,
+     "words": "This statement affords an incidental proof"
+    },
+    {
+     "line": 5790,
+     "words": "so, with his eyes fixed on heaven, he breathed forth"
+    },
+    {
+     "line": 5812,
+     "words": "li.e. On Sunday evening, February 3rd, 865"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a saint's life written to praise God and to move readers to imitate Anskar; it tells of visions, signs and punishments sent from heaven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1248,
+     "words": "to those who are willing to imitate him."
+    },
+    {
+     "line": 1279,
+     "words": "revelations in this work for the praise of God"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writers speak as Anskar's own disciples, who call him their father. The account is admiring and defends his claim to the title of martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1234,
+     "words": "thought worthy to have such a father"
+    },
+    {
+     "line": 5893,
+     "words": "kinds of martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The writer says Anskar confided his early visions to close associates, on condition of silence in his lifetime; the account of the first great vision uses words Anskar dictated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1275,
+     "words": "He had made known these revelations to certain of"
+    },
+    {
+     "line": 1538,
+     "words": "in the words which he had himself dictated, the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This file is Robinson's English translation from the Latin; he says he followed Dahlmann's text, based on a tenth-century Stuttgart manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 959,
+     "words": "is the Codex Stutigardiensis"
+    },
+    {
+     "line": 961,
+     "words": "Germanicarum, which we have followed in our translation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The translation was published in 1921 by the Society for the Propagation of the Gospel, with Robinson's introduction and footnotes, which are his and not Rimbert's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "The Society for the Propagation of the Gospel"
+    },
+    {
+     "line": 2,
+     "words": "translated by Charles H. Robinson"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Robinson reports that the Life was known to Adam of Bremen, was lost soon afterwards, and was rediscovered in the seventeenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 940,
+     "words": "existence in the time of Adam of Bremen, was lost soon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The miracle stories are told as the writer's witness. Robinson's note cites Kruse's view that Rimbert knew the Herigar episodes had natural causes and left credulous readers to think them miracles.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2989,
+     "words": "Kruse, in commenting upon this and the two following"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The file is OCR of the printed book: page heads, footnotes and misreadings run into the text. Check wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6000,
+     "words": "*;.e. 'The Greek word"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 244-930; chapter I, lines 1133-1262; chapters XL-XLII, lines 5565-5998"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anskar's vision of purgatory and the unending light",
+   "ref": "Chapter III",
+   "lines": [
+    1355,
+    1552
+   ],
+   "anchor": {
+    "line": 1423,
+    "words": "he knew to be the fire of purgatory"
+   },
+   "speaker": "The narrator, then Anskar's own dictated words",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A ninth-century account of a young monk's vision: he seems to die, passes through a fire of purification, then comes before the saints and God's light; a voice promises a martyr's crown.",
+   "limit": "One monk's vision as his disciples report it, not a doctrinal statement. 'Purgatory' renders the fire the Latin chapter list calls ignis purgatorius."
+  },
+  {
+   "id": "p2",
+   "label": "The Swedes decide by lot and assembly to admit the mission",
+   "ref": "Chapters XXVI-XXVIII",
+   "lines": [
+    4105,
+    4394
+   ],
+   "anchor": {
+    "line": 4261,
+    "words": "casting of lots in order to discover what was the will"
+   },
+   "speaker": "The narrator, with speeches given to the Swedish king and an older man at the assembly",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Shows a mission allowed only after lots and public assemblies, against a claim that the old gods were offended; an older man argues that the Christians' God had proved helpful at sea.",
+   "limit": "A Christian writer's account of pagan deliberation; the speeches are as he gives them, and the outcome is read as God's doing."
+  },
+  {
+   "id": "p3",
+   "label": "Herigar's contest with his neighbours and his healing",
+   "ref": "Chapter XIX",
+   "lines": [
+    2837,
+    3003
+   ],
+   "anchor": {
+    "line": 2927,
+    "words": "let us prove by miracles who is the more powerful"
+   },
+   "speaker": "The narrator, with words given to Herigar, a Swedish convert and town prefect",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "How this writer presents miracles as proof that Christ is stronger than the gods: a rain shower that spares Herigar, and his recovery after prayer in his church.",
+   "limit": "The writer's account of events he places in Sweden during the years without a priest; Robinson's note reports a sceptical reading."
+  },
+  {
+   "id": "p4",
+   "label": "The church at Schleswig and baptism put off until death",
+   "ref": "Chapter XXIV",
+   "lines": [
+    3791,
+    3941
+   ],
+   "anchor": {
+    "line": 3923,
+    "words": "the reception of baptism, as they judged that it was"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "In the Schleswig mission many received the sign of the cross as catechumens, attending church, while deferring baptism to the end of life so as to die cleansed.",
+   "limit": "One mission town as the writer describes it. It reports the converts' reasoning, not a rule for the wider church."
+  },
+  {
+   "id": "p5",
+   "label": "Anskar frees captives sold into slavery by Christians",
+   "ref": "Chapter XXXVIII",
+   "lines": [
+    5442,
+    5546
+   ],
+   "anchor": {
+    "line": 5466,
+    "words": "showed no compassion but seized them and bound"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Captives who fled from pagan owners were seized, enslaved and sold by Christians; Anskar, after a vision, had them sought out and freed, and treated the seizure as a great crime.",
+   "limit": "Concerns these Christian captives in the bishop's own diocese. It does not show a judgment on slavery as such."
+  },
+  {
+   "id": "p6",
+   "label": "Anskar's last illness, death and the question of martyrdom",
+   "ref": "Chapters XL-XLI",
+   "lines": [
+    5565,
+    5830
+   ],
+   "anchor": {
+    "line": 5570,
+    "words": "whole life was like a martyrdom"
+   },
+   "speaker": "The narrator, with Anskar's words and a voice he heard",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Anskar grieved that illness, not violent death, would end his life; he was consoled, received communion, prayed forgiveness for those who wronged him and died repeating psalm verses.",
+   "limit": "A disciple's deathbed account in a saint's life. Chapter XLII goes on to argue the martyrdom claim."
+  }
+ ]
+}

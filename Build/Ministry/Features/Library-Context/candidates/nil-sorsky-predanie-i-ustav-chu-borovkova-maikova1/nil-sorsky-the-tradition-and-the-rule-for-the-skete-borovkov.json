@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "A note printed after his testament says Nil gathered the eleven chapters and died on 7 May of the year 7016 from creation, that is 1508.",
+   "statement": "A note printed after his testament says Nil gathered the eleven chapters and died on 7 May of the year 7016 from creation; the file header gives his dates as about 1433 to 1508.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -135,13 +135,17 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It speaks for a life of small hermitage and inner prayer, giving inner work more weight than bodily observance alone.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "It favours a middle way, living in stillness with one or two companions, and gives inner work more weight than bodily observance alone.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2386,
      "words": "аще не внутренее"
+    },
+    {
+     "line": 5698,
+     "words": "ключимВиши бысть, сирфчь съ единёмъ"
     }
    ]
   },
@@ -212,9 +216,9 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The editor prints a later tale of Nil's life (born in Moscow, a clerk, on Athos) and calls a version making him Cyprus-born without serious grounds.",
+   "statement": "A later tale printed by the editor has Nil born in Moscow, a scribe, and on Athos, but admits it rests on hearsay. She finds a version making him Cyprus-born without serious grounds.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 623,
@@ -227,6 +231,10 @@
     {
      "line": 6945,
      "words": "въ царствующемь градв_Москвз"
+    },
+    {
+     "line": 6944,
+     "words": "оть слышаня прияхомъ"
     }
    ]
   },
@@ -242,12 +250,46 @@
      "words": "often misread and some line-end hyphens"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The note after the testament calls Nil elder of the Sora hermitage, formerly of Kirill's monastery. In the Rule he writes as an eyewitness of such small communities on Athos and around Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2364,
+     "words": "роарьскый пустыни, преже бывшя Кириловы обители"
+    },
+    {
+     "line": 5775,
+     "words": "самовидцы быхомъ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor asks whether an unsigned 'Reminder to his own soul', found in a sixteenth-century manuscript, was an early version of the longer Rule. She prints it in the appendix as her suggestion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1667,
+     "words": "первоначальную редакшю Большого Устава"
+    },
+    {
+     "line": 1836,
+     "words": "ставить вопросъ"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "place",
-   "looked_in": "editor's introduction, lines 62-1850; Tradition and preface, lines 1879-2537"
+   "field": "date",
+   "looked_in": "the year in which either work was written: editor's introduction, lines 79-1870; opening of the Tradition, lines 1879-1990; note after the testament, lines 2333-2368"
   }
  ],
  "passages": [
@@ -257,7 +299,7 @@
    "ref": "Tradition, opening",
    "lines": [
     1879,
-    2093
+    2075
    ],
    "anchor": {
     "line": 1968,
@@ -268,20 +310,20 @@
     "C6.S5",
     "C6.S4"
    ],
-   "establishes": "Nil confesses the Trinity and Incarnation, holds to the church's councils and fathers, curses false teachers and their teachings, and explains why he accepts disciples.",
-   "limit": "A short statement of loyalty; it names no particular heretics in these lines and prescribes no punishment."
+   "establishes": "Nil confesses the Trinity and Incarnation, holds to the church's councils and fathers, curses the teachings of false teachers and treats heretics as strangers, and explains why he accepts disciples.",
+   "limit": "A short statement of loyalty from one elder. It speaks of heretics in general and does not describe how any were treated."
   },
   {
    "id": "p2",
    "label": "Living by one's own handwork, alms and fair dealing",
    "ref": "Tradition, on work and goods",
    "lines": [
-    2094,
-    2175
+    2077,
+    2174
    ],
    "anchor": {
-    "line": 2111,
-    "words": "оть чюжихь трудовъ"
+    "line": 2078,
+    "words": "праведныхь‘ трудовъ своего рукодвша"
    },
    "speaker": "Nil",
    "questions": [
@@ -289,15 +331,15 @@
     "C10.S6"
    ],
    "establishes": "Monks should live by their own work, take only necessary alms when unable, reject property gathered by force from others' labour, and not shortchange hired workers.",
-   "limit": "A rule for Nil's small skete, not a statement about all monasteries."
+   "limit": "A rule for Nil's own small community, not a statement about all monasteries."
   },
   {
    "id": "p3",
    "label": "No rich vessels, plain cells, no women in the skete",
    "ref": "Tradition, on church ornament and dwellings",
    "lines": [
-    2195,
-    2296
+    2209,
+    2276
    ],
    "anchor": {
     "line": 2216,
@@ -308,16 +350,16 @@
     "C10.S6",
     "C7.S4"
    ],
-   "establishes": "Nil would have no gold or silver vessels, quoting that gifts should go to the poor, wants plain cells, and bars women and boys from the skete.",
-   "limit": "Rules for his own hermitage; the sayings on ornament are Chrysostom and Pachomius as Nil reports them."
+   "establishes": "Nil would have no gold or silver vessels, quoting that gifts should go to the poor. He wants plain cells, and bars women from the skete and the keeping of boys as servants.",
+   "limit": "Rules for his own hermitage. The sayings on ornament and silver are those of Chrysostom, Eugenia and Pachomius as Nil reports them."
   },
   {
    "id": "p4",
    "label": "His last wishes about his body",
    "ref": "Testament, inserted from a Trinity manuscript",
    "lines": [
-    2298,
-    2355
+    2300,
+    2334
    ],
    "anchor": {
     "line": 2306,
@@ -328,15 +370,15 @@
     "C12.S5"
    ],
    "establishes": "He asks that his body be thrown to beasts and birds or buried without honour, asks prayers for his soul, and disposes of books and goods.",
-   "limit": "Printed by the editor from one manuscript to complete the text; a personal wish of humility, not a burial custom."
+   "limit": "The editor inserts this from one manuscript; it is not part of the Tradition in her main text. A personal wish of humility, not a burial custom."
   },
   {
    "id": "p5",
    "label": "Outward work without inner prayer is not enough",
    "ref": "Preface to the Rule",
    "lines": [
-    2376,
-    2537
+    2337,
+    2535
    ],
    "anchor": {
     "line": 2386,
@@ -355,7 +397,7 @@
    "ref": "Rule, chapter 2",
    "lines": [
     2779,
-    2960
+    2972
    ],
    "anchor": {
     "line": 2859,
@@ -374,7 +416,7 @@
    "ref": "Rule, chapter 3",
    "lines": [
     3347,
-    3462
+    3460
    ],
    "anchor": {
     "line": 3352,
@@ -393,7 +435,7 @@
    "ref": "Rule, chapter 7",
    "lines": [
     4595,
-    4970
+    4972
    ],
    "anchor": {
     "line": 4603,
@@ -404,7 +446,7 @@
     "C3.S1"
    ],
    "establishes": "Nil urges daily memory of death, recalls sudden deaths, quotes the Gospels on the judgement and eternal fire, and gives a prayer for mercy.",
-   "limit": "A meditation to move the reader to repentance; vivid warning, not a worked-out doctrine of hell."
+   "limit": "A meditation to move the reader to repentance, not a worked-out doctrine of hell. A margin note credits the closing prayer to the martyr Eustratius and Macarius."
   }
  ]
 }

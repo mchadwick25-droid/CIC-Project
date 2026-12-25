@@ -101,12 +101,16 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 131,
-     "words": "testimony to the world, against the antiscrjptural doctHnes"
+     "line": 1508,
+     "words": "Such doctrines, we feel it an incumbent duty"
     },
     {
-     "line": 1803,
-     "words": "The contrast between the^ christian principles"
+     "line": 1509,
+     "words": "nounce to be unsoftnd and anti"
+    },
+    {
+     "line": 1817,
+     "words": "we cannot unite with them"
     }
    ]
   },
@@ -167,6 +171,18 @@
     {
      "line": 1755,
      "words": "See Sewall's History, p. 499."
+    },
+    {
+     "line": 1552,
+     "words": "George Fox, in a, paper Which he wrote, says : '\"Christ. too"
+    },
+    {
+     "line": 1653,
+     "words": "In his \" Primitive Christianity Revived,\" William Penn declares"
+    },
+    {
+     "line": 1687,
+     "words": "from which we extract the following"
     }
    ]
   },
@@ -223,6 +239,44 @@
     {
      "line": 97,
      "words": "PRINTED BY SAMUEL WOOP AND SONS,"
+    },
+    {
+     "line": 1,
+     "words": "bound in this scan with four later Friends' pamphlets"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The Separatists' epistle, quoted here, says faithful ministers were 'unjustly charged' with denying Christ's divinity and undervaluing Scripture. The declaration rejects this and insists the charges are true.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "friends in the ministry were unjustly charged with"
+    },
+    {
+     "line": 862,
+     "words": "We shall not attempt to trace their unsoundness"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The two sides name different causes. The declaration blames doctrine; the Separatists' 1827 address, quoted here, speaks of doctrinal division and also of measures it calls oppressive.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "Measures have been pursued which we deem oppressive"
+    },
+    {
+     "line": 640,
+     "words": "It must be obvious to every one who reads this narrative"
     }
    ]
   }
@@ -270,7 +324,7 @@
     "C6.S5"
    ],
    "establishes": "It says Hicks exalted the inward light over Scripture and held Christ's death atoned only for the Jews' legal sins, and that elders sought to confer with him.",
-   "limit": "Opponents' summary of his views and conduct; Hicks's side of these meetings is not given here."
+   "limit": "Opponents' summary of his views and conduct; Hicks appears here only as they report him."
   },
   {
    "id": "p3",
@@ -289,14 +343,14 @@
     "C6.S3"
    ],
    "establishes": "It tells how the two sides could not agree on a clerk, the old clerk was continued by custom, and Comly proposed an indefinite adjournment.",
-   "limit": "A participant body's account, written to answer the Separatists' claim that a clerk was imposed. It imputes motives to them."
+   "limit": "A participant body's account, meant in part to answer the Separatists' claim that a clerk was imposed. It imputes motives to them."
   },
   {
    "id": "p4",
    "label": "Meeting houses, meetings and families divided",
    "ref": "After the separation",
    "lines": [
-    760,
+    755,
     796
    ],
    "anchor": {
@@ -309,7 +363,7 @@
     "C14.S7"
    ],
    "establishes": "It reports disorder in meetings, locked and seized meeting houses, Friends forced to find other rooms, and broken domestic peace.",
-   "limit": "One side's complaints about the other's conduct. The Separatists' account of the same events is not here."
+   "limit": "These lines give one side's complaints about the other's conduct, not an independent account."
   },
   {
    "id": "p5",
@@ -317,7 +371,7 @@
    "ref": "Reply on the Holy Scriptures",
    "lines": [
     1010,
-    1075
+    1093
    ],
    "anchor": {
     "line": 1018,
@@ -325,8 +379,7 @@
    },
    "speaker": "Philadelphia Yearly Meeting, quoting Robert Barclay and William Penn",
    "questions": [
-    "C5.S1d",
-    "C6.S4"
+    "C5.S1d"
    ],
    "establishes": "It holds Scripture divinely given and the only fit outward test of doctrine, and quotes Barclay calling it a secondary rule under the Spirit.",
    "limit": "A statement of one party's Quaker position in 1828, chosen to answer Hicks."

@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "pharmakidis-oikonomos-ho-ex-oikonomon-ell-1849/",
+ "file": "pharmakidis_oikonomos-ho-ex-oikonomon-ell_1849.txt",
+ "title": "Oikonomos, Son of Oikonomoi, or On the Oath (an unsigned Greek tract of 1849)",
+ "row_ids": [
+  "pharmakidis_oikonomos-ho-ex-oikonomon-ell_1849--work"
+ ],
+ "work_lines": [
+  94,
+  8714
+ ],
+ "in_brief": "An unsigned Greek tract of 1849 answering Konstantinos Oikonomos, who on trial in Athens objected to the legal oath. The writer defends the oath as ancient and lawful, argues from councils over individual fathers, and attacks Oikonomos as inconsistent. The scan is noisy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer, speaking as 'we', presents himself as author of earlier pieces on the oath in the newspaper Athina, numbers 1528, 1531, 1533 and 1535.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "|λ.εν λοιτ^ύν τοπρωτον εν τω αριθ. 1528 τ^ς Αθήνας, χαΐ χα•"
+    },
+    {
+     "line": 246,
+     "words": "Δίς εγράψα[Λεν χατά τ^ς άπαντι{σεως ταύτης, ίτοι <ν αριθ."
+    },
+    {
+     "line": 247,
+     "words": "1533 και 1535 της Αθήνας. Τό ζτ<τη[χα ελαβεν £λλην [ΑΟρφιίν."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives the year 1849, on a noisy scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "Κακνιχβ^ΐφ• 184 9."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "This is a polemical reply to Oikonomos's answer, which appeared in the newspaper Aion, number 905.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "τα. ό οϊησις ίθελεν ώθτίσει «ότ4ν ε{ς άπάντησιν. Απάντησε"
+    },
+    {
+     "line": 244,
+     "words": "λοιτΛν ίιά του αριθ. 905 του Αιώνος* άλλ* άπιίντησε"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The book opens with Konstantinos Oikonomos, on trial in Athens, objecting to the Greek legal oath and asking for a form set by the church for clergy. The writer says no such form exists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "φ αί^εσΐ[Λώτατος πρεσβύτερος }ςαι οιχον6{Λος του"
+    },
+    {
+     "line": 152,
+     "words": "ρ,ων, ίικαζ(5|λενος παρά τοις εν Αθτίι^αις ίικαστγιρίοις, Ιπειίίι"
+    },
+    {
+     "line": 154,
+     "words": "ευρηκε κακύν τον εν Ελλάδι νενθ[Λθθετ7ΐ[Λένον τύπον του βρκου,"
+    },
+    {
+     "line": 155,
+     "words": "καΐ άντ' αύτου έζητησε γ;/γ £^αρ^ογή>' Γου εις ^ού^ ίερω^"
+    },
+    {
+     "line": 188,
+     "words": "στνιρίοις όρκοδο^ίοες, καΐ ίιά τούτο ίέν υττάρχεί τοιούτος"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The writer sets Oikonomos against himself: his own Catechism calls the oath permitted and ordered by God, and he now calls it unlawful. The title page prints the Catechism passage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "βοιίτφ αύτου Κατη^^ει (γρα^, ^ι δ βρχος ιΐναι"
+    },
+    {
+     "line": 575,
+     "words": "(λένος, χαΐ ^ιαταγ(Α£νος (ΐάλιατα άτιό αύτύν τόν 6«όν, βςτις"
+    },
+    {
+     "line": 134,
+     "words": "01Κ0Λ0Μ0Τ ΚΑΙΙΧΗ212;. 2ελ. 92."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer holds that the Greek legal form of oath is the ancient Byzantine one, which the church has always used and accepted for laity and clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "πος* είναι (/.άλιστα πασίγνωστον, οτι καΐ ή εκκλησία είχε"
+    },
+    {
+     "line": 190,
+     "words": "«ηίντοτίδ', και Ιως σ•4{^Ε.5ρον έχει, τον αυτόν τύπον του όρκου,"
+    },
+    {
+     "line": 191,
+     "words": "τ6ν ιΙΐΡΟϊον είχεν ή βυζαντινή πολιτεία, καΐ έχει τ^ν στίμερον"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He holds that an ecumenical council, as the whole church gathered, outranks the opinions of individual fathers, including what they wrote against oaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8646,
+     "words": "τΓολλώ μάλλον τάς σεπτάς συνόδους* διότι αύταΙ είναι ή"
+    },
+    {
+     "line": 8647,
+     "words": "θόλου, εκκλησία, και δχι οΐ κατά μέρος ποζτέρες. ίκέφΟ/,τι"
+    },
+    {
+     "line": 8689,
+     "words": "Μη όμόσαί οΛως' ή ^ε οικουμενική σύνοδος, ητοΐ ή καθόλου"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He writes for general readers and asks their pardon for the length, saying some readers take bad arguments for good ones if left unanswered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "γνώσται δεν είναι τοιούτοι* υπάρχουσι χαΐ άνθρωποι, οΐ 6π6Γθ(,"
+    },
+    {
+     "line": 364,
+     "words": "£ν χαΐ αυτός πταίγι διά ταύτα, \"^μ^ΐς ζητουμεν συγγνώμην"
+    },
+    {
+     "line": 365,
+     "words": "46αρά τών αναγνωστών, 5σοι θελιησωσι νά δαπανι(σωσιν. 6λ(γον"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in Greek. The held text is an uncorrected, noisy scan of polytonic Greek, so words are often garbled and quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "φ αί^εσΐ[Λώτατος πρεσβύτερος }ςαι οιχον6{Λος του"
+    },
+    {
+     "line": 151,
+     "words": "νικού πατριαρχικού θρήνου Κύριος Κων(τταντΐνος 6 έξ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held copy is the 1849 Athens printing; the publisher line, badly scanned, appears to name the press of Nikolaos Angelidis.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "~> ΕΚ, ΤΗ2 ΤΪΠ(ΓΡ1φΪαΣ ΝΙΚΟΛΑΟΪ^ΑΓΓΕΑΙΑΟΓ,"
+    },
+    {
+     "line": 106,
+     "words": "Κβτίί τήν ϋν 'Βρμοϋ καρίι τι} Κακνιχβ^ΐφ•"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Oikonomos's words are quoted inside the tract in order to be answered, often within guillemets, so a sentence must not be taken as the writer's without checking.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8611,
+     "words": "- « Σέβεται, λέγει κατόπιν περί ίιμών, τάς οικου[Λενικάς"
+    },
+    {
+     "line": 8612,
+     "words": "« 5ους • και δ(Αως παρακούει καΐ αυτών το{)ς κανόνας. » Απαγε !"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The writer accuses Oikonomos of contradiction: he says the Gospel and the church reject oaths, yet swears. The defence he expects is that Oikonomos only affirmed on his priestly conscience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "δεν εΤναι παράδοξος όρκοφάγος ^ Μυριάκις επαναλαμβάνει τό"
+    },
+    {
+     "line": 445,
+     "words": "Μή όι^όσαι δ^ως του ευαγγελίου, καΐ έπειτα ομνύει •,"
+    },
+    {
+     "line": 447,
+     "words": "αίδεσιμώτατος πρεσβύτερος •, Αβγει καΐ έπαναλέγει, ίτΐ ή"
+    },
+    {
+     "line": 449,
+     "words": "σίας είναι δλως εναντίοι του δρκου, καΐ έπειτα ομνύει ^ Οποία"
+    },
+    {
+     "line": 602,
+     "words": "έαυτοΰ •, Αλλ έχει πρόχειρον τήν άπολογιαν, οτι αυτός ίέν"
+    },
+    {
+     "line": 603,
+     "words": "<5(Λοσεν Ιπι του δικαστηρίου, όίεδδβαΙΰύΰ'Β [λόνον έ:ζΙ τής"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "He sets out four claims of Oikonomos to answer. Only chapter 1, in five parts, was found; the last page still promises proof in what follows, so the answer may continue beyond this text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "\"ττεράνωμεν ώς κεφάλαια τίίς ΰλης φλυαρίας•"
+    },
+    {
+     "line": 561,
+     "words": "ΚΕΦΑΑΑΙΟΐν Α'•"
+    },
+    {
+     "line": 7593,
+     "words": "κάΙ Ιρχβται βις «ύτίιν πολλ^"
+    },
+    {
+     "line": 8713,
+     "words": "νθη τούτο Ιν τοις έπομένοις•, Μένει λοιπόν άκρά^αντον τό κύρος"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title page, lines 94-134; opening, lines 150-560; closing pages, lines 8577-8714; the file header, lines 1-9. The name Pharmakidis comes from the file name, not from the pages read."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The dispute over the oath and the first answers",
+   "ref": "Opening",
+   "lines": [
+    150,
+    221
+   ],
+   "anchor": {
+    "line": 153,
+    "words": "τ4 πέρας της 5ίκης αύτοΰ εξτ^ρτ/ιται εκ του επακτού ^ρχου,"
+   },
+   "speaker": "the anonymous writer",
+   "questions": [],
+   "establishes": "The writer states Oikonomos's objection and answers it: the church form he asks for does not exist, judges apply laws and do not make them, and the legal form is ancient and not against religion.",
+   "limit": "One side of a live court quarrel, reporting the opponent's position in order to refute it."
+  },
+  {
+   "id": "p2",
+   "label": "Why the writer answers again",
+   "ref": "Preface to the argument",
+   "lines": [
+    224,
+    370
+   ],
+   "anchor": {
+    "line": 232,
+    "words": "|λ.εν λοιτ^ύν τοπρωτον εν τω αριθ. 1528 τ^ς Αθήνας, χαΐ χα•"
+   },
+   "speaker": "the anonymous writer",
+   "questions": [],
+   "establishes": "The writer recounts the exchange in the newspapers, the delayed reply published on 22 October, and his decision to answer it at length.",
+   "limit": "His own account of the quarrel, openly scornful of Oikonomos; not a neutral history."
+  },
+  {
+   "id": "p3",
+   "label": "Oikonomos's four positions, as summarised",
+   "ref": "Introduction to the chapters",
+   "lines": [
+    526,
+    560
+   ],
+   "anchor": {
+    "line": 534,
+    "words": "Α ύτι ό ορχος απαγορεύεται εις δλους- τοώς χριστιανούς"
+   },
+   "speaker": "the anonymous writer, summarising Oikonomos",
+   "questions": [],
+   "establishes": "The writer lists four positions. Three can be read: the oath is forbidden to all Christians; clergy only affirm on their priestly conscience; the oath on the Gospels is unfit for clergy.",
+   "limit": "This is the opponent's case as the writer sorts it. The scan is badly damaged here, and the end of the second position, on the oath set by state law, cannot be read."
+  },
+  {
+   "id": "p4",
+   "label": "Where the oath came from",
+   "ref": "Chapter 1, before the history",
+   "lines": [
+    679,
+    722
+   ],
+   "anchor": {
+    "line": 693,
+    "words": "-ϋτον καΐ ό ίρκος• Χρεωστεϊ λοιπόν ύ δρκος τί|ν έαυτου αρχήν"
+   },
+   "speaker": "the anonymous writer",
+   "questions": [],
+   "establishes": "The writer argues that the oath arose from human wickedness, as a guard of society against lying and deceit, and is as old as that wickedness.",
+   "limit": "His own argument, resting on Genesis; it is not a finding about ancient history."
+  },
+  {
+   "id": "p5",
+   "label": "Christians and oaths before Constantine",
+   "ref": "Chapter 1, Part 1, closing",
+   "lines": [
+    2668,
+    2701
+   ],
+   "anchor": {
+    "line": 2689,
+    "words": "της πολιτείας νόρ,ους. Είναι άληθινάν, δτι καΐ κατά τους τρεϊς"
+   },
+   "speaker": "the anonymous writer",
+   "questions": [],
+   "establishes": "The writer argues that the church never forbade the oath in the first three centuries; some fathers spoke against it absolutely, yet Christians commonly swore.",
+   "limit": "A polemicist's reading of the early church, made to support his side."
+  },
+  {
+   "id": "p6",
+   "label": "The sixth ecumenical council and the clergy's oath",
+   "ref": "Part 4, opening",
+   "lines": [
+    5858,
+    5885
+   ],
+   "anchor": {
+    "line": 5874,
+    "words": "ταΤον ε(ς -τό φοβε^ καΐ άναντ(ρ^ητον επιχείρημα, τί|ν περί"
+   },
+   "speaker": "the anonymous writer",
+   "questions": [],
+   "establishes": "The writer calls the sixth ecumenical council's practice on oaths by clergy an unanswerable argument, and quotes Oikonomos mocking it in order to reply.",
+   "limit": "His claim about what the council shows. He refers back to extracts from its acts in his newspaper article; check the acts themselves."
+  },
+  {
+   "id": "p7",
+   "label": "Fathers against councils",
+   "ref": "Closing pages",
+   "lines": [
+    8577,
+    8714
+   ],
+   "anchor": {
+    "line": 8646,
+    "words": "τΓολλώ μάλλον τάς σεπτάς συνόδους* διότι αύταΙ είναι ή"
+   },
+   "speaker": "the anonymous writer, quoting Oikonomos to answer him",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The writer argues that councils, which used oaths, outrank fathers who condemned them, and outrank the patriarch and synod's opinion against all swearing.",
+   "limit": "A controversialist's view of church authority in one Greek quarrel, not a settled Orthodox rule."
+  }
+ ]
+}

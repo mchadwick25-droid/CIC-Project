@@ -88,7 +88,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The nineteenth-century English edition held here counts it among the writer's best work and suggests it may be dated 192.",
+   "statement": "A note in the nineteenth-century English edition held here calls it a product of the writer's best days and suggests it may be dated 192.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -175,6 +175,23 @@
      "words": "quae pulsantibus patefadat; sed iam semel"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In On Modesty, printed in the same volume, the writer attacks an edict pardoning adultery and fornication after penance, and says he writes also against a view he once shared with the 'psychics'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70817,
+     "words": "'^Erit igitur et hic adversus psychicos"
+    },
+    {
+     "line": 70818,
+     "words": "meae quoque sententiae retro penes"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -190,7 +207,7 @@
    "ref": "chs. 3-4",
    "lines": [
     60233,
-    60480
+    60585
    ],
    "anchor": {
     "line": 60369,
@@ -209,7 +226,7 @@
    "ref": "ch. 6",
    "lines": [
     60660,
-    61062
+    61060
    ],
    "anchor": {
     "line": 60952,
@@ -228,8 +245,8 @@
    "label": "One more repentance after baptism",
    "ref": "ch. 7",
    "lines": [
-    61063,
-    61160
+    61061,
+    61194
    ],
    "anchor": {
     "line": 61143,
@@ -241,7 +258,7 @@
     "C4.S5"
    ],
    "establishes": "He reluctantly names a second and last repentance, which God has left open once for those who fall after baptism, and tells them not to despair.",
-   "limit": "His view here; it limits this to once. He worries it may seem to permit sinning."
+   "limit": "His view here, limited to one more repentance, and he worries it may seem to permit sinning. In On Modesty he says he has left a view he once shared with his opponents."
   },
   {
    "id": "p4",
@@ -261,7 +278,7 @@
     "C4.S4"
    ],
    "establishes": "Confession must be acted out: sackcloth and ashes, plain food, fasting and tears, bowing before the presbyters and asking all the brethren to plead with God.",
-   "limit": "A description of what he says the discipline requires, in one church he knew; not proof of how each penitent kept it."
+   "limit": "A description of what he says the discipline requires; not proof of how each penitent kept it."
   },
   {
    "id": "p5",
@@ -280,7 +297,7 @@
     "C7.S5",
     "C14.S5"
    ],
-   "establishes": "He says many avoid or put off confession out of shame, and answers that fellow believers grieve with the penitent and that pleading with them is pleading with Christ.",
+   "establishes": "He says most people avoid or put off this public act out of shame, and answers that fellow believers grieve with the penitent and that pleading with them is pleading with Christ.",
    "limit": "An ideal of how brothers should respond; he also admits shame is heavy where people mock."
   },
   {
@@ -301,7 +318,7 @@
     "C3.S1"
    ],
    "establishes": "He mocks comfortable living by those who have sinned, then urges exomologesis as an aid against hell, pointing to volcanic fire as a sign of the judgement to come.",
-   "limit": "Persuasion by fear and example; its use of mountains and animals belongs to the writer's own argument."
+   "limit": "Persuasion by fear and example. That volcanoes foreshadow the judgement is his own argument."
   }
  ]
 }

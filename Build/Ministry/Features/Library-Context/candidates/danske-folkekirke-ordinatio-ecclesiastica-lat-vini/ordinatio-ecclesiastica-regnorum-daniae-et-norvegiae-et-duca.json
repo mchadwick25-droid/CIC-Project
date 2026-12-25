@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "danske-folkekirke-ordinatio-ecclesiastica-lat-vini/ordinatio-ecclesiastica-regnorum-daniae-et-norvegiae-et-duca",
+ "file": "danske-folkekirke_ordinatio-ecclesiastica-lat_vinitor1537.txt",
+ "title": "The Church Ordinance of Denmark-Norway and the duchies (1537, Latin)",
+ "row_ids": [
+  "danske-folkekirke_ordinatio-ecclesiastica-lat_vinitor1537--ordinatio-ecclesiastica-regnorum-daniae-et-norvegiae-1537"
+ ],
+ "work_lines": [
+  57,
+  7260
+ ],
+ "in_brief": "The Latin church ordinance issued in King Christian III's name for Denmark, Norway and the duchies. His preface says preachers drafted it and Luther approved it. It orders doctrine, worship, ministry, schools and care of the poor. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A church ordinance. Its opening summary of chief points lists doctrine, schools, uniform ceremonies, a common chest for ministers and the poor, superintendents with provosts, and books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "Eccleliaſtice oꝛdi⸗"
+    },
+    {
+     "line": 479,
+     "words": "Ob Cõmune ꝙrarium pro"
+    },
+    {
+     "line": 486,
+     "words": "Oban Sperm eum ſuis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "King Christian's preface says he called the teachers and preachers of the kingdom and duchies together and ordered them to write an ordinance for him to consider.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "Conuocatis igitur Doctoꝛibus et"
+    },
+    {
+     "line": 105,
+     "words": "mus vt ordinationẽ aliquã ſacram nobis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The preface says the draft went to Martin Luther, who approved it with the theologians at Wittenberg, and that the king asked Elector John Frederick to send a doctor of theology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "patrem Doctorem Martinum Lutherũ /"
+    },
+    {
+     "line": 119,
+     "words": "Wittenbergæ ſũt Theolo gis eam appꝛo⸗"
+    },
+    {
+     "line": 132,
+     "words": "vt mitteret ad nos Dilectum nobis Jo:"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The text names Johannes Bugenhagen (Pomeranus) as having prescribed how cathedral canons should sing scripture daily; the king orders that this be added at the ordinance's end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4264,
+     "words": "nobis Joannes Vugenhagius Pomera⸗"
+    },
+    {
+     "line": 4267,
+     "words": "quæ iuſſimus in fine huius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The king addresses his kingdoms and duchies, and commands all his subjects, of whatever condition, to receive and keep these ordinances, which he has had printed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "menhoꝛſt Comes. Regnis noſtris et"
+    },
+    {
+     "line": 389,
+     "words": "ſubditis noſtris cuiuſcñqʒ ſint cõditionis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The king says that once the turmoil of wars was settled, his first wish was to restore the fallen teaching and religion of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "gnũ tradidit / ſopitis belloꝛum tumulti⸗"
+    },
+    {
+     "line": 99,
+     "words": "inſtaurare. quemadmodũ et iamdudum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The voice is royal and Reformation: it rejects indulgences, pilgrimages, purgatory, forced celibacy, withholding the cup and invoking saints, calling such things Antichrist's lies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "uãtias / indulgentias / peregtinattóée/fraz"
+    },
+    {
+     "line": 327,
+     "words": "menda cia Antichriſti nunc remittimus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The preface is dated at the king's castle in Copenhagen, 2 September, the day the diocesan superintendents were publicly ordained. The year is damaged in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "Datum Halfnie in Taſtro"
+    },
+    {
+     "line": 433,
+     "words": "qua die publice otdinati (tit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A bookseller's description bound after the text quotes the colophon: Vinitor's Copenhagen press, Saint Lucy's day, 1537.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7374,
+     "words": "(Colophon :) Ex officina literaria Joannis Vinitoris"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "For Norway the king promises superintendents and, with their advice, a separate settlement of whatever cannot be kept there, since much there needs a different order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4182,
+     "words": "Vj Vorwegia / curabimus quam"
+    },
+    {
+     "line": 4200,
+     "words": "ſperamus. Tunc conſilio illorum Super⸗"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The ordinance is in Latin, but it orders many parts of worship in the common tongue, including the words of consecration at the Lord's Supper.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 981,
+     "words": "poft: ver ba conſecrationis. Sed hac ante"
+    },
+    {
+     "line": 865,
+     "words": "vt pater noſter a verba con ſecratfor is ver"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held file is an unnormalised scan of the Gothic print with long s, special letter forms and noise, and binding leaves and a bookseller's note around the text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Gr Hriſtianus Pri — TA"
+    },
+    {
+     "line": 7374,
+     "words": "(Colophon :) Ex officina literaria Joannis Vinitoris"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the king had the ordinance drawn up and approved",
+   "ref": "King's preface",
+   "lines": [
+    87,
+    200
+   ],
+   "anchor": {
+    "line": 102,
+    "words": "Conuocatis igitur Doctoꝛibus et"
+   },
+   "speaker": "King Christian III, in the preface issued in his name",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "A king orders the church ordinance drafted, sends it to Luther, and puts it to his councillors, who ask only that preachers go gently at first with sinners barred from the Supper.",
+   "limit": "The crown's own account of how it acted; it does not give the view of anyone who opposed the change."
+  },
+  {
+   "id": "p2",
+   "label": "God's ordinance and the king's; no council against the Gospel",
+   "ref": "King's preface",
+   "lines": [
+    205,
+    268
+   ],
+   "anchor": {
+    "line": 216,
+    "words": "Non eſt noſtra ordinatio / ſed per hoc ob⸗"
+   },
+   "speaker": "King Christian III, in the preface issued in his name",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Preaching, sacraments, teaching children and care of the poor are Christ's ordinance; no council, human order or angel may be heard against the Gospel.",
+   "limit": "A royal statement of one Reformation position, arguing against those who told him to wait for a judgement.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The Gospel confessed and the practices thrown out",
+   "ref": "King's preface",
+   "lines": [
+    268,
+    330
+   ],
+   "anchor": {
+    "line": 276,
+    "words": "gratuitam remiſſionem peccatoꝛũ prov"
+   },
+   "speaker": "King Christian III, in the preface issued in his name",
+   "questions": [
+    "C4.S1",
+    "C4.S7"
+   ],
+   "establishes": "The true Gospel is defined as free forgiveness for Christ's sake alone, received by faith, against satisfactions, indulgences and other means of earning pardon.",
+   "limit": "Polemical: the description of the older church is its opponent's, not that church's own account.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "The public mass: private masses ended, common-tongue words",
+   "ref": "Rite of the public mass",
+   "lines": [
+    837,
+    998
+   ],
+   "anchor": {
+    "line": 840,
+    "words": "miſſã Pꝛiuatæ eniin totũ abꝛogẽtur"
+   },
+   "speaker": "The ordinance, in the king's name",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Private masses are abolished; the mass is kept only for communicants, without the Canon, with sermon, singing and the words of consecration in the common tongue.",
+   "limit": "A prescribed rite; it shows what was ordered, not what each parish actually did."
+  },
+  {
+   "id": "p5",
+   "label": "Choosing, examining and ordaining a pastor",
+   "ref": "Rite of appointing ministers",
+   "lines": [
+    1785,
+    2000
+   ],
+   "anchor": {
+    "line": 1809,
+    "words": "primum exvemplo Chꝛiſti / deinde per"
+   },
+   "speaker": "The ordinance, in the king's name",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No one takes the ministry uncalled. A parish or patron presents a man, the superintendent examines him, he swears loyalty to the king, and is ordained with prayer and laying on of hands.",
+   "limit": "The procedure as ordered in 1537 for these realms; patrons' old rights are kept alongside the parish's choice."
+  },
+  {
+   "id": "p6",
+   "label": "Midwives, emergency baptism and unbaptised infants",
+   "ref": "Instruction of midwives",
+   "lines": [
+    2349,
+    2482
+   ],
+   "anchor": {
+    "line": 2407,
+    "words": "tigerit puerum ita ſine baptiſmo mori"
+   },
+   "speaker": "The ordinance's instruction to preachers about midwives",
+   "questions": [
+    "C7.S1",
+    "C3.S7",
+    "C12.S4"
+   ],
+   "establishes": "Midwives may baptise an endangered newborn but not one not yet born; if a child offered to Christ in prayer dies unbaptised, its salvation is not to be despaired of.",
+   "limit": "One church order's pastoral ruling; it speaks of children commended to Christ by prayer."
+  },
+  {
+   "id": "p7",
+   "label": "Hospitals, deacons for the poor and weekly visits",
+   "ref": "On hospitals",
+   "lines": [
+    3305,
+    3395
+   ],
+   "anchor": {
+    "line": 3326,
+    "words": "Orro bonis pauperũ / prœficiãtur"
+   },
+   "speaker": "The ordinance, in the king's name",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Old hospital properties go to the poor's use; deacons collect and account for the income, a steward runs the house, and the pastor checks on the care each week.",
+   "limit": "Sets out duties and funding as planned; it does not show how well they were carried out."
+  },
+  {
+   "id": "p8",
+   "label": "Monks and nuns may leave or stay",
+   "ref": "On monks and nuns",
+   "lines": [
+    4325,
+    4460
+   ],
+   "anchor": {
+    "line": 4376,
+    "words": "tur. Certe nos quoꝛundam impuri cæliba⸗"
+   },
+   "speaker": "The ordinance, in the king's name",
+   "questions": [],
+   "establishes": "Religious who wish to leave for conscience may go with some support; those who stay remain under a superior, hear scripture and preaching, and are given a preacher.",
+   "limit": "The crown's rules for the houses; the monks' and nuns' own voices are not in these lines."
+  }
+ ]
+}

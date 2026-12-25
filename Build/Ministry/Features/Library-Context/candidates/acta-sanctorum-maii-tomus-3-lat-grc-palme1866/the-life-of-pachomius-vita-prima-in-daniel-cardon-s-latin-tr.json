@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-maii-tomus-3-lat-grc-palme1866/the-life-of-pachomius-vita-prima-in-daniel-cardon-s-latin-tr",
+ "file": "acta-sanctorum_maii-tomus-3-lat-grc_palme1866.txt",
+ "title": "The Life of Pachomius (Vita prima), in Daniel Cardon's Latin",
+ "row_ids": [
+  "acta-sanctorum_maii-tomus-3-lat-grc_palme1866--vita-prima-of-pachomius-in-cardon-s-latin"
+ ],
+ "work_lines": [
+  80687,
+  88525
+ ],
+ "in_brief": "A monastic Life of the Egyptian founder Pachomius and his successors, in Cardon's Latin from the Greek. Its writer draws on older monks' memories and admires the fathers it describes. The editors filled parts from other Latin versions, so check whose Latin you are reading.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Bollandist editor says the Life was written by a monk of Tabennesi who lived near the time of Pachomius and Theodore.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78884,
+     "words": "descripsit quidum Tubennensis mona"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer speaks as \"we\", saying they received these things from older fathers who had lived long with Pachomius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81242,
+     "words": "ex antiquorum Patrum, qui eum Pacho"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The editor quotes the writer as saying he did not see the holy man alive, but learned from others who had outlived him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78886,
+     "words": "virum sanctum, in vivis degentem, non conspeximus"
+    },
+    {
+     "line": 78888,
+     "words": "alios ejus temporis, qui ipsi superfuerunt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The writer says some who loved Pachomius wrote down many of his thoughts on Scripture, and points to Athanasius's Life of Antony as a model.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85724,
+     "words": "cogitationes litteris mandarunt"
+    },
+    {
+     "line": 85766,
+     "words": "B. Antonii Vita, ad eos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says the aim is that the memory of the fathers' deeds should survive, written as sons remembering those who brought them up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85762,
+     "words": "rerum gestarum memoriam extare aliquam"
+    },
+    {
+     "line": 85776,
+     "words": "sed tamquam filii, Patrum a quibus educati"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor puts the writing after the deaths of Athanasius and of Orsisius, who he thinks lived until about 381. He also calls it almost a century after Pachomius's conversion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78893,
+     "words": "videtur insinuare quod scripserit post mor"
+    },
+    {
+     "line": 78896,
+     "words": "imo et. post mortem. Orsiesii"
+    },
+    {
+     "line": 78901,
+     "words": "circiler CCCLXXXI"
+    },
+    {
+     "line": 79617,
+     "words": "fere post. Pachomii conversionem seculo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A saint's life in chapters: Pachomius's youth and conversion, the monasteries he led, miracles and struggles with demons, his death, then his successors down to Theodore.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80937,
+     "words": "Pachomii adolescentia"
+    },
+    {
+     "line": 88048,
+     "words": "Theodorus S. Athanasio acceptissimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The account comes from inside the community and admires its fathers. It calls the Arians who broke into the church most impious and sides with Athanasius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86481,
+     "words": "quia impiissimi Ariani eum Gre"
+    },
+    {
+     "line": 86485,
+     "words": "Archiepiscopo suo Athanasio, viro vere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is Daniel Cardon's Latin translation from Greek manuscripts, not the Greek itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80686,
+     "words": "er MSS. Gracis Codicibus, Interprete"
+    },
+    {
+     "line": 80687,
+     "words": "niele Cardono S. J."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "It is printed in the Bollandists' Acta Sanctorum for 14 May, in Palme's 1866 reprint. The scan runs columns together in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Maii tomus tertius, quo dies XII"
+    },
+    {
+     "line": 8,
+     "words": "the two columns are run together in places"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says monks combined the Life and the Paralipomena into differing single Lives. Dionysius Exiguus put one into Latin; Hervetus translated another, briefer in words and fuller in matter.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78941,
+     "words": "quorum aliqui solius S. Pachomii"
+    },
+    {
+     "line": 78943,
+     "words": "Talem nactus Dionysius Eviguus"
+    },
+    {
+     "line": 78947,
+     "words": "aliquanto strictiorem verbis, sed rebus ampliorem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Not all of this Latin is Cardon's: where the Greek was damaged or corrupt, the editors added passages from Dionysius Exiguus, marked by a different type.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81554,
+     "words": "commode ez Dionysii interpretatione suppletur"
+    },
+    {
+     "line": 81555,
+     "words": "deinceps sed. diverso cla"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The angel's written rule, with its twelve prayers, is not in the Venetian manuscript. The editors give it in Dionysius's Latin, and think he wove it into the Life from Palladius or Heraclides.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82214,
+     "words": "Qui sequuntur de Regula non inveniuntur"
+    },
+    {
+     "line": 82215,
+     "words": "qui. videtur ipsam vitz"
+    },
+    {
+     "line": 82221,
+     "words": "nobis salis. est. Dionysii versionem dare"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In a stretch running up to section 30 the Florence manuscript lacked leaves; the editors filled it from Dionysius's Latin and a Milan manuscript missing its start.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83090,
+     "words": "Hinc usque ad num. 30 deerant"
+    },
+    {
+     "line": 83093,
+     "words": "alteram ez MS. Mediolanensi acephalo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The closing words after Petronius's burial, on why the writer wrote, were inserted from Hervetus's translation of another manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86752,
+     "words": "Hanc quoque appendiculam ex Lipomani MS. et"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Life says Constantine ordered the levy that took Pachomius. The editor calls this a mistake, since Egypt was not yet under Constantine, and offers other explanations.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 80980,
+     "words": "multos etiam tirones conquiri"
+    },
+    {
+     "line": 79603,
+     "words": "nulla ratione potest consistere"
+    },
+    {
+     "line": 79615,
+     "words": "eximere auctorem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the Prologue (80690-80780), the writer's remarks on writing (85640-85780) and the ending (86660-86700, 88280-88480), for the readers it was meant for"
+  },
+  {
+   "field": "place",
+   "looked_in": "the editors' commentary (78843-79200) and the Life's heading and Prologue (80670-80780), for where the Life was written."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A conscript meets Christians and is baptized",
+   "ref": "Ch. I, sections 2-3",
+   "lines": [
+    80977,
+    81102
+   ],
+   "anchor": {
+    "line": 80995,
+    "words": "homines eos esse, qui Christi"
+   },
+   "speaker": "the narrator, reporting Pachomius's prayer",
+   "questions": [
+    "C10.S4",
+    "C6.S9"
+   ],
+   "establishes": "Christians bring food to conscripts held overnight; Pachomius asks who they are, vows to serve God and, once released, is baptized.",
+   "limit": "The community's story of its founder's start, written long after the events. The editor thinks the writer was wrong to say Constantine ordered this levy."
+  },
+  {
+   "id": "p2",
+   "label": "The angel's rule for the monks",
+   "ref": "Ch. II, section 15",
+   "lines": [
+    81914,
+    82050
+   ],
+   "anchor": {
+    "line": 82040,
+    "words": "diurnz orationes duode"
+   },
+   "speaker": "an angel, as the story reports",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "A rule on food, work by strength, sleeping seated, dress, grouping, a three-year trial and set prayers, few so that the weak can manage.",
+   "limit": "The rule text here is Dionysius Exiguus's Latin, inserted by the editors, and is presented as given by an angel."
+  },
+  {
+   "id": "p3",
+   "label": "Why Pachomius wanted no clergy among monks",
+   "ref": "Ch. III, section 18",
+   "lines": [
+    82322,
+    82404
+   ],
+   "anchor": {
+    "line": 82339,
+    "words": "optimum videri, nullam, in cenobiis"
+   },
+   "speaker": "the narrator, reporting Pachomius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Pachomius calls in a priest from nearby churches and seeks no ordination among his monks, fearing rivalry, while honouring clergy and calling bishops the apostles' successors.",
+   "limit": "One founder's practice as his admirers tell it; an ordained man who joined still kept the common rule."
+  },
+  {
+   "id": "p4",
+   "label": "His sister and the women's monastery",
+   "ref": "Ch. III, section 22",
+   "lines": [
+    82649,
+    82721
+   ],
+   "anchor": {
+    "line": 82659,
+    "words": "precipiam Fratribus meis ut tibi procul"
+   },
+   "speaker": "the narrator, with Pachomius's message to his sister",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Pachomius will not see his sister but has a house built for her; women join, get his rules, and visits by monks are closely restricted.",
+   "limit": "Told by men, with no words from the women; bracketed, in a stretch the editors filled, so probably Dionysius's Latin, not Cardon's."
+  },
+  {
+   "id": "p5",
+   "label": "Teaching on incarnation, cross and resurrection",
+   "ref": "Ch. V, section 36",
+   "lines": [
+    84033,
+    84084
+   ],
+   "anchor": {
+    "line": 84069,
+    "words": "sane quemadmodum illud a morte"
+   },
+   "speaker": "the narrator, giving Pachomius's teaching",
+   "questions": [
+    "C1.S4",
+    "C3.S6"
+   ],
+   "establishes": "Pachomius explains hard Scriptures, finds the cross in Isaac's ram, and argues that as Christ's body rose, ours will rise too.",
+   "limit": "A summary by the writer in translation, not a transcript; it shows how this community's teaching was remembered."
+  },
+  {
+   "id": "p6",
+   "label": "Questioned at Latopolis about seeing hearts",
+   "ref": "Ch. IX, section 72",
+   "lines": [
+    86393,
+    86471
+   ],
+   "anchor": {
+    "line": 86451,
+    "words": "Neque enim quotieseumque libet"
+   },
+   "speaker": "Pachomius, defending himself, as the narrator tells it",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Before bishops and monks Pachomius says God lets him perceive hearts only when God wills; afterwards an armed man attacks him.",
+   "limit": "The accused's defence as his followers tell it; it does not give the other side's case in full."
+  },
+  {
+   "id": "p7",
+   "label": "Pachomius's death and the choice of a successor",
+   "ref": "Ch. IX, sections 74-75",
+   "lines": [
+    86510,
+    86677
+   ],
+   "anchor": {
+    "line": 86606,
+    "words": "ecquem in Patrem suum eligant"
+   },
+   "speaker": "the narrator, with Pachomius and the monks speaking",
+   "questions": [
+    "C6.S1",
+    "C12.S5"
+   ],
+   "establishes": "During a plague Pachomius asks the leaders to choose a successor, then names Petronius himself. He is buried with psalms; Petronius soon dies and hands the charge to Orsisius.",
+   "limit": "The community's own account; its bracketed warning against Meletius, Arius and Origen looks like a supplied addition."
+  },
+  {
+   "id": "p8",
+   "label": "Athanasius consoles the monks for Theodore",
+   "ref": "Ch. XII, section 96",
+   "lines": [
+    88372,
+    88473
+   ],
+   "anchor": {
+    "line": 88402,
+    "words": "Nolite igitur, Fratres"
+   },
+   "speaker": "a letter in Athanasius's name, quoted by the writer",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "The letter tells them not to weep for Theodore, who now rests free of care, but to imitate him, and asks Orsisius to lead.",
+   "limit": "One bishop's consolation as this Life preserves it, in Latin translation."
+  }
+ ]
+}

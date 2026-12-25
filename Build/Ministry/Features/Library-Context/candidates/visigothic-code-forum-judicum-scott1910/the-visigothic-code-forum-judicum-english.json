@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "visigothic-code-forum-judicum-scott1910/the-visigothic-code-forum-judicum-english",
+ "file": "visigothic-code-forum-judicum_scott1910.txt",
+ "title": "The Visigothic Code (Forum Judicum), in S. P. Scott's English",
+ "row_ids": [
+  "visigothic-code-forum-judicum_scott1910--visigothic-code"
+ ],
+ "work_lines": [
+  177,
+  24434
+ ],
+ "in_brief": "The law code of the Visigothic kings in twelve books, in S. P. Scott's 1910 English from the Latin. Its laws speak with royal authority and in religious terms. It gives bishops a part in civil justice, covers church property, and includes laws against heretics and Jews, some of them very harsh.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a law code in twelve books, divided into titles and laws, covering courts, marriage, inheritance, church property, crimes, sanctuary, heretics and Jews.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 913,
+     "words": "twelve books, sub-divided into titles and chapters."
+    },
+    {
+     "line": 2534,
+     "words": "TITLE I.— Ecclesiastical Affairs."
+    },
+    {
+     "line": 3999,
+     "words": "TITLE II.—Concerning the Eradication of the Errors of all Heretics and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Laws are headed with kings' names, among them Chintasvintus, Recesvintus, Wamba, Ervigius and Egica. Others are marked only as ancient law, and some are printed with no name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5055,
+     "words": "FLAVIUS CHINTASVINTUS, KING."
+    },
+    {
+     "line": 4804,
+     "words": "THE GLORIOUS FLAVIUS RECESVINTUS, KING."
+    },
+    {
+     "line": 11402,
+     "words": "THE GLORIOUS FLAVIUS WAMBA, KING."
+    },
+    {
+     "line": 22657,
+     "words": "ERVIGIUS, KING."
+    },
+    {
+     "line": 7441,
+     "words": "FLAVIUS EGICA, KING."
+    },
+    {
+     "line": 14957,
+     "words": "ANCIENT LAW."
+    },
+    {
+     "line": 22172,
+     "words": "XVI. Memorial of the Jews Presented to the King."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Scott names four sources: old Gothic custom, Roman law, acts of church councils, and royal edicts, all apparently of equal force.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1079,
+     "words": "This famous Code consists of laws emanating"
+    },
+    {
+     "line": 1083,
+     "words": "the acts of ecclesiastical councils; fourth, edicts"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Scott says the Code was formed under Chintasvintus and Recesvintus, 649-652, from the lost collection of Euric and the lawbook of Alaric II.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 900,
+     "words": "sixth century, Alaric II. promulgated the Breviarium"
+    },
+    {
+     "line": 906,
+     "words": "Chintasvintus and Recesvintus, 649-652, was formed"
+    },
+    {
+     "line": 890,
+     "words": "half of the fifth century. This collection is"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The printed Code also carries laws headed Wamba, Ervigius and Egica. Scott places the harshest anti-Jewish rules under Ervigius, in the later seventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 585,
+     "words": "The most drastic of these regulations against the"
+    },
+    {
+     "line": 11402,
+     "words": "THE GLORIOUS FLAVIUS WAMBA, KING."
+    },
+    {
+     "line": 22657,
+     "words": "ERVIGIUS, KING."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The code binds the kingdom's people and courts: no one may plead ignorance of the law, and no other lawbook, except an authorised translation of this one, may be offered to a judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4851,
+     "words": "It is Permitted to No One to be Ignorant of the Law."
+    },
+    {
+     "line": 5222,
+     "words": "No one of our subjects, whosoever, shall presume to offer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "A law in Book II says laws were amended and added because obscure and contradictory wording fed lawsuits and left judges undecided.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4769,
+     "words": "are drawn up in obscure and contradictory language"
+    },
+    {
+     "line": 4780,
+     "words": "we have decided that certain laws"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Some laws here are dated at Toledo, for example two of King Wamba's on church property and on freed slaves of the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11546,
+     "words": "confirmed in the name of God, at Toledo"
+    },
+    {
+     "line": 11616,
+     "words": "confirmed at Toledo, on the twelfth Kalends of January"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The laws speak with the king's authority and in religious terms; one aims at a purity of soul sought for the sake of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21616,
+     "words": "to bring about this purity of soul for any other purpose"
+    },
+    {
+     "line": 4822,
+     "words": "carrying out the Divine commands, let us give"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original is Latin. Scott calls it monkish Latin, hard to translate, with discrepancies and contradictions that he blames on copyists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 914,
+     "words": "The language in which it is written is monkish"
+    },
+    {
+     "line": 919,
+     "words": "and contradictions, unquestionably due to the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is S. P. Scott's English translation from the Latin, published in Boston in 1910; his preface is signed May 1908.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "TRANSLATED FROM THE ORIGINAL LATIN, AND EDITED BY"
+    },
+    {
+     "line": 1602,
+     "words": "PHILADELPHIA, May 1, 1908."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Scott left out ten pages of council decrees prefixed to the Code. He also warns that some passages are unintelligible and some only paraphrased.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1565,
+     "words": "chronicles of Spain, are ten pages of decrees"
+    },
+    {
+     "line": 1579,
+     "words": "in the body of the work, they have been omitted."
+    },
+    {
+     "line": 1586,
+     "words": "are of doubtful significance, others absolutely"
+    },
+    {
+     "line": 1592,
+     "words": "involved that only paraphrases can be employed."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The preface and footnotes give Scott's own strong judgments, such as that the Code's pursuit of the Jews founded the Spanish Inquisition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 592,
+     "words": "The cruel and unrelenting pursuit of the Jews,"
+    },
+    {
+     "line": 21684,
+     "words": "This pleasing homily, which precedes a collection of the most"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Scott says the Moors preserved the code, and Ferdinand III later had it put into Castilian, a version Scott judges incomplete and unreliable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 931,
+     "words": "preserved by the Moors; and as Christians were"
+    },
+    {
+     "line": 938,
+     "words": "took Cordova in the thirteenth century, he ordered"
+    },
+    {
+     "line": 941,
+     "words": "This translation, which is usually appended"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The laws draw bishops into civil justice. A bishop may summon an unjust judge, and when a party suspects the judge, the case is to be decided together with the bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5962,
+     "words": "then the bishop in whose diocese this has been done, shall"
+    },
+    {
+     "line": 5725,
+     "words": "But those who decide the case shall do so"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Scott takes laws marked ancient as Roman in source, and undated ones as old Gothic custom. This is his 1910 reading of the headings.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1011,
+     "words": "oldest laws, that is, those based upon"
+    },
+    {
+     "line": 1014,
+     "words": "Roman sources are designated antiqua, or ancient;"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "which Latin edition Scott translated: title page and preface, lines 170-1605"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bishops told to restrain judges who oppress",
+   "ref": "Book II, title 1, law 28",
+   "lines": [
+    5948,
+    5978
+   ],
+   "anchor": {
+    "line": 5955,
+    "words": "We direct the ministers of God"
+   },
+   "speaker": "King Recesvintus, in the law's own voice",
+   "questions": [],
+   "establishes": "Bishops are to admonish judges who oppress. A bishop rehears an unjust decision with the judge, or alone if the judge will not correct it; blocking access to the bishop costs two pounds of gold.",
+   "limit": "This is what a king's law directs; it does not show how often bishops did it. The words are Scott's English."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops who took gifts given to their churches",
+   "ref": "Book V, title 1, law 6",
+   "lines": [
+    11402,
+    11548
+   ],
+   "anchor": {
+    "line": 11423,
+    "words": "For many rash bishops, prompted by"
+   },
+   "speaker": "King Wamba, in the law's own voice",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "The king says many bishops divert gifts of the faithful and plead thirty years' possession; he bars this plea for the future and orders restitution.",
+   "limit": "A royal complaint and remedy; its 'many' is the lawmaker's word. Older possession of thirty years is left to God's judgment."
+  },
+  {
+   "id": "p3",
+   "label": "Penalties for abortion and killing children",
+   "ref": "Book VI, title 3, laws 1-7",
+   "lines": [
+    14158,
+    14268
+   ],
+   "anchor": {
+    "line": 14258,
+    "words": "by way of correcting such license, we hereby decree"
+   },
+   "speaker": "Laws marked ancient, then King Chintasvintus",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Laws marked ancient set lashes, enslavement or payments in abortion cases. The king orders death or blinding for mothers who abort or kill children, and for husbands who ordered or permitted it.",
+   "limit": "Civil penalties as written, not church penance. The claim that the crime was increasing is the lawmaker's."
+  },
+  {
+   "id": "p4",
+   "label": "A master may not kill a slave without a court",
+   "ref": "Book VI, title 5, law 12",
+   "lines": [
+    14970,
+    15088
+   ],
+   "anchor": {
+    "line": 14985,
+    "words": "master or mistress shall deprive either their own slaves"
+   },
+   "speaker": "King Chintasvintus, in the law's own voice",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Killing a slave without a court's order is forbidden; malicious killing of one's own brings lifelong exile and penance. Self-defence and unintended death in punishment are excused. It then treats murder involving free persons.",
+   "limit": "A legal limit that still assumes slaveholding, punishment and torture. It shows the rule, not what masters did."
+  },
+  {
+   "id": "p5",
+   "label": "No one may attack the unity of the Catholic faith",
+   "ref": "Book XII, title 2, law 2",
+   "lines": [
+    21661,
+    21725
+   ],
+   "anchor": {
+    "line": 21700,
+    "words": "we decree that no man of whatever"
+   },
+   "speaker": "King Recesvintus, in the law's own voice",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "No native or foreigner may impugn or dispute the faith; offenders lose rank and property and go into perpetual exile unless they are converted.",
+   "limit": "A statute, stating what was threatened. It does not show how it was enforced.",
+   "read_with": "Book XII, title 3, law 1, lines 22530-22577, a later law that amends an earlier one on heresy: whoever publicly defends a perverse doctrine is exiled and may not return even after renouncing it."
+  },
+  {
+   "id": "p6",
+   "label": "Toledo Jews' pledge, and death for Judaizing Christians",
+   "ref": "Book XII, title 2, laws 16-17",
+   "lines": [
+    22172,
+    22269
+   ],
+   "anchor": {
+    "line": 22175,
+    "words": "To our most pious and noble lord and master"
+   },
+   "speaker": "Jews of Toledo addressing Recesvintus, then a law in the royal 'we', printed without a king's name",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "The pledge renounces Jewish rites, recalls an earlier one its signers were compelled to give, and swears to burn or stone any transgressor. The next law orders death under torture for Christians practising Jewish rites.",
+   "limit": "The pledge says it is free and voluntary, but it sits inside coercive law; it is no independent witness to what its signers believed."
+  },
+  {
+   "id": "p7",
+   "label": "Forced baptism and punishment of Jewish observance",
+   "ref": "Book XII, title 3, laws 3-4",
+   "lines": [
+    22657,
+    22719
+   ],
+   "anchor": {
+    "line": 22669,
+    "words": "Henceforth, where any Jew"
+   },
+   "speaker": "King Ervigius, in the law's own voice",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "Jews unbaptised a year after the law get lashes, shaving, exile and forfeiture. Keeping Passover brings lashes, scalping, exile and forfeiture; circumcising anyone brings mutilation and forfeiture.",
+   "limit": "The king's statute and his theology; it is not a Jewish account and does not show how widely it was applied."
+  },
+  {
+   "id": "p8",
+   "label": "Priests and bishops made to enforce the anti-Jewish laws",
+   "ref": "Book XII, title 3, laws 23-24",
+   "lines": [
+    23616,
+    23688
+   ],
+   "anchor": {
+    "line": 23652,
+    "words": "we hereby decree that if any bishop"
+   },
+   "speaker": "A royal 'we', printed without a king's name; the laws before and after are headed Ervigius",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "Control of Jews is laid on priests; a bishop slack in enforcement is excommunicated and fined, unless a royal command prevented him.",
+   "limit": "Shows the duty the crown imposed on clergy, and that it expected some to be slack; not how clergy actually behaved."
+  }
+ ]
+}

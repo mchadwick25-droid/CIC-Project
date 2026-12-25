@@ -10,12 +10,12 @@
   10970,
   31055
  ],
- "in_brief": "A Latin defence of Christians addressed to Roman officials. It attacks condemnation for the name alone, answers charges, explains belief and describes the gatherings, gifts and daily life of Christians. Its date is disputed.",
+ "in_brief": "A Latin defence of Christians addressed to those who govern and judge for Rome; editors differ on exactly whom. It attacks condemnation for the name alone, answers charges, and describes the gatherings, gifts and daily life of Christians. Its date is disputed, and one manuscript gave a distinct form of the text.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Oehler's 1853 edition prints the Apologeticum among the works of Tertullian.",
+   "statement": "Oehler's 1853 edition and the held English edition both print the Apology among the works of Tertullian.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -26,6 +26,11 @@
     {
      "line": 1202,
      "words": "4.  Apologeticum"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1443,
+     "words": "Great diversity exists among the critics as to the date of this Apology"
     }
    ]
   },
@@ -193,6 +198,76 @@
      "words": "quot  quisque  iam  infanticidia  degustasset"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Editors differ on the addressees. Noesselt named Severus and Caracalla. Oehler first followed Eusebius, who says the Roman senate, then withdrew this for provincial governors because chapter 50 addresses 'praesides'.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11197,
+     "words": "Romani  impcrii  antislites]"
+    },
+    {
+     "line": 11202,
+     "words": "At  Eusebios"
+    },
+    {
+     "line": 30918,
+     "words": "boni  praesides]"
+    },
+    {
+     "line": 30928,
+     "words": "Intetlegi  nisi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Oehler treats the Fulda manuscript, known to him through readings printed earlier, as a separate form of the text. He traces the other manuscripts to one common ancestor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 949,
+     "words": "praeserlim  ex  M8.  FnldeasiB"
+    },
+    {
+     "line": 975,
+     "words": "sed  plaoe  diver*"
+    },
+    {
+     "line": 12305,
+     "words": "exemplar  archetypum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The English volume's table shows Neander placing the Apology before the writer's Montanist period, while Kaye lists it among works on which nothing certain can be said.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1070,
+     "words": "Apologeticus"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1153,
+     "words": "Works respecting which nothing certain can"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1155,
+     "words": "33. The Apology."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -208,7 +283,7 @@
    "ref": "chs. 1-2",
    "lines": [
     11034,
-    11960
+    12270
    ],
    "anchor": {
     "line": 11654,
@@ -216,8 +291,7 @@
    },
    "speaker": "Tertullian, writing to Roman officials",
    "questions": [
-    "C9.S1",
-    "C9.S3"
+    "C9.S1"
    ],
    "establishes": "The writer argues that Christians are condemned unheard, and cites Trajan's reply to Pliny: not to seek them out, but to punish those brought forward.",
    "limit": "An advocate's account of legal practice, written to expose it as inconsistent. The scan is rough."
@@ -228,7 +302,7 @@
    "ref": "ch. 17",
    "lines": [
     18651,
-    18866
+    18867
    ],
    "anchor": {
     "line": 18864,
@@ -236,17 +310,18 @@
    },
    "speaker": "Tertullian, writing to Roman officials",
    "questions": [
+    "C2.S1",
     "C2.S6"
    ],
-   "establishes": "God is called invisible and beyond grasp, yet the soul's everyday exclamations are offered as witness to the one God.",
+   "establishes": "God is called invisible and beyond grasp, yet known. The writer points to God's works and to the soul's everyday exclamations as witness to the one God.",
    "limit": "An argument to outsiders from common speech. It is one writer's reasoning."
   },
   {
    "id": "p3",
-   "label": "Jesus: death under Pilate and rising",
+   "label": "Jesus: God's Son, death under Pilate and rising",
    "ref": "ch. 21",
    "lines": [
-    20540,
+    20215,
     20870
    ],
    "anchor": {
@@ -255,11 +330,12 @@
    },
    "speaker": "Tertullian, writing to Roman officials",
    "questions": [
+    "C1.S2",
     "C1.S3",
     "C1.S4"
    ],
-   "establishes": "The writer tells outsiders how Jesus was handed to Pilate, buried under guard, found gone from the tomb on the third day, and taken up to heaven.",
-   "limit": "A retelling for Roman officials by a believer, not an independent record of the events."
+   "establishes": "Jesus is called God from God, born of a virgin. Leaders angered by his teaching hand him to Pilate to be crucified; he is buried, gone on the third day, and taken to heaven.",
+   "limit": "A believer's retelling for Roman officials, not an independent record. It blames the Jewish leaders, and its claims about Pilate and Tiberius are the writer's own."
   },
   {
    "id": "p4",
@@ -286,8 +362,8 @@
    "label": "How many Christians there are",
    "ref": "ch. 37",
    "lines": [
-    25540,
-    25730
+    25477,
+    25736
    ],
    "anchor": {
     "line": 25647,
@@ -298,7 +374,7 @@
     "C9.S1",
     "C12.S3"
    ],
-   "establishes": "The writer claims Christians have filled cities, towns, camps and the senate, leaving only the temples, yet do not take up arms against their enemies.",
+   "establishes": "Mobs attack Christians with stones and fire, and even their dead, he says. Yet Christians, who fill cities, camps and senate and leave only the temples, do not take revenge.",
    "limit": "A rhetorical claim of numbers made to impress officials, not a count."
   },
   {
@@ -318,9 +394,10 @@
     "C7.S4",
     "C6.S1",
     "C10.S2",
+    "C10.S3",
     "C10.S4"
    ],
-   "establishes": "Gatherings pray, read scripture and admonish; approved elders preside; voluntary monthly gifts feed and bury the poor and help orphans, the old and prisoners; a modest common meal follows.",
+   "establishes": "Gatherings pray, read scripture and admonish; approved elders preside. Voluntary monthly gifts feed and bury the poor and help orphans, the old and prisoners. All is shared but wives; a modest common meal follows.",
    "limit": "One writer's favourable picture for outsiders, written to show the group is harmless."
   },
   {
@@ -349,7 +426,7 @@
    "label": "The blood of Christians is seed",
    "ref": "ch. 50",
    "lines": [
-    30900,
+    30883,
     31055
    ],
    "anchor": {

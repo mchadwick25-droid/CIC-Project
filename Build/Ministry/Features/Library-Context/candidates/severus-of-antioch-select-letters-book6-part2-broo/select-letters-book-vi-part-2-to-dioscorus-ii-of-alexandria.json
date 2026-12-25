@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "severus-of-antioch-select-letters-book6-part2-broo/select-letters-book-vi-part-2-to-dioscorus-ii-of-alexandria",
+ "file": "severus-of-antioch_select-letters-book6-part2_brooks1904.txt",
+ "title": "Three letters of Severus on Egypt: to Dioscorus of Alexandria, on a memorial day, and in defence of Timothy",
+ "row_ids": [
+  "severus-of-antioch_select-letters-book6-part2_brooks1904--egypt-dioscorus-timothy-letters"
+ ],
+ "work_lines": [
+  1465,
+  2670
+ ],
+ "in_brief": "Three letters of Severus touching the church of Alexandria. He consults Archbishop Dioscorus about terms of union, remembers an earlier Dioscorus as a martyr, and defends Archbishop Timothy's reception of repentant clergy. All argue from his side of the Chalcedon quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of Severus. The last of the three, to John the tribune, is headed as written in the name of father Leontius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2343,
+     "words": "Of the same to John the tribune , in the name"
+    },
+    {
+     "line": 2344,
+     "words": "father Leontius. ( From those before episcopacy,"
+    },
+    {
+     "line": 10896,
+     "words": "The end of the sixth book of the select"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Brooks dates the letter to Dioscorus 516 and the letter to Andrew September 537. He places the letter to John the tribune between 489 and 508, before Severus was a bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1465,
+     "words": "Dioscorus archbishop of Alexandria. 516."
+    },
+    {
+     "line": 2093,
+     "words": "Sept. 537. I said,"
+    },
+    {
+     "line": 2343,
+     "words": "in the name ^ 489-508."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The three go to Dioscorus, archbishop of Alexandria; to Andrew, a reader and notary; and to John, a tribune.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1465,
+     "words": "Of the same to Dioscorus archbishop of Alexandria"
+    },
+    {
+     "line": 2116,
+     "words": "Of the same to Andrew the reader and notary"
+    },
+    {
+     "line": 2343,
+     "words": "Of the same to John the tribune"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Severus writes while Dioscorus is sending an embassy to the imperial city. He asks Dioscorus's view on terms for union proposed by Soteric, a Cappadocian bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1471,
+     "words": "God is sending an embassy to the royal among cities,"
+    },
+    {
+     "line": 1506,
+     "words": "is placed at the head of the God-loving bishops of First"
+    },
+    {
+     "line": 1549,
+     "words": "your sanctity, in order that you may immediately"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "To Andrew, Severus answers a letter that reached him on 4 September, the day kept in memory of Dioscorus, whom he calls archbishop and holy martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2122,
+     "words": "fourth day of the present month of"
+    },
+    {
+     "line": 2124,
+     "words": "the thrice-blessed Dioscorus, the archbishop and holy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "John the tribune had attacked Archbishop Timothy for receiving, on repentance, people ordained by those Severus calls heretics. The letter is a defence of Timothy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2394,
+     "words": "you have dared to open a blaspheming mouth against"
+    },
+    {
+     "line": 2398,
+     "words": "What cause of blame is"
+    },
+    {
+     "line": 2435,
+     "words": "the holy Timothy contradicted himself"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are letters of church counsel and argument. The Syriac book files two under refusing communion with heretics and the third under receiving converts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1127,
+     "words": "IV. Fourth section"
+    },
+    {
+     "line": 2339,
+     "words": "About clergymen or laymen who"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Severus writes as a party to the quarrel over Chalcedon. He says Dioscorus is counted among the heretics in Alexandria by people he calls impious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "the thrice-blessed Dioscorus, the archbishop and holy"
+    },
+    {
+     "line": 2126,
+     "words": "Alexandria and anathematized by the impious"
+    },
+    {
+     "line": 1513,
+     "words": "of confessing the orthodox faith and anathema"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Two men named Dioscorus appear. Brooks's index gives the letter of 516 to Dioscorus the Second, and the September commemoration to Dioscorus the First.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11372,
+     "words": "Dioscorus (1), I., bp. of Alexandria"
+    },
+    {
+     "line": 11373,
+     "words": "his commemoration, 270"
+    },
+    {
+     "line": 11375,
+     "words": "II., bp. of Alexandria, 133,257-9"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Severus defers to Dioscorus on the Cappadocian question, saying he will do what Dioscorus judges proper.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1552,
+     "words": "it is manifest that we will do those things which"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A closing note says the collection was translated from Greek into Syriac by the presbyter Athanasius of Nisibis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10932,
+     "words": "from Greek into Syriac by the religious"
+    },
+    {
+     "line": 10934,
+     "words": "presbyter Athanasius of Nisibis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The English is Brooks's translation from that Syriac version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "in the Syriac Version of Athanasius of Nisibis"
+    },
+    {
+     "line": 278,
+     "words": "This translation was made in the year",
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The text is E. W. Brooks's 1904 English volume, Part II of the Sixth Book. The held file is a raw scan reading that may contain misreadings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Print Basis: Text and Translation Society"
+    },
+    {
+     "line": 13,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The letter to Andrew is not given whole. The words \"And after other things\" mark a jump.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2147,
+     "words": "described in the book of life. And after other things."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The archbishop defended in the third letter is, in Brooks's index, Timothy the Second of Alexandria, whom he also calls Aelurus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12507,
+     "words": "Timothy (1), II."
+    },
+    {
+     "line": 2395,
+     "words": "the saint and archbishop Timothy, the preserver of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The speaker of the third letter calls himself old and unlearned. Since it is written in the name of Leontius, this need not be Severus describing himself.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2439,
+     "words": "Being an old man and without learning"
+    },
+    {
+     "line": 2343,
+     "words": "Of the same to John the tribune , in the name"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each of the three letters was written: letters IV.3, IV.9 and V.1, lines 1465-1600, 2116-2209 and 2343-2670"
+  },
+  {
+   "field": "caution",
+   "looked_in": "the identity of John the tribune: letter V.1, lines 2343-2670"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Terms of union put to the archbishop of Alexandria",
+   "ref": "IV.3",
+   "lines": [
+    1465,
+    1599
+   ],
+   "anchor": {
+    "line": 1509,
+    "words": "They say that we ought to receive them upon their giving"
+   },
+   "speaker": "Severus, to Dioscorus of Alexandria; he reports what the Cappadocian side proposes",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Severus reports a proposal to receive people who confess the faith and anathematise Chalcedon, Leo's Tome and those who speak of two natures. He recalls that Timothy did much the same, and asks Dioscorus's opinion.",
+   "limit": "One patriarch consulting another in 516, by Brooks's date. It puts the question; Dioscorus's answer is not part of it."
+  },
+  {
+   "id": "p2",
+   "label": "A martyr's memorial day and praying at martyrs' graves",
+   "ref": "IV.9",
+   "lines": [
+    2116,
+    2207
+   ],
+   "anchor": {
+    "line": 2152,
+    "words": "Where the bones of holy martyrs have previously"
+   },
+   "speaker": "Severus, to Andrew the reader and notary",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The letter came on 4 September, when Dioscorus's memory is celebrated. Severus approves women visiting a cousin laid in a martyr's chapel, and prayer at martyrs' bones, especially when heretics are not holding services there.",
+   "limit": "One ruling to one correspondent, in a letter with one marked cut. It concerns chapels that Severus's opponents also use."
+  },
+  {
+   "id": "p3",
+   "label": "Did Archbishop Timothy contradict himself?",
+   "ref": "V.1",
+   "lines": [
+    2343,
+    2670
+   ],
+   "anchor": {
+    "line": 2435,
+    "words": "the holy Timothy contradicted himself, seeing that at"
+   },
+   "speaker": "Severus, in the name of Leontius, to John the tribune; he quotes John, bishop of Constantinople, at length",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Timothy, he argues, first refused those ordained by the other side and later received them on repentance, as Peter, Paul and the handling of Cyprian's ruling show change can be right.",
+   "limit": "A defence by Timothy's admirer. John's charge is known only as this letter reports it."
+  }
+ ]
+}

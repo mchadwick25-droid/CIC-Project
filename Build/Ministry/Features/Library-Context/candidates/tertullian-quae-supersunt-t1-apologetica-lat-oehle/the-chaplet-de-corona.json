@@ -42,8 +42,8 @@
     },
     {
      "file": "anf03_tertullian.xml",
-     "line": 7727,
-     "words": "rejected the prophecies of the Holy"
+     "line": 7718,
+     "words": "he awaits in prison"
     },
     {
      "line": 40746,
@@ -54,7 +54,7 @@
   {
    "id": "c3",
    "field": "perspective",
-   "statement": "He defends the soldier against Christians who thought him rash, and says those who murmur, having rejected the Holy Spirit's prophecies, are preparing to refuse martyrdom.",
+   "statement": "He defends the soldier against critics who thought him rash, and says those who murmur, having rejected the Holy Spirit's prophecies, are also preparing to refuse martyrdom.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -91,7 +91,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The Ante-Nicene editor says Kaye, apparently following Neander, assigns it to A.D. 204, the bounty then marking Severus's victories over the Parthians.",
+   "statement": "The Ante-Nicene editor says Kaye, apparently following Neander, assigns it to A.D. 204. The editor then takes the bounty as marking Severus's victories over the Parthians.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -110,13 +110,21 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "He says the treatise is for those who ask in order to learn, not for those who have already given up the practice and want to debate it.",
+   "statement": "He writes to teach those who ask in order to learn, and to refute Christians who defend wearing the crown, above all those who have worn the laurel.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 40980,
+     "words": "quaerunt  instruantur"
+    },
+    {
+     "line": 40981,
+     "words": "revincantur,  ipsi  vel  maxime"
+    },
+    {
      "line": 41081,
-     "words": "£t ideo non ad eos erit iste"
+     "words": "£t  ideo  non  ad  eos  erit  iste"
     }
    ]
   },
@@ -157,7 +165,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is Oehler's Latin text of 1853. The held header says that where a work also sits in CSEL 20 or 47, the CSEL text is the better base.",
+   "statement": "This is Oehler's Latin text of 1853. The held header calls it an older recension than the CSEL volumes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -167,7 +175,7 @@
     },
     {
      "line": 9,
-     "words": "where a work also sits in CSEL"
+     "words": "An older recension than CSEL"
     }
    ]
   },
@@ -191,7 +199,7 @@
   {
    "id": "c12",
    "field": "authorship",
-   "statement": "Oehler's edition gives it as Tertullian's, and his note names Septimius as taking occasion to write from one soldier's deed.",
+   "statement": "Oehler's edition gives it as Tertullian's. A note he prints from Rigault says Septimius took one soldier's deed as his occasion to write.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -217,6 +225,42 @@
      "words": "running heads, line numbers and apparatus left as found"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The Ante-Nicene editor reports that Gibbon held it was written while Tertullian was orthodox, and sides with critics who find Montanism in its mention of rejected prophecies.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 7728,
+     "words": "Gibbon will have it"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Rigault proposed a change in chapter 11 that would make Tertullian suggest desertion. Oehler and the Ante-Nicene translator both reject it and keep \"outside military service\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8298,
+     "words": "extra militiam"
+    },
+    {
+     "line": 43793,
+     "words": "Haec  Rigaltios"
+    },
+    {
+     "line": 43795,
+     "words": "mililiam**  ooice  vera"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -232,7 +276,7 @@
    "ref": "ch. 1",
    "lines": [
     40657,
-    41000
+    40984
    ],
    "anchor": {
     "line": 40746,
@@ -252,7 +296,7 @@
    "ref": "chs. 3-4",
    "lines": [
     41170,
-    41750
+    41795
    ],
    "anchor": {
     "line": 41248,
@@ -275,7 +319,7 @@
    "ref": "ch. 11",
    "lines": [
     43515,
-    43835
+    43928
    ],
    "anchor": {
     "line": 43516,
@@ -287,7 +331,7 @@
     "C10.S7"
    ],
    "establishes": "He argues military service is unlawful for Christians. Those whom faith finds already serving must leave at once, as many have, or be ready to suffer; quibbling is not allowed.",
-   "limit": "His argument, not a rule shown to be in force. The same chapter shows that there were Christians serving."
+   "limit": "His argument, not a rule shown to be in force. The chapter shows that some Christians were serving, and he then grants service for argument's sake to return to the crown."
   },
   {
    "id": "p4",
@@ -295,7 +339,7 @@
    "ref": "ch. 13",
    "lines": [
     44231,
-    44465
+    44642
    ],
    "anchor": {
     "line": 44446,
@@ -303,19 +347,18 @@
    },
    "speaker": "Tertullian",
    "questions": [
-    "C11.S2",
-    "C12.S6"
+    "C11.S2"
    ],
    "establishes": "Public crowns mark civic rejoicing and office; Christians' own order, magistracy and assembly are Christ's. He adds that they do not marry pagans.",
-   "limit": "A preacher-like appeal by one writer about how Christians should stand apart. It does not show how far they did."
+   "limit": "An appeal by one writer about how Christians should stand apart. It does not show how far they did."
   },
   {
    "id": "p5",
    "label": "The soldiers of Mithras shame the Christians",
    "ref": "ch. 15",
    "lines": [
-    44900,
-    45047
+    44817,
+    45037
    ],
    "anchor": {
     "line": 45031,
@@ -323,7 +366,7 @@
    },
    "speaker": "Tertullian",
    "questions": [],
-   "establishes": "A candidate for Mithras is offered a crown and must refuse it, saying Mithras is his crown. He calls this the devil imitating God's things.",
+   "establishes": "Christians should wait for the crown God gives. A candidate for Mithras is offered a crown and must refuse it, saying Mithras is his crown; he calls this the devil imitating God's things.",
    "limit": "A Christian opponent's account of another cult's rite."
   }
  ]

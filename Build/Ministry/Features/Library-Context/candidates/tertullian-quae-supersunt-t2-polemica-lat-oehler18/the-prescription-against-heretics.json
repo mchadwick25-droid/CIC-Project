@@ -11,7 +11,7 @@
   141,
   2945
  ],
- "in_brief": "A Latin treatise by Tertullian against heresies as a whole. It argues that heretics have no right to argue from scripture, because the scriptures and the rule of faith belong to the churches descended from the apostles. It is one side of a quarrel.",
+ "in_brief": "A Latin treatise by Tertullian against heresies as a whole, dated by two older scholars to about 200. It argues that heretics have no right to argue from scripture, because it belongs to the heirs of the apostles. It is one side of a quarrel, and its picture of heretics is an opponent's.",
  "claims": [
   {
    "id": "c1",
@@ -39,8 +39,8 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Against Marcion, Book I, says another little book will maintain this argument. Noesselt, as reported, puts the Prescription between that book and Books II to IV; Allix thinks it not yet written then.",
-   "basis": "editor",
+   "statement": "Against Marcion, Book I, promises a book making this argument. Noesselt puts the Prescription after that book, Monceaux after its first edition. Harnack, in 1904, puts it before the whole work.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -53,19 +53,48 @@
      "file": "anf03_tertullian.xml"
     },
     {
-     "line": 22591,
-     "words": "then already written? Dr. Allix thinks not.",
-     "file": "anf03_tertullian.xml"
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17213,
+     "words": "praescriptione novitalis"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14652,
+     "words": "De  praescript.  vor  Adv.  Marc"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Chapter 30 puts Marcion and Valentinus in the Roman church under bishop Eleutherus, and says people who remember them, their own disciples among them, are still living.",
+   "statement": "Monceaux in 1901 dated it about 200. Harnack in 1904 put it between 198 and 202 or 203, partly because he found no trace of Montanist belief in it.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 23093,
+     "words": "qui parut vers 200"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 15385,
+     "words": "zwischen  198  und  202/3  abgefaßt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Chapter 30 sets Marcion and Valentinus mostly in Antoninus's reign, at first believers in the Roman church under bishop Eleutherus. It says people who remember the heretics it describes are still living.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 21334,
+     "words": "in the reign of Antoninus"
+    },
     {
      "line": 21337,
      "words": "episcopate of the blessed Eleutherus",
@@ -79,7 +108,7 @@
    ]
   },
   {
-   "id": "c4",
+   "id": "c5",
    "field": "place",
    "statement": "He was probably writing in Africa: he names the African churches as linked with Rome, and tells a reader near Italy that Rome's authority is at hand \"for us too\".",
    "basis": "inference",
@@ -96,7 +125,7 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c6",
    "field": "audience",
    "statement": "It addresses Christians as brothers and ends by wishing peace and grace to those who read it believing the truth.",
    "basis": "text",
@@ -113,7 +142,7 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c7",
    "field": "occasion",
    "statement": "He writes because people are shocked that heresies flourish and that trusted members, even a bishop or martyr, might go over to them.",
    "basis": "text",
@@ -132,9 +161,9 @@
    ]
   },
   {
-   "id": "c7",
+   "id": "c8",
    "field": "genre",
-   "statement": "It argues against all heresies at once by a praescriptio, which Holmes's edition explains as a legal demurrer: heretics may not appeal to scripture, which is not theirs.",
+   "statement": "It argues against all heresies at once by praescriptio: heretics may not appeal to scripture. Holmes explains this as a legal demurrer; the American editor prefers \"the Rule of Faith asserted against Heresies\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -150,13 +179,18 @@
      "line": 20037,
      "words": "is a legal one,",
      "file": "anf03_tertullian.xml"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 22145,
+     "words": "the Rule of Faith asserted"
     }
    ]
   },
   {
-   "id": "c8",
+   "id": "c9",
    "field": "caution",
-   "statement": "The held Latin scan appears to lack page 31: it jumps from late in chapter 32 to the middle of chapter 33. The held English translation covers the gap.",
+   "statement": "The held Latin scan appears to lack page 31: it jumps from late in chapter 32 to late in chapter 33. The held English translation covers the gap.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -176,20 +210,25 @@
    ]
   },
   {
-   "id": "c9",
+   "id": "c10",
    "field": "relationship",
-   "statement": "He presents this as a general case and says that, God willing, he will answer some heresies one by one later.",
-   "basis": "text",
+   "statement": "Chapter 44 calls this a general case and says that, God willing, he will answer some heresies one by one later. Harnack infers that no such separate work yet existed.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2909,
      "words": "specialiter  qoibusdam  ^respondebimus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14694,
+     "words": "bereits  vor  Abfassung"
     }
    ]
   },
   {
-   "id": "c10",
+   "id": "c11",
    "field": "perspective",
    "statement": "He speaks for the churches that claim descent from the apostles, against Marcion, Valentinus, Apelles and others. The American editor says it was written while Tertullian was still orthodox.",
    "basis": "editor",
@@ -207,7 +246,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c12",
    "field": "caution",
    "statement": "His picture of heretics is an opponent's: he calls their conduct frivolous and worldly, without seriousness or discipline, and their women forward.",
    "basis": "text",
@@ -220,25 +259,6 @@
     {
      "line": 2597,
      "words": "Ipsae  mulieres  haereticae,  quam  procaces"
-    }
-   ]
-  },
-  {
-   "id": "c12",
-   "field": "dependency",
-   "statement": "The argument leans on apostolic writings, among them Paul's saying that there must be heresies and his warning against any other gospel, even from an angel.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 20237,
-     "words": "there must be heresies",
-     "file": "anf03_tertullian.xml"
-    },
-    {
-     "line": 20292,
-     "words": "angel from heaven",
-     "file": "anf03_tertullian.xml"
     }
    ]
   },
@@ -275,7 +295,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Oehler's apparatus reports differing titles in manuscripts and editions, including one speaking of prescriptions against heretics; he adopts De praescriptione haereticorum.",
+   "statement": "Oehler reports differing titles in manuscripts and editions. He also notes that Agobard's manuscript leaves out the text from within chapter 40 to near the end of the work.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -284,9 +304,12 @@
      "words": "habent  DE  PRAESCRIPTIONIBVS  ADVERSUS"
     },
     {
-     "line": 20034,
-     "words": "the first is adopted by Oehler",
-     "file": "anf03_tertullian.xml"
+     "line": 2533,
+     "words": "vocabulum  mioisteria"
+    },
+    {
+     "line": 2914,
+     "words": "liber  Agobardi"
     }
    ]
   },
@@ -311,7 +334,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a year for the Prescription itself: the held English volume's introductions, lines 615-750 and 890-1000, and its note at Against Marcion I.1, line 22591"
+   "looked_in": "an exact year stated by the work itself: chapters 1-7 and 30-44, and the held studies of Harnack (1904) and Monceaux (1901) on its date"
   }
  ],
  "passages": [
@@ -351,8 +374,8 @@
     "C5.S1e",
     "C14.S4"
    ],
-   "establishes": "He sets out the rule: one Creator, his Word born of Mary, crucified, risen, the Spirit sent, judgement. Within it one may inquire freely.",
-   "limit": "His wording of the rule, given in a controversy. He allows questions only where the rule itself is left untouched."
+   "establishes": "He sets out the rule: one Creator, his Word born of Mary, crucified, risen, the Spirit sent, judgement. Within it one may inquire freely, but knowing nothing against the rule is knowing everything.",
+   "limit": "His wording of the rule, given in a controversy. He allows questions only where the rule is left untouched, and says heretics who are still seeking are not Christians."
   },
   {
    "id": "p3",
@@ -373,7 +396,7 @@
     "C6.S4"
    ],
    "establishes": "Scripture debate, he says, wins nothing against those who cut or twist texts; first settle to whom the faith and scriptures belong.",
-   "limit": "A debating position urged on his own side. It shows that opponents argued from scripture, as he reports it."
+   "limit": "A debating position urged on his own side. He grants that opponents argued from scripture and would charge his side with corrupting it; their case is given only in his words."
   },
   {
    "id": "p4",

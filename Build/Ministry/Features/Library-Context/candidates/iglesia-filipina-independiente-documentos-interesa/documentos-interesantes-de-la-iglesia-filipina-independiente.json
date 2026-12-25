@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "iglesia-filipina-independiente-documentos-interesa/documentos-interesantes-de-la-iglesia-filipina-independiente",
+ "file": "iglesia-filipina-independiente_documentos-interesantes-spa_1906.txt",
+ "title": "Interesting documents of the Philippine Independent Church",
+ "row_ids": [
+  "iglesia-filipina-independiente_documentos-interesantes-spa_1906--documentos-interesantes-de-la-iglesia-filipina-independiente"
+ ],
+ "work_lines": [
+  49,
+  1895
+ ],
+ "in_brief": "A Spanish pamphlet of 1906 gathering documents of the Iglesia Filipina Independiente from 1902 to 1905, mostly over Gregorio Aglípay's name. It opens with an admiring life of him, then gives an address, decrees, a rule for parish committees, circulars and two private letters. It speaks for the leadership, and parts of the scan are badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The compiler's address is signed Alejandro Remollino, sub-secretary, who says he asked the Obispo Máximo's leave to offer the collected documents, which that prelate reviewed first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "Máximo, quien, deseoso de la mayor ilustración"
+    },
+    {
+     "line": 204,
+     "words": "ofrecer coleccionados en este opúsculo"
+    },
+    {
+     "line": 210,
+     "words": "Alejandro Bemollino r"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Most of the documents, though not every piece, are signed by Gregorio Aglípay as Obispo Máximo, several with a secretary's countersignature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "f Gregorio Aglípay,"
+    },
+    {
+     "line": 1111,
+     "words": "f Gregorio Aglípay."
+    },
+    {
+     "line": 1645,
+     "words": "A. Remollino."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "An opening life of Aglípay is signed F. B.; a footnote says Remollino asked Felipe Buencamino to write it, so F. B. is evidently Buencamino.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "y Profesor de Derecho, Sr. Felipe Buencamino citar al Emmo."
+    },
+    {
+     "line": 69,
+     "words": "más perfecto posible de los conocimientos"
+    },
+    {
+     "line": 182,
+     "words": "F. B. Manila, I. F."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The life is dated Manila, January 1906. The pieces run from a letter of 1 October 1902 to a circular of 30 October 1905.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Manila, I. F., Enero 1906."
+    },
+    {
+     "line": 260,
+     "words": "Manila, I. F., l.ro de Octubre de 1902."
+    },
+    {
+     "line": 1647,
+     "words": "30 de Octubre de 1905."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The compiler's address reads as dated 1936 in this scan. That conflicts with the life dated January 1906 and is taken here as a scanning misreading.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "1 ro de Enero de 1936"
+    },
+    {
+     "line": 183,
+     "words": "Manila, I. F., Enero 1906."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A pamphlet gathering a life, an address to the faithful, decrees, a rule for parish committees, circular letters to bishops and priests, and two letters to elderly priests.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "biografía de Mgr. Gregorio"
+    },
+    {
+     "line": 276,
+     "words": "Reglamento de los Comités"
+    },
+    {
+     "line": 1694,
+     "words": "Cartas á dos Sacerdotes viejos."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The pieces address or govern different groups in the church: the faithful, parish committees, bishops and priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "Amadísimos Fieles de la"
+    },
+    {
+     "line": 290,
+     "words": "vengo en decretar que los Comités"
+    },
+    {
+     "line": 365,
+     "words": "limos, y Eevdmos. Sres. Obispos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The book speaks for the church's own leadership. The life calls the Roman church a powerful enemy, and the closing note presents the circulars as wise lessons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "luchas habidas contra el poderoso enemigo, la Iglesia"
+    },
+    {
+     "line": 1845,
+     "words": "estas sabias circulares que dan lección"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Figures differ: the 1906 life claims over four million adherents and 20 bishops; Aglípay's September 1905 circular, over three and a half million and 15; a 1915 mission review, an estimated three million once.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "su Fundador, el Obispo Máximo Aglípay, con 20"
+    },
+    {
+     "line": 1544,
+     "words": "de tres millones y medio de Filipinos"
+    },
+    {
+     "file": "international-review-of-missions_v4_1915.txt",
+     "line": 29578,
+     "words": "movement is estimated to have attracted at one time 3,000,000"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The documents are in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Útil será facilitar, dar uniformidad y regir mejor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held file is an unaltered OCR copy of the 1906 printing. Parts are badly damaged, notably stretches of the circular of 24 September 1905.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered"
+    },
+    {
+     "line": 1496,
+     "words": "dient» unida Septos última"
+    },
+    {
+     "line": 1575,
+     "words": "Io rmaci6n del"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The pieces Aglípay and the compiler issue carry Manila datelines where a place is shown. A bishop's letter copied into the circular of 10 February 1905 is dated from San Ildefonso.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Manila, I. F., Enero 1906."
+    },
+    {
+     "line": 345,
+     "words": "Manila 5 de Agosto de 1903."
+    },
+    {
+     "line": 1451,
+     "words": "Manila, I. F., 26 de Mayo de 1905."
+    },
+    {
+     "line": 953,
+     "words": "S. Ildefonso— 7 de Ener"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The compiler says the collection should help priests perform their duties uniformly and make up for lack of time or materials and for forgetfulness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Útil será facilitar, dar uniformidad y regir mejor"
+    },
+    {
+     "line": 195,
+     "words": "como necesario e3 llenar el vacío que haya podido"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The closing note grants that some paragraphs may wound the faithful's piety, and says they were written as an antidote to harmful passions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1831,
+     "words": "Tal vez la piedad de los fieles"
+    },
+    {
+     "line": 1835,
+     "words": "escritos como antídoto que corte los dañosos"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A bibliography printed in 1907 lists this pamphlet among sources for the schism, and says Aglípay's part in the religious question during the revolution still had to be written from documents.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "blair-robertson_philippine-islands-v52_1907.txt",
+     "line": 6555,
+     "words": "Documentos  interesantes  de  la  Iglesia  Filipino"
+    },
+    {
+     "file": "blair-robertson_philippine-islands-v52_1907.txt",
+     "line": 6558,
+     "words": "especially  of  Aglipay's  part  in  it"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "front matter, lines 1-215, and closing note and index, lines 1829-1895"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "file header, lines 1-10, and front matter, lines 11-215"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The church's beginnings as told in Aglípay's life",
+   "ref": "Life of Aglípay",
+   "lines": [
+    49,
+    183
+   ],
+   "anchor": {
+    "line": 114,
+    "words": "diente, pensamiento original de Burgos y Abaya,"
+   },
+   "speaker": "F. B., biographer",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Presents the church as an idea first of Burgos and Abaya, and Aglípay as its founder who followed them as models; reports its size and answers charges against him.",
+   "limit": "An admiring life written for this collection. Its claims about origins and numbers are the writer's own."
+  },
+  {
+   "id": "p2",
+   "label": "Money and oversight for the central office",
+   "ref": "Decree of 10 November 1903",
+   "lines": [
+    410,
+    543
+   ],
+   "anchor": {
+    "line": 450,
+    "words": "Art. l.o Se crearán tres sub-seoretarías"
+   },
+   "speaker": "Gregorio Aglípay, decree countersigned by Isidoro C. Pérez",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Cites heavy costs, including seminaries, poor students and help with lawsuits; creates three sub-secretaries; requires account books, certain fees and a third of income from bishops and priests.",
+   "limit": "An order from the centre. It shows what was required, not what parishes paid."
+  },
+  {
+   "id": "p3",
+   "label": "Warnings about priests' conduct",
+   "ref": "Circular of 4 February 1905",
+   "lines": [
+    750,
+    938
+   ],
+   "anchor": {
+    "line": 836,
+    "words": "Sexto aviso. -Recomiéndase la libertad"
+   },
+   "speaker": "Gregorio Aglípay to bishops and priests",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Lists complaints against priests, including drunkenness, gambling and sexual misconduct; says expulsion is decreed, yet hesitates to punish and asks for proposals on the remedy.",
+   "limit": "Unnamed complaints as the head of the church reports them; the passage does not say how each case ended."
+  },
+  {
+   "id": "p4",
+   "label": "A bishop questions the Obispo Máximo's proposal; talks with Rome",
+   "ref": "Circular of 10 February 1905",
+   "lines": [
+    939,
+    1156
+   ],
+   "anchor": {
+    "line": 1144,
+    "words": "2.a Ésta, que es de la mayoría y sostenida don"
+   },
+   "speaker": "Aglípay, quoting Bishop Pío Romero; then an unsigned summary of replies about Delegate Agius",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Romero argues the constitution already names a substitute and urges Aglípay not to withdraw. In the summary, a majority of replies reject any understanding with the Roman Church.",
+   "limit": "Aglípay answers Romero's objections. The summary follows his signature, names no author, and reports the replies without printing them."
+  },
+  {
+   "id": "p5",
+   "label": "Ordination of priests reserved to the Obispo Máximo",
+   "ref": "Decree of 26 May 1905",
+   "lines": [
+    1428,
+    1458
+   ],
+   "anchor": {
+    "line": 1435,
+    "words": "reserva al Obispado Máximo la facultad de conferir"
+   },
+   "speaker": "Gregorio Aglípay, sanctioning a decision of the High Council of Bishops",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Reserves ordaining priests to the Obispo Máximo, save express exceptions; sends deacons to the Manila seminary; sets suspension, then removal, for disobedient bishops.",
+   "limit": "A disciplinary rule of 1905; it shows nothing about how it was followed."
+  },
+  {
+   "id": "p6",
+   "label": "Report on the visit of Secretary Taft and congressmen",
+   "ref": "Circular of 24 September 1905",
+   "lines": [
+    1459,
+    1645
+   ],
+   "anchor": {
+    "line": 1541,
+    "words": "N. S. sostuve la lucha presentando nuestra Corporación"
+   },
+   "speaker": "Gregorio Aglípay; a note at the end by A. Remollino",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Says he presented the church to American visitors as an organised body, described its doctrine as essentially Christian, and complained of Roman intransigence.",
+   "limit": "His own account of his lobbying. Parts of this scan are unreadable, so the argument about church property can be followed only in outline."
+  },
+  {
+   "id": "p7",
+   "label": "Letters urging two elderly priests to be reconciled",
+   "ref": "Letters of 28 February 1905",
+   "lines": [
+    1694,
+    1825
+   ],
+   "anchor": {
+    "line": 1725,
+    "words": "cirle más de lo que salió de la boca del Divino Maestro"
+   },
+   "speaker": "Gregorio Aglípay to two priests whose names are blanked",
+   "questions": [],
+   "establishes": "Quotes Jesus on reconciliation and forgiveness to one priest, saying the other will make amends, and urges that other to give satisfaction.",
+   "limit": "Apparently two sides of one quarrel. Names are blanked and the facts only hinted at."
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "wulfila-gothic-bible-skeireins-calendar-got-deu-be/the-skeireins-gothic-commentary-on-the-gospel-of-john",
+ "file": "wulfila_gothic-bible-skeireins-calendar-got-deu_bernhardt1884.txt",
+ "title": "The Skeireins: a Gothic commentary on John's Gospel",
+ "row_ids": [
+  "wulfila_gothic-bible-skeireins-calendar-got-deu_bernhardt1884--skeireins"
+ ],
+ "work_lines": [
+  10902,
+  11669
+ ],
+ "in_brief": "Eight separate leaves of a Gothic commentary on John, by an unknown writer of uncertain date. It teaches that Christ offered himself for us without using force to free people, and argues against Sabellius and Marcellus that Father and Son are two, with honour that is similar, not equal.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Bernhardt and Streitberg describe it as an explanation of John's Gospel. The title Skeireins is a modern one, given by Massmann.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10933,
+     "words": "Dir, sogenannte Skoireins aivaggoljons"
+    },
+    {
+     "line": 10937,
+     "words": "Iniiniij th'H JohannrsrcangrUums"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1560,
+     "words": "Eine Erläuterung des Johannesevangeliums, von Maßmann"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "It survives on eight leaves that do not join up, from Bobbio, overwritten with Latin texts; five are in the Ambrosiana and three in the Vatican.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10934,
+     "words": "steht auf acfU nicht xtisammenMngenden blättern"
+    },
+    {
+     "line": 10936,
+     "words": "Im n'nnl drni klostrr xu liobbio an"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1563,
+     "words": "Es sind nur 8 Blätter erhalten, die einer Hs. aus Bobbio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Bernhardt thinks a Goth probably wrote it. Streitberg says the author is unknown; he reports that Dietrich chose Wulfila, without compelling reasons in Streitberg's view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10938,
+     "words": "ist loahrscheinlich von einem Ooteti verfctsstf"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1615,
+     "words": "Wer der Verfasser der Skeireins sei, wissen wir nicht"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1616,
+     "words": "entscheidet sich für Wulfila, ohne zwingende Gründe"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Streitberg says the date cannot be fixed with certainty. Bernhardt's view that the author probably used Cyril, born about 400, would put it in the fifth century or later.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1618,
+     "words": "Die Zeit der Abfassung ist nicht"
+    },
+    {
+     "line": 10940,
+     "words": "di'H Amminiius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Bernhardt says the author used Theodorus (died 355) and probably Ammonius and Cyril. Streitberg cites verbal echoes of all three, but leaves open whether the author used them directly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10939,
+     "words": "drr kirchcnväter Theodorus (starb 355)"
+    },
+    {
+     "line": 10940,
+     "words": "di'H Amminiius"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1606,
+     "words": "die wörtliche Anklänge zeigen, gleichviel ob"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1646,
+     "words": "Zitiert werden Ammonius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer says John the Baptist's words also serve to refute the error of Sabellius and Marcellus, who dared to call Father and Son one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11272,
+     "words": "haifst Sabailliaus jah Markaülaus, paiei ainana anananpidedun"
+    },
+    {
+     "line": 11290,
+     "words": "impiam controversiam Sabellii et Marcelli"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer teaches that \"that all may honour the Son as they honour the Father\" means similar honour, not equal honour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11341,
+     "words": "raina sunu, svasve sverand attan ni ibnon ak galeika sveripa"
+    },
+    {
+     "line": 11361,
+     "words": "non parem sed similem honorem tribuere nos docet"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The writer says \"we all\" ought to honour Father and Son rightly, which suggests that he wrote for fellow believers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11356,
+     "words": "tali ac tam manifesta declaratione"
+    },
+    {
+     "line": 11336,
+     "words": "nu allai veis, at svaleikai"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The commentary is written in Gothic. Bernhardt prints a Latin version below the Gothic on each page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10964,
+     "words": "in gupa usmete gasatjan"
+    },
+    {
+     "line": 10970,
+     "words": "potuisset quidem etiam sine hominis corpore"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Bernhardt's text marks emendations: notes report manuscript readings and supplements proposed by Vollmer and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10991,
+     "words": "VoUnier — fehlt im cod."
+    },
+    {
+     "line": 11302,
+     "words": "Markaillans Vollmer"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Its quotations preserve Gospel verses the main Gothic Bible manuscript lacks, including parts of John before 5:45.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "vorhergehenden bruchstücke sind durch cUate iler"
+    },
+    {
+     "line": 292,
+     "words": "Von den bruchstückm des ML"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Streitberg notes that the surviving commentary stops at John 7:52, and says it is not known whether later chapters were also treated.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1574,
+     "words": "Der Kommentar bricht mit Joh. 7,52 ab"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1576,
+     "words": "bebandelt waren, wissen wir nicht"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Streitberg judges the style awkward and notes small departures from the usage of the Gothic Bible.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1617,
+     "words": "Der Stil ist unbeholfen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The writer says Christ gave himself as a sacrifice for us. He did not use divine force to free people, who should accept the Saviour's teaching by their own will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10912,
+     "words": "gasaljandä sik faur uns hunsl jas saup"
+    },
+    {
+     "line": 10970,
+     "words": "potuisset quidem etiam sine hominis corpore"
+    },
+    {
+     "line": 10982,
+     "words": "hos rursus sua voluntate assentiri salvatoris doctrinae"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The line calling the Son God is hard to read. Bernhardt prints a repaired wording; Streitberg prints another, asking honour for the unbegotten God and acknowledgement that the only-begotten Son is God.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11368,
+     "words": "bauranana Uppström, cod. unlesbar"
+    },
+    {
+     "line": 11371,
+     "words": "cod. gut visandan kunnan"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 34674,
+     "words": "andsaljan sweriba|jah ainabaura sunau"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Kauffmann (1899) sets the commentary's pairing of an unbegotten God with an only-begotten Son who is God beside Latin texts that use the same pair of terms.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+     "line": 17074,
+     "words": "ingenitus et unigenitüs Mai 215"
+    },
+    {
+     "file": "auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+     "line": 17076,
+     "words": "baura sunau gu^ts gu^ loisan anakunnan Skeireins 46"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Bernhardt's note on the Skeireins, lines 10931-10942; Streitberg lines 1560-1620"
+  },
+  {
+   "field": "place",
+   "looked_in": "Bernhardt's note on the Skeireins, lines 10931-10942; Streitberg lines 1560-1620"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Saviour took a human body",
+   "ref": "Skeireins, leaf I",
+   "lines": [
+    10904,
+    11026
+   ],
+   "anchor": {
+    "line": 10970,
+    "words": "potuisset quidem etiam sine hominis corpore"
+   },
+   "speaker": "The unknown Gothic commentator",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Christ gave himself as a sacrifice for us. He took a human body to teach righteousness, and did not use force: those who willingly obeyed the devil should willingly turn to the Saviour.",
+   "limit": "One fragmentary commentator of uncertain date. Our reading leans on the Latin version Bernhardt prints; check the Gothic."
+  },
+  {
+   "id": "p2",
+   "label": "Nicodemus and birth from above by water and Spirit",
+   "ref": "Skeireins, leaf II (John 3:3-5)",
+   "lines": [
+    11004,
+    11088
+   ],
+   "anchor": {
+    "line": 11036,
+    "words": "alteram per lavacrum pati"
+   },
+   "speaker": "The unknown Gothic commentator",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Birth from above is a holy, heavenly second birth through washing. As a person is soul and body, baptism rightly has both visible water and Spirit.",
+   "limit": "A commentator's explanation of John, not a description of a rite. The leaf breaks off."
+  },
+  {
+   "id": "p3",
+   "label": "John's baptism set between the Law and the Gospel",
+   "ref": "Skeireins, leaf III (John 3:23-25)",
+   "lines": [
+    11072,
+    11190
+   ],
+   "anchor": {
+    "line": 11184,
+    "words": "ut sit baptisma lohannis in medio d"
+   },
+   "speaker": "The unknown Gothic commentator",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "John's baptism of repentance stands above the Law's purifications and far below the Gospel's baptism, which adds to forgiveness the gift of the Spirit, so that people become sons of the kingdom.",
+   "limit": "A theological comparison drawn from John's Gospel; it does not describe how a Gothic baptism was done."
+  },
+  {
+   "id": "p4",
+   "label": "Father and Son as two, with similar rather than equal honour",
+   "ref": "Skeireins, end of leaf IV and leaf V (John 3:31-32; 5:21-23)",
+   "lines": [
+    11265,
+    11400
+   ],
+   "anchor": {
+    "line": 11356,
+    "words": "tali ac tam manifesta declaratione"
+   },
+   "speaker": "The unknown Gothic commentator",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "Against Sabellius and Marcellus, the writer distinguishes the persons of Father and Son, calls the Son God and only-begotten, and says the honour owed to him is similar, not equal, to the Father's.",
+   "limit": "One writer's polemic, not a council's or a whole church's definition. The line calling the Son God is hard to read, and editors word it differently."
+  },
+  {
+   "id": "p5",
+   "label": "The feeding of the five thousand and the manna",
+   "ref": "Skeireins, leaf VII (John 6:9-13)",
+   "lines": [
+    11457,
+    11590
+   ],
+   "anchor": {
+    "line": 11585,
+    "words": "quadraginta annis patres eorum"
+   },
+   "speaker": "The unknown Gothic commentator",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The writer says the sign convinced the disciples further, and reminded others that Jesus was the same who had fed their fathers forty years in the desert.",
+   "limit": "A commentator's interpretation of one sign; the leaf begins and ends mid-argument."
+  }
+ ]
+}

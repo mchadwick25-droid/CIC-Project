@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "new-jerusalem-church-minutes-of-the-first-general/minutes-of-a-general-conference-of-the-members-of-the-new-ch",
+ "file": "new-jerusalem-church_minutes-of-the-first-general-conference_hindmarsh1789.txt",
+ "title": "Minutes of the first General Conference of the New Church, London 1789",
+ "row_ids": [
+  "new-jerusalem-church_minutes-of-the-first-general-conference_hindmarsh1789--minutes-of-a-general-conference-of-the-members-of-the-new"
+ ],
+ "work_lines": [
+  13,
+  2426
+ ],
+ "in_brief": "Minutes of a London meeting of readers of Emanuel Swedenborg in April 1789. A circular letter sets out numbered teachings; unanimous resolutions then declare the older churches at their end and urge separate societies. They show what those present resolved, in their own terms.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The minutes record a prayer and opening address, extracts from Swedenborg, a circular letter with numbered propositions, and the resolutions the meeting passed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "When the Preſident had taken his Seat"
+    },
+    {
+     "line": 452,
+     "words": "The following Paſſages extracted from the True"
+    },
+    {
+     "line": 1022,
+     "words": "COPY or 4 CIRCULAR LETTER"
+    },
+    {
+     "line": 1814,
+     "words": "The Conference then proceeded, with a Solemnity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The circular letter, dated 7 December 1788, called the conference to meet in Great East Cheap, London, on Easter Monday, 13 April 1789.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1030,
+     "words": "Dec. 7, 1788"
+    },
+    {
+     "line": 1055,
+     "words": "be held in Great Eaſt Cheap, London"
+    },
+    {
+     "line": 1058,
+     "words": "the 13th Day of April, 1789"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The meeting chose Henry Peckitt of London as president and Robert Beatson of Rotherham as secretary; they sign for the conference with others, two named as from Sweden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2405,
+     "words": "HENRY PECKITT, of London"
+    },
+    {
+     "line": 2406,
+     "words": "ROBERT BEATSON, of Rotherham"
+    },
+    {
+     "line": 2407,
+     "words": "AUGUST NORDENSKIOLD, from Sweden"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The invitation went to all readers of Swedenborg's theological writings who wished to separate from the Old Church and embrace the New Church's doctrines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1044,
+     "words": "Writings of EMANUEL SWEDENBORG"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "London members of the New Jerusalem Church called the meeting to consider how best to establish the New Church as distinct from the Old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1031,
+     "words": "AT a Full Aon of the Members of the New"
+    },
+    {
+     "line": 1038,
+     "words": "of promoting the Fitabliſhment of the New Church"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The meeting speaks as convinced followers: Swedenborg's works explain the Bible's inner sense so wonderfully that, it resolves, nothing short of divine revelation seems adequate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1829,
+     "words": "BORG are perfectly conſiſtent with the Holy Word"
+    },
+    {
+     "line": 1832,
+     "words": "Nothing ſhort of Divine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "By the Old Church the resolutions mean the existing Christian church, both Roman Catholic and Protestant of every denomination, which they declare to be at its end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1886,
+     "words": "Old Church, by which is meant the preſent Chriſtian"
+    },
+    {
+     "line": 1889,
+     "words": "is at this Day arrived at it's full Period"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The meeting says its apparent severity aims chiefly at the Old Church's evils and errors, not at persons, and urges charity toward its simple members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2345,
+     "words": "aguinſt the Evils and Falſes of the Old Church"
+    },
+    {
+     "line": 2347,
+     "words": "Charity ought to be maintained towards"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The propositions are offered as the principal doctrines of the New Church and carry numbered references to Swedenborg's books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1059,
+     "words": "following Propoſitions, containing the principal"
+    },
+    {
+     "line": 1147,
+     "words": "Chriſt. Rel. n. 172, 173"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The extracts read aloud are Swedenborg's own first-person accounts of what he says he saw in the spiritual world; their 'I' is not the conference or its secretary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "The following Paſſages extracted from the True"
+    },
+    {
+     "line": 460,
+     "words": "I ſhall relate the following Particulars"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The minutes are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1814,
+     "words": "The Conference then proceeded, with a Solemnity"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The badly scanned title page shows R. Hindmarsh of Clerkenwell Close as printer, and a list of books he sold follows the minutes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Printed by. R. HIN DPMAR SH."
+    },
+    {
+     "line": 2437,
+     "words": "R. HINDMARSH, Printer to His Royal"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This scan is uncorrected: the title page is garbled and stray marks break many pages, so wording and numbers need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Held in Gurar Eazy Exits Leuben"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Welcome and opening of the conference",
+   "ref": "Opening",
+   "lines": [
+    270,
+    443
+   ],
+   "anchor": {
+    "line": 273,
+    "words": "I am directed by the Members of the New Jeru"
+   },
+   "speaker": "A London member, then the president",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "How the meeting opened: thanks from the London members, election of officers, and the president's plea for humility and harmony in founding a distinct church.",
+   "limit": "Speeches as minuted at one meeting of 1789, by its own organisers."
+  },
+  {
+   "id": "p2",
+   "label": "Opening of the circular letter calling the conference",
+   "ref": "Circular letter, 7 December 1788",
+   "lines": [
+    1022,
+    1105
+   ],
+   "anchor": {
+    "line": 1043,
+    "words": "FERENCE of all the Readers of the Theological"
+   },
+   "speaker": "London members of the New Jerusalem Church",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Who was invited and why: readers of Swedenborg wishing to leave the established churches and form a New Church.",
+   "limit": "An invitation from the London group; it states their aim, not what all readers of Swedenborg thought.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "God, redemption and prayer",
+   "ref": "Propositions I-VI",
+   "lines": [
+    1107,
+    1177
+   ],
+   "anchor": {
+    "line": 1108,
+    "words": "That Jehovah God, the Creator of Heaven and"
+   },
+   "speaker": "Propositions in the circular letter",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "The teaching that God is one Person in whom is a Trinity, that he is Jesus Christ, and that redemption did not consist in the suffering of the cross.",
+   "limit": "Propositions drafted for the meeting, in Swedenborg's terms; descriptions of other churches' belief are these writers'."
+  },
+  {
+   "id": "p4",
+   "label": "Which books are the Word",
+   "ref": "Propositions XI-XII",
+   "lines": [
+    1240,
+    1278
+   ],
+   "anchor": {
+    "line": 1253,
+    "words": "That the Books of the Word axe all thoſe which"
+   },
+   "speaker": "Propositions in the circular letter",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "The list of Old and New Testament books this group counted as the Word, by whether they hold an inner sense.",
+   "limit": "This New Church's own canon rule of 1788-89. A footnote to Resolution XVII calls other books still useful."
+  },
+  {
+   "id": "p5",
+   "label": "Life after death, heaven, hell and devils",
+   "ref": "Propositions XIV-XVI",
+   "lines": [
+    1296,
+    1389
+   ],
+   "anchor": {
+    "line": 1304,
+    "words": "That the State and Condition of Man"
+   },
+   "speaker": "Propositions in the circular letter",
+   "questions": [
+    "C3.S5",
+    "C3.S2",
+    "C13.S1"
+   ],
+   "establishes": "The teaching that a person rises at once after death in a spiritual body, stays for ever in heaven or hell, and that no angel or devil was created as such.",
+   "limit": "Summary statements with references to Swedenborg, not argued from scripture here."
+  },
+  {
+   "id": "p6",
+   "label": "Separation from the Old Church",
+   "ref": "Resolutions XII-XV",
+   "lines": [
+    2008,
+    2075
+   ],
+   "anchor": {
+    "line": 2010,
+    "words": "plete and total Separation from the Old Church"
+   },
+   "speaker": "The conference",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The resolve on complete separation, gradual and by personal conviction, without regard to the older clergy's authority or hopes of preferment.",
+   "limit": "The resolutions of those present in 1789; they state intentions, not what members then did."
+  },
+  {
+   "id": "p7",
+   "label": "Worship, baptism and the Holy Supper",
+   "ref": "Resolutions XXI-XXIII",
+   "lines": [
+    2162,
+    2215
+   ],
+   "anchor": {
+    "line": 2178,
+    "words": "That it is the Opinion of this Conference, that as"
+   },
+   "speaker": "The conference",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Members were urged to be baptised, with their children, even again, and not to take the Supper in the older churches.",
+   "limit": "One founding conference's recommendation; it allows many varieties of outward worship under shared doctrine."
+  },
+  {
+   "id": "p8",
+   "label": "The true religion and the salvation of others",
+   "ref": "Resolutions XXVI-XXIX",
+   "lines": [
+    2283,
+    2353
+   ],
+   "anchor": {
+    "line": 2304,
+    "words": "That it is the Opinion of this Conference, that Men"
+   },
+   "speaker": "The conference",
+   "questions": [
+    "C6.S4",
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "The claim that true Christianity is found only in the New Church, joined with the view that charitable people of every religion are saved after instruction.",
+   "limit": "The conference's own resolutions; the two claims need to be read together."
+  }
+ ]
+}

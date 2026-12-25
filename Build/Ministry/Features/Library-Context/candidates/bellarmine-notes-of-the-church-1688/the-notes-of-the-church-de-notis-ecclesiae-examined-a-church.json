@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "bellarmine-notes-of-the-church-1688/the-notes-of-the-church-de-notis-ecclesiae-examined-a-church",
+ "file": "bellarmine_notes-of-the-church_1688.txt",
+ "title": "The Notes of the Church Examined: Church of England replies to Bellarmine",
+ "row_ids": [
+  "bellarmine_notes-of-the-church_1688--the-notes-of-the-church-de-notis-ecclesiae-examined-a-church-2",
+  "bellarmine_notes-of-the-church_1688--the-notes-of-the-church-de-notis-ecclesiae-examined-a-church"
+ ],
+ "work_lines": [
+  2400,
+  20774
+ ],
+ "in_brief": "A 1687 London series in which Church of England writers, unnamed in the file's own description, examine Cardinal Bellarmine's marks of the true Church one by one. It argues against Rome's claim to be the only true Church. It is not Bellarmine's work. The scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a series of tracts examining Cardinal Bellarmine's marks of the true Church one by one, with his Latin headings quoted. It is not Bellarmine's own book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2656,
+     "words": "particular examina"
+    },
+    {
+     "line": 8849,
+     "words": "Septima Nota Unio membrorum"
+    },
+    {
+     "line": 17553,
+     "words": "Decima tertia Nota eſt Confeſſio Adverſariorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The held file's description lists the authors as unnamed Church of England divines. The tract on the fifth note calls that church's government and succession 'our' own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Unnamed Church of England divines"
+    },
+    {
+     "line": 6930,
+     "words": "All moſt agreeable to the DoQrine and Praftice of the."
+    },
+    {
+     "line": 6931,
+     "words": "Such is our Government and Suc"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The writers answer Bellarmine's treatment of the Church's marks, citing book four of his work on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2656,
+     "words": "of Cardinal Be/larmin's - Notes:"
+    },
+    {
+     "line": 3991,
+     "words": "Bellar. L.iv, c. v;"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The parts carry London imprints and licences dated 1687, such as April 6 for the opening discourse and July 18 for the thirteenth note; one licence reads 1689 in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4006,
+     "words": "av. 5 1689. 70. BATTELYT,"
+    },
+    {
+     "line": 2426,
+     "words": "April 6. 1687."
+    },
+    {
+     "line": 17558,
+     "words": "Jaly 18. 1687, Guil. Needham."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The legible imprints say the parts were printed for Richard Chiswell at the Rose and Crown in St. Paul's Church-Yard, London. The held text is an uncorrected scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2443,
+     "words": "Printed for Rfc, Chiſwell, at the Roſe and Crown"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The opening discourse says Bellarmine's marks aim to prove that the Church of Rome is the only true Church. The series sets out to examine them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2646,
+     "words": "and by ſome Notes and Characters of fuch"
+    },
+    {
+     "line": 2655,
+     "words": "Church of Rome is the only true Church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a Protestant reply in a controversy. Bellarmine's arguments appear as the writers quote and summarise them, in order to be refuted.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2648,
+     "words": "The firſt of theſe is what the Proteſtants in"
+    },
+    {
+     "line": 3991,
+     "words": "Stcunds 'Nota es ANTIQUIT AS."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The discussion is in English, with Bellarmine's headings quoted in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2443,
+     "words": "Printed for Rfc, Chiſwell"
+    },
+    {
+     "line": 8849,
+     "words": "Septima Nota Unio membrorum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The scan is badly damaged: letters, words and whole lines are often garbled. Check any quotation against page images before using it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8849,
+     "words": "Septima Nota Unio membrorum cnnGugitd int cr"
+    },
+    {
+     "line": 20007,
+     "words": "his aft Note Tarn about tocxumine."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "One writer counts fifteen notes offered by the Church of Rome. The last part held here examines temporal felicity, which its writer says Bellarmine narrows to success in war.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4885,
+     "words": "ealily be proved _ them through the fifteen Notes"
+    },
+    {
+     "line": 20007,
+     "words": "Temporal Feliiey"
+    },
+    {
+     "line": 20008,
+     "words": "reſtrains to Succeſs in War"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "The notes examined include the name Catholic, antiquity, number of believers, succession of bishops, unity, holiness of life, miracles, prophecy and the confession of adversaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3227,
+     "words": "Infallible Note of a Catholick"
+    },
+    {
+     "line": 3991,
+     "words": "Stcunds 'Nota es ANTIQUIT AS. Bellar. L."
+    },
+    {
+     "line": 5886,
+     "words": "and Variety of Believers"
+    },
+    {
+     "line": 6817,
+     "words": "The Succeſſion of Biſhops"
+    },
+    {
+     "line": 8845,
+     "words": "The Union of the Members among"
+    },
+    {
+     "line": 13617,
+     "words": "HOLINESS of LIFE"
+    },
+    {
+     "line": 14448,
+     "words": "The GLORY of MIRACLES"
+    },
+    {
+     "line": 16017,
+     "words": "The LIGHT of PROPHECY"
+    },
+    {
+     "line": 17550,
+     "words": "be Confeſſion of Adverſaries"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the title page and opening discourse, lines 2400-2720, and the passages cited; no addressee was legible there"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "front matter and contents, lines 1-2450, and searches for author names; individual writers of the parts were not identified"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What a 'note' of the Church is meant to prove",
+   "ref": "Opening discourse",
+   "lines": [
+    2517,
+    2760
+   ],
+   "anchor": {
+    "line": 2648,
+    "words": "The firſt of theſe is what the Proteſtants in"
+   },
+   "speaker": "An unnamed Church of England writer",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The writer says Protestant marks show what any true church needs, while Bellarmine's marks try to show which single church rules all others.",
+   "limit": "An Anglican account of the difference between the two sides, made to support its own. The scan is damaged; read with care."
+  },
+  {
+   "id": "p2",
+   "label": "The name 'Catholic' as a mark",
+   "ref": "First Note",
+   "lines": [
+    3146,
+    3300
+   ],
+   "anchor": {
+    "line": 3228,
+    "words": "Catholick Faith is that which was deli"
+   },
+   "speaker": "An unnamed Church of England writer",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The writer holds that the name Catholic marked a church only when joined to the Catholic faith, which he grounds in the apostles' writings.",
+   "limit": "A Protestant reading of the Fathers, argued against Rome. It does not stand in for Bellarmine's own case. Damaged scan."
+  },
+  {
+   "id": "p3",
+   "label": "Bishops, succession and the being of a church",
+   "ref": "Fifth Note",
+   "lines": [
+    6878,
+    6998
+   ],
+   "anchor": {
+    "line": 6931,
+    "words": "Such is our Government and Suc"
+   },
+   "speaker": "An unnamed Church of England writer on the succession of bishops",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "The writer accepts ordination by bishops and the Church of England's unbroken succession, yet doubts that lacking bishops unchurches a place.",
+   "limit": "One writer's position in this series; it should not be taken as the whole Church of England's settled teaching."
+  },
+  {
+   "id": "p4",
+   "label": "Unity of members with the head",
+   "ref": "Seventh Note",
+   "lines": [
+    8842,
+    9077
+   ],
+   "anchor": {
+    "line": 8896,
+    "words": "Head with which the Members arc united"
+   },
+   "speaker": "An unnamed Church of England writer, quoting Bellarmine's sense",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The writer says bare unity proves nothing. He takes Bellarmine's unity to mean union with the Pope and belief in what he teaches, and answers that scripture gives the Church one head, Christ.",
+   "limit": "The summary of Bellarmine is his opponent's, and the reading of scripture is one side's. Damaged scan."
+  },
+  {
+   "id": "p5",
+   "label": "Success in war as a mark of the Church",
+   "ref": "Last part, temporal felicity",
+   "lines": [
+    19968,
+    20110
+   ],
+   "anchor": {
+    "line": 20032,
+    "words": "it was with Spiritual Weapons:"
+   },
+   "speaker": "An unnamed Church of England writer",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The writer argues that victory cannot mark the true Church: victorious princes have held many different faiths, and the early church won by holiness and suffering, not worldly triumph.",
+   "limit": "A polemical argument using early history from a seventeenth-century viewpoint, not an account of the early church. Damaged scan."
+  }
+ ]
+}

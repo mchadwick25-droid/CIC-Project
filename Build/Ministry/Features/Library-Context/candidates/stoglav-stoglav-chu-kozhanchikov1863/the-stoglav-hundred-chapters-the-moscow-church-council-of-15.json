@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "stoglav-stoglav-chu-kozhanchikov1863/the-stoglav-hundred-chapters-the-moscow-church-council-of-15",
+ "file": "stoglav_stoglav-chu_kozhanchikov1863.txt",
+ "title": "The Stoglav (Hundred Chapters) of the Moscow church council of 1551 (Kozhanchikov edition, 1863)",
+ "row_ids": [
+  "stoglav_stoglav-chu_kozhanchikov1863--the-stoglav-hundred-chapters-the-moscow-church-council-of",
+  "stoglav_stoglav-chu_kozhanchikov1863--the-stoglav-hundred-chapters-the-moscow-church-council-of-2"
+ ],
+ "work_lines": [
+  889,
+  10207
+ ],
+ "in_brief": "Questions from Tsar Ivan and answers from a Moscow church council under Metropolitan Macarius, on worship, clergy, morals and customs. An 1863 Petersburg edition prints a shorter manuscript version with appended passages. Its own notes dispute some rulings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The text presents questions and answers between Tsar Ivan Vasilievich and Metropolitan Macarius with the whole consecrated council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "быша ся вопросы и отвфты мнози о различныхъ многихъ"
+    },
+    {
+     "line": 832,
+     "words": "преосвященному Макарлю митрополиту Московско"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text dates these questions and answers to 23 February in the year 7059; the edition's preface gives the council's year as 1551.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "Въ лта „зНю' мфеяца Февраля въ Кг день быша"
+    },
+    {
+     "line": 279,
+     "words": "боръ (въ 1551 г.) «во исправлеше церковнаго благочи"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The council met in the royal city of Moscow, in the Tsar's palace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 829,
+     "words": "град МосквЪ въ царскихъ палатахъ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Tsar says that since his father's time customs had wavered or been bent to self-will, laws broken and God's commandments neglected, and asks the hierarchs to deliberate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "сего настоящаго времени. поизшаталося. или въ са"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It takes the form of royal questions and council answers on many church matters; the preface describes its decrees as divided into 100 chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "мфеяца Февраля въ Кг день быша"
+    },
+    {
+     "line": 288,
+     "words": "опредфленя и постановленя, раздфленвыя на 100 главъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Answers often direct rulers to issue commands and bishops to send instructions to priests, so the text is meant to govern clergy and laity.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4949,
+     "words": "разослати къ попамъ свои грамоты съ по"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for the church hierarchy and crown: it records what they judged disorderly and ordered, not how widely the rulings were followed.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1574,
+     "words": "Да. попрося у Бога помощи соборнЪ съ нами. во"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The council text is in Church Slavonic of the Russian form, while the editor's preface and notes are nineteenth-century Russian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Russian recension of Church Slavonic in which the council text is printed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is D. E. Kozhanchikov's edition, printed at the Imperial Academy of Sciences press in St Petersburg in 1863.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "ИЗДАНТЕ Д. Е, Кожанчикова."
+    },
+    {
+     "line": 56,
+     "words": "ВЪ ТИПОГРАФШ ИМПЕРАТОРСКО Й АКАДЕМИИ НАУКЪ."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The preface says the edition prints a rare shorter recension from one manuscript, adding chief omitted passages from a fuller Novgorod copy written in 1556.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "памятнякъ по краткому списку; но, чтобы соблюсти"
+    },
+    {
+     "line": 218,
+     "words": "лотову п писана въ Новгородё въ 1556 году со вефми"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The preface leaves open whether this is the council's genuine act or was later altered to suit the schism, calling the latter not without foundation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "линный актъ собора или измфненъ впослфдетви, сооб"
+    },
+    {
+     "line": 307,
+     "words": "предположене не лишено основательноети уже и пото"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The edition's notes argue that the rulings for crossing with two fingers and the double alleluia are later insertions, although the text states both as rules.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3693,
+     "words": "Очевидно это вставка,"
+    },
+    {
+     "line": 5241,
+     "words": "надя, очевидно признававшихъ трегубое Аллилу1я. Очевидно,"
+    },
+    {
+     "line": 3628,
+     "words": "иже кто незнаменается двема, персты. яко"
+    },
+    {
+     "line": 5203,
+     "words": "православнымъ христяномъ говорити двоегубое ал"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The footnotes argue against Old Believer positions, for instance on beards and the sign of the cross. They are the editors' voice, not the council's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4265,
+     "words": "О стрижевй брадъ даже не было предложено вопроса"
+    },
+    {
+     "line": 3699,
+     "words": "Основательное опровершен"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan text garbles letters and chapter numbers, so cite by wording and line, and check quotations against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the chapter numerals in the headings are garbled"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The text says the council draws on apostolic and patristic canons and earlier rulings, including writing by Joseph of Volokolamsk on widowed priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "По прежняго уложеннаго собора. по поученю и"
+    },
+    {
+     "line": 882,
+     "words": "игумена Тосиха Волоцкаго. бывшаго на томъ преж"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Tsar asks the council to reform",
+   "ref": "The Tsar's address to the council",
+   "lines": [
+    1535,
+    1608
+   ],
+   "anchor": {
+    "line": 1590,
+    "words": "сего настоящаго времени. поизшаталося. или въ са"
+   },
+   "speaker": "Tsar Ivan, as the text reports him",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The Tsar recalls earlier reconciliations, the revised law code and new charters, then asks the hierarchs to counsel, judge by canons and correct what had gone wrong.",
+   "limit": "The ruler's speech as recorded in the council book; it states his aims, not the outcome."
+  },
+  {
+   "id": "p2",
+   "label": "Two fingers for the sign of the cross",
+   "ref": "Chapter on the sign of the cross",
+   "lines": [
+    3587,
+    3663
+   ],
+   "anchor": {
+    "line": 3623,
+    "words": "проклятъ. Свят отцы рекоша о крестномъ знаме"
+   },
+   "speaker": "The council, as printed",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "It orders the sign of the cross with two fingers, on forehead, chest and shoulders, and curses those who sign otherwise or refuse to venerate icons.",
+   "limit": "The edition's footnote argues this is an insertion; treat the authenticity as disputed."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism by immersion in church",
+   "ref": "Ruling on infant baptism",
+   "lines": [
+    3044,
+    3065
+   ],
+   "anchor": {
+    "line": 3050,
+    "words": "А дфти бы крестили въ церквахъ по уставу. и по"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Children are to be baptised in churches by three immersions, not by pouring water, then anointed and clothed, with one godfather or godmother.",
+   "limit": "What the council ordered; it shows that pouring was to be stopped, not how common it was."
+  },
+  {
+   "id": "p4",
+   "label": "Schools for reading in every town",
+   "ref": "Question and ruling on clergy education",
+   "lines": [
+    3281,
+    3375
+   ],
+   "anchor": {
+    "line": 3287,
+    "words": "а грамот$ мало ум$ютъ. и святите"
+   },
+   "speaker": "The Tsar's question and the council's answer",
+   "questions": [
+    "C12.S3",
+    "C8.S7"
+   ],
+   "establishes": "Ordinands who read poorly say no one can teach them; the council orders clergy in Moscow and all towns to run schools in their homes.",
+   "limit": "An order for schools in clergy houses; it does not show how many opened."
+  },
+  {
+   "id": "p5",
+   "label": "Popular festivals and graveside lament",
+   "ref": "Questions on Trinity Saturday and midsummer",
+   "lines": [
+    4905,
+    4975
+   ],
+   "anchor": {
+    "line": 4913,
+    "words": "Въ троицкую суботу. по селомъ и по погостомъ"
+   },
+   "speaker": "The Tsar's questions and the council's answers",
+   "questions": [
+    "C12.S5",
+    "C13.S6"
+   ],
+   "establishes": "Wailing at graves turns to minstrels' games, and midsummer and Christmas-eve night revels are reported; the council orders priests to forbid them.",
+   "limit": "A hostile description of custom by those reforming it, not the villagers' own account."
+  },
+  {
+   "id": "p6",
+   "label": "How icon painters should live and work",
+   "ref": "Ruling on painters",
+   "lines": [
+    5276,
+    5400
+   ],
+   "anchor": {
+    "line": 5286,
+    "words": "иже отъ вЁка Богови угодившихъ. Подобаетъ бо бы"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "Painters are to be humble, sober and chaste, follow good old models, confess often, and be honoured above ordinary people; careless or unworthy ones are barred.",
+   "limit": "A rule for the craft as the council wished it, not a report of painters' actual conduct."
+  },
+  {
+   "id": "p7",
+   "label": "Ransom of captives and almshouses",
+   "ref": "Rulings on captives and the sick poor",
+   "lines": [
+    7501,
+    7579
+   ],
+   "anchor": {
+    "line": 7504,
+    "words": "Которыхъ откупятъ царевы послы въ ордахъ. и"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Captives are to be ransomed from the royal treasury, the cost spread over the land, and almshouses set up in towns for lepers and the infirm.",
+   "limit": "A decree and plan; the text does not report its carrying out."
+  }
+ ]
+}

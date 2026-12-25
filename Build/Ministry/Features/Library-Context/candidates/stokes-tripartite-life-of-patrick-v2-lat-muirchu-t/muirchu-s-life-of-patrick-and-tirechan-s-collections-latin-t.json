@@ -10,12 +10,12 @@
   225,
   5934
  ],
- "in_brief": "Stokes's 1887 text of Muirchu's Life of Patrick, Tirechan's Collections on Patrick's churches, and the Book of the Angel, which claims wide authority for Armagh. These are later accounts and claims, not Patrick's own words.",
+ "in_brief": "Stokes's 1887 text of Muirchu's Life of Patrick, Tirechan's Collections on Patrick's churches, and the Book of the Angel, which claims wide authority for Armagh. These are later accounts and claims about Patrick, though three short sayings are printed under his name.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Stokes heads these pages as notes by Muirchu maccu Machtheni. A note in White's English says Muirchu drew up the first book's particulars under the direction of Aedh, bishop of Slebte.",
+   "statement": "Stokes heads the first pages as notes by Muirchu maccu Machtheni. A note White prints at the end of Book I says Muirchu drew it up under the direction of Aedh, bishop of Slebte.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -50,9 +50,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "White (1920) dates Muirchu's first book, at least, before 699, when Bishop Aedh, its dedicatee, died. Duchesne gives that bishop's death as 698.",
+   "statement": "White (1920) dates Muirchu's first book, at least, before 699, when its dedicatee Bishop Aedh died; Duchesne gives 698. White reports Bury's date of 664 to 668 for Tirechan.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
@@ -68,32 +68,37 @@
      "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
      "line": 22837,
      "words": "mourut en 698"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3598,
+     "words": "Memoranda of Bishop Tirechan, dated by Prof. Bury"
     }
    ]
   },
   {
    "id": "c4",
-   "field": "date",
-   "statement": "White reports Bury's date of 664 to 668 for Tirechan. Another of White's introductions says it was written not earlier than 664, possibly about 670.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "field": "caution",
+   "statement": "In his preface, as White translates it, Muirchu warns that earlier writers never reached one sure track of history, and that his own authorities are uncertain.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
-     "line": 3598,
-     "words": "Memoranda of Bishop Tirechan, dated by Prof. Bury"
+     "line": 3798,
+     "words": "and because of conflicting opinions, and the very many"
     },
     {
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
-     "line": 1389,
-     "words": "This was written not earlier than a.d. 664"
+     "line": 3810,
+     "words": "my authorities are"
     }
    ]
   },
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "White reads Tirechan's purpose as a formal record of the See of Armagh's sphere of authority against the rival claims of other religious centres.",
+   "statement": "White reads Tirechan's purpose as recording Armagh's sphere of authority against rival religious centres. He thinks Muirchu's Life was probably a literary tribute from Leinster to Armagh.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -106,30 +111,18 @@
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
      "line": 1404,
      "words": "sphere of authority of the See of Armagh"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3776,
+     "words": "was inspired by a desire to offer a literary tribute from"
     }
    ]
   },
   {
    "id": "c6",
-   "field": "perspective",
-   "statement": "Tirechan writes for Patrick's side: he complains that some hate Patrick's jurisdiction because they have taken what was his, and fear Patrick's heir could reclaim almost the whole island.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 3012,
-     "words": "paruchiani2 Patricii quia substraxerunt ab eo"
-    },
-    {
-     "line": 3014,
-     "words": "potest pene totam insolam sibi"
-    }
-   ]
-  },
-  {
-   "id": "c7",
    "field": "audience",
-   "statement": "White says Tirechan wrote primarily for the men of Meath. At the turn to his second book, Tirechan tells readers that what he has written happened in their regions.",
+   "statement": "White says Tirechan wrote primarily for the men of Meath. At the turn to his second book, Tirechan tells readers that all but a few of these things happened in their regions.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -145,11 +138,11 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c7",
    "field": "perspective",
-   "statement": "The Book of the Angel presents an angel giving Patrick all the Irish peoples as his jurisdiction, with Armagh as his city. It speaks for Armagh's claims.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "In the Book of the Angel an angel gives Patrick all the Irish peoples as his jurisdiction, with Armagh as his city. White calls it an imaginative work supporting Armagh's claims.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 5699,
@@ -158,6 +151,30 @@
     {
      "line": 5791,
      "words": "Ista quippe ciuitas summa et libera a Deo"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1548,
+     "words": "an imaginative work in support of the claims"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Warren (1895) calls the Book of the Angel an early ninth-century forgery, made to promote the claims of Armagh and of Rome.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "antiphonary-of-bangor-pt2-lat_warren1895.txt",
+     "line": 10355,
+     "words": "In the 'Liber Angueli"
+    },
+    {
+     "file": "antiphonary-of-bangor-pt2-lat_warren1895.txt",
+     "line": 10356,
+     "words": "early ninth century forgery to promote the primatial"
     }
    ]
   },
@@ -188,10 +205,15 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "White says the Book of Armagh, Muirchu's chief witness, has lost a leaf, and that its text never held chapters 27 to 29; some chapters survive only in a Brussels manuscript.",
+   "statement": "White says the Book of Armagh has lost Muirchu's first leaf and never held Book I, chapters 27 to 29. For those, and chapters 1 to 6, a Brussels manuscript is the only authority.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3620,
+     "words": "Folio i of A, however, has been"
+    },
     {
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
      "line": 3721,
@@ -211,7 +233,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Duchesne (1910) credits Tirechan with nothing beyond page 331, line 9. Stokes thinks a later section of additions, printed down to page 336, was gathered by the scribe Ferdomnach.",
+   "statement": "Duchesne (1910) credits Tirechan with nothing beyond page 331, line 9, and says both his and Muirchu's texts were already retouched by 807. Stokes thinks the scribe Ferdomnach gathered the later additions.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -219,6 +241,11 @@
      "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
      "line": 22844,
      "words": "compte de Tirechan je ne saurais mettre"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22843,
+     "words": "subi  quelques  retouches"
     },
     {
      "line": 4529,
@@ -233,7 +260,7 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The works are mainly Latin. A closing note says some things were set down imperfectly in Irish, not for lack of Latin, and mentions the mass of Irish names.",
+   "statement": "The works are mainly Latin. A note closing the added pieces after Tirechan says they were set down imperfectly in Irish, not for lack of Latin, and mentions the mass of Irish names.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -250,7 +277,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is Whitley Stokes's edition of 1887 in the Rolls Series. Duchesne says it reproduces the Patrick dossier as the Book of Armagh, a manuscript made in 807, contains it.",
+   "statement": "This is Whitley Stokes's edition of 1887 in the Rolls Series. Duchesne says it reproduces the Patrick dossier of the Book of Armagh, which he dates 807; White dates that manuscript between 807 and 846.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -267,6 +294,11 @@
     {
      "line": 5,
      "words": "London, printed for H. M. Stationery Office"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3609,
+     "words": "this MS. is between a.d. 807 and a.d. 846"
     }
    ]
   },
@@ -292,7 +324,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Stokes says two of Tirechan's pages are so rubbed and faded in the manuscript that an earlier editor omitted them; words in parentheses are now illegible.",
+   "statement": "Stokes says two of Tirechan's pages are rubbed and faded, and puts now illegible words in parentheses. The scan is also raw OCR with footnotes run into the text; check quotations against page images.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -303,41 +335,47 @@
     {
      "line": 3352,
      "words": "so rubbed and faded"
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
     }
    ]
   },
   {
    "id": "c16",
-   "field": "caution",
-   "statement": "The scan is raw OCR and often damages the Latin, with margin words and footnotes run into the text, so check quotations against page images.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "field": "uncertainty",
+   "statement": "Three 'Sayings of Patrick' stand between Muirchu and Tirechan. White says the second quotes Patrick's Letter, and hears Patrick in the first part of the third, leaving its second part to experts.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 13,
-     "words": "Raw, uncorrected djvu OCR"
+     "line": 2145,
+     "words": "DICTA PATRICK"
     },
     {
-     "line": 2255,
-     "words": "boribus desudabam"
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3560,
+     "words": "written three disjointed sentences with the title"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 980,
+     "words": "genuineness of the second part of the Saying"
     }
    ]
   }
  ],
  "gaps": [
   {
-   "field": "date",
-   "looked_in": "For the Book of the Angel: its text, lines 5660-5929, and searches of White 1920 and White 1918 for its title; nothing found dating it."
-  },
-  {
    "field": "authorship",
-   "looked_in": "For the Book of the Angel: its text, lines 5660-5929, and searches of White 1920 and White 1918 for its title; no writer found."
+   "looked_in": "For the Book of the Angel's writer: its text, lines 5660-5929; White 1920, lines 1535-1555; Warren's 1895 notes to the Antiphonary of Bangor, lines 10345-10375."
   }
  ],
  "passages": [
   {
    "id": "p1",
-   "label": "The paschal fire and the clash at Tara",
+   "label": "The Easter fire and the clash with the king of Tara",
    "ref": "Muirchu, Book I (Stokes pp. 277-282)",
    "lines": [
     541,
@@ -353,7 +391,7 @@
     "C13.S6",
     "C11.S2"
    ],
-   "establishes": "Muirchu tells how Patrick lit the Easter fire before the king's festival fire; in the clash a magician is killed at Patrick's prayer, the king's force is scattered and he kneels in pretence.",
+   "establishes": "Patrick lights the Easter fire before the king's festival fire at Tara. The king rides out; a magician dies at Patrick's prayer, the king's force is scattered, and the king kneels in pretence.",
    "limit": "A later miracle story cast in biblical terms. It shows how a seventh-century Irish writer pictured Patrick against royal and magical power, not what happened."
   },
   {
@@ -371,9 +409,10 @@
    "speaker": "Narrator, with speeches of Daire and Patrick",
    "questions": [
     "C10.S6",
-    "C13.S3"
+    "C13.S3",
+    "C13.S5"
    ],
-   "establishes": "Daire refuses Patrick the high ground and gives a lower site. His horse dies and revives, he gives a bronze vessel, and at last grants the height that became Armagh.",
+   "establishes": "Daire refuses Patrick the high ground and gives a lower site. His horse dies and he falls ill; water Patrick blessed restores both. He later gives a bronze vessel and the height that became Armagh.",
    "limit": "A foundation story about Armagh's own site, told long after the events. It is not a record of any grant."
   },
   {
@@ -454,7 +493,7 @@
     "C4.S5"
    ],
    "establishes": "At a well the daughters question Patrick about God. He answers, they assent point by point, are baptised, receive the eucharist so as to see Christ, and die.",
-   "limit": "A story, printed from a rubbed and partly illegible page. It shows how Tirechan imagined catechesis, not a transcript of any baptism."
+   "limit": "A story told long after Patrick. It shows how Tirechan imagined the teaching of converts, not a transcript of any baptism. The ending, on the mourning and burial, comes from a rubbed, partly illegible page."
   },
   {
    "id": "p7",

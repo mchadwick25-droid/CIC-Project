@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "bernardino-of-siena-sermons-orlandi-robins1920/saint-bernardine-of-siena-sermons-selected-from-the-italian",
+ "file": "bernardino-of-siena_sermons_orlandi-robins1920.txt",
+ "title": "Saint Bernardine of Siena: selected sermons in English",
+ "row_ids": [
+  "bernardino-of-siena_sermons_orlandi-robins1920--saint-bernardine-of-siena-sermons-selected-from-the-italian"
+ ],
+ "work_lines": [
+  124,
+  12883
+ ],
+ "in_brief": "An English selection from the popular sermons of the friar Bernardine of Siena, edited by Nazareno Orlandi and translated by Helen Josephine Robins. It covers preaching, party factions, marriage, business and alms. Some material is left out. The preacher urges harsh action against accused witches and against Jewish lending.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermons are Bernardine's. Don Nazareno Orlandi selected and edited them, and Helen Josephine Robins translated them into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "SAINT BEANARDINE OF SIENA"
+    },
+    {
+     "line": 129,
+     "words": "Translated by HELEN JOSEPHINE ROBINS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor's preface says many of the sermons survive through Benedetto, a cloth shearer, who took them down on wax tablets as he listened and then wrote them out on parchment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "through a shearer of cjoth, Banedetto of Master"
+    },
+    {
+     "line": 251,
+     "words": "the sermons he took them down with a style"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "These sermons come from Bernardine's Siena preaching of August and September 1427. The preface describes that course, a note dates them three months before January 1428, and one matches Banchi's Italian edition.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "1880 by Cav. Luciano Bianchi of the forty-five sermons"
+    },
+    {
+     "line": 10264,
+     "words": "January, 1428, that is, three months after these sermons"
+    },
+    {
+     "line": 8814,
+     "words": "others one who told and confessed, without being put to"
+    },
+    {
+     "line": 5543,
+     "words": "martorio,  che  aveva  ucisi  da  xxx  fanciulli",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v3-ita_banchi.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He speaks to a mixed city crowd in Siena, turning often to women, old people, rulers and officials, whom he addresses directly.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8922,
+     "words": "5. — O men, may God bless you, and to you women,"
+    },
+    {
+     "line": 8927,
+     "words": "old and young, men and women, my brothers"
+    },
+    {
+     "line": 12849,
+     "words": "I thank the magnanimous Rulers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are popular open-air sermons with stories and fables. The editor says they also carry dry scholastic divisions, and he chose passages of moral value to his own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "because of dry scholastic disquisitions and involved"
+    },
+    {
+     "line": 296,
+     "words": "Sermons is therefore obvious. Selections have been"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The preacher is a friar who holds that anyone able to attend only one should hear the sermon rather than Mass. He tells hearers that the Holy Ghost speaks through him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "rather lose Mass and hear the preaching"
+    },
+    {
+     "line": 12827,
+     "words": "is not I who speak to you, when I preach"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "A note says many recommendations like one on women's chastity are in the sermons but are not published here, out of regard for certain readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7026,
+     "words": "which out of regard for certain readers, we do not publish"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English also shortens the text in at least one place. After the ointment story, Banchi's Italian argues at length that the devil deceives the accused women; here the English goes straight to the burning.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5593,
+     "words": "Dicono  che  il  diavolo  può  ingaunare  queste  femine",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v3-ita_banchi.txt"
+    },
+    {
+     "line": 8861,
+     "words": "they did. At length she was condemned to be burned at"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The editor says Bernardine preached in the Sienese speech of his century. This volume gives it in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 288,
+     "words": "golden Sienese idiom of that classic century"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He urges hearers to accuse every witch and sorcerer to the Inquisitor, and reports women burned at Rome after he preached there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8877,
+     "words": "confines without the walls, accuse her, every witch, every"
+    },
+    {
+     "line": 8861,
+     "words": "they did. At length she was condemned to be burned at"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "He preaches against letting any Jew lend at interest in Siena and warns that those who vote for it are excommunicated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9154,
+     "words": "If you have participa"
+    },
+    {
+     "line": 9159,
+     "words": "thee know what will come of suffering a Jew to remain in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The last sermon says he expects to leave the next day, asks for prayers and gives a blessing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12854,
+     "words": "I think that I must go away to-morrow"
+    },
+    {
+     "line": 12877,
+     "words": "And so having given his blessing he said"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is uncorrected scanning: page margin notes and footnotes break into sentences. The footnotes are later editorial matter, not Bernardine's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8736,
+     "words": "recourse _to the"
+    },
+    {
+     "line": 5471,
+     "words": "Milanesi here points ont that most severe laws"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The contents list shows sermons on everyday matters, among them preaching, party factions, husbands and wives, business and alms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12894,
+     "words": "Treats of the preacher and the listener"
+    },
+    {
+     "line": 12904,
+     "words": "Of divisions and factional feelings"
+    },
+    {
+     "line": 12916,
+     "words": "How the husband should love his wife"
+    },
+    {
+     "line": 12966,
+     "words": "How business ought to be carried on"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title page and end matter for the year this translation was printed; the file header takes 1920 from the host record only"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why preaching matters more than Mass",
+   "ref": "Ch. II",
+   "lines": [
+    526,
+    578
+   ],
+   "anchor": {
+    "line": 550,
+    "words": "rather lose Mass and hear the preaching"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "His case that faith, knowledge of sin, hell and heaven come through preaching, and that one who can attend only Mass or sermon should choose the sermon.",
+   "limit": "One preacher defending his own office to his hearers. It is not a statement of church law beyond what he says the Church ordered."
+  },
+  {
+   "id": "p2",
+   "label": "Guelf and Ghibelline",
+   "ref": "Ch. VIII",
+   "lines": [
+    2162,
+    2311
+   ],
+   "anchor": {
+    "line": 2162,
+    "words": "This morning I wish to speak of the discord"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He calls the division of Guelf and Ghibelline the devil's invention, and says he believes a man killed for refusing to take a side would be saved.",
+   "limit": "Aimed at party strife in Italian towns as he saw it. It is not a general teaching on Christians and politics."
+  },
+  {
+   "id": "p3",
+   "label": "Choosing a wife and a husband",
+   "ref": "Ch. XIV",
+   "lines": [
+    4003,
+    4221
+   ],
+   "anchor": {
+    "line": 4183,
+    "words": "I will hold with the women"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "He warns against marrying for dowry, asks men to be what they want a wife to be, and argues that woman's flesh is cleaner than man's.",
+   "limit": "One preacher's marriage advice. His praise of women ends in a joke that woman, made of bone, is the noisier."
+  },
+  {
+   "id": "p4",
+   "label": "Charms, witches and burning",
+   "ref": "Ch. XXVI",
+   "lines": [
+    8687,
+    8920
+   ],
+   "anchor": {
+    "line": 8814,
+    "words": "others one who told and confessed, without being put to"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He condemns charms and divination, tells of accusations at Rome and two women burned, and orders hearers to report witches to the Inquisitor.",
+   "limit": "His own account, given to rouse action; the confession of child killing cannot be taken as fact from this. The English leaves out part of the Italian."
+  },
+  {
+   "id": "p5",
+   "label": "Against Jewish lending",
+   "ref": "Ch. XXVI",
+   "lines": [
+    9151,
+    9280
+   ],
+   "anchor": {
+    "line": 9159,
+    "words": "thee know what will come of suffering a Jew to remain in"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C11.S1",
+    "C10.S5"
+   ],
+   "establishes": "He calls lending at interest theft, tells citizens never to consent to it by Jew or Christian, and tells confessors not to absolve lenders who will not make what repayment they can.",
+   "limit": "Hostile preaching against Jewish presence in the city, though he says he speaks without hate. It shows what he urged, not how Siena's Jews lived or lent.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Almsgiving and judgment",
+   "ref": "Ch. XXIX",
+   "lines": [
+    10774,
+    11065
+   ],
+   "anchor": {
+    "line": 10866,
+    "words": "command that thou shouldst give"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "He warns the rich, says God asks only what each can give, down to a part of a loaf or a visit, and condemns giving for show.",
+   "limit": "Exhortation, with threats and a miracle story. The margin notes and page heads interrupt the scanned text."
+  },
+  {
+   "id": "p7",
+   "label": "Returning after sin",
+   "ref": "Ch. XXXII",
+   "lines": [
+    12338,
+    12537
+   ],
+   "anchor": {
+    "line": 12362,
+    "words": "mouth of the sack"
+   },
+   "speaker": "Bernardine",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "In his farewell sermon he lists gains for a sinner who turns back. The first three are prudence, humility with obedience, and compassion; he points to Peter, who denied Christ.",
+   "limit": "The opening of a longer sermon; a fourth gain, fervour, follows just after. It gives the gains as he reckons them."
+  },
+  {
+   "id": "p8",
+   "label": "The preacher's farewell",
+   "ref": "Ch. XXXII",
+   "lines": [
+    12817,
+    12879
+   ],
+   "anchor": {
+    "line": 12854,
+    "words": "I think that I must go away to-morrow"
+   },
+   "speaker": "Bernardine",
+   "questions": [],
+   "establishes": "He says the Holy Ghost speaks through his preaching, warns against anyone who teaches the contrary, and asks Siena to pray for him daily.",
+   "limit": "His closing claim about his own preaching, as written down by a listener.",
+   "read_with": "p7"
+  }
+ ]
+}

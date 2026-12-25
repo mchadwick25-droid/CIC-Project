@@ -1,0 +1,364 @@
+{
+ "schema_version": 1,
+ "work_key": "innocent-xii-cum-alias-with-fenelon-mandement-lat/f-nelon-mandement-of-submission-and-letter-to-innocent-xii-1",
+ "file": "innocent-xii_cum-alias-with-fenelon-mandement-lat-fra_1699.txt",
+ "title": "Fénelon's submission: his Mandement and letter to Pope Innocent XII (1699)",
+ "row_ids": [
+  "innocent-xii_cum-alias-with-fenelon-mandement-lat-fra_1699--fenelon-mandement-of-submission-and-letter-to-innocent-xii"
+ ],
+ "work_lines": [
+  788,
+  1392
+ ],
+ "in_brief": "Fénelon, Archbishop of Cambrai, accepts Rome's condemnation of his book, Explication des Maximes des Saints. His order to his clergy condemns it without restriction and forbids reading it; his letter to the Pope promises this. A fellow bishop questioned whether the submission was inward, and Fénelon insisted it was.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Mandement is headed as that of François de Salignac de La Mothe-Fénelon, Archbishop and Duke of Cambrai, and the letter to the Pope as his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 788,
+     "words": "MANDEMENT DE MESSIRE FRANÇOIS"
+    },
+    {
+     "line": 1259,
+     "words": "DE MONSEIGNEUR L* A RC HEVEQ.UE Duc de Cambray"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading says the Mandement was given at Cambrai on 9 April 1699.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 803,
+     "words": "Donné à Cambray le 9. Avril 1699."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The Pope had condemned Fénelon's book, Explication des Maximes des Saints, with 23 propositions taken from it, by a brief of 12 March.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 914,
+     "words": "Enfin N. S. P, le Pape a condamné ce livre"
+    },
+    {
+     "line": 916,
+     "words": "par un Brefdatté du 12. de Mars"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Mandement is addressed to the secular and regular clergy of his diocese; the letter is addressed to Pope Innocent XII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 894,
+     "words": "Au Clergé Séculier & Régulier dé"
+    },
+    {
+     "line": 1265,
+     "words": "A U P A P E INNOCENT XII."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Fénelon adheres to the brief and condemns both the book and the 23 propositions, simply, absolutely and with no shadow of restriction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 978,
+     "words": "Nous adhérons à ce Bref"
+    },
+    {
+     "line": 980,
+     "words": "fans ombre de reltri&ion. Ainfi nous condamnons"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The Mandement is a bishop's order to his diocese: it forbids all the faithful there to read or keep the book, under pain of excommunication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 985,
+     "words": "faqs aucune reftriétion. De plus nous défendons"
+    },
+    {
+     "line": 986,
+     "words": "fous peine d'excommunication à tous les fidcilfcs"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "To the Pope he writes that he speaks of the judgment with pain, but that his submission is greater, and he will not speak of his innocence or his explanations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1284,
+     "words": "vec douleur ; mais ma douleur quelque grande"
+    },
+    {
+     "line": 1287,
+     "words": "ftion de parler ni de nlon innocence"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The letter says the Mandement is ready and that he will publish it as soon as he has the King's permission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1355,
+     "words": "Je fuis refolu ,"
+    },
+    {
+     "line": 1357,
+     "words": "fi tôt que j'en aurai reçu du Roi la permiflion."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "An extract of a letter from Fénelon to the Bishop of Arras says his superior's decision has unburdened his conscience, and that he has only to submit and be silent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1133,
+     "words": "D'une Lettre 3e Mgr. l'Archevêque de Cambray à Mgr. i'Evêquc d'Arras."
+    },
+    {
+     "line": 1146,
+     "words": "Mon Supérieur en décidant a déchargé ma"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The dossier prints both the Mandement and the letter to the Pope in Latin and in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "ILLUSTRISSIMI AG REV ERENDISSIMI"
+    },
+    {
+     "line": 903,
+     "words": "Nous nous devons à vous fans referve"
+    },
+    {
+     "line": 1232,
+     "words": "SaNCTISSIME PATER"
+    },
+    {
+     "line": 1276,
+     "words": "Très-saint pere"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held copy is a 1699 printing of the condemnation papers. The title page names Paris and sale at Brussels by de Leener. It reprints a censor's judgment from a Louvain edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "TSfU vend A BRUXELLES,"
+    },
+    {
+     "line": 67,
+     "words": "Libraire fur le Marché au Bois. 1699."
+    },
+    {
+     "line": 1092,
+     "words": "Qui eji dans l'Edition de Louvain."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A censor's note from the Louvain edition, signed M. Steyaert, recommends reprinting the Mandement as an admirable example of humility.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1109,
+     "words": "peut rimprimer avec grand fruit ce Mandement"
+    },
+    {
+     "line": 1117,
+     "words": "M. S T £ Y A E R T Doien de S. Pierre"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In the same dossier, the minutes of the Reims provincial assembly record that the Mandement was read there and that the assembly was much edified by his submission.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3008,
+     "words": "M. l’Archevêque de Cambray s’eft fournis au jugement"
+    },
+    {
+     "line": 3013,
+     "words": "dement ayant été faite par l’ordre de la compagnie"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "In the same dossier, at Cambrai's provincial assembly, the Bishop of Saint-Omer said the Mandement's words seemed to show outward respect, not inward submission. Fénelon answered that they plainly meant inward judgment.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4149,
+     "words": "operer qu’une"
+    },
+    {
+     "line": 4217,
+     "words": "Que fon Mandement fignifie clairement"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "At that assembly Fénelon said he could not admit ever believing the errors charged to him, but gave up his own judgment to conform to the Pope's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4263,
+     "words": "Il a ajouté qu’il ne pouvoit avouer"
+    },
+    {
+     "line": 4268,
+     "words": "mais qu’il renonçoit à fon jugement"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is badly garbled in places, above all in the Latin, so wording should be checked against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 961,
+     "words": "limitera fui fie pofiti nu"
+    },
+    {
+     "line": 963,
+     "words": "Oro* Fratres Carifinni, ut gratta Dominé"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the Mandement, extract and letter, lines 788-1392, and the dossier's title page, lines 26-67, for which of Latin or French Fénelon wrote first"
+  },
+  {
+   "field": "date",
+   "looked_in": "the letter to the Pope in both versions, lines 1180-1392, for its date"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fénelon's Mandement submitting to the condemnation",
+   "ref": "Mandement, 9 April 1699",
+   "lines": [
+    865,
+    1082
+   ],
+   "anchor": {
+    "line": 978,
+    "words": "Nous adhérons à ce Bref"
+   },
+   "speaker": "Fénelon, to the clergy of his diocese",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "An archbishop publicly accepts Rome's condemnation of his own book without restriction, forbids it in his diocese, and urges his clergy to the same submission.",
+   "limit": "His public act as bishop. Whether it showed inward submission was questioned by a fellow bishop and affirmed by Fénelon. Latin text and a Louvain censor's note stand within these lines.",
+   "read_with": "The Cambrai assembly's exchange over the Mandement, lines 4123-4282 of the same file"
+  },
+  {
+   "id": "p2",
+   "label": "A private word on submitting",
+   "ref": "Extract of a letter to the Bishop of Arras",
+   "lines": [
+    1127,
+    1165
+   ],
+   "anchor": {
+    "line": 1152,
+    "words": "au monde. Mon Mandement ell déjà fait"
+   },
+   "speaker": "Fénelon, to the Bishop of Arras",
+   "questions": [],
+   "establishes": "He says submitting costs him humiliation, that resisting the Holy See would cost his heart far more, and that only the lack of the King's orders delays publication.",
+   "limit": "An extract chosen and printed by others; the rest of the letter is not here."
+  },
+  {
+   "id": "p3",
+   "label": "Fénelon's letter of submission to the Pope",
+   "ref": "Letter to Innocent XII, French version",
+   "lines": [
+    1257,
+    1392
+   ],
+   "anchor": {
+    "line": 1282,
+    "words": "Ayant appris le jugement que votre Sainteté"
+   },
+   "speaker": "Fénelon, to Innocent XII",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He promises to condemn the book without any distinction or excuse, calls the Pope the successor of Peter who may correct him, and says he will bear his cross in silence.",
+   "limit": "A formal letter from a condemned author to his judge, promising what he will do. The end of the Latin version stands within these lines."
+  }
+ ]
+}

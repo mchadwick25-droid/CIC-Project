@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "dhuoda-liber-manualis-bondurand1887/liber-manualis",
+ "file": "dhuoda_liber-manualis_bondurand1887.txt",
+ "title": "Dhuoda's handbook for her son William (Liber Manualis)",
+ "row_ids": [
+  "dhuoda_liber-manualis_bondurand1887--liber-manualis"
+ ],
+ "work_lines": [
+  1868,
+  12548
+ ],
+ "in_brief": "A Christian handbook in Latin that Dhuoda, wife of Duke Bernard, sent to her son William while kept apart from him at Uzès. It was begun on 30 November 841. Bondurand's 1887 edition adds a French translation and a long introduction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names herself Dhuoda (here Dodana), mother of William, and says she herself dictated the verses and all the rest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1894,
+     "words": "me Dodanam, ofili Willelme, a te elongatam"
+    },
+    {
+     "line": 11189,
+     "words": "mentem corpusque tuum ipsa dictavi, cum cunctis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The closing note says the book was begun on 30 November, in the second year from Emperor Louis's death, and finished on 2 February; no finishing year appears.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12534,
+     "words": "Incoatio (I) liujus libcUi II"
+    },
+    {
+     "line": 12540,
+     "words": "nonas (7) februarii (8), Purificationis sancte"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bondurand argues for completion on 2 February 843, not 842 as earlier scholars held, because a chapter near the end was written after William turned sixteen.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1473,
+     "words": "Il faut reporter au 2 février 843"
+    },
+    {
+     "line": 1469,
+     "words": "Manuel n'a pas pu être achevé le 2 février 842"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The preface says she had long stayed in the city of Uzès under her lord's order when she had this little book written and sent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2234,
+     "words": "in Uzecia urbe"
+    },
+    {
+     "line": 2262,
+     "words": "jussioiie senioris mei, in pnedieta"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to her son William; she also expects that he will show it to others to read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1879,
+     "words": "quem ad filiiim suiim direxit Willelmum"
+    },
+    {
+     "line": 2566,
+     "words": "necnon etiam illos ad quos hune"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "She says many enjoy life with their children while she is far from hers, and sends the book to remind him what to do for her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1893,
+     "words": "Cernens plurimos cum suis in sgeculo gaudere proies"
+    },
+    {
+     "line": 1897,
+     "words": "gaudens quod, si absens sum cor"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A moral handbook she wants read often, as one looks in a mirror; the introduction quotes Delisle calling it a manual of Christian morals in seventy-three chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2167,
+     "words": "velut in speculis atque tabulis"
+    },
+    {
+     "line": 291,
+     "words": "alors âgé de quinze ans, un manuel de morale"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She writes as a wife and mother: the preface records her marriage to Bernard in the palace at Aachen and the births of two sons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2220,
+     "words": "Anno féliciter, Christo propitio, XI, domino nostro"
+    },
+    {
+     "line": 2233,
+     "words": "nativitas fratris tui, qui exmeopost te secundus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "She calls herself slight and lowly born; Bondurand advises against taking this literally, since she habitually humbles herself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2575,
+     "words": "quando magis ego, exigua et infimigeneris orta"
+    },
+    {
+     "line": 581,
+     "words": "à s'humilier, il ne faut pas prendre à la lettre une"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Bondurand identifies her husband as Bernard, duke of Septimania, son of William of Gellone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "timanie, fils du fameux Guillaume de Gellone"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Bondurand reports that Duke Bernard was condemned in 844, and that her son William was executed as a rebel in 850.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1800,
+     "words": "en 844, il fut jugé par ses pairs"
+    },
+    {
+     "line": 1834,
+     "words": "en 850 et exécuté comme rebelle"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "She wrote in Latin; Bondurand calls her Latin barbarous, like that of all her contemporaries, and says he corrected it a little in his notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1713,
+     "words": "nité de Dhuoda, qui est barbare comme celle de tous"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Bondurand used a seventeenth-century copy in Paris and thirty-two leaves of a Carolingian manuscript at Nîmes, which preserve only a small part of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "faite au xvn* siècle, dérivait d'un manuscrit ancien"
+    },
+    {
+     "line": 228,
+     "words": "Le ms. carolingien de Nimes se compose de 32 feuil"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The 1887 edition rests on the Paris copy, prints the Nîmes text where it survives, gives a French translation, and brackets reworked chapter numbers and titles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "de Paris qui en est la base"
+    },
+    {
+     "line": 395,
+     "words": "j'ai mis entre crochets les modifications"
+    },
+    {
+     "line": 1885,
+     "words": "La plupart des parents ont, dans ce monde"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Bondurand notes countless Bible passages, and quotations from Prudentius, Donatus and others; the secular ones perhaps came through school grammars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "citations de Prudence, de Donat"
+    },
+    {
+     "line": 492,
+     "words": "classiques ou de la décadence"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan's Latin is often misread, even in headings; check quotations against a page image, and remember the French is the editor's translation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2147,
+     "words": "Inoipit prolog^us."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "introduction, lines 205-600 and 1640-1700, for what became of the old manuscript behind the Paris copy"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Her marriage, her sons and why she writes",
+   "ref": "Preface and its continuation",
+   "lines": [
+    2186,
+    2311
+   ],
+   "anchor": {
+    "line": 2262,
+    "words": "jussioiie senioris mei, in pnedieta"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C8.S1",
+    "C8.S4",
+    "C12.S6"
+   ],
+   "establishes": "She dates her marriage and the births, tells how the baby was taken before baptism, and longs to see William.",
+   "limit": "Her own account of her household, written for her son; it gives only her side of the separation."
+  },
+  {
+   "id": "p2",
+   "label": "Read this book as a mirror",
+   "ref": "Prologue",
+   "lines": [
+    2119,
+    2185
+   ],
+   "anchor": {
+    "line": 2127,
+    "words": "ligence, je t'adresse ce Manuel"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C8.S1",
+    "C8.S7"
+   ],
+   "establishes": "She asks William to read the book often, as one uses a mirror or plays chess, to please both the world and God.",
+   "limit": "One mother's instruction to a noble son; it shows what she hoped, not what he did."
+  },
+  {
+   "id": "p3",
+   "label": "How to pray, by day and night",
+   "ref": "Chapters X-XI",
+   "lines": [
+    3416,
+    3647
+   ],
+   "anchor": {
+    "line": 3419,
+    "words": "La prière est dite oraison, parce qu'elle est la raison"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Urges short, humble prayer anywhere, gives words for bed, rising and going out, with the sign of the cross.",
+   "limit": "A lay woman's prayers for her son; they are private devotion, though she also tells him to sing the hours."
+  },
+  {
+   "id": "p4",
+   "label": "Honour priests, even unequal ones",
+   "ref": "Chapter XXII",
+   "lines": [
+    5410,
+    5810
+   ],
+   "anchor": {
+    "line": 5531,
+    "words": "ipsi sunt sacrantes panes"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Priests baptise and consecrate bread and wine; honour them though their conduct differs, and confess to them privately.",
+   "limit": "Her counsel to a young layman; it states respect and does not record how priests behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Listen to the poor, even the insistent",
+   "ref": "Chapter XXXI",
+   "lines": [
+    7988,
+    8135
+   ],
+   "anchor": {
+    "line": 7991,
+    "words": "Prête l'oreille au pauvre, même importun"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "She tells William to feed and clothe the needy himself, since rich and poor share one origin and return to dust.",
+   "limit": "Advice to an heir with means; it does not show what was actually given."
+  },
+  {
+   "id": "p6",
+   "label": "When sickness comes",
+   "ref": "Chapter XXXIX",
+   "lines": [
+    8823,
+    8974
+   ],
+   "anchor": {
+    "line": 8831,
+    "words": "Pour beaucoup, la maladie est un bienfait"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "She reads illness as the Lord's correction that can heal body and soul, and says health and sickness work differently for different people.",
+   "limit": "A teaching drawn from Scripture, not a report of any particular illness."
+  },
+  {
+   "id": "p7",
+   "label": "Praying for all the dead, including great sinners",
+   "ref": "Chapters LIX-LXI",
+   "lines": [
+    10182,
+    10479
+   ],
+   "anchor": {
+    "line": 10310,
+    "words": "Pro valde malis in meritis, queo"
+   },
+   "speaker": "Dhuoda; a spirit and an old man speak in a quoted dialogue",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C3.S7"
+   ],
+   "establishes": "Asks prayers and alms for the dead; a quoted spirit says the unbaptised suffer less than the baptised who died unrepentant.",
+   "limit": "Her teaching with a borrowed story; the dialogue's source is not named in these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Her illness, debts and request for prayers",
+   "ref": "Chapter LXXI",
+   "lines": [
+    11558,
+    11818
+   ],
+   "anchor": {
+    "line": 11761,
+    "words": "verum etiamdejudœis, multaex illorum"
+   },
+   "speaker": "Dhuoda",
+   "questions": [
+    "C8.S1",
+    "C3.S5",
+    "C4.S4",
+    "C12.S6"
+   ],
+   "establishes": "She asks prayers for her salvation, is unsure of it yet does not despair, and asks William to repay debts to Christians and Jews.",
+   "limit": "A mother expecting death, writing to her son; it shows her fears, not their outcome."
+  }
+ ]
+}

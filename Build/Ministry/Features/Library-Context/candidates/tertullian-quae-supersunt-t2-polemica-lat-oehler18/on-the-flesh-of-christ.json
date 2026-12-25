@@ -56,10 +56,14 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The writer says he had already answered Marcion elsewhere, putting Marcion's own gospel to the proof, and points to a larger treatise of rules against all heresies.",
-   "basis": "text",
+   "statement": "The edition prints the work as Tertullian's. The writer says he had already answered Marcion from Marcion's own gospel, and points to an earlier, larger treatise against all heresies.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia"
+    },
     {
      "file": "anf03_tertullian.xml",
      "line": 44748,
@@ -85,8 +89,13 @@
     },
     {
      "file": "anf03_tertullian.xml",
-     "line": 46519,
-     "words": "flesh was not. The resurrection"
+     "line": 44672,
+     "words": "in a different sense, as did Valentinus"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46510,
+     "words": "proof enough has been adduced of the flesh in Christ"
     }
    ]
   },
@@ -112,24 +121,24 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "A scholar reported in the English volume argues that it appeared before Book V of Against Marcion, because it quotes Book IV and the work on the resurrection follows it. No year is given there.",
+   "statement": "The English edition's annotator says it should not be dated before A.D. 207. The introduction reports an argument that it came before Book V of Against Marcion, since it quotes Book IV.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "file": "anf03_tertullian.xml",
-     "line": 729,
-     "words": "appears from its second chapter to have been"
-    },
-    {
-     "file": "anf03_tertullian.xml",
-     "line": 731,
-     "words": "he quotes a passage from the fourth book against"
+     "line": 44625,
+     "words": "It should not be dated earlier than"
     },
     {
      "file": "anf03_tertullian.xml",
      "line": 728,
      "words": "affirm that Book v. appeared apart from the rest"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 731,
+     "words": "he quotes a passage from the fourth book against"
     }
    ]
   },
@@ -184,6 +193,39 @@
      "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The English edition's annotator says the work refers to books written while the author was a Montanist, but contains no positive Montanism itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44623,
+     "words": "This tract contains references to works written"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The English edition's note reports a longer title, 'against four heresies', used by Pamelius. It names the four as those of Marcion, Apelles, Basilides and Valentinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44619,
+     "words": "De Carne Domini adversus"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44620,
+     "words": "the four heresies being those of Marcion"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -222,8 +264,8 @@
    "label": "Whatever was handed down, believe",
    "ref": "ch. 2",
    "lines": [
-    24880,
-    24897
+    24877,
+    24971
    ],
    "anchor": {
     "line": 24890,
@@ -234,8 +276,8 @@
     "C6.S4",
     "C11.S7"
    ],
-   "establishes": "Challenges Marcion to show his authority for cutting out the birth stories, and tells an ordinary Christian to believe what was handed down.",
-   "limit": "One polemical challenge. It does not set out who hands down the teaching or how."
+   "establishes": "Challenges Marcion to show his authority for cutting out the birth stories. If he is only a Christian, he should believe what was handed down, which is true because the right people handed it down.",
+   "limit": "One polemical challenge. These lines do not name those whose task it was to hand down the teaching; the writer refers to a fuller treatment elsewhere."
   },
   {
    "id": "p3",
@@ -243,7 +285,7 @@
    "ref": "ch. 4",
    "lines": [
     25109,
-    25163
+    25247
    ],
    "anchor": {
     "line": 25159,
@@ -251,7 +293,8 @@
    },
    "speaker": "The writer, addressing Marcion",
    "questions": [
-    "C1.S6"
+    "C1.S6",
+    "C11.S7"
    ],
    "establishes": "Against disgust at pregnancy and birth, says Christ loved the human being formed in the womb and loved his birth and flesh with him.",
    "limit": "The vivid description of the womb is thrown back at Marcion's disgust. It is rhetoric in a quarrel, not medical teaching."
@@ -262,7 +305,7 @@
    "ref": "ch. 5",
    "lines": [
     25315,
-    25396
+    25467
    ],
    "anchor": {
     "line": 25378,
@@ -272,10 +315,11 @@
    "questions": [
     "C1.S3",
     "C1.S4",
-    "C1.S2"
+    "C1.S2",
+    "C11.S7"
    ],
-   "establishes": "Insists God was truly crucified, died and rose, calls this believable because it is foolish to the world, and speaks of two substances, God and man.",
-   "limit": "A paradox argued against an unreal Christ. 'Believable because inept' answers Marcion; by itself it is no general theory of faith."
+   "establishes": "Insists God was truly crucified, died and rose. Calls the death believable because it is absurd and the rising certain because it is impossible, and speaks of two substances, God and man.",
+   "limit": "A paradox argued against an unreal Christ. 'Believable because absurd' answers Marcion; by itself it is no general theory of faith."
   },
   {
    "id": "p5",
@@ -283,7 +327,7 @@
    "ref": "ch. 9",
    "lines": [
     25976,
-    26045
+    26099
    ],
    "anchor": {
     "line": 26039,

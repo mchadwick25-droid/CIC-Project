@@ -10,7 +10,7 @@
   49145,
   51255
  ],
- "in_brief": "A Latin argument, handed down as Tertullian's, that the law of Moses was temporary and that Christ has come. It is sharply polemical about Jews. Whether he wrote the later chapters is disputed. This scan lacks the opening, which the held English translation preserves.",
+ "in_brief": "A Latin argument, handed down as Tertullian's, that the law of Moses was temporary and that Christ has come. It is sharply polemical about Jews. Whether he wrote the later chapters is disputed. This scan lacks the opening, which is read here in the held English translation.",
  "claims": [
   {
    "id": "c1",
@@ -141,7 +141,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "In this scan the opening is not where expected: page 690 repeats Against Praxeas, and after 693 the pages jump to 704, already inside chapter 2 of this treatise.",
+   "statement": "This scan lacks the opening. Page 690 repeats Against Praxeas, and after 693 the pages jump to 704, already inside chapter 2. The held English translation supplies chapter 1.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -156,13 +156,18 @@
     {
      "line": 49145,
      "words": "704 QUINTI 8EPTINII FLORENTIS"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12531,
+     "words": "Occasion of Writing"
     }
    ]
   },
   {
    "id": "c9",
    "field": "date",
-   "statement": "The annotator of the English edition holds it was written while Tertullian was a Catholic and accepts A.D. 198; he reports that Allix, following Baronius, puts it as late as 208.",
+   "statement": "The English edition's annotator holds it was written while Tertullian was a Catholic, about A.D. 198, and reports 208 from Allix. Kaye's list agrees it is pre-Montanist; Neander's puts it among the Montanist works.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -173,13 +178,18 @@
     },
     {
      "file": "anf03_tertullian.xml",
-     "line": 12516,
-     "words": "for once and date it"
+     "line": 12517,
+     "words": "following Baronius, will have it as late"
     },
     {
      "file": "anf03_tertullian.xml",
-     "line": 12517,
-     "words": "following Baronius, will have it as late"
+     "line": 1092,
+     "words": "37. Adv. Judæos"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1104,
+     "words": "8. Adv. Judæos"
     }
    ]
   },
@@ -230,13 +240,92 @@
      "words": "Bp. Kaye admits the very striking"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The account of Jerusalem's ruin and the loss of grace runs closely parallel to a passage in Book III of Against Marcion, shown by shared Latin wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50996,
+     "words": "deatitit apud iilos dei gratia"
+    },
+    {
+     "line": 51008,
+     "words": "modium a Tiberio usque ad Vespasianum"
+    },
+    {
+     "line": 8160,
+     "words": "apud illos destitit dei gratia"
+    },
+    {
+     "line": 8168,
+     "words": "tempus medium a Tiberio usque ad Vetpi^"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Thelwall reports the objection that Jerome quotes the work as Tertullian's. He answers that Jerome does so when expounding Daniel, which is treated only up to the end of chapter 8.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1206,
+     "words": "If it be urged that Jerome expressly"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1208,
+     "words": "believe, when he is expounding Daniel"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The closing chapters argue that Christ has already come. They distinguish a first coming in humility from a second in glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50964,
+     "words": "ludaei necdum venisse"
+    },
+    {
+     "line": 51060,
+     "words": "mus Christi habitus a prophetis demonstratos totidem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The last chapter speaks directly to opponents in error about Christ's coming, whom the writer identifies as Jews. The opening says the questions were set down for reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51058,
+     "words": "abundantia erroris"
+    },
+    {
+     "line": 50964,
+     "words": "recognoscant ludaei exitum"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12540,
+     "words": "that the pen should determine"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "audience",
-   "looked_in": "the opening of chapter 1 (anf03 lines 12530-12570) and the general introduction (anf03 lines 610-1430)"
-  },
   {
    "field": "place",
    "looked_in": "the note heading the treatise (anf03 lines 12513-12528) and the opening of chapter 1"
@@ -268,7 +357,7 @@
    "ref": "ch. 3",
    "lines": [
     49215,
-    49300
+    49321
    ],
    "anchor": {
     "line": 49215,
@@ -327,7 +416,7 @@
    "ref": "ch. 13",
    "lines": [
     50916,
-    50955
+    50956
    ],
    "anchor": {
     "line": 50916,
@@ -338,7 +427,7 @@
     "C5.S2c",
     "C1.S3"
    ],
-   "establishes": "Reads Elisha's wood that raised the iron, and the wood Isaac carried, as figures of Christ's cross and of baptism.",
+   "establishes": "Reads the wood that raised Elisha's sunken iron as Christ's cross, freeing people from error in baptism, and the wood Isaac carried as a figure of Christ carrying his cross.",
    "limit": "Figural reading by one writer. It falls in the part of the treatise whose authorship is disputed."
   },
   {
@@ -366,7 +455,7 @@
    "ref": "ch. 14",
    "lines": [
     51058,
-    51196
+    51222
    ],
    "anchor": {
     "line": 51058,

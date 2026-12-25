@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "asser-life-of-king-alfred-cook1906/asser-life-of-king-alfred-tr-cook-1906",
+ "file": "asser_life-of-king-alfred_cook1906.txt",
+ "title": "Asser's Life of King Alfred, in Cook's English translation (1906)",
+ "row_ids": [
+  "asser_life-of-king-alfred_cook1906--asser-life-of-king-alfred-tr-cook-1906"
+ ],
+ "work_lines": [
+  581,
+  3302
+ ],
+ "in_brief": "A life of King Alfred, dedicated to him by Asser, who writes as a Welsh cleric in his service. It mixes year-by-year war annals with personal stories of Alfred's learning, illness, piety and rule. Cook translated it from Stevenson's Latin edition. Its authenticity was once disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work opens with a dedication to Alfred in Asser's name, calling him king of the Anglo-Saxons and ruler of the Christians of Britain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 581,
+     "words": "To  my  lord  Alfred,  king  of  the  Anglo-Saxons"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Cook says the Life's authenticity was attacked in 1841, 1876-77 and 1898, and that Plummer and Stevenson dispelled the doubts. Stevenson still found no very definite proof that Asser wrote it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "The  authenticity  of  the  Life  was  impugned  by  Thomas"
+    },
+    {
+     "line": 105,
+     "words": "The  doubts  as  to  its  authenticity  have  been  satisfactorily  dispelled"
+    },
+    {
+     "line": 127,
+     "words": "although  there  may  be"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The author says Alfred is, as he writes, in his forty-fifth year. He gives Alfred's birth as 849.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2724,
+     "words": "from  the  twentieth  year  of  his  age  to  the  present"
+    },
+    {
+     "line": 586,
+     "words": "In  the  year  of  our  Lord's  incarnation  849"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Asser writes as Alfred's servant and admirer, a cleric who came from Wales. He reports the king giving him two monasteries and later Exeter with its diocese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2343,
+     "words": "out  of  the  furthest  coasts  of  West"
+    },
+    {
+     "line": 2500,
+     "words": "two  monasteries  with  everything  in  them"
+    },
+    {
+     "line": 2505,
+     "words": "unexpectedly gave  me  Exeter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Partway through the war annals, Asser says what first set him to the task: to set down what he knew of Alfred's character as a child and boy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1108,
+     "words": "rather  return  to  that  which  first  prompted  me  to  this  task"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He often gives Welsh names beside Saxon ones for places, which suggests he had Welsh readers partly in mind.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1656,
+     "words": "for  another  place  called  in  Saxon  Exanceastre,  and  in  Welsh  Cairwisc"
+    },
+    {
+     "line": 2343,
+     "words": "out  of  the  furthest  coasts  of  Western  Wales"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A biography built around annals: many chapters follow the Old English Chronicle, and Cook's notes mark others, such as Alfred's childhood and illness, as original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "From  the  Chronicle.  ^  Based  upon  the  Chronicle."
+    },
+    {
+     "line": 2077,
+     "words": "See  chap.  21.  2  Original."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Cook translates from Latin. He calls the style uneven: plain where it renders the Chronicle, and in the original parts tending to be turgid and at times bombastic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "The  style  of  the  book  is  not  uniform."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Cook's 1906 version is based on Giles's 1848 translation, revised against Stevenson's 1904 Latin text. Chapter numbers are Stevenson's; chapter headings are Cook's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "As  the  basis  of  my  work  I  have  taken  the"
+    },
+    {
+     "line": 228,
+     "words": "chapter-divisions  and  -numbering  are  Stevenson's"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Cook omits familiar stories, such as Alfred and the cakes, because Archbishop Parker interpolated them. Stevenson's own insertions are marked with angle brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "the  story  of Alfred  and  the  cakes"
+    },
+    {
+     "line": 226,
+     "words": "Insertions  made  in  the  text  by  Stevenson"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Cook quotes Plummer: use Asser with criticism and caution, because of possible interpolation and because the writer's Celtic imagination can run away with him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "authority  to  be  used  with  criticism  and  caution"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Cook quotes Stevenson that some passages look exaggerated, such as gold and silver buildings and the claim that Alfred could have been king before his brother.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "open  to  the  charge  of  exaggeration"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Asser lists scholars Alfred gathered, among them Werfrith of Worcester, Plegmund of Canterbury, Grimbald from Gaul and John the Old Saxon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2290,
+     "words": "Werfrith,^  Bishop  of  the  church  of"
+    },
+    {
+     "line": 2329,
+     "words": "Grimbald  and  John,  the  Old  Saxon"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Cook's notes mark some sentences as corrupt in the Latin, and one of his renderings as loose conjecture. Check the notes before leaning on exact wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2436,
+     "words": "MS.  seems  to  be  corrupt  at  this  point"
+    },
+    {
+     "line": 3026,
+     "words": "This  passage  is  somewhat  corrupt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translator's preface (lines 60-230) and the opening, chapters 73-81 and 91 of the translation"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alfred's childhood: the book of poems and his prayer book",
+   "ref": "chapters 22-25",
+   "lines": [
+    1115,
+    1200
+   ],
+   "anchor": {
+    "line": 1148,
+    "words": "Alfred  and  the  Book  of  Saxon  Poems"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C8.S7",
+    "C7.S3"
+   ],
+   "establishes": "Asser says Alfred stayed unable to read until twelve or older, learned Saxon poems by ear, and carried a book of hours, psalms and prayers.",
+   "limit": "One admirer's account of a king's son. Asser blames parents and tutors and reports some of it from Alfred's own complaints."
+  },
+  {
+   "id": "p2",
+   "label": "Guthrum's defeat and baptism",
+   "ref": "chapter 56",
+   "lines": [
+    1759,
+    1820
+   ],
+   "anchor": {
+    "line": 1791,
+    "words": "the  heathen  swore,  besides"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C9.S5",
+    "C7.S1"
+   ],
+   "establishes": "Defeated and besieged, the Danish army swore to leave, and Guthrum promised baptism. Alfred received him from the font as his son by adoption.",
+   "limit": "Cook's note says the chapter is based on the Chronicle. It shows baptism among peace terms after defeat, not Guthrum's inner belief."
+  },
+  {
+   "id": "p3",
+   "label": "Alfred's illness and his prayers for healing",
+   "ref": "chapter 74",
+   "lines": [
+    2055,
+    2134
+   ],
+   "anchor": {
+    "line": 2059,
+    "words": "instant  and  overwhelming  pain,  unknown  to  any  physician"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C2.S6",
+    "C13.S5"
+   ],
+   "establishes": "Alfred prayed at churches and relics, first asking for an illness to restrain him, later for a lighter one; a worse affliction then began at his wedding.",
+   "limit": "Asser's account is involved and out of order. One bracketed phrase about St Neot is an interpolation, and the diagnosis is uncertain."
+  },
+  {
+   "id": "p4",
+   "label": "Scholars gathered to teach the king, and Asser's own recruitment",
+   "ref": "chapters 77-79",
+   "lines": [
+    2286,
+    2419
+   ],
+   "anchor": {
+    "line": 2304,
+    "words": "Night  and  day,  whenever  he  had  any  leisure"
+   },
+   "speaker": "Asser",
+   "questions": [],
+   "establishes": "Alfred drew clergy from Mercia, the Continent and Wales to court to read to him. Asser agreed to serve half of each year, hoping to protect St Davids.",
+   "limit": "Asser speaks of his own recruitment. One sentence of chapter 79 is corrupt and Cook calls his rendering loose conjecture."
+  },
+  {
+   "id": "p5",
+   "label": "The little book of Scripture extracts begins",
+   "ref": "chapters 87-89",
+   "lines": [
+    2604,
+    2705
+   ],
+   "anchor": {
+    "line": 2621,
+    "words": "quotation  out  of  a  certain  book"
+   },
+   "speaker": "Asser, reporting a talk with Alfred",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Asser says Alfred had him copy quotations into a new booklet, which grew nearly psalter-sized; the king called it his handbook and found comfort in it.",
+   "limit": "Asser places himself at the centre of the story. It concerns one king's private study."
+  },
+  {
+   "id": "p6",
+   "label": "Two monasteries, decayed monastic life, and a murder plot",
+   "ref": "chapters 92-97",
+   "lines": [
+    2841,
+    2992
+   ],
+   "anchor": {
+    "line": 2873,
+    "words": "Monasticism  was  decayed"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Asser says at first no freeborn noble adult of the king's people would become a monk, so Alfred brought foreigners. Gallic clergy plotted to kill abbot John, wounding him; the plotters died under torture.",
+   "limit": "Asser twice says the plotters betrayed their lord 'after the manner of the Jews', a passing comparison. He offers two possible reasons for monastic decline without choosing."
+  },
+  {
+   "id": "p7",
+   "label": "Dividing the king's revenues, secular and religious",
+   "ref": "chapters 99-102",
+   "lines": [
+    3003,
+    3119
+   ],
+   "anchor": {
+    "line": 3079,
+    "words": "Distribution  for  Religious  Purposes"
+   },
+   "speaker": "Asser",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "Alfred vowed half his yearly revenue to God, split among the poor, his two monasteries, a school, and other churches at home and abroad.",
+   "limit": "Asser's account of royal intention and policy. No accounts or outside check are given."
+  },
+  {
+   "id": "p8",
+   "label": "Alfred as judge, and officials sent back to study",
+   "ref": "chapters 105-106",
+   "lines": [
+    3210,
+    3302
+   ],
+   "anchor": {
+    "line": 3258,
+    "words": "inquired  into  almost  all  the  judgments"
+   },
+   "speaker": "Asser, with a rebuke quoted from Alfred",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Alfred reviewed judgments, especially for the poor, and told ignorant judges to study or give up office.",
+   "limit": "Asser's praise of his king; the quoted rebuke is a general example. The work ends here."
+  }
+ ]
+}

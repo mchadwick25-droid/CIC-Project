@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "groves-memoir-of-anthony-norris-groves-3rd-ed1859/memoir-of-anthony-norris-groves-compiled-chiefly-from-his-jo",
+ "file": "groves_memoir-of-anthony-norris-groves_3rd-ed1859.txt",
+ "title": "Memoir of Anthony Norris Groves, by his widow",
+ "row_ids": [
+  "groves_memoir-of-anthony-norris-groves_3rd-ed1859--memoir-of-anthony-norris-groves-compiled-chiefly-from-his"
+ ],
+ "work_lines": [
+  88,
+  30698
+ ],
+ "in_brief": "Groves's widow built this life of a missionary in Bagdad and India largely from his own autobiography, journals and letters. It offers him as a witness to Christian unity and links his Dublin circle to the start of the so-called Plymouth Brethren. The third edition adds a supplement. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Groves's widow edited the memoir, aiming to give his history as far as possible in his own words, with a few notes for strangers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "It  has  been  the  editor's  aim,  to  give  as  much  as  possible"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It joins an autobiography Groves wrote after leaving Bagdad in 1834 for the editor with journal extracts, letters and her linking narrative.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1582,
+     "words": "written  after  he  quitted  Bagdad  in  1834"
+    },
+    {
+     "line": 1590,
+     "words": "The  autobiography  which  follows,  was  written  expressly  for"
+    },
+    {
+     "line": 164,
+     "words": "extracts  from  the  remainder."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The third edition mentions a death of 13 August 1865, so is later; the title page scan reads 1859, but the file header, from the page image, gives 1869.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "life  on  the  13th  of  August,  1865."
+    },
+    {
+     "line": 132,
+     "words": "1859. Digitized by"
+    },
+    {
+     "line": 4,
+     "words": "1869 (the title page, read on the page image"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Groves, a missionary in Bagdad and India, was born at Newton, Hants, in 1795 and died on 20 May 1853, as the memoir records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "Anthony  Norris  Groves  was  boru  at  Newton,  in  Hants,  1795."
+    },
+    {
+     "line": 24361,
+     "words": "DIED May 20th, 1853,"
+    },
+    {
+     "line": 22055,
+     "words": "a year  in  England,  and  left  for  India,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The second edition added earlier letters and a fuller Kitto account and cut some later journals; the third added a supplement without altering the memoir.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "4th,  Some  parts  of  the  latter  jounials  have  been  omitted,"
+    },
+    {
+     "line": 303,
+     "words": "what has been already published, to add such"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first preface offers his life, amid church divisions, as showing that one can remain a witness to the unity of God's family.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "In  the  present  divided  state"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor writes with devotion, calling him a dear servant of God, and presents the work as encouragement to holier and more catholic living.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "the  history  of  this  dear  servant  of  God"
+    },
+    {
+     "line": 290,
+     "words": "encouragement  to  many  of  the  Lord's  dear  people  to  walk"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A preface quotes the missionary Alexander Duff, who loved Groves deeply while differing from some of his views.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "views,  or  even  in  spite  of  some  of  them,  I  could  not  help"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor says a suggestion of Groves's in Dublin, to break bread together each Lord's day, began what was wrongly called Plymouth Brethrenism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2292,
+     "words": "This  saggeetion  of  Mr.  Groyes  was  immediately  eanied  cut"
+    },
+    {
+     "line": 2296,
+     "words": "This  was  the  b^inning  of  what  has  been  etroneonsly  termed,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor cites George Müller's Narrative as saying Groves's example encouraged him to look to the Lord alone for his needs. Müller's own Narrative calls Groves his brother-in-law.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2223,
+     "words": "Mr.  Muller,  of  Bristol,  in  his  Narrative,  p.  44,  speaks  of  th^"
+    },
+    {
+     "file": "muller_narrative-of-the-lords-dealings-pt4_1856.txt",
+     "line": 16612,
+     "words": "Mr. A. N. Groves, of whom"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The second preface quotes two readers who did not know the editor: a Church of England clergyman, and a correspondent who prefers Groves's kind of Brethrenism to that of the day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "those  to  whom  both  the  editor  and  the  subject"
+    },
+    {
+     "line": 256,
+     "words": "catholic,  noble,  christian  principles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The memoir is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "It  has  been  the  editor's  aim,  to  give  as  much  as  possible"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected Google OCR, with garbled words and names, so quotations should be checked against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2296,
+     "words": "This  was  the  b^inning  of  what  has  been  etroneonsly  termed,"
+    },
+    {
+     "line": 2292,
+     "words": "This  saggeetion  of  Mr.  Groyes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The title page names London publishers, with a Bristol sale address.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "JAMES NISBET & CO"
+    },
+    {
+     "line": 128,
+     "words": "BRISTOL : SOLD AT"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Neatby's 1901 history reports an objection to Groves's part in founding the Brethren. He gives Groves the largest share at the very start, but says nobody can strictly be called the founder.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "neatby_history-of-the-plymouth-brethren_1901.txt",
+     "line": 486,
+     "words": "influence  assigned  to  Groves  in  the  foundation  of  Brethrenism"
+    },
+    {
+     "file": "neatby_history-of-the-plymouth-brethren_1901.txt",
+     "line": 3003,
+     "words": "can,  with  strict  propriety,  be  spoken  of  as  the  founder"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Neatby, who relies on the memoir for the Brethren's beginnings, calls its early chapters very badly arranged and says their dates need careful sorting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "neatby_history-of-the-plymouth-brethren_1901.txt",
+     "line": 527,
+     "words": "certainly  very  badly  arranged"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "prefaces, lines 150-345, and contents, lines 370-540"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "prefaces, lines 150-345, and file header, lines 1-11"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Breaking bread as disciples in Dublin",
+   "ref": "Chapter III",
+   "lines": [
+    2254,
+    2341
+   ],
+   "anchor": {
+    "line": 2292,
+    "words": "This  saggeetion  of  Mr.  Groyes  was  immediately  eanied  cut"
+   },
+   "speaker": "The editor, using Miss Paget's recollection of Mr. Bellett's words",
+   "questions": [
+    "C6.S9",
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "Tells how friends in Dublin began breaking bread on Lord's days as disciples, seeking union among all believers, with Christ's having received a person as the one test.",
+   "limit": "A recollection passed through Miss Paget and Mr. Bellett and told by the editor, written years later."
+  },
+  {
+   "id": "p2",
+   "label": "Leaving ordination and the Church Missionary Society behind",
+   "ref": "Chapter III, autobiography",
+   "lines": [
+    2376,
+    2470
+   ],
+   "anchor": {
+    "line": 2446,
+    "words": "to  my  mind,  that  ordination  of  any  kind  to  preach  the  gospel  is"
+   },
+   "speaker": "Groves, in his autobiography",
+   "questions": [
+    "C6.S1",
+    "C9.S4"
+   ],
+   "establishes": "He could not sign the article allowing Christians to bear arms; the CMS would not let him, a layman, celebrate the Lord's Supper even without a minister near; he concluded preaching needs no ordination.",
+   "limit": "His own later account of his convictions; other churches' and the Society's reasons are not heard here."
+  },
+  {
+   "id": "p3",
+   "label": "A letter on holding communion with all who love the Lord",
+   "ref": "Chapter III, letter to Caldecott",
+   "lines": [
+    2686,
+    2788
+   ],
+   "anchor": {
+    "line": 2751,
+    "words": "not  object  to  ordination  by  men,  if  it  be  exercised  on  principles"
+   },
+   "speaker": "Groves to his friend Mr. Caldecott",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "He breaks bread with any who love the Lord, calls exclusiveness the essence of schism, rejects party glorying, and accepts ordination only as human permission to preach.",
+   "limit": "One man's position, written to a friend who questioned his steps."
+  },
+  {
+   "id": "p4",
+   "label": "From giving a tenth to giving everything",
+   "ref": "Chapter II, autobiography",
+   "lines": [
+    1801,
+    1948
+   ],
+   "anchor": {
+    "line": 1801,
+    "words": "my  mind  became  exercised  about  the  right"
+   },
+   "speaker": "Groves, in his autobiography",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Study of Scripture led him to propose laying aside a tenth, which his wife Mary distributed among the poor. They later gave a fourth, and at last all their property.",
+   "limit": "One prosperous couple's course, told by the husband years later; an inserted extract from Kitto praises it."
+  },
+  {
+   "id": "p5",
+   "label": "His wife dying of plague in Bagdad",
+   "ref": "Chapter VI, journal",
+   "lines": [
+    7168,
+    7505
+   ],
+   "anchor": {
+    "line": 7481,
+    "words": "dear  wife's  strongest  convictions,  which  were,  that  He  would"
+   },
+   "speaker": "Groves, journal entries of May 1831",
+   "questions": [
+    "C14.S1",
+    "C14.S2",
+    "C12.S4"
+   ],
+   "establishes": "He records her illness, his trust and grief, and his puzzlement that God had acted against her strong conviction that the family would be preserved.",
+   "limit": "A grieving husband's journal, selected by the editor, his widow; it shows one household's experience in one epidemic."
+  },
+  {
+   "id": "p6",
+   "label": "Recognised pastors and teachers are needed",
+   "ref": "Chapter XVII, journal and letter",
+   "lines": [
+    19955,
+    20050
+   ],
+   "anchor": {
+    "line": 20013,
+    "words": "have  in  thecnry)  that  recognized  pastors  and  teachers  are"
+   },
+   "speaker": "Groves, writing about order in assemblies",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He holds that recognised pastors and teachers are essential to good order, and rejects an argument that a ruined church should set aside God's appointed order.",
+   "limit": "His view in a dispute; the man he answers appears in these lines only as the initial D."
+  },
+  {
+   "id": "p7",
+   "label": "A warning against witnessing by separation",
+   "ref": "Appendix, letter from Milford Haven, 1836",
+   "lines": [
+    25659,
+    25956
+   ],
+   "anchor": {
+    "line": 25742,
+    "words": "common  life  as  our  bond  gives  place  to  a  witnessing"
+   },
+   "speaker": "Groves to a friend addressed as D",
+   "questions": [
+    "C6.S4",
+    "C14.S5"
+   ],
+   "establishes": "He warns that separating to witness against errors lets the narrowest conscience rule, and urges receiving all who share the life in Christ despite differences.",
+   "limit": "One side of a dispute among friends; the other man's notes, which it answers, are not given with it.",
+   "read_with": "Neatby's 1901 history, lines 2799-2990, which names the recipient as Darby and weighs the letter."
+  },
+  {
+   "id": "p8",
+   "label": "An Indian worker without salary, and the Supper without ordination",
+   "ref": "Letter to brethren at home, 1840",
+   "lines": [
+    18635,
+    18780
+   ],
+   "anchor": {
+    "line": 18673,
+    "words": "times.  Dear  Aroolappen  has  declined  any  form  of  salary,"
+   },
+   "speaker": "Groves to supporters",
+   "questions": [
+    "C10.S6",
+    "C6.S1",
+    "C10.S7"
+   ],
+   "establishes": "Describes Aroolappen refusing a salary so people could not say he preached for hire, a plan of self-supporting work, and the stir when he and Andrew, evidently not ordained, shared the Supper with Indian Christians.",
+   "limit": "A missionary's report to supporters; Indian voices are reported through him."
+  }
+ ]
+}

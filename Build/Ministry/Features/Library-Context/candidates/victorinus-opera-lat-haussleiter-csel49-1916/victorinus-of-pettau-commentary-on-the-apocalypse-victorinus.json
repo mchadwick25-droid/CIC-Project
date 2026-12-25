@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "victorinus-opera-lat-haussleiter-csel49-1916/victorinus-of-pettau-commentary-on-the-apocalypse-victorinus",
+ "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+ "title": "Victorinus of Pettau, Commentary on the Apocalypse (his own text, with Jerome's revision, Latin)",
+ "row_ids": [
+  "victorinus_opera-lat_haussleiter-csel49-1916--commentarius-in-apocalypsin-lat"
+ ],
+ "work_lines": [
+  4081,
+  10268
+ ],
+ "in_brief": "A Latin commentary on Revelation by Victorinus, bishop of Petau. Haussleiter prints Victorinus's own form beside Jerome's revision. Victorinus expects a thousand-year reign of the saints; Jerome removed what Victorinus took literally. His own form rests on one late, damaged manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome, quoted by Haussleiter, names Victorinus bishop of Petau and lists a commentary on John's Apocalypse among his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "Victorinus, Fetauionensis episcopus"
+    },
+    {
+     "line": 181,
+     "words": "in Apocalypsim lohannis, aduersum omnes haereses"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Haussleiter, in 1916, holds it certain that Victorinus was martyred in Diocletian's persecution, year unknown. He thinks 304 likely.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "eum persecutione Christianorum sub Diocletiano"
+    },
+    {
+     "line": 337,
+     "words": "eodeni anno Victorinum quoque martyrii gloriam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a commentary that takes words and images from Revelation and explains them, often with other scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4244,
+     "words": "libri beatitudinem (legenti.) audienti"
+    },
+    {
+     "line": 5727,
+     "words": "animalia) quattuor sunt euangelia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Victorinus expects a first resurrection and a reign with Christ over the world, with the last resurrection after a thousand years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9786,
+     "words": "surgere in prima resurrectione et regnare cum Chri-"
+    },
+    {
+     "line": 9788,
+     "words": "nouissima tuba post annos mille"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He says Revelation does not tell events in order: it returns to the same time and adds what was left out, so readers should seek the meaning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7370,
+     "words": "nec requirendus est ordo in apocaljpsi, sed intellectus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The work is in Latin. Jerome, quoted by Haussleiter, says Victorinus knew Greek better than Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "non aeque latine ut graece nouerat"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Haussleiter holds that Victorinus drew on Greek writers, including Irenaeus, Hippolytus and above all Origen, citing Jerome for Origen.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "Victorino praesto fuisse, in eis Irenaeum"
+    },
+    {
+     "line": 241,
+     "words": "Origenem obtinuisse Hieronymus saepius adfirmauit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Haussleiter prints Victorinus's own text on even-numbered pages and Jerome's revision on odd ones, with two exceptions, so the two alternate through this file.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "editio Victorini, quae exstat in plagulis numeris"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The prologue to the revision, under Jerome's name, says he added earlier writers' material on the thousand years and removed what Victorinus had taken literally.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4193,
+     "words": "sociaui ablatis inde quae ipse secundum litteram senserit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Haussleiter has only one recent manuscript for Victorinus's own form, a fifteenth-century Vatican codex, whose copyist badly corrupted the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1072,
+     "words": "monio unius eiusque recentis codicis credamus"
+    },
+    {
+     "line": 1126,
+     "words": "sed saec. XV scriptum esse"
+    },
+    {
+     "line": 1188,
+     "words": "Tibrarium horribiTem in modum textum deprauasse"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The witness to Victorinus's own text is defective: parts of the manuscript are torn away, and Haussleiter notes that the explanation of chapter 15 is missing at its place.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9469,
+     "words": "Etiam capituli XV expUcatio apud Victorinum desideratur"
+    },
+    {
+     "line": 4259,
+     "words": "iis partibus codieis A, quae scissuras passae sunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He says God will raise Nero as a king fit for the Jews and persecutors of Christ, a hostile judgement on Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8832,
+     "words": "regem dignum dignis, ludeis et persecutoribus Christi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Haussleiter says Victorinus draws no distinction between the pre-existent Christ and the Holy Spirit, and that his theology predates Nicaea.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 910,
+     "words": "nullum discrimen statuisseinterChristumpraeexistentem"
+    },
+    {
+     "line": 912,
+     "words": "accedunt alia, quae theologiam eius ante tempora"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The odd pages also carry additions later than Jerome. Haussleiter puts these in square brackets, and matter found only in the last, mixed revision in round ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 836,
+     "words": "postremae recensionis propria sunt"
+    },
+    {
+     "line": 843,
+     "words": "tinent ea, quae in plagulis imparibus occurrunt uncis rotundis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Haussleiter takes the Vatican copy's differing passages as Victorinus's own thought, because Jerome's prologue admits removing his literal millennial views and adding to the end.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1177,
+     "words": "nam quod Hieronymus in proTogo recensionis confessus est se"
+    },
+    {
+     "line": 1181,
+     "words": "Victorini indoTem et theoTogiam indicare uidebantur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "prolegomena on life and writings, lines 158-1070; opening and ending of Victorinus's pages, lines 4240-4330 and 10180-10262"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "prolegomena, lines 158-1070; Victorinus's pages, lines 4240-10262"
+  },
+  {
+   "field": "date",
+   "looked_in": "for the year of composition: prolegomena, lines 158-1070, and Victorinus's pages on chapters 10 and 17, lines 7600-7720 and 8739-8800"
+  },
+  {
+   "field": "place",
+   "looked_in": "prolegomena, lines 158-365, which place Victorinus at Poetovio but were not found to say where he wrote this"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Revelation writes to seven churches",
+   "ref": "On Rev. 1:20 and the seven letters",
+   "lines": [
+    4714,
+    5018
+   ],
+   "anchor": {
+    "line": 4787,
+    "words": "septem nominatas unam esse catholicam Paulus docuit"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C5.S2a",
+    "C5.S5"
+   ],
+   "establishes": "He reads the seven churches as standing for the one catholic church, compares Paul's writing to seven churches, and sorts the letters by kinds of believers.",
+   "limit": "Read Victorinus's pages only; Jerome's facing pages are interleaved. This is one bishop's reading, from a damaged text."
+  },
+  {
+   "id": "p2",
+   "label": "Four living creatures, four gospels; twenty-four elders",
+   "ref": "On Rev. 4",
+   "lines": [
+    5727,
+    6086
+   ],
+   "anchor": {
+    "line": 6076,
+    "words": "autem libri ueteris testamenti qui excipiuntur"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C5.S1a",
+    "C1.S7",
+    "C5.S2c",
+    "C5.S5"
+   ],
+   "establishes": "He matches John to the lion, Matthew to the man, Luke to the calf and Mark to the eagle, and counts twenty-four Old Testament books whose witness lets the preaching 'fly'.",
+   "limit": "Victorinus's own matching and book count, citing 'epitomes of Theodore' for the count. Jerome's facing pages give Mark the lion and John the eagle, so check which page is quoted."
+  },
+  {
+   "id": "p3",
+   "label": "John on Patmos, his gospel and a rule of faith",
+   "ref": "On Rev. 10:8-11:2",
+   "lines": [
+    7627,
+    7801
+   ],
+   "anchor": {
+    "line": 7784,
+    "words": "conuenerunt ad illum de finitimis ciuitatibus"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C5.S3c",
+    "C5.S5"
+   ],
+   "establishes": "He says John saw this on Patmos under Domitian, was freed after Domitian's death, and wrote his gospel when bishops urged him against teachers such as Valentinus.",
+   "limit": "Victorinus's account of John, not eyewitness evidence. Jerome's facing page words the rule of faith differently, so quote it from Victorinus's page."
+  },
+  {
+   "id": "p4",
+   "label": "Elijah, a second witness and Antichrist",
+   "ref": "On Rev. 11",
+   "lines": [
+    7879,
+    8170
+   ],
+   "anchor": {
+    "line": 7892,
+    "words": "ueteres nostri tradiderunt illum esse Hieremiam"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "He takes the two witnesses as Elijah and, following older tradition, Jeremiah, preaching before Antichrist's reign, and says Paul spoke of Antichrist too.",
+   "limit": "His own expectation of the end, with a tradition he credits to earlier Christians."
+  },
+  {
+   "id": "p5",
+   "label": "Rome, its emperors and Nero returned",
+   "ref": "On Rev. 13 and 17",
+   "lines": [
+    8741,
+    8915
+   ],
+   "anchor": {
+    "line": 8748,
+    "words": "apocalypsis, quoniam tunc erat Caesar Domitianus"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "He reads the seven mountains as Rome, counts emperors from Galba to Domitian and Nerva, and expects Nero raised as Antichrist under another name.",
+   "limit": "One reader's identification of the images with Roman emperors. It includes a hostile judgement on Jews."
+  },
+  {
+   "id": "p6",
+   "label": "Babylon, the Roman Senate and the martyrs",
+   "ref": "On Rev. 14 and 17",
+   "lines": [
+    9239,
+    9327
+   ],
+   "anchor": {
+    "line": 9317,
+    "words": "rum ex decreto senatus illius semper sunt consummatae"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C9.S3",
+    "C9.S1",
+    "C5.S5"
+   ],
+   "establishes": "He takes the woman drunk with the saints' blood as the city, and says the saints' sufferings were always carried out by decree of its Senate.",
+   "limit": "A Christian bishop's charge against Rome, not a legal record. The sentence about an indulgence that follows is hard to construe."
+  },
+  {
+   "id": "p7",
+   "label": "The first resurrection and the thousand years",
+   "ref": "On Rev. 19-20",
+   "lines": [
+    9474,
+    9793
+   ],
+   "anchor": {
+    "line": 9785,
+    "words": "quotquot ergo non anticipauerint"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C3.S8",
+    "C3.S6",
+    "C3.S1",
+    "C5.S5"
+   ],
+   "establishes": "He expects Christ's coming with a heavenly army, the devil shut up, saints raised to reign, and others raised after a thousand years among the wicked.",
+   "limit": "Victorinus's own view, which Jerome's revision changed. The facing odd pages are not his."
+  },
+  {
+   "id": "p8",
+   "label": "The holy city and the kingdom's rewards",
+   "ref": "On Rev. 21-22",
+   "lines": [
+    9864,
+    10262
+   ],
+   "anchor": {
+    "line": 9968,
+    "words": "ceterum dicitur 'ciuitas' omnis illa prouinciarum orientalium regio promissa"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C3.S6",
+    "C5.S2b",
+    "C5.S5"
+   ],
+   "establishes": "He says the 'city' is the eastern provinces promised to Abraham, and describes the saints' rewards: hundredfold return, riches, wine. He reads the jewels as people and the gates as apostles.",
+   "limit": "One bishop's hope for a kingdom on earth, partly literal and partly figurative, which the Jerome revision rejects. Read his pages only."
+  }
+ ]
+}

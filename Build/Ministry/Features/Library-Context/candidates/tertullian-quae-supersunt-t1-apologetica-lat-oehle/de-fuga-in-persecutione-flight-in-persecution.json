@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Oehler's 1853 edition prints On Flight in Persecution among the works of Tertullian.",
+   "statement": "Oehler's 1853 edition and the held English edition both print On Flight in Persecution among the works of Tertullian.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -26,6 +26,11 @@
     {
      "line": 1210,
      "words": "8.  De  Fuga  in  Pers^cutione"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 10987,
+     "words": "De Fuga in Persecutione"
     }
    ]
   },
@@ -179,6 +184,30 @@
      "words": "Hoc  mihi  prius  responde"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The English volume's table shows both Neander and Kaye placing the work in the writer's Montanist period; Kaye counts this certain.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1093,
+     "words": "De Fuga in Persecutione"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "Montanist (certainly)"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1138,
+     "words": "De Fuga in Persecutione"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -210,7 +239,7 @@
   },
   {
    "id": "p2",
-   "label": "If you flee you have already denied",
+   "label": "Fleeing for fear of denying",
    "ref": "ch. 5",
    "lines": [
     45844,
@@ -224,8 +253,8 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Answering one who flees so as not to deny, the writer presses that flight shows doubt, and tells of Rutilius, who fled and paid money yet was seized and died.",
-   "limit": "The first lines are the objector's. The story of Rutilius is told to prove the writer's point."
+   "establishes": "To one who flees so as not to deny: if you are sure you would deny, you already have; if unsure, trust you may confess. Rutilius fled often and paid, yet was seized and burned.",
+   "limit": "The first lines are the objector's. The story of Rutilius, whom the writer calls a most holy martyr, is told to prove his point."
   },
   {
    "id": "p3",
@@ -263,7 +292,7 @@
     "C6.S8",
     "C9.S2"
    ],
-   "establishes": "The writer asks how ordinary believers can understand the duty when deacons, presbyters and bishops themselves flee, and calls them shepherds who desert the flock.",
+   "establishes": "The writer asks how lay people can make sense of the saying 'flee from city to city' when deacons, presbyters and bishops themselves flee, and likens them to shepherds who desert the flock.",
    "limit": "An accusation by a sharp critic. It does not show how common such flight was."
   },
   {
@@ -300,7 +329,6 @@
    },
    "speaker": "Tertullian, to Fabius",
    "questions": [
-    "C7.S4",
     "C9.S1"
    ],
    "establishes": "Those who fear that they cannot gather safely are told to meet at night, or as a church of three, rather than pay to protect their gatherings.",

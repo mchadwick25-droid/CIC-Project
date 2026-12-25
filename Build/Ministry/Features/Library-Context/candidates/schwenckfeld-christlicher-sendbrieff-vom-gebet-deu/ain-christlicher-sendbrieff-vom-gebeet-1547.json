@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "work_key": "schwenckfeld-christlicher-sendbrieff-vom-gebet-deu/ain-christlicher-sendbrieff-vom-gebeet-1547",
+ "file": "schwenckfeld_christlicher-sendbrieff-vom-gebet-deu_1547.txt",
+ "title": "A Christian Letter on Prayer to Spiritual Persons (Schwenckfeld, 1547; German)",
+ "row_ids": [
+  "schwenckfeld_christlicher-sendbrieff-vom-gebet-deu_1547--ain-christlicher-sendbrieff-vom-gebeet-1547"
+ ],
+ "work_lines": [
+  11,
+  4537
+ ],
+ "in_brief": "A German letter of 1547 signed by Schwenckfeld, teaching what prayer is, its four kinds and twelve requirements. It asks for prayer from a heart given grace, with understanding, to the Father and to Christ, and teaches believers to listen for God's answer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter ends with Caspar Schwenckfeld's name, printed with OCR damage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4537,
+     "words": "Chaspar Schwenclfeldt."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is read as dated 1547 (M.D.XLVII); the OCR of the date is damaged.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "D. ©, X LVII."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to persons the title calls 'gaistliche' (religious or spiritual), who are daily much occupied with spoken prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "bꝛieff an Gaistliche personen"
+    },
+    {
+     "line": 134,
+     "words": "mit dem mundtlichen gebeet vmbgehet"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says he has been asked several times to write them something good, having heard of their zeal, their Scripture reading and their use of his books on Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "Nach dem ich nu mehꝛmal"
+    },
+    {
+     "line": 94,
+     "words": "buͤchlin vom herꝛen Chꝛisto"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A teaching letter: it defines prayer, distinguishes four kinds from 1 Timothy 2, then sets out twelve qualities or parts of right prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "Swoͤlf aigenschafftẽ oder stucken"
+    },
+    {
+     "line": 349,
+     "words": "wirt das Gebeet in vier hail"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He insists prayer does not make satisfaction for sins, which Christ made once; through prayer and faith one receives what Christ won.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 850,
+     "words": "sollen oder moͤgen gnůg thůn"
+    },
+    {
+     "line": 853,
+     "words": "sus Chꝛistus durch sein hailig bitter leiden"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He teaches that God answers believers inwardly by the Spirit, and defends this against those who mock it as talk of heavenly prophets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4166,
+     "words": "himlischen Pꝛopheten"
+    },
+    {
+     "line": 4125,
+     "words": "che antwoꝛt auch der glaube hoͤꝛet"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It points readers to other writings: his own booklet on the worship of Christ, a comfort booklet for the sick, and a book of the Following of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3457,
+     "words": "Von der Ahnbetũg"
+    },
+    {
+     "line": 4430,
+     "words": "trostbůchlin so ich für die krancken"
+    },
+    {
+     "line": 4261,
+     "words": "das z. buch von der Nachfolgung"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text is in early New High German. The file is OCR of a blackletter print with scattered misreadings; check any wording against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "Vom Gebeet ond de"
+    },
+    {
+     "line": 341,
+     "words": "Vom bneerschaive biererlai Gebeets"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text held is the OCR of a microfilm scan of a sixteenth-century print dated 1547.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "Ain Chꝛistlicher Send"
+    },
+    {
+     "line": 21,
+     "words": "D. ©, X LVII."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and opening, lines 11-100; close, lines 4331-4542"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What prayer is, and its four kinds",
+   "ref": "Opening definition; the four kinds from 1 Timothy 2",
+   "lines": [
+    154,
+    690
+   ],
+   "anchor": {
+    "line": 160,
+    "words": "gebet ein erhebung der glaubigen seel"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer is the lifting of the believing soul to God; no one prays rightly without faith. It takes four forms: asking pardon, asking good, interceding and giving thanks.",
+   "limit": "His own teaching to readers who already pray; it argues from the Psalms and Paul."
+  },
+  {
+   "id": "p2",
+   "label": "Asking for bodily goods and for spiritual ones",
+   "ref": "Fifth requirement",
+   "lines": [
+    1505,
+    1753
+   ],
+   "anchor": {
+    "line": 1509,
+    "words": "As Fünffte stuck zum Gebeet"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C14.S2",
+    "C7.S3"
+   ],
+   "establishes": "Temporal requests should be made with 'if it is your will'; God may withhold them out of love, as with Paul's thorn. Spiritual requests need no condition and are heard.",
+   "limit": "His explanation of why prayers go ungranted; it is teaching, not an account of any particular case."
+  },
+  {
+   "id": "p3",
+   "label": "Praying with understanding and a quiet mind",
+   "ref": "Tenth requirement",
+   "lines": [
+    2918,
+    3058
+   ],
+   "anchor": {
+    "line": 2963,
+    "words": "Das aber Gott kain gefallen"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Words must be understood and come from the heart; wandering thoughts are to be resisted as the devil's attack, and one may pause silently to hear the Spirit, then resume.",
+   "limit": "Advice from one writer on private devotion."
+  },
+  {
+   "id": "p4",
+   "label": "Errors about spoken prayer",
+   "ref": "Rejection of errors under the tenth requirement",
+   "lines": [
+    3059,
+    3355
+   ],
+   "anchor": {
+    "line": 3063,
+    "words": "Vß disem ist nu auch leicht"
+   },
+   "speaker": "Schwenckfeld, stating views he rejects",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He rejects praying in words not understood, dropping spoken prayer altogether, endless babbling, and praying so little that God is sent off each morning and forgotten all day.",
+   "limit": "The views rejected are as he reports them, mostly unnamed. He also answers those who mock diligent prayer as a new monkery."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer to Christ as well as to the Father",
+   "ref": "Eleventh requirement",
+   "lines": [
+    3357,
+    3739
+   ],
+   "anchor": {
+    "line": 3367,
+    "words": "herꝛen Christo selbs sollen betten"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Believers are to adore and call on Jesus Christ as they do the Father, since he shares one being and glory with God; Christ is not to be divided.",
+   "limit": "His Christology as applied to prayer, argued against those who pray to the Father only."
+  },
+  {
+   "id": "p6",
+   "label": "Waiting for God's answer in prayer",
+   "ref": "Twelfth requirement and the proofs that follow",
+   "lines": [
+    3741,
+    4296
+   ],
+   "anchor": {
+    "line": 3746,
+    "words": "As zwoͤlffte stuck so zum Chꝛistlichen"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "Praying includes listening for God's gracious reply spoken into the soul by the Spirit; he faults prayer made into a bare outward work and cites patriarchs, Moses, prophets and Paul.",
+   "limit": "A distinctive teaching by one author on inward revelation, which he says rests on Scripture and old teachers."
+  },
+  {
+   "id": "p7",
+   "label": "Preparing to die well",
+   "ref": "Closing exhortation",
+   "lines": [
+    4331,
+    4537
+   ],
+   "anchor": {
+    "line": 4393,
+    "words": "entschlaͤfi nůr / er stirbt nicht"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He urges readers to prepare for death by living in Christ now; the Christian sleeps rather than dies, the soul leaving the body like a chick from its shell.",
+   "limit": "Devotional encouragement, not a full account of what follows death. The body is said to rise again, reunited with the soul."
+  }
+ ]
+}

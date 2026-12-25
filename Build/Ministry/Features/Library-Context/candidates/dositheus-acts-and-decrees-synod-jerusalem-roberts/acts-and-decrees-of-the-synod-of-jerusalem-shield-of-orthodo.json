@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "dositheus-acts-and-decrees-synod-jerusalem-roberts/acts-and-decrees-of-the-synod-of-jerusalem-shield-of-orthodo",
+ "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+ "title": "Acts and Decrees of the Synod of Jerusalem, 1672 (the Shield of Orthodoxy)",
+ "row_ids": [
+  "dositheus_acts-and-decrees-synod-jerusalem_robertson1899--acts-and-decrees-of-the-synod-of-jerusalem-shield-of-2",
+  "dositheus_acts-and-decrees-synod-jerusalem_robertson1899--acts-and-decrees-of-the-synod-of-jerusalem-shield-of"
+ ],
+ "work_lines": [
+  344,
+  6838
+ ],
+ "in_brief": "The 1672 Jerusalem synod under Patriarch Dositheus answers Calvinists who said the Eastern Church agreed with them. It denies that Cyril Lucar's Calvinist-leaning chapters spoke for the Church, copies earlier synod acts against them, and sets out eighteen decrees and four answers. This is an English translation of 1899.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work calls itself a refutation composed by the local synod held in Jerusalem under Patriarch Dositheus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "A Shield of Orthodoxy, or an Apology"
+    },
+    {
+     "line": 350,
+     "words": "composed by the Local Synod holden in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The closing confession is dated 16 March 1672, in Jerusalem, and many clergy signed it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6539,
+     "words": "In the year of Salvation 1672, on the i6th"
+    },
+    {
+     "line": 6540,
+     "words": "[day] of the month of March, in the Holy"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The synod says French Calvinists, among them Claude, a minister at Charenton, claim the Eastern Church thinks as they do about God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 449,
+     "words": "there are now reaching us from France"
+    },
+    {
+     "line": 458,
+     "words": "appeareth from a certain Claud, a minister"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The members say they had gathered for the dedication of the church of the Nativity in Bethlehem, and so took up the question.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 467,
+     "words": "These things being so, since we are come"
+    },
+    {
+     "line": 476,
+     "words": "of the dedication of the most divine temple of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to all Orthodox bishops everywhere and to all pious and Orthodox Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "To all Orthodox Bishops everywhere, whether on"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It writes to defend the Eastern Church and calls the Calvinists heretics, holding that they malign its teaching deliberately to deceive the simple.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "of set purpose do they malign us"
+    },
+    {
+     "line": 520,
+     "words": "they are manifestly heretics, and the chiefest"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It first argues about Cyril Lucar, then copies synod decrees against his chapters, then gives eighteen decrees and four questions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 809,
+     "words": "Firstly. That the Eastern Church never"
+    },
+    {
+     "line": 3024,
+     "words": "CHAPTERS OF CYRIL LUCAR, BY DIVINE"
+    },
+    {
+     "line": 4252,
+     "words": "certain Questions and Chapters corresponding"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Its decrees and questions match Cyril Lucar's chapters in number and order and oppose them, so that the faithful can compare.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4252,
+     "words": "certain Questions and Chapters corresponding"
+    },
+    {
+     "line": 4254,
+     "words": "diametrically opposing the same"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The synod holds that the Eastern Church never admitted the chapters to be Cyril's, and says he swore he was not their author.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 810,
+     "words": "regarded Cyril as being such an one as our"
+    },
+    {
+     "line": 2892,
+     "words": "that he was not the author of the chapters"
+    },
+    {
+     "line": 14153,
+     "words": "himſelf own it 1n all companies",
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "It copies two Constantinople synod acts against the chapters, of 1638 under Cyril of Berrhoea and of 1642 under Parthenius, and agrees with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3440,
+     "words": "In the year of salvation 1638, on the 24th"
+    },
+    {
+     "line": 3894,
+     "words": "In the year of salvation 1642, in the month"
+    },
+    {
+     "line": 3015,
+     "words": "with which we ourselves also agree"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It points to earlier Eastern statements, including Patriarch Jeremias's answers to Lutherans at Tübingen and Peter of Kiev's Orthodox Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 687,
+     "words": "Martin Crusius of Tubingen in Germany"
+    },
+    {
+     "line": 758,
+     "words": "politan, Peter of Kieff, compiled"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The original is Greek. The text held here is J. N. W. B. Robertson's English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "TRANSLATED FROM THE GREEK"
+    },
+    {
+     "line": 283,
+     "words": "published with the Greek text at Paris in 1676"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Robertson's 1899 translation follows Kimmel's text, compared with Hardouin's, which supplies signatories that Kimmel left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "The present translation is from the text of"
+    },
+    {
+     "line": 301,
+     "words": "signatories omitted by Kimmel have been"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Robertson says Dositheus entered the acts in the patriarchate's codex, and a copy went to Louis XIV of France for the West's information.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "entered by Dositheus himself in the codex of"
+    },
+    {
+     "line": 276,
+     "words": "to the King of France, Louis XIV"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan has uncorrected errors, and Greek in the footnotes is badly garbled. Check exact wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR artifacts are left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture and the Church's witness",
+   "ref": "Decree II",
+   "lines": [
+    4343,
+    4402
+   ],
+   "anchor": {
+    "line": 4375,
+    "words": "Wherefore, the witness also of the Catholic"
+   },
+   "speaker": "Dositheus's confession, issued by the Jerusalem synod",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Scripture is God-taught, but must be read as the Catholic Church has delivered it; the Church's witness is not of lower authority.",
+   "limit": "A 1672 answer to Calvinist teaching. It states the synod's position, not what every Eastern believer then thought."
+  },
+  {
+   "id": "p2",
+   "label": "Predestination, grace and free will",
+   "ref": "Decree III",
+   "lines": [
+    4404,
+    4512
+   ],
+   "anchor": {
+    "line": 4412,
+    "words": "since He foreknew the one would make a right"
+   },
+   "speaker": "Dositheus's confession, issued by the Jerusalem synod",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "God predestines in foreknowledge of how each will use free will; grace goes before, is offered to all, and needs willing co-operation.",
+   "limit": "Polemical: it anathematises those who say God condemns without regard to works."
+  },
+  {
+   "id": "p3",
+   "label": "The Church, its head and its bishops",
+   "ref": "Decree X",
+   "lines": [
+    4693,
+    4965
+   ],
+   "anchor": {
+    "line": 4757,
+    "words": "That the dignity of the Bishop is so"
+   },
+   "speaker": "Dositheus's confession, issued by the Jerusalem synod",
+   "questions": [
+    "C6.S1",
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "No mortal can be head of the whole Church; Christ is. Bishops, successors of the apostles, are necessary and differ from priests.",
+   "limit": "The historical succession lists are the synod's claims; a footnote by another hand questions one citation. It argues against Calvinist church order."
+  },
+  {
+   "id": "p4",
+   "label": "Justification through faith and works",
+   "ref": "Decree XIII",
+   "lines": [
+    5031,
+    5054
+   ],
+   "anchor": {
+    "line": 5033,
+    "words": "We believe a man to be not simply justified"
+   },
+   "speaker": "Dositheus's confession, issued by the Jerusalem synod",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A person is justified not by faith alone but by faith working through love; works are fruits that, by God's promises, merit reward.",
+   "limit": "A brief decree aimed at the Protestant teaching; it does not set out the whole Eastern account of salvation."
+  },
+  {
+   "id": "p5",
+   "label": "The Eucharist: transubstantiation and sacrifice",
+   "ref": "Decree XVII",
+   "lines": [
+    5451,
+    5708
+   ],
+   "anchor": {
+    "line": 5500,
+    "words": "transubstantiated, converted and transformed"
+   },
+   "speaker": "Dositheus's confession, issued by the Jerusalem synod",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread and wine become truly Christ's body and blood; the manner is incomprehensible; it is a propitiatory sacrifice for living and dead.",
+   "limit": "A formal 1672 statement against Protestant views. It uses the word transubstantiation while saying the word does not explain the manner."
+  },
+  {
+   "id": "p6",
+   "label": "The dead, repentance and prayers for them",
+   "ref": "Decree XVIII",
+   "lines": [
+    5710,
+    5776
+   ],
+   "anchor": {
+    "line": 5733,
+    "words": "while still living in the body, repented"
+   },
+   "speaker": "Dositheus's confession, issued by the Jerusalem synod",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls go at once to joy or sorrow. Those who repented without fruits suffer in Hades and are released through prayers, good works and the Eucharist.",
+   "limit": "It does not use the word purgatory in these lines, and says the time of release is unknown."
+  },
+  {
+   "id": "p7",
+   "label": "Who may read Scripture, and which books",
+   "ref": "Questions I-III",
+   "lines": [
+    5778,
+    5909
+   ],
+   "anchor": {
+    "line": 5787,
+    "words": "they should not be read by all, but only by"
+   },
+   "speaker": "Dositheus's confession, answering questions",
+   "questions": [
+    "C5.S6b",
+    "C5.S1a"
+   ],
+   "establishes": "All Orthodox may hear Scripture, but reading some parts is forbidden to the untrained; Wisdom, Judith, Tobit, Maccabees and others are canonical.",
+   "limit": "A ruling made in controversy with Cyril's confession. It does not show how far the ban was kept."
+  },
+  {
+   "id": "p8",
+   "label": "Saints, icons and the charge of idolatry",
+   "ref": "Question IV",
+   "lines": [
+    5911,
+    6095
+   ],
+   "anchor": {
+    "line": 5981,
+    "words": "And if some say we commit idolatry in"
+   },
+   "speaker": "Dositheus's confession, answering a question",
+   "questions": [
+    "C13.S5",
+    "C2.S8",
+    "C7.S7"
+   ],
+   "establishes": "Worship (latria) is for God alone; saints are honoured, the Mother of God above all, and icons adored relatively, honour passing to the one pictured.",
+   "limit": "The synod's own defence, with its own reading of the commandment; it is one side of a dispute with Protestants."
+  }
+ ]
+}

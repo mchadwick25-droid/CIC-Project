@@ -10,7 +10,7 @@
   31788,
   44560
  ],
- "in_brief": "Latin writings of Paulus Alvarus of Cordoba: a penitent's prayer, letters and a sharp defence of Christians who sought martyrdom under Muslim rule. The defence computes its own year as 854. It is a partisan voice against Islam and against Christians who disowned the martyrs.",
+ "in_brief": "Latin writings of Paulus Alvarus of Cordoba: a penitent's prayer, letters, verses, and a sharp defence of Christians who sought martyrdom under Muslim rule. The defence computes its own year as 854. It is a partisan voice against Islam and against Christians who disowned the martyrs.",
  "claims": [
   {
    "id": "c1",
@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The Indiculus argues against Christians who belittled the martyrdoms of the time, addressing hearers as most reverend.",
+   "statement": "The Indiculus argues against Christians who belittled the martyrdoms of the time, calling those it addresses most reverend.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -237,6 +237,44 @@
      "words": "Gallus Eleazar"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "After the Indiculus the volume prints Latin verses by Alvarus, beginning with a poem on the nightingale.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43711,
+     "words": "INCIPIUNT VERSUS"
+    },
+    {
+     "line": 43715,
+     "words": "CARMEN PHILOMELE"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "His descent is left open. The notice reports noble Cordoban birth from Morales, quotes a letter where he calls himself Hebrew by faith and race, and another that seems to claim Gothic blood.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30902,
+     "words": "de genere Hebr"
+    },
+    {
+     "line": 30927,
+     "words": "Aliquo autem modo videtur et mihi Gothum"
+    },
+    {
+     "line": 31048,
+     "words": "sit Gothica, an Hebr"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -263,7 +301,7 @@
     "C4.S4"
    ],
    "establishes": "Alvarus confesses that though washed in baptism he fell by disobedience, was long held captive by the devil, and asks God to free and restore him.",
-   "limit": "One man's prayer in heavily rhetorical Latin; it names no particular sin in the lines read and is not a rule of penance."
+   "limit": "One man's prayer in heavily rhetorical Latin. It speaks of sin in general terms and is not a rule of penance."
   },
   {
    "id": "p2",
@@ -271,7 +309,7 @@
    "ref": "Letters, to and from bishop Saul",
    "lines": [
     37521,
-    37669
+    37713
    ],
    "anchor": {
     "line": 37565,
@@ -281,8 +319,8 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "After taking penance in grave illness Alvarus was still kept from communion and asked Saul's leave to return; Saul sent him to those who had given the penance.",
-   "limit": "One exchange between two people in Cordoba's church; the OCR is rough and the columns need care."
+   "establishes": "After penance in grave illness Alvarus asks Saul's leave to return to communion. Saul sends him to those who gave it, objects that the bishop was bypassed, and warns against a false bishop.",
+   "limit": "One exchange between a layman and a bishop. In the scan Saul's two columns are mixed: part of his argument stands after his closing greeting."
   },
   {
    "id": "p3",
@@ -298,7 +336,8 @@
    },
    "speaker": "Alvarus",
    "questions": [
-    "C9.S1"
+    "C9.S1",
+    "C11.S4"
    ],
    "establishes": "Alvarus tells how the priest Perfectus was drawn into answering about the Muslims' prophet and executed, and how John was flogged and jailed over a similar charge.",
    "limit": "A partisan account meant to show that persecution existed; it is one side's telling of the events."
@@ -309,7 +348,7 @@
    "ref": "Indiculus, section 9",
    "lines": [
     41265,
-    41320
+    41319
    ],
    "anchor": {
     "line": 41268,
@@ -317,9 +356,9 @@
    },
    "speaker": "Alvarus",
    "questions": [
-    "C9.S2"
+    "C11.S4"
    ],
-   "establishes": "Alvarus charges that Christians in palace service avoid praying or signing themselves openly and attack those who speak against Muslim error.",
+   "establishes": "Alvarus charges that Christians in palace service avoid praying or signing themselves openly, and that Christians, for the king's favour and gifts, condemn those who speak against Muslim error.",
    "limit": "A hostile description of fellow Christians by someone who disagreed with them; their reasons are not given in their own words."
   },
   {
@@ -338,7 +377,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Alvarus says bishops, abbots, priests and nobles publicly called the martyrs heretics, and that his own side forbade cursing the Muslims' errors and forced oaths against seeking martyrdom.",
+   "establishes": "Alvarus says bishops, abbots, priests and nobles publicly called the martyrs heretics. 'We', he says, forbade attacks on the Muslims' errors and forced oaths against seeking martyrdom.",
    "limit": "Alvarus's accusation against his own side of the church, written as self-reproach; the opponents' case appears only as he reports it."
   },
   {
@@ -358,16 +397,16 @@
     "C12.S2",
     "C5.S6b"
    ],
-   "establishes": "Alvarus laments that gifted young Christians study Arabic books and neglect the church's writings, and that hardly one Christian in a thousand can write a decent Latin greeting.",
+   "establishes": "Alvarus laments that gifted young Christians study Arabic books, that few laymen read Latin works on scripture, and that hardly one Christian in a thousand can write a proper Latin letter of greeting.",
    "limit": "A complaint meant to shame; its numbers (one in a thousand) are rhetoric, not a count."
   },
   {
    "id": "p7",
    "label": "Disputing with Eleazar: who is Israel",
-   "ref": "Letter XVIII, to Eleazar (the transgressor)",
+   "ref": "Letter to Eleazar beginning 'Confectam mendacio' (numbered XVII in this scan, XVIII in the notice)",
    "lines": [
-    39150,
-    39300
+    39145,
+    39299
    ],
    "anchor": {
     "line": 39172,
@@ -378,7 +417,27 @@
     "C11.S1"
    ],
    "establishes": "Alvarus argues that many Jews believed in Christ and claims descent from Israel himself, saying he is Hebrew by faith and by race but not called a Jew.",
-   "limit": "Polemic in a bitter exchange; Eleazar's convictions appear here mainly as Alvarus answers them."
+   "limit": "Abusive polemic in a bitter exchange; Eleazar's convictions appear here only as Alvarus answers them."
+  },
+  {
+   "id": "p8",
+   "label": "Muhammad read as a forerunner of Antichrist",
+   "ref": "Indiculus, section 21",
+   "lines": [
+    42144,
+    42269
+   ],
+   "anchor": {
+    "line": 42193,
+    "words": "Antichristo, et rectius specialiter posuere"
+   },
+   "speaker": "Alvarus, expounding Daniel 7",
+   "questions": [
+    "C11.S4",
+    "C3.S8"
+   ],
+   "establishes": "Alvarus applies Daniel's eleventh horn in part to Muhammad as Antichrist's forerunner, and reports a reckoning that gives Muslim rule 245 years, with sixteen solar years left from 854.",
+   "limit": "Hostile polemic by one Christian writer, not a description of Islam. He leaves the meaning of the times to God alone."
   }
  ]
 }

@@ -10,7 +10,7 @@
   78168,
   80445
  ],
- "in_brief": "Tertullian argues in Latin that virgins should be veiled from puberty, in church as elsewhere. He appeals to scripture, nature and discipline, and to the Paraclete's continuing guidance. Churches differed on the practice, and he writes against those who defend going unveiled.",
+ "in_brief": "Tertullian argues in Latin that virgins should be veiled once they pass childhood. He rests the case on scripture, nature and discipline, and on the Paraclete's continuing guidance. Churches differed on the practice, and he writes against those who defend going unveiled.",
  "claims": [
   {
    "id": "c1",
@@ -135,7 +135,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "He says most churches in Greece keep virgins veiled, and some in Africa. Those who differ still share one faith and one church with him.",
+   "statement": "He says most churches in Greece keep virgins veiled, as do some places nearer home. Churches with either custom, he says, share one faith and are one church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -216,6 +216,41 @@
      "words": "running heads, line numbers and apparatus left as found"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He says his case rests on scripture, nature and church discipline, all three from God, and that whatever is contrary to them is not God's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 3623,
+     "words": "Scripture founds the law"
+    },
+    {
+     "line": 80139,
+     "words": "dei  eet  oatura"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Oehler prints a closing blessing that names Tertullian. His apparatus records that Semler proposed different closing words; the scan is damaged there, so check the printed page.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 80443,
+     "words": "pax  et  gratia  a  domino  nostro"
+    },
+    {
+     "line": 80449,
+     "words": "tepleniio  A.  Va^lta"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -259,8 +294,8 @@
    },
    "speaker": "Tertullian, also reporting what objectors say",
    "questions": [],
-   "establishes": "Practice differed between churches. Choice had been tolerated; he calls unveiled virgins' exposure in church a violation and objects that it is pressed on others.",
-   "limit": "A partisan account of a quarrel. The other side is known here only as he reports it."
+   "establishes": "Practice differed between churches, and choice had been tolerated in his. He says veiled virgins are now being made to uncover in church, and calls that a violation.",
+   "limit": "A partisan account of a quarrel. The other side is known here only as he reports it, and his charge of force is an accusation."
   },
   {
    "id": "p3",
@@ -276,8 +311,7 @@
    },
    "speaker": "Tertullian",
    "questions": [
-    "C8.S2",
-    "C6.S1"
+    "C8.S2"
    ],
    "establishes": "A woman may not speak, teach, baptize, offer or take priestly office, and a virgin likewise. He objects to a virgin under twenty placed among the widows.",
    "limit": "One writer's statement of the rule. The case he reports shows that practice in one place differed."
@@ -307,7 +341,7 @@
    "ref": "ch. 11",
    "lines": [
     79281,
-    79568
+    79549
    ],
    "anchor": {
     "line": 79288,

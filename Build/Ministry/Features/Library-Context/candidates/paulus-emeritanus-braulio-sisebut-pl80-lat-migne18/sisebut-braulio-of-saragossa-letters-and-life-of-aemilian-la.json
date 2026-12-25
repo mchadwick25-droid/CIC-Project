@@ -57,23 +57,14 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The notice printed by Migne says Sisebut reigned eight and a half years, up to 621.",
+   "statement": "The printed notices say Sisebut reigned eight and a half years, up to 621, and Braulio was bishop about twenty years, under kings Sisenand, Chintila, Tulga and Chindasvinth.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 29255,
      "words": "regnum Gothorum octo cum dimidio annis"
-    }
-   ]
-  },
-  {
-   "id": "c4",
-   "field": "date",
-   "statement": "The older notice says Braulio was bishop for about twenty years, under kings Sisenand, Chintila, Tulga and Chindasvinth.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 51531,
      "words": "Habuit. sacerdotium"
@@ -85,9 +76,9 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c4",
    "field": "authorship",
-   "statement": "Braulio names himself bishop of Saragossa in the letter that sends the Life of Aemilian to his brother, the priest Fronimian.",
+   "statement": "Braulio names himself bishop of Saragossa in the letter that sends the Life of Aemilian to the priest Fronimian, whom he calls his brother.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -98,7 +89,7 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c5",
    "field": "occasion",
    "statement": "Braulio says his late brother bishop John and Fronimian asked for the Life; his notes went missing and turned up much later.",
    "basis": "text",
@@ -115,7 +106,7 @@
    ]
   },
   {
-   "id": "c7",
+   "id": "c6",
    "field": "audience",
    "statement": "Braulio wrote the Life briefly and plainly so that it could be read at the mass on the saint's feast, and not be hard for less learned people to understand.",
    "basis": "text",
@@ -132,7 +123,7 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c7",
    "field": "transmission",
    "statement": "Braulio names four witnesses for Aemilian's miracles: the priests Citonatus, Sofronius and Gerontius, and a religious woman, Potamia.",
    "basis": "text",
@@ -149,7 +140,7 @@
    ]
   },
   {
-   "id": "c9",
+   "id": "c8",
    "field": "perspective",
    "statement": "Sisebut writes as a catholic king: in the Lombard letter he laments that Arianism infects kin of his own blood.",
    "basis": "text",
@@ -162,7 +153,7 @@
    ]
   },
   {
-   "id": "c10",
+   "id": "c9",
    "field": "occasion",
    "statement": "Sisebut says he set out to write the martyr Desiderius's life so that people now and later might imitate it and be built up.",
    "basis": "text",
@@ -179,12 +170,16 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c10",
    "field": "authorship",
    "statement": "Whether Braulio wrote the passion of the Saragossa martyrs is uncertain: the printed notes report scholars who think so, and one later editor who will not decide and leans elsewhere.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 51870,
+     "words": "cui consentit Joannes"
+    },
     {
      "line": 51814,
      "words": "de Braulione tamen ejus passionis auctore"
@@ -196,9 +191,9 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c11",
    "field": "edition",
-   "statement": "Migne reprints these from earlier collections, naming Florez for Sisebut's letters and Mabillon for the Life of Aemilian.",
+   "statement": "Migne reprints earlier collections, naming Florez for Sisebut's and Braulio's letters and Mabillon for the Life of Aemilian. A footnote says Florez headed Braulio's letters from the ninth on as unpublished before.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -209,16 +204,7 @@
     {
      "line": 56246,
      "words": "Mabill. Act, SS. Ben."
-    }
-   ]
-  },
-  {
-   "id": "c13",
-   "field": "transmission",
-   "statement": "A footnote says Florez headed Braulio's letters from this point on as letters not published before.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 52748,
      "words": "Huic et sequentibus epistolis Floresius"
@@ -226,7 +212,7 @@
    ]
   },
   {
-   "id": "c14",
+   "id": "c12",
    "field": "language",
    "statement": "These works are in Latin.",
    "basis": "text",
@@ -243,7 +229,7 @@
    ]
   },
   {
-   "id": "c15",
+   "id": "c13",
    "field": "caution",
    "statement": "This is uncorrected scan text in interleaved columns with editors' notes mixed in, and other authors' works stand between Sisebut's part and Braulio's.",
    "basis": "text",
@@ -252,6 +238,65 @@
     {
      "line": 30917,
      "words": "NOTITIA HISTORICA IN DBERTICHRAMNUM"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The printed notice counts Fronimian as Braulio's brother by birth, but a footnote argues that he was not, because the headings of Braulio's other letters to him do not say so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51713,
+     "words": "Legionensi Codice de quo mox"
+    },
+    {
+     "line": 56255,
+     "words": "germano Fronimiano"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The printed notice reports a dispute over which Aemilian Braulio described: Castilians say the saint of the monastery called de la Cogulla, Aragonese a hermit whose relics lie at Torre-la-Paja.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51687,
+     "words": "Castellanorum"
+    },
+    {
+     "line": 51691,
+     "words": "sacra pignora in oppido Torre-la-Paja"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Whole phrases in Sisebut's Life of Desiderius also stand in Paul of Emerita's account of Bishop Masona, printed in the same volume. One writer probably drew on the other; these texts do not show which.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30407,
+     "words": "inimica elatio virtutibus extulit"
+    },
+    {
+     "line": 10788,
+     "words": "non illum cunctis inimica elatio"
+    },
+    {
+     "line": 30773,
+     "words": "erat frons torva, truces oculi"
+    },
+    {
+     "line": 10892,
+     "words": "cujus erat frons torva, truces oculi"
     }
    ]
   }
@@ -314,8 +359,8 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "Asked for apostles' relics, Braulio says he has no martyr relics he can identify, since his predecessors removed the labels and stored them together.",
-   "limit": "One church's practice as its bishop states it; the sentence on the relics still kept is unclear in this scan."
+   "establishes": "Asked for apostles' relics, Braulio says he has no martyr relics he can identify: his predecessors, pressed to give them away, removed the labels and stored them together. About seventy are kept in use.",
+   "limit": "One church's practice as its bishop states it. The words saying whether the requested relics are among the seventy are garbled in this scan."
   },
   {
    "id": "p4",
@@ -351,7 +396,6 @@
    },
    "speaker": "Braulio and King Chindasvinth, each in his own letter",
    "questions": [
-    "C6.S7",
     "C6.S1"
    ],
    "establishes": "Braulio begs to keep his archdeacon Eugenius; the king insists he become bishop of the king's church, and Braulio sends him.",
@@ -394,7 +438,7 @@
     "C10.S4"
    ],
    "establishes": "Aemilian, ordained against his wishes, shares church goods with the needy; clerics complain of losses and the angry bishop removes him.",
-   "limit": "Told to praise the saint, so the accusers and bishop are shown as envious."
+   "limit": "Told to praise the saint: the accusers are called the worst of clerics, and the bishop is said to be driven by envy."
   },
   {
    "id": "p8",

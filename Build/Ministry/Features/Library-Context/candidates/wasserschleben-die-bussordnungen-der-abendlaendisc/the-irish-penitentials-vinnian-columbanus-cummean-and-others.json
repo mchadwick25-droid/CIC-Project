@@ -10,7 +10,7 @@
   6164,
   32904
  ],
- "in_brief": "Latin penance books linked to Irish Christians, set out sin by sin with a penance for each. Vinnian and Columbanus come first; the book under Cummean's name is later, and Wasserschleben thinks it was compiled on the Continent. The scan is rough.",
+ "in_brief": "Latin penance books linked to Irish Christians, set out sin by sin with a penance for each. In 1851 Wasserschleben placed Vinnian before Columbanus, and dated the book under Cummean's name after Theodore of Canterbury, compiled on the Continent. Anglo-Saxon and Frankish books are printed among them. The scan is rough.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The first of the longer books calls itself a little work put together by Vinnian for his spiritual sons, drawing on Scripture and some very learned men.",
+   "statement": "The closing note of the Vinnian penitential calls it a little work put together by Vinnian for his spiritual sons; he says he drew on Scripture and some very learned men.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -66,13 +66,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Wasserschleben places Vinnian after Patrick and before Columbanus, partly because much of his penitential passed into the one under Columbanus's name.",
+   "statement": "Wasserschleben places Vinnian after Patrick and before Columbanus, partly because much of his penitential passed into the one under Columbanus's name: thirteen of its thirty chapters, by his count.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1454,
      "words": "hiernach Vinniaus jünger als Patricius"
+    },
+    {
+     "line": 3626,
+     "words": "von den 30 Kapiteln"
     }
    ]
   },
@@ -94,16 +98,24 @@
     {
      "line": 3564,
      "words": "ging im Jahre 590"
+    },
+    {
+     "line": 3573,
+     "words": "Kloster Bob bio am Fusse"
     }
    ]
   },
   {
    "id": "c6",
    "field": "place",
-   "statement": "He argues that the main Columbanus penitential was written inside the Frankish church, not in Ireland, pointing to its mention of Bonosiac heretics and its use in Frankish collections.",
+   "statement": "He argues that the main Columbanus penitential was written on the Continent, not in Ireland: in Burgundy or northern Italy, he says first; later he points to the Frankish church.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 1564,
+     "words": "auswanderte, entweder in Burgund"
+    },
     {
      "line": 3658,
      "words": "Allein bestimmte Indizien weisen unmittelbar"
@@ -112,14 +124,18 @@
   },
   {
    "id": "c7",
-   "field": "dependency",
-   "statement": "Wasserschleben counts thirteen of the thirty chapters of the Columbanus penitential as taken from Vinnian.",
+   "field": "transmission",
+   "statement": "Wasserschleben knew the Columbanus penitential in only one manuscript, from Bobbio, first printed by Flemming in 1667. He says the text is incomplete, with gaps especially at the beginning.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3626,
-     "words": "von den 30 Kapiteln"
+     "line": 3580,
+     "words": "Von ersterem Werke ist bis jetzt nur"
+    },
+    {
+     "line": 3584,
+     "words": "leider nur unvollst"
     }
    ]
   },
@@ -160,8 +176,8 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "The Cummean book opens with Columbanus's words on differing sins needing differing penances, and Wasserschleben says it also draws heavily on Theodore and Irish canons.",
-   "basis": "editor",
+   "statement": "The Cummean book opens with Columbanus's words on differing sins needing differing penances. A later heading calls what follows an extract from other penance books and canons, and Theodore is named as a source.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -169,24 +185,16 @@
      "words": "culparum diversitatem facit poenitentiarum"
     },
     {
-     "line": 30921,
-     "words": "Golunib. B. praef."
+     "line": 22218,
+     "words": "culparum divcrsitatem facit poenitentiarum"
     },
     {
-     "line": 3994,
-     "words": "Theil des letztern Werk"
+     "line": 31166,
+     "words": "INCIPIT EXCARPSUS DE"
     },
     {
-     "line": 4017,
-     "words": "zunächst hibernische"
-    },
-    {
-     "line": 3994,
-     "words": "Theil des letztern Werk"
-    },
-    {
-     "line": 4017,
-     "words": "zunächst hibernische"
+     "line": 31036,
+     "words": "et hoc Theodorus"
     }
    ]
   },
@@ -227,7 +235,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "Wasserschleben (Halle, 1851) says he followed the manuscripts closely, corrected only obvious copying errors, and added the chapter and paragraph numbers himself.",
+   "statement": "Wasserschleben (Halle, 1851) says he followed the manuscripts closely, corrected only obvious copying errors and added chapter numbers himself. This copy is raw scan text, with footnotes breaking into garbled Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -238,30 +246,38 @@
     {
      "line": 469,
      "words": "und Paragraphen - Einteilungen"
+    },
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
     }
    ]
   },
   {
    "id": "c14",
    "field": "caution",
-   "statement": "This copy is raw, uncorrected scan text: words are garbled, and footnotes and page headings break into the Latin. Check any wording against the printed page.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The pages between Vinnian and Cummean also hold penance books that are not Irish by name, among them those under Theodore, Bede and Egbert. Check which book a rule stands in.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 14,
-     "words": "Raw, uncorrected djvu OCR"
+     "line": 11446,
+     "words": "POENITENTIALE THEO"
     },
     {
-     "line": 30924,
-     "words": "Poenit. Ciimmcani"
+     "line": 13935,
+     "words": "POENITENTIALE BEDAE"
+    },
+    {
+     "line": 14648,
+     "words": "POENITENTIALE EGBERTI"
     }
    ]
   },
   {
    "id": "c15",
    "field": "perspective",
-   "statement": "Vinnian presents his rules as remedies offered out of love, leaving room for anyone who finds better teaching in Scripture to add to them.",
+   "statement": "Vinnian says he wrote out of love for his readers, beyond his ability; if someone searching Scripture finds more or writes something better, he will agree and follow it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -278,7 +294,7 @@
   {
    "id": "c16",
    "field": "audience",
-   "statement": "Vinnian addresses his closing words to dearly loved brothers; the Cummean preface speaks to a brother and says priests who rule churches should learn these things.",
+   "statement": "Vinnian addresses his closing words to dearly loved brothers; the Cummean preface speaks to a most faithful brother and turns to priests who rule churches and bring sinners back.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -320,7 +336,7 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Penance starts with sins of the heart; clergy get heavier penalties than lay people for plotting or striking, and a lay striker pays money the priest or a just person sets.",
+   "establishes": "The rules start with sins of the heart; clergy get heavier penances than lay people for plotting or striking, while a lay striker also pays money, set by the priest or a just person.",
    "limit": "One Irish rule-book's tariffs. It shows what was prescribed, not how often anyone did it. Scan text is damaged."
   },
   {
@@ -328,7 +344,7 @@
    "label": "A cleric who kills: exile, penance, making amends",
    "ref": "Vinnian, paragraphs 23-24",
    "lines": [
-    6495,
+    6497,
     6517
    ],
    "anchor": {
@@ -339,7 +355,7 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "A cleric who kills is exiled for years of penance, then returns to satisfy the dead man's friends and serve the dead man's parents; sudden unplanned killing gets a shorter term.",
+   "establishes": "A cleric who kills is exiled for ten years, then returns to satisfy the dead man's friends and serve his father or mother if living; sudden killing without hatred gets a shorter penance.",
    "limit": "Applies to clerics only. A prescription in one book, not a record of a case."
   },
   {
@@ -359,8 +375,8 @@
     "C8.S4",
     "C8.S5"
    ],
-   "establishes": "A childless wife is not to be dismissed; separated spouses are not to remarry while the other lives; couples are told to abstain at set seasons and after conception.",
-   "limit": "One writer's rule for married lay people. The lines on an unfaithful wife's return are hard to read in this scan."
+   "establishes": "A childless wife is not dismissed; the separated may not remarry while the other lives; a repentant unfaithful wife may return, serving like a slave; couples abstain at set seasons and after conception.",
+   "limit": "One writer's rule for married lay people, not a record of what couples did. The scan is damaged in places."
   },
   {
    "id": "p4",
@@ -418,8 +434,8 @@
    "questions": [
     "C11.S2"
    ],
-   "establishes": "Lay people who eat or drink by shrines, or take communion with Bonosiac heretics, get graded penances, heavier when done in contempt of a priest's warning.",
-   "limit": "Wasserschleben places this text in the Frankish church, not Ireland. It shows concern, not how common the acts were."
+   "establishes": "Lay people who eat or drink by shrines get forty days if ignorant, more after a warning, three years if honouring demons or images. Communion with Bonosiacs or other heretics is graded similarly.",
+   "limit": "Wasserschleben places this text on the Continent, not in Ireland. It shows concern, not how common the acts were."
   },
   {
    "id": "p7",
@@ -438,8 +454,8 @@
     "C7.S5",
     "C4.S7"
    ],
-   "establishes": "Forgiveness is listed as coming through baptism, love, alms, tears, confession, affliction, amendment, saints' prayers, mercy, converting others, forgiving and martyrdom.",
-   "limit": "One preface, perhaps written on the Continent. The list is the writer's own gathering of Scripture texts."
+   "establishes": "Forgiveness is listed as coming through baptism, love, alms, tears, confession, affliction, amendment, saints' prayers, mercy and faith, converting others, forgiving and martyrdom. Eight chief vices are to be cured by their opposites.",
+   "limit": "One preface, which Wasserschleben thinks was put together on the Continent and which borrows from Columbanus. The list is supported by Scripture texts the writer chose."
   },
   {
    "id": "p8",
@@ -459,8 +475,8 @@
     "C7.S5",
     "C10.S2"
    ],
-   "establishes": "Years of penance may be exchanged for psalms, strokes or alms; one unable may have a just man do it for payment; the rich may redeem by large gifts.",
-   "limit": "Wasserschleben calls the substitute-faster rule a sign of corruption in penance. It is one book's provision, late seventh or early eighth century by his dating."
+   "establishes": "Where full penance seems too hard, years may be exchanged for psalms, strokes or alms; one unable to sing or fast may pay a just man to do it; the rich may redeem by gifts.",
+   "limit": "The text says keeping the written penance is good and still urges fasting and vigils. Wasserschleben calls the substitute rule a sign of penance's corruption, and dates the book between about 690 and 750."
   }
  ]
 }
