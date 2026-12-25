@@ -105,7 +105,7 @@ text: >-
   answers, and they do not agree. Our founding council at Cirta asked
   its own bishops whether any of them had handed over the scriptures,
   several said yes, the room could not settle it, and they reserved the
-  matter to the Lord and sat down. Nobody condemned, nobody cleared. Our
+  matter to the Lord and sat down. Nobody condemned, nobody cleared. Our bishops at Carthage in 411 said that the acts of that meeting were false, so we give the scene as the other side kept it. Our
   council at Bagai condemned a breakaway party in the fiercest language
   we owned - shipwrecked bodies that cannot find burial - and two or three years later our party took two of the condemned bishops back into office without baptizing or
   ordaining either one again. And Tyconius, who would not stop preaching

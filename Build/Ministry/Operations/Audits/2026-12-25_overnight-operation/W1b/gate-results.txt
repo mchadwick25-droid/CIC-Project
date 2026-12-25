@@ -1,0 +1,49 @@
+
+== lpc: 12 candidates; findings baseline 56, candidate 68
+  [status-ready] new 12, cleared 0
+     + lpc.contested.compel-coercion-development: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.demo.compel-three-phase: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.force.donatist-schism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.force.plague-of-cyprian: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.gravity.collegial-communion-preserved: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.gravity.preaching-and-catechesis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.limit.411-gesta-unread: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.limit.rural-punic-berber-life: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.limit.the-lapsed-own-account: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.witness.infants-and-the-sin-of-another: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.witness.the-pattern-we-are-modelled-on: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.witness.tradition-tested-by-apostolic-warrant: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+
+== don: 18 candidates; findings baseline 239, candidate 251
+  [readability] new 0, cleared 4
+  [status-ready] new 16, cleared 0
+     + don.contested.circumcellion-agonistici: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.contested.rigor-against-reception: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.born-again: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.never-settled: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.becoming-one-of-us: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.forgiving-a-man-and-trusting-a-hand: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.room-for-dissent: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.silver-and-the-goods-of-the-poor: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.the-line-we-actually-drew: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.washed-for-the-first-time: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.what-we-argued-among-ourselves: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.what-we-never-settled: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.dw.who-decides-a-disputed-case: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.bagai-reconciliation: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.council-of-cirta: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.term.reception-without-reordination: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+
+== gallic: 10 candidates; findings baseline 172, candidate 180
+  [readability] new 0, cleared 2
+  [status-ready] new 10, cleared 0
+     + gallic.core.gallic: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.demo.record-thinnest: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.dw.christ-in-the-beggar-and-the-guest: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.dw.laughed-at-and-reported: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.dw.one-person-two-substances: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.force.africa-and-rome-pressure: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.limit.only-on-paper: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.story.honoratus-and-the-island: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + gallic.term.heathen-rustics: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic

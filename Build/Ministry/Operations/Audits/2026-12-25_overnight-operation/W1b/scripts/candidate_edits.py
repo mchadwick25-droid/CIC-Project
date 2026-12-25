@@ -156,6 +156,7 @@ rec('don/doctrinal_witness/don.dw.becoming-one-of-us.md',
   all the clergy there, Adeodatus said, and his own people in the place had all given way through terror.
   Severianus answered that he was lying. We have both men's words, and nothing that settles which of them
   was right.'''),
+ ("Nobody condemned, nobody cleared.", "Nobody condemned, nobody cleared. Our bishops at Carthage in 411 said that the acts of that meeting were false, so we give the scene as the other side kept it."),
  ("shipwrecked bodies that cannot find burial - and then took two of the condemned bishops back into office",
   "shipwrecked bodies that cannot find burial - and two or three years later our party took two of the condemned bishops back into office"),
  ("The one reason we know comes from a writer named Cresconius. We have his reason only through Augustine's answer to him.",
@@ -340,3 +341,64 @@ rec('gallic/term/gallic.term.heathen-rustics.md',
   "The rustics speak only in lines Sulpitius gives them. At the sacred pine one man dares Martin, \"we ourselves will cut down this tree, and be it your part to receive it when falling\" (Vita XIII). A mother begs, \"restore me my son, who is my only one\" (Dial. II.4). No account of theirs exists apart from his."),
  sources=[('gallic.source.sulpitius-vita-martini', f'ch. XIII, the speech of the heathen at the pine -- {G}, lines 1254-1258'),
           ('gallic.source.sulpitius-dialogues-ii-iii', f'II.4, the mother\'s plea -- {G}, lines 4077-4083')])
+
+# ---------------------------------------------------------------- second batch: related records
+CIR="Our bishops at Carthage in 411 said that the acts of that meeting were false, so we give the scene as the other side kept it."
+NC="Evidence for the challenge of 411: Augustine, Breviculus Collationis III.17.31-33, "+PL43+", lines 42417-42530. No source record in this world covers the Breviculus yet."
+rec('don/doctrinal_witness/don.dw.what-we-never-settled.md',
+ ("The men who would make a bishop's purity the test of whether a sacrament exists at all found that test unusable on themselves in that room.",
+  "The men who would make a bishop's purity the test of whether a sacrament exists at all found that test unusable on themselves in that room. "+CIR),
+ ("We can show you no line from anyone on our side explaining how those two acts fit together.",
+  "Some of ours gave reasons for it, and we have them only in Augustine's answers. None of them squares the two."),
+ ("and afterwards took two of those same condemned bishops back into office", "and two or three years later our party took two of those same bishops back into office"),
+ ("The third we can show you in our own handwriting, because a court read it out.", "The third comes from our own bishops' letters, because a court read them out."),
+ sources=[('don.source.augustine-donatist-correspondence', 'Letter LXX, Clarentius on Felicianus of Musti; Latin at cic/texts/augustine_epistulae-1-123-lat_goldbacher-csel34.txt, lines 20184-20203')], note=NC)
+rec('don/demonstration/don.demo.never-settled.md',
+ ("found that test unusable on themselves.", "found that test unusable on themselves. "+CIR),
+ ("We can show you no line from anyone on our side explaining how those two acts fit together, and we were not hiding it:", "Some of ours gave reasons, and we have them only in Augustine's answers. We were not hiding it:"),
+ ("and afterwards took two of those same condemned bishops back into office", "and two or three years later our party took two of those same bishops back into office"),
+ ("The third we can show you in our own handwriting, because a court read it out.", "The third comes from our own bishops' letters, because a court read them out."), note=NC)
+rec('don/doctrinal_witness/don.dw.room-for-dissent.md',
+ ("found the question unanswerable about themselves, and stopped.", "found the question unanswerable about themselves, and stopped. "+CIR), note=NC)
+rec('don/doctrinal_witness/don.dw.forgiving-a-man-and-trusting-a-hand.md',
+ ("Our own council at Bagai took back two bishops it had condemned in the most violent words it had, and did not ask them to redo anything, and did not record a single condition.",
+  "Our council at Bagai condemned a breakaway party in the most violent words it had. Two or three years later we took back two of its bishops, and did not ask them to redo anything."),
+ ("instead of finishing the case they gave it to God and sat down.", "instead of finishing the case they gave it to God and sat down. "+CIR), note=NC)
+rec('don/contested_claim/don.contested.rigor-against-reception.md',
+ ("and the same council then took two of those men back into full office exactly as they had been ordained under the schism it had just condemned in those terms",
+  "and two or three years later the party that had passed it took two of those men back into full office exactly as they had been ordained under the condemned schism"),
+ ("- Nothing survives of the reasoning by which the same council that wrote those words received the two bishops back unrepeated. It is not known what was said in the room, or whether anyone present named the inconsistency out loud (don.story.bagai-reconciliation, absent_detail)",
+  "- The reception was not the council's act. Augustine dates it two or three years after the condemnation, and says Optatus Gildonianus brought it about by lawsuits and force (De gestis cum Emerito 9, "+PL43+", lines 46466-46483). The reasons Donatists gave are known only from his replies. Cresconius said the council had granted a season for return, and Clarentius said Felicianus had been condemned absent and innocent (Letter LXX)"))
+rec('don/story/don.story.bagai-reconciliation.md',
+ ("and nothing at all tells the reasoning by which the same council that wrote those words received Felicianus and Praetextatus back unrepeated. We do not know what was said in the room, or whether anyone present named the inconsistency out loud.",
+  "and Felicianus and Praetextatus were received only two or three years after it. Two of our people gave reasons, and we have them only in Augustine's answers. Cresconius said the council had allowed a season for return. Our bishop Clarentius said Felicianus had been condemned while absent and innocent. We do not know whether anyone named the inconsistency out loud."),
+ note="Date of the reception: De gestis cum Emerito 9, "+PL43+", lines 46466-46483. Clarentius: Letter LXX, cic/texts/augustine_epistulae-1-123-lat_goldbacher-csel34.txt, lines 20184-20203.")
+rec('lpc/demonstration/lpc.demo.compel-three-phase.md',
+ ("By his own later account, he first held that no one should be forced into the church. Words only, argument only, never compulsion.",
+  "At first he held that no one should be forced into the church. Words only, argument only, never compulsion. Two early letters of his say so, and he said it again when he looked back."),
+ sources=[('lpc.source.augustine-donatist-correspondence', f'Letter XXIII, section 7 (392), and Letter XXXIV, section 1 (396), the earlier view stated at the time -- {L}, lines 24472-24483 and 26179-26188')])
+HT=('gallic.source.hilary-arles-vita-honorati', f"sections 22-24, Hilary's own account of resisting Honoratus, being torn between willing and not willing, giving way, and being received -- {HIL}, lines 1043-1056, 1079-1091, 1145-1160 and 1199-1216; rough OCR, this record's own rendering")
+rec('gallic/doctrinal_witness/gallic.dw.christ-in-the-beggar-and-the-guest.md',
+ ("We have one story of coming to believe, and it is one man's. Martin,", "We have two stories of turning to God. One man tells his own. Martin,"),
+ ("The one private word about Christ that we hold is Martin's. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds. Beyond that word, we hold what we did at the gate and at the hours.",
+  "Hilary of Arles tells his own story, in the sermon for his master Honoratus. He loved the world, he says, and he swore he would not come to the island. Honoratus prayed for him. For some days he was torn, willing and then not willing. Then he gave way. He thanks the good Jesus for breaking his chains. Martin left a private word too. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds."),
+ ("- the one story of coming to believe is Martin's - a boy begging to be a catechumen, a soldier baptized after the cloak - told by another man, not by Martin",
+  "- Martin's story is told by another man. As a boy he begged to be a catechumen, and he was baptized after the cloak. Hilary of Arles tells his own turning himself."),
+ ('- "the one private word in our books is Martin\'s."', '- "two men left us a private word to Christ: Martin alone in his cell, and Hilary thanking him for broken chains."'),
+ ("- no one among us wrote his own account of coming to believe; the one story is a hagiographer's, who had it partly from Martin and partly from those who lived with him",
+  "- Martin's story is a hagiographer's, who had it partly from Martin and partly from those who lived with him; Hilary's is his own, told in a funeral sermon, and it is about leaving the world for the island, not about first believing"),
+ ("with thin personal testimony.", "with one man's own story of his turning."),
+ ("- \"a personal conversion testimony from anyone but Martin, or any claim about what guests said afterwards, which our books lack\"", "- \"Hilary's turning as a pagan's first belief, or any claim about what guests said afterwards, which our books lack\""),
+ sources=[HT])
+rec('gallic/demonstration/gallic.demo.someone-like-me.md',
+ ("Not one man who came to our door left an account of how he was met there, and the countryside people the saint's power was shown for never speak at all.",
+  "One man did tell how he was met. Hilary of Arles had gone off proud, he says, and he came back ashamed. Honoratus wept and received him as humbly as if he were the one being taken in. The country people the saint's power was shown for left us only a line or two, in another man's telling."),
+ ("sources:\n", "sources:\n  - {source_id: gallic.source.hilary-arles-vita-honorati, locus: \"section 24, Hilary received by Honoratus; "+HIL+", lines 1206-1216; rough OCR, own rendering\", license: public-domain}\n"))
+rec('gallic/doctrinal_witness/gallic.dw.laughed-at-and-reported.md',
+ ("- the countryside the saint's power was shown for never speaks; what the rustics of Gaul said of us is not held",
+  "- the country people the saint's power was shown for speak only in lines Sulpitius gives them, a dare at a sacred pine and a mother's plea; what they said of us among themselves is not held"),
+ sources=[('gallic.source.sulpitius-vita-martini', f'ch. XIII, the dare at the pine -- {G}, lines 1254-1258')])
+rec('gallic/doctrinal_witness/gallic.dw.one-person-two-substances.md',
+ ("One man's private word is in our books. Martin, alone in his cell, refused a Christ without wounds.",
+  "Two private words to Christ are in our books. Martin, alone in his cell, refused a Christ without wounds. Hilary of Arles, telling how he gave way, thanked the good Jesus for breaking his chains."),
+ sources=[HT])

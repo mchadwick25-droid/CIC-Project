@@ -1,7 +1,44 @@
-{"workstream":"W1b","updated_utc":"2026-12-25T06:03Z",
-"done":["screening of 412 claim records","reading of all claim records in lpc, don and gallic","32 findings","29 candidate records","27 examined-correct entries","gate comparison and quotation check"],
-"in_progress":[],
-"remaining":["source checks for the 356 records whose sources were not opened, gallic first","candidates for the related records named in W1b-009, W1b-011, W1b-019, W1b-025 and W1b-029","a second Latin reading of W1b-001","the rest of Hilary's sermon after line 1033"],
-"blockers":[],
-"counts":{"screened":412,"examined":412,"source_opened_records":56,"source_verified":1,"candidate_prepared":29,"independently_checked":0,"unresolved":2,"not_examined":0,"findings":32,"blocking":9,"major":15,"minor":8},
-"paths":["screening.csv","findings.jsonl","examined-correct.jsonl","candidates/","validation.md","SUMMARY.md","scripts/"]}
+{
+ "workstream": "W1b",
+ "updated_utc": "2026-12-25T06:07Z",
+ "done": [
+  "screening of 412 claim records",
+  "reading of the claim records in lpc, don and gallic (gallic terms: plain meaning and personal sense only for most)",
+  "43 findings",
+  "40 candidate records",
+  "29 examined-correct entries",
+  "gate comparison and quotation check"
+ ],
+ "in_progress": [],
+ "remaining": [
+  "source checks for the 345 records whose sources were not opened",
+  "candidates for don.demo.undiscovered-traditor, gallic.voice.craft, gallic.force.transmission-in-ending and gallic.gravity records that repeat a corrected claim",
+  "a second Latin reading of W1b-001",
+  "the literature for W1b-031 and W1b-032"
+ ],
+ "blockers": [],
+ "counts": {
+  "screened": 412,
+  "examined": 412,
+  "source_opened_records": 67,
+  "source_verified": 1,
+  "candidate_prepared": 40,
+  "independently_checked": 0,
+  "unresolved": 2,
+  "not_examined": 0,
+  "findings": 43,
+  "blocking": 10,
+  "major": 22,
+  "minor": 11
+ },
+ "paths": [
+  "screening.csv",
+  "findings.jsonl",
+  "examined-correct.jsonl",
+  "candidates/",
+  "gate-results.txt",
+  "validation.md",
+  "SUMMARY.md",
+  "scripts/"
+ ]
+}
