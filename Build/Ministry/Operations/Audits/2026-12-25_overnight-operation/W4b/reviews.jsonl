@@ -1,0 +1,60 @@
+{"id": "W4b-002", "review1": {"verdict": "severity_changed", "severity": "minor", "at": "6e7829b3"}, "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-007", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-008", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-009", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-010", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-011", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-012", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-013", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-014", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-018", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-021", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-023", "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}, "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-026", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-027", "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-028", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-030", "review1": {"verdict": "confirmed_with_changes", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-031", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-032", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-033", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-034", "review1": {"verdict": "confirmed_with_changes", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-035", "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-037", "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-039", "review1": {"verdict": "confirmed_with_changes", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-041", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-044", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-046", "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-047", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-050", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-051", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-052", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-057", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-058", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}}
+{"id": "W4b-060", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-063", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-066", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-070", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-071", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-072", "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-074", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-075", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-076", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-079", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-080", "review1": {"verdict": "confirmed_with_changes", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-081", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-083", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-084", "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-085", "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-088", "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-090", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-092", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-093", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-094", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "severity_changed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-096", "review1": {"verdict": "confirmed_with_changes", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-099", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed_with_changes", "severity": "blocking", "at": "21ecb8bd"}}
+{"id": "W4b-100", "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-102", "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-103", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-104", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "confirmed", "severity": "major", "at": "21ecb8bd"}}
+{"id": "W4b-105", "review1": {"verdict": "confirmed", "severity": "as W4b", "at": "6e7829b3"}, "review3": {"verdict": "severity_changed", "severity": "minor", "at": "21ecb8bd"}}
+{"id": "W4b-106", "review3": {"verdict": "confirmed_with_changes", "severity": "major", "at": "21ecb8bd"}}

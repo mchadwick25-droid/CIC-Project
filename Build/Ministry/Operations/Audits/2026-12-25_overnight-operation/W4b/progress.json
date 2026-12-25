@@ -1,6 +1,6 @@
 {
  "workstream": "W4b",
- "updated_utc": "2026-12-25T06:49Z",
+ "updated_utc": "2026-12-25T07:00Z",
  "done": {
   "1": {
    "held/correct": 18,
@@ -16,15 +16,15 @@
    "w4/w4": 6
   },
   "3": {
-   "held/correct": 15,
-   "held/faulty": 13,
+   "held/correct": 14,
+   "held/faulty": 14,
    "w4/w4": 8,
    "not_held": 3,
    "uncertain": 1
   },
   "4": {
-   "held/faulty": 16,
-   "held/correct": 16,
+   "held/faulty": 19,
+   "held/correct": 13,
    "not_held": 4,
    "w4/w4": 3
   },
@@ -40,14 +40,14 @@
  "remaining": [],
  "blockers": [],
  "counts": {
-  "source_verified": 60,
+  "source_verified": 56,
   "not_examined": 22,
-  "candidate_prepared": 89
+  "candidate_prepared": 93
  },
  "findings": {
-  "minor": 45,
-  "major": 53,
-  "blocking": 13
+  "minor": 51,
+  "blocking": 13,
+  "major": 54
  },
  "paths": {
   "match": "primary-text-match.csv",

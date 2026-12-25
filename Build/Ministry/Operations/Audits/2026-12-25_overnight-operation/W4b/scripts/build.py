@@ -18,6 +18,11 @@ def norm(t):
     t = re.sub(r'<note\b.*?</note>', ' ', t, flags=re.S); t = re.sub(r'</?[A-Za-z][^<>]*>', ' ', t)
     t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c))
     return re.sub(r'[\W\d_]+', '', t.replace('-\n', ''))
+def key(f): return (f.get('late', 0), ORD[f['item']])
+ORD = {k: n for n, k in enumerate(S)}
+common.FIND.sort(key=key)
+for n, f in enumerate(common.FIND, 1): f.update(common.AMEND.pop('W4b-%03d' % n, {}))
+assert not common.AMEND, list(common.AMEND)
 bad = 0
 def src(f, lines):
     out = ''; L = open(f, errors='replace', newline='\n').read().split('\n')
@@ -37,7 +42,7 @@ with open(OUT / 'findings.jsonl', 'w') as o:
     for n, f in enumerate(common.FIND, 1):
         r = dict(id='W4b-%03d' % n, world='church-family-tree', era=S[f['item']][0]); r.update(f)
         f['id'] = r['id']
-        r.update(dependencies='', status='candidate_prepared' if f['proposed_wording'] else 'source_verified', candidate_file='corrections/Corrections.md',
+        r.update(dependencies='', status='candidate_prepared', candidate_file='corrections/Corrections.md',
                  needs_new_recording='yes' if inv[f['item']]['recorded'] == 'yes' and f['original_claim'] != S[f['item']][1]['title'] else 'no')
         o.write(json.dumps(r, ensure_ascii=False) + '\n')
 with open(OUT / 'examined-correct.jsonl', 'w') as o:
@@ -63,6 +68,10 @@ for f in common.FIND:
     c += ['### %s, %s: %s' % (f['id'], f['severity'], s['title']), '', '`%s`. %s' % (f['item'], f['problem']), '',
           '- **Now:** ' + f['original_claim'], '- **Proposed:** ' + (f['proposed_wording'] or '(cut)'),
           '- **Source:** `%s`, lines %s. “%s”' % (f['source_file'], f['source_lines'], f['source_passage'])]
+    if f.get('apply'): c.append('- **Before use:** ' + f['apply'])
+    g = ['%s reviewer: %s' % (w, f[k]['severity'] if f[k]['severity'] != 'as W4b' else 'same grade') for k, w in (('review1', 'first'), ('review3', 'third')) if f.get(k)]
+    if g: c.append('- **Reviewed:** ' + '; '.join(g))
+    if f['conflicting_evidence'].startswith('The ') and 'reviewer' in f['conflicting_evidence']: c.append('- **Views differ:** ' + f['conflicting_evidence'])
     if f['remaining_uncertainty']: c.append('- **Limit:** ' + f['remaining_uncertainty'])
     c.append('')
 (OUT / 'corrections/Corrections.md').write_text('\n'.join(c))

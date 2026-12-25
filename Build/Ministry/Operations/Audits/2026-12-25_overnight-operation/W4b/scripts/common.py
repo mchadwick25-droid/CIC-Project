@@ -1,5 +1,5 @@
 """Shared store for the W4b batches. F = finding, C = examined and correct, N = not held or uncertain."""
-FIND, OK, MATCH = [], [], {}
+FIND, OK, MATCH, AMEND = [], [], {}, {}
 T = 'cic/texts/'
 def F(item, sev, typ, claim, problem, file, lines, passage, proposed, unc='', sup='', con='', conf='Documented', known='new'):
     FIND.append(dict(item=item, severity=sev, defect_type=typ, original_claim=claim, problem=problem, source_file=T + file,
