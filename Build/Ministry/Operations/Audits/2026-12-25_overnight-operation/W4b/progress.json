@@ -1,0 +1,52 @@
+{
+ "workstream": "W4b",
+ "updated_utc": "2026-12-25T06:21Z",
+ "done": {
+  "1": {
+   "held/correct": 18,
+   "uncertain": 1,
+   "held/faulty": 9,
+   "open": 2
+  },
+  "2": {
+   "held/faulty": 7,
+   "uncertain": 1,
+   "open": 11,
+   "not_held": 1,
+   "held/correct": 3
+  },
+  "3": {
+   "open": 40
+  },
+  "4": {
+   "open": 39
+  },
+  "5": {
+   "open": 39
+  }
+ },
+ "in_progress": [
+  "era 3"
+ ],
+ "remaining": [
+  "eras 3, 4, 5"
+ ],
+ "blockers": [],
+ "counts": {
+  "source_verified": 21,
+  "not_examined": 134,
+  "candidate_prepared": 16
+ },
+ "findings": {
+  "minor": 12,
+  "major": 10,
+  "blocking": 2
+ },
+ "paths": {
+  "match": "primary-text-match.csv",
+  "findings": "findings.jsonl",
+  "correct": "examined-correct.jsonl",
+  "corrections": "corrections/Corrections.md",
+  "summary": "SUMMARY.md"
+ }
+}
