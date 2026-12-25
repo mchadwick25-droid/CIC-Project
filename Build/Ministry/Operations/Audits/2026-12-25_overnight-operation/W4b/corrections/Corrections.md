@@ -176,7 +176,15 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The Homoians, Ambrose reports in his letter, said that these were not martyrs, that the blind man had not been healed, and that the cries of the possessed were made up. His biographer Paulinus adds that people at court said he had paid men to act possessed.
 - **Source:** `cic/texts/npnf210_ambrose-select-works-letters.xml`, lines 42945-42960; 43022-43030. “And the Arians say: “These are not martyrs, and they cannot torment the devil, nor deliver any one,” … They deny that the blind man received sight”
 
-### W4b-022, major: The Bodies Go Home to Spain
+### W4b-022, major: Rufinus Translates Origen While Reggio Burns Across the Strait
+
+`aquileian-christianity#0`. The preface has no crowded house, no lack of books and no word about dying first. It speaks of fear, of quiet nights when he could work, of Ursacius finding the secretary too slow, and of his own failing eyes. It was Rufinus who had promised to translate all of Origen on the Law. Nothing in it makes Ursacius a patron; Rufinus calls him brother.
+
+- **Now:** in a house crowded with fugitives, without proper books, at the urging of his patron Ursacius, who wanted the whole of Origen on the Pentateuch in Latin before either of them died
+- **Proposed:** on the quiet nights when they did not fear an attack, with his eyesight failing. A friend named Ursacius urged him on, and thought the secretary wrote too slowly. Rufinus was keeping a promise to put all of Origen’s work on the Law of Moses into Latin
+- **Source:** `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 58978-59015. “when there was a quiet night, and our minds were relieved from the fear of an attack”
+
+### W4b-023, major: The Bodies Go Home to Spain
 
 `priscillianist-asceticism#0`. Martin gave way once. To stop more killing in Spain and save two men, he took communion with Ithacius’s party at Trier for one day. Sulpicius says he wept over it and believed it had weakened his power to heal.
 
@@ -185,7 +193,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml`, lines 5183-5216. “He pledges himself that, if these people were spared, he would communicate … Martin took part in the communion of that day, judging it better to yield for the moment, than to disregard the safety of those over whose heads a sword was hanging.”
 - **Limit:** The words on Ambrose were not rechecked against his letters.
 
-### W4b-023, minor: The Bodies Go Home to Spain
+### W4b-024, minor: The Bodies Go Home to Spain
 
 `priscillianist-asceticism#0`. Two more were beheaded at the trials that followed.
 
@@ -193,7 +201,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** he and four companions, including the widow Euchrotia, were beheaded. Two more were beheaded after later trials, and others were exiled
 - **Source:** `cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml`, lines 11685-11700. “Asarivus, and Aurelius the deacon, were condemned to be beheaded”
 
-### W4b-024, minor: ‘I, Ulfila, Bishop and Confessor, Have Always So Believed’
+### W4b-025, minor: ‘I, Ulfila, Bishop and Confessor, Have Always So Believed’
 
 `homoian-arian-christianity#1`. It survives in several books. The purple codex has only Gospels. Most of Paul’s letters come from the palimpsests of Bobbio, now at Milan.
 
@@ -201,9 +209,17 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The Gothic Bible does, in part: Gospels in a purple codex at Uppsala, and letters of Paul under later writing in books now at Milan.
 - **Source:** `cic/texts/wulfila_gothic-bible-v1-got_streitberg1908.txt`, lines 1402-1450. “auf der ambrosianischen Bibliothek zu Mailand … sämt- liche paulinischen Briefe”
 
+### W4b-026, major: Eleusius Asks His People to Depose Him
+
+`pneumatomachian-current#0`. Socrates and Sozomen both say that Eunomius took the see. He came with an imperial edict, expelled Eleusius and took over the churches, and the people who stood by Eleusius built their own church outside the walls.
+
+- **Now:** the emperor sent Eunomius, the Anomoean, to take the see, and the city would not receive him
+- **Proposed:** Eunomius, the Anomoean, came with an order from the emperor, drove Eleusius out and took the churches. The people who stood by Eleusius built a church of their own outside the walls
+- **Source:** `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml`, lines 12455-12460; 37856-37864. “after erecting a sacred edifice without the city”
+
 ## Era 3
 
-### W4b-025, major: The Bishop in the Horse-Blanket
+### W4b-027, major: The Bishop in the Horse-Blanket
 
 `syriac-orthodox-west-syriac-christianity#0`. John of Ephesus says nothing of a disguise. James already wore the patchwork cloak as an ascetic during his fifteen years in Constantinople. When pursuers met him, John says, he sent them the wrong way. The distance is also too low.
 
@@ -212,7 +228,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/john-ephesus_lives-eastern-saints-po18_brooks1924.txt`, lines 39564-39572; 39660-39670; 39480-39497. “would pass the next night thirty or forty miles or more farther … if you set out, perhaps you will catch him”
 - **Limit:** Read in Brooks’s English, in a poor scan. The title’s “horse-blanket” comes from a later, spurious Life, which likens the cloak to a pack-saddle (PO 19, line 14547).
 
-### W4b-026, major: The Ferry Across the Tigris
+### W4b-028, major: The Ferry Across the Tigris
 
 `the-church-of-the-east-under-persia#0`. Aba hit him. The Life says he struck the student, threw his bag ashore and forced him out. He knew him by his dress for a consecrated Christian. The doubt whether he was a Jew or a Marcionite came later, on the bank, and led to the talk between them.
 
@@ -220,7 +236,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** A student got in, and Aba knew by his clothes that he was a Christian. Aba struck him, threw his bag onto the bank and forced him out. The man got out without a word.
 - **Source:** `cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt`, lines 10714-10722. “schlug er ihn, nahm die Tasche, die er bei sich hatte, warf sie ans Land und zwang ihn, aus- zusteigen. Der Student antwortete darauf kein Wort”
 
-### W4b-027, minor: The Ferry Across the Tigris
+### W4b-029, minor: The Ferry Across the Tigris
 
 `the-church-of-the-east-under-persia#0`. The questions came on the bank, before the last crossing. After it Aba fell at the student’s feet and asked his pardon.
 
@@ -228,7 +244,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** On the bank Aba looked at him again and asked who he was.
 - **Source:** `cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt`, lines 10741-10800. “Wieder stieg er in das Schiff”
 
-### W4b-028, major: The Ferry Across the Tigris
+### W4b-030, major: The Ferry Across the Tigris
 
 `the-church-of-the-east-under-persia#0`. The Life has him baptized in a village of his own country before he went to Nisibis. It also calls him not secretary to the governor of Beth Garmai but an official placed under the secretary of the finance director of Beth Aramaye.
 
@@ -237,7 +253,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt`, lines 10808-10850. “trat er zur hei- ligen Taufe hinzu”
 - **Limit:** The opening should also read “an official under the finance director of Beth Aramaye”. Read in Braun’s German; the Syriac was not read.
 
-### W4b-029, blocking: The Priests Who Were Marched East
+### W4b-031, blocking: The Priests Who Were Marched East
 
 `armenian-christianity-after-avarayr#0`. No such officer exists. Both accounts name the man, Khoujig of Khuzistan, and both say he was already a Christian. In Elishe he is a soldier who believes in secret. In Lazar he is a Christian merchant who joins the party to save the relics. He did not tell the hostages where the graves were. He recovered the bones himself and brought them to the prisoners.
 
@@ -246,7 +262,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/langlois_collection-historiens-armenie-tome2-fra_1869.txt`, lines 33111-33120; 34041-34066; 42088-42112. “professait secrètement le chris- tianisme … ils les portèrent à l'armée, et les tinrent cachés … fils de parents fidèles et pieux chrétiens”
 - **Limit:** Read in the French of Langlois’s collection, not in Armenian.
 
-### W4b-030, major: Vasak Siwni, the Man the Tradition Needed to Blame
+### W4b-032, major: Vasak Siwni, the Man the Tradition Needed to Blame
 
 `armenian-christianity-after-avarayr#1`. Lazar is as hostile as Elishe. He calls Vasak “the perfidious Vasak”, “the impious Vasak”, “the traitor Vasak”. He gives him a different end: some years at court in misery, striking his own face with remorse.
 
@@ -255,7 +271,40 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/langlois_collection-historiens-armenie-tome2-fra_1869.txt`, lines 40080-40100; 40683-40840; 41386-41420. “vécut quelques années à la Porte, très-affligé et accablé de beaucoup de soufirances … il frappait son visage”
 - **Limit:** Read in French translation. The quotation “loved the world more than God” was looked for in Elishe’s chapters and not found; it needs a line reference or should lose its quotation marks.
 
-### W4b-031, major: Kaleb Crosses the Sea
+### W4b-033, blocking: Patrick Excommunicates a Warlord
+
+`insular-irish-monastic-christianity#0`. Patrick says the opposite. He refuses to call them his own fellow citizens, or fellow citizens of the holy Romans. They are fellow citizens of demons.
+
+- **Now:** whom Patrick identifies as fellow Christians and fellow Romans
+- **Proposed:** whom Patrick will not call fellow citizens of his own, or of the holy Romans, but only ‘fellow-citizens of demons’
+- **Source:** `cic/texts/patrick_writings-and-life-with-muirchu-eng_white1920.txt`, lines 2856-2862. “fellow-citizens of demons because of their evil deeds”
+- **Limit:** His words imply that they claimed to be both. The page may say so if it is marked as an inference.
+
+### W4b-034, major: Patrick Excommunicates a Warlord
+
+`insular-irish-monastic-christianity#0`. In the Letter Patrick says he was freeborn, the son of a decurion, and that he sold his noble rank for the good of others.
+
+- **Now:** He defends himself against the charge, which he plainly expects, that a man of low birth and poor Latin has no standing to judge a king
+- **Proposed:** He defends his right to speak. He was freeborn, he says, a decurion’s son, and he sold his noble rank for the good of others
+- **Source:** `cic/texts/patrick_writings-and-life-with-muirchu-eng_white1920.txt`, lines 2989-2992. “I was freeborn according to the flesh”
+
+### W4b-035, major: Columbanus Refuses to Bless the Bastards
+
+`insular-irish-monastic-christianity#1`. Jonas says that after the dishes broke the king and his grandmother hurried to Columbanus the next morning, asked him to forgive them and promised to change. They broke the promise, and he then sent the letter that threatened to put the king out of communion.
+
+- **Now:** and rebuked Theuderic for his concubines. The king came to Luxeuil
+- **Proposed:** The next morning the king and Brunhild begged his forgiveness and promised to change. They did not, and he wrote threatening to cut the king off from communion. The king came to Luxeuil
+- **Source:** `cic/texts/jonas-bobbio_life-of-st-columban_munro1895.txt`, lines 946-954. “Both begged him to forgive their past sins and promised amendment”
+
+### W4b-036, minor: Columbanus Refuses to Bless the Bastards
+
+`insular-irish-monastic-christianity#1`. Jonas says Columbanus happened to go to her.
+
+- **Now:** sent for him
+- **Proposed:** received him at her villa
+- **Source:** `cic/texts/jonas-bobbio_life-of-st-columban_munro1895.txt`, lines 906-908. “happened one day to go to Brunhilda”
+
+### W4b-037, major: Kaleb Crosses the Sea
 
 `aksumite-christianity#1`. Procopius says only that the king collected ships and an army, and he does not mention Justin. The ships from the ports of Roman Egypt and the Red Sea are in the Martyrdom of Arethas.
 
@@ -263,7 +312,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** assembled a fleet — the Martyrdom of Arethas lists merchant ships from the ports of Egypt and the Red Sea — and crossed in 525
 - **Source:** `cic/texts/procopius_wars-1-2-persian_dewing1914.txt`, lines 2586-2596. “He therefore collected a fleet of ships and an army and came against them”
 
-### W4b-032, minor: Kaleb Crosses the Sea
+### W4b-038, minor: Kaleb Crosses the Sea
 
 `aksumite-christianity#1`. The Greek account itself tells how he became a monk and sent the crown.
 
@@ -271,7 +320,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** and says that afterwards he laid down his crown, sent it to Jerusalem and became a monk, as Ethiopian tradition also tells
 - **Source:** `cic/texts/acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt`, lines 149811-149836. “coronam regiam depo- neret et indueret vestem monasticam … obtulit Christo, eam mittens Hie- rosolymam”
 
-### W4b-033, blocking: Kyrion Answers the Armenians
+### W4b-039, blocking: Kyrion Answers the Armenians
 
 `georgian-christianity#1`. The Armenians did not want Movses deposed. He was their ally. Movses of Tsurtavi opposed Kyrion, was driven out and appealed to them. The man they told Kyrion to put out was another cleric, a “Khoujic” (a man from Khuzistan), whom they held to be a heretic.
 
@@ -280,7 +329,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt`, lines 28078-28092; 28628-28640. “Enjoignez très sévèrement que personne ne l'admette … je fus expulsé”
 - **Limit:** Read in Brosset’s French of Ukhtanes, a later Armenian historian who takes the Armenian side, in a poor scan. The Book of Letters itself was not found.
 
-### W4b-034, minor: Kyrion Answers the Armenians
+### W4b-040, minor: Kyrion Answers the Armenians
 
 `georgian-christianity#1`. The first reply is submissive: Kyrion thanks Movses “as my master” and says the Khoujic has already been sent away. The firmness comes later, after Abraham writes.
 
@@ -288,7 +337,23 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** and they change: the first is humble and says he has done as he was told; the later ones do not give way
 - **Source:** `cic/texts/brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt`, lines 28199-28240; 28710-28745. “nons sommes en tout”
 
-### W4b-035, minor: The Deacon Who Could Not Sing
+### W4b-041, major: Julian Preaches from a Cave Full of Water
+
+`nubian-christianity#0`. John says Julian took refuge in the caves from the heat. He does not say that he taught from them, or that he kept still: if he left the water, his skin blistered. That he endured it and taught the people is a separate sentence. The title, ‘Julian Preaches from a Cave Full of Water’, rests on the added words.
+
+- **Now:** ‘used to say that from the third to the tenth hour he sat in caves full of water, naked except for a linen garment, and taught the people from there’, and that the only way to bear it was to keep still
+- **Proposed:** ‘used to say that from nine o’clock until four in the afternoon he was obliged to take refuge in caverns, full of water’, where he sat in a linen garment. If he left the water, he said, the heat blistered his skin
+- **Source:** `cic/texts/john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt`, lines 11093-11103. “And if he left the water his skin, he said, was blistered by the heat”
+
+### W4b-042, major: Julian Preaches from a Cave Full of Water
+
+`nubian-christianity#0`. The king accepted Julian’s faith before the emperor’s envoy came, because the governor of the border had held the envoy back for fear of Theodora. Julian told the king what answer to give, and the king gave it.
+
+- **Now:** The Nobadian king received Julian, heard both cases, and, having been told that the emperor’s own wife had sent the first party, chose the Miaphysite faith and sent the imperial envoy home.
+- **Proposed:** Theodora had the emperor’s envoy held up at the border, so Julian arrived first. The Nobadian king accepted his faith, and Julian told him what to say when the envoy came. The king kept the emperor’s gift and sent the envoy home.
+- **Source:** `cic/texts/john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt`, lines 10990-11085. “and what answer they should give”
+
+### W4b-043, minor: The Deacon Who Could Not Sing
 
 `byzantine-imperial-church-justinianic#1`. The Synaxarion entry has no humiliation. In the edition held, a footnote takes it from a later writer, Nikephoros Kallistos Xanthopoulos, who says Romanos had no ear for music and was mocked for it.
 
@@ -297,7 +362,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt`, lines 13996-14050. “επάνω εις τόν άμβωνα”
 - **Limit:** Only Nikodemos’s modern retelling of the Synaxarion is held. The kontakia were not reread.
 
-### W4b-036, major: Hermenegild: Rebel to One Gregory, Martyr to the Other
+### W4b-044, major: Hermenegild: Rebel to One Gregory, Martyr to the Other
 
 `nicene-visigothic-iberia#0`. Gregory of Tours blames the emperor’s army in Spain, which Leovigild bought off with thirty thousand gold pieces. After the killing the Frankish king Guntram was enraged and planned an army against Spain.
 
@@ -305,7 +370,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Hermenegild had plotted against his father, which was wrong ‘even if he be a heretic’, and the emperor’s army, which should have helped him, had been bought off;
 - **Source:** `cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt`, lines 9998-10012; 16508-16513. “The king gave thirty thousand pieces of gold to the imperial prefect to withdraw his help … King Guntram, enraged by these events, proposed to send an army into Spain”
 
-### W4b-037, minor: Hermenegild: Rebel to One Gregory, Martyr to the Other
+### W4b-045, minor: Hermenegild: Rebel to One Gregory, Martyr to the Other
 
 `nicene-visigothic-iberia#0`. Gregory says he had it from many people who came from Spain. He names Leander as the man who converted Hermenegild and as his friend, not as his informant.
 
@@ -313,7 +378,15 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** writing in Rome a decade later from what many travelers from Spain had told him, makes him a martyr
 - **Source:** `cic/texts/gregory-great_dialogues_gardner1911.txt`, lines 8012-8020. “as I have learned of many which came from Spain”
 
-### W4b-038, major: Gildas Names the Dragon of the Island
+### W4b-046, major: The Hermit’s Test at Augustine’s Oak
+
+`british-welsh-christianity#0`. Bede goes on. The Britons refused, and Augustine is said to have threatened that they would die at English hands. Later the pagan king Ethelfrid killed about twelve hundred of the monks of Bangor as they prayed, and Bede calls it God’s judgment on them. The story names those monks and does not say what happened to them.
+
+- **Now:** Augustine, seated, did not rise. Read from the other side, it is the record of a conquered people’s church declining to evangelize its conquerors, told by the conquerors’ historian, who kept the hermit’s test and the unrisen chair in the story anyway.
+- **Proposed:** Augustine, seated, did not rise, and the Britons refused him. Bede says he warned them that they would die at English hands. Years later the pagan king Ethelfrid had about twelve hundred of the monks of Bangor killed as they prayed. Bede calls it the judgment of God. Yet he, the conquerors’ historian, kept the hermit’s test and the unrisen chair in the story.
+- **Source:** `cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt`, lines 3666-3690; 3712-3724. “hundred of those that came to pray are said to have been killed”
+
+### W4b-047, major: Gildas Names the Dragon of the Island
 
 `british-welsh-christianity#1`. Gildas charges him with two murders here, of the nephew and of his own wife.
 
@@ -321,7 +394,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** He had murdered his nephew, and his own wife as well, in order to marry the nephew’s widow.
 - **Source:** `cic/texts/gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt`, lines 4995-5012. “a double daring murder, the killing of the husband above named, and the wife that was for a time regarded by thee as thine”
 
-### W4b-039, minor: Gildas Names the Dragon of the Island
+### W4b-048, minor: Gildas Names the Dragon of the Island
 
 `british-welsh-christianity#1`. He was already king. Gildas says the vow came after his reign had turned out as he wished.
 
@@ -331,7 +404,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 
 ## Era 4
 
-### W4b-040, minor: Which Religion Does God Approve?
+### W4b-049, minor: Which Religion Does God Approve?
 
 `the-church-of-the-east-on-the-silk-road#0`. A visitor cannot use this sentence. It reports the state of the Library, not the past.
 
@@ -339,7 +412,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** ‘Abdisho of Nisibis lists among his works a disputation with the caliph al-Mahdi.
 - **Source:** `cic/texts/mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899.txt`, lines 12982-12990. “vixit itaque dominantibus Mahdi, Hadi, Rasid, Amin”
 
-### W4b-041, blocking: Twenty Monks in the Cistern
+### W4b-050, blocking: Twenty Monks in the Cistern
 
 `melkite-arabic-christianity#0`. Stephen tells both deaths, and neither is this. Sergius was slipping away so that torture could not make him give up the church’s hidden vessels. He was caught, refused to go back, bent his neck and was killed with a sword. Patricius was hiding in a cave with six others. He went out alone and gave himself up so that they would not be found, and he died in the smoke.
 
@@ -347,7 +420,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Sergius knew where the church’s vessels were hidden. He slipped away so that he could not be made to tell, was caught, refused to go back, bent his neck and was killed with a sword. Patricius was hiding in a cave with six others. He walked out alone, so that they would not be found;
 - **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 51690-51760; 51790-51860; 51880-51925. “Haud equidem revertor … cervicem ultro inclinat … beatique viri cervicem percussit … ego pro vobis periculum hodie mortemque subeo”
 
-### W4b-042, blocking: Twenty Monks in the Cistern
+### W4b-051, blocking: Twenty Monks in the Cistern
 
 `melkite-arabic-christianity#0`. They did the opposite. They offered their clothes and whatever was in their cells, refused to say where the church’s vessels were, and would not point out their leaders or the abbot Thomas. The raiders asked four thousand gold pieces.
 
@@ -355,7 +428,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** They demanded four thousand gold pieces and the church’s hidden vessels. The monks offered their clothes and all that was in their cells. They would not say where the vessels were, or point out their leaders;
 - **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 51965-52050; 52125-52145. “ecce quibus induimur vestimenta … abdita, inquiunt, ecclesie ex auro argentoque vasa”
 
-### W4b-043, major: Twenty Monks in the Cistern
+### W4b-052, major: Twenty Monks in the Cistern
 
 `melkite-arabic-christianity#0`. The cave was the monastery’s church. A narrow, blocked passage ran off from its sacristy, and the monks were forced into that. Twice they were called out through the flames, questioned and driven back. Eighteen died in the smoke. The nineteenth buried with them was Sergius, killed by the sword.
 
@@ -364,7 +437,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 52165-52260; 52330-52350. “numero decem et octo reperti … adjunxerunt ad ipsos decimum nonum Abbatem Ser- gium”
 - **Limit:** The twentieth death was not found in the pages read; two leaves of the manuscript are missing.
 
-### W4b-044, major: Twenty Monks in the Cistern
+### W4b-053, major: Twenty Monks in the Cistern
 
 `melkite-arabic-christianity#0`. Stephen gives other reasons, and no tower. The monks said they had left the world for Christ and would not run back to it, and they knew that if they left, their neighbors would burn the church and wreck the cells.
 
@@ -372,7 +445,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** they did not flee to the towns, he says, because they had left the world for Christ and would not run back to it, and because their neighbors would burn the church and wreck the cells if they went
 - **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 50935-51020. “Non habemus muratas turritasque urbes … certum erat adfuturos cum omni diligentia ut ecclesiam comburerent”
 
-### W4b-045, minor: Twenty Monks in the Cistern
+### W4b-054, minor: Twenty Monks in the Cistern
 
 `melkite-arabic-christianity#0`. They were not paid. They shot some thirty monks with arrows, broke into the cells, set fires, and left when they saw people coming and took them for help.
 
@@ -380,7 +453,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** had already attacked the laura once that month, wounded about thirty monks with arrows, burned cells and fled when they thought help was coming
 - **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 51245-51330. “triginta circiter sauciati sunt”
 
-### W4b-046, minor: Leoba Asks to Be Remembered
+### W4b-055, minor: Leoba Asks to Be Remembered
 
 `anglo-saxon-christianity#1`. She asks for his words as a model to learn from, not as a keepsake. That is the point the story ends on: she wants to write better.
 
@@ -388,7 +461,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** She asks for his prayers. She asks him too to correct the plain style of her letter and to send her, as a model, some words of his own, which she longs to hear.
 - **Source:** `cic/texts/boniface_english-correspondence_kylie1911.txt`, lines 4536-4550. “deign to correct the homely style of this letter, and to send me for a model some words of thine, which I crave eagerly to hear”
 
-### W4b-047, minor: Verden, the Saxon Law, and Alcuin’s Doubts
+### W4b-056, minor: Verden, the Saxon Law, and Alcuin’s Doubts
 
 `carolingian-reform-christianity#0`. A visitor cannot use this sentence. The summary before it is right.
 
@@ -396,7 +469,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** (cut)
 - **Source:** `cic/texts/alcuin_opera-omnia-letters_migne-pl100-101_1863.txt`, lines 117541-117546. “conversioni Saxo- nuin impedimento fuisse censetur”
 
-### W4b-048, major: Stephen the Younger Dragged Through the Mese
+### W4b-057, major: Stephen the Younger Dragged Through the Mese
 
 `iconophile-byzantine-monasticism#0`. Stephen drew the coin from his own hood. He asked whether he would be punished for stamping on it, was told yes, and then threw it down and stamped on it. That is why the emperor sent him to prison: for insulting the imperial image. The choice between “metal” and “the emperor” is not in the Life.
 
@@ -404,7 +477,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** He drew a coin from his hood. Whose image was on it? The emperor’s. If he threw it down and stamped on it, would he be punished? He would, they said. What punishment, then, waits for those who stamp on the image of Christ? And he threw the coin down and stamped on it.
 - **Source:** `cic/texts/nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860.txt`, lines 95694-95748. “nummum extulit … conculcabo, paenas luam … Postea nummum projecit et cal- cavit”
 
-### W4b-049, major: Stephen the Younger Dragged Through the Mese
+### W4b-058, major: Stephen the Younger Dragged Through the Mese
 
 `iconophile-byzantine-monasticism#0`. He died just outside the prison, when one man struck him on the head with a beam from a fire pump. The mob then dragged the body through the streets.
 
@@ -412,7 +485,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** They tied ropes to the chains on his feet and hauled him into the street, beating him. Outside the prison gate a man struck him on the head with a beam and killed him. The mob dragged the body on through the city.
 - **Source:** `cic/texts/nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860.txt`, lines 96960-96985. “per caput lanquam canem percutiens, subito interſecit”
 
-### W4b-050, minor: Theodore Writes from the Prison at Bonita
+### W4b-059, minor: Theodore Writes from the Prison at Bonita
 
 `iconophile-byzantine-monasticism#1`. The Life says neighbors saw it, talk spread through the city and it reached the emperor.
 
@@ -420,7 +493,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** holding icons high. Neighbors saw it, and word reached the emperor
 - **Source:** `cic/texts/theodore-studite_opera-omnia-pg99-grc-lat_migne1860.txt`, lines 23380-23392. “media in urbe ſamigerata, ad tyranni quoque aures pervenit”
 
-### W4b-051, major: Methodius in the Bavarian Prison
+### W4b-060, major: Methodius in the Bavarian Prison
 
 `cyrillo-methodian-slavic-christianity#1`. The king said it, about Methodius. Methodius answered with a joke: a philosopher was once asked why he was sweating, and said he had been arguing with fools.
 
@@ -428,7 +501,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The king told the bishops to leave him alone: he was sweating as if he stood by a stove. Methodius answered that a philosopher was once asked why he was sweating. ‘I have been arguing with fools,’ he said.
 - **Source:** `cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt`, lines 12352-12360. “Ne fatigetis Methodium ineum, jam enim sudare coepit, ac si esset prope fornacem … Cum idiotis, inquit, disceptavi”
 
-### W4b-052, minor: Methodius in the Bavarian Prison
+### W4b-061, minor: Methodius in the Bavarian Prison
 
 `cyrillo-methodian-slavic-christianity#1`. The Life says six months in this version, from March to 26 October, which makes about eight. It says all the books except Maccabees.
 
@@ -436,7 +509,15 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** all the Bible except the books of Maccabees, with two priests who wrote fast, between March and October
 - **Source:** `cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt`, lines 12471-12482. “exceptis Maccabaeis, ex Graeca lingua in Slo- venicam , intra sex menses”
 
-### W4b-053, major: Flora and Maria in the Prison at Córdoba
+### W4b-062, minor: Boris Sends His Retinue Away
+
+`kievan-rus-christianity#0`. The chronicle gives no hour. Boris was still breathing when they carried him off, and Sviatopolk sent two Varangians, one of whom put a sword through his heart.
+
+- **Now:** The killers came at dawn, thrust spears through the tent, and killed him and his servant George
+- **Proposed:** The killers broke into the tent with spears. They wounded him to death, and two of Sviatopolk’s men finished it with a sword. They also killed his servant George
+- **Source:** `cic/texts/russian-primary-chronicle_cross1930.txt`, lines 11140-11147. “two Varangians to finish him”
+
+### W4b-063, major: Flora and Maria in the Prison at Córdoba
 
 `mozarabic-christianity#0`. Both denounced Islam. Eulogius has Flora call Muhammad a false prophet, an adulterer and a sorcerer before Maria speaks. The closing line, that she “chose to say in court who she was”, leaves this out too. It bears on the Christians’ quarrel over these deaths, which the story tells well.
 
@@ -444,7 +525,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Flora confessed Christ and went on to call Muhammad a false prophet, and Maria denounced Islam as her brother had.
 - **Source:** `cic/texts/eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt`, lines 67640-67664. “scelerosumque dogmatistam vestrum pseudoprophelam , adulterum , maguin et maleficum esse proteslor”
 
-### W4b-054, minor: Flora and Maria in the Prison at Córdoba
+### W4b-064, minor: Flora and Maria in the Prison at Córdoba
 
 `mozarabic-christianity#0`. The scars were on her head. The judge’s men had beaten her until the scalp was torn from the bone.
 
@@ -452,7 +533,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Flora let him touch the scars on her head from the flogging.
 - **Source:** `cic/texts/eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt`, lines 67386-67396; 67468-67474. “delicati illius verticis attrectavi”
 
-### W4b-055, minor: The Bishop Who Jailed the Priest, and the Girl in the Priest’s House
+### W4b-065, minor: The Bishop Who Jailed the Priest, and the Girl in the Priest’s House
 
 `mozarabic-christianity#1`. The arrests came first, in 851. Eulogius was already in Reccafred’s prison when Flora and Maria were there that autumn, as the companion story says, and was freed five days after their deaths. The council came the next year.
 
@@ -460,7 +541,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The year before, Bishop Reccafred of Seville had already had Eulogius and other clergy arrested. Now the emir pressed the church of Córdoba to stop them.
 - **Source:** `cic/texts/eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt`, lines 67014-67018; 67738-67746. “Quo tempore ab Reccafredo episcopo missus est”
 
-### W4b-056, major: The Count Who Fought with the Flat of His Sword
+### W4b-066, major: The Count Who Fought with the Flat of His Sword
 
 `cluniac-reform-monasticism#0`. Odo expects doubt and answers it. He says it is certain that Gerald never wounded anyone and was never wounded, and that the men who laughed at the order came to admire it.
 
@@ -468,7 +549,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Odo knows it sounds absurd, and says that Gerald’s own men thought so. But he insists that it is certain: Gerald never wounded anyone, and no one wounded him.
 - **Source:** `cic/texts/odo-cluny_opera-with-john-of-salerno-vita-odonis-pl133-lat_migne1853.txt`, lines 50246-50285. “hoc certum conslat, quod nec ipse quemlibet unquam vulnerayerit”
 
-### W4b-057, minor: The Hermit Who Heard the Demons Complain
+### W4b-067, minor: The Hermit Who Heard the Demons Complain
 
 `cluniac-reform-monasticism#1`. Jotsald names no island. He says a rock in the sea between Sicily and Thessalonica, near places that throw out fire.
 
@@ -476,7 +557,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Jotsald does not name it, but says that places nearby threw out great fires, where souls were punished. Later readers thought of Lipari.
 - **Source:** `cic/texts/odilo-cluny_opera-with-jotsald-vita-odilonis-pl142-lat_migne1853.txt`, lines 82286-82318. “gravissima eructantia ignis incendia”
 
-### W4b-058, minor: A Hundred and Six Questions from Bulgaria
+### W4b-068, minor: A Hundred and Six Questions from Bulgaria
 
 `byzantine-imperial-church-macedonian#0`. The replies record no reaction from his clergy.
 
@@ -484,7 +565,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** patiently
 - **Source:** `cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-15-lat_welter-facsimile1902.txt`, lines 45769-45778. “quam rem nec divina lex , nec humana prorfus admittit”
 
-### W4b-059, minor: The Emperor Turned Away at the Door on Christmas Day
+### W4b-069, minor: The Emperor Turned Away at the Door on Christmas Day
 
 `byzantine-imperial-church-macedonian#1`. Nicholas writes that Leo put the crown on her himself, with no priest: bridegroom and priest in one. A priest did bless the marriage, by the other account.
 
@@ -492,7 +573,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Within three days Leo brought her back with imperial honors, married her and, Nicholas says, put the crown on her head himself.
 - **Source:** `cic/texts/nicholas-mystikos_epistolae-with-eutychius-alexandrinus-pg111-grc-lat_migne1863.txt`, lines 14000-14014. “lpse enim conjugi coronam imposuit, neque nobis, neque ullo de sacerdotibus”
 
-### W4b-060, major: King Kyriakos Marches North for the Patriarch
+### W4b-070, major: King Kyriakos Marches North for the Patriarch
 
 `makurian-nubian-christianity#0`. The accounts say they killed as well as plundered, and the story ends “without a battle”. Renaudot has “a great slaughter of the Muslims”. Abu Salih has them plunder, kill, take many prisoners and lay waste the towns.
 
@@ -500,7 +581,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The Nubians plundered and killed Muslims in Upper Egypt, took many prisoners, laid waste towns and came on toward Misr
 - **Source:** `cic/texts/abu-salih_churches-and-monasteries-of-egypt_evetts1895.txt`, lines 13476-13486. “they plundered and slew, and took many prisoners, and laid waste many inhabited places in Upper Egypt”
 
-### W4b-061, major: The Monk Who Went Back to War to Build a Monastery
+### W4b-071, major: The Monk Who Went Back to War to Build a Monastery
 
 `georgian-revival-tao-klarjeti#1`. The Life says they were afraid. They told him that if they did not obey the emperors, great anger would fall on them and on the monastery. They argued for a week, and took the blame for it on themselves.
 
@@ -510,7 +591,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 
 ## Era 5
 
-### W4b-062, major: Bernard Rides to the Rhineland to Stop Radulf
+### W4b-072, major: Bernard Rides to the Rhineland to Stop Radulf
 
 `cistercian-monasticism#0`. The letter to the peoples (363) and the letter to the archbishop (365) do not contain this image. It comes from the Hebrew chronicle, which reports Bernard as saying it aloud.
 
@@ -519,7 +600,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/joseph-ha-kohen_la-vallee-des-pleurs-emek-ha-bakha-fra_see1881.txt`, lines 3746-3752. “car les toucher, c'est toucher à la prunelle de l'œil de Jésus”
 - **Limit:** The Hebrew source was read in Joseph ha-Kohen’s later retelling, in French. The Latin scans of both letters are poor, but were read through on this point.
 
-### W4b-063, minor: Bernard Rides to the Rhineland to Stop Radulf
+### W4b-073, minor: Bernard Rides to the Rhineland to Stop Radulf
 
 `cistercian-monasticism#0`. The archbishop wrote first, to complain of Radulf. Bernard answered him.
 
@@ -527,7 +608,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The archbishop of Mainz wrote to Bernard to complain. Bernard answered him, and wrote also to the people of the Rhineland.
 - **Source:** `cic/texts/bernard-clairvaux_opera-t1-pl182-lat_migne1879.txt`, lines 59900-59912. “suscepi; sed pro multitudine negotiorum brevis est”
 
-### W4b-064, blocking: Hugh of Lincoln Faces the Mob at Stamford
+### W4b-074, blocking: Hugh of Lincoln Faces the Mob at Stamford
 
 `carthusian-life#0`. In this passage (Book IV, ch. 4) Adam does not say that the crowds were attacking Jews. He names no Jews and no year, and says he will leave out the causes of the riots because they would take too long. The places he names are the church of Lincoln, Holland and Northampton, not Stamford. Those who faced Hugh were clerks and laymen, knights and squires, and townsmen. The link with 1190 is made by modern historians.
 
@@ -536,7 +617,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 15058-15140. “in Lincolniensi primum … deinde in Holandia, ac demum in Norhamtona … Horum si vellemus exprimere diffusius”
 - **Limit:** The title and the closing lines on his protection of the Jews depend on the same link and need the same care. The rest of the Life was searched for the Jews; only the funeral mentions them, in a poor scan.
 
-### W4b-065, major: Hugh of Lincoln Faces the Mob at Stamford
+### W4b-075, major: Hugh of Lincoln Faces the Mob at Stamford
 
 `carthusian-life#0`. The quoted phrase was not found in the Life. Adam credits Hugh’s courage, the guard of angels and the armor of God’s power. The Jews in the castle do not appear in Adam.
 
@@ -544,7 +625,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** His companions ran and hid, some under the altar tables. Hugh stood alone among the drawn swords and rebuked the men who held them, and they gave way
 - **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 15078-15092. “cujus magnanimi audacia … necnon et protegentium se angelorum custodia”
 
-### W4b-066, major: The Bishop Who Would Not Pay for the King’s War
+### W4b-076, major: The Bishop Who Would Not Pay for the King’s War
 
 `carthusian-life#1`. They were the king’s officers, and Adam says they were afraid. They dreaded Hugh’s excommunication like a sentence of death.
 
@@ -552,7 +633,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Lincoln’s was not. The king’s own officers dared not touch it, Adam says, for they feared Hugh’s excommunication like a sentence of death
 - **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 20748-20756. “anathema vero illius”
 
-### W4b-067, minor: The Bishop Who Would Not Pay for the King’s War
+### W4b-077, minor: The Bishop Who Would Not Pay for the King’s War
 
 `carthusian-life#1`. Only the archbishop and Richard, bishop of London, had spoken for the grant.
 
@@ -560,7 +641,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The archbishop and the bishop of London spoke first, and promised everything they had.
 - **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 20590-20610. “necessitati exposituros pronuntiassent”
 
-### W4b-068, minor: The Bishop Who Would Not Pay for the King’s War
+### W4b-078, minor: The Bishop Who Would Not Pay for the King’s War
 
 `carthusian-life#1`. There was no silence. The archbishop, his lips trembling with anger, turned and asked Herbert, who then agreed with Hugh.
 
@@ -568,7 +649,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The archbishop, his lips trembling with anger, turned to Herbert of Salisbury, who said the same as Hugh.
 - **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 20684-20696. “trementibus pro indignatione labiis”
 
-### W4b-069, blocking: How Saint-Victor Began, According to the Man Who Humiliated Its Founder
+### W4b-079, blocking: How Saint-Victor Began, According to the Man Who Humiliated Its Founder
 
 `canons-regular-victorine-school#0`. In Abelard’s account the move came before the defeat. William became a canon and at once taught in public at the new house, as before. Abelard then came back to hear his lectures on rhetoric, and it was there that he forced William to give up his view of universals. The story makes the defeat the cause of the founding. Abelard gives another motive: people said William wished to look more religious and win promotion.
 
@@ -576,7 +657,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** By then William had already left his archdeaconry to live as a canon at a chapel of St Victor. People said, Abelard adds, that he hoped to look more religious and win promotion. He went on teaching there in public, and it was there that Abelard, who had come back to study rhetoric with him, forced him to change his view
 - **Source:** `cic/texts/abelard_opera-pl178-lat_migne1885.txt`, lines 7552-7615. “solito publicas exercuit scholas … ad eum … reversus ut ab ipso rheloricam audirem”
 
-### W4b-070, blocking: How Saint-Victor Began, According to the Man Who Humiliated Its Founder
+### W4b-080, blocking: How Saint-Victor Began, According to the Man Who Humiliated Its Founder
 
 `canons-regular-victorine-school#0`. William did not found the house in flight from Abelard; see the finding above.
 
@@ -584,7 +665,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Within a generation, under Hugh and Richard, the house became one of the leading schools of theology in Paris.
 - **Source:** `cic/texts/abelard_opera-pl178-lat_migne1885.txt`, lines 7552-7572. “jirmlum iiromoveretur”
 
-### W4b-071, major: Francis Walks Into the Sultan’s Camp
+### W4b-081, major: Francis Walks Into the Sultan’s Camp
 
 `the-franciscan-movement#1`. Jacques gives the reason: the sultan feared that some of his army would be converted and go over to the Christians. He adds that friars who spoke against Muhammad were beaten and driven out of the towns.
 
@@ -592,7 +673,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** the sultan, Jacques says, listened closely. Then, afraid that some of his own men would be converted, he had Francis taken back with every mark of respect
 - **Source:** `cic/texts/jacques-de-vitry_historia-orientalis-et-occidentalis-lat_1597.txt`, lines 19436-19446. “metuens ne aliqui de exercitu”
 
-### W4b-072, minor: The Order Orders the Old Lives Destroyed
+### W4b-082, minor: The Order Orders the Old Lives Destroyed
 
 `the-franciscan-movement#2`. The decree says outside the order.
 
@@ -600,7 +681,16 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** that where they could be found outside the order, the brothers should try to remove them
 - **Source:** `cic/texts/ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt`, lines 14820-14824. “ubi inveniri poterunt extra ordinem”
 
-### W4b-073, major: Béziers: ‘Kill Them All’
+### W4b-083, major: ‘I Was Warned About This Book’
+
+`the-beguines#1`. The text gives another reason. God’s grace runs downhill, like water, to the lowest and smallest place, and it honors him that an unlearned mouth should teach learned tongues.
+
+- **Now:** and that he had chosen ‘an unlearned mouth’ precisely because the learned would not have listened to their own kind
+- **Proposed:** and that his grace, like water, runs down to the lowest place, so that ‘the unlearned mouth’ now teaches the learned tongues
+- **Source:** `cic/texts/mechthild_fliessende-licht-der-gottheit-gmh_morel1869.txt`, lines 4975-5002. “De der vngelerte munt Die gelerte zungen”
+- **Limit:** Middle High German, read without a modern translation.
+
+### W4b-084, major: Béziers: ‘Kill Them All’
 
 `cathars-albigensians#0`. The same letter says that the leaders were still talking about how to free the Catholics in the city when the ribauds attacked without waiting for orders. The reader should have the claim, and know it is the legates’ own.
 
@@ -609,7 +699,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891.txt`, lines 10680-10700. “dura tractaretur … ribaldi et aliivileset inermes personae, non exspectato mandato”
 - **Limit:** Written by both legates, Milo and Arnaud Amaury. Caesarius and the Song were not found, so those lines are unchecked.
 
-### W4b-074, major: Michael VIII Punishes the Anti-Unionists
+### W4b-085, major: Michael VIII Punishes the Anti-Unionists
 
 `byzantine-church-after-1054#1`. Pachymeres calls him the church’s orator, not a historian. Ten people were roped together by the neck. The first two were loaded with sheep’s entrails, and Holobolos was struck on the mouth again and again with sheep’s livers. The emperor had already had his nose cut, for his loyalty to the boy emperor John.
 
@@ -617,7 +707,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Manuel Holobolos, the church’s orator, had spoken against the union to the emperor’s face. He was beaten, then led through the city with nine others, roped together by the neck. He was loaded with sheep’s entrails and struck on the mouth with sheep’s livers
 - **Source:** `cic/texts/pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt`, lines 23134-23145. “καὶ ἥπασε προβάτων κατὰ στόμα”
 
-### W4b-075, minor: Michael VIII Punishes the Anti-Unionists
+### W4b-086, minor: Michael VIII Punishes the Anti-Unionists
 
 `byzantine-church-after-1054#1`. Pachymeres calls them two brothers, Manuel and Isaac, sons of Raoul.
 
@@ -625,7 +715,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** two brothers of the noble Raoul family had their eyes put out
 - **Source:** `cic/texts/pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt`, lines 28425-28470. “coram ipso imperatore”
 
-### W4b-076, minor: Lateran IV, Canon 68
+### W4b-087, minor: Lateran IV, Canon 68
 
 `latin-papal-church-gregorian#1`. The canon on moneylending is 67, which comes before.
 
@@ -633,7 +723,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The canon before it regulates Jewish moneylending. The canons that follow bar Jews from public office and order that converted Jews be kept from returning to Jewish practice.
 - **Source:** `cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-22-lat_welter-facsimile1903.txt`, lines 102985-102994. “antequam ad Judzos quocumque titulo”
 
-### W4b-077, major: The Boy Who Wanted to Bake the Bread
+### W4b-088, major: The Boy Who Wanted to Bake the Bread
 
 `kievan-rus-christianity-1054-1240#0`. The binding, the locked room and the leg irons came after an earlier escape, when he left with pilgrims for the holy places. After the second escape, to the priest’s house in another town, she dragged him home with blows and threatened to bring him back bound.
 
@@ -642,7 +732,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/kievan-caves-paterik_paterik-kievskago-pecherskago-monastyria-chu_abramovich1911.txt`, lines 1430-1620. “желЪза тяжка”
 - **Limit:** Slavonic, in a fair scan.
 
-### W4b-078, minor: The Boy Who Wanted to Bake the Bread
+### W4b-089, minor: The Boy Who Wanted to Bake the Bread
 
 `kievan-rus-christianity-1054-1240#0`. Nestor gives no age here in the text held. He gives thirteen as the boy’s age when his father died.
 
@@ -651,7 +741,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/kievan-caves-paterik_paterik-kievskago-pecherskago-monastyria-chu_abramovich1911.txt`, lines 1660-1700. “слыша”
 - **Limit:** Read in one edition only.
 
-### W4b-079, major: Isaac and the Demons Who Made Him Dance
+### W4b-090, major: Isaac and the Demons Who Made Him Dance
 
 `kievan-rus-christianity-1054-1240#1`. Both texts say that for two years Isaac took no bread, water or other food. Theodosius washed and dressed him and prayed over him. Later, when Isaac would take bread only from another’s hand, Theodosius told the brothers to stop, so that he would learn to eat by himself.
 
@@ -659,7 +749,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** for two years washed him and dressed him with his own hands, while Isaac lay deaf and dumb and, the story says, ate nothing
 - **Source:** `cic/texts/russian-primary-chronicle_cross1930.txt`, lines 12866-12886. “tasting neither bread nor water nor any other food”
 
-### W4b-080, minor: Isaac and the Demons Who Made Him Dance
+### W4b-091, minor: Isaac and the Demons Who Made Him Dance
 
 `kievan-rus-christianity-1054-1240#1`. He was beaten by the prior, Nikon, and by the parents of the young people.
 
@@ -667,7 +757,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** was beaten for it by the prior and by the children’s parents
 - **Source:** `cic/texts/russian-primary-chronicle_cross1930.txt`, lines 12915-12922. “he suffered blows from the Prior Nikon as well as from the parents of”
 
-### W4b-081, blocking: Michael the Syrian Records His Own Schism
+### W4b-092, blocking: Michael the Syrian Records His Own Schism
 
 `syriac-renaissance#0`. Michael records no such case. He says the four bishops had private grievances, two of them over sees they wanted and two over excommunication, and that Theodore wrote slanders against him, which he does not describe. What he does record against himself is that his own sins had let this happen, and that he twice tried to resign.
 
@@ -676,7 +766,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt`, lines 18454-18520; 18533-18545. “les ruses et les machinations … qu'à cause de mes péchés”
 - **Limit:** Read in Chabot’s French.
 
-### W4b-082, major: Michael the Syrian Records His Own Schism
+### W4b-093, major: Michael the Syrian Records His Own Schism
 
 `syriac-renaissance#0`. There is no fortress and no helpful monk. The people of Dara seized Theodore and the synod deposed him. Michael took him back, gave him a monk’s habit and a cell in the monastery of Mar Barsauma, and Theodore let himself down the wall by a rope. Saladin sent him away.
 
@@ -685,7 +775,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt`, lines 18555-18608. “il fabriqua des cordes”
 - **Limit:** The volume of Bar Hebraeus that covers Michael was not found. The fortress could come from there; Michael’s own account has none.
 
-### W4b-083, blocking: The Citadel of Erbil
+### W4b-094, blocking: The Citadel of Erbil
 
 `church-of-the-east-under-the-mongols#1`. Some did surrender, and on the catholicos’s own word. In late June he carried up the king’s order that no one would be harmed. About a hundred and fifty men came down at dawn, unarmed, with their wives and children. The men were killed, and the women and children were taken captive.
 
@@ -693,7 +783,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** many in the citadel would not come down. In late June the catholicos himself carried up the king’s promise that no one would be harmed. About a hundred and fifty men came down at dawn, unarmed, with their wives and children. The men were killed, and the women and children were taken captive
 - **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11275-11330. “fifty men more or less, besides women and children”
 
-### W4b-084, major: The Citadel of Erbil
+### W4b-095, major: The Citadel of Erbil
 
 `church-of-the-east-under-the-mongols#1`. For weeks before the massacre he was shut in the starving citadel with the people. He left it in June, walking past the bodies. The quoted words were not found; the nearest are his words from Lamentations, ‘there is none to console me’. He then went to the king, who gave him the cup and asked him nothing. He vowed never to go back, but later accepted a yearly pension from the king.
 
@@ -701,7 +791,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Yahballaha had been shut in the starving citadel himself. He came down in June past the bodies of his people. ‘There is none to console me,’ he said, in the words of Lamentations. He went to the king, who gave him the cup and asked him nothing. He went back to Maragha, said he was weary of serving the Mongols, and died in 1317.
 - **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11376-11384. “is none to console me”
 
-### W4b-085, major: The Citadel of Erbil
+### W4b-096, major: The Citadel of Erbil
 
 `church-of-the-east-under-the-mongols#1`. Yahballaha was a prisoner. It was the metropolitan of Erbil who went to the court, twice.
 
@@ -709,7 +799,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Yahballaha, held by the Mongol governor, sent the metropolitan of Erbil to the Ilkhan Öljeitü’s court to plead
 - **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 10975-10995; 11050-11075. “Now the aforementioned Metropolitan was not”
 
-### W4b-086, minor: The Citadel of Erbil
+### W4b-097, minor: The Citadel of Erbil
 
 `church-of-the-east-under-the-mongols#1`. It ends with his burial and a prayer. The lament is for Erbil, earlier, and blames the Christians’ own sins as well.
 
@@ -717,7 +807,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The History ends with his burial and a prayer.
 - **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11880-11895. “And to God be glory, and honour, and praise”
 
-### W4b-087, minor: Basil the Physician and the Two Pyres
+### W4b-098, minor: Basil the Physician and the Two Pyres
 
 `balkan-bogomil-continuation#0`. Anna puts the two pyres at the polo ground, the Tzykanisterin. Only Basil’s own fire was in the Hippodrome.
 
@@ -725,7 +815,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** two pyres were built at the polo ground, one with a cross set up beside it
 - **Source:** `cic/texts/anna-komnene_alexias-grc_reifferscheid1884.txt`, lines 25336-25340. “Τζυκανιβτηρίν”
 
-### W4b-088, blocking: The Year the Holy Fire Did Not Come
+### W4b-099, blocking: The Year the Holy Fire Did Not Come
 
 `latin-church-of-outremer#0`. Fulcher says nothing of the kind. In his account the Greeks and Syrians are in the church, weeping and praying for the fire. The explanation he records is the reverse: the fire had been needed to save the few Greek and Syrian Christians from the pagans, and now that the Franks protected them it might never come again. The nearest text to the story’s claim is by an Armenian, Matthew of Edessa.
 
@@ -734,7 +824,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt`, lines 29945-29962. “nunquam amplius ignis, ut solitus erat”
 - **Limit:** The editors found this passage in only one manuscript of Fulcher (L) and one early print.
 
-### W4b-089, major: The Year the Holy Fire Did Not Come
+### W4b-100, major: The Year the Holy Fire Did Not Come
 
 `latin-church-of-outremer#0`. The procession was on Easter morning. The patriarch sent everyone home on Saturday night and kept the church empty. On Sunday there was still no fire. The king and people then walked barefoot to the Temple, and as they came back they were told that one lamp was alight.
 
@@ -742,7 +832,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** the patriarch’s order, at nightfall, that everyone should leave and the church stand empty. On Easter morning there was still no fire. The king, the clergy and the people walked barefoot to the Temple to pray. As they came back to the church they were told that one lamp was alight, and later that day two more were
 - **Source:** `cic/texts/rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt`, lines 29985-30018. “pedibus nudis ad Templum dominicum … ignem desideratissimum jam in lampade una”
 
-### W4b-090, major: Jacques de Vitry Counts the Christians of Acre
+### W4b-101, major: Jacques de Vitry Counts the Christians of Acre
 
 `latin-church-of-outremer#1`. The letter does not give this list. After the nine heads it describes Jacobites, Syrians, Nestorians, Georgians, Armenians, the communes of Genoa, Pisa and Venice, the Pullani, foreign criminals and the clergy. It does not name Greeks, Maronites or Muslims among them.
 
@@ -750,7 +840,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** Acre, he says, was ‘a monster with nine heads’, all at war with each other. He goes on to describe Jacobites, Syrians, Nestorians, Georgians and Armenians, the merchants of Genoa, Pisa and Venice, the Latins born in the East, foreign criminals, and the clergy.
 - **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6283-6420. “monstrum … Nestorianos, Georgianos … Hü soll, compunctis aliis”
 
-### W4b-091, major: Jacques de Vitry Counts the Christians of Acre
+### W4b-102, major: Jacques de Vitry Counts the Christians of Acre
 
 `latin-church-of-outremer#1`. The letter says that the last and worst of all were the clergy, ‘scribes and Pharisees’ who took the milk and wool of the sheep and did not care for souls. They went on resisting him when the others repented.
 
@@ -758,7 +848,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** The city’s clergy, he says, were the worst of all: they took the milk and wool of the sheep and cared nothing for their souls. The Latin settlers — the Pullani, born in the East — were little better
 - **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6386-6400. “aliis deterius genus hominum”
 
-### W4b-092, major: Jacques de Vitry Counts the Christians of Acre
+### W4b-103, major: Jacques de Vitry Counts the Christians of Acre
 
 `latin-church-of-outremer#1`. The letter goes on to say that the city turned: people came to him day and night, weeping, to confess, and many took the cross.
 
@@ -766,7 +856,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** He also describes his own fear at the city’s murders, poisoners and brothels. Then, he says, it changed: people came to him day and night, weeping, to confess.
 - **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6440-6462. “pec- cata sua cum cordibus”
 
-### W4b-093, major: The Synod That Wrote Rules for Its Own Patriarch
+### W4b-104, major: The Synod That Wrote Rules for Its Own Patriarch
 
 `coptic-christianity-fatimid-to-mamluk#0`. The fourteen bishops met in a church in Cairo, in Haret Zuwaila. The hearing before a Muslim emir and judges was a later one. Earlier the patriarch had been held in the prison of the citadel.
 
@@ -774,7 +864,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** forced him to a synod of fourteen bishops in a church in Cairo
 - **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, lines 34903-34912. “regione mariti- … quatuordecim”
 
-### W4b-094, major: The Synod That Wrote Rules for Its Own Patriarch
+### W4b-105, major: The Synod That Wrote Rules for Its Own Patriarch
 
 `coptic-christianity-fatimid-to-mamluk#0`. Renaudot’s long summary has no such council. The bishops were to meet once a year with the patriarch, and learned bishops were to help him draw up a digest of the law.
 
@@ -783,7 +873,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, lines 34968-34974. “quotannis femel convenirent apud Patriarcham”
 - **Limit:** Renaudot says he gives only part of a long document.
 
-### W4b-095, major: The Synod That Wrote Rules for Its Own Patriarch
+### W4b-106, major: The Synod That Wrote Rules for Its Own Patriarch
 
 `coptic-christianity-fatimid-to-mamluk#0`. The bishops of 1240 signed that the charge of simony was true, but he was not suspended. He signed new terms and stayed in office. In a later hearing the emir let him go for a payment of fifteen hundred gold pieces. He died in a monastery, shunned by the best of his church.
 
