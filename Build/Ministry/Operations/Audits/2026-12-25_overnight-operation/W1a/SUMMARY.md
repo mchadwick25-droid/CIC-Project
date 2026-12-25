@@ -27,7 +27,7 @@ There are 145 standing findings: 14 blocking, 92 major, 39 minor. They come from
 
 ### Random sample
 
-"Correct" rests on the main claim, so I tested how much that misses. I drew 12 records per world at random from those marked correct (seed 20261225, list in `tools/sample_2026-12-25.txt`) and checked every statement that names a fact in a text. Interpretive glosses, and dates from modern studies, were not judged.
+"Correct" rests on the main claim, so I tested how much that misses. I drew 12 records per world at random from those marked correct (seed 20261225, list in `tools/sample_2026-12-25.txt`) and went through each one sentence by sentence. Statements I could tie to a passage were compared with it. For some long records I relied on passages read earlier in the night and did not reopen them, so this check is closer than the first but still not complete. Interpretive glosses, and dates from modern studies, were not judged.
 
 | World | Sampled | Fault missed |
 |---|---|---|
