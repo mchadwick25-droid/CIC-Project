@@ -296,7 +296,7 @@ def mending(claim: dict, finding: dict) -> str:
     for f in [finding] + (finding.get("more") or []):
         good = [q for q in f.get("quotes") or [] if not quote_problem(q["file"], q["line"], q["words"])]
         if good:
-            parts.append(f"{f['point']} OTHER SIDE ({f.get('voice', '')}): {f['other_side']}")
+            parts.append(f"{f.get('point', '')} OTHER SIDE ({f.get('voice', '')}): {f.get('other_side', '')}")
             parts += [f"--- {q['file']} (quoted: {q['words']})\n{window(q['file'], q['line'] - 9, q['line'] + 12, 1500)}" for q in good[:3]]
     return "\n".join(parts) + "\n"
 

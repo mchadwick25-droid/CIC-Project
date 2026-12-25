@@ -1,0 +1,3767 @@
+{
+ "note": "Test of 2026-12-25. Cases are ledger errors whose kind speaks of a dispute; sound items are ones a tougher audit passed. Whole texts were assigned to one half by seed 20261225 before any design work. 'wording' is the item as it stood before its audit mend, or as it stands for sound items. outcome 'before' and 'after' say whether a blind reader would see the known dispute.",
+ "development": [
+  {
+   "record": "anan-isho-paradise-v2-sayings-budge1907/the-paradise-of-the-holy-fathers-volume-ii-the-sayings-of-th",
+   "item": "c1",
+   "kind": "serious",
+   "wording": {
+    "statement": "E. A. Wallis Budge, the 1907 translator, says he worked from the Syriac version owed to Anan-Isho, a monk of northern Mesopotamia. He dates that version probably early in the seventh century.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "When in the seventh century Anan-Isho's Syriac version was compiled",
+    "other_side": "Basset (1915) says this Syriac version of the Sayings was compiled about 650, which is mid-century rather than early",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "synaxaire-arabe-jacobite_po11-toubeh-amshir-fra_basset1915.txt",
+      "line": 26656,
+      "words": "Cette version syriaque des Apophtegmes a &t€ compilse, vers 650,"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Both date the same Syriac version by the same monk, and about 650 is not early in the seventh century.",
+    "statement": "Budge, the 1907 translator, says he worked from the Syriac version of Anan-Isho, a monk of northern Mesopotamia. He dates it probably early in the seventh century; an editor in 1915 says about 650.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/a-plea-for-the-christians",
+   "item": "c14",
+   "kind": "minor",
+   "wording": {
+    "statement": "Goodspeed, in 1914, thinks the plea was probably written at Rome, pointing to chapter 16.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Where the Plea was written or presented: Rome, or a place in the East.",
+    "other_side": "Otto (1872) links the occasion to the emperor's journey of that year to Greece, Syria and Egypt, with presentation at Athens or Alexandria.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+      "line": 15439,
+      "words": "sive Alexandriae, imperatoris praesentia his in locis"
+     },
+     {
+      "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+      "line": 15437,
+      "words": "Graeciam, Syriam et Aegyptum. Sive enim Athenis vixerit"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Maranus, whose text Otto's volume prints, ties the plea to the emperor's eastern journey and rejects a later trip to Rome to present it.",
+    "statement": "Goodspeed, in 1914, thinks the plea was probably written at Rome, citing chapter 16. Maranus, printed in Otto's 1872 volume, thinks it was offered during the emperor's journey to Greece, Syria and Egypt, not Rome.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/a-plea-for-the-christians",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "He argues that those who expect bodies to rise would not eat them, and that the body will be punished along with the soul.",
+    "limit": "A short argument against the cannibalism charge; he puts the fuller discussion of resurrection off."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+   "item": "c6",
+   "kind": "serious",
+   "wording": {
+    "statement": "The older notice infers that Tatian flourished about the mid-second century. An 1890 note dates the speech about 152; Goodspeed, in 1914, gives 152 to 155.",
+    "confidence": "Dominant Modern Reconstruction"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Date of the Address to the Greeks",
+    "other_side": "Otto (1872) holds that Tatian wrote it after he left Rome, which in his account was after Justin's death (about 167), well after 152-155",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+      "line": 14261,
+      "words": "cum Oratio adversus Graecos, quam post suam Roma discessionem scripsit, haeresis nota careat."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Maranus places the speech after Tatian left Rome, and so after Justin's death, over ten years later than the dates given.",
+    "statement": "The older notice infers Tatian flourished about mid-second century. An 1890 note dates the speech about 152; Goodspeed, in 1914, 152 to 155. Maranus, in Otto's 1872 volume, puts it after Justin's death around 167.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+   "item": "c7",
+   "kind": "control",
+   "wording": {
+    "statement": "Tatian speaks admiringly of Justin and says the philosopher Crescens tried to have both Justin and Tatian put to death.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the passage says Crescens plotted against Tatian as well as Justin",
+    "other_side": "Eusebius's quotation of the passage lacks the words 'as also me'; Otto (1851) notes this and thinks Eusebius dropped them deliberately",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt",
+      "line": 8247,
+      "words": "Eusebius de in- dustria videtur locum isto modo de- disse. Nam verba καθάπερ καὶ ἐμὲ"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The claim reports Tatian's own text correctly, and Otto mentions the shorter quotation in Eusebius only to explain it as a deliberate cut and to call changing Tatian's text rash."
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Tatian says amulets cannot cure madness, calls medicine an invention of the same kind, says demons work through roots, and urges trusting God's power instead.",
+    "limit": "One author's polemic about healing. It shows his judgment, not what Christians in general did when sick."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+   "item": "p6",
+   "kind": "control",
+   "wording": {
+    "establishes": "Tatian rejects actors, stage shows and gladiatorial killing, noting that the poor sell themselves and the rich pay to have them killed.",
+    "limit": "A critic's picture of public entertainments, written to shame outsiders; it shows his judgment, not how all Christians lived."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+   "item": "p8",
+   "kind": "control",
+   "wording": {
+    "establishes": "Tatian says rich and poor, old women and youths are taught freely, and that the women who pursue this philosophy are chaste and wise.",
+    "limit": "A man's defence of Christian women against mockery; no woman speaks. The point is their learning and character, not church office."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "Otto suggests Jerome may have drawn item IX, on foods, from a book written against Tatian, since Jerome himself says that only the Address to the Greeks survived in his day.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian",
+   "item": "c2",
+   "kind": "control",
+   "wording": {
+    "statement": "Some items quote Tatian's words, as Clement does from 'Concerning Perfection according to the Saviour'; others report or attack his views.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "In the passage Clement quotes, Tatian argues that Paul's permission for couples to come together again really forbids it, though delicately.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian",
+   "item": "c7",
+   "kind": "minor",
+   "wording": {
+    "statement": "An editorial footnote identifies the teacher in Irenaeus's report as Justin Martyr.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Irenaeus's report refers to a teacher of Tatian at all",
+    "other_side": "Irenaeus as quoted by Eusebius (McGiffert's 1890 translation) says Tatian was exalted by the thought of being a teacher himself, not by a conceit of his teacher",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 26370,
+      "words": "latter he left the Church, and becoming exalted with the thought of being a teacher"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The two versions word one phrase differently, but the version in Eusebius also calls Tatian a hearer of Justin, so the footnote's identification of his teacher misleads nobody."
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian",
+   "item": "p3",
+   "kind": "minor",
+   "wording": {
+    "establishes": "Jerome says Tatian rejected marriage and also meats God created, and that perhaps he built on Amos to forbid wine.",
+    "limit": "A later opponent's report; the link between Amos and Tatian's ban on wine is offered with 'perhaps'."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-instructor-paedagogus",
+   "item": "c1",
+   "kind": "control",
+   "wording": {
+    "statement": "The 1885 volume's editorial matter gives The Instructor to Clement of Alexandria, naming it among his three great works.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-instructor-paedagogus",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "The editor holds that The Instructor came shortly after the Exhortation and shortly before the Stromata, and that all three were likely finished before Clement left Alexandria in 202.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Order of composition: whether the whole Instructor preceded the Stromata",
+    "other_side": "Harnack (1904), following Wendland and Heussi, holds that Stromata books 1-4 were written before the Instructor; Duchesne (1907) says the same",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 927,
+      "words": "stätigt hat, daß die 4 ersten Bücher der Stromateis vordemPädagog"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Harnack directly reverses the editor's order for the first four books of the Stromata.",
+    "statement": "The editor holds that The Instructor came shortly after the Exhortation and shortly before the Stromata, all likely finished before 202. Harnack, in 1904, puts the first four books of the Stromata before it.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-instructor-paedagogus",
+   "item": "c5",
+   "kind": "control",
+   "wording": {
+    "statement": "The opening calls the Instructor practical, not theoretical: his aim is to improve the soul and train it to a virtuous life, while explaining doctrine is left to the word that teaches.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-instructor-paedagogus",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Clement speaks of a twofold blood of the Lord and of a mixture of water and Word called Eucharist, which sanctifies those who share it by faith. He would keep the young from wine.",
+    "limit": "His interpretation is dense and allusive; it does not settle later questions about real presence. The bracketed notes glossing it are the editor's."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-pastor-of-hermas",
+   "item": "c10",
+   "kind": "control",
+   "wording": {
+    "statement": "The book is arranged in three parts: Visions, Commandments and Similitudes (parables), much of it spoken by heavenly figures who explain to Hermas.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-pastor-of-hermas",
+   "item": "c3",
+   "kind": "control",
+   "wording": {
+    "statement": "The Muratorian fragment, as quoted here, says Hermas wrote it lately in Rome while his brother Pius was bishop there.",
+    "confidence": "Contested"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Who Hermas was and when he wrote, against the Muratorian fragment's brother-of-Pius account",
+    "other_side": "Zahn, as reported by McGiffert (1890), dates the book 97-100 and assigns it to an unknown Hermas; Origen identifies the author with the Hermas of Romans",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 14807,
+      "words": "Zahn dates it between 97 and 100, and assigns it to an unknown Hermas,"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The claim is marked Contested but gives only one side, and Zahn's date and author are both different.",
+    "statement": "The Muratorian fragment, as quoted here, says Hermas wrote it lately in Rome while his brother Pius was bishop. Zahn, as reported in 1890, dates it 97 to 100 and credits an unknown Hermas.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-resurrection-of-the-dead",
+   "item": "c1",
+   "kind": "serious",
+   "wording": {
+    "statement": "The work is headed as the treatise of Athenagoras, Athenian, philosopher and Christian, on the resurrection of the dead.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the treatise on the resurrection is really by Athenagoras, as its heading says",
+    "other_side": "The header of the held Greek edition (Perseus text of Otto 1857) states that some scholars dispute the authorship",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "athenagoras_de-resurrectione-grc_otto1857.txt",
+      "line": 2,
+      "words": "Athenagoras of Athens (2nd century; the authorship of this work is disputed by some scholars)"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The claim gives only the heading's attribution as documented, while another held copy of the same work says some scholars dispute it.",
+    "statement": "The work is headed as the treatise of Athenagoras, Athenian, philosopher and Christian, on the resurrection of the dead. The header of a digital copy of Otto's 1857 text says some scholars dispute this.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-resurrection-of-the-dead",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "Athenagoras writes because some wholly disbelieve the resurrection, others doubt it, and even some who accept the first principles do not know what to believe.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-stromata-or-miscellanies",
+   "item": "c13",
+   "kind": "minor",
+   "wording": {
+    "statement": "The opening of Book I is missing. The notice says the original eighth book is lost, the text now so called is unconnected, and the text of Clement's works greatly needs correction.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether an original eighth book of the Stromata has been lost",
+    "other_side": "McGiffert (1890), following Westcott's suggestion, finds it plausible that the work had only seven books and is therefore complete apart from a lost fragment at the beginning",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 33893,
+      "words": "If this be true, the Stromata consisted originally of only seven books, and hence we now have the whole work"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "McGiffert finds it plausible that no eighth book was lost, which the claim's notice states as fact.",
+    "statement": "The opening of Book I is missing. The notice calls the text faulty, the original eighth book lost and the present one unconnected. McGiffert, in 1890, thinks it plausible that there were only seven.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-stromata-or-miscellanies",
+   "item": "c16",
+   "kind": "minor",
+   "wording": {
+    "statement": "The editor's notice reports Eusebius placing the work under Severus (193-211). It thinks the first part probably appeared about 194 and the whole likely before Clement left Alexandria in 202.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Date of the first part of the Stromata",
+    "other_side": "Harnack (1904) has Clement composing the first book of the Stromata about 202, not about 194",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 1103,
+      "words": "bereits gestorben war, als Clemens c. 202 das erste Buch der"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Harnack dates the writing of the first book about eight years later than the notice does.",
+    "statement": "The editor's notice reports Eusebius placing the work under Severus (193-211). It puts the first part probably about 194 and the whole likely before 202. Harnack, in 1904, puts the first book about 202.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-stromata-or-miscellanies",
+   "item": "c2",
+   "kind": "control",
+   "wording": {
+    "statement": "Clement describes these notes as varied and patched together, passing constantly from one thing to another, and hinting at one thing while demonstrating another.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-stromata-or-miscellanies",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "Clement says philosophy was needed by the Greeks before the Lord came, prepares those who reach faith through demonstration, and is one of the streams into the one way of truth.",
+    "limit": "One teacher's defence of philosophy. He also warns in the same chapter against lingering in secular learning."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "collectio-canonum-ecclesiae-hispanae-toledo-iii-la/the-other-councils-of-the-hispana-collection-toledo-iv-xvii",
+   "item": "p2",
+   "kind": "control",
+   "wording": {
+    "establishes": "Clergy in ministry are told to abstain from their wives; no candles by day or women's night vigils in cemeteries; no pictures in churches.",
+    "limit": "Brief rules with brief reasons. The wording on clergy is awkward (forbid to abstain); its ban on fathering children shows that abstaining is what is required. How far the picture ban reached is disputed."
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/caesarius-of-arles-regula-ad-monachos-and-regula-ad-virgines",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "Migne's Patrologia Latina 67 prints the rules from Holstenius's Codex of rules, adding notes drawn from Cointius. The held copy is uncorrected scan text in two columns.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/caesarius-of-arles-regula-ad-monachos-and-regula-ad-virgines",
+   "item": "c14",
+   "kind": "control",
+   "wording": {
+    "statement": "The editor thinks Caesarius wrote the virgins' rule after becoming bishop, since it adapts the monks' discipline to women, adding the recapitulation later.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/caesarius-of-arles-regula-ad-monachos-and-regula-ad-virgines",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "The editor reads Tetradius's words as showing the monks' rule was dictated before Caesarius became bishop, while he was still abbot.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/facundus-of-hermiane-pro-defensione-trium-capitulorum-12-boo",
+   "item": "c10",
+   "kind": "control",
+   "wording": {
+    "statement": "By the letter on faith he names the Roman bishops Vigilius and Pelagius as transgressors, a much harsher judgement than in the books to Justinian.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/facundus-of-hermiane-pro-defensione-trium-capitulorum-12-boo",
+   "item": "c3",
+   "kind": "control",
+   "wording": {
+    "statement": "He says he wrote at Constantinople, urged by brothers, when opponents of Chalcedon sought anathemas on Ibas's letter, Theodore of Mopsuestia and writings of Theodoret.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Who was seeking the anathemas when Facundus wrote: the claim gives, as what he says, opponents of Chalcedon.",
+    "other_side": "Hefele reports Noris's remark that the Africans counted any opponent of the Three Chapters among the Acephali. He traces the advice to Theodore Ascidas, an Origenist whose Monophysitism he says is not to be suspected, although he also says opponents of Chalcedon worked through the Origenists.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+      "line": 12068,
+      "words": "reckoned that opponent of the three chapters among the Acephali."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The claim is given as what Facundus says, and Hefele's lines also have opponents of Chalcedon working behind the scheme, so both can be true."
+   }
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/facundus-of-hermiane-pro-defensione-trium-capitulorum-12-boo",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "His preface says the Roman bishop was brought in before the books were finished; the editor, using an old chronicle, puts Vigilius's arrival early in 547.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Date of Vigilius's arrival in Constantinople: early in 547, or December 546.",
+    "other_side": "Duchesne (1886) dates the arrival to 24 December 546. Hefele, by contrast, gives 25 January 547.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+      "line": 151940,
+      "words": "entre l'arrivée du pape à Gonstantinople (24 décembre 546) et la"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Duchesne gives a different day and year for the same arrival.",
+    "statement": "His preface says the Roman bishop was brought in before the books were finished. The editor, using an old chronicle, puts Vigilius's arrival early in 547; Duchesne, in 1886, dates it 24 December 546.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/facundus-of-hermiane-pro-defensione-trium-capitulorum-12-boo",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "The main work is a twelve-book argument from council records and earlier Fathers; a short answer to Mocianus and a letter on the catholic faith follow.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+   "item": "c1",
+   "kind": "serious",
+   "wording": {
+    "statement": "The editor's notice makes Fulgentius Ferrandus a disciple of Fulgentius of Ruspe who followed him into exile in Sardinia and later became a deacon of Carthage.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Ferrandus followed the exiles to Sardinia is given with a reservation.",
+    "other_side": "The editor's notice itself rests this on Chifflet ('if you listen to Chifflet') and does not assert it in its own name.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+      "line": 67842,
+      "words": "Fulgentius Ferrandus, si Chiffletium audias (a), D Trasamundi regis jussu deportitos secutus"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "This is a scan fault: two columns are run together, and 'if you listen to Chifflet' belongs to the sentence on kinship with Fulgentius, not to the exile in Sardinia."
+   }
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "He declines to teach, sends Severus first to the Roman bishop and then to many others, and gives a plain confession of Father, Son and Spirit.",
+    "limit": "A deacon's modest answer; he goes on to argue the question himself."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "A layman chosen bishop first passes through the grades for a year; three bishops ordain; a bishop may not move or seize another's people; bishops, presbyters and deacons are to abstain from their wives.",
+    "limit": "Summaries of older councils' rules; they show what was laid down, not what was kept."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "gedeon-kanonikai-diataxeis-v1-grc-1888/patriarchal-acts-before-1650-gedeon-kanonikai-diataxeis-i",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "The pre-1650 run goes from Gregory's will to a tome of Patriarch Ioannikios dated December 1647. A later act of Ioannikios in the volume is dated 1651.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whose tome the December 1647 act is.",
+    "other_side": "A note in the same volume reports that K. N. Sathas (Mesaionike Bibliotheke III, p. 581) assigns this tome to Parthenios, called 'the New', not to Ioannikios.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "gedeon_kanonikai-diataxeis-v1-grc_1888.txt",
+      "line": 1951,
+      "words": "άποδί'δοται δ' ύπο Κ. Ν. Σάθχ (Μεσα'.ων. βιβλιοθήκης τόα. Γ' σελ. 581)"
+     },
+     {
+      "file": "gedeon_kanonikai-diataxeis-v1-grc_1888.txt",
+      "line": 1952,
+      "words": "Παρθενία) τω 'Οςεϊ (Κεσκι'νη), δν, προς διαστολήν"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The volume's own note reports that a named scholar gives this same tome to another patriarch.",
+    "statement": "The pre-1650 run goes from Gregory's will to a tome dated December 1647. Gedeon, in 1888, gives it to Patriarch Ioannikios; he notes Sathas assigns it to Parthenios. A later Ioannikios act is dated 1651.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+   "item": "c1",
+   "kind": "control",
+   "wording": {
+    "statement": "Doctor Martin Luther is named as writer at the head of the covering letter to Nicholas von Amsdorf and of the address itself. C. M. Jacobs introduces and translates the work in this volume.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+   "item": "c6",
+   "kind": "serious",
+   "wording": {
+    "statement": "The editor finds its germ in Luther's tract on the papacy at Rome, and says Leo X signed the bull of excommunication while the letter was being written.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+   "item": "c9",
+   "kind": "control",
+   "wording": {
+    "statement": "Luther himself grants that he has pitched his song high, proposed much that will be thought impossible, and attacked many things too sharply.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+   "item": "p8",
+   "kind": "control",
+   "wording": {
+    "establishes": "Asks that scripture be the chief study in all schools, wishes every town had a girls' school, and urges teaching children the Gospel.",
+    "limit": "A wish and a proposal; it does not show how many children were then taught."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-17-18-l/mansi-xvii-councils-from-871-constantinople-879-880",
+   "item": "c13",
+   "kind": "control",
+   "wording": {
+    "statement": "Binius finds it remarkable that Greek historians of Emperor Basil's reign say nothing of the 879-880 synod, while nearly all speak of the council that had deposed Photius.",
+    "confidence": "Contested"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-17-18-l/mansi-xvii-councils-from-871-constantinople-879-880",
+   "item": "p5",
+   "kind": "serious",
+   "wording": {
+    "establishes": "He says the synod made peace with the West and anathematised changes to the creed, and quotes a letter of Pope John comparing those who add to it with Judas.",
+    "limit": "A later account that the editors call schismatic falsehood; the Latin and Greek columns are mixed."
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "marot-beze-pseaumes-mis-en-rime-francoise-fra-1562/les-pseaumes-mis-en-rime-francoise-the-genevan-psalter-compl",
+   "item": "c11",
+   "kind": "control",
+   "wording": {
+    "statement": "The psalms are French verse; Beza says Marot began so that God might be praised by the French people with heart and voice.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "marot-beze-pseaumes-mis-en-rime-francoise-fra-1562/les-pseaumes-mis-en-rime-francoise-the-genevan-psalter-compl",
+   "item": "c15",
+   "kind": "serious",
+   "wording": {
+    "statement": "Marot put thirty psalms into French, then twenty more after fleeing to Geneva, the Reformed church history says. A 1911 editor adds that a 1542 Geneva edition held five by Calvin.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "How many psalms Marot translated: thirty then twenty more (fifty), or forty-nine.",
+    "other_side": "The title of a 1556 Geneva edition, quoted in Bonnet's note to Calvin's letters, gives forty-nine psalms to Marot, with the Song of Simeon besides.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "calvin_letters-vol2_bonnet1858.txt",
+      "line": 15973,
+      "words": "Quarante-Neuf x>ar Clement Marot, avec le Cantique de Simion"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The 1556 title gives Marot forty-nine psalms and counts the Song of Simeon apart, against the fifty in the claim.",
+    "statement": "The Reformed church history says Marot put thirty psalms into French, then twenty more in Geneva. A 1556 Geneva title gives him forty-nine, plus Simeon's song. A 1911 editor finds five by Calvin in 1542.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "npnf204-athanasius-select-works-letters/encyclical-letter-epistola-encyclica",
+   "item": "c16",
+   "kind": "control",
+   "wording": {
+    "statement": "The editor warns that the later historians Socrates and Sozomen confuse this escape with a church scene that took place in February 356.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf204-athanasius-select-works-letters/encyclical-letter-epistola-encyclica",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "He reports arson, assaults on virgins and monks, plunder, and public scourging, including a studious virgin holding a Psalter, and blames Gregory, the prefect and their supporters.",
+    "limit": "His opponents are accused, not heard. The language about Jews and pagans is hostile and polemical."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf204-athanasius-select-works-letters/the-festal-letters-with-the-festal-index",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "They run through Athanasius's years as bishop. The editor counts 45 Easters, 329 to 373, as the full number of letters, though many are not preserved.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether 45 is the number of letters written: the claim says the letters not now held were simply not preserved.",
+    "other_side": "The Index says that in some years Athanasius wrote no Festal Letter. The editor argues that this may mean only the usual public letter.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "npnf204_athanasius-select-works-letters.xml",
+      "line": 64194,
+      "words": "and therefore [Ath.] wrote no Festal Letter."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The claim suggests every missing letter was lost, while the Index says that Athanasius wrote none in some years.",
+    "statement": "The editor counts 45 Easters, 329 to 373, as the full number of letters, many now missing. The old Index says Athanasius wrote none in some years; the editor thinks only the public letter meant.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "npnf204-athanasius-select-works-letters/the-festal-letters-with-the-festal-index",
+   "item": "c8",
+   "kind": "control",
+   "wording": {
+    "statement": "The bulk of the letters survive only in a Syriac translation; the editor refers to the Greek copy the translator worked from. Some fragments of the later letters are preserved in the original Greek.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf204-athanasius-select-works-letters/the-festal-letters-with-the-festal-index",
+   "item": "p4",
+   "kind": "control",
+   "wording": {
+    "establishes": "He warns that one who grows careless in the calling is defiled and shut out. He uses the lost son to promise that those who confess and return are welcomed to the feast.",
+    "limit": "A festal sermon on the parable, promising God's welcome. It is not a church rule on penance."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi",
+   "item": "c11",
+   "kind": "minor",
+   "wording": {
+    "statement": "The editor says the Answers to Augustine survive in differing forms, with Bede's copy perhaps the most authentic, and a preface found separately.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "These are working letters and rulings, together with some longer letters of counsel.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi",
+   "item": "p4",
+   "kind": "control",
+   "wording": {
+    "establishes": "Jews are not to be hindered in their festivals; Gregory wants them won by reason and kindness from their own Scriptures, with conversion still the aim.",
+    "limit": "Protection joined to a wish to convert; it concerns a complaint from one city."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Gregory rejoices that miracles are drawing the English to faith, but warns Augustine against pride, since not all the elect work signs and love marks disciples.",
+    "limit": "He takes the reported miracles as real; this is his counsel on them, not an eyewitness account."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "Gregory says the end is close and lists its signs, adding that they will not come in our days but after, and should make the king watchful.",
+    "limit": "Pastoral warning to a new convert king; it names no date."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat",
+   "item": "c10",
+   "kind": "serious",
+   "wording": {
+    "statement": "The author wrote in Syriac, and the editor describes him as a Persian by nation.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the author was Persian by nation.",
+    "other_side": "Parisot (1894) says neither the title 'Persian Sage' nor the name Pharhad shows he was Persian by race, since he writes Syriac purely, as his native tongue.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+      "line": 762,
+      "words": "grino Pharhad eruere licet eum Persam fuisse genere, quippe qui sermone"
+     },
+     {
+      "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+      "line": 763,
+      "words": "syriaco, et quidem pure et culte, ac tanquam patrio utatur."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Parisot directly denies that the evidence shows the author was Persian by race.",
+    "statement": "The author wrote in Syriac. The editor calls him a Persian by nation. Parisot, in 1894, says neither his title nor his name proves it, since he writes Syriac like a native tongue.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat",
+   "item": "c15",
+   "kind": "control",
+   "wording": {
+    "statement": "The eight discourses printed here are on faith, wars, monks, the resurrection of the dead, pastors, Christ the Son of God, persecution, and death and the latter times.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat",
+   "item": "c3",
+   "kind": "control",
+   "wording": {
+    "statement": "The editor holds that the author was a cleric and very probably a bishop, of the monastery of Mar Mathai. The latter rests on a late manuscript, and one key reading is disputed.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "Faith rests on Christ the Stone and grows through love and hope to justification; fasting, prayer, love, alms and other virtues are required with it.",
+    "limit": "One teacher's answer to one inquirer, in an extended building image."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "He warns pastors against feeding themselves and taking bribes, and asks them not to set covetous or foolish leaders over the flock.",
+    "limit": "An exhortation to leaders; it shows the ideal and the warning, not how often either was met."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t",
+   "item": "c1",
+   "kind": "control",
+   "wording": {
+    "statement": "The editor presents these homilies as Ephraim's and as part of the selection from that author's writings.",
+    "confidence": "Dominant Modern Reconstruction"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t",
+   "item": "c16",
+   "kind": "control",
+   "wording": {
+    "statement": "Gwynn names manuscript 14654 for a fragment of these homilies. Wright's 1872 catalogue lists, in that manuscript, a discourse on Simon the Pharisee and the sinful woman among Ephraim's prose writings.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "The editor describes Ephraim's homilies as usually metrical, in lines of even length, and calls On Our Lord doctrinal and the sinful woman expository.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "The speaker of the admonition says what he has written comes from other men's teaching, and asks that their words not be despised.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t",
+   "item": "c9",
+   "kind": "minor",
+   "wording": {
+    "statement": "A. E. Johnston translated these from Lamy's text of 1889. The editor, John Gwynn, says he made few changes but revised them throughout.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-canonical-letter-of-dionysius-of-alexandria-to-basilides",
+   "item": "c15",
+   "kind": "control",
+   "wording": {
+    "statement": "In the fuller translation, Canon II calls the question of menstruating women entering the house of God superfluous, expects believing women to keep from the holy table, and calls prayer blameless.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Canon II leaves entry into church an idle question or bars menstruating women from the churches.",
+    "other_side": "Johnson's summary, printed as Canon II in the other held volume, says they ought not to come to the churches but pray elsewhere.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf214_seven-ecumenical-councils.xml",
+      "line": 43122,
+      "words": "Menstruous women ought not to come to the Holy Table, or"
+     },
+     {
+      "file": "npnf214_seven-ecumenical-councils.xml",
+      "line": 43124,
+      "words": "nor to the"
+     },
+     {
+      "file": "npnf214_seven-ecumenical-councils.xml",
+      "line": 43125,
+      "words": "churches, but pray elsewhere."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Johnson's summary bars from the churches the women whose entry the fuller translation calls a superfluous question, and the claim does not say so.",
+    "statement": "Johnson's summary of Canon II keeps menstruating women from the churches and the holy table. The fuller translation calls the question of entering superfluous, expects them to avoid the table, and calls prayer blameless.",
+    "confidence": "Contested"
+   }
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-canonical-letter-of-dionysius-of-alexandria-to-basilides",
+   "item": "c2",
+   "kind": "control",
+   "wording": {
+    "statement": "Dionysius greets Basilides as beloved son, brother and fellow minister.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-canonical-letter-of-dionysius-of-alexandria-to-basilides",
+   "item": "c9",
+   "kind": "minor",
+   "wording": {
+    "statement": "Canon II differs. The summary bars menstruating women from churches; the fuller translation calls that question superfluous, expects them to keep from the holy table, and calls prayer blameless.",
+    "confidence": "Documented"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-code-of-canons-of-the-african-church-council-of-carthage",
+   "item": "c1",
+   "kind": "control",
+   "wording": {
+    "statement": "The acts present a council of 217 bishops at Carthage under Aurelius, with legates of the Roman Church present.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+   "item": "c14",
+   "kind": "minor",
+   "wording": {
+    "statement": "The letter stayed disputed. Zachariah's chronicle, hostile to it, says Dioscorus and Timothy censured many of its headings, and gives a petition in which bishops of Asia condemn it with Chalcedon's decrees.",
+    "confidence": "Documented"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+   "item": "c2",
+   "kind": "control",
+   "wording": {
+    "statement": "It is dated the Ides of June in the consulship of Asterius and Protogenes; the other held translation gives 13 June 449.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "It is a letter on doctrine; the council record calls it an \"encyclical or synodical letter\".",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Each nature keeps its character and acts in communion with the other; hunger belongs to the human, miracles to the divine, explaining \"the Father is greater than I\".",
+    "limit": "Leo's Latin teaching in Bright's English; the council later adopted its own Definition alongside it."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+   "item": "p4",
+   "kind": "control",
+   "wording": {
+    "establishes": "Peter confessed one who is both Son of God and Christ, drawing solidity from the original Rock; the handled, wounded risen body shows both natures remain.",
+    "limit": "One bishop's reading of the Gospel scenes; these lines speak of Peter, and applying them to Rome's bishop is a further step. The other held translation reads \"chief corner-stone\" where Bright has \"original Rock\"."
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "To deny Christ's true flesh is to deny his suffering; blood and water from his side refresh the Church with a washing and a cup.",
+    "limit": "Argument aimed at Eutyches. Its scripture wording is Leo's: a note to the other translation says \"dissolveth Jesus\" appears to be an exclusively Western reading."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the reading behind 'dissolveth Jesus' is exclusively Western.",
+    "other_side": "Socrates, a Greek church historian, says the ancient copies of 1 John had the reading (λύει, 'separates Jesus').",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "line": 20769,
+      "words": "John it was written in the ancient copies,"
+     },
+     {
+      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "line": 20780,
+      "words": "‘Every spirit that separates Jesus, is not of God.’"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Socrates, a Greek writer, reports the reading in ancient copies, which tells against calling it exclusively Western.",
+    "establishes": "To deny Christ's true flesh is to deny his suffering; blood and water from his side refresh the Church with a washing and a cup.",
+    "limit": "Aimed at Eutyches. A note to the other translation calls \"dissolveth Jesus\" apparently an exclusively Western reading. Socrates, a Greek church historian, says ancient copies read \"separates Jesus\"; his editor says modern critics disagree."
+   }
+  }
+ ],
+ "held_back": [
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+   "item": "c1",
+   "kind": "control",
+   "wording": {
+    "statement": "The 1885 volume reprints translators who call the letter anonymous, with no clue to its author and no ancient statement about who wrote it.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+   "item": "c15",
+   "kind": "control",
+   "wording": {
+    "statement": "In 1879 Otto listed scholars' widely differing dates, from about 110 through the third century to the fourth or fifth, and even later. He himself had earlier assigned it to 133-135.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+   "item": "c5",
+   "kind": "minor",
+   "wording": {
+    "statement": "The writer answers Diognetus's questions: what God Christians trust, why they reject Greek gods and Jewish observance, how they love one another, and why this way appeared only now.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+   "item": "c7",
+   "kind": "control",
+   "wording": {
+    "statement": "A Christian speaks, and argues sharply: idols are lifeless objects, and Jewish food rules, Sabbath and circumcision are dismissed as ridiculous or foolish.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Christians share local dress, food and speech, live as sojourners, do not destroy their offspring, keep no common bed, and are persecuted.",
+    "limit": "An apologist's ideal portrait for an inquirer; it does not measure how all behaved. In \"not a common bed\" the word \"bed\" is an editor's correction, and Otto read the line differently."
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "God is known through faith as he reveals himself; he waited until human inability was plain, then gave his Son as ransom to justify transgressors.",
+    "limit": "One writer's account of salvation. The translation supplies some words where the manuscript has gaps."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "c15",
+   "kind": "control",
+   "wording": {
+    "statement": "The letter to Florinus is variously dated. McGiffert reports that Lightfoot put it among Irenaeus's earliest writings; he himself follows Lipsius, who puts it after Against Heresies, in Victor's time.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "c5",
+   "kind": "serious",
+   "wording": {
+    "statement": "Fragments XXXVI to XXXIX come from manuscripts Pfaff found at Turin in 1715. A note says these have since disappeared, and that nobody can tell with any probability which treatises the pieces came from.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Pfaff's four Turin fragments are real extracts from manuscripts. The claim states their origin as documented and says only that the manuscripts disappeared and the treatises are unknown.",
+    "other_side": "Harnack (1900) argued that the Pfaff fragments are Pfaff's own forgeries. Connolly (1909) reports this and judges the case very strong.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "narsai_liturgical-homilies_connolly1909.txt",
+      "line": 12241,
+      "words": "The case for forgery by Pfaff himself is very strong."
+     },
+     {
+      "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt",
+      "line": 139,
+      "words": "Die Pfaff^schen Irenäus- Fragmente als Fälsch. PfafTs nachgewiesen."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Harnack and Connolly treat these same fragments as Pfaff's forgeries, and the claim gives their discovery as plain fact.",
+    "statement": "The volume's note says Pfaff found Fragments XXXVI to XXXIX at Turin in 1715, in manuscripts since lost, from unknown treatises. Harnack (1900) called them Pfaff's forgeries; Connolly (1909) finds that case very strong.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The volume treats the fragments as real manuscript finds, while Harnack's title calls them Pfaff's forgeries and Connolly calls that case very strong, as the wording says."
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "p7",
+   "kind": "serious",
+   "wording": {
+    "establishes": "The eucharist is called a spiritual offering of bread and cup, with thanks. The Holy Spirit is invoked to show the bread as Christ's body and the cup as his blood.",
+    "limit": "Its manuscripts have disappeared, so it cannot be checked. Do not rest a teaching of Irenaeus on it alone."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Genuineness of Fragment XXXVII. The claim calls it attributed and uncheckable, and does not say it has been judged a forgery.",
+    "other_side": "Connolly (1909), following Harnack (1900), holds that Pfaff's second fragment is not genuine, so this invocation of the Spirit is not attested by Irenaeus.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "narsai_liturgical-homilies_connolly1909.txt",
+      "line": 12220,
+      "words": "demonstration that Pfaff’s second Irenaean fragment is not"
+     },
+     {
+      "file": "narsai_liturgical-homilies_connolly1909.txt",
+      "line": 12241,
+      "words": "The case for forgery by Pfaff himself is very strong."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Connolly says this very fragment has been shown not to be genuine, which is much stronger than saying it cannot be checked.",
+    "establishes": "The eucharist is called a spiritual offering of bread and cup, with thanks. The Holy Spirit is invoked to show the bread as Christ's body and the cup as his blood.",
+    "limit": "Connolly (1909), citing Harnack (1900), holds this fragment is not genuine and thinks the case that Pfaff forged it very strong. Its manuscripts have disappeared. Do not rest a teaching of Irenaeus on it."
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Connolly says Pfaff's second fragment is shown not to be genuine and calls the forgery case very strong, and the wording reports this and keeps the caution."
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "Eusebius names five books, Expositions of Oracles of the Lord. McGiffert says the work is lost, with fragments preserved by Irenaeus, Eusebius and others.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c5",
+   "kind": "minor",
+   "wording": {
+    "statement": "Not every line is Papias. Brackets often hold the quoting writer's framing, a note calls V's link to Papias a mere guess, and VIII and IX only refer to him.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c6",
+   "kind": "serious",
+   "wording": {
+    "statement": "The note on fragment X reports Westcott: it belongs to a dictionary by a medieval Papias. It should not be read as the bishop's.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "p1",
+   "kind": "serious",
+   "wording": {
+    "establishes": "Papias describes asking followers of the elders what named disciples had said, and what Aristion and the presbyter John were saying.",
+    "limit": "The bracketed opening is Eusebius, not Papias. It is one man's account of his method, known through a later quotation. McGiffert takes 'books' to mean written interpretations, not the Gospels."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "What Papias means by 'books'. The claim gives only McGiffert's reading (written interpretations, not the Gospels).",
+    "other_side": "McGiffert's own note reports that many critics take the words to mean the written Gospel accounts, which Papias would then rank below oral tradition.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 20501,
+      "words": "These words have been interpreted by many critics as implying that"
+     },
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 20502,
+      "words": "Papias considered the written Gospel accounts, which were extant in his"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The claim already gives the reading as McGiffert's own, and the lines report the rival reading only to reject it."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "c11",
+   "kind": "minor",
+   "wording": {
+    "statement": "An editor's footnote says the writer mistook Menes for Moses in quoting Diodorus, though adding he may have read the name so in his copy.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Which name stood in the Diodorus passage that the writer turned into Moses. The footnote says Menes; the other edition's apparatus on the same passage brings in Mneves. The link is read from a partly shown note.",
+    "other_side": "Otto's 1879 apparatus discusses the passage in terms of Mneves (also the name of a sacred bull), not Menes.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+      "line": 6392,
+      "words": "ret Mnevem dici bovem Osiridi"
+     },
+     {
+      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+      "line": 6394,
+      "words": "tur: inde in textum istud fıovv"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "Otto's note explains how a different word, linked to the bull Mnevis, crept into the text; the lines do not show him denying that Menes was mistaken for Moses."
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "c15",
+   "kind": "control",
+   "wording": {
+    "statement": "Harnack dates it after 221, because he finds it using Julius Africanus, and probably before 302, more likely late in that span. He reports that Gaul placed it before 221.",
+    "confidence": "Contested"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "The later limit and author. The claim gives Harnack's window (221 to probably 302) and Gaul's earlier date, but no later dating.",
+    "other_side": "Dräseke (1885) connects the work with Apollinaris of Laodicea, which puts it in the fourth century. Harnack reports that mid-fourth-century date and rejects it.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "haupt_beitraege-sekte-vom-freien-geiste-zeitschrift-kirchengeschichte-bd7-deu_1885.txt",
+      "line": 14976,
+      "words": "Dies trifft aof Apollinarios von Laodicea in beson-"
+     },
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 9120,
+      "words": "Das von Dräseke ins Auge gefaßte Datum (Mitte des 4. Jahrh.)"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Dräseke's link to Apollinaris gives a third, fourth-century date, which Harnack does not wholly exclude and the claim leaves out.",
+    "statement": "Harnack dates it after 221, since he finds it using Julius Africanus, probably before 302. Gaul put it before 221. Dräseke favoured Apollinaris of Laodicea; Harnack does not wholly exclude his mid-fourth-century date.",
+    "confidence": "Contested"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "minor",
+    "why": "Dräseke's link to Apollinaris and Harnack's 'not absolutely excluded' are correctly given, but Harnack's view that a later date within 221-302 is more likely has been dropped."
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "He wants those who received a false religion from their fathers to be freed from it, by examining who the teachers on each side were and when they lived.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "p6",
+   "kind": "control",
+   "wording": {
+    "establishes": "From Plato's tale of punished tyrants and Homer's sufferers, he argues that both learned that body and soul are judged and punished together.",
+    "limit": "The argument turns on this writer's reading of myths. It shows his own belief in bodily judgment more securely than theirs."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "p8",
+   "kind": "serious",
+   "wording": {
+    "establishes": "He calls Christ the Word of God, inseparable from God in power, who took on man to restore the knowledge of the ancestors' true religion.",
+    "limit": "One brief statement at the end of an appeal to pagans, leaning on Sibylline verses. It is not a full account of Christ."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "c3",
+   "kind": "control",
+   "wording": {
+    "statement": "Otto says the treatise was preserved by John of Damascus in his Sacred Parallels and, apart from two slightly shortened places, is complete.",
+    "confidence": "Contested"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the treatise on the Resurrection is substantially complete.",
+    "other_side": "The 1885 American edition presents it as fragments of a lost work.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+      "line": 28351,
+      "words": "Fragments of the Lost Work of Justin on"
+     },
+     {
+      "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+      "line": 13904,
+      "words": "Fragments from a work on the Resurrection; 6. And other Fragments."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The claim is marked Contested but never says that the translation in this volume presents the work as fragments.",
+    "statement": "Otto says the treatise, preserved by John of Damascus in his Sacred Parallels, is complete apart from two slightly shortened places. The translation in this volume presents it as fragments of a lost work.",
+    "confidence": "Contested"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Otto calls the treatise complete apart from two shortened places, while the volume heads it as fragments of a lost work."
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "c4",
+   "kind": "serious",
+   "wording": {
+    "statement": "The translators' introduction in this volume says the disputed works under Justin's name are early, and that the latest of them was probably written no later than the third century.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the latest of the disputed works is no later than the third century. The claim gives only the translators' introduction.",
+    "other_side": "Otto (1879) reports Overbeck dating the Letter to Diognetus to the fourth or fifth century, and others later still. Dräseke (1885) links the Hortatory Address to Apollinaris of Laodicea (fourth century).",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+      "line": 2574,
+      "words": "quarto quintove saeculo"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The introduction's limit covers the Epistle to Diognetus, which Otto reports others dating well after the third century.",
+    "statement": "The translators' introduction says the latest of the disputed works under Justin's name is probably no later than the third century. Otto (1879) reports Overbeck placing one, Diognetus, in the fourth or fifth.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The introduction's third-century limit for the disputed works conflicts with Overbeck's fourth or fifth century for Diognetus, which Otto reports."
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "c7",
+   "kind": "control",
+   "wording": {
+    "statement": "It is a defence that states objections to a resurrection of the flesh and then answers them in order, showing that it is possible, fitting and promised.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "He argues that raised bodies will be whole, yet sexual relations will end. He points to barren women, lifelong virgins, and Christ, who ate and drank but remained without sexual relations.",
+    "limit": "One author's reasoning, in a disputed work. His words on desire and marriage are compressed, and a footnote has to explain what he means about marriage."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "He defends the flesh as God's image-bearing work, denies that it sins without the soul, and says God calls the whole person, soul and body.",
+    "limit": "The author's side of a dispute. A footnote says part of the treatise may be missing after these lines."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "He says body, soul and spirit will all be saved for the faithful, and that a soul-only salvation would add nothing to Pythagoras and Plato.",
+    "limit": "It also attacks rival teachers as sent by the evil one, chosen from among those who crucified the Saviour: hostile polemic, not a description of them."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-sole-government-of-god",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "Eusebius credits Justin with a work on God's sole rule drawn from scripture and Greek books. The 1890 note denies this is that work; Maran argued it is.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-sole-government-of-god",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "He urges readers to hold to the one God, use the free will placed in them, refuse gods who share human passions, and remember that they must give account to the Judge.",
+    "limit": "A short closing exhortation; free will is mentioned in passing and not argued."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/the-epistle-of-barnabas",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "It greets \"sons and daughters\" whom the writer says he spoke among. The translators say the author's region and the first readers are unknown.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the region of the author or first readers of Barnabas is unknown.",
+    "other_side": "Funk, as quoted by Harnack, holds that the letter probably belongs to Egypt; Hilgenfeld, quoted in the same ANF introduction, places its author in the school of Alexandria. Harnack calls Funk's inference overstated as evidence for another work's home.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 27235,
+      "words": "Barnabasbrief, gehört wohl Ägypten an."
+     },
+     {
+      "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+      "line": 11881,
+      "words": "close of the first century by a Gentile Christian of the school of"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The claim calls the region unknown, while Funk places the letter probably in Egypt and Hilgenfeld ties its author to Alexandria.",
+    "statement": "It greets \"sons and daughters\" whom the writer says he spoke among. The translators call its region and first readers uncertain. Funk says it probably belongs to Egypt; Hilgenfeld links the author to Alexandria.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The translators say nothing certain is known, while Funk says probably Egypt and Hilgenfeld names the school of Alexandria, and each view is given with its proper strength."
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/the-epistle-of-barnabas",
+   "item": "c9",
+   "kind": "control",
+   "wording": {
+    "statement": "The translators say a whole Greek text is now recovered from the Codex Sinaiticus, very corrupt in many places; before that the first four and a half chapters survived only in Latin.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/the-epistle-of-barnabas",
+   "item": "p4",
+   "kind": "control",
+   "wording": {
+    "establishes": "Finds baptism and cross in prophetic texts; says believers go down into the water full of sins and come up bearing fruit.",
+    "limit": "One writer's figurative reading of Old Testament texts, not a description of a baptism service."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/the-first-apology",
+   "item": "c14",
+   "kind": "minor",
+   "wording": {
+    "statement": "Justin reports a statue at Rome to Simon as a god. An ANF note says many think he misread a dedication to a Sabine deity; the note doubts this.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/the-first-apology",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "Says admitting the name brings punishment while denial brings release, and answers the charge of atheism by blaming demons.",
+    "limit": "A defender's account addressed to the authorities; it does not give numbers or show how often this happened."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/a-treatise-of-novatian-concerning-the-trinity",
+   "item": "p8",
+   "kind": "serious",
+   "wording": {
+    "establishes": "The Son is God, born of the Father, obeys him and returns all to him; having his source in the one unbegotten Father, he does not make a second God.",
+    "limit": "One third-century Latin writer's solution, and its date is disputed. Its wording is his own and should not be read as that of later councils."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/anonymous-treatise-on-re-baptism-de-rebaptismate",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Faults in the minister do not greatly injure the faith. Those baptised outside the Church lack the Spirit and should receive it by the bishop's hands, not fresh water.",
+    "limit": "One writer's view of how flawed baptism is mended. He still wants baptism given in full where the Church gives it."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/anonymous-treatise-on-re-baptism-de-rebaptismate",
+   "item": "p7",
+   "kind": "minor",
+   "wording": {
+    "establishes": "Some claim a perfect baptism in which fire appears on the water. He calls it a deceit, rejects the book called The Preaching of Paul, and reads the fire as the Spirit.",
+    "limit": "Hostile report of a group he traces to Simon Magus. It is not their own account of what they did or meant."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether chapters 16-17, on the rite with fire, belong to the unnamed writer's treatise at all.",
+    "other_side": "Bardenhewer (1914) records a 1900 study in Der Katholik holding that chapters 16-18 are not genuine; he also lists a reply by Ernst against Beck.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+      "line": 3257,
+      "words": "Sind Kap. 16 — 18 echt? Der"
+     },
+     {
+      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+      "line": 3258,
+      "words": "Katholik 1900, 1, 40—64 (Kap. 16-18 seien unecht)."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The passage is given to the unnamed writer without saying that a study holds these chapters are not genuine.",
+    "establishes": "Some claim a perfect baptism in which fire appears on the water. He calls it a deceit, rejects the book called The Preaching of Paul, and reads the fire as the Spirit.",
+    "limit": "Hostile report of a group he traces to Simon Magus, not their own account. Bardenhewer (1914) records a study of 1900 that holds chapters 16-18 are not genuine."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Bardenhewer lists a study of 1900 holding chapters 16-18 not genuine, and the wording presents it as a recorded view, not as his own."
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "c11",
+   "kind": "control",
+   "wording": {
+    "statement": "Several writers before 1897 denied that the letter is genuine. Benson answers them, and Harnack in 1904 says its genuineness is now generally accepted.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "The edition's summary says the letter argues just as Cyprian's previous one does, but with a little more vehemence and harshness than becomes a bishop.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "c8",
+   "kind": "control",
+   "wording": {
+    "statement": "A letter, which Benson calls in effect an open letter: a restatement of the case, to a great extent an approving digest of two letters of Cyprian.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Which writings of Cyprian the letter mainly restates.",
+    "other_side": "Von Soden (1909) says it evidently reproduces Cyprian's lost letter to Firmilian, which either took in letters 70-74 or enclosed them, not chiefly two letters.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+      "line": 966,
+      "words": "nach eigenem Zugeständnis (c. 3) dessen leider verlorenes"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Von Soden names a different source for the letter's content, Cyprian's lost letter to Firmilian, where Benson names two letters.",
+    "statement": "A letter. Benson calls it in effect an open letter, to a great extent an approving digest of two letters of Cyprian. Von Soden (1909) says it reproduces Cyprian's lost letter to Firmilian.",
+    "confidence": "Contested"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Benson sees a digest of two letters of Cyprian while Von Soden sees a reproduction of his lost letter to Firmilian, and each view is correctly given."
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "c9",
+   "kind": "minor",
+   "wording": {
+    "statement": "Benson judges the Latin plainly a translation from Greek, made under Cyprian's hand or eye.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "In his region elders and leaders meet yearly to settle weightier matters and seek repentance for the lapsed, without claiming to grant forgiveness of sins themselves.",
+    "limit": "One eastern bishop's account of practice in his own region."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether 'elders and leaders' are two groups or one (presiding presbyters).",
+    "other_side": "Ritschl, cited by Benson (1897), holds that the Greek original named presiding elders and that the 'and' is the Latin translator's misunderstanding.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+      "line": 19856,
+      "words": "Ritschl, however, points out (p. 157) that the Greek original must"
+     },
+     {
+      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+      "line": 19857,
+      "words": "have been ol Trpea-^vrepoi. oi npoia-rapevoi, and the et due to a mis-"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Ritschl holds that the two groups in the claim come from a translator's mistake and were one group in the Greek.",
+    "establishes": "In his region elders and leaders meet yearly to settle weightier matters and seek repentance for the lapsed, without claiming to grant forgiveness of sins themselves.",
+    "limit": "One eastern bishop's account of his own region. Ritschl, reported by Benson (1897), holds the Greek named presiding elders, a single group, and that the Latin translator misunderstood it."
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The translation has elders and prelates as a pair, while Ritschl, as Benson reports, traces the 'and' to the translator's misunderstanding of a single Greek title."
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "p4",
+   "kind": "serious",
+   "wording": {
+    "establishes": "After earthquakes and a local persecution, a woman claiming to prophesy baptised and celebrated the Eucharist with the usual words; an exorcist opposed her as demon-driven.",
+    "limit": "Told to prove that correct words do not make baptism. It is her opponents' account; what she claimed is known here only through them."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the Cappadocian prophetess performed baptisms or was herself the one baptised.",
+    "other_side": "Hefele's English history reports that Firmilian had baptised the woman and asks about the baptism she had received. This is a weak rival, apparently a mistranslation or slip.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+      "line": 7288,
+      "words": "he had baptized a woman in his own country who professed"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "Firmilian's letter itself has the woman baptising, and Hefele's wording is a slip in retelling the same letter, not a rival view."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "p6",
+   "kind": "control",
+   "wording": {
+    "establishes": "Stephen, he says, boasts that he holds the succession from Peter, yet by accepting heretics' baptism raises many other rocks and betrays unity.",
+    "limit": "Shows that Stephen's appeal to Peter was known and rejected by this writer. It is an opponent's report of the claim."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "c14",
+   "kind": "control",
+   "wording": {
+    "statement": "This is the Ante-Nicene Fathers English, translated by S. D. F. Salmond; bracketed notes added by the American editor are not Hippolytus's words.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "He dates Christ's birth to year 5500, holds that 6,000 years must pass before the Sabbath rest, and expects Antichrist before the Lord's return.",
+    "limit": "One writer's calculation from types and numbers. A note reports that Photius condemned this view and that Irenaeus and the Epistle of Barnabas held it."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "p6",
+   "kind": "serious",
+   "wording": {
+    "establishes": "He says Jews survive without king, priest or prophet, rejected from former honour and scattered in servitude, so that seeing the church they may emulate it.",
+    "limit": "A Christian polemical reading. No Jewish voice is heard, and its social claims are the writer's assertion."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "p7",
+   "kind": "serious",
+   "wording": {
+    "establishes": "He argues that the Psalms come from several writers, reports a tradition that Esdras collected them, and weighs who wrote the untitled ones.",
+    "limit": "One early Christian discussion of titles; it reports traditions rather than proving them."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the introduction to the Psalms is by Hippolytus.",
+    "other_side": "Harnack (1904) judges the introduction to the Psalms preserved in Syriac hardly genuine, with uncertain transmission.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 13816,
+      "words": "in syrischer Sprache erhaltene Einleitung zu den Psalmen (Achelis,"
+     },
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 13817,
+      "words": "Werke Hipp. I, 2 S. 127 ff.) ist schon deshalb schwerlich echt; dazu"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Harnack doubts the Psalms introduction and accepts only a few psalm fragments, while the claim gives the passage to Hippolytus without any warning.",
+    "establishes": "The text argues that the Psalms come from several writers, reports a tradition that Esdras collected them, and weighs who wrote the untitled ones.",
+    "limit": "Harnack (1904) judges the introduction to the Psalms preserved in Syriac hardly genuine, and accepts only a few psalm fragments as surely by Hippolytus. The discussion reports traditions rather than proving them."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "minor",
+    "why": "Harnack does doubt the Syriac introduction and accepts only a few psalm fragments, but the wording never says whether this passage is that introduction, and the speaker label still names Hippolytus without doubt."
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exhortation-to-martyrdom-addressed-to-fortunatus-ad-fortunat",
+   "item": "c16",
+   "kind": "control",
+   "wording": {
+    "statement": "Jerome names Cyprian among church writers who dealt with odd numbers, and points to what he said about the number seven in what he sent to Fortunatus. The passage is under heading 11.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exhortation-to-martyrdom-addressed-to-fortunatus-ad-fortunat",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "The American edition's note says the Oxford edition numbers it thirteenth and that it is assigned to A.D. 252 or 257.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exhortation-to-martyrdom-addressed-to-fortunatus-ad-fortunat",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Cyprian promises martyrs hope and vindication, and says one who keeps faith and forsakes possessions is honoured among martyrs even without suffering death.",
+    "limit": "Exhortation under threat of persecution; its promises and its picture of persecutors' regret are the writer's teaching."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "The work was written in Latin, which Harnack prints from Hartel's text; this is an English translation.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c16",
+   "kind": "serious",
+   "wording": {
+    "statement": "The Life says a presbyter named Caecilius converted Cyprian, and on dying commended his wife and children to him.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "The name the Life itself gives the presbyter who converted Cyprian: Caecilius or Caecilianus",
+    "other_side": "Benson says every manuscript and edition of Pontius c. 4 reads Caeciliani; Monceaux also calls him Caecilianus. Caecilius is Jerome's form, which the English translation also prints.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+      "line": 1939,
+      "words": "doubtful, since every MS. and ed. Man. reads ' Caeciliani ' as the presbyter's name"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Benson says every manuscript of the Life reads Caecilianus, so the claim gives the translation's form of the name as the Life's own.",
+    "statement": "The Life says a presbyter converted Cyprian and, on dying, commended his wife and children to him. This translation names him Caecilius; Benson says every manuscript reads Caecilianus.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The translation prints Caecilius while Benson says every manuscript reads Caeciliani, and the wording assigns each form correctly."
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c7",
+   "kind": "control",
+   "wording": {
+    "statement": "It is addressed to people eager to hear about Cyprian, and also means to keep his example for later generations.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Reports Cyprian's dream at Curubis of a sentence of death delayed a day, which Pontius reads as a year before the martyrdom.",
+    "limit": "The reading of one day as one year is Pontius's own explanation after the event."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena",
+   "item": "c15",
+   "kind": "serious",
+   "wording": {
+    "statement": "It quotes or cites writings of the groups it attacks, such as Justinus's Book of Baruch and Simon's Great Announcement.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Reports Callistus teaching that Father and Son are one indivisible spirit, one God, and that the Father suffered along with the Son.",
+    "limit": "His words come through an opponent who calls them blasphemy and a mix of two heresies."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum",
+   "item": "c16",
+   "kind": "control",
+   "wording": {
+    "statement": "The first preface speaks of only two books; the third has its own preface and turns to conduct. Bardenhewer therefore says the title Against the Jews does not fit it.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "This volume dates the work to A.D. 248, before Cyprian became a bishop. Harnack, in 1904, thought no exact date provable, only that a time before 250 was likelier.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum",
+   "item": "c4",
+   "kind": "control",
+   "wording": {
+    "statement": "It is addressed to Quirinus. The writer also says it may give other people material to develop.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum",
+   "item": "p2",
+   "kind": "control",
+   "wording": {
+    "establishes": "Cyprian gathers Old and New Testament texts to show Christ is God, arguing that if the righteous are called gods, Christ is all the more.",
+    "limit": "A proof-text list in one writer's teaching book; it is not a worked-out doctrine of the Trinity."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum",
+   "item": "p6",
+   "kind": "control",
+   "wording": {
+    "establishes": "The writer's precept that usury must not be taken, supported from a Psalm, Ezekiel and Deuteronomy.",
+    "limit": "A precept for believers from one teacher; it does not show how far it was kept."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/fragments-of-lactantius",
+   "item": "p3",
+   "kind": "minor",
+   "wording": {
+    "establishes": "The poem has Christ retell his life and death and urge the hearer to adore the cross and turn from worldly goods.",
+    "limit": "Not evidence for Lactantius or his time: Brandt dates it about 1500, and the volume's note rejects the attribution."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "The date of the Passion poem (Brandt: about 1500)",
+    "other_side": "Manitius (1891), as reported by Harnack, holds the poem to be old, though not by Lactantius. Harnack himself sides with Brandt.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 23999,
+      "words": "hält das Gedicht für alt, legt es aber nicht dem"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Manitius thinks the poem old, against Brandt's date of about 1500, which the claim gives alone.",
+    "establishes": "The poem has Christ retell his life and death and urge the hearer to adore the cross and turn from worldly goods.",
+    "limit": "Not evidence for Lactantius. Brandt dates it about 1500, and Harnack too thinks it a humanist's work. Manitius (1891) thinks it old, though not by Lactantius. The volume's note also rejects the attribution."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Manitius holds the poem to be old while Brandt and Harnack see a humanist's work, and all three views are correctly assigned."
+   }
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/of-the-manner-in-which-the-persecutors-died",
+   "item": "c10",
+   "kind": "control",
+   "wording": {
+    "statement": "The handbook holds that the author wrote as an eyewitness who lived in Nicomedia during the persecutions, though the book need not have been written there.",
+    "confidence": "Dominant Modern Reconstruction"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/of-the-manner-in-which-the-persecutors-died",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "It was written after peace came. The handbook is sure only that Licinius had not begun persecuting; it weighs before October 314 against 317 or later, depending on when Diocletian died.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/of-the-manner-in-which-the-persecutors-died",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "The author says he publishes the story so that distant and later readers may learn how God showed his power by destroying the persecutors.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/of-the-manner-in-which-the-persecutors-died",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "Licinius is told in sleep to have his army pray to the Supreme God, and he defeats Daia.",
+    "limit": "The author favours Licinius in this scene. The prayer as quoted is addressed to the 'Supreme God' and 'Holy God'."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "How far the author's account of the battle between Licinius and Daia can be taken as what happened",
+    "other_side": "The editor of Eusebius calls the account in De mort. pers. 45 and following somewhat imaginative. The claim notes the author's favour to Licinius but not this doubt about the narrative.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 48751,
+      "words": "For a more detailed but somewhat imaginative account of the battle, see De mort. pers. chap. 45"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The claim only reports the author's story and warns that he favours Licinius; the editor's remark that it is somewhat imaginative contradicts nothing in it."
+   }
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+   "item": "c6",
+   "kind": "serious",
+   "wording": {
+    "statement": "The poet praises one bishop: Felix is shown drawing in people who wander in Gentile error, guarding the fold and taming the fierce Saxons.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+   "item": "c7",
+   "kind": "control",
+   "wording": {
+    "statement": "The original is Latin verse, headed in the Latin edition as a poem to bishop Felix on Easter. It opens 'Tempora florigero rutilant distincta sereno'.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "Easter is praised as the day Christ conquered hell, with spring growth and birdsong joining the praise.",
+    "limit": "A poet's festal praise, not an account of how an Easter service was ordered."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-epistulam-parmeniani-libri-tres",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "Petschenig dates it about 400, because it speaks of Optatus the partisan of Gildo as dead and of recent laws against pagan images.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "balan-monumenta-reformationis-lutheranae-1521-1525/aleander-s-letters-from-the-diet-of-worms-1521-balan",
+   "item": "c3",
+   "kind": "serious",
+   "wording": {
+    "statement": "The letters run from January 1521, through the Diet at Worms, to 13 October 1521, when he writes from Louvain. Some letter dates are marked only as probable.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "When the run of Aleander's letters in Balan begins",
+    "other_side": "Wrede's Reichstagsakten dates letters to Medici (the Vice-Chancellor) that Balan prints, including Balan nos. 12 and 14, to December 1520, not January 1521.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896.txt",
+      "line": 49667,
+      "words": "Brüger S. 38 ff. nr. 4, Balan S. 38 ff. nr. 14, Kalkoff S. 33 ff. nr. 4."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Wrede dates Balan's letter 14 to December 1520, before the claim's starting point.",
+    "statement": "Balan's dates run from January 1521, through the Diet at Worms, to 13 October 1521, when Aleander writes from Louvain. Some are only probable. Wrede (1896) dates letter 14 to December 1520.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Wrede heads the letter he matches to Balan no. 14 with December 18, 1520, before the January 1521 start of Balan's run, and the wording gives each date to its editor."
+   }
+  },
+  {
+   "record": "balan-monumenta-reformationis-lutheranae-1521-1525/aleander-s-letters-from-the-diet-of-worms-1521-balan",
+   "item": "p4",
+   "kind": "serious",
+   "wording": {
+    "establishes": "Chievres, who serves the Emperor, tells him the Pope must do his part by the Emperor's affairs.",
+    "limit": "A conversation as Aleander reports it, followed by his own suspicion that the Luther question is being used."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "blair-robert-life-autobiography-1593-1636-mcrie184/blair-autobiography-with-the-irish-years-at-bangor",
+   "item": "p2",
+   "kind": "minor",
+   "wording": {
+    "establishes": "Echlin agrees to come in only as a presbyter when Cunningham and neighbouring ministers ordain Blair; Blair then describes weekly visiting to instruct over twelve hundred adults.",
+    "limit": "One arrangement in one diocese, told years later by the man it favoured. The editor supplies the name Echlin."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Blair's ordination departed from the episcopal form, with Echlin acting only as a presbyter",
+    "other_side": "Bishop Mant says the diocesan record shows Echlin admitted Blair to the orders of deacon and priest and notes no departure from the usual form. Killen's introduction to Adair reports that Mant rejected Blair's testimony, and defends it.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "mant_history-of-the-church-of-ireland-v1_1840.txt",
+      "line": 25303,
+      "words": "Blair had been admitted by him in 1623 to the holy orders of deacon and of priest"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Mant uses an official record to deny the irregular ordination that Blair describes.",
+    "establishes": "Blair says Echlin agreed to come in only as a presbyter when Cunningham and neighbouring ministers ordained him. He then describes weekly visiting to instruct over twelve hundred adults.",
+    "limit": "Told years later by the man it favoured; the editor supplies the name Echlin. Bishop Mant (1840) says a 1633 visitation record has Echlin ordaining Blair deacon and priest, with no irregularity noted."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Mant uses the 1633 visitation book, which notes no deviation, against Blair's story of a changed ordination, and both are correctly attributed; only the ordination year 1623 is left out."
+   }
+  },
+  {
+   "record": "calderwood-history-of-the-kirk-v3-1570-1583-thomso/the-second-book-of-discipline-or-heads-and-conclusions-of-th",
+   "item": "c16",
+   "kind": "minor",
+   "wording": {
+    "statement": "Another copy is held in Peterkin's 1839 edition of the Assembly's acts, under the title Heads and Conclusions of the Policy of the Kirk. Its opening pages are badly garbled in the scan.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "calvin-zurich-pastors-consensus-tigurinus-mutual-c/mutual-consent-in-regard-to-the-sacraments-the-consensus-tig",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "Calvin says in 1554 that he composed a fuller account of the shared confession. We take this to be the Exposition, which speaks for the Zurich and Geneva pastors.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Which work is Calvin's fuller account of 1554, and whether the Exposition speaks for both churches' pastors",
+    "other_side": "Mueller calls the Consensionis capitum expositio a private theological treatise of Calvin added in later printings. Niemeyer shows that the longer work defending the brief formula of consent is the Defensio sanae et orthodoxae doctrinae de Sacramentis, under Calvin's name.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+      "line": 1576,
+      "words": "Spätere Drucke fügten eine private theologische Abhandlung Calvina"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The Exposition speaks as the pastors of both churches, but Mueller calls it Calvin's private treatise.",
+    "statement": "In 1554 Calvin says he composed a fuller account of the confession. We take it as the Exposition. It speaks as the Zurich and Geneva pastors, but Mueller (1903) calls it Calvin's private treatise.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "minor",
+    "why": "Mueller's 'private theological treatise' does conflict with its speaking for the pastors, but the wording omits his point that it was added in later printings and the reported doubt over which work Calvin meant."
+   }
+  },
+  {
+   "record": "campion-rationes-decem-ten-reasons-lat-eng-rickaby/rationes-decem-1581-latin-text-with-rickaby-s-english-transl",
+   "item": "p7",
+   "kind": "minor",
+   "wording": {
+    "establishes": "He argues that no historian records Rome leaving its early faith, so Protestants must suppose all Christians lapsed until Luther.",
+    "limit": "An argument from silence made by one side; the passage does not itself examine the historians it lists."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-the-swiss-and",
+   "item": "c3",
+   "kind": "control",
+   "wording": {
+    "statement": "Kidd says no collection like Gee and Hardy's English one existed for studying the Continental Reformation, so in 1897 he asked Oxford's Theology Faculty to consider preparing one.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-the-swiss-and",
+   "item": "p2",
+   "kind": "control",
+   "wording": {
+    "establishes": "Who gathered, where men and women gathered, wooden vessels, bread and cup passed seat to seat, four times a year, with a Latin form of the service.",
+    "limit": "A prescribed order, not an eyewitness account of what happened. The Latin form comes from an appendix of 1531, later than the 1525 preface."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-the-swiss-and",
+   "item": "p7",
+   "kind": "serious",
+   "wording": {
+    "establishes": "Servetus's questions; Calvin's 1547 remark that, if his authority counted, Servetus would not leave Geneva alive; the arrest; advice from four Swiss churches; the sentence to be burned alive; and Melanchthon's approval.",
+    "limit": "Selected extracts chosen by Kidd; most come from Servetus's opponents. The pastors' register is their own record of the case."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Year of Calvin's remark that Servetus would not leave Geneva alive (claim: 1547)",
+    "other_side": "Rilliet (1846, English 1846) dates the letter to February 1546; a 1909 article also gives February 1546.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+      "line": 2882,
+      "words": "with the Spaniard in the month of February 1546,"
+     },
+     {
+      "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+      "line": 2884,
+      "words": "time Calvin thus wrote to Yiret : \" Servetus has lately"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Rilliet places the same remark in February 1546, not 1547.",
+    "establishes": "Servetus's questions; Calvin's remark that, if his authority counted, Servetus would not leave Geneva alive; the arrest; advice from four Swiss churches; the sentence to be burned alive; and Melanchthon's approval.",
+    "limit": "Extracts chosen by Kidd, mostly from Servetus's opponents; the pastors' register is their own record. Calvin's remark is given here as 1547, but Rilliet (1846) places it in February 1546."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Rilliet places the remark at the time of Calvin's break with Servetus in February 1546, against the 1547 given here, and the wording states both."
+   }
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-worms-marburg",
+   "item": "c14",
+   "kind": "control",
+   "wording": {
+    "statement": "No. 110 prints only the fifteenth Marburg article. Kidd says the Saxons and Swiss agreed on all fifteen articles except that one.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Saxons and Swiss really agreed on the first fourteen Marburg articles",
+    "other_side": "Reu (1930) calls the concord 'apparent' and says Zwingli was not really convinced on many of the fourteen points, as his Fidei Ratio of 1530 shows.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+      "line": 1932,
+      "words": "That Zwingli was also not really convinced regarding many of the fourteen points was soon apparent,"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Reu says the agreement on the first fourteen articles was only apparent, against Kidd's plain statement.",
+    "statement": "No. 110 prints only the fifteenth Marburg article. Kidd says the Saxons and Swiss agreed on the other fourteen. Reu (1930) calls that concord apparent, saying Zwingli was not really convinced on many points.",
+    "confidence": "Contested"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Kidd reports agreement on all but the fifteenth article, while Reu calls the concord apparent and says Zwingli was not really convinced on many points."
+   }
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-worms-marburg",
+   "item": "c7",
+   "kind": "control",
+   "wording": {
+    "statement": "Kidd says the Marburg report is by Rodolphus Collinus, a professor at Zurich who accompanied Zwingli, and cites it from Zwingli's works.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-worms-marburg",
+   "item": "c8",
+   "kind": "serious",
+   "wording": {
+    "statement": "Kidd says the Augsburg Confession began as Melanchthon's 'Apology', and was presented on 25 June over the signatures of seven princes and two cities.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-worms-marburg",
+   "item": "p1",
+   "kind": "serious",
+   "wording": {
+    "establishes": "Luther sorts his books into three kinds and refuses to recant unless convinced by Scripture or clear reason, since popes and councils have erred.",
+    "limit": "A printed account favourable to Luther's bearing, not a text from his own hand here. It shows his stand before the Diet on this day."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-worms-marburg",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "Campeggio urges that theologians refute the articles, that endless disputing be refused and, if the Protestants will not yield, that the heresies be rooted out.",
+    "limit": "One adviser's counsel, in an English translation by Norah Leeson. It is advice, not a decision of the Diet."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "luther-works-v4-selected-various1931/a-sermon-on-keeping-children-in-school-1530",
+   "item": "c14",
+   "kind": "control",
+   "wording": {
+    "statement": "Jacobs says the sermon carries out an intention Luther had stated in his 1529 preface to a book by Justus Menius: to write separately against parents who neglect education.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "luther-works-v4-selected-various1931/a-sermon-on-keeping-children-in-school-1530",
+   "item": "c3",
+   "kind": "control",
+   "wording": {
+    "statement": "Jacobs says Luther wrote it at the castle of Coburg, while the diet was sitting at Augsburg.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "luther-works-v4-selected-various1931/a-sermon-on-keeping-children-in-school-1530",
+   "item": "p6",
+   "kind": "minor",
+   "wording": {
+    "establishes": "Luther says that as a schoolboy he got bread at house doors, especially at Eisenach, and that his father later kept him at Erfurt university.",
+    "limit": "His own brief recollection, told to persuade; the sense of the nickname is given in a note."
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c10",
+   "kind": "serious",
+   "wording": {
+    "statement": "Kimmel reports that a Constantinople synod of 1638 pronounced anathemas against Cyril over these teachings, and a later synod condemned the articles without anathematizing him by name.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "niclaes-evangelium-regni-london1652/evangelium-regni-a-joyfull-message-of-the-kingdom-english-tr",
+   "item": "c2",
+   "kind": "serious",
+   "wording": {
+    "statement": "An editor's note of 1891 names Henry Nicholas, born in Amsterdam, as author of books Christopher Vivet translated into English, among them the Evangelium Regni.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Birthplace of Henry Nicholas (claim: Amsterdam)",
+    "other_side": "Penney's note to Fox's Journal (1911) says he was born in Westphalia in 1502; a note in Robinson's Works (1851) also calls him Henry Nicholas of Westphalia.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "fox_journal-v2_penney1911.txt",
+      "line": 20992,
+      "words": "in Westphalia in 1502."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Penney gives a different birthplace; the authorship itself is not disputed in the lines, so the rating stays.",
+    "statement": "An editor's note of 1891 names Henry Nicholas as author of books Christopher Vivet translated into English, among them the Evangelium Regni. It has him born in Amsterdam; Penney (1911) says Westphalia, in 1502.",
+    "confidence": "Documented"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The 1891 note says born in Amsterdam and Penney says Westphalia in 1502, and the wording keeps the authorship separate from the birthplace dispute."
+   }
+  },
+  {
+   "record": "npnf101-augustine-confessions-letters/letters-of-st-augustin-the-general-correspondence",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "Schaff's introduction says the Benedictine editors give 270 letters, including letters to Augustine, in order from 386 to 429.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf101-augustine-confessions-letters/letters-of-st-augustin-the-general-correspondence",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Answering arguments taken from Porphyry, Augustine says whoever believed in Christ, in any way knew him, and lived piously was saved, in any age. Where the gospel was not preached, Christ foresaw refusal.",
+    "limit": "Salvation here is always through Christ. The notes report that Augustine later explained his sentence on foreknowledge, after Semipelagians had quoted it."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-holy-virginity",
+   "item": "c2",
+   "kind": "control",
+   "wording": {
+    "statement": "The book opens by recalling one lately published, Of the Good of Marriage, which warned virgins not to despise married forebears; this one will both praise virginity and warn it against pride.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-holy-virginity",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "The preface to On the Good of Marriage puts that work about 401; this book was written after it. The preface gives the year for the earlier work only.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-holy-virginity",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Vowed virgins must not think marriage evil; scripture calls it good; yet virginity and even widowed continence are better, with greater reward.",
+    "limit": "One side of a live quarrel, set out as the mean between opponents he does not let speak at length."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-the-work-of-monks-de-opere-monachorum",
+   "item": "c10",
+   "kind": "control",
+   "wording": {
+    "statement": "The non-working monks, who cited the Gospel's birds and lilies, are heard here only through Augustine. He reports their arguments in order to correct them and speaks sharply of them.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-the-work-of-monks-de-opere-monachorum",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "An editor's note says the Retractations list this work next after On the Good of Marriage, which belongs to the year 401.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the Retractations list Of the Work of Monks next after On the Good of Marriage",
+    "other_side": "The volume's own heading gives the work as Retractations ii.21, and Bardenhewer (1924) gives Work of Monks as 2,21 and Good of Marriage as 2,22. That puts the Work of Monks just before, not after. Bardenhewer dates it about 400.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+      "line": 3226,
+      "words": "vivere volebant\" (Retract. 2, 21)."
+     },
+     {
+      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+      "line": 3206,
+      "words": "ohne zugleich den Rechten der Ehe zu nahe zu treten (Retract. 2, 22)."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Bardenhewer's Retractations numbers put this work just before On the Good of Marriage, the reverse of the editor's note.",
+    "statement": "An editor's note says the Retractations list this work next after On the Good of Marriage, which belongs to 401. Bardenhewer (1924) numbers it just before that work, and dates it about 400.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "The editor's note puts the work after On the Good of Marriage, while Bardenhewer cites it as Retractations 2,21 against 2,22 and dates it about 400."
+   }
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-the-work-of-monks-de-opere-monachorum",
+   "item": "c4",
+   "kind": "control",
+   "wording": {
+    "statement": "The book is addressed to Aurelius. Near the end Augustine turns to speak directly to the monks, and asks Aurelius to make it known to them if he approves.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-the-work-of-monks-de-opere-monachorum",
+   "item": "c5",
+   "kind": "control",
+   "wording": {
+    "statement": "It is an argued treatise from scripture that states the opposing monks' case, answers it, and closes with a pastoral appeal.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-continence",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "The introduction gives no year. It says the Manichees are attacked in the manner of Augustine's early works.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-continence",
+   "item": "c8",
+   "kind": "control",
+   "wording": {
+    "statement": "The held English is C. L. Cornish's translation. The preface says the moral treatises were first translated for the Oxford Library of the Fathers (1847).",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-continence",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "Augustine, quoting Paul, tells wives to be subject and husbands to love their wives as their own bodies. He compares three unions in which one leads and cares, and the other serves.",
+    "limit": "Used to argue that flesh is good. It is teaching about order, not evidence of how marriages were lived."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf104-augustine-anti-manichaean-anti-donatist/concerning-the-nature-of-good-against-the-manichaeans",
+   "item": "c11",
+   "kind": "control",
+   "wording": {
+    "statement": "Its Latin title is De natura boni contra Manichaeos; the volume gives an English translation.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf104-augustine-anti-manichaean-anti-donatist/concerning-the-nature-of-good-against-the-manichaeans",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "The editor dates it after 404, about 405, because the Retractations places it after the book against Felix; one title page reads circa 495, at odds with the rest.",
+    "confidence": "Dominant Modern Reconstruction"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf104-augustine-anti-manichaean-anti-donatist/concerning-the-nature-of-good-against-the-manichaeans",
+   "item": "p3",
+   "kind": "control",
+   "wording": {
+    "establishes": "Sin is deserting what is better, not reaching for an evil nature. God forbade the tree to teach obedience and turns even sinners' misdeeds to order.",
+    "limit": "Augustine's reading of Genesis within an argument against the Manichaeans."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf104-augustine-anti-manichaean-anti-donatist/on-two-souls-against-the-manichaeans",
+   "item": "c2",
+   "kind": "serious",
+   "wording": {
+    "statement": "The edition dates it to 391, after the small work On the Profit of Believing.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Year of On Two Souls (claim: 391)",
+    "other_side": "Schaff's introduction in the first NPNF Augustine volume (1886) dates De duabus animabus to 392.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf101_augustine-confessions-letters.xml",
+      "line": 2386,
+      "words": "of the Manichæans (392)"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Two volumes of the same series give different years for this work.",
+    "statement": "The edition dates it to 391, after the small work On the Profit of Believing. Schaff's introduction in the first volume of the same series dates it to 392.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "marginal",
+    "wording": "sound",
+    "why": "The two introductions do differ, 391 against 392, but by a single year; the wording reports both correctly."
+   }
+  },
+  {
+   "record": "npnf104-augustine-anti-manichaean-anti-donatist/on-two-souls-against-the-manichaeans",
+   "item": "c4",
+   "kind": "control",
+   "wording": {
+    "statement": "It closes with an appeal to dear friends, and a prayer that those with whom he had lived in harmony from boyhood may not differ from him in worship.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf104-augustine-anti-manichaean-anti-donatist/the-correction-of-the-donatists-de-correctione-donatistarum",
+   "item": "c10",
+   "kind": "minor",
+   "wording": {
+    "statement": "An editor's footnote identifies the council that sent the envoys as Carthage in June 401. The year is the footnote's; Augustine's sentence says only \"our council\".",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "The year of the Carthage council that sent the envoys to the emperor: June 401 in the footnote the claim reports.",
+    "other_side": "The Migne/Maurist editorial matter puts the decision to approach the emperor at Carthage in June 404. The council's own heading, dated by Honorius's sixth consulship (404), records Theasius and Evodius receiving the legation against the Donatists.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt",
+      "line": 566,
+      "words": "ginensis Patres die junii vigesima sexta, anno 404, adeundum Imperatorem censuerint, ad"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Migne's edition and the council's own heading point to 404, not the footnote's 401.",
+    "statement": "An editor's footnote identifies the council that sent the envoys as Carthage, June 401. Migne's edition gives June 404; the old council heading names Honorius's sixth consulship. Augustine says only \"our council\".",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "minor",
+    "why": "June 401 and June 404 truly conflict, but the wording does not tell the reader that Honorius's sixth consulship means 404, so the heading's bearing is unclear."
+   }
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia",
+   "item": "c10",
+   "kind": "serious",
+   "wording": {
+    "statement": "Augustine later found that sayings he treats as the Roman bishop Xystus's were by Sextus, a pagan philosopher.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "That the sayings were by Sextus, a pagan philosopher, and not by a Christian, stated as something Augustine 'found'.",
+    "other_side": "A modern editor says that, whatever their pagan basis, the sayings as they stand are a Christian's writing.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+      "line": 44706,
+      "words": "basis in heathen philosophy, they are in their present form the"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Harnack and an editor of Rufinus hold that the sayings as they stand are Christian work on a pagan base, so Augustine did not simply find out the truth.",
+    "statement": "Augustine later judged that sayings he treats as the Roman bishop Xystus's were by Sextus, a pagan philosopher. Harnack (1904) says a Christian had reworked a pagan collection; an editor of Rufinus agrees.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Augustine assigns the sayings to a pagan, while Harnack and the editor of Rufinus see a Christian's work on a pagan basis, as the wording says."
+   }
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "Call outsiders to faith; warn and encourage careless Christians, teaching prayer and thanks. God commands nothing impossible, and love, given by the Spirit, makes the commands easy.",
+    "limit": "The line that God enjoins nothing impossible is one of the marked quotations; Augustine accepts it and turns it towards grace. This is his advice, not a report of church practice."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "The work has a Latin title, and Warfield says the translation was compared with the Latin; we take Latin as its original language.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+   "item": "c15",
+   "kind": "serious",
+   "wording": {
+    "statement": "Augustine's later review says Victor wrote back to him, and that he accepted the account Victor gave of his conduct.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+   "item": "c8",
+   "kind": "control",
+   "wording": {
+    "statement": "Augustine leaves open whether souls descend from the first man's soul or are given to each person separately.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+   "item": "p2",
+   "kind": "control",
+   "wording": {
+    "establishes": "Victor's side cited the boy Dinocrates, freed by his sister Perpetua's prayers. Augustine answers that the account does not say he died unbaptized, and he may have fallen away after baptism.",
+    "limit": "Augustine's suggestion about the boy is only a possibility. The martyr account is not scripture, as he notes."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Dinocrates may have been baptized and then fallen away.",
+    "other_side": "A 1903 study takes it that he had no doubt died without baptism.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "studia-biblica-et-ecclesiastica-v5-life-of-st-nino_wardrop1903.txt",
+      "line": 13834,
+      "words": "who had died at the age of seven years and no doubt with-"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The claim already says Augustine's suggestion is only a possibility, and the 1903 remark is a passing assumption that he died unbaptized."
+   }
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-life-of-constantine-vita-constantini",
+   "item": "p3",
+   "kind": "serious",
+   "wording": {
+    "establishes": "More than two hundred and fifty bishops meet. Constantine enters in splendour, urges peace, listens and argues with each side, and the council agrees a faith and an Easter date, signed by all.",
+    "limit": "An admirer's picture. These chapters report agreement but give neither the creed's wording nor the arguments made for each side."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "That the agreed faith was signed by all.",
+    "other_side": "McGiffert says all but two signed; the two were banished, and others signed the creed but refused its anathemas.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 2393,
+      "words": "eighteen), all but two signed the Nicene creed as adopted by the"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "McGiffert and the council's own letter, as an editor reports it, show two bishops who did not agree, against Eusebius's picture of all signing.",
+    "establishes": "More than two hundred and fifty bishops meet. Constantine enters in splendour, urges peace, listens and argues with each side. Eusebius says the council agrees a faith and an Easter date, signed by all.",
+    "limit": "An admirer's picture, without the creed's wording or each side's arguments. McGiffert says all but two signed the creed; an editor of Socrates says the council's letter names two dissenters, Theonas and Secundus."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Eusebius's signing by all conflicts with the note that all but two signed and with the council letter's two named dissenters, and each is given to its own voice."
+   }
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-life-of-constantine-vita-constantini",
+   "item": "p7",
+   "kind": "control",
+   "wording": {
+    "establishes": "Constantine calls himself a bishop ordained by God over what is external to the Church. Eusebius links this to laws against sacrifice, divination and gladiators, and one ordering the extermination of the Nile's priesthood.",
+    "limit": "One remark made while entertaining bishops. Its exact scope is not explained; the link to the laws is Eusebius's."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "The reading of the saying as a bishopric over 'what is external to the Church'.",
+    "other_side": "Heikel (1902) says that in Eusebius's usage, and as what follows shows, the Greek phrase cannot mean external affairs.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+      "line": 3579,
+      "words": "126,10 τῶν ἐκτός kann nach Eusebianischem Sprachgebrauch,"
+     },
+     {
+      "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+      "line": 3580,
+      "words": "und wie das gleich Folgende zeigt, keineswegs „die äusseren An-"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Heikel, who edited the Greek, says the phrase cannot carry the sense of external affairs that the translation suggests.",
+    "establishes": "Constantine calls himself a bishop ordained by God over what is external to the Church. Eusebius links this to laws against sacrifice, divination and gladiators, and one ordering the extermination of the Nile's priesthood.",
+    "limit": "One remark made while entertaining bishops; the link to the laws is Eusebius's. Its scope is disputed: Heikel (1902), editor of the Greek text, says the phrase cannot mean \"external affairs\"."
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Heikel says the Greek phrase can by no means mean 'external affairs', against the translation's 'whatever is external to the Church', and the wording reports this correctly."
+   }
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-constantine-to-the-assembly-of-the-saints",
+   "item": "c13",
+   "kind": "control",
+   "wording": {
+    "statement": "The oration comes down appended to Eusebius's Life of Constantine, and its editions and translations are largely those of the Life.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-constantine-to-the-assembly-of-the-saints",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "Richardson reports that its authenticity has been doubted and the work ascribed to Eusebius or another Christian writer, but judges the doubt insufficiently grounded.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-constantine-to-the-assembly-of-the-saints",
+   "item": "c8",
+   "kind": "serious",
+   "wording": {
+    "statement": "Eusebius appends it as a sample of the emperor's eloquence, so that no one may think his praise of it empty.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-eusebius-in-praise-of-constantine-de-laudibus",
+   "item": "c11",
+   "kind": "serious",
+   "wording": {
+    "statement": "Chapter VIII repeats, almost word for word, an account of stripped and destroyed temples in the Life of Constantine, Book III. McGiffert says large portions of the oration were later worked into the Life.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-eusebius-in-praise-of-constantine-de-laudibus",
+   "item": "c3",
+   "kind": "serious",
+   "wording": {
+    "statement": "Eusebius says he delivered the tricennial oration in the city named for Constantine, in the imperial palace, with the emperor present.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/dialogues-eranistes",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "The edition reports that the Dialogues are supposed to have been written shortly after Cyril's death in 444.",
+    "confidence": "Dominant Modern Reconstruction"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/dialogues-eranistes",
+   "item": "c7",
+   "kind": "serious",
+   "wording": {
+    "statement": "The editor says the work answers the Eutychian position, to vindicate Theodoret's orthodoxy and expose the errors of the party protected by Dioscorus.",
+    "confidence": "Dominant Modern Reconstruction"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/dialogues-eranistes",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "He traces the teaching he opposes to older heresies, explains the dialogue form and the names, and states the three points he will defend.",
+    "limit": "A controversialist's own framing. His account of where opponents got their ideas is polemic, not their self-description."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/rufinus-apology-in-defence-of-himself-apologia-ad-anastasium",
+   "item": "c14",
+   "kind": "minor",
+   "wording": {
+    "statement": "Rufinus says heretics had him imprisoned and exiled at Alexandria for his faith. Jerome calls this an open falsehood and asks for the records.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/rufinus-apology-in-defence-of-himself-apologia-ad-anastasium",
+   "item": "c6",
+   "kind": "control",
+   "wording": {
+    "statement": "The editor identifies the accusers as Jerome's friends at Rome, especially Marcella and Pammachius, who charged that Rufinus's translation of Origen had brought heresy into Rome.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/rufinus-apology-in-defence-of-himself-apologia-ad-anastasium",
+   "item": "p3",
+   "kind": "minor",
+   "wording": {
+    "establishes": "He says translating is not endorsing, admits cutting passages he thought others had inserted, and says he is no champion of Origen.",
+    "limit": "His own account of his method, given in self-defence. It does not show what the Greek text contained."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Rufinus's statement that he is no champion of Origen.",
+    "other_side": "Jerome denies it and cites Rufinus's own book against him.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+      "line": 53472,
+      "words": "the defender or the champion of Origen; but I will at once confront you"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Jerome directly disputes Rufinus's statement that he is no champion of Origen, and the claim does not say so.",
+    "establishes": "He says translating is not endorsing, admits cutting passages he thought others had inserted, and says he is no champion of Origen.",
+    "limit": "His own account, given in self-defence. It does not show what the Greek text contained. Jerome disputes that he is no champion of Origen, and cites Rufinus's own book against him."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Jerome openly challenges Rufinus's denial that he champions Origen and confronts him with his own book, as the wording says."
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-apology-of-rufinus-against-jerome-to-apronianus",
+   "item": "c11",
+   "kind": "control",
+   "wording": {
+    "statement": "Rufinus at times writes speeches in Jerome's voice, saying what he takes Jerome's position to mean. These are not Jerome's own words.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-apology-of-rufinus-against-jerome-to-apronianus",
+   "item": "p4",
+   "kind": "serious",
+   "wording": {
+    "establishes": "Rufinus argues from quoted passages that Jerome had taught that all, even the fallen angel, would be restored.",
+    "limit": "An opponent's selection. The quoted commentary also calls it heresy that all will be restored to one condition, that of angels. The long speech near the end is Rufinus's invention, not Jerome's words."
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-apology-of-rufinus-against-jerome-to-apronianus",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Rufinus says a view of final restoration after long punishment, held to defend God's justice, seems to him to contain little impiety.",
+    "limit": "He speaks of views he attributes to Jerome and Origen and leaves their truth to God. It is not a profession of them."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-apology-of-rufinus-against-jerome-to-apronianus",
+   "item": "p7",
+   "kind": "serious",
+   "wording": {
+    "establishes": "Rufinus defends the Greek version of the Seventy as apostolic and objects that Jerome removed Susanna and the hymn of the three children.",
+    "limit": "One side of the dispute. His account of the apostles handing down the books is argument. He mocks Jerome's Jewish teacher as 'Barabbas'; the speech near the end is his wording, not Jerome's."
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-ecclesiastical-history-of-theodoret",
+   "item": "c15",
+   "kind": "control",
+   "wording": {
+    "statement": "Blomfield Jackson's English translation was made entirely fresh from the text in Migne's Patrologia; his preface is dated London, July 1892.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-ecclesiastical-history-of-theodoret",
+   "item": "c5",
+   "kind": "minor",
+   "wording": {
+    "statement": "Valesius was inclined to think Theodoret's words about supplying things omitted refer to Socrates and Sozomen. The editor calls this open to question, since Theodoret names no earlier writer but Eusebius.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-ecclesiastical-history-of-theodoret",
+   "item": "p5",
+   "kind": "serious",
+   "wording": {
+    "establishes": "A bishop's destroying a fire temple sets off persecution; Theodoret faults the act, honours the refusal to rebuild, and tells of martyrs.",
+    "limit": "A report from across the frontier in a Roman bishop's telling, with an open religious purpose."
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Yazdgerd persecuted the Christians at all, and under which king the persecution began.",
+    "other_side": "Socrates says Isdigerdes never molested the Christians and that the persecution came under his son Vararanes.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "line": 19706,
+      "words": "Persians, who had in no way molested the Christians in his domin ions, having died,"
+     },
+     {
+      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "line": 19711,
+      "words": "yielding to the influence of the magi, persecuted the Christians there"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Socrates clears Isdigerdes of any persecution and places it under his son.",
+    "establishes": "A bishop's destroying a fire temple sets off persecution under King Isdigirdes. Theodoret faults the act, honours the refusal to rebuild, and tells of martyrs.",
+    "limit": "A Roman bishop's report from across the frontier, with an open religious purpose. Socrates says Isdigerdes in no way molested the Christians, and that his son Vararanes persecuted them."
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Theodoret has Isdigirdes begin the persecution, while Socrates says he in no way molested the Christians and that his son Vararanes persecuted them."
+   }
+  },
+  {
+   "record": "npnf203-theodoret-jerome-gennadius-rufinus/the-ecclesiastical-history-of-theodoret",
+   "item": "p8",
+   "kind": "control",
+   "wording": {
+    "establishes": "Imperial edicts order shrines destroyed; bishops Marcellus and Theophilus carry it out at Apamea and Alexandria.",
+    "limit": "Told in approval by a Christian bishop, with a demon put to flight in the story. The notes printed within these lines are the editor's."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf205-gregory-nyssa-dogmatic-treatises/against-eunomius-books-i-xii-with-the-answer-to-eunomius-sec",
+   "item": "c4",
+   "kind": "serious",
+   "wording": {
+    "statement": "The editor says the twelve books answer Eunomius's \"Apologia Apologiae\", itself a reply to Basil's Refutation, and that Gregory answered a further pamphlet later, in the Answer to the Second Book.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf205-gregory-nyssa-dogmatic-treatises/against-eunomius-books-i-xii-with-the-answer-to-eunomius-sec",
+   "item": "c5",
+   "kind": "control",
+   "wording": {
+    "statement": "Gregory says the lender of Eunomius's volume took it back, so in seventeen days he could not prepare an answer to both attacks.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c10",
+   "kind": "control",
+   "wording": {
+    "statement": "The charge that his homeland lives only for the present and that Lupicinus is an unfit guide is one side only; the editor calls it an attack.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c11",
+   "kind": "control",
+   "wording": {
+    "statement": "The word translated 'Pope' here refers to Valerian, bishop of Aquileia; the editor notes it was then a title of respect for bishops generally.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c3",
+   "kind": "serious",
+   "wording": {
+    "statement": "They go to Aquileian friends Chromatius, Jovinus and Eusebius, to the sub-deacon Niceas, to the monk Chrysogonus, and to Paul, an aged man of Concordia.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c9",
+   "kind": "control",
+   "wording": {
+    "statement": "This is the English of the Nicene and Post-Nicene Fathers: W. H. Fremantle's revision of a first draft by G. Lewis and W. G. Martley, preface dated 1892.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "npnf206-jerome-principal-works/the-letters-of-st-jerome",
+   "item": "c4",
+   "kind": "minor",
+   "wording": {
+    "statement": "The note on Letter XXXIX says Rome, 389, yet the editor's list puts Letters XIX to XLV at Rome in 382 to 385.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told",
+   "dispute_visible": {
+    "before": "open",
+    "after": "open"
+   }
+  },
+  {
+   "record": "npnf206-jerome-principal-works/the-life-of-s-hilarion",
+   "item": "c6",
+   "kind": "minor",
+   "wording": {
+    "statement": "A saint's life in broadly time order, from birth near Gaza to death and reburial, filled with stories of healings and struggles with demons.",
+    "confidence": "Widely Accepted"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "settled",
+    "after": "settled"
+   }
+  },
+  {
+   "record": "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-incarnation-of-the-lord-against-nestorius-de-incarnat",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "Book I quotes at length the recantation of Leporius, who had taught Pelagian views in Gaul and whom Cassian says he helped to correct.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the errors Leporius taught and recanted were Pelagian.",
+    "other_side": "Bardenhewer (1924) says the errors he abjured were christological, tending to Nestorianism. Hefele, citing Neander, says what he retracts is not Pelagianism, though Hefele then grants, on Cassian's and Gennadius' word, that he joined both.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+      "line": 6136,
+      "words": "Irrtümer, die Leporius abschworte, sind christologischer Art und lauten aui Nestorianismus"
+     },
+     {
+      "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+      "line": 29748,
+      "words": "retracts, is plainly not Pelagianism but Nestorianism"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Bardenhewer and Hefele say the errors in the recantation were Nestorian in kind, while the claim mentions only Pelagian views.",
+    "statement": "Book I quotes at length the recantation of Leporius, whom Cassian calls a Pelagian champion in Gaul and says he helped correct. Bardenhewer and Hefele say the errors he recanted were Nestorian in kind.",
+    "confidence": "Contested"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "minor",
+    "why": "Both scholars do call the recanted errors Nestorian in kind, but the wording omits that both also report, from Cassian and Gennadius, that Leporius held Pelagian views, which Hefele accepts."
+   }
+  },
+  {
+   "record": "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-incarnation-of-the-lord-against-nestorius-de-incarnat",
+   "item": "c3",
+   "kind": "minor",
+   "wording": {
+    "statement": "Gibson, the translator, dates publication to 430, before the Council of Ephesus, since Nestorius is treated throughout as still bishop. He thinks it came before Augustine's death that August.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "none_found",
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-incarnation-of-the-lord-against-nestorius-de-incarnat",
+   "item": "p5",
+   "kind": "control",
+   "wording": {
+    "establishes": "Cassian quotes the creed of Antioch in which he says Nestorius was baptized, and argues it gathers all Scripture into short form and carries divine and apostolic authority.",
+    "limit": "Cassian's account of the creed's origin and authority. Gibson says this creed carries phrases added from Nicaea, and that Cassian's explanation of the word \"symbol\" rests on a confusion of two Greek words."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-in-their-ethiopic-ge-ez-version",
+   "item": "c12",
+   "kind": "control",
+   "wording": {
+    "statement": "Schodde reports that some German scholars had tried to make these rules in substance a reproduction of the order kept by the priests of Serapis in Egypt.",
+    "confidence": "Contested"
+   },
+   "first_reader": "told"
+  },
+  {
+   "record": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-in-their-ethiopic-ge-ez-version",
+   "item": "c14",
+   "kind": "control",
+   "wording": {
+    "statement": "Schodde notes an earlier German translation from the Ethiopic by Dr. König, printed in 1878.",
+    "confidence": "Documented"
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-in-their-ethiopic-ge-ez-version",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "Schodde judges the three parts different in origin and date. He holds the first authentic enough, if not verbatim from Pachomius' pen.",
+    "confidence": "Inferential-Thin"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the first part (the same as the Greek form, Palladius' version of the Rules) is authentic enough as Pachomian.",
+    "other_side": "Ladeuze (1898) depreciates Palladius' version of the Rules; Butler disagrees with him and calls it probably the most authentic epitome. Clarke (1918) reports both.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "palladius_lausiac-history_clarke1918.txt",
+      "line": 1049,
+      "words": "Butler is not convinced by Ladeuze's depreciation of Palladius' version of the Rules"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": false,
+    "why": "The claim is already rated thin and given as Schodde's judgement, and the lines do not show that Palladius' version, which Ladeuze doubts, is the text Schodde means."
+   },
+   "dispute_visible": {
+    "before": "partly",
+    "after": "partly"
+   }
+  },
+  {
+   "record": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+   "item": "c2",
+   "kind": "serious",
+   "wording": {
+    "statement": "The editors date the work 1596. The synod's declaration within it is dated October 1596 by the old calendar.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "The date of Skarga's work: 1596, against printing in 1597.",
+    "other_side": "Likowski's bibliography (1907) gives Synod Brzeski as Krakow 1597, and the 1874 reprint calls itself a reprint of the 1597 text. Composition in 1596 and printing in 1597 could both be true.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "likowski_unia-brzeska-pol_1907.txt",
+      "line": 765,
+      "words": "c) Synod Brzeski (i jego obrona). Kraków 1597."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Likowski lists the work as Krakow 1597, so a reader given only 1596 could mistake when it was published.",
+    "statement": "The editors date the work 1596; the synod's declaration within it is dated October 1596 by the old calendar. Likowski (1907) lists the work as Krakow 1597.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "marginal",
+    "wording": "sound",
+    "why": "The editors' 1596 and Likowski's Krakow 1597 may simply be the years of writing and printing, so the difference is slight; the wording reports both correctly."
+   }
+  },
+  {
+   "record": "schaff-second-helvetic-confession-heidelberg-catec/the-heidelberg-catechism-1563",
+   "item": "c10",
+   "kind": "minor",
+   "wording": {
+    "statement": "Schaff reports three official editions in 1563. The first lacks Question 80, the second has part of it, the third gives it in full.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether the second edition of 1563 has part of Question 80.",
+    "other_side": "The introduction to Williard's translation of Ursinus (1852) says the question is wanting in the first two editions. It is an older view; Schaff 1877 agrees with the claim.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt",
+      "line": 715,
+      "words": "It is wanting in the first two editions ; and was afterwards foisted in"
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "The introduction to Williard's Ursinus says the second edition lacked the question, where Schaff says it had part of it.",
+    "statement": "Schaff reports three official editions in 1563: the first lacks Question 80, the second has part, the third all. The introduction to Williard's Ursinus (1852) says the first two editions both lack it.",
+    "confidence": "Contested"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Schaff says the second edition has Question 80 in part, while the 1852 introduction says it is wanting in the first two editions."
+   }
+  },
+  {
+   "record": "schaff-second-helvetic-confession-heidelberg-catec/the-heidelberg-catechism-1563",
+   "item": "p1",
+   "kind": "control",
+   "wording": {
+    "establishes": "Schaff reports the drafts, the Elector's part, the synod's review, publication in 1563, and its purpose for churches, schools and the young.",
+    "limit": "A nineteenth-century historian's account; the Elector's preface is summarised, not quoted in full."
+   },
+   "first_reader": "none_found"
+  },
+  {
+   "record": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/to-his-wife-ad-uxorem",
+   "item": "c2",
+   "kind": "minor",
+   "wording": {
+    "statement": "A note Oehler prints from Rigault says Tertullian, a presbyter of the church of Carthage growing old, wrote these two books to his wife as a kind of will.",
+    "confidence": "Documented"
+   },
+   "first_reader": "conflict",
+   "finding": {
+    "point": "Whether Tertullian was a presbyter.",
+    "other_side": "Koch (1926) says the recent dispute over Tertullian's priesthood shows that it does not appear clearly and unambiguously from any of his writings.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+      "line": 17408,
+      "words": "Der jüngste Streit über die Priester- würde Tertullians zeigt doch zum mindesten so viel, daß"
+     },
+     {
+      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+      "line": 17410,
+      "words": "sie aus keiner seiner vielen Schriften klar und unzweideutig zutage tritt."
+     }
+    ]
+   },
+   "second_reader": {
+    "stands": true,
+    "why": "Koch says Tertullian's priesthood is not clear from any of his writings; the authorship itself is not disputed in the lines, so the rating stays.",
+    "statement": "Rigault's note, printed by Oehler, says Tertullian, an ageing presbyter of Carthage, wrote both books to his wife as a kind of will. Koch (1926) says no writing of his clearly shows his priesthood.",
+    "confidence": "Documented"
+   },
+   "dispute_visible": {
+    "before": "settled",
+    "after": "open"
+   },
+   "last_check": {
+    "real": "yes",
+    "wording": "sound",
+    "why": "Rigault's note states flatly that Tertullian was a presbyter, while Koch says none of his writings shows it clearly, and both are correctly attributed."
+   }
+  }
+ ]
+}

@@ -11,6 +11,7 @@ Context and navigation for the texts the Library already holds, so that story wr
 | `search/` | The multilingual search report and benchmark. |
 | `Brief.md` | How a record is written and checked. |
 | `Audit/` | Independent checks of finished records, with every error found. |
+| `Conflict-Check.md` | The test of the search for held texts that disagree with a claim. |
 | `Manifest.json` | What has been done and how far each work was checked. |
 | `Sandbox/library-context/`, `Sandbox/library-search/`, `Sandbox/library-navigation/` | The code. |
 
