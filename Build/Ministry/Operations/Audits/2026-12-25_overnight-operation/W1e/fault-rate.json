@@ -1,0 +1,45 @@
+{
+ "rzg": {
+  "source_opened": 31,
+  "held": 10,
+  "any_fault": 21,
+  "any_fault_pct": 68,
+  "serious_fault": 13,
+  "serious_fault_pct": 42,
+  "blocking": 0,
+  "major": 13,
+  "minor": 8,
+  "separate_faults_new_here": 14,
+  "faults_repeating_a_W1c_finding": 4,
+  "by_type": {
+   "ambient": {
+    "faulty": 1,
+    "held": 1
+   },
+   "demonstration": {
+    "faulty": 2,
+    "held": 0
+   },
+   "doctrinal_witness": {
+    "faulty": 2,
+    "held": 0
+   },
+   "figure": {
+    "faulty": 0,
+    "held": 1
+   },
+   "force": {
+    "faulty": 10,
+    "held": 3
+   },
+   "honest_limit": {
+    "faulty": 1,
+    "held": 2
+   },
+   "term": {
+    "faulty": 5,
+    "held": 3
+   }
+  }
+ }
+}

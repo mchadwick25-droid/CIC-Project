@@ -1,0 +1,19 @@
+{
+ "world": "rzg",
+ "laid_over": 24,
+ "baseline_findings": 31,
+ "overlay_findings": 49,
+ "new": {
+  "readability": [
+   "rzg.force.selective-reception-four-descendant-traditions: description scores FK grade 14.3, above the ceiling of 10",
+   "rzg.force.selective-reception-four-descendant-traditions: description scores FRE 38.0, below the floor of 60"
+  ]
+ },
+ "cleared": {
+  "readability": [
+   "rzg.force.selective-reception-four-descendant-traditions: description scores FK grade 19.4, above the ceiling of 10",
+   "rzg.force.selective-reception-four-descendant-traditions: description scores FRE 13.1, below the floor of 60"
+  ]
+ },
+ "expected_draft_status": 18
+}
