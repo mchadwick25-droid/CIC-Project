@@ -26,7 +26,7 @@ Ten of the eleven are confirmed, and I would keep their grades.
 - **056, Panama:** confirmed, but the new wording seems to contradict the page's next sentence. See the verdict.
 - **058, Cluny:** not settled. No source is cited and I opened none.
 
-For 051 to 054 the "why" field repeats the mistake.
+For 051, 052 and 054 the "why" field repeats the mistake.
 
 ## Limits
 - I chose the 13 texts by seed 20261231 from those W4 rated without fault.
