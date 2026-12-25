@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "trumbull-life-story-of-c-i-scofield-1920/trumbull-the-life-story-of-c-i-scofield",
+ "file": "trumbull_life-story-of-c-i-scofield_1920.txt",
+ "title": "Trumbull, The Life Story of C. I. Scofield",
+ "row_ids": [
+  "trumbull_life-story-of-c-i-scofield_1920--trumbull-the-life-story-of-c-i-scofield"
+ ],
+ "work_lines": [
+  15,
+  5054
+ ],
+ "in_brief": "Charles Trumbull's admiring life of C. I. Scofield, printed while Scofield was living, follows him from the Confederate army and law to conversion, pastorates, a mission to Central America and the Scofield Reference Bible. Trumbull quotes Scofield often and reads events as God's leading and Satan's attacks.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Charles Gallaudet Trumbull, named on the title page as editor of The Sunday School Times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "Charles Gallaudet Trumbull"
+    },
+    {
+     "line": 28,
+     "words": "Editor of \" The Sunday School Times,\""
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The copyright notice is dated 1920. The text speaks of Scofield as living, with thirty-six years since events of 1884.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Copyright 1920"
+    },
+    {
+     "line": 1717,
+     "words": "This was in 1884; and as he and she"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a biography in eleven chapters on childhood, war, law and politics, conversion, pastorates, Bible study, missions, the Reference Bible and Scofield's character.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "CONTENTS CHAPTER PAGE"
+    },
+    {
+     "line": 4242,
+     "words": "AS HIS FRIENDS KNOW HIM"
+    },
+    {
+     "line": 63,
+     "words": "Naming Ingalls for the Senate"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The chapters first appeared serially in The Sunday School Times, and a reader of that paper wrote in with a question about them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4291,
+     "words": "biographical chapters as they were first"
+    },
+    {
+     "line": 1082,
+     "words": "Shortly before this chapter of the Life Story"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Trumbull writes as an admirer who knew Scofield personally and presents the Reference Bible work as guided by God and its setbacks as Satan's attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4465,
+     "words": "One of the first impressions I ever had of Dr."
+    },
+    {
+     "line": 4234,
+     "words": "followed this story of their God-planned,"
+    },
+    {
+     "line": 3890,
+     "words": "OF course Satan tried desperately, over and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Trumbull draws on Scofield's own words, including a letter on his conversion, and on letters from people who knew him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1084,
+     "words": "the writer received a letter"
+    },
+    {
+     "line": 1047,
+     "words": "An old friend of McPheeters, Mr. J. L."
+    },
+    {
+     "line": 1766,
+     "words": "the new pastor at Dallas was made in a letter"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Trumbull says inaccurate stories of Scofield's conversion had circulated, and offers his account as the facts Scofield wished to be known.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1070,
+     "words": "There have been all sorts of inaccurate and"
+    },
+    {
+     "line": 1080,
+     "words": "But these facts have been given"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The book calls slavery in Scofield's part of Tennessee mild, kindly and patriarchal, and says masters and slaves loved one another. This is the biographer's view, not evidence of what enslaved people lived through.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "The slavery of that region was of a mild,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The American branch of Oxford University Press published this biography; the book also tells how that Press came to publish the Reference Bible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "AMERICAN BRANCH: 35 West 32nd Street"
+    },
+    {
+     "line": 3287,
+     "words": "would consult Mr. Armstrong, then head of"
+    },
+    {
+     "line": 3295,
+     "words": "siastic at the suggestion that this new Reference"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is a New York printing by Oxford University Press, American Branch; the file is scan text with page headings left in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "OXFORD UNIVERSITY PRESS"
+    },
+    {
+     "line": 44,
+     "words": "Oxford University Press American Branch"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "THE life of C. I. Scofield up to the time"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Scofield followed the chapters as they appeared in the paper. In a letter to a friend, quoted by Trumbull, he praised how skilfully Trumbull made his drudgery interesting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4837,
+     "words": "a friend about these chapters in his Life Story,"
+    },
+    {
+     "line": 4842,
+     "words": "one of drudgery, but now I am"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title leaves and contents, lines 15-110; the note on the chapter's serial printing, lines 1070-1095; the opening of chapter XI, lines 4239-4300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A lawyer's conversion and freedom from drink",
+   "ref": "Chapter III, Won to Christ",
+   "lines": [
+    970,
+    1175
+   ],
+   "anchor": {
+    "line": 1128,
+    "words": "great Gospel passages, the great deliverance"
+   },
+   "speaker": "Trumbull, with Scofield's own letter quoted",
+   "questions": [
+    "C4.S1",
+    "C1.S8"
+   ],
+   "establishes": "McPheeters asks Scofield why he is not a Christian; Scofield says he drinks hard, then believes. He writes that the desire for drink left instantly, by grace alone.",
+   "limit": "One man's account, written decades later and shaped for readers. It is testimony, not proof of how drink or conversion usually goes."
+  },
+  {
+   "id": "p2",
+   "label": "How Scofield came to study the Bible",
+   "ref": "Chapter V, Really Studying the Bible",
+   "lines": [
+    1983,
+    2134
+   ],
+   "anchor": {
+    "line": 2019,
+    "words": "one best way to study the Bible"
+   },
+   "speaker": "Trumbull, quoting Scofield",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Scofield holds that the one best way to study the Bible is the order in which it is recorded, so the New Testament sent him back to study the whole Old.",
+   "limit": "Scofield's method as his admirer tells it. It does not show how others in his circle read."
+  },
+  {
+   "id": "p3",
+   "label": "A church that would not take unbelievers' money",
+   "ref": "Chapter IV, Daring to Be a Pastor",
+   "lines": [
+    1765,
+    1817
+   ],
+   "anchor": {
+    "line": 1788,
+    "words": "method of raising money among God's children"
+   },
+   "speaker": "W. A. Nason, a Dallas church member, in a 1916 letter",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Nason says the church stopped raising money by such means as a dining hall at the State fair, asked only Christians for funds, became self-supporting and built on that basis.",
+   "limit": "One member's favourable memory of one congregation."
+  },
+  {
+   "id": "p4",
+   "label": "A mission's statement of belief",
+   "ref": "Chapter VI, Victory and Missions",
+   "lines": [
+    2621,
+    2692
+   ],
+   "anchor": {
+    "line": 2670,
+    "words": "believe in one God, revealed as existing in three"
+   },
+   "speaker": "The Central American Mission's statement, quoted by Trumbull",
+   "questions": [
+    "C4.S1",
+    "C3.S2"
+   ],
+   "establishes": "The mission affirms the Trinity, Christ's death as substitute, salvation by faith alone with good works as its fruit, verbally inspired original writings, and unending conscious suffering for the lost.",
+   "limit": "A statement of one mission founded in 1890 with Scofield as secretary. It is not a creed of a whole denomination."
+  },
+  {
+   "id": "p5",
+   "label": "What election and predestination mean in the notes",
+   "ref": "Chapter VII, The Reference Bible Begun",
+   "lines": [
+    2954,
+    3072
+   ],
+   "anchor": {
+    "line": 3005,
+    "words": "Predestination is that"
+   },
+   "speaker": "Trumbull, quoting the Reference Bible's notes and Scofield",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "The notes define predestination as God bringing to pass what he had determined, and election as God's choosing for himself or for service. Scofield would leave alone what the Bible does not say.",
+   "limit": "Trumbull reports that one Arminian and one Calvinist theologian broadly accepted these definitions, with small reservations. He does not name them in this passage."
+  },
+  {
+   "id": "p6",
+   "label": "Critical scholarship read and rejected",
+   "ref": "Chapter IX, The Debt to Scholarship",
+   "lines": [
+    3539,
+    3586
+   ],
+   "anchor": {
+    "line": 3579,
+    "words": "destructive criticism and the new theology"
+   },
+   "speaker": "Trumbull",
+   "questions": [],
+   "establishes": "Scofield read critics as well as believing scholars, conferred with some, and rejected the destructive criticism and new theology from Germany as out of harmony with the historic faith.",
+   "limit": "A defence of the Reference Bible by its editor's admirer. It does not set out the critics' arguments."
+  },
+  {
+   "id": "p7",
+   "label": "Why Scofield left the Congregationalists",
+   "ref": "Chapter XI, As His Friends Know Him",
+   "lines": [
+    4296,
+    4424
+   ],
+   "anchor": {
+    "line": 4385,
+    "words": "I had been aware that the Congregationalist"
+   },
+   "speaker": "Scofield's own replies, quoted by Trumbull",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Scofield says he is a Southern Presbyterian who worshipped with Open Brethren at Oxford but rejected their separatism, and that Congregationalists had moved where he could not follow.",
+   "limit": "His own account of his church ties, given to readers who asked. The Congregationalists' side is not heard."
+  }
+ ]
+}

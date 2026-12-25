@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   41320,
-  93800
+  93785
  ],
  "in_brief": "A guide to monastic life in thirty steps by John, abbot on Mount Sinai, written when the abbot of Raithu asked for it. Migne prints Greek with Latin, with older introductions and notes. The front matter disagrees about when John lived.",
  "claims": [
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The front matter disagrees: Labbe's notice puts him in the late sixth century, about 580, while Rader accepts Bellarmine's placing around 530.",
+   "statement": "The front matter disagrees. Labbe's notice puts him about 580. Rader approves Bellarmine's date of 530 in one place, but elsewhere gives 560 and says he wrote after Justinian.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -43,6 +43,14 @@
     {
      "line": 41752,
      "words": "Proiude vere Bellarminus (a) anno 530 collocavit."
+    },
+    {
+     "line": 43175,
+     "words": "post Justinianum demum et S. Saba"
+    },
+    {
+     "line": 43388,
+     "words": "dimus non vixisse Climacum anno 350, sed 560."
     }
    ]
   },
@@ -134,7 +142,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "Rader says the title of the ladder comes from Jacob's ladder in Genesis, an image the abbot of Raithu had raised in asking for the book.",
+   "statement": "Rader says the ladder title comes from Jacob's ladder in Genesis, and that the abbot of Raithu's letter, which mentions it, seems to have prompted it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -169,9 +177,13 @@
    "id": "c10",
    "field": "language",
    "statement": "The work was written in Greek. Here Greek and Latin stand together, but this scan's Greek is largely garbled, so this record rests on the Latin.",
-   "basis": "other_source",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 41445,
+     "words": "S. Joannis Climaci Scala Paradisi, ad Joannem abbatem monasterii Rhaithuni, e Greco"
+    },
     {
      "line": 17,
      "words": "Language: grc (Greek with Latin; the Latin columns are what the OCR reads"
@@ -185,21 +197,25 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The Latin here appears to be Matthew Rader's, a seventeenth-century Jesuit whose introduction is printed and whose notes criticise an earlier Camaldolese translation.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The title page names Matthew Rader, a Jesuit, as editor and translator. He says he made a fresh Latin translation after finding errors in earlier ones, including the Camaldolese.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 41442,
      "words": "Raderi Soc. Jesu presbyteri Isagoge"
     },
     {
-     "line": 41445,
-     "words": "S. Joannis Climaci Scala Paradisi, ad Joannem abbatem"
+     "line": 41555,
+     "words": "EDITORE ET INTERPRETE MATTHAO RADERO."
     },
     {
-     "line": 54505,
-     "words": "(ua) Male transtulit. hunc locum Camaldulensis"
+     "line": 43511,
+     "words": "codicibus mss adjutus, priorum interpretum errores et lapsus"
+    },
+    {
+     "line": 43512,
+     "words": "paucos deprehendi, uli maluerim de integro Climaci"
     }
    ]
   },
@@ -223,17 +239,21 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Explanatory notes, called scholia, are printed after the steps. They are later comments, not John's words, and the scan's running heads mix the two.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Comments called scholia, quoting other writers, are printed after each step, and glosses credited to John of Raithu follow the whole. They are not Climacus's own words.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 47304,
      "words": "SCHOLIA AD GRADUM III."
     },
     {
-     "line": 89939,
-     "words": "SCHOLIA IN CLIMACUM."
+     "line": 68165,
+     "words": "Scholion lsaaci monachi 4."
+    },
+    {
+     "line": 93783,
+     "words": "Expliciunt glosse sancti P. N. Joannis"
     }
    ]
   },
@@ -251,6 +271,40 @@
     {
      "line": 43113,
      "words": "Hzc Vite epitome est e Danielis vita extracta."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Rader reports that some manuscripts give the story of Barlaam and Josaphat to John of Sinai. He himself judges that this John did not write it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41677,
+     "words": "Joannis Sinaila bistoria de Josaphat et"
+    },
+    {
+     "line": 41747,
+     "words": "Sanctu Joannem Sinaitam, sive Climacum, pen esse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is uncorrected and repeats some pages: the step on needless fear, for example, appears twice. Check wording against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 68077,
+     "words": "Qui in cænobiis aut bominum religiosorum"
+    },
+    {
+     "line": 69279,
+     "words": "Qui in cenobiis aut bominum religiosorum"
     }
    ]
   }
@@ -280,7 +334,7 @@
    "ref": "Step 5",
    "lines": [
     54339,
-    54640
+    54704
    ],
    "anchor": {
     "line": 54517,
@@ -298,8 +352,8 @@
    "label": "Despair after a fall",
    "ref": "Step 5",
    "lines": [
-    55476,
-    55640
+    55484,
+    55646
    ],
    "anchor": {
     "line": 55622,
@@ -307,18 +361,17 @@
    },
    "speaker": "John Climacus",
    "questions": [
-    "C4.S4",
-    "C3.S3"
+    "C4.S4"
    ],
    "establishes": "He urges one who has fallen not to give up prayer, calls despair self-destruction, says God can heal old wounds, and warns against Origen's teaching on God's mercy.",
-   "limit": "Counsel to monks. The warning against Origen is brief and states his view without arguing it."
+   "limit": "Counsel to monks. The warning against Origen is brief: it calls his teaching welcome to pleasure-seekers, without setting out what it was."
   },
   {
    "id": "p4",
    "label": "Remembering wrongs",
    "ref": "Step 9",
    "lines": [
-    60190,
+    60152,
     60380
    ],
    "anchor": {
@@ -349,7 +402,7 @@
     "C14.S8",
     "C13.S1"
    ],
-   "establishes": "He says unwanted blasphemous thoughts come from demons, not the soul, and are no sin in themselves, though pride invites them; they grow by being hidden and should be disregarded.",
+   "establishes": "He says unwanted blasphemous thoughts come from demons, not the soul, and are no sin in themselves, though pride or judging others can bring them on; they grow by being hidden and should be disregarded.",
    "limit": "A spiritual diagnosis of the author's time, not medical advice about troubling thoughts."
   },
   {
@@ -369,7 +422,7 @@
     "C7.S3"
    ],
    "establishes": "He defines prayer as converse and union with God, advises thanksgiving, confession, then petition, and tells the one praying to use few and simple words.",
-   "limit": "Advice for monks who pray at length. It is not a record of what lay Christians did."
+   "limit": "Advice from a monastic teacher, written for monks. It is not a record of what lay Christians did."
   }
  ]
 }

@@ -125,34 +125,30 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Chapters are set under the Church of England's Articles, so the questions and order are Badger's comparison, not the church's own arrangement of its teaching.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Badger takes the Church of England's Articles as his main headings and sets passages from the church's books under each. The order and questions are his, not the church's own arrangement.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 168,
-     "words": "here,  that  in  collating  the  doctrines"
-    },
-    {
-     "line": 4100,
-     "words": "Holy  Scripture  containeth  all  things  necessary"
+     "line": 1751,
+     "words": "I  shall  take  her  Articles  for  the  principal  heads"
     }
    ]
   },
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Badger says few Nestorians of his day knew where they differed from other Christians, so his account of their tenets rests on their books more than on their testimony.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Badger judges the Nestorians of his day too ignorant of their religion for their testimony to be used, so his account of their tenets rests on their books, with living custom only as illustration.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 1655,
      "words": "Nestorians  now  existing  few  know"
     },
     {
-     "line": 115,
-     "words": "from  their  standard  writings"
+     "line": 1710,
+     "words": "The  ignorance,  therefore,  general  among  the  Nestorians"
     }
    ]
   },
@@ -233,23 +229,6 @@
    ]
   },
   {
-   "id": "c13",
-   "field": "caution",
-   "statement": "Badger reports that some learned Nestorians held certain hymn extracts about relics, from one ritual, to be later additions without authority.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 6484,
-     "words": "some  of  the  more  learned"
-    },
-    {
-     "line": 6486,
-     "words": "interpolations  of  a  modern  date"
-    }
-   ]
-  },
-  {
    "id": "c14",
    "field": "uncertainty",
    "statement": "Badger judges that keeping the patriarchate in one family is a comparatively recent change, since old lists show patriarchs from various countries and a 1317 synod record shows one elected.",
@@ -267,29 +246,58 @@
    ]
   },
   {
-   "id": "c15",
-   "field": "caution",
-   "statement": "A burial rubric Badger quotes treats unbaptised infants by age: the youngest are buried by women; a six-month-old whose mother had taken communion receives one office and a priest.",
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Badger says he undertook the work so that those with authority in the Church of England could judge where the Nestorians erred, and either clear them of the charges or correct and restore them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15285,
-     "words": "Unbaptized  children  from  one  to  seven"
+     "line": 722,
+     "words": "it  is  in  order  that  those  to"
     },
     {
-     "line": 15290,
-     "words": "one  Moutwa  shall  be  said  over  him"
+     "line": 787,
+     "words": "end  the  present  work  was  undertaken"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The charge of two persons in Christ is disputed. Badger calls it an error, but reports that Nestorius and his later followers denied it, and asks whether they in effect hold true doctrine.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 605,
+     "words": "Nestorius  constantly  denied  that  he  held  this"
+    },
+    {
+     "line": 691,
+     "words": "the  Nestorians,  nevertheless,  hold  in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Badger says the Nestorians have no recognised formula of their creed. He calls Abd Yeshua's Jewel the nearest thing, but knows of no common consent that makes it speak for the whole church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1726,
+     "words": "recognized  formula  of  their  creed"
+    },
+    {
+     "line": 1731,
+     "words": "as  far  as  I  know"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "occasion",
-   "looked_in": "what prompted or commissioned Badger's missions and this volume: title page and preface, lines 63-182, and chapter I, lines 560-900"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -344,7 +352,6 @@
    },
    "speaker": "Badger",
    "questions": [
-    "C5.S6a",
     "C5.S6b"
    ],
    "establishes": "Clergy did not object to lay reading, but few could read, manuscript Bibles were very rare, and printed Gospels brought by Badger were eagerly taken up.",
@@ -386,7 +393,7 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Badger says would-be communicants gathered, sometimes after consulting a priest privately, and the priest read prayers of pardon over them before morning prayer.",
+   "establishes": "Badger says private confession to a priest's ear is unknown. Would-be communicants gathered, sometimes after consulting a priest privately, and he read prayers of pardon over them, usually before morning prayer.",
    "limit": "His account of general practice in his day. A note at the end of the volume quotes a charge that confession had fallen out of use among them."
   },
   {
@@ -405,7 +412,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "In Badger's day the patriarchate passed within one family, and bishops often did too; a 1317 synod record shows metropolitans and bishops electing a patriarch.",
+   "establishes": "In Badger's day the patriarchate passed within one family, and bishoprics often did; failing a relative, clergy and laity chose a presbyter. A 1317 synod record shows metropolitans and bishops electing a patriarch.",
    "limit": "One synod's own record of one election, and Badger's report of nineteenth-century custom among one community."
   },
   {

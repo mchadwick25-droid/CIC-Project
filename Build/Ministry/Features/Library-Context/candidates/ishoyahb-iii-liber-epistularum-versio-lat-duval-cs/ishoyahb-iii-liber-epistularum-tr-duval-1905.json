@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   334,
-  10009
+  10015
  ],
- "in_brief": "Letters of Ishoyahb III, written as bishop, metropolitan and then patriarch, held here in Duval's 1905 Latin. They address monks, a bereaved believer, rival Christians and bishops who broke away, from his side of each quarrel, and speak of Arab rule.",
+ "in_brief": "Letters of Ishoyahb III, written as bishop, metropolitan and then patriarch, held here in Duval's 1905 Latin. They go to monks, bishops, townspeople and a bereaved believer. They attack rival Christians and bishops who broke away, from his side of each quarrel, and speak of Arab rule.",
  "claims": [
   {
    "id": "c1",
@@ -36,10 +36,14 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Duval says Ishoyahb came from Adiabene, born to a wealthy noble, studied at the school of Nisibis, and became bishop of Mosul and later metropolitan.",
+   "statement": "The letters are by Ishoyahb III. Duval says he came from Adiabene, son of a wealthy nobleman, studied at the school of Nisibis, and became bishop of Mosul and later metropolitan.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 69,
+     "words": "ISO YAHB PATRIARCHAE III"
+    },
     {
      "line": 105,
      "words": "in Adiabenes pago Kuflana dicto natus est"
@@ -53,7 +57,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Duval has him join a royal embassy to the emperor Heraclius in 630, later become patriarch, and die in 658.",
+   "statement": "Duval has him join an embassy from the Persian queen Boran to the emperor Heraclius in 630, later become patriarch, and die in 658. The year he became patriarch is damaged in this scan.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -64,6 +68,10 @@
     {
      "line": 110,
      "words": "quem regina Persarum Boran, ad Heraclium"
+    },
+    {
+     "line": 124,
+     "words": "Cum diem supremum anno 6 kj"
     },
     {
      "line": 146,
@@ -93,6 +101,10 @@
     {
      "line": 9805,
      "words": "Exemplar epistulae quae scripta fuit"
+    },
+    {
+     "line": 8505,
+     "words": "Ecclesiae sanctae in Hierosolimis civitate"
     }
    ]
   },
@@ -116,24 +128,28 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Ishoyahb writes as a partisan church leader. He calls opponents heretics and servants of Satan, so his accounts of their motives and conduct are one side of a quarrel.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Ishoyahb writes as a party to the quarrels he describes. He calls opponents heretics and servants of Satan, and says the bishops who broke away lack true priesthood.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 9916,
-     "words": "Haec sunt capita erroris"
+     "line": 3481,
+     "words": "haereticis Satanae ministris"
     },
     {
-     "line": 3530,
-     "words": "sigilla impura rumpatis"
+     "line": 8066,
+     "words": "certaminis huius contra Ecclesiam Dei incitatores sunt. Sahdona"
+    },
+    {
+     "line": 9734,
+     "words": "a virtute sacerdotii destituti"
     }
    ]
   },
   {
    "id": "c7",
    "field": "relationship",
-   "statement": "Duval says Ishoyahb fought the Jacobites in Assyria and wrote several letters against Sahdona, a fellow bishop who had rejected the Nestorian teaching on the Incarnation.",
+   "statement": "Duval says Ishoyahb fought the Jacobites in Assyria and wrote several letters against Sahdona, a bishop who had rejected Nestorian teaching on the Incarnation, and so brought about his removal from his see.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -144,6 +160,10 @@
     {
      "line": 120,
      "words": "Sahdonae sententiam acriter impugnavit"
+    },
+    {
+     "line": 122,
+     "words": "deiciendi Sahdonae revera causa"
     }
    ]
   },
@@ -167,20 +187,24 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "Duval's preface says the edition copies the whole Vatican manuscript and checks a Paris copy, which helps with some words now faded in the older book.",
+   "statement": "Duval calls this the first printing of the whole collection. He copies the whole Vatican manuscript and checks a Paris copy, which helps with some words now faded in the older book.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 267,
      "words": "codicem Vaticanum totum exscripsimus"
+    },
+    {
+     "line": 285,
+     "words": "Integra collectio epistularum nunc prima vice editur"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Duval reports that the Vatican parchment manuscript has lost leaves. A copy made at Al-Qosh in 1696 hid the gaps by omitting broken letters and completing the last one.",
+   "statement": "Duval reports that the Vatican manuscript has lost leaves, so the last letter breaks off. A copy finished in 1696 hid the gaps by leaving out broken letters and completing the last one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,19 +219,23 @@
     {
      "line": 254,
      "words": "ut eius vitia tegeret"
+    },
+    {
+     "line": 10009,
+     "words": "Hic desinit codex Vaticanus"
     }
    ]
   },
   {
    "id": "c11",
-   "field": "caution",
-   "statement": "The final letter, to Edessa, is incomplete: the Vatican manuscript stops partway through a quotation from John, which a later copy completed.",
+   "field": "transmission",
+   "statement": "Duval reports that the Vatican catalogue put its manuscript in the tenth century. He thinks it older, perhaps from the end of the eighth.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 10009,
-     "words": "Hic desinit codex Vaticanus"
+     "line": 219,
+     "words": "saeculo decimo exaratus est, sed antiquior videtur"
     }
    ]
   },
@@ -265,7 +293,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Duval says the first part's letters are well written but harder to follow, because their subjects are often unknown. He rates the second and third parts important for church history.",
+   "statement": "Duval says the first part's letters are well written but harder to follow, because their subjects are mostly unknown. He rates the second and third parts important for church history.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -322,7 +350,7 @@
     "C6.S4",
     "C14.S7"
    ],
-   "establishes": "He says the Arab rulers honour his church's clergy and monasteries, and that Mazun's Christians left the faith to keep half their goods, not forced to convert. He blames broken episcopal succession.",
+   "establishes": "He says the Arab rulers honour priests and help churches and monasteries, and that Mazun's Christians left the faith to keep half their goods, not forced to convert. He blames broken episcopal succession.",
    "limit": "A patriarch rebuking a metropolitan who resists him. The blame he lays and his picture of Arab goodwill serve that argument. Parts of the scan are damaged."
   },
   {
@@ -337,7 +365,7 @@
     "line": 3538,
     "words": "quidem Arabum evenit quod evenit"
    },
-   "speaker": "Ishoyahb III, as bishop, to named Christians of his Nineveh church",
+   "speaker": "Ishoyahb III, as bishop, to seven named Christians he calls weak sons of true believers",
    "questions": [
     "C11.S4"
    ],
@@ -361,7 +389,7 @@
     "C14.S7",
     "C4.S4"
    ],
-   "establishes": "He mourns Mahuzaeans who rejected their clergy, in a quarrel he ties to Sahdona. He doubts they wish to return, but says the church door is open and sinners will be received.",
+   "establishes": "He mourns Mahuzaeans who rejected their clergy, in a quarrel he ties to Sahdona. He doubts they wish to return, but says the church door is open. If they are insincere, Berikvai must shun them.",
    "limit": "His own view of one group's departure. The report that they now want to return comes from the man he answers."
   },
   {
@@ -379,10 +407,9 @@
    "speaker": "Ishoyahb III, as patriarch, to monks of the Qatari province",
    "questions": [
     "C6.S1",
-    "C6.S4",
-    "C13.S3"
+    "C6.S4"
    ],
-   "establishes": "He names holy life, miracles and above all martyrdom as proofs of faith, traced to the Spirit given through ordination. He refuses communion with the rebel bishops and sets out who ordains whom.",
+   "establishes": "He names holy life, miracles and above all martyrdom as proofs of faith, from the Spirit given through true priesthood. He refuses these monks communion with the rebel bishops and sets out who ordains whom.",
    "limit": "A patriarch's case against bishops who reject him. It states his claim about where valid orders come from, not what his opponents held."
   },
   {
@@ -402,7 +429,7 @@
     "C6.S5"
    ],
    "establishes": "He opposes the patriarch's wish to see Sahdona restored. He says Sahdona accepted the church's faith eight times before synods and each time went back, and now teaches one hypostasis in Christ.",
-   "limit": "A hostile account by Sahdona's opponent. Its report that Rome and the western kingdoms now profess two hypostases is his own polemical claim."
+   "limit": "A hostile account by Sahdona's opponent. Its report that Rome and other western lands now profess two hypostases is his own polemical claim."
   },
   {
    "id": "p6",
@@ -440,16 +467,16 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "He grants that grief at parting is usual, calls death a birth into immortal life, and asks the man to treat his dead brother's children as his own.",
+   "establishes": "He grants that grief at parting is usual but urges the man to drive it out. He likens death to birth, into immortal life, and asks him to treat his brother's children as his own.",
    "limit": "One letter of consolation to one man, in a learned and rhetorical style."
   },
   {
    "id": "p8",
-   "label": "Christ truly God and truly man, after an exile",
+   "label": "Christ truly God and truly man, to a church that sheltered him",
    "ref": "Part III, letter 22",
    "lines": [
     9805,
-    10009
+    10015
    ],
    "anchor": {
     "line": 10003,

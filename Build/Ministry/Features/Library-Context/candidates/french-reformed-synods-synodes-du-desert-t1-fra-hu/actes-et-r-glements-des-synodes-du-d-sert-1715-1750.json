@@ -10,7 +10,7 @@
   2862,
   19574
  ],
- "in_brief": "French records of the rules that pastors, preachers and elders of the persecuted Reformed churches agreed in secret synods from 1715 to 1750, edited by Edmond Hugues in 1885. They show a church rebuilding its discipline, while professing loyalty to the king.",
+ "in_brief": "French records of the rules that pastors, preachers and elders of the persecuted Reformed churches agreed in synods between 1715 and 1750, edited by Edmond Hugues in 1885. They show churches restoring their discipline while professing obedience to the king where conscience allows.",
  "claims": [
   {
    "id": "c1",
@@ -49,13 +49,21 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The acts printed here run from 1715 to 1750; the first records are of meetings in the Cévennes and Dauphiné in 1715 to 1717.",
+   "statement": "Hugues heads the acts 1715 to 1750. The first rules printed come from synods of 22 August 1716 in Dauphiné and 2 March 1717 in Languedoc.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2865,
      "words": "de 1715 à 1750."
+    },
+    {
+     "line": 2883,
+     "words": "le vingt-deuxième"
+    },
+    {
+     "line": 2884,
+     "words": "tenu le deuxième"
     },
     {
      "line": 2900,
@@ -130,7 +138,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Hugues, writing as an admirer, says that in these acts the victims never tell their sufferings or cry out against oppressors; he notes one decision to support an executed preacher's family.",
+   "statement": "Hugues, writing as an admirer, says no victim in these acts tells of sufferings or cries out against oppressors; he notes one decision to support an executed preacher's widow and children.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -218,6 +226,10 @@
     {
      "line": 2924,
      "words": "Sur ces trois réunions, les mémoires et les lettres"
+    },
+    {
+     "line": 2900,
+     "words": "Ce synode, le premier dont on possède les règlements"
     }
    ]
   },
@@ -248,6 +260,31 @@
     {
      "line": 5512,
      "words": "par les idolâtries & fuperltitions entièrement anti-chrétienne"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Hugues's remark that the acts make no complaint needs care. A letter printed with the 1730 national synod tells Protestant princes of ruinous fines, burned books and confiscated goods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2768,
+     "words": "De leurs propres souffrances"
+    },
+    {
+     "line": 7757,
+     "words": "nous fommes entrés dans la mifère de nos troupeaux"
+    },
+    {
+     "line": 7772,
+     "words": "ruinés par les fréquentes"
+    },
+    {
+     "line": 7774,
+     "words": "nos ennemis cherchent de nous les enlever"
     }
    ]
   }
@@ -291,7 +328,8 @@
    "questions": [
     "C7.S3",
     "C6.S1",
-    "C5.S1d"
+    "C5.S1d",
+    "C9.S2"
    ],
    "establishes": "Rules for reading the commandments, catechism, household prayer, public rebuke, Scripture as the sole rule, oversight of pastors, and help for those who suffer after acting prudently, not for the reckless.",
    "limit": "Early rules of a few preachers for their own provinces, in a damaged long-s scan with editor's footnotes interleaved."
@@ -313,9 +351,9 @@
     "C9.S3",
     "C5.S1d",
     "C8.S2",
-    "C7.S1"
+    "C9.S2"
    ],
-   "establishes": "National rules on the confession of faith, obedience and prayer for the king, Scripture alone, no women preaching, worship in secret, and marriage and baptism by their own pastors.",
+   "establishes": "National rules on the confession of faith, obedience and prayer for the king, Scripture alone, no women preaching, prudent gatherings, no aid for the reckless, and marriage and baptism by their own pastors.",
    "limit": "Prescriptive rules of one synod; they show what was ordered, not how widely it was kept."
   },
   {
@@ -324,11 +362,11 @@
    "ref": "Third national synod, September 1730",
    "lines": [
     7468,
-    7750
+    7746
    ],
    "anchor": {
-    "line": 7495,
-    "words": "Sur la demande qui a été faite fi on devait limiter"
+    "line": 7539,
+    "words": "Qu'on reconnaît & qu'on reconnaîtra pour véritables miniftres"
    },
    "speaker": "The deputies of the national synod",
    "questions": [
@@ -336,7 +374,7 @@
     "C7.S5"
    ],
    "establishes": "Ordination received abroad is recognised, a church needing a pastor must call a capable preacher in it, excommunication is restrained, and fast days are left flexible against enemy watchfulness.",
-   "limit": "Decisions of this synod on matters in dispute among the provinces at the time."
+   "limit": "Decisions of one synod. It cancels several earlier articles, so it shows rules changing, not one fixed practice."
   },
   {
    "id": "p5",
@@ -344,7 +382,7 @@
    "ref": "Fourth national synod, August 1744",
    "lines": [
     11241,
-    11705
+    11681
    ],
    "anchor": {
     "line": 11408,
@@ -355,7 +393,7 @@
     "C9.S3"
    ],
    "establishes": "The synod orders a fast for the king, yearly sermons on obedience, a petition and defence of their assemblies, patient suffering, no controversy in sermons, and registers of baptisms and marriages.",
-   "limit": "The editor notes the deliberations were meant to reach the royal intendant and court, so their wording addresses authority."
+   "limit": "The editor notes that the text was meant to reach the royal intendant and the court, so its professions of loyalty may have been worded with them in mind."
   },
   {
    "id": "p6",
@@ -363,7 +401,7 @@
    "ref": "Colloquy of Haut-Languedoc, April 1737",
    "lines": [
     9521,
-    9610
+    9643
    ],
    "anchor": {
     "line": 9574,
@@ -371,19 +409,18 @@
    },
    "speaker": "The pastors and elders of the colloquy",
    "questions": [
-    "C9.S2",
-    "C7.S1"
+    "C9.S2"
    ],
-   "establishes": "Marrying in the Roman church means at least a year of penance before communion; parents who consent are suspended; Roman baptism of children is treated as sharing in idolatry.",
-   "limit": "One regional colloquy, printed in an editor's footnote in modern spelling; it shows discipline prescribed, not cases decided."
+   "establishes": "Those who marry in the Roman church must do at least a year of penance before communion; parents who consent are suspended; Roman baptism of children is treated as sharing in idolatry.",
+   "limit": "One regional colloquy, printed in an editor's footnote with another synod's articles between its parts; it shows discipline prescribed, not cases decided."
   },
   {
    "id": "p7",
    "label": "Hugues on the synods' silence",
    "ref": "Introduction, on persecution",
    "lines": [
-    2715,
-    2795
+    2712,
+    2790
    ],
    "anchor": {
     "line": 2715,
@@ -391,11 +428,30 @@
    },
    "speaker": "Edmond Hugues",
    "questions": [
-    "C9.S1",
-    "C9.S2"
+    "C9.S1"
    ],
    "establishes": "Hugues lists executions, prisons and galleys, and says the acts touch these sufferings only to implore God, accusing their own faults rather than persecutors.",
-   "limit": "A nineteenth-century editor's admiring reading, not the words of the synods; it falls in the introduction, before the acts themselves."
+   "limit": "A nineteenth-century editor's admiring reading, not the synods' words. The 1730 letter in this volume does complain of persecution.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "An appeal to Protestant princes over the persecution",
+   "ref": "Letter of the third national synod, 27 September 1730",
+   "lines": [
+    7750,
+    7817
+   ],
+   "anchor": {
+    "line": 7772,
+    "words": "ruinés par les fréquentes"
+   },
+   "speaker": "Pastors and preachers of the 1730 national synod",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "They tell of families ruined by fines for not sending children to Roman instruction, books seized and burned, and pastors' goods confiscated; they ask for aid and intercession with their king.",
+   "limit": "The sufferers' own appeal for help, written to move its readers; it speaks for the churches of Languedoc, Vivarais and Dauphiné represented there."
   }
  ]
 }

@@ -1,0 +1,292 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v7-no1-april-1926/evlogios-metropolitan-two-letters-from-paris-1926-in-the-chr",
+ "file": "christian-east_v7-no1-april-1926.txt",
+ "title": "Two letters of Metropolitan Evlogios from Paris, 1926 (in The Christian East)",
+ "row_ids": [
+  "christian-east_v7-no1-april-1926--evlogios-two-letters-1926"
+ ],
+ "work_lines": [
+  2861,
+  3005
+ ],
+ "in_brief": "Two letters from Metropolitan Evlogios in Paris, dated 2/15 January 1926, thank English supporters and send pectoral crosses. They speak of persecution in Russia, the care of young Russians abroad and a new theological school in Paris. The journal prints them in English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both letters are signed 'Evlogios Metropolitan'. The writer says Patriarch Tikhon appointed him Metropolitan of the Russian Orthodox churches in Western Europe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2930,
+     "words": "(Signed) EVLoGios METROPOLITAN."
+    },
+    {
+     "line": 2975,
+     "words": "the Most Holy Patriarch Tikhon te be Metropolitan of the Russian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Both letters are dated 2/15 January 1926.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2881,
+     "words": "2/15 January, 1926"
+    },
+    {
+     "line": 2935,
+     "words": "2/15 January, 1926."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Both letters are headed 12, Rue Daru, Paris.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2880,
+     "words": "12, Rue Daru, Paris."
+    },
+    {
+     "line": 2933,
+     "words": "12, Rue Daru, Paris."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Letter No. 25 is addressed to Father Buxton. Letter No. 27 is addressed to Father Napier Whittingham.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2885,
+     "words": "TO THE REYFREND FATHER BUXTON, BELOVED IN CHRIST,"
+    },
+    {
+     "line": 2939,
+     "words": "fo THE REVEREND FATHER NAPIER WHITTINGHAM"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Each letter goes with a gift of a pectoral cross like those worn by Russian priests, sent in gratitude for help to the Russian Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2924,
+     "words": "In invoking the blessing of God upon you, I beg you to accept"
+    },
+    {
+     "line": 2997,
+     "words": "Invoking the blessing of God upon you, I beg.you, in token of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are two letters of thanks, printed inside the journal's section, 'Chronicle and Causerie', which introduces them as interesting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2809,
+     "words": "CHRONICLE AND CAUSERIE 37"
+    },
+    {
+     "line": 2878,
+     "words": "The letters accompanying the gift are interesting."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as a Russian bishop abroad, calling himself the Russian Church's servant and representative there, and condemning the present rulers of Russia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2899,
+     "words": "The corruption of youth and the poisoning of faith in their souls"
+    },
+    {
+     "line": 2984,
+     "words": "the Russian Church and I, her servant and representative"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The journal prints both letters in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2886,
+     "words": "In the hard time through which the Russian Church is passing"
+    },
+    {
+     "line": 2945,
+     "words": "The life of the Russian Orthodox Church is passing at present"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The letters appear in The Christian East, April 1926, in uncorrected scan text with page heads and damaged patches inside them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "cover: 'April, 1926'"
+    },
+    {
+     "line": 2972,
+     "words": "CHRONICLE AND CAUSERIE 39"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "A lunch on 3 March is reported as the occasion when the crosses were presented on the Metropolitan's behalf to Buxton and Whittingham.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2865,
+     "words": "delightful little lunch in Whitehall Place on Wednesday, March 3rd"
+    },
+    {
+     "line": 2869,
+     "words": "H. Buxton and G. N. Whittingham by Father Timotheiev and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The report says Canon Douglas pointed out, for the Anglican authorities, that such crosses were simply decorations, since no man could hold office in two churches not in communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2872,
+     "words": "Canon Douglas took the opportunity to point out that the Anglican"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The writer recalls meeting Buxton in summer 1925 at the celebration of the 1600th anniversary of the Council of Nicaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2918,
+     "words": "Orthodox Church during our meeting in the summer of 1925"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The accounts of persecution, deaths and prison are the writer's own report from Paris, made while thanking donors whose gifts, he says, chiefly support his school.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2946,
+     "words": "through exceptionally difficult conditions."
+    },
+    {
+     "line": 2990,
+     "words": "gifts form the chief source of support of the Theological School"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The letter to Buxton fears that young Russians who fled abroad lose touch with their own Church, and thanks English Church members for helping with their religious education.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2904,
+     "words": "youth of Russia, taking refuge-abroad"
+    },
+    {
+     "line": 2909,
+     "words": "in this matter of the religious education"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the chronicle item, lines 2861-3005, and the file header, for the original language or a translator"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Russian youth abroad and English help",
+   "ref": "Letter No. 25, to Father Buxton",
+   "lines": [
+    2880,
+    2930
+   ],
+   "anchor": {
+    "line": 2886,
+    "words": "In the hard time through which the Russian Church is passing"
+   },
+   "speaker": "Metropolitan Evlogios",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "His concern for the religious education of young Russians who fled abroad, and thanks to members of the English Church for active help.",
+   "limit": "One bishop's letter of thanks to one supporter."
+  },
+  {
+   "id": "p2",
+   "label": "Persecution in Russia and theological training in Paris",
+   "ref": "Letter No. 27, to Father Napier Whittingham",
+   "lines": [
+    2933,
+    3005
+   ],
+   "anchor": {
+    "line": 2945,
+    "words": "The life of the Russian Orthodox Church is passing at present"
+   },
+   "speaker": "Metropolitan Evlogios",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He reports clergy and laity suffering, deaths, prison and exile, the closing of Orthodox theological education, and the school he has opened in Paris with help from an English appeal.",
+   "limit": "His report from abroad in a letter of thanks. A page break and scan debris split one sentence."
+  }
+ ]
+}

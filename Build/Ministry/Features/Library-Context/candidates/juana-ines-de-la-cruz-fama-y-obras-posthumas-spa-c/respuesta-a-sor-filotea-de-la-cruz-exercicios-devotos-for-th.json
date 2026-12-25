@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "She answers a letter signed Philotea de la Cruz, dated November 1690, which had her critique of a sermon by Vieyra printed, without her knowledge, and urged her toward sacred study.",
+   "statement": "She answers a letter of November 1690 signed Philotea de la Cruz. Its writer had printed her critique of a sermon by Vieyra without her knowledge, and urged her toward sacred study.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -149,7 +149,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "In the reply she says Exercises on the Incarnation and Offerings of the Sorrows had been printed with her consent, out of public devotion, without her name.",
+   "statement": "In the reply she says Exercises on the Incarnation and Offerings of the Sorrows had been printed with her consent, for public devotion, without her name.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -280,6 +280,36 @@
      "words": "indigna  de  ocupar  vueftra  atención?  Pues  quare  /o"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "In the reply she tells of a love of learning from early childhood. She argues that private study, writing and teaching are open to suitable women, though public lecturing and preaching are not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6562,
+     "words": "en  la  narración  de  mi  inclinación"
+    },
+    {
+     "line": 7521,
+     "words": "te en  las  Cathedras,jy  predicar  en  los  Pulpitos"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The heading over the profession of faith says she wrote it in her own blood when giving up human learning to follow the path of perfection. That is the volume's wording, not hers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10616,
+     "words": "al  tiempo  de  abandonar  los  Efludios  hu"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -295,7 +325,7 @@
    "ref": "Reply to Sor Filotea, opening",
    "lines": [
     6244,
-    6490
+    6513
    ],
    "anchor": {
     "line": 6429,
@@ -333,7 +363,7 @@
    "ref": "Reply to Sor Filotea",
    "lines": [
     6668,
-    6793
+    6794
    ],
    "anchor": {
     "line": 6780,
@@ -352,7 +382,7 @@
    "label": "Forbidden to study; philosophy in the kitchen",
    "ref": "Reply to Sor Filotea",
    "lines": [
-    7226,
+    7224,
     7405
    ],
    "anchor": {
@@ -438,8 +468,8 @@
    "questions": [
     "C7.S7"
    ],
-   "establishes": "Each offering recalls a sorrow of Mary at the Passion and asks her intercession, with ten Hail Marys and an Our Father.",
-   "limit": "A set devotion; this range shows only its opening."
+   "establishes": "The first offering recalls Mary's sorrow at seeing her son stripped of his clothes. It offers ten Hail Marys and an Our Father and asks her to intercede.",
+   "limit": "A set devotion; these lines give the first of the offerings only."
   }
  ]
 }

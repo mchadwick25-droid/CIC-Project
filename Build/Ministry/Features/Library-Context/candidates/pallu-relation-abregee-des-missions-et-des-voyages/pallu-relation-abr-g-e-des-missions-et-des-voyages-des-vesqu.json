@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "Three French vicars apostolic set out: Lambert de la Motte, bishop of Berytus; Cotolendi, bishop of Metellopolis, who died on the way near Bengal; and Pallu himself.",
+   "statement": "Three French vicars apostolic set out: Lambert de la Motte, bishop of Berytus; Cotolendi, bishop of Metellopolis, who died of illness on the coast of the Bay of Bengal; and Pallu himself.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "For the start of the Tonkin persecution Pallu sends readers to printed accounts by the Jesuits Tissanier and de Marini.",
+   "statement": "For the start of the Tonkin persecution Pallu sends readers to printed accounts by the Jesuits Tissanier and de Marinis.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -224,6 +224,61 @@
      "words": "OCR quality: clean French for a print of its age"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Pallu calls the Tonkin decree harsh. Yet a Tonkinese catechist's letter, passed on by Lambert, says the edict was never published and had no effect, so Christians lived as before, though some had cooled.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "L'Arreft  porté  contr-‘eux  eft  rigoureux"
+    },
+    {
+     "line": 1171,
+     "words": "On  ht  un  Edit  contre  la  Reli-"
+    },
+    {
+     "line": 1174,
+     "words": "d’où  vient  que  les  Chrétiens  vivent"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Pallu also writes as a Frenchman under his king. He lists royal favour among the mission's four needs and says the king's trading company can do much to spread the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2291,
+     "words": "nous  avions  befoin  de  l’appuy"
+    },
+    {
+     "line": 2385,
+     "words": "Et  il  faut  avouer  qu’elle  peut  beaucoup"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "For the renewed persecution in Cochinchina Pallu gives the report of Chevreul, sent there from Siam: thirty-seven Christians martyred, and all the missionaries driven out to Siam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1290,
+     "words": "a  rapporté  que  la  perfecu"
+    },
+    {
+     "line": 1294,
+     "words": "fept  qui  ont  efté  martyrifez"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -245,7 +300,8 @@
     "C9.S1"
    ],
    "establishes": "News of a decree banishing the preachers for good, ordering books of prayer and doctrine burned, and charging that the teaching forbids worship of heaven, earth and spirits and parts husbands and wives.",
-   "limit": "A decree excerpt taken from a letter and put into French. It shows what Pallu's circle understood the charges to be, not the court's own record."
+   "limit": "A decree excerpt taken from a letter and put into French, not the court's own record. A catechist's letter later in the book (lines 1164-1182) says the edict was never published and had no effect.",
+   "read_with": "lines 1164-1213, the catechist's letter"
   },
   {
    "id": "p2",
@@ -260,9 +316,7 @@
     "words": "Je me contenteray feulement d oblerver en cet en"
    },
    "speaker": "Pallu",
-   "questions": [
-    "C6.S1"
-   ],
+   "questions": [],
    "establishes": "Blocked from Tonkin, the bishops made Siam a base and refuge, and Pallu argues that seminaries to train local people as catechists or priests are essential to spreading the faith.",
    "limit": "Pallu's reasoning for the mission's plan in the 1660s. It states aims; it does not show how many were trained."
   },
@@ -280,11 +334,10 @@
    },
    "speaker": "Lambert de la Motte, reporting the priest Hainques's letter",
    "questions": [
-    "C9.S1",
-    "C7.S2"
+    "C9.S1"
    ],
    "establishes": "Hainques entered in disguise, catechised, heard confessions and gave the Eucharist, sometimes by night, hid as a Christian officer's brother-in-law, and baptised forty-one people.",
-   "limit": "Second-hand missionary report meant to encourage supporters. It covers one priest's first weeks in one country."
+   "limit": "Second-hand missionary report meant to encourage supporters. It covers the start of one priest's mission in one country. Pallu breaks in with a comment of his own at lines 1445-1455."
   },
   {
    "id": "p4",

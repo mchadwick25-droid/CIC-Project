@@ -42,7 +42,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The covering letter is signed by Cardinal Marcantonio Amulio. The profession and oath speak in the first person as Abdisu, patriarch of the eastern Assyrians.",
+   "statement": "The covering letter is signed by Cardinal Marcantonio Amulio. The profession and oath speak in the first person as Abdisu, a former monk, primate or patriarch of the city of Mosul in eastern Assyria.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -101,7 +101,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Amulio says Abdisu, chosen by clergy and people, came to Rome the previous year for papal confirmation, and after examination was declared patriarch in consistory.",
+   "statement": "Amulio says Abdisu, chosen by clergy with the people's consent, came to Rome the previous year for papal confirmation. After his election was verified and months learning Roman rites, he was declared patriarch in consistory.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -112,6 +112,10 @@
     {
      "line": 115,
      "words": "frequenti Conffforic, Patriarcha"
+    },
+    {
+     "line": 112,
+     "words": "menfies abfolutam noftrorum rituum cogni"
     }
    ]
   },
@@ -241,12 +245,50 @@
      "words": "dicunt efifie vfquo ad ducentamilia"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Amulio says Abdisu had earlier differed from Roman rites in some points, though not serious ones. The profession follows months of instruction at Rome, so it is weak evidence for his church's usual teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "tionem,a quibus antea in nonnullis"
+    },
+    {
+     "line": 188,
+     "words": "C ONTESSVS futn puro corde"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The profession, the certification and Amulio's letter are all dated from Rome. The library's file header reports that another copy of the print is catalogued as printed at Riva.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "Ro mt die vii"
+    },
+    {
+     "line": 171,
+     "words": "Roma die xxviiiiJcugifii"
+    },
+    {
+     "line": 3,
+     "words": "is catalogued as printed at Riva"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "edition",
-   "looked_in": "a printer or place of printing: title page and end of the print, lines 11-30 and 225-296"
+   "looked_in": "a printer's name: title page and end of the print, lines 11-30 and 225-296"
   }
  ],
  "passages": [
@@ -256,7 +298,7 @@
    "ref": "Amulio's letter to the legates, first part",
    "lines": [
     98,
-    137
+    143
    ],
    "anchor": {
     "line": 107,
@@ -267,7 +309,7 @@
     "C6.S1",
     "C6.S2"
    ],
-   "establishes": "Abdisu was chosen by clergy and people, came to Rome for confirmation, was examined and declared patriarch, and asked for the council's decrees. Amulio vouches for his character.",
+   "establishes": "Abdisu was chosen by clergy with the people's consent and came to Rome for confirmation. He learned Roman rites, was declared patriarch, and asked for the council's decrees. Amulio vouches for his character.",
    "limit": "A sponsoring cardinal's commendation of one man. It reports the election from Rome's side and is not an account by his own church."
   },
   {
@@ -289,7 +331,7 @@
     "C7.S5",
     "C6.S4"
    ],
-   "establishes": "As Amulio reports it, Abdisu claimed all the biblical books, teaching from the apostles Thomas and Thaddaeus and their disciple Mari, and sacraments nearly as Rome's, with confession and prayer for the dead.",
+   "establishes": "Amulio reports Abdisu claiming all the biblical books, even those Jews or heretics reject; teaching from Thomas, Thaddaeus and their disciple Mari; and nearly Rome's sacraments, with private confession and prayer for the dead.",
    "limit": "Second-hand, through an interpreter and a cardinal arguing that these agreements refute heretics. It shows what was said at Rome, not how the churches in the East practised."
   },
   {

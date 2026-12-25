@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "ruinart-acta-martyrum-sincera-lat-grc-ratisbon1859/ruinart-acta-sincera-the-passio-of-irenaeus-of-sirmium-of-po",
+ "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+ "title": "Martyr accounts from the Danube: Irenaeus, Pollio, Serenus and Quirinus, with Prudentius's hymn (Ruinart)",
+ "row_ids": [
+  "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859--danube-martyr-acts"
+ ],
+ "work_lines": [
+  44271,
+  53439
+ ],
+ "in_brief": "Four Latin martyr accounts, each with Ruinart's introduction: a bishop and a gardener at Sirmium, a reader at Cibalae, and a bishop of Siscia, with Prudentius's hymn on him. They give trial dialogues and stories of death. Dates and details rest partly on Ruinart's judgement.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The four accounts set question-and-answer hearings before officials inside a Christian narrator's telling. Prudentius adds a verse hymn on Quirinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44313,
+     "words": "Comprehensus itaque oblatus est Probo Praesidi Pannoniae"
+    },
+    {
+     "line": 52728,
+     "words": "Apud Sirmiensium civitatem"
+    },
+    {
+     "line": 53313,
+     "words": "AURELII PRUDENTII HYMNUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The hymn is Prudentius's. Ruinart takes Pollio's account to be official court acts with a short preface added by some collector.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 53313,
+     "words": "AURELII PRUDENTII HYMNUS"
+    },
+    {
+     "line": 44471,
+     "words": "praesidialia, cum brevi Praefatione ab aliquo Collectore adjuncta"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The narrators side wholly with the martyrs: Pollio's arresters are called servants of cruelty, and the woman whose complaint leads to Serenus's arrest is judged immoral.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44509,
+     "words": "a ministris crudelitatis ipsius offerretur examini"
+    },
+    {
+     "line": 52750,
+     "words": "ut vindicaret injuriam, non matronae, sed inhonestae feminae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Pollio's account ends by speaking of a community that celebrates his suffering with joy on the day and asks to share in the martyrs' merits, which suggests reading at a commemoration.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44574,
+     "words": "quam hodie cum gaudio celebrantes"
+    },
+    {
+     "line": 44575,
+     "words": "deprecamur divinam potentiam, ut nos eorum meritis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Irenaeus, Pollio and Quirinus are set in the persecution under Diocletian and Maximian. Serenus is set in a time of persecution under the emperor Maximian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44304,
+     "words": "Cum esset persecutio sub Diocletiano et Maximiano Imperatoribus"
+    },
+    {
+     "line": 44493,
+     "words": "Diocletianus et Maximianus regnantes decreverunt"
+    },
+    {
+     "line": 53120,
+     "words": "Perimentibus itaque eos Maximiani Imperatoris legibus"
+    },
+    {
+     "line": 52732,
+     "words": "Qui tempore persecutionis"
+    },
+    {
+     "line": 52745,
+     "words": "qui erat domesticus Maximiani Imperatoris"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Ruinart judges that Irenaeus and Pollio died in 304 and Serenus about 307. He notes that the year of Irenaeus's death is nowhere stated.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44296,
+     "words": "Annus autem ejus martyrii nusquam exprimitur"
+    },
+    {
+     "line": 44476,
+     "words": "Ejus mortem ad annum Christi CCCIV"
+    },
+    {
+     "line": 52713,
+     "words": "ad annum circiter CCCVIL"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "For Quirinus's death Ruinart reports 310 from Eusebius's Chronicle and 308 from Baronius, and himself prefers 309.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53088,
+     "words": "Cujus mortem Eusebius in Chronico ad annum 310"
+    },
+    {
+     "line": 53089,
+     "words": "Baronius ad annum 308. quam tamen melius anno CCCIX"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Pollio's narrator calls Valentinian a most Christian emperor born at Cibalae, so this framing was written no earlier than that emperor's reign.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44505,
+     "words": "de qua Valentinianus Christianissimus Imperator oriundus esse cognoscitur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Ruinart prints Irenaeus from six manuscripts, Pollio from the Bollandists, Serenus from one abbot's manuscript, and Quirinus from the editions of Mombritius and Surius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44281,
+     "words": "quam nos ex sex aliis codd. mss. descriptam exhibemus"
+    },
+    {
+     "line": 44472,
+     "words": "Bollandiani, ex quo loco eam"
+    },
+    {
+     "line": 52682,
+     "words": "ex cod. ms. illustrissimi Abbatis de Noailles"
+    },
+    {
+     "line": 53113,
+     "words": "Ex Mombritio et Surio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The accounts and hymn are printed here in Latin. Ruinart says Greek acts of Irenaeus are also published by the Bollandists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44284,
+     "words": "Acta vero Graeca"
+    },
+    {
+     "line": 44304,
+     "words": "Cum esset persecutio sub Diocletiano"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Ruinart's collection in the Ratisbon printing of 1859, after the Verona edition. The held file is an uncorrected scan with damaged readings and footnotes mixed in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "sumtibus G. Josephi Manz"
+    },
+    {
+     "line": 8,
+     "words": "the Latin is good to fair, with marginal notes run into the text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Pollio's preface links the deaths: the governor Probus had Montanus, a presbyter of Singidunum, and Irenaeus of Sirmium killed, then went to Cibalae.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44497,
+     "words": "presbyterum ecclesiae Singidunensis"
+    },
+    {
+     "line": 44502,
+     "words": "vicinas peragrandas esse credidit civitates"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Ruinart says the Quirinus account and Prudentius disagree on the judge, the account naming Maximus and the hymn Galerius. He thinks one man could bear both names.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53069,
+     "words": "quod Quirinum sub Maximo Praeside statuant"
+    },
+    {
+     "line": 53076,
+     "words": "cum revera is Praeses et Galerius Maximus potuerit appellari"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Irenaeus's account first shows children and relatives pleading with him, then has him answer that he has no wife, children or parents, citing Jesus's words on loving family more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44333,
+     "words": "hine pueri pedes ejus amplectentes"
+    },
+    {
+     "line": 44357,
+     "words": "Irenanus respondit: Non habeo. Probus dixit: Filios habes"
+    },
+    {
+     "line": 44361,
+     "words": "Qui diligit patrem, aut matrem, aut uxorem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The four accounts do not stand together in the book: acts of martyrs from elsewhere lie between them, so this work's line range holds much other matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44585,
+     "words": "IN ACTA SANCTI EUPLI MARTYRIS"
+    },
+    {
+     "line": 52819,
+     "words": "IN ACTA SS. PHILEAE ET PHILOROMI"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "names of the writers of the four prose accounts: Ruinart's introductions and the openings and endings, lines 44271-44582, 52674-52816 and 53062-53310"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the Irenaeus and Serenus accounts were written down: lines 44271-44460 and 52674-52816"
+  },
+  {
+   "field": "language",
+   "looked_in": "the original language of each account: Ruinart's four introductions, lines 44271-44300, 44462-44485, 52674-52720 and 53062-53100"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the accounts were composed: the four introductions and accounts, lines 44271-44582, 52674-52816 and 53062-53310"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Irenaeus's family begs him to sacrifice",
+   "ref": "Passio of Irenaeus, II-IV",
+   "lines": [
+    44313,
+    44369
+   ],
+   "anchor": {
+    "line": 44332,
+    "words": "Advenientes vero parentes ejus"
+   },
+   "speaker": "A narrator, quoting Irenaeus, Probus and the pleading household",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "Under torture and pleading from children, family, household and neighbours, Irenaeus refuses to sacrifice, and puts Christ above family ties.",
+   "limit": "One martyr account's portrait of an exemplary bishop. His denial that he has a family sits uneasily with the pleading scene; footnotes record variant readings."
+  },
+  {
+   "id": "p2",
+   "label": "Irenaeus's last prayer and death at the bridge",
+   "ref": "Passio of Irenaeus, IV-V",
+   "lines": [
+    44369,
+    44446
+   ],
+   "anchor": {
+    "line": 44435,
+    "words": "venisset ad pontem"
+   },
+   "speaker": "A narrator, with Irenaeus's answers and prayer",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Sentenced to drowning, he asks for the sword too, and Probus orders it. He prays for the Sirmium church to be kept in faith, and his body goes into the Save.",
+   "limit": "A commemorative telling of one death. The scan damages a few words, including the number in the closing date.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "A chief reader sums up what Christians are taught",
+   "ref": "Passio of Pollio, II",
+   "lines": [
+    44513,
+    44556
+   ],
+   "anchor": {
+    "line": 44526,
+    "words": "Quae unum Drum in caelis indicant intonantem"
+   },
+   "speaker": "Pollio, chief of the readers, answering the governor Probus",
+   "questions": [
+    "C5.S6",
+    "C6.S1",
+    "C8.S3",
+    "C9.S4"
+   ],
+   "establishes": "Readers read God's word to the people. Its commands include one God, chastity, kind rule of slaves, obedience to just orders, mercy to the poor and forgiving enemies.",
+   "limit": "A speech put in a trial record, showing how this account presents Christian teaching. It asks masters for kindness; these lines do not call for freeing slaves."
+  },
+  {
+   "id": "p4",
+   "label": "Pollio is burned and remembered",
+   "ref": "Passio of Pollio, III",
+   "lines": [
+    44557,
+    44578
+   ],
+   "anchor": {
+    "line": 44565,
+    "words": "Me autem Episcoporum"
+   },
+   "speaker": "Pollio and Probus, then the narrator",
+   "questions": [
+    "C9.S1",
+    "C13.S5"
+   ],
+   "establishes": "Pollio says he must follow the bishops, presbyters and fathers who taught him. He is burned outside Cibalae; the narrator celebrates the day and asks a share in the martyrs' merits.",
+   "limit": "One community's memory of its reader. Ruinart notes that the day given here differs by one from the martyr calendars.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "A gardener betrayed by an offended woman",
+   "ref": "Passio of Serenus, I-III",
+   "lines": [
+    52728,
+    52815
+   ],
+   "anchor": {
+    "line": 52743,
+    "words": "At illa cum confusione egressa coepit intra se fremere"
+   },
+   "speaker": "A narrator, quoting Serenus, the woman, her husband and the governor",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Serenus hides for some months, returns to his garden, and rebukes a woman. Her husband complains; from Serenus's explanation the governor suspects he is Christian. He confesses and is beheaded.",
+   "limit": "A single story from one manuscript Ruinart prefers to a shorter form. The woman's motives are the narrator's claim."
+  },
+  {
+   "id": "p6",
+   "label": "Quirinus flees, is caught and refuses",
+   "ref": "Passio of Quirinus, I-II",
+   "lines": [
+    53116,
+    53197
+   ],
+   "anchor": {
+    "line": 53138,
+    "words": "Praeside interrogaretur, quo fugeret"
+   },
+   "speaker": "A narrator, quoting Quirinus and the governor Maximus",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Churches are closed and clergy ordered to sacrifice. Quirinus defends his flight by Christ's command, refuses incense and a priesthood of Jupiter, is beaten and imprisoned.",
+   "limit": "An account of one bishop's hearing, told in his favour; the long answers are shaped as confession of faith. The scan is rough."
+  },
+  {
+   "id": "p7",
+   "label": "Chains fall, and Quirinus is drowned",
+   "ref": "Passio of Quirinus, III-V",
+   "lines": [
+    53199,
+    53310
+   ],
+   "anchor": {
+    "line": 53217,
+    "words": "Christianae mulieres, cibum, potumque obtulerunt ei"
+   },
+   "speaker": "A narrator, quoting Quirinus and the governor Amantius",
+   "questions": [
+    "C13.S3",
+    "C13.S5",
+    "C9.S1"
+   ],
+   "establishes": "A light in prison wins the keeper; women bring food and chains fall; thrown in with a millstone, Quirinus floats, speaks and prays to sink. A basilica later holds his body.",
+   "limit": "Wonders as this account tells them. It shows how he was remembered and honoured at a place of prayer, not what an independent witness saw.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p8",
+   "label": "Prudentius sings of the floating bishop",
+   "ref": "Prudentius, Hymn 7 on Quirinus",
+   "lines": [
+    53313,
+    53437
+   ],
+   "anchor": {
+    "line": 53368,
+    "words": "Sed Quirinus, ut eminens"
+   },
+   "speaker": "Prudentius as poet, with Quirinus's prayer in the poem",
+   "questions": [
+    "C13.S3",
+    "C9.S2"
+   ],
+   "establishes": "The stone will not sink him; he steadies his frightened flock from the river, then asks Christ to let him die, and sinks.",
+   "limit": "A poet's retelling. It names a different ruler from the prose account, and the last stanzas are printed in two columns the scan interleaves.",
+   "read_with": "p7"
+  }
+ ]
+}

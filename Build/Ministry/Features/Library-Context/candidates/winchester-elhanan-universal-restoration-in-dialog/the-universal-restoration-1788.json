@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "winchester-elhanan-universal-restoration-in-dialog/the-universal-restoration-1788",
+ "file": "winchester-elhanan_universal-restoration-in-dialogues_1788.txt",
+ "title": "The Universal Restoration, in dialogues (Elhanan Winchester, 1788)",
+ "row_ids": [
+  "winchester-elhanan_universal-restoration-in-dialogues_1788--the-universal-restoration-1788",
+  "winchester-elhanan_universal-restoration-in-dialogues_1788--the-universal-restoration-1788-2"
+ ],
+ "work_lines": [
+  12,
+  12164
+ ],
+ "in_brief": "Elhanan Winchester's London book of 1788 defends the final restoration of all, after proportionate future punishment for those who do not repent. In four dialogues a Friend raises objections, such as encouragement to sin, and a Minister answers. The scan text is uneven, so wording needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Elhanan Winchester. The scan of the page is badly damaged, but the name can be read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "— ELHANAN T WINCHESTER."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The address to the reader, before the dialogues, is dated June 4, 1788.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "June 4, 1788,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The title page gives London, printed for the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "LONDON: PRINTED FOR THE AUTHOR"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The author writes to a general reader. One stated aim is to undeceive English readers who take words like 'everlasting' to mean strictly endless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "To undeceive, and do juſtice to the Engliſh Reader,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says the dialogues are the result of real conversations with varied people, both in his native country and in the one where he writes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "They are the refult of real"
+    },
+    {
+     "line": 294,
+     "words": "both in my native country"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Minister, speaking for the author, says he has acted only defensively. Had the doctrine not been called a destructive heresy, he would rarely if ever have preached it publicly, far less written on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11701,
+     "words": "I have always acted merely on the defenſive"
+    },
+    {
+     "line": 11702,
+     "words": "ms Lnever ſhould, that I know of, have preached it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The book defends universal restoration in four dialogues. A Friend raises objections, among them that the doctrine encourages the wicked to go on sinning, and a Minister answers them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "lowing Dialogues; which, in the fear of God"
+    },
+    {
+     "line": 378,
+     "words": "In the forth Diulogne, J have particularly"
+    },
+    {
+     "line": 7048,
+     "words": "it is a dectrine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author argues for final restoration while keeping future punishment: those who do not repent and believe now will receive proportionate punishments hereafter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 405,
+     "words": "Future and A"
+    },
+    {
+     "line": 406,
+     "words": "roportionatepuniſhments there will be"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He says his doctrine requires a change of heart, and that without a second, spiritual birth no one can have a happy place in God's kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "in ſuch a way, asto imply and require a change of heart;"
+    },
+    {
+     "line": 307,
+     "words": "without a ſecond and ſpiritual birth"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He says he once preached a partial salvation, and now declares it universal at the cost of reputation and worldly interest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 531,
+     "words": "of it. I have therefore --- at the expence of cbaracter and"
+    },
+    {
+     "line": 558,
+     "words": "While 1 faw the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in English. It argues that the Hebrew and Greek words translated 'everlasting' mean a hidden period or periods, not endless duration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "do juſtice to the Engliſh Reader"
+    },
+    {
+     "line": 1649,
+     "words": "rendered by the Engliſh word egerlafling"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Minister says he is far from the first: scores have written on it, hundreds preached it and thousands believed it since the Reformation began. These are his figures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11983,
+     "words": "Lam far from being the firſt, dy many ſcores,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Minister claims that the apostles declared this doctrine, that it was probably generally acknowledged in the first ages, and that some church fathers witnessed to it. This is an advocate's claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11967,
+     "words": "whom this truth of the general Reſtoration was well"
+    },
+    {
+     "line": 11971,
+     "words": "rally acknowledged in the firſt ages"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is a London printing of 1788, taken from uncorrected scan text of a microfilm. Some pages are heavily garbled and others clean, so check wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1788"
+    },
+    {
+     "line": 7,
+     "words": "uneven OCR, long s kept, some pages heavily garbled"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Many sharp statements for endless punishment or annihilation come from the Friend, who raises them to be answered. Check who is speaking before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7043,
+     "words": "The objection that is molt generally made"
+    },
+    {
+     "line": 11370,
+     "words": "Zut, what will you ſay to the doctrine of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He says the sufferings of sinners hereafter have a use, but do not atone for sins as Christ's sufferings do. The scan is damaged here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 601,
+     "words": "no room for any to think, that the ſufferings ſinners"
+    },
+    {
+     "line": 603,
+     "words": "as the ſufferings of Chriſt do"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's address to the reader",
+   "ref": "To the Reader",
+   "lines": [
+    259,
+    742
+   ],
+   "anchor": {
+    "line": 405,
+    "words": "Future and A"
+   },
+   "speaker": "Winchester, in his own voice",
+   "questions": [
+    "C3.S2",
+    "C3.S3"
+   ],
+   "establishes": "His aims and position: restoration after proportionate future punishment, a required change of heart, and a hope that no fallen intelligent creature of God will be left without remedy.",
+   "limit": "One advocate's statement of his own case. The scan is damaged in many places."
+  },
+  {
+   "id": "p2",
+   "label": "Does 'everlasting' mean without end?",
+   "ref": "Dialogue I",
+   "lines": [
+    835,
+    1303
+   ],
+   "anchor": {
+    "line": 1139,
+    "words": "Another paſſage, where the word ever"
+   },
+   "speaker": "The Friend objects; the Minister answers",
+   "questions": [
+    "C3.S2"
+   ],
+   "establishes": "The objection from 'eternal' and 'everlasting' texts, and the answer that Scripture uses these words for things that ended, such as the Aaronic priesthood and Jonah's time in the fish.",
+   "limit": "Winchester's reading of the words, as the Minister gives it. The opening objection quotes the texts for endless punishment. Much of the scan is badly garbled here."
+  },
+  {
+   "id": "p3",
+   "label": "'For ever and ever', and whether Christ misled his hearers",
+   "ref": "Dialogue I",
+   "lines": [
+    1304,
+    1697
+   ],
+   "anchor": {
+    "line": 1649,
+    "words": "rendered by the Engliſh word egerlafling"
+   },
+   "speaker": "The Friend objects; the Minister answers",
+   "questions": [
+    "C3.S2"
+   ],
+   "establishes": "The Minister answers Revelation's 'for ever and ever' and the charge that Christ's words would then deceive. He argues that the words mean ages or hidden periods, as with Aaron's 'everlasting' priesthood.",
+   "limit": "His own argument from the Hebrew and Greek words. Scan damage is heavy in places."
+  },
+  {
+   "id": "p8",
+   "label": "One word for both eternal life and eternal punishment",
+   "ref": "Dialogue I",
+   "lines": [
+    1700,
+    1886
+   ],
+   "anchor": {
+    "line": 1708,
+    "words": "ance of both, by the ſame word, aionian"
+   },
+   "speaker": "The Friend objects; the Minister answers",
+   "questions": [
+    "C3.S2"
+   ],
+   "establishes": "On Matthew 25:46 the Minister argues that one word can describe things of unequal length. Habakkuk 3:6 uses the same word of the hills and of God's ways.",
+   "limit": "Winchester's argument from selected texts. Hebrew and Greek words are garbled in the scan.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p4",
+   "label": "Does the doctrine encourage sin?",
+   "ref": "Dialogue IV",
+   "lines": [
+    7028,
+    7293
+   ],
+   "anchor": {
+    "line": 7043,
+    "words": "The objection that is molt generally made"
+   },
+   "speaker": "The Friend objects; the Minister answers",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "The charge that the doctrine encourages the wicked and takes restraint off sin, and the start of the reply: God's creating and loving all does not lead people into sin.",
+   "limit": "Only the opening of a long answer. The objection is the Friend's wording, and parts of the scan are damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Are the wicked annihilated or restored?",
+   "ref": "Dialogue IV",
+   "lines": [
+    11370,
+    11663
+   ],
+   "anchor": {
+    "line": 11408,
+    "words": "There are but three poſſible things that"
+   },
+   "speaker": "The Friend raises annihilation; the Minister answers",
+   "questions": [
+    "C3.S4",
+    "C3.S2"
+   ],
+   "establishes": "The Minister sets out three outcomes of the second death, rejects annihilation, and argues from God's promise to restore Sodom and her daughters.",
+   "limit": "Winchester's case against annihilation, resting on his reading of Ezekiel 16 and Revelation."
+  },
+  {
+   "id": "p6",
+   "label": "Why he does not preach it more",
+   "ref": "Dialogue IV",
+   "lines": [
+    11663,
+    11906
+   ],
+   "anchor": {
+    "line": 11701,
+    "words": "I have always acted merely on the defenſive"
+   },
+   "speaker": "The Friend asks; the Minister answers",
+   "questions": [],
+   "establishes": "His stated reasons for speaking of restoration cautiously in public: other subjects matter more now, and it needs full discussion.",
+   "limit": "His account of his own practice."
+  },
+  {
+   "id": "p7",
+   "label": "Is it a new idea?",
+   "ref": "Dialogue IV",
+   "lines": [
+    11907,
+    12164
+   ],
+   "anchor": {
+    "line": 11983,
+    "words": "Lam far from being the firſt, dy many ſcores,"
+   },
+   "speaker": "The Friend reports the objection; the Minister answers; then the author to the reader",
+   "questions": [],
+   "establishes": "His answer to the charge of novelty: gradual revelation, claimed early witnesses and many believers since the Reformation, followed by his closing appeal.",
+   "limit": "An advocate's historical claims and figures. They show what he believed about earlier support, and do not prove it."
+  }
+ ]
+}

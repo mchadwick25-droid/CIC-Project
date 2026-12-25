@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "mgh-aa-3-victor-vitensis-corippus-halm1879/corippus-iohannis-seu-de-bellis-libycis-latin-epic",
+ "file": "mgh-aa-3_victor-vitensis-corippus-halm1879.txt",
+ "title": "Corippus, the Iohannis: a Latin epic on John's war in Africa",
+ "row_ids": [
+  "mgh-aa-3_victor-vitensis-corippus-halm1879--corippus-iohannis"
+ ],
+ "work_lines": [
+  14521,
+  23525
+ ],
+ "in_brief": "A Latin verse epic praising John, Justinian's commander, for his war against Moorish peoples in Africa. It speaks from the imperial and Christian side, with open contempt for the enemy. Its speeches and prayers are the poet's own composition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Corippus, an African grammarian. The editor, Partsch, finds very little known about his life; he takes him to be African.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10557,
+     "words": "AFRICANI GRAMMATICI"
+    },
+    {
+     "line": 13061,
+     "words": "Flavii Creseonii Corippi r de vita paucissima"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A note in one manuscript makes the poet a bishop Cresconius who gathered church canons. Partsch says scholars have rightly refused to believe it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 13097,
+     "words": "notulae codiois Vallicellani"
+    },
+    {
+     "line": 13098,
+     "words": "iure suo viri docti fidem denegarunt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1879 editor holds that the poem was written very soon after the Moorish war ended, in 549 or 550.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13109,
+     "words": "perbrevi tempore post bellum Mauricum finitum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The poet says that in time of peace he sings a festive song, having chosen to write of John, great in war, for later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14535,
+     "words": "tempore pacifico carmina festa canam"
+    },
+    {
+     "line": 14536,
+     "words": "scribere me libuit magnum per bella Iohannem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This is a Latin verse epic praising a living commander. The editor reports two titles in lost manuscripts, On the Libyan Wars and Iohannis, both thought the poet's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13290,
+     "words": "Casinensis 'de bellis Libycis' iuscriptus fuit"
+    },
+    {
+     "line": 14551,
+     "words": "meque Iohannis opus docuit descrihere pugnas"
+    },
+    {
+     "line": 13110,
+     "words": "viros eos, qui Africae tunc praeerant"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface addresses leading men, hopes Carthage rejoices in its victories, and asks their favour before the poet recites the first book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14533,
+     "words": "Victoris . proceres . praesumpsi dicere lauros"
+    },
+    {
+     "line": 14596,
+     "words": "gaudeat in mnltis sic si Carthago triumphis"
+    },
+    {
+     "line": 14602,
+     "words": "ut primi recitem mea dicta libelli"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The poet sets his work against Homer and Virgil. He claims John surpasses Aeneas in virtue, while admitting his own verse is unworthy of Virgil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14554,
+     "words": "Aeneam superat melior virtute lohannes"
+    },
+    {
+     "line": 14556,
+     "words": "sed non Vergilio carmina digna cano"
+    },
+    {
+     "line": 14548,
+     "words": "Smyrnaeus vates fortem descripsit Achillem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The poem tells the war from the imperial side in Christian terms: its Justinian sends John to crush the rebels and leaves the rest to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14861,
+     "words": "Laguantanque acies armis prosteme rebelles"
+    },
+    {
+     "line": 14870,
+     "words": "cetera Christus agat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The poem treats the Moors with open contempt. It calls captive mothers impious at heart and compares a dark mother and her children to crows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19849,
+     "words": "impia corda gerunt"
+    },
+    {
+     "line": 19855,
+     "words": "concolor illa sedet cum nigris"
+    },
+    {
+     "line": 19856,
+     "words": "corvorum veluti videas nigrescere pullos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Speeches, prayers and visions come to us as verse composed for an epic of praise. They are not records of what was said.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14557,
+     "words": "maxima ductoris . quod sum temerarius . acta"
+    },
+    {
+     "line": 14565,
+     "words": "incalui gestis frigidus ingenio"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The poem is in Latin verse. The poet calls his Muse rustic and allows that some line may be broken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14584,
+     "words": "forsitan et fracto ponetur syllaba versu"
+    },
+    {
+     "line": 14586,
+     "words": "Musa est rnstica namque mea"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Partsch says only one manuscript of the poem, the Trivultianus of the 14th century, has reached us, carelessly copied, lacking the end of the last book and with other losses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13285,
+     "words": "uuus liber Trivultianus ad nos"
+    },
+    {
+     "line": 13353,
+     "words": "libri octavi finis defuit"
+    },
+    {
+     "line": 13359,
+     "words": "librario parum perito parumque diligenti"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The text is Partsch's 1879 Monumenta edition, the second part of volume III, after Victor of Vita in our file. Our copy is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10566,
+     "words": "IOSEPHVS PARTSCH"
+    },
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 10540,
+     "words": "TOMI III PARS POSTERIOR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Older editions counted seven books. Partsch, following Loewe, holds that the manuscript had run the fourth and fifth together, so there were eight.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 13296,
+     "words": "Mazzucchellius septem Iohaunidos libros discrevit"
+    },
+    {
+     "line": 13299,
+     "words": "sed quartum et quintum librarii neglegentia"
+    },
+    {
+     "line": 13297,
+     "words": "octo libros Budensem continuisse Cuspiniani testimonio constet"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Partsch finds Corippus and Procopius often agree on the war, but sometimes trusts Procopius more. He suspects Corippus gave the prefect Athanasius more than his due for the tyrant Guntarith's killing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11627,
+     "words": "Minor fides Corippo babenda"
+    },
+    {
+     "line": 11630,
+     "words": "sat bene utriusque scriptoris narrationes inter se conspirant"
+    },
+    {
+     "line": 11785,
+     "words": "laudes iusto maiores"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The same poet later praised the emperor Justin II in another poem, printed after this one. Partsch puts the release of its first three books between late 566 and 567.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13116,
+     "words": "panegyrico in laudem Iustini minoris"
+    },
+    {
+     "line": 13235,
+     "words": "Constat igitur vix ante anni 566 finem"
+    },
+    {
+     "line": 13236,
+     "words": "Nec vero post annum 567 factum id esse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the poem was composed: preface, lines 14531-14605, and Partsch's account of the poet, lines 13061-13225"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justinian charges John to deliver Africa",
+   "ref": "Book I",
+   "lines": [
+    14826,
+    14878
+   ],
+   "anchor": {
+    "line": 14870,
+    "words": "cetera Christus agat"
+   },
+   "speaker": "The emperor Justinian, as the poet gives his words",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The emperor presents the campaign as pity for suffering Africans, to spare the submissive and subdue the proud, and leaves the outcome to Christ, \"our lord and God\".",
+   "limit": "A praise poet's picture of imperial purpose, in a speech he composed. It shows how the war was praised, not what was decided."
+  },
+  {
+   "id": "p2",
+   "label": "A dark apparition, a storm and John's prayer at sea",
+   "ref": "Book I",
+   "lines": [
+    15005,
+    15162
+   ],
+   "anchor": {
+    "line": 15091,
+    "words": "omnipotens verbi genitor rerumque creator"
+   },
+   "speaker": "The narrator, a dark figure, a heavenly elder, and John in prayer",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "A dark figure with a Moorish face, whom John perceives as a fallen angel, bars his way; a heavenly elder holds him back from it; after John prays to the Creator the storm is stilled.",
+   "limit": "Epic scene-making. It shows how the poet imagines evil and answered prayer, not an observed event; giving the evil spirit a Moorish face belongs to his contempt for the enemy. The scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Plague, unmourned dead and a quarrelling Africa",
+   "ref": "Book III",
+   "lines": [
+    17180,
+    17258
+   ],
+   "anchor": {
+    "line": 17186,
+    "words": "tuin varias pestes una consurgere terra"
+   },
+   "speaker": "The tribune Caecilides, in a long speech telling John what had happened",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "Plague empties towns, the dead get no rites or tears, survivors chase inheritances and marriages, and God is said to add further scourges for this.",
+   "limit": "A speech inside an epic. The divine cause is the speaker's explanation. The plague is said to have spared the hostile peoples."
+  },
+  {
+   "id": "p4",
+   "label": "John prays for Africa and its captives",
+   "ref": "Book IV",
+   "lines": [
+    17932,
+    17958
+   ],
+   "anchor": {
+    "line": 17947,
+    "words": "lacrimas nullus per templa sacerdos"
+   },
+   "speaker": "John, in prayer to Christ",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Weeping and kneeling, John asks Christ to free captive Africans and crush the Moors; fields lie untilled and no priest can plead for the people, all being bound.",
+   "limit": "A commander's prayer as a poet composed it. It is a prayer for victory over enemies, and the picture of ruin is heightened."
+  },
+  {
+   "id": "p5",
+   "label": "Victory in Carthage, captives and a thank offering",
+   "ref": "Book VI",
+   "lines": [
+    19806,
+    19880
+   ],
+   "anchor": {
+    "line": 19876,
+    "words": "obtulit et munus, summus quod morc sacerdos"
+   },
+   "speaker": "The narrator",
+   "questions": [],
+   "establishes": "Carthage welcomes John with laurels; crowds stare at captive Moorish women on camels; John prays and gives an offering, which the chief priest lays on the altar.",
+   "limit": "A victory scene from the victors' side, with contempt for the captives. The church rite is told briefly, in epic style."
+  },
+  {
+   "id": "p6",
+   "label": "A priest protects a town with no walls",
+   "ref": "Book VII",
+   "lines": [
+    22167,
+    22213
+   ],
+   "anchor": {
+    "line": 22185,
+    "words": "mansuescit gentes verbi virtute sacerdos"
+   },
+   "speaker": "The tribune Caecilides, reporting to John",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Caecilides says he saw marvels: an unwalled town kept by God, its priest taming fierce peoples by his word and ready to pray for John's army.",
+   "limit": "One soldier's report inside an epic, with stock images of lions and wolves. It shows the poet's ideal of a holy priest, not a documented event."
+  },
+  {
+   "id": "p7",
+   "label": "Moorish night sacrifices as the poet tells them",
+   "ref": "Book VIII",
+   "lines": [
+    22812,
+    22857
+   ],
+   "anchor": {
+    "line": 22846,
+    "words": "liumani generis mactatur victima pesti"
+   },
+   "speaker": "The narrator, hostile to the Moors",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "In the enemy camp the poet names Gurzil, Ammon, Sinifere and Mastiman as gods, says human victims are offered to Mastiman, and says no priest got an answer.",
+   "limit": "An enemy's account meant to condemn, set just before the Christian rite. Partsch says it is not well known whether all Moors or only some worshipped the gods other than Ammon."
+  },
+  {
+   "id": "p8",
+   "label": "A Christian rite in the camp before battle",
+   "ref": "Book VIII",
+   "lines": [
+    22859,
+    22944
+   ],
+   "anchor": {
+    "line": 22870,
+    "words": "hic magnum statuit velans altare sacerdos"
+   },
+   "speaker": "The narrator, with John's prayer",
+   "questions": [
+    "C7.S4",
+    "C9.S4",
+    "C7.S3"
+   ],
+   "establishes": "A priest sets up a veiled altar amid the camp; ministers sing; people weep, beat their breasts and ask Christ's forgiveness; the chief priest makes an offering, said to cleanse all the Latin people.",
+   "limit": "A poet's account of one army's rite on campaign, asking victory. Calling the priest's offering a eucharist would be our inference."
+  }
+ ]
+}

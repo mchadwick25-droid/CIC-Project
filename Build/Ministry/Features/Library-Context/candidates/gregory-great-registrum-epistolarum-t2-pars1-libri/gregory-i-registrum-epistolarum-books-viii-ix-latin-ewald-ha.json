@@ -10,12 +10,12 @@
   158,
   16295
  ],
- "in_brief": "Latin official letters of Gregory, bishop of Rome, from 597 to 599 by the editors' dating. They deal with church property, discipline, worship, mission, Jews and pagans. The text is a rough scan with footnotes mixed in and seems to lack pages; check quotations against the page image.",
+ "in_brief": "Latin official letters of Gregory, bishop of Rome, from 597 to 599 by the editors' dating, with one letter to him from King Reccared that some scholars called false. They deal with church property, burial fees, seized synagogues, idol worship, images and bishops' conduct. The text is a rough scan with footnotes mixed in and seems to lack pages; check quotations against the page image.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The collection calls itself letters from the register of Gregory, and each letter is headed in his name.",
+   "statement": "The opening heading calls these letters from the register of lord Gregory, and the letters run under his name. One printed among them is instead written to him, by King Reccared of the Goths.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 178,
      "words": "GREG0RIU8 PETRO EPI800PO 00R8ICAE"
+    },
+    {
+     "line": 15299,
+     "words": "AD BEATUM GREGORtUM"
     }
    ]
   },
@@ -45,8 +49,8 @@
      "words": "LIBRI VIII— IX."
     },
     {
-     "line": 13475,
-     "words": "Gregorius I. papa cUro, oriiini et pteiti"
+     "line": 13484,
+     "words": "vobis ordinavimus sacerdotem"
     }
    ]
   },
@@ -86,25 +90,25 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Each letter answers its own business, for example church property, a burial charge, seized synagogues, mission news, images broken in Marseilles, or bishops' conduct in Gaul.",
+   "statement": "Each letter answers its own business, for example converting idol worshippers in Corsica, a burial charge, seized synagogues, images broken in Marseilles, or bishops' conduct in Gaul.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 182,
+     "words": "ad cultum idolorum"
+    },
     {
      "line": 2252,
      "words": "Questa nobia est Nereida"
     },
     {
-     "line": 3937,
-     "words": "synagogas Panormiianas occaparet"
+     "line": 3948,
+     "words": "questi fuerunt synagogas"
     },
     {
      "line": 13415,
      "words": "quosdam iraaginum"
-    },
-    {
-     "line": 1746,
-     "words": "plus quam dcccm"
     },
     {
      "line": 14209,
@@ -115,7 +119,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The modern editors date the letters here from September 597 to August 599, in the first and second indictions.",
+   "statement": "The editors of 1893 date the letters here from September 597 to August 599, under month headings for the first and second indictions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -136,17 +140,21 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Gregory writes as bishop of Rome, giving orders, rulings and advice from that office. The replies and the other parties' accounts are mostly absent.",
+   "statement": "Gregory writes as bishop of Rome, giving orders, rulings and advice from that office. Other parties are mostly heard only through him; Reccared's letter is an exception.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 3469,
-     "words": "sanctae Romanse ecclesiae"
-    },
-    {
      "line": 3474,
      "words": "Cui ego^ respondi"
+    },
+    {
+     "line": 14075,
+     "words": "apostolicae sedis anctoritate sancita sunt"
+    },
+    {
+     "line": 15299,
+     "words": "AD BEATUM GREGORtUM"
     }
    ]
   },
@@ -230,8 +238,8 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1742,
-     "words": "INDICTIO I. lUL. (vm, a9.), 31"
+     "line": 1744,
+     "words": "tantie miraculis vel ipse vel hi"
     },
     {
      "line": 10070,
@@ -242,7 +250,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editors report that the letter to Secundinus survives in a genuine form and an enlarged one, whose additions include passages on fallen clergy and on images.",
+   "statement": "The editors say the letter to Secundinus survives in a genuine form and an enlarged one. They treat the passages on the lapsed and on images as additions, and print them beneath the letter.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -278,17 +286,62 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "Toward Jews he works within a legal frame: he orders payment and restitution for seized synagogues, but also moves Christian slaves out of Jewish ownership.",
+   "statement": "Gregory says Jews may do in synagogues only what law allows, but must suffer no injustice. He orders payment for synagogues seized at Palermo, yet bars Jewish traders from keeping Christian slaves.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3937,
-     "words": "synagogas Panormiianas occaparet"
+     "line": 3960,
+     "words": "dare pretium debeat"
     },
     {
-     "line": 6848,
-     "words": "ludaei de Galliarum finibua"
+     "line": 3964,
+     "words": "quam lege decretum est"
+    },
+    {
+     "line": 6858,
+     "words": "transacto hoc dierum numero nullum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Reccared's letter to Gregory is disputed. The editor reports that Gams called it false and Mommsen agreed, thinking it made up from Gregory's next letter; he himself thinks it badly preserved and corrupt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15336,
+     "words": "contendil hanc epittiilam falaam esse"
+    },
+    {
+     "line": 15337,
+     "words": "credo et hanc ep. male"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The edition's preface says the Lateran register was excerpted under Pope Hadrian (772-795). That collection, with 686 letters, and two smaller ones carry the letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "primi Hadriani papae temporibus",
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt"
+    },
+    {
+     "line": 268,
+     "words": "686  epistulas  exhibent",
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt"
+    },
+    {
+     "line": 748,
+     "words": "Tertia classis codicum Gregorianorum",
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt"
     }
    ]
   }
@@ -357,7 +410,7 @@
     "C7.S4"
    ],
    "establishes": "He praises zeal against adoring anything made by hand but says the images should not have been broken: pictures let the unlettered read on walls.",
-   "limit": "One bishop's ruling to another; Serenus's reasons are known here only through Gregory."
+   "limit": "One bishop's ruling to another, giving Gregory's account of what Serenus did and why."
   },
   {
    "id": "p4",
@@ -375,7 +428,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "A bishop had taken and consecrated synagogues. Gregory rules they cannot be handed back, so the bishop must pay their value, and books or ornaments clearly taken are to be returned.",
+   "establishes": "A bishop had taken and consecrated synagogues without good cause. Gregory rules they cannot now be handed back, so the bishop must pay their value and return books or ornaments clearly taken.",
    "limit": "One local case, from Gregory's side. The same letter says Jews should have no freedom in synagogues beyond what law allows."
   },
   {
@@ -431,13 +484,13 @@
     "line": 15794,
     "words": "adpropinquante fine mundi generalem percussionem"
    },
-   "speaker": "Gregory, writing to the patrician Italica and Venantius",
+   "speaker": "Gregory, writing to the patrician Italica and to Venantius",
    "questions": [
     "C12.S4",
     "C3.S8"
    ],
    "establishes": "He tells of eleven months mostly bedridden with gout, fevers and deaths around Rome and abroad, and urges care of souls as the world's end nears.",
-   "limit": "One sick bishop's pastoral letter to friends; the news of other places is what reached him."
+   "limit": "One sick bishop's pastoral letter to two people he knows; the news of other places is what reached him."
   },
   {
    "id": "p8",

@@ -10,7 +10,7 @@
   32,
   38
  ],
- "in_brief": "A short Chinese essay of 1625 by Li Zhizao, written after a friend sent him a rubbing of the newly found Tang stele. He reads it as the same teaching the Jesuits had brought, and urges doubting scholars that it is not new in China.",
+ "in_brief": "A short Chinese essay of 1625 by Li Zhizao, written after a friend sent him a rubbing of the newly found Tang stele. He reads it as the same teaching Ricci had brought, and urges doubting scholars that it is not new in China.",
  "claims": [
   {
    "id": "c1",
@@ -50,13 +50,18 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "Li writes that he was living between Lingzhu (靈竺) when the rubbing came. Havret places him at Hangzhou when he dated the essay.",
+   "statement": "Li writes that he was living at a place he calls 靈竺 when the rubbing came. Havret takes this as near two monasteries outside Hangzhou, and has Li date the essay at Hangzhou.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 34,
      "words": "廬居靈竺閒。岐陽同志張賡虞"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 2960,
+     "words": "proximiW  del  mona*tdrea"
     },
     {
      "line": 3969,
@@ -103,7 +108,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The author reads the stele as a believer in the Jesuits' teaching: its words name the Lord of Heaven, the Trinity, the incarnation of the Son and the birth from the virgin Mary.",
+   "statement": "Li writes as a believer in the teaching Ricci brought. He says the stele's words mean the Lord of Heaven, the Trinity, the incarnation of the Son and his birth from the virgin Mary.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -195,7 +200,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The year of the stele's finding differs. Dias's preface of 1641 gives the third year of Tianqi (1623). Havret reasoned that, if it was found in 1625, it was very probably about February.",
+   "statement": "Dias's preface of 1641 puts the stele's finding in 1623. Havret doubts that a find early in 1625 left time for the text to be reprinted at Hangzhou by May, and leans to 1623.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -204,9 +209,14 @@
      "words": "大明天啟三年。關中官命啟土"
     },
     {
-     "line": 2994,
-     "words": "qu'clle  Ie  fut  dans  le  cou rant  de  Fovrier",
-     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 3963,
+     "words": "posilifs  pour  confirmer  avec  une"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 4014,
+     "words": "diHicile  qu'un  si  court  espace"
     }
    ]
   },
@@ -224,6 +234,46 @@
     {
      "line": 34,
      "words": "詎知九百九十年前。此教流行已久"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Li calls the sender, Zhang Gengyu, 同志, 'of like mind'. Havret, using Semedo's account, says Zhang was still a pagan when he sent the rubbing and was a Christian by 1638.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "岐陽同志張賡虞。惠寄唐碑一幅曰"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 5481,
+     "words": "ami  d’un  chrotien  mandarin"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 6413,
+     "words": "encore  paien,  avait  le"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Li explains the stele's word 僧, 'monk', as a Chinese misnaming, because the men of that country all shaved. He compares Ricci, who was taken for a monk before he dressed as a scholar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "則緣彼國無分道俗。男子皆髠。華人强指為僧"
+    },
+    {
+     "line": 34,
+     "words": "後遇瞿太素氏。乃辨非僧。然後蓄髮稱儒"
     }
    ]
   }

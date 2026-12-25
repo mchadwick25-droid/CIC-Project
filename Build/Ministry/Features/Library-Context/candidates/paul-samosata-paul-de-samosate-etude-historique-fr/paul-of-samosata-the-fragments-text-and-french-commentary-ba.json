@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "paul-samosata-paul-de-samosate-etude-historique-fr/paul-of-samosata-the-fragments-text-and-french-commentary-ba",
+ "file": "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt",
+ "title": "The fragments of Paul of Samosata, with Bardy's French commentary",
+ "row_ids": [
+  "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923--paul-of-samosata-fragments-bardy-1923"
+ ],
+ "work_lines": [
+  15652,
+  18986
+ ],
+ "in_brief": "Gustave Bardy's 1923 chapter gathers what survives of the teaching of Paul of Samosata, bishop of Antioch, with French commentary. Most comes through opponents and later quoters. Some attributions are weak or disputed, and the scanned Greek is unreadable.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gustave Bardy prints and comments on fragments of Paul of Samosata, bishop of Antioch, as preserved by later writers. The commentary is Bardy's; the attributions to Paul vary in strength.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "GUSTAVE BARDY"
+    },
+    {
+     "line": 119,
+     "words": "l’évêque d’Antioche n’a pas de postérité"
+    },
+    {
+     "line": 15716,
+     "words": "Les autres, et ce sont les plus importantes"
+    },
+    {
+     "line": 17239,
+     "words": "Les fragments que nous avons encore à citer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A chapter of a historical study: numbered fragments with French commentary. Better-attested pieces come first; pieces printed in the Doctrina Patrum follow, which Bardy argues are not authentic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15656,
+     "words": "Origine des fragments de Paul"
+    },
+    {
+     "line": 15660,
+     "words": "leur inauthenticité"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Bardy says he re-examines texts often studied before, last edited by Lawlor, hoping to improve on some points, as groundwork for setting out Paul's teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15683,
+     "words": "Nous ne recommencerions pas ici"
+    },
+    {
+     "line": 15685,
+     "words": "si nous n'avions quelque espoir"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Bardy offers the texts so that critics may better judge his reconstructions. The council's own letter, one source of the fragments, was addressed to Dionysius, Maximus and the whole church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15708,
+     "words": "mettre aux critiques de mieux juger"
+    },
+    {
+     "line": 515,
+     "words": "Denys et Maxime et à tous nos compagnons"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The better-guaranteed pieces come from the council's letter and the record of Paul's debate with Malchion, known mainly through Justinian, Leontius, Anastasius, Timothy Aelurus, Severus and Syriac anthologies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15717,
+     "words": "des fragments de la lettre"
+    },
+    {
+     "line": 15719,
+     "words": "nous en devons la connaissance surtout à"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Bardy says Eusebius kept long parts of the council's letter but left out nearly all on Paul's doctrine, and that the letter later dropped out of circulation after the sixth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "toute la partie anecdotique de la lettre synodale, laisse de côté"
+    },
+    {
+     "line": 691,
+     "words": "Après le sixième siècle, la lettre du synode d’Antioche disparut"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Much comes through opponents: the council's letter is polemical, and later writers such as Justinian quoted Paul to show that Nestorius resembled him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "est une œuvre de polémique"
+    },
+    {
+     "line": 15785,
+     "words": "Ce fragment est le premier de ceux que cite Justinien"
+    },
+    {
+     "line": 15787,
+     "words": "par des citations appropriées, les ressemblances"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Bardy's own verdict: Paul was a rationalist and politician with no legitimate heirs in Christianity, and unconnected with the origins of Arianism or Nestorianism.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "l’arianisme, ni avec celles du nestorianisme"
+    },
+    {
+     "line": 118,
+     "words": "Rationaliste et politicien"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Bardy dates the council that deposed Paul to late 268. He sets aside Eusebius's apparent placing of it under Aurelian. Loofs, in 1924, also speaks of the synod of 268.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11193,
+     "words": "nous sommes bien ramenés ainsi à la fin de 268"
+    },
+    {
+     "line": 11168,
+     "words": "Eusèbe paraît dire que la réunion"
+    },
+    {
+     "line": 6449,
+     "words": "die Synodalen von 268 haben",
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The commentary is in French. Greek pieces stand beside a French rendering; Syriac witnesses are generally given in Pitra's Latin, and other versions also appear in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15743,
+     "words": "on citera la traduction latine de Pitra pour les fragments syriaques"
+    },
+    {
+     "line": 16680,
+     "words": "Nos cognoscimus unum ingenitum Deum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1923 first edition, preface dated 30 September 1923; the file header mentions a 1929 revision. The French scans well, but the Greek is garbled throughout, so check Greek wording elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the first edition, not the 1929 revision"
+    },
+    {
+     "line": 179,
+     "words": "30 Septembre 1923"
+    },
+    {
+     "line": 8,
+     "words": "the Greek is garbled throughout"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Bardy finds no decisive proof that Paul wrote any book, though Vincent of Lérins had spoken of short works by him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "Vincent de Lérins l'affirme"
+    },
+    {
+     "line": 469,
+     "words": "On conclura de cet examen que nous n'avons aucune preuve"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The sayings from Discourses to Sabinus are disputed. Bardy assigns them to Theodore of Mopsuestia's school; Réville accepted them; Harnack saw nothing against them. Loofs rejected them as they stand, but suspected reworked genuine sayings.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18140,
+     "words": "Seul A. Réville est franchement favorable"
+    },
+    {
+     "line": 18184,
+     "words": "D’après lui, toutefois, un examen plus attentif"
+    },
+    {
+     "line": 18935,
+     "words": "c’est à cette date et à cette école que nous persistons"
+    },
+    {
+     "line": 15230,
+     "words": "echte AuBerungen des PvS nicht angesehen werden",
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt"
+    },
+    {
+     "line": 15328,
+     "words": "der Falscher ausgewihlte echte",
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Not every piece is a verbatim quotation. Bardy calls some summaries, and says those from number XIII onward, coming from indirect witnesses, carry few guarantees of authenticity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15816,
+     "words": "La citation n’est pas littérale"
+    },
+    {
+     "line": 17239,
+     "words": "Les fragments que nous avons encore à citer"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Fragment numbers differ between editions. Bardy marks Lawlor's numbers with L; Loofs's 1924 study uses its own series, so cite a number with its editor.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15741,
+     "words": "On indiquera par L les fragments édités par Lawlor"
+    },
+    {
+     "line": 288,
+     "words": "Fragment I ist Nr. 24 meiner Reihe",
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Whether Paul's judges condemned the word 'consubstantial' was argued. Some scholars doubted it, Bardy reports; he concludes that they did condemn it, and Loofs says the bishops of 268 rejected the word.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14095,
+     "words": "le concile d’Antioche n’a jamais condamné le consubstantiel"
+    },
+    {
+     "line": 14252,
+     "words": "Nous conclurons donc que les Homéousiens"
+    },
+    {
+     "line": 6449,
+     "words": "die Synodalen von 268 haben",
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of writing for the individual fragments: Bardy's chapter I, lines 302-1000, and the fragments chapter, lines 15652-16420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Word is from above, Jesus Christ from here below",
+   "ref": "Fragment II a",
+   "lines": [
+    15871,
+    15985
+   ],
+   "anchor": {
+    "line": 15934,
+    "words": "Marie a reçu le Verbe"
+   },
+   "speaker": "Paul of Samosata, as quoted from the debate record; commentary by Bardy",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Paul distinguishes the anointed man from the Word: Mary bore a man like us but better in all things, and Wisdom dwelt in him as in a temple.",
+   "limit": "Pieced together by Bardy from three later witnesses. He holds the order certain but cannot rule out gaps.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Wisdom dwells in him as in no other",
+   "ref": "Fragments II c 1-4",
+   "lines": [
+    16257,
+    16420
+   ],
+   "anchor": {
+    "line": 16360,
+    "words": "S’il dit que la Sagesse habite"
+   },
+   "speaker": "The council's bishops, reporting and answering Paul; also a forged letter in Dionysius's name",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The bishops fault Paul for saying Jesus is from below, and argue that 'as in no other' would mean only a difference of degree, whereas they hold Wisdom itself dwelt substantially in his body.",
+   "limit": "Opponents' report and reply. One Syriac heading is not the letter's own words, and Bardy calls the Dionysius letter a forgery."
+  },
+  {
+   "id": "p3",
+   "label": "Can Wisdom be compounded with a man?",
+   "ref": "Fragments XI a and XI b",
+   "lines": [
+    16975,
+    17092
+   ],
+   "anchor": {
+    "line": 17023,
+    "words": "Ex simplicibus fit certe compositum"
+   },
+   "speaker": "Malchion summarising Paul, then Paul in the Syriac record of the debate",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Malchion says Paul denies composition, holding that Wisdom would suffer loss and lived in Christ as we live in houses; a Syriac extract has Paul refuse composition likewise.",
+   "limit": "XI a gives Paul's view from memory in an opponent's mouth. Bardy says the whole debate cannot be reconstructed."
+  },
+  {
+   "id": "p4",
+   "label": "No two Sons",
+   "ref": "Fragments XII a and XII b",
+   "lines": [
+    17093,
+    17194
+   ],
+   "anchor": {
+    "line": 17143,
+    "words": "Horreo enim duos dicere filios"
+   },
+   "speaker": "A report from the council's letter, then a reply to Malchion headed as Paul's",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Paul is shown refusing to speak of two Sons or two Christs, calling Jesus, born of Mary and united to Wisdom, Son and Christ.",
+   "limit": "XII a is the bishops' own wording, and they doubted Paul's sincerity. Bardy wonders whether XII b was reworked by its later anti-Chalcedonian compiler."
+  },
+  {
+   "id": "p5",
+   "label": "Paul and the word 'consubstantial'",
+   "ref": "Fragment XIII",
+   "lines": [
+    17196,
+    17278
+   ],
+   "anchor": {
+    "line": 17252,
+    "words": "Nous ne retiendrons"
+   },
+   "speaker": "Athanasius and Hilary, reporting; commentary by Bardy",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Two later writers connect Paul with 'consubstantial'. Bardy thinks Athanasius probably built the argument himself and keeps only Hilary's formula as Paul's thought.",
+   "limit": "Indirect reports made in fourth-century quarrels. Whether the council condemned the word is a separate question, which Bardy treats in an earlier chapter."
+  },
+  {
+   "id": "p6",
+   "label": "One God, whose Word is in him as a man's word",
+   "ref": "Fragment XV",
+   "lines": [
+    17367,
+    17555
+   ],
+   "anchor": {
+    "line": 17400,
+    "words": "Le Fils de Dieu n’est"
+   },
+   "speaker": "Epiphanius, attributing these views to Paul",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Paul is reported to teach one God with his Word within, as a word is in a man; the Son is no separate subsistence; the Word dwelt in the man Jesus.",
+   "limit": "A later heresy writer's account, partly summary. Some bracketed words may be his own explanations."
+  },
+  {
+   "id": "p7",
+   "label": "'If I wish, I shall be Christ'",
+   "ref": "Fragment XIX",
+   "lines": [
+    17809,
+    17919
+   ],
+   "anchor": {
+    "line": 17815,
+    "words": "Ego quoque, si voluero, Christus ero"
+   },
+   "speaker": "Simeon of Beth-Arsham attributing sayings to Paul; Bardy weighing them",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "Simeon gives Paul the boast that he too could be Christ. Bardy shows a similar saying was charged to Theodore and Ibas, and thinks Paul probably never said it of himself.",
+   "limit": "A sixth-century attribution. Bardy still remarks it would suit Paul's reported conduct better than the others'."
+  },
+  {
+   "id": "p8",
+   "label": "Are the Discourses to Sabinus Paul's?",
+   "ref": "Part on Paul's doctrine, chapter I, section III",
+   "lines": [
+    18040,
+    18272
+   ],
+   "anchor": {
+    "line": 18097,
+    "words": "L’authenticité des cinq fragments attribués au Samosatéen"
+   },
+   "speaker": "Bardy, weighing Réville and Harnack",
+   "questions": [
+    "C16.S4",
+    "C16.S2"
+   ],
+   "establishes": "Bardy finds the five sayings highly suspect: one late anthology alone has them, beside other dubious pieces, and their 'one will, one energy' terms look much later.",
+   "limit": "A scholar's judgement of 1923. He allows too little is known of Paul to reject them for good, yet bars their use."
+  }
+ ]
+}

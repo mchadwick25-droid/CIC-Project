@@ -10,7 +10,7 @@
   11161,
   16053
  ],
- "in_brief": "Ginzel's 1861 appendix gathers Latin lives of Cyril and Methodius, papal letters and later documents on the Slavonic liturgy. The lives honour their heroes, the letters do not all agree, and the editor marks some as spurious. Use each piece for what it is.",
+ "in_brief": "Ginzel's 1861 appendix gathers Latin lives of Cyril and Methodius, papal letters and later documents on the Slavonic liturgy. The lives honour their heroes and differ among themselves, the letters do not all agree, and the editor marks two as spurious. Use each piece for what it is.",
  "claims": [
   {
    "id": "c1",
@@ -99,7 +99,7 @@
   {
    "id": "c5",
    "field": "language",
-   "statement": "The pieces are read here in Latin. The Hadrian letter is said to survive only in Old Slavonic, and the Bulgarian life was edited in Greek.",
+   "statement": "The pieces are read here in Latin. Ginzel notes that the Hadrian letter survives only in a Slavonic version, and that the Bulgarian life was edited in Greek.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -154,7 +154,7 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "The sources differ on Slavonic worship: John VIII forbids Mass in Slavonic in 879 and allows it in 880.",
+   "statement": "The letters differ on Slavonic worship. In 879 John VIII reminds Methodius that he has already forbidden Mass in Slavonic; in 880 he allows it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -165,6 +165,10 @@
     {
      "line": 13960,
      "words": "debite resoueut, jure landamus"
+    },
+    {
+     "line": 13971,
+     "words": "sas in eadem sclavinica lingua canere"
     }
    ]
   },
@@ -188,13 +192,51 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The scan's Latin is mostly readable, but handwriting and damaged print garble places, such as the year given for Methodius's death.",
+   "statement": "The scan's Latin is mostly readable, but damaged print garbles some places, such as the year given for Methodius's death.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 12540,
      "words": "sbyterorum requievit sexta die mensis Aprilis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The lives' dates need checking. The Bohemian legend sets Cyril's work in Augustine's time, while other pieces here set his mission under the emperor Michael.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11905,
+     "words": "Diffundente sole justitiae radios"
+    },
+    {
+     "line": 11906,
+     "words": "temporibus magnifici Doctoris"
+    },
+    {
+     "line": 12202,
+     "words": "ad imperatorem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The lives tell the origin of Slavonic letters differently. The Pannonian Life ties it to a request from Moravia; the Bulgarian legend to the needs of the Slavs or Bulgarians.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12217,
+     "words": "Ibique manifestavit"
+    },
+    {
+     "line": 12635,
+     "words": "cum autem Slovenorum gens sive"
     }
    ]
   }
@@ -248,10 +290,11 @@
    "speaker": "a letter in Hadrian's name, inside the Life",
    "questions": [
     "C5.S6",
-    "C7.S4"
+    "C12.S2"
    ],
    "establishes": "The letter approves Methodius and Slavonic books, and asks that at Mass the epistle and gospel be read first in Latin, then in Slavonic.",
-   "limit": "Ginzel judges this letter spurious. Do not cite it as Hadrian's own words."
+   "limit": "Ginzel judges this letter spurious. Do not cite it as Hadrian's own words.",
+   "read_with": "Ginzel's separate Latin version of the same letter, headed spurious, lines 13059-13120"
   },
   {
    "id": "p3",
@@ -267,8 +310,7 @@
    },
    "speaker": "the legend's author, giving Cyril's speech",
    "questions": [
-    "C5.S6",
-    "C7.S4"
+    "C12.S2"
    ],
    "establishes": "Cyril is rebuked for singing the hours in Slavonic, answers that he could not otherwise reach this untaught people in Greek or Latin, and the church leaders then approve.",
    "limit": "Legend with speeches; it is not a record of the meeting."
@@ -326,10 +368,10 @@
    },
    "speaker": "Pope John VIII",
    "questions": [
-    "C5.S6",
-    "C7.S4"
+    "C12.S2",
+    "C6.S2"
    ],
-   "establishes": "The pope summons Methodius over his teaching and forbids him to sing Mass in Slavonic, while allowing preaching in it.",
+   "establishes": "The pope summons Methodius over his teaching. He recalls having already forbidden him to sing Mass in Slavonic, requires Latin or Greek, and allows preaching in Slavonic.",
    "limit": "A pope's order at one moment, before he had heard Methodius; a later letter allows the Slavonic services."
   },
   {
@@ -347,11 +389,11 @@
    "speaker": "Pope John VIII",
    "questions": [
     "C5.S6",
-    "C7.S4",
+    "C12.S2",
     "C6.S2"
    ],
    "establishes": "The pope finds Methodius orthodox, confirms him as archbishop, praises Slavonic letters, and allows the liturgy in Slavonic with the gospel read first in Latin.",
-   "limit": "One pope's ruling for Moravia in 880; later popes in this same collection take other views."
+   "limit": "One pope's ruling for Moravia in 880. Later papal letters in this collection differ: some allow Slavonic services, others forbid them."
   },
   {
    "id": "p8",
@@ -369,7 +411,7 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "Constantine searches at Cherson, finds the bones of Clement with an anchor, and they are carried in procession with great joy.",
+   "establishes": "At Cherson Constantine, with the bishop, clergy and some of the people, digs on an island. They find Clement's bones and an anchor, and carry them in procession with great joy.",
    "limit": "A relic-finding story told as wonder; it shows how the finding was remembered."
   }
  ]

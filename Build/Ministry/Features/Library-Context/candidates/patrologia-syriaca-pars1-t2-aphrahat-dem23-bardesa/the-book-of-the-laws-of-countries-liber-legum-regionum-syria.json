@@ -1,0 +1,514 @@
+{
+ "schema_version": 1,
+ "work_key": "patrologia-syriaca-pars1-t2-aphrahat-dem23-bardesa/the-book-of-the-laws-of-countries-liber-legum-regionum-syria",
+ "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+ "title": "The Book of the Laws of Countries (Bardaisan's dialogue on fate), with Nau's Latin translation",
+ "row_ids": [
+  "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907--liber-legum-regionum-nau"
+ ],
+ "work_lines": [
+  49601,
+  54016
+ ],
+ "in_brief": "A dialogue in which a disciple reports Bardaisan answering why God lets people sin and whether the stars rule them. He argues from the differing laws of many peoples that fate does not rule everything. This edition gives the Syriac with a modern Latin translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Nau, the 1907 editor, calls it the work of Philip, a disciple of Bardaisan. The anf08 translator says Eusebius credits Bardaisan himself, while many modern critics think a scholar of his wrote it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48909,
+     "words": "a quodam discipulo Bardesanis, nomine"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 67853,
+     "words": "attributes the work now translated"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 67855,
+     "words": "Many modern critics have come to the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "A disciple tells the dialogue in the first person, and Bardaisan addresses him as Philip. Bardaisan's words therefore reach the reader through that narrator's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49624,
+     "words": "Aliquot abhine diebus ingressi"
+    },
+    {
+     "line": 53461,
+     "words": "Dixit mihi : Scito prius, fili mi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a dialogue. Bardaisan finds his disciples talking, takes up a challenge from Avida, and answers it through an exchange of questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49627,
+     "words": "Bardesanes, qui postquam illum"
+    },
+    {
+     "line": 49669,
+     "words": "Dicit ei Bardesanes : Dic mihi, fili"
+    },
+    {
+     "line": 49730,
+     "words": "Avida dicit : Discere ego"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The discussion starts from Avida's objection: if one God made humankind and wills what they are commanded, why did he not make them unable to sin?",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49641,
+     "words": "quidem ille nobis dicebat : Si unus est"
+    },
+    {
+     "line": 49649,
+     "words": "lussi estis facere, quare homines non"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Bardaisan says he once loved the Chaldaeans' art. He now holds three views partly true, partly false: the stars rule all; fate is nothing; people act freely and their troubles are God's punishment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51297,
+     "words": "huius artis dilexerunt sicut etiam ego"
+    },
+    {
+     "line": 51335,
+     "words": "mendacium Chaldaeorum, cum Fatum"
+    },
+    {
+     "line": 51369,
+     "words": "maculas et defectus et flagitia quae"
+    },
+    {
+     "line": 51381,
+     "words": "tatem meam, videntur hae tres"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The speaker argues from the differing laws of peoples that fate does not rule everything. He still gives it real power: disease, bodily defects and lack of food come from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51748,
+     "words": "mus de Fato illud non esse super"
+    },
+    {
+     "line": 53260,
+     "words": "invicem discretis, et superant Fatum"
+    },
+    {
+     "line": 51874,
+     "words": "turam, sed e Fato, adveniunt morbi ac"
+    },
+    {
+     "line": 51895,
+     "words": "Fato est egestas cibi et necessitas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Nau argues that the Syriac is the original. He reports that Ewald derived it from a Greek original, and Hilgenfeld from the Greek of the Recognitions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 49055,
+     "words": "promanat a quodam originali graeco"
+    },
+    {
+     "line": 49058,
+     "words": "Hilgenfeld docet textum syriacum e textu graeco"
+    },
+    {
+     "line": 49096,
+     "words": "Proinde nil obstat quin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Nau says the Syriac comes from one manuscript, British Museum Add. 14658, referred to the seventh century. He reports fifteen or twenty words deliberately erased under the heading on the laws of the Greeks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48947,
+     "words": "procedit ab unico codice"
+    },
+    {
+     "line": 48950,
+     "words": "Hie codex ad seculum septimum refertur"
+    },
+    {
+     "line": 52881,
+     "words": "Locus ille e consilio erasus fuit in Codice"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Passages also appear in Eusebius, the Clementine Recognitions and Caesarius. Nau argues the Recognitions took theirs from Eusebius; the anf08 introduction reports a view that they were inserted towards the mid-third century or later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48902,
+     "words": "Ceterum verba ab Eusebio citata inserta sunt"
+    },
+    {
+     "line": 49455,
+     "words": "ipsomet Eusebio verisimiliter promanant"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 6253,
+     "words": "large extract from the work"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 6257,
+     "words": "originally in the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Nöldeke's note places the dialogue between 196, when Septimius Severus formed a province in the land it calls newly conquered, and the end of Parthian rule, 224 or 226, since Parthians still reign in it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 49586,
+     "words": "Dialogi circumscribitur anno 196"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The speaker says the Romans took Arabia \"yesterday\" and abolished its earlier laws. A note by Nöldeke there appears to explain the place as the Mesopotamian desert where Arabs lived.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53553,
+     "words": "quod videatis, heri Romani"
+    },
+    {
+     "line": 53624,
+     "words": "est regio deserta Mesopotamiae ab Arabibus habitata"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "On Bardaisan's death the held editors differ: Nau gives 222, while the anf08 introduction quotes an account supposing it fell between 224 and 230.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 49511,
+     "words": "Mortuus est anno 222"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 67846,
+     "words": "is supposed that he died sometime between 224 and 230"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This 1907 edition prints Syriac beside Nau's modern Latin translation. Nau corrected some manuscript errors, giving the original reading below. In this scan the Syriac is unreadable; only the Latin can be used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Nau's Latin is a modern translation of the Syriac"
+    },
+    {
+     "line": 48952,
+     "words": "contulimus et fideliter retulimus. Menda quaedam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Nöldeke's note says all the headings inserted in the dialogue should go: they are not the author's, and some are absurd. The edition keeps them in small type as later additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49590,
+     "words": "De titulis subintroductis in Dialogo"
+    },
+    {
+     "line": 49592,
+     "words": "Has inscriptiones servavimus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Nau says this is not the famous dialogue On Fate addressed to Antoninus. Readers had supposed that Eusebius was quoting that work, which Eusebius does not say.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48899,
+     "words": "erat Bardesanem scripsisse percelebrem de Fato Dialogum ad Antoninum"
+    },
+    {
+     "line": 48901,
+     "words": "dialogum de Fato ad Antoninum, quod non dixit Eusebius"
+    },
+    {
+     "line": 48911,
+     "words": "non erat ad Antoninum conscriptus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Nau says whether Bardaisan was a gnostic turns on the word: yes, if it means bringing pagan learning into Christian teaching; apparently not, if it means dualism and emanations.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 49549,
+     "words": "est illius nominis definitio, unde lis est forsan de nomine"
+    },
+    {
+     "line": 49552,
+     "words": "si vero gnostici nota non inuritur nisi deliramentis dualismi"
+    },
+    {
+     "line": 49556,
+     "words": "gnosticus fuisse non videtur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Nau's chapter on the book, lines 48854-49600, and the opening of the dialogue, lines 49620-49950, for a named or described readership"
+  },
+  {
+   "field": "place",
+   "looked_in": "Nau's chapter on the book, lines 48854-49600, and the opening of the dialogue, lines 49620-49950, for where it was written down"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why did God not make us unable to sin?",
+   "ref": "§§ 1-10",
+   "lines": [
+    49624,
+    50457
+   ],
+   "anchor": {
+    "line": 50005,
+    "words": "fuisset, sui compos non esset"
+   },
+   "speaker": "Narrator, Avida and Bardaisan",
+   "questions": [
+    "C2.S7",
+    "C4.S3",
+    "C13.S4"
+   ],
+   "establishes": "Bardaisan answers that a person unable to sin would be a mere instrument, like a lyre. God gave freedom, shared with angels, and even the elements face judgement for what lies in their power.",
+   "limit": "One teacher's argument as a disciple reports it, read here in a modern Latin translation. Avida voices the challenge; his words are not Bardaisan's view."
+  },
+  {
+   "id": "p2",
+   "label": "Can people keep what God commands?",
+   "ref": "§§ 11-14",
+   "lines": [
+    50458,
+    50867
+   ],
+   "anchor": {
+    "line": 50470,
+    "words": "est enim hominibus imperatum, nisi id"
+   },
+   "speaker": "Bardaisan answering Avida; the narrator",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Bardaisan says the commands are within reach: avoid evil and what you would not want done to you, do good. They depend on the will, not on strength or wealth. Evil is the Enemy's work.",
+   "limit": "An argument for human freedom, not a full account of salvation. Avida's objections that the commands are too hard are what he answers."
+  },
+  {
+   "id": "p3",
+   "label": "Do people sin by nature?",
+   "ref": "§§ 15-17",
+   "lines": [
+    50868,
+    51283
+   ],
+   "anchor": {
+    "line": 50874,
+    "words": "Bardesanes dixit : Si omnes homines"
+   },
+   "speaker": "Bardaisan, after Avida's claim relayed by the narrator",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Animals follow their nature, but humans differ in food, sex and conduct, and some change their ways. So the speaker argues that wrongdoing does not come from human nature.",
+   "limit": "The claim that people sin by nature is raised to be refuted. The argument is from observed conduct, and the examples are the speaker's own."
+  },
+  {
+   "id": "p4",
+   "label": "Nature, fate and free will",
+   "ref": "§§ 18-22",
+   "lines": [
+    51284,
+    52081
+   ],
+   "anchor": {
+    "line": 51748,
+    "words": "mus de Fato illud non esse super"
+   },
+   "speaker": "Bardaisan, answering his disciples",
+   "questions": [
+    "C4.S3",
+    "C14.S1",
+    "C2.S7"
+   ],
+   "establishes": "Fate is an order God gave to the powers and elements. Nature, fate and freedom each limit the others: the body follows nature, fate brings illness or want, and freedom chooses conduct.",
+   "limit": "Belongs to an ancient astrological picture of the world that the speaker partly accepts. It is his theory, not a report of what Christians generally held."
+  },
+  {
+   "id": "p5",
+   "label": "The laws of the nations against the stars",
+   "ref": "§§ 26-40",
+   "lines": [
+    52308,
+    53327
+   ],
+   "anchor": {
+    "line": 52308,
+    "words": "Incipiam dicere, quantum memini"
+   },
+   "speaker": "Bardaisan",
+   "questions": [
+    "C4.S3",
+    "C8.S6"
+   ],
+   "establishes": "Peoples from the Seres to Britain keep different customs whatever their stars. Eastward, men known for lying with males are killed by kin; northward, handsome youths marry men without shame.",
+   "limit": "Second-hand accounts of distant peoples, gathered to refute astrology; not reliable ethnography. The speaker calls the northern custom an abomination. Words on the Greeks were erased from the manuscript just before the Eastern example."
+  },
+  {
+   "id": "p6",
+   "label": "Kings, Jews and Abgar change or keep customs",
+   "ref": "§§ 43-45",
+   "lines": [
+    53530,
+    53780
+   ],
+   "anchor": {
+    "line": 53697,
+    "words": "Omnes_ l[udaei qui legem acceperunt"
+   },
+   "speaker": "Bardaisan",
+   "questions": [
+    "C4.S3",
+    "C11.S1"
+   ],
+   "establishes": "Rulers abolish laws; Jews everywhere circumcise on the eighth day and keep the seventh day; when King Abgar believed, he ordered that anyone castrating himself in honour of Tarathae should lose a hand.",
+   "limit": "Examples chosen against astrology. That King Abgar came to believe, and then made this decree, is the dialogue's own report."
+  },
+  {
+   "id": "p7",
+   "label": "Christians under many laws",
+   "ref": "§ 46, on the Christians",
+   "lines": [
+    53781,
+    53940
+   ],
+   "anchor": {
+    "line": 53781,
+    "words": "Quid dicam de generatione nova"
+   },
+   "speaker": "Bardaisan",
+   "questions": [
+    "C7.S6",
+    "C7.S5",
+    "C8.S4",
+    "C8.S6",
+    "C4.S3"
+   ],
+   "establishes": "Christians everywhere gather on the Lord's day, fast on set days and drop local customs against Christ's laws. In Gaul they marry no males; in Edessa they leave adulterous wives or sisters to God's judgement.",
+   "limit": "A teacher's sweeping claim about Christians as a whole, made to show freedom from the stars. It does not show how fully these rules were kept."
+  },
+  {
+   "id": "p8",
+   "label": "Sickness, God's will and the world to come",
+   "ref": "closing § 46",
+   "lines": [
+    53942,
+    54016
+   ],
+   "anchor": {
+    "line": 54007,
+    "words": "mixtione. Et in constitutione huius"
+   },
+   "speaker": "Bardaisan",
+   "questions": [
+    "C14.S1",
+    "C3.S8"
+   ],
+   "establishes": "Illness, health, wealth and poverty reach Christians too. Nothing can resist God's will; in a new world to come all evil movements will end, the foolish will be persuaded, and peace will follow.",
+   "limit": "Bardaisan's own picture of the end, told briefly. Do not stretch this short picture into a full teaching on judgement or on who is saved."
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "kihn-theodor-von-mopsuestia-junilius-africanus-ins/junillus-africanus-instituta-regularia-divinae-legis-latin-c",
+ "file": "kihn_theodor-von-mopsuestia-junilius-africanus-instituta-lat-deu_1880.txt",
+ "title": "Junilius (Junillus), a handbook on studying the divine law (Latin, edited by Kihn)",
+ "row_ids": [
+  "kihn_theodor-von-mopsuestia-junilius-africanus-instituta-lat-deu_1880--instituta-regularia"
+ ],
+ "work_lines": [
+  22596,
+  26166
+ ],
+ "in_brief": "A short Latin question-and-answer manual on studying Scripture. Junilius says he drew it from rules used by Paul, a Persian trained at Nisibis, and published it at bishop Primasius's urging. Its lists leave several familiar books outside the canonical ones. Kihn, its 1880 editor, dates it to 551.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A two-book manual on studying Scripture, set out as short questions and answers between disciples and a master.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22749,
+     "words": "unde in duos brevissimos libellos regularia"
+    },
+    {
+     "line": 22752,
+     "words": "utilem formam, ut velut discipulis interrogantibus et magistro"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The preface is addressed by Junilius to bishop Primasius. Junilius says he is zealous for the divine law but does not presume to call himself a teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22689,
+     "words": "Primasio lunilius."
+    },
+    {
+     "line": 22692,
+     "words": "propositi conscius , sicut divinae legis me Studium habere"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Junilius says he had read certain rules used by Paul, a Persian trained at the Syrian school in Nisibis. He gathered these instituta into two books, adding the question-and-answer form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22735,
+     "words": "vidisse me quendam Paulum nomine , Persam genere"
+    },
+    {
+     "line": 22739,
+     "words": "diu quaesitus , si quid ex eius dictis haberem"
+    },
+    {
+     "line": 22751,
+     "words": "haec instituta collegi, addens ipsius dictionis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His province's business had brought Primasius to Constantinople with fellow bishops. He asked who among the Greeks was keen on the divine books, then pressed the reluctant Junilius to publish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22697,
+     "words": "tuos usque ad Constantinopolim peregrinari provinciae"
+    },
+    {
+     "line": 22699,
+     "words": "que pervenimus. Tu autem more illo tuo nihil ante quae"
+    },
+    {
+     "line": 22748,
+     "words": "dicasti excusantemque me diu usque ad editionis inpuden"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Junilius says Primasius had judged these rules necessary for all Christians who wish to be taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22747,
+     "words": "ratione omnibus christianis erudiri volentibus necessaria iu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Many older writers call Junilius an African bishop; Gallandi doubted it. Kihn (1880) accepts Africa but argues he was a layman: only four of his thirteen manuscripts, in closing notes, seem to call him bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11311,
+     "words": "Nach der gewöhnlichen Meinung soll Junilius Bischof"
+    },
+    {
+     "line": 11319,
+     "words": "Schon Gallandi bezweifelte die Glaubwürdigkeit der Nach"
+    },
+    {
+     "line": 11266,
+     "words": "gemein herrschende Angabe in Zweifel zu ziehen"
+    },
+    {
+     "line": 11363,
+     "words": "nur in vier, nicht als Aufschrift, sondern als Nachschrift"
+    },
+    {
+     "line": 11430,
+     "words": "Nach meiner Ueberzeugung war Junilius weder Bischof"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "Kihn identifies Junilius with the man Procopius names as Tribonian's successor, and so makes him Justinian's quaestor of the sacred palace at Constantinople.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12286,
+     "words": "den Nachfolger des Tribonian, traf"
+    },
+    {
+     "line": 22584,
+     "words": "Quästors sacri palatii Junilius ist"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The date is argued. Kihn inclines to the first half of 551, after Primasius reached Constantinople, and rejects writers who set Junilius's career as early as 440.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14153,
+     "words": "für das Jahr 551 das Zeugniss des Victor"
+    },
+    {
+     "line": 14425,
+     "words": "tion der biblischen Einleitung durch Junilius eher in die erste"
+    },
+    {
+     "line": 13783,
+     "words": "unter der Regierung des Kaisers Theodosius II angesetzt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Kihn holds that the handbook faithfully expresses the theology of Theodore of Mopsuestia, received through the school of Nisibis. He thinks neither Primasius nor Junilius realised that Theodore lay behind it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22577,
+     "words": "des Junilius ist demnach der getreue Ausdruck des theologischen"
+    },
+    {
+     "line": 22578,
+     "words": "Lehrsystems des gefeierten Theodor"
+    },
+    {
+     "line": 14351,
+     "words": "aus welcher die biblische Isagogik geflossen ist"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Kihn thinks Paul's teaching was first written in Syriac, in an original he had not found surviving, and that Junilius put a Greek version of it into Latin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14450,
+     "words": "der paulinische Unterricht"
+    },
+    {
+     "line": 14453,
+     "words": "Aber der Urtext ist in den uns bisher bekannt gewordenen Quellen"
+    },
+    {
+     "line": 14434,
+     "words": "er hatte aber"
+    },
+    {
+     "line": 22584,
+     "words": "der sie vom Griechischen ins"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "On the will, it says the law instructs it, while grace prepares, helps, strengthens and crowns it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24791,
+     "words": "sunt. Ipsum lex quideni erudit, gratia autem praeparat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Cassiodorus names Junilius among the introducers to divine Scripture, with Tyconius, Augustine, Adrian and Eucherius, and says he gathered these works into one volume.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cassiodorus_opera-institutiones-pl70-lat_migne1847.txt",
+     "line": 82418,
+     "words": "Ticonium Donatisiam, sanctum Augustinum"
+    },
+    {
+     "file": "cassiodorus_opera-institutiones-pl70-lat_migne1847.txt",
+     "line": 82421,
+     "words": "erat similis iiitentio, in uno corpore adunaii codices"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin, with Greek letters marking the speeches of master and disciples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22755,
+     "words": "magistro M graecam litteram"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Heinrich Kihn's critical Latin text of 1880, from thirteen listed manuscripts. The scan is uncorrected: footnotes and page heads interrupt the Latin, and the Greek delta marking the disciples appears as A.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22605,
+     "words": "TABULA MANUSCRIPTORUM"
+    },
+    {
+     "line": 11327,
+     "words": "Ich habe in dreizehn von mir verglichenen Handschriften"
+    },
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 22755,
+     "words": "discipulis A prae"
+    },
+    {
+     "line": 22779,
+     "words": "glegentiam Codices fere omnes"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Its canonical lists leave out Job, Chronicles, Ezra, Tobit, Judith, Esther, Maccabees, Wisdom, Song of Songs, James, 2 Peter, Jude and 2-3 John. Books many add get middle authority. Easterners, it says, much doubt Revelation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22938,
+     "words": "Nulli alii libri ad divinam historiam pertinent"
+    },
+    {
+     "line": 22940,
+     "words": "plures: Paralipomenon II"
+    },
+    {
+     "line": 23108,
+     "words": "de lohannis Apocalypsi apud orientales"
+    },
+    {
+     "line": 23325,
+     "words": "iungunt quam plurirai quinque alias"
+    },
+    {
+     "line": 23172,
+     "words": "iungunt quidam librum qui vocatur Sapientiae et Cantica"
+    },
+    {
+     "line": 23376,
+     "words": "Quae adiungi a pluribus diximus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Kihn says the work long circulated as 'De partibus divinae legis', really a chapter heading, and takes 'Instituta regularia' from the preface. Migne's volume 68, also held, prints it under the older title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14569,
+     "words": "Die Schrift des Junilius war von alter Zeit her unter"
+    },
+    {
+     "line": 14578,
+     "words": "Der richtige Titel des Werkes ist von Junilius selbst"
+    },
+    {
+     "file": "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866.txt",
+     "line": 988,
+     "words": "DE PARTIBUS DIVINiE LEGIS"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface: how the handbook came to be",
+   "ref": "Preface to Primasius",
+   "lines": [
+    22687,
+    22804
+   ],
+   "anchor": {
+    "line": 22691,
+    "words": "Scis ipse, venerabilis pater Primasi"
+   },
+   "speaker": "Junilius, writing to bishop Primasius",
+   "questions": [],
+   "establishes": "Junilius's own account of meeting Primasius, of Paul the Persian and the school at Nisibis, and of why and how he wrote.",
+   "limit": "One author's preface, in a modest style, about his own book. His few words on Nisibis come while introducing Paul, and are not a full account of the school."
+  },
+  {
+   "id": "p2",
+   "label": "Kinds of biblical books and how much authority each has",
+   "ref": "Book I, chs. 3-8",
+   "lines": [
+    22929,
+    23428
+   ],
+   "anchor": {
+    "line": 22938,
+    "words": "Nulli alii libri ad divinam historiam pertinent"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C5.S1",
+    "C5.S3"
+   ],
+   "establishes": "Sorts books as history, prophecy, proverb and simple teaching, counting Sirach with Proverbs; ranks them as of perfect, middle or no authority; says how their writers are known, and that some are unknown.",
+   "limit": "One handbook's scheme, credited to a Nisibis teacher's rules; it says itself that many add more books. Kihn and Reuss read its ranking of Wisdom and the Song of Songs differently (lines 18618-18684)."
+  },
+  {
+   "id": "p3",
+   "label": "Proverbs, and four kinds of allegory",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    23165,
+    23274
+   ],
+   "anchor": {
+    "line": 23214,
+    "words": "Quare in hac tantum licitum nobis est"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Holds that in proverbs one weighs the sense, not the wording; warns that allegory everywhere, weakening the narrative, would let enemies interpret as they liked; lists allegory by metaphor, imagined scene, comparison and proverb.",
+   "limit": "One handbook's rule of reading, credited to Paul of Nisibis's teaching. It allows allegory elsewhere, provided the truth of the narrative stands."
+  },
+  {
+   "id": "p4",
+   "label": "Father, Son and Holy Spirit: names, shared and proper",
+   "ref": "Book I, chs. 14-18",
+   "lines": [
+    23592,
+    23813
+   ],
+   "anchor": {
+    "line": 23774,
+    "words": "Quid habent proprium personae singulae trinitatis"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Explains how Scripture names each person, what is proper to each and what is common, concluding that the trinity is of one substance.",
+   "limit": "Compressed classroom definitions about how Scripture's words signify, not a sermon or a full treatise."
+  },
+  {
+   "id": "p5",
+   "label": "The making of the world in six days",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    24109,
+    24429
+   ],
+   "anchor": {
+    "line": 24165,
+    "words": "Da ordinem per sex dies factarum rerum"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Sets out the order of creation day by day, what was made from nothing, and why God is said to rest.",
+   "limit": "One handbook's reading of Genesis. It calls the origin of fire doubtful and warns against asking how God made things."
+  },
+  {
+   "id": "p6",
+   "label": "Types, or figures, and how they differ from prophecy",
+   "ref": "Book II, chs. 16-17",
+   "lines": [
+    25015,
+    25186
+   ],
+   "anchor": {
+    "line": 25017,
+    "words": "Quid est typus"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Defines a type as things made known through deeds, sets it beside prophecy in words, and sorts figures of joy and sorrow, many pointing to Christ.",
+   "limit": "A school classification with chosen examples; it leaves the showing of every type to commentary on the text."
+  },
+  {
+   "id": "p7",
+   "label": "Old Testament predictions read of Christ",
+   "ref": "Book II, ch. 22",
+   "lines": [
+    25448,
+    25668
+   ],
+   "anchor": {
+    "line": 25450,
+    "words": "Quot modis sunt praedictiones in Christo"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Lists predictions applied to Christ, and says some can fit no one else while others, spoken of another person, look to him in meaning.",
+   "limit": "Proof texts in the handbook's own wording and order. It is Christian reading of these texts, not evidence of how Jews read them."
+  },
+  {
+   "id": "p8",
+   "label": "Rules of reading, proofs of inspiration, faith and reason",
+   "ref": "Book II, chs. 27-30",
+   "lines": [
+    26027,
+    26146
+   ],
+   "anchor": {
+    "line": 26051,
+    "words": "Quae sunt quae in intellectu divinarum scripturarum"
+   },
+   "speaker": "Question and answer between disciples and master",
+   "questions": [
+    "C2.S7",
+    "C5.S3"
+   ],
+   "establishes": "Gives rules for understanding Scripture, whose aim is love of God and neighbour; traces evil to misused free will; argues the books are inspired; says faith goes above reason but not rashly.",
+   "limit": "Brief answers for learners. The proofs are asserted as a list and not argued at length."
+  }
+ ]
+}

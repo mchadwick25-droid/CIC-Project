@@ -115,6 +115,14 @@
     {
      "line": 13374,
      "words": "no scriptural narrative of the destruction of Jerusalem by"
+    },
+    {
+     "line": 13201,
+     "words": "The apostolic age furnishes several exemplifications"
+    },
+    {
+     "line": 15345,
+     "words": "Abraham's case shows the shield"
     }
    ]
   },
@@ -249,6 +257,27 @@
      "words": "His blood has been none the less on them and on their"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Roberts expects God soon to intervene openly, and reads the events of European politics as invisibly guided \"signs of the times\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15492,
+     "words": "soon terminate the present attitude of expectancy"
+    },
+    {
+     "line": 15654,
+     "words": "It principally concerns events on the territory"
+    },
+    {
+     "line": 15656,
+     "words": "the events of European politics are not haphazard"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -277,7 +306,7 @@
    "label": "Angels as God's agents in providence",
    "ref": "Chapter II",
    "lines": [
-    1600,
+    1456,
     1787
    ],
    "anchor": {
@@ -288,8 +317,8 @@
    "questions": [
     "C13.S4"
    ],
-   "establishes": "He reads Bible narratives to show that angels carry out providence on instructions from the Creator or the Son, while prayer is addressed to the Father in Jesus' name.",
-   "limit": "Roberts's reading of selected texts; the earlier part of the chapter on God's bodily form is not included here."
+   "establishes": "From angel appearances and sayings in the Bible he argues that angels carry out providence on instructions from the Creator or the Son, while prayer is addressed to the Father in Jesus' name.",
+   "limit": "Roberts's reading of texts he selects. The earlier part of the chapter, on God's person and form, lies outside these lines."
   },
   {
    "id": "p3",
@@ -316,7 +345,7 @@
    "ref": "Chapter VII",
    "lines": [
     4044,
-    4160
+    4183
    ],
    "anchor": {
     "line": 4153,
@@ -334,7 +363,7 @@
    "label": "The crucifixion as human crime and divine work",
    "ref": "Chapter XXIII",
    "lines": [
-    13060,
+    13021,
     13200
    ],
    "anchor": {
@@ -343,9 +372,10 @@
    },
    "speaker": "Robert Roberts",
    "questions": [
-    "C11.S1"
+    "C11.S1",
+    "C1.S3"
    ],
-   "establishes": "He holds that Jesus' death came about by natural human action, that God was in it, and that the agents remain responsible; he applies this to the Jews in harsh terms.",
+   "establishes": "He holds that natural human action brought about Jesus' death, that God had planned it as an offering for sin, and that the agents stay responsible; he applies this harshly to the Jews.",
    "limit": "Contains Roberts's own verdict of collective Jewish guilt and punishment; it is his view and must not be passed on as fact."
   },
   {

@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "pages-histoire-religion-chretienne-japon-annexes-f/annexes-letters-of-japanese-christians-and-catechists-1598-1",
+ "file": "pages_histoire-religion-chretienne-japon-annexes-fra_1870.txt",
+ "title": "Letters of Japanese Christians and catechists, 1598-1651, in Pages's French annexes",
+ "row_ids": [
+  "pages_histoire-religion-chretienne-japon-annexes-fra_1870--annexes-letters-of-japanese-christians-1598-1651-in-french-translation"
+ ],
+ "work_lines": [
+  1495,
+  17832
+ ],
+ "in_brief": "Letters of Japanese Christians under persecution, scattered among missionary documents and printed by Leon Pages in French. Writers speak of prison, family, faith and expected death. They are translations from earlier printed relations or copies, so wording is at a distance from the writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Among Pages's numbered annexes are personal letters: to priests, fellow Christians, friends and family, set among missionaries' letters and other documents.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1495,
+     "words": "Lettre d'Yafindgidono Jorge au P. Vice"
+    },
+    {
+     "line": 3145,
+     "words": "Lettre de Melchior Bougendano à des amis"
+    },
+    {
+     "line": 17815,
+     "words": "Lettre de Bento Tarosouuke à sa mère"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Headings name writers, among them Naito, Oumemidono, Jean Ingoro, Melchior Bougendano, three Jifiaqua, Michel Fieoyemon, Jean Tingoro and Maria de Tocouan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1529,
+     "words": "Lettre de Naito Findadono Cami Joâo"
+    },
+    {
+     "line": 1556,
+     "words": "Lettre d'Oumemidono"
+    },
+    {
+     "line": 3006,
+     "words": "Lettre de Jean Ingoro aux chrétiens"
+    },
+    {
+     "line": 4145,
+     "words": "Lettre de Michel Fieoyemon"
+    },
+    {
+     "line": 13355,
+     "words": "Lettre de Maria"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Some letters can be dated: Michel Fieoyemon wrote in January 1609, and the exiles at Tsugaru in the nineteenth year of Keicho, after sailing in May 1614.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4174,
+     "words": "Le 7 janvier 1609."
+    },
+    {
+     "line": 5729,
+     "words": "La 19* année Keitchô"
+    },
+    {
+     "line": 5690,
+     "words": "de la 4* lune (8 mai 1614)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The letters come out of persecution. Writers report prison, confiscated goods, exile and expected execution, and ask for prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1533,
+     "words": "La persécution grandit chaque jour"
+    },
+    {
+     "line": 3219,
+     "words": "Aujourd'hui, depuis notre"
+    },
+    {
+     "line": 13369,
+     "words": "Ton m'a enlevé mes biens"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Recipients include the Jesuit Vice-Provincial, Christians of Coumamoto and Yachchiro, spiritual fathers, a Dominican vicar, friends and a mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1556,
+     "words": "à des chrétiens"
+    },
+    {
+     "line": 4182,
+     "words": "au R. P. de Baeza"
+    },
+    {
+     "line": 13355,
+     "words": "au P. Fr. Juan de"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "These writers hold firm and hope for martyrdom. Those who gave up the faith appear here as these writers describe them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1579,
+     "words": "Je déplore infiniment la faiblesse"
+    },
+    {
+     "line": 3231,
+     "words": "mitent pas ces gens faibles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is French. A bracketed Italian phrase in one reply suggests that at least this letter reached French through an Italian version.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5770,
+     "words": "essermi veduto"
+    },
+    {
+     "line": 5759,
+     "words": "Jean lui répondit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Footnotes send the reader to earlier printed or copied relations, such as Guerreiro, a Morte di IX Christiani, and Relations of 1627 and 1629.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1595,
+     "words": "Cette lettre et la suivante : Guerreiro"
+    },
+    {
+     "line": 4306,
+     "words": "Morte di IX Ghristiani"
+    },
+    {
+     "line": 17834,
+     "words": "Relat. di 1629"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the documentary volume, the second part, of Leon Pages's history of Christianity in Japan, printed in Paris by Charles Douniol in 1870.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Seconde partie: Annexes"
+    },
+    {
+     "line": 3,
+     "words": "Charles Douniol, Paris"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Writers are tied to religious orders: Antonio Sanga had been a Jesuit brother, and Maria de Tocouan says she was admitted as a Dominican sister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13475,
+     "words": "je fus reçu en qualité de Frère"
+    },
+    {
+     "line": 13443,
+     "words": "qui est de m'avoir admise"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Oumemidono's heading calls him the son of the preceding writer, Naito.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1556,
+     "words": "fils du précédent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Jean Ingoro's letter reports his interrogation in his own telling; it breaks off, and a note adds a further exchange heard later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3008,
+     "words": "Lorsque je fus en présence du gouverneur"
+    },
+    {
+     "line": 3131,
+     "words": "La lettre de Jean Ingoro s'arrête ici"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan has many misread letters, and names and dates can be garbled. Verify any quotation or figure on the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1491,
+     "words": "Lettre d'Yafindgidono"
+    },
+    {
+     "line": 4276,
+     "words": "Le il janvier 1609"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "headings and footnotes of the Japanese Christians' letters read here, lines 1495-17845; what language each writer wrote in"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Oumemidono urges Christians to stand fast",
+   "ref": "Annex 5, letter to Christians of Coumamoto",
+   "lines": [
+    1556,
+    1656
+   ],
+   "anchor": {
+    "line": 1579,
+    "words": "Je déplore infiniment la faiblesse"
+   },
+   "speaker": "Oumemidono, son of Naito",
+   "questions": [
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "He grieves that some fell away for goods, wives and children, likens persecution to a smith's furnace, and says he is alone among people urging him to give up.",
+   "limit": "One man's exhortation in French translation. His view of those who fell is severe and comes from someone expecting martyrdom."
+  },
+  {
+   "id": "p2",
+   "label": "Jean Ingoro argues with the governor",
+   "ref": "Annex 9, letter to the Christians of Yachchiro",
+   "lines": [
+    3006,
+    3137
+   ],
+   "anchor": {
+    "line": 3089,
+    "words": "n'est de la conviction absolue"
+   },
+   "speaker": "Jean Ingoro, reporting governor Cacouzayemon's words",
+   "questions": [
+    "C2.S1",
+    "C9.S2"
+   ],
+   "establishes": "He tells how he doubted the soul's immortality, was converted by preaching, and rejoices to die, while the governor offers him a way out.",
+   "limit": "The convert's own report of a hearing. The governor's arguments are only as Jean records them, translated."
+  },
+  {
+   "id": "p3",
+   "label": "Melchior asks to live by his law",
+   "ref": "Annex 10, letter to friends",
+   "lines": [
+    3145,
+    3197
+   ],
+   "anchor": {
+    "line": 3173,
+    "words": "ne m'écarterai"
+   },
+   "speaker": "Melchior Bougendano",
+   "questions": [
+    "C9.S4",
+    "C11.S2",
+    "C9.S1"
+   ],
+   "establishes": "He sets out one God, obedience to prince and parents and love of others; he will obey his lord in all else but not abandon his law.",
+   "limit": "A statement meant to be passed to his lord. He admits some zealous young Christians did violence to kami and Buddhas, and says other sects do likewise."
+  },
+  {
+   "id": "p4",
+   "label": "Three prisoners refuse to be negotiated free",
+   "ref": "Annex 11, letters to the Vice-Provincial and to Father Luis",
+   "lines": [
+    3205,
+    3276
+   ],
+   "anchor": {
+    "line": 3235,
+    "words": "s'il va négocier avec Canzouyedono"
+   },
+   "speaker": "The three Jifiaqua, writing together",
+   "questions": [
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "They rejoice in prison, commend wives and children to the priests, refuse to have their release negotiated, and hold back from a risky visit.",
+   "limit": "Two short joint letters. The scan is rough in places; line breaks and words need checking."
+  },
+  {
+   "id": "p5",
+   "label": "Michel Fieoyemon tells his conversion and prison",
+   "ref": "Annex 16 bis, letter to Father de Baeza",
+   "lines": [
+    4182,
+    4276
+   ],
+   "anchor": {
+    "line": 4225,
+    "words": "je demandais sans cesse à la Très-Sainte"
+   },
+   "speaker": "Michel Fieoyemon",
+   "questions": [
+    "C9.S2",
+    "C7.S7",
+    "C12.S6"
+   ],
+   "establishes": "He recounts his conversion after a friend's death, his family's baptism, his temptation to leave, and his prayer to Mary before execution.",
+   "limit": "A farewell written the day he expected to die, in translation. It is one man's self-account."
+  },
+  {
+   "id": "p6",
+   "label": "Jean Tingoro's prison rule of prayer",
+   "ref": "Annex 17 bis, letter to Father de Baeza",
+   "lines": [
+    4316,
+    4473
+   ],
+   "anchor": {
+    "line": 4432,
+    "words": "je pris la résolution"
+   },
+   "speaker": "Jean Tingoro",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C7.S7"
+   ],
+   "establishes": "He tells of baptism, arrest, fasting, the discipline, midnight prayer, reading and the rosary, and prays for the church, heretics and apostates.",
+   "limit": "Written in prison by a devout man; it shows his practice, not the practice of all Japanese Christians. A note says he did not finish."
+  },
+  {
+   "id": "p7",
+   "label": "A widow writes of loss and asks for priests",
+   "ref": "Annex 82, letters of Maria de Tocouan",
+   "lines": [
+    13355,
+    13449
+   ],
+   "anchor": {
+    "line": 13369,
+    "words": "Ton m'a enlevé mes biens"
+   },
+   "speaker": "Maria de Tocouan, widow of André Tocouan",
+   "questions": [
+    "C8.S1",
+    "C12.S6"
+   ],
+   "establishes": "After losing husband, goods and son, she lives in a hut, thanks the friar for alms and a letter, and begs for more Dominicans.",
+   "limit": "A woman's letters in French translation, to a friar she had not met, from a Dominican circle."
+  },
+  {
+   "id": "p8",
+   "label": "Antonio Sanga works as a catechist",
+   "ref": "Annex 83, letter to the Jesuit Provincial",
+   "lines": [
+    13457,
+    13577
+   ],
+   "anchor": {
+    "line": 13491,
+    "words": "et fti j'apprenais de quelqu'un"
+   },
+   "speaker": "Antonio Sanga, former Jesuit brother",
+   "questions": [
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "Outside the Society he encouraged Christians, taught non-Christians, raised the fallen and buried the dead; in prison he says he has made over thirty Christians.",
+   "limit": "His own account, addressed to the order he longs to rejoin; the numbers are his."
+  }
+ ]
+}

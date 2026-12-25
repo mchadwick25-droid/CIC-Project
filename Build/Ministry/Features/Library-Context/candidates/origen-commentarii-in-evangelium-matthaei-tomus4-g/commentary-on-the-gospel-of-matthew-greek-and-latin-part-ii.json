@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-commentarii-in-evangelium-matthaei-tomus4-g/commentary-on-the-gospel-of-matthew-greek-and-latin-part-ii",
+ "file": "origen_commentarii-in-evangelium-matthaei-tomus4-grc-lat_lommatzsch1834.txt",
+ "title": "Origen's Commentary on Matthew, Part II (Greek, then old Latin)",
+ "row_ids": [
+  "origen_commentarii-in-evangelium-matthaei-tomus4-grc-lat_lommatzsch1834--commentary-on-the-gospel-of-matthew-greek-and-latin-part-ii"
+ ],
+ "work_lines": [
+  562,
+  25946
+ ],
+ "in_brief": "Origen's commentary on Matthew, from chapter 20 into chapter 26, printed in 1834. It is in Greek as far as Matthew 22:33 and then in an old Latin version. It reads the Gospel both plainly and spiritually. Where only the Latin survives here, do not quote it as Origen's exact words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Lommatzsch prints this in his edition of Origen's works as Origen's commentary on Matthew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "Commentariorum in Ev. Matthaei textu originali"
+    },
+    {
+     "line": 10095,
+     "words": "Finiuntur his verbis Orig. commentarii"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Eusebius lists the twenty-five books on Matthew among works Origen composed when, \"as they say\", he was over sixty.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37094,
+     "words": "sixty years old"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37161,
+     "words": "twenty-five books on the Gospel of Matthew"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Old editors date the work to the 240s: De la Rue to about 245, under Emperor Philip, and the ANF introduction probably to 246–248.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835.txt",
+     "line": 849,
+     "words": "Circa?) annum Christi CCXLY., imperante"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29579,
+     "words": "period 246–248"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a running commentary: Origen takes Matthew's text passage by passage and says Matthew is the Gospel now being examined.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 731,
+     "words": "πρόχειται νῦν ἐξετάζειν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Lommatzsch marks the end of the Greek at Matthew 22:33; from there the volume gives an old Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10095,
+     "words": "Finiuntur his verbis Orig. commentarii in Matth."
+    },
+    {
+     "line": 10140,
+     "words": "VETERIS?) INTERPRETATIONIS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Berlin 1834, edited by Lommatzsch. He says he took the Latin from De la Rue's edition and two Merlin editions, of 1512 and 1529.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "Est autem haec depromta"
+    },
+    {
+     "line": 172,
+     "words": "ex duabus Merlini editionibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The ANF introduction says books one to nine are lost except two fragments; De la Rue counts four very small ones. Books ten to seventeen survive in Greek.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29587,
+     "words": "first nine, with the exception of two fragments, are lost"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29586,
+     "words": "twenty-five books into which the work was"
+    },
+    {
+     "file": "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835.txt",
+     "line": 888,
+     "words": "quatuor exigua admodum fragmenta"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "This volume runs from Tomus XVI at Matthew 20:17 into the Latin series on Matthew 26; volume five holds the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 581,
+     "words": "δὲ ὁ Ιησοῦς ἀναβαίνειν"
+    },
+    {
+     "line": 25930,
+     "words": "104. ,Hoc?) autem totum factum est"
+    },
+    {
+     "file": "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835.txt",
+     "line": 136,
+     "words": "Quintus operum Origenis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The ANF introduction calls the old Latin version often useful for settling the text and mostly literal, but says it has some interpolations and many omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29604,
+     "words": "it contains some interpolations and has"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29609,
+     "words": "is otherwise for the most part literal"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "In section 85, De la Rue restored lines denying that Jesus meant the visible bread. The printed editions lacked them; two manuscripts have them, one with the words struck out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23842,
+     "words": "textum restituo, in editis"
+    },
+    {
+     "line": 23825,
+     "words": "Non?) enim panem illum visibilem"
+    },
+    {
+     "line": 23846,
+     "words": "priore verba illa stylo expuncta sunt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held file is machine-read text with misread accents and stray footnote marks; check any quotation against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "occasional misreadings of accents and breathings"
+    },
+    {
+     "line": 10,
+     "words": "Check any quotation against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "In the Latin part, Origen says all divine Scripture has a historical sense for ordinary readers and a hidden spiritual sense for the spiritual and mature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13370,
+     "words": "sic est omnis Scriptura divina"
+    },
+    {
+     "line": 13375,
+     "words": "autem et perfectis secundum mysterium spirituale"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Origen refers readers to his own expository work on the letter to the Romans for a fuller treatment of one passage there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9399,
+     "words": "ἐν τοῖς εἷς αὐτὴν ἐξηγὴτικοῖς"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "In the Latin part, he cites non-public writings on Isaiah's death. Yet because some cannot sift true from false, he says nobody should use non-canonical books to confirm doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13709,
+     "words": "manifestis serratum esse Jesaiam"
+    },
+    {
+     "line": 13796,
+     "words": "nemo uti debet ad confirmationem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The edition gives variant readings of the Latin from two manuscripts, from Reims and Jumièges. One note dates the Reims copy to the eighth century, another to the ninth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "duobus Mss. Codd. desumtae, primo octavi saeculi"
+    },
+    {
+     "line": 190,
+     "words": "e Monasterio S. Remigii Remensis"
+    },
+    {
+     "line": 23844,
+     "words": "altero 1X. saeculi"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held scan skips some printed pages: page 139 is followed by 141, and page 446 by 448. The text breaks off mid-sentence at the second gap.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8360,
+     "words": "Tomus XVII. 139"
+    },
+    {
+     "line": 8422,
+     "words": "Towtos XVII. 141"
+    },
+    {
+     "line": 25590,
+     "words": "446 OnicENIS"
+    },
+    {
+     "line": 25622,
+     "words": "At illi dixerunt"
+    },
+    {
+     "line": 25636,
+     "words": "448 OnIGENIS IN MATTHAEUM"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "this volume's preface and opening of Tomus XVI, the volume-five preface on Matthew, and the Eusebius VI.36 passage"
+  },
+  {
+   "field": "audience",
+   "looked_in": "this volume's preface, opening of Tomus XVI, volume-five preface, ANF introduction; a search for Ambrose in this volume"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "this volume's preface, opening of Tomus XVI, volume-five preface, ANF introduction, Eusebius VI.36"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jesus' soul as a ransom, and to whom",
+   "ref": "Tomus XVI.8 (Matt 20:28), Greek",
+   "lines": [
+    2068,
+    2231
+   ],
+   "anchor": {
+    "line": 2087,
+    "words": "Τίνι δὲ ἔδωχε τὴν ψυχὴν αὑτοῦ λύτρον"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Origen says the ransom was not given to God, asks whether it was to the evil one, who was deceived, and says Christ's soul, not his divinity, was given.",
+   "limit": "Origen's own reasoning, partly put as questions; one third-century teacher's account of the cross, not a church ruling."
+  },
+  {
+   "id": "p2",
+   "label": "Church leaders compared to the traders in the temple",
+   "ref": "Tomus XVI.22 (Matt 21:12), Greek",
+   "lines": [
+    4224,
+    4389
+   ],
+   "anchor": {
+    "line": 4224,
+    "words": "Καὶ νομίζω ἁρμόζειν τὸν περὶ τῶν πωλούντω"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Origen applies the dove sellers to those who hand churches to unworthy leaders, and the money changers to deacons who enrich themselves from funds given for the poor.",
+   "limit": "A commentator's moral reading with sharp complaints. He says such decline can be found in many places, but names no church and gives no count."
+  },
+  {
+   "id": "p3",
+   "label": "Whether earthly family ties continue after the resurrection",
+   "ref": "Tomus XVII.33 (Matt 22:23-30), Greek",
+   "lines": [
+    9406,
+    9625
+   ],
+   "anchor": {
+    "line": 9522,
+    "words": "κατὰ σάρχα γένους ἔσται μνήμη"
+   },
+   "speaker": "Origen, answering the Sadducees' assumption about the resurrection",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Origen rejects the idea that each person regains wife or kin as before, and says fleshly descent will no longer be remembered there.",
+   "limit": "His own reading of the Gospel saying; he words part of the point about parents and siblings tentatively."
+  },
+  {
+   "id": "p4",
+   "label": "Christians blamed for disasters, and nations not yet reached",
+   "ref": "Commentary series 39 (Matt 24:9-14), Latin",
+   "lines": [
+    15308,
+    15552
+   ],
+   "anchor": {
+    "line": 15436,
+    "words": "quia propter Christianos fiunt gravissimi"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C9.S1",
+    "C3.S8"
+   ],
+   "establishes": "He reports pagans blaming Christians for famine, plague and earthquake, with churches burned, and says many peoples have not yet heard the gospel, so the end has not come.",
+   "limit": "Latin version. His report of hostility he knew of; it gives no numbers, and he contrasts local persecution with a general one still to come."
+  },
+  {
+   "id": "p5",
+   "label": "Christ in the needy, and the eternal fire",
+   "ref": "Commentary series 72 (Matt 25:35-41), Latin",
+   "lines": [
+    21715,
+    22042
+   ],
+   "anchor": {
+    "line": 22013,
+    "words": "Aeternus autem ignis est ile"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C3.S1",
+    "C10.S4"
+   ],
+   "establishes": "Origen reads feeding and clothing as bodily and spiritual care done to Christ, suggests the eternal fire may be invisible, and says it was prepared for the devil, though sinners join him.",
+   "limit": "Latin version; \"perhaps\" marks his account of the fire. This passage does not settle whether he thought punishment ends."
+  },
+  {
+   "id": "p6",
+   "label": "Why Christians need not keep the Jewish Passover",
+   "ref": "Commentary series 79 (Matt 26:17-19), Latin",
+   "lines": [
+    23221,
+    23349
+   ],
+   "anchor": {
+    "line": 23271,
+    "words": "cadens in Ebionismum ex eo"
+   },
+   "speaker": "Origen, stating a position in order to answer it",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Origen rejects the argument that Christians must keep Passover because Jesus did, calling it a fall into Ebionism; Christians celebrate it spiritually.",
+   "limit": "Latin version; his argument shows the question could be raised, not how many kept the feast."
+  },
+  {
+   "id": "p7",
+   "label": "What the bread and cup are that Jesus calls his body",
+   "ref": "Commentary series 85 (Matt 26:26-28), Latin",
+   "lines": [
+    23803,
+    23875
+   ],
+   "anchor": {
+    "line": 23858,
+    "words": "sed verbum, in cujus mysterio fuerat panis"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Origen explains that the body and blood of God the Word is the word that nourishes and gladdens, not the visible bread and cup held in Jesus' hands.",
+   "limit": "Latin version. The lines on the visible bread and cup were restored from two manuscripts (see the edition's note). One theologian's spiritual reading, not a record of congregational belief."
+  },
+  {
+   "id": "p8",
+   "label": "Why Judas had to point Jesus out",
+   "ref": "Commentary series 100 (Matt 26:48-50), Latin",
+   "lines": [
+    25528,
+    25645
+   ],
+   "anchor": {
+    "line": 25603,
+    "words": "sed etiam unicuique apparebat"
+   },
+   "speaker": "Origen, reporting a tradition he received",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "A tradition Origen had received says Jesus appeared to each person as that person was worthy, and he finds it not incredible; so the arrest party needed a sign.",
+   "limit": "Latin version. A received tradition he finds believable, not a physical description or an eyewitness report. Printed page 447, inside this passage, is missing from the scan."
+  }
+ ]
+}

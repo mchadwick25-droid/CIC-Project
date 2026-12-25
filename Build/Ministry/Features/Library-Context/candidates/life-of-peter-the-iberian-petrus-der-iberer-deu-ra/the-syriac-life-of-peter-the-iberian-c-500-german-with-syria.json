@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "life-of-peter-the-iberian-petrus-der-iberer-deu-ra/the-syriac-life-of-peter-the-iberian-c-500-german-with-syria",
+ "file": "life-of-peter-the-iberian_petrus-der-iberer-deu_raabe1895.txt",
+ "title": "The Syriac Life of Peter the Iberian, in Raabe's German translation",
+ "row_ids": [
+  "life-of-peter-the-iberian_petrus-der-iberer-deu_raabe1895--peter-the-iberian-syriac-orthodox"
+ ],
+ "work_lines": [
+  766,
+  6877
+ ],
+ "in_brief": "A Life of Peter the Iberian, bishop and ascetic, by an unnamed writer who travelled with him in later years. It firmly opposes the Council of Chalcedon and often draws on Peter's own telling. In the held file only Raabe's German can be read.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work presents itself as a remembrance of a leader, bishop and confessor. It follows the command to remember one's leaders, for the good of those who strive to be like them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 769,
+     "words": "Unsrer Führer zu gedenken, ist uns von Paulus"
+    },
+    {
+     "line": 766,
+     "words": "Biographie des lieiligen Petrus des Iberers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The writer speaks of telling and hearing about Peter, a man dear alike to the speaker and to the hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 785,
+     "words": "dessen, der allen gleich teuer ist"
+    },
+    {
+     "line": 786,
+     "words": "dem Sprechenden, als auch ebenso den Hörenden"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Raabe suggests the Life was perhaps written first of all to be read aloud when Peter's monastery kept his yearly commemoration.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 682,
+     "words": "Vielleicht verfasste er diese"
+    },
+    {
+     "line": 685,
+     "words": "vorgelesen werden sollte"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The Berlin manuscript is damaged by damp and has gaps. Raabe filled them from the later London copy, which alone supplies some longer stretches, among them pages 45 to 55 of the Syriac text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "sehr durch Feuchtigkeit gelitten hat"
+    },
+    {
+     "line": 299,
+     "words": "Interpunktion von B lernt der Leser"
+    },
+    {
+     "line": 301,
+     "words": "45 — 55. 83,6 — 86,14"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The writer is unnamed but says 'us' in telling Peter's later travels. Raabe concludes that he was constantly with Peter in his last period and only afterwards joined the 'brothers'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5179,
+     "words": "nahm uns in sein Landhaus"
+    },
+    {
+     "line": 671,
+     "words": "von einem Schüler, dessen Name"
+    },
+    {
+     "line": 672,
+     "words": "nur entnehmen, dass der"
+    },
+    {
+     "line": 673,
+     "words": "Augenzeuge der letzten Lebenszeit des Iberers"
+    },
+    {
+     "line": 675,
+     "words": "er damals noch nicht"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Raabe argues that Zacharias, who also wrote a Life of Peter, is not this author. He leaves open whether it was John, author of the Plerophoriae and a disciple of Peter.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "Dass die vorliegende Lebensbeschreibung nicht etwa die"
+    },
+    {
+     "line": 641,
+     "words": "Er bezeugt also ausdrücklich, dass er bei Petrus' Tode"
+    },
+    {
+     "line": 604,
+     "words": "written by the priest John of Antioch"
+    },
+    {
+     "line": 610,
+     "words": "ob etwa ihr Verfasser mit unserm Biographen identisch"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Raabe notes that Evagrius, in his church history, cites the writer of this Life on the consecration of Timothy of Alexandria, and that the writer's name was already unknown in Evagrius's day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "Kirchengeschichte [II 8] ist als"
+    },
+    {
+     "line": 668,
+     "words": "dessen Name schon zu Euagrios' Zeit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Raabe holds it hardly doubtful that the Life was written in Peter's monastery near Majuma, where his memory was kept with yearly commemorations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 677,
+     "words": "dass sie in Petrus' Kloster bei Majuma geschrieben ist"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Raabe cannot fix a date. He thinks probably not long after Peter's death, which he puts about 485 or rather later, before 491. He allows that one sentence may point to the early sixth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 712,
+     "words": "Über die Abfassungszeit unsrer Petrus-Biographie"
+    },
+    {
+     "line": 717,
+     "words": "nicht lange nach dem um 485"
+    },
+    {
+     "line": 732,
+     "words": "Annahme fiele die Abfassung der Biographie in den Anfang"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Raabe says the Life was written in Greek, that the original was not extant so far as he knew, and that the Syriac translation seems very faithful.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Die hierdurch bezeichnete, in griechischer Sprache"
+    },
+    {
+     "line": 214,
+     "words": "Anschein nach ganz treuen syrischen Übersetzung"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Raabe edited the Syriac from a Berlin manuscript, dated 741 by its closing note, compared it with a British Museum manuscript of 1197, and added a German translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "Die Grundlage fllr diese Publikation bildet eine Berliner"
+    },
+    {
+     "line": 220,
+     "words": "nach der Schlussbemerkung im Jahre 741"
+    },
+    {
+     "line": 215,
+     "words": "eine Verdeutschung beigefügt habe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Life announces an account of Bishop Theodosius of Jerusalem's death. Raabe does not print it here, because Land had already published it from the London manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6910,
+     "words": "Hier folgt in der Berliner Handschrift"
+    },
+    {
+     "line": 6917,
+     "words": "Derselbe ist bereits von Land in den Anecdota Syriaca"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Only the German can be read in this held file; the Syriac pages are scan noise. The German also has scan errors, with page headings and footnotes breaking into sentences.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the Syriac text printed at the back of the volume was NOT recovered"
+    },
+    {
+     "line": 168,
+     "words": "STBISCHE ÜBERSETZUNG EINEE UM DAS JÄHE 500"
+    },
+    {
+     "line": 6898,
+     "words": "•^laL^vs .^ftuivs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The Life is firmly against the Council of Chalcedon: it calls the time a falling away and Leo's letter godless. Raabe calls its circle Monophysite.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2769,
+     "words": "Übertretung in Chalcedon"
+    },
+    {
+     "line": 2771,
+     "words": "Billigung des gottlosen Briefs Leo's"
+    },
+    {
+     "line": 335,
+     "words": "stehen durchaus im Banne"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The writer draws on Peter's own telling, repeatedly saying that Peter related an event, sometimes many times and before many people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2215,
+     "words": "selbst viele Male und vor vielen erzählt hat"
+    },
+    {
+     "line": 1554,
+     "words": "viele Male gehört habe, da der Selige selbst es seinen Freunden"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The Life has two bishops consecrate Timothy of Alexandria, Peter and Eusebius. Raabe reports that Zacharias has three, and a margin note also knows an account with three.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "richtet, dass Timotheus von drei Bischöfen"
+    },
+    {
+     "line": 503,
+     "words": "kration nur. durch zwei erfolgt sei"
+    },
+    {
+     "line": 3496,
+     "words": "In einer andern ErzäUung"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Feeding pilgrims in Jerusalem",
+   "ref": "Raabe, German translation, p. 47",
+   "lines": [
+    2497,
+    2524
+   ],
+   "anchor": {
+    "line": 2503,
+    "words": "guten Handel zu treiben und die Pilger und Armen"
+   },
+   "speaker": "The writer of the Life",
+   "questions": [
+    "C10.S4",
+    "C13.S3"
+   ],
+   "establishes": "Peter and John used their remaining money to receive pilgrims and poor visitors, sometimes ten tables a day, serving without eating. The story adds that empty food jars were found filled.",
+   "limit": "An admiring account of two particular ascetics, ending in a wonder told as fact. It does not show what churches or monasteries in general did for the poor."
+  },
+  {
+   "id": "p2",
+   "label": "Juvenal returns from Chalcedon and monks choose another bishop",
+   "ref": "Raabe, German translation, about pp. 52-54",
+   "lines": [
+    2765,
+    2870
+   ],
+   "anchor": {
+    "line": 2827,
+    "words": "wählten sie den seligen"
+   },
+   "speaker": "The writer of the Life",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "In this account, when Juvenal came back having signed at Chalcedon, clergy and monks begged him to refuse it, then chose Theodosius as bishop. Theodosius consecrated bishops whom each town's people had chosen.",
+   "limit": "One side's account of a bitter split, calling Juvenal a Judas. Raabe's footnotes add from Zacharias that Juvenal was later restored by military force.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Peter made bishop by force; blood at the breaking of the bread",
+   "ref": "Raabe, German translation, about pp. 54-57",
+   "lines": [
+    2870,
+    3035
+   ],
+   "anchor": {
+    "line": 3023,
+    "words": "zum verehrungswürdigen Brechen des Brotes"
+   },
+   "speaker": "The writer of the Life; the voice in the vision is presented as the Lord's",
+   "questions": [
+    "C6.S1",
+    "C7.S2",
+    "C13.S3"
+   ],
+   "establishes": "Majuma's people carried Peter off to be consecrated against his will. At his first offering, the Life says, blood sprang from the bread, and the Lord said this showed who held the right faith.",
+   "limit": "A miracle story told to vindicate the anti-Chalcedonian side. The writer says he heard it from Peter and from those serving with him; it is not a general statement of teaching on the Eucharist.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "Timothy made bishop of Alexandria and Proterius killed",
+   "ref": "Raabe, German translation, about pp. 64-68",
+   "lines": [
+    3380,
+    3583
+   ],
+   "anchor": {
+    "line": 3427,
+    "words": "da sich nur einer von den orthodoxen Bischöfen"
+   },
+   "speaker": "The writer of the Life",
+   "questions": [
+    "C6.S1",
+    "C9.S5"
+   ],
+   "establishes": "After Marcian's death monks and people brought Timothy to the city; Eusebius of Pelusium and Peter consecrated him. The Life then tells of soldiers' violence, civil fighting and a soldier killing Proterius.",
+   "limit": "Fiercely partisan: it says Proterius lay like a pig or dog and deserved his end. Raabe's footnotes set reports from Zacharias and Evagrius beside it. It is not a neutral record of the violence."
+  },
+  {
+   "id": "p5",
+   "label": "A sick girl, a magician's offer and Peter's anointing",
+   "ref": "Raabe, German translation, pp. 71-72",
+   "lines": [
+    3727,
+    3778
+   ],
+   "anchor": {
+    "line": 3735,
+    "words": "würde, wenn er es nähme und bei Nacht ins Serapeum"
+   },
+   "speaker": "The writer of the Life",
+   "questions": [
+    "C13.S6",
+    "C7.S7"
+   ],
+   "establishes": "A Christian father was ready to take his sick daughter to magic rites at night in the Serapeum. Her mother sent for Peter, who anointed the girl and gave her communion; she recovered.",
+   "limit": "A healing story told to show Peter's power. It ends with the death of the 'philosopher' who fought God, presented as Peter's judgment carried out. One household, not a rule of practice."
+  },
+  {
+   "id": "p6",
+   "label": "Three commands for every Christian",
+   "ref": "Raabe, German translation, about pp. 110-111",
+   "lines": [
+    5747,
+    5831
+   ],
+   "anchor": {
+    "line": 5763,
+    "words": "kein Christ von der"
+   },
+   "speaker": "Peter, as the Life reports his words to visitors and brothers",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Peter says monks and laity share the Lord's commands. He trusts no Christian is shut out who keeps right faith, truth and purity. One who sinned young should begin now and persevere.",
+   "limit": "One ascetic bishop's counsel as his disciple reports it. 'Right faith' here means the anti-Chalcedonian faith the Life defends. Marriage is allowed; not everyone need become a monk."
+  },
+  {
+   "id": "p7",
+   "label": "Peter's last charge to the brothers",
+   "ref": "Raabe, German translation, about pp. 123-124",
+   "lines": [
+    6424,
+    6467
+   ],
+   "anchor": {
+    "line": 6434,
+    "words": "ändere und euch sage, dass an der Synode von Chalcedon"
+   },
+   "speaker": "Peter, as the Life reports him",
+   "questions": [],
+   "establishes": "Peter tells the brothers to curse Chalcedon and Leo's letter till death. Should he ever call that council harmless, they must curse him too. He urges purity, love, and constant reading of Basil's ascetic book.",
+   "limit": "A last charge to one monastic community, reported by a companion. It shows what this group was told to hold, not what all Christians of the time held."
+  },
+  {
+   "id": "p8",
+   "label": "The burial, the crowds and the yearly three days",
+   "ref": "Raabe, German translation, about pp. 130-132",
+   "lines": [
+    6756,
+    6877
+   ],
+   "anchor": {
+    "line": 6760,
+    "words": "seinen heiligen Körper zu rauben"
+   },
+   "speaker": "The writer of the Life",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Townspeople came wishing to seize Peter's body or divide his garment as a protection, then wept and prayed at his urn. Vigils, a fortieth-day commemoration, reburial under the altar and a three-day yearly memorial followed.",
+   "limit": "Describes veneration of one revered man by his own followers near Gaza, told by a member of that circle. Claims of later appearances and healings are the writer's own."
+  }
+ ]
+}

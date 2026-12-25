@@ -47,7 +47,7 @@
     },
     {
      "line": 172,
-     "words": "septem  Arnobii  libris  velut  liber  oc¬"
+     "words": "septem  Arnobii  libris  velut"
     },
     {
      "line": 174,
@@ -79,7 +79,7 @@
   {
    "id": "c4",
    "field": "edition",
-   "statement": "This file is Waltzing's 1912 Teubner critical text in raw scan. Apparatus, parallel passages and stray marks are mixed into the Latin, so each quotation must be checked by eye.",
+   "statement": "This file is Waltzing's 1912 Teubner critical text in raw scan. Apparatus, parallel passages and stray marks are mixed into the Latin. A cleaner transcription of Halm's 1867 text is also held for comparison.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,6 +90,11 @@
     {
      "line": 8,
      "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+     "line": 1,
+     "words": "M. Minucii Felicis Octavius (TEI/EpiDoc"
     }
    ]
   },
@@ -105,8 +110,12 @@
      "words": "sed  ut  arbiter  et  utrisque"
     },
     {
-     "line": 5627,
-     "words": "Dum  istaec  igitur  apud  me"
+     "line": 981,
+     "words": "proximus  aures  darem"
+    },
+    {
+     "line": 5629,
+     "words": "Vicimus  et  ita"
     }
    ]
   },
@@ -124,6 +133,14 @@
     {
      "line": 852,
      "words": "Tunc  Octavius  ait:  «Non  boni  viri  est,  Marce"
+    },
+    {
+     "line": 840,
+     "words": "sane  et  ad  vindemiam  feriae  iudiciariam"
+    },
+    {
+     "line": 969,
+     "words": "Si  placet,  ut  ipsius  sectae  homo"
     }
    ]
   },
@@ -168,7 +185,7 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "The date is disputed. Harnack in 1904 puts it after 197, probably between Maximinus Thrax and Decius; Monceaux puts it between 213 and 250; the older English introduction reports keen dispute.",
+   "statement": "The date is disputed. Harnack in 1904 puts it after 197, probably between Maximinus Thrax and Decius; Monceaux between 213 and 250. The older English introduction gives about 166 if Tertullian was the borrower.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -184,15 +201,15 @@
     },
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 17131,
-     "words": "date of its composition is still a matter of keen"
+     "line": 17139,
+     "words": "was written probably about the year 166"
     }
    ]
   },
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "The work is closely tied to Tertullian's Apology, and who borrowed from whom is disputed. Harnack and Monceaux hold that Minucius wrote later; the English introduction reports the opposite view too.",
+   "statement": "The work shares many passages with Tertullian's Apology, and who borrowed is disputed. Harnack and Monceaux hold that Minucius wrote later; Harnack grants that most critics of his day thought otherwise.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -210,6 +227,16 @@
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 17132,
      "words": "settlement of the point hinges upon the answer to"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18369,
+     "words": "Die  große  Menge  der  Kritiker"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18373,
+     "words": "ist  anderer  Meinung"
     }
    ]
   },
@@ -259,7 +286,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The work is in Latin. Jerome, listing Latin Christian writers, praised its command of pagan literature.",
+   "statement": "The work is in Latin. Jerome, listing Latin Christian writers, says Minucius left hardly any pagan literature untouched.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -271,13 +298,18 @@
     {
      "line": 775,
      "words": "Cogitanti  mihi  et  cum  animo  meo"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 35463,
+     "words": "quid  gentilium  litterarum  dimisit  intactum"
     }
    ]
   },
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "Lactantius knew the book, cited its argument about Saturn, and said its author could have been an able defender of the truth had he given himself wholly to it.",
+   "statement": "Lactantius knew the book. He quoted its argument about Saturn as plausible but untrue, and said its author could have been an able defender of the truth had he given himself wholly to it.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -288,8 +320,47 @@
     },
     {
      "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+     "line": 2623,
+     "words": "sunt haec quidem similia ueri"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
      "line": 22704,
      "words": "ueritatis adsertor esse potuisset"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Waltzing himself reads the Latin beside writers of the closing second century, an earlier setting than Harnack and Monceaux give it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "si  scriptoribus  exeuntis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Caecilius backs the incestuous-banquet story with a speech by a man of Cirta. Octavius replies that 'your Fronto' threw it out as an orator's abuse, not as a witness's testimony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1591,
+     "words": "id  etiam  Cirtensis  nostri  testatur  oratio"
+    },
+    {
+     "line": 4557,
+     "words": "Sic  de  isto  et  tuus  Fronto"
+    },
+    {
+     "line": 4558,
+     "words": "non  ut  adfirmator  testimonium  fecit"
     }
    ]
   }
@@ -306,8 +377,8 @@
    "label": "The pagan case against Christians",
    "ref": "Ch. 8.3 to 10",
    "lines": [
-    1470,
-    1760
+    1432,
+    1709
    ],
    "anchor": {
     "line": 1579,
@@ -317,13 +388,14 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The charges as this dialogue voices them: low-born and credulous members, night meetings, secret signs, calling one another brother and sister, ritual murder of an infant, incest, and no altars or temples.",
-   "limit": "Hostile speech written by a Christian author in order to answer it. It shows what the author thought had to be answered, not what Christians did."
+   "establishes": "The charges as this dialogue voices them: ignorant, credulous members, night meetings, secret signs, calling one another brother and sister, worshipping an ass's head, killing an infant, incest, and no altars or temples.",
+   "limit": "Hostile speech written by a Christian author in order to answer it. It shows what the author thought had to be answered, not what Christians did.",
+   "read_with": "Ch. 28 to 33, where Octavius answers"
   },
   {
    "id": "p2",
    "label": "God seen in the order of the world",
-   "ref": "Ch. 17.3 to 18",
+   "ref": "Ch. 17.3 to 18.9",
    "lines": [
     2265,
     2505
@@ -342,11 +414,11 @@
   },
   {
    "id": "p3",
-   "label": "Demons behind the slanders, and their casting out",
+   "label": "Demons behind the hatred, and their casting out",
    "ref": "Ch. 27",
    "lines": [
     3951,
-    4131
+    4130
    ],
    "anchor": {
     "line": 4047,
@@ -356,7 +428,7 @@
    "questions": [
     "C13.S2"
    ],
-   "establishes": "Octavius says demons stir up the false reports, and that when adjured by the one God they confess and leave the bodies they trouble.",
+   "establishes": "Octavius says demons cause illness and sow hatred of Christians in ignorant minds through fear. Adjured by the one God, he says, they confess what they are and leave the bodies they trouble.",
    "limit": "A Christian apologist's claim made in argument. It shows belief and reported practice, not independent evidence of particular cases."
   },
   {
@@ -376,7 +448,7 @@
     "C9.S1",
     "C8.S5"
    ],
-   "establishes": "Octavius says he once believed the tales; denies worship of a criminal, child-killing and incest; condemns the exposure and abortion he charges on pagans; and describes sober meals, single marriage, chosen virginity and the name of brother.",
+   "establishes": "Octavius once believed the tales too. He denies worshipping an ass's head or a guilty man, killing infants and incest; condemns exposure and abortion; and describes sober meals, single marriage, virginity and brotherhood.",
    "limit": "A defence, idealising by its nature. Its words on Christian meals answer a slander about conduct; do not read them as an account of a rite."
   },
   {
@@ -406,7 +478,7 @@
    "ref": "Ch. 34 to 35",
    "lines": [
     4918,
-    5232
+    5230
    ],
    "anchor": {
     "line": 5146,
@@ -416,10 +488,11 @@
    "questions": [
     "C3.S6",
     "C3.S1",
-    "C3.S2"
+    "C3.S2",
+    "C3.S7"
    ],
-   "establishes": "Octavius defends a final fire and the raising of the body, using philosophers and nature, and speaks of a punishing fire with no limit or end.",
-   "limit": "One apologist's case to a pagan. He appeals to poets and philosophers as partial witnesses."
+   "establishes": "Octavius defends a final fire and the raising of the body, using philosophers and nature. He speaks of a punishing fire with no limit or end, deserved by those who do not know God.",
+   "limit": "One apologist's case to a pagan. He says philosophers imitated a shadow of the truth from the prophets, so his use of them is not full agreement."
   },
   {
    "id": "p7",
@@ -427,7 +500,7 @@
    "ref": "Ch. 36 to 37.10",
    "lines": [
     5232,
-    5476
+    5475
    ],
    "anchor": {
     "line": 5357,
@@ -436,20 +509,21 @@
    "speaker": "Octavius",
    "questions": [
     "C10.S7",
+    "C10.S1",
     "C4.S3",
     "C14.S1",
     "C9.S2"
    ],
-   "establishes": "Fate does not remove free will; many Christians are called poor and count it no shame; hardship tests and trains; even boys and women endure torture.",
-   "limit": "Rhetorical praise from one speaker. It is no count of who the members were or of how many suffered. Much of it echoes Stoic commonplaces noted in the apparatus."
+   "establishes": "God foreknows and sets each person's fate by merit, yet the mind stays free; Christians called poor count it glory and scorn riches; hardship trains; even boys and women endure torture.",
+   "limit": "Rhetorical praise from one speaker. It is no count of who the members were or of how many suffered. The editor's notes list many parallels in Seneca."
   },
   {
    "id": "p8",
-   "label": "Shows, sacrificial food and garlands",
+   "label": "Shows, sacrificial food, garlands and philosophers",
    "ref": "Ch. 37.11 to 38",
    "lines": [
     5477,
-    5617
+    5616
    ],
    "anchor": {
     "line": 5493,
@@ -459,9 +533,10 @@
    "questions": [
     "C12.S1",
     "C11.S2",
-    "C12.S5"
+    "C12.S5",
+    "C11.S3"
    ],
-   "establishes": "Christians stay away from the public shows, refuse food and drink from sacrifices, use flowers and garlands round the neck but do not crown the head, and bury their dead quietly without crowning them.",
+   "establishes": "Christians avoid the public shows, refuse food and drink from sacrifices, wear garlands round the neck but not the head, and bury their dead quietly without crowning them. He ends by scorning the philosophers' pride.",
    "limit": "A speaker's account of Christian conduct given in defence; it states the norm he upholds."
   }
  ]

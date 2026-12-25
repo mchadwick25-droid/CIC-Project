@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "guebre-sellassie-chronique-du-regne-de-menelik-ii/chronique-du-r-gne-de-m-n-lik-ii-roi-des-rois-d-thiopie-trad",
+ "file": "guebre-sellassie_chronique-du-regne-de-menelik-ii-t1-fra_coppet1930.txt",
+ "title": "Chronicle of the reign of Menelik II, king of kings of Ethiopia (volume I, in French)",
+ "row_ids": [
+  "guebre-sellassie_chronique-du-regne-de-menelik-ii-t1-fra_coppet1930--chronique-du-regne-de-menelik-ii-roi-des-rois-d-ethiopie"
+ ],
+ "work_lines": [
+  195,
+  62344
+ ],
+ "in_brief": "An official chronicle of Menelik II's reign, in a French translation from Amharic printed in 1930. Its editor ascribes it to Guèbrè Sellassié, the royal historiographer. He warns that it justifies its master and is not strictly true, though he judges its overall picture right. The held file is volume I only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor ascribes the chronicle to Guèbrè Sellassié, who served as royal historiographer from 1880 and later as minister of the pen, and who lived close to Menelik.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "L'auteur était, au surplus, parmi les hommes les plus instruits"
+    },
+    {
+     "line": 589,
+     "words": "il le remplaça dès 1880 par"
+    },
+    {
+     "line": 457,
+     "words": "L'auteur a vécu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "De Coppet used two parchment manuscripts, one of Ras Tafari and one of Empress Zawditu. He says they bear no title, author's name or date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "Nous avons eu successivement entre les mains deux manuscrits"
+    },
+    {
+     "line": 728,
+     "words": "Point de titre, ni de nom d'auteur, ni de"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor reports that from 1877 the author noted events day by day, most of which he witnessed. For the earlier part he used existing works. He died in 1912.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 629,
+     "words": "l'auteur utilisa"
+    },
+    {
+     "line": 636,
+     "words": "il nota jour après jour les"
+    },
+    {
+     "line": 597,
+     "words": "mourut comblé"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The editor reports that the Emperor and Empress periodically changed the work, chiefly by cutting. The last revision was apparently by Empress Taytu alone.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "Son travail était périodiquement soumis"
+    },
+    {
+     "line": 648,
+     "words": "La dernière de ces révisions aurait été effectuée"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The chronicle was written in Amharic, with Scripture quotations and some religious passages in Ge'ez. The held text is a French translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "Ménélik lui-même qui voulut que l'histoire de son règne fut écrite en"
+    },
+    {
+     "line": 386,
+     "words": "dans ses citations de l'Ecriture"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The editor was told that Menelik himself wanted the history of his reign written in Amharic so that his subjects could one day read it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "inaccessible au plus grand nombre"
+    },
+    {
+     "line": 370,
+     "words": "afin que ses sujets pussent un jour la lire"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an official chronicle of Menelik's reign, preceded by a short history of his royal ancestors, told mostly in order of time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "est la chronique officielle"
+    },
+    {
+     "line": 522,
+     "words": "ils sont racontés presque toujours"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The editor says that from the fourteenth century Ethiopian rulers kept a secretary to guard their seal and write the annals of their reign.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "les souverains d'Ethiopie eurent auprès d'eux"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "De Coppet warns that this official history cannot be impartial: it justifies the master's acts, hides what might harm his glory, and seems to enlarge Taytu's role.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "il s'agit d'une histoire officielle"
+    },
+    {
+     "line": 253,
+     "words": "a composé son œuvre avec le constant"
+    },
+    {
+     "line": 261,
+     "words": "pour complaire à l'impératrice Taïtou"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The editor says the author is a churchman who sees Ethiopia as the direct heir of the kingdom of Israel and its rulers as of Solomon's line.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "Homme d'église, le chroniqueur est"
+    },
+    {
+     "line": 276,
+     "words": "héritier direct et incontestable du"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor regrets gaps on foreign relations: he reports no mention of Menelik's treaties, missions to Europe or the railway.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "Moins explicables et plus fâcheuses sont les lacunes"
+    },
+    {
+     "line": 335,
+     "words": "de ne trouver dans cette chronique"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Maurice de Coppet, a former French minister to Ethiopia, published and annotated the French version in Paris in 1930. Tèsfa Sellassié and three unnamed Frenchmen translated it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "La traduction, qui a été revisée"
+    },
+    {
+     "line": 827,
+     "words": "Français qui ont"
+    },
+    {
+     "line": 3,
+     "words": "Librairie Orientale et Américaine"
+    },
+    {
+     "line": 2,
+     "words": "publiée et annotée par Maurice de Coppet"
+    },
+    {
+     "line": 1,
+     "words": "ancien ministre de France en Éthiopie"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For the period before he took office the author used earlier works, notably the Kebra Nagast and the chronicle translated by Basset, the editor says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "Pour la partie antérieure à son entrée en fonctions"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is volume I only. Its scan reads fairly in French but not in Amharic, and the editor's long footnotes break into the chronicle's text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the host file also holds tome II"
+    },
+    {
+     "line": 8,
+     "words": "the French reads, the Amharic lines do not"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor warns readers not to expect a strictly true account and calls matter in the first chapters legendary. Yet he judges the picture of Menelik and his reign right on the whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "il ne faut pas s'attendre à trouver un"
+    },
+    {
+     "line": 244,
+     "words": "faits légendaires des premiers"
+    },
+    {
+     "line": 456,
+     "words": "idée en somme exacte"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor says the two manuscripts differ little. Two short passages are missing from the Empress's copy, and the pages he titles 'Epilogue' are missing from Ras Tafari's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 775,
+     "words": "Peu nombreuses sont les différences"
+    },
+    {
+     "line": 803,
+     "words": "deux courts passages supprimés"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 195-925, and the opening invocation, lines 1142-1180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The council of Boru Meda opens: the Alexandrian patriarch's letter",
+   "ref": "Chapter XXVII",
+   "lines": [
+    25586,
+    26220
+   ],
+   "anchor": {
+    "line": 25588,
+    "words": "Assemblée tenue à Borou-Miéda"
+   },
+   "speaker": "The chronicler; inside it Emperor Yohannes, the disputants, and a letter from the patriarch of Alexandria",
+   "questions": [
+    "C6.S3",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Two kings sit as judges over a dispute on Christ's births, and a letter from the patriarch of Alexandria curses those who teach three births.",
+   "limit": "A court chronicler's account, favourable to the winners; speeches are as he reports them. The editor notes that no bishop attended."
+  },
+  {
+   "id": "p2",
+   "label": "The debate against the Tsegga-Lidj, their submission and the royal edict",
+   "ref": "Chapter XXVII",
+   "lines": [
+    26242,
+    26787
+   ],
+   "anchor": {
+    "line": 26242,
+    "words": "La discussion étant engagée"
+   },
+   "speaker": "The chronicler, reporting questioners and defenders; editor's footnotes are interleaved",
+   "questions": [
+    "C6.S5",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The defenders of three births are pressed to swear to two. A royal edict then banishes anyone who takes up belief in three births and orders punishment for anyone who teaches it.",
+   "limit": "The chronicle's side of the dispute. The editor's footnote says three who refused to recant had their tongues cut out; that is not the chronicler's text."
+  },
+  {
+   "id": "p3",
+   "label": "The two kings order Muslims and Galla to be baptised",
+   "ref": "end of Chapter XXVII",
+   "lines": [
+    26788,
+    26867
+   ],
+   "anchor": {
+    "line": 26788,
+    "words": "après avoir assemblé les musulmans"
+   },
+   "speaker": "The two kings, as the chronicler reports them",
+   "questions": [
+    "C9.S5",
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "The kings tell Muslims and Galla to be baptised if they wish to live in peace and keep their goods.",
+   "limit": "A short report of royal words. The editor's note says Yohannes began this compulsory conversion and that most conversions did not last."
+  },
+  {
+   "id": "p4",
+   "label": "Menelik asks his chiefs not to hate the Muslims of Wollo",
+   "ref": "Chapter XXIII",
+   "lines": [
+    21087,
+    21235
+   ],
+   "anchor": {
+    "line": 21103,
+    "words": "Ces peuples du Ouallo"
+   },
+   "speaker": "Menelik addressing his chiefs, as the chronicler reports him",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Menelik says the Wollo Muslims will become brothers by baptism, tells his men to host them, and says he wishes to win them by humility and charity.",
+   "limit": "A royal speech in a court history, hoping for their baptism; not a statement of religious freedom. The editor accepts it as real, though Massaïa and Cecchi do not mention it."
+  },
+  {
+   "id": "p5",
+   "label": "Cattle plague: royal call to prayer, clergy, monks and alms",
+   "ref": "Chapter XXXIX",
+   "lines": [
+    44032,
+    44131
+   ],
+   "anchor": {
+    "line": 44040,
+    "words": "un fléau envoyé par Dieu"
+   },
+   "speaker": "The chronicler, quoting Menelik's edict and Abuna Matewos",
+   "questions": [
+    "C14.S1",
+    "C7.S3",
+    "C10.S4"
+   ],
+   "establishes": "The chronicler calls the cattle plague a scourge sent by God; the court orders church prayer and gives daily alms, while the bishop asks what the flock has done.",
+   "limit": "One cattle plague seen from the court. It shows what the chronicler says was done and said by ruler, bishop, clergy and monks."
+  },
+  {
+   "id": "p6",
+   "label": "Menelik's ordinance that all stay and answer at Mass",
+   "ref": "Chapter XLVIII",
+   "lines": [
+    51705,
+    51985
+   ],
+   "anchor": {
+    "line": 51738,
+    "words": "lorsque commence la messe"
+   },
+   "speaker": "Menelik's ordinance, then the chronicler's explanation",
+   "questions": [
+    "C7.S4",
+    "C7.S2"
+   ],
+   "establishes": "A royal order complains that most people leave at Mass and requires those present to stay and make the responses, with a fine for failing.",
+   "limit": "A ruler's rule, showing what he wished to change. The chronicler only supposes that monks advised it."
+  }
+ ]
+}

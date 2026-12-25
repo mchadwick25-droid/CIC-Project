@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "john-odzun-opera-arm-lat-aucher1834/john-of-odzun-oratio-synodalis-and-canons-aucher-1834",
+ "file": "john-odzun_opera-arm-lat_aucher1834.txt",
+ "title": "John of Odzun, Synodal Speech and Canons (Latin of 1834)",
+ "row_ids": [
+  "john-odzun_opera-arm-lat_aucher1834--john-of-odzun-oratio-synodalis-and-canons-aucher-1834"
+ ],
+ "work_lines": [
+  401,
+  3856
+ ],
+ "in_brief": "A speech on church discipline by the Armenian Catholicos John of Odzun, with thirty-two canons of the bishops' council, which the 1834 editor dates to 719 at Tvin. It goes through faults in worship and practice. Read the Latin through a rough scan, with chapters missing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1834 editor gives the speech to John of Odzun, called the Philosopher, Catholicos of the Armenians, saying every manuscript gives the author that kind of title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "Haeo procnldabio habent anctorem"
+    },
+    {
+     "line": 236,
+     "words": "Phäosophi, ant Johannis Ozniensis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The thirty-two canons are presented as decisions that the assembled bishops established unanimously.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 539,
+     "words": "XVIIL Ipstmet Canones, quos unanimlter statuerunt"
+    },
+    {
+     "line": 2924,
+     "words": "XVOI. BJU8DBM CAIIOKBS."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1834 editor says John delivered the speech in 719, at a national council of bishops in the city of Tvin, where the Catholicos then lived.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "Orationem Synodalem babnit Johannes anno 71g."
+    },
+    {
+     "line": 248,
+     "words": "in nationali Episcopornm conyentn"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "John says divine providence has gathered the bishops, and that their office requires them to visit and guard Christ's flock and teach it daily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2896,
+     "words": "tam no8 aoä simal loyitatos coogregayit"
+    },
+    {
+     "line": 2895,
+     "words": "QuoNUH itaqae Divinae providentiae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The speech is addressed to all the gathered bishops of the Armenian region.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "XVII. Seruionis repeüdo, quam habet ad omnes cori"
+    },
+    {
+     "line": 534,
+     "words": "gregatos Episcopos nostrae"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a church-discipline speech that goes through faults in worship and practice, headed by chapter summaries, and is followed by the council's canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "ARGUMENTA *."
+    },
+    {
+     "line": 2839,
+     "words": "nim prae manibus nunc habemus"
+    },
+    {
+     "line": 2841,
+     "words": "per canonnm constitutiones singillatim incongrua"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The council holds to one Armenian practice. A canon, citing Saint Gregory's tradition, orders unleavened bread and unmixed wine, and rejects turning to other Christian peoples' customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3109,
+     "words": "GoDgruam est etiam paoem azjmnm, et vinam"
+    },
+    {
+     "line": 3112,
+     "words": "traditiooes deflectere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The edition prints the Armenian with a Latin translation made for Latin readers; the Armenian is garbled in this scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Opera Latinis sacrae eroditioDis amatoribas"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair for the Latin; the Armenian garbled."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "John wrote in Armenian; the Latin that readers see here is a translator's version, not his words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: hye, lat"
+    },
+    {
+     "line": 2,
+     "words": "Latin translation by J. B. Aucher"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The edition was printed in Venice by the press of St Lazarus in 1834; the file record names J. B. Aucher as Latin translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Venice: the press of St Lazarus, 1834"
+    },
+    {
+     "line": 2,
+     "words": "Latin translation by J. B. Aucher"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor knew only one manuscript of the speech, held in his library; he judges from a missing page that an envious or unfaithful hand mutilated it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "Godicem vero nni"
+    },
+    {
+     "line": 269,
+     "words": "deli mann foisse matilatam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A footnote says the manuscript lacks three chapters and the opening of the fourteenth, their sense known only from the summaries at the start.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2279,
+     "words": "(*) HlC deficieOtlbat"
+    },
+    {
+     "line": 2332,
+     "words": "qain immo et XIV. Capitis ini-"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translator's footnotes judge by later Roman Catholic norms, for instance saying orthodox Armenians have since adopted the universal Church's custom on the chalice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3145,
+     "words": "VeraiD Armenii orifaodo"
+    },
+    {
+     "line": 3354,
+     "words": "Attaniea potl Coaciliam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The speech and canons appeal to earlier authorities, among them Gregory the Illuminator, Cyril of Jerusalem and the Armenian catholicos Isaac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3110,
+     "words": "joxta S. Gregorii"
+    },
+    {
+     "line": 1462,
+     "words": "Similiter eodemqae pacto beatos Gjrillas"
+    },
+    {
+     "line": 3637,
+     "words": "S. Isaac Armeniorom Catholicas"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor says the last canon leads toward the sermon against the Paulicians that follows in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "Duo saper tri"
+    },
+    {
+     "line": 275,
+     "words": "viam qoodammodo parat ad subseqaentem contra"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The canons call the Paulicians sons of Satan and order believers to shun them. This is an opponent's verdict, not a description by the group itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3826,
+     "words": "Neminem decet in pessimae obscaenorum"
+    },
+    {
+     "line": 3830,
+     "words": "quoniam filii Satanae sunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editor's preface, lines 179-330, for any date for the manuscript itself; none was found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Stone altars and fonts, and whether apostolic examples settle it",
+   "ref": "Synodal speech, section III",
+   "lines": [
+    970,
+    1175
+   ],
+   "anchor": {
+    "line": 971,
+    "words": "qaibosdam in locis Altaria, etBaptisteria"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C7.S8",
+    "C11.S1"
+   ],
+   "establishes": "John objects to wooden movable altars and makeshift baptisms. He reports the defenders' appeal to Christ, the apostles and the Illuminator, answers it, and notes that keeping Passover with Jews now brings anathema.",
+   "limit": "One Catholicos arguing for a rule. Part of the passage quotes the other side; do not read it as John's view. Latin translation from a rough scan."
+  },
+  {
+   "id": "p2",
+   "label": "Renunciation, profession and the old catechumenate",
+   "ref": "Synodal speech, section V",
+   "lines": [
+    1379,
+    1484
+   ],
+   "anchor": {
+    "line": 1379,
+    "words": "V. Et istad qaoqae praeterea cemitnas"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Some clergy baptised without renunciation or Trinity profession. John recalls Cyril's Lenten instruction, calls it obsolete, and says for infants it is now done at once, the same sacrament.",
+   "limit": "A bishop's complaint about practice in his church, not a measure of how common it was. Latin translation, scan errors."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage must be blessed in church",
+   "ref": "Synodal speech, sections VI and VII",
+   "lines": [
+    1486,
+    1670
+   ],
+   "anchor": {
+    "line": 1490,
+    "words": "matrimoniam accessari non addacantar jaxta"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C8.S4",
+    "C7.S7"
+   ],
+   "establishes": "John condemns priests who let couples be crowned outside church, without Mass, prayer, blessing or communion, even sending the crown by lay hands, and criticises priests who allow sin before a marriage rite.",
+   "limit": "A leader's rebuke of local clergy. It shows what he wanted and what he says was happening; it gives no view from the couples."
+  },
+  {
+   "id": "p4",
+   "label": "Nativity and Theophany on 6 January",
+   "ref": "Synodal speech, section VIII",
+   "lines": [
+    1674,
+    1833
+   ],
+   "anchor": {
+    "line": 1676,
+    "words": "niae, et Nativitatis die, quem sextä Januarii solet"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Some wanted to keep only the Nativity on 6 January and drop the Epiphany. John defends the joint feast and the blessing of water with oil as ancient custom.",
+   "limit": "One side of a dispute inside his church; the translator's footnotes add later Roman comment that is not John's."
+  },
+  {
+   "id": "p5",
+   "label": "All-night vigil before Sunday, standing",
+   "ref": "Synodal speech, on Sunday",
+   "lines": [
+    2040,
+    2232
+   ],
+   "anchor": {
+    "line": 2209,
+    "words": "in hac divinä nocte yiffilare"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "John asks believers to keep watch from Saturday evening, giving glory to God until sunrise, standing rather than kneeling, and points to Christ's own night of prayer.",
+   "limit": "An ideal urged by the Catholicos; it does not show how many kept it. Latin translation, damaged scan."
+  },
+  {
+   "id": "p6",
+   "label": "Weddings, Lent, and the bread and cup",
+   "ref": "Canons 5 to 8",
+   "lines": [
+    3014,
+    3160
+   ],
+   "anchor": {
+    "line": 3021,
+    "words": "6. Decet in sacrä jejuniorum Quadragesimä in die"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C7.S2",
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "No weddings in the season from Easter to Pentecost; Mass on Lenten Saturdays and Sundays; fasting on those days left to each person; unleavened bread and unmixed wine at the altar.",
+   "limit": "Rules passed by this council, showing what was ordered, not what every congregation did. Footnotes are the translator's."
+  },
+  {
+   "id": "p7",
+   "label": "Blessed crosses",
+   "ref": "Canons 27 and 28",
+   "lines": [
+    3738,
+    3806
+   ],
+   "anchor": {
+    "line": 3738,
+    "words": "Si quis Grucem fecerit ligneam vel ex quavis"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Unblessed crosses are not to be venerated. Blessed, anointed ones are to be adored and kissed, since the Holy Spirit dwells in them, even at cost of death.",
+   "limit": "A council's canons with their own reasoning. The footnote's explanation of why John wrote this is the translator's."
+  },
+  {
+   "id": "p8",
+   "label": "Sunday, heretics and the Paulicians",
+   "ref": "Canons 29 to 32",
+   "lines": [
+    3804,
+    3856
+   ],
+   "anchor": {
+    "line": 3804,
+    "words": "Non deeet omnino cum baereticis"
+   },
+   "speaker": "John of Odzun",
+   "questions": [
+    "C6.S5",
+    "C7.S6"
+   ],
+   "establishes": "No shared meal, spiritual or bodily, with heretics; Sunday honoured until evening; no contact with Paulicians, and excommunication for a repeat offence.",
+   "limit": "The church leaders' rules against a rival group, in their own harsh words; nothing here is the Paulicians' account."
+  }
+ ]
+}

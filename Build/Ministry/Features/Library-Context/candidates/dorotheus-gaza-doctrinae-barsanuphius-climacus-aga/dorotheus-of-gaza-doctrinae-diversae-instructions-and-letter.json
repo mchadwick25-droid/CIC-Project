@@ -10,7 +10,7 @@
   121948,
   141986
  ],
- "in_brief": "Talks and letters by a monastic teacher of Palestine, printed in Greek with a Latin translation. They cover renouncing the world, humility, judging others, hardship, fasting and almsgiving. A prefatory letter says only part of his teaching could be gathered.",
+ "in_brief": "Talks and letters by a monastic teacher of Palestine, printed in Greek with a Latin translation. The instructions cover renouncing the world, humility, not judging others, bearing hardship and fasting. A prefatory letter says only part of his teaching could be gathered.",
  "claims": [
   {
    "id": "c1",
@@ -151,7 +151,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Dorotheus recalls serving abbot John, when abbot Seridus headed the house, and receiving from him a saying to guard each evening.",
+   "statement": "Dorotheus recalls serving abbot John, when abbot Seridus headed the house, and receiving from him one of four sayings each evening.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -236,10 +236,18 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The scan is uncorrected and repeats at least one stretch: the close of the teaching on almsgiving appears twice. Check wording against a page image.",
+   "statement": "The scan is uncorrected and repeats runs of pages. Parts of Instruction IV and Instruction XIV, for example, appear twice, so page order cannot be trusted. Check wording against a page image.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 126276,
+     "words": "IX. Cum essem aliquando apud abbatem Seriduw"
+    },
+    {
+     "line": 127169,
+     "words": "IX. Cum essem aliquando apud abbatem Seriduw"
+    },
     {
      "line": 136646,
      "words": "concurrere : ut verbi gratia, voluntas Dei est per"
@@ -247,6 +255,31 @@
     {
      "line": 137516,
      "words": "concurrere : ut verbi gratia, voluntas Dei est per"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The printed list of contents names twenty-four instructions, among them renunciation, humility, conscience, not judging a neighbour, bearing adversity and the holy fast.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141918,
+     "words": "De renuniiatione, doctrina f."
+    },
+    {
+     "line": 141927,
+     "words": "Ne proximum judiceinus, doct. VI."
+    },
+    {
+     "line": 141948,
+     "words": "Ut viriliter cum gratiarum actione adversa"
+    },
+    {
+     "line": 141978,
+     "words": "Scrmo novissimus de compositione"
     }
    ]
   }
@@ -264,7 +297,7 @@
    "ref": "Instruction I, on renunciation",
    "lines": [
     122506,
-    123000
+    123039
    ],
    "anchor": {
     "line": 122814,
@@ -303,35 +336,35 @@
    "ref": "Instruction VI, on not judging",
    "lines": [
     128316,
-    128463
+    128617
    ],
    "anchor": {
     "line": 128349,
     "words": "Aliud autem cst obloqui, aliud condemnare"
    },
-   "speaker": "Dorotheus, with a story of an old man",
+   "speaker": "Dorotheus, with two stories he has heard or read",
    "questions": [
     "C14.S5"
    ],
-   "establishes": "He separates speaking ill from condemning a whole person, ranks rash judgement as very grave, and says judging belongs to God alone.",
-   "limit": "Counsel for life inside a community of monks. The angel story is told as a lesson from the sayings of the elders."
+   "establishes": "He separates speaking ill from condemning a whole person, ranks rash judgement as very grave, and says judging belongs to God, who alone knows each person's condition.",
+   "limit": "Counsel for life inside a community of monks. The angel story is told as a lesson from the book of the elders."
   },
   {
    "id": "p4",
    "label": "Serving abbot John",
    "ref": "Instruction IV",
    "lines": [
-    126274,
-    126345
+    127169,
+    127256
    ],
    "anchor": {
-    "line": 126321,
-    "words": "novem in co ministerio fuiss"
+    "line": 127214,
+    "words": "uovem in co ministerio fuiss"
    },
    "speaker": "Dorotheus about himself",
    "questions": [],
-   "establishes": "He tells how he was told to care for abbot John, received a daily saying, offered to yield the office to another, and bore a brother's insults.",
-   "limit": "His own memory, told to teach humility and patience."
+   "establishes": "He tells how he was told to care for abbot John, received a daily saying, offered to yield the office to another, and bore insults and ill treatment from brothers without answering back.",
+   "limit": "His own memory, told to teach humility and patience. The scan also prints an earlier, incomplete copy of these pages."
   },
   {
    "id": "p5",
@@ -358,7 +391,7 @@
    "ref": "Instruction XII",
    "lines": [
     134445,
-    134598
+    134680
    ],
    "anchor": {
     "line": 134487,
@@ -370,7 +403,7 @@
     "C3.S2",
     "C3.S5"
    ],
-   "establishes": "He teaches that the body now distracts the soul, but after death it is left alone with its passions, and he describes places of darkness and unending torment.",
+   "establishes": "He teaches that the body now distracts the soul, but after death it is left alone with its passions and remembers its deeds; he describes places of darkness and unending torment.",
    "limit": "One monastic teacher's warning to monks, drawing its pictures of torment partly from Scripture and Chrysostom."
   },
   {
@@ -396,9 +429,9 @@
   {
    "id": "p8",
    "label": "Why people give alms",
-   "ref": "Instruction XIV",
+   "ref": "Instruction XIV, on building up the virtues",
    "lines": [
-    136691,
+    136712,
     136999
    ],
    "anchor": {

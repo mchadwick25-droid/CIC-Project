@@ -10,7 +10,7 @@
   86419,
   86537
  ],
- "in_brief": "A brief notice from the Libellus Synodicus, a much later Greek compilation, about a council at Carthage led by Aurelius. It says 127 bishops acted against the Donatists and other errors. It gives no canons.",
+ "in_brief": "A brief notice from the Libellus Synodicus, a Greek compilation of the late ninth century, about a council at Carthage led by Aurelius. It says 127 bishops acted against the Donatists and other errors. It mentions canons but does not quote them.",
  "claims": [
   {
    "id": "c1",
@@ -137,7 +137,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "The count of 127 bishops rests here on this late compiler; treat it as his report, not as a record from the council itself.",
+   "statement": "The count of 127 bishops rests here on a compiler of the late ninth century. Hefele, writing about a different entry, says he drew on ancient, authentic sources.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -149,13 +149,18 @@
      "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
      "line": 5282,
      "words": "compiled by a Greek towards the close of the ninth"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 5283,
+     "words": "But this Greek derived his statements from ancient"
     }
    ]
   },
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The scan sets the Latin and Greek apart and runs on into another editor's notes on canons of the third council of Carthage, which are not part of the notice.",
+   "statement": "The scan sets the Latin and Greek apart. Between them stand another editor's notes on canons of the third council of Carthage, which are not part of the notice.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -172,7 +177,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The notice is printed in Latin beside Greek. Hefele says the compiler was Greek and Pappus supplied a Latin translation.",
+   "statement": "The notice is printed in Latin beside Greek. Hefele says the compiler was Greek and that Pappus first published the book with a Latin translation.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -222,8 +227,8 @@
    },
    "speaker": "A later compiler (the Libellus Synodicus), not the council",
    "questions": [],
-   "establishes": "A council of 127 bishops under Aurelius of Carthage acted against Donatists and other errors, and its canons held until Theodosius the Younger.",
-   "limit": "A summary written centuries later, with no canons quoted. It cannot show what this council decided. Greek and Latin columns are separated in the scan."
+   "establishes": "The notice says a council of 127 bishops under Aurelius of Carthage acted against Donatists and other errors, and that its canons held until Theodosius the Younger.",
+   "limit": "A summary written centuries later, with no canons quoted; it does not show what the council's rules were. In the scan an editor's notes on other canons separate the Latin from the Greek."
   }
  ]
 }

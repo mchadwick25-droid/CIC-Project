@@ -1,0 +1,500 @@
+{
+ "schema_version": 1,
+ "work_key": "collectio-canonum-ecclesiae-hispanae-toledo-iii-la/the-third-council-of-toledo-589-complete-acts-reccared-s-sta",
+ "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+ "title": "The Third Council of Toledo (589): the complete acts",
+ "row_ids": [
+  "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808--toledo-iii-complete"
+ ],
+ "work_lines": [
+  36590,
+  38609
+ ],
+ "in_brief": "Latin acts of the Toledo synod where King Reccared presented his Catholic faith and converted Gothic clergy and nobles publicly condemned Arian teaching. They hold the king's confession, anathemas, signatures, canons, a royal edict and Leander's homily. This is the Catholic council's own record, here in a rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are conciliar acts: the king's addresses and statement of faith, Gothic converts' anathemas and signatures, twenty-three canons, a royal edict confirming them, and a homily by Leander.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36626,
+     "words": "nobis agendum erat de fide atque spe nostra"
+    },
+    {
+     "line": 37308,
+     "words": "Capitula quae in Dei"
+    },
+    {
+     "line": 37901,
+     "words": "Edictum regis in confirmationem concilii."
+    },
+    {
+     "line": 38309,
+     "words": "Sancti Leandri in laudem ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Several voices speak: King Reccared, an unnamed Catholic bishop, the converted Gothic clergy and nobles, the synod in its canons, and Leander in the homily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36606,
+     "words": "sic venerandum concilium alloquitur dicens"
+    },
+    {
+     "line": 36838,
+     "words": "unus episcoporum"
+    },
+    {
+     "line": 36870,
+     "words": "sione dixerunt: Licét hoc quod fraternitas"
+    },
+    {
+     "line": 37308,
+     "words": "Capitula quae in Dei"
+    },
+    {
+     "line": 38309,
+     "words": "Sancti Leandri in laudem ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The acts date the synod to Reccared's fourth regnal year, eighth day before the Ides of May; the scan garbles the era number. Hefele gives the year as 589.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36599,
+     "words": "anno regnante quarto"
+    },
+    {
+     "line": 36617,
+     "words": "die octavo iduum majarum"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+     "line": 351,
+     "words": "Spain  becomes  Catholic  at  the  Third  Synod  of  Toledo,  A.  D.  589"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The synod met in the royal city of Toledo, with bishops of all Spain and Gaul, as the acts put it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36601,
+     "words": "synodus habita est in civitate regia Toletana ab episcopis totius Hispaniae vel Galliae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Reccared says the bishops learned, not many days after his father's death, that he had become Catholic, and that he summoned them to give thanks and restore church order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36607,
+     "words": "propter instaurandam disciplinae"
+    },
+    {
+     "line": 36622,
+     "words": "post discessus genitoris nostri dies quibus nos vestra beatitudo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The king addresses the assembled bishops. His edict then binds everyone in his kingdom, clergy and lay, with penalties for those who refuse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36626,
+     "words": "nobis agendum erat de fide atque spe nostra"
+    },
+    {
+     "line": 37917,
+     "words": "bus ad regnum nostrum"
+    },
+    {
+     "line": 38023,
+     "words": "dietatem facultatum suarum amittat"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are the Catholic council's own record. It calls the former faith heresy, and the converts themselves condemn it, including a booklet of their own from Leovigild's twelfth year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36965,
+     "words": "XVI.. Quicumque libellum detestabilem"
+    },
+    {
+     "line": 36966,
+     "words": "duodecimo anno Leovigildi regis a. nobis"
+    },
+    {
+     "line": 36977,
+     "words": "Ariana toto corde, tota anima"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The acts are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36606,
+     "words": "sanctissimus idem princeps sic venerandum concilium alloquitur dicens"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the Madrid royal press edition of the Hispana collection. Its preface says the Alveldensis (Vigilanus) codex served as base text, with other manuscripts' readings in footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1941,
+     "words": "Quamnam in codicum collatione ac editione sequuti simus methodum"
+    },
+    {
+     "line": 1945,
+     "words": "Vigilanus codex exemplar praecipuum"
+    },
+    {
+     "line": 89,
+     "words": "EX TYPOGRAPHIA REGIA."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Footnotes say other manuscripts write the creeds in full, while the base manuscript notes in its margin where to find them; the pages here give only opening words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36745,
+     "words": "Fides a sancto Nicaeno concilio edita."
+    },
+    {
+     "line": 36804,
+     "words": "Scribitur integrum Nicaenum symbolum"
+    },
+    {
+     "line": 37097,
+     "words": "Exprimitur integré Nicaenum symbolum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A footnote says Leander's homily is missing from two manuscripts, the base codex among them, and is printed from the Royal Library codex with other readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38343,
+     "words": "Deest haec homilia in A. et E. 3. desumpta est ex"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text. Two columns and footnotes run together, and words and numbers are often garbled. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 36978,
+     "words": "mente nostra ad ecclesiam catholicam fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The variants matter. For suspect women living with clergy, the main text has bishops sell them; a footnote gives other manuscripts sending them to serve in a convent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37462,
+     "words": "ab episcopis venundatae pretium ipsum"
+    },
+    {
+     "line": 37470,
+     "words": "ab episcopis emendatae"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The first canon keeps in force the statutes of all councils and the synodal letters of the Roman bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37336,
+     "words": "maneant in suo vigore"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Hefele says the king's document carried the Constantinople creed with the words \"proceeding from the Father and the Son\". That wording cannot be checked here, where the creed is cut to its opening.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+     "line": 20406,
+     "words": "that  of  Constantinople  with  the  formula"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+     "line": 20407,
+     "words": "ex  Patre  et  Filio  procedentem"
+    },
+    {
+     "line": 36758,
+     "words": "Credimus in unum Deum Patrem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "John of Biclaro's chronicle also reports this synod. It counts seventy-two bishops, where the heading here says sixty-two, and credits its conduct chiefly to Leander and the abbot Eutropius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+     "line": 20392,
+     "words": "congregatur episcoporum numcro LXXII"
+    },
+    {
+     "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+     "line": 20398,
+     "words": "summa tamen synodalis negotii penes sanctum Leandrum"
+    },
+    {
+     "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+     "line": 20400,
+     "words": "Eutropium monasterii Servitani abbatem"
+    },
+    {
+     "line": 36593,
+     "words": "SEXAGINTA DUORUM EPISCOPORUM"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reccared's statement of faith",
+   "ref": "Toledo III, the king's tome",
+   "lines": [
+    36631,
+    36833
+   ],
+   "anchor": {
+    "line": 36641,
+    "words": "sic tota devotione credamus, quemadmodum per Scripturas"
+   },
+   "speaker": "King Reccared, read out by a notary; then the council's acclamation",
+   "questions": [
+    "C2.S3",
+    "C6.S7",
+    "C2.S5"
+   ],
+   "establishes": "The king confesses Father, Son and Spirit as one substance, the Spirit proceeding from Father and Son, condemns Arius, presents the Goths and Suevi as brought into the church, and signs with Queen Baddo.",
+   "limit": "A royal declaration, praised by the council. It shows the faith proclaimed, not what Goths or Suevi privately believed. Parts are badly scanned."
+  },
+  {
+   "id": "p2",
+   "label": "Gothic bishops, clergy and nobles renounce the Arian faith",
+   "ref": "Toledo III, confession and anathemas",
+   "lines": [
+    36828,
+    37215
+   ],
+   "anchor": {
+    "line": 36977,
+    "words": "Ariana toto corde, tota anima"
+   },
+   "speaker": "A Catholic bishop's demand; the converts' joint reply, anathemas and signatures",
+   "questions": [
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "Asked to declare publicly, the converts say they already crossed over with the king, then give twenty-three numbered statements, mostly anathemas, one against rebaptism and one against Ariminum; bishops, other clergy and nobles sign.",
+   "limit": "A public, required declaration made after the king's conversion. It does not report debate or how willing each signer was."
+  },
+  {
+   "id": "p3",
+   "label": "The creed to be recited by the people",
+   "ref": "Toledo III, royal speech and canons I-II",
+   "lines": [
+    37217,
+    37403
+   ],
+   "anchor": {
+    "line": 37262,
+    "words": "servent: ut omnes sacrificii tempore ante"
+   },
+   "speaker": "King Reccared, then the synod",
+   "questions": [
+    "C7.S4",
+    "C6.S7"
+   ],
+   "establishes": "The king decrees that all churches of Spain and Gaul recite the creed aloud before communion, after eastern custom; the synod orders the creed of Constantinople recited before the Lord's Prayer.",
+   "limit": "A rule for the kingdom's churches. It does not show how fast or how widely it was practised."
+  },
+  {
+   "id": "p4",
+   "label": "Converted clergy, freed people, Arian churches, widows",
+   "ref": "Toledo III, canons V-X",
+   "lines": [
+    37439,
+    37572
+   ],
+   "anchor": {
+    "line": 37445,
+    "words": "haerese, carnali adhuc desiderio"
+   },
+   "speaker": "The synod, some canons with the king's consent",
+   "questions": [
+    "C6.S6",
+    "C8.S3",
+    "C8.S4",
+    "C9.S5"
+   ],
+   "establishes": "Converted bishops, priests and deacons must stop marital relations; freed people stay under church patronage; former Arian churches pass to the local Catholic bishop; widows and virgins may not be forced into marriage.",
+   "limit": "Legislation, which shows what was ordered and what was complained of. Footnotes record other readings for the penalty on suspect women."
+  },
+  {
+   "id": "p5",
+   "label": "Penance to be done the old way",
+   "ref": "Toledo III, canons XI-XII",
+   "lines": [
+    37573,
+    37620
+   ],
+   "anchor": {
+    "line": 37580,
+    "words": "care voluerint?! toties a presbytero"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C7.S5",
+    "C4.S5",
+    "C4.S4"
+   ],
+   "establishes": "Some people in Spain, the synod complains, seek a priest's reconciliation after every sin. It orders the old form: exclusion from communion, repeated laying on of hands, then restoration; hair cut or dress changed.",
+   "limit": "The bishops' view of a practice they condemn; the other side's reasons are not given."
+  },
+  {
+   "id": "p6",
+   "label": "Jews, idols and the killing of infants",
+   "ref": "Toledo III, canons XIV-XVII",
+   "lines": [
+    37641,
+    37736
+   ],
+   "anchor": {
+    "line": 37647,
+    "words": "ut judaeis non liceat christianas"
+   },
+   "speaker": "The synod, with the king",
+   "questions": [
+    "C11.S1",
+    "C9.S5",
+    "C8.S5"
+   ],
+   "establishes": "Jews are barred from Christian wives, slaves and some offices; children of such unions are to be baptised; clergy and judges must root out idolatry and punish child-killing short of death.",
+   "limit": "Coercive law from the council's side. It reports no Jewish or pagan voice, and its claims about abuses are the bishops' own."
+  },
+  {
+   "id": "p7",
+   "label": "Bishops watching judges, and judges and bishops restrained",
+   "ref": "Toledo III, canons XVIII-XXI",
+   "lines": [
+    37736,
+    37845
+   ],
+   "anchor": {
+    "line": 37806,
+    "words": "Multorum querela hanc constitutionem"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C10.S6",
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Yearly synods bring judges and fiscal agents before bishops; complaints that bishops harshly exact from their parishes are met by limits; church slaves and clergy are shielded from officials' forced labour.",
+   "limit": "Rules answering complaints; they show that abuses were alleged, not how often they happened or whether the remedy worked."
+  },
+  {
+   "id": "p8",
+   "label": "Funerals with psalms, and no dancing on saints' feasts",
+   "ref": "Toledo III, canons XXII-XXIII",
+   "lines": [
+    37846,
+    37900
+   ],
+   "anchor": {
+    "line": 37890,
+    "words": "Exterminanda omnino est irreligiosa"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C12.S5",
+    "C7.S7",
+    "C12.S1"
+   ],
+   "establishes": "The religious are to be buried with psalms only, without the customary mourning song, and all Christians too where the bishop can manage it. Dancing and indecent songs at saints' festivals are banned.",
+   "limit": "Shows customs the bishops wanted ended and describes as habitual among the people. It is their view, and does not show whether the ban worked."
+  }
+ ]
+}

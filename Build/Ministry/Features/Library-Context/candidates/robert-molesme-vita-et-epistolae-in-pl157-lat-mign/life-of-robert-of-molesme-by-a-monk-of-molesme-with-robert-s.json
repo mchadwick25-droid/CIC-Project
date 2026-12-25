@@ -143,13 +143,17 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The pages after the Life report an inquiry of about 1221 and a letter of Honorius III letting Molesme venerate Robert as a saint in its own church.",
+   "statement": "After the Life come an inquiry of about 1221 and Honorius III's letter letting Molesme alone venerate Robert as a saint, while finding the miracles of his lifetime not fully proven.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 98166,
      "words": "potestatem interim fecit Molismensibus eum"
+    },
+    {
+     "line": 98208,
+     "words": "de his tamen quz in vita fecisse dicitur, fidem plena"
     },
     {
      "line": 98213,
@@ -180,11 +184,23 @@
   },
   {
    "id": "c11",
-   "field": "uncertainty",
-   "statement": "The commentary says a modern writer of the order copied one of Robert's letters from Brito's chronicle. The pages read do not settle whether the printed letters are genuine.",
+   "field": "transmission",
+   "statement": "The commentary takes the letters between Robert and Duke Odo from Brito, who used an Alcobaça manuscript. It says Henriquez copied a letter to the Cistercians from Brito's chronicle.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 95971,
+     "words": "quarum exemplum a Bri"
+    },
+    {
+     "line": 95972,
+     "words": "ex ms. quodam coenobii Alcobaciensis"
+    },
+    {
+     "line": 96275,
+     "words": "Chrysostomus Henriquez"
+    },
     {
      "line": 96276,
      "words": "earum unam, ex Chronico"
@@ -203,6 +219,10 @@
      "words": "PATROLOGULE LATINZE TOMUS CLVII."
     },
     {
+     "line": 321,
+     "words": "APUD GARNIER FRATRES, EDITORES ET"
+    },
+    {
      "line": 95386,
      "words": "Acta sanctorum Bolland., Aprilis tom. III"
     }
@@ -212,8 +232,8 @@
    "id": "c13",
    "field": "language",
    "statement": "The text is Latin. The uncorrected OCR runs two printed columns in turn and garbles many words and numbers, so quotations need checking against the page.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 96458,
@@ -237,12 +257,54 @@
      "words": "veniam precor humiliter a lectore"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The commentary concludes, from Cistercian records, that Robert was the first abbot of Cîteaux and was soon sent back to Molesme after its monks appealed to Pope Urban II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96176,
+     "words": "primum  Cistercio abbatem praefuisse"
+    },
+    {
+     "line": 96187,
+     "words": "repetitus iterum a suis Molismensibus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Writers disagree on the year Robert died. The editor rejects dates before 1105 from charters he signed, and says he did not live past 1112.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 96340,
+     "words": "De anno obitus S. Roberti inter"
+    },
+    {
+     "line": 96347,
+     "words": "Sed erroris convincunfur ex tabulis"
+    },
+    {
+     "line": 96354,
+     "words": "num 1112 non processit"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "prologue and editor's commentary, lines 96380-96545"
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "whether the three printed letters are genuine: commentary, lines 95965-95980 and 96270-96280; the letters, lines 98230-98322"
   }
  ],
  "passages": [
@@ -278,9 +340,7 @@
     "words": "Robertus de Campanis"
    },
    "speaker": "the anonymous monk",
-   "questions": [
-    "C16.S2"
-   ],
+   "questions": [],
    "establishes": "The Life's account of Robert's noble birth, a vision of Mary before it, entry to monastic life at fifteen, and the hermits who asked for him.",
    "limit": "Told in a saint's-life manner long after the events. The vision and motives are the author's telling, not verified facts."
   },
@@ -344,21 +404,21 @@
   {
    "id": "p6",
    "label": "Sworn witnesses to miracles",
-   "ref": "Canonisation inquiry, about 1221",
+   "ref": "Canonisation inquiry, about 1221, with the pope's reply",
    "lines": [
     97945,
-    98161
+    98217
    ],
    "anchor": {
     "line": 97954,
     "words": "Oddo Molismensis"
    },
-   "speaker": "witnesses, as recorded by the bishops",
+   "speaker": "witnesses, as recorded by the bishops; then neighbouring abbots, the editor and Honorius III",
    "questions": [
     "C13.S3",
     "C13.S5"
    ],
-   "establishes": "Monks and others swear to cures and punishments at Robert's tomb, and bishops and abbots report them to the pope.",
+   "establishes": "Witnesses swear to cures linked with Robert's tomb and to mockers punished. Bishops and abbots report this to the pope, who allows veneration at Molesme only, finding his lifetime miracles not fully proven.",
    "limit": "Testimony gathered to support sainthood. It shows what was reported and believed, not what happened."
   },
   {

@@ -15,12 +15,12 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A monthly movement newspaper calling itself the organ of the Catholic Worker Movement, carrying reports, columns, letters, a poem, notices and a serialised theological piece.",
+   "statement": "A movement newspaper, monthly for most of the year, calling itself the organ of the Catholic Worker Movement. It carries reports, columns, letters, a poem, notices and a serialised theological piece.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 421,
+     "line": 425,
      "words": "Published Monthly"
     },
     {
@@ -113,7 +113,7 @@
      "words": "it is unthinkable that we could buy"
     },
     {
-     "line": 236,
+     "line": 239,
      "words": "Rarely are we treated to such"
     }
    ]
@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "Each piece speaks for its writer or signers. The issue also reprints other people's texts, such as Ho Chi Minh's Twelve Recommendations and an Indian bishop's peace message.",
+   "statement": "Each piece speaks for its writer or signers. The issue also prints other people's texts, such as Ho Chi Minh's Twelve Recommendations and a peace message from the Bishop of Baroda, in India.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -138,7 +138,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The held file is a scan's machine text in which newspaper columns run into one another, so a piece may break off and resume far away, with other writing between.",
+   "statement": "The held file is a scan's machine text in which columns sometimes run into one another. The printed paper also carries pieces over to later pages, so one piece may be split by others.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -149,6 +149,14 @@
     {
      "line": 2303,
      "words": "Co-op Housing"
+    },
+    {
+     "line": 2372,
+     "words": "from page 1)"
+    },
+    {
+     "line": 3537,
+     "words": "ings for me. We attended a Sunday"
     }
    ]
   },
@@ -166,6 +174,14 @@
     {
      "line": 1999,
      "words": "De Colores had begun the"
+    },
+    {
+     "line": 2043,
+     "words": "the shouts of Viva la Causa"
+    },
+    {
+     "line": 1395,
+     "words": "corruptio unius est"
     }
    ]
   },
@@ -185,6 +201,73 @@
      "words": "nothing was stripped, normalized or corrected"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "Its pieces include Day on Indian fishing rights, a Chicago plan for cooperative housing, a draft-file burning trial, the New York soup line, an essay on holiness and Hennacy's travels.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "Frank’s Landing"
+    },
+    {
+     "line": 59,
+     "words": "Co-op Housing"
+    },
+    {
+     "line": 216,
+     "words": "Milwaukee 12"
+    },
+    {
+     "line": 1138,
+     "words": "36 East First"
+    },
+    {
+     "line": 1769,
+     "words": "section of Father Hugo’s latest"
+    },
+    {
+     "line": 3294,
+     "words": "By AMMON HENNACY"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Some pieces lean on other issues or books: Meyer follows up his articles of February and March-April, and Hugo's essay is the last section of his newly published book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "In the February and March-April"
+    },
+    {
+     "line": 1769,
+     "words": "This is the concluding"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "News was still moving at press time. A bulletin after Day's story says ten Coachella growers had asked federal officials for a meeting with the union, while other growers would not negotiate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2913,
+     "words": "that ten major Coachella Valley grape"
+    },
+    {
+     "line": 2948,
+     "words": "stated that the other growers in the"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -192,7 +275,7 @@
   {
    "id": "p1",
    "label": "Day at Delano with Cesar Chavez",
-   "ref": "On Pilgrimage, pp. 1 and 5",
+   "ref": "On Pilgrimage, p. 5",
    "lines": [
     1830,
     2045
@@ -203,17 +286,17 @@
    },
    "speaker": "Dorothy Day",
    "questions": [],
-   "establishes": "Day describes the union's Forty Acres, Chavez's fast and nonviolent struggle, and a memorial Mass for Robert Kennedy.",
-   "limit": "A sympathetic visitor's report; the column begins at lines 175-213.",
-   "read_with": "lines 175-213"
+   "establishes": "Day describes the union's Forty Acres, Chavez's fast and what she calls his \"moral struggle\" with the growers, and a memorial Mass for Robert Kennedy.",
+   "limit": "A sympathetic visitor's report; the column begins at lines 169-213, and Day writes of Chavez and nonviolence at lines 2141-2187.",
+   "read_with": "lines 169-213 and 2141-2187"
   },
   {
    "id": "p2",
    "label": "On the picket line, and the appeal to readers",
-   "ref": "On Pilgrimage, pp. 5-7",
+   "ref": "On Pilgrimage, p. 7",
    "lines": [
     2794,
-    2945
+    2949
    ],
    "anchor": {
     "line": 2875,
@@ -221,7 +304,7 @@
    },
    "speaker": "Dorothy Day, quoting a strike bulletin",
    "questions": [],
-   "establishes": "Reports of violence against strikers, the bulletin's call for nonviolence, low pay in the fields, and Day's appeal for boycott and gifts.",
+   "establishes": "Reports of violence against strikers, the strike bulletin's call for nonviolence, low pay in the fields, Day's appeal for boycott and gifts, and late news that ten growers sought talks.",
    "limit": "The strikers' side as Day and their bulletin give it; the growers appear only briefly.",
    "read_with": "lines 2189-2300"
   },
@@ -248,22 +331,22 @@
   {
    "id": "p4",
    "label": "Trial of the Milwaukee draft-board raiders",
-   "ref": "Milwaukee 12",
+   "ref": "Milwaukee 12, opening",
    "lines": [
-    2440,
-    2548
+    216,
+    321
    ],
    "anchor": {
-    "line": 2476,
-    "words": "to two years’ confinement in the Wis"
+    "line": 256,
+    "words": "they were attempting to rescue the"
    },
    "speaker": "Tom Cornell",
    "questions": [
     "C9.S4"
    ],
-   "establishes": "The jury's guilty verdicts, two-year sentences, the dropping of federal charges and protest in the courtroom.",
-   "limit": "Told by a writer who admires the defendants; the opening at lines 216-321 gives their defence.",
-   "read_with": "lines 216-321"
+   "establishes": "The defendants admitted burning draft files. Their defence was that they were rescuing the registrants from complicity in war crimes and from death in an immoral war; the court ruled this irrelevant.",
+   "limit": "Told by a writer who admires the defendants, and he sums up their defence in his own words. The verdicts, sentences and courtroom protest follow at lines 2440-2546.",
+   "read_with": "lines 2440-2546"
   },
   {
    "id": "p5",
@@ -271,7 +354,7 @@
    "ref": "36 East First",
    "lines": [
     1138,
-    1340
+    1325
    ],
    "anchor": {
     "line": 1204,
@@ -317,7 +400,7 @@
    "questions": [],
    "establishes": "Day reports an Indian community's struggle over treaty fishing rights and the students who camped there to help.",
    "limit": "One side's account. The columns around it interleave another writer's peace message.",
-   "read_with": "lines 2648-2794"
+   "read_with": "lines 2648-2773"
   },
   {
    "id": "p8",
@@ -335,8 +418,8 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Hennacy reports meetings and visits, and calls the state the source of violence while saying each person must remove violence from their own heart.",
-   "limit": "His own views as a pacifist in a travel column. A letter section is interleaved with it in the scan."
+   "establishes": "Hennacy reports meetings and visits. He calls the state the source of all violence, says each person must remove violence from their own heart, and warns against trusting rulers.",
+   "limit": "His own views as a pacifist in a travel column. Another reader's letter is interleaved with it in the scan, at lines 3540-3617."
   }
  ]
 }

@@ -11,12 +11,12 @@
   13500,
   21199
  ],
- "in_brief": "A Coptic church calendar in Arabic, printed with Basset's French, giving notices of saints, patriarchs and councils for the months of Tout and Babeh. It remembers the past from the side that rejected Chalcedon. It is a late compilation, and its stories are memory, not eyewitness report.",
+ "in_brief": "A Coptic church calendar in Arabic, printed with Basset's French, giving notices of saints, patriarchs and councils for the months of Tout and Babeh. It remembers the past from the side that rejected Chalcedon. One notice is dated 1242, and copies differ. Its stories of earlier centuries are memory, not eyewitness report.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A calendar of the Coptic church that gives notices of saints, patriarchs and church events day by day. This part covers the months of Tout and Babeh.",
+   "statement": "A calendar of the Coptic church that gives notices of saints, patriarchs, councils and other events day by day. This part covers the months of Tout and Babeh.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -27,6 +27,10 @@
     {
      "line": 21197,
      "words": "Fin du mois beni de Babeh"
+    },
+    {
+     "line": 15475,
+     "words": "En ce jour, se reunit a Ephese"
     }
    ]
   },
@@ -46,17 +50,17 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The collection as printed includes events dated to the early twelfth century, so it reached this form no earlier than that.",
+   "statement": "One notice tells of a darkening of the sun that Basset dates to 1242, so the text in that manuscript is no earlier than the mid-thirteenth century.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 14028,
-     "words": "patriarcat de notre pere Macaire"
+     "line": 18691,
+     "words": "sous le regne"
     },
     {
-     "line": 14033,
-     "words": "En cc jour (1129 dc J.-C)"
+     "line": 18692,
+     "words": "d'Es-Salih Ayoub"
     }
    ]
   },
@@ -166,7 +170,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The scan's French is rough and footnotes and Arabic type run into it, so names, numbers and accents need checking against the page images.",
+   "statement": "The scan is uncorrected: the French is rough and the Arabic is garbled, so names, numbers and accents need checking against the page images.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -177,6 +181,27 @@
     {
      "line": 14144,
      "words": "ciNQUiEME JouR DE TOUT"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The notices are not the same in every copy. Basset's notes say the 1242 darkness is missing from his older manuscript, and Pelagia and Demetrius of Thessalonica from Ludolf's list.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18703,
+     "words": "Manqiie dans 15"
+    },
+    {
+     "line": 18840,
+     "words": "Cette commemoration manque dans Ludolf"
+    },
+    {
+     "line": 20979,
+     "words": "mancjue dans Ludolf"
     }
    ]
   }
@@ -209,7 +234,7 @@
     "C3.S5",
     "C3.S6"
    ],
-   "establishes": "The notice says a council under Dionysius condemned this teaching: the soul survives, goes to a fitting place, and rejoins its body at the resurrection.",
+   "establishes": "The notice says a gathering under Dionysius cursed those who taught this. His treatise is summarised: the soul survives, goes to a fitting place, and rejoins its body at the resurrection.",
    "limit": "A late calendar's summary of a third-century dispute; the wording is the compiler's, not Dionysius's own."
   },
   {
@@ -250,7 +275,7 @@
     "C2.S5",
     "C6.S3"
    ],
-   "establishes": "The notice says the council deposed Nestorius, affirmed that the Virgin bore God the Word incarnate, and taught one nature of the Word after the union.",
+   "establishes": "The notice says the council deposed Nestorius and affirmed that the Virgin bore God the Word incarnate. The writer adds, as \"we say\", one nature of the Word incarnate.",
    "limit": "The account follows this church's reading of Ephesus. Its closing remark about later Nestorians is the compiler's view."
   },
   {
@@ -291,7 +316,7 @@
     "C4.S5"
    ],
    "establishes": "A woman of Antioch given to gaming, dancing and fornication is told not to despair of pardon, is baptised, and spends forty years in a convent near Jerusalem.",
-   "limit": "A saint's legend in brief form; one example held up, not a rule of church discipline."
+   "limit": "A saint's legend in brief form, which Basset notes is missing from Ludolf's list; one example held up, not a rule of church discipline."
   },
   {
    "id": "p6",

@@ -8,14 +8,14 @@
  ],
  "work_lines": [
   21,
-  13655
+  13728
  ],
  "in_brief": "Latin acts of the 1763 provincial synod of Utrecht, with an editor's short history of that church in front. The synod states its doctrine, condemns certain writings, rules on the sacraments and writes to Pope Clement XIII. It is the Utrecht church's own side of its dispute with Rome.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The book holds the acts of a provincial synod of Utrecht held in September 1763: the calling letter, speeches, decrees on doctrine and discipline, signatures and a letter to Clement XIII.",
+   "statement": "The book holds the acts of a provincial synod of Utrecht held in September 1763: the calling letter, speeches, decrees on doctrine and on the seven sacraments, signatures and a letter to Clement XIII.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 12794,
      "words": "PARS TERTIA."
+    },
+    {
+     "line": 12796,
+     "words": "circa feptem Ecclefiae Sacramenta"
     },
     {
      "line": 13420,
@@ -210,8 +214,8 @@
    "id": "c11",
    "field": "language",
    "statement": "The acts and the editor's history are in Latin. Propositions from the condemned French book are printed in French beside a Latin version.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 5785,
@@ -227,8 +231,8 @@
    "id": "c12",
    "field": "edition",
    "statement": "This is a Utrecht printing of 1764. The file is uncorrected OCR: long s reads as f, and margin notes and page furniture run into the text.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 61,
@@ -250,6 +254,57 @@
     {
      "line": 13620,
      "words": "CORRIGENDA, X* A G. i. lin. 26. lege"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Committee reports printed before the decrees are not the whole synod's words. A note says smaller committees wrote them, and they were included to explain the doctrine each decree states.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3541,
+     "words": "Etfi relationes Deputatorum non ab univerfa Synodo"
+    },
+    {
+     "line": 3542,
+     "words": "Congregationibus elaborata"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The synod upholds teaching on effective grace and unearned predestination that it traces to Augustine and Thomas Aquinas, and rejects the charge that popes formally condemned it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3755,
+     "words": "do£trinam de gratia per fe"
+    },
+    {
+     "line": 3764,
+     "words": "Deteftatur facer Conventus falfas criminationes"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Although at odds with Rome, the synod declares that nothing can justify breaking unity with Peter's chair, and calls the separated Greeks schismatics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4574,
+     "words": "quae ipfi adhxrent , nullam efie jujlam"
+    },
+    {
+     "line": 4582,
+     "words": "efle vere & proprie fchif"
     }
    ]
   }
@@ -290,7 +345,7 @@
    "ref": "Brevis historia, IV",
    "lines": [
     466,
-    800
+    794
    ],
    "anchor": {
     "line": 530,
@@ -298,11 +353,10 @@
    },
    "speaker": "the unnamed editor",
    "questions": [
-    "C6.S5",
     "C6.S2"
    ],
    "establishes": "The editor's account of the papal brief of 1702 suspending Archbishop Codde, the Utrecht clergy's objections, and the start of a split among Dutch Catholics.",
-   "limit": "A partisan account from the Utrecht side, written decades later. It is not the synod's decree and gives no Roman or Jesuit answer.",
+   "limit": "A partisan account from the Utrecht side, written decades later. It is not the synod's decree, and Rome's claims reach the reader through his report, which argues against them.",
    "read_with": "p3"
   },
   {
@@ -342,7 +396,7 @@
     "C6.S2"
    ],
    "establishes": "The synod declares that the Bishop of Rome, as Peter's successor, holds by divine right a primacy of church power and authority, not of honour only, as visible ministerial head.",
-   "limit": "This is the Utrecht synod of 1763 speaking. Its wording of the primacy should not be stretched to claims about infallibility or jurisdiction it does not state here."
+   "limit": "This is the Utrecht synod of 1763 speaking. These lines say what the primacy is; they are not Rome's own definition of it."
   },
   {
    "id": "p5",
@@ -380,7 +434,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "The synod holds such marriages valid as contracts even without the Tridentine form, but does not call mixed marriages lawful, and asks penance of the Catholic partner.",
+   "establishes": "The synod holds non-Catholic and mixed marriages under Dutch law valid, at least as contracts, without the Tridentine form. Mixed ones are still unlawful, a very grave wrong needing the Catholic partner to do penance.",
    "limit": "A ruling for this province under Dutch law. The synod goes on to attach Benedict XIV's 1741 declaration, which is a separate voice."
   },
   {

@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "cyril-scythopolis-vita-euthymii-cotelier-monumenta/chapters-from-john-moschus-s-pratum-spirituale-cotelier-s-se",
+ "file": "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681.txt",
+ "title": "Chapters from John Moschus's Spiritual Meadow (Cotelier's selection)",
+ "row_ids": [
+  "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681--moschus-chapters"
+ ],
+ "work_lines": [
+  45771,
+  59708
+ ],
+ "in_brief": "Short stories and sayings from John Moschus's Meadow. Cotelier printed their Greek in 1681, with a Latin version, to fill gaps in the Greek already published. Many tales are passed on by others, and several take the side of Chalcedon. The scan is badly damaged, so wording needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The contents list and the heading give these as chapters from the book called the Meadow by John Moschus, the blessed John surnamed Eucratas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 379,
+     "words": "Ex Prato. Spirituali Johannis Mofchi Capita que"
+    },
+    {
+     "line": 45771,
+     "words": "BEATI 1OHANNIS"
+    },
+    {
+     "line": 45772,
+     "words": "Encrata e liber, qui inferix"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Cotelier printed these in 1681 as a supplement, because the Greek already published was cut short in many chapters. He used a royal manuscript and three Colbert manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "Grace defiderabantur. In Cod. Reg. 2466"
+    },
+    {
+     "line": 381,
+     "words": "tribus Bibliothece Colbertinz"
+    },
+    {
+     "line": 76255,
+     "words": "plurimis capitibus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The chapters are Greek, and Cotelier supplied Latin. In this scan only the Latin can be read with any confidence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Latiné interpretatus eft"
+    },
+    {
+     "line": 380,
+     "words": "Grace defiderabantur"
+    },
+    {
+     "line": 12,
+     "words": "Greek unrecoverable in OCR"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The book is a string of short numbered chapters: stories of monks and others, visions, and sayings of elders, often told to the narrator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46274,
+     "words": "que nobis retulit , dequodam"
+    },
+    {
+     "line": 50257,
+     "words": "Senex , hocquoque dixirno"
+    },
+    {
+     "line": 58894,
+     "words": "Dicebat quidam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "At one point the narrator says he writes down what he himself saw for the profit of readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56495,
+     "words": "Sed que ipfi nos"
+    },
+    {
+     "line": 56497,
+     "words": "ea fcribimus,ad"
+    },
+    {
+     "line": 56498,
+     "words": "Jegentium utilitarem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In the dedication, held in Migne's text of the whole Meadow, John says he wove this crown for Sophronius and through him offers it to all.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3757,
+     "words": "SOPHRONIO SOPHISTR",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    },
+    {
+     "line": 3783,
+     "words": "coronam tibi ex",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    },
+    {
+     "line": 3785,
+     "words": "ac per te omnibus offero",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Stories take the side of Chalcedon and the Catholic Church. One has a vision in which Nestorius, Severus and others are shown in a place of torment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46820,
+     "words": "ipfo igneNeftorium & Theo"
+    },
+    {
+     "line": 46824,
+     "words": "Dntokeprian- a Seve~"
+    },
+    {
+     "line": 46862,
+     "words": "ad fanétam Catholicam"
+    },
+    {
+     "line": 47874,
+     "words": "Chalcedonenfium"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The narrator travels with the sophist Sophronius, before Sophronius had renounced the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49914,
+     "words": "Perreximus una ego"
+    },
+    {
+     "line": 49938,
+     "words": "dominus Sophronius So-"
+    },
+    {
+     "line": 49941,
+     "words": "priufquam feculo re."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Stories mention the emperor Maurice and Gregory as pope, so the collection was written down no earlier than their time.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 53469,
+     "words": "ris Mauricii , veniensin"
+    },
+    {
+     "line": 54857,
+     "words": "cilm ftarem in"
+    },
+    {
+     "line": 54859,
+     "words": "Papam tranfiturum juxta me"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "Settings named in the stories include the Calamon laura by the Jordan, places near Aegae and Tarsus in Cilicia, and Alexandria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46645,
+     "words": "in Laura Calamonis , que eft"
+    },
+    {
+     "line": 47098,
+     "words": "Agis civitate Cili-"
+    },
+    {
+     "line": 56508,
+     "words": "cundétos Alexandrinos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Many tales come at second or third hand. One about Pope Leo passes from Gregory to Eulogius to Abbot Menas before reaching the narrator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54507,
+     "words": "quod oque Abbas Menas"
+    },
+    {
+     "line": 54512,
+     "words": "batem Eulogium Alexandriz"
+    },
+    {
+     "line": 54520,
+     "words": "Archidiaconi Romani domi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Lipomanus, whose preface Migne reprints, reports that John of Damascus and a church council ascribed the Meadow to Sophronius. He argues that John wrote it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3672,
+     "words": "synodus librum Sophronio",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    },
+    {
+     "line": 3675,
+     "words": "Scriptor libri",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    },
+    {
+     "line": 3676,
+     "words": "prorsus Joannes anachoreta fuit",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is badly damaged: Greek is unreadable and the Latin columns are broken and mixed. Quote only after checking page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "SECOND WITNESS ONLY"
+    },
+    {
+     "line": 20,
+     "words": "heavy OCR corruption throughout"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Lipomanus, in the same old preface, says the authors' time is not known for certain, and guesses the book was written about the year 600.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3710,
+     "words": "claruerint, pro certo non habetur",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    },
+    {
+     "line": 3717,
+     "words": "circa annum Domini sexcentesimum",
+     "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A monk is shown where wrong belief leads",
+   "ref": "ch. XIV, Abba Cyriacus",
+   "lines": [
+    46644,
+    46890
+   ],
+   "anchor": {
+    "line": 46760,
+    "words": "quod fanéta virgo Maria ve."
+   },
+   "speaker": "Narrator; the elder Cyriacus and a figure in a vision speak",
+   "questions": [
+    "C6.S4",
+    "C6.S5",
+    "C3.S7"
+   ],
+   "establishes": "A visiting monk who follows Nestorius is told there is no salvation without confessing Mary as God-bearer; a vision shows teachers condemned as heretics in torment, and he joins the Catholic Church.",
+   "limit": "A polemical tale from one side of a dispute. The vision's condemnations show the teller's convictions, not the accused teachers' own views."
+  },
+  {
+   "id": "p2",
+   "label": "Two pillar-dwellers and a test of the bread",
+   "ref": "ch. XVII, near Aegae",
+   "lines": [
+    47096,
+    47167
+   ],
+   "anchor": {
+    "line": 47121,
+    "words": "fanétz Catholice"
+   },
+   "speaker": "Narrator, who says the orthodox stylite showed him the preserved communion",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A follower of Severus presses an orthodox stylite; the orthodox one asks for his communion, boils it and it dissolves, while the Catholic communion stays dry and whole.",
+   "limit": "A wonder story told for one side. It shows that rival communions were compared through the sacrament, and it does not record the other side's answer."
+  },
+  {
+   "id": "p3",
+   "label": "A woman in prostitution turns and enters a monastery",
+   "ref": "ch. XIX, near Tarsus",
+   "lines": [
+    47388,
+    47590
+   ],
+   "anchor": {
+    "line": 47572,
+    "words": "minus & Deus nofter"
+   },
+   "speaker": "Narrator; the woman and an elder speak",
+   "questions": [
+    "C1.S8",
+    "C4.S4"
+   ],
+   "establishes": "A woman tells an elder not to despise her, since the Lord did not reject the harlot who came to him; she repents and the elders bring her to a monastery.",
+   "limit": "A conversion story in a monastic collection. The teller says he saw her when she was old and heard this from her; no other witness is given here."
+  },
+  {
+   "id": "p4",
+   "label": "A patriarch of Theopolis forgives a thieving secretary",
+   "ref": "ch. XXIII-XXIV, Alexander",
+   "lines": [
+    47800,
+    47860
+   ],
+   "anchor": {
+    "line": 47803,
+    "words": "adeo mifericordem"
+   },
+   "speaker": "Narrator, reporting what was said of Patriarch Alexander",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Alexander ransoms a secretary who robbed him and was captured, and treats him kindly; when a deacon insults him, he asks the deacon's pardon.",
+   "limit": "A praising portrait of one bishop. It is not evidence of how bishops generally behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Why there are schisms and heresies",
+   "ref": "ch. LIII",
+   "lines": [
+    50254,
+    50275
+   ],
+   "anchor": {
+    "line": 50272,
+    "words": "effecit in fanéta Ecclefia, nifi"
+   },
+   "speaker": "An elder, it seems Abbot Palladius (the next chapter begins \"the same Abbot Palladius\"), to visitors he calls sons",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The elder says nothing has caused schisms and heresies in the church except that we do not greatly love God or one another.",
+   "limit": "One elder's short saying, without argument or setting. It is a moral diagnosis, not a history of any split."
+  },
+  {
+   "id": "p6",
+   "label": "Cosmas the lawyer and his books",
+   "ref": "ch. CLI, Cosmas",
+   "lines": [
+    56491,
+    56637
+   ],
+   "anchor": {
+    "line": 56507,
+    "words": "coacervaffer libros , fuper"
+   },
+   "speaker": "The narrator, about his own visits to Cosmas in Alexandria",
+   "questions": [
+    "C11.S1",
+    "C11.S6"
+   ],
+   "establishes": "Cosmas, humble and a lover of the poor, owned more books than anyone in Alexandria and lent them freely. Eager to convert Jews, he wrote against them and often sent the narrator to debate them.",
+   "limit": "An admirer's portrait of one learned man. His writing against the Jews is reported without its contents, and no Jewish reply is recorded in this passage."
+  },
+  {
+   "id": "p7",
+   "label": "Leo leaves his letter on Peter's tomb",
+   "ref": "ch. CXVIII-CXIX, Pope Leo",
+   "lines": [
+    54506,
+    54810
+   ],
+   "anchor": {
+    "line": 54663,
+    "words": "Domino & Deo ac Salvatore"
+   },
+   "speaker": "Narrator, through Menas, Eulogius and Gregory; then a dream told by Theodore, bishop of Darna",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Leo asks the apostle Peter to correct his letter against Eutyches and Nestorius, and later finds it emended. In Theodore's dream Leo thanks Eulogius for defending it.",
+   "limit": "A legend told at several removes by admirers. It shows the authority some gave the letter, not what happened."
+  },
+  {
+   "id": "p8",
+   "label": "A poor hired man serves a harsh master",
+   "ref": "ch. CXXXV, three anchorites",
+   "lines": [
+    55483,
+    55634
+   ],
+   "anchor": {
+    "line": 55507,
+    "words": "& quindecim’ annis maneo,"
+   },
+   "speaker": "A secular labourer answering Abbot Nicolaus, as told to the narrator by Abbot Jordanes, one of the three anchorites",
+   "questions": [
+    "C10.S7",
+    "C4.S1"
+   ],
+   "establishes": "A labourer has worked day and night fifteen years for a greedy rich man without the wage owed, bearing it in hope of the kingdom, and has stayed chaste.",
+   "limit": "An exemplary tale: monks learn from a layman. It praises endurance and does not address whether the injustice should be resisted."
+  }
+ ]
+}

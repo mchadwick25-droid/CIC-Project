@@ -10,7 +10,7 @@
   492,
   44970
  ],
- "in_brief": "Isidore, bishop of Seville, gathered older reading into an encyclopedia that explains things through their words. Books VI to VIII treat scripture, worship, God, clergy, church and heresy. Braulio's letters ask for it; Isidore says he sent it uncorrected.",
+ "in_brief": "Isidore, bishop of Seville, gathered older reading into a Latin work on the origin of things, arranged by subject. Books VI to VIII treat church books and offices, God, angels and saints, and the church and sects. Braulio's letters press for it; Isidore says he sent it uncorrected.",
  "claims": [
   {
    "id": "c1",
@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "dependency",
-   "statement": "The dedication says the work keeps some notes as written by earlier writers. Lindsay generally does not mark Isidore's sources and points readers to Arevalo's edition for most.",
+   "statement": "The dedication says the work is annotated in places just as earlier writers' pens had it. Lindsay generally does not mark Isidore's sources, and points readers to Arevalo's edition for most.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -66,9 +66,9 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The dedication printed here is addressed to Sisebut. Lindsay's notes show that some manuscripts address it to bishop Braulio instead.",
+   "statement": "Lindsay prints the dedication as addressed to Sisebut. His notes record a manuscript heading addressing it to bishop Braulio instead, and Brehaut (1912) takes the preface as addressed to Braulio.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 894,
@@ -77,6 +77,11 @@
     {
      "line": 908,
      "words": "Domino meo et dei servo braulioni episcopo"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 1159,
+     "words": "preface, addressed to Braulio, informs us"
     }
    ]
   },
@@ -100,10 +105,14 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "Isidore writes that he has sent the manuscript of the Etymologies to Braulio still uncorrected because of ill health, for Braulio to correct.",
+   "statement": "Braulio complains that many already have the books in mutilated, gnawed copies, and asks for a complete, corrected one. In another letter Isidore tells him he sent the manuscript uncorrected because of ill health.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 793,
+     "words": "etsi detruncatos conrososque iam"
+    },
     {
      "line": 883,
      "words": "Codicem Etymologiarum cum ahis codicibus de itinere transmisi"
@@ -116,21 +125,29 @@
   },
   {
    "id": "c7",
-   "field": "transmission",
-   "statement": "Before receiving it, Braulio complains that many people already have the books of the Etymologies in mutilated and gnawed copies, and asks for a complete, corrected one.",
-   "basis": "text",
+   "field": "date",
+   "statement": "The chronicle at the end of Book V says, as Lindsay prints it, that Heraclius is in his seventeenth year. Manuscripts differ on the year, and some add a later date under King Recesvinth.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 793,
-     "words": "etsi detruncatos conrososque iam"
+     "line": 12524,
+     "words": "septimumdecimum"
+    },
+    {
+     "line": 12528,
+     "words": "mundi usque in praesentem gloriosissimi Recesvinti principis"
+    },
+    {
+     "line": 12541,
+     "words": "Er. xxvii (ann. xxvii) BCD Trin."
     }
    ]
   },
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Braulio's list of Isidore's works, quoted by Brehaut, says Isidore left the Etymologies unfinished and that Braulio divided it into twenty books.",
+   "statement": "Braulio's list of Isidore's works, as Brehaut translates it, says Isidore left the Etymologies unfinished and Braulio divided it into twenty books. In a letter to Isidore, Braulio says he had heard it was finished.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -138,13 +155,17 @@
      "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
      "line": 823,
      "words": "work which he left unfinished, and which I have divided"
+    },
+    {
+     "line": 583,
+     "words": "quem iam favente Domino audivimus consummatum"
     }
    ]
   },
   {
    "id": "c9",
    "field": "date",
-   "statement": "Brehaut (1912) holds that the work occupied Isidore's last years, with parts circulating before his death, and reports that Isidore died in April 636.",
+   "statement": "Brehaut (1912) holds that the work occupied Isidore's last years, with parts circulating before his death. He cites a contemporary account that Isidore died in April 636.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -163,10 +184,14 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Lindsay reports Mommsen's finding that very many manuscripts go back to a revision of the Etymologies made under King Recesvinth.",
+   "statement": "Lindsay reports Mommsen's finding that very many manuscripts, in what Lindsay calls the first family, go back to a revision of the Etymologies made under King Recesvinth.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 224,
+     "words": "Primae familiae, cuius sunt modo non omnes"
+    },
     {
      "line": 227,
      "words": "rege Recesvintho factam"
@@ -176,7 +201,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Lindsay's 1911 Latin edition sorts the manuscripts into families. He calls it a beginning rather than a finished edition.",
+   "statement": "Lindsay's 1911 Latin edition sorts the manuscripts into three families and sets aside Isidore's own spelling for readers' ease. He calls it a beginning rather than a finished edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -191,14 +216,18 @@
     {
      "line": 296,
      "words": "Y Familiae III (Hispanicae sive Interpolatae)"
+    },
+    {
+     "line": 359,
+     "words": "Orthographiam etiam Isidorianam semper posthabui"
     }
    ]
   },
   {
    "id": "c12",
    "field": "language",
-   "statement": "The work is in Latin and often explains Greek and Hebrew words, as when it says church is a Greek word rendered in Latin as a calling together.",
-   "basis": "text",
+   "statement": "The work is in Latin and often explains Greek and Hebrew words. Brehaut (1912) argues that the Greek words in it do not necessarily show Isidore could read Greek.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -208,6 +237,15 @@
     {
      "line": 17340,
      "words": "in Latinum vertitur convocatio"
+    },
+    {
+     "line": 12578,
+     "words": "Bresith, quod est Genesis"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 1204,
+     "words": "does not necessarily indicate that he had a reading"
     }
    ]
   },
@@ -257,12 +295,37 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
      "line": 17507,
      "words": "Pharisaei [negant Christum venisse"
     },
     {
      "line": 17534,
      "words": "om. ABCDGT 12 et Sad."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The work is arranged by subject. Book VI treats church books and offices, Book VII God, angels and saints, and Book VIII the church and sects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12562,
+     "words": "DE LIBRIS ET OFFICIIS ECCLESIASTICIS"
+    },
+    {
+     "line": 14738,
+     "words": "DE DEO, ANGELIS ET SANCTIS"
+    },
+    {
+     "line": 17337,
+     "words": "DE ECCLESIA ET SECTIS"
     }
    ]
   }
@@ -286,10 +349,10 @@
     "line": 672,
     "words": "Septimum, ni fallor, annum tempora gyrant"
    },
-   "speaker": "Isidore and Braulio in turn; the letter headings say which",
+   "speaker": "Isidore and Braulio; the letter headings say which. Letter VI is the dedication to Sisebut",
    "questions": [],
    "establishes": "How the book was asked for, pressed for and sent uncorrected, and how it was presented in a dedication.",
-   "limit": "Two friends' letters in a formal, courteous style. The heading above each letter shows the writer. Textual notes are mixed into the page."
+   "limit": "Mostly two friends' letters in a formal, courteous style. The heading above each letter names the writer. Textual notes are mixed into the page."
   },
   {
    "id": "p2",
@@ -308,7 +371,7 @@
     "C5.S1",
     "C5.S2"
    ],
-   "establishes": "Isidore's list of the biblical books, his statement that the church honours as divine some books the Jews class as apocrypha, and three ways of reading both Testaments.",
+   "establishes": "Isidore's list of the biblical books, his statement that the church honours as divine some books the Jews class as apocrypha, and his sorting of both Testaments under history, morals and allegory.",
    "limit": "One Spanish bishop's summary, not a council's decree. It does not show how ordinary believers read or obtained the books."
   },
   {
@@ -317,7 +380,7 @@
    "ref": "Book VI, ch. 16",
    "lines": [
     13580,
-    13683
+    13684
    ],
    "anchor": {
     "line": 13599,
@@ -328,7 +391,7 @@
     "C6.S3",
     "C2.S5"
    ],
-   "establishes": "Why Isidore says general councils began under Constantine, what he says each of the four chief councils decided, and the authority he gives them.",
+   "establishes": "Why Isidore says the canons of general councils began under Constantine, what he says each of the four chief councils decided, and the authority he gives them.",
    "limit": "A later bishop's summary of earlier councils, from a catholic standpoint. It is not a record of their proceedings."
   },
   {
@@ -337,7 +400,7 @@
    "ref": "Book VI, ch. 19, from section 38",
    "lines": [
     14360,
-    14518
+    14520
    ],
    "anchor": {
     "line": 14389,
@@ -351,7 +414,7 @@
     "C4.S2"
    ],
    "establishes": "Isidore names baptism, anointing, and the body and blood as sacraments, explains how he thinks each works, and speaks of exorcising infants born with sin.",
-   "limit": "A bishop's explanations built on word origins. They show teaching and some practice he describes, not how every congregation did it."
+   "limit": "A bishop's explanations, partly built on word origins and older writers; Lindsay's notes point to Tertullian on baptism. They show teaching and some practice he describes, not how every congregation did it."
   },
   {
    "id": "p5",
@@ -371,7 +434,7 @@
     "C7.S5"
    ],
    "establishes": "Set hours of prayer, kinds and days of fasting, the meaning of penance and reconciliation, confession, and litanies, as Isidore describes them.",
-   "limit": "Short definitions, some citing what certain people do or say. They are not a church rule and do not show how widely each was kept."
+   "limit": "Short definitions, partly drawn from older writers; Lindsay's notes point to Tertullian on prayer and repentance. They do not show how widely each custom was kept in Isidore's Spain."
   },
   {
    "id": "p6",
@@ -389,8 +452,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "The grades from doorkeeper to bishop, the ranks among bishops, and what Isidore says sets a bishop apart from a presbyter.",
-   "limit": "Isidore's account of titles and duties, partly from word origins. It does not show how any particular leader was chosen."
+   "establishes": "The grades from doorkeeper to bishop, the ranks among bishops, what Isidore says sets a bishop apart from a presbyter, and his remark that among the ancients the two were the same.",
+   "limit": "Isidore's account of titles and duties, partly from word origins. On choosing leaders it recalls Matthias, picked by lot; it is not an account of how bishops were chosen in Isidore's Spain."
   },
   {
    "id": "p7",
@@ -410,7 +473,7 @@
     "C6.S5"
    ],
    "establishes": "How Isidore defines the catholic Church, sets it apart from the synagogue, and defines faith, heresy and schism.",
-   "limit": "A catholic bishop's definitions, hostile to those outside. They do not report what heretics or Jews said of themselves."
+   "limit": "A catholic bishop's definitions, hostile to those outside. They explain what he counts as heresy, not what was done to heretics, and are not the words of heretics or Jews about themselves."
   },
   {
    "id": "p8",
@@ -429,8 +492,8 @@
     "C2.S3",
     "C2.S5"
    ],
-   "establishes": "A compact Latin account of one nature and three persons, with the Spirit proceeding from Father and Son, and the Greek terms compared.",
-   "limit": "Teaching in condensed form for readers of an encyclopedia. It does not record the disputes behind these terms."
+   "establishes": "A compact Latin account of one nature and three persons, with the Spirit proceeding from Father and Son, and the Greek terms compared with the Latin.",
+   "limit": "One bishop's teaching in condensed form. It states the Spirit's procession from Father and Son as settled and is not a history of the councils or disputes."
   }
  ]
 }

@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "kagawa-before-the-dawn-fukumoto-satchell1925/kagawa-before-the-dawn-1925",
+ "file": "kagawa_before-the-dawn_fukumoto-satchell1925.txt",
+ "title": "Toyohiko Kagawa, Before the Dawn (a novel, English translation of 1925)",
+ "row_ids": [
+  "kagawa_before-the-dawn_fukumoto-satchell1925--kagawa-before-the-dawn-1925"
+ ],
+ "work_lines": [
+  851,
+  20279
+ ],
+ "in_brief": "A novel by the Japanese Christian Toyohiko Kagawa about a young man who turns to Christ and lives among the poor of Kobé. It is translated into English; the last chapter comes from a sequel. Read it as fiction, not as a record of what happened.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives Toyohiko Kagawa as author and I. Fukumoto and T. Satchell as translators from the Japanese.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "BY I. FUKUMOTO anp T. SATCHELL"
+    },
+    {
+     "line": 399,
+     "words": "BEFORE THE DAWN \nby TOYOHIKO KAGAWA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Satchell's preface says Kagawa was born in Kobé in 1888, studied in Japan and at Princeton, and from 1910, apart from two years in America, lived in the Shinkawa slums.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 497,
+     "words": "was born in Kobé in"
+    },
+    {
+     "line": 515,
+     "words": "went to live in the slums of Shinkawa"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface says the Japanese novel was begun some sixteen years earlier, set aside, then finished with the slum section and published in October 1920.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 546,
+     "words": "was begun some sixteen years ago"
+    },
+    {
+     "line": 551,
+     "words": "it was published in October, 1920"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "According to the preface, Kagawa took the unfinished novel up again when his publisher asked for more work, and then added the section on the slums.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "on the request of his publisher"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This is a novel told in the third person about a young man, Eiichi Niimi. It is not a memoir, and Eiichi's words and deeds are a character's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 485,
+     "words": "more poignantly than this novel"
+    },
+    {
+     "line": 1921,
+     "words": "Niimi stood up till they reached"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The hero's path runs close to the author's as the preface tells it: Christian study in Tokyo and life in the Shinkawa slums of Kobé. The fiction cannot prove any single episode.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "studied at the Meiji Gakuin"
+    },
+    {
+     "line": 13759,
+     "words": "moved into his new house"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book was written in Japanese. This is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "TRANSLATED FROM THE JAPANESE"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the 1925 London printing by Chatto and Windus, copyright 1924 by George H. Doran. The publishers say they changed the title from Across the Death-line.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "CHATTO & WINDUS"
+    },
+    {
+     "line": 449,
+     "words": "BY GEORGE H. DORAN COMPANY"
+    },
+    {
+     "line": 476,
+     "words": "responsibility for the change in the title"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Satchell says the translation was made from the tenth Japanese edition and first appeared in the Japan Chronicle of Kobé; the publishers say the same translators revised this text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "tenth edition, but since"
+    },
+    {
+     "line": 618,
+     "words": "Chronicle” of Kobé"
+    },
+    {
+     "line": 473,
+     "words": "thoroughly revised by the same translators"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The last chapter, on Eiichi's examination, comes from Kagawa's continuation of the story, A Shooter at the Sun, added with his permission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 564,
+     "words": "has been taken the chapter which forms"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translators aimed to make it read naturally, sometimes giving an expression's value rather than its form. Do not treat English wording as Kagawa's own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 598,
+     "words": "rendering of an \nexpression by its value"
+    },
+    {
+     "line": 588,
+     "words": "literal translation, even"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The English version adds notes on Japanese houses, dress and words for readers who do not know Japan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "those not familiar with Japan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The hero comes to hold that the gospel of love cannot be separated from material life, and says his principles are those of Christian Socialism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13695,
+     "words": "the gospel of love must"
+    },
+    {
+     "line": 20066,
+     "words": "principles are those of Christian Socialism"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preface was written after Fukumoto's death in July 1923, and says a third volume of the story was then expected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "untimely death in July"
+    },
+    {
+     "line": 568,
+     "words": "engaged on a third volume"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Despair, the choice to live, and baptism",
+   "ref": "ch. XXX",
+   "lines": [
+    12489,
+    12615
+   ],
+   "anchor": {
+    "line": 12498,
+    "words": "HERE was only one way left"
+   },
+   "speaker": "The narrator, on the character Eiichi",
+   "questions": [
+    "C14.S8",
+    "C7.S1"
+   ],
+   "establishes": "The novel shows Eiichi longing for death for weeks, coming to accept life as wonderful, then turning to Christ, professing discipleship and being baptised at a small meeting-house.",
+   "limit": "A novel's portrait of one character, with frank thoughts of suicide; it is not counsel, nor proof of the author's own state."
+  },
+  {
+   "id": "p2",
+   "label": "Near death, a prayer meeting and a sense of God",
+   "ref": "ch. XXXII",
+   "lines": [
+    13465,
+    13542
+   ],
+   "anchor": {
+    "line": 13490,
+    "words": "On the 16th of October"
+   },
+   "speaker": "The narrator, on Eiichi",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Friends hold a farewell prayer meeting; Eiichi feels held and immersed in God, his fever leaves him, and he holds to his call to work among the poor.",
+   "limit": "One character's experience told in fiction; it shows how the novel pictures knowing God, not that healing happens."
+  },
+  {
+   "id": "p3",
+   "label": "Love, the body and the move into the slum",
+   "ref": "ch. XXXII",
+   "lines": [
+    13680,
+    13775
+   ],
+   "anchor": {
+    "line": 13695,
+    "words": "the gospel of love must"
+   },
+   "speaker": "The narrator, reporting Eiichi's thought",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Eiichi decides the gospel of love must not be split from material needs, names Christian socialists and Toynbee as models, and moves into a Shinkawa house on Christmas Eve.",
+   "limit": "The reasoning of the novel's hero in 1920s fiction; it is one Japanese Christian's imagined answer, not a church's teaching."
+  },
+  {
+   "id": "p4",
+   "label": "A first convert and a first evening service",
+   "ref": "ch. XXXIII",
+   "lines": [
+    14257,
+    14303
+   ],
+   "anchor": {
+    "line": 14257,
+    "words": "Besides these there was Eiichi"
+   },
+   "speaker": "The narrator; a neighbour's wife and the man Deguchi",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "Eiichi prays for a lame man who then recovers some use of his legs and spreads the faith, and poor neighbours gather for an evening service of simple prayers.",
+   "limit": "A story within a novel; the link between prayer and recovery is as the narrator and Deguchi tell it."
+  },
+  {
+   "id": "p5",
+   "label": "Two adopted babies die in the slum",
+   "ref": "ch. XXXIV",
+   "lines": [
+    14306,
+    14463
+   ],
+   "anchor": {
+    "line": 14442,
+    "words": "When he got back from the office"
+   },
+   "speaker": "The narrator, on Eiichi, with a doctor and the neighbour Deguchi",
+   "questions": [
+    "C10.S4",
+    "C12.S4",
+    "C14.S3"
+   ],
+   "establishes": "Two babies taken in for money die; Eiichi, in despair, is inclined to curse God, finds money for both funerals by pawning clothes, and says such a baby is happier in Heaven.",
+   "limit": "Fiction about slum abuses; the despairing thoughts and the word about Heaven are one character's, not a doctrine."
+  },
+  {
+   "id": "p6",
+   "label": "A procurator questions Eiichi about socialism and strikes",
+   "ref": "ch. LVIII",
+   "lines": [
+    19942,
+    20279
+   ],
+   "anchor": {
+    "line": 19951,
+    "words": "HE room for the examination"
+   },
+   "speaker": "The narrator; a procurator and Eiichi in dialogue",
+   "questions": [
+    "C15.S5"
+   ],
+   "establishes": "Questioned about a match works strike, Eiichi says he stands for Christian socialism, fair pay and workers' organisations, denies wanting revolution, and returns to the slums.",
+   "limit": "A chapter taken from the continuation of the story; a fictional examination, not a court record."
+  }
+ ]
+}

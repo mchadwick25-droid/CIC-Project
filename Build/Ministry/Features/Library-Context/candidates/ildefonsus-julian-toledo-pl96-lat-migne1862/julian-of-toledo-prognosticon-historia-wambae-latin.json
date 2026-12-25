@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "ildefonsus-julian-toledo-pl96-lat-migne1862/julian-of-toledo-prognosticon-historia-wambae-latin",
+ "file": "ildefonsus-julian-toledo-pl96-lat_migne1862.txt",
+ "title": "Julian of Toledo: Foreknowledge of the World to Come and History of King Wamba",
+ "row_ids": [
+  "ildefonsus-julian-toledo-pl96-lat_migne1862--julian-toledo"
+ ],
+ "work_lines": [
+  38125,
+  67037
+ ],
+ "in_brief": "Two Latin works by Julian, bishop of Toledo: a handbook on death, souls and resurrection drawn from earlier teachers, and an account taking King Wamba's side against Paul's rebellion, printed with invective hostile to Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor says it is well known that Julian of Toledo wrote the history of Paul's rebellion against King Wamba, on the witness of Felix, Julian's eulogist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63023,
+     "words": "Historiam rebellionis Pauli adversus Wambam Go-"
+    },
+    {
+     "line": 63026,
+     "words": "ris consignassc nemo nescit , teslante l'elice ejus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The book on the world to come opens with a letter in Julian's name, as bishop of Toledo, to Bishop Idalius of Barcelona.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38216,
+     "words": "Saactissimo ac prse caeteris famiUarissimo"
+    },
+    {
+     "line": 38218,
+     "words": "in Domino Idalio, Barcinonensis sedis episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Felix, a later bishop of Toledo, says Julian was born and baptized in Toledo, shared a monastic longing with the deacon Gudila, and became bishop after Quiricus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37506,
+     "words": "4. a Julianus discipulus ^ Eugeni? secundi"
+    },
+    {
+     "line": 37512,
+     "words": "videUcct civitatis proprius civis exstitit"
+    },
+    {
+     "line": 37564,
+     "words": "4. Post ejus itaque discessum aliquantula"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The editor reports that Isidore of Beja calls Julian of Jewish descent. He warns readers against readily believing this and says he does not know its source.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37576,
+     "words": "ut fadlc Isidoro Pacensi credat scribcnti Julianum"
+    },
+    {
+     "line": 37578,
+     "words": "e quibus enim moniimenlis illudacceperit, adliue"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor's conjecture dates the book on the world to come to about 688 or 689, among Julian's last works.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38168,
+     "words": "Qiio vero anno, non est ita tacile deiinire"
+    },
+    {
+     "line": 38174,
+     "words": "Egica, qui jam exeunte anno 687"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Julian says the book began in a Passion-day talk with Idalius about souls after death, and that he wrote it when the king's departure for war brought quiet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38283,
+     "words": "nos quxrere quomodo se habeani"
+    },
+    {
+     "line": 38320,
+     "words": "At modo, quia beHica profcclio glorJosi principis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Its three books treat the origin of human death, the state of souls before the resurrection, and the resurrection itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38326,
+     "words": "tem ut poiui, quacpromisi. Primum librum de ori-"
+    },
+    {
+     "line": 38327,
+     "words": "gine humanac mortis; secundiim, quomodo se animac"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Julian tells Idalius that readers will find in it not his own teaching but the examples and doctrine of earlier authorities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38333,
+     "words": "luri s(cculi appcllelur. Iii qiio tamen a^ non mca"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Idalius's reply says the book reached him by the hand of a Jew named Restitutus, and he wonders that Julian trusted such a bearer.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38441,
+     "words": "veniens namque quidam Judieus, nomine Reslitulus"
+    },
+    {
+     "line": 38490,
+     "words": "alicno, vestra sanclitas crediderit bajulo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The history's preface says recounting past triumphs can stir young minds to virtue, and offers events of Julian's own time for later ages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63250,
+     "words": "nairatio, animosque juvenum ad virtutis attoMere"
+    },
+    {
+     "line": 63272,
+     "words": "lemporibus gestum inducimus, per quod ad virtutem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The history takes King Wamba's side: it says the Lord willed him to rule and treats Paul's rising as perfidy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63276,
+     "words": "princeps, quem digne pnncipari Dominus vohiit"
+    },
+    {
+     "line": 63529,
+     "words": "nnius nefandi capilis prolapsione turbo infideiitalis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "With the history the volume prints a letter in the rebel Paul's name, a rhetorical insult against Gaul and a judgment on the rebels. The editor sees no reason to deny Julian the insult.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63175,
+     "words": "EPISTOLA PAULl PERFIDl"
+    },
+    {
+     "line": 63106,
+     "words": "lon a Juliano conscriplam. Sed vero nos suspicionis"
+    },
+    {
+     "line": 66374,
+     "words": "lUDICIUM IN TYRANNORm PERFIDIA PROMllLGATEM."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Julian's two works here are in Latin. Other works printed under his name stand between them in the file.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38754,
+     "words": "niundura intraret , Paulus apostolus docel"
+    },
+    {
+     "line": 63275,
+     "words": "i. Adfuitenimdiebus ^ nostris ciarissimus Wamba"
+    },
+    {
+     "line": 45524,
+     "words": "DE GOMPROBATIONE"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is an uncorrected scan of Migne's 1862 volume. For the book on the world to come the editor had no old manuscript, and corrected the Leipzig and Douai printings from each other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38190,
+     "words": "Jam auteni accipe, qiiid nes in hac nostra"
+    },
+    {
+     "line": 38193,
+     "words": "Lipsiensem et Duacenam inter se dilig^enter confuiimus"
+    },
+    {
+     "line": 15,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The history is printed twice over: Julian's text, and a version by Lucas of Tuy, which the editor says cuts and interpolates it. Quote only the text headed genuine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63057,
+     "words": "beridebet. Tudensisenim, cujustextum edidit"
+    },
+    {
+     "line": 63078,
+     "words": "nuinnm auctoris textum cum Tudensis contextu simui"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The history and the insult against Gaul are openly hostile to Jews. The insult reproaches Gaul for seeking friendship with Jews rather than with faithful Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63441,
+     "words": "Judseorum biasphemantium prostibulum"
+    },
+    {
+     "line": 66132,
+     "words": "qu;c Judreorura potius quam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the history of Wamba was written: its editor's preface and opening, lines 63020-63300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Letter to Idalius: a Passion-day talk about the dead",
+   "ref": "Prognosticon, preface letter",
+   "lines": [
+    38202,
+    38345
+   ],
+   "anchor": {
+    "line": 38283,
+    "words": "nos quxrere quomodo se habeani"
+   },
+   "speaker": "Julian, to Idalius of Barcelona",
+   "questions": [],
+   "establishes": "Two bishops ask how souls of the dead fare before the resurrection, have a notary take down headings, and agree on books answering from earlier teachers.",
+   "limit": "Julian's own literary account of his book's beginning. Two columns and variant readings are interleaved in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "A cleansing fire after death for small sins",
+   "ref": "Prognosticon, Book II, ch. 19-23",
+   "lines": [
+    40702,
+    40991
+   ],
+   "anchor": {
+    "line": 40704,
+    "words": "Purgatorium ignem posi morteni essc"
+   },
+   "speaker": "Julian, quoting Augustine and Gregory",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Julian sets out, from earlier teachers, a cleansing fire after death for minor sins, distinct from the fire of the damned, lasting longer for some than others.",
+   "limit": "One Toledo bishop's compilation from Augustine and Gregory. It shows learned teaching, not what ordinary believers thought."
+  },
+  {
+   "id": "p3",
+   "label": "Do the dead pray for the living, and they for them?",
+   "ref": "Prognosticon, Book II, ch. 26-27",
+   "lines": [
+    41186,
+    41282
+   ],
+   "anchor": {
+    "line": 41188,
+    "words": "IJtrum anim<B morlHorum oreut pro satute"
+   },
+   "speaker": "Julian, drawing on Augustine",
+   "questions": [
+    "C3.S5",
+    "C13.S5"
+   ],
+   "establishes": "Julian judges that the dead can commend the living to Christ and may care for them, and cites the sacrifices offered for the dead.",
+   "limit": "He says he finds this view in the elders in sense, though not in those words. A learned opinion, not a record of popular prayer."
+  },
+  {
+   "id": "p4",
+   "label": "Women and men rise in their own sex",
+   "ref": "Prognosticon, Book III, ch. 24",
+   "lines": [
+    42973,
+    43040
+   ],
+   "anchor": {
+    "line": 42978,
+    "words": "nes feminas in virili sexu resurgere credunt"
+   },
+   "speaker": "Julian, quoting Augustine and naming his teacher",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Against the view, held by many he says, that all rise male, Julian holds that both sexes rise: lust will be gone, and a woman's sex is no defect.",
+   "limit": "An argument from earlier teachers about the risen body, not a ruling on women's place in church."
+  },
+  {
+   "id": "p5",
+   "label": "The fire that burns without consuming",
+   "ref": "Prognosticon, Book III, ch. 40-43",
+   "lines": [
+    43714,
+    43879
+   ],
+   "anchor": {
+    "line": 43725,
+    "words": "asseverasse dignoscitur, quod impiorum corpora"
+   },
+   "speaker": "Julian, quoting Augustine",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "The damned burn bodily in everlasting fire without being consumed; punishment is graded by desert, mildest for original sin alone. The fire's nature and place are unknown, unless the Spirit reveals them.",
+   "limit": "Compiled largely from Augustine's City of God. It gives Julian's teaching, not the range of views in Spain."
+  },
+  {
+   "id": "p6",
+   "label": "Wamba anointed king at Toledo, with a sign",
+   "ref": "History of Wamba, ch. 3-4",
+   "lines": [
+    63373,
+    63431
+   ],
+   "anchor": {
+    "line": 63398,
+    "words": "reddidit. Deinde cnrvatis gonibus oleum"
+   },
+   "speaker": "Julian, as narrator",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Wamba kneels, Bishop Quiricus pours holy oil on his head, and Julian reports a vapor like smoke and a bee rising, taken as a sign of good fortune.",
+   "limit": "A royalist narrator's report of a sign. The later Tudensis version is printed alongside; use the text headed genuine."
+  },
+  {
+   "id": "p7",
+   "label": "Insult against Gaul as friend of Jews",
+   "ref": "Insult against rebel Gaul, sections 1-3",
+   "lines": [
+    66110,
+    66197
+   ],
+   "anchor": {
+    "line": 66144,
+    "words": "scd super hrec omnia Judaioruni"
+   },
+   "speaker": "The insult's author (Julian, in the editor's view), taunting Gaul as a woman",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The speaker reviles rebel Gaul for courting Jews rather than faithful Christians, says their unbelief has passed to her children, and calls her a mother of blasphemers.",
+   "limit": "Violent invective against a defeated province. It shows hostile language toward Jews, not facts about Jews in Gaul."
+  },
+  {
+   "id": "p8",
+   "label": "Sentence on Paul and his fellow rebels",
+   "ref": "Judgment on the rebels",
+   "lines": [
+    66374,
+    67037
+   ],
+   "anchor": {
+    "line": 66379,
+    "words": "spoDsionis jusjurandum consliluil"
+   },
+   "speaker": "The court's judgment, in the first person plural",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Judges cite the rebels' broken oaths, a church council's canon and the law, and sentence Paul's company to shameful death, or blinding if the king spares them. Their goods go to him.",
+   "limit": "A legal verdict of Wamba's side. Both printed versions and footnotes are interleaved here; check which column a line belongs to."
+  }
+ ]
+}

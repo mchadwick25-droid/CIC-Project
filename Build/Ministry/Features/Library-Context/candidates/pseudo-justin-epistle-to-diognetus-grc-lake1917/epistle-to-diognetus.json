@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "pseudo-justin-epistle-to-diognetus-grc-lake1917/epistle-to-diognetus",
+ "file": "pseudo-justin_epistle-to-diognetus-grc_lake1917.txt",
+ "title": "Letter to Diognetus (Greek text)",
+ "row_ids": [
+  "pseudo-justin_epistle-to-diognetus-grc_lake1917--epistle-to-diognetus"
+ ],
+ "work_lines": [
+  87,
+  893
+ ],
+ "in_brief": "An unnamed Christian answers Diognetus, who asks who the Christians' God is and how they live. The work attacks idols and Jewish observances, likens Christians to the soul in the body, and tells of God sending his Son. Its author and date are disputed, and chapters 11-12 are suspected additions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "In chapter 11 the writer calls himself one who became a disciple of apostles and is now a teacher of nations (or Gentiles).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 759,
+     "words": "ἀποστόλων γενόμενος μαθητὴς γίνομαι διδάσκαλος"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The ANF translators know no clue to the author. The American editor adopts \"Mathetes\" (disciple), taken from chapter 11, as a name for him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2483,
+     "words": "is anonymous, and we have no"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2453,
+     "words": "I venture to adopt it as his name"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Justin's authorship is disputed. The ANF translators say critics mostly reject it. Maranus, reprinted by Otto, would not assert it confidently, nor dismiss it entirely.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2492,
+     "words": "critics are now for the most part"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11704,
+     "words": "Equidem etsi nemini concedo"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11708,
+     "words": "Neque etiam illis assentiar"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Chapters 11 and 12 are suspected. The ANF translators report great suspicion that they are spurious. Harnack, in 1904, judges that they are very probably by Hippolytus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2498,
+     "words": "there is great suspicion that the two concluding chapters"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13058,
+     "words": "Sind aber die Schlußkapitel des Briefs an den Diognet höchst"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The held witnesses differ on the date. The American ANF editor gives 130; the translators say not later than the early second century; Otto says about 133-135.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2450,
+     "words": "130.] The anonymous author"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2513,
+     "words": "genuine production of some apostolic man who lived not later"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 17728,
+     "words": "fortasse Epistolam ad Diognetum"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 17739,
+     "words": "133—135 scriptam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The work addresses \"most excellent Diognetus\", who is eager to learn about the Christians' way of worshipping God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "Ἐπειδὴ ὁρῶ, κράτιστε Διόγνητε"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Who Diognetus was is unsettled. The ANF translators say nothing can be said; the American editor assumes he was Marcus Aurelius's tutor, a suggestion he takes from Bunsen.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2519,
+     "words": "Nor can a single word be said as to"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2537,
+     "words": "I have adopted his suggestion as to Diognetus the tutor"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "It answers his questions: which God Christians trust, why they scorn death, reject Greek gods and Jewish scruples, love one another, and why this way appeared only now.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "περὶ αὐτῶν, τίνι τε θεῷ πεποιθότες"
+    },
+    {
+     "line": 100,
+     "words": "καὶ τί δή ποτε καινὸν τοῦτο γένος"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The American editor reads it as an example of the appeals early Christians made to friends who held to pagan religion, and calls its author perhaps the first apologist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2460,
+     "words": "as a specimen of the persuasives against Gentilism"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2476,
+     "words": "Mathetes is, perhaps,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks as a believer. It describes \"Christians\" from a little distance in chapters 5 and 6, then says \"we\" and \"us\" when telling what God has done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 288,
+     "words": "Χριστιανοὶ γὰρ οὔτε γῇ οὔτε φωνῇ"
+    },
+    {
+     "line": 609,
+     "words": "Πάντ̓ οὖν ἤδη παῤ ἑαυτῷ σὺν τῷ παιδὶ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The Greek of the Epistle (chapters 1-12)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This file is a Perseus keying of Lake's Loeb Greek (dated 1917, though the linked scan prints 1913), without the facing English; licensed CC BY-SA 4.0.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the title page of the scan it links prints MCMXIII"
+    },
+    {
+     "line": 5,
+     "words": "Attribution and share-alike travel with any quotation"
+    },
+    {
+     "line": 9,
+     "words": "The English on the facing pages of the Loeb is not in the file"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The ANF translators say only three manuscripts are known, probably all showing one original text, and that in many places the readings are defective or obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2526,
+     "words": "all probably"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text has breaks, shown by dots in chapters 7 and 10. An ANF note says the manuscripts have a considerable gap in chapter 7.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "τίς αὐτοῦ τὴν παρουσίαν ὑποστήσεται; ..."
+    },
+    {
+     "line": 686,
+     "words": "λάβῃς πρῶτον μὲν ἐπίγνωσιν πατρός..."
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2848,
+     "words": "A considerable gap here occurs in the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Part of chapter 10 is damaged in this digital file: several words show stray marks and question marks in place of letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 715,
+     "words": "οὐ γὰρ τὸ καταδυν"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Authorship guesses include Clement of Rome and Apollos, which the ANF translators call pure fancies, and Quadratus: an ANF note cites Westcott for it, and Otto rejects Dorner's version of it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2516,
+     "words": "The names of Clement of Rome and of Apollos"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 70038,
+     "words": "supposes the"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 17740,
+     "words": "assentior. Cf. librum meum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Greek, chapters 1-12 (lines 87-893); the ANF introductory note (anf01 lines 2446-2538); Otto vol. 9, lines 11700-11830"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening questions and the case against idols",
+   "ref": "ch. 1-2",
+   "lines": [
+    88,
+    194
+   ],
+   "anchor": {
+    "line": 125,
+    "words": "οὐχ ὁ μέν τις λίθος ἐστίν"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Idols are stone, metal, wood or clay made by craftsmen, without sense; the writer says Christians are hated for not counting them gods.",
+   "limit": "A Christian's polemic against pagan worship, not a pagan's own account of what images meant to worshippers."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians do not worship as Jews do",
+   "ref": "ch. 3-4",
+   "lines": [
+    195,
+    285
+   ],
+   "anchor": {
+    "line": 242,
+    "words": "ψοφοδεὲς καὶ τὴν περὶ τὰ σάββατα"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Grants that Jews rightly worship one God if they shun idolatry, but scorns their sacrifices, food scruples, Sabbath, circumcision, fasts and new moons.",
+   "limit": "Sharp Christian polemic with mockery. It is no Jewish account of these practices, and speaks for this writer."
+  },
+  {
+   "id": "p3",
+   "label": "Christians in the world as the soul in the body",
+   "ref": "ch. 5-6",
+   "lines": [
+    286,
+    457
+   ],
+   "anchor": {
+    "line": 393,
+    "words": "Ἁπλῶς δ’ εἰπεῖν, ὅπερ ἐστὶν σώματι ψυχή"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C12.S2",
+    "C12.S6",
+    "C8.S5"
+   ],
+   "establishes": "Christians share local dress, food and speech yet live as resident foreigners; they marry, do not expose their children, are persecuted, and are to the world what the soul is to the body.",
+   "limit": "An apologist's idealised portrait in balanced contrasts; it does not report any one named community."
+  },
+  {
+   "id": "p4",
+   "label": "God sent the Son by persuasion, not force",
+   "ref": "ch. 7",
+   "lines": [
+    458,
+    540
+   ],
+   "anchor": {
+    "line": 461,
+    "words": "Οὐ γὰρ ἐπιγειον, ὡς ἔφην, εὕρημα"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The maker of all sent no servant or angel but the craftsman of the universe, sent as God and as man to humans, without compulsion; punished Christians only increase.",
+   "limit": "The text breaks off with a gap before the lines about wild beasts. The argument from growth is the writer's own.",
+   "read_with": "The dots at 7.6-7 and the ANF note on the gap."
+  },
+  {
+   "id": "p5",
+   "label": "No one knew God until God showed himself",
+   "ref": "ch. 8",
+   "lines": [
+    541,
+    605
+   ],
+   "anchor": {
+    "line": 544,
+    "words": "Τίς γὰρ ὅλως ἀνθρώπων ἠπίστατο"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Philosophers' claims that God is fire or water are dismissed; no human has seen God, who revealed himself through faith and disclosed his plan through his beloved Child.",
+   "limit": "One Christian's argument to an inquirer; the dismissal of philosophy here is brief and sweeping."
+  },
+  {
+   "id": "p6",
+   "label": "The Son given as a ransom: the sweet exchange",
+   "ref": "ch. 9",
+   "lines": [
+    606,
+    679
+   ],
+   "anchor": {
+    "line": 660,
+    "words": "ὢ τῆς γλυκείας ἀνταλλαγῆς"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C1.S3",
+    "C4.S1"
+   ],
+   "establishes": "God let human wrongdoing run its course, then gave his own Son as a ransom, the righteous for the unrighteous, so that one righteous might make many lawless righteous.",
+   "limit": "One early writer's way of putting it; it does not show how widely this was taught.",
+   "read_with": "Chapter 8, which leads into it."
+  },
+  {
+   "id": "p7",
+   "label": "Loving God by imitating him",
+   "ref": "ch. 10",
+   "lines": [
+    680,
+    754
+   ],
+   "anchor": {
+    "line": 726,
+    "words": "τὸ τοῦ πλησίον ἀναδέχεται βάρος"
+   },
+   "speaker": "The unnamed writer, addressing Diognetus",
+   "questions": [
+    "C10.S4",
+    "C3.S1"
+   ],
+   "establishes": "Imitating God means bearing a neighbour's burden and giving to the needy, not ruling or wealth; real death is the eternal fire kept for the condemned.",
+   "limit": "A gap follows 10.1 and part of the Greek in this file is damaged. This is exhortation, not a record of practice."
+  },
+  {
+   "id": "p8",
+   "label": "The teacher of apostles' tradition and the two trees",
+   "ref": "ch. 11-12",
+   "lines": [
+    755,
+    893
+   ],
+   "anchor": {
+    "line": 759,
+    "words": "ἀποστόλων γενόμενος μαθητὴς γίνομαι διδάσκαλος"
+   },
+   "speaker": "The writer of the closing chapters, turning to hearers in the plural",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Speaks of handing on what was delivered, of the church enriched by the Word, the apostles' tradition guarded, and knowledge joined to true life.",
+   "limit": "These two chapters are suspected to be from another hand; do not quote them as surely by the author of chapters 1-10."
+  }
+ ]
+}

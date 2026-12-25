@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Ferrandus, who cites the canon, was a Carthaginian deacon and collector of canons in the sixth century, according to Hefele.",
+   "statement": "Hefele calls Ferrandus a Carthaginian deacon and well-known collector of canons in the sixth century. He mentions such citations under the Hippo synod of 393.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -57,6 +57,11 @@
      "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
      "line": 24540,
      "words": "Lastly, the Carthaginian deacon Ferrandus,"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 24542,
+     "words": "few more canons supposed to be of the Synod of Hippo"
     }
    ]
   },
@@ -106,7 +111,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The rule is addressed to bishops and presbyters.",
+   "statement": "The rule applies to bishops and presbyters.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -141,6 +146,44 @@
      "words": "Ut epifcopi, five presbyteri , ea quz"
     }
    ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Mansi's fourth volume prints the same canon again, as the fifth canon of a council at Hippo Regius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 44098,
+     "words": "CONCILIUM HIPPONIREGIENSE"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 44105,
+     "words": "Ut Epifcopi five Presbyteri ea que funt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "A note in Mansi's fourth volume says the canon repeats one first made at an earlier Carthage council. That fuller text treats unjustified giving away as theft.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 45243,
+     "words": "Hic canon cum in anterioribus Conciliis"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 45010,
+     "words": "vindicetur , tamquam in furto"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -156,7 +199,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "The one canon: property is not to be moved without account",
+   "label": "The one canon: nothing to be moved without giving reasons",
    "ref": "Council of Hippo II, single canon",
    "lines": [
     82431,
@@ -169,7 +212,8 @@
    "speaker": "The canon as cited by Ferrandus, with the editor's introduction",
    "questions": [],
    "establishes": "Bishops or presbyters are not to move to other places what is in the places where they are ordained unless they first give their reasons.",
-   "limit": "A single rule known at second hand. The printed words do not say what kind of things are meant or why the rule was made."
+   "limit": "A single rule known at second hand. These printed words do not say what kind of things are meant or why the rule was made.",
+   "read_with": "Mansi volume 4, lines 45002-45011, the fuller Carthage form of the rule, and lines 44098-44110, the same canon under Hippo Regius."
   }
  ]
 }

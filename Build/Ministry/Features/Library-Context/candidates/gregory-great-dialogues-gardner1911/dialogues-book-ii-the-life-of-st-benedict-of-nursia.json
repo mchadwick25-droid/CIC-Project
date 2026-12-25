@@ -10,7 +10,7 @@
   3393,
   5706
  ],
- "in_brief": "Gregory the Great tells his deacon Peter about Benedict, abbot and founder of monasteries, mostly through miracle and prophecy stories. He names disciples of Benedict as his sources. The held English is a 1608 translation reissued in 1911.",
+ "in_brief": "Gregory the Great tells his deacon Peter about Benedict, who wrote a rule for monks, mostly through miracle and prophecy stories. He names disciples of Benedict as his sources. The held English is a 1608 translation reissued in 1911.",
  "claims": [
   {
    "id": "c1",
@@ -32,23 +32,14 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1911 editor dates the Dialogues to 593, three years after Gregory became pope.",
+   "statement": "The 1911 editor dates the Dialogues to 593. Gregory writes after Lombards had spoiled Benedict's abbey, which he calls not long since; the editor puts its destruction in 589.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1025,
      "words": "were written in 593, three years after his elevation to the papacy"
-    }
-   ]
-  },
-  {
-   "id": "c3",
-   "field": "date",
-   "statement": "Gregory writes after Lombards had spoiled Benedict's abbey, which he calls not long since. The editor's note puts its destruction in 589.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 4658,
      "words": "very Abbey to be now suppressed by the Lombards"
@@ -56,6 +47,31 @@
     {
      "line": 12752,
      "words": "The Abbey of Monte Cassino was destroyed by the Lombards of the duchy of Beneventum in 589"
+    },
+    {
+     "line": 4659,
+     "words": "For not long since, in the night time"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The 1911 editor puts Benedict's birth about 480 and his death, by tradition, in 543. He says the date Benedict left Rome is disputed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12628,
+     "words": "St. Benedict was born at Nursia about 480"
+    },
+    {
+     "line": 12629,
+     "words": "The date of his leaving Rome is disputed"
+    },
+    {
+     "line": 12777,
+     "words": "According to the tradition, St. Scho"
     }
    ]
   },
@@ -90,6 +106,10 @@
     {
      "line": 1404,
      "words": "used him for my companion in the study of sacred"
+    },
+    {
+     "line": 3623,
+     "words": "It is plain, Peter, that in youth"
     }
    ]
   },
@@ -130,7 +150,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "Gregory says he could not learn all Benedict's deeds. What he reports came from four disciples: Constantinus, Valentinianus, Simplicius and Honoratus. He also credits others for particular stories.",
+   "statement": "Gregory could not learn all Benedict's deeds. He says he had what he reports from four disciples, Constantinus, Valentinianus, Simplicius and Honoratus, and for some stories names others too.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -151,7 +171,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "Gregory writes in admiration, to show God's power at work in a holy man. He says he leaves some things out, being in haste to tell of other holy men.",
+   "statement": "Gregory writes in admiration and presents Benedict's life as an example. He says he leaves some things out, being in haste to tell of other holy men.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -205,10 +225,10 @@
   },
   {
    "id": "c12",
-   "field": "uncertainty",
-   "statement": "The editor calls Book II the earliest and most authoritative account of Benedict, and says that with the Rule it is the only source for his life and character.",
+   "field": "caution",
+   "statement": "The 1911 editor calls Book II the earliest account of Benedict and, with the Rule, the only source for his life. Paul the Deacon later adds a story that Gregory leaves out.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1175,
@@ -217,6 +237,11 @@
     {
      "line": 1177,
      "words": "is our only source for the story ot his life"
+    },
+    {
+     "file": "paul-the-deacon_history-of-the-langobards_foulke1907.txt",
+     "line": 3275,
+     "words": "pope Gregory did not at all describe"
     }
    ]
   },
@@ -249,6 +274,10 @@
      "words": "was published at Paris in 1 608"
     },
     {
+     "line": 1345,
+     "words": "Your Majesty's most devoted servant"
+    },
+    {
      "line": 1359,
      "words": "present re-issue of the translation, save for the spelling"
     }
@@ -268,6 +297,25 @@
     {
      "line": 12707,
      "words": "member of the municipal council of some provincial town"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The 1844 editor of Gregory's Moralia says Gregory was sometimes accused of excessive credulity over the Dialogues, and that some writers suspected they had been interpolated.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 235,
+     "words": "accused of an excessive"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 237,
+     "words": "Some writers again suspect that these have been"
     }
    ]
   }
@@ -311,7 +359,7 @@
     "C8.S5"
    ],
    "establishes": "A story in which the devil stirs desire and Benedict rolls in thorns and nettles; Gregory then links age, temptation and fitness to teach others.",
-   "limit": "A holy man's act told as part of his virtue. It is not presented as a rule for monks or for ordinary Christians."
+   "limit": "A story about one holy man. The general lesson Gregory draws concerns age, temptation and teaching, not rolling in thorns."
   },
   {
    "id": "p3",
@@ -330,8 +378,8 @@
     "C9.S5",
     "C11.S2"
    ],
-   "establishes": "Gregory praises Benedict for breaking the idol and altar, burning the woods, building oratories and preaching to the country people of Cassino.",
-   "limit": "Told by an admirer, who calls the worshippers foolish and simple and their sacrifice wicked. Their own view is not given."
+   "establishes": "Gregory tells how Benedict broke the idol and altar, set fire to the woods, built oratories in their place and by constant preaching brought the people of the district to the faith.",
+   "limit": "Told by an admirer, who calls the worshippers foolish and simple and their sacrifice wicked. The passage is his side of the event."
   },
   {
    "id": "p4",
@@ -347,11 +395,10 @@
    },
    "speaker": "Gregory, with the words of Benedict and Scholastica",
    "questions": [
-    "C8.S1",
-    "C7.S3"
+    "C8.S1"
    ],
    "establishes": "Scholastica, dedicated to God from infancy, prays so that her brother cannot leave; Gregory says she did more because she loved more.",
-   "limit": "Her words reach us only through Gregory's telling, decades after. It is a story about prayer and love, not a woman's own writing."
+   "limit": "Her words come to us here through Gregory's telling, long after. It is a story about prayer and love, not a woman's own writing."
   },
   {
    "id": "p5",
@@ -370,7 +417,7 @@
     "C7.S2",
     "C3.S5"
    ],
-   "establishes": "Gregory tells of nuns barred from communion who were seen leaving church after death until an offering was made, and of a host laid on a dead boy.",
+   "establishes": "Gregory tells of two nuns threatened with exclusion from communion, seen leaving church after death until an offering was made, and of a host laid on a dead boy.",
    "limit": "Miracle stories and Gregory's explanation of binding and loosing by those who hold holy government. They show what he taught, not how widely it was done."
   },
   {
@@ -406,11 +453,10 @@
    },
    "speaker": "Gregory",
    "questions": [
-    "C7.S2",
     "C12.S5"
    ],
-   "establishes": "Benedict foretells his death, has his grave opened, receives the body and blood, dies standing in prayer and is buried in the oratory he built.",
-   "limit": "A saint's death told as an example, with a vision seen by two monks. It is not a description of ordinary monks' burials."
+   "establishes": "Gregory points readers to Benedict's rule. Benedict foretells his death, has his grave opened, receives the body and blood, dies standing in prayer and is buried in the oratory he built.",
+   "limit": "A saint's death told as an example, with a vision seen by two monks. It is one man's death, not a general account of monks' burials."
   },
   {
    "id": "p8",
@@ -428,8 +474,8 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "Gregory says martyrs can work miracles where their bodies lie, but show greater ones elsewhere so that weak believers will not doubt their presence.",
-   "limit": "Gregory's answer to one question of Peter's. It assumes that saints hear prayers and does not argue that point."
+   "establishes": "A woman out of her mind is healed in Benedict's cave; Gregory says martyrs show greater miracles away from their bodies, so weak believers will not doubt their presence.",
+   "limit": "Gregory's answer to one question of Peter's about martyrs' relics. It is his own reasoning."
   }
  ]
 }

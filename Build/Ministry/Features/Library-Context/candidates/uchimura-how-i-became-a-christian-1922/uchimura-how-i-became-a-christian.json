@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "uchimura-how-i-became-a-christian-1922/uchimura-how-i-became-a-christian",
+ "file": "uchimura_how-i-became-a-christian_1922.txt",
+ "title": "How I Became a Christian: Out of My Diary",
+ "row_ids": [
+  "uchimura_how-i-became-a-christian_1922--uchimura-how-i-became-a-christian"
+ ],
+ "work_lines": [
+  30,
+  7620
+ ],
+ "in_brief": "Kanzo Uchimura's English account, built on his diary, of how he became a Christian. He writes as a Japanese convert who separates Christianity from Christendom, and addresses Western Christians about their missions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Kanzo Uchimura. The preface is signed \"Jonathan X.\", after the Christian name the narrator says he chose for himself at baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "KANZO  UCHIMURA"
+    },
+    {
+     "line": 122,
+     "words": "Jonathan  X.,  the  Author."
+    },
+    {
+     "line": 822,
+     "words": "Frederick,  A.,  Edwdn,  H.,  Charles,  M.,  Francis,  and  I"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a conversion narrative built on the author's diary. He proposes to tell how he became a Christian, not why, and quotes dated entries with later comment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "I propose  to  write  how  I became  a Christian  and  not"
+    },
+    {
+     "line": 182,
+     "words": "of  keeping  my  diary,  in  which  I noted  down  whatever"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface is dated May 1, 1895, from \"An Isle in the Pacific\". The title page of this copy gives 1922.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "An  Isle  in  the  Pacific."
+    },
+    {
+     "line": 128,
+     "words": "May  1,  1895."
+    },
+    {
+     "line": 42,
+     "words": "Sixth  Thousandth"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The held text is the \"sixth thousandth\" printing, with Keiseisha of Tokyo on the title page. It is a scan with many reading errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "Sixth  Thousandth"
+    },
+    {
+     "line": 45,
+     "words": "KEISEISH  A  TOKYO,  JAPAN"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface recalls American religious gatherings asking him to tell, briefly, how he was converted. Near the end the book addresses Western Christians directly about their missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "answer  I received  was,  uO  just  tell  us  how  you  were"
+    },
+    {
+     "line": 7376,
+     "words": "Then,  when  you  come  to  us,  come  with  strong  common"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "He wrote in English and asks leniency for the language, since it is not the tongue he learned from his mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "are  written,  as  it  is  not  the  tongue  that  I learned'  from"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He looks back on a slow conversion. Long after his baptism, he says, he lacked beliefs he now considers essential to calling himself a Christian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "my  conversion  was  a slow  gradual  process.  I was  not"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a Japanese Christian who is glad to have been born a heathen, and who separates Christianity itself from the Christendom and churches that profess it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6645,
+     "words": "rather  reckoned  my  heathen  relationship  a special"
+    },
+    {
+     "line": 6686,
+     "words": "In  forming  any  right  estimate  of  Christendom,  it  is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Diary entries are followed by the author's later remarks, which can judge them, as when he calls one day's conduct not very puritanic. Read the two layers apart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 739,
+     "words": "Not  very  puritanic  way  of  keeping  Sabbath.  0.,  a"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "As scanned, diary years are unreliable: an entry headed June 19, 1877 follows the June 2 baptism entry, and one headed Feb. 10, 1848 sits among 1877 entries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "Feb.  10.  1848. — Sunday, — Q.,  a Sophomore,"
+    },
+    {
+     "line": 1109,
+     "words": "June  19,  1877. — Went  to  theatre  with  the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "People appear under initials, nicknames and adopted Christian names, such as Paul, Hugh and Francis; the dedication speaks of those who appear \"by their initials and otherwise\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "TO  ALL  THE  GOODLY  SOULS"
+    },
+    {
+     "line": 53,
+     "words": "INITIALS  AND  OTHERWISE,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He says Albert Barnes's commentaries helped his group most, and that Barnes's theological stamp was never removed from his mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1074,
+     "words": "bert Barnes  of  Philadelphia,  Deep  spirituality  that"
+    },
+    {
+     "line": 1086,
+     "words": "theological  stamp  of  this  worthy  divine  has  never  been"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Diary of a Japanese Convert (Revell, 1895), also held, carries the same preface and opening, signed \"K. U.\"; its publisher says it is issued largely as written.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "Will  the  reader  receive  them  as  the  unadorned",
+     "file": "uchimura_diary-of-a-japanese-convert_1895.txt"
+    },
+    {
+     "line": 153,
+     "words": "Except  in  a  few  instances  when  the  meaning  might  not",
+     "file": "uchimura_diary-of-a-japanese-convert_1895.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, preface and ending, lines 25-129 and 7590-7620, for where the book was written; the preface gives only 'An Isle in the Pacific'"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "preface and introduction, lines 76-190, for what led him to publish in 1895 beyond the requests he describes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pressed by classmates into a Christian covenant",
+   "ref": "Chapter Second",
+   "lines": [
+    495,
+    720
+   ],
+   "anchor": {
+    "line": 565,
+    "words": "They  forced  me  to  sign  the  covenant  given  below,"
+   },
+   "speaker": "Uchimura as narrator; the covenant text is the students' document",
+   "questions": [
+    "C7.S1",
+    "C11.S6"
+   ],
+   "establishes": "How older students pressed him at sixteen to sign, what the covenant confessed, and the relief he found afterwards in belief in one God.",
+   "limit": "One convert's memory of a student circle in one college. The covenant's words are the students' pledge, not his later summary."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism of seven students",
+   "ref": "Chapter Second, diary for June 2",
+   "lines": [
+    795,
+    842
+   ],
+   "anchor": {
+    "line": 801,
+    "words": "June  2,  Sunday.— At  10  A.M.  heard  a sermon"
+   },
+   "speaker": "Uchimura, diary entry and later comment",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "A Methodist missionary baptized seven students; they took Christian names, and the sign of the cross was made on their brows.",
+   "limit": "One occasion, told by one of the baptized."
+  },
+  {
+   "id": "p3",
+   "label": "A little church with no minister",
+   "ref": "Chapter Third",
+   "lines": [
+    985,
+    1060
+   ],
+   "anchor": {
+    "line": 991,
+    "words": "Our  Sunday  services  were  conducted  on  this  wise  :"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C6.S1",
+    "C7.S4"
+   ],
+   "establishes": "The students led Sunday meetings in turn, all on one footing, with prayer, Bible reading, talks, refreshments and a closing benediction.",
+   "limit": "A description of one small student group's practice; its claim to be apostolic is their own judgment."
+  },
+  {
+   "id": "p4",
+   "label": "Why the young church became independent",
+   "ref": "Chapter Fourth",
+   "lines": [
+    2843,
+    2920
+   ],
+   "anchor": {
+    "line": 2870,
+    "words": "They  do  err  who  think  that  our  church-independence"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The group repaid a Methodist mission loan and he explains independence as self-reliance and help to seekers, not rebellion.",
+   "limit": "A leading participant's defence of his own church's step; the mission's side is not given here.",
+   "read_with": "Lines 2441-2660 for the union, the loan and the missionaries' letters."
+  },
+  {
+   "id": "p5",
+   "label": "The atonement seen clearly",
+   "ref": "Chapter Eighth, diary for March 8",
+   "lines": [
+    5370,
+    5425
+   ],
+   "anchor": {
+    "line": 5378,
+    "words": "March  8. — Very  important  day  in  my  life."
+   },
+   "speaker": "Uchimura, diary entry and later comment",
+   "questions": [
+    "C4.S1",
+    "C1.S3"
+   ],
+   "establishes": "He records that the crucifixion of the Son of God answered the difficulties that had troubled him, and defends this against a philosophical objector.",
+   "limit": "His personal experience and his own defence of it, not a general account of Japanese Christians."
+  },
+  {
+   "id": "p6",
+   "label": "Heathen teachers and what Christianity adds",
+   "ref": "Chapter Tenth",
+   "lines": [
+    6750,
+    6868
+   ],
+   "anchor": {
+    "line": 6813,
+    "words": "Christianity  is  more  and  higher  than  Heathenism  in  I"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "He praises the moral teaching of Buddha and Confucius, and holds that Christianity goes further by giving power to keep the law.",
+   "limit": "His own judgment in 1895 on religions, from inside Christian faith. Part of the scan in these lines is badly garbled."
+  },
+  {
+   "id": "p7",
+   "label": "What he asks of missionaries",
+   "ref": "Chapter Tenth",
+   "lines": [
+    7343,
+    7445
+   ],
+   "anchor": {
+    "line": 7376,
+    "words": "Then,  when  you  come  to  us,  come  with  strong  common"
+   },
+   "speaker": "Uchimura, addressing Christian readers",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He says sensible heathens want Christianity, but not foreign isms, hasty conversions or missionaries who have never struggled.",
+   "limit": "One convert's counsel to Western Christians; it does not report what other Japanese thought."
+  },
+  {
+   "id": "p8",
+   "label": "Preaching to his own family",
+   "ref": "Chapter Third, summer 1879",
+   "lines": [
+    1357,
+    1390
+   ],
+   "anchor": {
+    "line": 1375,
+    "words": "this  heathen  home.  I did  sincerely  believe  that  unbaptized"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C3.S7",
+    "C12.S6"
+   ],
+   "establishes": "As a young convert he believed unbaptized souls were in danger of hell, and worked to convert a mother, father and brother who resisted.",
+   "limit": "States what he believed then. It should not be taken as his view when he wrote."
+  }
+ ]
+}

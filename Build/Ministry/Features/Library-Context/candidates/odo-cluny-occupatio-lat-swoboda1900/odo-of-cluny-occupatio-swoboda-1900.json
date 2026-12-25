@@ -10,7 +10,7 @@
   1307,
   11366
  ],
- "in_brief": "A long Latin poem in seven books, running from creation and the fall to Christ, the church and the last judgment. It attacks pride and lust, above all in the author's own day. Its 1900 editor printed it from one manuscript and argued that it is Odo of Cluny's.",
+ "in_brief": "A long Latin poem in seven books, running from the angels' and Adam's fall to Christ, the church and the last judgment. It attacks pride and lust, and its last book turns on the author's own day. Its 1900 editor printed it from one manuscript and argued that it is Odo of Cluny's.",
  "claims": [
   {
    "id": "c1",
@@ -116,7 +116,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a verse work in seven books of hexameters, each with a preface in lyric metres. The editor would call it a set of meditations, much of it close to sermons.",
+   "statement": "Seven verse books, each with a lyric preface, run from the angels' and Adam's fall to Christ, the church and the end. The editor would call them meditations, many close to sermons.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -127,6 +127,10 @@
     {
      "line": 832,
      "words": "esse dixerim. Quas meditationes magna quidem ex parte"
+    },
+    {
+     "line": 785,
+     "words": "Agitur libro primo de angelorum"
     }
    ]
   },
@@ -171,7 +175,7 @@
   {
    "id": "c9",
    "field": "audience",
-   "statement": "The poem speaks of monks' shared life and of cloisters, and in the last book the author tells chaste men that he shares their joy and their danger.",
+   "statement": "The poem speaks of monks' shared life and of cloisters, and in the last book the author addresses chaste men, rejoicing with them and fearing the dangers near them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -186,6 +190,10 @@
     {
      "line": 10322,
      "words": "Heu, pudet! in claustris olim studio stabilitis"
+    },
+    {
+     "line": 10994,
+     "words": "His, dum gaudemus, uicina pericla timemus"
     }
    ]
   },
@@ -234,7 +242,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The editor matches passages of the poem with Odo's Collationes, a sermon, the Life of Gerald and John's Life of Odo, and names these likenesses as his strongest argument.",
+   "statement": "The editor matches passages of the poem with Odo's Collationes, two sermons, the Life of Gerald and John's Life of Odo, and names such likenesses as his strongest argument.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -268,10 +276,14 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The printed Latin is uncertain in places. The editor reports corruptions, transposed and omitted lines and badly damaged Greek, and the scan adds its own misreadings.",
+   "statement": "The editor calls the manuscript's text good on the whole, but reports corruptions, transposed and omitted lines and badly damaged Greek. The scan adds its own misreadings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 401,
+     "words": "quod textum omnino bonum"
+    },
     {
      "line": 402,
      "words": "praebet. Attamen mendis talibus"
@@ -281,12 +293,42 @@
      "words": "maxtme dubium est, misere corrupta esse uidentur"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The editor says the poet thought the coming of Antichrist and the end of the world were near, and so in Book VII he censures the ways of his own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 802,
+     "words": "septimo libro poeta, quippe qui ad"
+    },
+    {
+     "line": 803,
+     "words": "uentum Antichristi et finem mundi propinquum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A twelfth-century catalogue of Cluny's library lists Odo's Occupations in verse, which the editor takes as this poem. He thinks that volume probably lost, but allows that it could be the surviving manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "302. c Volumen, in quo continentur supradicte occu"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a date of composition: Swoboda's preface, lines 106-1303, and the end of Book VII, lines 10955-11366; only the manuscript's age is given"
+   "looked_in": "a date of composition: Swoboda's preface, lines 106-1303, and the end of Book VII, lines 10955-11366"
   },
   {
    "field": "place",
@@ -336,7 +378,7 @@
    "ref": "Book VI, on Pentecost and the first church",
    "lines": [
     9269,
-    9378
+    9382
    ],
    "anchor": {
     "line": 9322,
@@ -346,8 +388,8 @@
    "questions": [
     "C10.S3"
    ],
-   "establishes": "The first believers called nothing their own; the author applies this to monks bound in common life and warns against holding back, with Ananias in view.",
-   "limit": "An ideal drawn from Acts and urged on monks; it does not show how any house actually handled property."
+   "establishes": "The first believers called nothing their own. The author applies this to monks, says few are monks in practice and many in name, and warns against holding back, with Ananias in view.",
+   "limit": "An ideal drawn from Acts and urged on monks. The remark that few live up to it is a moralist's complaint, not a count."
   },
   {
    "id": "p4",
@@ -420,6 +462,7 @@
    "speaker": "The author",
    "questions": [
     "C3.S1",
+    "C3.S2",
     "C3.S6"
    ],
    "establishes": "Christ comes suddenly as judge, the wicked share the devil's fire without end, and the saved see God in the city of peace.",

@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-ephesus-ecclesiastical-history-part3-payne/ecclesiastical-history-part-iii",
+ "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+ "title": "Church History, Part Three, by John of Ephesus",
+ "row_ids": [
+  "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860--ecclesiastical-history-part-iii"
+ ],
+ "work_lines": [
+  88,
+  20971
+ ],
+ "in_brief": "John of Ephesus, who rejected the council of Chalcedon and lived in Constantinople, records persecution, quarrels within his own party, missions and an inquiry into secret pagans. He wrote on scattered leaves and never arranged them, and parts are lost. The 1860 English mixes his words with the translator's summaries.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "John, bishop of Ephesus, living in Constantinople, wrote it. He often speaks of himself as John or \"the writer\", and says he was no stranger to the struggle but one who suffered in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "JOHN BISHOP OF EPHESUS"
+    },
+    {
+     "line": 4435,
+     "words": "the writer of all these details was.no stranger to"
+    },
+    {
+     "line": 4439,
+     "words": "he was one of those marshalled in the battle"
+    },
+    {
+     "line": 15214,
+     "words": "who was dwelling at the capital"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "He writes for the party that rejected Chalcedon, called \"the orthodox\" here; the translator calls him a Monophysite. John still claims strict neutrality in reporting what each side said.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "he was a Monophysite"
+    },
+    {
+     "line": 2726,
+     "words": "By the Synodites are meant the followers of the general"
+    },
+    {
+     "line": 4454,
+     "words": "though ranged on one side, that, namely, opposed to the two na"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The persecution of his party under Justin II, urged by the patriarch John of Constantinople, led him to add this third part to twelve earlier books of church history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2562,
+     "words": "It was, however, the breaking out of this"
+    },
+    {
+     "line": 2565,
+     "words": "completed in twelve books"
+    },
+    {
+     "line": 2635,
+     "words": "from the urgency and wicked violence"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "John says most of these accounts were written while the persecution went on. Friends hid the leaves, sometimes for years, and he never found time to arrange them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9176,
+     "words": "most of these histories"
+    },
+    {
+     "line": 9180,
+     "words": "that friends should remove the leaves on which"
+    },
+    {
+     "line": 9208,
+     "words": "ly arranging them in an orderly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Writing went on for years. Book IV ends by calling 896 \"the present year\", which the translator gives as A.D. 585; Book VI calls 895 \"this day\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16363,
+     "words": "ment down to the present year, 896"
+    },
+    {
+     "line": 20230,
+     "words": "even to this day, being the year 895"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a church history made of separate narratives. They cover persecution, quarrels in John's own party, missions in Asia and Nubia, and an inquiry into secret pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9220,
+     "words": "End of the Second Book of the Narratives"
+    },
+    {
+     "line": 11915,
+     "words": "He was appointed teacher of the heathen"
+    },
+    {
+     "line": 12725,
+     "words": "ployed in the mission for the conversion of Nu"
+    },
+    {
+     "line": 11689,
+     "words": "tence pronounced upon them was, that they"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "John wrote so that people would know these events while the world lasted, and, in telling God's punishment of Justin, so that future rulers might take warning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2591,
+     "words": "I would have men know them"
+    },
+    {
+     "line": 9260,
+     "words": "fear who in future times shall be girt with high"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Cureton published the Syriac in 1853 from a manuscript from St. Mary Deipara's convent in Scete. Leaves and whole chapters are lost, and the last thirteen survive mostly as headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "was discovered by Dr. Cureton among the Manuscripts"
+    },
+    {
+     "line": 154,
+     "words": "in the original Syriac at the Oxford University Press"
+    },
+    {
+     "line": 12413,
+     "words": "The unfortunate loss of thirteen chapters of the"
+    },
+    {
+     "line": 20869,
+     "words": "Of the remaining thirteen chapters of the book"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "John wrote in Syriac, which the translator calls the language of his countrymen. This file is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "Syriac was the language spoken"
+    },
+    {
+     "line": 102,
+     "words": "FROM THE ORIGINAL SYRIAC"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "R. Payne Smith's 1860 Oxford translation adds connecting lines, brings some scattered chapters together, breaks up long sentences and cuts repeated words. This file is an uncorrected scan of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "facts by inserting a few lines here and there"
+    },
+    {
+     "line": 330,
+     "words": "to retrench many synonymous words, and even sentences"
+    },
+    {
+     "line": 21,
+     "words": "OCR misreads may remain"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Translator's summaries and digressions, one drawing on Bar-Hebraeus, run alongside John's words. Margin references mark where John begins, but in this scan they can sit away from their lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "author's own words begin, by placing the reference to book"
+    },
+    {
+     "line": 4575,
+     "words": "We may now, however, return to our author"
+    },
+    {
+     "line": 9188,
+     "words": "IT. 49. IT. 50. 164 ECCLESIASTICAL HISTORY"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "John separates what he saw or suffered from what he was told. Events in Persian Armenia, he says, he cannot vouch for; he had them from its chief bishop and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7277,
+     "words": "Thus far then we profess that we have written"
+    },
+    {
+     "line": 7294,
+     "words": "which we neither saw, nor learnt of our own"
+    },
+    {
+     "line": 7299,
+     "words": "inferior rank, but from the chief Catholicus of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "John says he blames both quarrelling parties among his own people, Paul's and Jacob's, and writes only for the truth's sake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15271,
+     "words": "no other object than"
+    },
+    {
+     "line": 15272,
+     "words": "blaming and condemning"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He is not neutral about pagans. Of clergy convicted of pagan practices and sentenced to the beasts, he says they got the punishment they deserved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11687,
+     "words": "in the churches were informed against, and con"
+    },
+    {
+     "line": 11692,
+     "words": "here the punishment which they deserved"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator says the History had three parts. He takes the first to be probably an abridgment of Eusebius; extracts of the second survive in a later chronicle.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "consisted of three"
+    },
+    {
+     "line": 190,
+     "words": "thing more than an abridgment of Eusebius"
+    },
+    {
+     "line": 194,
+     "words": "in the Chronicle of the Jacobite Patriarch, Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The translator reports Dr. Land's view that John confused two Arab princes called Mondir. He rejects it, since John knew the man, but grants that such an error would discredit the whole history.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12667,
+     "words": "But it is quite incredible that John of Ephesus"
+    },
+    {
+     "line": 12702,
+     "words": "And, in short, if, as Dr. Land thinks"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Communion forced on the monasteries",
+   "ref": "Book I, chs. 10-11",
+   "lines": [
+    2717,
+    2797
+   ],
+   "anchor": {
+    "line": 2776,
+    "words": "sacrament was thrust by force into the mouths"
+   },
+   "speaker": "John's narrative in the translator's English",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Clergy and guards raid convents and force the Chalcedonian sacrament on monks and nuns; some give way, others are expelled, scattered and imprisoned.",
+   "limit": "An account from the persecuted party about its opponents, centred on Constantinople. The translator's wording and lead-in are mixed with John's."
+  },
+  {
+   "id": "p2",
+   "label": "A bishop appeals to the king against reordination",
+   "ref": "Book I, on Stephan of Cyprus, with a later notice from Book II",
+   "lines": [
+    3208,
+    3399
+   ],
+   "anchor": {
+    "line": 3265,
+    "words": "depose me first also from my baptism"
+   },
+   "speaker": "John's account, with Stephan of Cyprus's speech before the king",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Stephan, forced into communion, protests reordination and appeals to canons; the king forbids it except for certain heresies, but the edict is suppressed by bribery.",
+   "limit": "The speech is as John reports it. The closing remarks on Stephan's later life include the translator's own suggestion about why he stayed in communion."
+  },
+  {
+   "id": "p3",
+   "label": "Lay-run houses caring for the sick and poor",
+   "ref": "Book II, chs. 15-16",
+   "lines": [
+    7100,
+    7250
+   ],
+   "anchor": {
+    "line": 7165,
+    "words": "tinued his care of the sick with the aid of laymen"
+   },
+   "speaker": "John, after an introductory paragraph on diaconates",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "In Constantinople, diaconates gave devout lay people a place to tend the sick and needy. Under persecution one kept on with laymen only; another was closed, though a few members carried on elsewhere.",
+   "limit": "Two houses of John's own party in one city. The general description of diaconates at the start reads as the translator's explanation."
+  },
+  {
+   "id": "p4",
+   "label": "An inquiry into secret pagans and its sentences",
+   "ref": "Book III, chs. 33-34",
+   "lines": [
+    11616,
+    11740
+   ],
+   "anchor": {
+    "line": 11639,
+    "words": "to condemn to death him"
+   },
+   "speaker": "John's narrative",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Officials condemn a governor accused of pagan worship to torture, wild beasts and crucifixion; arrests spread to clergy; John says the inquiry went on under Maurice.",
+   "limit": "Confessions came under torture, and some points are hearsay: many thought the prisoner Theodore killed himself, though III.29 reports a belief that he was murdered. John's approval of the punishments is his own."
+  },
+  {
+   "id": "p5",
+   "label": "John's mission and monasteries near Tralles",
+   "ref": "Book III, chs. 36-37",
+   "lines": [
+    11895,
+    12062
+   ],
+   "anchor": {
+    "line": 11919,
+    "words": "converted many"
+   },
+   "speaker": "John, writing of himself in the third person, after the translator's lead-in",
+   "questions": [
+    "C9.S5",
+    "C11.S2",
+    "C13.S3",
+    "C10.S6"
+   ],
+   "establishes": "John says he converted many thousands, built twenty-four churches and four monasteries with Justinian's funds and levelled a famous temple. Devils who had fed on its sacrifices fought the builders; a bishop claimed the monastery.",
+   "limit": "The missioner's account of his own work. The miracle, the devils and the figures are as he tells them, and the older inhabitants' report of the temple comes through him."
+  },
+  {
+   "id": "p6",
+   "label": "Two rival missions reach the Nobadae of Nubia",
+   "ref": "Book IV, chs. 6-7",
+   "lines": [
+    12755,
+    12940
+   ],
+   "anchor": {
+    "line": 12928,
+    "words": "we cannot consent to fall into the wicked"
+   },
+   "speaker": "John's narrative, with the envoys' and the Nubian king's replies",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Theodora's threats let her anti-Chalcedonian envoy arrive first; the king accepts Christianity in his form and declines the faith of Justinian's envoy.",
+   "limit": "Told by the side that won this contest. The speeches are as John gives them, not a Nubian record."
+  },
+  {
+   "id": "p7",
+   "label": "Why the same events recur in different chapters",
+   "ref": "Book II, ch. 50",
+   "lines": [
+    9170,
+    9210
+   ],
+   "anchor": {
+    "line": 9179,
+    "words": "caused by its pressure"
+   },
+   "speaker": "John, defending himself as writer",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He wrote under persecution, friends hid the pages for two or three years, and without notes he sometimes told the same matter twice.",
+   "limit": "His explanation of disorder and repetition. It does not by itself show how accurate any one account is."
+  },
+  {
+   "id": "p8",
+   "label": "John refuses to take sides in the schism",
+   "ref": "Book IV, chs. 45-47",
+   "lines": [
+    15154,
+    15346
+   ],
+   "anchor": {
+    "line": 15334,
+    "words": "but remain strictly neutral up to this day"
+   },
+   "speaker": "John, partly quoting his own letters to Jacob",
+   "questions": [],
+   "establishes": "Rival patriarchs divide his party; John answers one side with reproof, and says he warned that uncanonical depositions or anathemas would end his communion until a synod had judged.",
+   "limit": "His own defence against accusations from both parties. It covers a quarrel among opponents of Chalcedon."
+  }
+ ]
+}

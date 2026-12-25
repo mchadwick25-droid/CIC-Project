@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "jonas-bobbio-life-of-st-columban-munro1895/jonas-of-bobbio-life-of-st-columban-english",
+ "file": "jonas-bobbio_life-of-st-columban_munro1895.txt",
+ "title": "Jonas of Bobbio, Life of St. Columban (English)",
+ "row_ids": [
+  "jonas-bobbio_life-of-st-columban_munro1895--life-of-columban"
+ ],
+ "work_lines": [
+  57,
+  1718
+ ],
+ "in_brief": "Jonas, a monk of Bobbio, writes an admiring Life of the Irish abbot Columban, full of miracles. It moves from Ireland through Gaul and Swabian country to Italy. The translator says its stories came from Columban's companions. His English version leaves out Jonas's preface.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life is headed as the work of the monk Jonas. Munro says Jonas became a monk at Bobbio three years after Columban's death and was soon put to work on it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "By the monk Jonas."
+    },
+    {
+     "line": 76,
+     "words": "Jonas, the author of this life, became a monk at Bobbio"
+    },
+    {
+     "line": 77,
+     "words": "He was soon employed on this biography"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Munro reports that Jonas himself said he took his material from stories told by Columban's companions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "for which he obtained material, as he himself said, from the stories told by the saint's"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Within the Life, Jonas names some informants: Theudegisil for a healed finger, Chamnoald for Columban's way with animals, Eustasius for a feeding by birds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 708,
+     "words": "sil himself told us of this and showed his finger"
+    },
+    {
+     "line": 864,
+     "words": "For we have learned from Chamnoald"
+    },
+    {
+     "line": 1530,
+     "words": "We learned this from"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Jonas speaks of Donatus as still bishop of Besançon and Babolen as now abbot of Bobbio, so he was writing while both held those offices.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "He became Bishop of Besanyon, which he still is"
+    },
+    {
+     "line": 712,
+     "words": "For a parish priest, named Winnoc, the father of Babolen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Foulke, translating Paul the Deacon in 1907, says Jonas wrote the Life about 640, citing Hodgkin.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "paul-the-deacon_history-of-the-langobards_foulke1907.txt",
+     "line": 15760,
+     "words": "Written by Jonas, a monk of Bobbio, about 640"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Jonas speaks of 'the prudent reader or listener', so he expected the Life to be read or heard.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "From this rule the prudent reader or listener may learn"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a saint's life full of miracles. It runs from Columban's birth in Ireland, through Gaul and Swabian country, to Italy and his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "6. Columban, who is also called Columba, was born on the"
+    },
+    {
+     "line": 1480,
+     "words": "the faith among the people, who were Swabians"
+    },
+    {
+     "line": 1705,
+     "words": "After a single year in his monastery of Bobbio, Columban the man of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Jonas writes as Columban's admirer, calling him 'the man of God', and casts Queen Brunhilda, Columban's enemy at court, as 'a second Jezebel'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 900,
+     "words": "Bruuhilda, who was a"
+    },
+    {
+     "line": 901,
+     "words": "second Jezebel, and aroused her pride against the holy man"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Munro is certain that Jonas recorded events accurately, yet says the account reflects the companions' feelings and that miracles are numerous. This is an 1895 translator's judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "his account reflects their feelings"
+    },
+    {
+     "line": 80,
+     "words": "faithfully, and we may be certain that he has recorded the events accurately"
+    },
+    {
+     "line": 81,
+     "words": "the miracles are numerous"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Life is translated from Latin, with Mabillon's 1733 Venice printing cited at its head. Munro finds Jonas's style bombastic, and translated literally where he could not see how clauses connected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "Mabillon : Acta Sanctorum Ordinis S. Benedicti"
+    },
+    {
+     "line": 86,
+     "words": "The language of Jonas is somewhat bombastic and difficult to put into"
+    },
+    {
+     "line": 88,
+     "words": "In such sentences he has translated"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This English version, edited by Dana Carleton Munro, leaves out Jonas's preface for lack of space, says the rest is translated in full, and generally modernizes place names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "Dana Carleton Muxro"
+    },
+    {
+     "line": 96,
+     "words": "In this translation the preface, which has"
+    },
+    {
+     "line": 98,
+     "words": "All the rest is translated in full. The names of places have generally been"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Munro says a new collation and transcription of the manuscripts would remove many difficulties. His note says the manuscripts differ on Columban's age when he set out from Ireland.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "A new and"
+    },
+    {
+     "line": 91,
+     "words": "careful collation and transcription of the manuscripts would undoubtedly remove"
+    },
+    {
+     "line": 285,
+     "words": "More probably, thirtieth. The manuscripts differ."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Editors question some details. Munro notes that Sigibert was king only of Austrasia, not also of Burgundy. Krusch notes that Fredegar has Theuderich die of a bowel illness, where Jonas has him die by fire.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "king Sigibert, who at this time ruled with honor over the two Frankish"
+    },
+    {
+     "line": 377,
+     "words": "Sigibert died 575, and was king only of Austrasia."
+    },
+    {
+     "line": 1615,
+     "words": "Not long after this Theuderich, struck by the hand of the"
+    },
+    {
+     "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+     "line": 24451,
+     "words": "Profluvium ventris moritur Fred."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Jonas mentions Columban's own works: the rule he set for his monks and a learned book against the Arians. He ends by sending readers to the saint's writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 541,
+     "words": "the Holy Ghost, he established the rule which they were to follow"
+    },
+    {
+     "line": 1647,
+     "words": "And he composed an excellent and"
+    },
+    {
+     "line": 1707,
+     "words": "let him seek it in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Krusch, editing the chronicle called Fredegar in 1888, notes that its book IV, chapter 36, on Columban, came mostly word for word from Jonas's Life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+     "line": 10072,
+     "words": "Hoc caput plerumque ad verbum ex"
+    },
+    {
+     "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+     "line": 10074,
+     "words": "Vita Columbani anctore lona"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Hugh Williams, editing Gildas in 1899, observes that where chapters 11 and 17 speak of the remedies of penance, Jonas has the very words of Gildas.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 10701,
+     "words": "In both these extracts Jonas has the very words of Gildas"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "translator's introduction (lines 65-100) and the Life (lines 103-1718), read through; Jonas's preface is omitted from this translation"
+  },
+  {
+   "field": "audience",
+   "looked_in": "translator's introduction (lines 65-100) and the Life (lines 103-1718); no named recipients found, and the preface is omitted"
+  },
+  {
+   "field": "date",
+   "looked_in": "for a year of writing given in this volume: title pages (lines 1-60), translator's introduction (lines 65-100) and the Life's ending (lines 1685-1718)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preaching in Gaul and a life held in common",
+   "ref": "ch. 11",
+   "lines": [
+    303,
+    340
+   ],
+   "anchor": {
+    "line": 329,
+    "words": "They had everything in"
+   },
+   "speaker": "Jonas, the narrator",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Jonas describes the faith in Gaul as nearly gone, Columban preaching, and his band holding everything in common, with penances for anyone who claimed a thing as his own.",
+   "limit": "An admiring, idealized picture of one small group of monks, written by a later monk of the same movement. It is not a rule for ordinary believers or a neutral report on Gaul."
+  },
+  {
+   "id": "p2",
+   "label": "Luxeuil and Fontaines are founded",
+   "ref": "ch. 17",
+   "lines": [
+    515,
+    543
+   ],
+   "anchor": {
+    "line": 529,
+    "words": "The children of the nobles from all directions strove to come"
+   },
+   "speaker": "Jonas, the narrator",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Columban builds at the old fortified site of Luxeuil. Crowds arrive for the 'remedy of penance', nobles' children among them, so he founds Fontaines and sets a rule for both houses.",
+   "limit": "Jonas's account of growth. It names nobles' children among the recruits but does not count the members or give a full picture of their rank."
+  },
+  {
+   "id": "p3",
+   "label": "A healed finger and a named witness",
+   "ref": "ch. 23",
+   "lines": [
+    688,
+    710
+   ],
+   "anchor": {
+    "line": 708,
+    "words": "sil himself told us of this and showed his finger"
+   },
+   "speaker": "Jonas, the narrator",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Jonas tells how Columban healed a monk's nearly severed finger with his saliva at harvest, and says the man, Theudegisil, told of it himself and showed the finger.",
+   "limit": "Shows how Jonas supports a miracle story by naming a witness. It is his report of that testimony, not an independent record.",
+   "read_with": "Compare ch. 30, where Jonas cites Chamnoald."
+  },
+  {
+   "id": "p4",
+   "label": "A monk's death at Luxeuil",
+   "ref": "ch. 29",
+   "lines": [
+    835,
+    861
+   ],
+   "anchor": {
+    "line": 858,
+    "words": "Chriit as a viaticum, and after the last kiss began the death-song"
+   },
+   "speaker": "Jonas, the narrator, with the dying monk's words",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "A dying monk, also named Columban, asks his abbot to stop holding him back with tears and prayers. The abbot gives him the body of Christ as viaticum, a last kiss and the death-song.",
+   "limit": "One death in one monastery, told with a vision. The scan of this page is badly damaged in places, so check an image before quoting it."
+  },
+  {
+   "id": "p5",
+   "label": "Columban rebukes King Theuderich",
+   "ref": "ch. 31-32",
+   "lines": [
+    875,
+    952
+   ],
+   "anchor": {
+    "line": 895,
+    "words": "As he very often visited Columban, the holy man began to reprove"
+   },
+   "speaker": "Jonas, the narrator, with speeches given to Columban and Brunhilda",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Columban reproves the king for keeping concubines instead of a lawful wife, refuses to bless the king's sons born outside marriage, rejects royal food, and threatens him with the ban.",
+   "limit": "Told wholly from Columban's side, with Brunhilda cast as villain and miracles in the story. It shows one abbot's stand toward one court."
+  },
+  {
+   "id": "p6",
+   "label": "The king, the monastery's inner rooms and banishment",
+   "ref": "ch. 33",
+   "lines": [
+    954,
+    988
+   ],
+   "anchor": {
+    "line": 961,
+    "words": "To these accusations Columban"
+   },
+   "speaker": "Jonas, the narrator, with speeches given to the king and Columban",
+   "questions": [],
+   "establishes": "Theuderich demands that everyone be allowed inside Luxeuil. Columban refuses to admit laymen to the inner dwelling, offering a place for guests, and the king decides to send him home.",
+   "limit": "Jonas's version of a dispute, with the king's case reported only through him. Jonas says Brunhilda also moved bishops to attack Columban's faith and rule."
+  },
+  {
+   "id": "p7",
+   "label": "A beer offering to Wodan",
+   "ref": "ch. 53",
+   "lines": [
+    1478,
+    1504
+   ],
+   "anchor": {
+    "line": 1491,
+    "words": "answered that they were making an offering to their God Wodan"
+   },
+   "speaker": "Jonas, the narrator",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Among the Swabians near Bregenz, Columban breaks a beer cask set out as an offering to Wodan. Jonas says many were converted and baptized, and some already baptized returned to the church.",
+   "limit": "A missionary miracle story told by a monk on Columban's side. The offering is seen through Christian eyes, including the judgement that the devil was in the cask."
+  },
+  {
+   "id": "p8",
+   "label": "Columban will not pray for one king's victory",
+   "ref": "ch. 57",
+   "lines": [
+    1575,
+    1613
+   ],
+   "anchor": {
+    "line": 1604,
+    "words": "is foolish and irreligious, for God, who commanded us to pray for our"
+   },
+   "speaker": "Jonas, the narrator, with words given to Columban and his attendant",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Asked to pray that Theudebert defeat their common enemy Theuderich, Columban calls the advice foolish and irreligious, since God commanded prayer for enemies and has already judged the matter.",
+   "limit": "One saying in a story about a vision, set within a prophecy of the kings' fates. It is not a general teaching on war or rulers."
+  }
+ ]
+}

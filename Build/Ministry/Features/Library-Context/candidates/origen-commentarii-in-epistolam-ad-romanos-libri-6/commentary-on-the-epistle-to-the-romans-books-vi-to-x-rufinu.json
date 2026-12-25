@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-commentarii-in-epistolam-ad-romanos-libri-6/commentary-on-the-epistle-to-the-romans-books-vi-to-x-rufinu",
+ "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+ "title": "Origen's Commentary on Romans, Books VI to X (Rufinus's Latin)",
+ "row_ids": [
+  "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837--commentary-on-romans-books-vi-x",
+  "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837--commentary-on-romans-books-vi-x-transmission"
+ ],
+ "work_lines": [
+  449,
+  30185
+ ],
+ "in_brief": "Books VI to X of Origen's commentary on Romans, in Rufinus's shortened Latin. It explains Paul's letter section by section and defends free choice against those who deny it. Rufinus allows that he may seem to have added and shortened, so do not quote it as Origen's exact words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This Latin is Rufinus's version of Origen's commentary. In his closing address Rufinus says he would not put his own name in the title in place of the author's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30004,
+     "words": "epistolam ad Romanos prout"
+    },
+    {
+     "line": 30103,
+     "words": "furari tamen titulum ejus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Rufinus reports being told that much of the work was his own. He allows that he may seem to have added what was missing and shortened what was long.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30057,
+     "words": "plurima in iis tui operis habentur"
+    },
+    {
+     "line": 30101,
+     "words": "etiam si addere aliqua"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "In his preface Rufinus says Origen's fifteen volumes had been interpolated, that some were missing from almost all libraries, and that Heraclius urged him to abbreviate the whole.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58863,
+     "words": "the fifteen volumes in which he discussed"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58873,
+     "words": "books themselves have been interpolated"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58875,
+     "words": "some of the volumes are absent from the body of the work"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58881,
+     "words": "abbreviate this whole body of fifteen volumes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "De la Rue's introduction, reprinted here, judges the version so reworked that one scarcely finds Origen in it. He says comparing it with the fragments in the Philocalia shows the harm done.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "ut vix Origenem in Origene reperias"
+    },
+    {
+     "line": 333,
+     "words": "fragmenta quaedam lucubrationis hujus inserta"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "A remark on Romans 12:13 reports a reading found more often in Latin copies. This is probably Rufinus speaking, so not every sentence in the commentary should be taken as Origen's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20703,
+     "words": "sanctorum communicantes"
+    },
+    {
+     "line": 20745,
+     "words": "in latinis exemplaribus magis haberi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "De la Rue dates the Greek commentary about AD 246, under the emperor Philip, and before Origen's work Against Celsus. The scan garbles his numerals.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 271,
+     "words": "contra Celsum suas in"
+    },
+    {
+     "line": 283,
+     "words": "imperante Philippo, eodem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The English editor of Rufinus's closing address says it was probably addressed to Heraclius at Aquileia about AD 407.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58898,
+     "words": "Aquileia, probably about 407"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Rufinus tells Heraclius that in trying to satisfy his wishes he took on a task of great labour and time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30006,
+     "words": "Fateor namque, Heracli, frater"
+    },
+    {
+     "line": 30007,
+     "words": "tuis desiderüs satisfacere cüpio"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Rufinus says his aim in the Latin work was not readers' applause but the benefit of those who make progress by it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30108,
+     "words": "propositum est, non plausum legentium"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "A commentary that quotes Romans section by section and explains it, at times giving first the order of Paul's words and then a deeper meaning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "ergo regnet peccatum in vestro mortali"
+    },
+    {
+     "line": 11686,
+     "words": "Haec, quantum ad ipsius Apostolici sermo"
+    },
+    {
+     "line": 11688,
+     "words": "aliqua etiam de intellectu"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It defends free choice against those who deny that salvation lies in human power, and against followers of Valentinus and Basilides, whom it says hold that some souls are saved or lost by nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8182,
+     "words": "qui negant esse in hominis"
+    },
+    {
+     "line": 17213,
+     "words": "qui de schola"
+    },
+    {
+     "line": 17215,
+     "words": "naturam animarum, quae semper"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Several early printed editions credited the translation to Jerome. De la Rue argues it is Rufinus's, citing Cassiodorus, the manuscripts and the closing address itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "Hieronymum interpretem in fronte praeferebat"
+    },
+    {
+     "line": 353,
+     "words": "Sed hanc Rufino esse tribuendam evidentissime"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The commentary says Marcion cut the closing praise (Romans 16:25-27) and everything after 14:23. Other copies, it says, place the praise either after 14:23 or at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29675,
+     "words": "Caput hoc Marcion"
+    },
+    {
+     "line": 29679,
+     "words": "usque ad finem cuneta"
+    },
+    {
+     "line": 29682,
+     "words": "In nonnullis etenim Codicibus"
+    },
+    {
+     "line": 29686,
+     "words": "fine id, ut nunc est positum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Origen wrote in Greek; these books are in Rufinus's Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Origenes viginti libris Graeco sermone declaravit"
+    },
+    {
+     "line": 306,
+     "words": "qui Heraclii impulsu eos Latinae"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held volume is Lommatzsch's 1837 Berlin revision of the De la Rue edition, with variant readings in footnotes; his note is dated Wittenberg, May 1837.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "Denuo Recensuit Emendavit Castigavit"
+    },
+    {
+     "line": 107,
+     "words": "Utriusque Ruaei Commentario"
+    },
+    {
+     "line": 424,
+     "words": "Scribebam Vitebergae"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with misreadings, stray marks and footnotes mixed into the page. Check any quotation against the page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The OCR is readable Latin with occasional misreadings"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "De la Rue's introduction, lines 266-425; Rufinus's closing address, lines 29981-30185."
+  },
+  {
+   "field": "audience",
+   "looked_in": "For Origen's first hearers or readers: De la Rue's introduction, lines 266-425, and the passages read in Books VI to X."
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Why Origen wrote the Greek: De la Rue's introduction, lines 266-425, and the opening of Book VI, lines 449-900."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Foreknowledge, predestination and free choice",
+   "ref": "Book VII, on Romans 8:28-30",
+   "lines": [
+    8004,
+    8591
+   ],
+   "anchor": {
+    "line": 8463,
+    "words": "causa ponitur, sed in proposito et actibus suis"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin, answering those who deny salvation is in human power",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Reads God's foreknowing as taking into his love, and places the cause of salvation or loss in a person's purpose and deeds, not in foreknowledge.",
+   "limit": "One commentator's answer, in a version Rufinus says he reworked. It rests mainly on a scriptural sense of 'know' as love, then adds that even ordinary foreknowledge does not cause what is foreseen."
+  },
+  {
+   "id": "p2",
+   "label": "Pharaoh, the potter, and Jacob and Esau",
+   "ref": "Book VII, on Romans 9:14-21",
+   "lines": [
+    10739,
+    11547
+   ],
+   "anchor": {
+    "line": 11260,
+    "words": "aut mali simus, nostrae voluntatis est"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin; the objections are put in an imagined opponent's mouth",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Argues that being good or bad lies in our will, that Pharaoh hardened under God's patience, and that Jacob's soul had cleansed itself.",
+   "limit": "Keep Paul's imagined objector apart from the reply. Explaining Jacob and Esau by the state of their souls is this commentary's own reading. It refers to a fuller treatment of free will elsewhere."
+  },
+  {
+   "id": "p3",
+   "label": "One rational nature, made good or bad by choice",
+   "ref": "Book VIII, on Romans 11:16-24",
+   "lines": [
+    17195,
+    17428
+   ],
+   "anchor": {
+    "line": 17268,
+    "words": "imo omnium rationabilium dicimus"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin, against followers of Valentinus and Basilides",
+   "questions": [
+    "C4.S3",
+    "C11.S7"
+   ],
+   "establishes": "States that all rational beings have one nature with equal free choice, and become good olive or wild olive by their own choosing.",
+   "limit": "Opponents' views appear only as Origen reports them. This is his teaching, not evidence that the wider church held it."
+  },
+  {
+   "id": "p4",
+   "label": "Nothing can separate us from God's love",
+   "ref": "Book VII, on Romans 8:38-39",
+   "lines": [
+    9387,
+    9911
+   ],
+   "anchor": {
+    "line": 9906,
+    "words": "carnis insidiae formidandae sunt"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Reads Paul's confidence as facing hostile spiritual powers and death, and warns that the body's own lures are to be feared above all until the soul is bound to God.",
+   "limit": "A reflection offering the reader more than one way to take Paul's words, not a settled rule about losing salvation."
+  },
+  {
+   "id": "p5",
+   "label": "Israel's blindness, its salvation, and purifying fire",
+   "ref": "Book VIII, on Romans 11:25-27",
+   "lines": [
+    17696,
+    18155
+   ],
+   "anchor": {
+    "line": 18097,
+    "words": "ignis gehennae in cruciatibus purget"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin",
+   "questions": [
+    "C11.S1",
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Holds that Israel's blindness is partial and will end; those who scorn the gospel face purifying fire, its length known only to the judge. He says to keep this from the immature.",
+   "limit": "Speaks of Israel's blindness and rejection as well as hope for it. Who makes up 'all Israel' is left to God."
+  },
+  {
+   "id": "p6",
+   "label": "Persecuting power, the secular judge, and taxes",
+   "ref": "Book IX, on Romans 13:1-6",
+   "lines": [
+    21498,
+    21863
+   ],
+   "anchor": {
+    "line": 21632,
+    "words": "quae persecutiones inferunt fidei"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Says Paul does not mean persecuting powers, where God is obeyed first. Ordinary judges serve God by punishing crimes; believers with money or property owe Caesar his due, and all should live quietly.",
+   "limit": "An exposition of Paul, not a church law. It applies the command to souls still tied to the world, and gives the punishing of crimes to the world's judges, not to church leaders."
+  },
+  {
+   "id": "p7",
+   "label": "Phoebe and women in the church's ministry",
+   "ref": "Book X, on Romans 16:1-2",
+   "lines": [
+    28004,
+    28072
+   ],
+   "anchor": {
+    "line": 28046,
+    "words": "docet etiam feminas in ministerio"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin",
+   "questions": [
+    "C8.S2",
+    "C6.S6"
+   ],
+   "establishes": "Takes Phoebe to show, on apostolic authority, that women too are appointed in the church's ministry, and that those who serve many deserve to be received into it.",
+   "limit": "The Latin word is 'ministerium', service or ministry. The duties shown are Phoebe's help to many, expounded from Paul rather than from a church rule."
+  },
+  {
+   "id": "p8",
+   "label": "The Spirit teaching us how to pray",
+   "ref": "Book VII, on Romans 8:26-27",
+   "lines": [
+    7404,
+    7790
+   ],
+   "anchor": {
+    "line": 7597,
+    "words": "velut magister orationem praemittit"
+   },
+   "speaker": "Origen, as Rufinus gives him in Latin",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Says people sometimes ask for what harms them; the Spirit, like a teacher with a beginner, leads our prayer, and God weighs the heart more than words.",
+   "limit": "An explanation of Paul by one teacher, commending prayer for God's will; it is not an account of congregational worship."
+  }
+ ]
+}

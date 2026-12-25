@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "michael-the-syrian-chronique-tome2-livres-viii-xi/chronique-de-michel-le-syrien-tome-ii-books-viii-to-xi-frenc",
+ "file": "michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt",
+ "title": "Michael the Syrian's Chronicle, Books VIII to XI (Chabot's French)",
+ "row_ids": [
+  "michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901--chronicle-books-viii-to-xi-french-2",
+  "michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901--chronicle-books-viii-to-xi-french"
+ ],
+ "work_lines": [
+  73,
+  51297
+ ],
+ "in_brief": "A patriarch's compiled chronicle in French translation, Books VIII to XI, beginning with the accession of Arcadius. It gathers older writers and speaks for the side that rejected Chalcedon. Later columns, sources and copyists need watching.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Chabot's title page names Michel le Syrien, Jacobite patriarch of Antioch from 1166 to 1199, as author of the chronicle translated here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "PATRIARCHE JACORITE D'ANTIOCHE (II66-II99)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The same chronicle's third volume narrates events of the Greek year 1506 (about 1194/5), so the work was still being written then or later.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt",
+     "line": 19879,
+     "words": "En cette année 1506, Léon, prince de Cilicie"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "This volume holds Books VIII to XI of a universal chronicle. Book VIII opens at the accession of Arcadius, Honorius and Yezdegerd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "NOUS COMMENÇONS LE HUITIÈME LiVRE"
+    },
+    {
+     "line": 31186,
+     "words": "Le Livre onzième commence"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "A note calling Michel the late patriarch says he compiled up to that point from five works, naming Zacharias the Rhetor, Qoura of Batna and John of Asia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27430,
+     "words": "Remarque. — Zacharie le Rhéteur commence sa Chronique"
+    },
+    {
+     "line": 27435,
+     "words": "Feu le pati'iarche Michel ayant pris ces cinq ouvrages"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "From late in Book X the chronicle draws on Patriarch Denys of Tell Mahré, whose own preface to a spiritual son, Iwannis of Dara, is copied in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27478,
+     "words": "Comme à partir d'ici commence le patriaj^che Denys"
+    },
+    {
+     "line": 27481,
+     "words": "Parce que, ô mon fils spirituel, Iwannis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Michel's general preface, given here from an Armenian abridgement, says he leaves this treasure to the Church and to its teachers, to lighten ignorance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 237,
+     "words": "Je laisserai ce trésor à l'Eglise"
+    },
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 248,
+     "words": "nous suppléons le début de la Chronique par"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "That preface says he gathered what was useful from church and secular writers to wake many from their sloth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 235,
+     "words": "ce qui était utile et convenable"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The compiler writes as one who rejects Chalcedon: he calls it impious and says the Apostles' confession is the one his Church holds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27427,
+     "words": "chez ceux qui nont point accepté le synode impie"
+    },
+    {
+     "line": 2846,
+     "words": "Ici nous plaçons le récit qui montre la corruption"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "A scribe's note says Moses of Tyre copied the copy Michel wrote by hand, and that the scribe then copied Moses's copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16233,
+     "words": "notre Père saint Mar Michel, patriarche"
+    },
+    {
+     "line": 16235,
+     "words": "le vénérable Moïse de Tyr a transcrit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Chabot published this volume as a French translation of the Syriac; its Syriac text belongs to another volume, and his bold numbers follow the Syriac pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "Éditée pour la première fois et traduite en français"
+    },
+    {
+     "line": 6,
+     "words": "the Syriac text is in Chabot's tome IV, not in this file"
+    },
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 141,
+     "words": "dent aux pages du texte syriaque"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The file is a French translation of a Syriac work; Chabot's notes flag corrupt readings and compare an Arabic version and other witnesses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 340,
+     "words": "texte syriaque de notre manuscrit"
+    },
+    {
+     "line": 39119,
+     "words": "de ce passage est altéré. L'arabe porte"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Chabot says that from Book VI on the chronicle stops being mere translation and becomes a truly Syrian document, by its originality or its sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 185,
+     "words": "A partir de l'endroit oili la Chronique cesse"
+    },
+    {
+     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+     "line": 187,
+     "words": "originalité, soit par ses sources"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An 'I' or 'we' may belong to a copied source. At one point Chabot says he cannot tell whether Michel speaks or still quotes Denys.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33681,
+     "words": "Michel qui parle ou s'il continue à citer Denys"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The page layout set church events, rulers and prodigies in separate columns; in this scan columns interleave, so a sentence can jump to unrelated matter.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27437,
+     "words": "il sépara les événements"
+    },
+    {
+     "line": 1134,
+     "words": "ordonna qu'un concile œcuménique fût"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Chabot warns that the chronicle's dating of the first Arab conquests is very confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32044,
+     "words": "La chronologie de notre auteur est fort confuse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "volume II title page and file header, lines 1-72; volume I Avant-propos and author's preface, lines 80-240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Persecution of Christians in Persia under Varahran",
+   "ref": "Book VIII, ch. 3",
+   "lines": [
+    1089,
+    1142
+   ],
+   "anchor": {
+    "line": 1089,
+    "words": "En ce temps-là, à cause de la paix"
+   },
+   "speaker": "the chronicler, following Theodoret (Chabot's note)",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Says Christians multiplied in Persia in peacetime; after a bishop, Abda, destroyed a fire temple and refused to rebuild it, churches were destroyed and many were killed, some by torture.",
+   "limit": "A twelfth-century West Syriac retelling of Greek church historians, not a Persian record. Chabot notes Theodoret places the story under Yazdgard, not Varahran. Scan columns interleave here.",
+   "read_with": "Book VIII, ch. 3 opening, on Varahran's war (line 923)."
+  },
+  {
+   "id": "p2",
+   "label": "An anti-Chalcedonian account of how the council was brought about",
+   "ref": "Book VIII, ch. 10",
+   "lines": [
+    2846,
+    2928
+   ],
+   "anchor": {
+    "line": 2855,
+    "words": "Tu désires donc, ô Euprakos"
+   },
+   "speaker": "a writer to Euprakos, taken over from Zacharias the Rhetor",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Presents Leo, Marcian and Pulcheria as arranging the council to overturn Ephesus, with bishops made to sign Leo's Tome or be deposed.",
+   "limit": "One side's polemic, quoted through two compilers. Its charges of bribery and motive are accusations, not established facts.",
+   "read_with": "The rest of chapter 10, and chapter 9 on Marcian."
+  },
+  {
+   "id": "p3",
+   "label": "Holy lives offered as proof that the faith lies with those who refused Chalcedon",
+   "ref": "Book X, ch. 20",
+   "lines": [
+    27385,
+    27428
+   ],
+   "anchor": {
+    "line": 27424,
+    "words": "Ces histoiî'es montrent"
+   },
+   "speaker": "the compiler, after naming the saints of John of Asia",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Lists names from John of Asia's lives of saints, then argues their miracles show the Apostles' faith is with those who rejected the council, the confession of 'our Church'.",
+   "limit": "A claim made by one side for itself. The list gives names only, not the lives. Chabot's footnote is unsure whose voice mentions 'my other chronicle'."
+  },
+  {
+   "id": "p4",
+   "label": "Ordaining bishops for the anti-Chalcedonians, including Jacob",
+   "ref": "Book IX, ch. 29",
+   "lines": [
+    18308,
+    18510
+   ],
+   "anchor": {
+    "line": 18420,
+    "words": "de deux évêques : les saints Jacques de"
+   },
+   "speaker": "the chronicler, from earlier sources",
+   "questions": [
+    "C6.S1",
+    "C6.S9"
+   ],
+   "establishes": "Says that, with the East lacking bishops, Pope Theodosius ordained Jacob of Pesilta and Theodorus in Constantinople, urged by Héret and empress Theodora; Jacob then ordained widely, dressed as a beggar.",
+   "limit": "Sympathetic memory written centuries later. Columns interleave with an earthquake report, so read only the church column."
+  },
+  {
+   "id": "p5",
+   "label": "Muhammad and what Muslims believe and practise",
+   "ref": "Book XI, ch. 2",
+   "lines": [
+    31447,
+    31556
+   ],
+   "anchor": {
+    "line": 31447,
+    "words": "En l'an 933 des Grecs, 12 d'Heraclius"
+   },
+   "speaker": "the chronicler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Describes Muhammad learning belief in one God from Jews, raiding, and his laws; sets out Muslim views of Christ, the crucifixion, paradise, prayer and fasting against Christian confession.",
+   "limit": "A hostile Christian outsider's description, long after the events. It is evidence of how this tradition saw Islam, not of Islam's own teaching."
+  },
+  {
+   "id": "p6",
+   "label": "Heraclius's persecution and the Arabs seen as God's deliverance",
+   "ref": "Book XI, ch. 3",
+   "lines": [
+    31908,
+    32012
+   ],
+   "anchor": {
+    "line": 31986,
+    "words": "C'est pourquoi le Dieu des vengeances"
+   },
+   "speaker": "the chronicler, speaking as one of the 'Orthodox' who refused Chalcedon",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C11.S4"
+   ],
+   "establishes": "Says Heraclius punished those who refused Chalcedon and gave churches to its supporters, and that God brought the Arabs to free 'us' from Roman cruelty, though some lost churches stayed with the Chalcedonians.",
+   "limit": "The West Syriac side's memory of the conquest, not a neutral account and not proof of what people felt at the time. It admits a loss alongside the relief.",
+   "read_with": "Book XI, ch. 2 and ch. 4."
+  },
+  {
+   "id": "p7",
+   "label": "Umar's measures against Christians",
+   "ref": "Book XI, ch. 19",
+   "lines": [
+    37574,
+    37602
+   ],
+   "anchor": {
+    "line": 37574,
+    "words": "Dès que 'Omar commença à régner"
+   },
+   "speaker": "the chronicler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Says Umar pressed Christians to become Muslim: converts freed from poll tax; limits on Christians' testimony, office and prayer aloud; only a payment for killing a Christian.",
+   "limit": "A Christian chronicler's report, centuries after; it gives his reading of Umar's motives. 'Apostatised' shows his own judgement on converts."
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-commentarii-in-evangelium-joannis-tomus2-gr/commentary-on-the-gospel-of-john-greek-part-ii",
+ "file": "origen_commentarii-in-evangelium-joannis-tomus2-grc_lommatzsch1832.txt",
+ "title": "Origen's Commentary on John's Gospel, Greek, part two (Books 13, 19, 20, 28 and 32)",
+ "row_ids": [
+  "origen_commentarii-in-evangelium-joannis-tomus2-grc_lommatzsch1832--commentary-on-the-gospel-of-john-greek-part-ii"
+ ],
+ "work_lines": [
+  303,
+  31376
+ ],
+ "in_brief": "Origen's Greek commentary on John, written for his friend Ambrose, in the five books this volume prints. It reads the Gospel closely and often answers Heracleon. The scan repeats some pages and lacks others, so check any quotation against the page image.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Origen's commentary on John's Gospel. The volume prints it under his name, and a held translation of Eusebius speaks of Origen's exposition of that Gospel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Evangelium Joannis"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35975,
+     "words": "in the sixth book of his exposition of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Origen addresses the work to Ambrose. Book 13 opens by calling him most devout, and Book 32 calls him brother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "στατε ᾿Δμβροόσιε"
+    },
+    {
+     "line": 20962,
+     "words": "καὶ ἀδελφὲ ᾿Αμβρόσιε"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Allan Menzies, introducing a held English translation, says Ambrose, a rich friend, urged Origen to write and paid for shorthand writers and copyists.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20009,
+     "words": "generosity of a rich friend, Ambrosius, who urged him to undertake it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A long commentary in numbered books that works through the Gospel passage by passage and raises questions on each. Book 20 opens by saying Origen is dictating it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10822,
+     "words": "αγγέλιον τόμον, φιλοϑεώτατε"
+    },
+    {
+     "line": 10821,
+     "words": "Ἰκοστὸν ὑπαγορεύοντες εἷς τὸ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Menzies dates Books 1–5 at Alexandria before 231 and Books 22 onward after the persecution of 238. McGiffert's note puts everything after Book 5 at Caesarea, which covers these five books.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20127,
+     "words": "The first five books on"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20135,
+     "words": "volumes from the twenty-second to the last were"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36004,
+     "words": "from the preface to the sixth book that the first five were composed"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The commentary is printed in Origen's Greek, with the editors' notes and variant readings in Latin below. These notes are mixed into the lines of this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "τὸν περὶ τῆς «Σαμαρείτιδος λόγον"
+    },
+    {
+     "line": 7842,
+     "words": "RR. in notis: ,,deesse videtur huj. Tomi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Volume 2 of Lommatzsch's Origen, Berlin 1832: the second part of the John commentary, with the Delarues' commentary and selected notes of Huet. The library holds no scan of volume 1, the first part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Utriusque Ruaei Commentario"
+    },
+    {
+     "line": 129,
+     "words": "Berolini 1832."
+    },
+    {
+     "line": 184,
+     "words": "hac secunda Parte Commentariorum"
+    },
+    {
+     "line": 10,
+     "words": "Volume 1 of this set (the first part of the Commentary on John) was not vendored"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "This part holds Books 13, 19, 20, 28 and 32. Bracketed notes mark Books 14–18, 21–27, 29–31 and 33–39 as missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7774,
+     "words": "τόμοι τεσσαρεσχαιδέχατος, πεντεχαιδέ"
+    },
+    {
+     "line": 17132,
+     "words": "οἱ Τόμοι εἰχοστὸς πρῶτος"
+    },
+    {
+     "line": 20912,
+     "words": "οἱ Τόμοι ἔνατος xci εἰχοστὸς"
+    },
+    {
+     "line": 31222,
+     "words": "οὗ Τόμοι τριακοστὸς"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Menzies says a thirteenth-century Munich manuscript is the source of all the others, and that Lommatzsch's printed text is in many places very defective.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20162,
+     "words": "of the thirteenth century is the source of all the rest."
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20169,
+     "words": "from the text of Lommatzsch, which is in many places very"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Held texts differ on its length. Menzies says it seems to have had 39 books. McGiffert reports Jerome and Rufinus naming 32, and concludes it stopped at John 13.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20141,
+     "words": "which seems to have been thirty-nine."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35993,
+     "words": "reports that the commentary consisted of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36002,
+     "words": "is incorrect, and that the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Book 19 begins abruptly, without Origen's usual address, and the editor's note judges more than half of it lost at the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7842,
+     "words": "deesse videtur huj. Tomi"
+    },
+    {
+     "line": 7859,
+     "words": "Praeterea in fine plus quam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan repeats a long run of pages. Lines from about 22680 to 27800 give again the end of Book 20, Book 28 and the start of Book 32.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17210,
+     "words": "308 OniGENIS COMMENTARIORUM"
+    },
+    {
+     "line": 22867,
+     "words": "308 OnicENIS COMMENTARIORUM"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan also lacks pages, mostly in pairs, throughout the volume. Page heads jump from 61 to 64, 109 to 112, 189 to 192, 421 to 424 and 465 to 468, for example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4051,
+     "words": "64 OnicENIS COMMENTARIORUM"
+    },
+    {
+     "line": 6772,
+     "words": "112 τ OniGENIS ComwENTARIORUM"
+    },
+    {
+     "line": 10762,
+     "words": "192  Omnic. CowwENT"
+    },
+    {
+     "line": 28575,
+     "words": "424 OnicENiS ComwENTARIORUM"
+    },
+    {
+     "line": 30325,
+     "words": "468 OnicENIS COMMENTARJORUM"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Origen often quotes Heracleon's readings in order to test them. Menzies places Heracleon in the Valentinian school and says Origen often deals rather unfairly with him. Check who is speaking before citing a view.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1440,
+     "words": "Ἔτι δὲ ὃ Ἡρακλέων πρὸς τά"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 19909,
+     "words": "Heracleon the Gnostic"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 19910,
+     "words": "often rather unfairly dealt"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 19911,
+     "words": "belonged to the Valentinian school."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Menzies says Origen's mind slips from recorded events to the higher truths they prefigure. He likens the tone to a student groping his way, leaving most questions apparently unanswered.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20076,
+     "words": "His mind slips incessantly away from"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20105,
+     "words": "The tone is as far as possible from being"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20107,
+     "words": "great mass of the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The library's own header says the Greek is host scan text with occasional misread accents and breathings and stray marks. It asks that any quotation be checked against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "The OCR reads as Greek and Latin with occasional misreadings"
+    },
+    {
+     "line": 10,
+     "words": "Check any quotation against the page image before it goes into a record"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the openings of the five books as sampled and the volume's prolegomena, lines 180-300, for a statement by Origen of where he wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jacob's well and the water Jesus gives",
+   "ref": "Book 13, opening chapters (John 4)",
+   "lines": [
+    314,
+    977
+   ],
+   "anchor": {
+    "line": 856,
+    "words": "ἡ πᾶσα εἶναι γραφή"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2a",
+    "C5.S1d"
+   ],
+   "establishes": "Origen reads the well as possibly the whole of Scripture and Jesus' water as what goes beyond what is written; the Scriptures are introductions from which one must go up to Jesus.",
+   "limit": "Origen's own figurative reading, offered tentatively in places. It is not a ruling on the Bible's authority. Pages are broken up by long Latin notes."
+  },
+  {
+   "id": "p2",
+   "label": "God is spirit, light and fire",
+   "ref": "Book 13, on John 4:24",
+   "lines": [
+    2361,
+    2875
+   ],
+   "anchor": {
+    "line": 2468,
+    "words": "μεταλαμβάνομεν εἰς ἀλληγορίαν τὰ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C2.S2",
+    "C5.S2b"
+   ],
+   "establishes": "Origen argues that calling God spirit, fire or light does not make God a body: these words, like God's eyes and hands, are to be read figuratively.",
+   "limit": "One teacher's argument. He reports that others held God to be a fine, ethereal body, so this was disputed in what he describes."
+  },
+  {
+   "id": "p3",
+   "label": "The widow's mite and a spiritual treasury",
+   "ref": "Book 19, on John 8:20",
+   "lines": [
+    8559,
+    8975
+   ],
+   "anchor": {
+    "line": 8734,
+    "words": "οἰχοδομὴν τῆς ἐχχλησίας"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Origen says each should bring what he can to build up the church, in word and deed; a gift is weighed by the giver's capacity, not only its amount.",
+   "limit": "A figurative reading of the temple treasury in which the coins stand for teaching and good deeds. It is not evidence of how any church collected money."
+  },
+  {
+   "id": "p4",
+   "label": "Are some people the devil's by nature?",
+   "ref": "Book 20, on John 8:44",
+   "lines": [
+    14111,
+    14230
+   ],
+   "anchor": {
+    "line": 14163,
+    "words": "τοὺς φύσει τοῦ διαβόλου υἱοὺς"
+   },
+   "speaker": "Origen, quoting Heracleon",
+   "questions": [
+    "C4.S3",
+    "C11.S7"
+   ],
+   "establishes": "Heracleon is reported as dividing children into three kinds: by nature, will and desert. Origen answers that people are called the devil's children for deeds that make them like him, not for their substance.",
+   "limit": "Heracleon is known here through his opponent. The passage mixes his words with Origen's reply; keep them apart."
+  },
+  {
+   "id": "p5",
+   "label": "One man dies for the people",
+   "ref": "Book 28, on John 11:49–52",
+   "lines": [
+    19609,
+    19801
+   ],
+   "anchor": {
+    "line": 19750,
+    "words": "ὑπὲρ ὅλου κόσμου, ἵνα πᾶς ὁ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Origen says Jesus alone could take on himself on the cross the burden of everyone's sin, so that the whole world be cleansed. The punishment owed to us, he says, came upon him.",
+   "limit": "Part of a long discussion of whether Caiaphas spoke by the Holy Spirit. It is Origen's own account of the death, not a church formula. The same pages recur later in the scan.",
+   "read_with": "The discussion of Caiaphas's prophecy that begins near line 18660."
+  },
+  {
+   "id": "p6",
+   "label": "Should Christians wash one another's feet?",
+   "ref": "Book 32, on John 13:12–17",
+   "lines": [
+    27820,
+    28236
+   ],
+   "anchor": {
+    "line": 28150,
+    "words": "παρὰ τοῖς πάνυ ἁπλουστέροις καὶ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Origen weighs a figurative and a literal reading. He says masters washing a believing slave's feet now happens very rarely, and among very simple country people, yet agrees that washing from love can be fitting.",
+   "limit": "One teacher's report of practice as he knew it. The editors' notes show the wording of the custom sentence varies between manuscripts."
+  },
+  {
+   "id": "p7",
+   "label": "Judas had once truly believed",
+   "ref": "Book 32, on John 13:18",
+   "lines": [
+    28425,
+    28546
+   ],
+   "anchor": {
+    "line": 28481,
+    "words": "ὅτι γνησίως τεοτὲ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Origen concludes that Judas once genuinely believed: the psalm calls him a man of peace, Jesus sent him out with the other apostles, and he was trusted with the money box. He later fell.",
+   "limit": "An argument about one man from Gospel and psalm wording. It bears on falling away only through this one case. Pages 422–23, which followed, are missing from the scan."
+  },
+  {
+   "id": "p8",
+   "label": "What it is to have all faith",
+   "ref": "Book 32, on John 13:19",
+   "lines": [
+    28575,
+    28734
+   ],
+   "anchor": {
+    "line": 28676,
+    "words": "ἀλλ οὐκ ix παρϑένου τῆς Μαρίας"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C1.S2",
+    "C4.S1"
+   ],
+   "establishes": "Origen says whoever denies the virgin birth, or Jesus' divinity, or his real humanity, lacks something of complete faith, and that such complete faith is rare.",
+   "limit": "Pages 426–27 are missing from the scan, so his list of what must be believed is incomplete here. It is not a creed."
+  }
+ ]
+}

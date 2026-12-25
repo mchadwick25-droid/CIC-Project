@@ -231,6 +231,23 @@
      "words": "JNTERROGATIO I."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The notice names Dorotheus as pupil of John, Barsanuphius's disciple. It reports, from the writer of Dositheus's Life, that he knew both old men when he withdrew to abbot Seridus's monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121957,
+     "words": "Dorotheus archimandrita Palestinus, Joannem abbatem"
+    },
+    {
+     "line": 121959,
+     "words": "cum ad ablíatis Seridi cenobium secessit"
+    }
+   ]
   }
  ],
  "gaps": [

@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "russian-primary-chronicle-cross1930/the-russian-primary-chronicle-tr-cross-1930",
+ "file": "russian-primary-chronicle_cross1930.txt",
+ "title": "The Russian Primary Chronicle (Tale of Bygone Years), translated by Cross",
+ "row_ids": [
+  "russian-primary-chronicle_cross1930--the-russian-primary-chronicle-tr-cross-1930-1054-1240",
+  "russian-primary-chronicle_cross1930--the-russian-primary-chronicle-tr-cross-1930"
+ ],
+ "work_lines": [
+  4310,
+  16373
+ ],
+ "in_brief": "A year-by-year history of Rus from its legendary origins to the early twelfth century, told from a Christian, monastic viewpoint. It narrates Olga's and Vladimir's conversions, Boris and Gleb, and the Crypt Monastery. Cross's 1930 introduction argues about who compiled it; early sections need care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Cross describes an annal covering the period from 852, the conventional start of Russian history, to the second decade of the twelfth century. Entries are dated by year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4357,
+     "words": "period which extends from the year 852"
+    },
+    {
+     "line": 7723,
+     "words": "6367 (859). The Varangians"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A colophon says that Sylvester, prior of St Michael's, wrote this chronicle in 6624 (1116), in the reign of Prince Vladimir in Kiev.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15109,
+     "words": "I Sylvester, Prior of St Michael’s, wrote"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Cross, in 1930, holds that it is one author's compilation, probably by a Crypt Monastery monk, not by Sylvester or Nestor.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5344,
+     "words": "the Povest should for the"
+    },
+    {
+     "line": 5411,
+     "words": "original compiler of the Povest"
+    },
+    {
+     "line": 4598,
+     "words": "A comparative study of the two"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "As Cross reports him, Shakhmatov held that Nestor compiled a first version in 1111, Sylvester revised it in 1116, and a third version followed in 1118.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5012,
+     "words": "His opinion, therefore, is that the original Povest"
+    },
+    {
+     "line": 5041,
+     "words": "mize Nestor’s connection with the Povest"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Cross dates the compilation to about 1113, its work spread over a decade or more; Sylvester's own colophon is dated 1116.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5344,
+     "words": "the hypotheses of Shakhmatov and Istrin"
+    },
+    {
+     "line": 5347,
+     "words": "and dating from about 1113"
+    },
+    {
+     "line": 15110,
+     "words": "this Chronicle in the year 6624"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The oldest form used here is the Laurentian manuscript, copied by the monk Lawrence in 1377. The Hypatian redaction, from the mid-fifteenth century, differs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4370,
+     "words": "the colophon of the manuscript declares"
+    },
+    {
+     "line": 4373,
+     "words": "patian redaction, dating from the middle"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Cross translated the Laurentian text from Karski's 1926 Leningrad edition and calls his the first English version. Bracketed numbers give that edition's pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4468,
+     "words": "it is upon this edition that the present"
+    },
+    {
+     "line": 4488,
+     "words": "first English rendering of the Povest"
+    },
+    {
+     "line": 7309,
+     "words": "are indicated in brackets in the translation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English translation. The held Laurentian text shows the chronicle in its Old East Slavic form, under the same opening words.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "russian-primary-chronicle_psrl-t1-lavrentevskaia-letopis-orv_1926.txt",
+     "line": 49,
+     "words": "Се повѣсти времАньнъР"
+    },
+    {
+     "line": 7312,
+     "words": "These are the narratives of bygone years"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Cross finds many borrowings from the Byzantine chronicle of George Hamartolus, which the text itself twice names, already translated into Slavic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5436,
+     "words": "numerous excerpts or reminiscences of Georgius"
+    },
+    {
+     "line": 5457,
+     "words": "Chronicle of Georgius Hamartolus is twice"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Cross reports that the creed taught to Vladimir is a Greek work in translation, and that most of the discussion of foreign religions also occurs in the Palea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5464,
+     "words": "Among other borrowings from Greek sources"
+    },
+    {
+     "line": 5558,
+     "words": "the major portion of the discussion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Cross shows that the opening year 852 is a miscalculation, and that dates before 945 are partly drawn or computed from Greek sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5963,
+     "words": "It was early discovered that the chronology"
+    },
+    {
+     "line": 6021,
+     "words": "dates in the Povest prior to 945"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Cross judges the material from 945 to 964, on Igor's campaign and Olga's revenge, to be largely legendary.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6015,
+     "words": "legendary in nature."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The voice is Christian and monastic: in the 1051 entry the writer says he came to Theodosius at the Crypt Monastery in his seventeenth year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11882,
+     "words": "I, a poor and unworthy servant, came to him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Speeches put to Vladimir carry sharp attacks on Jews and on Latin Christians. They are the speakers' teaching as the chronicle presents it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10018,
+     "words": "So the Lord sent his prophets, saying to them"
+    },
+    {
+     "line": 10523,
+     "words": "Do not accept the teachings of the Latins"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Sylvester asks whoever reads the book to remember him in prayer. Cross thinks his copy was perhaps for his own use or his monastery's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5413,
+     "words": "a prototype prepared by Sylvester, perhaps"
+    },
+    {
+     "line": 15112,
+     "words": "May whosoever reads this book"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The file is machine-read and shares a volume with an unrelated Don Carlos study. Page heads and footnotes break into the text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "bound with F. W. C. Lieder, The Don Carlos Theme"
+    },
+    {
+     "line": 8363,
+     "words": "The passage in brackets beginning with 6388"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Cross's introduction (lines 4317-7302, read in parts: authorship, composition, chronology) and Sylvester's colophon; only competing hypotheses found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Olga's baptism and her son's refusal",
+   "ref": "Years 6456-6463 (948-955)",
+   "lines": [
+    8875,
+    8989
+   ],
+   "anchor": {
+    "line": 8968,
+    "words": "Olga remarked oftentimes, “My son, I have learned"
+   },
+   "speaker": "The chronicler, with speeches of Olga, the emperor and the patriarch",
+   "questions": [
+    "C6.S9",
+    "C7.S1",
+    "C12.S6"
+   ],
+   "establishes": "The chronicle tells of Olga's baptism in Greece, her instruction in prayer, fasting and alms, and her son's refusal because his followers would laugh.",
+   "limit": "A later narrative with set speeches, in years where Cross finds much legend. It shows how the compiler remembered her, not eyewitness report."
+  },
+  {
+   "id": "p2",
+   "label": "Vladimir's envoys report on the faiths",
+   "ref": "Years 6495 (987)",
+   "lines": [
+    10273,
+    10351
+   ],
+   "anchor": {
+    "line": 10341,
+    "words": "we knew not whether we were in heaven or on earth"
+   },
+   "speaker": "The chronicler, with speeches of Vladimir's envoys and vassals",
+   "questions": [
+    "C6.S9",
+    "C7.S4"
+   ],
+   "establishes": "Envoys compare Bulgarian, German and Greek worship and praise the beauty of the Greek service; counsellors point to Olga's faith.",
+   "limit": "A story of choosing a faith, told from the winning side. Its description of other worship is polemical."
+  },
+  {
+   "id": "p3",
+   "label": "The idols thrown down and Kiev baptised",
+   "ref": "Year 6496 (988)",
+   "lines": [
+    10585,
+    10659
+   ],
+   "anchor": {
+    "line": 10606,
+    "words": "river, he would risk the Prince’s displeasure"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S9",
+    "C7.S1",
+    "C9.S5"
+   ],
+   "establishes": "Perun is beaten and cast into the Dnieper; the people are ordered to the river under threat of the prince's displeasure; churches and schooling follow.",
+   "limit": "A celebratory account written long after. The people's joy is the chronicler's telling; he also reports weeping over Perun and over children sent to school."
+  },
+  {
+   "id": "p4",
+   "label": "Vladimir's death, repentance and alms",
+   "ref": "Year 6523 (1015)",
+   "lines": [
+    10980,
+    11063
+   ],
+   "anchor": {
+    "line": 11031,
+    "words": "Vladimir died in the orthodox faith."
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "Vladimir is mourned as the poor's protector; the writer says he effaced his sins by repentance and almsgiving, and regrets how little he is honoured.",
+   "limit": "A monastic writer's praise of a ruler. It states his view of alms and repentance, not a church ruling."
+  },
+  {
+   "id": "p5",
+   "label": "Boris and Gleb are murdered",
+   "ref": "Year 6523 (1015)",
+   "lines": [
+    11065,
+    11264
+   ],
+   "anchor": {
+    "line": 11124,
+    "words": "After offering this prayer, he lay down upon his couch."
+   },
+   "speaker": "The chronicler, with prayers and laments given to Boris and Gleb",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "Boris will not fight his elder brother, prays and is killed; Gleb is killed after him. The account ends by invoking both as intercessors.",
+   "limit": "Hagiographic telling with long prayers. Cross finds it differs in detail from Nestor's Life of the same brothers."
+  },
+  {
+   "id": "p6",
+   "label": "Yaroslav, books and churches",
+   "ref": "Year 6545 (1037)",
+   "lines": [
+    11623,
+    11673
+   ],
+   "anchor": {
+    "line": 11631,
+    "words": "day and night. He assembled many scribes"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C5.S6",
+    "C10.S6"
+   ],
+   "establishes": "Yaroslav builds St Sophia, gathers scribes to translate from Greek into Slavic, praises books, and pays priests from his own fortune to teach.",
+   "limit": "Praise of a prince by a writer who values learning. It does not show how many people could read."
+  },
+  {
+   "id": "p7",
+   "label": "Hilarion, Antonius and the Crypt Monastery",
+   "ref": "Year 6559 (1051)",
+   "lines": [
+    11741,
+    11886
+   ],
+   "anchor": {
+    "line": 11882,
+    "words": "I, a poor and unworthy servant, came to him"
+   },
+   "speaker": "The chronicler, partly in the first person",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Hilarion digs a small crypt and becomes metropolitan; Antonius returns from Athos, gathers monks, and Theodosius adopts the Studion rule.",
+   "limit": "The monastery's own story, from one of its members. Cross reports it differs from Nestor's Life of Theodosius."
+  },
+  {
+   "id": "p8",
+   "label": "Why the pagans are loosed on Rus",
+   "ref": "Year 6576 (1068)",
+   "lines": [
+    12078,
+    12167
+   ],
+   "anchor": {
+    "line": 12151,
+    "words": "Do we not live like pagans as long as we"
+   },
+   "speaker": "The chronicler, preaching",
+   "questions": [
+    "C14.S1",
+    "C12.S1",
+    "C13.S6"
+   ],
+   "establishes": "Defeat by the Polovcians is read as God's punishment for sin; omens, sneezing lore, games and empty churches are condemned as pagan living.",
+   "limit": "A sermon inside the annal. It shows what one churchman blamed, and indirectly what people did; it is not a neutral survey."
+  }
+ ]
+}

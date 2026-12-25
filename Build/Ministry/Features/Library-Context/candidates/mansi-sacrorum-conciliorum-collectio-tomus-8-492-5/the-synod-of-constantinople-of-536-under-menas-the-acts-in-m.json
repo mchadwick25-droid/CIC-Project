@@ -1,0 +1,504 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-8-492-5/the-synod-of-constantinople-of-536-under-menas-the-acts-in-m",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-8-492-536-lat_welter-facsimile1901.txt",
+ "title": "Acts of the Synod of Constantinople of 536 under Menas (in Mansi, volume 8)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-8-492-536-lat_welter-facsimile1901--synod-of-constantinople-536-in-mansi-8"
+ ],
+ "work_lines": [
+  90279,
+  116791
+ ],
+ "in_brief": "The record of a council at Constantinople in 536, led by the archbishop Menas. It removed Anthimus from the see of Trebizond and anathematized Severus, Peter and Zoaras. Petitions, letters and shouted acclamations are preserved, some older than the council, and Justinian's law confirms the outcome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are a church council's acts in five sessions: minutes, petitions, letters read aloud, shouted acclamations, sentences and signatures, with an emperor's confirming law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90535,
+     "words": "Libellus archimandritarum O monachorum"
+    },
+    {
+     "line": 90557,
+     "words": "TITULI ACTIONIS V"
+    },
+    {
+     "line": 94901,
+     "words": "ACTIO SECUNDA"
+    },
+    {
+     "line": 98702,
+     "words": "Et poftquam fanda fynodus furrexit"
+    },
+    {
+     "line": 115387,
+     "words": "CONSTITUTIO SACRA JUSTINIANI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The sessions run from 2 May to 4 June dated after Belisarius's consulship, a year the editors give as 536. The imperial law is dated 6 August.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90805,
+     "words": "fexto Nonas Majas"
+    },
+    {
+     "line": 99572,
+     "words": "ri pridie Nonas Iunias"
+    },
+    {
+     "line": 115992,
+     "words": "Data octavo Idus Auguftas Conftantinopoli"
+    },
+    {
+     "line": 90528,
+     "words": "Sub ' Menna anno domini DXXXVI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "No single author wrote this. Menas, archbishop of Constantinople, presides; bishops, deacons, notaries, monks and an imperial official speak, and older documents are read in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90808,
+     "words": "prefidente domino noftro fan&iffimo"
+    },
+    {
+     "line": 91146,
+     "words": "Et intrarunt Theodorus circumfpe&us"
+    },
+    {
+     "line": 94669,
+     "words": "Et poft le&ionem libellorum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Monks petitioned the emperor, who passed their petitions to the council through his official Theodorus, for the council to settle canonically.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91315,
+     "words": "chi fupplicationes porrexerunt diviniífimo"
+    },
+    {
+     "line": 91320,
+     "words": "digne judicavit, & me accipere ac portare"
+    },
+    {
+     "line": 91327,
+     "words": "quz ab ipfis fada funt, canonice"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Those speaking against Anthimus, Severus, Peter and Zoaras are their opponents. Deputies report that they searched repeatedly for Anthimus to make him answer and could not find him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96451,
+     "words": "iplum invenire potuimus"
+    },
+    {
+     "line": 95711,
+     "words": "nullo modo ipfum invenire potuimus"
+    },
+    {
+     "line": 114598,
+     "words": "contra przdidos, Severum , Petrum, &"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The council removes Anthimus from the see of Trebizond and from every sacred title and dignity. It anathematizes Severus, Peter of Apamea and Zoaras.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98687,
+     "words": "extra pontificium Trapezuntinn"
+    },
+    {
+     "line": 114598,
+     "words": "contra przdidos, Severum , Petrum, &"
+    },
+    {
+     "line": 114608,
+     "words": "nominatos Severum & Petrum fimili"
+    },
+    {
+     "line": 114911,
+     "words": "Petrum quondam Apamez"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Justinian's confirming law is addressed to Menas and orders him to send its terms to the metropolitan bishops under him, who are to make them known to their churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115416,
+     "words": "triumphator , femper Auguftus , Mennz"
+    },
+    {
+     "line": 115976,
+     "words": "Deo dile&as literas omnibus fanttiffimis"
+    },
+    {
+     "line": 115981,
+     "words": "ecclefiis fibi fubjeGis, ut neminem ex"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Many documents inside the acts are older than the council. One is an account of crowd acclamations in Constantinople's great church one July, under the patriarch John; Binius's note dates these events to 518.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107380,
+     "words": "Ntroitu fafto fecundum conífuetudinem"
+    },
+    {
+     "line": 107383,
+     "words": "dominica , 15. pizíentis menfis Julii"
+    },
+    {
+     "line": 107385,
+     "words": "ecumenico patriarcha Joanne"
+    },
+    {
+     "line": 116612,
+     "words": "anno domini 518. in ecclefia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume prints Greek and Latin side by side. An editor's note calls the Latin an old version by an unknown translator, restored from old manuscripts up to the fifth session.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90929,
+     "words": "Vetus yerfio incerto interprete"
+    },
+    {
+     "line": 90761,
+     "words": "habitum emifitin lucem Greco textu"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Welter's 1901 facsimile of Mansi. The editorial note in it says Binius first printed the council in Greek and Latin in 1618, and that later editors corrected the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "the facsimile's imprint"
+    },
+    {
+     "line": 90750,
+     "words": "Severinus Binius, ut obfervavit in notis"
+    },
+    {
+     "line": 90764,
+     "words": "Nos vero editionem regiam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Binius's note says the Greek manuscript he used wrongly headed these acts as the fifth general synod and had them in a confused order, which he rearranged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116030,
+     "words": "in cujus frontifpicio erronea reperitur hac"
+    },
+    {
+     "line": 116033,
+     "words": "fic funt difpofita"
+    },
+    {
+     "line": 90754,
+     "words": "admodum confufa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is raw. Latin and Greek columns run into each other line by line, the Greek is garbled, and some text is cut off; check any quotation against a page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Greek columns are garbled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Older documents here call the patriarch John ecumenical patriarch. Binius's note, following Baronius, argues that later Greeks fraudulently added that title into the acts he is discussing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 107760,
+     "words": "chiepifcopo patriarcha œcumenico loanne"
+    },
+    {
+     "line": 116545,
+     "words": "pe nominatus titulus, ementi parriarthæ"
+    },
+    {
+     "line": 116546,
+     "words": "dolo Grecorum fuperadditus fuerit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editors' preface argues, against the chronicler Theophanes, that no council under Pope Agapetus removed Anthimus: Agapetus removed him, and the council after his death cut him off.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 90361,
+     "words": "Fateamur tamen"
+    },
+    {
+     "line": 90461,
+     "words": "Ex his omuibus refultat concilium"
+    },
+    {
+     "line": 90465,
+     "words": "ceret © nec prater iud præcedens aliud con"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Binius's note says an earlier collector counted two councils here, one against Anthimus and one against Severus, Peter and Zoaras. Binius prints the second as the fifth session of one council.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 116304,
+     "words": "vetuftioris editionis , exiftimavit fub Menna"
+    },
+    {
+     "line": 116313,
+     "words": "epifcoporum contra Severum s Petrum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Notes in the volume identify Justinian's confirming law with his Novel 42, where it stands in a different Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115464,
+     "words": "Eft etiam ex alia Latinitate in Novella 42"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who compiled the acts into this collection: the editors' preface and notes, lines 90279-90771 and 116045-116700"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the acts were written up: editors' notes, lines 90750-90771 and 116023-116060"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperor's official brings the monks' petitions",
+   "ref": "Session I",
+   "lines": [
+    91101,
+    91350
+   ],
+   "anchor": {
+    "line": 91315,
+    "words": "chi fupplicationes porrexerunt diviniífimo"
+   },
+   "speaker": "A deacon-notary, Menas and the imperial referendary Theodorus",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The monks' petitions reach the council by the emperor's order, after they were first handed to him; he wants them settled by the canons.",
+   "limit": "The council's own minute of how its business arrived. Two columns are interleaved in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Monks ask the bishop of Rome to act against Anthimus",
+   "ref": "Session I, monks' petition to Agapetus",
+   "lines": [
+    92285,
+    93005
+   ],
+   "anchor": {
+    "line": 92961,
+    "words": "fanciat, ficut illa impii Neftorii"
+   },
+   "speaker": "Marianus and other monks of the capital, Jerusalem and the East",
+   "questions": [
+    "C6.S2",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "They accuse Anthimus of leaving his own church to take the capital's see, ask Rome to set him a deadline, and ask it to urge the emperor to have Severus's writings burned.",
+   "limit": "An accusers' petition, written by one party to win a condemnation. The charges are theirs."
+  },
+  {
+   "id": "p3",
+   "label": "Pope Agapetus explains deposing Anthimus and consecrating Menas",
+   "ref": "Session I, letter to Peter of Jerusalem",
+   "lines": [
+    94669,
+    94863
+   ],
+   "anchor": {
+    "line": 94805,
+    "words": "quod Mennam fratrem & cocpifcopum"
+   },
+   "speaker": "Agapetus of Rome, in a letter read into the acts",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "He says Anthimus held the see against the canons; Menas was chosen with the emperors' approval and the clergy's and people's consent; he also speaks of ordination by his own see.",
+   "limit": "Rome's own account. The sentence that invokes the apostle Peter is damaged in the scan; do not quote it without a page image."
+  },
+  {
+   "id": "p4",
+   "label": "Sentence on Anthimus, shouts, and Menas on the emperor",
+   "ref": "Session IV",
+   "lines": [
+    98476,
+    98787
+   ],
+   "anchor": {
+    "line": 98777,
+    "words": "hil eorum, quz in fandihma ecclefia"
+   },
+   "speaker": "Menas; then eastern bishops, monks and clergy shouting; then Menas",
+   "questions": [
+    "C6.S7",
+    "C6.S2",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Menas strips Anthimus of all sacred dignity. Shouts demand anathemas on Severus, Peter and Zoaras now. Menas wants the emperor told first: nothing in the church should happen against his will and command.",
+   "limit": "One archbishop's answer to one outburst, in Justinian's capital. He also says in the same breath that they follow and obey the apostolic see."
+  },
+  {
+   "id": "p5",
+   "label": "A Constantinople crowd forces its patriarch to act",
+   "ref": "Session V, account of July under John",
+   "lines": [
+    107377,
+    108119
+   ],
+   "anchor": {
+    "line": 107391,
+    "words": "Quid manemus"
+   },
+   "speaker": "An unnamed account by the church of Constantinople, quoting the crowd and the patriarch John",
+   "questions": [
+    "C6.S3",
+    "C7.S4"
+   ],
+   "establishes": "From a Sunday service into the next day, the people press John until he anathematizes Severus and has four councils, with three named bishops, entered in the diptychs read at the liturgy.",
+   "limit": "An older event read into the 536 acts, told by the church concerned. It shows one crowd in one church, not a regular right."
+  },
+  {
+   "id": "p6",
+   "label": "Menas condemns Severus, Peter and Zoaras",
+   "ref": "Session V",
+   "lines": [
+    114467,
+    114615
+   ],
+   "anchor": {
+    "line": 114563,
+    "words": "dem in ecclefia Romana"
+   },
+   "speaker": "Menas, speaking for the synod",
+   "questions": [
+    "C6.S5",
+    "C6.S2"
+   ],
+   "establishes": "He faults them for scorning Rome's sentence and the capital's see, for secret gatherings and irregular baptisms. He anathematizes them, their writings, and others who hold such gatherings and baptisms.",
+   "limit": "The condemning party's verdict in its own words; it describes opponents in hostile images. A heading for this sentence is printed partway through it in the scan."
+  },
+  {
+   "id": "p7",
+   "label": "Justinian turns the sentences into law",
+   "ref": "Imperial constitution after Session V",
+   "lines": [
+    115387,
+    115993
+   ],
+   "anchor": {
+    "line": 115680,
+    "words": "igneque comburantur"
+   },
+   "speaker": "Emperor Justinian, writing to Menas",
+   "questions": [
+    "C6.S7",
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "He confirms the depositions, bars the condemned from the capital and great cities, orders Severus's books burned, sets the loss of a hand as the penalty for copying them, and forbids their gatherings.",
+   "limit": "A law states what was ordered, not how far it was carried out."
+  }
+ ]
+}

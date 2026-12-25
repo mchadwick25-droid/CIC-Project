@@ -10,7 +10,7 @@
   518,
   8396
  ],
- "in_brief": "Louis-Marie de Montfort teaches devotion to Mary and a total consecration to Jesus through her, as a self-giving slave of love. He says he is writing what he taught on missions. This is Faber's English version, from a manuscript reported found in 1842.",
+ "in_brief": "Louis-Marie Grignon de Montfort teaches devotion to Mary, above all a complete consecration to Jesus through her as a loving slave. He says he is writing down what he taught on missions. This is Faber's English version, from a manuscript reported found in 1842.",
  "claims": [
   {
    "id": "c1",
@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He argues that devotion to Mary is necessary to salvation, citing Suarez, Justus Lipsius and others who, drawing on the Fathers, had proved it.",
+   "statement": "He argues that devotion to Mary is necessary to salvation. He says Suarez, Justus Lipsius and many others have proved this beyond answer from the Fathers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -194,7 +194,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Some matter is not Montfort's: a footnote headed as from the French defends little chains, and a bracketed translator's remark introduces the English of a Latin prayer.",
+   "statement": "Some matter inside the treatise is not Montfort's: a footnote headed as from the French, and a bracketed translator's remark that introduces the English of a Latin prayer.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -224,6 +224,57 @@
      "words": "deign  to  give  a  new  blessing"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A footnote reports Index decrees, later than Montfort, that condemned confraternities giving out little chains as a badge of slavery to Mary. It argues that private use was not formally forbidden.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7186,
+     "words": "Note from the French."
+    },
+    {
+     "line": 7201,
+     "words": "Prohibentur imagines, numismata insculpta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Faber reports a Roman decree of 12 May 1853 declaring Montfort's writings free of any error that could bar his canonisation. When Faber wrote, Montfort was not yet called Saint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "It was on the 12th of May 1853"
+    },
+    {
+     "line": 157,
+     "words": "call him Saint"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He says Christians should serve Jesus as loving slaves, and Mary for his sake. To make Mary equal to Jesus, he says, would be an intolerable heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2530,
+     "words": "as mercenary servants, but as loving slaves"
+    },
+    {
+     "line": 3187,
+     "words": "or even equal to Him"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -250,7 +301,7 @@
     "C3.S8"
    ],
    "establishes": "Montfort expects Mary to be revealed in the latter times, persecutions up to Antichrist, and poor, fiery apostles raised up through her.",
-   "limit": "One missionary's expectation, argued from scripture figures; he says God alone knows when and how."
+   "limit": "One missionary's expectation, argued from scripture figures; he says God alone knows when and how. He counts Jews, Muslims (\"Mahometans\") and schismatics among God's enemies here."
   },
   {
    "id": "p2",
@@ -278,7 +329,7 @@
    "ref": "Part I, ch. II, on false devotions",
    "lines": [
     3075,
-    3420
+    3417
    ],
    "anchor": {
     "line": 3076,
@@ -287,9 +338,9 @@
    "speaker": "Montfort",
    "questions": [
     "C7.S7",
-    "C4.S1"
+    "C13.S5"
    ],
-   "establishes": "He rejects critical, scrupulous, external, presumptuous, inconstant, hypocritical and interested devotion, including reliance on rosary or scapular while staying in sin.",
+   "establishes": "He rejects critical, scrupulous, external, presumptuous, inconstant, hypocritical and interested devotion. He defends simple people accused of idolatry, and condemns reliance on rosary or scapular while staying in sin.",
    "limit": "His own sorting and judgments, not a description of how common each kind was."
   },
   {
@@ -297,8 +348,8 @@
    "label": "Marks of true devotion, and why he writes",
    "ref": "Part I, ch. II, on true devotion",
    "lines": [
-    3420,
-    3600
+    3419,
+    3612
    ],
    "anchor": {
     "line": 3438,
@@ -317,7 +368,7 @@
    "ref": "Part II, ch. I",
    "lines": [
     3819,
-    4040
+    4100
    ],
    "anchor": {
     "line": 3841,
@@ -328,8 +379,8 @@
     "C7.S7"
    ],
    "establishes": "He defines the consecration as giving body, soul, goods and the value of good works to Mary, to belong wholly to Jesus, renewing baptismal promises.",
-   "limit": "His own teaching. He goes on to answer objections after these lines.",
-   "read_with": "lines 4040-4130"
+   "limit": "His own teaching. He goes on to answer an objection about praying for others.",
+   "read_with": "lines 4102-4175"
   },
   {
    "id": "p6",
@@ -337,7 +388,7 @@
    "ref": "Part I, ch. II, second truth",
    "lines": [
     2367,
-    2640
+    2645
    ],
    "anchor": {
     "line": 2367,
@@ -356,7 +407,7 @@
    "ref": "Part II, ch. IV, particular practices",
    "lines": [
     7027,
-    7250
+    7252
    ],
    "anchor": {
     "line": 7027,
@@ -367,7 +418,7 @@
     "C7.S7"
    ],
    "establishes": "He sets twelve days and then three weeks of preparation, then confession, communion and a signed consecration, and praises wearing little iron chains while calling them not essential.",
-   "limit": "Prescribed practice, not a report of what people did. The lines include a footnote that is not Montfort's."
+   "limit": "Prescribed practice, not a report of what people did. The footnote on Index decrees about chains is not Montfort's."
   },
   {
    "id": "p8",
@@ -375,7 +426,7 @@
    "ref": "Part II, interior practices",
    "lines": [
     7781,
-    8060
+    8064
    ],
    "anchor": {
     "line": 7781,
@@ -383,8 +434,7 @@
    },
    "speaker": "Montfort",
    "questions": [
-    "C7.S7",
-    "C7.S3"
+    "C7.S7"
    ],
    "establishes": "His interior method: act by, with, in and for Mary, renouncing one's own spirit before prayer and communion, with Jesus alone as last end.",
    "limit": "Counsel for those who have made this consecration, from its chief advocate in this book."

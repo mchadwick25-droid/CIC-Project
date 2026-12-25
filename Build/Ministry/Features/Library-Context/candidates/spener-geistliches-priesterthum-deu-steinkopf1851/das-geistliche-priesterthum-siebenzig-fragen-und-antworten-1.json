@@ -1,0 +1,351 @@
+{
+ "schema_version": 1,
+ "work_key": "spener-geistliches-priesterthum-deu-steinkopf1851/das-geistliche-priesterthum-siebenzig-fragen-und-antworten-1",
+ "file": "spener_geistliches-priesterthum-deu_steinkopf1851.txt",
+ "title": "The Spiritual Priesthood, in seventy questions and answers (Spener, German, 1851 reprint)",
+ "row_ids": [
+  "spener_geistliches-priesterthum-deu_steinkopf1851--das-geistliche-priesterthum-siebenzig-fragen-und-antworten"
+ ],
+ "work_lines": [
+  34,
+  1331
+ ],
+ "in_brief": "Seventy German questions and answers that call all Christians spiritual priests. They may sacrifice, pray, read Scripture and build one another up, while public preaching stays with those specially called. An 1841 editor attributes the work to Spener and dates it 1677.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "An 1841 editor of Spener's Pia Desideria says Spener published his own book on the spiritual priesthood, and quotes its first questions from it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4442,
+     "words": "eine eigne Schrift"
+    },
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4481,
+     "words": "len der angeführten Schrift"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "That editor gives 1677 as the year Spener published it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4443,
+     "words": "thum“ 1677 ausgehen lies"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The same editor presents the book as a sign of how much weight Spener gave to establishing the spiritual priesthood, a proposal in his Pia Desideria.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4441,
+     "words": "Welch Gewicht Spener ſelbſt auf Ausführung dieſes Vorſchlags"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The same editor says people at first tried to prevent the book from being published.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4447,
+     "words": "ſo ſuchte man doch Anfangs die Veröffentlichung zu hindern"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Pia Desideria itself proposes establishing and diligently practising the spiritual priesthood, and says Luther would propose it too.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4297,
+     "words": "Die Aufrichtung und fleißige uebung des"
+    },
+    {
+     "file": "spener_pia-desideria-deu_koehler1841.txt",
+     "line": 4295,
+     "words": "Unſer oft erwaͤhnter Dr. Luther"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a catechism-like set of numbered questions with short answers, which usually cite Bible passages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Vas iſt das geiftliche Prieſterthum"
+    },
+    {
+     "line": 50,
+     "words": "Ja freilich; Offenb. 1, 5. 6. und 5, 10. und"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It teaches that every Christian is a priest, without distinction of age, sex or rank, and that preachers hold no special claim to the name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "Alle Chriſten (1 Petr. 2, 9.) ohne Unterſchied"
+    },
+    {
+     "line": 144,
+     "words": "Vielmehr iſt der Name Prieſter ein allgemeiner Name"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It also holds that not every Christian is a preacher: public ministry to the whole congregation needs a special call.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 382,
+     "words": "Nein; fondern dazu gehört ein beſonderer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The held text is in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1320,
+     "words": "Haben aber die geiſtlichen Prieſter nicht auch Macht"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is a reprint printed and published by J. F. Steinkopf in Stuttgart, dated 1851 on the scanned title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "Stuttgart, 1851."
+    },
+    {
+     "line": 22,
+     "words": "Verlag von J. F. Steinkopf"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is an uncorrected Fraktur reading with confused letters, stray marks and damaged question numbers. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Vas iſt das geiftliche Prieſterthum"
+    },
+    {
+     "line": 439,
+     "words": "Er denn die Schrift den Einfältigen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "opening and closing pages of the held text, lines 1-60 and 1280-1442"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who the spiritual priests are",
+   "ref": "Questions 1-12",
+   "lines": [
+    34,
+    162
+   ],
+   "anchor": {
+    "line": 130,
+    "words": "Alle Chriſten (1 Petr. 2, 9.) ohne Unterſchied"
+   },
+   "speaker": "Spener, as question and answer",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Christ won this priesthood for all; new birth in baptism brings a believer into it; young and old, men and women, slave and free share it.",
+   "limit": "One author's teaching. Q11 says preachers are servants and elders, not priests by office."
+  },
+  {
+   "id": "p2",
+   "label": "Priestly sacrifices, and no sacrifice to atone for sin",
+   "ref": "Questions 14-23",
+   "lines": [
+    180,
+    335
+   ],
+   "anchor": {
+    "line": 296,
+    "words": "damit wir unſre Sünden verſöhnen"
+   },
+   "speaker": "Spener",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Christians offer themselves, their bodies, prayer and goods. They offer nothing to atone for sins, since Christ alone made satisfaction.",
+   "limit": "A short answer in a teaching catechism, not a full treatment of penance or almsgiving."
+  },
+  {
+   "id": "p3",
+   "label": "Every Christian should read and test Scripture",
+   "ref": "Questions 28-41",
+   "lines": [
+    407,
+    800
+   ],
+   "anchor": {
+    "line": 414,
+    "words": "Stehet denn allen Chriſten zu, die Schrift fleißig zu leſen"
+   },
+   "speaker": "Spener",
+   "questions": [
+    "C5.S6b",
+    "C5.S2a"
+   ],
+   "establishes": "All, learned or not, may and should read Scripture, test their preacher by it, pray for the Spirit, and apply what they read; translations suffice for needed knowledge.",
+   "limit": "One author's rules for lay readers; it shows what he urged, not how many could read or did."
+  },
+  {
+   "id": "p4",
+   "label": "Teaching, correcting and comforting one another",
+   "ref": "Questions 52-59",
+   "lines": [
+    955,
+    1070
+   ],
+   "anchor": {
+    "line": 973,
+    "words": "Stehet denn alles Solches zu thun, allen Chriſten zu"
+   },
+   "speaker": "Spener",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Believers may teach, win back the erring, admonish, correct and comfort, according to their gifts, privately and not in place of the public ministry.",
+   "limit": "Includes giving absolution only in cases of need where no regular preacher can be had."
+  },
+  {
+   "id": "p5",
+   "label": "Women's share in the priestly offices",
+   "ref": "Questions 60-61",
+   "lines": [
+    1072,
+    1125
+   ],
+   "anchor": {
+    "line": 1074,
+    "words": "Ja freilich; denn hie iſt kein Jude noch Grieche"
+   },
+   "speaker": "Spener",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Women have part in these offices and spiritual gifts; they are forbidden to teach in the public congregation, but may do so outside it.",
+   "limit": "A 1677 teacher's ruling, with its limit on public teaching; it is not a record of what women did."
+  },
+  {
+   "id": "p6",
+   "label": "Friends meeting to repeat sermons and read",
+   "ref": "Questions 62-65",
+   "lines": [
+    1126,
+    1196
+   ],
+   "anchor": {
+    "line": 1141,
+    "words": "Mögen auch Einige zu ſolchem Zweck zuſammen kommen"
+   },
+   "speaker": "Spener",
+   "questions": [],
+   "establishes": "Good friends may meet to review sermons and read Scripture, but not as large gatherings that look like separation, nor neglecting public worship; no one sets himself up as teacher.",
+   "limit": "Spener's conditions for small meetings; it does not report how actual meetings went."
+  },
+  {
+   "id": "p7",
+   "label": "Lay baptism in need, but not the Lord's Supper",
+   "ref": "Question 66",
+   "lines": [
+    1197,
+    1225
+   ],
+   "anchor": {
+    "line": 1211,
+    "words": "Was die Taufe anlangt, weil wir den Kindern"
+   },
+   "speaker": "Spener",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "In emergency any devout Christian may baptise. For the Supper such need does not ordinarily arise, since a believer can partake spiritually by faith.",
+   "limit": "One author's ruling on one point; the scan here is partly damaged."
+  },
+  {
+   "id": "p8",
+   "label": "Order, preachers' oversight and judging their teaching",
+   "ref": "Questions 67-70",
+   "lines": [
+    1226,
+    1331
+   ],
+   "anchor": {
+    "line": 1320,
+    "words": "Haben aber die geiſtlichen Prieſter nicht auch Macht, über"
+   },
+   "speaker": "Spener",
+   "questions": [
+    "C6.S1",
+    "C6.S5"
+   ],
+   "establishes": "Preachers should teach and guide lay practice and keep oversight; lay Christians seek their counsel, but test their teaching and avoid it if it stays false.",
+   "limit": "Spener's ideal of cooperation, with safeguards; it reports no actual dispute or church ruling."
+  }
+ ]
+}

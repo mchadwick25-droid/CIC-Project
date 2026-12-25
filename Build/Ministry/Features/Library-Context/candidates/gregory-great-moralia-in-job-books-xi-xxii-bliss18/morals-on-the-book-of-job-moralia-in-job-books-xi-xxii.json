@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-moralia-in-job-books-xi-xxii-bliss18/morals-on-the-book-of-job-moralia-in-job-books-xi-xxii",
+ "file": "gregory-great_moralia-in-job-books-xi-xxii_bliss1845.txt",
+ "title": "Gregory the Great, Morals on the Book of Job, Books 11-22",
+ "row_ids": [
+  "gregory-great_moralia-in-job-books-xi-xxii_bliss1845--morals-on-the-book-of-job-moralia-in-job-books-xi-xxii"
+ ],
+ "work_lines": [
+  175,
+  29434
+ ],
+ "in_brief": "Books 11 to 22 of Gregory the Great's commentary on Job, in an 1845 English translation. He reads Job as a figure of Christ and the Church, drawing moral lessons. It includes his account of a dispute about the risen body. The text is an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names St. Gregory the Great, the first Pope of that name, as author of these Morals on the Book of Job.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "S.     GREGORY     THE      GREAT"
+    },
+    {
+     "line": 146,
+     "words": "THE  FIRST  POPE  OF  THAT  NAME"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A running commentary on Job, verse by verse, reading in historical, mystical and moral senses. This volume holds the Third and Fourth Parts of the whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6015,
+     "words": "unfolds  the  historical,  allegorical,  and  moral  sense"
+    },
+    {
+     "line": 13768,
+     "words": "THE  FOURTH  PART"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The covering letter for the whole work says Gregory's monastic brethren, with Leander urging too, pressed him to expound Job with allegory and moral lessons.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 654,
+     "words": "oblige me by the importunity of their requests",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 690,
+     "words": "words of the history in allegorical senses",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "That letter says Gregory gave early parts orally to the brethren. In this volume he also speaks as one of the pastors who owe preaching to those in their charge.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 724,
+     "words": "brethren assembled before me",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 29259,
+     "words": "What  do  we  pastors  say  to  these  things"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The covering letter says the third portion was left mostly as spoken. This appears to mean the Third Part, Books XI to XVI, which opens this volume.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "the third portion of this work",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 13763,
+     "words": "«f this third pari"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Bede says Gregory began the work as envoy in the royal city and finished it at Rome as pope. A note in the 1844 volume dates this from 583 to his first year as pope.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3318,
+     "words": "This work he began when",
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt"
+    },
+    {
+     "line": 3319,
+     "words": "legate in the royal city, but finished it at Rome after",
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 730,
+     "words": "The  work  was  begun  while"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 726,
+     "words": "completed  in  the  first"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Book XIV recalls Gregory's dispute at Constantinople, names the Emperor Tiberius as of religious memory, and reports Eutychius's death. So this passage was set down after those events.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8487,
+     "words": "of  religious  memory"
+    },
+    {
+     "line": 8495,
+     "words": "Eutychius  sickness  and  death  shortly  followed"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Gregory reads Job as a figure of the Redeemer and his Body, the Church, and Job's friends as heretics who offend God while defending him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13786,
+     "words": "marked  out  the  sufferings  of  our"
+    },
+    {
+     "line": 13792,
+     "words": "his  friends  bear  the  likeness"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Gregory writes for Latin readers: he compares what all the Latin copies read at one verse with the Greek, and explains 'Adam' by its meaning in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17589,
+     "words": "In  all  the  Latin  copies  wc  find"
+    },
+    {
+     "line": 18589,
+     "words": "in  the  Latin  tongue  '  Red  earth"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Gregory uses the story of Eleazar, marked 1 Maccabees in the margin, saying he draws testimony from books not canonical but brought out for the edifying of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21083,
+     "words": "from  the  books,  though  not  Canonical"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "An English translation with notes, printed at Oxford by John Henry Parker in 1845 as the second of three volumes. The first volume's preface leaves the translator unnamed; our file header names James Bliss.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "TBANSIATED,  WITH     NOTES"
+    },
+    {
+     "line": 158,
+     "words": "VOL   XL    PARTS  III.  AND  IV"
+    },
+    {
+     "line": 163,
+     "words": "JOHN    HENRY    PARKER"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 270,
+     "words": "the  Editors  are  indebted  to  a  friend"
+    },
+    {
+     "line": 2,
+     "words": "James Bliss, Translator"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The footnotes are the editor's, though some quote Gregory. One says seeking the martyrs' intercession is found much earlier, and weighs how far it helps; another relates Gregory on merit to \"our\" thirteenth Article.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13114,
+     "words": "He  speaks   as  of  an   established"
+    },
+    {
+     "line": 17958,
+     "words": "nbicb  our  xiiith    Aitiole"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Gregory reads several verses as the unbelief of the Jews, who he says denied Christ when he came. He allows that their fathers' teaching may be restored when the Lord takes compassion on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 908,
+     "words": "they  denied  that  it  was  He"
+    },
+    {
+     "line": 924,
+     "words": "the  Lord  taking  compassion  on  them"
+    },
+    {
+     "line": 17565,
+     "words": "that  faithless  people  of  Judasa  saw"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: page heads, margin notes and footnotes run into the text. This file's text starts at page 2, mid-sentence, so Book XI's opening page is missing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "own OCR errors"
+    },
+    {
+     "line": 175,
+     "words": "2    Job  represents  our  Lord"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1844 preface says many manuscripts of the whole work survive. It praises the Benedictine edition's text, and says variant readings from an Oxford collation were at hand when the translation was revised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 256,
+     "words": "the  Benedictine  edition  presents"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 264,
+     "words": "copy  of  the  various  readings"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "In the covering letter Gregory says he comments on the new translation of Scripture, but takes proof now from the new and now from the old, since the Apostolic See uses both.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 1007,
+     "words": "Translation  that  I  comment  on"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The risen body can be touched: Gregory against Eutychius",
+   "ref": "Book XIV, on Job 19:26-27",
+   "lines": [
+    8363,
+    8507
+   ],
+   "anchor": {
+    "line": 8389,
+    "words": "Eutychius  the  Bishop  of  Constantinople  wrote"
+   },
+   "speaker": "Gregory, recounting his exchange with Bishop Eutychius",
+   "questions": [
+    "C3.S6",
+    "C6.S7"
+   ],
+   "establishes": "Gregory holds the raised body is the same flesh, palpable yet glorified. He reports disputing this with Eutychius, and the Emperor Tiberius ruling Eutychius's book should be burned.",
+   "limit": "Gregory's own account of a quarrel he was party to; Eutychius's words are as Gregory reports them. Eutychius's late confession of bodily rising reaches Gregory through acquaintances' reports."
+  },
+  {
+   "id": "p2",
+   "label": "Grace comes first: the thief on the cross",
+   "ref": "Book XVIII, on Job 28:13",
+   "lines": [
+    17902,
+    18074
+   ],
+   "anchor": {
+    "line": 18004,
+    "words": "For  heavenly  grace  docs  not  find  desert  of"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Gregory says no good practice buys faith: grace comes to the undeserving and then causes merit, and free will's conduct follows. The crucified robber shows instant grace.",
+   "limit": "Gregory's comment on one verse, aimed at those who say man is saved by his own powers. It is not a full account of predestination."
+  },
+  {
+   "id": "p3",
+   "label": "Do children bear their parents' sins?",
+   "ref": "Book XV, on Job 21:19",
+   "lines": [
+    10415,
+    10478
+   ],
+   "anchor": {
+    "line": 10427,
+    "words": "Since  original  sin  we"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "Gregory says original sin comes from our parents, and stays unless Baptism looses us; after that, a child bears a parent's guilt in soul only by imitating it, though the flesh may still suffer.",
+   "limit": "One commentator's reconciling of Exodus and Ezekiel. He also says little children are often seized by devils as the father's punishment."
+  },
+  {
+   "id": "p4",
+   "label": "Where the righteous waited before Christ, and go now",
+   "ref": "Book XIII, on Job 17:12-16",
+   "lines": [
+    5765,
+    6011
+   ],
+   "anchor": {
+    "line": 5787,
+    "words": "we  have  been  redeemed"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Before Christ, the righteous went below, held without torment in rest, awaiting the Redeemer. Now, Gregory says, the redeemed are carried at once to heavenly rewards.",
+   "limit": "Gregory's teaching, built on Job's words. The footnote on where the more and less perfect are kept is the editor's, citing Gregory's Dialogues; its scan is damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Giving to the poor with humility, and eating with them",
+   "ref": "Book XXI, on Job 31:16-21",
+   "lines": [
+    26482,
+    26705
+   ],
+   "anchor": {
+    "line": 26542,
+    "words": "Or  have  eaten  my  morsel  alone"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Gregory urges giving promptly, eating with the needy, pitying strangers, never insulting those helped, and seeing the poor as patrons who may receive givers into everlasting dwellings.",
+   "limit": "Moral exhortation drawn from Job. It states what Gregory asks of givers, not what was actually done in his church."
+  },
+  {
+   "id": "p6",
+   "label": "No cursing an enemy, no joy at his ruin",
+   "ref": "Book XXII, on Job 31:29-32",
+   "lines": [
+    27955,
+    28254
+   ],
+   "anchor": {
+    "line": 28093,
+    "words": "they  who  assail  an  enemy  with  curses"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C14.S5",
+    "C10.S2"
+   ],
+   "establishes": "Gregory forbids wishing death on an enemy, allows relief when one who harmed many falls, and says alms from a heart that will not let go of an offence are not accepted.",
+   "limit": "Spiritual counsel on the individual's heart, drawn from Job. The gladness he allows is for others' escape and for God's justice, and he wants sorrow for the ruined man beside it."
+  },
+  {
+   "id": "p7",
+   "label": "Those who lack good works flee to the martyrs",
+   "ref": "Book XVI, on Job 24:8",
+   "lines": [
+    13068,
+    13096
+   ],
+   "anchor": {
+    "line": 13091,
+    "words": "fly  to  the  protection  of  the  holy  Martyrs"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Gregory describes people without confidence in their own practice weeping at the martyrs' sacred bodies and asking pardon through their intercession, and reads this as humility.",
+   "limit": "A short allegorical comment on one verse. The long footnote on the remission of punishment is the editor's."
+  },
+  {
+   "id": "p8",
+   "label": "Pastors who take support but do not preach",
+   "ref": "Book XXII, on Job 31:38-40",
+   "lines": [
+    29153,
+    29425
+   ],
+   "anchor": {
+    "line": 29259,
+    "words": "What  do  we  pastors  say  to  these  things"
+   },
+   "speaker": "Gregory, as commentator",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Gregory rebukes clergy who receive the Church's provision without preaching, and envy others who preach; he also warns subjects against lightly judging and murmuring against rulers.",
+   "limit": "Gregory's exhortation, including himself among pastors. It shows an ideal and a complaint, not how widespread the fault was."
+  }
+ ]
+}

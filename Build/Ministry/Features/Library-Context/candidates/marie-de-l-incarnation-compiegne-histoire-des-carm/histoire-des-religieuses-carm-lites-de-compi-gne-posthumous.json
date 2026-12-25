@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "A community memorial in three books: narrative of the persecution and deaths, a notice of each victim, then songs, letters, a spiritual director's advice and National Assembly debates.",
+   "statement": "A community memorial in three books: the persecution and deaths, a notice of each victim, then songs, letters, the advice of the community's official visitor in 1780, and National Assembly debates.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -136,23 +136,27 @@
     {
      "line": 4173,
      "words": "LIVRE  TROISIË9IE"
+    },
+    {
+     "line": 6207,
+     "words": "Précis de ce que nom avons pa retenir"
     }
    ]
   },
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Preface and account are openly partisan: the sisters are presented as martyrs, and the author calls the municipality she addressed their executioners.",
+   "statement": "Preface and account openly take the sisters' side. The editor writes of their martyrdom, and the author says she called the town officials her community's executioners to their faces.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1581,
-     "words": "devant  les  bourreaux  de  ma  communauté"
+     "words": "devant les bourreaux de ma communauté"
     },
     {
-     "line": 391,
-     "words": "triomphe.  Quel  beau  caractère"
+     "line": 596,
+     "words": "la double palme de la virginité et du martyre"
     }
    ]
   },
@@ -206,6 +210,61 @@
      "words": "mélites,  en  rapportant  quelques  lettres"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The author believes her companions were saints and martyrs, but says she has mostly avoided those titles until the Church decides. She asks only the trust given to histories resting on human authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4122,
+     "words": "tentée de leur donner les qualités de saintes"
+    },
+    {
+     "line": 4141,
+     "words": "ne prétends exiger d*autre foi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Two other sisters, Stanislas and Thérèse de Jésus, had also left Compiègne before the arrests. The author says both had since died and that she alone remained.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1328,
+     "words": "les Sœurs Stanislas et Thérèse de Jésus"
+    },
+    {
+     "line": 4105,
+     "words": "MaSœur Stanislas et ma Sœur Thérèse"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Dates do not all agree. The held scan gives 17 July 1794 for the deaths in most places, but 14 July twice in the chapter on the song.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2011,
+     "words": "le courage le plus héroïque, te 17"
+    },
+    {
+     "line": 2018,
+     "words": "du 14 juillet 1794"
+    },
+    {
+     "line": 2042,
+     "words": "immolées le 1 4 juit"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -251,7 +310,7 @@
    "questions": [
     "C8.S1"
    ],
-   "establishes": "Officials visit, question each nun alone and offer release; she says all refused. They left the monastery on 14 September 1792 for four houses.",
+   "establishes": "Officials visit three times, question each nun alone and offer release; she says all refused. They left the monastery on 14 September 1792 for four houses.",
    "limit": "A participant's account of her own community's answers; the officials' motives are as she reads them."
   },
   {
@@ -270,9 +329,8 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "She says the mayor got their signatures and wrote an oath above them; the sisters later withdrew it, and she withdrew her own at the town hall.",
-   "limit": "The sisters' side only. Her superior had at first told them they could take the oath.",
-   "read_with": "lines 1220-1250"
+   "establishes": "She says the mayor got their signatures on a blank page and had an oath written above them. The arrested sisters later withdrew it, and she withdrew her own at the town hall.",
+   "limit": "Her account, including what she says the mayor told her. The community's superior had at first told them they could take the oath."
   },
   {
    "id": "p4",
@@ -292,7 +350,7 @@
     "C9.S2"
    ],
    "establishes": "The charges, the prioress's answers, the death sentence and the singing and renewal of vows on the way to the scaffold on 17 July 1794.",
-   "limit": "Not her own eyewitness: she was absent. The courtroom speeches reach us through her account and the editor's arrangement."
+   "limit": "Not her own eyewitness: she was absent. The courtroom speeches reach us through her account and the editor's arrangement. Footnotes marked as the editor's are his."
   },
   {
    "id": "p5",
@@ -300,18 +358,18 @@
    "ref": "Book I, ch. VII",
    "lines": [
     2014,
-    2212
+    2209
    ],
    "anchor": {
     "line": 2029,
     "words": "témoin  de  l'entrée  de  nos  Sœurs"
    },
-   "speaker": "Sister Marie de l'Incarnation, quoting the prisoner Blot",
+   "speaker": "Sister Marie de l'Incarnation, quoting the prisoner Blot; the closing footnote is the editor's",
    "questions": [
     "C16.S4",
     "C9.S2"
    ],
-   "establishes": "A fellow prisoner recalls their joy after the sentence; she copies a parody of the Marseillaise said to be composed by the Carmelites on their last evening.",
+   "establishes": "A fellow prisoner recalls their joy after the sentence. She prints a parody of the Marseillaise, copied from a charcoal original, said to be composed by the Carmelites on the eve of their death.",
    "limit": "Blot's words are as she recalls them. The song's composition by the sisters rests on report and her reading of the handwriting."
   },
   {
@@ -319,7 +377,7 @@
    "label": "The prioress's offering of the community",
    "ref": "Book II, ch. I",
    "lines": [
-    2296,
+    2307,
     2362
    ],
    "anchor": {
@@ -330,8 +388,27 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "The prioress proposed that the community offer itself as a sacrifice so that peace might return to Church and state, and they did so until death.",
+   "establishes": "The prioress proposed that the community offer itself to appease God's anger, so that peace might return to Church and state. It began that evening and continued until their deaths.",
    "limit": "The author's memory of her prioress, written after the deaths."
+  },
+  {
+   "id": "p7",
+   "label": "What the author claims for her own account",
+   "ref": "Book II, closing pages",
+   "lines": [
+    4093,
+    4155
+   ],
+   "anchor": {
+    "line": 4141,
+    "words": "ne prétends exiger d*autre foi"
+   },
+   "speaker": "Sister Marie de l'Incarnation",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The last survivor says the deaths are public fact, which many still living could have seen. For the rest she offers human testimony and says she would not state a doubtful fact as certain.",
+   "limit": "Her own assurance about her honesty. It does not separate, point by point, what she saw from what she was told."
   }
  ]
 }

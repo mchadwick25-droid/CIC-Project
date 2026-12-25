@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "collectio-canonum-ecclesiae-hispanae-toledo-iii-la/the-other-councils-of-the-hispana-collection-toledo-iv-xvii",
+ "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+ "title": "The other councils of the Spanish canon collection (Elvira to Toledo XVII, with eastern, African and Gallic councils)",
+ "row_ids": [
+  "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808--spanish-councils-collection"
+ ],
+ "work_lines": [
+  485,
+  62222
+ ],
+ "in_brief": "A large Latin collection of church councils, printed in Madrid from old Spanish manuscripts. Besides Third Toledo, treated separately, it holds eastern, African and Gallic councils and Spain's own. The canons are bishops' rulings, often backed by a king, and give the councils' side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is a canon collection: an index of excerpts in ten books, then acts of eastern, African, Gallic and Spanish councils, with canons, creeds and signatures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 606,
+     "words": "EXCERPTA CANONUM"
+    },
+    {
+     "line": 10261,
+     "words": "CONCILIUM NICAENUM."
+    },
+    {
+     "line": 19250,
+     "words": "CONCILIUM CARTHAGINENSE PRIMUM."
+    },
+    {
+     "line": 25563,
+     "words": "CONCILIUM ARELATENSE PRIMUM"
+    },
+    {
+     "line": 32411,
+     "words": "CONCILIA HISPANIAE."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts speak for many councils of bishops across several centuries. Elvira's open with named bishops and presbyters; Fourth Toledo's signatures begin with Isidore of Seville.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32425,
+     "words": "Quum consedissent sancti et religiosi episcopi"
+    },
+    {
+     "line": 40882,
+     "words": "EgolIsidorus in Christi nomine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The edition's preface says scholars agree this Spanish collection was drawn up around Fourth Toledo. Whether Isidore was its author is disputed; the preface favours his having set out its method, with later councils added.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "Aliam demüm nacta est Hispania canonum collectionem"
+    },
+    {
+     "line": 430,
+     "words": "hujus auctor Isidorus Hispalensis, qui synodo praefuit, adhuc sub judice lis"
+    },
+    {
+     "line": 432,
+     "words": "menta. Éa tamen prae ceteris nobis arridet"
+    },
+    {
+     "line": 439,
+     "words": "canonum Collectio , quam subsequentia a Patribus in synodis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Spanish acts date themselves by rulers' reigns and the Spanish era, as the Fourth and Seventeenth Councils of Toledo do. The scan garbles some figures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38622,
+     "words": "ANNO TERTIO REGNANTE DOMINO NOSTRO GLORIOSISSIMO PRINCIPE SISENANDO"
+    },
+    {
+     "line": 55432,
+     "words": "RELIGIOSISSIMI AC SERENISSIMI DOMINI NOSTRI EGICANI REGIS SEPTIMO"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Elvira's heading places it in Constantine's time, when Nicaea met. Hefele, noting objections to that dating, prefers autumn 305 or 306.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32421,
+     "words": "CONSTANTINI TEMPORIBUS EDITUM EODEM TEMPORE"
+    },
+    {
+     "line": 9008,
+     "words": "fore place in the autumn of 305, or-in 306.",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
+    },
+    {
+     "line": 8606,
+     "words": "Synod of Elvira (305 or 306).",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Fourth Toledo says it met at King Sisenand's command to treat church discipline, including sacraments celebrated differently across Spain and morals that had gone wrong.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38631,
+     "words": "Da studio amoris Christi ac diligentia religiosissimi Sisenandi regis"
+    },
+    {
+     "line": 38661,
+     "words": "verso atque illicito modo in Hispaniarum ecclesiis celebrantur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Fourth Toledo orders one way of praying, singing and celebrating Mass throughout Spain and Gaul, for people who share one faith and one kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38759,
+     "words": "psallendi a nobis per omnem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These are bishops' rulings, often with a king's backing. They legislate about Jews, idol worshippers, heretics and enslaved people from the councils' own side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40202,
+     "words": "De judaeis autem hoc praecepit"
+    },
+    {
+     "line": 56143,
+     "words": "ex jussione piissimi"
+    },
+    {
+     "line": 32518,
+     "words": "Si domina per zelum ancillam occiderit."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Priscillian's teaching is a target in the Spanish acts: a rule of faith attached to First Toledo is aimed especially against Priscillianists, and First Braga anathematizes their positions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35865,
+     "words": "et quam maximé contra Priscillianos"
+    },
+    {
+     "line": 56348,
+     "words": "Proposita contra Priscillianam haeresem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The collection is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32425,
+     "words": "Quum consedissent sancti et religiosi episcopi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Madrid royal press printed the conciliar part in 1808; the papal decrees waited in manuscript. The preface, dated 1821, says the Alveldensis (Vigilanus) codex served as base.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1901,
+     "words": "potiüs et antiqua canonum collectio"
+    },
+    {
+     "line": 1945,
+     "words": "Alveldensis seu Vigilanus codex exemplar praecipuum"
+    },
+    {
+     "line": 2429,
+     "words": "anno Domini MDCCCXXI."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Hefele, writing on Elvira, calls this collection's text of its acts the best, compiled from nine old Spanish manuscripts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8614,
+     "words": "best text of the acts of this Council is found in the Collectio",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
+    },
+    {
+     "line": 8616,
+     "words": "compiled from. nine ancient",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Manuscripts differ in what they carry. A footnote says the base codex and two others lack the Seventeenth Council of Toledo, printed from the Royal Library codex.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55472,
+     "words": "Deest hoc concilium in A, JE. E. 3. desumptum est ex codice BR."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text with two columns and footnotes run together. Check wording, numbers and canon numerals against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 32522,
+     "words": "verberaverit ancillam suam, ita UL."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The preface judges the ten-book index of excerpts, printed before the councils, to be the work of someone living many years after Isidore.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1988,
+     "words": "Excerptorum auctorem pluribus post"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Elvira's ban on pictures in churches is read differently. Hefele reports Binterim and Aubespine limiting it to certain images, but himself finds its wording very general.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 9882,
+     "words": "Binterim and Aubespine do not believe in a complete"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 9893,
+     "words": "says colitur, and the prohibition is"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Elvira on apostasy to idols and a slave beaten to death",
+   "ref": "Council of Elvira, canons I-V",
+   "lines": [
+    32421,
+    32530
+   ],
+   "anchor": {
+    "line": 32522,
+    "words": "verberaverit ancillam suam, ita UL."
+   },
+   "speaker": "The bishops at Elvira",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C8.S3"
+   ],
+   "establishes": "Adults who commit idolatry at a temple after baptism are refused communion even at death. A woman who in rage whips her female slave to death does penance, longer if deliberate.",
+   "limit": "One Spanish council's discipline. Figures and words are partly garbled in the scan; its date is disputed."
+  },
+  {
+   "id": "p2",
+   "label": "Elvira on clergy and marriage, cemeteries and pictures",
+   "ref": "Council of Elvira, canons XXXIII-XXXVI",
+   "lines": [
+    32902,
+    32940
+   ],
+   "anchor": {
+    "line": 32935,
+    "words": "Placuit picturas in ecclesia esse non"
+   },
+   "speaker": "The bishops at Elvira",
+   "questions": [
+    "C6.S6",
+    "C2.S8",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Clergy in ministry are told to abstain from their wives; no candles by day or women's night vigils in cemeteries; no pictures in churches.",
+   "limit": "Brief rules with brief reasons. The wording on clergy is awkward (forbid to abstain); its ban on fathering children shows that abstaining is what is required. How far the picture ban reached is disputed."
+  },
+  {
+   "id": "p3",
+   "label": "Elvira: breaking idols does not make a martyr",
+   "ref": "Council of Elvira, canons LIX-LX",
+   "lines": [
+    33237,
+    33267
+   ],
+   "anchor": {
+    "line": 33257,
+    "words": "Si quis idola fregerit et ibidem."
+   },
+   "speaker": "The bishops at Elvira",
+   "questions": [
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "Christians may not go up to the Capitol to sacrifice; one killed breaking idols is not counted a martyr, since this is neither written in the Gospel nor found done under the apostles.",
+   "limit": "A local ruling on who counts as a martyr. It does not show how often idols were broken."
+  },
+  {
+   "id": "p4",
+   "label": "Why one dip in baptism, not three",
+   "ref": "Fourth Council of Toledo, canon VI",
+   "lines": [
+    38907,
+    39018
+   ],
+   "anchor": {
+    "line": 38910,
+    "words": "De baptismi autem sacramento propter"
+   },
+   "speaker": "The synod, quoting Pope Gregory's letter to Leander",
+   "questions": [
+    "C7.S1",
+    "C6.S2"
+   ],
+   "establishes": "Some priests dipped once, some three times. Gregory calls either sound but advises against three if heretics did so; the synod chooses once, against schism.",
+   "limit": "A choice for Spain in particular circumstances. Gregory, as quoted, calls both practices blameless."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops to defend the poor and leave church offerings alone",
+   "ref": "Fourth Council of Toledo, canons XXXII-XXXIII",
+   "lines": [
+    39749,
+    39805
+   ],
+   "anchor": {
+    "line": 39752,
+    "words": "Episcopi in protegendis populis ac"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C10.S4",
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Bishops must rebuke oppressive judges and powerful men and report them to the king; bishops are accused of taking offerings given to local churches and are limited to a third.",
+   "limit": "The council states duties and complaints; it does not show how often either was acted on."
+  },
+  {
+   "id": "p6",
+   "label": "Forced conversion refused, forced Christians held, Jewish children taken",
+   "ref": "Fourth Council of Toledo, canons LVII-LXVI",
+   "lines": [
+    40198,
+    40437
+   ],
+   "anchor": {
+    "line": 40202,
+    "words": "De judaeis autem hoc praecepit"
+   },
+   "speaker": "The synod, partly at King Sisenand's order",
+   "questions": [
+    "C11.S1",
+    "C9.S5",
+    "C11.S6"
+   ],
+   "establishes": "No Jew is to be forced to believe in future, yet those forced under Sisebut must remain Christian; children are to be removed from Jewish parents, and Jews barred from office.",
+   "limit": "Coercive law in the bishops' own words; no Jewish voice. The refusal of force must be read with the canons that follow it."
+  },
+  {
+   "id": "p7",
+   "label": "Oaths to the king, royal election and a former king",
+   "ref": "Fourth Council of Toledo, last canon",
+   "lines": [
+    40623,
+    40872
+   ],
+   "anchor": {
+    "line": 40636,
+    "words": "pontificale ultimum sub Deo judice ferre"
+   },
+   "speaker": "The synod, confirmed by clergy and people",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "The bishops threaten anathema on anyone breaking the oath to the king or seizing the throne, set election by nobles and bishops, warn future kings against tyranny, and exclude the former king Suintila.",
+   "limit": "Made under the reigning king Sisenand, who convened the council; its charges against Suintila come from that side alone."
+  },
+  {
+   "id": "p8",
+   "label": "Seventeenth Toledo condemns Jews to servitude",
+   "ref": "Seventeenth Council of Toledo, canon on the Jews",
+   "lines": [
+    56089,
+    56194
+   ],
+   "anchor": {
+    "line": 56143,
+    "words": "ex jussione piissimi"
+   },
+   "speaker": "The synod, on King Egica's order",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Charging baptized Jews with keeping their old rites and conspiring to seize the kingdom, the council decrees confiscation, scattering into permanent servitude, and removal of their children from age seven.",
+   "limit": "The council says it learned of the plot from the accused people's own statements; no Jewish voice is heard here. It shows what was decreed, not how far it was carried out."
+  }
+ ]
+}

@@ -7,7 +7,7 @@
   "lipscomb_queries-and-answers_shepherd1910--queries-and-answers-by-david-lipscomb-editor-of-the-gospel"
  ],
  "work_lines": [
-  61,
+  35,
   22912
  ],
  "in_brief": "Readers of the Gospel Advocate put questions to its editor, David Lipscomb, and J. W. Shepherd gathered the answers by topic in 1910. They give Lipscomb's own views on baptism, worship, elders, government, women and much else. Shepherd sometimes joined several answers into one.",
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "The book is a collection of readers' questions with answers, arranged like an encyclopedia under topic headings, with cross references and a scripture index.",
+   "statement": "A collection of readers' questions with answers, arranged like an encyclopedia under topics such as baptism, elders, government, music in worship and women's work, with cross references and a scripture index.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -64,6 +64,18 @@
     {
      "line": 128,
      "words": "a  scriptural  index  is  added"
+    },
+    {
+     "line": 7288,
+     "words": "ELDERS,  WHEN,  DISAGREE"
+    },
+    {
+     "line": 16004,
+     "words": "POWERS  THAT  BE."
+    },
+    {
+     "line": 21653,
+     "words": "WOMAN'S  WORK."
     }
    ]
   },
@@ -143,8 +155,8 @@
      "words": "Please  tell  us  what  these  scriptures  teach."
     },
     {
-     "line": 21853,
-     "words": "Women Preachers"
+     "line": 21663,
+     "words": "The  question  as  asked  betrays  one  of  the  strongest"
     }
    ]
   },
@@ -190,8 +202,8 @@
      "words": "McClintock and Strong's Ency"
     },
     {
-     "line": 10924,
-     "words": "Luther called the organ an"
+     "line": 1503,
+     "words": "form  used  by  the  ancient  church"
     }
    ]
   },
@@ -211,10 +223,14 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The pages read do not give the date of each answer, so an answer cannot be placed within Lipscomb's editorship from this book alone.",
+   "statement": "Shepherd filed the answers by topic and says many questions had been answered repeatedly. The entries cited here print no date, so when each was written is unclear.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 95,
+     "words": "filed  them  under  proper  topical  head"
+    },
     {
      "line": 97,
      "words": "in numerous instances the same question had been an"
@@ -283,7 +299,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Elders get their authority from God, not from the congregation; disputes are settled by Scripture rather than vote, and separation is a last resort on vital matters.",
+   "establishes": "Lipscomb says Scripture gives no procedure for this. Elders' authority comes from God, not the congregation; disputes are settled by studying Scripture rather than by vote, and separation is a last resort on vital matters.",
    "limit": "Lipscomb's counsel on one case. It is not a rule binding any congregation."
   },
   {
@@ -318,7 +334,7 @@
    "speaker": "David Lipscomb, answering a reader",
    "questions": [
     "C9.S3",
-    "C9.S4"
+    "C15.S5"
    ],
    "establishes": "Lipscomb holds that civil governments are God's ministers of wrath run by the wicked; Christians submit quietly without violence and do not take part.",
    "limit": "His reading of Romans 13, which he says many sound brethren take differently, as referring to church authorities."

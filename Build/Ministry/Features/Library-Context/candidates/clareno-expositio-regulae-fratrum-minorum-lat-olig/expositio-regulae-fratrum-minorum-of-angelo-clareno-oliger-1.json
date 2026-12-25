@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "clareno-expositio-regulae-fratrum-minorum-lat-olig/expositio-regulae-fratrum-minorum-of-angelo-clareno-oliger-1",
+ "file": "clareno_expositio-regulae-fratrum-minorum-lat_oliger1912.txt",
+ "title": "Angelo Clareno's commentary on the Franciscan Rule (Latin)",
+ "row_ids": [
+  "clareno_expositio-regulae-fratrum-minorum-lat_oliger1912--expositio-regulae-fratrum-minorum-of-angelo-clareno-oliger"
+ ],
+ "work_lines": [
+  1,
+  18180
+ ],
+ "in_brief": "A Latin commentary on the Franciscan Rule by Angelo Clareno, a leader of the strict 'Spiritual' Franciscans, written for a brother named Thomas. It presses strict poverty, ties the Rule to obedience to Rome, and tells of the persecution of zealous brothers. Oliger edited it in 1912.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents the work as Angelo Clareno's exposition of the Rule; a heading in the edition calls it the exposition of brother Angelo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "Expositio beati fratris Angeli Olarini super Kegnlam"
+    },
+    {
+     "line": 197,
+     "words": "huius Fr. Angeli Clareni"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The editor says Clareno sided with those who defended the early poverty even more than was right, suffered imprisonment, and led the Spiritual brothers after Liberatus died in 1307.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1186,
+     "words": "etiam  plus  aequo  defenderunt"
+    },
+    {
+     "line": 1187,
+     "words": "stetit, indeque varias et diu"
+    },
+    {
+     "line": 1293,
+     "words": "mortuus est dux Spiritualium Liberalus"
+    },
+    {
+     "line": 1295,
+     "words": "Ei successit in regimine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Oliger dates the commentary between 1318 and 1326, most likely 1321 to 1323, from events and disputes it mentions or passes over.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2965,
+     "words": "intra 1318 et 1326, vero similiter inter 1321 et 1323"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Oliger suggests Clareno perhaps began gathering material at Avignon and finished the work after returning to Italy, especially at Subiaco.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3076,
+     "words": "Otio, quod Avinione habuit"
+    },
+    {
+     "line": 3079,
+     "words": "praesertim Sublaci,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to a dear brother Thomas. The editor identifies him as a disciple of Clareno.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4330,
+     "words": "a me frequentius, karissime in Domino"
+    },
+    {
+     "line": 4352,
+     "words": "discipulus Angeli Clareni"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Clareno says Thomas had often asked him to set down the pure and final intention Francis had in the Rule, which he says Christ inspired.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4332,
+     "words": "ut nullo modo obmicterem scribere tibi puram"
+    },
+    {
+     "line": 4334,
+     "words": "regula sibi a Christo divinitus inspirata"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The editor calls it a spiritual or mystical exposition of the Rule, not a work of legal cases, drawing on Francis's words and on the Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4082,
+     "words": "Est potius Expositio spi"
+    },
+    {
+     "line": 4018,
+     "words": "Casuistica Angeli Expositio certo dici nequit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor finds it stresses extreme poverty, simplicity, submission, refusal of all privileges, solitude, and a horror of human learning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3978,
+     "words": "inculcari prae"
+    },
+    {
+     "line": 3981,
+     "words": "vitam solitariam a mundi strepitu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor finds no trace of heresy or schism in it and notes its stress on obedience to the Roman church. Yet he judges that the Spirituals' movement was rightly repressed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4112,
+     "words": "nullum haeresis aut"
+    },
+    {
+     "line": 4116,
+     "words": "cum  Ecclesia  Romana  et  oboedientia"
+    },
+    {
+     "line": 4123,
+     "words": "denique repressus est et"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin. The editor says it includes many Greek Fathers' texts that Clareno himself turned into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3059,
+     "words": "Nain crebros textus Pa"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The editor says Clareno cites the unapproved Rule often, writings and traditions from Brother Leo, Scripture, apocryphal Acts of the apostles, and old monastic rules.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3988,
+     "words": "affert textus Regulae non bullatae"
+    },
+    {
+     "line": 3990,
+     "words": "praesertim ex Actibus apocryphis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The epilogue quotes Peter John Olivi at length and praises him. It says the order's chapters condemned him as a heretic, and tells of persecution of brothers who kept the Rule strictly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16015,
+     "words": "Petrus lohannis subseqiienlia verba"
+    },
+    {
+     "line": 16129,
+     "words": "amator et commendator"
+    },
+    {
+     "line": 16170,
+     "words": "tribus vicibus ut hereticum"
+    },
+    {
+     "line": 16246,
+     "words": "in  Ytalia  et  in  Provincia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Livarius Oliger published the first edition at Quaracchi in 1912, taking as its base a late fourteenth-century manuscript of St Isidore's archive in Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited with notes by Livarius Oliger"
+    },
+    {
+     "line": 4163,
+     "words": "Fandamentum editionis est Codex"
+    },
+    {
+     "line": 498,
+     "words": "saec. XIV exeuntis esse iudico"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Oliger knew five manuscripts, one incomplete and one only excerpts. Clareno's original is unknown and probably lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 890,
+     "words": "Quinque ergo codices Angeli Clareni"
+    },
+    {
+     "line": 909,
+     "words": "codex originalis, idest archetypus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan has letter errors, and variant readings and editorial footnotes break into the Latin. The commentary also carries long quotations from other writers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "with some letter errors"
+    },
+    {
+     "line": 4060,
+     "words": "praeter longos locos e SS. Patribus desumptos"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor says Clareno uses official rulings selectively. Of the popes' declarations on the Rule he cites only Quo elongati, where it favours him, and does not name the later bulls Exiit and Exivi.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4007,
+     "words": "solam  bullam  Quo  elongati"
+    },
+    {
+     "line": 4010,
+     "words": "neque  nominat  bullas  Exiit"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Clareno writes: the Rule as given by Christ to Francis",
+   "ref": "Prologue",
+   "lines": [
+    4326,
+    4644
+   ],
+   "anchor": {
+    "line": 4330,
+    "words": "a me frequentius, karissime in Domino"
+   },
+   "speaker": "Clareno, then the text of Honorius III's approval as he quotes it",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Clareno says Francis received the Rule from Christ, that the Church approved it, and he tells of its presentation to Innocent III.",
+   "limit": "A Spiritual's account of the order's beginnings, written about a century later, not an eyewitness record."
+  },
+  {
+   "id": "p2",
+   "label": "Ministers change the Rule while Francis is overseas",
+   "ref": "Prologue",
+   "lines": [
+    4645,
+    4790
+   ],
+   "anchor": {
+    "line": 4645,
+    "words": "desiderio martyrij totiis accensus"
+   },
+   "speaker": "Clareno, then Brother Leo as Clareno quotes him",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Clareno says some ministers altered the Rule and bitterly persecuted brothers who objected, while Francis was among the Saracens.",
+   "limit": "One side of a long quarrel inside the order, told by a party to it. The editor's note sets aside one detail, that Honorius had been the order's protector from the start."
+  },
+  {
+   "id": "p3",
+   "label": "No coins or money: the fourth chapter",
+   "ref": "Chapter IV",
+   "lines": [
+    9133,
+    9496
+   ],
+   "anchor": {
+    "line": 9136,
+    "words": "ut nullo modo dena"
+   },
+   "speaker": "Clareno, quoting the Rule, Scripture and the earlier rule",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Clareno treats love of money as idolatry and says Christ taught Francis to forbid the brothers to receive it. He reports Francis foretelling that those who kept this would be slandered as heretics.",
+   "limit": "A strict reading of a rule written for friars. The editor sees in the foretold slanders an allusion to quarrels of Clareno's own time."
+  },
+  {
+   "id": "p4",
+   "label": "Obedience to the pope and the Roman church",
+   "ref": "Chapter I",
+   "lines": [
+    6510,
+    6611
+   ],
+   "anchor": {
+    "line": 6525,
+    "words": "perfectior tanto intimius et"
+   },
+   "speaker": "Clareno on the Rule's promise of obedience, then a tradition from Francis's companions",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Clareno says the more perfect an order is, the more closely it is bound in obedience to the pope; he then passes on a warning of an unlawful pope to come.",
+   "limit": "His own reading of the Rule. The prophecy is reported from companions and Brother Leo, not Francis's own writing. The editor says Clareno later applied it to Pope John XXII."
+  },
+  {
+   "id": "p5",
+   "label": "Going among Saracens and other unbelievers",
+   "ref": "Chapter XII",
+   "lines": [
+    15543,
+    15768
+   ],
+   "anchor": {
+    "line": 15612,
+    "words": "voluerit ire inter"
+   },
+   "speaker": "Clareno, quoting the earlier rule",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Brothers may go only by divine inspiration and leave from their ministers; they may live quietly as Christians or preach, ready to die.",
+   "limit": "An ideal for friars, partly quoted from the earlier rule. It does not show how missions went."
+  },
+  {
+   "id": "p6",
+   "label": "Olivi, the seven temptations and the persecution of zealots",
+   "ref": "Epilogue",
+   "lines": [
+    16128,
+    16303
+   ],
+   "anchor": {
+    "line": 16170,
+    "words": "tribus vicibus ut hereticum"
+   },
+   "speaker": "Clareno",
+   "questions": [
+    "C6.S5",
+    "C14.S6"
+   ],
+   "establishes": "Clareno says Olivi's brothers condemned him as a heretic and, as reported, dug up and burned his bones, and that faithful keepers of the Rule were persecuted.",
+   "limit": "A partisan's account of his own side's sufferings; on the burning Clareno himself writes that it is so reported."
+  }
+ ]
+}

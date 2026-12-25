@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's notes place the council about 348 or 349, after the council of Sardica and before the emperor Constans died.",
+   "statement": "The editor Binius places the council about 348 or 349, after the council of Sardica and before the emperor Constans died.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -118,7 +118,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "The unity Gratus praises was enforced. The editor Binius relates that soldiers killed some Circumcellions, drove off others with Donatist clergy, and that Donatus of Carthage was banished.",
+   "statement": "The editor Binius, citing Optatus, relates force behind the unity Gratus praises: soldiers killed some Circumcellions and drove off others with Donatist clergy, and Donatus of Carthage was banished.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -133,13 +133,18 @@
     {
      "line": 15362,
      "words": "Hac occafione Donatus"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 11676,
+     "words": "violent and severe measures, that the tempora Macariana"
     }
    ]
   },
   {
    "id": "c8",
    "field": "genre",
-   "statement": "A record of church rules, set out under fourteen headings, each proposed by a bishop and accepted by the assembly, ending with penalties for those who break them.",
+   "statement": "A record of church rules, set out under fourteen headings, each proposed by a bishop and answered or approved, ending with penalties for those who break them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -156,7 +161,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "One speaker recalls a like ruling at the council of Sardica: no one should take over a person belonging to another bishop's people.",
+   "statement": "Gratus recalls a like ruling at the council of Sardica: no one should take over a person belonging to another bishop's people.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -216,6 +221,23 @@
      "words": "ft laicus eft, communione; fi clericus"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The volume also quotes a Donatist account of the martyr Marculus. It calls Paul and Macarius two beasts and accuses Macarius of open cruelty in Numidia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14795,
+     "words": "qui ex bis duabus beftiis ( Paulo"
+    },
+    {
+     "line": 14799,
+     "words": "apertam crudelitatis barbariem"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -237,8 +259,9 @@
     "C9.S3",
     "C9.S5"
    ],
-   "establishes": "Gratus thanks God for ending schism through the emperor and his envoys, and asks the bishops to keep the law firm without being harsh in a time of unity.",
-   "limit": "The winning side's own view. It does not tell what Donatists experienced. The scan interleaves columns, and part of the second rule falls inside these lines."
+   "establishes": "Gratus thanks God for ending the schism and for moving the emperor to seek unity and send envoys. He asks the bishops to keep the law firm without being harsh in a time of unity.",
+   "limit": "The Catholic side's own view, in a bishop's opening speech. The scan interleaves columns, and part of the second rule falls inside these lines.",
+   "read_with": "Lines 14703-14810, where a Donatist account describes Macarius's mission as cruelty."
   },
   {
    "id": "p2",
@@ -278,12 +301,12 @@
    ],
    "establishes": "No one may call martyrs those given burial only out of mercy, such as people who threw themselves down in frenzy; insulting the martyrs also brings penalties.",
    "limit": "A ruling on whom to honour, not a description of how often such deaths happened. The Latin is involved and the columns are interleaved.",
-   "read_with": "The editor's note reads it against Donatist suicides."
+   "read_with": "The editor Binius, lines 15555-15580, reads it against Donatist suicides."
   },
   {
    "id": "p4",
    "label": "Clergy and vowed women not to share a house with outsiders",
-   "ref": "Canons III (Holstenius's text)",
+   "ref": "Canon III (Holstenius's text)",
    "lines": [
     15839,
     15951
@@ -296,7 +319,7 @@
    "questions": [
     "C8.S5"
    ],
-   "establishes": "Clergy and consecrated men or women should not live with people outside their family, to remove suspicion; lay offenders lose communion and clergy lose rank.",
+   "establishes": "Clergy and consecrated men or women should not live with outside men or women, to remove suspicion; lay offenders lose communion and clergy lose rank.",
    "limit": "A disciplinary rule from one council. It states what was forbidden, not how people lived. Other columns intrude in the scan."
   },
   {
@@ -315,12 +338,12 @@
    "questions": [
     "C10.S5"
    ],
-   "establishes": "Clergy may not lend at interest. Gratus argues that what is blamed in lay people must be condemned even more in clergy.",
+   "establishes": "Abundantius asks the council to confirm his own council's ruling that clergy may not lend at interest. Gratus answers that scripture is plain, and what is blamed in lay people is worse in clergy.",
    "limit": "A rule for African clergy at one council; it says nothing about how common lending was. Lines from the tenth rule are mixed in."
   },
   {
    "id": "p6",
-   "label": "Judging insolent clergy",
+   "label": "How accused or insolent clergy are judged",
    "ref": "Canon XI (Holstenius's text)",
    "lines": [
     16175,
@@ -330,11 +353,11 @@
     "line": 16179,
     "words": "Elpidophorus 3 Cuiccalitanus"
    },
-   "speaker": "Elpidophorus of Cuicul proposes; Gratus and the bishops answer",
+   "speaker": "Bishop Elpidophorus proposes; Gratus and the bishops answer",
    "questions": [
     "C6.S3"
    ],
-   "establishes": "A deacon accused of insolence is heard by three neighbouring bishops, a presbyter by six, a bishop by twelve fellow bishops.",
+   "establishes": "A cleric insolent to a senior, or with a case to answer, is heard: a deacon by three neighbouring bishops, a presbyter by six, a bishop by twelve.",
    "limit": "A procedure as enacted, without cases showing it used. The scan sets other columns among these lines."
   }
  ]

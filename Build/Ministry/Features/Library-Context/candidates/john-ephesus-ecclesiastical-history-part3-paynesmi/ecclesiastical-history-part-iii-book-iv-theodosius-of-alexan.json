@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-ecclesiastical-history-part3-paynesmi/ecclesiastical-history-part-iii-book-iv-theodosius-of-alexan",
+ "file": "john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+ "title": "Church History, Part III, Book IV: Alexandria, Nubia and the split among the opponents of Chalcedon",
+ "row_ids": [
+  "john-ephesus_ecclesiastical-history-part3_paynesmith1860--iv-alexandria-theodosius-damian"
+ ],
+ "work_lines": [
+  10891,
+  14633
+ ],
+ "in_brief": "John of Ephesus tells how rival patriarchs split the opponents of the Council of Chalcedon, and how missions reached Nubia and beyond. He writes as a participant who says he stayed neutral. The text has lost chapters and mixes in the translator's summaries.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is John of Ephesus's. It tells how abbots wrote to John, bishop of Ephesus, then living in the capital, inviting him into communion with their new patriarch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13136,
+     "words": "letters signed by their own hands to John bishop"
+    },
+    {
+     "line": 13137,
+     "words": "of Ephesus, who was dwelling at the capital"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book ends by saying its events are recorded down to the year 896, which the translator gives as A.D. 585.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14152,
+     "words": "ment down to the present year, 896"
+    },
+    {
+     "line": 14155,
+     "words": "End of Book the Fourth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says his sole aim is to record briefly what happened in the church from the year the translator gives as 575, without slander or untruth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11684,
+     "words": "My sole object"
+    },
+    {
+     "line": 11686,
+     "words": "in the year 886 of Alexander"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Church history in numbered chapters: a long church quarrel, and missions to Nubia and to the Alodaei beyond it, with letters of two kings and of the bishop Longinus quoted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13342,
+     "words": "For far more pleasing is the subject"
+    },
+    {
+     "line": 13537,
+     "words": "Letter of the King ofAlodia"
+    },
+    {
+     "line": 13770,
+     "words": "prayers/ Now this portion of the letter of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses a statement of his even-handedness to both quarrelling sides and to everyone else.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13174,
+     "words": "Now let this be known for certain by both"
+    },
+    {
+     "line": 13175,
+     "words": "sides, who are thus embittered"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He says he told Jacob that, seeing no errors of faith, he would leave neither his communion nor Paul's. He claims strict neutrality, though both parties accused him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13211,
+     "words": "laws of the church, and not perceiving any errors"
+    },
+    {
+     "line": 13239,
+     "words": "brought against"
+    },
+    {
+     "line": 13242,
+     "words": "take no part either with one side or the other"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "His account is not detached about Alexandria: he calls its people savage and treats the consecration of Peter as against church law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11426,
+     "words": "to the savage people of Alexandria"
+    },
+    {
+     "line": 11589,
+     "words": "and uncanonical proceeding"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The book is incomplete. The first four chapters and part of the fifth are lost, and so is a later stretch of chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "The first four chapters and part of the fifth are lost"
+    },
+    {
+     "line": 12313,
+     "words": "The rest of the chapter, and the next eight"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Not every sentence is John's. The translator summarises lost or broken parts in his own voice, as in the opening pages and before the account of Damianus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10893,
+     "words": "THE loss of most of the first five chapters"
+    },
+    {
+     "line": 12789,
+     "words": "Our historian next relates an attempt"
+    },
+    {
+     "line": 253,
+     "words": "inserting a few lines here and there"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The long piece on Nubian geography and inscriptions after chapter 61 is the translator's own essay, not part of John's history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14164,
+     "words": "UPON THE GEOGKAPHY OF NUBIA"
+    },
+    {
+     "line": 14173,
+     "words": "I have collected such traces"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The 1860 translator says John wrote the history in Syriac; the text held here is his English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "Syriac was the"
+    },
+    {
+     "line": 95,
+     "words": "in the original Syriac at the Oxford University Press"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "John reports rival stories of Jacob's death, by shipwreck or by sickness at a desert monastery, and says he cannot tell which is true.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13989,
+     "words": "a violent storm arose"
+    },
+    {
+     "line": 12456,
+     "words": "also fell sick, and lingered for three days"
+    },
+    {
+     "line": 14005,
+     "words": "And which of these stories is true"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The translator notes that Arabic writers give Peter two years as patriarch of Alexandria. He himself, relying on John, accepts a list that puts Peter's death in the tenth month after his election.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12424,
+     "words": "agree in assigning two years to Peter"
+    },
+    {
+     "line": 12426,
+     "words": "fixes his death in the tenth month"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "John says he was often with the Nubian envoys in the capital and heard them praise Longinus. He quotes the king's letter to confirm his own account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13375,
+     "words": "the king, and arrived at the capital, and we were"
+    },
+    {
+     "line": 13770,
+     "words": "prayers/ Now this portion of the letter of the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "John corrects himself within the book. He first reports that Paul was hiding in a cave in Isauria, then says Paul had really been near the capital.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13251,
+     "words": "and dwelt, as was said, in a cavern in the lofty"
+    },
+    {
+     "line": 13800,
+     "words": "the fact finally proves"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement of where this book was written: Book IV, lines 10891-14157, and the preface, lines 88-280"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two rival missions to Nubia",
+   "ref": "Book IV, chs. 6-7",
+   "lines": [
+    10925,
+    11117
+   ],
+   "anchor": {
+    "line": 11076,
+    "words": "But his faith we wrill"
+   },
+   "speaker": "John narrating; the king of the Nobadae answering the emperor's envoy",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Theodora's envoy reaches the Nubian king before Justinian's. The king accepts the emperor's gifts but refuses his faith, choosing that of the exiled Theodosius.",
+   "limit": "One side's account of the mission, told by an opponent of Chalcedon. The speeches are as John gives them, and he says Julian had coached the king on what to answer."
+  },
+  {
+   "id": "p2",
+   "label": "Two patriarchs for one see",
+   "ref": "Book IV, chs. 9-11",
+   "lines": [
+    11189,
+    11566
+   ],
+   "anchor": {
+    "line": 11348,
+    "words": "against his will, weeping"
+   },
+   "speaker": "John narrating, with letters and complaints of the clergy reported",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Longinus and two bishops force the abbot Theodore to become patriarch without the Alexandrians' knowledge; the Alexandrian clergy answer by consecrating the old deacon Peter.",
+   "limit": "John's judgement of motives, especially the Alexandrians', is his own and hostile."
+  },
+  {
+   "id": "p3",
+   "label": "Jacob goes to Alexandria",
+   "ref": "Book IV, chs. 15-18",
+   "lines": [
+    11762,
+    12109
+   ],
+   "anchor": {
+    "line": 12004,
+    "words": "new Gaianus risen up"
+   },
+   "speaker": "John narrating",
+   "questions": [],
+   "establishes": "John says the old bishop Jacob, led by those around him, joined communion with Peter and approved Paul's deposition, and that Syria split over it.",
+   "limit": "John's reading of Jacob and his advisers. The long footnotes, including the story of Gaianus, are the translator's."
+  },
+  {
+   "id": "p4",
+   "label": "The quarrel reaches the monasteries",
+   "ref": "Book IV, chs. 19-22 and 31-32",
+   "lines": [
+    12110,
+    12412
+   ],
+   "anchor": {
+    "line": 12343,
+    "words": "often ended in"
+   },
+   "speaker": "John narrating",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Bishops, monks and lay people took sides; John says monasteries split, monks came to blows and even killings, and civil officers imprisoned monks.",
+   "limit": "A grieved participant's description, partly in the translator's summary. Chapters 23-29 and most of 30 are lost."
+  },
+  {
+   "id": "p5",
+   "label": "A peace meeting and who was left out",
+   "ref": "Book IV, chs. 39-40",
+   "lines": [
+    12658,
+    12788
+   ],
+   "anchor": {
+    "line": 12769,
+    "words": "the chiefs and notables alone"
+   },
+   "speaker": "John narrating; he says he spoke at the meeting",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The Arab king Mondir convened leaders in the capital and a deed of union was drawn up; some objected that the common people had not been summoned.",
+   "limit": "One capital meeting; the next chapters say the peace soon failed. John calls the objectors seditious."
+  },
+  {
+   "id": "p6",
+   "label": "John refuses to take a side",
+   "ref": "Book IV, ch. 46",
+   "lines": [
+    13174,
+    13246
+   ],
+   "anchor": {
+    "line": 13242,
+    "words": "take no part either with one side or the other"
+   },
+   "speaker": "John, quoting his own letters to the leaders",
+   "questions": [],
+   "establishes": "He warns he will share no communion with those who anathematise or depose others unlawfully until a synod has examined the charges.",
+   "limit": "His own account of his conduct; it shows his stated position, not how others saw it. The scan is damaged in places here."
+  },
+  {
+   "id": "p7",
+   "label": "The mission to the Alodaei",
+   "ref": "Book IV, chs. 49-53",
+   "lines": [
+    13342,
+    13792
+   ],
+   "anchor": {
+    "line": 13640,
+    "words": "into the malady of the fancy of Julianus"
+   },
+   "speaker": "John narrating, then letters of a king of Alodaea, of Longinus and of the king of the Nobadae",
+   "questions": [],
+   "establishes": "Longinus crosses the desert and baptizes the king and nobles; rival Alexandrian bishops are turned away; Longinus reports correcting Abyssinians who held Julianus's teaching.",
+   "limit": "Told from Longinus's side. The letters reach us only as quoted and translated here."
+  },
+  {
+   "id": "p8",
+   "label": "A patriarch buried in secret",
+   "ref": "Book IV, ch. 57",
+   "lines": [
+    13874,
+    13964
+   ],
+   "anchor": {
+    "line": 13929,
+    "words": "buried him with the burial of an"
+   },
+   "speaker": "John narrating, with the nuns' words",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Paul's body is carried by night, face covered, to a convent, and its identity is hidden. The nuns ask to hold the proper service for the dead and see his face, and are refused.",
+   "limit": "One irregular burial under fear of the authorities; it shows the nuns' expectation in this case. John says he himself learned the secret only at Paul's death."
+  }
+ ]
+}

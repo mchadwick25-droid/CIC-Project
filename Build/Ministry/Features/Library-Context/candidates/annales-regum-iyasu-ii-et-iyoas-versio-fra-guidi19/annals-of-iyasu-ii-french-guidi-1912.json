@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "annales-regum-iyasu-ii-et-iyoas-versio-fra-guidi19/annals-of-iyasu-ii-french-guidi-1912",
+ "file": "annales-regum-iyasu-ii-et-iyoas_versio-fra_guidi1912.txt",
+ "title": "Annals of King Iyasu II, in Guidi's French (1912)",
+ "row_ids": [
+  "annales-regum-iyasu-ii-et-iyoas_versio-fra_guidi1912--annals-of-iyasu-ii-french-guidi-1912"
+ ],
+ "work_lines": [
+  405,
+  10567
+ ],
+ "in_brief": "An Ethiopian royal chronicle of King Iyasu II and his mother, Queen Mentewwab, read here in Guidi's French of 1912. The telling favours both rulers and takes a side on how Christ is Son of God. Guidi says he knows nothing of the author. The held scan text is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A royal chronicle in chapters telling the history of King Iyasu, called Adyam Sagad, and his mother, Queen Berhan Mogasa (Mentewwab).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 405,
+     "words": "HISTOIRE DU ROL DES ROIS ADYAM SAGAD"
+    },
+    {
+     "line": 912,
+     "words": "Nous allons ecrire l'histoire qu roi Adyam Sagad"
+    },
+    {
+     "line": 5757,
+     "words": "des rois Ayam Sagad apbelé bar la grace de Dieu, [yasu et"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Guidi, the editor, says in his Latin note that nothing is known to him about the author of these annals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "De horum annalium auctore nihil compertum halbeo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The narrator writes in the first person and says he has begun the history of the king's reign and of his mother's good deeds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5756,
+     "words": "Voici que j'ai commence a écrire l'histoire du regne du Roi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The narrator gives as his reason the great wonders and battles the Lord worked in their reign, too many for him to finish recording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4980,
+     "words": "Je vais ecrire le livre de"
+    },
+    {
+     "line": 4981,
+     "words": "car, dans leur temps, le"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "One opening address calls on all Christian peoples, those in the royal house, judges, governors and soldiers to listen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 985,
+     "words": "Ecoutez, vous tous, 0 peuples chretiens"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The telling favours the king and queen mother, presenting their reign as something God revealed beforehand to their forebears.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 985,
+     "words": "Ecoutez, vous tous, 0 peuples chretiens"
+    },
+    {
+     "line": 995,
+     "words": "Dieu revela a ses parents le reine dlyasu"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It takes a side on Christ: it calls orthodox the confession that Christ, by the Anointing, is Son by nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1112,
+     "words": "Ld cause de toutes ces benedictions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The chronicle dates the king's death to the year 7247 from creation, the twenty-fifth of his reign, by its own reckoning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10266,
+     "words": "L’an 7247 depuis la creation du monde"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A footnote by Guidi, printed in the second history, gives Iyasu II's reign as 1730 to 1755.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14879,
+     "words": "1IYasu 11 (1730-1755)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Guidi lists five manuscripts and used four. He says only the Oxford copy and one d'Abbadie copy give the whole text; the other two shorten it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "Si bostremum exceperis, omnes hos"
+    },
+    {
+     "line": 350,
+     "words": "libros in usum editionis meae contulii"
+    },
+    {
+     "line": 350,
+     "words": "lium tradant, nam P hie illic narrationem contrahit non"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Guidi's French version in the series Corpus Scriptorum Christianorum Orientalium, Scriptores Aethiopici, dated 1912 on the title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "RCRIPTORES AETHIOPICI"
+    },
+    {
+     "line": 290,
+     "words": "INTERPRETATUS EST TONATIUS GUID"
+    },
+    {
+     "line": 302,
+     "words": "HARRASSOWIT# MDCCCCXIL."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The French translates a Ge'ez work; Guidi's Ge'ez edition of the same annals is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "annales-regum-iyasu-ii-et-iyoas_textus-gez_guidi1910.txt",
+     "line": 285,
+     "words": "ታሪክ ፡ ዘንጉጕሠ ፡ ነገመት"
+    },
+    {
+     "line": 290,
+     "words": "INTERPRETATUS EST TONATIUS GUID"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For the three kings before, the narrator refers readers to their own histories rather than repeating them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 931,
+     "words": "propre histoire, et ce serait une beine"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Guidi thinks one author may have written both this history and that of Iyo'as, unless certain closing words are a copyist's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "non spectant ad ubrarium, utramque historiam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Guidi says italic words are his additions for explanation. The held scan shows no italics, so his additions cannot be told apart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15807,
+     "words": "les mots imprimes en italidues"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text with regular misreadings, such as 'dui' for 'qui'. Check quotations against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "de demain, dui du neant a cree les anges"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's Latin note, lines 320-380, and the opening chapters, lines 405-1000"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A queen mother's teaching of her son",
+   "ref": "History of Iyasu II, ch. XXXII",
+   "lines": [
+    5750,
+    5858
+   ],
+   "anchor": {
+    "line": 5764,
+    "words": "elle Y plantait les trois branches dui sont sur une seule tige"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Shows Mentewwab teaching her son the Trinity as three branches on one stem, and reminding him of Christ's saving work, which the chronicler calls the orthodox faith.",
+   "limit": "A court writer's praise of his patrons; it shows how faith was presented, not what ordinary people understood."
+  },
+  {
+   "id": "p2",
+   "label": "Walatta Petros before King Susenyos",
+   "ref": "History of Iyasu II, ch. IV",
+   "lines": [
+    1006,
+    1170
+   ],
+   "anchor": {
+    "line": 1006,
+    "words": "Sur la prophetie de MWalatta Petros"
+   },
+   "speaker": "The chronicler, reporting Walatta Petros",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Tells how she confessed Christ as one person and one nature before the king and was exiled; adds a prophecy of the royal line and the teachers credited with this faith.",
+   "limit": "A later partisan retelling, tying her prophecy to the reigning house; not a record from her own time."
+  },
+  {
+   "id": "p3",
+   "label": "Church leaders lift a curse laid on false reports",
+   "ref": "History of Iyasu II, ch. XXIV",
+   "lines": [
+    4895,
+    4945
+   ],
+   "anchor": {
+    "line": 4921,
+    "words": "lui les interrogerent et leur dirent"
+   },
+   "speaker": "The chronicler, quoting the king, queen and church leaders",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The metropolitan and echege say rebels told them two Franks were in the palace; after examining two men they withdraw their excommunication.",
+   "limit": "One court account of a rebellion, favouring the throne; the examination includes exposure of the two men's bodies.",
+   "read_with": "Lines 4112-4165, where the rebels demand that the two be questioned as partisans of the Franks."
+  },
+  {
+   "id": "p4",
+   "label": "Consecrating the tabot for the church of Qwesqwam",
+   "ref": "History of Iyasu II, ch. XXXIII",
+   "lines": [
+    5860,
+    5995
+   ],
+   "anchor": {
+    "line": 5876,
+    "words": "dit encore: « Beni soit ce jour"
+   },
+   "speaker": "The chronicler, quoting Queen Mentewwab",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The queen recalls a vow to honour Mary's exile; the metropolitan consecrates the tabot, the king carries it into a small church, and mass is celebrated there while the great church is built.",
+   "limit": "A royal foundation told by a court writer. Guidi's note explains that the small church was provisional. The scan is rough and should be checked against the page."
+  },
+  {
+   "id": "p5",
+   "label": "Fetching a metropolitan from Egypt",
+   "ref": "History of Iyasu II, ch. XXXVII-XXXVIII",
+   "lines": [
+    7707,
+    7906
+   ],
+   "anchor": {
+    "line": 7707,
+    "words": "Ici nous allons ecrire 1 histoire de labuna Yohannes"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Narrates how envoys with gold went to the patriarch of Alexandria, who made Abba Yohannes metropolitan against his will, and his hard journey to the king.",
+   "limit": "One appointment as the court told it, including hardships at Massawa; it states no general rule of church order."
+  },
+  {
+   "id": "p6",
+   "label": "The death of Iyasu and the choice of Iyo'as",
+   "ref": "History of Iyasu II, ch. XLVIII",
+   "lines": [
+    10266,
+    10567
+   ],
+   "anchor": {
+    "line": 10266,
+    "words": "L’an 7247 depuis la creation du monde"
+   },
+   "speaker": "The chronicler, quoting the queen mother and dignitaries",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Reports the king's death, his mother's lament, the oaths, the proclaiming of Iyo'as, and the king's shrouding, funeral prayers and burial beside his father.",
+   "limit": "Court narrative favouring the queen mother's part; speeches are given as the chronicler words them. The mourning and burial are a king's, not ordinary people's."
+  }
+ ]
+}

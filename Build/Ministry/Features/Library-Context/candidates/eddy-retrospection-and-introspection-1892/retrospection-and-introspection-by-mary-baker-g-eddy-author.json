@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The book carries copyright lines for 1891 and 1892, and the title page reads Sixth Thousand.",
+   "statement": "The book carries copyright lines for 1891 and 1892, the title page reads Sixth Thousand, and the text itself gives a land value for 1892.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -47,6 +47,10 @@
     {
      "line": 48,
      "words": "SIXTH THOUSAND."
+    },
+    {
+     "line": 1723,
+     "words": "valued in 1892"
     }
    ]
   },
@@ -200,6 +204,10 @@
     {
      "line": 1416,
      "words": "call, and was ordained in 1881"
+    },
+    {
+     "line": 1208,
+     "words": "was published in 1875"
     }
    ]
   },
@@ -249,6 +257,23 @@
      "words": "Foutjdatioi? Work."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "She says hints from homoeopathy aided the physical side of her research, but that the medical schools she tried, among them allopathy, hydropathy and electricity, gave her no satisfaction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1080,
+     "words": "side of this research was aided by hints from Homoeopathy"
+    },
+    {
+     "line": 1089,
+     "words": "knowledge from the different schools"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -294,9 +319,10 @@
    "questions": [
     "C2.S2",
     "C13.S3",
-    "C5.S2a"
+    "C5.S2a",
+    "C6.S9"
    ],
-   "establishes": "She dates the discovery to 1866 after an injury, defines God as Immortal Mind without corporeality, calls Bible miracles divinely natural, and separates her teaching from Spiritualism.",
+   "establishes": "She dates the discovery to 1866 after recovering from an injury, reads Scripture for a spiritual meaning, calls God Immortal Mind without corporeality and Bible miracles divinely natural, and rejects Spiritualism.",
    "limit": "A founder's retrospective account of her own discovery, written many years after it."
   },
   {
@@ -343,8 +369,8 @@
    "label": "The virgin birth and the second appearing",
    "ref": "The Human Concept",
    "lines": [
-    2214,
-    2447
+    2350,
+    2377
    ],
    "anchor": {
     "line": 2350,
@@ -356,7 +382,7 @@
     "C3.S8"
    ],
    "establishes": "She affirms the narrative of the virgin birth, rejects speculation that such events will recur, and reads Jesus' second appearing as the advance of the idea of God in Christian Science.",
-   "limit": "Stated briefly within a chapter on her teaching about matter and sin."
+   "limit": "A few brief statements within a chapter on matter and sin, in Eddy's own terms; she gives them without argument here."
   },
   {
    "id": "p6",
@@ -364,7 +390,7 @@
    "ref": "College and Church",
    "lines": [
     1366,
-    1537
+    1492
    ],
    "anchor": {
     "line": 1407,
@@ -375,25 +401,24 @@
     "C6.S1"
    ],
    "establishes": "A church without a creed was voted in 1879, its members called Eddy as pastor, she later advised dissolving it, and she holds that continued organization retards growth.",
-   "limit": "Her own account of her own decisions; dissenting voices are not heard beyond her report."
+   "limit": "Her own account. She says a spiritually organized church in Boston still goes on, and in the next chapter that students should, at present, continue to organize churches.",
+   "read_with": "College Closed, lines 1710-1719"
   },
   {
    "id": "p7",
    "label": "Rules for healing and preaching",
    "ref": "Exemplification",
    "lines": [
-    3010,
-    3250
+    3007,
+    3249
    ],
    "anchor": {
     "line": 3028,
     "words": "Christian Scientists are to \"heal the sick"
    },
    "speaker": "Mary Baker G. Eddy",
-   "questions": [
-    "C2.S6"
-   ],
-   "establishes": "She gives rules: heal the sick, take no patient still under a physician's care, read 'raise the dead' spiritually, and do not preach uninvited in another's place.",
+   "questions": [],
+   "establishes": "She gives rules: heal the sick, take no patient still under a regular physician's care, dwell on the spiritual sense of 'raise the dead', and do not preach uninvited in another's place.",
    "limit": "Instructions to her own followers at the time of writing; they show what she prescribed, not what was done."
   }
  ]

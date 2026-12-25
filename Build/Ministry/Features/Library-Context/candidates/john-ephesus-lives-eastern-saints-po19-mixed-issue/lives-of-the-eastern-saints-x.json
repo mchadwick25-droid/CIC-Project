@@ -1,0 +1,538 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-lives-eastern-saints-po19-mixed-issue/lives-of-the-eastern-saints-x",
+ "file": "john-ephesus_lives-eastern-saints-po19-mixed-issue_brooks1926.txt",
+ "title": "John of Ephesus, Lives of the Eastern Saints: the third and last part (lives 50 to 58, with appendix)",
+ "row_ids": [
+  "john-ephesus_lives-eastern-saints-po19-mixed-issue_brooks1926--lives-of-the-eastern-saints-x"
+ ],
+ "work_lines": [
+  10452,
+  18170
+ ],
+ "in_brief": "The last part of John of Ephesus's Syriac lives, with Brooks's English: short lives and narratives, ending with the story of his old monastery at Amida. It takes the anti-Chalcedonian side. The appended life of James bears John's name, but the editor rejects it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This part holds short lives and narratives, numbered 50 to 58, then an appendix: a long life of James of Edessa and an account of the removal of his body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10489,
+     "words": "NEXT THE FIFTIETH HISTORY"
+    },
+    {
+     "line": 13089,
+     "words": "NEXT THE FIFTY-EIGHTH HISTORY"
+    },
+    {
+     "line": 14177,
+     "words": "TuE HISTORY OF THE HABITS OF LIFE OF THE SAINTLY JAMES"
+    },
+    {
+     "line": 16301,
+     "words": "BISHOP OF [AMIDA ABOUT THE SAME"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor presents these as John of Ephesus's Lives. The writer speaks as a participant, saying many ordinations he reports took place in his presence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10452,
+     "words": "JOHN OF EPHESUS"
+    },
+    {
+     "line": 10762,
+     "words": "these were instituted in our presence"
+    },
+    {
+     "line": 394,
+     "words": "Histories concerning the ways of life of the blessed",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor thinks the Lives were written in 566 and enlarged in 567 and 568. The last life names the year 877 of Alexander's era, when Justinian died, and later 879.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "been written in 566",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 14080,
+     "words": "which is the year eight hundred and seventy-seven"
+    },
+    {
+     "line": 14131,
+     "words": "which is the year eight hundred and seventy-nine"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor knew only one manuscript that had held the whole work, dated 688. The fifty-second life he takes almost wholly from another, British Museum Add. 7190.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "one ms. only which contained the whole work",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 434,
+     "words": "written in 688",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 494,
+     "words": "which contains ch. 52 (for which it is the only authority)",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 474,
+     "words": "all ch. 52 except part of",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Some lives are broken. The editor reports the lives of Priscus (53) and Caesaria (54) as defective, with leaves lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 710,
+     "words": "Priscus (53), and Caesaria (54) are defective",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 11752,
+     "words": "The beginning is lost"
+    },
+    {
+     "line": 12096,
+     "words": "A leaf or two leaves lost"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The appendix's long life of James names John as its writer. The editor rejects it as spurious, saying Kleyn proved this; do not cite it as John's.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 16295,
+     "words": "written by Mar John of Asia is ended"
+    },
+    {
+     "line": 775,
+     "words": "attributed to John and was taken by Land to be his; but its",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 776,
+     "words": "spuriousness was clearly proved by Kleyn",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "A colophon credits this history to Theodosius, a stylite of Fsiltha, in 741, and the editor thinks the spurious life was probably composed then. He notes that Baumstark thought it may predate 600.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16578,
+     "words": "This history was written by the industry of Mar Theodosius"
+    },
+    {
+     "line": 860,
+     "words": "the life was probably composed in 741",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 871,
+     "words": "thinks that the life may have been written before 600",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The account of how James's body was taken from the Casium monastery to Fsiltha is headed as Bishop Cyriac's: of Amida in one manuscript, Mardin in another. The editor puts the removal probably in 622.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16301,
+     "words": "BISHOP OF [AMIDA ABOUT THE SAME"
+    },
+    {
+     "line": 813,
+     "words": "to be the work of Cyriac bishop of Amida",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 16486,
+     "words": "night and took the body of the holy Mar James"
+    },
+    {
+     "line": 16536,
+     "words": "this monastery, the convent of Fsiltha"
+    },
+    {
+     "line": 16548,
+     "words": "The date was probably 21 Mar., 622"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer stands with the opponents of the council of Chalcedon. He calls his own party orthodox and speaks of their expulsions as persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10506,
+     "words": "instituted by the orthodox"
+    },
+    {
+     "line": 10543,
+     "words": "the opponents of the synod of Chalcedon"
+    },
+    {
+     "line": 13978,
+     "words": "envy ofthose who ruled the churches was aroused"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "In the last life the writer says it did not seem right to withhold what old monks had entrusted: the story of his monastery at Amida, to pass on to its members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13098,
+     "words": "It did not therefore seem to us to be just and a fitting thing"
+    },
+    {
+     "line": 13131,
+     "words": "be right and very proper that through this our narrative"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The life of Caesaria is addressed to lovers of spiritual profit, for hearers' benefit; the monastery history is meant for the convent's members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12079,
+     "words": "for the sake of God's glory and the prolit of the hearers"
+    },
+    {
+     "line": 13132,
+     "words": "down and transmit to the rest of its inmates"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Not all is eyewitness. The monastery history rests on three old monks, above all Samuel; the Antioch couple's story comes from a cleric, John of Amida.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13134,
+     "words": "learned through tradition from three seniors advanced in years"
+    },
+    {
+     "line": 11101,
+     "words": "bondman who saw and was in elose contact"
+    },
+    {
+     "line": 11107,
+     "words": "the eity of Amida in Mesopotamia, wearing the habit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "John wrote in Syriac with many Greek words mixed in. This edition prints the Syriac with E. W. Brooks's English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "words are interspersed in his Syriac",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 10456,
+     "words": "SYRIAC TEXT EDITED AND TRANSLATED"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file is an uncorrected scan of all of Patrologia Orientalis XIX, with unrelated works. The Syriac is garbled; the English has misreadings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR"
+    },
+    {
+     "line": 15,
+     "words": "PARTIAL RELEVANCE - this is a mixed periodical issue"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "This finishes a work begun in two earlier volumes; the editor's introduction stands in the first. The vocabulary and index here reach back to earlier pages of the whole.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 685,
+     "words": "Of the whole 58 lives",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 187,
+     "words": "INTRODUCTION",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 16596,
+     "words": "Zevodsyn hospice 507"
+    },
+    {
+     "line": 16729,
+     "words": "Abba, archim. of convent of John Urtaya"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor warns that John is not a literary writer: he rambles, forgets how a sentence began, and gives dates that are often loose or wild.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "John is not a literary writer",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    },
+    {
+     "line": 771,
+     "words": "His chronological statements are aften loose or even wild",
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Lives were written: Brooks's introduction in the po17 file, lines 243-435, and the openings of lives 50-58 in this file"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How James made bishops for the anti-Chalcedonians",
+   "ref": "Life 50, James and Theodore",
+   "lines": [
+    10489,
+    10768
+   ],
+   "anchor": {
+    "line": 10505,
+    "words": "Theodora to give orders that two or three bishops"
+   },
+   "speaker": "John of Ephesus",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "At the request of the Saracen king Hereth and others, Queen Theodora has James and Theodore made bishops. James, keeping the rule of three consecrators, goes on to ordain patriarchs, bishops and clergy.",
+   "limit": "A partisan's account of his own church's ordinations, some made in his presence. The totals are his."
+  },
+  {
+   "id": "p2",
+   "label": "A wandering craftsman-monk made bishop of Chios",
+   "ref": "Life 51, Kashish",
+   "lines": [
+    10802,
+    11048
+   ],
+   "anchor": {
+    "line": 10875,
+    "words": "and pairs of bellows, and handsome tiaras"
+   },
+   "speaker": "John of Ephesus, partly reporting what Kashish told him",
+   "questions": [
+    "C10.S2",
+    "C6.S1",
+    "C12.S3"
+   ],
+   "establishes": "Kashish refuses charity, lives by handicraft and gives the surplus to the poor. Believers on Chios ask him to lead them, and James ordains him though he weeps and refuses.",
+   "limit": "A friend's admiring portrait of one man, raised with him from youth. It is not a rule for how all monks lived or bishops were chosen."
+  },
+  {
+   "id": "p3",
+   "label": "A couple living hidden holiness as street performers",
+   "ref": "Life 52, Theophilus and Maria",
+   "lines": [
+    11051,
+    11740
+   ],
+   "anchor": {
+    "line": 11424,
+    "words": "that our names are T'heophilus and Maria"
+   },
+   "speaker": "John of Ephesus, retelling the cleric John of Amida, who quotes Theophilus and Maria",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Two children of leading Antioch families pose as a mime and a courtesan, pray by night, and live together without sexual union.",
+   "limit": "A story at second hand with marvels in it. The editor doubts the writer's statement that he met them himself. It shows an ideal admired, not common practice."
+  },
+  {
+   "id": "p4",
+   "label": "Caesaria's austerity, and the advice to hold back",
+   "ref": "Life 54, Caesaria the patrician",
+   "lines": [
+    12033,
+    12342
+   ],
+   "anchor": {
+    "line": 12230,
+    "words": "we would not promise to agree to her request"
+   },
+   "speaker": "John of Ephesus, quoting Caesaria",
+   "questions": [
+    "C8.S5",
+    "C8.S2"
+   ],
+   "establishes": "A noblewoman fasts severely and asks to retreat to the inner desert; the writer restrains her. She founds monasteries for men and women, declines to head hers and appoints another woman.",
+   "limit": "A man's account of one wealthy woman; her words reach us through him. Leaves are lost in this life."
+  },
+  {
+   "id": "p5",
+   "label": "Silk clothes: cut for the altars or sold for the poor",
+   "ref": "Life 55, John and Sosiana",
+   "lines": [
+    12345,
+    12595
+   ],
+   "anchor": {
+    "line": 12437,
+    "words": "that these should be sold for a great price, and given to the"
+   },
+   "speaker": "John of Ephesus, quoting Sosiana",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C10.S6",
+    "C7.S4"
+   ],
+   "establishes": "Sosiana has costly clothes made into altar cloths and veils with crosses, and silver into vessels. The writer argues for selling for the poor, then yields, recalling the ointment poured on Jesus.",
+   "limit": "One rich household's gifts and one exchange of advice. She also gives to the needy from the rest of her goods."
+  },
+  {
+   "id": "p6",
+   "label": "A court official gives away his fortune",
+   "ref": "Life 57, Theodore the chamberlain",
+   "lines": [
+    12767,
+    13086
+   ],
+   "anchor": {
+    "line": 12921,
+    "words": "First teach them to show charity among those of their"
+   },
+   "speaker": "John of Ephesus, quoting Theodore",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Theodore gives his gold to the poor by night. Dependants complain; the writer warns him to provide for his household. He answers that gifts are kept in heaven, then frees his slaves with gifts.",
+   "limit": "A praised example from the palace elite, with speeches as the writer recalls them. It does not state what every Christian must give."
+  },
+  {
+   "id": "p7",
+   "label": "A shepherd is made head of the Amida monastery",
+   "ref": "Life 58, the monastery of Mar John",
+   "lines": [
+    13337,
+    13590
+   ],
+   "anchor": {
+    "line": 13534,
+    "words": "peasant and a shepherd holding a low place"
+   },
+   "speaker": "John of Ephesus, relaying older monks",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "An abbot made bishop is pressed to name his successor and chooses a lowly old monk, a shepherd. Some resent it, and sixty monks leave to found another house.",
+   "limit": "One monastery's memory, from before the writer's own time there and passed down by its monks."
+  },
+  {
+   "id": "p8",
+   "label": "The monks driven from place to place",
+   "ref": "Life 58, later abbots",
+   "lines": [
+    13971,
+    14137
+   ],
+   "anchor": {
+    "line": 13978,
+    "words": "envy ofthose who ruled the churches was aroused"
+   },
+   "speaker": "John of Ephesus",
+   "questions": [
+    "C9.S5",
+    "C12.S6"
+   ],
+   "establishes": "Under Justinian the writer's community is expelled again and moves repeatedly. One abbot is arrested and maltreated, then welcomed in the capital by Queen Theodora; a later one is driven from district to district.",
+   "limit": "The expelled side's account of treatment by the Chalcedonian authorities; the other side does not speak here."
+  }
+ ]
+}

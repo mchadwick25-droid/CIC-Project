@@ -101,7 +101,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "An ANF notice calls the date keenly disputed, turning on whether Tertullian borrowed from Minucius (about 166) or Minucius from Tertullian (early third century).",
+   "statement": "The ANF notice calls the date keenly disputed: about 166 if Tertullian borrowed from Minucius, early third century if Minucius borrowed. The volume's American editor inclines to the later date.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -119,15 +119,25 @@
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 17137,
      "words": "he must have flourished in the commencement of the third century"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17062,
+     "words": "statement of Jerome is confirmed, which makes our author, and not"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17064,
+     "words": "an interesting literary controversy; not yet settled"
     }
    ]
   },
   {
    "id": "c7",
    "field": "date",
-   "statement": "Caecilius appeals to a speech by \"our man of Cirta\", whom Octavius calls \"your Fronto\". The dialogue's setting and writing therefore presuppose that speech.",
+   "statement": "Caecilius appeals to a speech by \"our man of Cirta\", whom Boenig's index identifies as Fronto; Octavius says \"your Fronto\". So the work was written after Fronto had attacked Christians.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
@@ -164,7 +174,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The dialogue survived attached to the seven books of Arnobius, as if it were their eighth book.",
+   "statement": "The dialogue survived attached to the seven books of Arnobius, as if it were their eighth. Waltzing's 1912 preface credits Franciscus Balduinus, in 1560, with restoring it to its author.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -175,6 +185,11 @@
     {
      "line": 130,
      "words": "octavus adhaesit"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+     "line": 174,
+     "words": "libellum  auctori  suo  restituit  Franciscus  Balduinus"
     }
    ]
   },
@@ -280,37 +295,36 @@
   },
   {
    "id": "c15",
-   "field": "relationship",
-   "statement": "Jerome, as quoted by Boenig, mentions another work on fate circulating under Minucius's name, but judges that its style does not match the Octavius.",
-   "basis": "other_source",
+   "field": "caution",
+   "statement": "Octavius answers a charge that Christians worship a criminal and his cross. He says it is far from the truth to think a guilty or earthly man could be believed God.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4933,
-     "words": "Sed et alius sub nomine eius fertur"
+     "line": 3825,
+     "words": "nam quod religioni nostrae bo-"
     },
     {
-     "line": 4935,
-     "words": "raihi videtur cum auperioris libri stilo conveDire"
+     "line": 3828,
+     "words": "uicinia ueritatia erratis, qui putatia deum credi aut"
     }
    ]
   },
   {
    "id": "c16",
-   "field": "uncertainty",
-   "statement": "The American editor of the ANF volume inclines to think Minucius copied Tertullian, while allowing that the question is perhaps not yet settled.",
+   "field": "place",
+   "statement": "The American editor of the ANF volume thinks the work was probably written in Cirta, about 210, because Fronto is called \"our\" man of Cirta. Jerome calls Minucius a pleader of Rome.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 17062,
-     "words": "statement of Jerome is confirmed, which makes our author, and not"
+     "line": 18998,
+     "words": "and this suggests that the"
     },
     {
-     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 17064,
-     "words": "an interesting literary controversy; not yet settled"
+     "line": 4931,
+     "words": "Felix, Eomae insignis causidicus, scripsit dialogum"
     }
    ]
   }
@@ -319,10 +333,6 @@
   {
    "field": "audience",
    "looked_in": "opening, lines 1762-1832; ending, lines 4831-4890; Boenig's preface from line 120; ANF introductory note"
-  },
-  {
-   "field": "place",
-   "looked_in": "opening and ending of the text; Boenig's preface; ANF introductory note; Jerome, De viris illustribus 58"
   }
  ],
  "passages": [

@@ -10,12 +10,12 @@
   69478,
   80956
  ],
- "in_brief": "The law book of the African church, drawn from a council at Carthage in 419 and earlier councils, with letters. It holds rules on scripture, clergy, baptism and grace, and the bishops' answer to Rome on appeals. Mansi prints Latin and Greek.",
+ "in_brief": "A book of African church law: the council held at Carthage in 419, canons of earlier African councils, and letters. It opens with a dispute over appeals to Rome and closes with a later letter on the same subject to Celestine. Mansi prints Latin and Greek.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "A council at Carthage under Aurelius, with bishops from African provinces and envoys of the Roman church, among them the bishop Faustinus. The bishops numbered 217.",
+   "statement": "A council at Carthage under Aurelius, with bishops from African provinces and envoys of the Roman church, among them the bishop Faustinus. The opening gives the figure 217 in listing the seated bishops.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -55,7 +55,7 @@
    "field": "genre",
    "statement": "A book of church law: the 419 council's proceedings with canons of earlier African councils and letters. Manuscript titles cited by the editor count 138 canons.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 69535,
@@ -64,6 +64,10 @@
     {
      "line": 69536,
      "words": "qua conftituit Canones numero CXXXVIII"
+    },
+    {
+     "line": 80372,
+     "words": "CRIPTA venerationis veftre multam"
     },
     {
      "line": 69539,
@@ -95,13 +99,17 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Rome's envoys brought instructions about the Nicene canons and custom. The council took up these matters first, including bishops' appeals to Rome.",
+   "statement": "Rome's envoys brought instructions about the Nicene canons and custom. Faustinus asked to treat these first, and the instructions, including a rule on bishops' appeals, were read.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 69647,
      "words": "a fede apoftolica aliqua per"
+    },
+    {
+     "line": 69655,
+     "words": "De his ergo primitus"
     },
     {
      "line": 69701,
@@ -196,10 +204,10 @@
   },
   {
    "id": "c11",
-   "field": "dependency",
-   "statement": "An editor's note says nobody denies that Augustine composed the group of canons on grace and original sin.",
+   "field": "authorship",
+   "statement": "An editor's note says nobody denies that Augustine composed the eight canons beginning with those on Adam, baptism and grace.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 78358,
@@ -217,6 +225,77 @@
     {
      "line": 69570,
      "words": "ye poev Ths cuvods"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The closing letter to Celestine is later than the 419 council. Hefele places it in 424.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 29629,
+     "words": "In the same year, 424, a Synod"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Hefele says the collection was put together by Dionysius Exiguus under a more modest title. The grand title was given by Justel, who found it in only one manuscript.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 28794,
+     "words": "rather too comprehensive and pompous title was given by Justellus"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 28796,
+     "words": "together in 419 by Dionysius Exiguus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A note cites Surius: one very old manuscript added a canon condemning belief in a happy place for infants who die unbaptised. Dionysius left it out, though Photius and Augustine seem to point to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78362,
+     "words": "Quidam pervetuftus codex"
+    },
+    {
+     "line": 78367,
+     "words": "nec Dionyfius in faam"
+    },
+    {
+     "line": 78371,
+     "words": "a Photio in Bibliotheca"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The closing letter says the bishops could not find the rule on sending envoys from Rome, offered to them as Nicene, in the truer copies received from Cyril of Alexandria and Atticus of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80859,
+     "words": "Cyrillo coepifcopo noftro Alexandrine"
+    },
+    {
+     "line": 80869,
+     "words": "aliquid non potuimus reperire"
     }
    ]
   }
@@ -240,7 +319,7 @@
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "Alypius says their Greek copies of Nicaea lack the cited rules and proposes fetching authentic copies; Faustinus answers that the matter should not prejudge the Roman church.",
+   "establishes": "Alypius cannot find the cited rules in the Greek copies of Nicaea. He proposes fetching authentic copies and keeping the rule meanwhile. Faustinus objects, and wants Rome's bishop to inquire himself.",
    "limit": "Zosimus's instruction is Rome's position, not the council's. The margin identifies the quoted rule as Sardican. Greek columns are interleaved."
   },
   {
@@ -258,10 +337,10 @@
    "speaker": "The council, as enacted",
    "questions": [
     "C5.S1a",
-    "C5.S1"
+    "C5.S1b"
    ],
-   "establishes": "Only canonical books may be read in church as divine scripture; the list includes Tobit, Judith and Maccabees. The council asks to tell Boniface of Rome.",
-   "limit": "One African church's list. It shows what was to be read, not how every community used books."
+   "establishes": "Only canonical books may be read in church as divine scripture; the list includes Tobit, Judith and Maccabees. Boniface or other bishops are to be told, to confirm the canon.",
+   "limit": "The African bishops' list for reading in church. Its stated reason is what they received from the fathers. It does not show how every community used books."
   },
   {
    "id": "p3",
@@ -279,8 +358,9 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "Subdeacons who handle the sacred things, deacons, presbyters and bishops must abstain from their wives or lose office; other clergy are not forced.",
-   "limit": "A rule prompted by reports of clergy not keeping it; it is African discipline, not proof of practice."
+   "establishes": "Subdeacons who handle the sacred things, deacons, presbyters and bishops must abstain from their wives or lose office; other clergy are not forced, barring an age exception.",
+   "limit": "Prompted by reports about some clergy. It is African discipline, not proof of practice; the scan breaks off in the age exception.",
+   "read_with": "Canon LXX, which repeats the rule for bishops, presbyters and deacons and leaves other clergy to local custom."
   },
   {
    "id": "p4",
@@ -294,7 +374,7 @@
     "line": 75181,
     "words": "Item placuit de infantibus , quoties non"
    },
-   "speaker": "The council, answering the delegates from Mauretania",
+   "speaker": "The council, answering delegates of the Mauri",
    "questions": [
     "C4.S5",
     "C7.S1"
@@ -319,7 +399,7 @@
     "C13.S5",
     "C9.S5"
    ],
-   "establishes": "Bishops should remove martyr memorials without body or relics, especially those raised from dreams; the emperors are to be asked to destroy remaining idolatry.",
+   "establishes": "Where possible, bishops should remove martyr memorials lacking body, relics or trusted history; altars raised through dreams are rejected. Emperors are asked to destroy remaining idolatry.",
    "limit": "What the bishops wanted done. They expect popular resistance to removing shrines; the lines do not show what was carried out."
   },
   {
@@ -339,16 +419,17 @@
     "C4.S2",
     "C4.S1"
    ],
-   "establishes": "It condemns saying Adam would have died without sin, or that newborns inherit no sin that baptism washes away, or that grace only forgives and does not help.",
-   "limit": "A statement of one side in the Pelagian dispute. The opponents' views appear only as the council words them."
+   "establishes": "It condemns saying that Adam would have died even without sinning, that newborns need no baptism or inherit no sin, that grace only forgives past sins, or that it only gives knowledge.",
+   "limit": "One side's statement in a controversy over sin and grace. The opposing views appear only as the council words them.",
+   "read_with": "The note at lines 78362-78375, on an extra canon about unbaptised infants found in one old manuscript."
   },
   {
    "id": "p7",
    "label": "Separated spouses may not marry another",
-   "ref": "Canon on those who dismiss a husband or wife",
+   "ref": "Canon CII",
    "lines": [
     77744,
-    77767
+    77798
    ],
    "anchor": {
     "line": 77747,
@@ -358,8 +439,8 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "Neither a man put away by his wife nor a woman put away by her husband may marry another; they stay so or reconcile, and the bishops seek an imperial law.",
-   "limit": "A rule and a request for law; it does not show how couples behaved or whether the law came."
+   "establishes": "A man or woman put away may not marry another; they stay so or reconcile, or face penance. The bishops want an imperial law.",
+   "limit": "A rule and a request for law; it does not show how couples behaved. An editor's note says the law is not recorded as granted then."
   },
   {
    "id": "p8",
@@ -378,7 +459,7 @@
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "The bishops ask Rome not to admit appellants from Africa or send legates to decide, arguing that cases are best settled where they arose and by African councils.",
+   "establishes": "The bishops ask Rome not to admit African appellants so readily, and not to send clergy to enforce judgements. They argue that cases should end where they arose or go to African councils.",
    "limit": "A plea from one side of a dispute over jurisdiction. It also gives their account of Apiarius's case. Greek columns are interleaved."
   }
  ]

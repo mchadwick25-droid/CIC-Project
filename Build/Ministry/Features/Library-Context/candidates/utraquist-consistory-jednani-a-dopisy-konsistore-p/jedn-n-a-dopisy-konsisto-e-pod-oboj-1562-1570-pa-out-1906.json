@@ -10,15 +10,19 @@
   42,
   29502
  ],
- "in_brief": "Records and letters of the church body that governed Bohemia's Utraquists, who received communion in both bread and cup, edited by Julius Pažout in 1906. They show discipline, appointments, marriage cases and complaints about married and dissenting priests. The file is a scan, so check wording and dates.",
+ "in_brief": "Records and letters of the church body that governed Bohemia's Utraquists, who received communion in both kinds, edited by Julius Pažout in 1906. They show discipline, appointments, marriage cases and complaints about married and dissenting priests. The file is a scan, so check wording and dates.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The volume gathers the consistory's proceedings and letters and other documents concerning the same party from 1562 to 1570, numbered one after another under Czech summary headings.",
+   "statement": "The volume gathers the consistory's proceedings and letters and other documents concerning the same party, the side receiving bread and cup, from 1562 to 1570, numbered one after another under Czech summary headings.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 84,
+     "words": "POD OBOJÍ ZPŮSOBOU PŘIJÍMAJÍCÍCH"
+    },
     {
      "line": 86,
      "words": "A JINÉ LISTINY TÉŽE STRANY SE TÝKAJÍCÍ"
@@ -74,7 +78,7 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "Pažout drew on copies in the land archive and on an archbishopric manuscript of 1564-1566, marked P, taking nearly all entries Borový had passed over, some only in summary.",
+   "statement": "Pažout drew mainly on copies in the land archive and an archbishopric manuscript of 1564-1566, marked P. From it he took nearly all entries missing from the earlier copies, a few in summary.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -200,7 +204,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The file is uncorrected scan text. Year figures are often misread, for example 1670 printed where the heading belongs to 1570, so check dates and wording against page images.",
+   "statement": "The file is uncorrected scan text. Year figures are sometimes misread: one heading reads 1670 where the letter under it is dated 1570. Check dates and wording against page images.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -211,10 +215,6 @@
     {
      "line": 24107,
      "words": "v pátek v Ochtáb božího křtění léta oc 70"
-    },
-    {
-     "line": 9654,
-     "words": "1565, 6. dubna."
     }
    ]
   },
@@ -234,6 +234,65 @@
      "words": "Artikulové od kněží proti mistru Havlovi Gelastovi"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The entries treat clergy discipline, church rites, appointments of priests, marriage disputes and divorce, and moral faults among the clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "kázně kněžstva, řádů církevních, napomínání a trestání kněží"
+    },
+    {
+     "line": 173,
+     "words": "bylo pominuto, a jež týkají se jednání konsistoře o sporech"
+    },
+    {
+     "line": 5912,
+     "words": "Jednání konsistaře pod obojí 8 vydanými města Králové"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The volume includes papers on dealings with the Council of Trent over the lay chalice. Those already printed by Anton Frind are given only in brief summary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Do přítomné sbírky pojaty také některé listiny o jednání"
+    },
+    {
+     "line": 202,
+     "words": "uvedeny zde jen stručným obsahem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Two sets of additions follow the main numbered series, so the consistory's petitions of 1569 and 1570 to the emperor stand near the end, before the indexes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23972,
+     "words": "Další dodatky."
+    },
+    {
+     "line": 23986,
+     "words": "Nojjasnéjší a nejnepřemoženější císaři, králi český, pane"
+    },
+    {
+     "line": 24522,
+     "words": "Rejstřík osob a míst."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -241,7 +300,7 @@
   {
    "id": "p1",
    "label": "The consistory lists the errors it saw spreading",
-   "ref": "Petition to Maximilian II, 13 January 1570",
+   "ref": "Second, detailed petition to Maximilian II, 13 January 1570",
    "lines": [
     24116,
     24275
@@ -256,7 +315,6 @@
     "C6.S6",
     "C3.S5",
     "C7.S2",
-    "C7.S6",
     "C7.S4"
    ],
    "establishes": "The consistory counts as errors: faith alone saves, only two sacraments, mocking the mass, rejecting prayers for the dead and set feasts and fasts, new hymns, and married priests, several named.",
@@ -265,7 +323,7 @@
   {
    "id": "p2",
    "label": "A husband, a wife and separation for a time",
-   "ref": "Entries 331 and 342, the Kyndula marriage",
+   "ref": "Entry 342, 8 August 1565",
    "lines": [
     12765,
     12826
@@ -281,7 +339,7 @@
    ],
    "establishes": "The consistory refuses the lifelong divorce the husband asks for and allows only separation for a time, to protect life. In entry 331 the wife had alleged violent cruelty.",
    "limit": "One couple's case. The violence is her allegation; in entry 331 he admits a slap and gives his own account. The ruling notes he did not contest her complaint.",
-   "read_with": "Entry 331, lines 12389-12494, for the wife's account and the husband's answer."
+   "read_with": "Entry 331, lines 12386-12494, for the wife's account and the husband's answer."
   },
   {
    "id": "p3",
@@ -339,8 +397,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Town envoys ask for the priest they have chosen. The consistory consents on condition he keeps the rites as the Týn church does, and wants to settle with his present parish.",
-   "limit": "One appointment, shaped by noble and royal recommendations. It does not describe every parish."
+   "establishes": "Town envoys ask for the priest they have chosen. The consistory consents if he keeps the rites as the Týn church does, and tells him to settle matters amicably with his present parish.",
+   "limit": "One appointment, backed by letters from the kingdom's chief judge and the under-chamberlain. It does not describe every parish."
   },
   {
    "id": "p6",
@@ -375,7 +433,7 @@
    },
    "speaker": "Andreas Piessinus, parish priest of Rokycany, writing to the archbishop in Latin",
    "questions": [
-    "C7.S6"
+    "C7.S4"
    ],
    "establishes": "He refuses to ring for Jan Hus; citizens ring anyway, sing Hussite songs and begin a service without a priest; urged by the mayor, he allows one mass. He asks to move.",
    "limit": "One hostile priest's account of his own parishioners, written to a Roman Catholic archbishop. The townspeople do not speak here."

@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "lefebvre-recueil-inscriptions-grecques-chretiennes/the-nubian-inscriptions-silko-at-kalabsha-the-philae-temple",
+ "file": "lefebvre_recueil-inscriptions-grecques-chretiennes-egypte-grc-fra_1907.txt",
+ "title": "Greek inscriptions of Nubia: King Silko, the Philae temple made a church, and Ibrim",
+ "row_ids": [
+  "lefebvre_recueil-inscriptions-grecques-chretiennes-egypte-grc-fra_1907--nubian-inscriptions"
+ ],
+ "work_lines": [
+  15901,
+  17650
+ ],
+ "in_brief": "Greek inscriptions from Philae, Kalabsha and Ibrim, printed in Lefebvre's 1907 collection. King Silko tells of victories over the Blemmyes, and a Philae text records bishop Theodore turning a temple into a place of Saint Stephen. Held writers differ on Silko's date and on whether he was Christian, and the scan's Greek is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work joins King Silko's victory inscription at Kalabsha (no. 628), dedications, building texts and graffiti from Philae (nos. 584-591), and rock inscriptions at Ibrim (nos. 632-633). Epitaphs and later Philae texts stand between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17429,
+     "words": "Inscription gravée sur un des murs intérieurs"
+    },
+    {
+     "line": 15901,
+     "words": "XXV. ÎLE DE PHIL"
+    },
+    {
+     "line": 16007,
+     "words": "eia zoirov rou xyiou"
+    },
+    {
+     "line": 17571,
+     "words": "Sur le même roohep"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Lefebvre's 1907 collection prints the Greek with French notes. For Silko's inscription he says he only referred readers to the main editors and wrote no commentary of his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 845,
+     "words": "où je me suis contenté de renvoyer aux principaux éditeurs"
+    },
+    {
+     "line": 17493,
+     "words": "Consulter le commentaire de"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Lefebvre prints Philae nos. 587-591 mostly from his own copies. Silko's text he takes from Lepsius, as corrected by Eisenlohr from Lepsius's squeeze; Ibrim no. 633 comes through Kirchhoff from Barth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16105,
+     "words": "Ma copie : rovTO To epyov"
+    },
+    {
+     "line": 17440,
+     "words": "Tixtt donné par Lepiiut"
+    },
+    {
+     "line": 17573,
+     "words": "KiRcanorr (d'aprè» Baith)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Silko's inscription speaks in his own first person, as ruler of the Nobades and all the Ethiopians. Lefebvre says Lepsius showed that a Copt composed it; the 1860 translator treats the Greek as Silko's own.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17442,
+     "words": "eyv atAxoj ëa^iXt^xoir"
+    },
+    {
+     "line": 17493,
+     "words": "qui a montre que cette"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16844,
+     "words": "all suggest that Silco’s Greek had"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Silko's date is disputed. Lefebvre and Letronne put the inscription at the end of the sixth century; Mileham (1910) puts Silko's wars in the middle of it; Niebuhr thought of Diocletian's time.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1744,
+     "words": "qui est de la fin du vi"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16870,
+     "words": "examination of Letronne, led him to assign"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16866,
+     "words": "Niebuhr imagined that this inscription"
+    },
+    {
+     "file": "mileham_churches-in-lower-nubia_randall-maciver1910.txt",
+     "line": 448,
+     "words": "the  reign  of  Silko"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The 1860 translator argues Silko was Christian, because he credits victory to God and calls his enemies' gods idols; Mileham (1910) also calls him Christian. Niebuhr, using a faulty copy, took him for a heathen.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16812,
+     "words": "That Silco was a Christian king"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16869,
+     "words": "Silco was still a heathen"
+    },
+    {
+     "line": 17444,
+     "words": "fiera tw Skenvw xai"
+    },
+    {
+     "file": "mileham_churches-in-lower-nubia_randall-maciver1910.txt",
+     "line": 450,
+     "words": "was  the  first  Christian  king"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Lefebvre places Theodore, bishop of Philae, at the end of the sixth century. The quay-wall text (no. 584) names him; the 1860 translator dates that text to 14 December 577.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2348,
+     "words": "Théodore de Phibe, lin du vi' siècle"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16699,
+     "words": "The date represents Dec. 14, A. D. 577"
+    },
+    {
+     "line": 15920,
+     "words": "BioScûpou rov"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Philae inscription no. 587 says the bishop Theodore, by Christ's kindness, turned this temple into a place of Saint Stephen, while the deacon Posias was in charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16007,
+     "words": "eia zoirov rou xyiou"
+    },
+    {
+     "line": 16001,
+     "words": "xitx OeoSvpoa siti(Txoitov"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Lefebvre puts the islanders' conversion under Justinian, after the Blemmyes' defeat, and the Isis temple's becoming a church about 577. The 1860 translator likewise argues the temple was changed after Justinian's time.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "C/est sous le règne de Justinien"
+    },
+    {
+     "line": 1592,
+     "words": "Saint-Etienne (577)"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 16552,
+     "words": "conversion took place subsequently to Justinian’s time"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "No. 584 names two Theodores. One, a decurion, duke and augustal, is credited with the generosity behind the wall; the other, the bishop, with prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15920,
+     "words": "BioScûpou rov"
+    },
+    {
+     "line": 15925,
+     "words": "xxi rou OTtvtcnou x€Ça ôsoSvpov"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The texts are in Greek. Lefebvre says the Nubian inscriptions contain many expressions from the Septuagint, and reports Lepsius explaining many of Silko's expressions by Coptic influence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2651,
+     "words": "Lepsius '\") explique par l'influence copte"
+    },
+    {
+     "line": 2659,
+     "words": "insoriplions de Nubie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "John of Ephesus's history, in an 1860 English translation, says Julian left the newly baptised Nubians in the charge of an old bishop, Theodore of Philae, who visited and advised them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 15452,
+     "words": "he intrusted"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 15474,
+     "words": "who went to them, and visited them"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Ibrim entries are cut on a rock. No. 632 is badly broken; no. 633 has two short first-person lines, naming Marianos and Paul. Lefebvre's introduction reads a metropolitan's title in no. 632.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17621,
+     "words": "Sur un rocher"
+    },
+    {
+     "line": 17646,
+     "words": "ce* lignes ne sont pas données"
+    },
+    {
+     "line": 17574,
+     "words": "tyùt fiapiacvs"
+    },
+    {
+     "line": 2342,
+     "words": "n° 632 Ibrim"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan's Greek is rough, some pages appear twice, and digits are garbled: no. 584's year reads 677 here. Check any wording or date against the printed pages before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15907,
+     "words": "décembre 677"
+    },
+    {
+     "line": 1592,
+     "words": "Saint-Etienne (577)"
+    },
+    {
+     "line": 16345,
+     "words": "montant de droite de la porte du fond"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Lefebvre says Theodore was installed at Philae when paganism ended there under Justinian. John of Ephesus has him nearly fifty years a bishop when Longinus set out, consecrated by Timothy, Theodosius's predecessor.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1592,
+     "words": "Théodore, fut installé"
+    },
+    {
+     "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "line": 13090,
+     "words": "was now nearly fifty years since he had been"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Lefebvre places Ibrim no. 632 after the Council of Nicaea, because it uses a metropolitan's title that, he says, does not appear in texts before that council.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1756,
+     "words": "Textes postérieurs au Concile de Nir"
+    },
+    {
+     "line": 2342,
+     "words": "n° 632 Ibrim"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "nos. 584-591, 628 and 632-633 (lines 15901-17650) and the introduction's pages on Philae and Silko"
+  },
+  {
+   "field": "date",
+   "looked_in": "no. 633, lines 17569-17575, for a date for the second Ibrim entry"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "nos. 584-591 and 632-633, lines 15901-16410 and 17569-17648, for who composed or cut these texts"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "King Silko's victory inscription at Kalabsha",
+   "ref": "No. 628",
+   "lines": [
+    17426,
+    17495
+   ],
+   "anchor": {
+    "line": 17442,
+    "words": "eyv atAxoj ëa^iXt^xoir"
+   },
+   "speaker": "Silko, ruler of the Nobades (first person)",
+   "questions": [],
+   "establishes": "A Nubian ruler's boast in Greek of campaigns against the Blemmyes: God gave him victory, and the beaten enemy swore peace to him by their idols.",
+   "limit": "A king's own claims, not a church text. Held writers dispute its date and whether he was Christian. The Greek scan is rough; Lefebvre sends readers to Letronne and Lepsius for commentary.",
+   "read_with": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt, lines 16735-16880 (Greek text, English translation and discussion)"
+  },
+  {
+   "id": "p2",
+   "label": "Rebuilding of the quay wall at Philae in Theodore's time",
+   "ref": "No. 584",
+   "lines": [
+    15901,
+    15931
+   ],
+   "anchor": {
+    "line": 15920,
+    "words": "BioScûpou rov"
+   },
+   "speaker": "The dedication inscription",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A wall rebuilt under Justin, Sophia and the Caesar Tiberius, credited to the duke Theodore's generosity, the prayers of the holy martyrs and of bishop Theodore, and the care of an official, Menas.",
+   "limit": "One official dedication from Philae. It shows how this wall's makers spoke of prayer, not a general teaching. The scan garbles the printed year.",
+   "read_with": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt, lines 16658-16733 (Greek text, translation and notes)"
+  },
+  {
+   "id": "p3",
+   "label": "The temple of Isis made into a place of Saint Stephen",
+   "ref": "Nos. 586-587",
+   "lines": [
+    15944,
+    16012
+   ],
+   "anchor": {
+    "line": 16007,
+    "words": "eia zoirov rou xyiou"
+   },
+   "speaker": "The inscriptions at the temple door",
+   "questions": [
+    "C9.S5",
+    "C7.S4"
+   ],
+   "establishes": "Two texts by the pronaos door of the Isis temple: one in the name of the Trinity under bishop Theodore (partly restored), one recording the temple's change into Saint Stephen's place.",
+   "limit": "These are the makers' own brief statements at one site, not an account of how the change was received. No. 586 rests partly on Millet's restorations.",
+   "read_with": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt, lines 16542-16640 (no. 587 in translation, with notes on the building)"
+  },
+  {
+   "id": "p4",
+   "label": "Further Theodore inscriptions and the cross",
+   "ref": "Nos. 589-591",
+   "lines": [
+    16341,
+    16410
+   ],
+   "anchor": {
+    "line": 16358,
+    "words": "rovTO To epyov"
+   },
+   "speaker": "Inscriptions inside the pronaos",
+   "questions": [
+    "C12.S8"
+   ],
+   "establishes": "Inside the temple's pronaos, two texts date work to bishop Theodore, one asking God to keep him, and a third proclaims that the cross has conquered.",
+   "limit": "Short formulaic texts. The pages are printed twice in this scan, and the Greek OCR is rough."
+  },
+  {
+   "id": "p5",
+   "label": "Lefebvre on the end of paganism at Philae",
+   "ref": "Introduction",
+   "lines": [
+    1586,
+    1596
+   ],
+   "anchor": {
+    "line": 1591,
+    "words": "le temple d'Isis fut transformé en une église"
+   },
+   "speaker": "Lefebvre (editor)",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Lefebvre's 1907 account: Theodosius's edict had not reached Philae; its inhabitants converted under Justinian, after the Blemmyes' defeat; the Isis temple became Saint Stephen's church (577), and Theodore was installed as bishop.",
+   "limit": "A modern editor's summary, not an ancient witness. John of Ephesus has Theodore a bishop long before 577. The scan garbles some of the dates."
+  },
+  {
+   "id": "p6",
+   "label": "Rock inscriptions at Ibrim",
+   "ref": "Nos. 632-633",
+   "lines": [
+    17559,
+    17648
+   ],
+   "anchor": {
+    "line": 17621,
+    "words": "Sur un rocher"
+   },
+   "speaker": "Writers on a rock",
+   "questions": [],
+   "establishes": "Two entries from a rock near Ibrim: a broken multi-line text and two short first-person lines naming Marianos and Paul.",
+   "limit": "Badly broken, so they show little beyond Greek writing at the site. The scan's page order is disturbed: a Faras epitaph (no. 634) falls between them."
+  }
+ ]
+}

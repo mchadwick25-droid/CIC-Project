@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "movses-daskhurantsi-beitraege-zur-albanischen-gesc/the-canons-of-aghuen-under-king-vachagan-movses-daskhurantsi",
+ "file": "movses-daskhurantsi_beitraege-zur-albanischen-geschichte-deu_manandian1897.txt",
+ "title": "The canons of Aghuen under King Vachagan of Albania (German of 1897)",
+ "row_ids": [
+  "movses-daskhurantsi_beitraege-zur-albanischen-geschichte-deu_manandian1897--canons-of-aghuen-in-movses-daskhurantsi-german-manandian-1897"
+ ],
+ "work_lines": [
+  2565,
+  2805
+ ],
+ "in_brief": "Twenty-one rules agreed by King Vachagan, clergy and freemen of Albania after conflicts among them. They cover priests' dues, prayer for the dead, marriage, fasting, accusations against clergy and control of village churches. They survive inside a later Armenian history, read here in Manandian's 1897 German.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The rules speak for King Vachagan of Albania, Shuphalishoy, archbishop of Partav, and a named group of bishops, chorbishops, priests and freemen who came to the king's assembly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2597,
+     "words": "Ich Vacakan, KOnig von Albanien, und Sup*^haH§oy,"
+    },
+    {
+     "line": 2606,
+     "words": "viele andere, welche allgesammt zu mir in die Versammlung"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Manandian says the History holding the canons is by Moses Kalankatuatsi, apparently an Albanian cleric from Uti, who mostly repeats his sources without sifting them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 446,
+     "words": "Der Verfasser des Buches, allem Anschein nach"
+    },
+    {
+     "line": 462,
+     "words": "£r wiederholt lediglich,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Manandian argues that Moses compiled the History at the end of the tenth century. He reports that Shahnazarian and Zarbanalian had placed him in the seventh.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1251,
+     "words": "dass die Geschichte des Katankatuaci am Ende"
+    },
+    {
+     "line": 351,
+     "words": "In der Einleitung zu seiner Ausgabe bespricht"
+    },
+    {
+     "line": 404,
+     "words": "Auf den Standpunkt von Sahnazarian stellt sich"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The chapter says the king called the assembly on the thirteenth of the month Mareri. Manandian dates the council to 488 and says the king presided.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "stimmte der Kdnig im Monat Mareri , am dreizehnten Tage"
+    },
+    {
+     "line": 1660,
+     "words": "488 wurde unter seinem Vorsitz in Aluen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The assembly met at Aluen, which the king calls his summer residence. Manandian places it in the province of Uti.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2607,
+     "words": "meinemSommeraufentbaltsorteAluen kamen"
+    },
+    {
+     "line": 1660,
+     "words": "488 wurde unter seinem Vorsitz in Aluen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The chapter says that in Vachagan's reign many conflicts arose between laity and bishops, chorbishops and priests, and between freemen and common people, so the king called a great court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2592,
+     "words": "entstanden viele Eonflikte zwischen Laien und BischOfen"
+    },
+    {
+     "line": 2595,
+     "words": "in Aluen ein grosses Gericht zu versammeln"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The chapter is headed as canonical ordinances. It is a numbered set of church and social rules, closing as an agreement that bishops, priests and freemen made before the king and that was sealed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2567,
+     "words": "Kanonische Verordnungen, (welche) vom albanischen Kdnig"
+    },
+    {
+     "line": 2795,
+     "words": "Diesen Vertrag schlossen ab die BischOfe, die Priester und"
+    },
+    {
+     "line": 2803,
+     "words": "(Bekraftigung) des Schreibens wurde der Ring"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rules reach clergy, monks, freemen, peasants and other laypeople, so they appear meant for the whole Christian population under the king.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2610,
+     "words": "Die Priester, welche in den D5rfern sind"
+    },
+    {
+     "line": 2653,
+     "words": "Weder der Freie, noch der Bauer oder ein anderer Laie"
+    },
+    {
+     "line": 2662,
+     "words": "Falls ein Klosterabt oder ein MOnch"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The text gives the settlement of clergy and freemen with the king. It shows what they ordered, and by itself not how far villagers obeyed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2752,
+     "words": "Der KOnig, die Bisch^fe und die Freien kamen"
+    },
+    {
+     "line": 2795,
+     "words": "Diesen Vertrag schlossen ab die BischOfe, die Priester und"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Manandian translates from the Armenian History of the Albanians, whose Armenian text was first printed in 1860 at Moscow and Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1835,
+     "words": "Aus dem Armenisehen des Moses (Kalankatuaci)."
+    },
+    {
+     "line": 346,
+     "words": "Der Text der albanischen Geschichte wurde"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Agop Manandian's German, in a Jena doctoral dissertation printed at Leipzig in 1897. It gives selected chapters; the canons are Book I, chapter 26.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Erlangung der philosophischen Doctorwurde"
+    },
+    {
+     "line": 166,
+     "words": "Agop ^anandian"
+    },
+    {
+     "line": 103,
+     "words": "Druck von Breitkopf & Hartel"
+    },
+    {
+     "line": 2565,
+     "words": "Kapitel 26 (B. I.)"
+    },
+    {
+     "line": 9,
+     "words": "The dissertation translates selected chapters only"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The canons come to us inside Moses's History. Manandian says its oldest manuscript dates from 1289, and reports an article claiming that some passages there are falsified.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1662,
+     "words": "In derSchrift tiber die Verordnungen"
+    },
+    {
+     "line": 271,
+     "words": "aus dem Jahre 1 289 und ist in der Bibliothek"
+    },
+    {
+     "line": 419,
+     "words": "weil nach ihm in der erwahnten altesten Handschrift"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Some rules appeal to canons already written, so this assembly was adding to or applying earlier church law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2730,
+     "words": "richtig herausstellt, so soil man ihnen, wie in den Kanones"
+    },
+    {
+     "line": 2747,
+     "words": "den anrichten, so soil man tlber sie nach den Kanones"
+    },
+    {
+     "line": 2792,
+     "words": "leistet (wdrtl. wie viel Strafen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Shuphalishoy bears the title archbishop of Partav. Manandian says the Albanian office of catholicos did not yet exist and dates only from the sixth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1664,
+     "words": "Konzils (Mos. Kah I 26) ist als Hauptgeistlicher"
+    },
+    {
+     "line": 1666,
+     "words": "Der albanische Katholikat datiert"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is damaged in places, including some numbers and a word in the priests' tax. The translator also marks doubts and adds words in brackets.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2617,
+     "words": "ftlr den Priester 4 Drachmen und ftlr den Diakonus 2t"
+    },
+    {
+     "line": 2627,
+     "words": "folgende Anordnung gelten: pnutubfilib (jahrlich?)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "For the language in which the canons were first drawn up: Manandian's introduction, lines 216-1832, and chapter 26, lines 2565-2805"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "For the source from which Moses took chapter 26: Manandian's introduction, lines 216-1832, including the source list at lines 481-545"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the assembly met and who came",
+   "ref": "Book I, ch. 26, opening",
+   "lines": [
+    2565,
+    2608
+   ],
+   "anchor": {
+    "line": 2592,
+    "words": "entstanden viele Eonflikte zwischen Laien und BischOfen"
+   },
+   "speaker": "Narrator of the History, then the king and assembly",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Conflicts among laity and clergy led the king to call a gathering, attended by bishops, priests and lay freemen.",
+   "limit": "The opening narrative is in the History's voice. It shows who is said to have attended, not how they debated."
+  },
+  {
+   "id": "p2",
+   "label": "What priests and people owe",
+   "ref": "Canons 1-4",
+   "lines": [
+    2610,
+    2651
+   ],
+   "anchor": {
+    "line": 2610,
+    "words": "Die Priester, welche in den D5rfern sind"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Village priests visit and give to the bishop, ordination carries a fee, freemen and those of royal line give for their souls, and households owe a graded priest tax; those without field or vineyard give none of it.",
+   "limit": "These are rules laid down, not a record of payment. Some figures and a word are damaged in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "The yearly mass for the dead",
+   "ref": "Canon 5",
+   "lines": [
+    2653,
+    2660
+   ],
+   "anchor": {
+    "line": 2653,
+    "words": "Weder der Freie, noch der Bauer oder ein anderer Laie"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "No layperson may omit the yearly memorial mass for the dead, and an animal offered for the dead goes to the church.",
+   "limit": "It orders the practice and does not explain what the mass was thought to do for the dead."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage, sorcery, mourning and discipline",
+   "ref": "Canons 6-12",
+   "lines": [
+    2662,
+    2693
+   ],
+   "anchor": {
+    "line": 2685,
+    "words": "seine Frau ohne Ursache verlasst"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C8.S4",
+    "C9.S4",
+    "C13.S6",
+    "C12.S5"
+   ],
+   "establishes": "Rules bar certain marriages, set death at the royal court for offences including leaving a wife without cause and consulting sorcerers, and punish households that hold mourning laments.",
+   "limit": "These are one assembly's penalties. The text does not show how often they were carried out. A footnote sends the reader to Strabo at the mourning rule."
+  },
+  {
+   "id": "p5",
+   "label": "Sunday, fasting and forbidden food",
+   "ref": "Canons 13-14",
+   "lines": [
+    2695,
+    2723
+   ],
+   "anchor": {
+    "line": 2718,
+    "words": "Wer am Mittwoch oder am Freitag Fleisch isst"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Eating carrion or meat in the great fast, or working on Sunday and missing church, brings punishment; Wednesday and Friday meat brings an added week's fast, enforced by an ox forfeit.",
+   "limit": "Normative rules from one Albanian assembly. They show what was required, not how widely it was kept."
+  },
+  {
+   "id": "p6",
+   "label": "Accusations against priests",
+   "ref": "Canons 15-16",
+   "lines": [
+    2725,
+    2747
+   ],
+   "anchor": {
+    "line": 2736,
+    "words": "Wenn den Priester seine Amtsgenossen"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C6.S8",
+    "C6.S1",
+    "C7.S5"
+   ],
+   "establishes": "Accused priests or deacons could be given penance or expelled from the village; a mass could stand as an oath, and accusers with old grudges were driven out.",
+   "limit": "A procedure on paper. The German is compressed in places, so who confesses what in canon 15 needs care."
+  },
+  {
+   "id": "p7",
+   "label": "Freemen, village churches and their priests",
+   "ref": "Canons 17-20",
+   "lines": [
+    2749,
+    2783
+   ],
+   "anchor": {
+    "line": 2778,
+    "words": "Die Freien dUrfen innerhalb ihres Besitzthums"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C6.S1",
+    "C10.S6",
+    "C10.S2"
+   ],
+   "establishes": "Churches made into monasteries stay so but pay church dues to the main church; tithes are split; neither freemen nor bishop may dismiss a priest without the other.",
+   "limit": "This is a bargain between bishops, priests, freemen and king about property and control, not a general account of how priests were chosen."
+  },
+  {
+   "id": "p8",
+   "label": "Altars, sanctions and sealing",
+   "ref": "Canon 21 and close",
+   "lines": [
+    2785,
+    2805
+   ],
+   "anchor": {
+    "line": 2795,
+    "words": "Diesen Vertrag schlossen ab die BischOfe, die Priester und"
+   },
+   "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Freemen's altars follow the bishop's direction, those who break these commands are excluded and fined, and the agreement is blessed, sealed by named lay leaders and with the king's ring.",
+   "limit": "The parties to the agreement are clergy and freemen. It is not a record of what peasants or women thought."
+  }
+ ]
+}

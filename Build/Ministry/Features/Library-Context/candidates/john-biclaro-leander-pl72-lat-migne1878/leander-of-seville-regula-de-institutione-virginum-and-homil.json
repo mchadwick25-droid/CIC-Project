@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "john-biclaro-leander-pl72-lat-migne1878/leander-of-seville-regula-de-institutione-virginum-and-homil",
+ "file": "john-biclaro-leander-pl72-lat_migne1878.txt",
+ "title": "Leander of Seville: counsel to his sister on virginity, and a sermon in praise of the Church",
+ "row_ids": [
+  "john-biclaro-leander-pl72-lat_migne1878--leander-regula-homilia"
+ ],
+ "work_lines": [
+  65219,
+  66985
+ ],
+ "in_brief": "Two Latin works of Leander of Seville: counsel on consecrated virginity for his sister Florentina, and a sermon rejoicing at a people's conversion after the Toledo council. The sermon speaks for the Catholic side. The scan mixes printed columns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The counsel opens in Leander's own name to Florentina, and Isidore's notice credits him with a book for her on virginity. The printed heading and Cave's notice give him the sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65370,
+     "words": "Leander Dei misericordia"
+    },
+    {
+     "line": 65264,
+     "words": "nam sororem de Institutione virginum"
+    },
+    {
+     "line": 66746,
+     "words": "SANCTI LEANDRI, HISPALEiVSIS EPISCOPI"
+    },
+    {
+     "line": 65199,
+     "words": "milia in laudem Ecclesia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A critical note printed before the text says this rule of twenty-one chapters is better called an exhortation and admonition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65349,
+     "words": "pra?sens hajc"
+    },
+    {
+     "line": 65350,
+     "words": "xsi capitulis conlenta potius dicenda sit e.xhortatio et admonitio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "While speaking to Florentina, Leander adds that he lays a yoke on no one but urges what is honourable. The critical note says the work was given to all consecrated virgins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66362,
+     "words": "Dum crgo ad te meus, soror"
+    },
+    {
+     "line": 66364,
+     "words": "unlli lamen jugum imponimus"
+    },
+    {
+     "line": 65350,
+     "words": "omnibus sacris virginibus data"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Leander says he looked for riches to make his sister his heir, judged everything under the sun unworthy of her, and concluded that her gift must be sought above the heavens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65370,
+     "words": "Perquirentimihi,sororcharissimaFIorentina"
+    },
+    {
+     "line": 65503,
+     "words": "nihil dignum quo ditariposses invenimus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The same critical note judges that Leander seems to have written the counsel after becoming bishop of Seville, a see it says he ruled until 603.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65362,
+     "words": "tur exempla. Sanctus auteniLeander"
+    },
+    {
+     "line": 65363,
+     "words": "videtur post adeptum episcopatum Hispalensem, quem ab anno t>7a ad annum 603"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermon's heading says it concerns a people's conversion and followed the council. Cave's notice, reprinted here, names the Goths and says it was delivered at Toledo once the synod had ended.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66750,
+     "words": "conversionem gentis, post concilium et confirmationem canonum"
+    },
+    {
+     "line": 65199,
+     "words": "ob conversionem Gothorum"
+    },
+    {
+     "line": 65142,
+     "words": "Toleti post finitam syiiodum babita"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "John of Biclaro, in the same volume, puts the Toledo council in Reccared's fourth year, its business resting chiefly with Leander and abbot Eutropius. Cave's notice dates it 589.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65052,
+     "words": "Anno viii Mamucii imperatoris , qui est Recaredi"
+    },
+    {
+     "line": 65090,
+     "words": "Summa tamen synodalis negotii penes"
+    },
+    {
+     "line": 65177,
+     "words": "589, sj^nodo Toletana ni, cujus magna pars fuit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The sermon speaks for the Catholic side. It calls heresies daughters of Christian seed but thorns, and says whoever is outside the one Church is not held within Christ's body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66809,
+     "words": "Si nou mirum quod"
+    },
+    {
+     "line": 66908,
+     "words": "Dum ergo ex omnibus gentibus unam vult"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The counsel ranks consecrated virginity above marriage. It dwells on the pains of pregnancy and childbirth and gives virgins the chief place in God's kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65746,
+     "words": "pondus uteri gravidati, dolor pai-tus"
+    },
+    {
+     "line": 65798,
+     "words": "sima soror, quod principalem in regno Dei virgines"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Near the end Leander asks Florentina to pray for their younger brother Isidore, whom he holds as a son. He also speaks of their brother Fulgentius and of their mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66699,
+     "words": "nec junioris fratris"
+    },
+    {
+     "line": 66629,
+     "words": "qui ibidem communem fratrem transmisi"
+    },
+    {
+     "line": 66597,
+     "words": "Denique errorem meum ipse fateor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Gregory's Dialogues, in the held English, call Leander his familiar acquaintance and say Leander converted the prince Hermenegild from Arianism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_dialogues_gardner1911.txt",
+     "line": 8012,
+     "words": "Not long since, as I have learned of many"
+    },
+    {
+     "file": "gregory-great_dialogues_gardner1911.txt",
+     "line": 8016,
+     "words": "with whom I was not"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Both works are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "Language: lat"
+    },
+    {
+     "line": 65367,
+     "words": "SANCTI LEANDRI REGULA."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne takes the counsel from Holstenius's collection of rules, which Cave's notice calls its first printing, and the sermon from Mansi's councils. The held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65229,
+     "words": "Codex regularum LuciB Holstenii"
+    },
+    {
+     "line": 65191,
+     "words": "quam primus edidit"
+    },
+    {
+     "line": 66752,
+     "words": "Mansi Concil. CoUect."
+    },
+    {
+     "line": 15,
+     "words": "Provenance note: Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1808 Madrid edition of the Spanish councils also prints the sermon, noting that two of its manuscripts lack it and that it was taken from another codex.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+     "line": 38309,
+     "words": "Homilia? Sancti Leandri in laudem ecclesiae"
+    },
+    {
+     "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+     "line": 38343,
+     "words": "Deest haec homilia in A. et E. 3. desumpta est ex"
+    },
+    {
+     "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+     "line": 38415,
+     "words": "codice BR. cum variantibus reliquorum lectionibus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan interleaves Migne's two columns, so chapters and sentences run out of order; chapter one's heading comes after chapter two's. Follow the sense and check the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65841,
+     "words": "Ut viri sancti vitentur."
+    },
+    {
+     "line": 65921,
+     "words": "Ut vitentur laicse mulieres."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The critical note calls Leander a Benedictine and says all agree, yet admits this rule never mentions Benedict. That is an old editor's argument, not Leander's statement.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65345,
+     "words": "Sanctum Leaudrum Hispalensem episcopum"
+    },
+    {
+     "line": 65347,
+     "words": "nullam sancti Renedicti mentionem faciat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the counsel to Florentina was written: notice, testimonies and note, lines 65118-65363; its opening and ending, lines 65367-65510 and 66592-66714"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Virgin and bride compared",
+   "ref": "Regula, preface",
+   "lines": [
+    65667,
+    65807
+   ],
+   "anchor": {
+    "line": 65680,
+    "words": "internubentes et virgines : spem"
+   },
+   "speaker": "Leander, writing to his sister Florentina",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He sets virgin against bride: marriage brings bodily corruption, painful and perilous childbirth and lost freedom; marriage was commanded so that virgins might be born from it.",
+   "limit": "One bishop urging his sister to persevere; an argument for virginity, not a report of how married women lived. Columns are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "Reading and prayer; how to read the Old Testament",
+   "ref": "Regula, chs. 6-7",
+   "lines": [
+    66062,
+    66121
+   ],
+   "anchor": {
+    "line": 66108,
+    "words": "enim quod in Veteri Testamento legeris"
+   },
+   "speaker": "Leander",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2c",
+    "C7.S3"
+   ],
+   "establishes": "She is to alternate reading and prayer, hear reading during manual work or meals, and take Old Testament deeds spiritually while keeping the history; its sacrifices prefigured Christ's body and blood.",
+   "limit": "Counsel for consecrated virgins. His warning about the Heptateuch and Song of Songs concerns readers who take them carnally. The words on reading at meals are partly displaced to line 65994."
+  },
+  {
+   "id": "p3",
+   "label": "Fasting, wine and bathing",
+   "ref": "Regula, chs. 8-10",
+   "lines": [
+    66123,
+    66248
+   ],
+   "anchor": {
+    "line": 66238,
+    "words": "Balneo non pro studio vel nitore utaris"
+   },
+   "speaker": "Leander",
+   "questions": [
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "Fasting is for strong bodies; the sick may eat what health needs. Wine is medicine, best left alone by the strong. Baths are for health, not pleasure or looks.",
+   "limit": "A rule of ascetic discipline for virgins, not the diet or habits of ordinary Christians. Chapter 11 is interleaved in these lines."
+  },
+  {
+   "id": "p4",
+   "label": "Slave women and rich women in the monastery",
+   "ref": "Regula, chs. 12-13",
+   "lines": [
+    66262,
+    66365
+   ],
+   "anchor": {
+    "line": 66267,
+    "words": "sorores professio, jam non pro nexu servitutis"
+   },
+   "speaker": "Leander",
+   "questions": [
+    "C8.S3",
+    "C10.S7"
+   ],
+   "establishes": "Professed slave women are to be honoured as sisters, equal in baptism and the sacrament, serving from free love, not bondage. A superior should treat women raised in wealth more gently than those raised poor.",
+   "limit": "Counsel inside one kind of community. It still expects the former slaves to serve and keeps distinctions of upbringing; it is no general verdict on slavery. Chapter 14 is interleaved."
+  },
+  {
+   "id": "p5",
+   "label": "Common life against living alone",
+   "ref": "Regula, chs. 16-18",
+   "lines": [
+    66451,
+    66569
+   ],
+   "anchor": {
+    "line": 66460,
+    "words": "Fuge quseso privatam vitani"
+   },
+   "speaker": "Leander",
+   "questions": [
+    "C8.S1",
+    "C10.S3",
+    "C7.S8"
+   ],
+   "establishes": "He urges staying in the monastery over living alone in city cells, claims common life keeps the apostles' practice in Acts, private life coming from gentile custom, and calls secret private property theft.",
+   "limit": "His argument and his history of the practice, written by a man for women. Chapter 15's text on meat is interleaved."
+  },
+  {
+   "id": "p6",
+   "label": "Do not long for the old homeland",
+   "ref": "Regula, ch. 21",
+   "lines": [
+    66592,
+    66713
+   ],
+   "anchor": {
+    "line": 66603,
+    "words": "fletibus : Peregrinatio me Deum fecit agnoscere"
+   },
+   "speaker": "Leander, reporting their mother's words",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "He begs her not to return home; their mother refused, saying exile had taught her to know God; the homeland is ruined; he asks prayers for himself and Isidore.",
+   "limit": "A family memory told to persuade; Leander reads the homeland's ruin as God's judgement. The chapter opens out of order, around line 66662, and chapters 19 and 20 are interleaved."
+  },
+  {
+   "id": "p7",
+   "label": "Joy at new peoples; heresies as thorns",
+   "ref": "Homily on the Church, first half",
+   "lines": [
+    66746,
+    66840
+   ],
+   "anchor": {
+    "line": 66766,
+    "words": "quia repente novos Ecclesiam"
+   },
+   "speaker": "Leander, preaching after the council",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He rejoices that the Church has suddenly borne new peoples whose harshness once grieved it, and contrasts the worldwide Church with heresies shut in corners or single nations.",
+   "limit": "A victor's festal sermon. It gives one Catholic bishop's view, not how the converts felt about the change. Columns are interleaved."
+  },
+  {
+   "id": "p8",
+   "label": "All nations in one Church",
+   "ref": "Homily on the Church, second half",
+   "lines": [
+    66849,
+    66985
+   ],
+   "anchor": {
+    "line": 66875,
+    "words": "Pro qua re non dubitemus totum mundum"
+   },
+   "speaker": "Leander, preaching after the council",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He expects every nation to enter the one Church, says charity rejoins peoples descended from one man, excludes those outside it, and prays for the kingdom and people.",
+   "limit": "Festal preaching with prophetic texts as proof; it states a hope and a claim, not the actual state of belief."
+  }
+ ]
+}

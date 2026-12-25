@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "paul-samosata-paulus-von-samosata-fragmente-tu44-5/paul-of-samosata-the-fragments-with-the-letter-of-hymenaeus",
+ "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+ "title": "Paul of Samosata: the fragments, with the letter of Hymenaeus (Loofs, 1924)",
+ "row_ids": [
+  "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924--paul-of-samosata-fragments-loofs-1924"
+ ],
+ "work_lines": [
+  1155,
+  17892
+ ],
+ "in_brief": "Loofs gathers what survives from the dispute over Paul of Samosata, bishop of Antioch: a letter six bishops sent him, pieces of the synod's letter and of his debate with Malchion, and other sayings. Most of Paul's words come through opponents, and several pieces are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Loofs's chapter of texts prints the letter of Hymenaeus, pieces of the synod letter, pieces of the debate record, doubtful pieces, sayings of Paul's followers, and passages from discourses to Sabinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16831,
+     "words": "A. Der Hymenaeusbrief."
+    },
+    {
+     "line": 17239,
+     "words": "B. Die Fragmente des Synodalbriefes."
+    },
+    {
+     "line": 17508,
+     "words": "C. Fragmente der Disputationsakten."
+    },
+    {
+     "line": 17693,
+     "words": "D. Fragmente, bei denen ihre Herkunft"
+    },
+    {
+     "line": 17755,
+     "words": "E. Fragmente der Paulianer."
+    },
+    {
+     "line": 17812,
+     "words": "F. Die Fragmente der Adyor"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letter Loofs prints first is addressed to Paul in the names of Hymenaeus of Jerusalem and five other bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14004,
+     "words": "der Echtheit des dem Eingange nach von Hymenaeus"
+    },
+    {
+     "line": 14005,
+     "words": "salem und fiinf andern Bisch"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Loofs says the letter's genuineness had been discussed for over two hundred years. He judges it certainly genuine, against objections from earlier scholars such as Basnage and Bardenhewer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14002,
+     "words": "Die seit mehr als 200 Jahren gelegentlich behandelte,"
+    },
+    {
+     "line": 14749,
+     "words": "5. Der Hymenaeusbrief ist also zweifellos echt und"
+    },
+    {
+     "line": 6619,
+     "words": "8 Das machen Basnage und"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Loofs argues that the last synod against Paul met in autumn 268, probably in October, and that the Hymenaeus letter belongs to that synod's time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3615,
+     "words": "die letzte Synode gegen PvS im Herbst 268"
+    },
+    {
+     "line": 14749,
+     "words": "5. Der Hymenaeusbrief ist also zweifellos echt und"
+    },
+    {
+     "line": 3620,
+     "words": "die Synode mag im Oktober gehalten sein"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The synod letter says the bishops had to excommunicate Paul, bishop of Antioch, and appoint Domnus, son of the late bishop Demetrianus, in his place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1584,
+     "words": "Ww waren also gen"
+    },
+    {
+     "line": 1587,
+     "words": "und zwar, wie wir hoffen, unter Gottes Leitung: den Domnus,"
+    },
+    {
+     "line": 1201,
+     "words": "von Antiochien geworden sei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The synod letter is addressed to Dionysius of Rome, Maximus of Alexandria, all bishops, presbyters and deacons, and the whole catholic church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1304,
+     "words": "Dem Dionysius (von Rom) wnd Maximus"
+    },
+    {
+     "line": 1306,
+     "words": "und Presbytern und Diakonen, und der ganzen katholischen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The synod letter is written by Paul's judges. It attacks his wealth, conduct and teaching together, and speaks of him as one now outside the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1362,
+     "words": "a) Weil er nun aber, der Glaubensregel sich entziehend,"
+    },
+    {
+     "line": 1584,
+     "words": "Ww waren also gen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Loofs says the synod tore some of Paul's debate sayings from their context, shortened them arbitrarily and joined them to accuse him as heavily as possible.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7668,
+     "words": "die Synodalen haben hier Disputations"
+    },
+    {
+     "line": 7669,
+     "words": "ihrem Zusammenhange herausgerissen, willk"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Eusebius preserves extracts of the synod letter. He says the debate with Malchion, a presbyter of Antioch, was taken down by shorthand writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1227,
+     "words": "Presbyter Malchion in einer"
+    },
+    {
+     "line": 1259,
+     "words": "richtes bilden die Ausz"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Loofs prints the pieces from several sources: Eusebius, a protest of Eusebius of Dorylaeum, Leontius, Justinian, Syriac excerpts, a Latin text, and one manuscript of the Hymenaeus letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16765,
+     "words": "1. Dem Druck des Hym"
+    },
+    {
+     "line": 16780,
+     "words": "griechischen Text der Eusebius-Zitate"
+    },
+    {
+     "line": 16788,
+     "words": "editio princeps, S auf die Lesarten"
+    },
+    {
+     "line": 16796,
+     "words": "Fragm. 12 gebe ich, wie oben (S. 76), den Text der Pariser"
+    },
+    {
+     "line": 4517,
+     "words": "Contestatio des Euseb von Dorylaeum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in German. The texts are Greek and Latin, and Syriac pieces appear in a German translation made by Joachim Begrich with Loofs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5525,
+     "words": "Herr cand. theol. Joachim Begrich unter meiner Mitwirkung"
+    },
+    {
+     "line": 16788,
+     "words": "editio princeps, S auf die Lesarten"
+    },
+    {
+     "line": 17620,
+     "words": "Ex simplicibus fit certe compositum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Greek in this scan is badly garbled, so check the printed page before quoting any Greek. The German is described as fair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the German is fair; the Greek of the fragments is garbled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Loofs judges that the passages from discourses to Sabinus, as they stand, cannot be taken as Paul's own words. He reports that Harnack and others had accepted them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15228,
+     "words": "Nach alle dem scheint mir die Annahme geboten zu sein,"
+    },
+    {
+     "line": 15230,
+     "words": "echte AuBerungen des PvS nicht angesehen werden"
+    },
+    {
+     "line": 14895,
+     "words": "geschichtliche Erwigungen ,,verbiirgt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Loofs holds the synod letter and debate pieces basically genuine, yet says many survive badly mutilated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7661,
+     "words": "haftigkeit der Uberlieferung des Leontius-Textes haben viele"
+    },
+    {
+     "line": 7662,
+     "words": "erungen des PvS nur in arg verst"
+    },
+    {
+     "line": 7545,
+     "words": "zeugt schon ihre Uberlieferungsgeschichte"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eusebius's account of the synods and Paul's removal, as Loofs reports it",
+   "ref": "Kap. I, § 1, 2a",
+   "lines": [
+    1176,
+    1256
+   ],
+   "anchor": {
+    "line": 1253,
+    "words": "nach der Entscheidung Aurelians"
+   },
+   "speaker": "Loofs, summarising Eusebius",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "Eusebius tells of repeated synods, a shorthand-recorded debate, excommunication, and Aurelian's ruling that the church house go to those in correspondence with the bishops of Italy and Rome.",
+   "limit": "A German summary of Eusebius's account, not Eusebius's own words. Eusebius wrote after the events. Loofs discusses what the church house and the expulsion mean."
+  },
+  {
+   "id": "p2",
+   "label": "The synod letter's charges against Paul, and its sentence (German translation)",
+   "ref": "Kap. I, § 1, 2b (pp. 4-9)",
+   "lines": [
+    1304,
+    1595
+   ],
+   "anchor": {
+    "line": 1362,
+    "words": "a) Weil er nun aber, der Glaubensregel sich entziehend,"
+   },
+   "speaker": "The bishops, presbyters and deacons of the synod",
+   "questions": [
+    "C6.S8",
+    "C7.S4",
+    "C6.S5",
+    "C6.S1"
+   ],
+   "establishes": "Paul's opponents charge him with gaining wealth, taking a high public office's style, a throne and audience room, having women sing his praises, keeping women companions, and teaching Artemas's doctrine; they depose him.",
+   "limit": "Hostile testimony, in Loofs's German; it shows what was alleged, not proved. The scan drops words near the charge about songs. Loofs thinks moral slander followed the deposition.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Six bishops set out their faith: the Son existing before the ages",
+   "ref": "Hymenaeus letter, §§ 1-4",
+   "lines": [
+    16831,
+    16979
+   ],
+   "anchor": {
+    "line": 16851,
+    "words": "2. “O ded¢ &yéwntos,"
+   },
+   "speaker": "Hymenaeus and five other bishops",
+   "questions": [
+    "C1.S2",
+    "C6.S4"
+   ],
+   "establishes": "The writers say they hold a faith handed down from the apostles: the Son is God in substance and existence before the ages, not by foreknowledge, and was active in creation.",
+   "limit": "One group of bishops writing to Paul before the verdict. Greek is garbled in this scan. It states their theology, not Paul's."
+  },
+  {
+   "id": "p4",
+   "label": "The Son as the one who appeared to Abraham, Jacob and Moses",
+   "ref": "Hymenaeus letter, §§ 5-6",
+   "lines": [
+    16980,
+    17121
+   ],
+   "anchor": {
+    "line": 16980,
+    "words": "5. Todtov Aéyopev"
+   },
+   "speaker": "Hymenaeus and five other bishops",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "The bishops read the appearances to Abraham, Jacob and Moses in the Old Testament as appearances of the Son, and say the law was given through him.",
+   "limit": "An argument from scripture by these bishops against Paul; it shows their way of reading, not the reading of every church. Greek is garbled here."
+  },
+  {
+   "id": "p5",
+   "label": "The bishops on the incarnation, the name Christ, and their demand for an answer",
+   "ref": "Hymenaeus letter, §§ 7-10",
+   "lines": [
+    17122,
+    17236
+   ],
+   "anchor": {
+    "line": 17234,
+    "words": "10. Tatta dnd mAclotwv"
+   },
+   "speaker": "Hymenaeus and five other bishops",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "The Son came from heaven and took flesh; the same one is God and man, tempted in all things without sin, and called Christ before the flesh. Paul is asked if he agrees.",
+   "limit": "The demand is put to one bishop by six. Greek is garbled and Loofs marks a gap in the text."
+  },
+  {
+   "id": "p6",
+   "label": "Sayings of Paul as the synod letter gives them, with the synod's answers",
+   "ref": "Synod letter, fragments 5-12",
+   "lines": [
+    17303,
+    17428
+   ],
+   "anchor": {
+    "line": 17412,
+    "words": "11. Der Logos also ist der"
+   },
+   "speaker": "Paul as quoted by the synod, and the synod replying",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Paul is quoted that Mary bore a man like us and not the Word, and that the Word differs from Jesus Christ; the synod answers that he divides them like two.",
+   "limit": "Excerpts chosen by opponents, partly in German from Syriac, partly garbled Greek. Loofs says some were cut from their context."
+  },
+  {
+   "id": "p7",
+   "label": "Malchion and Paul argue how the Word and the body were joined",
+   "ref": "Debate record, fragments 3-8",
+   "lines": [
+    17606,
+    17690
+   ],
+   "anchor": {
+    "line": 17620,
+    "words": "4. Malchion: Ex simplicibus fit certe compositum"
+   },
+   "speaker": "Malchion and Paul",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Malchion argues that the Word and the human body were joined in substance. Paul rejects a composition that would cost the Word its dignity, and refuses to speak of two sons.",
+   "limit": "Fragments, partly German from Syriac and partly Latin, chosen and ordered by later excerptors and Loofs. Loofs thinks some are shortened versions of the record."
+  },
+  {
+   "id": "p8",
+   "label": "Loofs on whether the synod and debate pieces are genuine and intact",
+   "ref": "Kap. III, § 10, 7a-8",
+   "lines": [
+    7538,
+    7694
+   ],
+   "anchor": {
+    "line": 7659,
+    "words": "8. Ungimstiger steht es"
+   },
+   "speaker": "Loofs",
+   "questions": [
+    "C16.S4",
+    "C16.S2"
+   ],
+   "establishes": "Loofs argues that the pieces are not forgeries or heavily interpolated, but that hostile selection and poor copying have damaged many of them.",
+   "limit": "One scholar's argument of 1924, from the history of transmission and internal cross-references."
+  }
+ ]
+}

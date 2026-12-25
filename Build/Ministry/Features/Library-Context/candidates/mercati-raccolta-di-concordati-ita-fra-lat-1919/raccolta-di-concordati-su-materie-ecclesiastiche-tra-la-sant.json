@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "mercati-raccolta-di-concordati-ita-fra-lat-1919/raccolta-di-concordati-su-materie-ecclesiastiche-tra-la-sant",
+ "file": "mercati_raccolta-di-concordati-ita-fra-lat_1919.txt",
+ "title": "Collection of concordats between the Holy See and civil powers (Mercati, 1919)",
+ "row_ids": [
+  "mercati_raccolta-di-concordati-ita-fra-lat_1919--raccolta-di-concordati-su-materie-ecclesiastiche-tra-la"
+ ],
+ "work_lines": [
+  13,
+  82030
+ ],
+ "in_brief": "Angelo Mercati's 1919 Vatican collection prints agreements between the popes and civil rulers, in date order, each in its own languages with source notes. It runs from medieval pacts to the early twentieth century. Its texts show what was agreed, chiefly on appointments, money and the church's legal place.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The compiler signs the preface as Angelo Mercati, a priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "Il compilatore"
+    },
+    {
+     "line": 130,
+     "words": "Sac. Angelo Mercati"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated Rome, June 1919, and the title page carries the same year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "Roma, giugno 1919"
+    },
+    {
+     "line": 38,
+     "words": "TIPOGRAFIA POLIGLOTTA VATICANA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The documents listed run from a grant of Urban II in 1098 to a concordat with Serbia in 1914.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "Urbano II conferisce la legazia"
+    },
+    {
+     "line": 1134,
+     "words": "Concordato tra Pio X e Pietro I Re di Serbia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It gathers concordats between the Holy See and states, plus some agreements between local church and civil authorities that Rome approved, in date order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Oltre ai concordati fra la Santa Sede e gli Stati"
+    },
+    {
+     "line": 117,
+     "words": "che ottennero l'approvazione della Sede Romana"
+    },
+    {
+     "line": 123,
+     "words": "I concordati sono disposti in ordine cronologico"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "For the seventeenth to twentieth centuries Mercati includes all acts generally recognised as concordats, but only samples of similar acts, such as erecting dioceses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Pei secoli XVII-XX"
+    },
+    {
+     "line": 120,
+     "words": "alcuni saggi di atti consimili relativi a erezioni"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Mercati says practical reasons led him to give up a diplomatic edition; what mattered was a sure text of the provisions actually agreed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "ragioni di ordine pratico hanno consigliato la rinunzia"
+    },
+    {
+     "line": 65,
+     "words": "sicuro delle genuine disposizioni concordate"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Most texts are taken from earlier publications, such as papal bullaria, Nussi and the Monumenta Germaniae, then compared with originals and copies available to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "prendere il testo dei documenti da pubblicazioni precedenti"
+    },
+    {
+     "line": 69,
+     "words": "collazionando tutto con gli originali e"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "He silently corrects obvious printing errors, records variants of interest in notes, and reproduces documents first published here exactly from their sources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "evidenti errori di stampa"
+    },
+    {
+     "line": 106,
+     "words": "Pei documenti pubblicati qui la prima volta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Each document stands in its own language or languages, among them Latin, Italian, French, Spanish and Portuguese, with Italian source notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "portoghesi e spagnuoli"
+    },
+    {
+     "line": 33968,
+     "words": "Conventio inter summum pontificem"
+    },
+    {
+     "line": 62088,
+     "words": "Concordato fra Pio IX e la Repubblica di Haiti"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The preface leaves judgements on readings to scholars and specialists, which suggests Mercati expected learned readers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "Gli studiosi e i competenti giudicheranno"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "This is a Vatican printing with church permissions to publish; its compiler compared texts with copies in the Secretariat of State archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "Albertus Lepidi, Ord. Praed."
+    },
+    {
+     "line": 61908,
+     "words": "nell'Archivio della Segreteria di Stato"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A concordat states what two parties agreed on paper. It does not by itself show how, or whether, the terms were carried out.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "disposizioni concordate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan reads parallel columns in alternating blocks and misreads many letters, so check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61916,
+     "words": "CONCORDATO FRA PIO IX F£ LA REPUBBLICA DI HAITI"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "In the Worms texts Mercati keeps a phrase that some regard as an interpolation, giving a scholar's reasons in a note.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2180,
+     "words": "considerata da alcuni come un'interpolazione"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 13-178; the documents come from many places and were not all read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Concordat of Worms on investiture",
+   "ref": "No. III, 1119-1122",
+   "lines": [
+    2096,
+    2215
+   ],
+   "anchor": {
+    "line": 2132,
+    "words": "dimitto Deo et sanctis Dei apostolis"
+   },
+   "speaker": "The emperor Henry and Pope Calixtus II, each in his own document",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The emperor gives up investiture by ring and staff and grants canonical election and free consecration; the pope allows German elections in the emperor's presence, without simony or violence.",
+   "limit": "The terms of one settlement for one empire. The 1119 forms printed first were, the note says, never carried out."
+  },
+  {
+   "id": "p2",
+   "label": "Napoleon's France and Pius VII, 1801",
+   "ref": "No. LXXIV, 15 July 1801",
+   "lines": [
+    33939,
+    34320
+   ],
+   "anchor": {
+    "line": 34063,
+    "words": "Religio catholica, apostolica, romana, libere in Gallia exercebitur"
+   },
+   "speaker": "Pope Pius VII and the First Consul, through their representatives",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Catholic worship is free but under police rules; the First Consul names bishops, the pope institutes them; bishops swear fidelity; the state pays bishops and parish priests.",
+   "limit": "The agreed terms only, in Latin and French; they do not show how France applied them."
+  },
+  {
+   "id": "p3",
+   "label": "Spain, 1851: the only religion, with schools and books",
+   "ref": "No. XCIX, articles 1-4",
+   "lines": [
+    48131,
+    48375
+   ],
+   "anchor": {
+    "line": 48227,
+    "words": "Religio Catholica Apostolica"
+   },
+   "speaker": "Pope Pius IX and Queen Isabella II, through their representatives",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Catholicism is to remain Spain's only religion, excluding other worship; bishops watch teaching in schools; the government backs them, including against harmful books.",
+   "limit": "A legal commitment between these two parties; it does not show how dissenters were actually treated."
+  },
+  {
+   "id": "p4",
+   "label": "The Concordat with Haiti, 1860",
+   "ref": "No. CVIII, preamble and articles 1-18",
+   "lines": [
+    61916,
+    62519
+   ],
+   "anchor": {
+    "line": 62067,
+    "words": "Le Président d'Haiti jouira du pri-"
+   },
+   "speaker": "Pope Pius IX and President Fabre Geffrard, through their plenipotentiaries",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Port-au-Prince becomes an archbishopric; the state pays bishops; the president nominates them and Rome institutes them; bishops and clergy swear obedience to the government.",
+   "limit": "Terms agreed by Rome and one government; it says nothing about how Haitian believers received them."
+  },
+  {
+   "id": "p5",
+   "label": "Notes exchanged on Haiti: the state's rights",
+   "ref": "Letters of Faubert and Antonelli, 28 March 1860",
+   "lines": [
+    62520,
+    62634
+   ],
+   "anchor": {
+    "line": 62526,
+    "words": "Le soussigné, Ministre Plénipotcntiaire"
+   },
+   "speaker": "Pierre Faubert for Haiti, then Cardinal Antonelli in reply",
+   "questions": [],
+   "establishes": "The two sides add binding readings: church articles may not harm state rights, and vicars general and parish priests must be acceptable to the president.",
+   "limit": "Diplomatic correspondence made part of the agreement; Faubert's wording and Antonelli's acceptance differ in emphasis."
+  },
+  {
+   "id": "p6",
+   "label": "Ecuador replaces the tithe with a land tax",
+   "ref": "No. CXXVI, 8 November 1890",
+   "lines": [
+    76348,
+    76560
+   ],
+   "anchor": {
+    "line": 76381,
+    "words": "substituentur decimae vel convertentur"
+   },
+   "speaker": "Pope Leo XIII and President Antonio Flores, through their plenipotentiaries",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The tithe becomes a yearly tax of three per thousand on rural property, the church's own, with the government promising to make up the shortfall for dioceses.",
+   "limit": "One country's arrangement for church income; it shows the plan, not what was collected."
+  },
+  {
+   "id": "p7",
+   "label": "Catholic missions in the Congo, 1906",
+   "ref": "Convention of 26 May 1906",
+   "lines": [
+    77662,
+    77762
+   ],
+   "anchor": {
+    "line": 77686,
+    "words": "Chaque établissement de mission s'engage"
+   },
+   "speaker": "The Holy See and the Congo Independent State",
+   "questions": [],
+   "establishes": "Missions receive land free and in perpetuity and agree to run schools for local people, under government oversight, and to do scientific work for the state when competent.",
+   "limit": "An agreement between Rome and Leopold II's state; no Congolese voice appears in the text."
+  }
+ ]
+}

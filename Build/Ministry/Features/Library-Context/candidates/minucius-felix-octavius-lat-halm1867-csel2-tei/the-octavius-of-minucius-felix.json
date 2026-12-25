@@ -10,7 +10,7 @@
   105,
   4466
  ],
- "in_brief": "A Latin dialogue set at Ostia. Caecilius, a pagan, attacks Christians; Octavius answers; Minucius Felix, narrating, sits between them. Held witnesses name Minucius as author, a court pleader. Its date, early or late relative to Tertullian, is disputed.",
+ "in_brief": "A Latin dialogue set at Ostia. Caecilius, a pagan, attacks Christianity; Octavius answers; Minucius Felix, narrating, sits between them as judge. Lactantius and Jerome name Minucius, a court pleader, as author. Whether it was written before or after Tertullian's Apology has long been disputed.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
   {
    "id": "c2",
    "field": "transmission",
-   "statement": "The text rests on one Paris manuscript, with a Brussels copy of it. It carries the Octavius as Arnobius's eighth book; translator Wallis credits Balduinus (1560) with finding the author.",
+   "statement": "One Paris manuscript, which Waltzing (1912) places in the early ninth century, is the sole source; a Brussels manuscript copies it. There it stands as Arnobius's eighth book; Balduinus (1560) restored it to Minucius.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -52,6 +52,11 @@
      "file": "minucius-felix_octavius-lat_waltzing1912.txt",
      "line": 194,
      "words": "Codicem Parisinum, unicum textus Minuciani constituendi"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+     "line": 199,
+     "words": "nono  saeculo  ineunte"
     }
    ]
   },
@@ -77,36 +82,43 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The series editor in the same volume holds that Minucius drew on Tertullian, so wrote after about 205, and dates him 210; he says the question is perhaps not settled.",
-   "basis": "editor",
+   "statement": "Monceaux (1901) and Harnack (1904) place it after Tertullian. Monceaux says between 213 and 250. Harnack, finding no exact date possible, allows Alexander Severus's reign, but thinks Maximinus Thrax to Decius likelier.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
-     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 17040,
-     "words": "210.] Though Tertullian"
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 33095,
+     "words": "Dèce, soit entre 213 et 250"
     },
     {
-     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 17059,
-     "words": "Minucius, therefore, he could not have written before"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18546,
+     "words": "kann  schon  unter  Alexander  Severus  den  Dialog"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18547,
+     "words": "aber  wahrscheinlicher  ist  es,  daß  er  zwischen  Maximinus  Thrax"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "date",
-   "statement": "Both speakers cite a speech against Christians: Caecilius calls its author our man of Cirta, and Octavius names Fronto. The dialogue therefore presents that speech as already made.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "audience",
+   "statement": "Monceaux (1901) argues that Minucius wrote neither for Christians, nor magistrates, nor the crowd, but only for highly educated Romans. This is his reading of the book's form and arguments.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 927,
-     "words": "id etiam Cirtensis nostri testatur"
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 33956,
+     "words": "Pour qui a-t-il écrit VOclavius? Assurément"
     },
     {
-     "line": 3477,
-     "words": "Fronto non ut adfirmator testimonium fecit"
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 33962,
+     "words": "de nature à séduire le vulgaire. C'est uniquement pour les lettrés"
     }
    ]
   },
@@ -176,9 +188,9 @@
   },
   {
    "id": "c10",
-   "field": "perspective",
-   "statement": "Answering the charge about a criminal and his cross, Octavius rejects the idea that a guilty or earthly being could be believed God, and says Christians neither worship nor desire crosses.",
-   "basis": "text",
+   "field": "caution",
+   "statement": "Octavius answers the charge about a criminal and his cross by denying that a guilty or earthly being could be believed God. Monceaux (1901) counts Christ, Trinity, baptism and scriptures among things not expressly mentioned.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -186,8 +198,9 @@
      "words": "nostrae hominem noxium et crucem eius adscribitis"
     },
     {
-     "line": 3347,
-     "words": "cruces etiam nec colimus nec optamus"
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 33868,
+     "words": "christianisme. 11 ne mentionne expressément ni le Christ"
     }
    ]
   },
@@ -215,7 +228,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Octavius speaks harshly of Jews: he says their own wickedness earned their fate and that God gave them up. This is Christian polemic, not a report of Jewish belief or history.",
+   "statement": "Octavius speaks harshly of Jews: he says their own wickedness earned their fate and that God gave them up. This is a Christian advocate's polemic and should be presented as such.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -250,7 +263,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This file is a Leipzig machine-corrected transcription of Halm's 1867 Vienna edition. Recognition errors remain, such as Eomanis for Romanis, so check wording before quoting.",
+   "statement": "This file is a Leipzig machine-corrected transcription of Halm's 1867 Vienna edition. Recognition errors remain, such as Eomanis for Romanis, so check wording before quoting. Waltzing's 1912 edition is also held.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -261,27 +274,42 @@
     {
      "line": 2703,
      "words": "superstitio Eomanis dedit"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+     "line": 132,
+     "words": "RECOGNOVIT  ET  COMMENTARIO"
     }
    ]
   },
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Wallis warns that the text is very uncertain and often certainly corrupt, so that many passages seemed to him confused and some hopelessly obscure.",
+   "statement": "Wallis calls the text very uncertain, often certainly corrupt, and some passages hopelessly obscure. Waltzing (1912) agrees the manuscript is very corrupt, but holds that, once copying errors are removed, it can mostly be understood.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 17155,
      "words": "it must be borne in mind that the text as we have it is"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+     "line": 214,
+     "words": "corruptissimum  esse  codicem  Parisinum"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+     "line": 274,
+     "words": "plerumque  intellegi  et  explanari  posse"
     }
    ]
   },
   {
    "id": "c16",
    "field": "place",
-   "statement": "A note in the translation volume suggests, from the words our Cirtensian for Fronto, that the work was probably written at Cirta. This is that editor's inference; the story itself is set at Ostia.",
+   "statement": "A note in the translation volume infers from Fronto being called our Cirtensian that it was probably written at Cirta. Monceaux argues its author was African. The story is set at Ostia.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -291,18 +319,18 @@
      "words": "and this suggests that the"
     },
     {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 32342,
+     "words": "gine africaine de l'auteur"
+    },
+    {
      "line": 209,
      "words": "placuit Ostiam petere"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "audience",
-   "looked_in": "Octavius chs. 1-4 and 39-40; anf04 introductory notices to Minucius Felix"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -360,7 +388,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Octavius says that he and others once believed the tales; pleading in court, they thought Christians undeserving of a hearing and sometimes tortured them to make them deny.",
+   "establishes": "Octavius says that he and others once believed the tales. As advocates they defended people accused of sacrilege and incest, yet thought Christians undeserving of a hearing, and sometimes tortured them to make them deny.",
    "limit": "Speaks in the first person plural within a dialogue. It is a literary character's recollection, not a court record."
   },
   {
@@ -369,7 +397,7 @@
    "ref": "chs. 30-31",
    "lines": [
     3387,
-    3565
+    3567
    ],
    "anchor": {
     "line": 3397,
@@ -380,7 +408,7 @@
     "C9.S1",
     "C8.S5"
    ],
-   "establishes": "Turns the charges on pagans, naming child exposure, abortion and incest, and describes Christians as avoiding bloodshed, keeping to one marriage, eating soberly and calling each other brothers.",
+   "establishes": "Turns the charges on pagans, naming child exposure, abortion and incest. Describes Christians as avoiding bloodshed, keeping to one marriage or, for many, lifelong virginity, eating soberly and calling each other brothers.",
    "limit": "An apologist's idealised self-description set against polemic about pagans. Neither side is a neutral report of conduct."
   },
   {
@@ -410,7 +438,7 @@
    "ref": "chs. 34-35",
    "lines": [
     3780,
-    3999
+    4000
    ],
    "anchor": {
     "line": 3880,
@@ -422,9 +450,10 @@
     "C3.S2",
     "C3.S5",
     "C3.S6",
+    "C3.S7",
     "C12.S5"
    ],
-   "establishes": "Defends a final fire and the raising of the body, rejects souls passing into animals, prefers burial as the older and better custom, and describes punishing fire without limit or end.",
+   "establishes": "Defends a final fire and bodily resurrection; rejects souls passing into animals; prefers burial as the older, better custom. Punishing fire never ends, and ignorance of God is enough to deserve it.",
    "limit": "One apologist's view, argued from philosophers, poets and nature to a pagan. The scan has errors here, such as mento for merito."
   },
   {
@@ -433,7 +462,7 @@
    "ref": "chs. 36-37",
    "lines": [
     4011,
-    4250
+    4247
    ],
    "anchor": {
     "line": 4047,
@@ -446,14 +475,14 @@
     "C10.S1"
    ],
    "establishes": "Holds that the mind is free despite fate, calls poverty no disgrace, and treats hardship and torture as God's testing, pointing to boys and women who endured torments.",
-   "limit": "An advocate's defence meant to turn reproaches into honour. It gives no number, place or date for any sufferer."
+   "limit": "An advocate's defence meant to turn reproaches into honour. The praise of sufferers is in general terms, so it is not a report of particular cases."
   },
   {
    "id": "p8",
    "label": "Shows, sacrificial food and flowers",
    "ref": "chs. 37-38",
    "lines": [
-    4252,
+    4248,
     4381
    ],
    "anchor": {

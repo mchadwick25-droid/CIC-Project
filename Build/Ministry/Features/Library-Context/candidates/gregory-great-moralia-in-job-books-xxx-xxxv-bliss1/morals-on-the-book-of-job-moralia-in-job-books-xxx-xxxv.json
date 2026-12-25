@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-moralia-in-job-books-xxx-xxxv-bliss1/morals-on-the-book-of-job-moralia-in-job-books-xxx-xxxv",
+ "file": "gregory-great_moralia-in-job-books-xxx-xxxv_bliss1850.txt",
+ "title": "Gregory the Great, Morals on the Book of Job, Books XXX to XXXV",
+ "row_ids": [
+  "gregory-great_moralia-in-job-books-xxx-xxxv_bliss1850--morals-on-the-book-of-job-moralia-in-job-books-xxx-xxxv"
+ ],
+ "work_lines": [
+  262,
+  16982
+ ],
+ "in_brief": "The last six books of Gregory the Great's long commentary on Job, in an 1850 Oxford English translation. Gregory reads Job's story as history and as a figure of the Church, and closes by asking for his readers' prayers. The scan text is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names St. Gregory the Great, the first Pope of that name, as author of these Morals on Job, translated with notes and indices.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "S.     GREGORY     THE      GREAT,"
+    },
+    {
+     "line": 164,
+     "words": "THE  FIRST  POPE  OF  THAT  NAME,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This last volume, Books XXX to XXXV, is a running commentary from the end of Job chapter 38 to the close of the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "BOOK    XXX."
+    },
+    {
+     "line": 264,
+     "words": "Contains  an  exposition  of  the  last  eight  verses"
+    },
+    {
+     "line": 16914,
+     "words": "40.  This  work  then  being  now   completed"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Gregory reads the story as true history and also as allegory: here Job's restored fortunes are made to stand for what happens to the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15765,
+     "words": "24.  Although  all  these  things  are  truly  stated  according  to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The covering letter for the whole work says Gregory's monastic brethren, with Leander adding his influence, pressed him to expound Job.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 652,
+     "words": "brethren,  you    too  adding  your   influence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The covering letter says the first parts were spoken to the assembled brethren, and that the finished work was sent to Leander, a fellow bishop, for inspection.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 722,
+     "words": "the  former  parts  of  the  book,  in  presence"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 925,
+     "words": "transmitted  to  your  Blessedness  for  your  inspection"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Bede says Gregory began the work as a legate and finished it after becoming pope. The 1844 translation's note likewise puts completion in the first year of his pontificate.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+     "line": 3318,
+     "words": "This work he began when"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 729,
+     "words": "it  was  completed  in  the  first"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Gregory says he comments on the \"new Translation\" of Scripture, and cites the new or the old as proof requires, since the Apostolic See uses both. His remarks on Latin names show a Latin text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 1006,
+     "words": "Now  it  is  the  new"
+    },
+    {
+     "line": 16580,
+     "words": "translator  appropriately  took  care  not  to  insert  them"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Job's friends stand for heretics, Gregory says; their pardon must come through the Catholic Church, through which alone, he says, God willingly accepts a sacrifice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15383,
+     "words": "friends  of  blessed  Job  represent"
+    },
+    {
+     "line": 15411,
+     "words": "except  through  the  intercession  of  her"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gregory ends by confessing that desire for human praise slips into his wish to please God, and he asks every reader to pray for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16935,
+     "words": "But  yet  the  desire  of  human  praise"
+    },
+    {
+     "line": 16974,
+     "words": "therefore  that  every  one  who  reads  these  books"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "In Book XXX Gregory lists the kinds of people a preacher must admonish differently, and hopes to treat this in another work. A later editor identifies that as his Pastoral Rule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 819,
+     "words": "We  ought  indeed  to"
+    },
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 24004,
+     "words": "further evident from the fact that in his"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is an Oxford English translation of 1850. Its Notice credits the translation of the text to J. Bliss of Oriel College and says the index is mainly translated from the Benedictine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "That  which  is  now  given  is  in  the  main  translated  from  the"
+    },
+    {
+     "line": 203,
+     "words": "The  Editors  arc  indebted  for  the  translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The work speaks of Jews polemically, for example of \"proud high priests\" who hear divine mysteries in parables, and of \"proud Judaea\" passed over by the Church's preaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 322,
+     "words": "proud  high  priests  of  the  Jews  hear  the  divine  mysteries"
+    },
+    {
+     "line": 1220,
+     "words": "when  he  saw  proud  Judaea  passed  over"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text: words are often garbled, and margin references, running heads and editorial footnotes run into Gregory's sentences.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "learned  manner,  especiaUy"
+    },
+    {
+     "line": 14215,
+     "words": "the  punishmcnls  of  sins"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "As pope, Gregory objected to hearing that Bishop Marinianus had his comments on Job read publicly at vigils: it was \"not a popular work\" and hindered rude hearers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 8473,
+     "words": "causes my comments on the blessed Job to be read publicly at vigils"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Copies already differed in Gregory's lifetime. He suspected Marinianus had a corrupt copy of the third part, lacking four words, and had the passage corrected to match his own.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 8488,
+     "words": "I suspect that my aforesaid brother and fellow-bishop Marinianus has a"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 8493,
+     "words": "absence of which from the passage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Bede says Gregory began the work in \"the royal city\" and finished it at Rome. The 1844 translation's note names Constantinople as the place where it was begun.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+     "line": 3319,
+     "words": "legate in the royal city, but finished it at Rome"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 734,
+     "words": "Gregory  was  at  Constantinople"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A Christian ruler bound by faith, serving the Church",
+   "ref": "Book XXXI, on Job 39:10-12",
+   "lines": [
+    3506,
+    3759
+   ],
+   "anchor": {
+    "line": 3537,
+    "words": "permitted  to  see  this  rhinoceros,  that  is,  this"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C6.S7",
+    "C9.S3",
+    "C9.S5"
+   ],
+   "establishes": "The tamed rhinoceros is a converted earthly ruler who makes laws for the faith and guards its peace; the Church sometimes seeks his help to crush the wicked and powerful.",
+   "limit": "Gregory's approving view, drawn from an allegory of Job. He recalls often seeing a ruler's anger checked by the sign of the cross, and warns that rulers' conversion brings pretenders into the Church."
+  },
+  {
+   "id": "p2",
+   "label": "Pride and the seven principal vices",
+   "ref": "Book XXXI, on Job 39:25",
+   "lines": [
+    6603,
+    6752
+   ],
+   "anchor": {
+    "line": 6613,
+    "words": "the  queen  of  sins,  has  fully  possessed"
+   },
+   "speaker": "Gregory",
+   "questions": [],
+   "establishes": "Pride is the root of seven principal vices: vain glory, envy, anger, melancholy, avarice, gluttony and lust. Each breeds further sins, and each tempts the heart with arguments that sound reasonable.",
+   "limit": "Gregory's own moral scheme, offered as a reading of the war horse in Job. It is a teacher's ordering of sins, not a report of how people behaved."
+  },
+  {
+   "id": "p3",
+   "label": "Should a Christian go to law over property?",
+   "ref": "Book XXXI, on Job 39:16",
+   "lines": [
+    4170,
+    4360
+   ],
+   "anchor": {
+    "line": 4252,
+    "words": "How  then  ought  a  perfect  Christian  to  defend"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Gregory blames hypocrites who have left the world yet fight for property. Some plunderers should be borne, others stopped for their own sake, without losing charity.",
+   "limit": "Moral counsel by one writer, aimed here partly at people in religious dress; he separates hypocrites from the merely weak. It does not forbid all defence of goods."
+  },
+  {
+   "id": "p4",
+   "label": "Grace comes first, free will follows",
+   "ref": "Book XXXIII, on Job 41:1-2",
+   "lines": [
+    11704,
+    11813
+   ],
+   "anchor": {
+    "line": 11779,
+    "words": "It  is  God's  by  preventing  grace"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "No one gets ahead of God's grace by merit; God chooses some beforehand and justly leaves others; good works belong both to grace and to the free will that follows.",
+   "limit": "Gregory's position stated briefly inside a comment on Leviathan. It does not set out a whole doctrine of predestination."
+  },
+  {
+   "id": "p5",
+   "label": "Miracles fade before Antichrist comes",
+   "ref": "Book XXXIV, on Job 41:13",
+   "lines": [
+    13134,
+    13191
+   ],
+   "anchor": {
+    "line": 13138,
+    "words": "accursed  man  whom  he  assumes"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C13.S3",
+    "C3.S8"
+   ],
+   "establishes": "Gregory says that before Antichrist appears, prophecy, healings and other wonders will be largely withdrawn from the Church, though not entirely, while the enemy works visible prodigies; faith without signs then earns greater reward.",
+   "limit": "A forecast about the last times, Gregory's reading of Job. It should not be read as a report that miracles had ended when he wrote."
+  },
+  {
+   "id": "p6",
+   "label": "Is the punishment of the wicked for ever?",
+   "ref": "Book XXXIV, on Job 41:23",
+   "lines": [
+    14176,
+    14331
+   ],
+   "anchor": {
+    "line": 14246,
+    "words": "which  the  Truth  has  threatened  concerning  eternal  fire"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C3.S2",
+    "C3.S3",
+    "C3.S1"
+   ],
+   "establishes": "Gregory blames the devil for the hope that punishment will end. If it ended, he argues, so would heaven's joys; and those who would sin for ever deserve endless penalty.",
+   "limit": "The objections are voiced in order to be refuted, and Gregory calls his answers remarks against the followers of Origen. This is his account of opponents, not their writing."
+  },
+  {
+   "id": "p7",
+   "label": "Israel gathered in at the end of the world",
+   "ref": "Book XXXV, on Job 42:10-11",
+   "lines": [
+    15762,
+    15985
+   ],
+   "anchor": {
+    "line": 15786,
+    "words": "the  end  of  this  world  she  receives"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C11.S1",
+    "C3.S8"
+   ],
+   "establishes": "Reading Job's restoration as the Church's, Gregory expects Elias to preach at the world's end, all of Israel then found to believe, and the Church to receive back twofold what she lost.",
+   "limit": "A Christian figurative reading of the future. It hopes for Jews only as converts, and speaks of their past unbelief in hostile terms.",
+   "read_with": "Sections 34-35 of the same book, lines 16205-16273, where Gregory returns to this last gathering of Israel."
+  },
+  {
+   "id": "p8",
+   "label": "The author examines himself at the end",
+   "ref": "Book XXXV, closing sections",
+   "lines": [
+    16914,
+    16982
+   ],
+   "anchor": {
+    "line": 16915,
+    "words": "go  back  to  myself"
+   },
+   "speaker": "Gregory",
+   "questions": [],
+   "establishes": "Closing the whole work, Gregory examines his own motives, admits that love of praise mixes with his wish to please God, and asks readers to repay his words with their prayers and tears.",
+   "limit": "Gregory's own self-description, in a devotional closing. It shows how he wished to be read, and is not an outside witness to his motives."
+  }
+ ]
+}

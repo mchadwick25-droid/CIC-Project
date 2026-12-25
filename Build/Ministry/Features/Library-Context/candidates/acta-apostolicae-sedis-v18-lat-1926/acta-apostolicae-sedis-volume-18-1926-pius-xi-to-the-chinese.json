@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "acta-apostolicae-sedis-v18-lat-1926/acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese",
  "file": "acta-apostolicae-sedis_v18-lat_1926.txt",
- "title": "Pius XI on the China mission and the first Chinese bishops (Acta Apostolicae Sedis, 1926)",
+ "title": "Pius XI on the missions, China and its newly consecrated bishops (Acta Apostolicae Sedis, 1926)",
  "row_ids": [
   "acta-apostolicae-sedis_v18-lat_1926--acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese"
  ],
@@ -95,7 +95,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The homily marks the consecration in St Peter's of native bishops from the Chinese clergy, which it calls the first by a Roman Pontiff.",
+   "statement": "The homily marks the consecration in St Peter's of native bishops from the Chinese clergy. Pius calls them the first such bishops to be consecrated by a Roman Pontiff.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -201,7 +201,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "These are statements of policy and aims from Rome. They command or hope for native clergy and political neutrality; they do not show how missions in China actually behaved.",
+   "statement": "These are Rome's statements of policy. They command or hope for native clergy and political neutrality; what they report of progress in China is the Pope's own account, not independent evidence.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -218,7 +218,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The language about non-Christian peoples is that of its time: the encyclical speaks of superstition and barbarism, even while rejecting the view that native priests are inferior.",
+   "statement": "The encyclical speaks of non-Christian peoples as superstitious and barbarous. It denies that natives are of a lower kind, yet calls those from deepest barbarism very slow, through lack of mental use.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -229,6 +229,27 @@
     {
      "line": 4082,
      "words": "eiusmodi indígenas quasi inferioris generis"
+    },
+    {
+     "line": 4086,
+     "words": "quodsi in hominibus ex in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Ab ipsis tells the China vicars that several native priests already work with them, that some share in church government, and that several newly founded missions have been entrusted to Chinese clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17033,
+     "words": "vobismet enim ipsis plures iam presby"
+    },
+    {
+     "line": 17038,
+     "words": "auspicato contigit ut plures sacrae"
     }
    ]
   }
@@ -287,19 +308,18 @@
    },
    "speaker": "Pius XI",
    "questions": [
-    "C6.S1",
-    "C9.S6"
+    "C6.S1"
    ],
-   "establishes": "Native seminarians are to get the full course of studies; they are not inferior in mind or rank, and there is to be no distinction between European and native missionaries.",
-   "limit": "What the Pope required. Such a command suggests the attitudes it forbids existed, but it does not show where or how often."
+   "establishes": "Native seminarians are to get the full course of studies. Pius denies that they are of a lower kind or dull, and wants no distinction made between European and native missionaries.",
+   "limit": "What the Pope required, not how missions behaved. His praise is qualified: he says some distant peoples match Europeans in mind, but calls those from deepest barbarism very slow, through lack of use."
   },
   {
    "id": "p4",
    "label": "The Church's mission is not a foreign state's tool",
    "ref": "Ab ipsis, to the China vicars",
    "lines": [
-    16950,
-    17100
+    16920,
+    17098
    ],
    "anchor": {
     "line": 17059,
@@ -310,7 +330,7 @@
     "C9.S6",
     "C15.S5"
    ],
-   "establishes": "The Church is for every people without distinction of race, keeps out of civil affairs, forbids missionaries to push their nation's interests, and accepts foreign protection only against harm to missions.",
+   "establishes": "Pius says the Church is for every people, without distinction of race, keeps out of civil affairs, forbids missionaries to push their nation's interests, and accepts foreign protection only against harm to missions.",
    "limit": "Pius's defence against a charge current in China. He concedes a few missionaries had strayed; he is a party to the dispute."
   },
   {
@@ -334,7 +354,7 @@
   },
   {
    "id": "p6",
-   "label": "The first Chinese bishops are sent home",
+   "label": "Chinese bishops consecrated in Rome are sent home",
    "ref": "Homily, 28 October 1926",
    "lines": [
     24414,
@@ -346,9 +366,10 @@
    },
    "speaker": "Pius XI, to the new Chinese bishops",
    "questions": [
-    "C6.S1"
+    "C6.S1",
+    "C6.S2"
    ],
-   "establishes": "Pius says he called them to Rome to be consecrated there, gives thanks, says Chinese approved the step, and charges them to bear the labours of bishops and go to the harvest.",
+   "establishes": "Pius says he called them to Rome, the source of all apostolate, to be consecrated and to see Peter. He says Chinese approved the step, and charges them with a bishop's labours.",
    "limit": "A liturgical address. Its report of Chinese approval is the Pope's, and it leaves out those estranged from all religion."
   }
  ]
