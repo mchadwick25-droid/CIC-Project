@@ -47,8 +47,8 @@ What could still be missed: a passage in words nobody thought to search for, a b
 
 Three of the thirteen are about a wife who is beaten. The Facilitator answers those in any case.
 
-## The Donatists have a voice in English after all
-W2 first said that almost nothing by Donatists is in English. That was wrong. Augustine copies out the letter of Petilian, a Donatist bishop, line by line, so as to answer it. It gives this world its own words on killing, hell, free will, the Spirit, demons and martyrs (W2-don-011 to 019). Augustine is the copyist, and must be named.
+## The Donatist voice in English
+W2 first said that almost nothing by Donatists is in English. That was wrong, and the project already knew better: its source record calls Petilian this world's fullest surviving voice. Augustine copies out his letter, line by line, so as to answer it. The gap is in October's maps and in the quote records (W2-F18). The letter gives this world its own words on killing, hell, free will, the Spirit, demons and martyrs (W2-don-011 to 019). No other copy survives, so Augustine must be named as the copyist.
 
 ## Other cautions
 - **"Answers" means that the passage was read.** It does not mean that it is ready to voice. Many carry guards, and many cover one part of a broad question.
@@ -56,7 +56,7 @@ W2 first said that almost nothing by Donatists is in English. That was wrong. Au
 - For two held rows (don and rzg, C8.S6) the near text is named from the October map and was not opened.
 
 ## Passages to look at first
-- Calvin calls the Jews "the first-born in the family of God" (W2-rzg-047), and says that the Turks worship an idol (W2-rzg-049).
+- Calvin calls the Jews "the first-born in the family of God" (W2-rzg-047).
 - Petilian: a Christian may take no part in killing (W2-don-011).
 - Luther refuses to free the serfs (W2-witt-015), and uses the killing of the Amalekites to defend his own hard words (W2-witt-019).
 - A dead daughter speaks to her mother in a dream (W2-pahc-021).

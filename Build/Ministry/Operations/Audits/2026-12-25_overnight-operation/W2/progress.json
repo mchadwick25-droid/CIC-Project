@@ -1,6 +1,6 @@
 {
  "workstream": "W2",
- "updated_utc": "2026-12-25T07:02:21Z",
+ "updated_utc": "2026-12-25T07:29:48Z",
  "done": [
   "October baseline and record/text diff",
   "311 passages read in context and proposed, 21 worlds",
@@ -11,7 +11,8 @@
   "October searches run again with a tolerant matcher",
   "218 held rows resolved, each with a result",
   "no-answer rows searched again author by author: 41 down to 13",
-  "second reviewer's changes applied"
+  "second reviewer's changes applied",
+  "second round of reviewer changes applied"
  ],
  "in_progress": [],
  "remaining": [
