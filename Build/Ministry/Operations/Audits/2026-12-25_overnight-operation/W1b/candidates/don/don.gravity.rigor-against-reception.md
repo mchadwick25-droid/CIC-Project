@@ -73,7 +73,7 @@ use_note:
     - "a claim about the purity doctrine or the rebaptism rite as standing patterns"
     - "a claim about the appeal to imperial anti-heretical law against the Maximianists"
     - "a claim that the tension is an abstract inconsistency rather than a specific dated episode"
-    - "a claim that the reception was free of force, since the soldiers behind Optatus of Thamugadi frightened the two towns"
+    - "a claim that the reception was free of force, or that the emperor's policy drove it, when the soldiers stood behind a Donatist bishop, Optatus of Thamugadi"
   years: {from: 393, to: 398}
   status: provisional
 ---

@@ -852,7 +852,7 @@ OG="Augustine says it was not our choice alone. Optatus, our bishop at Thamugadi
 OGN=f"Contra Cresconium III.60.66 and IV.25.32, {PL43}, lines 34914-34932 and 37192-37206 (\"Optatus hoc voluit, Optatus hoc fecit\"). Gildo held imperial command in Africa."
 for p_ in ('don/gravity/don.gravity.rigor-against-reception.md','don/gravity/don.gravity.purity-rigor-vs-institutional-reception.md'):
     rec(p_, ("The strain came from inside our councils. No outside force caused it.", OG),
-     ('- "a claim that the tension was driven by an outside imperial force"', '- "a claim that the reception was free of force, since the soldiers behind Optatus of Thamugadi frightened the two towns"'),
+     ('- "a claim that the tension was driven by an outside imperial force"', '- "a claim that the reception was free of force, or that the emperor\'s policy drove it, when the soldiers stood behind a Donatist bishop, Optatus of Thamugadi"'),
      sources=[('don.source.augustine-contra-cresconium', f'III.60.66 and IV.25.32, the towns\' fear of Gildo\'s soldiers -- {PL43}, lines 34914-34932 and 37192-37206')], note=OGN)
 rec('don/term/don.term.martyr-martyrdom.md',
  ("The imperial commissioners Paul and Macarius came in 347-348 to enforce unity across Africa. A bishop of Sicilibba was gravely wounded; the bishop of Advocata was killed with many of his faithful and buried near the altar; Marculus, Isaac and Maximianus died in the same repression.",
@@ -1140,3 +1140,12 @@ rec('lpc/force/lpc.force.manichaeism-and-pelagian-anthropology.md',
  ("This force directly and entirely produces the world's teaching on grace and human incapacity. The anti-Pelagian writings are our single densest body of text.",
   "This force drew out most of what this world wrote on grace and human incapacity. It did not start it. Augustine says he had already found the answer in his books to Simplicianus, written at the very beginning of his time as bishop. The anti-Pelagian writings are our single densest body of text."),
  sources=[('lpc.source.augustine-anti-pelagian-corpus', f'On the Predestination of the Saints, chapter 8 [IV]: the question "solved" in the first book to Simplicianus, "in the very beginning of my episcopate" -- {P5}, lines 20950-20953')])
+
+# ---------------------------------------------------------------- last mends from the second reviewer
+more('lpc/gravity/lpc.gravity.penitential-discipline.md', ("and this concern belongs to his years only.", "and this crisis belongs to his years only."))
+more('don/doctrinal_witness/don.dw.who-jesus-was-among-us.md',
+ ("No one charged us with a different faith about the Trinity or about Christ", "No one in Africa charged us with a different faith about the Trinity or about Christ"))
+more('gallic/story/gallic.story.paesius-and-john.md',
+ ("The whole exchange, including \"said he,\" read at npnf211 div iv.iii.v.xxvii at Doc_09 construction.", "The exchange was first read in English (npnf211 div iv.iii.v.xxvii), which leaves the speakers unclear, and is now told from Petschenig's Latin."),
+ ("the aged John and the aged Paesius; forty years; \"Never,\" said he, \"has the sun seen me eating,\" \"nor me angry,\" said the other", "the aged John and the aged Paesius; forty years; Gibson''s English, not used for the wording because it leaves the speakers unclear"))
+BODY={'gallic/story/gallic.story.paesius-and-john.md': [("The quotation is carried verbatim including \"said he\";", "The exchange is told in this record's own English from the Latin, not quoted from Gibson;")]}

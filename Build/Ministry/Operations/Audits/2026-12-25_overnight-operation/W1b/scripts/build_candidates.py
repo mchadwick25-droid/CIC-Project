@@ -22,6 +22,7 @@ for path, (subs, sources, note) in C.items():
     head = head.replace('\nstatus: ready', '\nstatus: draft', 1)
     head = head.replace('\n  status: reviewed', '\n  status: provisional', 1)
     if sources:
+        head = head.replace('\nsources: []', '\nsources:', 1)
         ind = head.index('\nsources:') + len('\nsources:')
         head = head[:ind] + '\n' + ''.join(src(*s) for s in sources).rstrip('\n') + head[ind:]
     try: d = yaml.safe_load(head)
@@ -30,6 +31,10 @@ for path, (subs, sources, note) in C.items():
     w, name = path.split('/')[0], path.split('/')[-1]
     dest = (OUT.parent/'held-for-mark'/w) if path in HELD else OUT/w
     dest.mkdir(parents=True, exist_ok=True)
+    for old, new in BODY.get(path, ()):
+        m = list(re.finditer(rx(old), body))
+        if len(m) != 1: print('NOMATCH body', path, old[:60]); bad += 1; continue
+        body = body[:m[0].start()] + new + body[m[0].end():]
     body = body.lstrip('\n').rstrip('\n') + ('\n\n' + note if note else '') + '\n'
     (dest/name).write_text('---\n' + head + '\n---\n' + body, encoding='utf-8')
 print(len(C), 'candidates;', bad, 'failed edits')

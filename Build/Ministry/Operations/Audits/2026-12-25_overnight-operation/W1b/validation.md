@@ -57,3 +57,6 @@ Every false-silence finding was compared with the world's source records and `ci
 - `don.dw.not-a-death-wish` (held for Mark): no claim that any Donatist set down a rule defining the martyr ideal.
 
 No draft touches a guard about the Jews.
+
+## Last mends
+From `claude/overnight-review4`, `review4/verdicts-w1b.jsonl`: W1b-104 and 105 (guard against saying the emperor's policy drove the reception), 156 (stray `[]`), 157 (now minor; both grades kept in the finding; "this crisis"), 159 (the positions line), 161 (three notes).

@@ -97,7 +97,7 @@ text: >-
   them. In those texts the end of a faithful life is not an interruption
   of it.
 positions:
-- our confession about Christ was never the matter in dispute. No one charged us with a different faith about the Trinity or about Christ
+- our confession about Christ was never the matter in dispute. No one in Africa charged us with a different faith about the Trinity or about Christ
 - "in the speech of ours we can show, the Christ we reach for stands condemned before lawful authority. Our own bishop invoked him to refuse a judge's offered chair."
 - we read the church's own rejection by the world as a test a true church should expect to pass, and applied
   that test directly against a rival enjoying imperial favor

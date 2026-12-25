@@ -4,19 +4,19 @@ Proposed work for Mark's review. Nothing here is approved, and no live record wa
 
 **Donatism: 44 root mistakes repeated across 104 records.** It is not that two thirds of the world is wrong. Records come in twins and chains, and many repeats are a single clause.
 
-The independent reviewer has covered 115 of the 165 findings, including every serious one up to W1b-155, and rejected none. I have made the text changes they asked for. Not reviewed: some minor findings, and W1b-156 to 161 from my own second look.
+Two independent reviewers have covered 125 of the 165 findings, including every serious one, and rejected none. I have made the text changes they asked for. The rest are minor and not reviewed.
 
 I checked 411 of the 412 claim records in these three worlds against a cited source. One is unresolved (`lpc.figure.pontius`): its question turns on a modern literature I did not open.
 
 | World | Records | Source opened | Correct | Faulty | Faulty, blocking or major | Root faults |
 |---|---|---|---|---|---|---|
-| lpc | 103 | 102 | 78 | 24 (24%) | 16 (16%) | 17 |
+| lpc | 103 | 102 | 78 | 24 (24%) | 15 (15%) | 17 |
 | don | 153 | 153 | 49 | 104 (68%) | 73 (48%) | 44 |
 | gallic | 156 | 156 | 121 | 35 (22%) | 16 (10%) | 16 |
 
 "Faulty" means at least one claim needs a change, so a record with one wrong clause counts. A root fault is counted once, however many records repeat it. There are 165 findings in all: 164 from these records, plus the gallic voice instructions (W1b-155), which were outside the 412. There are 160 candidates. Three more texts (W1b-071, 072, 123) concern self-chosen death and are in `held-for-mark/`, because the spoken wording must fit the Facilitator's safety rules.
 
-**Serious faults, as the reviewer gives them:** don 73 of 153 records (48%), from 33 separate serious mistakes; lpc 14 of 102 (14%); gallic 15 of 156 (10%). The table is higher by two for lpc and one for gallic, because my second look then found three more that nobody has reviewed (W1b-156, 157, 161).
+**Serious faults, as reviewed:** don 73 of 153 records (48%), from 33 separate serious mistakes; lpc 15 of 103 (15%); gallic 16 of 156 (10%).
 
 ## How much did I miss?
 Some. Two tests looked again at records I had first judged correct.

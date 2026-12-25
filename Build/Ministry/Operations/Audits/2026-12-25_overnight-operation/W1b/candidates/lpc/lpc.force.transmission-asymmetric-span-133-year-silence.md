@@ -27,7 +27,7 @@ sources:
   license: public-domain
 - source_id: lpc.source.augustine-general-correspondence
   locus: 'Letter LIV, a person forbidden the altar by the bishop, appointed to do penance and restored by the same authority -- cic/texts/npnf101_augustine-confessions-letters.xml, lines 29963-29972'
-  license: public-domain []
+  license: public-domain
 relations:
 - type: associated-with
   target: lpc.force.augustine-engagement-cyprian-conciliar-acts

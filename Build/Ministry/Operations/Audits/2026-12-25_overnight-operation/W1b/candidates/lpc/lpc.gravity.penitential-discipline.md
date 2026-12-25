@@ -9,8 +9,7 @@ canon_cells:
 - F4-I
 use_note:
   means: >-
-    Taking back the failed, not shutting them out, was central in Cyprian's time, and this concern belongs
-    to his years only.
+    Taking back the failed, not shutting them out, was central in Cyprian's time, and this crisis belongs to his years only.
   not_for:
   - a claim that it spans both phases under this name
   - a claim that the rival routes of Novatianist rigor or Felicissimus laxity were the church's own

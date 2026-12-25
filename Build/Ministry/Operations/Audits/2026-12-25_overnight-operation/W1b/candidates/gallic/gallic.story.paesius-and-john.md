@@ -17,14 +17,13 @@ confidence:
     of the fathers' fasting he sets down for Gaul (Inst. V.24-28). Contested for the specific
     attribution: the two abbots are named, but Cassian does not claim to have been present, and
     Gibson's editorial note cannot securely identify Paesius with any figure known outside Cassian.
-    Origin disclosed in the narrative: Egypt's own saying, received at Marseilles. The whole exchange,
-    including "said he," read at npnf211 div iv.iii.v.xxvii at Doc_09 construction.
+    Origin disclosed in the narrative: Egypt's own saying, received at Marseilles. The exchange was first read in English (npnf211 div iv.iii.v.xxvii), which leaves the speakers unclear, and is now told from Petschenig's Latin.
 sources:
 - source_id: gallic.source.cassian-institutes
   locus: 'V.27 in Latin: "ab eodem velut antiquissimo sodali perquireret quidnam ... in solitudine ... egisset, numquam me sol, ait, reficientem vidit. et ille, nec me, inquit, iratum" (OCR corrected) -- cic/texts/cassian_institutes-and-contra-nestorium_petschenig1888.txt, lines 13296-13303'
   license: public-domain
 - source_id: gallic.source.cassian-institutes
-  locus: 'Institutes V.27 (npnf211 div iv.iii.v.xxvii): the aged John and the aged Paesius; forty years; "Never," said he, "has the sun seen me eating," "nor me angry," said the other'
+  locus: 'Institutes V.27 (npnf211 div iv.iii.v.xxvii): the aged John and the aged Paesius; forty years; Gibson''s English, not used for the wording because it leaves the speakers unclear'
   license: public-domain
 - source_id: gallic.source.npnf-editorial-apparatus
   locus: 'Gibson''s footnote on Paesius and Palladius - editorial'
@@ -96,7 +95,7 @@ use_note:
   status: provisional
 ---
 Converted from the approved Doc_09 chunk gallicstory010_paesius-and-john.md (Tier 2, Marseilles
-node, received Egyptian material, Registry row 7). The quotation is carried verbatim including "said he";
+node, received Egyptian material, Registry row 7). The exchange is told in this record's own English from the Latin, not quoted from Gibson;
 the origin is disclosed in the narrative. "Paesius" is spelled without the ligature in the id and text for id-convention and plain
 ASCII; the vendored volume prints "Paesius" with the ae ligature.
 

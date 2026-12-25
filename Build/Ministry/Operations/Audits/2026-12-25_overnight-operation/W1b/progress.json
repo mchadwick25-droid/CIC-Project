@@ -14,9 +14,9 @@
  ],
  "in_progress": [],
  "remaining": [
-  "review of the six findings from the random second look (W1b-156 to 161)",
   "second Latin reading of W1b-001 and of the renderings listed in validation.md",
-  "the modern literature for W1b-031 (lpc.figure.pontius)"
+  "the modern literature for W1b-031 (lpc.figure.pontius)",
+  "review of the minor findings no reviewer has read"
  ],
  "blockers": [],
  "counts": {
@@ -30,8 +30,8 @@
   "not_examined": 0,
   "findings": 165,
   "blocking": 22,
-  "major": 84,
-  "minor": 59,
+  "major": 83,
+  "minor": 60,
   "root_faults": 77,
   "per_world": {
    "lpc": {
@@ -39,7 +39,7 @@
     "source_opened": 102,
     "correct": 78,
     "faulty": 24,
-    "blocking_or_major": 16,
+    "blocking_or_major": 15,
     "root_faults": 17
    },
    "don": {
