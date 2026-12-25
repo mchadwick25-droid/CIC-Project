@@ -67,6 +67,17 @@ def mint(register: dict, records: dict[str, dict]) -> int:
     return new
 
 
+def mint_editions(register: dict, names: list[str]) -> int:
+    """Every held text is an edition, whether or not a record describes it yet. Existing identities are untouched."""
+    editions = register["editions"]
+    held = {e["file"] for e in editions.values()}
+    fresh = [n for n in sorted(names) if n not in held]
+    at = max((int(k.split("-")[1]) for k in editions), default=0)
+    for n, name in enumerate(fresh, at + 1):
+        editions[f"ED-{n:04d}"] = {"file": name, "sha256": manifest.digest(sheets.TEXTS / name)}
+    return len(fresh)
+
+
 def moved(register: dict, old: str, new: str) -> str:
     for eid, edition in register["editions"].items():
         if edition["file"] == old:
@@ -114,7 +125,8 @@ def main(argv=None) -> int:
         return 0
     records = held_records()
     if args.command == "mint":
-        new = mint(register, records)
+        new = mint(register, records) + mint_editions(
+            register, [p.name for p in sheets.TEXTS.iterdir() if p.suffix in (".txt", ".xml")])
         save(register)
         print(f"{new} new; {len(register['works'])} works in {len(register['editions'])} editions")
         return 0
