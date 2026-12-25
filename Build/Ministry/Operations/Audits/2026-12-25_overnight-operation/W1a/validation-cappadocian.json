@@ -1,7 +1,7 @@
 {
- "candidates": 14,
+ "candidates": 34,
  "baseline_findings": 195,
- "overlay_findings": 204,
+ "overlay_findings": 223,
  "diff": {
   "readability": {
    "new": [],
@@ -17,18 +17,37 @@
    "new": [
     "cappadocian.core.cappadocian: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.demo.hardest-true-thing: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.demo.never-settled: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.demo.want-to-believe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.demo.was-jesus-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.demo.where-was-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.baptism-and-new-birth: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.customs-from-the-apostles: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.end-of-punishment: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.holy-spirit-honored: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.not-a-death-wish: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.not-later-formulas: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.power-and-its-discipline: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.reading-scripture: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.unwritten-carries-too: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.was-jesus-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.where-record-thinnest: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.who-was-jesus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
-    "cappadocian.limit.whose-voice-we-lack: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+    "cappadocian.force.network-strains: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.gravity.precision-reserve: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.limit.no-stones-to-show: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.limit.whose-voice-we-lack: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.story.athens-friendship: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.story.doxology-stand: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.story.sasima-wound: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.agennetos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.akatalepsia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.orge: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.penthos-paraklesis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.phthonos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.pleonexia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
    ],
    "gone": []
   }

@@ -27,11 +27,11 @@ sources:
   license: public-domain
 statement: 'We cannot show you a wall of ours, or a grave, or a floor. But our writings do let us see
   a little. In Bishop Dionysius''s day we kept the feast in fields, in the desert, on a ship, at an inn,
-  even in prison. In Bishop Athanasius''s day the city had several churches, and at Easter they were too
-  small. He says that children and old women were crushed in the crowd and carried home. When a mob broke
-  into the great church, it dragged out the seats, the throne, the wooden table and the curtains, and
-  burned them in the street. Clement tells us what a believer might carve on a ring: a dove, a fish, a
-  ship, a lyre or an anchor.'
+  even in prison. In Bishop Athanasius''s day the city had several churches, and they were too small for
+  the crowds. One Lent, he says, children and old women were so crushed that they were carried home. When
+  a mob broke into the great church, it dragged out the seats, the throne, the wooden table and the curtains,
+  and burned them in the street. Clement tells us what a believer might carve on a ring: a dove, a fish,
+  a ship, a lyre or an anchor.'
 why_sources_cannot_answer: Alexandria's own Christian archaeology for this window is meager, because of
   continuous rebuilding and coastal subsidence. No text gives a plan of a church. The texts do name churches
   and some of their furnishings, always in passing.
@@ -43,7 +43,7 @@ relations:
   target: alx.quote.couches-and-trenchers-and-bowls
 use_note:
   means: No building or grave of ours can be shown, but our writings name several city churches, the crowds
-    at Easter, a wooden table, a throne and curtains, and the signs a believer might carve on a ring.
+    in Lent, a wooden table, a throne and curtains, and the signs a believer might carve on a ring.
   not_for:
   - a plan or layout of any church
   - claiming papyri from Egyptian towns as part of this world's account
