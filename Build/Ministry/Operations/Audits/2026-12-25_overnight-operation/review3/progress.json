@@ -6,21 +6,21 @@
   "11 blocking findings",
   "26 majors by seed",
   "14 more majors that decided a story’s grade",
-  "15 stories marked faultless"
+  "5 majors no reviewer had read",
+  "27 stories marked faultless"
  ],
  "in_progress": [],
  "remaining": [],
  "blockers": [],
  "not_examined": [
-  "7 majors in stories already serious on other findings",
   "minor findings, except in passing",
   "5 findings added in e87f35a9",
-  "37 of the 60 faultless stories (the first reviewer checked 8, this review 15)"
+  "20 of the 60 faultless stories"
  ],
  "counts": {
-  "verdicts": 51,
-  "controls": 15,
-  "independently_checked": 66
+  "verdicts": 56,
+  "controls": 27,
+  "independently_checked": 83
  },
  "paths": {
   "verdicts": "verdicts.jsonl",
