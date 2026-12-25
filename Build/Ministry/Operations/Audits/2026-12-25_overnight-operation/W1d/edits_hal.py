@@ -22,7 +22,7 @@ E("hal.dw.sin-grace",
 E("hal.force.pagan-backlash",
   [("name: Pagan-aristocratic and social backlash against renunciation", "name: Social backlash against renunciation, much of it from Christians"),
    ("Pagan families of the Senate, and Roman society beyond them, saw a noble's renunciation as a betrayal of family and rank. Choosing this life",
-    "Many in Rome saw a noble's renunciation as a betrayal of family and rank. The critics were not only pagans. When Paula was attacked for this life, Jerome wrote that he could have understood it from pagans or Jews. The shame, he said, was that it came from Christians. Choosing this life"),
+    "Many in Rome saw a noble's renunciation as a betrayal of family and rank. The critics were not only pagans. When Paula was attacked for this life, Jerome wrote that the shame of it was this: the attack came from Christians. Choosing this life"),
    ("- the standing pagan senatorial culture",
     "- Jerome's own word that it was Christians who attacked Paula and Melanium for their way of life (Ep. 45 sec. 4)\n- the standing pagan senatorial culture")],
   [], [])

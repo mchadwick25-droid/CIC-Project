@@ -1,0 +1,97 @@
+{
+ "what_this_is": "Every record in ijc, hal and pahc that W1c screened but whose source it had not opened. This is a full count of those records, not a sample.",
+ "worlds": {
+  "ijc": {
+   "records": 32,
+   "any_fault": 14,
+   "any_fault_pct": 44,
+   "serious_fault": 10,
+   "serious_fault_pct": 31,
+   "new_root_faults": 6,
+   "new_serious_root_faults": 2,
+   "repeats_of_a_known_root": 8
+  },
+  "hal": {
+   "records": 53,
+   "any_fault": 19,
+   "any_fault_pct": 36,
+   "serious_fault": 16,
+   "serious_fault_pct": 30,
+   "new_root_faults": 10,
+   "new_serious_root_faults": 10,
+   "repeats_of_a_known_root": 9
+  },
+  "pahc": {
+   "records": 37,
+   "any_fault": 18,
+   "any_fault_pct": 49,
+   "serious_fault": 15,
+   "serious_fault_pct": 41,
+   "new_root_faults": 12,
+   "new_serious_root_faults": 11,
+   "repeats_of_a_known_root": 6
+  },
+  "all": {
+   "records": 122,
+   "any_fault": 51,
+   "any_fault_pct": 42,
+   "serious_fault": 41,
+   "serious_fault_pct": 34,
+   "new_root_faults": 28,
+   "new_serious_root_faults": 23,
+   "repeats_of_a_known_root": 23
+  }
+ },
+ "by_type_any_serious_total": {
+  "doctrinal_witness": [
+   4,
+   4,
+   7
+  ],
+  "contested_claim": [
+   4,
+   3,
+   12
+  ],
+  "honest_limit": [
+   1,
+   1,
+   2
+  ],
+  "story": [
+   1,
+   1,
+   2
+  ],
+  "figure": [
+   2,
+   1,
+   18
+  ],
+  "demonstration": [
+   5,
+   4,
+   11
+  ],
+  "world_core": [
+   3,
+   3,
+   3
+  ],
+  "force": [
+   13,
+   8,
+   23
+  ],
+  "gravity": [
+   6,
+   5,
+   10
+  ],
+  "term": [
+   12,
+   11,
+   34
+  ]
+ }
+}

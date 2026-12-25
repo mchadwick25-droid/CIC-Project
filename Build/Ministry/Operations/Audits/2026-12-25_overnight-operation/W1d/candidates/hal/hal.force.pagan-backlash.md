@@ -27,7 +27,7 @@ relations:
   target: hal.story.rome-crisis
 name: Social backlash against renunciation, much of it from Christians [2A - ongoing/external]
 kind: ongoing
-description: "Many in Rome saw a noble's renunciation as a betrayal of family and rank. The critics were not only pagans. When Paula was attacked for this life, Jerome wrote that he could have understood it from pagans or Jews. The shame, he said, was that it came from Christians. Choosing this life brought harsh judgment from one's own class. There was mockery and suspicion. At the worst moment there was open hostility at a young woman's funeral. This made renunciation a costly step, not just a symbol."
+description: "Many in Rome saw a noble's renunciation as a betrayal of family and rank. The critics were not only pagans. When Paula was attacked for this life, Jerome wrote that the shame of it was this: the attack came from Christians. Choosing this life brought harsh judgment from one's own class. There was mockery and suspicion. At the worst moment there was open hostility at a young woman's funeral. This made renunciation a costly step, not just a symbol."
 manifestations:
 - the family resistance to Paula's divestment and departure (attested only through Jerome's own account
   - a structural silence, named)
