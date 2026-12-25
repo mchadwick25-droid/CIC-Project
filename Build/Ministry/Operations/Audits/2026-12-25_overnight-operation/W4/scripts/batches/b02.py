@@ -70,7 +70,7 @@ F = [
   confidence='Documented', remaining_uncertainty='Doukas is in the Library in Greek and Latin; the passage was not located in this pass.'),
  dict(item='restoration-georgian-church-of-england#0', original_claim="Ken lived thirty years in a friend's house at Longleat",
   problem='Ken lost his see in 1691 and died in March 1711, so it was about twenty years.', defect_type='wrong interval', severity='minor', source_file='', source_lines='', source_passage='',
-  proposed_wording='Ken lived some twenty years in a friend’s house at Longleat', confidence='Documented', remaining_uncertainty='From general knowledge; confirm in Overton, The Nonjurors (in the Library).'),
+  proposed_wording='Ken lived some twenty years in a friend’s house at Longleat', confidence='Documented', remaining_uncertainty='From general knowledge; Overton, The Nonjurors, in the Library should settle it.', status='examined'),
  dict(item='schwenckfelders#0', original_claim='he spent the remaining thirty-two years of his life as a guest in the houses of sympathizers in Strasbourg',
   problem='He stayed in Strasbourg only until the early 1530s, then lived in and around Ulm and other south German places, and died at Ulm in 1561.', defect_type='wrong place', severity='minor', source_file='', source_lines='', source_passage='',
   proposed_wording='he spent the remaining thirty-two years of his life as a guest in the houses of sympathizers, in Strasbourg, then in and around Ulm', confidence='Widely Accepted', remaining_uncertainty='From general knowledge; no source opened in this pass.', status='examined'),

@@ -1,0 +1,6 @@
+the brief: 262 words, 14 sentences, mean 18.7, grade 6.7, ease 80.0 (names left out), 2 sentences with a reporting verb
+ALARM reading grade 6.7 is under 8.0: ask whether it talks down
+look  sentence of 30 words, for the source checker: It was Smbat who surrounded the city of Ani with a new wall, far large...
+look  the brief opens: At the feasts of Ashot, king of Armenia, the crippled, the lame and th
+look  the brief closes: It was Smbat who surrounded the city of Ani with a new wall, far large
+exit 0

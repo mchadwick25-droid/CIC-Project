@@ -1,0 +1,19 @@
+the brief: 410 words, 24 sentences, mean 17.1, grade 7.6, ease 71.0 (names left out), 5 sentences with a reporting verb
+ALARM reading grade 7.6 is under 8.0: ask whether it talks down
+look  sentence of 28 words, for the source checker: Victor of Tunnuna wrote a chronicle, a record of events set down year ...
+look  sentence of 26 words, for the source checker: For that, Victor says, he was attacked with false accusations, strippe...
+look  sentence of 28 words, for the source checker: His own deacon Primosus condemned the writings, and he was made bishop...
+look  paragraph 5 has 5 sentences (target 1 to 4)
+look  paragraph 6 has 6 sentences (target 1 to 4)
+look  pattern of three: Victor of Tunnuna wrote a chronicle, a record of events set down year 
+look  pattern of three: Victor, bishop of the church of Tunnuna in Roman Africa, [quote] had a
+look  pattern of three: Now he was exiled again, to Alexandria in Egypt, and jailed there with
+look  short line with no one in it: Victor had recorded how the pressure grew.
+look  short line with no one in it: Reparatus would not agree.
+look  pattern of three: For that, Victor says, he was attacked with false accusations, strippe
+look  pattern of three: When some of them refused to share communion with him, Victor says, Pr
+look  the brief opens: Victor of Tunnuna wrote a chronicle, a record of events set down year 
+look  the brief closes: He was buried, Victor wrote, beside the African Christians whose tongu
+look  a paragraph that opens on a witness in the brief: paragraph 1: Victor of Tunnuna wrote a chronicle, a record of events set down year 
+look  a paragraph that opens on a witness in the brief: paragraph 3: Victor had recorded how the pressure grew. In 551 the emperor summoned
+exit 0

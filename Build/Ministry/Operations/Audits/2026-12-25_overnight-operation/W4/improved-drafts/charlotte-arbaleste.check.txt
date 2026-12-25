@@ -1,0 +1,16 @@
+the brief: 527 words, 27 sentences, mean 19.5, grade 7.6, ease 75.5 (names left out), 2 sentences with a reporting verb
+look  the brief has 527 words (a part runs up to about 525)
+ALARM reading grade 7.6 is under 8.0: ask whether it talks down
+look  sentence of 27 words, for the source checker: She sent the child ahead with a servant and followed her to the house ...
+look  sentence of 28 words, for the source checker: Her mother, who had saved Charlotte's brothers by persuading them to d...
+look  sentence of 27 words, for the source checker: The inn where they stopped that night had only one bedroom, and Charlo...
+look  sentence of 34 words, for the source checker: Then a man whom her friends had sent after her sat down to supper, cal...
+look  sentence of 32 words, for the source checker: For two weeks she hid with a poor vine-grower, who was astonished when...
+look  pattern of three: It was Saint Bartholomew's Day, a Sunday in August 1572, and the city'
+look  pattern of three: Charlotte was a Protestant herself, twenty-two years old and already a
+look  pattern of three: Then a man whom her friends had sent after her sat down to supper, cal
+look  pattern of three: For two weeks she hid with a poor vine-grower, who was astonished when
+look  the brief opens: From her window in Paris, Charlotte Arbaleste saw soldiers filling the
+look  the brief closes: Within an hour, she remembered, she was dressed like a lady again, bec
+look  a witness tagged by time in the brief: Only the fear of God, she wrote years later, kept her from throwing he
+exit 0
