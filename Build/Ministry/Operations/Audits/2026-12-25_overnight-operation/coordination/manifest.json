@@ -17,8 +17,8 @@
   "W1b": {
    "branch": "claude/overnight-w1b",
    "session": "session_01JMNsSEFmtcJzxdSpcCugAT",
-   "state": "stopped at a permission prompt for Mark; last corrections unsaved",
-   "commit": "9a7e582d",
+   "state": "finished",
+   "commit": "1a4adaeb",
    "scope": "lpc don gallic",
    "next": ""
   },
@@ -101,19 +101,19 @@
    "branch": "claude/overnight-review4",
    "session": "session_01JMNsSE4XxnXcNWjXx3CYVH",
    "state": "finished",
-   "commit": "3e08f826",
-   "scope": "W1d W1e"
+   "commit": "6eb5d457",
+   "scope": "W1d W1e W1b-156 to 165"
   },
   "R5": {
    "branch": "claude/overnight-review5",
    "session": "session_01JMNsSCbj8NGVPyWpvQ9NGs",
    "state": "finished",
-   "commit": "13a75cda",
-   "scope": "W4d"
+   "commit": "b4087c51",
+   "scope": "W4d W4e"
   }
  },
- "updated_utc": "2026-12-25T08:55:00Z",
- "scope_check": "07:53 UTC: every branch changes only the overnight folder",
+ "updated_utc": "2026-12-25T09:15:00Z",
+ "scope_check": "09:08 UTC: every branch changes only the overnight folder; main dcdd5e96 and live 03937ba7 unchanged",
  "second_wave": {
   "W1d": {
    "branch": "claude/overnight-w1d",
@@ -140,14 +140,24 @@
    "branch": "claude/overnight-w4e",
    "session": "session_01JMNsSBz9yz5tfn36ZFsKhQ",
    "scope": "Church Family Tree people profiles",
-   "state": "running"
+   "state": "finished",
+   "commit": "4b485ac8"
   }
  },
  "totals": {
-  "standing_historical_findings": 918,
-  "blocking": 97,
-  "major": 450,
-  "minor": 371,
-  "draft_records": 519
- }
+  "standing_historical_findings": 947,
+  "blocking": 95,
+  "major": 457,
+  "minor": 395,
+  "draft_records": 526,
+  "live_blocking_faults_listed": 38
+ },
+ "status": "complete; all workers and reviewers stopped",
+ "remaining": [
+  "decisions listed in SUMMARY.md",
+  "second Latin reader (W1b/validation.md)",
+  "stories with no primary text held (W4b and W4c primary-text-match.csv)",
+  "minor findings and last-pass wording not independently checked",
+  "unbuilt worlds: script screening only"
+ ]
 }
