@@ -11,7 +11,7 @@ Everything here is proposed. No reviewer has checked it.
 
 ## Corrections to W2's first report
 - **The search tool matters less than W2 said.** The fault is real: it misses phrases where a scan prints two spaces. But tested on the built worlds, only 3 of 1,364 cells go from no hit to some, and no hit read so far answers a question that October left empty. The advice to run October's searches again is withdrawn. See `tolerant-search/README.md`.
-- **Seven passages were credited to ijc although the works are not mapped to it.** They are now marked. An eighth, found since, has the same mark.
+- **Five passages were credited to ijc although the works are not mapped to it.** They are now marked, as are three found since.
 
 ## What was made
 | File | What it holds |
