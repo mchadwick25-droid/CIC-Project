@@ -2,122 +2,143 @@
  "layer": "generated context (not source text, not translation)",
  "schema_version": 1,
  "counts": {
-  "draft, automatic check only": 84,
-  "checked and audited": 5,
-  "fails the automatic check": 1
+  "checked": 384,
+  "checked and audited": 29,
+  "draft, automatic check only": 3
  },
  "works": {
+  "anan-isho-paradise-v2-sayings-budge1907/the-paradise-of-the-holy-fathers-volume-ii-the-sayings-of-th": {
+   "file": "anan-isho_paradise-v2-sayings_budge1907.txt",
+   "record_sha256": "ece4c027e777374698fb21a3478d97c06a83f7a1c6fc050857dd3e477d24bed9",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf01-apostolic-fathers-justin-irenaeus/against-heresies-books-i-v": {
+   "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+   "record_sha256": "45469de7d25d8a49f4437328c6f6889a4c004b133b599481e6a5efa4f96a775f",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
   "anf01-apostolic-fathers-justin-irenaeus/dialogue-with-trypho": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "63299c861f8ecf271aec48379081145e2916523b149544ec166421643af11cc4",
+   "record_sha256": "ac2477472c7dd16a82c5f98001024a0b55d11bb38b85c55d5dae39cac042a4bd",
    "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/epistle-to-diognetus": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "c6a71e779dcf457a7ad3a8b568e141dffbc80ef83e38edcc38a11182de097479",
-   "claims": 14,
+   "record_sha256": "36ff31ba0035f8277b411d6b2815a0e0f471f2bec46aa860e859fb1757fd1884",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/epistle-to-the-philippians-polycarp": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "81e5b2dd93b8a892442883fcb9e972c77cfd3a0ec0ce1296358a5a1f95138559",
-   "claims": 14,
+   "record_sha256": "28721f27721e4d1024d9c263e2fd4de251ee20def696f1d6adc05dc70508ad5b",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "anf01-apostolic-fathers-justin-irenaeus/epistles-of-ignatius-seven-epistles-shorter-longer-and-syria": {
+   "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+   "record_sha256": "6c904a31833d8afd62b9d1d9bd0526501297ccd7fa8442861782babcf18eed7c",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/first-epistle-to-the-corinthians-1-clement": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "9d0e3cbe65a0862f0eb7a0c03ef7b743f0a7bd3b892f34394a3f7fb8d10b66b7",
-   "claims": 15,
+   "record_sha256": "a97e4c8351568f38c111fb56b45d29db83f01e792f734b73e88e2af60667a4e2",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "890470d86836a2d9e8ecd93503fe5d0ec782b0dede4b49545c9c3ceba1d700d9",
-   "claims": 13,
+   "record_sha256": "4c255ec7b672ad6ef514ddd10f7a9d90f4a1bc08bcade7ef3c3e842b9124a460",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "4b0fc89d5349a1d5e65ccff50d40c8e4ea7bd4d99279157be84647fec78c5887",
-   "claims": 15,
+   "record_sha256": "91ccb59e14fa5aff4014f0aa54878b548e501f65a071e9e7cde4b6a6053a1434",
+   "claims": 16,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "fbf8e2cc75e9166a69b9540d0c02e2c36d2ee0b49ccb6a729617a9b55d41a21a",
-   "claims": 13,
+   "record_sha256": "1b87f4e77c20b8855abf4658129f8a9f46882a89deeed71ba65ff2700d3ef0f7",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "a5adbce97036b1ef0e32264f65a8d3f06f5b830ccd8b45ccd9150fbcfb33fd9b",
-   "claims": 13,
+   "record_sha256": "78543874bbb73349c35b7853331917bac581f3ef2127bac86029f3b3a47b3ca3",
+   "claims": 15,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/on-the-sole-government-of-god": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "1d6098756dceede80d0475a6640eaa821370c858eecadba2b896e7ff1624302c",
-   "claims": 12,
+   "record_sha256": "dbb160df9174c5853d74f6fb835f8298e7076c8d819a3be50b77ddd1a81e4f88",
+   "claims": 15,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/other-fragments-from-the-lost-writings-of-justin": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "5be180d7ac8c67c5c6b0686ffd7bbf5a05be86c56a4e9954991b219122e7d3d7",
-   "claims": 9,
+   "record_sha256": "76ca31d7bbb22fb34b93f3a9d915dcabab729088b0ed888c600f29ffff6d105e",
+   "claims": 12,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/spurious-epistles-of-ignatius": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "a6c48e5f68f2e84f001507ec66ee9689517d0449e43e524ac4cb35c4faeb9012",
-   "claims": 12,
+   "record_sha256": "0f63d2b9f55f15ac5f83d3d99517c6e013d79745e8409806d44bddc4953e9627",
+   "claims": 14,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-discourse-to-the-greeks": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "2101d55670c7c94690748b80ace52be80e0a94898668e37b51977419b7c7414e",
-   "claims": 11,
+   "record_sha256": "02f6018105b784ca02fb3e0cff30b7b6d3f83b56bb25f864a161ac248a436b85",
+   "claims": 13,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-epistle-of-barnabas": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "f7660f7233ed6c3ac53151fa786664f133d6c9171b74051cbce68a69f132478e",
-   "claims": 13,
+   "record_sha256": "3c47b6eb0a030bbd76c2787759e0e1041d1fc23e40812e26be465b57446b3d42",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-first-apology": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "93d6b2b53ac846d54ac17cedd44d2d6dc3eff619fa5a5a2064e20233b9b2844b",
+   "record_sha256": "dcbd9533499bb4788423ead1ba857b06f704fe3c426ea2862c749dc1fdc7f069",
    "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-ignatius": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "6b0bd10e373a6791b7dc7fefef82035c3a642bed70ee993de666584480961c5d",
-   "claims": 15,
+   "record_sha256": "9a0d8775161bbc5df8d3a83e4a5b196b38ebd17eba0f9fb31cde2c37820eac9d",
+   "claims": 16,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-justin-martyr": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "139ad662d9601e941fd0d50ee65034e7def6584940796a30d159de7cd219d515",
-   "claims": 12,
+   "record_sha256": "d22874f5669060f506730d1c04204d779f9ac2aa2c8ce155cea957a71029b170",
+   "claims": 15,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-polycarp": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
@@ -128,122 +149,332 @@
   },
   "anf01-apostolic-fathers-justin-irenaeus/the-second-apology": {
    "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-   "record_sha256": "fb19120c0f173a41bc4684b81bea305976b195639c687bee1781698fc6cb3ad2",
+   "record_sha256": "409029641ca36c7a9e14f7b970cb29fdd1a93f4f63349340957bcef1affe7b2d",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/a-plea-for-the-christians": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "473ffff79212a6a7d5313a7831637b20668afe5bf5d7e76d1e1c5e5d05777e60",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "1d2e2fb9818c33c3c076fc1f1867c9ed3bb40568d7928dc5a89889d9a87bf00d",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/exhortation-to-the-heathen-protrepticus": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "4ee0626e8f267b05fba3545046c66cbab48ddfae1678c6a8eb6b6d5a6d2bf17e",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "2db4aa971cc7dac9a1f7ba47ff5e973739a3360e1dc3f498f59b6febdf9283ec",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/the-instructor-paedagogus": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "807be4f48650a23ac56c571018dd39acc10770813e2b89455d3fcb155fbb01b5",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/the-pastor-of-hermas": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "5eb1d4c3f21d02ea84b0d2e0264a5c4426b4030480e7d4ffe8917bcb6a405dcc",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/the-resurrection-of-the-dead": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "d494d2cb088efb53193c755b1c4644a824b1645da9cbd03e0fa81ff2e9f20397",
    "claims": 14,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/the-stromata-or-miscellanies": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "978bb89f18d424d7bf2a6fde856394045fccf3f1f801e60c70ae92b148a57de2",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/theophilus-to-autolycus": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "3233ecdd6b99e35e1d74735f083b0d1954be01a3bfb5b54f34407c9df12f7a8b",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved": {
+   "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "record_sha256": "dcd5eee842532fd763e529aaed803b0cd6d4b8ecdb273a7925fb6b91ef217b9b",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/a-letter-from-origen-to-africanus": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "b9a83753943329263502ff5452fda2b229bc2d8c6d18933253e350288bb1bdd6",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/a-letter-from-origen-to-gregory": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "5356f08449bdaaac54705ee43ede4a1327d970b288aa65e0ee5a5b218cd73267",
+   "claims": 14,
+   "passages": 2,
+   "state": "checked and audited"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/a-letter-to-origen-from-africanus-about-the-history-of-susan": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "4cd6fc1be1595328495520d3b7abbdabd94c99a6937318c743a951ec614cc424",
+   "claims": 14,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/appendix-of-poems-ascribed-to-tertullian-strains-of-jonah-so": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "8804f799111053e566766c6ab622d925d461a17c6d0d3c83b9857a17d0a9cbe0",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/de-fuga-in-persecutione-flight-in-persecution": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "7305ab88ac10615fc5c8cff941538dcba531377a04b8bd968a8330fb4952dfba",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/de-principiis-on-first-principles": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "72079f2eb5188b854af5e64c218ffa0ece51e906604beed70bd5725d15d75a7e",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-exhortation-to-chastity-de-exhortatione-castitatis": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "9cc20c4bdcb2cb8e05751191b96d7793cb03c50b1a246cc33fef1714234f71b1",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-fasting-in-opposition-to-the-psychics-de-jejunio": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "a8ed4452261a27163ccc32e605ffc82c1492c364bfff9e2c6835caa962a15b4a",
+   "claims": 14,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-modesty-de-pudicitia": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "217e59d600b24301b9fe4897b51352db674cfa3993f2925f728a6ee1edaa3bc6",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-monogamy-de-monogamia": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "64b6215012dddf9be42dacbed70dca0cdee3d03c457ffae3b5cea249c61dbf21",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-apparel-of-women-de-cultu-feminarum": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "2a86189521055500bb933433b1825eca376884c3c669cf80bba277004a9501c0",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-pallium-de-pallio": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "8b8d3060266a645146f3ea90496fcdc67073ea2b264db01a9d8637ee6a3087ee",
+   "claims": 15,
+   "passages": 4,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-veiling-of-virgins-de-virginibus-velandis": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "f4c47f690cceb64f2c5a472fe5dba25b7f018ce07acaba08c67f77bfdc0a2c3c",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/origen-against-celsus-contra-celsum": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "125bde6a2ad90e3ef019aab1670d03c50ffc5244d78fda4b0aae7baae0a6608a",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/prologue-of-rufinus-to-de-principiis": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "49eaa1acc100856a6993e42dd2c6d30457666afb3631faa8ce9715801e8cd02b",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/the-instructions-of-commodianus-instructiones": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "2ee97dfe1e57818bacc6190f8d3e9b8e109ea9fa5f4110f20f0b614257dac53b",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/the-octavius-of-minucius-felix": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "4aef6559b97f0ea307383135700b0f9ae27f3173e6061ec76f8aeb443e664110",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf04-tertullian4-minucius-felix-commodian-origen1/to-his-wife-ad-uxorem": {
+   "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "record_sha256": "cc1cbcb0586a138c02f480d68413679a3caf451459abab0d08979dee84215cbf",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/a-treatise-of-novatian-concerning-the-trinity": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "b6e6fceae50adba279bf0e0e99e345bf29c940b312160689e6b67696b387ff3b",
-   "claims": 13,
+   "record_sha256": "ddb1fe66da01b0303df2c222009641e6b63a577a980e78b3d90682c6e8828e52",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/against-the-heresy-of-one-noetus": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "6461bc84cefe825e1b7c4f339549315995297a9864d8a895c6d57318ada01753",
-   "claims": 14,
+   "record_sha256": "16a43ef960d9360ddf22311491bd3342610612d0e9c253aecd971a3b59787b71",
+   "claims": 16,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/an-address-to-demetrianus-ad-demetrianum": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "b697c036a73f9b5fd14b55100fb3dc215e33ad8b3298f48da784d5dac43dc360",
-   "claims": 12,
+   "record_sha256": "03ffba315ea525dcb0edb8186859514ff00d0169553dbcbde1a4e9eb8dc15e12",
+   "claims": 13,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/anonymous-treatise-against-the-heretic-novatian": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "9406072663d9d90771fe8c6856e8b09bc1e099a5b3b795bb23c9f461aedf1339",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/anonymous-treatise-on-re-baptism-de-rebaptismate": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "6945c54800bbdde93169a6a00773c6d9a8707c54743aa78d2d3c02facfb2c0a4",
-   "claims": 15,
+   "record_sha256": "42183742a91cc8ec745d5e84fc7ea10b217137d24f2e44323b4e206e5719c352",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/appendix-to-the-works-of-hippolytus-dubious-and-spurious-pie": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "e2a1727a919feeae3499a9d8fe81e6fe10db15b109314c94d79e3dc9f11b97e6",
-   "claims": 15,
+   "record_sha256": "c612c599e9e3c5a3901c3ab1cc32d884df28e7cf4d3930b280ae606c586504e1",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/dogmatical-and-historical-fragments-of-hippolytus-incl-again": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "3f4288c956af4a0ad157f8b08df8463bd0affc0f68ffe2ade17e6fc71cd2b823",
-   "claims": 12,
+   "record_sha256": "3e7b9c76205e3221d90ec3ad17ef9832cc40141936c144f2d71847b3d529e566",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "8880a01a108acf7b6f3b448ce6da25f4dbdecc0703024a1ba9e56be22d2e7d26",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "2b7ebb58c023d515241e95ccf34ef025457f08463425a9e21e86c8b9692a18ff",
-   "claims": 14,
+   "record_sha256": "cff19ec96d3dbc2f1bf2835fa8558fa8431fc304cf0e9a80adacfb00381f53ef",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/exhortation-to-martyrdom-addressed-to-fortunatus-ad-fortunat": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "8e6083252020843eb22f231995458b6c9c71dc1d619667d59f088db6e8b2f99f",
-   "claims": 13,
+   "record_sha256": "a242e84eb67e70e9a255606251df511b769e883b68aae5d4f17b61292e9f4137",
+   "claims": 16,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/fragments-of-caius-dialogue-against-proclus-against-the-here": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "d32e4681683e35f8f538601eaeec2172601738b29a0288d6020ce6de67e16037",
-   "claims": 15,
+   "record_sha256": "2b8d88d960ddcdaf836a4c248f27f53ec2c4710117cc524bce8e7c6bcebdb5e9",
+   "claims": 16,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-jealousy-and-envy-de-zelo-et-livore": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "7aad650310fdb932e67003301d4d4e9cda001da909e23d3466fdc6a2e9c5eefa",
-   "claims": 12,
+   "record_sha256": "7c0ac00f8c488fc381cf591075e5c4ea60b9eb88984538c1bb9ce9b5f479ef2e",
+   "claims": 13,
    "passages": 4,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-advantage-of-patience-de-bono-patientiae": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "ea1f73f7dbc54cab614f958b3851ed4c52fd7ae19703cb04d825bec11dff2be4",
-   "claims": 12,
+   "record_sha256": "cfaea1594a81ad2d35d19e72a636e5ca80b21e88b7deab9bc28a9164ec5153b9",
+   "claims": 13,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-dress-of-virgins-de-habitu-virginum": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "866a2dc086121e4b818cd0fc99e2aabce797eecfa4732582d25c9342245fb7fd",
-   "claims": 12,
-   "passages": 6,
-   "state": "draft, automatic check only"
+   "record_sha256": "977324f0a4387bc4f985ecdfa9eb24c778afff750619737336ec89fd08d93dab",
+   "claims": 14,
+   "passages": 7,
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-jewish-meats-de-cibis-judaicis": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "ff3adc18f9093e7da2427e396bf61f32df2939e593d2ff13cfad9c7068e5dfec",
-   "claims": 13,
-   "passages": 6,
-   "state": "draft, automatic check only"
+   "record_sha256": "452ce87e6c494434e9724f33f489c2228eab0e8b4e731de781aecf01422f099e",
+   "claims": 14,
+   "passages": 7,
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-lapsed-de-lapsis": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "8c629df5f874b1e2c272b91826426f0d8478bd17f00fbe33f6ebac4f8b92f074",
-   "claims": 15,
+   "record_sha256": "f149d99f3195ecd0b647ca280d4249069fe8aba69b0687a4067ca1790b6adf7c",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-lord-s-prayer-de-dominica-oratione": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "4da1bb53d463e1b63b06385f2de0fba8c0c18b4b65ac4833dfba865299cb001a",
-   "claims": 11,
+   "record_sha256": "e2db6d02eaecfb97fbc752cbff81674c0fe8d8572f9cbcaaf2ef6c8cb2721bd7",
+   "claims": 14,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-mortality-de-mortalitate": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "1fa31761359a652e05037a4e3ef155b1a64cf9a59dd5f1c5bd3a4407d3a43688",
-   "claims": 12,
+   "record_sha256": "9b8c97bb6d9dbd20a65b9611bc86d6e20785167bcf83a63d80990509cb91a107",
+   "claims": 13,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-unity-of-the-church-de-unitate": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
@@ -254,59 +485,1095 @@
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-the-vanity-of-idols-quod-idola-dii-non-sint": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "62b5302a1f1bfe411f2132f6e1b777a330c143a41e39a335ab68a6bab3849201",
-   "claims": 11,
+   "record_sha256": "3e3077628d313eb3751e2925fb9914209c133c075c62f7f4ed5f6d73143c11cf",
+   "claims": 14,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/on-works-and-alms-de-opere-et-eleemosynis": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "59c05dfe0776b8facabbe6f03ba13bbb41077c9a1871e17b6dc0c1733b2dabec",
-   "claims": 12,
+   "record_sha256": "6d1488dcde044c3e573cb9c06fec73bb77b3f5a28b3ef84502b5695743c42d80",
+   "claims": 13,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/the-epistles-of-cyprian": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "05f8b8819107c4a080556f58c4d0aa24b53e0e1295a39e182955be8658678491",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "72d58de6638d1a222f0f583691a20a3e0faec8e66e76ba73b8c771b51af7f6b8",
+   "record_sha256": "0ba670df2baab28c2c6cb784d238508423cf5a0dc90222b5f1052c4c993dd24c",
    "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena": {
    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "5148861598d8ef22120b074f92dcacb197b75b577eb89029077dd1c74028f5f0",
+   "record_sha256": "9304185451bd409733f633ce5a650cbd303a710a65e829d16da3ba3712f9f8f9",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/the-seventh-council-of-carthage-under-cyprian-on-the-baptism": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "c844a7eba8b8e848606f87a6b7a7ef69855d9573802d21c9084746d7ee8c7d87",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "ed279d42daf3696cefbcbf866fde6455415429a2c6b3da3a445a60edc559f625",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/treatise-on-christ-and-antichrist": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "e255d23f86ec6c95ec4e4c8794c9c6fc520e4558e3d212031ed0e12cc696743a",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf05-hippolytus-cyprian-caius-novatian/treatises-attributed-to-cyprian-on-questionable-authority-on": {
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "record_sha256": "1689ae605d51f0cb1240213a737e37295b18057c062c74b667fa394629a1ff73",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf06-gregory-thaumaturgus-dionysius-julius-africa/oration-concerning-simeon-and-anna": {
+   "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+   "record_sha256": "83594710f668c928f37b7fdf55638148256b687839538c04b467ac578600379f",
+   "claims": 12,
+   "passages": 7,
+   "state": "draft, automatic check only"
+  },
+  "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-genuine-acts-of-peter-of-alexandria": {
+   "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+   "record_sha256": "16931de719d9d5754171098ac8bd5b193a24d3e60998dcdb79c926c2542b364b",
+   "claims": 12,
+   "passages": 7,
+   "state": "draft, automatic check only"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/a-treatise-on-the-anger-of-god": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "86c4d199b33592f4870118e9757a7c52a4cdab23c1721bcee4c6cab12b9190be",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/against-the-sabellians": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "609486aba360ca829dc90517f9bcc965fc29771d6b2f9257e4b0bf6e67ef8b11",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/commentary-on-the-apocalypse-of-the-blessed-john": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "930929bf63850d87f17a07cc975653360665f019d70acd59c734b9255914e465",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/constitutions-of-the-holy-apostles-apostolic-constitutions": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "6cfd32eee69f6e3c48479b8778eafdf29179f3276aa351a087ed5d9d6e34f530",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/fragments-of-lactantius": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "0c69939dd6e5fc2809e3e7a2a0b70a45be59cbdc662a51a9a0bf8252a67fc5dc",
+   "claims": 12,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/of-the-manner-in-which-the-persecutors-died": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "9408becf5e8639f0aafe02c1e5761b6274f631ab98015513829494fa230c5b65",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "5acf5a21994340cc7abf11048d9e3deb487071b378cfbb5c0189ca4a96045f5a",
+   "claims": 10,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/on-the-creation-of-the-world": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "7c1627f91231b7aaf5d1f5eab1210cf10af5a8c357dd853a7c72e585ca57d1a1",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/on-the-workmanship-of-god": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "e9b8a1ccffa805b46cce398aa9ccad5362cfb09dc957d000b960498569b4ceb3",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-divine-institutes": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "494be2248d37393dc48dbee605bd2ad1e035bbd70f5c4582fc9d791dd4a8e7d8",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-divine-liturgy-of-james": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "fd5fc5dcb2da582d9734f8520bae8a5c808bf59daea8a8a4b961051a7d164372",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-divine-liturgy-of-mark": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "47637f41caeaed061419d5c9645e4f9ef6a2be6b5fca48303d9ff3c5db235ea0",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-liturgy-of-the-blessed-apostles-adaeus-and-maris": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "727d15c92531b945bf3545bdd4afc7199bc17494de92610fa9aa8b62bffedfd5",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-nicene-creed": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "4de71499038b97319efc4ecf0356d1cc57054244877b30c068cab635df316396",
+   "claims": 16,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-second-epistle-of-clement-an-ancient-homily": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "7242732880c7736771d8ef09d16c2ef692e062aab4a686c2c2c0bfc580ca1035",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "anf07-lactantius-apostolic-constitutions-didache-l/the-teaching-of-the-twelve-apostles-didache": {
+   "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "record_sha256": "e395b3afd5a1b92017fc7fba8901102a0aaf36c2980f80463eebd637b30d3948",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/a-canticle-of-mar-jacob-the-teacher-on-edessa": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "59d10cddcb9ea12c98b60a397cd68a6214340b01a32aa6f2910e2eecd309b49d",
+   "claims": 12,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/abgar-documents-story-concerning-the-king-of-edessa-extracts": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "c29fd95f34596bcb60b54adf309efa0ae50ef40b39f958278c8405c55dd1018a",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-and-martyrdom-of-st-matthew-the-apostle": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "a9dcbdb029d7504aadaf7497db039a34665cad2d8384dee662f1b88f91eabc13",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-and-martyrdom-of-the-holy-apostle-andrew": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "f1647f7be08b5d5ba351a291894d4d91e56bd9607b4c6b6a01944fc551d8e829",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-andrew-and-matthias": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "ac6a3bf199555856289aff0b2487cf736e7ce2e7fe841039838a287dc6492a65",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-paul-and-thecla": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "61baa8bbbc31e2814249526868af0bda657b3d76f81689bbd15289ee42c7d4ea",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-peter-and-andrew": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "697f33b494eb4f7c657ad204c599109fb9cd64bbc31da4072988b52b76c4a90a",
+   "claims": 10,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-sharbil": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "22e962ee2b613f2313daeb6a534d7d11ae8f849fe90186695f7a85c37b920cd4",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-the-holy-apostle-and-evangelist-john-the-theologian": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "98d26bf6a47e31fd0ed707489f4a3ab8a62acc0399ff9101474689c51b164328",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-the-holy-apostle-thaddaeus": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "261fce5692d30b020ddb046dfcf8d2dd9c95bbc2699589e4f9435cbe77b911cc",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-the-holy-apostles-peter-and-paul": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "be948f47988c7d7bedff45d64a62ffe78e702f871d5de00082c96e15306e142e",
+   "claims": 12,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-thomas-with-the-consummation-of-thomas": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "4d047a193e755cb627ed671eca00a433161f27e1074a283561b83c7625e404af",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/bardesan-the-book-of-the-laws-of-divers-countries": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "aed202fa77b9ecbbea447431bbffa50972cc1290c2501551643139ddfc8928f4",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/excerpts-of-theodotus": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "23789fc7e608a17a8f955882639ec0535fbae79665419e3ce10c744207410bfa",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragment-of-maximus-of-jerusalem": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "8acc6d47387fa9b8fd1868a56a24f44b85a17be7070602f907c4b97e2ef5cfb5",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragment-of-theophilus-of-caesarea": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "7907108c66896359bdbaccd95835a0ca74a5e74ccb83ed8c219e42763f04138b",
+   "claims": 13,
+   "passages": 1,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-apollonius": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "2142853dba9a31a3476c2610dc72d1560ab3bf1dbc0321ba879c10b18d843070",
+   "claims": 14,
+   "passages": 4,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-aristo-of-pella": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "da78f9c8a5b6eff2ffd59bfbf2e5ddbc347e4be09700e0cd93c669e3229400ac",
+   "claims": 14,
+   "passages": 4,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-claudius-apollinaris": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "057320516bdedc9569ce9a7d19c5858440ef0bf5f2479798687c4e38cf70d77d",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-dionysius-of-corinth": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "772da7dca4e0e44ca355f625b18fda89c9e815bc824ea647c0c3f9ff091cc97b",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-hegesippus": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "abb07393288cc934e664e322e4ae4ea42654537e9550506762768bdf7ac2c9fd",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-melito-of-sardis": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "1668800a88560f4f21e1ea596f61821c5dd754f42250ab67cc3e782af115848f",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "5764d77a3871a677eb567fc00d313ba8d990c6f0ef3b666cd5390dd10200d98c",
+   "claims": 11,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-polycrates-of-ephesus": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "b6abf0390222284f5c4fafbb3568fc1d0475d3748cbc3fd1bf50b8ca74a7a588",
+   "claims": 12,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-quadratus": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "fd7e682985cab0159c84d9d7dea4816754c38401c4ae48ea6b78c46bdbb164ea",
+   "claims": 14,
+   "passages": 1,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-rhodon": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "e5df248a098ffc8f5f77301280bce36fd857d7a706afd44b69deef59d0667c5a",
+   "claims": 14,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-serapion-of-antioch": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "e5f1b682d4633bea666c8eb787e2bd1c57abf8cf1d466ace39bdb3b5236fe15f",
+   "claims": 16,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-habib-the-deacon": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "6137c86a5d300490c090d1b0f5b95f8ae68ec3626b2f8a2b06c2290d967039e6",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked and audited"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-shamuna-guria-and-habib-from-simeon-metaphraste": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "2daffcd36610f8240898a2b77711a47518a55de27f800245b012624d455990dc",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-the-holy-and-glorious-apostle-bartholomew": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "f6008d82896d7fb084033257fea3bb0ca5e6f820e507b9c83e02e4a85f56948e",
+   "claims": 10,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/moses-of-chorene-history-of-armenia-extract": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "40f5a40ec0ab375ce2d539abeea46b930461ee991d81d92a0e1bba40ace58343",
+   "claims": 12,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-esdras": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "2d60f4b0ccbd6e4eef53754be950c67924592c55aa5551e24a0eb54df85b5fc7",
+   "claims": 10,
+   "passages": 7,
+   "state": "checked and audited"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-john-apocryphal": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "abf343d3fe333d294b414312cde950418e87af61b029ad6915076e480caff446",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-moses": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "a44e4221148f6daa20833fb3ff21ae7b67095a7346de166c5d0a69a739df4df4",
+   "claims": 11,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-paul": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "561b8ea7a6ad7e58472963f72a4b68ad66dc97790c4195ff12c29c12f7f18939",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-acts-of-barnabas": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "8bac5584d2ce93b125d9fecf0b865daf8a7464c26e9546f94897fd89b70987d7",
+   "claims": 12,
+   "passages": 4,
+   "state": "checked and audited"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-acts-of-philip": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "35bd4b292cd494be1df3499a8e517ba08c59dfd43d83f9cb7ec1caa65f342f8c",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-arabic-gospel-of-the-infancy-of-the-saviour": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "29a836e5707cd252f1954721deb77b2d62d30a062e3e1c6de9de7c4aa1fd68d6",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-book-of-john-concerning-the-falling-asleep-of-mary": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "361e6fa383fe8f5761d52b5dc0708e8b9360e939b18a53ad1a41ecf07e16debd",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-clementine-homilies": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "8957a649a112223b6a7a4f52ba3ee9066e28da3dc0500097edda6a5f16eb9925",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-decretals-pseudo-isidorian-zephyrinus-to-fabian": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "6ec48ed1f93d63121e0e06031809c609064047a5b989668b0865daaf38c2dd43",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-gospel-of-nicodemus-acts-of-pilate-and-descent-into-hell": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "a84b9eb2ed47e2d67e42174ec85fd853b7f45535b986961dab88196b8e6540e8",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-gospel-of-pseudo-matthew": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "72fb548f828f2a803f3b34cc5daa426fd4aee08af8a693975b9083f00ba822c5",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-gospel-of-the-nativity-of-mary": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "5cd4cff965663f4cf8b13aee6ec6442a6e7a76973356609278e149a7b8525efd",
+   "claims": 10,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-history-of-joseph-the-carpenter": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "eda8f85fbecb6f2ecb78b591c678b7c23313e34c04bbf33c3e4e039fea0622ae",
+   "claims": 14,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-infancy-gospel-of-thomas-three-forms": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "5c61adcc0609dbe155c562ff7c1be9e173bcb33032851b99b4369a2d6874552a",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-letter-of-the-churches-of-lyons-and-vienne-pseud-irenaeu": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "de9e515982826e6f4e37edf5be352b1677d503ee349871c5b95bf826146b0d0c",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-passing-of-mary-two-latin-forms": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "282aa8480b7d6ec71f4e6ae74c1c2c94296c6257053c392c22e3a51f7bb17f61",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-pilate-cycle-letters-reports-and-legends-of-pilate": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "cce20153b8e093800bd1f85ce22c96139ec03cb69483824c1295dc97bd4b386c",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-protevangelium-of-james": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "6ebfb144e1f262839697438bd18468c3c929685874bb09b21466cae9349385f4",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-recognitions-of-clement": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "0f580f2d5044ef741441692b1293e322e9c8497623d891004724ce3b03687aff",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-teaching-of-addaeus-the-apostle": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "0ff28758cb6dcee908c4ff3b537a83e41e0bbe144c0d6dd3b6b23cc0fd9f55c4",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-teaching-of-simon-cephas-in-the-city-of-rome": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "0f4df54acf91cf21ef1a3c16fbeea3023489c4f9e95c97ed49978e85ef1a7542",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-teaching-of-the-apostles-syriac": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "b465d48cc7b92e0a9cc41c2dd00a7f9a46e7f3a4342860219a7ad2ac1d5ec8c5",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-testaments-of-the-twelve-patriarchs": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "d0e146e3f4f2f510788fe8eb3642ce60159d2b307ab2db0b5243855f271916b3",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/two-epistles-concerning-virginity": {
+   "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "record_sha256": "79ee37babc82e29a369e8850827c1735c2f2f949597e8399829cf3b302015143",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/letter-of-origen-to-gregory": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "b9cd444c28fe0f5a86ae31a2b21202816f9e0554310ba4059085226c278ae1b9",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/origen-s-commentary-on-the-gospel-of-john": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "273a27b34f56860cd4ff469c121eea1aa6060f9e9808314a8a24ed181ce34c1a",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/origen-s-commentary-on-the-gospel-of-matthew": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "0b96d912f8c6bae0d8e275c85cef09b4db3a44e71ac584ff3884c22bb49e8995",
+   "claims": 11,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-acts-of-xanthippe-and-polyxena": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "acead2968d2258947924a938464aa5b7ec421e71614ac1d6712f0d2e6ba8cfee",
+   "claims": 12,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apocalypse-of-peter": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "65dc79fafb43c53b4180e2de54092b82fba1fffba59f4238eba59d7b3da1f041",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apocalypse-of-sedrach": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "c7a9d82add9d370385a175251300e8ba45e10415110d54561d3d1c95aa5dbee7",
+   "claims": 10,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apocalypse-of-the-virgin": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "54ac885cb5758eae5bcdcc74fa1a9411b8b185b305324f8176593366ab3b53c9",
+   "claims": 10,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apology-of-aristides-the-philosopher": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "eafee852d89ac36d0a2444865899e2a754912a661972f18a27fb790ba7dde69e",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-diatessaron-of-tatian": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "a9bed6502e642a6ccfda748a2ac15b66071743c40044c780f9922f5a680d2253",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-first-epistle-of-clement-to-the-corinthians": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "7029687d1a950be8bdd7af44e7008fb6945d5b794cdbd6dece0dca95ac81c495",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-gospel-of-peter": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "521b41d9cd3b3e34d149732271613024dd6fd2d233f9f6e9e8c9b64347e11bca",
+   "claims": 16,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-narrative-of-zosimus": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "577eb2f0bc245af4038f735e95ff3493d4caf7e700528a158ea1c6ea03d045a7",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-passion-of-the-scillitan-martyrs": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "264c6fc766a2283c884e0ae281fc428eb3750736104cb6c1842f61ea82c4d7b9",
+   "claims": 13,
+   "passages": 2,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-second-epistle-of-clement-an-ancient-homily": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "4dad9b4381f3e04f6760d43e09d0d2ee11efc8fa9fb3b3210f82632162b4b545",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-testament-of-abraham": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "70b09489c3bfe04e13400f611e7178529d292169f44aa7d61d51cfad6b871570",
+   "claims": 14,
+   "passages": 7,
+   "state": "checked"
+  },
+  "anf09-gospel-of-peter-diatessaron-origen-commentar/the-vision-of-paul": {
+   "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "record_sha256": "f0d1545db73d24e6276f0dda3df0bbeefce112c3cd58420bda6bf1101b7dcbf0",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "augustine-doctrina-christiana-enchiridion-lat-brud/on-christian-doctrine-de-doctrina-christiana-books-i-iv": {
+   "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+   "record_sha256": "849202cec62ed0914e613a10818a733492bd0908f5a99b690035863a165a6710",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "augustine-doctrina-christiana-enchiridion-lat-brud/the-enchiridion-on-faith-hope-and-love": {
+   "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+   "record_sha256": "3d9b7fe7f9fddbb308a45002b91d5d6ac64180b47063edb06fd12beabff97e30",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "augustine-in-ioannis-evangelium-tractatus-lat-mign/in-epistolam-ioannis-ad-parthos-tractatus-x-maurist-edition": {
+   "file": "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+   "record_sha256": "9037282d09aa6b390d855f91b18bf7fbe56436fb61c30ad574ea91fe24ba90aa",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "augustine-in-ioannis-evangelium-tractatus-lat-mign/tractatus-in-ioannis-evangelium-cxxiv-maurist-edition-migne": {
+   "file": "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+   "record_sha256": "51f6c11ce82727e5f6d8110f75746801929f9adcadaee8f1bf873e6c19dabacc",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "augustine-sermones-1-340-lat-migne-pl38/augustine-s-sermones-1-340-maurist-text-migne-pl-38": {
+   "file": "augustine_sermones-1-340-lat_migne-pl38.txt",
+   "record_sha256": "61dcc26ea8fd42f2de65dbcca8149c638a74c55746d97f4776172d26771b7c38",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/breviculus-collationis-cum-donatistis": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "6e062b7690acacc395e018449e1a0e6c08a23a0be4bc47f1b8ae94093a54b3ae",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-adversus-fulgentium-donatistam": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "b97186959d15f86f336c79fa0fc5a262867ce8bdd1a2f9b39867b0e21320b959",
+   "claims": 15,
+   "passages": 3,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-cresconium-libri-quattuor": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "8fa9813d74433be66e4c08e59fab6a9f3d69643a1050baf53e3fe1f1bee557d6",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-epistulam-parmeniani-libri-tres": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "356fd304a7a22c892f2fd1ddfb264ffe6510e7d8702a648fbcb6aecc9a104885",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-gaudentium-donatistarum-episcopum-libri-ii": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "46188b6cd97a63bf156e79618ea4023b0d6edf018aac37adcbc6bdfbba33aac3",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-litteras-petiliani-libri-tres": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "8c30e337bc19b72442ae8f8aa949a6405d3c6dc09978ac8ec8590e94931e571c",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-partem-donati-post-gesta": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "c71bcd9efd9e93288d08155ed1298e3d5df458feb815ee3ca1f2321ef8f29e2a",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
+  },
+  "augustini-scripta-contra-donatistas-pars-i-iii-pet/de-baptismo-libri-septem": {
+   "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "record_sha256": "00ea289afb00cb9920be75633e39ea0309eb3b3c9ad95231f970270e29f4c93b",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "cyprian-epistulae-lat-hartel1871-csel3-tei/epistle-lxxv-hartel-numbering-firmilian-bishop-of-caesarea-i": {
+   "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+   "record_sha256": "dcc22dfc27cecd46bd82c6c9852717dc4277eac823d0a7492f30fa73d4e428d6",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "cyprian-epistulae-lat-hartel1871-csel3-tei/epistulae-hartel-s-81-letters-csel-3-pars-ii-csel-3-latin-te": {
+   "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+   "record_sha256": "62db66c0dabc4d2f7106d05cc0c07cfdd149534ae45bc814a06cb56cee78edf7",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "cyprian-opera-spuria-vita-pontius-lat-hartel-csel3/acta-proconsularia-sancti-cypriani-cyprian-s-own-trial-and-m": {
+   "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+   "record_sha256": "043ccdee3260e523c1c7f267c25a256f7606be22bbc8bcc0f6b9bc527ee545c6",
+   "claims": 16,
+   "passages": 4,
+   "state": "checked"
+  },
+  "cyprian-opera-spuria-vita-pontius-lat-hartel-csel3/cyprian-s-opera-spuria-works-transmitted-under-cyprian-s-nam": {
+   "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+   "record_sha256": "6c82b9b05f34117872085ca3d58c06a6c4242e130915db5670a390e28cad5ec4",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "cyprian-opera-spuria-vita-pontius-lat-hartel-csel3/vita-caecilii-cypriani-attributed-to-pontius-the-deacon": {
+   "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+   "record_sha256": "4246b1fe85ca984f3edc5e77667b082675d7d0b7444044edb2216ee58f680c00",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "luther-hymns-bacon-allen/dr-martin-luther-s-deutsche-geistliche-lieder-the-hymns-of-m": {
+   "file": "luther_hymns_bacon-allen.txt",
+   "record_sha256": "cfbad92fe1b7476730ca8ce0e882d39505435d2452013330c073e755b98c70ef",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-table-talk-bell1886/selections-from-the-table-talk-of-martin-luther": {
+   "file": "luther_table-talk_bell1886.txt",
+   "record_sha256": "3da1d4364a0db16eb5a8a3de952cb25e86ee3771abfe4cfd65f6e503f18d5625",
    "claims": 16,
    "passages": 8,
    "state": "draft, automatic check only"
   },
-  "anf05-hippolytus-cyprian-caius-novatian/the-seventh-council-of-carthage-under-cyprian-on-the-baptism": {
-   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "26a2c5bb6fea669c60c1ab3c0c80b424aea62c266e11502da6b58897204f7343",
-   "claims": 15,
-   "passages": 7,
-   "state": "draft, automatic check only"
-  },
-  "anf05-hippolytus-cyprian-caius-novatian/three-books-of-testimonies-against-the-jews-ad-quirinum": {
-   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "4293c1eeec281a4ac893b2ec6b3cde6b3f26421112b6dadb6c445dd952f5f709",
-   "claims": 14,
+  "luther-works-v1-selected-jacobs-spaeth1915/a-discussion-of-confession": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "cabc81ed605081016437a1768437132e19a4e23637abb5f0748c8cda0ca94579",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
-  "anf05-hippolytus-cyprian-caius-novatian/treatise-on-christ-and-antichrist": {
-   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "6db796c968646bb6c5a233f9d55787f019d1892d7af28112c83da483b49a69ee",
-   "claims": 14,
+  "luther-works-v1-selected-jacobs-spaeth1915/a-treatise-on-good-works": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "41475e28a190561b241a416621ed3e5104a2b49c3233a36d9daed06904a09885",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
-  "anf05-hippolytus-cyprian-caius-novatian/treatises-attributed-to-cyprian-on-questionable-authority-on": {
-   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
-   "record_sha256": "6ececc2b2c36656611489c2a541a1f0d1bbc6189a2a3905a217f9ba9a38aa5e9",
+  "luther-works-v1-selected-jacobs-spaeth1915/a-treatise-on-the-holy-sacrament-of-baptism": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "d9fe808c185a553b5ce146ec8c68a61fc6f26300c530b07e869a513defd28832",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v1-selected-jacobs-spaeth1915/a-treatise-on-the-new-testament-that-is-the-holy-mass": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "805629d6ec1f68072753fbe90a3d52c613641c5b555cf8c15de2e70e98904caa",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v1-selected-jacobs-spaeth1915/selections-from-luther-s-prefaces-to-his-works-1539-and-1545": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "e00c70329635c9e9a4018560c12bc5a61c76adfa5a02fbab647b131da45be9cf",
+   "claims": 12,
+   "passages": 2,
+   "state": "checked"
+  },
+  "luther-works-v1-selected-jacobs-spaeth1915/the-fourteen-of-consolation-for-such-as-labor-and-are-heavy": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "5af7ec74743b32e11275eaa7ac79c22632924f5318baa2bc57325191859b205d",
    "claims": 13,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked and audited"
+  },
+  "luther-works-v1-selected-jacobs-spaeth1915/the-ninety-five-theses-disputation-on-the-power-and-efficacy": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "4a39cc499d73d6d291703fb178d24b0cd88fb0218bacc2a1f60e7708f8522a94",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "luther-works-v1-selected-jacobs-spaeth1915/to-the-papacy-at-rome-an-answer-to-the-celebrated-romanist-a": {
+   "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+   "record_sha256": "ec6ade9522a7f7cc23e30c6e252b1ea3493cf9d5f3b13d6295de280f0d719b51",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/a-brief-explanation-of-the-ten-commandments-the-creed-and-th": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "9325a034ef47ded3548067e3f57a10d6a4dcdf1e2db6f803a674612b83bae74f",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/a-prelude-on-the-babylonian-captivity-of-the-church-incl-the": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "c847298e0a88cd444ff8c48654cfb19990282b9e902a5dddc67a1fbfe2d67bb0",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/a-treatise-concerning-the-ban": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "3ea1bf6f834a64459d4a91da00028016d64f0c97164a7237e1aef40b3cf4502e",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/a-treatise-concerning-the-blessed-sacrament-of-the-holy-and": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "6e23676ae6cad58a0ea7aa2aa065537b0796f226a9fca37d411c22c8ffa6e7cf",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/a-treatise-on-christian-liberty-with-a-letter-to-pope-leo-x": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "a1b0db96479611f1ad15efa0601c45be3df72ecf7b2f8fa55cfcfa088b85ab3a",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "60e83d6734ac01f8153d2f9d2028d44e5581ba38817b60f7ffc725b5bef7a92a",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/that-doctrines-of-men-are-to-be-rejected-together-with-a-rep": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "65163250ce1723933779aab3b5ae536962d6a5a1e247848bc470fedaa66dcd3e",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
+  },
+  "luther-works-v2-selected-jacobs-spaeth1916/the-eight-wittenberg-sermons": {
+   "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+   "record_sha256": "4bef9490363ef36948857198886770ba533ad2269e1896e9189820e64eba8570",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v3-selected-various1930/an-argument-in-defense-of-all-the-articles-of-dr-martin-luth": {
+   "file": "luther_works-v3-selected_various1930.txt",
+   "record_sha256": "05b52eabc65d95a34996d1b24d82369dfba875a58412ba38d18163a74671c234",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v3-selected-various1930/an-earnest-exhortation-for-all-christians-warning-them-again": {
+   "file": "luther_works-v3-selected_various1930.txt",
+   "record_sha256": "dd63a58f5fddcb913439abb1ed558ca6f3ac051535ff0346c83e5661f7ec520d",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "luther-works-v3-selected-various1930/reply-to-the-answer-of-the-leipzig-goat-answer-to-the-superc": {
+   "file": "luther_works-v3-selected_various1930.txt",
+   "record_sha256": "761f0c53c30769feae3eb6862280b1713c21de070a84ba2b0dcacc38ea81f29f",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v3-selected-various1930/secular-authority-to-what-extent-it-should-be-obeyed": {
+   "file": "luther_works-v3-selected_various1930.txt",
+   "record_sha256": "6b3525771a8be19aa11fcbc3eb82a639adab333ff5d60ca2589868db128e2e5a",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v3-selected-various1930/the-magnificat-translated-and-explained": {
+   "file": "luther_works-v3-selected_various1930.txt",
+   "record_sha256": "9c01385b735c5704fc2415c4feec00e9e442d1daf82cf7afc42555639b5f8304",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v3-selected-various1930/to-the-knights-of-the-teutonic-order": {
+   "file": "luther_works-v3-selected_various1930.txt",
+   "record_sha256": "ed66c7698c058ba55c9c3e931436d83c1cc7e587e4489a65b882e9867dc18c24",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/a-sermon-on-keeping-children-in-school-1530": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "c8bb542eabb12b8c32745f5d6f530a1faeef5dc4d2f2bda54a9addec46f36e7d",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/admonition-to-peace-a-reply-to-the-twelve-articles-of-the-pe": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "aeeca520fe8efc64bc238a945a9ec0529348b865434f290eda87b6a03701ddd0",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/against-the-robbing-and-murdering-hordes-of-peasants-1525": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "43465c652ddd20502bb53e16c180daa17aaa71bc6a8e56d225a21d73660bd61c",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/an-exhortation-to-the-clergy-assembled-at-the-diet-at-augsbu": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "8fc3c780ad2f40445d35409fa542d0a86b13d902c88f8c53248b5622de738bba",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/an-exposition-of-the-eighty-second-psalm-1530": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "addbc3a3730f1f6bd1a9b37981c110b46dd17b2adc016b5ae845e9973426161e",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/an-open-letter-concerning-the-hard-book-against-the-peasants": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "ff40d749b5861f27532628cd22a1a6b2941e3d661b564ac44057a0aaad1c938c",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/on-trading-and-usury-1524-and-the-treatise-on-usury-1519-20": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "b2e7fdd0aa58efb3d483f0631b9b6b57f95b1e32fe0ee063b3b0fe63993af274",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/preface-to-an-ordinance-of-a-common-chest-1523": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "6263ebf51631f63d0c3927dd3c4eac6bded14bcf61717a212a3cb0029717c951",
+   "claims": 15,
+   "passages": 4,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/the-burning-of-friar-henry-1525": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "0989cd61b64377be1e433edaf28b3ff7f1fa435ceb4580160ed903ad0315e46f",
+   "claims": 12,
+   "passages": 6,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/the-right-and-power-of-a-christian-congregation-to-judge-all": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "529c79e9d236e053216d4cb211e539ef477fe4b3f84041139adda7d773d52046",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "luther-works-v4-selected-various1931/to-the-councilmen-of-all-cities-in-germany-that-they-establi": {
+   "file": "luther_works-v4-selected_various1931.txt",
+   "record_sha256": "a495d3af987c96fe477ee73fcdfa06518f85d0b8eeb81b76ffef908e751793ea",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "melanchthon-augsburg-confession-anon-pg275/the-augsburg-confession": {
+   "file": "melanchthon_augsburg-confession_anon-pg275.txt",
+   "record_sha256": "11b0fd4ed95719adf0a6a7e05bf80b44c0ac3c49158c78fb3f43e07d75a4b5cb",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf101-augustine-confessions-letters/letters-of-st-augustin-the-augustine-jerome-correspondence": {
+   "file": "npnf101_augustine-confessions-letters.xml",
+   "record_sha256": "f3918db42c0ff31616a319a7e06a9058d2fa0a02f1eb5264fe9bffdf50933d0c",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf101-augustine-confessions-letters/letters-of-st-augustin-the-general-correspondence": {
+   "file": "npnf101_augustine-confessions-letters.xml",
+   "record_sha256": "e611b832beec990fe8a8b64355d4f03a30f660efaa6380c631d1af7ae12c851d",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf101-augustine-confessions-letters/the-confessions": {
+   "file": "npnf101_augustine-confessions-letters.xml",
+   "record_sha256": "0716639a2e2e70491cb0c9afa97ddb4b5ddf35cb8d9ad90a25ea446618852a04",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
   },
   "npnf102-augustine-city-of-god-christian-doctrine/city-of-god": {
    "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
@@ -315,313 +1582,1265 @@
    "passages": 8,
    "state": "checked and audited"
   },
-  "npnf104-augustine-anti-manichaean-anti-donatist/acts-or-disputation-against-fortunatus-the-manichaean": {
-   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "e7200e92bf1e9c7481599dc51a4d8fccd07002922c6ba1830032b030905c3c12",
+  "npnf102-augustine-city-of-god-christian-doctrine/on-christian-doctrine": {
+   "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+   "record_sha256": "6c0221f8886cd3ac5793d22232746521c33ede38ad25e178a3e0447ab4c93f7f",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/a-treatise-on-faith-and-the-creed": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "e5c86f4687aad6de3388c134a0db7b79d18a7b83cb03c3ec1a9df7ce1f6bb5c8",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/against-lying-contra-mendacium": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "15987b61760865258b043563b1d25983cd0081e4d77d6d7758350964818de784",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/concerning-faith-of-things-not-seen": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "53795fb610a56e19deb8e9ca32778b2b5e56ea8bc15194aefc12acea6aca5967",
    "claims": 13,
    "passages": 5,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-holy-virginity": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "7682aa83252608075991b17a066213343ea8b2e535984c0143c72f0ae303ac4b",
+   "claims": 12,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-the-work-of-monks-de-opere-monachorum": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "9a431bbc884cd0a5af6c34470f485eef74d0319975eace9414fa1e83aa05295d",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-care-to-be-had-for-the-dead": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "e5bf9cb8f74bfb5f2146cd130715f3730323373a12e3153c88db912da8fb508f",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-continence": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "323280d3c9013e2fe93c46a9a3eb9e2a474545b7bb0fdd51b652322b673aad23",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-lying-de-mendacio": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "dc803660fb264ba60be07e854efa4db05e1304d561164022ef529e4c3b28617e",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-patience": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "632af8630c4679c1e9ba1c8c9117bb1a6a4b9b07282cc4a5f0e0179aad354d2e",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-catechising-of-the-uninstructed": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "e8e8d566ecdc0a790e2915505c727d887c40055ed3320d03a821493aa5889858",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-creed-a-sermon-to-catechumens": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "e7689e99f69a162ccc08c9c35fde2f11c013dd9ad1a338e7e494c783ba100fc7",
+   "claims": 12,
+   "passages": 4,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-good-of-marriage": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "3660809871f6a164dc4d4c658df31ca16f5c5fada596639c36d5d76f7d9dffcf",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-good-of-widowhood": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "c0b2a6e316476a41a2ede33791bbccc3c7da70fb1f2d3a6e3b61a7a2fb14b206",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-holy-trinity-de-trinitate": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "e6b4b8bba9cba3dbdf425852b5c913be4749202fa4a67fbd6906e24b6fe66478",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-profit-of-believing-de-utilitate-credendi": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "713aa51670fff53530f4040f2ea98a8999d90babc227af28fa5bdce39a285e0e",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf103-augustine-holy-trinity-doctrinal-moral-tre/the-enchiridion-on-faith-hope-and-love": {
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "record_sha256": "82e8b9c5b945875e44ad26c0be07acedf6d1e296db39d15e73911d92a58030dc",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf104-augustine-anti-manichaean-anti-donatist/acts-or-disputation-against-fortunatus-the-manichaean": {
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "record_sha256": "0c75e459ac1dcb22d710db944eb15ea03d8290f96ae6b9e8fc8d5ff3678c0093",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/against-the-epistle-of-manichaeus-called-fundamental": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "f72acc0d009029cf6539d5d8e02e8921e2fadc59bbb52a59704bbe0bd791ca6f",
-   "claims": 13,
+   "record_sha256": "3c5263de87f4b67f5b2af32d685ba6560d69c7e38b25e2b409c45d9d230880a8",
+   "claims": 15,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/answer-to-the-letters-of-petilian-the-donatist": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "ac277e85152ac7f5dfd55797858cdaadbe322d3cf537c7d2d53c79774fe99b51",
-   "claims": 14,
+   "record_sha256": "6e7e68937f26dd78e24d8c28fde238964d514f192a5ec39673b45a85e2a928e7",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/concerning-the-nature-of-good-against-the-manichaeans": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "0e7db4f2814df62fc57533724ea1683977f72a59581e83ef3690b7af93433da4",
+   "record_sha256": "70f807dafff9eee7f8a6c9e0bd16deeff2be3c72c0e7bf101c3113f0fbdb8b70",
    "claims": 12,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/on-baptism-against-the-donatists": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "643f33da9dfa0e8b76ca3bd54edb2017b871d8959e331bba034fdfbf89e376b2",
-   "claims": 14,
+   "record_sha256": "75ac7d24c29972537be8a4056fdc33f2f1a756107d5274f73c2ad82ea3170b91",
+   "claims": 16,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/on-the-morals-of-the-catholic-church": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "4b4e1381e6918563646bbaddd4eebd485839cc53784dfeafde4e5f92c6ee561c",
-   "claims": 14,
+   "record_sha256": "afd814e4591bf5b1281fc550a8f589e9e266d9950cb428819303abff56388d46",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked and audited"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/on-the-morals-of-the-manichaeans": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "8be36b5c9f7a6c8bf79c3942a1f0878d10b555eaa12f706707376720adfb4935",
-   "claims": 14,
+   "record_sha256": "888e0ff15032141dfdcf9b1896daabd15b19a293e6f414c6c7ffc18b9d552d78",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/on-two-souls-against-the-manichaeans": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "ea496a9f0ef8f6d3d5bdff855c90fcad479bf3e6deb28131c2bae3f5bd5374d8",
-   "claims": 12,
+   "record_sha256": "4a8963d0fc9b7098e65efb591f85f18b7753db2a008d073d6d9faeb5964a41f9",
+   "claims": 15,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/reply-to-faustus-the-manichaean-contra-faustum": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "ec8f1a066e5b649289f195bc1d3dfe1020825d1c5ca8ce7d4dce01798074958f",
-   "claims": 15,
+   "record_sha256": "b0364d3973429ad82b8f417ad4b8df414e9133219fec7a954e01466d9cfcb0f2",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf104-augustine-anti-manichaean-anti-donatist/the-correction-of-the-donatists-de-correctione-donatistarum": {
    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
-   "record_sha256": "ac4fed5bee09deaa05ace3910a16149c5c3a8b68a46fc9b8bff260ebec40a47a",
+   "record_sha256": "6125ade0955a10a559c5e4c4a645d7936313e3d70eeb8d2d9d65d0d8099a56c5",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf105-augustine-anti-pelagian-writings/against-two-letters-of-the-pelagians-contra-duas-epistulas-p": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "56922b10ceb4eb8794be7439030cbdbfd42287235991e55e35f60aa48845e8a0",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-grace-and-free-will-de-gratia-et-libero-arbitrio": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "d176e05f52dd917d129ee5c5b01d671c749c90579960fc130a6b75c0fe7ff049",
    "claims": 13,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-man-s-perfection-in-righteousness-de-perfectione-justitia": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "a53e837dccc9ee386db1dc536c8f4c89dae3bc9d353911f9c63109096d13667e",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "3172fe0a73047673992842b818eb38dd918b1c5794477d7c8e925480d3afe448",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "4cd9f5d27ab38575d0f8d3494a56c87e0753825a81a449c9579cdb6f0ef2f8e7",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-rebuke-and-grace-de-correptione-et-gratia": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "8cc761ce88f91e29ba231781ce1442afb009f09f482d49838a892ecaddc9d549",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-gift-of-perseverance-de-dono-perseverantiae": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "57bbe2e8ffabbab4c514c094ec39a43508312a48876fd16872691003c011dfbf",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-grace-of-christ-and-on-original-sin-de-gratia-christi": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "78f409a18e1738ca0c8378481f8c591ff2110dfdcb2a918b5ef696538b594196",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-merits-and-forgiveness-of-sins-and-on-the-baptism-of": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "edefceafb3995dd20fd1647e45b4fe89d3fa1cd7f2232de6cdd6bc27751b298b",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-predestination-of-the-saints-de-praedestinatione-sanc": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "13dffa3dce63660775d766278a17b734b61a40cf6b4519a7d55a6030f8d00b61",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-proceedings-of-pelagius-de-gestis-pelagii": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "d7f902f5cc224147cab732bc4a91a78df2c77464078163ffa52d890be2ad5f0c",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "07c191048f1c4b41de73ad8238edeefc142cc2cd8fea42547f444f76bf754554",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf105-augustine-anti-pelagian-writings/on-the-spirit-and-the-letter-de-spiritu-et-littera": {
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "record_sha256": "4b3baa28412b2c7ea5aa7872c7167dcdc81e2397045ca065d6f5de0a0dd0f30c",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf106-augustine-sermon-mount-harmony-gospels-hom/our-lord-s-sermon-on-the-mount-de-sermone-domini-in-monte": {
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "record_sha256": "018b7dc185cec2925d420195f4504fe0a751a4c07f268124abf0668968629668",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf106-augustine-sermon-mount-harmony-gospels-hom/sermons-on-selected-lessons-of-the-new-testament-sermones-ad": {
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "record_sha256": "482db057dfcee394ef5658e819c3d8db280088dd31235dca6ba0b87013f815ae",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf106-augustine-sermon-mount-harmony-gospels-hom/the-harmony-of-the-gospels-de-consensu-evangelistarum": {
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "record_sha256": "7b4399d075229db0aedc22e4953552f4db1b3a4a272fbc5f1217782ce0872ed1",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked and audited"
+  },
+  "npnf107-augustine-homilies-john-soliloquies/soliloquies-soliloquia": {
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "record_sha256": "a36eac699a2b5e4961ba2d0732e77f9d3c0010873e64c4568076a16209631034",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf107-augustine-homilies-john-soliloquies/ten-homilies-on-the-first-epistle-of-john-in-epistulam-ioann": {
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "record_sha256": "8177dd4f92276fe0757a78358700a2bc588f5084b24c4ab8f5d9aa3329feac46",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf107-augustine-homilies-john-soliloquies/tractates-on-the-gospel-of-john-in-evangelium-ioannis-tracta": {
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "record_sha256": "047bb96ccaa671bb03ed8a09ce430d3f7047e48915b1b4171e1fab9279507299",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf201-eusebius-church-history-life-of-constantin/the-church-history-of-eusebius-historia-ecclesiastica": {
+   "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+   "record_sha256": "4e3e34ff800194cbb29ca9a79c52cd144d2182a5c7031bba00adf56b790c1c37",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf201-eusebius-church-history-life-of-constantin/the-life-of-constantine-vita-constantini": {
+   "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+   "record_sha256": "edbd230e605440ce1ff35948421f8598538bc93f2da329b1a6c615815899bf0d",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-constantine-to-the-assembly-of-the-saints": {
+   "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+   "record_sha256": "9d16ddcfa3c72d5af315105e13d2a7a02490de31b5bc3572d672c6433e08b65d",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-eusebius-in-praise-of-constantine-de-laudibus": {
+   "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+   "record_sha256": "236482ec0725fa8a4825e3fde8fcbaf0c50212804ec31241ac1d875b0e7588c3",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf202-socrates-sozomen-ecclesiastical-histories/the-ecclesiastical-history-of-socrates-scholasticus": {
+   "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "record_sha256": "1462b20e1f7ff8cf24bac0fc8c6867f8af6bf26431812eb0569d572b0928342b",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf202-socrates-sozomen-ecclesiastical-histories/the-ecclesiastical-history-of-sozomen": {
+   "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "record_sha256": "0b3f624b46b1d417319e8076462f7a4d323e623a34288c111a8bd3096fdcc82f",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/a-commentary-on-the-apostles-creed-rufinus": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "3b9f5d53c91d744ee7f812627eb487637ecdf397a46e1d578bb7999d6b45d9dc",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/dialogues-eranistes": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "6bebba5454f52b9f0963e5422d1257e3bd7827ea52a8f07dc62dadf85395b531",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/gennadius-lives-of-illustrious-men-continuation": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "fae0223eebf9a8026a65c440904d7c9c693308dde6e22e145acf2bfce68d3805",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/jerome-s-apology-for-himself-against-the-books-of-rufinus": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "d4c63a679f3609e804c2ddcf149e72d9e9dc849e899956605d8757dfca5a1fab",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/letters-of-the-blessed-theodoret": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "2e3e00d68456121f91c7b165422453a833c7f9f57cb98c47cdd677e033c5860d",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/lives-of-illustrious-men-de-viris-illustribus": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "a33adfcbc625659774a3c8e08b7de8f1a61c7b314af8002fe9931a47a1d3510c",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/rufinus-apology-in-defence-of-himself-apologia-ad-anastasium": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "78ad7b8b3d3332f11396119e5e33e99fc381067035662ed2241eea996d81e9f8",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/the-anathemas-of-cyril-with-the-counter-statements-of-theodo": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "35112a2ab37ceb1308deeb0e896e9de180dc8df93244f2e4f5c2c9e4d5d46f95",
+   "claims": 14,
+   "passages": 4,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/the-apology-of-rufinus-against-jerome-to-apronianus": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "ffbece2c71f7fbd22f6015ddb02cd579e1331387d6c2a64626d794bc1fdb0f64",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf203-theodoret-jerome-gennadius-rufinus/the-ecclesiastical-history-of-theodoret": {
+   "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "record_sha256": "f08676d22037fdff1c9d5fc49e52d02b83b9610bd76933223dec92fabb254696",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/against-the-heathen-contra-gentes": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "bb714c35771d7cc3aae2f4cc0fe9abf741d6606bff6e132f47a2f87d48639443",
-   "claims": 12,
+   "record_sha256": "8e5b15876494ab33d824f08f29c42bce417a105ea66fd0814197e64616fe69eb",
+   "claims": 13,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/apology-to-the-emperor-apologia-ad-constantium": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "7c1b9abb92f903c84250a951d8273bd502bd9f4e94e63ead590535fd22712166",
-   "claims": 13,
+   "record_sha256": "5c0d9a72baf2be148ad9a33e3dbab2e44c5dd67c12c273038b3b38ed63765e23",
+   "claims": 14,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/arian-history-historia-arianorum-ad-monachos": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "e651dac6da4e82574193d20c0bae4a50c135fc7d662e84b3a3e1b824e498af6d",
-   "claims": 14,
+   "record_sha256": "8ee11e6d67d99c8c858d11917172ee702b26eaab4685ebf670e9d6e30c91964e",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/defence-against-the-arians-apologia-contra-arianos": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "4b06789a14a5033cd57d5128b225fec39a57d0475107d72a24048e886122b4b2",
-   "claims": 14,
+   "record_sha256": "1174a88e336fa2d3edf38cd127b5f8b330577d42fa0f68914564d03292096ceb",
+   "claims": 16,
    "passages": 8,
-   "state": "fails the automatic check"
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/defence-of-dionysius-de-sententia-dionysii": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "44cea60a43ca786c545ac212b3f7f4075fd6ced61e74189fd14193b62c130cad",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/defence-of-his-flight-apologia-de-fuga": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "6d642d65b34603a490594a58eff02b935978bb85e28226622eb96e9d5c64d49b",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/defence-of-the-nicene-definition-de-decretis": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "46491fa189d83bf0cb0d3b37fb00831b09290936b3d75b9be42a964630aa4d40",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/deposition-of-arius-depositio-arii-with-alexander-s-encyclic": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "7e0d7d314b713f82713d59f6f281f98c741264c37fc6a58f982e5944eaa2f0e9",
+   "claims": 15,
+   "passages": 4,
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/encyclical-letter-epistola-encyclica": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "a163daa0d5c2caaae5912cd9b32ef55683b3ee9428da571ec848e4ae8a7c9587",
-   "claims": 14,
+   "record_sha256": "1d8720461801265ce59eb411305a0e67ba2d4040c375b6e78ab5a72027d8970a",
+   "claims": 16,
    "passages": 5,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/festal-letter-xxxix-367-the-canon-list-and-the-books-appoint": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "d53da5621f4af8b8fb0a185393260eff973ce0a2a16ab55f63d122c660b56fc5",
+   "record_sha256": "c189090dc7ea84f78bde375e27286b2e6ad7e846110f7c54eb91d978af08ae3d",
    "claims": 13,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/four-discourses-against-the-arians-orationes-contra-arianos": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "c47c9ece3eb86fa440f4d5770a370e5506b0e772f2d0d86d9f6eccb66053f0cf",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/on-luke-x-22-in-illud-omnia-mihi-tradita-sunt": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "1cbc9151d5cfdbcc0a24f16a4ecb72a5f6393ad3420cdfcdee03389d03430335",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/on-the-councils-of-ariminum-and-seleucia-de-synodis": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "8e3a4ea791b1adfef80ac79251c30de0e98912970340857aa661996ee43ee905",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/on-the-incarnation-of-the-word-de-incarnatione": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "c9f0244d2bffbf9ec3575e9e9a2739555c472424e49d3e28f69b5bb86d363076",
-   "claims": 14,
+   "record_sha256": "c57ae0649851efa2cca74428c10bdde4d8c99aaf94e8e42964a66a1ef1feb396",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/personal-letters-of-athanasius": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "6f2563654a10e9abb46450add84254de253423abae2ed40fe9f27db12d60bc2c",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "npnf204-athanasius-select-works-letters/statement-of-faith-expositio-fidei": {
    "file": "npnf204_athanasius-select-works-letters.xml",
-   "record_sha256": "85cefb8348578d327f591b69a0b3b5096bc14124991d89c4f914aef199f83268",
+   "record_sha256": "5f4945d4e9a709e9bf39b98720f42b7cc5dd8e87302ddb1f35e3582fe0b2827b",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/synodal-letter-to-the-bishops-of-africa-ad-afros-epistola-sy": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "caaac5f16b8fe35056931c962ac89ba8bf138acdbadf7c8658cfecf76b9cf3d4",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/synodal-letter-to-the-people-of-antioch-tomus-ad-antiochenos": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "770479d4fb3dda7b6d7d462c1789bf6e390ceab92502a2e5403ac9cf0982f74e",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/the-festal-letters-with-the-festal-index": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "4a03285fe03ed383e6340941c6fca9d4d7877872a4408d2db3fd469556bd5ae9",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/the-historia-acephala": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "712ee0f2db1a222a7ea35ae9059096192b1285e688b1bfa56566c69af671dfca",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/to-the-bishops-of-egypt-ad-episcopos-aegypti-et-libyae": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "d54ce43cda156c61956be65a273f18dfb5815c2156e3b693eb47fb9c0b120d95",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf204-athanasius-select-works-letters/vita-antonii-life-of-antony": {
+   "file": "npnf204_athanasius-select-works-letters.xml",
+   "record_sha256": "9742bcb55c8ffac6ca4159fb911e57fd70b8ef57f900d8cc885bd192c498ad08",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/against-eunomius-books-i-xii-with-the-answer-to-eunomius-sec": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "708a0f27826c12092c3ef92ea8ce51d48bd5366b281c1be65920afbaa852202a",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/funeral-oration-on-meletius": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "9efce1b4044f6ae65226170b7672baad9b6576a6dfb31faecab0297a6e763673",
    "claims": 12,
    "passages": 3,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/letters": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "763a2e66434a0658e8b6b55708d3478c307e5dcde7097ca1a133531d8874a027",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-infants-early-deaths": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "65cf588d40671b21eb8f3be4908d027a07d0af81a4cbdc5e692988027ce87d42",
+   "claims": 14,
+   "passages": 4,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-not-three-gods-to-ablabius": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "e40ea018ced1364faae7e763024a5179a8d06bbd7d6b771225a8fe08b0b5f24d",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-pilgrimages": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "2700d0258dec69f699fa299fbda38cae1c0f0ba6a436256a663c0240b0979c41",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-the-baptism-of-christ": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "22d1807693ccfe98a11cb68eb4a37e6b4c2b80397998d6352b32f883471f6637",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-the-faith-to-simplicius": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "0661380aa18ae8c7382dc2af7f7b22564a3de7c80c242934f61982bc0adc151e",
+   "claims": 11,
+   "passages": 4,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-the-holy-spirit-against-the-followers-of-macedonius": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "4370d511472145087df052d5c171a1662f5b9f9fc136f9a3a8657b778fd555e4",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit-to": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "a54dfa862ab951a7174a059a38f258eedc697865c604230180fdef3455a6ff2b",
+   "claims": 11,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-the-making-of-man": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "1af9161067d5138307c00f78c89cee8ceb45041fecb275b2f5b8cd0f1347118d",
+   "claims": 11,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-the-soul-and-the-resurrection": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "8b8713eb5ebff5bdbbe81581bea69775383f826e6cd7d5ccbfc7ac614d6e6fde",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/on-virginity": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "961adfb96dd9c7403d221cfebad4d89c92f322ee9a6e7cc9b0f6a57ad3cabec4",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf205-gregory-nyssa-dogmatic-treatises/the-great-catechism": {
+   "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+   "record_sha256": "2e0ebe1c3d11eebf7ba3e5dad29b07470afd143755563b04e180ee7bc8d1dee5",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/against-jovinianus": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "05ff2d4e1b02ad6f89fe084e2c257d52e720e56d21eed0cdd7134aac4e789dd7",
-   "claims": 13,
+   "record_sha256": "11769fc407a9c7d1b32f87d812326bc2e165734db47b2e46ed0bd5542aa0e31a",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/against-the-pelagians": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "97c816ad54fd0822e72f054ac6ae5a00f1fdd011aa6f259c4e20882e09712260",
-   "claims": 13,
+   "record_sha256": "433b3f4fa8c9c28d274fd07bc046e5788bfc0aefcf24e4e3eeab6415d3642681",
+   "claims": 15,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/against-vigilantius": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "6d05293f51419be072dc83bacefc9297e65d7dbf0d3265b5d335d7e39f598812",
-   "claims": 13,
+   "record_sha256": "ac3e9f051484dc983bab9596e4b0760e7c2a868edb95db17bcd39264367cf633",
+   "claims": 14,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/letter-cviii-to-eustochium-epitaph-of-paula": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "7f5c5dbc8416ead20529c8d7146a6300b4a65011fd55fef6c693c240ccebb3b7",
-   "claims": 11,
+   "record_sha256": "7431982ef89d2d07f6dccb1fa145dd7447b4d9d23d252d622d589f433fca0d7c",
+   "claims": 12,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/letter-xxii-to-eustochium-on-virginity": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "9fb49ad64c2610ed8935cc29230264eb822c87bd572f7c83a6856d12871dd6eb",
-   "claims": 13,
+   "record_sha256": "522e549a316fc0e5ba4ae5b8e2b52a27a4e9f0254e8688c8e295016cba9e5beb",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "42a6f1cb77f11693ed6ee91a8621dbbd187510c0eb7d7dc47625644689e42d9d",
-   "claims": 11,
+   "record_sha256": "d2565a279537ba300bac29923f1dec6f2fd624e72af77a2ba9f2c7fcce2fa69e",
+   "claims": 12,
    "passages": 4,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/prefaces-to-jerome-s-early-works-the-vulgate-old-testament-a": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "4da8de0bc37a32083b5e6c849d377efb146aaf2b5e4cc1a9c30e72fa6aaf4370",
-   "claims": 12,
+   "record_sha256": "a9d479c5bc0cdb1a41b6a74f2b77de7bc5d94e4e74db67d7c246c6f9a48ac32c",
+   "claims": 14,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/the-dialogue-against-the-luciferians": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "4b326101508e98975fabec096cd957a86df5d24ea7c28e3753c396036eb9daf9",
-   "claims": 11,
+   "record_sha256": "4977ec2f83ac8a2a32ee707e7a4f906b9da1495323e970a8965a5461ef9ac004",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/the-letters-of-st-jerome": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "40592c5dd19c84b21dde9d112b792a4d372a336f72ac5624ab930e9e85541bfd",
-   "claims": 14,
+   "record_sha256": "7c9eab1cb71b8ac390008b61f886e9e9c84799fc6cb1714b916dcb4947587cdb",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/the-life-of-malchus-the-captive-monk": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "2c140f65a862d83df79c07679698c9cea7e01a289a6e9024476d8b429a3b9c2e",
+   "record_sha256": "e1e289d11912383537660e64a6e57e62c52efc0dd285b8f39b4ce8cf5d444d57",
    "claims": 12,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/the-life-of-paulus-the-first-hermit": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "16cd6055d55a455bd2d86195b2b9e8fc1e5c6980c8640970b57a759fce0e2837",
+   "record_sha256": "823ea646577f9246ddc683f26b4d7caee434772926e54f15f805253928c90039",
    "claims": 14,
    "passages": 6,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/the-life-of-s-hilarion": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "cbcb72cda085ff90830b173fb23a0a819925e0d0d11a096ed3cf3cc5869a998a",
-   "claims": 14,
+   "record_sha256": "ea4cc363f4b6e309e17570802ec0bee2e2889991d719cd40ab105b92b63040a0",
+   "claims": 15,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/the-perpetual-virginity-of-blessed-mary-against-helvidius": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "a4f887f8ea40fed989190d5155b0cf559a50a7ea4ca4ea417c2e4e8dd2809da2",
-   "claims": 14,
+   "record_sha256": "88a62154ee03f2ddc288f6de9a99cba35cf0c367189abf426e028e2a53bf13e4",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf206-jerome-principal-works/to-pammachius-against-john-of-jerusalem": {
    "file": "npnf206_jerome-principal-works.xml",
-   "record_sha256": "fff0414f342cb43c8069433b414f39438b246689543cd623f382daf4834bb28f",
-   "claims": 14,
-   "passages": 6,
-   "state": "draft, automatic check only"
+   "record_sha256": "c7762b97fa94afe7e054d828474c85f3dbf0386713cf2d736dc24353b66ea39a",
+   "claims": 16,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf207-cyril-jerusalem-gregory-nazianzen/select-letters-of-saint-gregory-nazianzen": {
+   "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+   "record_sha256": "a37a36483c4d556eef40f8debcf55c7b77bb2597973fafbdd58ca151717f47c5",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf207-cyril-jerusalem-gregory-nazianzen/select-orations-of-saint-gregory-nazianzen": {
+   "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+   "record_sha256": "8a7bc70106abd7dbd12339d4a7f0f5d673c456d8d05f544757e0c63192670e70",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf207-cyril-jerusalem-gregory-nazianzen/the-catechetical-lectures-procatechesis-catecheses-i-xviii-m": {
+   "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+   "record_sha256": "01a7d7c64459c3731453f2d63464df3a1c50cac77f9445b8e3869b7397280394",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf207-cyril-jerusalem-gregory-nazianzen/the-five-theological-orations-orations-27-31": {
+   "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+   "record_sha256": "2da54cbe8e6d03f65ca1cc3355da1b2f0ec27a916dbe37ac2fe39e79ef084e4f",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
   },
   "npnf208-basil-letters-select-works/de-spiritu-sancto-on-the-holy-spirit": {
    "file": "npnf208_basil-letters-select-works.xml",
-   "record_sha256": "2ce2e13b54a2db44435ed231675e92e896ab86123f9d07725dab9c6b05efa6bc",
-   "claims": 14,
+   "record_sha256": "1997c80f35fc3a834b166d42068859380f9215a5fbf64c7abc7f588b4e067db8",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf208-basil-letters-select-works/the-hexaemeron": {
    "file": "npnf208_basil-letters-select-works.xml",
-   "record_sha256": "e614be6e6d912453cd24d3059b82313c144df7f501c57c8082438eeca4ee3802",
+   "record_sha256": "65d84e97cf0c9dd7880e112dcd073b8a4e52a05a005556392be6ccca28311a12",
    "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked and audited"
   },
   "npnf208-basil-letters-select-works/the-letters": {
    "file": "npnf208_basil-letters-select-works.xml",
-   "record_sha256": "6dfbd4269c433f80d1ede0ec0966005b923216661705c4b44bb003cdbba97bbe",
-   "claims": 14,
+   "record_sha256": "0f979407536345a281abf8d5b7932c06ebf95a5256b117e8f3ba2845d5588139",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/concerning-repentance-de-paenitentia": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "f0eb1867f215bfc5b8d3257ac7c77b8fa3a9d2b88c9c53e79419a98dbc3c7682",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/concerning-virgins-de-virginibus": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "e42f905c08795d0360d381a326a6bb0fd7c363079b4cfb1da4dd00499d3ce8fe",
+   "claims": 12,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/concerning-widows-de-viduis": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "a2c8893710282e327e947e8dd8d326abc69e384c32a25a7e6e46190b9f9679d8",
+   "claims": 11,
+   "passages": 7,
+   "state": "checked and audited"
+  },
+  "npnf210-ambrose-select-works-letters/exposition-of-the-christian-faith-de-fide": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "f8630d122537196271f94aa4250bb05ef91b9bb0b8846ba29dd335fc2dfec4bd",
+   "claims": 15,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/on-the-decease-of-his-brother-satyrus-de-excessu-fratris": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "5de6d83fe118d269c08edb3f57306601a54ee71badf740a268a3cbfdddf1cd29",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/on-the-duties-of-the-clergy-de-officiis-ministrorum": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "87338916f93c032ae6f00345fa6af5dde92cf0ff28ed5c47c3def43da2765975",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/on-the-holy-spirit-de-spiritu-sancto": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "2c1c9fb39051fd73f78e254c315be38e6da72c5a2b5bcc9fd32affc985607b02",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf210-ambrose-select-works-letters/on-the-mysteries-de-mysteriis": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "327f2c7ac4aae2d1e77ca90029c6e4e8382c508b06347d6925c09c1170824515",
+   "claims": 13,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf210-ambrose-select-works-letters/selections-from-the-letters-of-st-ambrose-with-the-sermon-ag": {
+   "file": "npnf210_ambrose-select-works-letters.xml",
+   "record_sha256": "bf44f08c67f697f79656c6b7bc52585bbd5b9ff163c518a9b44fb985a4bb0a14",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/dialogues-of-sulpitius-severus": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "436efd89fcc22ff4af18e18ac5ffde213ffd5d80321aec3ef32afd0a28d54373",
-   "claims": 15,
+   "record_sha256": "13087774712185868158579a91097f998e69879b3e9cecb814e71584f70ed6aa",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked and audited"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-incarnation-of-the-lord-against-nestorius-de-incarnat": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "dd0fb6d14243b57ac57edd01f5e38dab71dcd0d802013745f59326eef97f72a1",
-   "claims": 15,
+   "record_sha256": "6e1309868c0ba96cb79aaec7d8f075745e81bbc75d99df50be11698ea6e5c8f7",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-life-of-st-martin": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "69b10198520b6986ca3f83a7fac2323ccf61695a94e1a4d4fe9698f4c40e9f0b",
-   "claims": 15,
+   "record_sha256": "d55fd388958994e0e02139328edc60e6e06bd2ffa1bb6606933235dc7da7be71",
+   "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/the-commonitory-of-vincent-of-lerins": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "20891b5557003a274194ceec5c9a592ab24f02b8c475141da7993e55d5e9257c",
-   "claims": 15,
+   "record_sha256": "ef79586cda0222028c554f6972beb6c552037b089311ce6fa4324d297f2c11b4",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/the-conferences-of-john-cassian": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "b9e902748c421cfbe22971acaa9d075c8b4db62c9753ee163ea677a09c2cf548",
-   "claims": 13,
+   "record_sha256": "0d8b30f21c3913dbea327579d9cb4c96d9847ce7002b0722843e06ce8f21d44b",
+   "claims": 16,
    "passages": 7,
-   "state": "draft, automatic check only"
+   "state": "checked and audited"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/the-doubtful-letters-of-sulpitius-severus": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "76bd1e323ab29127a64474614254ce68b887c7dfa78ef04c55be434fea174497",
-   "claims": 9,
+   "record_sha256": "c00c99f5312019dcbcfe9816a5ac8cd17982760117b41d3df697e146eeb09aed",
+   "claims": 11,
    "passages": 4,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/the-letters-of-sulpitius-severus": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "6a828180840fc41ccaa068214720b6c8b42040c7b53e0d386ea168c5efaeb0e3",
-   "claims": 12,
+   "record_sha256": "3195de2c70ebbe8edd23a96f7e37bff57a37a01dd1cee0921dd3059e0c325a0d",
+   "claims": 14,
    "passages": 4,
-   "state": "draft, automatic check only"
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/the-sacred-history-chronica": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "3009d35edf8b902e904fb45dc7890af193374ddb653df951dc56f0785d9f9874",
-   "claims": 11,
-   "passages": 5,
-   "state": "draft, automatic check only"
+   "record_sha256": "a2ea9fce13e6dd41558b91de17073548d58f67a4b130ca6bca991ec52b58951c",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
   },
   "npnf211-sulpitius-severus-vincent-lerins-cassian/the-twelve-books-on-the-institutes-of-the-coenobia": {
    "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-   "record_sha256": "1e59eb6c97a3092dcfb107f817e76c87c0392067b1e82c00edfc2317d226a2a4",
+   "record_sha256": "5715e34e2fcf5c22cd56b52e1ac3c5fde759d0c7c4ff355717dbdd35805e5dc5",
    "claims": 16,
    "passages": 8,
-   "state": "draft, automatic check only"
+   "state": "checked and audited"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/fifteen-hymns-for-the-feast-of-the-epiphany": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "60b72d679403e73f7159d5af262b498de7aec02655003b2705d61632a3fbb87d",
+   "claims": 13,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/letter-of-columbanus-to-pope-gregory-on-the-easter-question": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "456ff8e73ad144485659a38279bb03d4e7f7e396f2b36f630807e46a7f65af66",
+   "claims": 16,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/nineteen-hymns-on-the-nativity-of-christ-in-the-flesh": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "32e33d2d0b9c65146c08d698a7c8c144340ed2555fcd8c6fcafef86534e8a4aa",
+   "claims": 14,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "c05ed7bcd143d26f4e9399a0458763f755bd6994e037fad626e26ff0c74f9aa0",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "54a2fc0c4933d594845f73d124d6a11f978fcab6506d11582b317b23cee0aded",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/the-nisibene-hymns": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "f439d6dfb508ba437b4caa8a344def426f202f35a16ce79df314a74a47cb7f01",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/the-pearl-seven-hymns-on-the-faith": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "e95059ae91b74ea88b275b647b3f367ea36af8021dd4ebd98b18e67228325986",
+   "claims": 12,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t": {
+   "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "record_sha256": "27b8574a026ff021581404f858739ac36df3be9eed2bcd3baa3bc1bb1202a51f",
+   "claims": 13,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/from-the-iambics-of-amphilochius-to-seleucus-on-the-canon-of": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "ce4158672fbe69569b44a9869a312cbee68eca9c0cb17c0462f4ad30c7945db9",
+   "claims": 14,
+   "passages": 1,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/from-the-metrical-poems-of-gregory-theologus-on-the-canon-of": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "42e06fc48a8a100027facd7623b7887807a1bcde65a604bc1323facf07531d15",
+   "claims": 11,
+   "passages": 1,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-acts-of-the-council-of-carthage-under-cyprian-256-on-bap": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "5aeafa7d187f2a1802564f85cbf7a87974f4483822fe0eb5c389973f6173959e",
+   "claims": 16,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-apostolical-canons": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "a2a09e5140a47f80247d47b6a8034aa38a442c893fdf5de00873c8b41546dea9",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-answers-of-timothy-of-alexandria": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "ef8c6aba24410cf14b3f44614c827599763ba96e7548a807b05a90a1236d88f8",
+   "claims": 12,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-epistle-of-gregory-of-nyssa-to-letoius-of-meli": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "34e4303d4757fe557861c3a7650630e8c2b236c6c8081115789c23dbea63daad",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-epistle-of-gregory-thaumaturgus-on-those-who-a": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "3918cdf23163dfb6fe5a2ef461d10fc272cb1217d6518a93d0b031f61151e9de",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-athanasius-to-ammus-from-the-xxxix": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "5158bc9dd0f9d198215356fd4062929a8362098f687c19f513649b45fa90f118",
+   "claims": 16,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-basil-to-amphilochius-and-others": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "68f6972fb46121f5d7682f7793fe29ccb5450f26df1bc9587bfd1b8eafeffb4d",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-cyril-of-alexandria-on-the-hymns-t": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "d8f83c4c613bf6a232fcce4e9be8b9c08b4ba81cb5efc09c3257af1805d19038",
+   "claims": 12,
+   "passages": 2,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-the-fathers-received-by-trullo-can": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "554e1c631a358b3e3cfc20570c94c42d89b7106179f64014421e6e0d26071504",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canonical-letter-of-dionysius-of-alexandria-to-basilides": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "50b606deef365d0e583269b8ce328602fb7528b8fbb5d5588f0060e0acb16081",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-peter-of-alexandria-from-his-sermon-on-peniten": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "ad62c8d4a902a3723d221f08095ef39d4c8543827e6bbabd073e2253cc93bdf1",
+   "claims": 14,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-council-in-trullo-quinisext-692": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "e3caebf978263b6ae640789137546bb8f56c5c2a448f03a8684171da60027130",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-ancyra": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "31c9b6e81351658e4a417b202da13b11f69bef3de429f5378dd0e16dbc2c254c",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-constantinople-under-nectarius": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "2dd7f57dcdcffaf564a39feed467a011d6c78bd9e59db51165c9eb12fcc7cce6",
+   "claims": 16,
+   "passages": 1,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-gangra": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "75b896eb0df4720935e6a206c3af049f314acf0678b417b7b93f79beea2992e6",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-neocaesarea": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "8878e34a9cda625933432b73ddee6c085d82d2ef84361a5c0c9ade983f6565a8",
+   "claims": 12,
+   "passages": 4,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-sardica": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "039c114ac198ca7e93567a129cf743873bcad1c103968c586b04e70426f43c50",
+   "claims": 14,
+   "passages": 6,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-synod-of-antioch-in-encaeniis": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "0248af9073f97d742ee011e6eda16192788a3b6f0ddb7d2d0e418e3fc4615a6b",
+   "claims": 15,
+   "passages": 6,
+   "state": "checked and audited"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-the-synod-of-laodicea": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "d055406458efd3f6bc4ea1c3778155ce15b17cd0025731ccba04b69d32d2f5d0",
+   "claims": 13,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-canons-of-theophilus-of-alexandria-prosphonesus-commonit": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "9206b3f6ceb1ff87d4a9d3d69e9f4d26e1f4d0939e3f30abeb84c9294b886958",
+   "claims": 9,
+   "passages": 3,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-code-of-canons-of-the-african-church-council-of-carthage": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "514f7f44e5bca0ecc232c172e11e3fb9ae095978568aba7a0beba7338f8301cc",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-council-of-chalcedon-451-extracts-from-the-acts-definiti": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "7215edf6a9055d66cfb682ca409e0eb0bfd145603e06314071e6fee92f4c008d",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf214-seven-ecumenical-councils/the-council-of-ephesus-431-extracts-from-the-acts-decree-can": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "b3d76e5730d953968f56a1ff256f86533ab5537ac548dad745f4faee6eb44116",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-encyclical-letter-of-gennadius-of-constantinople-and-his": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "0b98f543dd61e406d0e199cf6fb24d14b2e785330d4dec049f313a89ec22e719",
+   "claims": 13,
+   "passages": 1,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-epistles-of-cyril-of-alexandria-second-and-third-letters": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "b41391c0957983adf31610a25cc2e77b2a7c39099a1f5a074ca8bd030929d3f8",
+   "claims": 15,
+   "passages": 7,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-first-council-of-constantinople-381-creed-canons-synodic": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "000f41038b029a16f53080d8bb484b36b3ebd527102e57c0e30d5aac2cc3046e",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked and audited"
+  },
+  "npnf214-seven-ecumenical-councils/the-first-council-of-nicaea-325-creed-canons-synodal-letter": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "8b2eebe68e85b9f68e58a78d70858b977cf3be06f0aba581883d06ab8109f7e5",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-second-council-of-constantinople-553-extracts-from-the-a": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "eb28b4747cd14e857a0239e288895cb69c3a5716ca9c2a94673c5fabd72e2e1a",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-second-council-of-nicaea-787-extracts-from-the-acts-decr": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "4467a49008ed2c07db7b9285e43f587485beb4cd39c85131cc21cbff48ece2a6",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-third-council-of-constantinople-680-681-extracts-from-th": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "6bc8d78f1b93afba7c9a49b1eeb80ec6768a650ee6b0f1e3a11cdcf4e5ceee0a",
+   "claims": 14,
+   "passages": 8,
+   "state": "checked"
+  },
+  "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii": {
+   "file": "npnf214_seven-ecumenical-councils.xml",
+   "record_sha256": "b154e5f24062fe95265dbac28c12befcdb180e15872d19b2e224871f679efa7d",
+   "claims": 16,
+   "passages": 6,
+   "state": "checked"
+  },
+  "optatus-against-the-donatists/against-the-donatists-de-schismate-donatistarum-books-i-vii": {
+   "file": "optatus_against-the-donatists.txt",
+   "record_sha256": "8dfee5c779e0a79a7549c5deb46b29c5851e0799e8ded4dffd53bd095bd7ed8f",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i": {
+   "file": "optatus_against-the-donatists.txt",
+   "record_sha256": "5e69681b67a8774d68a6c96216c771500a0a71645a45d4003c4a5f1d1b9bf5f4",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   },
   "optatus-libri-vii-critical-ziwsa1893/decem-monumenta-vetera-ad-donatistarum-historiam-pertinentia": {
    "file": "optatus_libri-vii-critical_ziwsa1893.txt",
@@ -630,24 +2849,125 @@
    "passages": 8,
    "state": "checked and audited"
   },
+  "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-in-their-ethiopic-ge-ez-version": {
+   "file": "pachomius_rules-ethiopic_schodde1885.txt",
+   "record_sha256": "f016121ece11b234d876e9bb93efe3418a84f63ec6c74d0ab8256ebad5e204de",
+   "claims": 14,
+   "passages": 5,
+   "state": "checked"
+  },
+  "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-i-the-angel-s-ordinance": {
+   "file": "pachomius_rules-ethiopic_schodde1885.txt",
+   "record_sha256": "75b21b5564c951a7e8c9a8b873e02e9c3ada281798ff1250ad3ba118a786e7a8",
+   "claims": 15,
+   "passages": 5,
+   "state": "checked"
+  },
+  "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-ii-the-second-word-of-the-holy-p": {
+   "file": "pachomius_rules-ethiopic_schodde1885.txt",
+   "record_sha256": "6b747b57b147057557a6b1734556f52a7b1da6cc0f3027a957a6362326d5263b",
+   "claims": 11,
+   "passages": 5,
+   "state": "checked"
+  },
+  "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-iii-the-symbolical-homily-on-the": {
+   "file": "pachomius_rules-ethiopic_schodde1885.txt",
+   "record_sha256": "b0945fba3097915ffd58af5b6393bbee7bcc443201c7fb997b29d11043ea9ffd",
+   "claims": 10,
+   "passages": 5,
+   "state": "checked"
+  },
+  "palladius-lausiac-history-clarke1918/lausiac-history": {
+   "file": "palladius_lausiac-history_clarke1918.txt",
+   "record_sha256": "4888bb9f8202677b0991e19854742d4b869e57b948870644c8b51e11ad567b4b",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
   "palladius-paradise-v1-syriac-budge1907/the-life-of-saint-anthony-by-athanasius-syriac-recension": {
    "file": "palladius_paradise-v1-syriac_budge1907.txt",
    "record_sha256": "304b9177b07119c9ff78b00a44774327b72ef62f706de519869ff9f326c13d18",
    "claims": 16,
    "passages": 8,
    "state": "checked and audited"
+  },
+  "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man": {
+   "file": "palladius_paradise-v1-syriac_budge1907.txt",
+   "record_sha256": "65afc3e7370b799ad7c757a4ae48a4928c0b9a25daab9dfc90648e084604cf41",
+   "claims": 13,
+   "passages": 3,
+   "state": "checked"
+  },
+  "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-syriac-recension": {
+   "file": "palladius_paradise-v1-syriac_budge1907.txt",
+   "record_sha256": "e24a0d1afb88c2895388bfea178f34182bd4bc867d71f8079d06298ac16092a9",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "possidius-vita-augustini-weiskotten1919/sancti-augustini-vita-life-of-augustine": {
+   "file": "possidius_vita-augustini_weiskotten1919.txt",
+   "record_sha256": "3a740f2ffd6cfd6527272cdfff5a0c0331fb2e17c55954c9ac6a4de125f01232",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
+  },
+  "salvian-on-the-government-of-god-sanford1930/on-the-government-of-god-de-gubernatione-dei": {
+   "file": "salvian_on-the-government-of-god_sanford1930.txt",
+   "record_sha256": "b61cdacda3e0ea392eb02827a6ba1f6add94f0e3ea5640f51ec475a679d60595",
+   "claims": 16,
+   "passages": 8,
+   "state": "checked"
   }
  },
  "text_sha256": {
+  "anan-isho_paradise-v2-sayings_budge1907.txt": "fe5a15e0b5f8531d20182dc485658ddff3e1c6e4d535345569ee5196405b646c",
   "anf01_apostolic-fathers-justin-irenaeus.xml": "f602c77b6952d5b241fbed474438639c31cf9095b74516cad63e49103f091abf",
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml": "9973cc2c3aacd5a65b05c47161cd5979c1983e096ec761dc244f3f721c26f632",
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml": "9d27dad317b0fa17a89747238682db15aed535bca1438cf696fd9fd9d2a04426",
   "anf05_hippolytus-cyprian-caius-novatian.xml": "ce7dc46c6c140e5194af42eebc535af48faf5b4d25da92e007b4f1f6580438e6",
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml": "873dbd79389bb472240b225a9943b322f91bee8bdd91a6391cc7b27924b2bba4",
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml": "134b6969bae700731f95364738989775a29a277f5f5b9d8d0dc92ca60426e832",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml": "a0eff5395578e8e3dbf74191c2fa10025b065d8514fb681ac437816f2fa316cb",
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml": "2faf2a07ed246b7a243a2a07aa002fcc8f310b6265571afc9dd8953acc6a75e2",
+  "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt": "d7ed6987f98df300b0a064320aec9f5b0a7748a8073ba8e2dd72912707c642cc",
+  "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt": "7f800e0d3f36f0432a7d9f125b366556e4a00cf41703f772e8faab7679cad004",
+  "augustine_sermones-1-340-lat_migne-pl38.txt": "50dde8acb6e32d3d2f2fc3a5945702aa0a429f8d5e445636e856f124d413d3a8",
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt": "e18192440ab37a85dfaab89d7fdfddb1f83914597f03aebdeb4cf6672568f387",
+  "cyprian_epistulae-lat_hartel1871-csel3-tei.txt": "0d71b552934b23b037314421f44e4713894fb4b8ceecaebdf588fee042782f66",
+  "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt": "36629813f2aac1afe5b9e734d0ea32ca1d9e3b1cf2e80a7471e43a2caf98f05f",
+  "luther_hymns_bacon-allen.txt": "c7b006fa0f81e6aace8aec4ee7a3c054086b8b11e10188dc4648c36c5e3ad933",
+  "luther_table-talk_bell1886.txt": "86875696a4c721ad197c31ed6e9427d91fc21320a92e0cfbd6b90a0e6c804da0",
+  "luther_works-v1-selected_jacobs-spaeth1915.txt": "b21ec365e65426bb86b337a97212938f52cf66d0e26f0bb795ef436401a9a471",
+  "luther_works-v2-selected_jacobs-spaeth1916.txt": "87c9004742130f1c7abb79ee2a87df551732f4bbf2e9e8f024451e9d79814327",
+  "luther_works-v3-selected_various1930.txt": "76f27037fa2b744c5d1e5ad2d6a4c79826afc64bb1366d967f991f6d46bed0b9",
+  "luther_works-v4-selected_various1931.txt": "745d0dbcfea88ffaef266c1e005b526e55b5e53757e13175f2fdaa00ad1a1edf",
+  "melanchthon_augsburg-confession_anon-pg275.txt": "aee441e48f4df70897a7ffaca22866b28afea6859938323ef69b8e1a6572efc4",
+  "npnf101_augustine-confessions-letters.xml": "868a1a29bffa697afd9a6f52fcb72698593b584e5eb76bcf4e0138c8a1ca2374",
   "npnf102_augustine-city-of-god-christian-doctrine.xml": "7b3351d420adb22e33287074e350fcc06dc12de9e0d6eb1efe579862005fe343",
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml": "90af911cc35102257d02cd5774bedbf49a3f34a379263aee0b283d384040efdf",
   "npnf104_augustine-anti-manichaean-anti-donatist.xml": "ed78d6de2b975e5ac0d7fc2551a17b439355c700464a873d264b74958ed7816f",
+  "npnf105_augustine-anti-pelagian-writings.xml": "4858fc73b702cb4fda81b773b70f160be813bccbe452a96e3144de4d8f2bfeea",
+  "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml": "5bff974644bfec8a5e827ad464354eb647f1b83ffdfe22256ad67471ea897a67",
+  "npnf107_augustine-homilies-john-soliloquies.xml": "ef51a5b5f982394aa160aa3dbc386cde164a812837d18176ae4e6811b745d4e7",
+  "npnf201_eusebius-church-history-life-of-constantine.xml": "478d9ff99b3cafe9dce1e1bf33773c2f124d4926090b7a25bebf9ef0754c81eb",
+  "npnf202_socrates-sozomen-ecclesiastical-histories.xml": "a0cf5396a3b764a635d7b8435ba405a0f6465082c6c5e2323a8a86204256cdbd",
+  "npnf203_theodoret-jerome-gennadius-rufinus.xml": "8db39fed375b08f6bb69fd17cb67e71aa7d76635d751f1ca58ca10f7f1c32614",
   "npnf204_athanasius-select-works-letters.xml": "769e2a7c8aca9f20313567d58d258ffb1ef0a3b345f766d4992b3fab0c6e40c1",
+  "npnf205_gregory-nyssa-dogmatic-treatises.txt": "cef974043e48a52d1b6d4ce3bdfb538fa5be2c3af8b53e3bb75181760d614484",
   "npnf206_jerome-principal-works.xml": "81ef6d91a9e98e2a7e588062a0f918ab013b4e3b94f48109da8012db17e47bd0",
+  "npnf207_cyril-jerusalem-gregory-nazianzen.xml": "d21bdf63a5e7f026ac50a60b4c87873c7be598c091f6f7e6374137e25488110a",
   "npnf208_basil-letters-select-works.xml": "51beef1b88af8d8e4cc7610234fe52e5cd064367d9f4e7da45676b59b843f1cf",
+  "npnf210_ambrose-select-works-letters.xml": "eb091b7865ea368895ab7f55063c5175fa0fe67f26afd93034497aa3c082f47f",
   "npnf211_sulpitius-severus-vincent-lerins-cassian.xml": "591948bf36c35671818e68958cf8b161b9d44c4329c1aab133347caefc88a318",
+  "npnf213_gregory-great-ephraim-syrus-aphrahat.xml": "02b139e8473661332d655d14dbe118c23554160e43b0c338e83fa178f13c9fae",
+  "npnf214_seven-ecumenical-councils.xml": "a9f790e49ee0104e984dcb26bb1d62ffd8d602e60b9dad4676103f8171387568",
+  "optatus_against-the-donatists.txt": "4175a7f47a46be3f59ad52b7bc45142c014c73c0b8c0a277569860b4e263356e",
   "optatus_libri-vii-critical_ziwsa1893.txt": "2142631e4e343f2aa23008ce1167ac3ed9eed6c35f67aecd5a553fc2d3b864c9",
-  "palladius_paradise-v1-syriac_budge1907.txt": "305bff511238ed48d790919e9f2ae7fed04413deb7141d69ac27f36b5d49b842"
+  "pachomius_rules-ethiopic_schodde1885.txt": "f6e3a1c2dc9869c30456b2db021e87a6808d8da92fa1cc6a3f1f8e23a79df109",
+  "palladius_lausiac-history_clarke1918.txt": "59c571bd3159031924ed79f5f2f1e1375ccb837d54ff914a92e045b022b9fa40",
+  "palladius_paradise-v1-syriac_budge1907.txt": "305bff511238ed48d790919e9f2ae7fed04413deb7141d69ac27f36b5d49b842",
+  "possidius_vita-augustini_weiskotten1919.txt": "181b92d3e7c4bdcca78c5f0ff6f2a89c90a7096eac962712418ddc85b34df49a",
+  "salvian_on-the-government-of-god_sanford1930.txt": "bdd98c16daa251848640705f883026423f0cad529e517cb326c6209675e178d0"
  }
 }
