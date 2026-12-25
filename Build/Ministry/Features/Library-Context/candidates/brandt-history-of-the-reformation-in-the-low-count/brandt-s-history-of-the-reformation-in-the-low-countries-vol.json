@@ -256,7 +256,7 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "Calder's 1838 life of Episcopius calls Brandt's English translator Chamberlayne and finds he rendered the 1610 articles almost literally. The file header points to volume 2, not held, for those articles.",
+   "statement": "Calder's 1838 life of Episcopius calls Brandt's English translator Chamberlayne and finds he rendered the 1610 articles almost literally. The file header points to volume 2, not held, or to Calder for those articles.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -312,8 +312,8 @@
    "label": "Bogerman and the Remonstrants clash over toleration",
    "ref": "Book XXXVI, January 1619",
    "lines": [
-    14702,
-    14789
+    14701,
+    14792
    ],
    "anchor": {
     "line": 14779,
@@ -321,10 +321,9 @@
    },
    "speaker": "Brandt reporting the Synod president Bogerman and the Remonstrants Niellius, Poppius and Episcopius",
    "questions": [
-    "C6.S5",
-    "C6.S3"
+    "C6.S5"
    ],
-   "establishes": "Bogerman says the Remonstrants once sought toleration for doctrines they now call abominable; Episcopius answers that their toleration would never stretch to Piscator's views; Bogerman sends them out.",
+   "establishes": "Bogerman says the Remonstrants once sought toleration for doctrines they now call abominable. Niellius answers that opponents then disowned these. Episcopius will not extend toleration to Piscator's views. They are sent out.",
    "limit": "A Remonstrant historian's telling of a heated exchange; it is not a full statement of either side's doctrine."
   },
   {

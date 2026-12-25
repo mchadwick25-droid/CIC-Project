@@ -236,7 +236,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The charges of deceit and forgery against Bishop Athanasius Matthew come from his opponent. The text itself prints a Travancore government proclamation telling the Syrians to obey him.",
+   "statement": "The charges of deceit and forgery against Bishop Athanasius Matthew come from his opponents, the author among them. The text itself prints a Travancore government proclamation telling the Syrians to obey him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -270,7 +270,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "The appendix gives, in English, letters from a metropolitan and from the Patriarch of Antioch. Howard received the originals as support for the author's statements about Athanasius Matthew.",
+   "statement": "The appendix gives, in English and with parts summarised, letters from a metropolitan and from the Patriarch of Antioch. Howard received the originals as support for the author's statements about Athanasius Matthew.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

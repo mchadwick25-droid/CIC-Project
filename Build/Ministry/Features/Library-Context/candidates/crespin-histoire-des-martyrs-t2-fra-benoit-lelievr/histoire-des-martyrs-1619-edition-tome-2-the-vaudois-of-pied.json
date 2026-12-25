@@ -120,7 +120,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The editor traces this notice to Crespin's 1564 edition. Its source booklet covers events from 1555; the margin beside the opening here reads 1557.",
+   "statement": "The editor traces this notice to Crespin's 1564 edition. Its source booklet covers events from 1555. The margin beside the opening here reads 1557, a year repeated beside neighbouring articles.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -135,6 +135,10 @@
     {
      "line": 73261,
      "words": "le proteSleur m.d.lvii."
+    },
+    {
+     "line": 73905,
+     "words": "pèlerinages de lieu en autre m.d.lvu."
     }
    ]
   },
@@ -234,7 +238,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The fuller history in tome 3 tells the same story, wolf included. It dates the start of public preaching in Angrogne to August 1555, though the margin beside this notice reads 1557.",
+   "statement": "The fuller history in tome 3 tells the same story, wolf included. It dates the start of public preaching of the Gospel in Angrogne to the beginning of August 1555.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -249,8 +253,9 @@
      "words": "l'an M.D.LV. au commencement du"
     },
     {
-     "line": 73261,
-     "words": "le proteSleur m.d.lvii."
+     "file": "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889.txt",
+     "line": 18787,
+     "words": "d'vn loup enragé qui lui man"
     }
    ]
   }

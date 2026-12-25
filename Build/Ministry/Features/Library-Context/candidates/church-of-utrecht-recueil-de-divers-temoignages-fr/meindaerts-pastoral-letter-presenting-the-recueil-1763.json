@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-utrecht-recueil-de-divers-temoignages-fr/meindaerts-pastoral-letter-presenting-the-recueil-1763",
+ "file": "church-of-utrecht_recueil-de-divers-temoignages-fra_1763.txt",
+ "title": "Archbishop Meindaerts's pastoral letter presenting a collection of testimonies for the Church of Utrecht (1763)",
+ "row_ids": [
+  "church-of-utrecht_recueil-de-divers-temoignages-fra_1763--meindaerts-pastoral-letter-presenting-the-recueil-1763"
+ ],
+ "work_lines": [
+  67,
+  992
+ ],
+ "in_brief": "Pierre Jean Meindaerts, archbishop of Utrecht, introduces a collection of testimonies to his clergy and people. He argues that his church is still in the Catholic communion and that Roman decrees do not justify leaving it. He urges the faithful to persevere. He writes as a party to the quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is in the name of Pierre Jean Meindaerts, archbishop of Utrecht, and closes \"by Monseigneur\" with the name Jallon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "B ierre jean"
+    },
+    {
+     "line": 983,
+     "words": "Par Monfeigneur, Jallon"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It addresses the dean and canons of the metropolitan church and the archpriests, parish priests, priests and Catholics of Utrecht and of the vacant suffragan dioceses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Freres les Doyen & Chanoines"
+    },
+    {
+     "line": 84,
+     "words": "pole donc les Sieges lont vacans"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letter was given at Utrecht on a July day in 1763. The closing line is damaged in the scan; the day appears to be the 29th. The title page also has 1763.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 978,
+     "words": "Donné à Utrccht le zp. Juillet"
+    },
+    {
+     "line": 42,
+     "words": "M. D C C, L X I r I."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a pastoral letter placed at the head of a volume of testimonies from cardinals, bishops, clergy, scholars and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "LETTRE PASTORALE"
+    },
+    {
+     "line": 112,
+     "words": "les Témoignages d’un grand nombre de Cardinaux"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Meindaerts says many earlier testimonies lay as if buried in the archives, and a search made at his direction surprised him by their number and weight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "comme enfevclis dans"
+    },
+    {
+     "line": 145,
+     "words": "furpris de leur nombre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a party to the quarrel, defending his church's rights against adversaries who say no bishop in communion with the Pope will communicate with it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "qu’aucun Evêque Catholique en communion"
+    },
+    {
+     "line": 568,
+     "words": "que notre caufe cft jufte"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letter is in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "Nous vous prclcntons, Mes Très Chers Freres"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of the 1763 printing (Utrecht, G. Vander Weyde). Letters are garbled, footnotes run into the body, and on one page two columns are mixed line by line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Chez G. VANDER WEYDE"
+    },
+    {
+     "line": 178,
+     "words": "Digitized by Google"
+    },
+    {
+     "line": 549,
+     "words": "Si ces principes ont jamais eu leur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Meindaerts says the testimonies will refute the reproach that his church claims communion with bishops in the Pope's communion without proving it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "Nous le détruiront totalement aujourdhui"
+    },
+    {
+     "line": 210,
+     "words": "avançons fans le prouver"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His claim that the separation began over twenty years before any Roman decree ordered it is one side's assertion, to be checked elsewhere.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "Leur feparation a commencé plus de vint ans"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He argues that unjust papal commands may be resisted, quoting Vitoria and others. He quotes Cano that defending every papal judgment ruins the Holy See's authority. Check quotations against their works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 552,
+     "words": "Si le Pape vouloir abroger"
+    },
+    {
+     "line": 494,
+     "words": "ruinent l’autorité"
+    },
+    {
+     "line": 497,
+     "words": "dit le favant Melchior"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "He says he does not yet publish all the testimonies he holds, because Christian prudence does not allow it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "La prudence chrétienne ne nous le permet pas"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He argues that the Roman decrees do not justify leaving his church. Popes can err on points of fact and jurisdiction, he says, and these decrees were issued without examination or a hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "apes peuvent fc tromper comme Pa"
+    },
+    {
+     "line": 336,
+     "words": "Ils ont tous été donnés"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "He holds that communion with the Pope through other churches is enough for outward Catholic communion, and says his adversaries are convinced of this too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "cmmum»n médiate"
+    },
+    {
+     "line": 191,
+     "words": "Adverfaires en font fi convaincus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "He publishes the testimonies to strengthen those who stayed faithful and to stir those withdrawn from his authority, and he urges the faithful to persevere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "faut pour affermir ceux d’entre vous"
+    },
+    {
+     "line": 910,
+     "words": "de perfevercr jufqu’à la fin"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the testimonies are published",
+   "ref": "Opening",
+   "lines": [
+    67,
+    186
+   ],
+   "anchor": {
+    "line": 91,
+    "words": "Nous vous prclcntons, Mes Très Chers Freres"
+   },
+   "speaker": "Meindaerts",
+   "questions": [],
+   "establishes": "The archbishop offers the testimonies to strengthen those who stayed and to move those separated from his authority.",
+   "limit": "A party's preface to its own dossier; it describes the testimonies, which must be read for themselves."
+  },
+  {
+   "id": "p2",
+   "label": "Communion with Rome, even at one remove",
+   "ref": "Opening argument",
+   "lines": [
+    187,
+    342
+   ],
+   "anchor": {
+    "line": 188,
+    "words": "cmmum»n médiate"
+   },
+   "speaker": "Meindaerts",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He argues that communion with the Pope through other churches is enough for outward Catholic communion, that no individual may break unity on his own, and that the Roman decrees do not change this.",
+   "limit": "One archbishop's case for his church's Catholicity; the adversaries' reply is not given in their own words."
+  },
+  {
+   "id": "p3",
+   "label": "Roman decrees and the church's own bishops",
+   "ref": "On the decrees of Rome",
+   "lines": [
+    344,
+    408
+   ],
+   "anchor": {
+    "line": 346,
+    "words": "que de priver cette Eglifc du"
+   },
+   "speaker": "Meindaerts",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He claims his church's episcopal government is divinely instituted and has come down unbroken. The decrees, he says, would replace it with removable vicars from Rome, so the faithful should hold to their pastors.",
+   "limit": "His reading of the decrees' purpose, and his own claim of succession, stated by the side the decrees were aimed at."
+  },
+  {
+   "id": "p4",
+   "label": "The Holy See and the Court of Rome",
+   "ref": "On unjust decrees",
+   "lines": [
+    410,
+    646
+   ],
+   "anchor": {
+    "line": 445,
+    "words": "qu’on diftingiie foigneufement le Saint Siégé"
+   },
+   "speaker": "Meindaerts, quoting several theologians",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He distinguishes the Holy See, which he says deserves respect, from the Court of Rome and its abuses, and cites theologians allowing resistance to unjust commands.",
+   "limit": "An argument from selected authorities. From line 547 the scan mixes two columns line by line; check every quotation against the page image and the author quoted."
+  },
+  {
+   "id": "p5",
+   "label": "Degrees of schism, and a warning to those who left",
+   "ref": "On schism",
+   "lines": [
+    648,
+    841
+   ],
+   "anchor": {
+    "line": 649,
+    "words": "tous ceux qui ne communiquent point avec nous"
+   },
+   "speaker": "Meindaerts, quoting Aquinas, Gerson, Augustine, Bernard and others",
+   "questions": [
+    "C6.S2",
+    "C14.S7"
+   ],
+   "establishes": "He grants that not all who refuse communion are equally guilty, but says unity needs communion with one's own bishop, not only the Pope. He warns those who left that they share responsibility.",
+   "limit": "His use of earlier authors to press his adversaries; it is not their verdict on this quarrel. The charges against opposing priests are his own."
+  },
+  {
+   "id": "p6",
+   "label": "Encouragement to the faithful",
+   "ref": "Close",
+   "lines": [
+    843,
+    976
+   ],
+   "anchor": {
+    "line": 843,
+    "words": "Pour vous, Mes Très Chers"
+   },
+   "speaker": "Meindaerts",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "He urges his people to count it joy to suffer for this cause, to take comfort under what he calls a false appearance of anathema, pray, win opponents by charity and keep unity.",
+   "limit": "Pastoral exhortation. It shows what he asks of them, not how they lived or felt."
+  }
+ ]
+}

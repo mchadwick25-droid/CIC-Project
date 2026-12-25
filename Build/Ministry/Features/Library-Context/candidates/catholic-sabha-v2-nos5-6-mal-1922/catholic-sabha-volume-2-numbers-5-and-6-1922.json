@@ -219,7 +219,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "\"Catholic\" in this magazine does not mean Roman Catholic. The closing article explains the Catholic Church as the church of Christ throughout the world.",
+   "statement": "\"Catholic\" here need not mean Roman Catholic. The closing article explains the Catholic Church as the church of Christ throughout the world.",
    "basis": "text",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -312,11 +312,11 @@
     "line": 2703,
     "words": "കര സുൂറിയാനിക്കാർ റോമ്മാസഭയി"
    },
-   "speaker": "the magazine's writer, replying to questions",
+   "speaker": "the magazine's writer, replying to questions put by the paper Kammela Kusumam",
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Answers that the Mar Yohannan who signed as bishop of Persia and India was not under the pope, and that a later Mar Yohannan's visit to Rome would not make the Malankara Syrians Roman.",
+   "establishes": "Answers that the Mar Yohannan who signed as bishop of Persia and India was not under the pope, and that another Mar Yohannan's reported visit to Rome would not make the Malankara Syrians Roman.",
    "limit": "Historical claims made to win a dispute; the writer says some records needed to test one point were not to hand. Numbers and names are damaged."
   },
   {
@@ -362,7 +362,7 @@
    "label": "What the rock is, and who inherits from Peter",
    "ref": "reply to the Katholika Doothan, later part",
    "lines": [
-    3123,
+    3122,
     3262
    ],
    "anchor": {

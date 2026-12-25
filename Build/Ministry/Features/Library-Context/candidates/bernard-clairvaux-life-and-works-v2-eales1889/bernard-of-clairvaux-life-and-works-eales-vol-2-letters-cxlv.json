@@ -247,7 +247,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Bernard himself warns that letters were forged and sealed with his seal, and that his secretary Nicholas wrote to people in his name without his knowledge.",
+   "statement": "Bernard himself warns that letters were forged and sealed with his seal, and that Nicholas, whom a footnote calls his secretary, wrote to people in his name without his knowledge.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -258,6 +258,10 @@
     {
      "line": 18505,
      "words": "he  wrote  what  he  chose  under  my  name"
+    },
+    {
+     "line": 18467,
+     "words": "Bernard’s  secretary"
     }
    ]
   }

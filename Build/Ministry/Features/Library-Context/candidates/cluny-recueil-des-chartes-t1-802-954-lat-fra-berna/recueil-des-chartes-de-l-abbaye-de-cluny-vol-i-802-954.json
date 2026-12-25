@@ -10,7 +10,7 @@
   85,
   40874
  ],
- "in_brief": "Latin legal records from Cluny's archive, edited in French by Bernard and Bruel: gifts, exchanges, sales and other acts, many older than the abbey's founding in 910. They include its foundation charter. Titles and many dates come from the editors, and some texts are damaged.",
+ "in_brief": "Latin legal records from Cluny's archive, edited in French by Bernard and Bruel: gifts, exchanges, sales and other acts, some older than the abbey's founding in 910. They include its foundation charter. Most headings come from the editors, some passages are left garbled, and much of the archive is lost.",
  "claims": [
   {
    "id": "c1",
@@ -167,7 +167,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "Paris, Imprimerie nationale, 1876. The editor follows originals first, then Lambert de Barive's copies, then the abbey's cartularies, keeping their faulty forms.",
+   "statement": "Paris, Imprimerie nationale, 1876. The editor follows originals first, then Lambert de Barive's copies, then the abbey's cartularies, keeping their faulty forms and leaving some garbled passages uncorrected.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -182,6 +182,10 @@
     {
      "line": 2087,
      "words": "de reproduire, très-scrupuleusement, les manuscrits"
+    },
+    {
+     "line": 2091,
+     "words": "mais préférant laisser quelques passages défigurés"
     }
    ]
   },
@@ -273,6 +277,23 @@
      "words": "un diplôme faux attribué à"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor prints the foundation charter from the original, or at least an authentic copy of its time, in the national library at Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8045,
+     "words": "cru devoir ie reproduire ici d'après l'ori"
+    },
+    {
+     "line": 8046,
+     "words": "ginal ou du moins une copie authentique"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -293,11 +314,12 @@
    "questions": [
     "C10.S4",
     "C6.S1",
-    "C6.S7",
+    "C6.S2",
     "C3.S5",
-    "C10.S6"
+    "C10.S6",
+    "C8.S3"
    ],
-   "establishes": "William gives Cluny for a monastery under Benedict's Rule headed by Berno, with later free elections and mercy to the poor, and forbids princes, bishops or pope to seize goods or impose a head.",
+   "establishes": "William gives Cluny, its bondpeople included, for a monastery under Benedict's Rule headed by Berno, with later free elections and mercy to the poor. No prince, bishop or pope may seize its goods.",
    "limit": "A founder's intentions in legal form, with curses on violators. It does not show how the house then lived. Footnotes cross the page."
   },
   {

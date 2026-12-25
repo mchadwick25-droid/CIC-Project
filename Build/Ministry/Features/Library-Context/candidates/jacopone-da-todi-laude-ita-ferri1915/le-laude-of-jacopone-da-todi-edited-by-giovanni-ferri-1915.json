@@ -10,7 +10,7 @@
   56,
   15962
  ],
- "in_brief": "Italian spiritual songs under the name of the Franciscan Jacopone da Todi, reprinted by Ferri from the Florence edition of 1490. They range over penitence, poverty, love of Christ, the state of the Church, prison, and letters to popes. Ferri doubts that the last nine are certainly Jacopone's.",
+ "in_brief": "Italian spiritual songs under the name of the Franciscan Jacopone da Todi, reprinted by Ferri from the Florence edition of 1490. They include dialogues, laments, teaching on sin, praise of poverty, a prison song and letters to popes. Ferri doubts that the last nine are certainly Jacopone's.",
  "claims": [
   {
    "id": "c1",
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Ferri's text follows the Florence print of 1490, which Bonaccorsi's preface says was begun on 12 August; the songs, he says, were composed at various times.",
+   "statement": "Ferri's text follows the Florence print of 1490, which Bonaccorsi's preface says was begun on 12 August. Bonaccorsi says the songs were composed at various times.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -64,6 +64,10 @@
     {
      "line": 9634,
      "words": "lui compose a diversi tempi"
+    },
+    {
+     "line": 9969,
+     "words": "impresse per ser Francesco"
     }
    ]
   },
@@ -184,7 +188,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Bonaccorsi says he worked from two very old Todi copies, two other old books, one dated 1336, and many others; Ferri reports the Todi copies no longer exist.",
+   "statement": "Bonaccorsi says he used copies made from two very old Todi books, two other old books, one dated 1336, and many others. Ferri says those four older books are lost.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,6 +199,10 @@
     {
      "line": 9686,
      "words": "Orbene, quei mss. non"
+    },
+    {
+     "line": 9693,
+     "words": "Anche gli altri due codici"
     }
    ]
   },
@@ -325,7 +333,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Under excommunication he asks the pope to absolve him, accepts that other penalties stay, and in Gospel images begs to be restored to Saint Francis's table.",
+   "establishes": "Under excommunication he asks the pope to absolve him, accepting other penalties, while boasting of two shields that protect him. The second letter begs, in Gospel images, for return to Saint Francis's table.",
    "limit": "A prisoner's pleas in verse; the pope's reasons and any reply are not given in these lines."
   },
   {
@@ -345,7 +353,7 @@
     "C6.S2",
     "C6.S8"
    ],
-   "establishes": "The poem charges Boniface with greed, raising his own family, selling favour to bishops, scandals and pride, and foretells or recalls his ruin.",
+   "establishes": "The poem charges Boniface with greed, raising his own family, extorting money from bishops, scandals and pride, and foretells or recalls his ruin.",
    "limit": "A fierce enemy's satire, its authorship or later stanzas disputed; its charges are not established facts.",
    "read_with": "Ferri's note on this poem in the Nota, lines 9886-9940."
   },

@@ -251,13 +251,17 @@
     {
      "line": 6954,
      "words": "Et ego Chꝛiſtophorus"
+    },
+    {
+     "line": 7023,
+     "words": "ectleſtaſtes ſubſcribo"
     }
    ]
   },
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The signature for the Viborg chapter carries a reservation: it accepts the articles until a general council defines something better to God's praise and honour.",
+   "statement": "Andreas Schowgordt signs for the Viborg chapter with a reservation: saving the right of anyone who fears God, he accepts the articles until a general council defines something better.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -341,7 +345,7 @@
    "ref": "Rite of the public mass",
    "lines": [
     837,
-    998
+    1043
    ],
    "anchor": {
     "line": 840,
@@ -352,8 +356,8 @@
     "C7.S2",
     "C7.S4"
    ],
-   "establishes": "Private masses are abolished and mass kept for communicants, with sermon, singing and consecration in the common tongue. Priests without a parish who celebrate a Latin Sunday mass must omit the Canon.",
-   "limit": "A prescribed rite; it shows what was ordered, not what each parish actually did."
+   "establishes": "Private masses are abolished and a public mass kept for communicants, with sermon and common-tongue consecration. Singing may be Latin or common-tongue, with more Latin on high feasts in towns.",
+   "limit": "A prescribed rite; it shows what was ordered, not what each parish did. The scan is damaged where it says which clergy without a parish may hold a Latin Sunday mass."
   },
   {
    "id": "p5",

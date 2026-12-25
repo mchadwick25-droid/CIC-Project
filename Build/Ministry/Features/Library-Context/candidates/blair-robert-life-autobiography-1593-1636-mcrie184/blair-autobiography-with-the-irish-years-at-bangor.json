@@ -24,8 +24,8 @@
      "words": "have occurred to me in my pilgrimage, that my wife and children"
     },
     {
-     "line": 5407,
-     "words": "This length the Author proceeded writing these brief notes"
+     "line": 5395,
+     "words": "ADDED TO THAT PART OF THE HISTORY OF MR BLAIR'S LIFE"
     }
    ]
   },
@@ -41,8 +41,12 @@
      "words": "my lifetime, and dramng now near to the close of it"
     },
     {
-     "line": 1009,
-     "words": "AUTOBIOGKAPHY."
+     "line": 1033,
+     "words": "Mr Blair was bom at Irvine in 1593"
+    },
+    {
+     "line": 1108,
+     "words": "though it be now sixty-three years since that"
     }
    ]
   },
@@ -83,7 +87,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a spiritual life story that at times turns into prayer. The editor thinks Blair was imitating Augustine's Confessions, which Blair says he read at twenty-three.",
+   "statement": "It is a spiritual life story that at times turns into prayer. The editor thinks Blair slipped unawares into the style of Augustine's Confessions, which Blair says he read in his twenty-third year.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -113,7 +117,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "He speaks of the native Irish with harsh contempt, as hardened in what he calls Popish superstition, idleness and incivility.",
+   "statement": "He speaks of the northern Irish with harsh contempt, as hardened in what he calls Popish superstition and idolatry, idleness and incivility.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -181,13 +185,17 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "M'Crie says Stevenson's 1754 printing rewrote, shortened and added to Blair's words, so it is not a genuine authority.",
+   "statement": "M'Crie says Stevenson's 1754 printing reworded, shortened and added to Blair's text, so it is not a genuine authority, though it did not materially change the sentiments of what it gave.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 635,
      "words": "Robert Blair, printed for Andrew Stevenson"
+    },
+    {
+     "line": 694,
+     "words": "he has not materially changed the"
     },
     {
      "line": 696,
@@ -245,6 +253,31 @@
      "words": "with me. I obeyed the desire, and was made welcome"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The story runs from his birth in 1593 to 1636, taking in his Bangor ministry from 1623, a spreading work of conversion in Ulster, his deposition in 1634 and the voyage toward America.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1013,
+     "words": "HIS BIRTH TO HIS LAUREATION"
+    },
+    {
+     "line": 4394,
+     "words": "That blessed work of conversion was now spread"
+    },
+    {
+     "line": 5109,
+     "words": "we received a sentence of"
+    },
+    {
+     "line": 5171,
+     "words": "CONTAINING SOME ESSAYS IN ORDER TO GET LEAVE TO PREACH"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -256,11 +289,11 @@
  "passages": [
   {
    "id": "p1",
-   "label": "A seven-year-old asks what he is for",
+   "label": "A young boy asks what he was made for",
    "ref": "Chapter I",
    "lines": [
     1043,
-    1110
+    1119
    ],
    "anchor": {
     "line": 1045,
@@ -269,9 +302,10 @@
    "speaker": "Blair, looking back on his childhood",
    "questions": [
     "C12.S7",
-    "C8.S7"
+    "C8.S7",
+    "C7.S6"
    ],
-   "establishes": "Alone on a Sunday at seven, he asks why he was made, finds no answer in sun or cow, and recalls that people meet at church, surely for that duty.",
+   "establishes": "Alone one Sunday, aged about six, he asks why he was made. Soon a sermon on drawing near to God gives him his answer. He then stops playing on Sundays, though his schoolmaster allowed it.",
    "limit": "An old man's memory of childhood, told as God's early teaching. M'Crie's footnotes on the page are not Blair's."
   },
   {
@@ -280,7 +314,7 @@
    "ref": "Chapter III",
    "lines": [
     3349,
-    3420
+    3407
    ],
    "anchor": {
     "line": 3354,
@@ -311,7 +345,7 @@
     "C7.S4"
    ],
    "establishes": "Glendinning's preaching of terrors wakened people; other ministers then set up a monthly preaching day at Antrim that ran for years.",
-   "limit": "Blair judges Glendinning a weak preacher. The long footnote quoting Andrew Stewart is another witness, added by the editor.",
+   "limit": "Blair judges Glendinning poorly learned and unsound in judgment. The long footnote quoting Andrew Stewart is another witness, added by the editor.",
    "read_with": "The editor's footnote quoting Stewart's manuscript."
   },
   {
@@ -336,11 +370,11 @@
   },
   {
    "id": "p5",
-   "label": "Crowds, outdoor communion and an unplanned sermon",
+   "label": "Crowds, a castle-court sermon and an unplanned one",
    "ref": "Chapter VI",
    "lines": [
-    4397,
-    4492
+    4394,
+    4490
    ],
    "anchor": {
     "line": 4397,
@@ -348,10 +382,9 @@
    },
    "speaker": "Blair",
    "questions": [
-    "C7.S2",
     "C7.S4"
    ],
-   "establishes": "Blair teaches a crowd shut out of the church in a castle court; all then receive the Lord's supper. Next day, pressed to preach unexpectedly, he credits God with each point.",
+   "establishes": "Blair teaches a crowd shut out of the full church in a castle court; they receive the Lord's supper after those inside. Next day, pressed to preach unexpectedly, he credits God with each point.",
    "limit": "The preacher's own account of an intense revival season; it shows his sense of God's help, not others' views."
   },
   {
@@ -359,8 +392,8 @@
    "label": "Ussher and Blair on faith and ceremonies",
    "ref": "Chapter V",
    "lines": [
-    4232,
-    4280
+    4230,
+    4274
    ],
    "anchor": {
     "line": 4247,
@@ -389,7 +422,7 @@
    "questions": [
     "C2.S4"
    ],
-   "establishes": "In London he dreams of his wife's death, takes a Bible verse as confirming it, then holds God may reveal events, though never against Scripture.",
+   "establishes": "In London he dreams of his wife's death and takes a Bible verse as confirming it; an inward prompting then says it is still to come. He holds God may reveal events, never against Scripture.",
    "limit": "His personal defence; he calls revelation beyond Scripture accursed and leaves that to Papists and sectaries."
   },
   {
@@ -397,8 +430,8 @@
    "label": "Deposed, he summons the bishop before Christ",
    "ref": "Chapter VII",
    "lines": [
-    5096,
-    5168
+    5093,
+    5161
    ],
    "anchor": {
     "line": 5109,
@@ -408,8 +441,8 @@
    "questions": [
     "C14.S6"
    ],
-   "establishes": "Bramhall gets the reprieve recalled; on deposition Blair summons Echlin to Christ's judgment, and reports the bishop's later sickness and troubled conscience as God's stroke.",
-   "limit": "A deposed minister's account of his judge. The deathbed words reach him second-hand, through a doctor and others."
+   "establishes": "Bramhall gets the reprieve recalled. On deposition Blair summons Echlin to Christ's judgment, and reports that the bishop soon sickened and blamed his conscience, which a viscountess called God's stroke.",
+   "limit": "A deposed minister's account of his judge. The bishop's sickbed words reach him at second hand, through a doctor's report. The editor supplies the name Echlin."
   }
  ]
 }

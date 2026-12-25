@@ -172,10 +172,6 @@
      "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
      "line": 469,
      "words": "je  n'ay  ici  rien  forgé  du"
-    },
-    {
-     "line": 21424,
-     "words": "ennemis  de  la  Religion"
     }
    ]
   },
@@ -252,7 +248,7 @@
   {
    "id": "c13",
    "field": "occasion",
-   "statement": "The preface to the whole work says no full account existed of how the churches were renewed and governed. The author wants to show the way for France, from 1521 to the 1563 peace.",
+   "statement": "The preface to the whole work says earlier writers do not fully explain how the renewed churches were governed. The author wants at least to show later writers the way for France, 1521 to 1563.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

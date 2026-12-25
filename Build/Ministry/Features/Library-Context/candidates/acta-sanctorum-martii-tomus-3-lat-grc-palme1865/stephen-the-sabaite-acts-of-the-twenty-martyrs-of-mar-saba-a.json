@@ -259,7 +259,7 @@
   {
    "id": "c15",
    "field": "genre",
-   "statement": "The Acts count twenty dead: eighteen suffocated by smoke in a cave, Sergius beheaded, and an old monk who later died of his wounds after refusing treatment.",
+   "statement": "The Acts count twenty dead: eighteen suffocated by smoke in a cave, Sergius beheaded, and one of the elders who later died of a wounded hand after refusing treatment.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -280,9 +280,9 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "The Greek service-book summary blames Ethiopians for the killings. The editor corrects it: Ethiopians took part, but under Arab masters who gave the orders.",
+   "statement": "The Greek service-book summary blames Ethiopians for the killings. The editor corrects it: Ethiopians, or Moors, took part, but under Arab masters who gave the orders.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 50310,

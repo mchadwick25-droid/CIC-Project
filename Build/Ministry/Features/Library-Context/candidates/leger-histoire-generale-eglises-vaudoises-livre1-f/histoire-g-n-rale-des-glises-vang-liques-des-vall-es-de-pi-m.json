@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "leger-histoire-generale-eglises-vaudoises-livre1-f/histoire-g-n-rale-des-glises-vang-liques-des-vall-es-de-pi-m",
+ "file": "leger_histoire-generale-eglises-vaudoises-livre1-fra_1669.txt",
+ "title": "Léger, General History of the Evangelical Churches of the Piedmont Valleys, Book One (1669)",
+ "row_ids": [
+  "leger_histoire-generale-eglises-vaudoises-livre1-fra_1669--histoire-generale-des-eglises-evangeliques-livre-premier"
+ ],
+ "work_lines": [
+  11,
+  23592
+ ],
+ "in_brief": "Jean Léger, a former moderator of the Waldensian valley churches writing in exile, defends their doctrine as held from the apostles' time. Book One prints old documents, confessions and rules of discipline. Its early dates were disputed by a later scholar.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication is signed by Jean Léger, who calls himself a Vaudois pastor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "JEAN  LEGER, Pafteur Vaudois"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Léger writes as an insider: he says he served twenty-three years as a minister in the valleys, twelve of them as moderator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23376,
+     "words": "mais  dans  23.  ans  que  J y ay  exercé  le  S.  Miniflcrc , 12.  que  j'en  ay  cité \nle  Modérateur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He writes as a condemned exile. He says the Turin court sentenced him to death, razed his houses and confiscated all his goods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 759,
+     "words": "en  l’an  1662.  & qui  n’ont  pas  plûtôt  appris  que  la  Cour \ndeThurin  m’avoit  condamné  à la  mort,  comme  Crimi- \nnel de  LezeMajefté,rafé  mes  Maifons.confifqué  tous"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book was printed in 1669. The privilege given to the Leiden printer is dated July of that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "J ï a N lh  Carpentier  Bourgeois  de  Leyde"
+    },
+    {
+     "line": 476,
+     "words": "14.  de  Juillet  1 669."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is dedicated to the States General of the United Provinces, whose embassies and alms Léger says helped the valley churches rise again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 714,
+     "words": "ESTATS  DES  PROVINCES  UNIES"
+    },
+    {
+     "line": 716,
+     "words": "qui  parleurs  folcmncllesAmba(Tadcs"
+    },
+    {
+     "line": 718,
+     "words": "relever  les  Eglifes  des  Vallcesde  leurs  cendres"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preface says he had to clear his homeland of blame, above all because Guichenon, historiographer of Savoy, had just published a large history that Léger says falsifies their case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1889,
+     "words": "que  c'efloit  de  mon  devoir  envtr"
+    },
+    {
+     "line": 1891,
+     "words": "tout  que  Guiciicnon  Hif/enegraphe  de  Sa  Maj.  trei-Cbrttierme  O JtS.A.lide  Savoie"
+    },
+    {
+     "line": 1892,
+     "words": "vient  dr  mettre  en  lumière  une  grande  Hifloire  en  trou  grand,  volume,  in  Folio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is the first of two books. This one argues for the valleys' doctrine and discipline from documents; the second narrates their persecutions, especially the massacres of 1655.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1735,
+     "words": "Ayant  ainfi  Traité  ie  ta  DoRrmt  in  Vandoit , it  /en  untiqwte"
+    },
+    {
+     "line": 1739,
+     "words": "Quej  fait , je  page  nu  i.  Livre  h trnitter  Acjerferutiotu  étrange,  quit,  ont  foûf."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The book is a defence with a fixed thesis: that the valleys kept pure doctrine, without interruption, from the time of the apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2676,
+     "words": "Contenant  la  pureté  de  la  Doftrine , quelles  ont  inviolablcment  St"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Léger writes in French. In places he prints the old Vaudois-language original beside his French translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8214,
+     "words": "j'en  ay  voulu  coucher  l'original  vis  à vis  delà"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Léger says he and Antoine Léger passed manuscripts to Morland, Cromwell's commissioner, who deposited them at Cambridge. He reports depositing another volume at Geneva.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4049,
+     "words": "npoutes  les  dites  pièces  ayant  été  remifese  litre  le  mains  de  Motif.  Mort  and"
+    },
+    {
+     "line": 4052,
+     "words": "mifes  en  dcpolt  en  la  fameulc  Uiriverfitd  de  Cambrige"
+    },
+    {
+     "line": 4301,
+     "words": "les  ay  mis  en  dcpofl"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He builds on those manuscripts and on Perrin's earlier history, which he cites for the oldest confession of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12536,
+     "words": "manufeript  fus-nommé , & rapporté  par  Perrin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Léger dates the Noble Lesson to 1100 and a confession of faith to 1120. Montet in 1885 places the Noble Lesson in the fifteenth century and says the confession comes from Morel's papers.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4450,
+     "words": "tirfe  de  leur  Noble  Leipon  datte'e  de  [an  1 100."
+    },
+    {
+     "line": 14662,
+     "words": "celle  de  l.an  1 1 20.  comme  la  plus  ancienne"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6870,
+     "words": "plein quinzième siècle"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9414,
+     "words": "assigne cette dernière date à la confession de foi extraite des"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Montet accuses Léger and Perrin of pious fraud over dates and texts. That is a later scholar's severe judgement, to be weighed with his evidence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9442,
+     "words": "la fraude pieuse dont ils se sont rendus coupables ne peut"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "A Walloon synod's note says pastors who examined the book's doctrinal content found nothing unorthodox, and urged its publication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 440,
+     "words": "commit à t examen de ce qu d y a de dogmatique"
+    },
+    {
+     "line": 443,
+     "words": "y avoir rien trouve qui ne / oit orthodoxe"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This digital text is a rough scan: long s reads as f and many words are broken. Check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1739,
+     "words": "Quej  fait , je  page  nu  i.  Livre  h trnitter  Acjerferutiotu  étrange,  quit,  ont  foûf."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The dedication is dated from Leiden in 1669, where Léger says the city had confirmed his call to its Walloon church. The scan of the dateline is damaged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 878,
+     "words": "Ltjdelei.de M*jl  669"
+    },
+    {
+     "line": 747,
+     "words": "celle  de  Leyde"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Léger wrote",
+   "ref": "Preface to the reader",
+   "lines": [
+    1727,
+    1937
+   ],
+   "anchor": {
+    "line": 1889,
+    "words": "que  c'efloit  de  mon  devoir  envtr"
+   },
+   "speaker": "Léger",
+   "questions": [],
+   "establishes": "Léger lays out the two books, answers Guichenon and Savoy's manifestos, and says he compiled the work amid affliction, ruin and illness.",
+   "limit": "An advocate's own account of his aim. His charges against Savoy and its historian are one side of a live quarrel."
+  },
+  {
+   "id": "p2",
+   "label": "Answer to the charge of novelty",
+   "ref": "Book I, ch. XXIX",
+   "lines": [
+    20066,
+    20489
+   ],
+   "anchor": {
+    "line": 20076,
+    "words": "qu, leon/le mamfefiement quil tiy it jamais perfonno"
+   },
+   "speaker": "Léger, quoting Roman Catholic writers against themselves",
+   "questions": [
+    "C6.S4",
+    "C15.S4"
+   ],
+   "establishes": "Léger answers the claim that no one before Luther believed as Protestants do, by citing Catholic writers on the Vaudois and by pointing to Greek, Russian, Armenian and Ethiopian churches outside Rome.",
+   "limit": "Controversial argument from hostile writers, resting on Léger's quotations. It shows what was claimed in 1669, not proof of descent."
+  },
+  {
+   "id": "p3",
+   "label": "The confession of faith after 1655",
+   "ref": "Book I, ch. XVII",
+   "lines": [
+    14683,
+    15077
+   ],
+   "anchor": {
+    "line": 14686,
+    "words": "après  leurs  mallàcres  de  1 au"
+   },
+   "speaker": "The Reformed churches of Piedmont, in their confession, printed by Léger",
+   "questions": [
+    "C4.S1",
+    "C5.S1",
+    "C7.S2",
+    "C13.S5",
+    "C6.S4"
+   ],
+   "establishes": "The churches state their faith: the canon, justification by Christ's merit alone, necessary good works, two sacraments, saints honoured but not invoked.",
+   "limit": "A public self-defence issued with a manifesto after the massacres, in Reformed terms. It does not show what earlier generations believed.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "The old discipline on pastors and children",
+   "ref": "Book I, ch. XXXI, arts I-III",
+   "lines": [
+    21240,
+    21531
+   ],
+   "anchor": {
+    "line": 21324,
+    "words": "Art.  II.  *"
+   },
+   "speaker": "The old discipline, printed by Léger with his French translation",
+   "questions": [
+    "C6.S1",
+    "C8.S7"
+   ],
+   "establishes": "Would-be pastors learn Matthew, John and the canonical letters by heart and are received with laying on of hands; children are to be disciplined and daughters guarded.",
+   "limit": "A rule Léger says he copied from old manuscripts, undated in these lines. It states what was required, not what was practised."
+  },
+  {
+   "id": "p5",
+   "label": "How the churches are governed now",
+   "ref": "Book I, ch. XXXIII",
+   "lines": [
+    23067,
+    23305
+   ],
+   "anchor": {
+    "line": 23067,
+    "words": "C H A P.  XXXIII."
+   },
+   "speaker": "Léger",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Léger describes changes since the Reformation and 1630, then colloquies, synod, arbitration, examining and ordaining pastors, and how churches ask for them.",
+   "limit": "A former moderator's description of the order he served. It is how the rule should work, told by one of its officers."
+  },
+  {
+   "id": "p6",
+   "label": "Communion, public penance and banned games",
+   "ref": "Book I, ch. XXXIII",
+   "lines": [
+    23306,
+    23423
+   ],
+   "anchor": {
+    "line": 23343,
+    "words": "Pour  le  châtiment  des  (caudales , voici  encore  ce  que  porte  leur  prclcnte"
+   },
+   "speaker": "Léger",
+   "questions": [
+    "C7.S2",
+    "C7.S5",
+    "C12.S1",
+    "C9.S2"
+   ],
+   "establishes": "Communion four times a year; pastors catechise each village at its elder's house; public penance for grave sins and for going over to the Mass; cards, dice and dancing forbidden; shooting and sports encouraged.",
+   "limit": "Léger's report of rules, with one case of enforcement. He also admits abuses and slackness had crept in through persecution."
+  },
+  {
+   "id": "p7",
+   "label": "Paying pastors and schoolmasters",
+   "ref": "Book I, ch. XXXIII end",
+   "lines": [
+    23478,
+    23587
+   ],
+   "anchor": {
+    "line": 23480,
+    "words": "me , & (ululant  pour  l'entretien  St  du  S.  ilmiitcre  St  des  Ecole"
+   },
+   "speaker": "Léger, quoting an English council order",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Poverty left pastors and schools unpaid; a fund from English collections paid them until Charles II's accession, when he would not honour it. Some, Léger says, are two or three years behind.",
+   "limit": "An appeal to foreign Protestants for money, by one who was a beneficiary of the fund."
+  }
+ ]
+}

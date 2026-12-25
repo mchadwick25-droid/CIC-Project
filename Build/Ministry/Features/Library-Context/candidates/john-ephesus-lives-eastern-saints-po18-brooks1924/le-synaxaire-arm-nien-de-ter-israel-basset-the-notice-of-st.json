@@ -268,7 +268,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Dowling's 1912 sketches put her in the eighth century, as wife of a King Alexander. He notes that the Armenian Church, according to Ioselian, dates her earlier.",
+   "statement": "Dowling's 1912 sketches put her in the eighth century, as wife of a King Alexander. His footnote cites Joselian that the Armenian Church dates her earlier.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -281,6 +281,11 @@
      "file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
      "line": 5277,
      "words": "Shushanika (Susanna), the wife of"
+    },
+    {
+     "file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
+     "line": 5299,
+     "words": "Joselian (p. 87) states that \"the Armenian Church places St."
     }
    ]
   }

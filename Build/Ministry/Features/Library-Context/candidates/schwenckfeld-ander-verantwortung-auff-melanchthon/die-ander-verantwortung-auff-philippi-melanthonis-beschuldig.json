@@ -15,10 +15,14 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The writer defends himself in the first person and complains that Melanchthon nicknames him, though Melanchthon knows he is called Schwenckfeld.",
+   "statement": "The opening title names Caspar Schwenckfeld. The writer defends himself in the first person and complains that Melanchthon uses an insulting name, though he knows he is called Schwenckfeld.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 17,
+     "words": "Caspar Schwenckfeld"
+    },
     {
      "line": 96,
      "words": "famiert/mid? fd>m«b«d> ©tenet felb in bifem vnb"
@@ -120,7 +124,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The second part is a judgment on justification, which Schwenckfeld says some people had asked him for.",
+   "statement": "The second part is a judgment on justification, which Schwenckfeld says some people had asked him for. He gives only a little here and points to his earlier book.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -135,6 +139,10 @@
     {
      "line": 550,
      "words": "ber micb angeljcnefc i(i) frcuncdc^ wirt begert / vff"
+    },
+    {
+     "line": 558,
+     "words": "boeb fo will ieb"
     }
    ]
   },
@@ -170,7 +178,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Schwenckfeld says that in an earlier book, on the Word of God, he had set out a middle way between Osiander's opinion and the Lutheran one.",
+   "statement": "Schwenckfeld says that in an earlier book, on the Word of God, he had, he hopes, clearly set out the middle way between Osiander's opinion and the Lutheran one.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -299,7 +307,7 @@
    "ref": "Opening reply",
    "lines": [
     79,
-    214
+    210
    ],
    "anchor": {
     "line": 125,
@@ -307,7 +315,7 @@
    },
    "speaker": "Caspar Schwenckfeld.",
    "questions": [],
-   "establishes": "He answers charges of insulting him by name, of error in many articles, of disturbing churches and of having no body of Christian teaching, pointing to his books.",
+   "establishes": "He complains of being insulted by name, then answers charges of error in many articles, of disturbing churches and of having no body of Christian teaching, pointing to his books.",
    "limit": "His own side of a quarrel; Melanchthon's words appear only as he reports them. Garbled scan."
   },
   {
@@ -315,7 +323,7 @@
    "label": "The charge of creeping into corners to cause splits",
    "ref": "Fourth charge",
    "lines": [
-    218,
+    212,
     286
    ],
    "anchor": {
@@ -324,7 +332,7 @@
    },
    "speaker": "Caspar Schwenckfeld.",
    "questions": [],
-   "establishes": "He reports Melanchthon calling him a night bird who hides in corners, says Lutheran preachers drove him there, and denies seeking a split.",
+   "establishes": "He reports Melanchthon calling him a night bird who hides in corners. He says age, illness and Lutheran preachers drove him there, and denies seeking a split.",
    "limit": "Schwenckfeld's account of his own treatment, not checked by any other witness here. Garbled scan."
   },
   {

@@ -302,7 +302,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The Library's note on the held file says only its French can be used. The Coptic printed beside it is scrambled by the scan and cannot be quoted or searched.",
+   "statement": "The Library's note on the held file says its French can be quoted after a check against the page image. The Coptic beside it is scrambled in the scan and cannot be quoted or searched.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [

@@ -71,7 +71,7 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "Faria i Sousa adds his own preface praising Semedo, whom he says he saw in Madrid.",
+   "statement": "Faria i Sousa adds a preface praising Semedo, whom he saw in Madrid. He says that what the book tells of Semedo himself is there through Faria's zeal, against Semedo's wish.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -82,6 +82,10 @@
     {
      "line": 530,
      "words": "en la propia China, por difeurfo de a 2. años"
+    },
+    {
+     "line": 554,
+     "words": "de  hablar  de  fi ; i aun  loque  fe  habla"
     }
    ]
   },
@@ -122,7 +126,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "One reason he gives for writing is that earlier accounts report things that do not exist in China and confuse others. He also brings news of conversions.",
+   "statement": "One reason he gives for writing is that earlier accounts report things that do not exist in China and muddle others. He also brings later news of conversions.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -139,7 +143,7 @@
   {
    "id": "c8",
    "field": "audience",
-   "statement": "The book is meant for readers who want solid news of China, and it ends by urging royal and Catholic princes to support the mission.",
+   "statement": "The book is meant for readers who want solid news of China. Near its end it urges royal and Catholic princes to support the mission.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -266,6 +270,37 @@
      "words": "del Sacrificio de la MiíTa"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The text printed here is in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "Dividírnosle entres partes"
+    },
+    {
+     "line": 6,
+     "words": "Language: spa"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A held English book under Semedo's name, printed at London in 1655, says on its title page that it was lately written in Italian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt",
+     "line": 118,
+     "words": "Lately  written  in  Italian"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -280,7 +315,7 @@
    "label": "Why trust this account: twenty-two years of looking",
    "ref": "Part I, Introduction",
    "lines": [
-    661,
+    599,
     698
    ],
    "anchor": {
@@ -347,7 +382,7 @@
     "C16.S1"
    ],
    "establishes": "From the stone he argues Christianity was planted by the 600s, and suggests this restored an earlier preaching from apostolic times.",
-   "limit": "The dated stone and the older apostolic mission carry different weight. The second rests on inference and later tradition."
+   "limit": "The dated stone and the older apostolic mission carry different weight. The second rests on inference and later tradition. He admits finding no notice of early Christianity, of either date, in Chinese histories he read."
   },
   {
    "id": "p5",
@@ -369,7 +404,7 @@
   {
    "id": "p6",
    "label": "Expulsion, cages and floggings after the persecution",
-   "ref": "Part III, before ch. 6",
+   "ref": "Part III, ch. 5",
    "lines": [
     12409,
     12505
@@ -383,7 +418,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "Expelled Fathers were carried in cages; Chinese brothers and other Christians left behind were tortured, flogged, exiled or enslaved for holding to their faith.",
+   "establishes": "The Fathers expelled from Nanjing were caged; Peking's were better treated. Two Jesuit brothers and sixteen others left in custody were flogged for their faith, one brother tortured first; banishment, prison and slavery followed.",
    "limit": "Told by the persecuted side, with providential comment. It reports one persecution, not the general condition of Christians in China."
   },
   {
@@ -405,11 +440,11 @@
   },
   {
    "id": "p8",
-   "label": "Converts at work: healings, a lay couple, women teaching women",
+   "label": "Converts at work: healings, and a couple who won their neighbours",
    "ref": "Part III, ch. 7",
    "lines": [
-    13422,
-    13457
+    13421,
+    13482
    ],
    "anchor": {
     "line": 13440,
@@ -417,10 +452,9 @@
    },
    "speaker": "Semedo, narrating",
    "questions": [
-    "C8.S2",
     "C13.S3"
    ],
-   "establishes": "He tells of healings and deliverances, and of a Christian man who built a church while his wife won over the women.",
+   "establishes": "He tells of healings and deliverances, and of a Christian man who built a church while his wife took charge of winning the women.",
    "limit": "Wonders are reported, not tested. The couple is one example, told to edify."
   }
  ]

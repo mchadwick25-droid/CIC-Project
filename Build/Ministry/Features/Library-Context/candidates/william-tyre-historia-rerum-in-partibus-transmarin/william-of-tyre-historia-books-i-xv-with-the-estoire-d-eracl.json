@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "william-tyre-historia-rerum-in-partibus-transmarin/william-of-tyre-historia-books-i-xv-with-the-estoire-d-eracl",
+ "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt",
+ "title": "William of Tyre's history of the kingdom beyond the sea, books I-XV, with its Old French version",
+ "row_ids": [
+  "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844--william-of-tyre-historia-books-i-xv-with-the-estoire-d-eracles-r"
+ ],
+ "work_lines": [
+  3860,
+  46820
+ ],
+ "in_brief": "William, archbishop of Tyre, wrote this Latin history; this volume holds books I to XV beside an Old French version. He says he relied on traditions and a few things he saw. The editors warn that the French imitates his Latin freely.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The history's title names William, archbishop of Tyre, as its author. In the prologue he calls himself an unworthy minister of the church of Tyre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3869,
+     "words": "EDITA  A  VENERABILI  WILLERMO,  TYRENSI  ARCHEEPISCOPO"
+    },
+    {
+     "line": 3894,
+     "words": "DEI  PATIENTIA  SANCTiE  TYRENSIS  ECCLESLE  MINISTER  INDIGNUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The prologue greets the venerable brothers in Christ whom the work may reach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3896,
+     "words": "VENERABILIBUS   IN    CHRISTO    FRÀTRIBUS,    AD  QUOS    PRyESENS   OPUS  PERVENERIT"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "William says love of his homeland urged him to save nearly a hundred years of deeds from silence, and that King Amalric's order also pressed him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3971,
+     "words": "sed  urgentissimus"
+    },
+    {
+     "line": 3992,
+     "words": "Accessit  pr&terèa  domini  Almarici1  tegis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The prologue mentions another history William wrote, running up to \"this year\", which he gives as 1184.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3996,
+     "words": "in  hune  annum ,  qui  est  nobis  ab  Incarnatione  Domini  mclxxxïv"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "For this history William says he had no Greek or Arabic writing as a guide. He relied on traditions alone, apart from a few things he saw himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4000,
+     "words": "nullam ,  aut  Graecam  aut  Arabicato ,  habentes  pfâeducem  scripturam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Opening book XVI, he says everything before it was gathered only from what others reported, and was harder to establish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4162,
+     "words": "Quae  de  praesenti  hactenus  contexuimus  historia ,  aliorum  tantum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "William says a writer of kings' deeds risks ill will by telling the truth, yet fails his duty if he hides it on purpose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3906,
+     "words": "rerum  gestarum  veritatem  prosequentes ,  multorum  in  se  conflabunt"
+    },
+    {
+     "line": 3908,
+     "words": "Nam  rerum  veritatem  studiose"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a history in twenty-three books with chapters. After a sketch of earlier times it follows the western princes' expedition; this volume ends with book XV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4024,
+     "words": "Distinximus  autem  volumen  universum  in  libros  xxm"
+    },
+    {
+     "line": 4002,
+     "words": "exoiximm  sumetttes  ab  exitu  virorum  fortium"
+    },
+    {
+     "line": 46800,
+     "words": "EXPLICIT  LIBER  QUINTUSDECIMUS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the French Academy's 1844 edition, printing William's Latin with the Old French translation, the Estoire de Eracles, on the same pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "M  DCCC  XLIV"
+    },
+    {
+     "line": 3880,
+     "words": "C'EST  LA  TRANSLATION  DE  L'ESTOIRE  DE  GUILLAUME  ARCEVESQUE  DE  SUR"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The editors say they followed Bongars's printed text as their main guide, meaning to correct clear errors, and give variant readings from manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1090,
+     "words": "Nos  eamdem  editionem"
+    },
+    {
+     "line": 1092,
+     "words": "Codices  complures"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "William's history is Latin. The 1844 editors report an old view that he first wrote it in French, and treat that view as outdated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1254,
+     "words": "Existimaverunt  quidam  Willelmum  Tyrensem  gallico  sermone"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors warn that the French version imitates freely rather than rendering faithfully, adds the translator's own feelings, and calls the enemies of the faith dogs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1373,
+     "words": "vere  repraesentat ,  quam  libère  imitatur"
+    },
+    {
+     "line": 1379,
+     "words": "inhonesto  canum  vocabulo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors say they found no name for the French translator and date the translation to the early thirteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1310,
+     "words": "nomine  corpus.  Nec  tamen  ideo  spes  omnino  abjicienda"
+    },
+    {
+     "line": 1345,
+     "words": "ineunte  xiii0  seculo,  confectam  esse  patet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors contrast a great number of French manuscripts with hardly eight Latin ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1143,
+     "words": "ingentem  gallicorum  codicum"
+    },
+    {
+     "line": 1144,
+     "words": "dum  latinos  vix  octo  reperias"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1844 editors place William's birth at Jerusalem about 1127, report studies in Gaul, and say King Amalric later gave him his son Baldwin to teach.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 949,
+     "words": "Hierosolymis  natus2  circa"
+    },
+    {
+     "line": 958,
+     "words": "nisi  post  annum  1162  de"
+    },
+    {
+     "line": 996,
+     "words": "erudiendum  Willelmo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In this scan the chapter list and opening of book XVI stand between the prologue and book I.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4067,
+     "words": "INCIPIUNT  CAPITULA  LIBRI  SEXTIDECIMI"
+    },
+    {
+     "line": 4216,
+     "words": "INCIPIT  LIBER  PRIMUS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, prologue lines 3889-4058, editors' Latin preface lines 928-1180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: the dangers of writing history, and his sources",
+   "ref": "Prologue",
+   "lines": [
+    3889,
+    4058
+   ],
+   "anchor": {
+    "line": 3900,
+    "words": "Periculosum  esse  et  grandi  plénum  alea"
+   },
+   "speaker": "William of Tyre, writing in his own name",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "William explains why he wrote, names the tension between truth and favour, and says what he relied on for this history and for a second, Arabic-based one.",
+   "limit": "His own account of his aims and sources, in a prologue. It does not test how well he met them."
+  },
+  {
+   "id": "p2",
+   "label": "Christians in Jerusalem under the caliph he calls Hequen",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    4734,
+    4863
+   ],
+   "anchor": {
+    "line": 4736,
+    "words": "Quae  erat  conditio  fidelium  per  illud  tempus"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C9.S1",
+    "C11.S4"
+   ],
+   "establishes": "After the Church of the Resurrection is destroyed, William describes heavier taxes, banned feasts, seized children and executions, then tells of a young man who died to save the others.",
+   "limit": "A Latin archbishop's account of events long before his time, told from traditions. The young man's story is given as a single example.",
+   "read_with": "Book I, ch. 4, on the destruction of the church"
+  },
+  {
+   "id": "p3",
+   "label": "Clermont 1095: the pope's appeal and promise of pardon",
+   "ref": "Book I, ch. 14-15",
+   "lines": [
+    6064,
+    6346
+   ],
+   "anchor": {
+    "line": 6130,
+    "words": "Nostis,  fratres  dilectissimi"
+   },
+   "speaker": "Pope Urban, in a speech as William gives it",
+   "questions": [
+    "C4.S7",
+    "C9.S4"
+   ],
+   "establishes": "The speech calls hearers to turn their weapons on the enemies of the faith, remits penance for those who go, and speaks of pardon for those who die truly penitent.",
+   "limit": "William's version of a speech, written long after 1095. It is not a record of the exact words spoken."
+  },
+  {
+   "id": "p4",
+   "label": "Crowds on the road kill Jews at Cologne and Mainz",
+   "ref": "Book I, ch. 29",
+   "lines": [
+    7788,
+    7850
+   ],
+   "anchor": {
+    "line": 7804,
+    "words": "et  Judaeorum  populum  in  civitatibus"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "William says leaderless crowds, turning to madness instead of pilgrimage, cruelly cut down unsuspecting Jews, and that Count Emico joined them and urged on their crimes.",
+   "limit": "William's judgement, from far off and much later. It is brief and gives no Jewish voice or numbers."
+  },
+  {
+   "id": "p5",
+   "label": "The killing when Jerusalem was taken in 1099",
+   "ref": "Book VIII, ch. 19-20",
+   "lines": [
+    25393,
+    25590
+   ],
+   "anchor": {
+    "line": 25460,
+    "words": "stragem  operati  sunt  horrendam"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "William describes slaughter in streets, homes and the temple enclosure, some ten thousand dead there as reported, says it horrified even to see, and calls it God's just judgement.",
+   "limit": "Both the horror and the approval are William's. The numbers are reported. The French column differs, and the editors note the translator drops pity for unbelievers.",
+   "read_with": "Book VIII, ch. 21, on the prayers that followed"
+  },
+  {
+   "id": "p6",
+   "label": "Tears at the holy places and sightings of the dead",
+   "ref": "Book VIII, ch. 21-22",
+   "lines": [
+    25591,
+    25769
+   ],
+   "anchor": {
+    "line": 25712,
+    "words": "Ea  die  dominus  Ademarus"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "After the killing the victors wash and go barefoot to the holy places; many say they saw the dead bishop Adhemar, and others who died on the way.",
+   "limit": "William reports what many asserted, and reads it as a sign of the resurrection. He was not a witness."
+  },
+  {
+   "id": "p7",
+   "label": "The first Templars and how the order grew",
+   "ref": "Book XII, ch. 7",
+   "lines": [
+    35664,
+    35779
+   ],
+   "anchor": {
+    "line": 35670,
+    "words": "more  canonicorum  regularium"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Knights vow chastity, obedience and no property, are charged to guard pilgrims' roads for the remission of sins, grow rich, and William says they became very troublesome to churches.",
+   "limit": "A churchman's account, including a complaint about the order's withdrawal from the patriarch's authority. It does not give the Templars' side."
+  },
+  {
+   "id": "p8",
+   "label": "Council of Nablus: disasters read as punishment for sin",
+   "ref": "Book XII, ch. 13",
+   "lines": [
+    36336,
+    36420
+   ],
+   "anchor": {
+    "line": 36341,
+    "words": "cum  peccatis  nostris  exigentibus  regnum"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Facing attacks, locusts, mice and famine, patriarch, king and leaders meet at Nablus, hold that the people's sins provoked God, and adopt twenty-five rules of conduct.",
+   "limit": "One kingdom's council in 1120 as William tells it. He names the rules as kept in church archives and does not quote them here."
+  }
+ ]
+}

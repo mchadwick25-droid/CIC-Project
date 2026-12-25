@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "racovian-catechism-catechesis-ecclesiarum-lat-mosk/catechesis-ecclesiarum-quae-in-regno-poloniae-affirmant-the",
+ "file": "racovian-catechism_catechesis-ecclesiarum-lat_moskorzewski1609.txt",
+ "title": "Catechism of the churches in Poland and Lithuania (Racovian Catechism, first Latin edition, 1609)",
+ "row_ids": [
+  "racovian-catechism_catechesis-ecclesiarum-lat_moskorzewski1609--catechesis-ecclesiarum-racow-1609"
+ ],
+ "work_lines": [
+  18,
+  12402
+ ],
+ "in_brief": "A Latin question-and-answer catechism, printed at Racow in 1609, from churches in Poland and Lithuania that hold God to be one person, the Father. It treats Scripture, God, Christ, baptism, the Lord's Supper, free will, justification and the church. The scan is rough, so check any wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a catechism in question and answer. Its index lists heads on Scripture, God, Christ and the church, with chapters on the Lord's Supper, baptism, free will and justification.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "Quenám fie ReligioChrifliana,"
+    },
+    {
+     "line": 12299,
+     "words": "INDEX CAÁAPITF OM"
+    },
+    {
+     "line": 12357,
+     "words": "IV. DeBaptifmo"
+    },
+    {
+     "line": 12368,
+     "words": "X. De libero arbi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The Latin is a translation: the translator's note says they rendered the churches' catechism from Polish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "lonico idiomate in Latinü"
+    },
+    {
+     "line": 274,
+     "words": "monem traduximus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The translator says they tried to keep words and sense faithfully, in a plain style, and that very few things were changed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "paucifimaguadam a nobis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page reads Racow, 1609.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "RAcovtz, Anno Domini, 1 609."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The dedication is signed by Hieronymus Moskorzowski (the scan garbles the name), who says the churches had him dedicate this Latin catechism to King James of Great Britain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "Hieronymus Mofèorovisie"
+    },
+    {
+     "line": 159,
+     "words": "Augufto nomini S. R.M.T."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The book is dedicated to James, king of Great Britain, and the translator addresses a further note to the fair and kindly reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Юомімо IAcoso"
+    },
+    {
+     "line": 266,
+     "words": "INTrRPRES LECTORI"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The translator says the wishes of many, and requests sent from various parts of the world, drew this Latin version from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "bis vola multorum, multad, etiam e re"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The catechism confesses only one person in God's being, the Father of Jesus Christ, and calls the opinion that there are three persons harmful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1498,
+     "words": "elfentiaDeiunam tantüm perfonam"
+    },
+    {
+     "line": 1837,
+     "words": "adverfz partis perniciofa opinio"
+    },
+    {
+     "line": 1873,
+     "words": "tentia, que unam tantüm perfonam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Rees's English of 1818 was made from an edition of 1680, after the text had been revised and enlarged, so it should not be used as the English of this 1609 text.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 4804,
+     "words": "edition of 1680, from which"
+    },
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 4821,
+     "words": "been  revised  and  en"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan often misreads Latin letters, mixes in Cyrillic-looking characters and in places runs two facing pages together. Quote only after checking a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "SIMOPRINCIPI ЕТ DOMINO,"
+    },
+    {
+     "line": 56,
+     "words": "Юомімо IAcoso"
+    },
+    {
+     "line": 10099,
+     "words": "De PropnerIco 260 261"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translator warns that the book refutes opposing opinions, which the writers judged necessary to clear themselves before others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "um id offendat; quàd adver fas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The title page says the catechism came out in Polish four years before this Latin printing. Rees dates that first Polish edition to 1605.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "Ante annos quathor"
+    },
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 3684,
+     "words": "was  first  publish"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Rees, in 1818, says the catechism was completed by Valentine Smalcius and Jerome Moscorovius, apparently with Volkelius, and that Moscorovius made this Latin version.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 3681,
+     "words": "transferred  to  Valentine  Smalcius  and  Jerome"
+    },
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 3691,
+     "words": "a  Latin  version  of  it,  executed  by"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Rees reports that after the Unitarians were expelled from Poland, Jonas Schlichtingius prepared an edition considerably altered and enlarged from this 1609 Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 3813,
+     "words": "Schlichtingius  prepared  an  edition  of  this  work"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture is enough; unwritten traditions",
+   "ref": "On Holy Scripture, chapters II and III",
+   "lines": [
+    757,
+    916
+   ],
+   "anchor": {
+    "line": 783,
+    "words": "Prorsus füfficientia funtad eam"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Scripture is held sufficient in what salvation needs; traditions of the Roman church are called unnecessary and dangerous; Scripture is called plain in necessary things, though hard in places.",
+   "limit": "One movement's catechism, arguing against Rome. The scan is damaged; check wording on a page image."
+  },
+  {
+   "id": "p2",
+   "label": "No original sin; the will is free",
+   "ref": "On the prophetic office of Christ, chapter X, first part",
+   "lines": [
+    9667,
+    9888
+   ],
+   "anchor": {
+    "line": 9697,
+    "words": "Peccatum originis nullum pror"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "It says the first man had free will and kept it, denies original sin, answers proof texts from Genesis, Psalm 51 and Romans 5, and says small natural powers can obey with God's help.",
+   "limit": "This is the movement's own teaching; it says itself that many opposed free will. The scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Predestination",
+   "ref": "On the prophetic office of Christ, chapter X, second part",
+   "lines": [
+    9890,
+    10111
+   ],
+   "anchor": {
+    "line": 9933,
+    "words": "Ea de przdeftinatione Dei"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "It rejects an unchangeable choice of named individuals, then defines predestination as God's decree to give eternal life to those who believe and obey.",
+   "limit": "The opposing view is stated first in order to be rejected; do not quote that statement as the catechism's.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "One person in God",
+   "ref": "On the knowledge of God, chapter I",
+   "lines": [
+    1494,
+    1878
+   ],
+   "anchor": {
+    "line": 1498,
+    "words": "elfentiaDeiunam tantüm perfonam"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "It argues that God is one in number, not several persons; names the Father as that one; allows the Son the name God only in a lesser sense; calls the opposing opinion harmful.",
+   "limit": "The case for the Trinity appears only as the catechism reports it, in order to answer it."
+  },
+  {
+   "id": "p5",
+   "label": "Who Christ is",
+   "ref": "On the person of Christ, chapter I, opening",
+   "lines": [
+    1995,
+    2168
+   ],
+   "anchor": {
+    "line": 2045,
+    "words": "Ergó Dominus 155 eff purus"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is by nature a true man but not a mere man, being conceived by the Holy Spirit and born of a virgin; a divine nature is denied.",
+   "limit": "The opening of a long discussion; it denies the common doctrine of two natures."
+  },
+  {
+   "id": "p6",
+   "label": "The Lord's Supper",
+   "ref": "On the prophetic office of Christ, chapter III",
+   "lines": [
+    7294,
+    7655
+   ],
+   "anchor": {
+    "line": 7412,
+    "words": "Hancopinionem fummum"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The supper is Christ's ordinance to proclaim his death with thanks; it is denied to be a sacrifice for living and dead, and several accounts of bodily or spiritual presence are rejected.",
+   "limit": "The views it rejects are summarised by their opponent; damaged scan."
+  },
+  {
+   "id": "p7",
+   "label": "Water baptism and infants",
+   "ref": "On the prophetic office of Christ, chapter IV",
+   "lines": [
+    7659,
+    7809
+   ],
+   "anchor": {
+    "line": 7695,
+    "words": "Quantumvis hac in re errent, nó"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Water baptism is an outward rite for converts to confess Christ, not for infants; those who baptise infants err but are not to be condemned on that account if otherwise faithful; baptism does not regenerate.",
+   "limit": "The tolerance is conditional: no idolatry, a life by Christ's commands, and no persecution of those who disagree."
+  },
+  {
+   "id": "p8",
+   "label": "Justification by faith",
+   "ref": "On the prophetic office of Christ, chapter XI",
+   "lines": [
+    10459,
+    10642
+   ],
+   "anchor": {
+    "line": 10472,
+    "words": "che eft,ciimnosDeuspro"
+   },
+   "speaker": "the catechism",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Justification is God counting a person righteous by forgiving sins and giving eternal life, obtained through faith in Christ.",
+   "limit": "A short chapter of the movement's own teaching; read what it says elsewhere on faith and obedience before summing up."
+  }
+ ]
+}

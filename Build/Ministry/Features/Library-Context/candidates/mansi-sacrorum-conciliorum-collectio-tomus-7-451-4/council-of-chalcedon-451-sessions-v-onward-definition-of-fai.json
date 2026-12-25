@@ -213,8 +213,8 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The Latin acts reached print through correctors. The Roman deacon Rusticus's collation notes stand in the footnotes, and a later heading says he corrected the acts from Latin and Greek copies.",
-   "basis": "text",
+   "statement": "The Latin acts passed through a corrector, the Roman deacon Rusticus. His collation notes are reported in the edition, and a heading printed later says he corrected the acts from Latin and Greek copies.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {

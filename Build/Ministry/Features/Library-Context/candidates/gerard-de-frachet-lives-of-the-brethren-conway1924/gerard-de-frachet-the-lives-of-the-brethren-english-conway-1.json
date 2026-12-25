@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "gerard-de-frachet-lives-of-the-brethren-conway1924/gerard-de-frachet-the-lives-of-the-brethren-english-conway-1",
+ "file": "gerard-de-frachet_lives-of-the-brethren_conway1924.txt",
+ "title": "Gerard de Frachet, The Lives of the Brethren (English, 1924)",
+ "row_ids": [
+  "gerard-de-frachet_lives-of-the-brethren_conway1924--gerard-de-frachet-the-lives-of-the-brethren-english-conway-1924"
+ ],
+ "work_lines": [
+  700,
+  15689
+ ],
+ "in_brief": "Stories about the early Dominican friars, gathered at the order's request and edited by Gerard de Frachet, in a 1924 English translation. It tells of the founding, Dominic, Jordan of Saxony, the friars' life and their deaths, with many visions and miracles. It is an insiders' book written to strengthen brethren.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Humbert, writing the prologue, says he gave the gathered material to Gerard of Limoges, prior provincial of Provence, to select the best and edit it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 763,
+     "words": "This we gave to our most dear brother,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The prologue says the priors provincial decided at the General Chapter of Paris in 1256 that brethren should send in events worth remembering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 757,
+     "words": "Provincial at the General Chapter of Paris in 1256,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1924 introduction says the work was ready within four years of 1256, seems to have been completed in 1260, and that Gerard kept working on it from 1265 to 1271.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "for within four years the work had"
+    },
+    {
+     "line": 211,
+     "words": "book was completed in 1260, but that trom 1265"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The introduction says the book was corrected and re-edited repeatedly, with details added to bring it up to date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Repeatedly the book was corrected and re-edited,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Humbert addresses all the Friars Preachers and asks that the book not be shown outside the Order without special leave.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 774,
+     "words": "shown outside the Order without our special leave."
+    },
+    {
+     "line": 706,
+     "words": "salvation hereafter in their home"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is an insiders' book: Humbert expects the written accounts to console the brethren and help them advance in the spiritual life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 731,
+     "words": "be a consolation to the brethren and help them to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Its five parts cover the Order's foundation, the legend of Dominic, the legend of Jordan of Saxony, the Order's progress, and the brethren's deaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "OF THE FOUNDATION OF THE ORDER"
+    },
+    {
+     "line": 467,
+     "words": "LEGEND OF BLESSED JORDAN OF SAXONY."
+    },
+    {
+     "line": 642,
+     "words": "DEPARTURE OF THE BRETHREN FROM THIS WORLD"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The book draws on earlier writing too: it cites Jordan's history of the Order's foundation for one report about the Salve Regina.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3059,
+     "words": "Brother Jordan of blessed memory, the second"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The introduction says Gerard took the Dominican habit in Paris in 1225 from Matthew, one of Dominic's earliest companions, four years after Dominic died.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "the Order in Paris in 1225, receiving the habit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This English version is Placid Conway's translation, edited with notes and introduction by Bede Jarrett and published in 1924.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "John Placid Conway"
+    },
+    {
+     "line": 43,
+     "words": "with Notes and Introduction"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title Vitae fratrum; this volume is an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt",
+     "line": 101,
+     "words": "VITAE  FRATRUM"
+    },
+    {
+     "line": 36,
+     "words": "In the-translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The stories include many visions, devils and miracles reported by friars and others. They show what the Order told and valued, which is not the same as proven events.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 712,
+     "words": "to record such words and"
+    },
+    {
+     "line": 2999,
+     "words": "some lost their reason, others were horribly tormented,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This copy is a machine reading of a scan and garbles many words and headings; check the page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3238,
+     "words": "Vue No OF PART IRST"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 200-300, and prologue, lines 700-792, for where Gerard compiled the book"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the stories were collected",
+   "ref": "Prologue by Humbert",
+   "lines": [
+    700,
+    792
+   ],
+   "anchor": {
+    "line": 763,
+    "words": "This we gave to our most dear brother,"
+   },
+   "speaker": "Brother Humbert, head of the Order",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The order asked brethren to write down what they knew; Gerard selected and edited, and discreet brethren approved the result.",
+   "limit": "The sponsor's own account of the method; it does not show how each story was checked."
+  },
+  {
+   "id": "p2",
+   "label": "The Salve Regina after Compline",
+   "ref": "Part 1, ch. 6",
+   "lines": [
+    2981,
+    3236
+   ],
+   "anchor": {
+    "line": 3000,
+    "words": "Having recourse to their singular protectress,"
+   },
+   "speaker": "The compiler, with a quoted letter from Fulk, later Pope Clement IV",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Friars under what they took as demonic attack adopted a procession singing the Salve Regina after Compline; visions of Mary's protection followed.",
+   "limit": "A devotional account of one order's custom and visions, told by those who practised it."
+  },
+  {
+   "id": "p3",
+   "label": "Fervour of the first friars",
+   "ref": "Part 4, ch. 1",
+   "lines": [
+    7016,
+    7237
+   ],
+   "anchor": {
+    "line": 7027,
+    "words": "Words cannot express the spirit of religious fervour"
+   },
+   "speaker": "The compiler, recalling the days of Dominic and Jordan",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C9.S2"
+   ],
+   "establishes": "Describes daily confession, night prayer, self-scourging, devotion to Mary, preaching and eagerness to go to dangerous missions.",
+   "limit": "An idealised memory offered as a pattern for renewal in the writer's own day."
+  },
+  {
+   "id": "p4",
+   "label": "Confession: a friar's vision of judgement",
+   "ref": "Part 4, ch. 6",
+   "lines": [
+    7819,
+    7965
+   ],
+   "anchor": {
+    "line": 7828,
+    "words": "caught up to the judgement"
+   },
+   "speaker": "The compiler, reporting friars' visions and confessions",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Stories urge frequent and complete confession: one friar who confessed seldom sees himself sentenced to purgatory, then spared when Mary pleads for him.",
+   "limit": "Exemplary stories for friars, not a statement of church rule."
+  },
+  {
+   "id": "p5",
+   "label": "Warnings against preaching philosophy",
+   "ref": "Part 4, temptations: philosophical curiosity",
+   "lines": [
+    9781,
+    9828
+   ],
+   "anchor": {
+    "line": 9793,
+    "words": "My word is"
+   },
+   "speaker": "The compiler, reporting dreams of friar students and preachers",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Dream stories warn that philosophy can defile preaching of God's word or crowd out theology and religious life.",
+   "limit": "Cautionary tales from one order; they are not the whole Dominican view of philosophy."
+  },
+  {
+   "id": "p6",
+   "label": "Friars killed as inquisitors",
+   "ref": "Part 5, ch. 1",
+   "lines": [
+    10947,
+    11175
+   ],
+   "anchor": {
+    "line": 10998,
+    "words": "night of our Lord"
+   },
+   "speaker": "The compiler, with a quoted letter from the cardinals",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Says the Pope gave the friars the Inquisition against heresy, and honours inquisitors killed at Avignonnet in 1242 as martyrs.",
+   "limit": "Wholly the friars' side; the people they pursued do not speak here in their own right."
+  },
+  {
+   "id": "p7",
+   "label": "Praying for the dead or for sinners",
+   "ref": "Part 5, suffrages for the dead",
+   "lines": [
+    13937,
+    13975
+   ],
+   "anchor": {
+    "line": 13948,
+    "words": "the dead for whom the Church prays"
+   },
+   "speaker": "Brother Bertrand and Brother Benedict, reported by the writer",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Bertrand prayed mostly for living sinners; Benedict argued the dead cannot help themselves; a night visitation led Bertrand to say mass for the dead.",
+   "limit": "One story from within the Order; the writer says he had it from Benedict."
+  }
+ ]
+}

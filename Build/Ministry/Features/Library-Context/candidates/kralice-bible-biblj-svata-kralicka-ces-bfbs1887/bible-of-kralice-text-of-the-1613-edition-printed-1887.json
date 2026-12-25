@@ -62,6 +62,25 @@
    ]
   },
   {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Cranz says the new translation was made at Baron Sheretin's expense, under Bishop John Aeneas and his assistants, and that Bishop Zacharias Ariston revised it and added notes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2239,
+     "words": "the  expence  of  baron  Sheretin"
+    },
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2243,
+     "words": "revifed  and  furnifhed  with  ufeful  annotations"
+    }
+   ]
+  },
+  {
    "id": "c4",
    "field": "date",
    "statement": "Cranz's history, in its 1780 English form, says the new translation appeared in six parts from 1579 to 1593, and that a revised, annotated second edition followed.",
@@ -215,14 +234,26 @@
      "words": "Z  ROKU  1G13."
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "perspective",
-   "looked_in": "title pages and contents, lines 29-160 and 125230-125330, and the opening of Genesis, lines 161-345"
+   "statement": "The chapter summaries read the Old Testament as Christians do. The one at Malachi 4 calls the promise of Elijah a prophecy of the coming of John the Baptist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125185,
+     "words": "5.  Proroctví  o  přlétí  Jana  Křtitele"
+    },
+    {
+     "line": 125062,
+     "words": "Proroctví  o  příchodu  Jana  Křtitele  i  Krista  Pána"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -257,10 +288,10 @@
    },
    "speaker": "The biblical text, in the Czech of this printing",
    "questions": [
-    "C5.S7"
+    "C5.S7b"
    ],
    "establishes": "The whole psalm, including the closing blessing on the one who dashes Babylon's children against the rock.",
-   "limit": "A translation of the psalm. It does not show how the Brethren explained or sang its ending."
+   "limit": "A translation of the psalm. It does not show how the Brethren explained or sang its ending. The scan cuts letters and some verse numbers off at the page edge."
   },
   {
    "id": "p3",
@@ -278,7 +309,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "The wording of the Lord's Prayer here, with daily bread, forgiveness of debts or faults, and the closing words ascribing kingdom, power and glory to God.",
+   "establishes": "The wording of the Lord's Prayer here, with daily bread, forgiveness of faults (viny), and the closing words ascribing kingdom, power and glory to God.",
    "limit": "It gives the Bible's wording, not the Unity's customs of prayer."
   },
   {
@@ -313,9 +344,7 @@
     "words": "51.  Jáť  jsem  *  ten  chléb  živý"
    },
    "speaker": "The biblical text, in the Czech of this printing",
-   "questions": [
-    "C7.S2"
-   ],
+   "questions": [],
    "establishes": "The wording of the discourse on eating the flesh and drinking the blood, and the saying that the spirit gives life and the flesh profits nothing.",
    "limit": "The gospel text only. It does not state the Unity's teaching on the Lord's Supper."
   },

@@ -254,7 +254,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Evetts says Severus, bishop of al-Ashmunein, compiled the first part late in the tenth century, but that later lives are real biographies by contemporaries, naming George the archdeacon and John the deacon.",
+   "statement": "Evetts says the first part was compiled by Severus, a late tenth-century bishop of al-Ashmunein. From the seventh century the lives are real biographies by contemporaries, such as George the archdeacon and John the deacon.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -278,7 +278,7 @@
   {
    "id": "c16",
    "field": "edition",
-   "statement": "Evetts says he based his Arabic text on two Paris manuscripts, 301 and 302, adding the main variants from other manuscripts in London, the Vatican and Paris.",
+   "statement": "In his first volume Evetts says he bases the Arabic text on two Paris manuscripts, 301 and 302, adding the main variants from other manuscripts in London, the Vatican and Paris.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

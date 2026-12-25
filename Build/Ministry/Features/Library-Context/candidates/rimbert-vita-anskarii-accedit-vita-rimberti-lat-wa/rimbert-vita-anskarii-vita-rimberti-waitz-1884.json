@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "rimbert-vita-anskarii-accedit-vita-rimberti-lat-wa/rimbert-vita-anskarii-vita-rimberti-waitz-1884",
+ "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt",
+ "title": "Rimbert, Life of Anskar, with the Life of Rimbert (Latin, edited by Waitz, 1884)",
+ "row_ids": [
+  "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884--rimbert-vita-anskarii-vita-rimberti-waitz-1884"
+ ],
+ "work_lines": [
+  867,
+  5423
+ ],
+ "in_brief": "Two Latin lives from the northern mission: the Life of Anskar by his disciples, which the editor credits to Rimbert, and an unnamed writer's Life of Rimbert, Anskar's successor. Both admire their subjects. This scan stops partway through chapter 23 of the second.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Waitz, the 1884 editor, takes Rimbert as author of the Life of Anskar, helped by a fellow disciple, while finding one style and spirit throughout.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "vitam Rimbertum, discipuium et"
+    },
+    {
+     "line": 169,
+     "words": "Rimbertum a condiscipulo esse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Pertz, quoted by Waitz, holds that the Life of Rimbert is not by his successor Adalgar but by a Bremen cleric or Corbey monk among Rimbert's disciples or friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4389,
+     "words": "sed ab alio quodam"
+    },
+    {
+     "line": 4383,
+     "words": "yitae Anskarii addere placet Vitam Rimberti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Waitz places the writing of the Life of Anskar at Hamburg while Louis the German still reigned, and notes that Louis died in 876.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Hamburgi enim librum esse ortum"
+    },
+    {
+     "line": 183,
+     "words": "regnante in Germania"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Life of Rimbert says that Adalgar, Rimbert's companion and successor, is still alive as it writes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4988,
+     "words": "tate adhuc hodie superest"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Life of Anskar opens as a greeting from Anskar's sons and disciples to the fathers and brothers serving God at the monastery of Corbey.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 878,
+     "words": "in sacratissimo Corbeiae"
+    },
+    {
+     "line": 876,
+     "words": "Dominis^ sanctissimis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writers say they set down Anskar's memory to report to Corbey how he lived among them, and to give an example to those who would imitate him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 976,
+     "words": "sanctissimi patris memoriam stilo"
+    },
+    {
+     "line": 980,
+     "words": "imitari volentibus exemplum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Both are lives of holy bishops with visions and wonders. Waitz judges that the Life of Anskar dwells perhaps too long on relating visions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "fortasse visionibus enarrandis immoratur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer of the Life of Rimbert says Rimbert is said to have worked miracles, but, since such things are not easily accepted of modern men, rests his holiness on his virtues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5298,
+     "words": "dam fecisse miracula"
+    },
+    {
+     "line": 5322,
+     "words": "sufficiat nos hactenus comprobasse"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Both works are in Latin, with a Latin preface and notes by the editor.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 269,
+     "words": "1) Codex hibliothecae regiae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "For the Life of Anskar, Waitz's 1884 school edition uses the tenth-century Stuttgart manuscript among others and, he says, differs little from Dahlmann's earlier edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "1) Codex hibliothecae regiae"
+    },
+    {
+     "line": 501,
+     "words": "Neque nostra editio valde ah illa differt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Waitz thinks the Life of Anskar was probably interpolated after 1073. Dahlmann, whom he quotes, suspected Archbishop Adalbert of Bremen; others blamed Archbishops Liemar or Frederick.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "interpolationem factam esse"
+    },
+    {
+     "line": 221,
+     "words": "genuinum librum"
+    },
+    {
+     "line": 223,
+     "words": "Bremensis, qui sub Heinrico IV. imperatore patriarcha"
+    },
+    {
+     "line": 238,
+     "words": "Nunc vero alii, potius a Liemaro"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The writer of the Life of Rimbert knew the Life of Anskar, refers readers to it, and says Rimbert and a fellow disciple produced it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4515,
+     "words": "legat libellum vitae eius"
+    },
+    {
+     "line": 4794,
+     "words": "pontificis ab ipso Rimberto alioque condiscipulo eius editus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Waitz says the passages from Jerome, Augustine and Gregory that fill out a thin narrative in the Life of Rimbert may rightly be credited to its author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4445,
+     "words": "Hieronymi, Augustini"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected and damaged in places, and apparatus notes break into the text. In the Life of Anskar, readings marked B come from the altered version.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 346,
+     "words": "singvla verba saepissime corrupta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This copy breaks off in chapter 23 of the Life of Rimbert, during his last illness. The held 1829 Pertz volume prints the Life to its end, chapter 25.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The scan ends at p. 98, mid-sentence in chapter 23"
+    },
+    {
+     "line": 5400,
+     "words": "Duodecimo» igitur die ante transitum"
+    },
+    {
+     "file": "mgh-ss-2_scriptores-tomus-2-with-vita-rimberti-vita-anskarii-lat_pertz1829.txt",
+     "line": 9,
+     "words": "complete in 25 chapters"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Waitz says the genuine form of the Life of Rimbert is not certain, since its one surviving manuscript is not fully reliable. He holds the list of northern peoples in chapter 1 a later insertion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4438,
+     "words": "iam non satis de genuina"
+    },
+    {
+     "line": 4442,
+     "words": "c. 1. de populis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Life of Rimbert introduction and opening, lines 4383-4520; Waitz's preface names Hamburg for the Life of Anskar only (lines 160-270)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anskar's vision of the purging fire and the light",
+   "ref": "Life of Anskar, ch. 3",
+   "lines": [
+    1042,
+    1216
+   ],
+   "anchor": {
+    "line": 1098,
+    "words": "ignem purgatorium esse nemine narrante"
+   },
+   "speaker": "The narrator, then words Anskar dictated",
+   "questions": [
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "In a dream Anskar seems to die, suffers in a purging fire for what seems three days, is led to the saints and God's light, and is told he will return crowned with martyrdom.",
+   "limit": "One young monk's vision as his disciples report it, not a teaching laid down. Check the Latin against a page image; variant readings crowd these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism put off to the end of life at Schleswig",
+   "ref": "Life of Anskar, ch. 24",
+   "lines": [
+    2798,
+    2897
+   ],
+   "anchor": {
+    "line": 2884,
+    "words": "Quia Ubenter quidem signaculum"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Many at Schleswig took the sign of the cross as catechumens and attended church but delayed baptism until life's end, to enter eternal life cleansed; sick people who turned to Christ were baptised and recovered.",
+   "limit": "One trading town as this writer describes it. It reports the converts' reasoning, not a rule for the wider church."
+  },
+  {
+   "id": "p3",
+   "label": "The Swedes settle the mission by lot and assembly",
+   "ref": "Life of Anskar, chs. 26-28",
+   "lines": [
+    3029,
+    3238
+   ],
+   "anchor": {
+    "line": 3169,
+    "words": "Audite me, rex et populi"
+   },
+   "speaker": "The narrator, with speeches given to a Swedish king, an older man and others",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Despite a claim that the old gods were offended, lots and assemblies decide for the mission; an older man argues that the Christians' God has helped them at sea.",
+   "limit": "A Christian writer's account of pagan deliberation. The speeches are as he gives them, and the outcome is read as God's doing."
+  },
+  {
+   "id": "p4",
+   "label": "Anskar frees captives seized and sold by Christians",
+   "ref": "Life of Anskar, ch. 38",
+   "lines": [
+    3983,
+    4061
+   ],
+   "anchor": {
+    "line": 4008,
+    "words": "tantum nefas in sua dioecesi"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Christians north of the Elbe seized captives fleeing pagan lands, then sold or enslaved them. Anskar, after a vision, went there, had those sold found and freed, and terms were agreed for later charges.",
+   "limit": "Concerns wrongly seized Christian captives in his own diocese. It does not show a judgment on slavery as such."
+  },
+  {
+   "id": "p5",
+   "label": "Whether Anskar was a martyr",
+   "ref": "Life of Anskar, ch. 42",
+   "lines": [
+    4249,
+    4378
+   ],
+   "anchor": {
+    "line": 4300,
+    "words": "duo* martyrii esse genera consteti"
+   },
+   "speaker": "The writers, in their own argument",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "There are two martyrdoms, one hidden in peace and one open in persecution; Anskar's labours and self-discipline made him a martyr though he did not die by violence.",
+   "limit": "An argument by his disciples for their own master, made to explain a promised martyrdom that did not come by the sword.",
+   "read_with": "Chapters 40-41, lines 4073-4248, on his illness, grief and death."
+  },
+  {
+   "id": "p6",
+   "label": "How Rimbert was chosen to succeed Anskar",
+   "ref": "Life of Rimbert, chs. 10-11",
+   "lines": [
+    4842,
+    4952
+   ],
+   "anchor": {
+    "line": 4913,
+    "words": "bertum omnes concorditer elegerunt"
+   },
+   "speaker": "The unnamed writer, with words given to Anskar and Rimbert",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Anskar declined to name a successor publicly but told Rimbert; clergy and people then chose him, the king gave him the staff, and the Archbishop of Mainz consecrated him with bishops from two provinces.",
+   "limit": "One see's election as an admiring writer tells it, with its special papal arrangement. Not a general rule."
+  },
+  {
+   "id": "p7",
+   "label": "Rimbert's care for the poor",
+   "ref": "Life of Rimbert, ch. 14",
+   "lines": [
+    5026,
+    5055
+   ],
+   "anchor": {
+    "line": 5041,
+    "words": "pro indigentium levamine"
+   },
+   "speaker": "The unnamed writer, with a saying given to Rimbert",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Rimbert kept up a hospital for the needy, had men carry money for the poor, and wore a purse so he could give at once.",
+   "limit": "Praise of one bishop's practice in a saint's life; it gives no figures."
+  },
+  {
+   "id": "p8",
+   "label": "Altar vessels spent to ransom captives",
+   "ref": "Life of Rimbert, chs. 17-18",
+   "lines": [
+    5215,
+    5273
+   ],
+   "anchor": {
+    "line": 5217,
+    "words": "altaris vasa"
+   },
+   "speaker": "The unnamed writer, with a reply given to Rimbert",
+   "questions": [
+    "C8.S3",
+    "C10.S4"
+   ],
+   "establishes": "Rimbert spent nearly all he had, even altar vessels, to redeem captives, and defended it to critics; at Schleswig he gave his own horse to free a captive nun.",
+   "limit": "One bishop's conduct, told to praise him; the chain breaking at his prayer is told as a miracle. The critics are known only through this reply."
+  }
+ ]
+}

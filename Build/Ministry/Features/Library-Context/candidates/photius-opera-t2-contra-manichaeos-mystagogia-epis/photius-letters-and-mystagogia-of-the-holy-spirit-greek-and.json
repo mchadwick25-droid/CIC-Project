@@ -229,7 +229,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Gieseler, writing in 1846, says a Palatine manuscript gives this treatise to Metrophanes of Smyrna, Photius's bitter opponent. He judges it truly the work of Photius.",
+   "statement": "Gieseler, writing in 1846, says a Palatine manuscript gives the treatise on the Spirit to Metrophanes of Smyrna, Photius's bitter opponent. He judges it truly the work of Photius.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -248,7 +248,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Many letters are taken from Montacutius's London edition of 1651. The Paris editors say they threw out his notes as poisoned or useless.",
+   "statement": "Many of the letters had been printed in Montacutius's London edition of 1651. The Paris editors say they threw out his notes as tainted with poison or useless.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

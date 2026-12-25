@@ -273,9 +273,9 @@
   {
    "id": "c16",
    "field": "edition",
-   "statement": "Duchesne says this edition follows a seventeenth-century manuscript, later than its preface supposed, and passes on Stephanovitch's finding that it was printed very carelessly, with many faulty readings.",
+   "statement": "Duchesne says this edition follows a seventeenth-century manuscript. Citing Stephanovitch, who could check only part of it, he judges it very carelessly made, with many faulty readings.",
    "basis": "other_source",
-   "confidence": "Contested",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "stoglav_stoglav-fra_duchesne1920.txt",
@@ -286,10 +286,6 @@
      "file": "stoglav_stoglav-fra_duchesne1920.txt",
      "line": 1679,
      "words": "a  été  faite  avec  uno  grande  négligence"
-    },
-    {
-     "line": 209,
-     "words": "Она — приблизительно можеть быть отнесона къ поло"
     }
    ]
   }

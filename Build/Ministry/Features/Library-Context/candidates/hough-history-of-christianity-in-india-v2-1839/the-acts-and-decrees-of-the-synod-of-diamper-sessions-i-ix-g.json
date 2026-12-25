@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "hough-history-of-christianity-in-india-v2-1839/the-acts-and-decrees-of-the-synod-of-diamper-sessions-i-ix-g",
+ "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+ "title": "Acts and Decrees of the Synod of Diamper, 1599 (Geddes's English, reprinted by Hough)",
+ "row_ids": [
+  "hough_history-of-christianity-in-india-v2_1839--the-acts-and-decrees-of-the-synod-of-diamper-sessions-i-ix"
+ ],
+ "work_lines": [
+  29882,
+  40112
+ ],
+ "in_brief": "The official decrees of the 1599 synod that Archbishop Menezes of Goa held for the St. Thomas Christians, in Geddes's English. They bind the church to Rome, condemn books and customs, and order reforms. They give the synod's side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are the acts and decrees of a diocesan synod for the St. Thomas Christians of Angamale, held in 1599 and set out in nine sessions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29889,
+     "words": "BISHOPRICK  OF  ANGAMALE"
+    },
+    {
+     "line": 29905,
+     "words": "town  and  kingdom  of  Diamper"
+    },
+    {
+     "line": 39215,
+     "words": "SESSION  IX."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page dates the synod 20 July 1599; the first session's opening and Menezes's summons, as Hough prints it, give 20 June 1599.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29903,
+     "words": "the  20th  day  of  July,  in  the  year  of  our  Lord  1599"
+    },
+    {
+     "line": 29982,
+     "words": "on  the  20th  of  June,  being  the  third  Sunday  after"
+    },
+    {
+     "line": 2546,
+     "words": "on  the  20th  of  June,  of  this  present  year,  1599"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Aleixo de Menezes, Archbishop of Goa, called and led the synod under two papal briefs. Hough says he drew up the decrees with Jesuit help.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30026,
+     "words": "he  told  them,  That  he  celebrated  this"
+    },
+    {
+     "line": 2752,
+     "words": "The  original  decrees,  as  drawn  up  by  the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Menezes said he governed the church by the pope's briefs after the death of Archbishop Mar Abraham, the see being vacant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30029,
+     "words": "Pope  Clement  VIII.,  in  which  his  holiness  had  recommended"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The title page says the synod was printed at Coimbra in 1606. Licences from Church censors and the Inquisition follow it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29909,
+     "words": "Printed  at  Conimbra"
+    },
+    {
+     "line": 29922,
+     "words": "given  Licence  to  print  the  same"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Hough reprints Michael Geddes's English, which Hough says is translated literally from the Portuguese, adding only the heading to each decree from the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2758,
+     "words": "lished in  English  by  Dr.  Geddes"
+    },
+    {
+     "line": 2880,
+     "words": "only  addition  that  will  be  observed  to  the  translations  of  Geddes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This text is English, translated from the Portuguese. The synod itself calls the Malabar text the original, from which every church's copy was to be made.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2758,
+     "words": "lished in  English  by  Dr.  Geddes"
+    },
+    {
+     "line": 40069,
+     "words": "churches  not  to  fail  to  have  all  its  decrees  transcribed  from"
+    },
+    {
+     "line": 40070,
+     "words": "the  original  Malabar"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The decrees speak for Rome. They call the Patriarchs of Babylon, to whom this church had been subject, Nestorians and heads of a cursed sect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31663,
+     "words": "holy  canons  :  and  whereas  the"
+    },
+    {
+     "line": 31665,
+     "words": "Nestorians,  the  heads  of  Unit  cursed  sect"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Every vicar was to keep a copy and read a portion to the people on Sundays and holy days without a sermon, or on holy days only while the catechism was being read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40070,
+     "words": "have  a  copy  thereof  in  all  their"
+    },
+    {
+     "line": 40075,
+     "words": "that  a  portion  of  this  Synod  be  read  to  the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The synod bound the diocese to obey the pope and end all dependence on the Patriarch of Babylon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31673,
+     "words": "shall  not  from  henceforward  have  any"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Hough writes against Rome, and footnotes in the appendix dispute the synod; keep them apart from the decrees.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2798,
+     "words": "Romish  officials"
+    },
+    {
+     "line": 36667,
+     "words": "Another  proof  of  the  ignorance  of  Menezes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The decrees say what the synod condemned or ordered. They are not by themselves proof that the people believed, did or obeyed it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31992,
+     "words": "the  chief  errors  contained  in  the  books  that  it  condemns"
+    },
+    {
+     "line": 40092,
+     "words": "commands  them  all  in  the  Lord"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Hough judges the decrees the best, perhaps the only, surviving account of this church's doctrines and customs at that time; he writes that Menezes later burned every opposing document he could find.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2866,
+     "words": "these  decrees  contain  the  best"
+    },
+    {
+     "line": 2896,
+     "words": "afterwards  committed  to  the  flames"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Hough says defenders of Rome tried to discredit La Croze's abridgment of the decrees. He answers that Gouvea, who wrote under Menezes's direction, published the original, and that Geddes's English agrees with a Latin translation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2704,
+     "words": "invalidate  his  testimony"
+    },
+    {
+     "line": 2753,
+     "words": "published  by  M.  Gouvea"
+    },
+    {
+     "line": 2824,
+     "words": "found  faithful,  and  perfectly  to  agree  with  a  Latin  translation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For who besides Menezes wrote each decree: Hough's Book IV chapter I, lines 2740-2900, and Appendix A, lines 29882-30160 and 39990-40112."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the synod was opened",
+   "ref": "Session I, to Decree II",
+   "lines": [
+    29973,
+    30219
+   ],
+   "anchor": {
+    "line": 30040,
+    "words": "seeing  he  had  but  little  knowledge  of  the  Malabar  tongue"
+   },
+   "speaker": "The synod's acts; Menezes speaking",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Menezes presided, spoke through a sworn interpreter with two Jesuits to correct him, asked the assembly's assent, and invited open dissent. Members were forbidden, under excommunication, to leave without his permission before signing or dismissal.",
+   "limit": "The official record made by the synod's side. It reports assent and does not show how free the assembly was."
+  },
+  {
+   "id": "p2",
+   "label": "The pope in place of the Patriarch of Babylon",
+   "ref": "Session III, Decree VIII",
+   "lines": [
+    31639,
+    31701
+   ],
+   "anchor": {
+    "line": 31665,
+    "words": "Nestorians,  the  heads  of  Unit  cursed  sect"
+   },
+   "speaker": "The synod's decree, in Geddes's English",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The synod forbids calling the Patriarch of Babylon universal pastor or naming him at mass, under pain of excommunication, and puts the pope's name there.",
+   "limit": "Rome's side of the dispute. It shows what had been said in this church's worship only through the words of those banning it."
+  },
+  {
+   "id": "p3",
+   "label": "Syriac books banned, handed in and corrected",
+   "ref": "Session III, Decrees XIV to XVI",
+   "lines": [
+    31937,
+    32502
+   ],
+   "anchor": {
+    "line": 32480,
+    "words": "deliver  all  the  books  they  have  written  in  the  Syrian"
+   },
+   "speaker": "The synod's decree, in Geddes's English",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The synod bans a list of Syriac books, has parts of the breviaries burnt and the rest corrected, and orders other Syriac books handed in to be corrected or destroyed.",
+   "limit": "A command issued by the synod. It does not show how many books were in fact surrendered or burnt."
+  },
+  {
+   "id": "p4",
+   "label": "Christian children and schools with idols",
+   "ref": "Session III, Decree XII",
+   "lines": [
+    31862,
+    31915
+   ],
+   "anchor": {
+    "line": 31870,
+    "words": "the  children  of  Christians  should  go  to  school  to  heathen"
+   },
+   "speaker": "The synod's decree, in Geddes's English",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Christian children might attend a non-Christian master if excused from reverence to his images and no Christian master was near; families who sent them where reverence was required faced excommunication.",
+   "limit": "A rule for one diocese under non-Christian rulers. It does not show what families did."
+  },
+  {
+   "id": "p5",
+   "label": "Slaves: baptism and sale",
+   "ref": "Session IV, Decrees IX and X",
+   "lines": [
+    33226,
+    33298
+   ],
+   "anchor": {
+    "line": 33233,
+    "words": "keep  an  infidel  slave  without  baptizing  him"
+   },
+   "speaker": "The synod's decree, in Geddes's English",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The synod takes Christian slave-holding for granted: slaves must be baptised, adults by persuasion only, and Christians may not be sold to non-Christians.",
+   "limit": "The synod's law, not proof of practice. These two decrees restrict sales and speak of \"lawful slaves\" who may be sold to other Christians."
+  },
+  {
+   "id": "p6",
+   "label": "Married priests told to put away their wives",
+   "ref": "Session VII, Decrees XVI to XVIII",
+   "lines": [
+    36628,
+    36780
+   ],
+   "anchor": {
+    "line": 36685,
+    "words": "no  clerk  in  holy  orders"
+   },
+   "speaker": "The synod's decree, in Geddes's English",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The synod says priests here had married after ordination, forbids it, suspends married priests until they put away their wives, and takes their church income from wives who stay.",
+   "limit": "The synod's ruling and account of custom; on priests married once it says it will consult the pope. A footnote citing La Croze disputes its history of councils."
+  },
+  {
+   "id": "p7",
+   "label": "Caste, touch and a neighbour's festival",
+   "ref": "Session IX, Decrees II to IV",
+   "lines": [
+    39269,
+    39383
+   ],
+   "anchor": {
+    "line": 39282,
+    "words": "Christians,  if  they  should  but  touch"
+   },
+   "speaker": "The synod's decree, in Geddes's English",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Christians may avoid touching lower castes where higher-caste neighbours would otherwise shun them, but not elsewhere. Purifying cisterns that lower castes touched, and attending the Ona or other non-Christian festivals, are forbidden.",
+   "limit": "The concession on touch is made because Christians lived under non-Christian rulers. This is the synod's view of these customs, not the voice of the lower castes or of the Christians concerned."
+  }
+ ]
+}

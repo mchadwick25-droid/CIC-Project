@@ -10,7 +10,7 @@
   14,
   15052
  ],
- "in_brief": "A Maronite patriarch's history of his church, written to defend its origin and union with Rome, printed in Beirut with an editor's additions from a chronicle. It reports events of 1300 to 1517 from the inside and long afterwards. The held scan is badly damaged.",
+ "in_brief": "A Maronite patriarch's history of his church, written to defend its origin and its union with Rome. The 1890 Beirut editor added events from the author's own chronicle, which began with the rise of Islam and, the editor says, ended a year before the author's death. The held scan is badly damaged.",
  "claims": [
   {
    "id": "c1",
@@ -146,20 +146,54 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "The editor says the chronicle selections reach to one year before Duwayhi's death. The year printed for this is damaged in the scan.",
+   "statement": "The editor says the chronicle he selected from ended one year before Duwayhi's death. Its section heading seems to give 1699, which does not fit the biography's dates; the digits are damaged.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 263,
      "words": "قبل وفاته بسنة واحدة"
+    },
+    {
+     "line": 3857,
+     "words": "واتتهی به الى نة ۱۹۹۹"
+    },
+    {
+     "file": "duwayhi_tarikh-al-taifa-al-maruniyya-ara_shartuni189x.txt",
+     "line": 3772,
+     "words": "واتھی به الى سنة ۱۰۹۹"
+    },
+    {
+     "line": 842,
+     "words": "ارب وثلاثين سنة الا"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The biography printed with it lists three books on the Maronite community among works he wrote after his election as patriarch, an office it says he held almost thirty-four years.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "ومن حان ما"
+    },
+    {
+     "line": 498,
+     "words": "وثلائة كنب في الامة الارونبة"
+    },
+    {
+     "line": 842,
+     "words": "ارب وثلاثين سنة الا"
     }
    ]
   },
   {
    "id": "c9",
    "field": "language",
-   "statement": "The book is in Arabic. The editor kept its wording partly to show the Arabic of people who had only lately begun writing it after leaving Syriac.",
+   "statement": "The book is in Arabic. The editor kept its wording partly to show the state of Arabic among people who were still new to it after leaving Syriac.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -172,10 +206,14 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Shartuni relied chiefly on a copy from the Louaize monastery, and says he changed the wording only where grammar or clear sense required it.",
+   "statement": "Shartuni relied on two closely agreeing copies, one from the Louaize monastery and one belonging to a priest of the Jbeil district. He says he changed wording only where grammar or clear sense required it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 217,
+     "words": "بها احد كهنة بلاد جبيل"
+    },
     {
      "line": 226,
      "words": "فعلی هوزى النسعية ولسيئة دير اللوزة لت اعټادي"
@@ -249,6 +287,31 @@
      "words": "Arabic text is recognisable but heavily damaged (dotted"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Duwayhi sets out to refute rival writers. Some date the Maronites' return to Rome to various years from 1182 to 1633; some trace them to a monk Maron who taught one will in Christ.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "من جهة رجوعهم الى الكنيسة"
+    },
+    {
+     "line": 957,
+     "words": "انرون ان ذلك حدث في سنة الف وستمائة وثلاث وثلاثين"
+    },
+    {
+     "line": 977,
+     "words": "الراهب الذي ابدع في امسج مشية واحدة"
+    },
+    {
+     "line": 943,
+     "words": "اما مزاعم الو رخين"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -268,7 +331,7 @@
    "ref": "Author's introduction and plan",
    "lines": [
     926,
-    1095
+    1101
    ],
    "anchor": {
     "line": 1056,
@@ -288,7 +351,7 @@
    "ref": "Chronicle section, early fourteenth century",
    "lines": [
     4684,
-    4712
+    4706
    ],
    "anchor": {
     "line": 4685,
@@ -296,12 +359,12 @@
    },
    "speaker": "Chronicle entry citing Ibn al-Hariri and Ibn Sibat",
    "questions": [],
-   "establishes": "Troops sent from Damascus fought Druze and Kisrawan mountaineers, walled refugees into a cave until they died, and destroyed villages, vines and churches, killing or capturing many.",
-   "limit": "A later compilation from older chroniclers. These lines name Druze and Kisrawanis, not Maronites. The scan damages the year and the numbers."
+   "establishes": "Troops from Damascus fought Druze and Kisrawan mountaineers, walled refugees into a cave until they died, and destroyed villages, vines and churches, killing or capturing those they met.",
+   "limit": "A later compilation from older chroniclers. These lines speak of Druze, Kisrawanis and others without setting Maronites apart. The scan damages the year and the numbers."
   },
   {
    "id": "p3",
-   "label": "Restrictions on Christians and Jews read in Damascus",
+   "label": "Restrictions on Christians, Jews and Samaritans read in Damascus",
    "ref": "Chronicle section, mid fourteenth century",
    "lines": [
     4800,
@@ -320,7 +383,7 @@
   },
   {
    "id": "p4",
-   "label": "Reprisals after a Cypriot raid, and a patriarch seized",
+   "label": "Reprisals after a Cypriot raid, and a patriarch put to death",
    "ref": "Chronicle section, fourteenth century",
    "lines": [
     4828,
@@ -335,8 +398,9 @@
     "C9.S1",
     "C11.S4"
    ],
-   "establishes": "After Cyprus raided Alexandria, church leaders were jailed in Damascus. Patriarch Gabriel hid and was sought out, and on 1 April an order about him was given outside Tripoli.",
-   "limit": "A later account. The scan damages the date and the words saying what was done to the patriarch, so check a page image."
+   "establishes": "After Cyprus raided Alexandria, church leaders were jailed in Damascus. Patriarch Gabriel hid; men of Hajula were seized to make them produce him, and on 1 April he was burned outside Tripoli.",
+   "limit": "A later account. The scan damages the word for burning here; part two, chapter 10, says plainly that he died by fire, citing his nephew's elegy. Dates need a page image.",
+   "read_with": "Part two, chapter 10, lines 12587-12608, where the author retells the arrests and the patriarch's death by fire"
   },
   {
    "id": "p5",
@@ -354,7 +418,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Arguing that Maronites never strayed, Duwayhi tells how Patriarch John sent Brother Juan to Florence for confirmation, how arrests and violence followed in Tripoli, and quotes Eugenius's reply.",
+   "establishes": "Arguing that Maronites never strayed, Duwayhi tells how Patriarch John sent Brother Juan to Florence for confirmation, how arrests in Tripoli and raids on the patriarch's monastery followed, and quotes Eugenius's reply.",
    "limit": "Told to answer an opponent, with later Maronite verse as evidence. The quoted papal letter is as this book prints it."
   },
   {
@@ -362,8 +426,8 @@
    "label": "A time of peace, with many priests and copyists",
    "ref": "Chronicle section, 1470",
    "lines": [
-    5150,
-    5175
+    5153,
+    5173
    ],
    "anchor": {
     "line": 5157,
@@ -381,8 +445,8 @@
    "label": "A dispute over Jacobite teaching in Bsharri",
    "ref": "Chronicle section, 1487 to 1488",
    "lines": [
-    5202,
-    5246
+    5206,
+    5241
    ],
    "anchor": {
     "line": 5229,
@@ -398,10 +462,10 @@
   {
    "id": "p8",
    "label": "Letters to and from Pope Leo X",
-   "ref": "Chronicle section, 1515 to 1516",
+   "ref": "Chronicle section, 919 to 921 AH (1513 to 1515)",
    "lines": [
     5363,
-    5440
+    5446
    ],
    "anchor": {
     "line": 5366,
@@ -409,11 +473,11 @@
    },
    "speaker": "Chronicle narrator, reporting the letters",
    "questions": [
-    "C6.S2",
-    "C6.S1"
+    "C6.S2"
    ],
-   "establishes": "Patriarch Shimun asked Rome to confirm him, reporting Maronite faith and hardship. Leo asked about the election, vestments, prayer and holy oil; after answers he praised the community and sent the pallium.",
-   "limit": "A summary of the correspondence, not the letters themselves; it shows how this Maronite account presents the tie with Rome."
+   "establishes": "Patriarch Shimun asked Rome to confirm him. Leo asked about his election, vestments, prayer and holy oil, then praised the community, sent the pallium, and required the oil to be olive oil and balsam only.",
+   "limit": "A summary of the correspondence, not the letters themselves; it shows how this Maronite account presents the tie with Rome. The Christian-year digits are damaged in the scan.",
+   "read_with": "Part two, chapter 15, lines 13764-13853, which retells the exchange with its dates written out in words"
   }
  ]
 }

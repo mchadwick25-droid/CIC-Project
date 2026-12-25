@@ -191,7 +191,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Samuel Moffett wrote to correct that editorial. He says the Presbyterian Church has always refused polygamists; the open question is an applicant who was a polygamist or has concubines.",
+   "statement": "Samuel Moffett wrote to correct the editorial on polygamists. He says the Presbyterian Church has always refused them; the question before its Council is an applicant who was a polygamist or has concubines.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -225,7 +225,7 @@
   {
    "id": "c15",
    "field": "genre",
-   "statement": "Church papers in the volume argue over how soon to baptize and ordain converts and how to raise a Korean ministry.",
+   "statement": "One church paper presses for baptizing and ordaining converts without long delay. Another urges patience in choosing Korean ministers, and a church that supports and governs itself.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -236,6 +236,10 @@
     {
      "line": 14765,
      "words": "self- supporting, self- govern ins;"
+    },
+    {
+     "line": 14815,
+     "words": "Wait and watch and pray."
     }
    ]
   }

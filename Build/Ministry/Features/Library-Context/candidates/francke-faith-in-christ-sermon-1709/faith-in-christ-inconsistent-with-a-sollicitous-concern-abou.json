@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "francke-faith-in-christ-sermon-1709/faith-in-christ-inconsistent-with-a-sollicitous-concern-abou",
+ "file": "francke_faith-in-christ-sermon_1709.txt",
+ "title": "Faith in Christ cannot go with anxious care about worldly things (a sermon by Francke)",
+ "row_ids": [
+  "francke_faith-in-christ-sermon_1709--faith-in-christ-inconsistent-with-a-sollicitous-concern"
+ ],
+ "work_lines": [
+  19,
+  1937
+ ],
+ "in_brief": "A sermon by August Hermann Francke, preached at Halle and printed in English in 1709. It argues that anxious care about food and clothing comes from unbelief and keeps God's kingdom out of the heart. It still requires work and prayer. The scan is badly damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Augustus Hermannus Franke as the author. The scanned page is badly damaged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "By Augustus Hermannus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading added to this file says it was preached on the fifteenth Sunday after Trinity, 1708, at Hall in Saxony. The title page shows 1709.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "preach'd on the XV Sunday after Trinity, 1708, at Hall in Saxony"
+    },
+    {
+     "line": 49,
+     "words": "near * e 1709"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preacher addresses hearers as beloved brethren who go to church, and recalls what they heard on the last day of public humiliation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "Beloved Brethren ! The last Day"
+    },
+    {
+     "line": 1521,
+     "words": "You go to Church, and come out as you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a sermon with an opening prayer, two main heads and a closing prayer. The heads ask what blocks God's kingdom and how it is set up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "my Text, wherein he sheweth first"
+    },
+    {
+     "line": 296,
+     "words": "Secondly ; How it may and must be"
+    },
+    {
+     "line": 1757,
+     "words": "the Hearts of Men, and in order"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The sermon opens from Luke 14:33, on forsaking all, then works through Christ's words in Matthew 6 about serving two masters and taking no thought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "Luke 14: 3 33"
+    },
+    {
+     "line": 350,
+     "words": "can serve two Masters"
+    },
+    {
+     "line": 503,
+     "words": "World; Therefore I say unto you"
+    },
+    {
+     "line": 815,
+     "words": "taught to pray in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Francke holds that no one can have God's kingdom in the heart without denying self and all the world. He allows no limiting distinctions on this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "who declares it impossible for us"
+    },
+    {
+     "line": 414,
+     "words": "put our Diſtinctions and Limitations"
+    },
+    {
+     "line": 846,
+     "words": "ot possible. that the Kingdom of God"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "His call to take no thought is not a call to stop working. He separates the labour of the body from trouble of the heart, and condemns idleness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1553,
+     "words": "not to perceive the Difference betwixt"
+    },
+    {
+     "line": 1575,
+     "words": "work co avoid"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He tells hearers that the Saviour daily feeds several hundred in our Hospital, with no provisions laid up beforehand, as visible proof that God provides.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1450,
+     "words": "cou'd'not but convince you"
+    },
+    {
+     "line": 1451,
+     "words": "daily several hondreds"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The title page says the sermon is now done into English, so this is a translation. That the original was German is our inference from the Halle setting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "Now done into"
+    },
+    {
+     "line": 1,
+     "words": "at Hall in Saxony; now done into English"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This file is uncorrected machine-read text from a British Library microfilm scan. Its added heading says the translator is anonymous.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "(1663-1727); anonymous translator"
+    },
+    {
+     "line": 7,
+     "words": "British Library microfilm scan"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Parts of the scan cannot be read, including stretches in the second half and near the end. Long s and broken lines also distort many words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1327,
+     "words": "a Kingdom. ks What"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He calls filling the heart with this life's cares a cursed fruit of unbelief, set against the diligent work a Christian owes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1579,
+     "words": "and manage our Buſineſs, from that of"
+    },
+    {
+     "line": 1581,
+     "words": "a Chriſtian : Bur the Latter is a"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Nor is it a call to stop praying for daily needs. He says a heart empty of cares is the fitter to pray.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1588,
+     "words": "commands, us to pray"
+    },
+    {
+     "line": 1590,
+     "words": "Heart is void of Cares"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title page and sermon, lines 19-1865, for why this English version was printed"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "file heading, lines 1-10, and title page, lines 19-50"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "No care even for necessaries",
+   "ref": "Opening of the first head",
+   "lines": [
+    350,
+    547
+   ],
+   "anchor": {
+    "line": 524,
+    "words": "Thought upon Superflvities, and therefore absolutely"
+   },
+   "speaker": "Francke, preaching",
+   "questions": [],
+   "establishes": "Francke reads Christ as forbidding anxious thought even about food and clothing, not only about luxuries. He says poverty is no excuse for it.",
+   "limit": "One preacher's reading of Christ's words. The same sermon later insists on diligent work."
+  },
+  {
+   "id": "p2",
+   "label": "Reasons to trust: life, birds, lilies",
+   "ref": "First head, the Lord's reasons",
+   "lines": [
+    554,
+    850
+   ],
+   "anchor": {
+    "line": 607,
+    "words": "Thus our Saviour assaults our Unbelief"
+   },
+   "speaker": "Francke, preaching and paraphrasing Christ",
+   "questions": [],
+   "establishes": "He argues from the gift of life, the birds, growth and lilies that a Father who is almighty, all-knowing and good will provide for his children.",
+   "limit": "A sermon's argument to believers as God's children. Several lines between pages are unreadable."
+  },
+  {
+   "id": "p3",
+   "label": "Even the poorest child of God",
+   "ref": "Second head, seek first",
+   "lines": [
+    985,
+    1140
+   ],
+   "anchor": {
+    "line": 1035,
+    "words": "Suppose I were as poor as"
+   },
+   "speaker": "Francke, voicing how a believer should reason",
+   "questions": [],
+   "establishes": "He says a child of God may trust even in want and death, and should leave tomorrow's needs to God.",
+   "limit": "Pastoral counsel that allows for real want in this life, as poor as Lazarus, and rests hope finally on eternal joy."
+  },
+  {
+   "id": "p4",
+   "label": "Sincerity, not flawlessness",
+   "ref": "Second head, on Deuteronomy 4:29",
+   "lines": [
+    1154,
+    1315
+   ],
+   "anchor": {
+    "line": 1277,
+    "words": "the Sincerity of the Heart"
+   },
+   "speaker": "Francke, preaching",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "To seek God with all the heart means a sincere purpose without reserve, he says, not freedom from every sinful thought.",
+   "limit": "Francke's account of how one seeks the kingdom. A damaged stretch of the scan falls inside these lines."
+  },
+  {
+   "id": "p5",
+   "label": "The Halle house as evidence",
+   "ref": "Closing application",
+   "lines": [
+    1433,
+    1481
+   ],
+   "anchor": {
+    "line": 1451,
+    "words": "daily several hondreds"
+   },
+   "speaker": "Francke, preaching",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He says several hundred are fed daily in the Hospital without stored provisions, and denies that legacies from the dying supply much of it.",
+   "limit": "Francke's own claim about his own institution, made to urge trust. It is not an account book."
+  },
+  {
+   "id": "p6",
+   "label": "Two objections: work and prayer",
+   "ref": "After the closing appeal",
+   "lines": [
+    1549,
+    1612
+   ],
+   "anchor": {
+    "line": 1567,
+    "words": "doth not work, shall not eat"
+   },
+   "speaker": "Francke, answering objections he reports",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Believers must still work, to avoid idleness and help the needy, and must still pray for daily bread. A heart free from cares prays better.",
+   "limit": "The objections are Francke's summary of what some say. The scan is rough here."
+  },
+  {
+   "id": "p7",
+   "label": "Not God first, then the world",
+   "ref": "Near the end",
+   "lines": [
+    1673,
+    1715
+   ],
+   "anchor": {
+    "line": 1682,
+    "words": "certain pious Divine observed"
+   },
+   "speaker": "Francke, preaching",
+   "questions": [],
+   "establishes": "A morning prayer followed by a heart full of worldly desire is no prayer, he says. The believer should not rest until assured of being God's child.",
+   "limit": "The remark about Luther's time is Francke's report of an unnamed divine."
+  }
+ ]
+}

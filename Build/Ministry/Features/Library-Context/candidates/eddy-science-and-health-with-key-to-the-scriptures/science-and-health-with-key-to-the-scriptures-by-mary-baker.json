@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The preface says the first edition appeared in 1875, and tells of a revision in 1891, so this 1899 text is not the 1875 text.",
+   "statement": "The preface says the first edition appeared in 1875 and tells of a revision in 1891. This copy is dated 1899.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -60,6 +60,10 @@
     {
      "line": 370,
      "words": "of  the  revision  in  1891  of  Science  and  Health."
+    },
+    {
+     "line": 63,
+     "words": "PUBLISHED   BY  JOSEPH  ARMSTRONG"
     }
    ]
   },
@@ -211,10 +215,14 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "The book quotes the Bible heavily and reads it spiritually; for the Lord's Prayer Eddy prints her own spiritual interpretation beside its lines.",
+   "statement": "Eddy calls the Bible her only textbook and reads it spiritually; for the Lord's Prayer she prints her own spiritual interpretation beside its lines.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 528,
+     "words": "the  Bible  was  my  only  textbook."
+    },
     {
      "line": 13943,
      "words": "interpretation  of  the  Lord's  Prayer"
@@ -237,8 +245,34 @@
      "words": "Bible  was  her  sole  teacher  ;  but  these  comnositions  were"
     },
     {
-     "line": 21051,
-     "words": "Our  Master  cast  out  devils  and  healed  the  sick."
+     "line": 529,
+     "words": "foundations.  ^jj^^j .  ^,j^  afterwards  the  Truth"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The preface says her first pamphlet, copyrighted in 1870, was not printed until 1876, though copies circulated among friends from 1867 to 1875.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 258,
+     "words": "Her  first  pamphlet  on  Christian  Science  was"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Eddy holds that council votes on what counts as Holy Writ, mistakes in ancient versions and many variant readings show a material sense darkening the Bible to some extent, without wholly hiding its Science.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1757,
+     "words": "the  manifest  mistakes  in  the  ancient  versions"
     }
    ]
   }
@@ -266,7 +300,7 @@
    "questions": [
     "C6.S9"
    ],
-   "establishes": "Eddy dates her discovery to 1866, near death as she puts it, and says she searched the Scriptures for three years to find its rule.",
+   "establishes": "Eddy says she discovered Christian Science in 1866, that she learned its truths when apparently near death, and that she then searched the Scriptures for three years to find its rule.",
    "limit": "Her own retrospective account, written as the founder's claim. It is not independent evidence of the events."
   },
   {
@@ -294,7 +328,7 @@
    "ref": "Chapter X, Prayer, opening",
    "lines": [
     13315,
-    13420
+    13450
    ],
    "anchor": {
     "line": 13330,
@@ -304,8 +338,8 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Eddy calls desire prayer, says God is not moved by praise or pleading to do more, and that pleading with God as with a person hinders growth.",
-   "limit": "Her teaching on petition, within a chapter that goes on to commend other forms of prayer.",
+   "establishes": "Eddy calls desire prayer, says praise does not move God to do more than he has done, and says pleading with God as with a human being hinders spiritual growth.",
+   "limit": "Her teaching on petition. The same passage says what people most need is the prayer of fervent desire for growth in grace, shown in patience, meekness and good deeds.",
    "read_with": "The Lord's Prayer with her interpretation, lines 13912-13975."
   },
   {
@@ -332,8 +366,8 @@
    "label": "The bread and cup read spiritually",
    "ref": "Chapter XI, on the Eucharist",
    "lines": [
-    14590,
-    14660
+    14596,
+    14692
    ],
    "anchor": {
     "line": 14617,
@@ -343,7 +377,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Eddy says the sacrament's sense is lost if confined to bread and wine, and that the last supper closed Jesus' concessions to ritual.",
+   "establishes": "Eddy says the sacrament's true sense is lost if confined to bread and wine, that the last supper closed Jesus' concessions to ritual, and that where Truth has come no commemoration is needed.",
    "limit": "Her interpretation of the Gospel accounts, not a record of what Christian Science services did."
   },
   {
@@ -363,7 +397,7 @@
     "C5.S1e",
     "C3.S2"
    ],
-   "establishes": "Six brief points: Scripture as guide, one God, His Son and the Holy Ghost, forgiveness in the destruction of sin, sin and suffering not eternal, atonement and salvation.",
+   "establishes": "Six points: Scripture as guide; one God, His Son and the Holy Ghost; forgiveness in destroying sin; atonement showing man's unity with God; salvation as Truth's power over error; a promise to watch and pray.",
    "limit": "Eddy says adherents have no creed of doctrinal beliefs, and calls these a brief exposition of important points."
   },
   {
@@ -400,7 +434,8 @@
    "speaker": "Mary Baker Eddy",
    "questions": [
     "C3.S1",
-    "C3.S6"
+    "C3.S6",
+    "C13.S1"
    ],
    "establishes": "Death is defined as an illusion, the devil as evil, a lie and error, heaven as harmony and Spirit's reign, and hell as mortal belief and self-imposed agony.",
    "limit": "Short definitions giving her spiritual sense; they are not argued in the glossary itself."

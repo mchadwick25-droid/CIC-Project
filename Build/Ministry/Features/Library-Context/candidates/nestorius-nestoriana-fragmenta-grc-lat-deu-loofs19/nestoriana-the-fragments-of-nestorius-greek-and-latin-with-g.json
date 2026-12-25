@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Loofs collected, studied and edited these texts as fragments of Nestorius, though he prints some he doubts. Stanley Cook copied Syriac texts and Georg Kampffmeyer translated them.",
+   "statement": "Loofs collected, studied and edited these texts as fragments of Nestorius, though he prints some he doubts or rejects. Stanley Cook copied Syriac texts and Georg Kampffmeyer put them into German.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -286,7 +286,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Loofs reports Nestorius's complaint that Cyril altered his words: he had said Mary did not bear \"the deity\", not that she did not bear \"God\". Loofs finds two other witnesses supporting him.",
+   "statement": "Nestorius complained that Cyril changed his words: he had said Mary did not bear \"the deity\", not \"God\". Loofs cannot trace the change in Cyril, but finds two other fragments supporting Nestorius's wording.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

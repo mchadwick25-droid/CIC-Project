@@ -288,8 +288,8 @@
    "id": "c16",
    "field": "date",
    "statement": "The manuscript of the Life carries a crossed-out note saying its writer finished on 13 June 1583, about thirty years after Xavier's last letters.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 10250,

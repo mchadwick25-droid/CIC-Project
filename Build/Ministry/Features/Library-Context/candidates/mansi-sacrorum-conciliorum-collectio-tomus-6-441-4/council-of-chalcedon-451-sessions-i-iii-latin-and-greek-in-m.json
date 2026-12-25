@@ -280,7 +280,7 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "The heading dates the doctrinal sitting 10 October. Baluze's footnote says that if it really followed the trial of 13 October, that date cannot stand, and one manuscript lacks the word for the day.",
+   "statement": "The heading dates the doctrinal sitting 10 October. Baluze's footnote says that if it really followed the trial of 13 October, that date cannot stand, and one manuscript lacks the word \"sixth\" in it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -322,7 +322,7 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "The acts of Ephesus are challenged as they are read. Eastern bishops cry that they never said certain words, and Stephen of Ephesus says Dioscorus's notaries wiped his own notaries' tablets.",
+   "statement": "The acts of Dioscorus's council at Ephesus are challenged as they are read. Eastern bishops cry that they never said certain words, and Stephen of Ephesus says Dioscorus's notaries wiped his own notaries' tablets.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

@@ -193,7 +193,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Jamet prints the Trois-Rivières copy with variants from Martin's 1677 Life below. Brackets in her text mark words this edition supplies; brackets in the variants mark words peculiar to the Life.",
+   "statement": "For the 1654 account, Jamet prints the Trois-Rivières copy with variants from Martin's 1677 Life below. Brackets in the text mark words this edition supplies; in the variants, words found only in the Life.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

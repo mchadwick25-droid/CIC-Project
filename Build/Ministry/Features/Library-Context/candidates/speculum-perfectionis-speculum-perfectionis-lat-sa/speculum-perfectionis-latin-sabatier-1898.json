@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "speculum-perfectionis-speculum-perfectionis-lat-sa/speculum-perfectionis-latin-sabatier-1898",
+ "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt",
+ "title": "The Mirror of Perfection (Speculum perfectionis), Sabatier's Latin edition of 1898",
+ "row_ids": [
+  "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898--speculum-perfectionis-latin-sabatier-1898"
+ ],
+ "work_lines": [
+  12417,
+  27964
+ ],
+ "in_brief": "Short Latin chapters on Francis of Assisi, told by a voice claiming to have been with him; the first has Christ order the rule kept to the letter. Sabatier gave the work to Brother Leo and dated it 1227. Both points were disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Short Latin chapters on Francis of Assisi. The closing words call it a mirror of the perfection of the Friar Minor, namely Francis, in which the perfection of his calling can be seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12417,
+     "words": "INCIPIT SPECULUM PERFECTIONIS STATUS"
+    },
+    {
+     "line": 27953,
+     "words": "EXPLICIT SPECULUM PERFECTIONIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Sabatier's title page gives the work to Brother Leo. In 1898 he wrote that both this attribution and his date now seemed to him beyond dispute.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "SPECULUM PERFECTIONIS, SEU SANCTI FRANCISCI"
+    },
+    {
+     "line": 2123,
+     "words": "Cette date, aussi bien que l'attribution"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The narrator repeatedly speaks as one of those who were with Francis, including when he wrote the rule, and offers their witness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14102,
+     "words": "Nos vero qui cum ipso"
+    },
+    {
+     "line": 16702,
+     "words": "Unde nobis qui cum eo fuimus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The heading in the manuscripts Sabatier had studied calls the work a compilation from older pieces by Francis's companions. Sabatier argues it is nonetheless one man's work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2134,
+     "words": "Istud opus compilatum est per"
+    },
+    {
+     "line": 2131,
+     "words": "La rubrique placée en tête de tous les manuscrits"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "A closing note, found only in a copy of 1459, says it was completed at the Portiuncula in May. The year is damaged in this scan; Sabatier gives 11 May 1227.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27961,
+     "words": "ACTUM IN SACRO SANCTO LOCO"
+    },
+    {
+     "line": 27969,
+     "words": "Ce qui suit ne se trouve que dans le"
+    },
+    {
+     "line": 2366,
+     "words": "termina le mardi"
+    },
+    {
+     "line": 8158,
+     "words": "Ms. Mazarinus 1743 (1459)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Sabatier reports that Della Giovanna concluded it was composed after 1305 by a bold impostor; Sabatier rejects this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1056,
+     "words": "composé après 1305 par un audacieux"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "In 1902 Walter Goetz wrote that the dispute over this work's worth had not yet reached clear results, though Lempp had accepted Sabatier's view.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt",
+     "line": 15675,
+     "words": "Streit um den Wert des Speculum Perfectionis"
+    },
+    {
+     "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt",
+     "line": 15679,
+     "words": "Lempp hat sich den Anschauungen Sabatiers"
+    },
+    {
+     "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt",
+     "line": 15782,
+     "words": "Franzforschung. Walter Goetz"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Sabatier argues Leo wrote to rally true Franciscans against those loading Francis's clear thought with insidious commentary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2361,
+     "words": "de sonner le ralliement des vrais Franciscains"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Its closing words point to friars as readers: they call it a mirror of the Friar Minor's \"calling and profession\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27955,
+     "words": "ET PROFESSIONIS SUÆ PERFECTIONEM"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin. Sabatier's introduction and notes are in French and are mixed into the scan beside the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12421,
+     "words": "Quomodo beatus Franciscus respondit ministris"
+    },
+    {
+     "line": 12574,
+     "words": "Au récit du Speculum perfectionis fait écho"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Sabatier's 1898 text follows one Mazarine manuscript and its 124 chapters. He says that division and its headings were added later to an earlier, simpler one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 569,
+     "words": "Notre texte de l'œuvre de fr. Léon"
+    },
+    {
+     "line": 573,
+     "words": "La preuve que les 124 rubriques constituent une interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Sabatier says none of the Latin manuscripts he goes on to study came from Italy. He explains this by a hunt for early legends within the order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2166,
+     "words": "on pourchassa les légendes primitives"
+    },
+    {
+     "line": 2168,
+     "words": "manuscrits latins que nous allons étudier"
+    },
+    {
+     "line": 2170,
+     "words": "vera pas un seul de provenance italienne"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The opening chapter takes the side of strict observance: a voice from Christ tells the ministers that the rule must be kept to the letter, without gloss.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12592,
+     "words": "volo quod regula sic observetur ad litteram"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Sabatier notes that Ubertino of Casale quotes the whole of chapter 3 word for word as Brother Leo's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12946,
+     "words": "Tout ce chapitre se trouve littéralement cité"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Sebastian Evans's English translation of 1899, made from the Latin Sabatier found, is also held. Its preface repeats Leo's authorship and the 1227 date.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "speculum-perfectionis_mirror-of-perfection_evans1899.txt",
+     "line": 1,
+     "words": "translated by Sebastian Evans from the Latin original"
+    },
+    {
+     "file": "speculum-perfectionis_mirror-of-perfection_evans1899.txt",
+     "line": 173,
+     "words": "was  finished  on  May"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The ministers object to a new rule",
+   "ref": "ch. 1",
+   "lines": [
+    12417,
+    12600
+   ],
+   "anchor": {
+    "line": 12592,
+    "words": "volo quod regula sic observetur ad litteram"
+   },
+   "speaker": "The narrator, reporting Francis, ministers, Elias and a voice from Christ",
+   "questions": [],
+   "establishes": "Ministers, fearing a new rule will be too harsh, refuse to be bound by it. A voice says the rule is all Christ's, to be kept to the letter without gloss; those unwilling may leave.",
+   "limit": "A strict-observance telling; the ministers' view is given only through it. The scan mixes notes into the text."
+  },
+  {
+   "id": "p2",
+   "label": "The novice who wanted a psalter",
+   "ref": "ch. 4",
+   "lines": [
+    12967,
+    13154
+   ],
+   "anchor": {
+    "line": 13108,
+    "words": "culpå, frater, meå"
+   },
+   "speaker": "The narrator, quoting Francis and a novice",
+   "questions": [],
+   "establishes": "Francis warns that wanting books breeds self-importance. He first leaves the matter to the novice's minister, then retracts: a Friar Minor should have only tunic, cord, breeches and, in need, shoes.",
+   "limit": "A story told to defend poverty in books against friars who wanted them; it binds friars, not lay Christians."
+  },
+  {
+   "id": "p3",
+   "label": "The only New Testament given to a poor woman",
+   "ref": "ch. 38",
+   "lines": [
+    16654,
+    16706
+   ],
+   "anchor": {
+    "line": 16679,
+    "words": "Da matri nostræ"
+   },
+   "speaker": "The narrator, quoting Francis",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "With nothing else sufficient to give, Francis has the friars' one New Testament given to a poor old woman, mother of two friars, to sell for her need.",
+   "limit": "One episode about Francis and his early friars, told in admiration."
+  },
+  {
+   "id": "p4",
+   "label": "Spiritual joy and outward sadness",
+   "ref": "ch. 95-96",
+   "lines": [
+    24217,
+    24410
+   ],
+   "anchor": {
+    "line": 24229,
+    "words": "conservare exterius et interius"
+   },
+   "speaker": "The narrator, quoting Francis",
+   "questions": [
+    "C14.S8",
+    "C13.S1"
+   ],
+   "establishes": "Francis says demons cannot harm one who keeps spiritual joy. A friar should take sorrow for his sins to God and show others joy; the narrator adds that this does not mean laughter.",
+   "limit": "Religious counsel to friars about sadness and sloth, seen as openings for demons. It is not medical advice."
+  },
+  {
+   "id": "p5",
+   "label": "Joy in the face of death",
+   "ref": "ch. 121-123",
+   "lines": [
+    27278,
+    27698
+   ],
+   "anchor": {
+    "line": 27358,
+    "words": "me gaudere in Domino"
+   },
+   "speaker": "The narrator, quoting Elias, Francis, a doctor and a friar",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Elias worries what people will say of a dying man's singing. Francis asks to be let rejoice, welcomes \"my sister death\", and has two friars sing his song.",
+   "limit": "Concerns a dying holy man as his admirers tell it, not ordinary mourning."
+  }
+ ]
+}

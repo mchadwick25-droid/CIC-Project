@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "tobias-familist-mirabilia-opera-dei-1650/mirabilia-opera-dei-certaine-wonderfull-works-of-god-which-h",
+ "file": "tobias-familist_mirabilia-opera-dei_1650.txt",
+ "title": "Mirabilia opera Dei: certain wonderful works of God that happened to H. N.",
+ "row_ids": [
+  "tobias-familist-mirabilia-opera-dei-1650-mirabilia-opera-dei-certaine-wonderfull-works-of-god-which-hapned-to"
+ ],
+ "work_lines": [
+  171,
+  7532
+ ],
+ "in_brief": "A follower's account, signed Tobias, of H. N. of the Household of Love: his childhood questions, visions, calling and persecution, and a figured journey. It claims that God dwells perfectly in H. N. The held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page and preface present the book as by Tobias, a fellow elder with H. N. in the Household of Love, who says he has always been present with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "Published by Tobias a Fellow Elder"
+    },
+    {
+     "line": 333,
+     "words": "Houshold of Love, have alwayes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Within the narrative the book gives Psalms of mourning under H. N.'s name, so not all its first-person words are Tobias's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1914,
+     "words": "Here follow the Psalmes of H. N."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "An account of wonderful works of God that befell H. N. from his youth: a childhood dispute, visions, a calling, psalms, persecution and a figured journey.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "which befell H. N. and us the oldest Elders"
+    },
+    {
+     "line": 5535,
+     "words": "In this Chapter is plainly figured forth"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Tobias writes because H. N. and his ministry have been rejected and falsely judged, to declare how God chose him and so that opponents may see.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "Lord hath been disorderly rejected"
+    },
+    {
+     "line": 367,
+     "words": "in regard of the Love which I bear"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface addresses all lovers of truth, salvation and peace, and warns those who love the truth not to oppose H. N.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "of tbe Lord) iber to all lovers"
+    },
+    {
+     "line": 593,
+     "words": "11 Therefore take warning by this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "A devoted insider's account: it says God the Father and Christ dwell perfectly in H. N., and no one is brought to God without fellowship with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 598,
+     "words": "with his SonJesw Christ, dwelleth and liveth"
+    },
+    {
+     "line": 602,
+     "words": "man without the fellowship of H. N."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The title page says the book was translated out of Base Almain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "Translated out of Base Almain"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The file's header records the host catalogue's date of 1650, as a reprint of a 1575 English print; the scanned text shows no imprint year.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "host catalogues the print as 1650"
+    },
+    {
+     "line": 7,
+     "words": "the OCR shows no imprint year"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This file is uncorrected scan text from a microfilm, with broken words and misread letters. Quotations need checking against the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SECOND WITNESS for exact wording"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The narrative says the Lord appointed Daniel, Elidad and Tobias to assist H. N. in his ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1681,
+     "words": "Daniel, Elidad, & Tobias which"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The narrative says H. N. and the elders had brought their earlier writings with them and were told to renew them all and set them out more plainly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7322,
+     "words": "so renew all the Tame Teftimonirs"
+    },
+    {
+     "line": 7511,
+     "words": "Body Teltimonies-of our Waitings"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The book dates events by H. N.'s age and the reigning emperor, but names Maximilian the First at both nine and fifty-nine, with Charles V at thirty-one between. Check before dating.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1423,
+     "words": "prare of the age of H. N."
+    },
+    {
+     "line": 4445,
+     "words": "time of Maximillian the first"
+    },
+    {
+     "line": 1621,
+     "words": "age of H. N. m the dapes of Charles"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The narrative says H. N., unsatisfied by the friars, kept his questions to himself and remained an earnest lover of the services and ceremonies of the Roman Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1391,
+     "words": "child was not appeased with"
+    },
+    {
+     "line": 1411,
+     "words": "Service and Ceremomes of the Roman"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, preface and chapters I-V and XXVI-XXXII, lines 171-1915 and 4200-7534"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "file header, lines 1-9, title page and preface, lines 171-683, and closing lines 7500-7534"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The last day, and no way to God apart from H. N.",
+   "ref": "Preface, sects. 9-12",
+   "lines": [
+    568,
+    612
+   ],
+   "anchor": {
+    "line": 602,
+    "words": "man without the fellowship of H. N."
+   },
+   "speaker": "Tobias",
+   "questions": [
+    "C3.S1",
+    "C3.S8",
+    "C6.S4"
+   ],
+   "establishes": "The present day of love is the last day of judgement; opposers will be judged, and no one reaches God without H. N.'s fellowship or obedience to his doctrine.",
+   "limit": "A leading follower's claim for his own teacher; made in a preface that answers H. N.'s opponents."
+  },
+  {
+   "id": "p2",
+   "label": "The child H. N. asks how sin is taken away",
+   "ref": "ch. I-III",
+   "lines": [
+    684,
+    1418
+   ],
+   "anchor": {
+    "line": 779,
+    "words": "the sinne is amended in"
+   },
+   "speaker": "Tobias, narrating the child, his father and Minorite friars",
+   "questions": [
+    "C1.S3",
+    "C4.S1",
+    "C14.S4"
+   ],
+   "establishes": "The child asks why, if Christ made satisfaction, sin is not yet mended in us, and argues that we must follow Christ into his death. A friar calls such searching nearly the greatest sin.",
+   "limit": "A follower's later telling of his leader's childhood; the friar speaks only as this narrative reports him."
+  },
+  {
+   "id": "p3",
+   "label": "Visions and the calling of H. N.",
+   "ref": "ch. IV-V",
+   "lines": [
+    1420,
+    1911
+   ],
+   "anchor": {
+    "line": 1438,
+    "words": "wholly united it selfe with him"
+   },
+   "speaker": "Tobias, narrating",
+   "questions": [
+    "C2.S4",
+    "C2.S6",
+    "C6.S9"
+   ],
+   "establishes": "In his ninth year a vision unites H. N. with the glory of God. In his thirty-first the word is revealed in him, he is chosen as its minister and is sent eastward.",
+   "limit": "Visions reported by a devoted follower; the book is the movement's own story of its beginning."
+  },
+  {
+   "id": "p4",
+   "label": "Persecution and escape",
+   "ref": "ch. XXVII",
+   "lines": [
+    4440,
+    4543
+   ],
+   "anchor": {
+    "line": 4457,
+    "words": "where he dwelled) very vehemently perse"
+   },
+   "speaker": "Tobias, narrating",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "A magistrate, moved by accusations, seeks to imprison H. N. The book says the Lord blinded his enemies and carried him by angels, before his persecutors' eyes, out of that land.",
+   "limit": "One sympathetic account with a miraculous escape, told by a follower of the man persecuted. The scan repeats part of this passage just after it."
+  },
+  {
+   "id": "p5",
+   "label": "The Supper of the Lord at the journey's end",
+   "ref": "ch. XXXI",
+   "lines": [
+    6161,
+    6334
+   ],
+   "anchor": {
+    "line": 6178,
+    "words": "keep that same Supper with the"
+   },
+   "speaker": "Tobias, writing as 'we'",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The travellers eat the body and drink the blood of Christ, the cup being his suffering, and become one body with him.",
+   "limit": "Part of a journey the chapter calls a figure of preparation; it is not a description of a congregation's observed rite."
+  },
+  {
+   "id": "p6",
+   "label": "Authority given to H. N. and the Elders",
+   "ref": "ch. XXXII",
+   "lines": [
+    7142,
+    7186
+   ],
+   "anchor": {
+    "line": 7166,
+    "words": "all what ye bless"
+   },
+   "speaker": "The word of the Lord, as Tobias reports it",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "God is said to tell H. N. and the Elders that what they condemn is condemned and what they bless is blessed in heaven.",
+   "limit": "A revelation claimed by the movement for its own leaders, in badly scanned print."
+  }
+ ]
+}

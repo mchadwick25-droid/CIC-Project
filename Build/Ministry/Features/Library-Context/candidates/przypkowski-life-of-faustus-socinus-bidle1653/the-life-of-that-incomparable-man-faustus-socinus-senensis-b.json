@@ -238,7 +238,7 @@
    "field": "caution",
    "statement": "Krasinski says Przypkowski was born in 1592. If so, he was a child when Socinus died in 1604, and could not have been an adult witness of the events.",
    "basis": "inference",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "krasinski_historical-sketch-reformation-poland-v2_london1840.txt",

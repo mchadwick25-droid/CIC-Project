@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-letters-vol1-bonnet1858/letters-of-john-calvin-compiled-from-the-original-manuscript",
+ "file": "calvin_letters-vol1_bonnet1858.txt",
+ "title": "Letters of John Calvin, edited by Jules Bonnet, Volume I (1528 to 1545)",
+ "row_ids": [
+  "calvin_letters-vol1_bonnet1858--letters-of-john-calvin-compiled-from-the-original"
+ ],
+ "work_lines": [
+  107,
+  21877
+ ],
+ "in_brief": "The first volume of Calvin's letters in English, from 1528 to 1545, edited with notes by Jules Bonnet. They go to friends, fellow reformers, Geneva's council, pastors and nobles. The editor defends Calvin, and his headings and footnotes are not Calvin's words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints John Calvin's letters, compiled from original manuscripts and edited with historical notes by Dr. Jules Bonnet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "JOHN CALYIN COMPILED FROM THE ORIGINAL"
+    },
+    {
+     "line": 116,
+     "words": "COMPILED FROM THE ORIGINAL MANUSCRIPTS AND"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The whole correspondence runs from May 1528 to May 1564. This first volume begins in 1528 and ends with letters of August 1545.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "on his deathbed, (May 1528 to May 1564.)"
+    },
+    {
+     "line": 1370,
+     "words": "Noyon, lith May 1528."
+    },
+    {
+     "line": 21825,
+     "words": "Geneva, Ibth August 1545."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letters go to individuals and bodies: friends such as Francis Daniel, fellow reformers such as Farel and Viret, Geneva's council, pastors and nobles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2947,
+     "words": "XVII.— To Louis du Tillet."
+    },
+    {
+     "line": 9557,
+     "words": "To THE Seigneury of Geneva."
+    },
+    {
+     "line": 13417,
+     "words": "To Madame the Duchess of Ferrara."
+    },
+    {
+     "line": 9663,
+     "words": "LIV.— To Farel."
+    },
+    {
+     "line": 638,
+     "words": "II. To Francis Daniel."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Each letter answers its own moment, from church quarrels and conferences to plague, bereavement and persecution. The preface calls them a correspondence kept up for a quarter century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "quarter of a century, he had kept up with the most illustrious"
+    },
+    {
+     "line": 396,
+     "words": "with few intervals, all the phases of his life"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Occasional correspondence, mixing private affection with church business and theology, printed with Bonnet's summary headings and footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "Ferrara ; while in his familiar letters to Farel, Viret, and Theodore"
+    },
+    {
+     "line": 399,
+     "words": "spondence, in which an epoch and a life of the most absorbing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Bonnet writes as a defender of Calvin and the Reformation against hostile writers, while saying he hid nothing and that Calvin's failings show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 510,
+     "words": "tion and outrage let loose with such fury against these great deliverers"
+    },
+    {
+     "line": 542,
+     "words": "tion, nor omitted any evidence. Our ambition has been to make"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Calvin wrote these letters in Latin and French. The first two English volumes were translated by Mr. Constable and revised by Dr. Cunningham.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "As these Letters were written in Latin and French"
+    },
+    {
+     "line": 594,
+     "words": "Constable, revised by the Rev. Dr. Cunningham, Principal of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the Philadelphia printing by the Presbyterian Board of Publication, which took over the work after the first two volumes appeared in Edinburgh.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "PHILADELPHIA :"
+    },
+    {
+     "line": 166,
+     "words": "Mr. Bonnet. The first two volumes were published in Edinburgh,"
+    },
+    {
+     "line": 171,
+     "words": "copy-right of the Letters and transfer it to the Presbyterian Board"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The preface says Calvin asked on his deathbed that a selection be published. Charles de Jonvillers and Beza produced a Latin collection in 1575.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "requested that these memorials might be carefully"
+    },
+    {
+     "line": 318,
+     "words": "vin's Latin Correspondence published in 1575"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Bonnet says he spent five years gathering letters from archives in Switzerland, France, Germany and England, much of it unpublished until then.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "This collection is the result of five years of study and research among"
+    },
+    {
+     "line": 361,
+     "words": "the greater part of which has, up to the present time, been buried"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The preface says the four-volume English edition omits some letters, which an appendix at the end of the work was to list.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "four volumes similar to the present, and will contain at least 600"
+    },
+    {
+     "line": 615,
+     "words": "has been thought unnecessary to include in this edition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The dates in square brackets, headings and footnotes are editorial. A footnote's judgement of a person or event is Bonnet's, not Calvin's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11228,
+     "words": "Consolatory letter on the death of his son."
+    },
+    {
+     "line": 11230,
+     "words": "of April 1541.]"
+    },
+    {
+     "line": 15036,
+     "words": "The Republic of Geneva incurred the loss of an excellent magistrate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The scan's copyright line reads 1868, while the file header dates the printing 1858. The line may be misread, so the printing date needs checking.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "Entered according to the Act of Congress, iu the year 1868"
+    },
+    {
+     "line": 7,
+     "words": "Publisher: Philadelphia: Presbyterian Board of Publication, 1858"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Bonnet quotes Beza saying that the editors of the 1575 collection had to have regard to persons, times and places when choosing letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "We were obliged in"
+    },
+    {
+     "line": 246,
+     "words": "our work to have respect to persons, times, and places."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A note after each letter names its source. Some come from manuscripts, others from the old printed Latin correspondence. The end of one letter is restored from a Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15018,
+     "words": "[Fr. orig. minute."
+    },
+    {
+     "line": 11547,
+     "words": "Lat. Corresp. Opera, torn. ix. p. 175.]"
+    },
+    {
+     "line": 13883,
+     "words": "The conclusion of this letter is wanting in the original French"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "each letter carries its own place; no single place of writing for the collection (preface, lines 200-620)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which assembly is the church of Christ",
+   "ref": "XVII, to Louis du Tillet, January 1538",
+   "lines": [
+    2947,
+    3181
+   ],
+   "anchor": {
+    "line": 3056,
+    "words": "If you do acknowledge for churches of God those who hold"
+   },
+   "speaker": "Calvin, to a friend who had returned to the Roman church",
+   "questions": [
+    "C6.S4",
+    "C15.S4"
+   ],
+   "establishes": "Calvin refuses the charge of schism, says Christ marks his church by other tokens than a title, and calls du Tillet's step damnable.",
+   "limit": "A sharp personal letter, signed with a pen name, from one side of a break between friends; du Tillet's reasons appear only as Calvin reports them."
+  },
+  {
+   "id": "p2",
+   "label": "Comfort on the death of a son",
+   "ref": "LXIV, to Monsieur de Richebourg, April 1541",
+   "lines": [
+    11226,
+    11546
+   ],
+   "anchor": {
+    "line": 11228,
+    "words": "Consolatory letter on the death of his son."
+   },
+   "speaker": "Calvin, to a father who had lost his son",
+   "questions": [
+    "C3.S6",
+    "C12.S5",
+    "C14.S1"
+   ],
+   "establishes": "Calvin says God lent the son and took him back for good reasons, that the father will recover him in the resurrection, and that tears are right if kept within bounds.",
+   "limit": "One pastor's letter to one father; its confidence that the young men are with the Lord rests on what Calvin saw of them."
+  },
+  {
+   "id": "p3",
+   "label": "What the Regensburg conference settled and could not",
+   "ref": "LXVII, to Farel, 11 May 1541",
+   "lines": [
+    11839,
+    11940
+   ],
+   "anchor": {
+    "line": 11851,
+    "words": "Our friends in the commission have come to"
+   },
+   "speaker": "Calvin, reporting to Farel",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calvin reports agreement on original sin, free will and a justification formula, a dispute over church power left aside, then deadlock over the Supper. He condemned local presence and adoration of the wafer.",
+   "limit": "A participant's report to an ally, written during the talks, not an official record of the conference."
+  },
+  {
+   "id": "p4",
+   "label": "The mass and whether to attend it",
+   "ref": "LXXIX, to the Duchess of Ferrara, October 1541",
+   "lines": [
+    13417,
+    13900
+   ],
+   "anchor": {
+    "line": 13455,
+    "words": "of the Church, it hath, notwithstanding, been found expedient"
+   },
+   "speaker": "Calvin, advising a noblewoman against her preacher",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calvin calls the mass a denial of Christ's one sacrifice and tells her that avoiding offence cannot justify sharing in it.",
+   "limit": "A polemical counsel with a hostile portrait of her almoner; it is Calvin's case against the Catholic mass. The closing lines are restored from a Latin translation."
+  },
+  {
+   "id": "p5",
+   "label": "Ministers and the plague at Geneva",
+   "ref": "XCVII, to Viret, October 1542",
+   "lines": [
+    16223,
+    16258
+   ],
+   "anchor": {
+    "line": 16241,
+    "words": "The pestilence also begins to rage here with greater violence"
+   },
+   "speaker": "Calvin, to Viret",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "A colleague offered to attend the sick. Calvin says fear of infection is no excuse for failing them, though the rest of the church must not be neglected. He may have to go himself.",
+   "limit": "Calvin's own account of one outbreak; the footnotes adding council records are Bonnet's."
+  },
+  {
+   "id": "p6",
+   "label": "Answer to a priest: plague, images, sacraments, saints",
+   "ref": "C, to the curé of Cernex, 1543",
+   "lines": [
+    16531,
+    16910
+   ],
+   "anchor": {
+    "line": 16559,
+    "words": "town is a scourge of God, and we confess"
+   },
+   "speaker": "Calvin, writing as 'we' for Geneva's church, to a Catholic priest",
+   "questions": [
+    "C14.S1",
+    "C7.S2",
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Calls the plague God's scourge, then attacks images, invoking saints, the mass and processions, and defends Geneva's reform as a return to Christ's institution.",
+   "limit": "Controversy from one side. It states what Geneva objected to, not how Catholics understood their own practice."
+  },
+  {
+   "id": "p7",
+   "label": "The death of a chief magistrate",
+   "ref": "LXXXVI, to Farel, June 1542",
+   "lines": [
+    15021,
+    15181
+   ],
+   "anchor": {
+    "line": 15033,
+    "words": "The manner of his decease, as it was"
+   },
+   "speaker": "Calvin, narrating Amy Porral's last days",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Porral, dying, confesses faith, speaks of assurance of forgiveness and the unity of the church, and reconciles with ministers he had quarrelled with.",
+   "limit": "Calvin's admiring narrative of one death, told to a colleague; the dying words are his report."
+  },
+  {
+   "id": "p8",
+   "label": "Help for the persecuted in Provence, and restraint toward Luther",
+   "ref": "CXXII, to Bullinger, November 1544",
+   "lines": [
+    19451,
+    19667
+   ],
+   "anchor": {
+    "line": 19615,
+    "words": "I should still not the less hold him in such honour that I"
+   },
+   "speaker": "Calvin, to Bullinger at Zurich",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Calvin asks help for brethren in Provence harassed by bishops and parliament, then urges Bullinger to honour Luther despite serious faults and to decline a quarrel.",
+   "limit": "Calvin's plea to one side of a quarrel among reformers. The heading naming the Waldenses and the footnotes are Bonnet's."
+  }
+ ]
+}

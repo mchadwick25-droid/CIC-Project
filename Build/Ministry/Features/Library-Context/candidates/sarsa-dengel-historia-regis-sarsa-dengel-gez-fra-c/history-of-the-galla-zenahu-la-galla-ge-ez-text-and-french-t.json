@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "sarsa-dengel-historia-regis-sarsa-dengel-gez-fra-c/history-of-the-galla-zenahu-la-galla-ge-ez-text-and-french-t",
+ "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+ "title": "History of the Galla (Zenahu la-Galla), with Guidi's French translation",
+ "row_ids": [
+  "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907--history-of-the-galla-zenahu-la-galla-ge"
+ ],
+ "work_lines": [
+  18382,
+  19036
+ ],
+ "in_brief": "A short Ge'ez history of the Galla invasions of Ethiopia by a Christian writer who calls the Galla wicked, read here in Guidi's 1907 French. It records their tribes, wars and customs, and ties Christian defeats to Christians' sins. The closing words name Bâhrey.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short history of the Galla in numbered chapters: their tribes, their successive age-group governments and wars, and their customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18395,
+     "words": "commence à écrire Thistoire des Galla"
+    },
+    {
+     "line": 18396,
+     "words": "le nombre de leurs tribus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The closing words are \"Thus said Bâhrey\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19035,
+     "words": "Ainsi a dit Bâhrey"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Guidi holds that the author was a monk of some standing and may, with some probability, be the court priest Bâhrey who flourished under Sarsa Dengel.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9020,
+     "words": "Constat auctorem huius bistoriae fuisse monachum"
+    },
+    {
+     "line": 9025,
+     "words": "eumque libelb auctorem dicere non sine aliqua verisimili"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The writer counts himself among those who became monks young, drawn in by other monks during their studies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18896,
+     "words": "qui se font moines dans leur bas âge"
+    },
+    {
+     "line": 18898,
+     "words": "celui qui a écrit cette histoire"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "In Guidi's French the writer says it was the seventh year of Mul'atâ's government. Schleicher's German reads three years after Mul'atâ took office.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18865,
+     "words": "c'était la septième année du gouvernement"
+    },
+    {
+     "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+     "line": 2158,
+     "words": "Seit diese Chronik geschrieben"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writer answers an imagined reader who objects to his subject, and leaves learned readers to judge a disputed question.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18397,
+     "words": "Si quelqu'un dit à mon sujet"
+    },
+    {
+     "line": 18954,
+     "words": "vous savants, vous pouvez juger"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "He writes to make known the Galla tribes, their eagerness to kill and their ways, while the wars go on; he means to record later events if he lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18396,
+     "words": "le nombre de leurs tribus, leur empressement"
+    },
+    {
+     "line": 18867,
+     "words": "quant aux combats et aux carnages qui arriveront"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "An enemy's account by a Christian: the Galla are called wicked and brutal, and the Christian king is praised as \"our king\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18398,
+     "words": "Thistoire des méchants"
+    },
+    {
+     "line": 18724,
+     "words": "notre roi Sarsa Dengel, puissant dans"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer reads Christian defeats as tied to Christians' sins not yet ended, and says victory passes between sides while only God always conquers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18712,
+     "words": "parce que les péchés des Chrétiens"
+    },
+    {
+     "line": 18859,
+     "words": "Aujourd'hui à toi et demain à un autre"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Written in Ethiopic (Ge'ez). The Ge'ez text in this volume is not recovered by the scan; the French translation is the usable part.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "not recovered by the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Ignazio Guidi's 1907 edition with French translation, bound with the chronicle of Sarsa Dengel. In spelling Guidi follows the British Museum manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1907 (MDCCCCVII on both title pages)"
+    },
+    {
+     "line": 18382,
+     "words": "HISÏORIA GENTIS GALLA"
+    },
+    {
+     "line": 9029,
+     "words": "In ratione scribendi sequimur L"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Guidi knew two manuscripts, in the British Museum and at Vienna. He thinks the Vienna copy was probably made from the London one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8981,
+     "words": "ad fidem codicis iMusei"
+    },
+    {
+     "line": 8984,
+     "words": "concordat ut eius exemplum esse credi possit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Schleicher says the text is heavily shortened and often corrupt. Guidi says it is not clear that it is an abridgement and that the manuscripts show no sign of gaps.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+     "line": 170,
+     "words": "Ist auch der Text oft verderbt"
+    },
+    {
+     "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+     "line": 351,
+     "words": "hier nur stark verkürzt"
+    },
+    {
+     "line": 9015,
+     "words": "quem nunc habemus epitomeiu esse"
+    },
+    {
+     "line": 9017,
+     "words": "miilum indicium apparet in codicibus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The French says the Galla came out of the West. Schleicher calls \"West\" a slip in the text and translates \"East\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18407,
+     "words": "Les Galla sont sortis de"
+    },
+    {
+     "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+     "line": 404,
+     "words": "Die Galla kamen von Osten"
+    },
+    {
+     "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+     "line": 434,
+     "words": "Der Text sagt «Westen»"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Schleicher uses an article on the Oromo to clear up passages in this work, so he takes the Galla of the text to be the Oromo.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+     "line": 580,
+     "words": "Oromo werden mehrere Stellen unseres"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Guidi holds that the author lived under Sarsa Dengel and wrote at the end of the sixteenth century. He calls an exact chronology of each luba, or age-group government, difficult.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9022,
+     "words": "exeunte saeculo xvi conscripsit"
+    },
+    {
+     "line": 19039,
+     "words": "comme point de départ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Guidi's Latin preface, lines 8974-9050, and his French translation, lines 18382-19040"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why write the history of enemies",
+   "ref": "opening",
+   "lines": [
+    18392,
+    18405
+   ],
+   "anchor": {
+    "line": 18397,
+    "words": "Si quelqu'un dit à mon sujet"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "The writer defends recording the Galla by noting that histories of Muhammad and Muslim rulers, enemies in the faith, have also been written.",
+   "limit": "A passing justification by one Ethiopian Christian; it says little about Muslims beyond calling them enemies in the faith."
+  },
+  {
+   "id": "p2",
+   "label": "The author's prophecy about the Dâwê",
+   "ref": "ch. II",
+   "lines": [
+    18477,
+    18514
+   ],
+   "anchor": {
+    "line": 18505,
+    "words": "l'auteur de la présente histoire prophétisa"
+   },
+   "speaker": "The author, speaking of himself in the third person",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He says he foretold harm from the Dâwê, it came true, and prophecy does not leave priests; the Dâwê plundered his own country.",
+   "limit": "His own report of his own prophecy, told after the event."
+  },
+  {
+   "id": "p3",
+   "label": "Defeats and the sins of Christians",
+   "ref": "ch. XIII-XIV",
+   "lines": [
+    18703,
+    18761
+   ],
+   "anchor": {
+    "line": 18712,
+    "words": "par la volonté de Dieu, et parce que les péchés"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "A general who had often won is defeated by God's will because Christians' sins were not yet expiated. The writer also blames the king's absence, and says God's hand still threatens Christians.",
+   "limit": "One writer's explanation of military disaster; it does not treat private suffering or illness."
+  },
+  {
+   "id": "p4",
+   "label": "The king's victory, severed heads and baptisms",
+   "ref": "ch. XV-XVI",
+   "lines": [
+    18763,
+    18845
+   ],
+   "anchor": {
+    "line": 18816,
+    "words": "louèrent Dieu qui avait mis l'esprit"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S4",
+    "C6.S7"
+   ],
+   "establishes": "The royal women praise God at the heaps of enemy heads; later, finding no enemy, the king tells three peoples to become Christians and they are baptised.",
+   "limit": "A court-friendly report. It gives no account of how the three peoples saw the king's order."
+  },
+  {
+   "id": "p5",
+   "label": "Why the Galla win: sin or a divided society",
+   "ref": "ch. XIX",
+   "lines": [
+    18874,
+    18955
+   ],
+   "anchor": {
+    "line": 18875,
+    "words": "Comment se fait-il que les Galla nous vainquent"
+   },
+   "speaker": "The author, reporting learned debate",
+   "questions": [
+    "C14.S1",
+    "C9.S4",
+    "C10.S7"
+   ],
+   "establishes": "Some blame sin and God's permission; others blame ten social classes, nine of which, monks first, do not fight.",
+   "limit": "The writer lays out both views and asks learned readers to decide; in ch. XIII-XIV he himself ties defeats to sin."
+  },
+  {
+   "id": "p6",
+   "label": "Galla age grades and camp duties",
+   "ref": "ch. XX",
+   "lines": [
+    18957,
+    19036
+   ],
+   "anchor": {
+    "line": 19008,
+    "words": "ils s'appellent gorsâ"
+   },
+   "speaker": "The author",
+   "questions": [],
+   "establishes": "Describes names for age stages, head-shaving after a killing, shared camp duties, and men appointed to rebuke and beat those who have relations with women.",
+   "limit": "An enemy observer's description, with his own judgement of their motives; not the Galla's account of themselves."
+  }
+ ]
+}

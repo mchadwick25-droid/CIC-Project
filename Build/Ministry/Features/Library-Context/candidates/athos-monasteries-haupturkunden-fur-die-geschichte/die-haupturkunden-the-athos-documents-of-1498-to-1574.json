@@ -142,7 +142,7 @@
   {
    "id": "c8",
    "field": "authorship",
-   "statement": "The third is issued by Jeremias II of Constantinople and also signed by Silvester of Alexandria and Gerasimos of Herakleia.",
+   "statement": "The third is issued by Jeremias II of Constantinople. The signatures of Jeremias, Silvester of Alexandria and Gerasimos of Herakleia are printed; Meyer could read no more than three.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -157,6 +157,10 @@
     {
      "line": 12221,
      "words": "+ ὁ ἠραχλείας γεράσιµος."
+    },
+    {
+     "line": 15705,
+     "words": "den Unterschriften konnte ich nicht mehr als drei lesen."
     }
    ]
   },
@@ -325,7 +329,7 @@
    },
    "speaker": "Patriarch Joakim",
    "questions": [],
-   "establishes": "He rebukes long neglect, says the protos and brothers acknowledged their ignorance and submitted, and blesses houses that keep the rules and shut out beardless youths, while excommunicating those that persist.",
+   "establishes": "He rebukes long neglect, requires that the protos and the Lavra's abbot be ordained as the old document says, blesses houses that keep the rules and shut out beardless youths, and excommunicates those that persist.",
    "limit": "A patriarch's admonition and threat. It does not show whether the monks obeyed. The Greek scan is imperfect; check the page before quoting."
   },
   {
@@ -379,7 +383,7 @@
    "speaker": "Patriarch Jeremias II",
    "questions": [],
    "establishes": "Jeremias reports that Silvester went to Athos, ordered common life, and restored the Great Lavra, long idiorrhythmic, to a common house, reading out earlier imperial and patriarchal documents.",
-   "limit": "The issuing authority's own account of the reform. It does not show how long it lasted."
+   "limit": "The issuing authority's own account of the reform. Meyer thought Jeremias's intervention worked for a time, but that the attempted return to common life did not last."
   },
   {
    "id": "p5",

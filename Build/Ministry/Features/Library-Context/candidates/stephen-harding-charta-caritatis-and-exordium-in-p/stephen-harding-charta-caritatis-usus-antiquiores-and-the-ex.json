@@ -125,7 +125,7 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "For the customs the edition gives no sure year. It judges them likely compiled with the Charter or soon after.",
+   "statement": "The edition gives the customs no sure year. It judges them likely compiled with the Charter or soon after, and says additions were made over time for celebrating certain feasts.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -136,6 +136,10 @@
     {
      "line": 100405,
      "words": "Verosimilius tamen est eum, aut simul cum"
+    },
+    {
+     "line": 100381,
+     "words": "quarundam festivitatum celebratione"
     }
    ]
   },
@@ -286,6 +290,23 @@
      "words": "D libro invenimus, scripsimus"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The edition says Stephen's note on the Bible stands in a Bible manuscript at Cîteaux that he had copied, whose closing words date its completion to 1109.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99856,
+     "words": "Cisterciense monasterium, cujus abbas secundus"
+    },
+    {
+     "line": 99859,
+     "words": "Anno 1109 ab. incarnatione"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -306,10 +327,9 @@
    "questions": [
     "C5.S3a",
     "C5.S3b",
-    "C5.S2d",
-    "C11.S1"
+    "C5.S2d"
    ],
-   "establishes": "Stephen reports copies of the Bible that disagreed, questioning of Jewish experts in the common tongue, and erasure of added passages, which he forbids anyone to restore.",
+   "establishes": "Stephen reports copies of the Bible that disagreed, questioning of Jewish experts in the common tongue, and erasure of passages their texts lacked, which he asks readers not to put back.",
    "limit": "One abbot's account of one copying project. It concerns added parts and verses in Old Testament books, not the whole text. Columns are mixed in the scan."
   },
   {
@@ -325,9 +345,7 @@
     "words": "Regulam beali"
    },
    "speaker": "Stephen and his brothers, as the legislating house",
-   "questions": [
-    "C6.S1"
-   ],
+   "questions": [],
    "establishes": "The mother house claims no material dues from daughter houses, keeps care of their souls, and requires the Rule, customs and service books to be the same everywhere.",
    "limit": "A law for one order's houses. It shows what was required, not how it was kept.",
    "read_with": "p3"
@@ -347,11 +365,10 @@
    "speaker": "The order's constitution",
    "questions": [
     "C6.S1",
-    "C6.S3",
-    "C10.S3"
+    "C6.S3"
    ],
    "establishes": "All abbots meet yearly at Cîteaux, amend observance, correct faulty abbots, settle disputes, and every abbot is to help a house that falls into unbearable poverty.",
-   "limit": "A rule about abbots' meetings. Lay people and ordinary monks have no part described in these lines."
+   "limit": "A rule about abbots' meetings, not a record of one. Only abbots may bring a charge against an abbot there."
   },
   {
    "id": "p4",
@@ -371,7 +388,7 @@
     "C6.S8",
     "C14.S6"
    ],
-   "establishes": "Abbots are elected; a negligent or rule-breaking abbot is warned four times, then removed by other abbots; even the abbot of Cîteaux can be corrected.",
+   "establishes": "Abbots are elected; a negligent or rule-breaking abbot is warned up to four times, then removed by other abbots; even the abbot of Cîteaux can be corrected.",
    "limit": "Written procedure for abbots, not evidence that it was used. The end of the passage is broken by scan columns and footnotes."
   },
   {
@@ -398,7 +415,7 @@
   },
   {
    "id": "p6",
-   "label": "Few recruits, then a sudden growth",
+   "label": "Plain furnishings, few recruits, then sudden growth",
    "ref": "Exordium, ch. 16-18",
    "lines": [
     109741,
@@ -410,9 +427,10 @@
    },
    "speaker": "The first Cistercians, writing of themselves",
    "questions": [
-    "C12.S6"
+    "C12.S6",
+    "C7.S4"
    ],
-   "establishes": "Newcomers were rare because the life seemed harsh; then thirty entered at once, and within eight years twelve abbeys had been founded.",
+   "establishes": "Newcomers were rare because the life seemed harsh. Gold and silver crosses were barred for painted wood. Then thirty entered at once, and within eight years twelve abbeys had been founded.",
    "limit": "A founders' story that reads the growth as God's mercy. A later part of ch. 17 is interrupted by a footnote and page break in the scan."
   },
   {
@@ -431,7 +449,7 @@
    "questions": [
     "C12.S6"
    ],
-   "establishes": "A candidate is told the order's harshness, serves a year of probation on the monks' food and hours, then makes a written profession at the altar and is clothed.",
+   "establishes": "A candidate hears the order's harshness, serves a year's probation, then makes a written profession at the altar. A married man needs proof that his wife, vowing chastity, has released him.",
    "limit": "Prescribed ritual for men becoming monks. It does not describe any particular person."
   },
   {

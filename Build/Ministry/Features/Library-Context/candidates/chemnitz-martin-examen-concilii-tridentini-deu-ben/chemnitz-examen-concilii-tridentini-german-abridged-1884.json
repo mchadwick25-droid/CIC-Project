@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "chemnitz-martin-examen-concilii-tridentini-deu-ben/chemnitz-examen-concilii-tridentini-german-abridged-1884",
+ "file": "chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt",
+ "title": "Examination of the Council of Trent, by Martin Chemnitz (abridged German version, 1884)",
+ "row_ids": [
+  "chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884--chemnitz-examen-concilii-tridentini-german-abridged-1884"
+ ],
+ "work_lines": [
+  29,
+  25897
+ ],
+ "in_brief": "Martin Chemnitz tests the decrees of the Council of Trent, and Andrada's defence of them, by Scripture and early church writers. This is an abridged German version of 1884: some text is translated, some only summarised. The footnotes include later material.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is Martin Chemnitz's. Notes say he was born in 1522 and became superintendent at Braunschweig in 1567; R. Bendixen made the German version, with Luthardt advising.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1374,
+     "words": "* Im Jahre 1562 war Martin Chemnitz (geb. 1522"
+    },
+    {
+     "line": 17828,
+     "words": "15. Oktober 1567 war er Superintendent zu Braunſchweig"
+    },
+    {
+     "line": 159,
+     "words": "Herr Diakonus Bendixen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Luthardt's preface calls this an abridged translation. Passages translated word for word carry quotation marks at both ends, unlike those given only in summary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "Ueberſetzung im Auszug zu veranſtalten"
+    },
+    {
+     "line": 176,
+     "words": "ſetzten Stellen aus Chemnitz aber im Unterſchied von den auszüglich"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Luthardt says he believes it gives the Latin's essential content completely and faithfully. Yet notes in the body show that some chapters were passed over as less important.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "weſentlichen Inhalt"
+    },
+    {
+     "line": 24979,
+     "words": "Das zweite Kapitel iſt hier als weniger wichtig übergangen."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Footnotes cite works from long after Chemnitz, such as Hachfeld's 1867 study. Do not quote a footnote as Chemnitz's own words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1381,
+     "words": "Vgl. Hachfeld (Martin"
+    },
+    {
+     "line": 1383,
+     "words": "Leipzig 1867"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Notes in this version date the first part to 1565, the second to 1566 and the third and fourth to 1573.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1273,
+     "words": "*Der erſte Teil erſchien im Jahre 1565."
+    },
+    {
+     "line": 9659,
+     "words": "im Jahre 1566 herausgegeben werden konnte"
+    },
+    {
+     "line": 17826,
+     "words": "der dritte, 1573 erſchien"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Chemnitz says he had set out Jesuit teaching; Andrada of Portugal then came forward to answer as the council's envoy. Chemnitz answers Andrada's explanations together with the decrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1356,
+     "words": "Ich wollte nämlich unſere Gemeinden mit jener Sekte bekannt"
+    },
+    {
+     "line": 1401,
+     "words": "Jakob Payva de Andrada von Portugal"
+    },
+    {
+     "line": 1522,
+     "words": "Wenn ich alſo die Erklärungen des Andrada und die Kone"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is controversial theology arranged point by point: a decree of Trent is printed, then an examination headed Beleuchtung, which argues from Scripture and also calls on early church writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1651,
+     "words": "Erſte Satzung der vierten Sitzung des Tridentiniſchen Konzils"
+    },
+    {
+     "line": 1794,
+     "words": "Beleuchtung."
+    },
+    {
+     "line": 8766,
+     "words": "Endlich zeigen herrliche Zeugniſſe der Alten"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Chemnitz writes as an opponent of Rome. He says God's revelation in the Bible is the only source of faith his side acknowledges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1598,
+     "words": "Die einzige Glaubensquelle, die wir aner"
+    },
+    {
+     "line": 1599,
+     "words": "iſt die Offenbarung Gottes in der Bibel"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Luthardt says the 1884 version suits lay readers' practical purposes as well as theologians' scholarly ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "für die praktiſchen Zwecke auch der Laien nicht minder geeignet"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The 1884 preface is itself partisan: Luthardt says the Roman army is on the offensive everywhere and offers the book as a weapon for his church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "römiſche Armee in offenſiver Bewegung"
+    },
+    {
+     "line": 151,
+     "words": "Kein anderes Werk iſt ſo geeignet die nöthigen Waffen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text here is German; the original was Latin. A Latin printing of 1861 is held separately and should be checked for exact wording.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "des lateiniſchen Originals vollſtändig und treu wiedergiebt"
+    },
+    {
+     "file": "chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt",
+     "line": 26,
+     "words": "SECUNDUM ED. 1578 FRANCOFURTENSEM"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "One note gives 1561 as the year Chemnitz became superintendent. The volume's own list of corrections changes this to 1567, so check that list before quoting a date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "ſeit 1561 Superintendent zu Braunſchweig"
+    },
+    {
+     "line": 25905,
+     "words": "lies: 1567 ft. 1561"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "At the end Chemnitz promises an extract for readers who find the work too long. A note says none appeared in his lifetime, so this abridgement is not his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25882,
+     "words": "durch einen Auszug, für deſſen"
+    },
+    {
+     "line": 25889,
+     "words": "Dieſer Auszug iſt bei Lebzeiten Chemnitzens nicht erſchienen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both prefaces (lines 137-192 and 1349-1645), the part title pages (lines 1255-1280, 9621-9660, 17799-17830, 21806-21830) and the conclusion (lines 25876-25897)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why councils must be tested by Scripture",
+   "ref": "Chemnitz's preface, sections 10-13",
+   "lines": [
+    1538,
+    1645
+   ],
+   "anchor": {
+    "line": 1597,
+    "words": "Wir ſind weder Empörer noch Aufrührer"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C6.S3",
+    "C5.S1d"
+   ],
+   "establishes": "Chemnitz honours councils that stand under Scripture or prove their view from it, denies that the name council ends examination, and says Trent decrees without giving grounds.",
+   "limit": "A Lutheran's polemic against Trent; quoted-mark sentences are literal, the rest is Bendixen's summary."
+  },
+  {
+   "id": "p2",
+   "label": "Traditions with no scriptural witness",
+   "ref": "Part I, second discussion, eighth class of traditions",
+   "lines": [
+    4492,
+    4656
+   ],
+   "anchor": {
+    "line": 4626,
+    "words": "12. „Alſo unſere Meinung iſt kurzgefaßt"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Chemnitz rejects traditions of faith and conduct that no Scripture supports, while keeping those drawn from and agreeing with Scripture.",
+   "limit": "His own classification and argument against Trent; his readings of early writers are part of the polemic."
+  },
+  {
+   "id": "p3",
+   "label": "What 'justify' means",
+   "ref": "Part I, eighth discussion, second article",
+   "lines": [
+    6893,
+    7085
+   ],
+   "anchor": {
+    "line": 7022,
+    "words": "vor Gottes Gericht um Chriſti"
+   },
+   "speaker": "Chemnitz, answering Andrada",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Chemnitz argues that in the passages teaching justification the word is a law-court word: God frees from guilt and declares righteous for Christ's sake.",
+   "limit": "A Lutheran argument on a disputed word; a footnote by the editors qualifies one of Chemnitz's points about Greek usage."
+  },
+  {
+   "id": "p4",
+   "label": "Can a believer be sure of forgiveness?",
+   "ref": "Part I, ninth discussion",
+   "lines": [
+    8640,
+    8881
+   ],
+   "anchor": {
+    "line": 8858,
+    "words": "32. Nicht etwa als meinten wir etwa das Traumbild"
+   },
+   "speaker": "Chemnitz, answering Trent and Andrada",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Chemnitz grounds assurance in God's free promise, the sacraments and election, warns that some fall from grace, and denies that he means a faith untroubled by doubt.",
+   "limit": "Opponents' positions are reported here in order to be answered; do not quote them as Chemnitz's view."
+  },
+  {
+   "id": "p5",
+   "label": "Christ's presence in the Lord's Supper",
+   "ref": "Part II, fourth discussion, first section",
+   "lines": [
+    11501,
+    11547
+   ],
+   "anchor": {
+    "line": 11504,
+    "words": "4. Luther hat daran erinnert"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Chemnitz holds to Christ's presence on the words of institution without defining how, and says Christ himself, not the minister, makes bread and wine his body and blood.",
+   "limit": "Only the examination is Chemnitz's; the decree printed before it, in quotation marks, is Trent's."
+  },
+  {
+   "id": "p6",
+   "label": "Purgatory examined through history",
+   "ref": "Part III, third discussion",
+   "lines": [
+    19416,
+    19597
+   ],
+   "anchor": {
+    "line": 19566,
+    "words": "11. Auguſtin ſtellt zwei Grundſätze hin"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Chemnitz describes the Roman doctrine, traces purifying fire through pagan writers, Hermas and Origen, and says Augustine treated a fire between death and judgment as uncertain.",
+   "limit": "A polemical history in abridgement. A footnote of the 1884 version gives a different account of Augustine; read it alongside."
+  },
+  {
+   "id": "p7",
+   "label": "Honouring the saints, not invoking them",
+   "ref": "Part III, fourth discussion, first section",
+   "lines": [
+    20532,
+    20628
+   ],
+   "anchor": {
+    "line": 20582,
+    "words": "13. Solche Verehrung der Heiligen wird in unſeren Gemeinden"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Chemnitz says Lutheran churches honour the saints by thanking God, praising his gifts and imitating them, grants that they may pray for the church in general, and denies Scripture ground for calling on them.",
+   "limit": "Describes Lutheran teaching as Chemnitz states it; it does not show what people in the parishes did."
+  },
+  {
+   "id": "p8",
+   "label": "The indulgence",
+   "ref": "Part IV, third discussion",
+   "lines": [
+    22958,
+    23142
+   ],
+   "anchor": {
+    "line": 22967,
+    "words": "daß der gottloſe und ſchändliche Ablaßhandel"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Chemnitz recalls the indulgence trade as the start of the reform, reports the Roman teaching on penalties and the church's treasury, and argues it conflicts with Christ's merit, God's free forgiveness and faith.",
+   "limit": "The account of Roman teaching is an opponent's report, and the passage is strongly polemical."
+  }
+ ]
+}

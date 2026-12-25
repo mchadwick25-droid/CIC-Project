@@ -10,7 +10,7 @@
   11,
   2193
  ],
- "in_brief": "Addai Scher's short French catalogue of 116 manuscripts he saw at Mosul in 1902. It reports their copying notes, which give dates, places, scribes and often the patriarch of the day, including some from 1521 to 1588. The notes are mostly Scher's summaries, and the scan has errors.",
+ "in_brief": "Addai Scher's short French catalogue of the Chaldean Patriarchate's manuscripts at Mosul, where he counted 116 in 1902. It reports copyists' closing notes, some naming the patriarch of the day, including notes of 1521 to 1588. Most notes are Scher's summaries, and the scan has errors.",
  "claims": [
   {
    "id": "c1",
@@ -58,7 +58,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a brief description of manuscripts, numbered as \"Cod.\" entries under subject headings, often reporting a copyist's closing note.",
+   "statement": "It is a brief description of manuscripts, numbered as \"Cod.\" entries under subject headings. Scher usually summarises a copyist's closing note and sometimes quotes one.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -69,6 +69,10 @@
     {
      "line": 1037,
      "words": "V. — Droit canonique."
+    },
+    {
+     "line": 1072,
+     "words": "Ce livre a été écrit en 1875 des Grecs (1564)"
     }
    ]
   },
@@ -88,7 +92,7 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "Scher writes in French, giving the manuscripts' notes in French, with dates in the era of the Greeks and the common year in brackets.",
+   "statement": "Scher writes in French and gives the manuscripts' notes in French. Many dates are in the era of the Greeks, with the common year in brackets.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -148,10 +152,14 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "Notes of 1550 to 1588 name patriarchs Simeon, Abdisho and Elia. Do not assign a name to a line of patriarchs from these entries alone.",
+   "statement": "Notes of 1521 to 1588 name patriarchs Simeon, Abdisho and Elia. Do not assign a name to a line of patriarchs from these entries alone.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 1200,
+     "words": "au temps dé Mar Siméon, patr."
+    },
     {
      "line": 1279,
      "words": "du temps de Mar Siméon patr., et de Mar Elia"
@@ -199,6 +207,69 @@
      "words": "analyse dans Assemani"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The dated copies run from 794 to 1896. Others carry no date, and for some of these Scher offers only a century.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1524,
+     "words": "Achevé en 1105 des Grecs (794)"
+    },
+    {
+     "line": 1093,
+     "words": "Achevé en 1896 de notre ère"
+    },
+    {
+     "line": 162,
+     "words": "Sans date : xviue siècle"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Two names overlap. A copy written at Gazarta in 1879 of the Greeks (1568) was made in the time of Patriarch Elia, while another note puts Catholicos Abdisho's death in 1570.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 944,
+     "words": "en 1879 des Grecs"
+    },
+    {
+     "line": 944,
+     "words": "écrit à Gazarta de Beith Zabdaï"
+    },
+    {
+     "line": 946,
+     "words": "au temps de Mar Elia, patr., et de Joseph"
+    },
+    {
+     "line": 1043,
+     "words": "mourut lundi 11 septembre"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In a copy finished in 1567 the patriarch's name has been erased; the note still names Mar Elia, metropolitan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1750,
+     "words": "le nom du patriarche est"
+    },
+    {
+     "line": 1751,
+     "words": "de Mar Elia, métropolitain"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -221,9 +292,7 @@
     "words": "sont conservés dans la bibliothèque du"
    },
    "speaker": "Addai Scher",
-   "questions": [
-    "C16.S4"
-   ],
+   "questions": [],
    "establishes": "What the catalogue describes: the manuscripts of the Chaldean Patriarchate at Mosul as Scher found them in 1902.",
    "limit": "A summary description by a visitor; it is not an edition of the texts."
   },
@@ -263,7 +332,7 @@
     "C6.S1"
    ],
    "establishes": "A copy finished at Rabban Hormezd monastery in 1550 is dated by Patriarch Simeon and Elia, heir to the see.",
-   "limit": "It names the two men only; it says nothing here about how the heir was chosen.",
+   "limit": "It only names the two men and their titles. It does not explain how the heir was chosen.",
    "read_with": "p4"
   },
   {
@@ -272,7 +341,7 @@
    "ref": "Cod. 55",
    "lines": [
     887,
-    965
+    958
    ],
    "anchor": {
     "line": 888,
@@ -283,26 +352,24 @@
     "C6.S6",
     "C6.S1"
    ],
-   "establishes": "The book holds ordination rites, including one for deaconesses. Its notes place the copy at Gazarta under Patriarch Elia, for his brother and heir Hnanisho.",
-   "limit": "The year is damaged in the scan (\"156S\"). The list gives the rites' titles, not their words or how often they were used."
+   "establishes": "The book lists ordination rites, including one for deaconesses. Its notes say the copy was written at Gazarta in Patriarch Elia's time, for his brother and heir Hnanisho, and record thefts.",
+   "limit": "The scan misprints the year as \"156S\"; the Greek year 1879 points to 1568. The list gives the rites' titles, not their words or how often they were used."
   },
   {
    "id": "p5",
    "label": "Abdisho: a death notice and an Amid copy",
    "ref": "Cod. 63 and 65",
    "lines": [
-    1041,
-    1080
+    1039,
+    1078
    ],
    "anchor": {
     "line": 1043,
     "words": "mourut lundi 11 septembre"
    },
-   "speaker": "Scher, quoting notes found in two law books",
-   "questions": [
-    "C6.S1"
-   ],
-   "establishes": "A note dates Patriarch Abdisho of Gazarta's death to 1570; another book was written at Amid in 1564 in his time and praises him.",
+   "speaker": "Scher, quoting notes found in two copies of a law book",
+   "questions": [],
+   "establishes": "One note puts the death of Catholicos Abdisho, from Gazarta, in 1570. Another book was written at Amid in 1564, in Patriarch Abdisho's time, and a note in it praises him.",
    "limit": "Scribes' notes. The praise is devotional, and these entries do not say which line of patriarchs he headed."
   },
   {

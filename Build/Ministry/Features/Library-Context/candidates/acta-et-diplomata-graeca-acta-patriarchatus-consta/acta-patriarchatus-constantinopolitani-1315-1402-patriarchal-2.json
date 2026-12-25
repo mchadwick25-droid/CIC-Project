@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-et-diplomata-graeca-acta-patriarchatus-consta/acta-patriarchatus-constantinopolitani-1315-1402-patriarchal-2",
+ "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+ "title": "The Palamite dispute in the register of the Patriarchate of Constantinople, volume 1",
+ "row_ids": [
+  "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860--acta-patriarchatus-constantinopolitani-1315-1402-patriarchal-2"
+ ],
+ "work_lines": [
+  128,
+  28952
+ ],
+ "in_brief": "The patriarchal register keeps decisions, letters and renunciations from the quarrel over Barlaam, Akindynos and Gregory Palamas. The Patriarchate's stand changed between 1344 and 1347. Opponents' words are quoted inside many of these pieces.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Within the patriarchal register stand orders, synodal tomes, letters, denounced writings and signed renunciations about the dispute over Barlaam, Akindynos and Gregory Palamas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9625,
+     "words": "Ἐπειδὴ ἀπηλέγχϑη ὁ μοναχὸς Βαρλαὰμ,"
+    },
+    {
+     "line": 11509,
+     "words": "Libellus synodalis confrmans."
+    },
+    {
+     "line": 18906,
+     "words": "Metropolitae Sidae litterae haereticae."
+    },
+    {
+     "line": 26717,
+     "words": "Hieromonachus Simeon abiurat errores"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pieces come from different hands: patriarchs with their synods, a metropolitan of Side, and individuals renouncing error. Miklosich and Müller edited the whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "FRANCISCUS MIKLOSICH zr IOSEPHUS"
+    },
+    {
+     "line": 268,
+     "words": "Vindobonae maio mense 1860"
+    },
+    {
+     "line": 11283,
+     "words": "Joannes XIV. notam facit"
+    },
+    {
+     "line": 18909,
+     "words": "L T Διδασχκαλία τοῦ μητροπολίτου"
+    },
+    {
+     "line": 26720,
+     "words": "t E[& Σομεῶν ἱερομόναχος"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The dated pieces read here include Barlaam's condemnation (headed July 1341), a letter to Athos (November 1344), a confirming tome (February 1347) and a renunciation (May 1371).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9665,
+     "words": "XCVI. (6849— 1341) iulio ind. IX."
+    },
+    {
+     "line": 11280,
+     "words": "CVII. (6853—1344) novembri"
+    },
+    {
+     "line": 11508,
+     "words": "CIX. (6855—1347) februario ind. XV."
+    },
+    {
+     "line": 26716,
+     "words": "CCCX. (6879---1371) maio, ind. IX."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The edition disagrees with itself on the first condemnation: the heading over the document reads July 1341, the contents list July 1340.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9665,
+     "words": "XCVI. (6849— 1341) iulio ind. IX."
+    },
+    {
+     "line": 28303,
+     "words": "1340, iulio. Synodus condemnat dogmata"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The synod says Barlaam, a monk from Calabria, accused the hesychast monks and Gregory Palamas over their claims about divine illumination, and so the case came before it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9685,
+     "words": "μοναχὸς Βαρλαὰμ, εἰς τὸ τῆς"
+    },
+    {
+     "line": 9713,
+     "words": "κατηγορῶν μάλιστα τοῦ τιμιωτάτου ἐν ἱθρομονάχοις"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The Patriarchate's line did not stay one. A 1344 letter in John XIV's name says Palamas should be restrained; the 1347 tome vindicates him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11433,
+     "words": "τηϑῆναι τοῦτον καὶ κωλυηϑῆναι"
+    },
+    {
+     "line": 12029,
+     "words": "Γρηϊόριον τὸν Παλαμᾶν καὶ τοὺς αὐτῷ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The 1347 tome says the patriarch signed the earlier tome, then sided with Akindynos against Palamas, and it places him under anathema unless he repents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11680,
+     "words": "χοινῆς εὐσεβείας ἱεροῦ τούτου τόμου,"
+    },
+    {
+     "line": 11703,
+     "words": "ξάμενος, ὡς εἶδε τὸν πατριάρχην"
+    },
+    {
+     "line": 11977,
+     "words": "μεταμοληϑείη, ναὶ cà κονηρὰ ταῦτα"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A later entry under Patriarch Callistus says people had torn the synodal tome on these doctrines out of the church's book before entries were begun again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16674,
+     "words": "τῶν ἱερῶν δογμάτων ἐχτοϑειμένον συνοδιχὸν τόμον,"
+    },
+    {
+     "line": 16681,
+     "words": "χὸν τόμον By τῷ ἐκχλησιαστικῷῴ κωδιχίῳ χαταγεγραμμένον διέρρηξαν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Opponents' words are quoted inside decisions in order to be condemned. Check who is speaking before citing a doctrinal sentence from these pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9798,
+     "words": "τοῦ Βαρλαὰμ, συγγραφαμένου καὶ κατηγορήσαντος"
+    },
+    {
+     "line": 11867,
+     "words": "τοῖς ἀποτολμῶσι καὶ λέγουσι"
+    },
+    {
+     "line": 11945,
+     "words": "ἄκτιστον, διὰ ταῦτα τοίνον"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "One entry says an anti-Palamite letter in Cyril of Side's name was forged by his enemies; another addresses him as its author. Cite it with both entries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19149,
+     "words": "δῆϑεν αὐτοῦ πρὸς τὸν χαρτοφόλακα"
+    },
+    {
+     "line": 19151,
+     "words": "δδγμὰάαιν, ἥτις ὑπό τινων"
+    },
+    {
+     "line": 19206,
+     "words": "Ἱερώτατε μητροκολῖτα Σίδης"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The documents are Greek; the editors' headings and contents list are Latin. The held scan garbles many Greek letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9668,
+     "words": "Synodus condemnat dogmata monachi"
+    },
+    {
+     "line": 9685,
+     "words": "μοναχὸς Βαρλαὰμ, εἰς τὸ τῆς"
+    },
+    {
+     "line": 27997,
+     "words": "INDEX CHRONOLOGICUS."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The first volume of Miklosich and Müller's edition, Vienna 1860, printed from two manuscripts of the Palatine library there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Et primum quidem visum est edere acta"
+    },
+    {
+     "line": 208,
+     "words": "duobus libris manu scriptis bibliothecae palatinae"
+    },
+    {
+     "line": 268,
+     "words": "Vindobonae maio mense 1860"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The pieces address different readers: monks and inhabitants of Constantinople and other cities, monks of the Holy Mountain, and a metropolitan's own chartophylax.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9635,
+     "words": "ἀλλὰ ἐνξγχῃ τοῦτο εἰς τὴν ἡμῶν μετριότητα,"
+    },
+    {
+     "line": 11283,
+     "words": "Joannes XIV. notam facit monachia Montis Sancti"
+    },
+    {
+     "line": 18913,
+     "words": "ἱ Ἐν ἁτίῳ πνεόματι"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the entries read on the dispute (lines 9619-10303, 11280-12060, 18906-19220, 26716-26739); no single place of issue for all of them"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the same entries; earlier tomes and writings are cited, but no study of sources was made"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Order to hand in Barlaam's writings",
+   "ref": "Joannes XIV's order (printed pp. 201-202)",
+   "lines": [
+    9619,
+    9662
+   ],
+   "anchor": {
+    "line": 9625,
+    "words": "Ἐπειδὴ ἀπηλέγχϑη ὁ μοναχὸς Βαρλαὰμ,"
+   },
+   "speaker": "Patriarch John XIV, as headed",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "After a synod refuted Barlaam's words against the hesychasts, monks and people in Constantinople and elsewhere are told to surrender any writing of his to be publicly destroyed, on pain of excommunication.",
+   "limit": "An order about one man's writings. It does not show how far it was obeyed."
+  },
+  {
+   "id": "p2",
+   "label": "The synod condemns Barlaam: how the case began",
+   "ref": "Synodal decision, July 1341 by the heading (opening, printed pp. 202-206)",
+   "lines": [
+    9665,
+    9833
+   ],
+   "anchor": {
+    "line": 9685,
+    "words": "μοναχὸς Βαρλαὰμ, εἰς τὸ τῆς"
+   },
+   "speaker": "The patriarch and synod, quoting Barlaam and then fathers cited by the monks",
+   "questions": [
+    "C2.S6",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Barlaam attacked monks who spoke of divine light in purified hearts. They answered that the uncreated grace, not God's essence, is shared. The synod cites canons against lay teaching and quotes Barlaam on Tabor.",
+   "limit": "The winning side's account. Lines from about 9806 to 9830 are Barlaam's words quoted to be refuted, and after them come patristic quotations.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The verdict on the light and the prayer",
+   "ref": "Synodal decision of 1341, ending (printed pp. 215-216)",
+   "lines": [
+    10248,
+    10303
+   ],
+   "anchor": {
+    "line": 10261,
+    "words": "τούτων ὃ BapAaàg βλασφήμως"
+   },
+   "speaker": "The patriarch and synod",
+   "questions": [
+    "C7.S3",
+    "C2.S6",
+    "C6.S3"
+   ],
+   "establishes": "The synod rules Barlaam wrong on Tabor's light and on the monks' prayer, threatens him with exclusion unless he repents, and forbids anyone to reopen such doctrinal questions in speech or writing.",
+   "limit": "One synod's ruling. The dispute continued, as later entries in the same register show."
+  },
+  {
+   "id": "p4",
+   "label": "A patriarch tells Athos why Palamas should be restrained",
+   "ref": "Joannes XIV to the monks of the Holy Mountain, November 1344 (printed pp. 238-242)",
+   "lines": [
+    11280,
+    11458
+   ],
+   "anchor": {
+    "line": 11289,
+    "words": "Τ Τιμιώτατοι ἐν μοναχοῖς,"
+   },
+   "speaker": "Patriarch John XIV; the letter quotes Barlaam at length",
+   "questions": [
+    "C6.S5",
+    "C7.S3"
+   ],
+   "establishes": "The patriarch retells the Barlaam case, including Barlaam's attack on the light and the Jesus prayer, then says a second man kept teaching against warnings, stayed away when summoned and was to be held apart.",
+   "limit": "One party's account before the 1347 reversal. The second man's name is damaged in the scan near line 11420; the heading and opening point to Palamas."
+  },
+  {
+   "id": "p5",
+   "label": "The 1347 tome on the patriarch and Akindynos",
+   "ref": "Synodal tome of February 1347, narrative (printed pp. 245-249)",
+   "lines": [
+    11598,
+    11754
+   ],
+   "anchor": {
+    "line": 11680,
+    "words": "χοινῆς εὐσεβείας ἱεροῦ τούτου τόμου,"
+   },
+   "speaker": "The synod that issued the tome, speaking in the first person",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "It retells the councils against Barlaam and Akindynos, then says the patriarch turned against Palamas during civil strife and made Akindynos a deacon despite the Empress Anna's warning; she then drove him out.",
+   "limit": "A hostile account of the patriarch by those reversing his acts. It is evidence for their case, not a neutral history."
+  },
+  {
+   "id": "p6",
+   "label": "A metropolitan warns his city against the Palamites",
+   "ref": "Letter in the name of the metropolitan of Side from Cyprus (printed pp. 399-401)",
+   "lines": [
+    18906,
+    19020
+   ],
+   "anchor": {
+    "line": 18996,
+    "words": "ρακαλᾶ ὑμᾶς, διανάστητε, καὶ τοῖς"
+   },
+   "speaker": "Written in the name of Cyril, metropolitan of Side; authorship disputed within the register",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "It calls the Palamites atheists and polytheists, tells the reader to flee them, and says they teach two divinities in God. It shows how the anti-Palamite side argued.",
+   "limit": "A polemical letter preserved as evidence of heresy. Another entry calls it a forgery in the metropolitan's name.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "A hieromonk renounces Barlaam and Akindynos",
+   "ref": "Signed renunciation of Simeon, May 1371 by the heading (printed p. 568)",
+   "lines": [
+    26716,
+    26739
+   ],
+   "anchor": {
+    "line": 26733,
+    "words": "ἀναϑεματίζω τὸν Βαρλαᾶμ,"
+   },
+   "speaker": "Simeon, a hieromonk, in his own signed statement",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Simeon says he once held Barlaam's and Akindynos's teachings, gave them up unwritten, and was suspected of holding them again. He now anathematizes both men, followers and writings.",
+   "limit": "A required form of renunciation from one man. It shows the question was still enforced, not how many held the views."
+  }
+ ]
+}

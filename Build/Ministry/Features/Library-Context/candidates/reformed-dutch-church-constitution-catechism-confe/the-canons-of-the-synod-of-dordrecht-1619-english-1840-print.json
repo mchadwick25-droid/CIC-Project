@@ -92,7 +92,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "It is a ruling in a controversy. It names Pelagians as heretics of old and denies charges that its doctrine makes God the author of sin.",
+   "statement": "It is a ruling in a controversy. It rejects what it calls the proud heresy of Pelagius and denies the charge that its doctrine makes God the author of sin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -103,13 +103,17 @@
     {
      "line": 7005,
      "words": "thor of sin, unjust, tyrannical"
+    },
+    {
+     "line": 6688,
+     "words": "proud heresy of Pelasius"
     }
    ]
   },
   {
    "id": "c6",
    "field": "audience",
-   "statement": "The Synod addresses the churches. It asks ministers and teachers to handle this doctrine reverently, in universities and churches, to God's glory, holy living and the comfort of troubled souls.",
+   "statement": "The Synod urges its brethren in the gospel to handle this doctrine reverently, for God's glory, holy living and the comfort of troubled souls. It also appeals to all who call on Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -120,6 +124,10 @@
     {
      "line": 7052,
      "words": "the consolation of afflicted souls"
+    },
+    {
+     "line": 7028,
+     "words": "conjures as many as piously call upon"
     }
    ]
   },
@@ -147,7 +155,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The Canons are given here in English. The volume's title page and publishing certificate name no translator.",
+   "statement": "The Canons are given here in English, in a volume printed for an American church in 1840. Who made the English, and from what original, is left open in this record.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -156,8 +164,8 @@
      "words": "RATIFIED IN THE NATIONAL SYNOD"
     },
     {
-     "line": 279,
-     "words": "We certify that this Book has been published"
+     "line": 271,
+     "words": "Session in June, 1840"
     }
    ]
   },
@@ -171,6 +179,10 @@
     {
      "line": 6990,
      "words": "the rejection of tlie errors"
+    },
+    {
+     "line": 6583,
+     "words": "THIRD AND FOURTH HEADS"
     }
    ]
   },
@@ -232,8 +244,8 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "God chose a certain number to salvation in Christ before the world's foundation, out of grace and not on foreseen faith, and the choice cannot be changed or lost.",
-   "limit": "One synod's ruling in a controversy; the views it opposes are not set out here in their own words."
+   "establishes": "It teaches that God chose a certain number to salvation in Christ before the world's foundation, out of grace and not on foreseen faith, and that this choice cannot be changed or lost.",
+   "limit": "One synod's ruling in a controversy; the view it opposes, election on foreseen faith, is stated only to be rejected."
   },
   {
    "id": "p2",
@@ -252,7 +264,7 @@
     "C4.S4",
     "C4.S3"
    ],
-   "establishes": "The elect may gain assurance from the fruits of election in themselves. Those who lack a lively faith but keep using the means of grace are told not to count themselves reprobate.",
+   "establishes": "It says the elect come to assurance by seeing the fruits of election in themselves. Those who lack a lively faith but keep using the means of grace are told not to count themselves reprobate.",
    "limit": "Doctrinal and pastoral direction; it does not show how ordinary believers felt or were treated."
   },
   {
@@ -272,7 +284,7 @@
     "C3.S7"
    ],
    "establishes": "Godly parents, it says, need not doubt the election and salvation of their children who die in infancy, because of the covenant of grace.",
-   "limit": "It speaks of believers' children only. It says nothing in these lines about others."
+   "limit": "It speaks of believers' children only, and rests on the covenant of grace; it is no ruling on other infants."
   },
   {
    "id": "p4",
@@ -311,7 +323,7 @@
     "C4.S2",
     "C4.S6"
    ],
-   "establishes": "Adam's descendants inherit a corrupt nature and cannot turn to God without the Spirit; the light of nature and the law cannot bring saving knowledge.",
+   "establishes": "It teaches that Adam's descendants inherit a corrupt nature and cannot turn to God without the Spirit; the light of nature cannot bring saving knowledge, nor the law saving grace.",
    "limit": "A theological statement about all people, not a report of any particular people."
   },
   {
@@ -331,7 +343,7 @@
     "C4.S3",
     "C4.S1"
    ],
-   "establishes": "Conversion is God's effective work, not left to human choice, yet it does not treat people as blocks of wood, and preaching, sacraments and discipline remain the means.",
+   "establishes": "It teaches that conversion is God's effective work, not left to human choice, yet does not treat people as senseless blocks; the gospel, sacraments and discipline remain the means.",
    "limit": "Controversial theology aimed against free-will accounts; the opponents are only characterised."
   },
   {
@@ -350,7 +362,7 @@
    "questions": [
     "C4.S4"
    ],
-   "establishes": "True believers can fall into serious sin and lose the sense of God's favour, but God keeps them from falling away totally, and this assurance should lead to humility and good works.",
+   "establishes": "It teaches that true believers can fall into serious sin and for a time lose the sense of God's favour, but God keeps them from falling away totally. This assurance should lead to good works.",
    "limit": "The Synod's teaching on the saved; it does not address how a church judged any particular person."
   },
   {
@@ -371,8 +383,8 @@
     "C3.S7",
     "C4.S3"
    ],
-   "establishes": "The Synod rejects a list of charges as slanders, including that its doctrine dulls piety or damns believers' infants, and asks to be judged by the churches' public confessions.",
-   "limit": "The charges are quoted in order to be rejected; they are not the Synod's teaching nor a fair sample of its critics' words."
+   "establishes": "The Synod rejects a list of charges as slanders, including that its doctrine leads people from piety or sends many believers' infants to hell, and asks to be judged by the churches' public confessions.",
+   "limit": "The charges are quoted in order to be rejected; they are not the Synod's teaching, nor a neutral report of its critics' words."
   }
  ]
 }

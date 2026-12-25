@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "cornelius-berichte-der-augenzeugen-ueber-das-muens/documents-and-confessions-of-the-m-nster-anabaptists-1534-15",
+ "file": "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt",
+ "title": "Documents and confessions on the Münster Anabaptists (1534-1537)",
+ "row_ids": [
+  "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853--documents-and-confessions-of-the-munster-anabaptists-1534"
+ ],
+ "work_lines": [
+  15274,
+  28035
+ ],
+ "in_brief": "Cornelius's 1853 selection of letters, reports and prisoners' confessions on Anabaptist Münster, with a convent chronicle and the Münster congregation's Apology. It holds both the besieged and their opponents. Prisoners' confessions were made in captivity, one expressly under torture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The documents come from many hands, among them Münster's Anabaptist congregation and regents, captured Anabaptists under questioning, the besieging bishop, and officials of neighbouring princes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16396,
+     "words": "Wy de oldesten und gemein Christi tho Munster"
+    },
+    {
+     "line": 20636,
+     "words": "Wir verordente regenten und christliche gemein"
+    },
+    {
+     "line": 15313,
+     "words": "I. Franz Bischof zu Münster an Philipp"
+    },
+    {
+     "line": 17958,
+     "words": "XXXIV. Bekenntniss des Dionysius Vinne."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "C. A. Cornelius printed eighty documents in 1853, a selection from his archive searches, most of them not previously known, he says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4655,
+     "words": "Diese achtzig Actenstücke sind eine Auswahl aus den"
+    },
+    {
+     "line": 4656,
+     "words": "Ergebnissen der Forschungen, die ich bisher in"
+    },
+    {
+     "line": 4664,
+     "words": "alie anderen sind völlig neu Die Zahl der mitgetheilten"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Cornelius chose items so readers would learn about the Münster congregation and the war against it from eyewitnesses and participants. Opponents' reports stand beside Anabaptist voices.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "aus dem Munde von Augenzeugen und"
+    },
+    {
+     "line": 15313,
+     "words": "I. Franz Bischof zu Münster an Philipp"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The documents run from 20 January 1534 to 6 June 1537, past the fall of the city, so they exceed the years 1534 to 1535.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30313,
+     "words": "1534. Januar 20. Franz Bischof zu Münster an"
+    },
+    {
+     "line": 24769,
+     "words": "Lübeck 1537. Juni 6."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The documents are letters, official reports and records of questioning. The volume then prints a convent chronicle and an Anabaptist confession of faith, the Münster Apology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15313,
+     "words": "I. Franz Bischof zu Münster an Philipp"
+    },
+    {
+     "line": 17958,
+     "words": "XXXIV. Bekenntniss des Dionysius Vinne."
+    },
+    {
+     "line": 27061,
+     "words": "Bekentones des globens und lebens der"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Between the documents and the Apology stands the chronicle of the Marienthal sisters' house, written by one of its sisters. It is a convent's history, not an Anabaptist document.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4211,
+     "words": "Chronik des Schwesterhauses Marienthal,"
+    },
+    {
+     "line": 4217,
+     "words": "4545, und ist von einer Schwester verfasst, die während"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Cornelius says the Apology, printed at Münster, appeared soon after the siege began and before polygamy was introduced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4876,
+     "words": "Diess Buch ist bald nach dem Beginn der"
+    },
+    {
+     "line": 4877,
+     "words": "rung und vor Einführung der Vielweiberei erschienen."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His Apology text comes from a badly written, faulty manuscript copy at Cassel, probably turned from Low into High German by someone who knew Low German poorly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4887,
+     "words": "Leider ist die Handschrift schlecht geschrieben und"
+    },
+    {
+     "line": 4891,
+     "words": "aus der niederdeutschen Druckschrift ins Hochdeutsche"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Confessions were given by prisoners. Knipperdolling's of 21 January 1536 is headed as under torture; John of Leiden's of the day before as given without it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24609,
+     "words": "Knipperdollinck in pinen bekant, als hir nach folgt,"
+    },
+    {
+     "line": 24144,
+     "words": "usserhalb peinen gedaen anno IR den"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Cornelius says Niesert's earlier printing of harder documents was badly marred by misreadings, so he adds corrections and reprints Vinne's confession.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4599,
+     "words": "Leider trifft aber den unermüdlichen"
+    },
+    {
+     "line": 4627,
+     "words": "ständigen neuen Abdruck p. 272 gegeben."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The documents are in forms of German: the congregation's May 1534 letter is in Low German, the 1535 answer to the Worms assembly in High German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16396,
+     "words": "Wy de oldesten und gemein Christi tho Munster"
+    },
+    {
+     "line": 20636,
+     "words": "Wir verordente regenten und christliche gemein"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The Apology addresses all God-fearing and well-disposed lovers of truth, in the name of the Münster congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27075,
+     "words": "Gnade von Got und ware erkentones Criste wenschen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The Apology says it answers slanders calling its people heretics, while they are besieged and have no other way to get a hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27080,
+     "words": "leihe lesterrede unser gleip und leben von unsern"
+    },
+    {
+     "line": 27095,
+     "words": "kommen megen, dan werden umblegert und bekriget"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text is uncorrected scan text of fair quality, with margin notes and page heads mixed in. Check wording against page images before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "documents of 1534-1535 and confessions of captured Anabaptists after it. OCR fair."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The congregation offers talks and refuses surrender",
+   "ref": "Actenstücke XI, XII, XIV, XV (May 1534)",
+   "lines": [
+    16384,
+    16582
+   ],
+   "anchor": {
+    "line": 16396,
+    "words": "Wy de oldesten und gemein Christi tho Munster"
+   },
+   "speaker": "The elders and congregation; the city's holders answering a summons, which is also printed",
+   "questions": [],
+   "establishes": "The congregation says it is ready to account for its faith before all. The city's holders reject the charge of rebellion, leave judgment to God and say they will not be moved from his word.",
+   "limit": "Public replies in wartime from the city's side. The besiegers' summons within the passage is the other party's voice."
+  },
+  {
+   "id": "p2",
+   "label": "Answer to the Worms assembly",
+   "ref": "Actenstück LVII, 10 May 1535",
+   "lines": [
+    20629,
+    20916
+   ],
+   "anchor": {
+    "line": 20636,
+    "words": "Wir verordente regenten und christliche gemein"
+   },
+   "speaker": "Münster's regents and citizen congregation, repeating the Worms charges to answer them",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "They admit leaving what they call the false Roman church, deny rebelling against godly authority, ask for a Christian hearing, and say no force will make them submit unheard.",
+   "limit": "A defence by the city's leaders under siege. Its account of who broke faith first is their side of a disputed quarrel."
+  },
+  {
+   "id": "p3",
+   "label": "Christ, faith and works",
+   "ref": "Münster Apology",
+   "lines": [
+    27229,
+    27522
+   ],
+   "anchor": {
+    "line": 27229,
+    "words": "Von dem gleipen an Cristom Jesom."
+   },
+   "speaker": "The Münster congregation, stating its own faith",
+   "questions": [
+    "C1.S2",
+    "C4.S1"
+   ],
+   "establishes": "Christ is God's Son who became man, but did not take his flesh from Mary. Against papists and Lutherans, faith saves through Christ yet must be matched by following him in deeds.",
+   "limit": "A confession from a faulty manuscript copy. Its report of what Catholics and Lutherans teach is polemical."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism",
+   "ref": "Münster Apology, on baptism",
+   "lines": [
+    27523,
+    27605
+   ],
+   "anchor": {
+    "line": 27523,
+    "words": "Von der teiffe."
+   },
+   "speaker": "The Münster congregation",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism belongs only to believers; water without faith is no baptism. Papal baptism is rejected, and they call baptism a pledge to live by God's will.",
+   "limit": "The congregation's own teaching in polemical form; the copy it rests on is faulty."
+  },
+  {
+   "id": "p5",
+   "label": "Common life and marriage",
+   "ref": "Münster Apology, on life and marriage",
+   "lines": [
+    27606,
+    27830
+   ],
+   "anchor": {
+    "line": 27666,
+    "words": "Von der ehe"
+   },
+   "speaker": "The Münster congregation, answering accusations",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Members' sins are to be punished. Marriage is one man and one woman in the Lord; a believer is not bound to an unbelieving partner; community of wives is denied.",
+   "limit": "Written, by Cornelius's account, before polygamy came in. It states what was professed then, not later practice."
+  },
+  {
+   "id": "p6",
+   "label": "A preacher's answers under questioning",
+   "ref": "Actenstück XXXIV, Dionysius Vinne, October 1534",
+   "lines": [
+    17958,
+    18210
+   ],
+   "anchor": {
+    "line": 17958,
+    "words": "XXXIV. Bekenntniss des Dionysius Vinne."
+   },
+   "speaker": "Vinne's answers to numbered questions, recorded by a clerk",
+   "questions": [
+    "C7.S1",
+    "C10.S3",
+    "C7.S2"
+   ],
+   "establishes": "Believers were baptised with water and no other ceremony. Church ornaments were taken and relics thrown out; they set no store by the sacrament; goods were collected to be shared later; deacons assigned housing.",
+   "limit": "A prisoner's answers to his captors' questions, summarised in the third person. Marginal notes are the clerk's follow-up points."
+  },
+  {
+   "id": "p7",
+   "label": "John of Leiden's first recorded confession",
+   "ref": "Actenstück LXXI, 25 July 1535",
+   "lines": [
+    22682,
+    23012
+   ],
+   "anchor": {
+    "line": 22682,
+    "words": "LXXI Bekenntniss Johanns von Leiden."
+   },
+   "speaker": "A record of John of Leiden's statements after capture",
+   "questions": [
+    "C10.S3",
+    "C8.S4"
+   ],
+   "establishes": "He tells how baptism spread from Leiden to Münster, goods were made common, he was proclaimed king by prophecy, and a revolt against free marriage and kingship was put down with executions.",
+   "limit": "A captive's account to officials of the victors, in their record. It is one man's telling, shaped by questioning."
+  },
+  {
+   "id": "p8",
+   "label": "The January 1536 hearings",
+   "ref": "Actenstücke LXXVI to LXXIX",
+   "lines": [
+    24134,
+    24759
+   ],
+   "anchor": {
+    "line": 24601,
+    "words": "LXXIX. Peinliches Bekenntniss Bernt"
+   },
+   "speaker": "Records of John of Leiden, Knipperdolling and Krechting under questioning",
+   "questions": [],
+   "establishes": "The prisoners answer questions on prophecy, the kingship, baptism and the city's rule; Knipperdolling, answering under torture, says he will live and die by his faith.",
+   "limit": "Interrogation records, one expressly under torture. Weigh each answer as given to captors, not as free testimony."
+  }
+ ]
+}

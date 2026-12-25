@@ -10,7 +10,7 @@
   1,
   41759
  ],
- "in_brief": "Latin writings on running the Dominican order: notes on its constitutions, duties of each officer, a book on preaching, letters to the friars, and a novices' handbook. They show the order's ideals and rules as its leader set them out, more than daily practice.",
+ "in_brief": "Latin writings on running the Dominican order: notes on its constitutions, duties of each officer, a book on preaching, letters to the friars, and a novices' handbook. Most are Humbert's. They set out the order's ideals and rules as he understood them.",
  "claims": [
   {
    "id": "c1",
@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The headings give the constitutions exposition and the preaching book to Humbert, the latter calling him fifth Master of the Order.",
+   "statement": "The headings give the constitutions exposition, the instructions on offices and the preaching book to Humbert, the last calling him fifth Master of the Order.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 168,
      "words": "MAGISTRI HUMBERTI"
+    },
+    {
+     "line": 10608,
+     "words": "MAGISTRI HUMBERTI DE OFFICIIS ORDINIS"
     },
     {
      "line": 35179,
@@ -66,7 +70,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The first letter is written to all the friars of the province of France, and the exposition is meant for friars who have questions about what they vowed.",
+   "statement": "The first letter is addressed to all the friars of the province of France; Berthier thinks each province got its own copy. The exposition is meant for friars with questions about what they vowed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -77,6 +81,10 @@
     {
      "line": 188,
      "words": "secundum quae vivere voverunt, et circa haec quaerunt"
+    },
+    {
+     "line": 28877,
+     "words": "mutandis singulae provinciae missa videtur"
     }
    ]
   },
@@ -134,7 +142,7 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "The printed letters are dated from 1254, after the chapter at Budapest, to the Bologna chapter of 1262, several of them at general chapters.",
+   "statement": "The printed letters are dated from 1254, after the chapter at Buda, to the Bologna chapter of 1262, several of them at general chapters.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -169,10 +177,10 @@
   },
   {
    "id": "c10",
-   "field": "uncertainty",
-   "statement": "Berthier dates the preaching book to Humbert's years at Lyon, before 1240. A printed heading of the work calls him Master of the Order, an office he took later.",
+   "field": "date",
+   "statement": "Berthier dates the preaching book to Humbert's years at Lyon, before 1240. He argues from a manuscript note on a companion work, which he takes as its continuation.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
@@ -180,15 +188,21 @@
      "words": "Liber de eruditione praedicatorum conscriptus exiit Lug"
     },
     {
-     "line": 35180,
-     "words": "Humberto de Romanis Magistro Ordinis Praedicatorum quinto"
+     "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
+     "line": 1239,
+     "words": "ad omnes status, composita"
+    },
+    {
+     "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
+     "line": 1275,
+     "words": "alterum opus esse quasi"
     }
    ]
   },
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "Humbert writes as head of the order and holds that it was founded especially for preaching and the salvation of souls.",
+   "statement": "Humbert writes as an insider: as Master in the letters, and in the exposition as a defender of the view that the order was founded especially for preaching and the salvation of souls.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -246,6 +260,19 @@
     {
      "line": 22429,
      "words": "PATRE ET EGREGIO PRAEDICATORE"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Berthier gathered the letters from various sources, printing them as he could find them, and says he will name the source of each.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28874,
+     "words": "aic subjicimus, quales invenire Lcuit. Quia variis ex monumentis"
     }
    ]
   }
@@ -320,7 +347,7 @@
    "ref": "Instructions on offices, the confessor",
    "lines": [
     21561,
-    22070
+    22088
    ],
    "anchor": {
     "line": 21920,
@@ -330,12 +357,12 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Confessors need proper authority, should give light penances, avoid penances that cause scandal, receive people kindly, and follow a set form of absolution.",
+   "establishes": "Confessors need proper authority, give light penances that cause no scandal, receive people kindly, and follow a set absolution. Women are heard only in public view, and beguines spoken to sternly.",
    "limit": "Instruction for Dominican confessors. It states how they should act, not how they did."
   },
   {
    "id": "p5",
-   "label": "The almoner and the poor at the gate",
+   "label": "The brothers who beg and give alms",
    "ref": "Instructions on offices, the almoner",
    "lines": [
     17010,
@@ -345,12 +372,12 @@
     "line": 17022,
     "words": "verba aedificatoria simplicia interdum dicere"
    },
-   "speaker": "Humbert, instructing the officer in charge of alms",
+   "speaker": "Humbert, instructing the brothers who ask for and give out alms",
    "questions": [
     "C10.S4"
    ],
-   "establishes": "The almoner gathers leftovers for the poor, gives patiently without harsh words, gives the sick and most wretched more, and urges giving in famine.",
-   "limit": "A rule for one officer in a Dominican house. It sets a standard and does not measure how much was given."
+   "establishes": "One officer begs alms for the house. The other gathers leftovers for the poor, gives patiently without harsh words, gives the sick and most wretched more, and urges greater giving in times of scarcity.",
+   "limit": "A rule for Dominican houses. It sets a standard and does not measure how much was given."
   },
   {
    "id": "p6",

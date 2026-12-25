@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "ecthesis-chronica-with-chronicon-athenarum-grc-lam/ecthesis-chronica-ekthesis-chronike-an-anonymous-greek-chron",
+ "file": "ecthesis-chronica_with-chronicon-athenarum-grc_lambros1902.txt",
+ "title": "Ecthesis chronica: an anonymous Greek chronicle of the sultans and the patriarchs",
+ "row_ids": [
+  "ecthesis-chronica_with-chronicon-athenarum-grc_lambros1902--ecthesis-chronica-greek-chronicle-of-sultans-and-patriarchs-2",
+  "ecthesis-chronica_with-chronicon-athenarum-grc_lambros1902--ecthesis-chronica-greek-chronicle-of-sultans-and-patriarchs"
+ ],
+ "work_lines": [
+  617,
+  5573
+ ],
+ "in_brief": "A plainly written Greek chronicle by an unnamed author. It follows the last Byzantine emperors, the fall of Constantinople, the Ottoman sultans and the patriarchs under them, into Suleiman's reign. Lambros's 1902 edition prints it from an Athos manuscript that lacks the ending.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Lambros, the 1902 editor, says it is not clear enough who wrote the chronicle or what sources the writer used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "Quisnam vero"
+    },
+    {
+     "line": 522,
+     "words": "auctor fuerit et quinam ejus fontes non satis liquet"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The opening says the writers will not shrink from recording what they saw with their own eyes and what they heard from their fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "ἃ μὲν οἰκείοις ὀφθαλμοῖς εἴδομεν, ἃ δὲ ἀκηκόαμεν ἐκ τῶν"
+    },
+    {
+     "line": 625,
+     "words": "πατέρων ἡμῶν οὐκ ὀκνοῦμεν γράψαι"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Lambros argues the work was written in two stages but that one author certainly wrote both parts, since their vernacular Greek and structure agree.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 509,
+     "words": "Ecthesin autem non"
+    },
+    {
+     "line": 520,
+     "words": "structura partis primae omnino ita congruunt, ut eidem auctori"
+    },
+    {
+     "line": 521,
+     "words": "ambas partes haud dubie tribuere liceat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The chronicle describes itself as told simply, in everyday words. Lambros notes its vernacular Greek and, in the second part, its faults of grammar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "συντεθεῖσα ἐν ἁπλότητι"
+    },
+    {
+     "line": 621,
+     "words": "λέξεων κοινῶς διηγουμένη τὰ γεγονότα"
+    },
+    {
+     "line": 517,
+     "words": "Graecitas quidem sermonis vernaculi et vitia grammatica"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a running narrative of rulers and wars, broken by sections headed in effect 'let us also tell the affairs of the church', which follow the patriarchs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1755,
+     "words": "Εἴπωμεν καὶ τὰ τῆς ἐκκλησίας"
+    },
+    {
+     "line": 3220,
+     "words": "Εὔπωμεν καὶ τὰ τῆς ἐκκλησίας"
+    },
+    {
+     "line": 5048,
+     "words": "Εἴπωμεν καὶ τὰ τῆς ἐκκλησίας"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer speaks as a Greek Christian: Mehmed is 'the destroyer of Christians', and the conquest of 1453 is told as a calamity and divine anger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1638,
+     "words": "Οὗτος ὁ ἀλιτήριος καὶ φθορεὺς τῶν Χριστιανῶν"
+    },
+    {
+     "line": 1447,
+     "words": "ἱκανὸς φράσαι τὴν τότε γενομένην συμφορὰν καὶ θεήλατον"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The narrative in the Athos manuscript reaches Suleiman's Hungarian wars and a French embassy, which Lambros puts in 1543, so the surviving text was finished no earlier.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "imperii Turcici et patriarchatus Constantinopolitani usque"
+    },
+    {
+     "line": 505,
+     "words": "garos devicit (MDXLIII) et legatos regis Galliae Francisci"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Lambros edits from Athos manuscript Dionysiou 263, of the seventeenth century. It has lost the end, which he thinks probably reached Suleiman's death in 1566.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "Hujus scilicet plenioris versionis exemplar in codice Athoo"
+    },
+    {
+     "line": 501,
+     "words": "Est Dionysiacus 263, saeculi xvii"
+    },
+    {
+     "line": 508,
+     "words": "Ectheseos superstitem non habet, qui probabiliter exitus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Lambros says Zygomalas revised a shorter form of this chronicle and sent it to Martin Crusius, who printed it as the 'Historia politica' of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 458,
+     "words": "dem chronicam a Theodosio Zygomala emendatam a Martino"
+    },
+    {
+     "line": 460,
+     "words": "titulo Ἱστορία πολιτικὴ Κωνσταντινουπόλεως editam fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Spyridon Lambros's Greek edition with a Latin preface and textual notes, printed by Methuen in London in 1902. No translation is included in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "ECTHESIS CHRONICA"
+    },
+    {
+     "line": 408,
+     "words": "SPYRIDON P. LAMBROS"
+    },
+    {
+     "line": 524,
+     "words": "Editionem meam ad fidem codicis Dionysiaci curavi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Lambros warns that the manuscript's copyist made very many slips. He records only some variant readings and did not try to make spellings consistent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "calami vero librarii tam densi sunt"
+    },
+    {
+     "line": 571,
+     "words": "scriptione vocabulorum et nominum propriorum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Lambros's Praefatio, lines 449-587; the opening of the chronicle, lines 617-660"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Lambros's Praefatio, lines 449-587; the opening of the chronicle, lines 617-660"
+  },
+  {
+   "field": "place",
+   "looked_in": "Lambros's Praefatio, lines 449-587; the opening, lines 617-660; the end of the chronicle, lines 5500-5573"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Council of Florence and the union that divided",
+   "ref": "ECTHESIS CHRONIKE, the reign of John VIII",
+   "lines": [
+    937,
+    1040
+   ],
+   "anchor": {
+    "line": 1014,
+    "words": "γέγονεν ἡ ἕνωσις οὐχ ἕνωσις, ἀλλὰ διαίρεσις"
+   },
+   "speaker": "the chronicler",
+   "questions": [
+    "C6.S3",
+    "C15.S4"
+   ],
+   "establishes": "How this chronicler tells the council: Mark of Ephesus would not sign, clergy and monks at home refused to serve with those who returned, and the union became division.",
+   "limit": "A later Greek account, hostile to the union. Its account of the council is not a record of the council's own proceedings."
+  },
+  {
+   "id": "p2",
+   "label": "The fall of the city, 29 May",
+   "ref": "ECTHESIS CHRONIKE, the capture of Constantinople",
+   "lines": [
+    1380,
+    1532
+   ],
+   "anchor": {
+    "line": 1488,
+    "words": "διὰ τὰς ἁμαρτίας ἡμῶν"
+   },
+   "speaker": "the chronicler, with words of scripture in the lament",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The final assault and a lament: holy vessels seized, nuns and clergy enslaved, Hagia Sophia made a mosque, the disaster read through psalms and as coming 'for our sins'.",
+   "limit": "One Christian writer's memory and lament, partly in borrowed scriptural words; no count of the dead should be drawn from it."
+  },
+  {
+   "id": "p3",
+   "label": "Gennadius made patriarch and questioned by the sultan",
+   "ref": "ECTHESIS CHRONIKE, the first patriarch after the capture",
+   "lines": [
+    1657,
+    1746
+   ],
+   "anchor": {
+    "line": 1686,
+    "words": "ἄνδρα ἁγιώτατον καὶ εὐλαβέστατον"
+   },
+   "speaker": "the chronicler, reporting the patriarch's teaching to the sultan",
+   "questions": [
+    "C6.S1",
+    "C11.S4"
+   ],
+   "establishes": "In this telling Mehmed orders a patriarch chosen, hands George Scholarius (Gennadius) the staff himself, and hears him explain the Trinity, incarnation, death, resurrection and judgment.",
+   "limit": "The chronicler's account, warm toward both men. The exchange is reported, not transcribed; the writer says the sultan became sure the faith was true and looked kindly on the Christians."
+  },
+  {
+   "id": "p4",
+   "label": "A patriarch refuses an unlawful second marriage",
+   "ref": "ECTHESIS CHRONIKE, the deposing of Joasaph",
+   "lines": [
+    2172,
+    2216
+   ],
+   "anchor": {
+    "line": 2182,
+    "words": "παρεκάλει οὖν διὰ γραφῶν τὸν πατριάρχην"
+   },
+   "speaker": "the chronicler",
+   "questions": [
+    "C8.S4",
+    "C6.S8"
+   ],
+   "establishes": "Amiroutzes wanted a second wife while his wife lived; the patriarch would not allow it, the sultan had the patriarch's beard cut off, and Joasaph was removed.",
+   "limit": "One story told with a moral ending (the offender dies and is sent to eternal fire); it shows the writer's judgment as much as the events."
+  },
+  {
+   "id": "p5",
+   "label": "Rival parties buy the patriarch's throne",
+   "ref": "ECTHESIS CHRONIKE, Mark, Symeon and Dionysius",
+   "lines": [
+    2217,
+    2296
+   ],
+   "anchor": {
+    "line": 2289,
+    "words": "εἰς ἕν ταψίον ἀργυρὸν φλωρία"
+   },
+   "speaker": "the chronicler, with speeches he gives to the Trebizond party, the sultan and Mara",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Accusation over a gift of a thousand florins, a counter-payment, Mark put out and Symeon put in, then Mara's two thousand florins to have Dionysius made patriarch.",
+   "limit": "A chronicler's account of factions in one see; the dialogue is his telling."
+  },
+  {
+   "id": "p6",
+   "label": "Church treasures seized under Niphon",
+   "ref": "ECTHESIS CHRONIKE, the death of Symeon and after",
+   "lines": [
+    3222,
+    3329
+   ],
+   "anchor": {
+    "line": 3291,
+    "words": "εὐαγγέλια κεκοσμημένα, θυμιατήρια ἀργυρὰ"
+   },
+   "speaker": "the chronicler",
+   "questions": [
+    "C6.S8",
+    "C9.S3"
+   ],
+   "establishes": "Niphon is chosen by vote and praised as a daily preacher; officials then seize Symeon's estate and church vessels, and a failed attempt to recover them with false witnesses ends in Niphon's expulsion.",
+   "limit": "It shows one episode as this writer tells it, including false testimony arranged by the patriarch; it is not a general account of church property under Ottoman rule."
+  },
+  {
+   "id": "p7",
+   "label": "A new church draws the sultan's anger",
+   "ref": "ECTHESIS CHRONIKE, Patriarch Joakim",
+   "lines": [
+    3855,
+    3897
+   ],
+   "anchor": {
+    "line": 3886,
+    "words": "εἶπον οὖν αὐτῷ, ὅτι ἐστὶν ἐκκλησία τῶν"
+   },
+   "speaker": "the chronicler, with the sultan's questions and the local people's answer",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Bayezid sees a tiled building, learns it is a church built with the patriarch's approval, and removes Joakim; a synod then chooses Pachomius.",
+   "limit": "A single incident; the lines do not by themselves give the law on building churches."
+  }
+ ]
+}

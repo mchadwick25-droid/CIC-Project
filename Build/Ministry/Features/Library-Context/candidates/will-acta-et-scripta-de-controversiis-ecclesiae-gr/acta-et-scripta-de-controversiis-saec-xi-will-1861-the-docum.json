@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   4184,
-  25226
+  24850
  ],
  "in_brief": "Cornelius Will's 1861 collection of the Greek and Latin documents of the quarrel of 1053 and 1054, with some later pieces. It holds both sides' letters and condemnations. Will's notes take the Latin side.",
  "claims": [
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The core pieces belong to 1053 and 1054: Will dates Leo IX's reply to the first letter to 1053 and another to January 1054, and the synod's edict is July.",
+   "statement": "Will dates Leo IX's first reply to 1053 and a later letter to January 1054. The synod's edict is headed July. He places Theophylact's piece about 1070.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -83,8 +83,12 @@
      "words": "consignata est mense Januario"
     },
     {
-     "line": 16209,
-     "words": "Ἰουλίῳ ἐνδικτιῶγος"
+     "line": 15093,
+     "words": "dominum Michaélem , mense Julio"
+    },
+    {
+     "line": 4169,
+     "words": "circiter annum 1070"
     }
    ]
   },
@@ -172,9 +176,9 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Will judges Humbert's account of the embassy careful and truthful, and says Michael invented much. Read his verdicts as those of an editor taking the Latin side.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Will judges the report of the embassy under Humbert's name careful and truthful, and says that comparing the two sides shows Michael invented much.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 14788,
@@ -189,7 +193,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Will's note on the Greek synod's edict calls it full of trickery, pride and lies. His notes argue a case, so weigh them apart from the documents.",
+   "statement": "Will's note on the Greek synod's edict calls it full of trickery, pride and lies. His notes argue the Latin side, so weigh them apart from the documents.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -215,7 +219,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The two sides accuse each other of forgery: the synod's edict says the seals on the legates' letters had been tampered with, while Humbert says Michael falsified their sentence.",
+   "statement": "Each side accuses the other of forgery: the synod's edict says the seals on the legates' letters had been tampered with, while Humbert's report says Michael falsified their sentence.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -241,6 +245,40 @@
      "words": "περὶ τοῦ ῥιφέντος"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Will argues the legates set out in 1054, against scholars who put the embassy in 1053. He relies on the January 1054 date of the letter they carried.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4111,
+     "words": "capite 87 narratur (mortem Leonis noni"
+    },
+    {
+     "line": 4114,
+     "words": "Januario (a. 1054)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "By the dates Will gives, Leo IX died in April 1054. The legates laid their sentence on the altar in July, so the pope they spoke for was already dead.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4111,
+     "words": "mortem Leonis noni XIII Cal. Maj. 1054"
+    },
+    {
+     "line": 14825,
+     "words": "nuntii XVII Kal"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -256,7 +294,7 @@
    "ref": "Document I, Latin version",
    "lines": [
     4854,
-    5060
+    5196
    ],
    "anchor": {
     "line": 4870,
@@ -266,16 +304,16 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "The writer objects to unleavened bread and Sabbath customs as Jewish, and argues from the Gospels and the Greek word for bread that the Lord's bread was leavened.",
-   "limit": "A polemical letter, read here in an opponent's translation. The Greek text stands earlier in the volume and differs in places."
+   "establishes": "The writer objects to unleavened bread, Sabbath customs and eating strangled animals as Jewish or pagan, and argues from the Gospels and the Greek word for bread that the Lord's bread was leavened.",
+   "limit": "A polemical letter, with scornful words about Jews, read here in an opponent's translation. The Greek text stands earlier in the volume, and Will's notes list where the Latin adds or changes words."
   },
   {
    "id": "p2",
    "label": "The first see is judged by no one",
    "ref": "Document II, Leo IX to Michael",
    "lines": [
-    5878,
-    6170
+    5857,
+    6186
    ],
    "anchor": {
     "line": 5897,
@@ -286,7 +324,7 @@
     "C6.S2"
    ],
    "establishes": "Leo tells the patriarch that no mortal may judge the Roman see, and supports Rome's headship with Christ's words to Peter and a long quotation from Constantine's Donation.",
-   "limit": "The pope's own claim in a dispute. The Donation it relies on is a forgery, and Will's notes defend the pope."
+   "limit": "The pope's own claim in a dispute. Will calls the Donation spurious, though his note defends the pope for using it."
   },
   {
    "id": "p3",
@@ -300,11 +338,11 @@
     "line": 14875,
     "words": "diei sabbati chartam. excommunicationis"
    },
-   "speaker": "Humbert, or the legates' report",
+   "speaker": "The report under Humbert's name; Will thinks the legates issued it and Humbert wrote it",
    "questions": [
     "C15.S4"
    ],
-   "establishes": "The report says Nicetas condemned his own tract, Michael avoided talks, and the legates laid an excommunication on the altar of Saint Sophia and left.",
+   "establishes": "The report says Nicetas condemned his own tract, Michael avoided talks, and the legates laid an excommunication on the main altar of Saint Sophia before clergy and people.",
    "limit": "One side's account, written to justify what they did. The synod's edict tells it differently."
   },
   {
@@ -332,7 +370,7 @@
    "label": "The synod's answer: beards, married priests, the Spirit",
    "ref": "Document XI",
    "lines": [
-    15357,
+    15287,
     15600
    ],
    "anchor": {
@@ -350,10 +388,10 @@
   {
    "id": "p6",
    "label": "Keroularios's version of the legates' visit",
-   "ref": "Document XIII, first letter to Peter",
+   "ref": "Document XIII, first letter to Peter, chapters 6-9",
    "lines": [
     17213,
-    17520
+    17421
    ],
    "anchor": {
     "line": 17240,
@@ -364,17 +402,17 @@
     "C15.S4",
     "C6.S2"
    ],
-   "establishes": "Michael says the legates were haughty, left a tampered letter and withdrew, and reports a rumour that Peter names the pope in the diptychs.",
+   "establishes": "Michael says the legates were haughty, handed him a letter whose seal he found tampered with, and withdrew. He reports a rumour that Peter still names the pope in the diptychs.",
    "limit": "One party's account to a fellow patriarch he wants on his side. In reply Peter denies naming the pope and corrects Michael's history.",
    "read_with": "Peter of Antioch's reply to Michael"
   },
   {
    "id": "p7",
    "label": "Peter of Antioch urges moderation",
-   "ref": "Peter to Michael, chapters 18-23",
+   "ref": "Document XV, Peter to Michael, chapters 18-22",
    "lines": [
     19305,
-    19492
+    19485
    ],
    "anchor": {
     "line": 19466,
@@ -386,7 +424,7 @@
     "C7.S2",
     "C15.S4"
    ],
-   "establishes": "Peter holds to the fault of adding to the creed, but if that is corrected he would ask nothing more and leave the bread question open, urging gentleness.",
+   "establishes": "Peter says Michael does well to resist the addition to the creed. If that is corrected he would ask nothing more, even about unleavened bread, and he begs Michael to bend.",
    "limit": "One patriarch's private counsel. He still thinks the addition wrong and says he has argued against unleavened bread."
   },
   {
@@ -394,8 +432,8 @@
    "label": "Theophylact: not many errors, one that touches the faith",
    "ref": "Theophylact's address, chapters 1-3",
    "lines": [
-    21825,
-    22060
+    21819,
+    22141
    ],
    "anchor": {
     "line": 21843,
@@ -406,7 +444,7 @@
     "C2.S5",
     "C15.S4"
    ],
-   "establishes": "Asked to list Latin errors, he says they are not many or able to divide the churches, except the one touching the heart of the faith, the creed.",
+   "establishes": "Asked to answer Latin errors, he says they are not many or able to divide the churches, except one: saying in the creed that the Spirit proceeds from the Son.",
    "limit": "A later and milder Greek voice; Will dates it about 1070. The Latin column here is awkward, so follow the Greek."
   }
  ]

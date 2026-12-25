@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The text says Georgirenes, born on Milos, was consecrated in October 1666, sat five years, then, wearied by Turkish injuries, retired to the Grotto of the Apocalypse on Patmos.",
+   "statement": "The text says Georgirenes, of the island of Milos, was consecrated in October 1666, sat five years, then, wearied by Turkish injuries, retired to the Grotto of the Apocalypse on Patmos.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -92,7 +92,7 @@
   {
    "id": "c5",
    "field": "edition",
-   "statement": "This is the London printing by W. G., sold by Moses Pitt. It is in English only; wording belongs to the translator.",
+   "statement": "This is the London printing by W. G., sold by Moses Pitt. The description is given in English, so its wording belongs to the translator.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -201,8 +201,8 @@
   },
   {
    "id": "c11",
-   "field": "relationship",
-   "statement": "The address to the reader says the author writes only what he saw or received from the constant local tradition of each place, so he may be relied on for facts.",
+   "field": "dependency",
+   "statement": "The address to the reader says the author lived in all these places, writes only what he saw or received from constant local tradition, and so is better relied on than strangers.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -255,6 +255,23 @@
     {
      "line": 4185,
      "words": "I o. Tcufimemtt^ has but 80 Monks"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The title page identifies the translator only as one who knew the author in Constantinople. The library catalogue, as reported in the file's header, names Henry Denton.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "TrdnJUted by $ne that knew the"
+    },
+    {
+     "line": 2,
+     "words": "the host's catalogue record names Henry Denton"
     }
    ]
   }
@@ -377,7 +394,7 @@
     "C7.S7",
     "C12.S5"
    ],
-   "establishes": "Bread consecrated on Maundy Thursday is kept for the sick; the dead are washed, clothed and buried with prayers, then commemorated at set intervals with food shared in church.",
+   "establishes": "Bread consecrated on Maundy Thursday is kept for the sick; the dead are washed, clothed and buried with prayers, then commemorated at set intervals, the first time with food shared in church.",
    "limit": "Customs as described for Samos; the story he gives of the memorial food's origin is tradition."
   },
   {
@@ -397,7 +414,7 @@
     "C12.S1",
     "C12.S2"
    ],
-   "establishes": "Islanders sleep on the ground, grind and bake at each meal and share with strangers; poor and remote, they are left largely alone by Turkish officials and pirates.",
+   "establishes": "Islanders sleep on the ground, grind and bake at each meal and share with strangers; because they are poor, he says, Turkish officials and pirates leave them alone, though they pay tribute.",
    "limit": "An outsider to the island, its archbishop, reporting with some amusement and admiration."
   },
   {
@@ -406,7 +423,7 @@
    "ref": "Mount Athos: admission, rules, food and discipline",
    "lines": [
     4620,
-    4857
+    4871
    ],
    "anchor": {
     "line": 4620,

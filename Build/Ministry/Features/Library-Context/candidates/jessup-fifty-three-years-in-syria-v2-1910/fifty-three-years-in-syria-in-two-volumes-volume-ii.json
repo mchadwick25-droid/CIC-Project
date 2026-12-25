@@ -78,7 +78,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Jessup closes his sketch as Turkey's restored Constitution brings what he calls a time of transition, and asks those interested in these lands to pay for Christian literature.",
+   "statement": "Jessup closes his sketch as Turkey's restored Constitution brings what he calls a time of transition, and asks all interested in these lands to supply the means for wholesome literature.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -89,6 +89,10 @@
     {
      "line": 16836,
      "words": "this sketch of a missionary's"
+    },
+    {
+     "line": 16838,
+     "words": "the granting of a Constitution in Turkey"
     }
    ]
   },
@@ -394,7 +398,7 @@
     "C11.S4"
    ],
    "establishes": "News of the restored constitution, rejoicing, then backlash. Muslim and Jewish students at the Protestant college refused compulsory worship; it excused them temporarily, then required Bible classes, planning full attendance again from October 1909.",
-   "limit": "Jessup reports Beirut's mood and defends the college's rule; he calls the students' protest a rebellion. The scan has stray marks in places."
+   "limit": "Jessup reports the rejoicing as an eager supporter and defends the college's rule; he calls the students' protest a rebellion. The scan has stray marks in places."
   },
   {
    "id": "p7",

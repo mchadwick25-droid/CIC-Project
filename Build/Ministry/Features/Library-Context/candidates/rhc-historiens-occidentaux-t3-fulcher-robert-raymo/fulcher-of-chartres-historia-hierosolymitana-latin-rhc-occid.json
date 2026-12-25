@@ -49,9 +49,9 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The 1866 edition's preface puts his birth about 1058, from his own statements of his age, and follows Guibert of Nogent in calling him a priest.",
+   "statement": "The 1866 preface puts his birth in 1058, from his own statements of his age; the 1921 translator says probably 1059. Both call him a priest, the preface following Guibert of Nogent.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1800,
@@ -60,6 +60,11 @@
     {
      "line": 1804,
      "words": "Il  était  prêtre,  ainsi  que  le  dit  Guibert  de  Nogent"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 637,
+     "words": "probably  at  Chartres  in  1059"
     }
    ]
   },
@@ -83,7 +88,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editors hold that he wrote in several stages: a first part reaching 1105, a continuation to 1124, then three books ending in 1127.",
+   "statement": "The editors hold that he wrote in stages: a first part reaching 1105, a continuation to 1124, then three books ending in 1127. The 1921 translator also has it first appear in 1105.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -94,6 +99,11 @@
     {
      "line": 2090,
      "words": "Cette  dernière  rédaction"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 661,
+     "words": "friends.  It  first  appeared  in  1105"
     }
    ]
   },
@@ -137,16 +147,24 @@
     {
      "line": 24731,
      "words": "quot  millia  martyrum  in  hac  expeditione  beata  morte  finierunt"
+    },
+    {
+     "line": 24721,
+     "words": "Israeliticae  plebis  nec  Machabaeorum"
     }
    ]
   },
   {
    "id": "c9",
    "field": "genre",
-   "statement": "A year-dated history of the expedition and the kingdom in Latin prose, divided into books and chapters, with some verses set into the narrative.",
+   "statement": "A year-dated history of the expedition and the kingdom, from the council of Clermont in 1095 to 1127, in Latin prose with some verses, divided into books and chapters.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 24795,
+     "words": "igitur  ab  Incarnatione  Domini  millesimo"
+    },
     {
      "line": 27633,
      "words": "Ensibus  exemptis  currit  gens  nostra  per  urbem"
@@ -233,6 +251,40 @@
      "words": "iens  peregrinis,  postea,  sicut  oculis  meis  perspexi"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The 1866 editors think the detail Fulcher gives of the council of Clermont is enough to show that he saw it himself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1819,
+     "words": "Les  détails  que  Foucher  de  Chartres  nous  donne  sur  le  concile"
+    },
+    {
+     "line": 1820,
+     "words": "un  témoin  oculaire  de  ce"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editors warn against confusing him with another Fulcher of Chartres, whom Raymond of Aguilers names as the first man up the walls of Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1878,
+     "words": "ont  confondu  le  chapelain  de"
+    },
+    {
+     "line": 1880,
+     "words": "qui  monta  le  premier  sur  les  murs  d'Antioche"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -259,7 +311,7 @@
     "C16.S1",
     "C9.S2"
    ],
-   "establishes": "Fulcher says he records what he saw, for the good of living and dead, and counts many of the expedition's dead as martyrs.",
+   "establishes": "Fulcher says he set down the Franks' deeds as far as he was able and saw with his own eyes, for the good of living and dead, and counts many of the dead as martyrs.",
    "limit": "A participant's own frame for the war. The editors' variants show this prologue is missing from several manuscripts."
   },
   {
@@ -378,7 +430,8 @@
     "C13.S5"
    ],
    "establishes": "Doubt arose whether the found lance was the Lord's; its finder walked through fire, was judged guilty by his burns and died, though Count Raymond kept the lance.",
-   "limit": "Fulcher's sceptical account; he was not with the army then. Variant forms of this chapter are printed below it."
+   "limit": "Fulcher's sceptical account; by his own telling he had left the army before Antioch. Variant forms of this chapter are printed below it.",
+   "read_with": "Raymond of Aguilers, ch. XVIII; Guibert, Book VII, ch. 34"
   }
  ]
 }

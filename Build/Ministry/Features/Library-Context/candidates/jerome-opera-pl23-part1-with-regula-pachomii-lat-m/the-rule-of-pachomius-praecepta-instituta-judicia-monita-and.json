@@ -102,7 +102,7 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "The work is in Latin. Jerome says that in the letters he kept the coded signs as he found them and imitated the plainness of Egyptian speech, so that rhetoric should not alter them.",
+   "statement": "The work is in Latin. Jerome says that in the letters he kept the coded signs as he found them and imitated the plainness of Egyptian speech, so that rhetoric should not change apostolic men.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -312,7 +312,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Chapter 193, on the discipline of women, is cut short here with 'etc.' A note says Holstenius placed the rest among rules for virgins, following a manuscript.",
+   "statement": "Chapter 193, on the discipline of women, is cut short here with 'etc.' A note says Holstenius placed the rest among rules for virgins, trusting a manuscript that does not count it among Pachomius's precepts.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

@@ -252,7 +252,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Volume 3 ends with corrections to volume 1. Eales explains there that he had condensed letters 1 and 2 in translating them, and supplies the missing sentences.",
+   "statement": "Before its index, volume 3 prints corrections to volume 1. Eales explains there that he had condensed letters 1 and 2 in translating them, and supplies the missing sentences.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -380,7 +380,7 @@
    "ref": "Mabillon's preface to the sermons, sections 7 to 14",
    "lines": [
     3043,
-    3390
+    3402
    ],
    "anchor": {
     "line": 3043,
@@ -391,7 +391,7 @@
     "C7.S4",
     "C12.S2"
    ],
-   "establishes": "Bernard preached in the morning or evening. Lay brothers knew no Latin, yet Mabillon argues that the main sermons were given in Latin, with the common tongue used for lay brothers and outsiders.",
+   "establishes": "Bernard preached morning or evening. Lay brothers knew no Latin, yet Mabillon argues the main sermons were in Latin. Bernard used the common tongue for conversi and outsiders, perhaps also for lay brothers.",
    "limit": "An editor's later reconstruction and argument, not Bernard's own words."
   }
  ]

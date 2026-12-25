@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "mirbt-quellen-zur-geschichte-des-papsttums-3e-aufl/quellen-zur-geschichte-des-papsttums-und-des-r-mischen-katho",
+ "file": "mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+ "title": "Mirbt's source book on the papacy: documents from 1296 to 1516 (nos. 307-336)",
+ "row_ids": [
+  "mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911--quellen-zur-geschichte-des-papsttums-und-des-romischen"
+ ],
+ "work_lines": [
+  13432,
+  15157
+ ],
+ "in_brief": "Carl Mirbt's 1911 source book gathers documents on the papacy for students. This stretch runs from 1296 to 1516, mostly in Latin under German headings: papal bulls, council decrees and a few critics. Many are extracts, and some dates in this copy differ between heading and contents list.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Carl Mirbt, professor of church history at Marburg, compiled this source book; the documents themselves are by popes, councils, rulers and writers he selects.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "DER KIECHENGESCHICHTE AN DER UNIVERSITÄT MARBURG"
+    },
+    {
+     "line": 132,
+     "words": "Marburg, den 3. Juli 1911"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Mirbt says the book is meant for friends of church history, above all theology students.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "Studierenden der Theologie zugänglich zu machen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Mirbt's stated aim is practical: to make available material that is worth reading but in part hard to obtain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "lesenswertes aber zum Teil schwer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A numbered source book: each document has a German heading and references to printed editions and modern studies, followed by the text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13438,
+     "words": "307. 1. Laien und Klerus"
+    },
+    {
+     "line": 13440,
+     "words": "Bulle „Clericis laicos\" 25. Febr. 1296"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The documents from number 307 to 336 run from Boniface VIII's Clericis laicos of 1296 to a bull of 19 December 1516.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13440,
+     "words": "Bulle „Clericis laicos\" 25. Febr. 1296"
+    },
+    {
+     "line": 15131,
+     "words": "Bulle „Pastor aetemus'', 19. Des. 1516"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is the third edition, improved and enlarged, printed at Tübingen in 1911. Mirbt added many numbers and dropped some; bracketed numbers in the contents give the second edition's numbering.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "DRITTE VERBESSERTE UND VERMEHRTE AUFLAGE"
+    },
+    {
+     "line": 215,
+     "words": "Die eingeklammerten Zahlen bezeichnen"
+    },
+    {
+     "line": 88,
+     "words": "Diese dritte Auflage unterscheidet sich"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "In this stretch the documents are printed mainly in Latin, while Mirbt's headings and summaries are in German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13443,
+     "words": "Clericis laicos in festos oppido tradit antiquitas"
+    },
+    {
+     "line": 15133,
+     "words": "Verwerfung der Pragmatischen Sanktion von Bourges"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Many items are extracts: Mirbt cuts passages, marks gaps with dots or shortens parts into German summaries, so an omission here proves nothing about the full act.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13628,
+     "words": "Considerantes itaque infamiam, suspicionem"
+    },
+    {
+     "line": 13838,
+     "words": "zählung der geistlichen und welthchen Stände"
+    },
+    {
+     "line": 15133,
+     "words": "§lff. Verwerfung der Pragmatischen Sanktion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The selection is not only papal acts: it includes Marsilius's Defensor pacis and a report of Catherine of Siena rebuking the vices of the Roman curia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13659,
+     "words": "311. Marsilius von Padua"
+    },
+    {
+     "line": 13875,
+     "words": "Ad ampliorem confirmationem eorum, quae diximus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The documents answer one another: in 1516 Leo X rejected the Pragmatic Sanction of Bourges and renewed Boniface VIII's Unam sanctam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15133,
+     "words": "Verwerfung der Pragmatischen Sanktion von Bourges"
+    },
+    {
+     "line": 15153,
+     "words": "fei.  mem.  Bonifacii  p.  VIII."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The headings are Mirbt's labels, not the documents' words: for Unam sanctam he writes of the papal world monarchy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13529,
+     "words": "Die päpstliche Weltmonarchie"
+    },
+    {
+     "line": 13544,
+     "words": "Unam sanctam e c c 1 e s i a m"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Dates need checking: in this copy the Oxford council is headed 1048 where the contents say 1408, and Joan's sentence 1437 where the contents say 1431.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13893,
+     "words": "316. Konzil zu Oxford (1048)"
+    },
+    {
+     "line": 1041,
+     "words": "Konzil zu Oxford 1408"
+    },
+    {
+     "line": 1057,
+     "words": "30. Mai 1431"
+    },
+    {
+     "line": 14158,
+     "words": "in Rouen (30. Mai 1437)"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Boniface VIII, Unam sanctam (1302)",
+   "ref": "No. 309",
+   "lines": [
+    13529,
+    13617
+   ],
+   "anchor": {
+    "line": 13544,
+    "words": "Unam sanctam e c c 1 e s i a m"
+   },
+   "speaker": "Pope Boniface VIII",
+   "questions": [
+    "C6.S2",
+    "C3.S7"
+   ],
+   "establishes": "His claim of one church, two swords, the temporal subject to the spiritual, and submission to the Roman pontiff as necessary for salvation.",
+   "limit": "One pope's claim; it shows what was asserted, not what rulers or believers accepted."
+  },
+  {
+   "id": "p2",
+   "label": "Oxford forbids unapproved English Scripture (1408)",
+   "ref": "No. 316",
+   "lines": [
+    13893,
+    13904
+   ],
+   "anchor": {
+    "line": 13897,
+    "words": "Statuimus et ordinamus, u t nemo"
+   },
+   "speaker": "A council at Oxford",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "A ban, on pain of excommunication, on translating Scripture into English or another language on one's own authority, and on reading such versions made since Wyclif's time, until the diocesan or provincial council approves.",
+   "limit": "One canon of one local council; it is not a ban on every translation, since approval is provided for. The heading in this copy gives the year as 1048, against 1408 in the contents."
+  },
+  {
+   "id": "p3",
+   "label": "Constance on councils above popes and regular councils",
+   "ref": "Nos. 317-318",
+   "lines": [
+    13907,
+    13955
+   ],
+   "anchor": {
+    "line": 13925,
+    "words": "Haec sancta synodus Constantiensis"
+   },
+   "speaker": "The Council of Constance",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "The council claims power directly from Christ, binding even a pope in faith, schism and reform, and orders councils at regular intervals.",
+   "limit": "The council's own decrees, extracted; Pius II and Leo X in this book later reject appeals to or superiority of councils."
+  },
+  {
+   "id": "p4",
+   "label": "Constance on heretics' safe-conduct and Hus",
+   "ref": "Nos. 319-320",
+   "lines": [
+    13957,
+    14006
+   ],
+   "anchor": {
+    "line": 13966,
+    "words": "Praesens sancta synodus quovis salvo conductu"
+   },
+   "speaker": "The Council of Constance",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The council declares that a ruler's safe-conduct cannot stop a church judge punishing a heretic, and defends Sigismund's treatment of Hus.",
+   "limit": "The council defending itself and the king against critics it mentions; it is not Hus's account."
+  },
+  {
+   "id": "p5",
+   "label": "Florence on the union with the Greeks (1439)",
+   "ref": "No. 324",
+   "lines": [
+    14253,
+    14306
+   ],
+   "anchor": {
+    "line": 14263,
+    "words": "Christianis credatur et suscipiatur"
+   },
+   "speaker": "Pope Eugenius IV, with the Council of Florence",
+   "questions": [
+    "C2.S5",
+    "C6.S2",
+    "C3.S5"
+   ],
+   "establishes": "A definition that the Spirit proceeds from Father and Son as one principle, that souls are cleansed after death and helped by prayers, and that the Roman pontiff holds primacy over the whole world.",
+   "limit": "An extract of the union decree; it states what was defined, not how Greek churches received it."
+  },
+  {
+   "id": "p6",
+   "label": "No salvation outside the Catholic Church (1441)",
+   "ref": "No. 326",
+   "lines": [
+    14483,
+    14495
+   ],
+   "anchor": {
+    "line": 14487,
+    "words": "firmiter credit, profitetur et praedicat"
+   },
+   "speaker": "Pope Eugenius IV, in the bull Cantate Domino",
+   "questions": [
+    "C3.S7",
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "That pagans, Jews, heretics and schismatics outside the church cannot share eternal life unless joined to it before death, whatever alms they give, even if they shed blood for Christ.",
+   "limit": "A short extract from one fifteenth-century decree; it does not show how all Christians of the time thought."
+  },
+  {
+   "id": "p7",
+   "label": "Innocent VIII on witchcraft (1484)",
+   "ref": "No. 331",
+   "lines": [
+    14785,
+    14866
+   ],
+   "anchor": {
+    "line": 14808,
+    "words": "cum daemonibus, incubis et suc"
+   },
+   "speaker": "Pope Innocent VIII, reporting what he has heard",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "The harms he has heard that men and women in German lands do by spells and dealings with demons, and his backing for the inquisitors Institoris and Sprenger against local objectors.",
+   "limit": "Accusations reported to the pope, not established events; the extract has omissions."
+  },
+  {
+   "id": "p8",
+   "label": "Alexander VI divides newly found lands (1493)",
+   "ref": "No. 333",
+   "lines": [
+    14926,
+    15042
+   ],
+   "anchor": {
+    "line": 14935,
+    "words": "Inter caetera divinae"
+   },
+   "speaker": "Pope Alexander VI, to Ferdinand and Isabella",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "A grant to Castile of lands beyond a line west and south of the Azores and Cape Verde, excepting prior Christian possession, with a duty to instruct the inhabitants in the faith.",
+   "limit": "The pope's grant and reasons; it gives no voice to the peoples concerned."
+  }
+ ]
+}

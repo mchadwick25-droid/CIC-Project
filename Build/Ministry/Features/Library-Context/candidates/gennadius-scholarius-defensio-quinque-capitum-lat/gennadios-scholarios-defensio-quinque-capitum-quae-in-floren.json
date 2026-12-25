@@ -7,7 +7,7 @@
   "gennadius-scholarius_defensio-quinque-capitum-lat_benevento1637--gennadios-scholarios-defensio-quinque-capitum-quae-in"
  ],
  "work_lines": [
-  1143,
+  1138,
   13963
  ],
  "in_brief": "A Latin version of a Greek defence of the Council of Florence on five disputed points. It is printed as Gennadios Scholarios's, but Migne's editors give it to Joseph of Methone. It argues for union with Rome against Greek critics, and as printed it already laments Constantinople's fall.",
@@ -32,6 +32,11 @@
      "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
      "line": 66855,
      "words": "Josepho Methonensi ascribendam esse"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 341,
+     "words": "JOANNES PLUSIADENUS"
     }
    ]
   },
@@ -56,10 +61,10 @@
   },
   {
    "id": "c3",
-   "field": "perspective",
-   "statement": "Antonio Cauco accepts Scholarios as author and argues he cannot be dismissed as currying favour with Latins: his own people made him patriarch, and he was in Italy only for the council.",
+   "field": "authorship",
+   "statement": "Antonio Cauco, in his letter to readers, accepts Scholarios as author. He argues Scholarios was no hanger-on of the Latins: his own people chose him as patriarch, and only the council brought him to Italy.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 461,
@@ -163,7 +168,7 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "Chapter 5 cites a letter of Nicholas V dated 1451 and laments the capture of Constantinople in 1453. So the text as printed here was completed after the city fell.",
+   "statement": "Chapter 5 says Nicholas V wrote a warning letter in 1451 and that Constantinople was taken in 1453, and it laments the capture. So the text as printed here was completed after the city fell.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -284,6 +289,23 @@
     {
      "line": 379,
      "words": "ANTONIVS CAVCVS"
+    },
+    {
+     "line": 334,
+     "words": "M. D. LXXIX"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan prints long s as f and mixes in side notes, and a stretch near the start of chapter 3 is badly garbled. Check quotations against page images or the Migne text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6166,
+     "words": "Kofeao habeht"
     }
    ]
   }
@@ -320,8 +342,8 @@
    "label": "The Spirit proceeds also from the Son",
    "ref": "Chapter 1, opening",
    "lines": [
-    1466,
-    1640
+    1461,
+    1629
    ],
    "anchor": {
     "line": 1469,
@@ -331,7 +353,7 @@
    "questions": [
     "C2.S5"
    ],
-   "establishes": "The defence of procession from the Son begins with Christ's words in John 16 that the Spirit will take from what is his.",
+   "establishes": "The defence of procession from the Son begins with Christ's words in John 16 that the Spirit will take from what is his, then calls on Cyril of Alexandria.",
    "limit": "Only the opening of a long chapter. It gives the writer's own reading of the Gospel, for the Latin position."
   },
   {
@@ -340,7 +362,7 @@
    "ref": "Chapter 2, sections 1-3",
    "lines": [
     4614,
-    4760
+    4748
    ],
    "anchor": {
     "line": 4642,
@@ -359,7 +381,7 @@
    "ref": "Chapter 3, section 1",
    "lines": [
     6121,
-    6300
+    6288
    ],
    "anchor": {
     "line": 6224,
@@ -397,7 +419,7 @@
    "ref": "Chapter 5, sections 1-2",
    "lines": [
     10592,
-    10830
+    10819
    ],
    "anchor": {
     "line": 10637,
@@ -427,7 +449,7 @@
     "C15.S4"
    ],
    "establishes": "The writer recalls Nicholas V's warning, laments the sack of the city, and concludes that his nation's ruin came only from schism and leaving obedience to Rome.",
-   "limit": "His own explanation of a disaster, made in controversy. It is not evidence of why the city fell or of how other Greeks understood it."
+   "limit": "His own explanation of a disaster, made in controversy, with harsh words about Jews. It is not evidence of why the city fell or of how other Greeks understood it."
   },
   {
    "id": "p7",
@@ -442,10 +464,8 @@
     "words": "men hoc rerum contexere"
    },
    "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
-   "questions": [
-    "C15.S4"
-   ],
-   "establishes": "The writer asks readers to accept his case in charity or answer it in writing with reasons, promises to reply or retract, and urges one body under one head.",
+   "questions": [],
+   "establishes": "The writer asks readers to accept his case in charity or answer it in writing with reasons, promises to reply or retract, and urges one body under one head, whom he names as Christ.",
    "limit": "An appeal to opponents. It shows the writer's stated willingness to debate, not that any debate followed."
   }
  ]

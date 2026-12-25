@@ -420,7 +420,7 @@
    "ref": "First answer to Jeremias",
    "lines": [
     28962,
-    29228
+    29473
    ],
    "anchor": {
     "line": 29089,
@@ -428,11 +428,10 @@
    },
    "speaker": "The Württemberg theologians",
    "questions": [
-    "C13.S5",
-    "C2.S8"
+    "C13.S5"
    ],
-   "establishes": "Saints should be honoured in speech and imitated, but not called on or adored, nor their images. They may wish the church well in general; Christ is the one mediator.",
-   "limit": "The Lutheran position, quoting Epiphanius and Scripture; not the Greek church's account of its own practice."
+   "establishes": "Saints should be honoured in speech and imitated, but not called on or adored, nor their images. They may wish the church well and intercede for it in general; Christ is the one mediator.",
+   "limit": "The Lutheran position, quoting Epiphanius, Basil, Chrysostom and Scripture; not the Greek church's account of its own practice."
   },
   {
    "id": "p6",
@@ -460,7 +459,7 @@
    "ref": "First answer to Jeremias",
    "lines": [
     30002,
-    30282
+    30421
    ],
    "anchor": {
     "line": 30198,

@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "walter-daniel-ailred-of-rievaulx-and-his-biographe/walter-daniel-letter-to-maurice-and-extracts-from-the-life-o",
+ "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+ "title": "Walter Daniel on Ailred of Rievaulx: the letter to Maurice and extracts from the Life",
+ "row_ids": [
+  "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922--walter-daniel-letter-to-maurice-and-extracts-from-the-life"
+ ],
+ "work_lines": [
+  3617,
+  5647
+ ],
+ "in_brief": "A Rievaulx monk's Latin account of his abbot Ailred, with a letter answering people who doubted its miracles. It was written soon after Ailred's death by an admirer. Powicke's 1922 study prints the letter in full and only parts of the Life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Walter Daniel wrote the letter and the Life. He says he lived seventeen years under Ailred's rule, and he names Daniel, his father, among the monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3622,
+     "words": "Mauricio suo Walterus"
+    },
+    {
+     "line": 4988,
+     "words": "Decem et septem annis uixi sub magisterio eius"
+    },
+    {
+     "line": 3689,
+     "words": "dominum uidelicet Danielem patrem meum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The two works are a saint's Life telling of Ailred's virtues and miracles, and a long letter defending that Life against critics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1441,
+     "words": "to their animadversions, reported by Maurice"
+    },
+    {
+     "line": 3632,
+     "words": "Ryeuallensis Aldredi deo auctore descripsi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Walter wrote the letter because two prelates would not believe the miracles in his Life, and Maurice asked him to name witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3629,
+     "words": "ut ad rem ueniam iniungis"
+    },
+    {
+     "line": 3634,
+     "words": "duos, ni fallor, illos prelatos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Powicke dates the Life after Ailred's death in January 1167 and before 1170, with the letter to Maurice written later than the Life.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1391,
+     "words": "The life was written sometime before the letter"
+    },
+    {
+     "line": 5037,
+     "words": "junior, shows that Walter Daniel wrote"
+    },
+    {
+     "line": 1393,
+     "words": "Walter refers to the recent death of Ailred"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Life is dedicated to an Abbot H. and the letter is addressed to one Maurice. Powicke finds both identities uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4128,
+     "words": "Virorum dulcissimo abbati H."
+    },
+    {
+     "line": 1445,
+     "words": "mediaeval habits of thought. The identity of"
+    },
+    {
+     "line": 1447,
+     "words": "natured Abbot H. I have urged elsewhere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Walter writes as Ailred's devoted follower, calling him his father. He insists he set down only what he had seen or heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3636,
+     "words": "quod in serie ipsius"
+    },
+    {
+     "line": 3776,
+     "words": "uidi et audiui de patre meo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Walter says he praised Ailred's humility in his youth at the Scots court and kept silent about faults, though critics objected that Ailred had not then been chaste.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3956,
+     "words": "Alredus eodem"
+    },
+    {
+     "line": 3962,
+     "words": "non de castitatem Alredi sum locutus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Powicke judges that Walter's fanciful, exuberant style somewhat hides Ailred's personality, yet calls the work the best account of early northern Cistercian history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1583,
+     "words": "The personality of the abbot is somewhat obscured"
+    },
+    {
+     "line": 1586,
+     "words": "is the best account which we have"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Powicke finds Walter's dating of Ailred's Galloway visit strangely confused, and thinks two journeys have probably been combined.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5193,
+     "words": "which he describes, his chronology is strangely confused"
+    },
+    {
+     "line": 5201,
+     "words": "combined the events of two"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Powicke's appendix prints the letter in full but only extracts from the Life. He left out most detailed miracle stories and added chapter numbers and headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3645,
+     "words": "here printed in full"
+    },
+    {
+     "line": 4117,
+     "words": "I have not given the text in full"
+    },
+    {
+     "line": 4121,
+     "words": "I have omitted nearly all"
+    },
+    {
+     "line": 4123,
+     "words": "I have added the numbers and headings"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The extracts are printed in Latin. The bracketed English summaries between them are Powicke's words, not Walter's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3622,
+     "words": "Patri^ et domino eximie sanctitatis uiro"
+    },
+    {
+     "line": 4412,
+     "words": "The event was decided by the desire of the companion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Powicke says the Life survives in one late fourteenth-century manuscript, probably written at Durham, now at Jesus College, Cambridge, with the letter before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1361,
+     "words": "It survives in a manuscript written late"
+    },
+    {
+     "line": 1384,
+     "words": "other manuscripts to Jesus College"
+    },
+    {
+     "line": 1385,
+     "words": "It is preceded by a letter from Walter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Powicke finds that two later summaries of Ailred's life, including John of Tynemouth's, were made independently of each other from Walter's work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1355,
+     "words": "they are both summaries, made independently"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Naming the witnesses to the miracles",
+   "ref": "Letter to Maurice, opening",
+   "lines": [
+    3622,
+    3779
+   ],
+   "anchor": {
+    "line": 3634,
+    "words": "duos, ni fallor, illos prelatos"
+   },
+   "speaker": "Walter Daniel",
+   "questions": [
+    "C13.S3",
+    "C16.S1"
+   ],
+   "establishes": "How a twelfth-century biographer answers doubters: he names monks and lay brothers for miracle after miracle, and says he wrote only what was seen or heard.",
+   "limit": "A defender's case. Naming witnesses shows what he claimed; it does not let a reader test the events."
+  },
+  {
+   "id": "p2",
+   "label": "Defending what the critics attacked",
+   "ref": "Letter to Maurice",
+   "lines": [
+    3945,
+    4006
+   ],
+   "anchor": {
+    "line": 3962,
+    "words": "non de castitatem Alredi sum locutus"
+   },
+   "speaker": "Walter Daniel",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "He admits that calling young Ailred a monk was a figure of speech, and defends his account of the shining corpse as lawful exaggeration of what he saw.",
+   "limit": "Walter's own defence; the critics' words reach us only as he reports them."
+  },
+  {
+   "id": "p3",
+   "label": "The monk who threw Ailred into the fire",
+   "ref": "Letter to Maurice",
+   "lines": [
+    4040,
+    4100
+   ],
+   "anchor": {
+    "line": 4079,
+    "words": "Nolite, nolite, queso"
+   },
+   "speaker": "Walter Daniel",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Walter's eyewitness story: the sick abbot, thrown into the hearth by an enraged monk, forbids any punishment and embraces him.",
+   "limit": "Told by a loving disciple to prove that Ailred's charity was greater than miracles."
+  },
+  {
+   "id": "p4",
+   "label": "A house that bears with the weak",
+   "ref": "Life, chapters XXIX-XXX",
+   "lines": [
+    4873,
+    4935
+   ],
+   "anchor": {
+    "line": 4893,
+    "words": "occidere animam pro qua"
+   },
+   "speaker": "Walter Daniel, quoting Ailred",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Rievaulx is described as receiving the weak and rejected; Ailred tells a critic that bearing with them is the house's chief glory.",
+   "limit": "An admiring portrait of one abbey under one abbot, not of all Cistercian houses."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer and tears in the last years",
+   "ref": "Life, chapters XLI-XLII",
+   "lines": [
+    5266,
+    5292
+   ],
+   "anchor": {
+    "line": 5285,
+    "words": "Sedebat eciam in fouea"
+   },
+   "speaker": "Walter Daniel",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Ailred read Augustine's Confessions, forgot meals and hours in prayer, and wept in a hollow in the floor of his small oratory.",
+   "limit": "One ageing abbot's practice as a disciple describes it."
+  },
+  {
+   "id": "p6",
+   "label": "Farewell speech and the choosing of a successor",
+   "ref": "Life, chapters XLIX-LI",
+   "lines": [
+    5361,
+    5448
+   ],
+   "anchor": {
+    "line": 5402,
+    "words": "uado de hoc exilio ad patriam"
+   },
+   "speaker": "Walter Daniel, quoting the dying Ailred",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The dying abbot takes leave, says he never kept anger past the day, and advises how the community should choose who follows him.",
+   "limit": "Speeches as Walter reports them in a saint's Life."
+  },
+  {
+   "id": "p7",
+   "label": "Anointing and death of an abbot",
+   "ref": "Life, chapters LII-LVII",
+   "lines": [
+    5449,
+    5578
+   ],
+   "anchor": {
+    "line": 5451,
+    "words": "oleo sanctificacionis perlinitur"
+   },
+   "speaker": "Walter Daniel",
+   "questions": [
+    "C7.S7",
+    "C12.S5"
+   ],
+   "establishes": "A monastic death: anointing and communion, the Passion read aloud, Ailred laid on sackcloth and ashes, and the brothers weeping and rejoicing.",
+   "limit": "An eyewitness account shaped to show a holy death; the talk with angels is Walter's own guess."
+  },
+  {
+   "id": "p8",
+   "label": "Galloway seen from Rievaulx",
+   "ref": "Life, chapter XXXVIII",
+   "lines": [
+    5165,
+    5225
+   ],
+   "anchor": {
+    "line": 5171,
+    "words": "fera et homines bestiales"
+   },
+   "speaker": "Walter Daniel",
+   "questions": [],
+   "establishes": "Walter paints Galloway as savage and lawless, then tells how Ailred reconciled its quarrelling rulers and moved the old ruler into religious life.",
+   "limit": "A hostile outsider's picture, not evidence of how people there lived. Powicke finds its chronology confused."
+  }
+ ]
+}

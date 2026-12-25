@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "montalvo-vida-admirable-pedro-de-san-jose-betancur/montalvo-vida-admirable-del-hermano-pedro-de-san-joseph-beta",
+ "file": "montalvo_vida-admirable-pedro-de-san-jose-betancur-spa_1683.txt",
+ "title": "Montalvo's Life of Brother Pedro de San José Betancur (Rome, 1683)",
+ "row_ids": [
+  "montalvo_vida-admirable-pedro-de-san-jose-betancur-spa_1683--montalvo-vida-admirable-del-hermano-pedro-de-san-joseph-betancur-rome-"
+ ],
+ "work_lines": [
+  94,
+  18902
+ ],
+ "in_brief": "An admiring Spanish Life of Brother Pedro, founder of a hospital and its brotherhood in Guatemala, printed in Rome in 1683 with a funeral panegyric. Its author did not know him and worked from others' accounts. The scan is poor, so check quotations against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Doctor Francisco Antonio de Montalvo, born in Seville, of the Order of Saint Anthony of Vienne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "POR EL DOCTOR"
+    },
+    {
+     "line": 70,
+     "words": "NATVRAL DE SEVILLA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Montalvo says he did not know Pedro. He used a book by Pedro's confessor, the Jesuit Manuel Lobo, Varona de Loaysa's funeral sermon and a close acquaintance's report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "faltándome el conocimiento de laperfona"
+    },
+    {
+     "line": 195,
+     "words": "tro Manuel Lobo de la Compañía"
+    },
+    {
+     "line": 229,
+     "words": "que en las honras defte Venerable Hermano"
+    },
+    {
+     "line": 231,
+     "words": "que le trató familiarmente"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The book was printed in Rome in 1683. Montalvo's dedication is also from Rome, in May; the scan damages its day and year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "EN ROMAy MDCLXXXIIL"
+    },
+    {
+     "line": 178,
+     "words": "Roma y Mayo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Pedro, born on Tenerife, left the Canaries for the Indies in 1650, reached Guatemala in 1651 and died there in April 1667, on this account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 547,
+     "words": "N Ja -Isla de Tenerife"
+    },
+    {
+     "line": 648,
+     "words": "De las Islas Canarias falio Pedro de Bctancur"
+    },
+    {
+     "line": 692,
+     "words": "adonde le lleuó fu feliz, eftrclla"
+    },
+    {
+     "line": 8901,
+     "words": "delasccduhilas , en el de 1667"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Montalvo dedicates the book to the Queen Mother, Mariana of Austria, and says he wrote for the edification of the devout.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "ALA REAL MAGESTAD"
+    },
+    {
+     "line": 292,
+     "words": "Para edificación de los deuotos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says many high-ranking people in Madrid and Rome asked for Pedro's life. With only one book of that history, he could not satisfy them without printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "ci as con que mucha» períocas"
+    },
+    {
+     "line": 304,
+     "words": "no hauiendo mas de vn libro"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a devotional Life in three books, on Pedro's birth, works and death. The third goes on to his hospital and its Brothers after him. A funeral panegyric is printed at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8746,
+     "words": "he cifrado en tres libros"
+    },
+    {
+     "line": 10927,
+     "words": "deípues que muría el Venerable"
+    },
+    {
+     "line": 17807,
+     "words": "Predicó en las honras"
+    },
+    {
+     "line": 16152,
+     "words": "pafaron los Hermanos de"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The account is devotional and admiring. Following papal decrees, Montalvo states that what he reports claims only human authority, not the Church's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "Protefto no recluir en otro fentido"
+    },
+    {
+     "line": 485,
+     "words": "fino en aquel folamente"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He says he wrote in haste and lacked many memories of notable acts held in Lobo's papers, and sometimes gives no year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "he eícrito cita*"
+    },
+    {
+     "line": 253,
+     "words": "khíftoria diminuta"
+    },
+    {
+     "line": 404,
+     "words": "algunas partes hechares"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Montalvo reports that the Roman censor, Prospero Bottini, Promoter of the Faith, examined the Life and cleared it for printing without striking out a letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "Monfeñor Profpero Botini"
+    },
+    {
+     "line": 349,
+     "words": "fin borrarle vna fola letra"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "For one wonder, Montalvo relies on Varona's sermon, saying the Bethlemites' procurator in Rome, Rodrigo de la Cruz, assured him witnesses had sworn to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2904,
+     "words": "Efte cafo le hallo"
+    },
+    {
+     "line": 2908,
+     "words": "Rodrigo de la Cruz Procurador General"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Life is written in Spanish, with Latin scripture quotations in places, including the closing panegyric.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "LA propria diferencia i que ay entre dos"
+    },
+    {
+     "line": 17846,
+     "words": "a efte cap. Sermón, inhoc"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is the 1683 Rome printing by Nicolas Angel Tinassi, from a scanned copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Rome: Nicolas Angel Tinassi, 1683"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is poor to fair: long s often reads as f and words are garbled. Do not quote from it without checking the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: poor to fair"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The title page calls Pedro founder of the Bethlemite Company in the West Indies. The Life's heading calls him founder of the hospital of Our Lady of Bethlehem in Guatemala City.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "Fundador de la Compañía"
+    },
+    {
+     "line": 533,
+     "words": "Fundador del Hofpital de"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The dedication thanks the Queen Mother for the royal licence for the hospital, granted while she ruled, and for recommending the Brothers to the Pope and cardinals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "el Real Confejo la licencia para"
+    },
+    {
+     "line": 154,
+     "words": "cia las Reales recomendaciones"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's sources, limits and censor",
+   "ref": "Introduction",
+   "lines": [
+    186,
+    437
+   ],
+   "anchor": {
+    "line": 201,
+    "words": "faltándome el conocimiento de laperfona"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "Montalvo says he did not know Pedro, names what he drew on, admits haste and missing material, and reports the Roman examination of the manuscript.",
+   "limit": "The author's own account of his reliability, including his claim that Guatemala's citizens witnessed Pedro's works. Scan damage is heavy."
+  },
+  {
+   "id": "p2",
+   "label": "Teaching enslaved people held in irons",
+   "ref": "Book I, chapter 6",
+   "lines": [
+    1278,
+    1322
+   ],
+   "anchor": {
+    "line": 1309,
+    "words": "míefur la doctrina a los efclauos"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "While at a workshop during his student years, Pedro taught doctrine to slaves held there in irons, urged patience and repentance, and offered to seek their masters' pardon.",
+   "limit": "A biographer's praise, not the slaves' own voice. The passage presents their irons as due to bad conduct and does not challenge slavery."
+  },
+  {
+   "id": "p3",
+   "label": "Catechism and clothes for poor children",
+   "ref": "Book I, chapter 9",
+   "lines": [
+    1896,
+    1996
+   ],
+   "anchor": {
+    "line": 1905,
+    "words": "mifnao dcad niniltrarlesefte oficio"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C8.S7",
+    "C10.S4"
+   ],
+   "establishes": "Pedro gathered poor children far from the city schools, taught boys and girls doctrine at separate hours, added games and treats, and begged old clothes for them.",
+   "limit": "An admiring biographer's picture. The children speak nowhere in these lines."
+  },
+  {
+   "id": "p4",
+   "label": "A house becomes school, infirmary and hospital",
+   "ref": "Book I, chapter 11",
+   "lines": [
+    2186,
+    2425
+   ],
+   "anchor": {
+    "line": 2388,
+    "words": "Sauiendo que vna negra muy vieja"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Pedro opened a school in a small house, then a straw hut as school and infirmary. He carried an old, crippled Black woman there and nursed her until she died. Later patients were men.",
+   "limit": "A biographer's narrative of the hospital's beginnings. The woman is not named in these lines, nor do they say whether she was enslaved."
+  },
+  {
+   "id": "p5",
+   "label": "Night rounds for the souls in Purgatory",
+   "ref": "Book II, chapter 19",
+   "lines": [
+    6443,
+    6567
+   ],
+   "anchor": {
+    "line": 6482,
+    "words": "Nueftro Venerable Hermano fue tan íbJkito"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C3.S5",
+    "C7.S3"
+   ],
+   "establishes": "Pedro rang a bell through the streets twice weekly asking prayers for souls and sinners, and gave the souls the merit of his good works.",
+   "limit": "Montalvo's own defence of the devotion with his report of Pedro's practice. It shows one man's custom and its reception as told by an admirer."
+  },
+  {
+   "id": "p6",
+   "label": "Harsh penances by night",
+   "ref": "Book II, chapter 13",
+   "lines": [
+    5185,
+    5294
+   ],
+   "anchor": {
+    "line": 5195,
+    "words": "le desfiguraua el"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C8.S5",
+    "C7.S5"
+   ],
+   "establishes": "Pedro rested sitting, kneeling or curled up in a tiny space under a stair, and prayed for long stretches with arms held as on a cross.",
+   "limit": "Praise of extreme self-denial by an admirer. It does not show what others were asked to do."
+  },
+  {
+   "id": "p7",
+   "label": "A rule of life and the Franciscans' objection",
+   "ref": "Book III, chapter 6 (the scan reads XVI)",
+   "lines": [
+    10095,
+    10214
+   ],
+   "anchor": {
+    "line": 10160,
+    "words": "Tres fueron las racones"
+   },
+   "speaker": "Montalvo, reporting both sides",
+   "questions": [],
+   "establishes": "Pedro's testament asked for constitutions; the Franciscan guardian and some friars objected that Third Order members could not live in common, keep new statutes or live on alms.",
+   "limit": "Montalvo favours the Brothers; the friars' case is reported by him. The dispute led the Brothers to change their habit."
+  },
+  {
+   "id": "p8",
+   "label": "Women join the hospital work",
+   "ref": "Book III, chapter 11",
+   "lines": [
+    10922,
+    11060
+   ],
+   "anchor": {
+    "line": 10945,
+    "words": "Hailandofe con eñe buen defeole"
+   },
+   "speaker": "Montalvo",
+   "questions": [
+    "C10.S4",
+    "C8.S1",
+    "C8.S3"
+   ],
+   "establishes": "A widowed mother and daughter of the Third Order nursed poor women, helped buy houses with the price of one or two enslaved women, and put sewing money towards the building.",
+   "limit": "The founding of the women's house as told by the men's admirer, not by the Sisters. The scan garbles the verb about the enslaved women."
+  }
+ ]
+}

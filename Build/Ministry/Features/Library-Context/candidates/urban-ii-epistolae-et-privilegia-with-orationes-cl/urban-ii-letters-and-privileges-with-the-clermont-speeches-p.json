@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "urban-ii-epistolae-et-privilegia-with-orationes-cl/urban-ii-letters-and-privileges-with-the-clermont-speeches-p",
+ "file": "urban-ii_epistolae-et-privilegia-with-orationes-claromontanae-pl151-lat_migne1853.txt",
+ "title": "Pope Urban II: letters and privileges, with reported speeches from the Council of Clermont",
+ "row_ids": [
+  "urban-ii_epistolae-et-privilegia-with-orationes-claromontanae-pl151-lat_migne1853--urban-ii-letters-and-privileges-with-the-clermont-speeches"
+ ],
+ "work_lines": [
+  22763,
+  47945
+ ],
+ "in_brief": "Latin letters and privileges of Pope Urban II (elected 1088), who declared he would follow Gregory VII, with several writers' versions of his Clermont speeches on the Jerusalem expedition. Those versions are reports, not his own text. The scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Migne's volume prints Urban II's letters and privileges, letters sent to him, short sermons, and several versions of speeches on the Jerusalem expedition at the Council of Clermont.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22769,
+     "words": "EPISTOLA ET PRIVILEGIA"
+    },
+    {
+     "line": 46665,
+     "words": "ORATIONES IN CONCILIO CLAROMONTANO HABIT"
+    },
+    {
+     "line": 46666,
+     "words": "De expeditione Hierosolymitana"
+    },
+    {
+     "line": 45680,
+     "words": "EPISTOLA DIVERSORUM AD URBANUM II"
+    },
+    {
+     "line": 46453,
+     "words": "SERMO POST CONSECRATIONEM ECCLESLE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pope's letters run in the name of Urban, bishop and servant of the servants of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22782,
+     "words": "Unraxus episcopus, servus servorum Dei"
+    },
+    {
+     "line": 39477,
+     "words": "Unnaxus episcopus, set vus servorum Dei"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The speeches reach us through other writers. A French note in the volume names Baudri, William of Tyr, William of Malmesbury, Guibert and Fulcher among their reporters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46309,
+     "words": "Le discours rapporié par Baudri"
+    },
+    {
+     "line": 46331,
+     "words": "Celui qu'a copie"
+    },
+    {
+     "line": 46384,
+     "words": "Guillaume, moine de Malmesburi"
+    },
+    {
+     "line": 46400,
+     "words": "Guibert, abbe de Nugent"
+    },
+    {
+     "line": 46429,
+     "words": "Foucher de Chartres (ibid"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Ruinart's Life says the speeches differ between authors, and that Baldric and Guibert admit giving only Urban's sense, not his words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14672,
+     "words": "mo in dubium revocare debet quod varie apud varios"
+    },
+    {
+     "line": 14675,
+     "words": "sensu Solummodo et intentione"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The letters were gathered from many places: printed collections, manuscripts, and church-law books such as Gratian's Decretum, where some survive only as fragments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22779,
+     "words": "Collect. I, 520, ex ms, Sancii"
+    },
+    {
+     "line": 29153,
+     "words": "(Fragmentum. — Anno 1088-1095.)"
+    },
+    {
+     "line": 29154,
+     "words": "[GraTiani, Decrel., causa I"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The first letter announces Urban's election in March 1088. Others carry dates through the 1090s, up to about 1099.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22806,
+     "words": "nico landem die 1v lus Martii"
+    },
+    {
+     "line": 22778,
+     "words": "(Anno 1088.)"
+    },
+    {
+     "line": 44457,
+     "words": "(Intra an. 1097-1099.)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters go to bishops, abbots, rulers and townspeople, among them German churchmen, King Alfonso and the clergy and people of Bologna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22783,
+     "words": "rabili Salzeburgensi archiepiscopo"
+    },
+    {
+     "line": 23280,
+     "words": "DrroxsO regi Gallicie"
+    },
+    {
+     "line": 39478,
+     "words": "clero, populo Bononiensi salutem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Many items answer particular business: an election to announce, a monastery's rights to confirm, a ruling on a case put to the pope.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22773,
+     "words": "de zug in summum pontificem"
+    },
+    {
+     "line": 32189,
+     "words": "Urbani II epistola ad Rogeriam ducem"
+    },
+    {
+     "line": 29172,
+     "words": "Præsentium portitorem, quem parentum incuria"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The letters give the pope's own side. Announcing his election, Urban declared that he rejects what Gregory VII rejected and embraces what Gregory loved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22848,
+     "words": "eujus ex toto sequi vesligia cupiens"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Latin. The scan is damaged, often badly: letters are misread and columns run together, so quotations need checking against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22782,
+     "words": "Unraxus episcopus, servus servorum Dei"
+    },
+    {
+     "line": 46675,
+     "words": "Sumus, quantis calamitatibus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Migne printed the volume at Paris in 1853 in his Latin Patrology. The Life of Urban in it is Theodoric Ruinart's, ready for press by 1706.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM"
+    },
+    {
+     "line": 207,
+     "words": "AUC TORE DOMNO THEODORICO RUINARTO"
+    },
+    {
+     "line": 216,
+     "words": "Jim ab anno 1706"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The volume's two commentators judge the versions differently: Ruinart says reporters gave only the sense; the French note thinks Baudri's nearly as spoken and Fulcher's probably composed afterwards.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14675,
+     "words": "sensu Solummodo et intentione"
+    },
+    {
+     "line": 46325,
+     "words": "Le style de ce arscours"
+    },
+    {
+     "line": 46433,
+     "words": "qu'on ne peut s'emp6cher de juger"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The collection marks some items as doubtful. The first under that heading is a bull in which Saint Benedict appears to assure the pope that his body lies at Monte Cassino.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45407,
+     "words": "DUBIA. CCC. Bulla"
+    },
+    {
+     "line": 45413,
+     "words": "Bulla Urbani [7 pape qua beatissimi legislatoris"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Urban announces his election",
+   "ref": "Letter I, to German bishops and faithful, 1088",
+   "lines": [
+    22772,
+    22886
+   ],
+   "anchor": {
+    "line": 22805,
+    "words": "cum multis precibus communiter celebrato"
+   },
+   "speaker": "Urban II",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How one pope says he was chosen at Terracina by cardinals, bishops and representatives of clergy and laity, after fasting, and pledges to follow Gregory VII.",
+   "limit": "The new pope's own account, written to supporters in what he calls a very dangerous time; it argues for his election."
+  },
+  {
+   "id": "p2",
+   "label": "Priestly dignity above royal power",
+   "ref": "Letter VI, to King Alfonso",
+   "lines": [
+    23266,
+    23374
+   ],
+   "anchor": {
+    "line": 23282,
+    "words": "Duo sunt, rex Iidefonse"
+   },
+   "speaker": "Urban II",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He tells a king that priests rank above royal power, since they answer to God even for kings, and orders a deposed bishop restored, citing Constantine's refusal to judge priests.",
+   "limit": "One pope's claim, made to one king, in a letter that also gives thanks that Toledo has been taken from the Saracens."
+  },
+  {
+   "id": "p3",
+   "label": "Killing the excommunicated",
+   "ref": "Fragment on those who killed excommunicated people",
+   "lines": [
+    32131,
+    32152
+   ],
+   "anchor": {
+    "line": 32141,
+    "words": "enim eos homicidas arbitramur"
+   },
+   "speaker": "Urban II",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Urban does not count as murderers those who killed excommunicated people out of zeal for the church, yet orders a fitting penance in case their motive was mixed.",
+   "limit": "A short fragment, printed from Mansi's collection of councils, without its full case. It is one ruling whose circumstances are not given here."
+  },
+  {
+   "id": "p4",
+   "label": "To Bologna on going to Jerusalem",
+   "ref": "Letter to the clergy and people of Bologna, 1096",
+   "lines": [
+    39466,
+    39518
+   ],
+   "anchor": {
+    "line": 39498,
+    "words": "nom terreni commo"
+   },
+   "speaker": "Urban II",
+   "questions": [
+    "C4.S7",
+    "C9.S4"
+   ],
+   "establishes": "He remits all penance for confessed sins to those going for their soul's salvation and the church's freedom, not for gain, and limits who may go.",
+   "limit": "The pope's own terms in one letter. Clergy and monks need leave; young husbands need their wives' consent."
+  },
+  {
+   "id": "p5",
+   "label": "Baudri's version: stop fighting each other",
+   "ref": "Orationes I",
+   "lines": [
+    46664,
+    46850
+   ],
+   "anchor": {
+    "line": 46794,
+    "words": "Quod dicimus, ſratres, audite et intelligite"
+   },
+   "speaker": "Urban II as reported by Baudri",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "One version has the pope rebuke knights for killing one another, summon them to defend eastern Christians, and promise pardon to those who confess.",
+   "limit": "A reported speech: the French note thinks it close to what was said, Ruinart that reporters gave only the sense. Its language about Muslims is hostile."
+  },
+  {
+   "id": "p6",
+   "label": "Fulcher's version: peace, reform and the East",
+   "ref": "Orationes V, from Fulcher of Chartres",
+   "lines": [
+    47333,
+    47508
+   ],
+   "anchor": {
+    "line": 47495,
+    "words": "Nunc ſiant milites, qui dudum"
+   },
+   "speaker": "Urban II as reported by Fulcher",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Here bishops are told to reform themselves, ban simony and keep the Truce of God, then robbers are urged to become soldiers, with sins remitted for those who die.",
+   "limit": "One chronicler's wording; the French note in the volume suspects it was composed afterwards from other versions."
+  },
+  {
+   "id": "p7",
+   "label": "Guibert's version: Jerusalem and Antichrist",
+   "ref": "Orationes VI, from Guibert of Nogent",
+   "lines": [
+    47517,
+    47738
+   ],
+   "anchor": {
+    "line": 47614,
+    "words": "dum, si ipsam mat rem Ecclesiarum Ecclesiam"
+   },
+   "speaker": "Urban II as reported by Guibert",
+   "questions": [
+    "C3.S8",
+    "C9.S4"
+   ],
+   "establishes": "In this version Christianity must be restored in the East before Antichrist comes, so that he finds Christians to fight; pilgrims' sufferings are also pressed.",
+   "limit": "Guibert's rendering; the volume says he admits it is not as spoken. It should not be quoted as Urban's words."
+  },
+  {
+   "id": "p8",
+   "label": "The reported Clermont speeches compared",
+   "ref": "Admonitio before the sermons, from Histoire litteraire de la France",
+   "lines": [
+    46256,
+    46445
+   ],
+   "anchor": {
+    "line": 46325,
+    "words": "Le style de ce arscours"
+   },
+   "speaker": "The Histoire litteraire de la France, reprinted by Migne",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Sets the reported speeches side by side, matching each to its chronicler, and weighs which sounds like Urban; judges that one seems to have been unknown to the early crusade historians.",
+   "limit": "A judgment largely from style, in damaged French. Ruinart, at lines 14655-14681, is more cautious."
+  }
+ ]
+}

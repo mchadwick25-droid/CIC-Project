@@ -151,7 +151,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "The book was published at Philadelphia by J. C. Pechin, dated 1835; I. Ashmead and Company are named as printers.",
+   "statement": "The book was published at Philadelphia by J. C. Pechin, dated 1835; the printers' name, damaged in the scan, seems to be I. Ashmead and Company.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -325,12 +325,12 @@
     "line": 5300,
     "words": "for  want  of  being  a  body  corporate"
    },
-   "speaker": "The Penn proprietaries, granting the congregations' petition",
+   "speaker": "The Penn proprietaries, granting the petition of the churches' rector, wardens and vestrymen",
    "questions": [
     "C6.S1",
     "C10.S6"
    ],
-   "establishes": "Why the three churches sought incorporation, what their income could be spent on, and how vestrymen were chosen each year by, and from, descendants of the early Swedish donors or their kin by marriage.",
+   "establishes": "Why the three churches sought incorporation, what their income could fund, and how vestrymen were chosen yearly by, and from, descendants of early Swedish donors or purchasers of church land, or those married to them.",
    "limit": "A legal grant from the provincial proprietors; it sets rules and does not show how they were kept.",
    "read_with": "p4"
   },

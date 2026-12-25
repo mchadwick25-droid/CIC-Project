@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The preface and opening are not from the Syriac manuscript: Chabot supplies them from an Armenian abridgement, translated into French by D. Parisot. The Syriac begins in chapter II.",
+   "statement": "The preface and opening lines are not from the Syriac manuscript: Chabot supplies them from an Armenian abridgement, translated into French by D. Parisot. The Syriac begins partway through Book I, chapter I.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -107,6 +107,10 @@
     {
      "line": 249,
      "words": "la traduction de l'abrégé arménien"
+    },
+    {
+     "line": 315,
+     "words": "rité 930 [1] ans"
     },
     {
      "line": 339,
@@ -172,7 +176,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The French is a translation from Syriac: the bold figures set in it point to the pages of the Syriac text.",
+   "statement": "Apart from the opening, the French is a translation from Syriac: the bold figures set in it point to the pages of the Syriac text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -206,12 +210,12 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Chabot reports very many errors in the chronological tables. He says they stood already in the Edessa original and are repeated in the Arabic version, not made by his manuscript's copyist.",
+   "statement": "Chabot reports very many errors in the chronological tables. He says they stood already in the Orfa original and are repeated in the Arabic version, not made by his manuscript's copyist.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16461,
+     "line": 16462,
      "words": "La transcription de ces Canons a donné lieu"
     },
     {
@@ -247,6 +251,40 @@
     {
      "line": 12710,
      "words": "chapitre concernant les Apôtres et les Pères"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Chabot treats the first five books as mainly a translation answering to Eusebius's Chronicle. From Book VI, he says, the work becomes a truly Syrian document, by its originality or its sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "la Chronique cesse d'être une simple"
+    },
+    {
+     "line": 192,
+     "words": "pour la partie qui répond à la Chronique d'Eusèbe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Book I starts with Adam. Book VII covers 84 years, from the start of Constantine's reign to the last year of the emperor Theodosius's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "DEPUIS ADAM JUSQU'aU DELUGE"
+    },
+    {
+     "line": 62287,
+     "words": "Fin du septième Livre"
     }
    ]
   }
@@ -293,7 +331,7 @@
    "questions": [
     "C11.S7"
    ],
-   "establishes": "How this chronicle remembers Marcion: a quarrel over rank, then teaching of three principles and a rejected Creator.",
+   "establishes": "How this chronicle remembers Marcion: refusal to bow to a younger man for ordination, then teaching of a Good, a Just and evil matter, with the Creator and Prophets despised.",
    "limit": "A much later opponent's account, not Marcion's own words; the right-hand column on Polycarp is interleaved."
   },
   {
@@ -312,7 +350,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "How this chronicle tells Polycarp's prayer, refusal to curse Christ, death by fire and sword, and the gathering of his bones.",
+   "establishes": "How this chronicle tells Polycarp's prayer, his refusal to despise Christ, the fire that did not burn him, his death by the sword, and the gathering of his bones.",
    "limit": "A twelfth-century retelling, not an eyewitness record; lines on Marcion from the other column fall in the middle."
   },
   {
@@ -334,7 +372,7 @@
     "C6.S7",
     "C6.S6"
    ],
-   "establishes": "How the council is remembered: Constantine's summons and presence, the creed, exile for refusers, Easter, and Paphnutius against forbidding clergy marriage.",
+   "establishes": "How the council is remembered: Constantine's summons and presence, the creed, exile for refusers, Easter, and Paphnutius against forbidding clergy marriage. Helena's finding of the Cross is told in between.",
    "limit": "Retold eight centuries later, praising the emperor. Chabot doubts that Ephrem attended, and his footnotes break up the text."
   },
   {
@@ -391,7 +429,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "That the chronicle tells of the Serapis temple's destruction, riot and killings, and the emperor's order to destroy Egypt's temples.",
+   "establishes": "That the chronicle tells of the Serapis temple's destruction, pagans killing many Christians, and the emperor's order to execute the killers and destroy Egypt's temples.",
    "limit": "A late Christian retelling; Chabot says the passage translates Socrates and is mutilated, with missing words."
   }
  ]

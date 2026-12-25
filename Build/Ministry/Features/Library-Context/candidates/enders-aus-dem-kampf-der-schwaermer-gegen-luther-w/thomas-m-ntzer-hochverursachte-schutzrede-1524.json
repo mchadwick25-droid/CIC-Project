@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   1461,
-  2458
+  2467
  ],
- "in_brief": "Müntzer's printed reply to Luther, in German, written in 1524. He defends his preaching, attacks Luther as a flatterer of princes, and argues that God's law, scripture's witness to the crucified Christ and the community's sword all stand against him.",
+ "in_brief": "Müntzer's printed reply to Luther, in German, dated 1524. He defends his preaching, says Luther scorns God's law and flatters the princes, and repeats that the whole community holds the power of the sword. It is one side of a fierce quarrel.",
  "claims": [
   {
    "id": "c1",
@@ -79,6 +79,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 1977,
+     "words": "das predigen fol man mir nit weren"
+    },
+    {
      "line": 2012,
      "words": "jolt jx darauff fehen fpricht er, dab der"
     },
@@ -93,7 +97,7 @@
    "field": "date",
    "statement": "The title page is dated 1524. Enders concludes it was probably written at Mühlhausen, and in any case places its composition in September 1524.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1484,
@@ -244,6 +248,40 @@
      "words": "spielt und hinter allerlei faule Ausreden sich"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Müntzer charges that Luther despises the Father's law under cover of Christ's kindness, protects the godless with Christ's words, and flatters the princes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1876,
+     "words": "Der veradchtet daz gejeb de vaters"
+    },
+    {
+     "line": 2336,
+     "words": "Darumb heiichelftu mit den Siirften"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Enders says Luther wrote his public letter to the princes of Saxony, on the rebellious spirit, in the last days of July 1524. He prints it first in this volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "schrieb in den letzten Tagen des Juli"
+    },
+    {
+     "line": 218,
+     "words": "Fiirsten von Sachsen, vom aufriihrischen Geist"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -279,19 +317,18 @@
    },
    "speaker": "Thomas Müntzer",
    "questions": [
-    "C5.S2c",
-    "C10.S6"
+    "C5.S2c"
    ],
-   "establishes": "Müntzer says all scripture speaks of the crucified Son of God, from Moses through the prophets, and accuses learned preachers of preaching only for large fees.",
+   "establishes": "Müntzer says all scripture speaks of the crucified Son of God, from Moses through the prophets, and accuses learned preachers of refusing to preach without large fees.",
    "limit": "A charge against opponents in a polemic; it is not evidence of what those preachers were paid."
   },
   {
    "id": "p3",
-   "label": "Law and Spirit before faith",
+   "label": "Law and Spirit before faith, and the law's penalties",
    "ref": "On preaching the law",
    "lines": [
     1690,
-    1760
+    1757
    ],
    "anchor": {
     "line": 1699,
@@ -301,7 +338,7 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "Müntzer insists that faith must be explained together with God's law: the Spirit convicts unbelief only after the law is known, and the chosen have known their unbelief through it.",
+   "establishes": "Müntzer insists that faith must be explained together with God's law: the Spirit convicts unbelief only after the law is known. He adds that the law's punishments must fall on great and small, rulers included.",
    "limit": "One side of the dispute about law and faith, stated against Luther."
   },
   {
@@ -309,8 +346,8 @@
    "label": "The community and the sword; rulers as the root of revolt",
    "ref": "On the sword and usury",
    "lines": [
-    1773,
-    1824
+    1759,
+    1823
    ],
    "anchor": {
     "line": 1800,
@@ -320,16 +357,16 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Müntzer says a whole community holds the sword and princes are its servants, and blames lords' greed for making the poor their enemies, so that revolt comes from them.",
-   "limit": "A preacher's argument months before the Peasants' War; he is answering the charge of stirring up revolt."
+   "establishes": "Müntzer says a whole community holds the power of the sword and princes are servants of the sword, not its lords. He blames lords' greed for making the poor their enemies, and so for revolt.",
+   "limit": "A preacher's argument in 1524, made while answering the charge that he wanted to stir up revolt."
   },
   {
    "id": "p5",
    "label": "Luther asked that preaching be free, but fists held still",
    "ref": "Answer to Luther's letter",
    "lines": [
-    2012,
-    2062
+    1976,
+    2077
    ],
    "anchor": {
     "line": 2012,
@@ -348,7 +385,7 @@
    "ref": "On Luther's mockery",
    "lines": [
     2251,
-    2292
+    2286
    ],
    "anchor": {
     "line": 2253,
@@ -384,7 +421,7 @@
    "ref": "Closing pages",
    "lines": [
     2410,
-    2458
+    2467
    ],
    "anchor": {
     "line": 2430,
@@ -392,7 +429,7 @@
    },
    "speaker": "Thomas Müntzer",
    "questions": [],
-   "establishes": "Müntzer says that after the Weimar hearing his town councillors wanted to hand him to enemies of the gospel, so he left, shaking their dust from his shoes.",
+   "establishes": "Müntzer says that after the Weimar hearing his town councillors wanted to hand him to enemies of the gospel, so he left. He ends by likening Luther to a trapped fox.",
    "limit": "His own account of why he left; Enders's introduction tells the same events unfavourably."
   }
  ]

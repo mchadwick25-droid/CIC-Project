@@ -291,7 +291,7 @@
    "field": "date",
    "statement": "The editors note that the manuscript gives no date for Kopynsky's letter to Prince Vyshnevetsky, and seemingly none for his rules for priests. The year in both headings is the editors'.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 52650,

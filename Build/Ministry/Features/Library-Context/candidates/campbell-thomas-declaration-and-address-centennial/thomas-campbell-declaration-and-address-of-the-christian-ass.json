@@ -253,6 +253,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 183,
+     "words": "September  7,  1809"
+    },
+    {
      "line": 2970,
      "words": "THE publication of the foregoing address has been delayed"
     },
@@ -269,7 +273,7 @@
   {
    "id": "c15",
    "field": "perspective",
-   "statement": "The propositions hold the two Testaments together as one revelation, but make the New Testament the perfect constitution for the worship, discipline and government of the church.",
+   "statement": "The propositions hold the two Testaments together as one revelation, but make the New Testament as perfect a constitution for the New Testament church's worship, discipline and government as the Old was for its own.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -441,7 +445,7 @@
     "line": 2931,
     "words": "why do you white people differ so much about it"
    },
-   "speaker": "Chiefs of the Six Nations, as quoted from the Boston Anthology, then the authors' own comment",
+   "speaker": "Chiefs of the Six Nations answering the missionary Cram, as quoted from the Boston Anthology, then the authors' own comment",
    "questions": [
     "C11.S6"
    ],

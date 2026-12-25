@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "horologion-to-mega-venice-edition-grc-koutloumousi/horologion-to-mega-the-great-horologion-venice-edition-greek",
+ "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+ "title": "The Great Horologion (book of the daily offices), Venice edition, in Greek",
+ "row_ids": [
+  "horologion-to-mega_venice-edition-grc_koutloumousianos1851--horologion-to-mega-the-great-horologion-venice-edition-greek-2",
+  "horologion-to-mega_venice-edition-grc_koutloumousianos1851--horologion-to-mega-the-great-horologion-venice-edition-greek"
+ ],
+ "work_lines": [
+  150,
+  37020
+ ],
+ "in_brief": "A Greek service book of daily prayer for the Eastern church and its monasteries, revised at Venice by the monk Bartholomaios Koutloumousianos with the Patriarch of Constantinople's direction. The printed year cannot be read, and the scanned Greek is badly garbled in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The title page calls it the Great Horologion, holding the whole office belonging to it, in the order of the Eastern church and especially of the monasteries under her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "ΚΑΤΑ ΤΗΝ ΤΑΕΙΝ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The editor's notice arranges the prayer material in three parts, beginning with the day-and-night office, and gathers other items into an appendix at the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "διηρέ9ησαν εἰξ τρία"
+    },
+    {
+     "line": 413,
+     "words": "ἐπεγράφησαν τὰ πάντα χοινῶ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "It is a church book of many prayers and hymns; this edition was corrected by the hieromonk Bartholomaios Koutloumousianos, then living in Venice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 661,
+     "words": "Βαρϑολομαῖος ἱερομόναχος"
+    },
+    {
+     "line": 695,
+     "words": "ἐν Βενετίᾳ διατρίβωχ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor's letter is dated Venice, 25 December, and the Patriarch answers from Constantinople. Their damaged year numerals appear to give 1831 and 1832.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 644,
+     "words": "Εν Βενετία, τῇ κε"
+    },
+    {
+     "line": 763,
+     "words": "Ἐν Κωνστρντινουπόλει"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The year of printing is not legible on the scanned title page. The library's file header says the host catalogue gives 1851.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "the host catalogues the item at 1851"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The book was printed at Venice. The editor says the printer Francesco Andreolas had been publishing church books there, among other Greek books, for over two years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "Φραγκίσκος ᾿Ανδρεώλας καλούμε"
+    },
+    {
+     "line": 188,
+     "words": "Τπογραρίας δέ Αιδρεώλα"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Koutloumousianos says Andreolas, about to print the Great Horologion, offered him the proof correction, and he compared its psalms and hymns with more accurate or older editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 481,
+     "words": "τοῦτο ἱερὸν, καὶ"
+    },
+    {
+     "line": 475,
+     "words": "Τυπογράφοςτις"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The editor speaks of it as a book put out for the common use of all the people, so some material meant for clergy seemed to him unsuited to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "παντὸς τοῦ λαοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Patriarch says he compared it with an old manuscript Horologion kept at Constantinople, sent a booklet of corrections, and ordered the editor to correct the edition by it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 713,
+     "words": "ἀρχαίου χειρογράφου"
+    },
+    {
+     "line": 713,
+     "words": "συγκρίσεως καὶ ἑνὸς"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The notice says two items, apparently prayers (the scan damages the word), were removed from the communion office, with some canons. It sends readers to the two letters for the reason and permission.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "ἄδειαν τῆς ἀφαιρέσεως δύο"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The notice says a heading ascribing the lamp-lighting hymn Phos hilaron to Sophronius of Jerusalem was removed, since Basil, almost three centuries earlier, already calls the hymn ancient.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "Ποίημα Σωφρονίου"
+    },
+    {
+     "line": 287,
+     "words": "Σωφρονίου, ἀναφέρων"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The Patriarch says he took a middle, royal road, safer and familiar to the church, so as not to seem to move the boundaries set by the fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 752,
+     "words": "ἐβαδίσαμεν τὴν μέσην"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The offices are in Greek, as are the editor's notice and the two letters that precede them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "παροῦσαν ἔκδοσιν"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text is uncorrected scan: accents and many words are garbled, and page headings break into the prayers. Check any wording against the page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "accented Greek is partly garbled"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title page, lines 150-206, and front matter, lines 207-770, for a legible year of printing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What this edition changed",
+   "ref": "Notice to readers",
+   "lines": [
+    207,
+    431
+   ],
+   "anchor": {
+    "line": 228,
+    "words": "διηρέ9ησαν εἰξ τρία"
+   },
+   "speaker": "The editor, to readers",
+   "questions": [],
+   "establishes": "It sets out the three-part arrangement, rewording of rubrics, an added short history of feasts and saints, items moved to an appendix, and removals authorised from Constantinople.",
+   "limit": "The editor's own summary of his work, in damaged scan; it does not show how earlier editions read."
+  },
+  {
+   "id": "p2",
+   "label": "The editor asks about penances and a list of sins",
+   "ref": "Editor's letter to the Patriarch",
+   "lines": [
+    444,
+    665
+   ],
+   "anchor": {
+    "line": 525,
+    "words": "παντὸς τοῦ λαοῦ"
+   },
+   "speaker": "Bartholomaios Koutloumousianos, to the Ecumenical Patriarch",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He asks whether canons on fasting and penances, and a communion prayer naming particular sins, suit a book for everyone; he fears the list may defile those praying, especially the young, or stir their curiosity.",
+   "limit": "One corrector's doubts, put as questions for the church to decide; not a ruling and not evidence of parish practice."
+  },
+  {
+   "id": "p3",
+   "label": "The Patriarch answers",
+   "ref": "Patriarch's reply",
+   "lines": [
+    677,
+    766
+   ],
+   "anchor": {
+    "line": 752,
+    "words": "ἐβαδίσαμεν τὴν μέσην"
+   },
+   "speaker": "Patriarch Konstantios of Constantinople",
+   "questions": [],
+   "establishes": "He praises the editor for submitting his doubts to the church, reports comparing an old manuscript, sends corrections and orders them followed, keeping a middle way.",
+   "limit": "A formal letter about one book; the enclosed booklet of corrections is referred to, not printed in this letter."
+  },
+  {
+   "id": "p4",
+   "label": "Beginning the night office; bows and prostrations",
+   "ref": "Daily midnight office, opening",
+   "lines": [
+    1176,
+    1300
+   ],
+   "anchor": {
+    "line": 1247,
+    "words": "Μετάνοια ἐνταῦνα"
+   },
+   "speaker": "The office, with rubrics and a footnote",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "The office opens with fixed prayers and Psalm 50; a footnote distinguishes small bows of the head from great prostrations to the ground.",
+   "limit": "A prescribed text for church and monastery; it does not show how many people kept it."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer for those who have fallen asleep",
+   "ref": "Daily midnight office",
+   "lines": [
+    2200,
+    2305
+   ],
+   "anchor": {
+    "line": 2281,
+    "words": "ἐν τόποις χλοεροῖς"
+   },
+   "speaker": "The praying community",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The office asks God to remember and forgive fathers and brothers, and all who died in faith, and to settle them in a place of light and rest.",
+   "limit": "A fixed liturgical prayer. It shows what was asked for the departed, not a full teaching on their state between death and resurrection."
+  },
+  {
+   "id": "p6",
+   "label": "Grace before and after the meal",
+   "ref": "Office of the table",
+   "lines": [
+    7446,
+    7606
+   ],
+   "anchor": {
+    "line": 7542,
+    "words": "εὐλόγησον την Βρώσυ"
+   },
+   "speaker": "The community at table, with the priest",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "Meals are framed by psalm and prayer: the priest blesses food and drink, thanks follow eating, and the Panagia is lifted with calls on the Trinity and the Mother of God.",
+   "limit": "A rite as printed, with a plea to 'holy fathers' for pardon; it does not show what households did."
+  },
+  {
+   "id": "p7",
+   "label": "Confessing faith before communion",
+   "ref": "Office of holy communion, closing prayers",
+   "lines": [
+    31045,
+    31135
+   ],
+   "anchor": {
+    "line": 31055,
+    "words": "τὸ ἐστι το ἀχραντον Σώμα"
+   },
+   "speaker": "The communicant",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The communicant confesses Christ and that this is truly his spotless body and precious blood, asks pardon for sins, and fears receiving to condemnation.",
+   "limit": "A set prayer in a devotional office; it states belief and attitude, not a theory of how the change happens."
+  }
+ ]
+}

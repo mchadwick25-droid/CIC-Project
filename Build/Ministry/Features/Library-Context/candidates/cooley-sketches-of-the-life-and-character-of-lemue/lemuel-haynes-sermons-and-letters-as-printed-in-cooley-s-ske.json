@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "cooley-sketches-of-the-life-and-character-of-lemue/lemuel-haynes-sermons-and-letters-as-printed-in-cooley-s-ske",
+ "file": "cooley_sketches-of-the-life-and-character-of-lemuel-haynes_1837.txt",
+ "title": "Lemuel Haynes's sermons and letters, printed in Cooley's life of him (1837)",
+ "row_ids": [
+  "cooley_sketches-of-the-life-and-character-of-lemuel-haynes_1837--haynes-sermons-and-letters-in-cooley"
+ ],
+ "work_lines": [
+  3296,
+  16053
+ ],
+ "in_brief": "Letters and sermons of Lemuel Haynes, a New England pastor of African and white parentage, printed inside Timothy Cooley's 1837 life of him. They include his sermon and reply against Hosea Ballou's universal salvation, farewell discourses at Rutland, and appended selections. Much is printed only in part.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Haynes's writing here includes letters, a sermon against universal salvation, a printed reply to Hosea Ballou, farewell discourses at Rutland, and appended sermon selections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3298,
+     "words": "FROM  MR.  HAYNES   TO   DEACON"
+    },
+    {
+     "line": 4479,
+     "words": "A  Letter  to  the  Reverend  Hosea  Ballou"
+    },
+    {
+     "line": 7899,
+     "words": "substance  of  two  Valedictory Discourses"
+    },
+    {
+     "line": 14871,
+     "words": "selections  from his  printed  sermons  are  appended"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "These texts are set inside Timothy Mather Cooley's 1837 life of Haynes. Cooley says the extracts keep their original form, with scarcely a verbal alteration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "BY  TIMOTHY  MATHER  COOLEY"
+    },
+    {
+     "line": 131,
+     "words": "will  appear  in  their  original  dress"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "A closing note signed by W. B. Haynes says the appendix selections were added by a son of Haynes, with Cooley's approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16048,
+     "words": "appended  by  a  son  of  the  deceased"
+    },
+    {
+     "line": 16050,
+     "words": "previously approved  by our  respected  friend  the  author"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Much is printed only in part. Letters are marked with asterisks for omissions, and the Divine Decrees sermon appears as extracts linked by another hand's remarks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3303,
+     "words": "*  *  *  We are  well"
+    },
+    {
+     "line": 15492,
+     "words": "EXTRACTS  FROM  A  SERMON"
+    },
+    {
+     "line": 15525,
+     "words": "remarks  preceding  the  extracts,  were  kindly furnished"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Cooley reports that Haynes was born in 1753 at West Hartford, Connecticut, to a father of African descent and a white mother.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "born  July  18th,  1753"
+    },
+    {
+     "line": 834,
+     "words": "his  father  being  of  unmingled  African extraction"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The letters printed from Haynes to Deacon Atkins and a Granville pastor begin in 1795. The last to Atkins is dated 1824.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3301,
+     "words": "Rutland,  October  19th,  1795"
+    },
+    {
+     "line": 11918,
+     "words": "Granville,  15th  July,  1824"
+    },
+    {
+     "line": 11958,
+     "words": "Here  closes  the  correspondence"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The sermon on universal salvation was delivered in June 1805. The Divine Decrees sermon is dated 25 June 1805, and the farewell discourses 24 May 1818.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4121,
+     "words": "delivered  at  Rutland,  in June,  1805"
+    },
+    {
+     "line": 15497,
+     "words": "delivered  at  Granville,  N.  Y.,  June  25th,  A.  D.  1805"
+    },
+    {
+     "line": 7901,
+     "words": "May  2Ath,  A.  D.  1818"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Haynes says he preached the sermon just after hearing Ballou, a Universalist, having been charged with cowardice for refusing to hear and dispute him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4122,
+     "words": "immediately  after  hearing  Mr,  Ballou"
+    },
+    {
+     "line": 4125,
+     "words": "charged with dishonesty and cowardice for refusing"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Cooley reports, from those who heard it, that the printed sermon leaves out a number of its happiest illustrations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3998,
+     "words": "It  is  stated by  those  that  heard  it"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Many letters go to Deacon Elihu Atkins of Granville, Massachusetts, and to the pastor of its First Church, the post Cooley's title page gives Cooley.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3298,
+     "words": "TO   DEACON    ELIHU  ATKINS"
+    },
+    {
+     "line": 3326,
+     "words": "TO  THE  PASTOR  OF  THE  FIRST CHURCH  IN  GRANVILLE"
+    },
+    {
+     "line": 48,
+     "words": "PASTOR  OF  THB  FIRST  CHURCH  IN  GRANVILLE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Haynes writes as a pastor who holds to God's electing love, eternal punishment and atonement through a substitute, against Universalism, Arminianism and infidelity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3354,
+     "words": "The  doctrine  of  God's electing  love  is  disputed"
+    },
+    {
+     "line": 4264,
+     "words": "death contained  in  the  threatening  was  doubtless  eternal  death"
+    },
+    {
+     "line": 3404,
+     "words": "Arminianism  is not  without  its  votaries"
+    },
+    {
+     "line": 4922,
+     "words": "admit  of  a  substitute  in  perfect  consistency"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Ballou's side is seen here as Haynes quotes it in order to answer it. It is not a neutral report of Universalist teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4479,
+     "words": "being  a  reply to  his  Epistle  to  the  author"
+    },
+    {
+     "line": 4497,
+     "words": "In  your  first  page  you  charge  me"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The sermon on universal salvation is headed with a seventh edition, New York, 1810. A notice reprinted there speaks of six editions within two years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4083,
+     "words": "Seventh  Edition.  New  York"
+    },
+    {
+     "line": 4104,
+     "words": "six  editions  of  it  which  have  been  printed"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The letters and sermons printed here are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3308,
+     "words": "My  ministerial  labours  have  been  almost  insupportable"
+    },
+    {
+     "line": 4114,
+     "words": "There  is  no  greater  folly  than  for  men"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Letters on ministry, child deaths, revivals and rival doctrines",
+   "ref": "Ch. V, Letters II-IV",
+   "lines": [
+    3324,
+    3482
+   ],
+   "anchor": {
+    "line": 3374,
+    "words": "It  has  been  a  very  dying  time  in  this  society"
+   },
+   "speaker": "Haynes, writing to a Granville pastor",
+   "questions": [
+    "C8.S7",
+    "C12.S4"
+   ],
+   "establishes": "Haynes tells of many children buried, suggests God may be correcting neglect of family religion, and reports prayer for revival amid infidelity.",
+   "limit": "One pastor's private letters about Vermont from the late 1790s, printed in part. The reading of the deaths is offered as 'perhaps'."
+  },
+  {
+   "id": "p2",
+   "label": "Sermon: the serpent as the first preacher of universal salvation",
+   "ref": "Ch. VII, sermon on Genesis 3:4",
+   "lines": [
+    4110,
+    4419
+   ],
+   "anchor": {
+    "line": 4146,
+    "words": "And  the  serpent  said  unto  the woman,  Ye  shall  not  surely  die"
+   },
+   "speaker": "Haynes, preaching",
+   "questions": [
+    "C3.S2",
+    "C3.S3",
+    "C13.S1"
+   ],
+   "establishes": "Haynes argues with satire that the devil first taught that no one would die eternally, and that the threatened death was eternal.",
+   "limit": "A polemical sermon aimed at a rival preacher's teaching. It shows one side of an 1805 quarrel.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Reply to Ballou on the death threatened and a substitute",
+   "ref": "Ch. VII, letter to Hosea Ballou, 1807",
+   "lines": [
+    4887,
+    4952
+   ],
+   "anchor": {
+    "line": 4922,
+    "words": "admit  of  a  substitute  in  perfect  consistency"
+   },
+   "speaker": "Haynes, answering Ballou's Epistle",
+   "questions": [
+    "C1.S3",
+    "C3.S2"
+   ],
+   "establishes": "Haynes argues that the law's penalty is eternal death, and that God may justly pardon believers by accepting a substitute, the Mediator.",
+   "limit": "One controversialist's argument, drawing on Hopkins in a footnote. Only part of a long letter.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "Farewell address to the Rutland church after dismissal",
+   "ref": "Ch. XIV, Valedictory Discourses on Acts 20:24",
+   "lines": [
+    9296,
+    9586
+   ],
+   "anchor": {
+    "line": 9350,
+    "words": "I should  have  chosen  to  continue  with  you"
+   },
+   "speaker": "Haynes, to his former congregation, 1818",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Haynes says divisions and dullness led him to ask dismissal after thirty years, and warns people and minister they will answer at judgment.",
+   "limit": "His own account of a painful separation, where the congregation does not speak for itself."
+  },
+  {
+   "id": "p5",
+   "label": "Funeral sermon: ministers and people meet at judgment",
+   "ref": "Appendix, funeral sermon for Abraham Carpenter",
+   "lines": [
+    14866,
+    15146
+   ],
+   "anchor": {
+    "line": 14962,
+    "words": "they  will  have  a  knowledge  of  each  other"
+   },
+   "speaker": "Haynes, preaching at a minister's burial",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Haynes teaches that pastors and people will know each other at the judgment and answer for doctrine, worship, support and conduct.",
+   "limit": "A funeral sermon centred on ministry; it speaks of recognition for giving account, more than for reunion."
+  },
+  {
+   "id": "p6",
+   "label": "God's decrees as a reason to use means",
+   "ref": "Appendix, extracts from Divine Decrees, 1805",
+   "lines": [
+    15492,
+    15696
+   ],
+   "anchor": {
+    "line": 15650,
+    "words": "without  the  exertions of  men"
+   },
+   "speaker": "Haynes, with a compiler's linking remarks",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Haynes argues that trust in God's unchangeable purpose moves believers to act, using Moses' parents as his example.",
+   "limit": "Extracts only, from a sermon raising support for ministerial students. The linking praise is not Haynes's."
+  }
+ ]
+}

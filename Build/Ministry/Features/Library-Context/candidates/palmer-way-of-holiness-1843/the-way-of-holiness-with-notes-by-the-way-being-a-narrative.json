@@ -72,7 +72,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Her diary entries leave the year blank. She says more than five years had passed since her resolve to testify to holiness; Wheatley's Life dates the experience of 27 July to 1837.",
+   "statement": "Her diary entries leave the year blank. She says more than five years had passed since her resolve to testify to holiness; Wheatley's Life puts the experience told under 27 July in 1837.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -200,7 +200,7 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "She writes as a Methodist, holding that God gave this doctrine through Wesley and others. Yet asterisks hide the group's name in the opening dialogue, and she claims devotion beyond \"name, sect, or party\".",
+   "statement": "A Methodist, she holds God gave this doctrine through Wesley and others. Yet asterisks hide the group's name in the opening, and she wants to serve Christ's kingdom alone, \"irrespective of name, sect, or party\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -221,7 +221,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Wheatley says many met her image of Christ as the altar, the \"altar phraseology\", \"with variant feelings\". He credits her with applying it afresh in her century, if not with discovering it.",
+   "statement": "Wheatley says many met her picture of sanctification as an offering on the altar, the \"altar phraseology\", \"with variant feelings\". He credits her with its \"distinct application\" in her century, if not its discovery.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [

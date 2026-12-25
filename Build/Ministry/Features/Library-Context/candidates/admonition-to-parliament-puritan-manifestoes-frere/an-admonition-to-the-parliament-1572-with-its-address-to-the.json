@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1907 editors report that John Field and Thomas Wilcox were sent to Newgate on 7 July as its writers, and admitted on 11 September that they wrote it.",
+   "statement": "The 1907 editors report that John Field and Thomas Wilcox were jailed as its writers in July 1572, admitted on 11 September that they wrote it, and were sentenced in October to a year's imprisonment.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,13 +26,17 @@
     {
      "line": 561,
      "words": "they admitted that they"
+    },
+    {
+     "line": 674,
+     "words": "the Act of Uniformity, and condemned to a year's imprisonment"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The tract is anonymous. Its authors say they withheld their names and the printer's, fearing to provoke those they opposed and to betray themselves to them.",
+   "statement": "The tract is anonymous. Among their reasons for withholding their names and the printer's, the authors say they feared to provoke those they opposed and to betray themselves to them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -223,7 +227,7 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "Two 1566 letters from reformed churchmen abroad, Rodolphe Gualter and Theodore Beza, are annexed. The annexing note admits the writers had not consented to their printing.",
+   "statement": "Two 1566 letters from reformed churchmen abroad, Gualter and Beza, are annexed without the writers' consent, as the annexing note admits. The editors think the earliest copies may have lacked them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -234,14 +238,18 @@
     {
      "line": 3488,
      "words": "consent is not there unto"
+    },
+    {
+     "line": 638,
+     "words": "It is possible that the earliest copies issued were without these letters"
     }
    ]
   },
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The editors' introduction says Gualter wrote to Grindal and Beza to Parkhurst. The printed letters show the reverse: Gualter wrote to the Bishop of Norwich, Beza to Grindal, Bishop of London.",
-   "basis": "text",
+   "statement": "The editors' introduction says Gualter wrote to Grindal and Beza to Parkhurst. The printed letters, with the editors' own footnotes, show the reverse: Gualter wrote to Parkhurst of Norwich, Beza to Grindal of London.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -259,6 +267,10 @@
     {
      "line": 4181,
      "words": "Theodore Beza minister of the"
+    },
+    {
+     "line": 3655,
+     "words": "Edmund Grindal, Bp. of London"
     }
    ]
   },
@@ -272,6 +284,23 @@
     {
      "line": 1621,
      "words": "not been followed in the use of i for j"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1907 editors say seventeenth-century puritan writing must regularly be discounted as evidence. Yet they find the Prayer Book criticism in these manifestoes throws valuable light on existing practice. Both are their judgements.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 820,
+     "words": "puritan literature becomes abundant in the course of the seventeenth century"
+    },
+    {
+     "line": 1312,
+     "words": "The criticism of the Prayer Book"
     }
    ]
   }
@@ -416,9 +445,7 @@
     "words": "willingly lay our heads to the"
    },
    "speaker": "The anonymous authors of the Admonition",
-   "questions": [
-    "C6.S8"
-   ],
+   "questions": [],
    "establishes": "They reject the prescribed vestments, ask to be heard by Parliament and the Queen, say they will otherwise suffer for the truth, and accept the doctrinal articles with reservation.",
    "limit": "The authors' own statement of their stance and resolve; it does not show what Parliament or the bishops answered."
   },

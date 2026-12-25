@@ -78,7 +78,7 @@
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "Gismondi judged in 1899 that Sliba did not use Mari's work alone. The Chronicle of Seert's 1910 editor thought that chronicle a direct or indirect source; Labourt in 1904 said Amr and Sliba copied Mari.",
+   "statement": "Gismondi (1899) judged that Sliba used more than Mari's work. Nau (1910) thought the Chronicle of Seert a direct or indirect source. Labourt (1904) said Amr and Sliba copied Mari's list of earliest bishops.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -230,7 +230,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The Latin heading takes these lives from the Book of the Tower, chapter 5. Chabot (1895) calls Amr and Sliba abridgers of Mari's work of that name; Sliba, it was thought, added the later patriarchs.",
+   "statement": "The Latin heading cites the Book of the Tower, chapter 5. Chabot, in a supplement no earlier than October 1896, calls Amr and Sliba abridgers of Mari's work; Sliba, it was thought, added later patriarchs.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

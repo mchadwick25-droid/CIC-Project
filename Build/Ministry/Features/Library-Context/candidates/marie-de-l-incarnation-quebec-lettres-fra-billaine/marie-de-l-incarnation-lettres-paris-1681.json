@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor says the historical letters give a short, sincere history of events in Canada over the thirty-two years she lived there.",
+   "statement": "The editor says the historical letters tell of events in Canada from 1640 to 1672, thirty-two years. At least one letter in that part is earlier, written at sea in 1639.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -81,6 +81,10 @@
     {
      "line": 311,
      "words": "dans  le  Canada  depuis"
+    },
+    {
+     "line": 14931,
+     "words": "DsV  Ar/iiraU  de  S.  loftfhjurmer  le  io .  de  lîty  1639."
     }
    ]
   },
@@ -102,6 +106,14 @@
     {
      "line": 14983,
      "words": "A     UNE    DAME     DE"
+    },
+    {
+     "line": 13552,
+     "words": "A      SON     FILS"
+    },
+    {
+     "line": 15765,
+     "words": "SUPERIEURE  DES  URSULINES  DE  TOURS"
     }
    ]
   },
@@ -211,9 +223,9 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The letters are printed in French, with scripture phrases sometimes in Latin. The scan's French is often broken.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The letters are in French, at times quoting scripture in Latin. The file's header warns that the scan confuses letters throughout, such as long s with f.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 14940,
@@ -222,6 +234,27 @@
     {
      "line": 4763,
      "words": "Speciof'ts  forma"
+    },
+    {
+     "line": 9,
+     "words": "Long-s as f and c/e confusions throughout"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "In Letter 49 a prayer she copied out stops at '&c.', and a margin note sends the reader to her printed Life, where these prayers are reported.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4774,
+     "words": "double  beauté  divine"
+    },
+    {
+     "line": 4771,
+     "words": "rapiiortccs   en"
     }
    ]
   }
@@ -347,8 +380,8 @@
     "C4.S6",
     "C11.S2"
    ],
-   "establishes": "She answers that they had no knowledge of the true God, though some reasoned to a maker; and she describes worship, dreams, belief in the soul's survival and customs.",
-   "limit": "A missionary's outside description, approved by a Jesuit and at times scornful. It is not testimony from the peoples described."
+   "establishes": "She answers that they had no knowledge of the true God, though some reasoned to a maker; she describes worship, dreams, belief in the soul's survival and customs.",
+   "limit": "A missionary's outside description, at times scornful, with gaps filled by one priest and the whole approved by a learned one. It is not testimony from the peoples described."
   }
  ]
 }

@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "maxim-the-greek-sochineniia-ch2-chu-kazanskaia-duk/maxim-the-greek-moral-writings-the-slavonic-text-of-the-kaza",
+ "file": "maxim-the-greek_sochineniia-ch2-chu_kazanskaia-dukhovnaia-akademiia1860.txt",
+ "title": "Maxim the Greek's moral writings, in the original Church Slavonic (Kazan Academy edition, part 2)",
+ "row_ids": [
+  "maxim-the-greek_sochineniia-ch2-chu_kazanskaia-dukhovnaia-akademiia1860--maxim-the-greek-moral-writings-the-slavonic-text-of-the"
+ ],
+ "work_lines": [
+  51,
+  23818
+ ],
+ "in_brief": "Moral writings by Maxim the Greek, a monk from Athos working in Muscovy: dialogues, discourses, letters and prayers. They take up monastic property, lending at interest, unjust rulers, astrology and his own condemnation. The scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writings are headed with the name of the monk Maxim the Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8455,
+     "words": "ИНОКА МАКСИМА ГЛАВЫ ПОУЧИТЕЛЬНЬ"
+    },
+    {
+     "line": 9668,
+     "words": "ИНОКА МАКСИМА ГРЕКА СЛОВО О"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Maxim writes that Grand Prince Vasily Ivanovich's invitation asked Athos for Savva of Vatopedi monastery, and that he was sent to Moscow in Savva's place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15492,
+     "words": "призывать отъ честных обители"
+    },
+    {
+     "line": 15495,
+     "words": "Ватопеди Саву иъкоего единаго"
+    },
+    {
+     "line": 15501,
+     "words": "туся ко парствуюше му вееа Рус"
+    },
+    {
+     "line": 8375,
+     "words": "то вмъото его былъ посланъ пишущий ее Максимъ",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The part holds moral writings of several kinds: dialogues, teaching discourses, letters, prayers and praises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3000,
+     "words": "НПОКА МАКСИМА, БЕСЪЛА ДУШИ И УМУ"
+    },
+    {
+     "line": 20502,
+     "words": "ИНОКА МАКСИМА ГРЕКА ПОСЛАНЕ"
+    },
+    {
+     "line": 22488,
+     "words": "ИНОКА МАКСИМА ГРЕКА МОЛИТВА КЪ"
+    },
+    {
+     "line": 23437,
+     "words": "ИНОКА МАКСИМА ГРЕКА ПОХВАЛЬНАЯ СЛОВЕСА"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The pieces come from different times. Headings in the 1910 translation tie one to the Tver fire of July 1537 and one to a 1541 victory over the Crimean khan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12738,
+     "words": "что было 22? Тюля 1537 года",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 12748,
+     "words": "ханомъ, предетательствомъ Владычицы нашей",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 12750,
+     "words": "аннз Васильевичв, въ 1541 году",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Writings here address Grand Prince Vasily Ivanovich and also Ivan Vasilievich, whose late father Vasily had summoned Maxim. So they span two reigns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15323,
+     "words": "ИНОКА МАКСИМА ГРЕКА БЛ АГОВЪРНЪЙШЕМУ"
+    },
+    {
+     "line": 20116,
+     "words": "приенонамятный государь мой, отенль"
+    },
+    {
+     "line": 20117,
+     "words": "твой государевъ, князь вели Васний"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Addressees differ from piece to piece: his own soul, Orthodox rulers, the tsar, a former metropolitan, a priest Silvester and a young nobleman, among others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8455,
+     "words": "ИНОКА МАКСИМА ГЛАВЫ ПОУЧИТЕЛЬНЬ"
+    },
+    {
+     "line": 19607,
+     "words": "ИНОКА МАКСИМА ГРЕКА"
+    },
+    {
+     "line": 20158,
+     "words": "ИНОКА МАКСИМА ГРЕКА ПОСЛАНЕ КЪ"
+    },
+    {
+     "line": 21736,
+     "words": "Благородному юноши Михайлу"
+    },
+    {
+     "line": 20061,
+     "words": "господину, Гоанну Васильевичу"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Occasions differ. One letter seeks peace with the deposed metropolitan Daniil; a closing piece is headed as Maxim's self-consolation while shut in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12832,
+     "words": "Послане о примирени къ бывшему митрополиту",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 19704,
+     "words": "священнЪйний отче и владыко господине"
+    },
+    {
+     "line": 23769,
+     "words": "О СЕБЪ, ВЪ ТЕМНИЦЬТ ЗАТВОРЕНЪ И СКОРБЯ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Maxim writes from inside monastic life: in the dispute on property he says \"we monks\" when charging monasteries with lending at interest to poor villagers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5218,
+     "words": "же иноцы, како яже о себЪ нынЪ устроимъ"
+    },
+    {
+     "line": 5424,
+     "words": "ная паша нишая Христова браття, тяжчайшихъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as an Orthodox opponent of the Latins. Yet the 1910 translation shows him holding up the just courts of Poles and Germans against Russian judges.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5758,
+     "words": "и кь латинской принадлежать ереси, но управляютъ",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 5756,
+     "words": "разумЪю поляковъ и н8мцевъ",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 10248,
+     "words": "ощеся, опрестъ себе живущихъ, ляховъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His attacks on greed and usury use \"Jewish love of silver\" as a term of abuse, aimed at the conduct of Orthodox judges and rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10197,
+     "words": "1удейскаго сребролюб!я и аихоиманя страсть"
+    },
+    {
+     "line": 10521,
+     "words": "же и жидовскаго сребролюб1я и лихонмангя"
+    },
+    {
+     "line": 10592,
+     "words": "лихоимаше и сребролюбе жидовское"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The writings are in Church Slavonic. The 1910 translator says the Kazan edition printed them literally, as Maxim wrote them, and that his long sentences are hard to follow.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "вянскомъ языкЪ, буквально, какъ были написаны",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 242,
+     "words": "стороны, греко-латино-славянек!й складъ рЪчи",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is part 2, the moral writings, of the Kazan Theological Academy edition. The 1910 translator says the edition appeared in three parts in 1859 and 1860.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "ЧАСТЬ ВТОРАЯ,"
+    },
+    {
+     "line": 34,
+     "words": "Изъ Православнаго Собосфдника 1860 года"
+    },
+    {
+     "line": 156,
+     "words": "1859—1860 г.г. Казанскою Духовною Академ1ей на",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is a raw scan, garbled in places. Check any quotation against page images; the 1910 Russian translation helps with sense but is not Maxim's wording.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR sampled at five points: readable at four, garbled at one"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Maxim argues from Scripture and also from other authorities: his dedication to Vasily Ivanovich cites Plato and the emperor Justinian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15338,
+     "words": "Такоже и Юлатонъ"
+    },
+    {
+     "line": 15358,
+     "words": "Чустинану, сие глаголющшему"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "headings and the passages cited; the opening pages (lines 1-140) and the closing piece and contents (lines 23760-23960)"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title pages (lines 11-50) and the volume's end (lines 23760-23960) for an account of the manuscripts; only the repository's file header speaks of them"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two monks dispute whether monasteries should own property",
+   "ref": "Piece III, dispute of Philoktimon and Aktimon, opening",
+   "lines": [
+    4879,
+    5060
+   ],
+   "anchor": {
+    "line": 4879,
+    "words": "НОНЪ О КИТЕЛЬСТВЬ. ЛИПА ЖЕ"
+   },
+   "speaker": "Maxim's two characters: Philoktimon, the lover of possessions, and Aktimon, who owns nothing",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The owner asks whether settled property is not better than roaming for alms, and cites Christ's promise of a hundredfold; the other answers from the Gospel and monastic vows.",
+   "limit": "A written dialogue built by Maxim; the property-owner's lines are not his view. It concerns monks' possessions, not wealth for every Christian. Scan is rough.",
+   "read_with": "Piece III in the 1910 Russian translation"
+  },
+  {
+   "id": "p2",
+   "label": "Monasteries charged with ruining villagers through interest",
+   "ref": "Piece III, the non-possessor on lending",
+   "lines": [
+    5205,
+    5477
+   ],
+   "anchor": {
+    "line": 5423,
+    "words": "шу, безчеловьча $ йте бо напаствуемъ"
+   },
+   "speaker": "Mostly Aktimon, the non-possessing monk, with a brief reply by Philoktimon",
+   "questions": [
+    "C10.S5",
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Righteous people of old cared for widows and the poor; monks now press poor villagers with heavy interest and labour, and Christ will judge by mercy, not long fasts.",
+   "limit": "One side of a polemical dialogue, a charge and not a survey of monasteries. Parts of these pages are badly scanned.",
+   "read_with": "Piece III in the 1910 Russian translation, on lending to villagers"
+  },
+  {
+   "id": "p3",
+   "label": "Officials who frame the rich, and courts decided by combat",
+   "ref": "Piece IX, on providence and against usurers",
+   "lines": [
+    10185,
+    10345
+   ],
+   "anchor": {
+    "line": 10197,
+    "words": "1удейскаго сребролюб!я и аихоиманя страсть"
+   },
+   "speaker": "Maxim, addressing rulers and judges",
+   "questions": [
+    "C9.S6",
+    "C11.S1"
+   ],
+   "establishes": "He says officials let servants invent charges, even dumping a corpse, to extort silver; suits are settled by armed fighting, though even unbelievers rely on witnesses or oaths.",
+   "limit": "A preacher's denunciation, not court records. It uses a slur about Jews for greed, which is Maxim's insult and tells nothing about Jews.",
+   "read_with": "Piece IX in the 1910 Russian translation"
+  },
+  {
+   "id": "p4",
+   "label": "Prayers and canons do not help while one keeps sinning",
+   "ref": "Piece X, to those who live in sin yet recite canons",
+   "lines": [
+    10686,
+    10743
+   ],
+   "anchor": {
+    "line": 10736,
+    "words": "литвами и многострочными; едина убо есть"
+   },
+   "speaker": "Maxim, speaking to fellow believers",
+   "questions": [
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Daily prayers and canons achieve nothing while a person goes on breaking Christ's commands; the pleasing prayer is to leave sin and do right with joy and sincere love.",
+   "limit": "One short exhortation by Maxim. It does not reject set prayers, which he says the holy fathers composed for confessing sins.",
+   "read_with": "Piece X in the 1910 Russian translation"
+  },
+  {
+   "id": "p5",
+   "label": "The soul asks about astrology and the mind rejects it",
+   "ref": "Piece II, dialogue of soul and mind",
+   "lines": [
+    4222,
+    4375
+   ],
+   "anchor": {
+    "line": 4222,
+    "words": "Душа. Отметно ли есть убо"
+   },
+   "speaker": "Maxim's characters Soul and Mind",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Mind rejects fortune-telling by stars as destroying fear of God, allows study of sun, moon and seasons, and says each must blame himself, not a planet, for wrongdoing.",
+   "limit": "A teaching dialogue. It shows Maxim's argument against star-fate, not how common astrology was.",
+   "read_with": "Piece II in the 1910 Russian translation"
+  },
+  {
+   "id": "p6",
+   "label": "A grieving widow who is Kingship herself",
+   "ref": "Piece XXVI, on the disorders of rulers",
+   "lines": [
+    16875,
+    17180
+   ],
+   "anchor": {
+    "line": 17110,
+    "words": "ето парекаго нареченя моего веши"
+   },
+   "speaker": "A woman personifying royal rule, met by the writer on a road",
+   "questions": [],
+   "establishes": "In a vision-like scene a mourning widow among wild beasts names herself Basileia, rule, and complains that rulers unworthy of the name become tormentors of their subjects.",
+   "limit": "Allegory, naming no ruler in these lines. The scan breaks down soon after; read the rest in the 1910 translation.",
+   "read_with": "Piece XXVI in the 1910 Russian translation"
+  },
+  {
+   "id": "p7",
+   "label": "Maxim answers the deposed metropolitan who condemned him",
+   "ref": "Piece XXX, letter to the former metropolitan Daniil",
+   "lines": [
+    19607,
+    20050
+   ],
+   "anchor": {
+    "line": 20040,
+    "words": "лю же о семъ, что мене напрасно осуждаенгя"
+   },
+   "speaker": "Maxim, writing to Daniil",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He says he was condemned for small slips in a translation, denies heresy, reports renewed chains and confinement, and protests being barred from communion.",
+   "limit": "His own defence, addressed to one of his judges; the other side's case is not given here.",
+   "read_with": "Piece XXX in the 1910 Russian translation"
+  },
+  {
+   "id": "p8",
+   "label": "How Maxim came to Moscow and translated the Psalm commentary",
+   "ref": "Piece XXV, dedication to Grand Prince Vasily Ivanovich",
+   "lines": [
+    15323,
+    15560
+   ],
+   "anchor": {
+    "line": 15495,
+    "words": "Ватопеди Саву иъкоего единаго"
+   },
+   "speaker": "Maxim, addressing Vasily Ivanovich",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "After praising the prince, he tells of the request to Athos, his coming instead of Savva, and finishing the translation from Greek in a year and five months.",
+   "limit": "A dedication to a ruler, with the praise such pieces carry. Parts of the scan are badly damaged.",
+   "read_with": "Piece XXV in the 1910 Russian translation"
+  }
+ ]
+}

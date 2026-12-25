@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "braga-pan-americanismo-aspecto-religioso-spa-monte/braga-pan-americanismo-aspecto-religioso-spanish-monteverde",
+ "file": "braga_pan-americanismo-aspecto-religioso-spa_monteverde1917.txt",
+ "title": "Braga, Pan-Americanism: its religious side (Spanish version of his Panama Congress report)",
+ "row_ids": [
+  "braga_pan-americanismo-aspecto-religioso-spa_monteverde1917--braga-pan-americanismo-aspecto-religioso-spanish-monteverde"
+ ],
+ "work_lines": [
+  222,
+  8061
+ ],
+ "in_brief": "Eduardo Monteverde's Spanish version of Erasmo Braga's account and assessment of the 1916 Protestant missionary congress at Panama. Both men took part. Braga argues for evangelical missions and sharply criticises the Catholic legacy. One membership figure differs from the Portuguese.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Erasmo Braga signs the introduction and says the head of the Congress's editorial service appointed him to write, in Portuguese, a volume setting out its work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "me designó para redactar en portugués"
+    },
+    {
+     "line": 488,
+     "words": "Erasmo Braga."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "This is Eduardo Monteverde's Spanish version of Braga's book. His footnote says he declined to write his own volume and undertook instead to translate Braga's, calling the result imperfect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "PROF. EDUARDO MONTEVERDE"
+    },
+    {
+     "line": 468,
+     "words": "declinó agradecido el honor"
+    },
+    {
+     "line": 473,
+     "words": "público esta imperfecta traducción"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Braga signed at Campinas, Brazil, in August 1916; the translator signed his prologue at Montevideo in December 1916. The printed title page reads 1917.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "Campiñas, Brasil, Agosto de 1916"
+    },
+    {
+     "line": 396,
+     "words": "Montevideo, Uruguay, Deciembre de 1916"
+    },
+    {
+     "line": 55,
+     "words": "Copyright, 1917, by the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The book was issued at New York by the Society for Missionary Education in the United States and Canada, with a 1917 copyright.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "SOCIEDAD PARA LA EDUCACIÓN MISIONERA"
+    },
+    {
+     "line": 55,
+     "words": "Copyright, 1917, by the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Its subject is the Congress on Christian Work in Latin America, held at Panama in February 1916.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Una Relación e Interpretación del Congreso"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It moves from background on religion and missions, through the Congress and its results, to interpretation and critique, closing with two other writers' testimonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "PRIMERA PARTE"
+    },
+    {
+     "line": 169,
+     "words": "TERCERA PARTE"
+    },
+    {
+     "line": 7958,
+     "words": "DOS TESTIMONIOS"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The translator urges those who care about Latin America's future to read it, and believers of any denomination too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "los hombres que se interesan"
+    },
+    {
+     "line": 377,
+     "words": "Léanlo también los creyentes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Braga writes as a South American Christian shaped from childhood by evangelical faith and his parents' liberal, democratic ideas, who lived many years among Anglo-Americans and helped bring American teaching methods to Brazil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 443,
+     "words": "El punto de vista es el de un cristiano sud-americano"
+    },
+    {
+     "line": 446,
+     "words": "habiendo convivido con anglo-americanos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Both are insiders. Braga served on the Congress's editorial committee and toured with its delegation; Monteverde was elected to preside over the Congress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "fui incorporado a la Comisión Editorial"
+    },
+    {
+     "line": 457,
+     "words": "la vuelta de la América latina"
+    },
+    {
+     "line": 3688,
+     "words": "recayendo la presidencia en el profesor"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held text is Spanish, translated from Braga's Portuguese; the Portuguese book is held separately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "que he traducido del portugués"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This version gives 275,000 communicant members in one chapter and 257,000 practising members in another; the held Portuguese reads 257,000 in both places.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2264,
+     "words": "de 275,000 miembros comulgantes"
+    },
+    {
+     "line": 6386,
+     "words": "comunidad de 257,000 miembros practicantes"
+    },
+    {
+     "file": "braga_pan-americanismo-aspecto-religioso-por_1916.txt",
+     "line": 1918,
+     "words": "cana de 257,000 membros commungantes"
+    },
+    {
+     "file": "braga_pan-americanismo-aspecto-religioso-por_1916.txt",
+     "line": 6067,
+     "words": "dade de 257,000 membros practicantes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The translator, who was present, writes with open enthusiasm, presenting the Congress as the start of a new social, moral and religious era on the continent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "señala el punto de arranque de una época"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The account draws on the Congress's own reports, citing for instance Report II, Message and Method.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3032,
+     "words": "Panamá. Report II"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The two closing testimonies, by Judge Emilio del Toro and Jose Carlos Rodrigues, were first sent to Professor Beach for North American readers and are copied here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7967,
+     "words": "primeramente enviados al Prof. Harían P. Beach"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text of fair quality, with garbled words and page headings breaking into sentences.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Braga, quoting Speer, says the movement's supreme contribution is to offer Latin America the Bible, a living Christ and a free, open school; the conquest gave a cross but never that vision of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7894,
+     "words": "La contribución suprema de este movimiento"
+    },
+    {
+     "line": 7926,
+     "words": "Speer.— Address."
+    },
+    {
+     "line": 7937,
+     "words": "Diéronle una cruz pero nunca le permitieron"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the translation itself was made beyond the prologue's signature: title page, prologue and introduction, lines 30-490"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The translator's prologue",
+   "ref": "Prólogo del traductor",
+   "lines": [
+    222,
+    397
+   ],
+   "anchor": {
+    "line": 231,
+    "words": "que he traducido del portugués"
+   },
+   "speaker": "Eduardo Monteverde",
+   "questions": [],
+   "establishes": "He recalls the Congress's sessions and about 500 delegates, men and women, and defends it as showing that evangelical faith bears on social and political life.",
+   "limit": "An enthusiastic participant introducing a colleague's book. It commends the work and does not test it."
+  },
+  {
+   "id": "p2",
+   "label": "Who the evangelical community were",
+   "ref": "First part, ch. IV",
+   "lines": [
+    2262,
+    2348
+   ],
+   "anchor": {
+    "line": 2264,
+    "words": "de 275,000 miembros comulgantes"
+   },
+   "speaker": "Braga",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "He calls the evangelical community the largest social body after the Roman Church, listing peasants, workers, judges, professors, officers, legislators, many women and Indigenous converts.",
+   "limit": "A sympathiser's picture. The member figure here disagrees with the one given later, and foreign settlers' churches are left out of the count."
+  },
+  {
+   "id": "p3",
+   "label": "What conversion changed and cost",
+   "ref": "First part, ch. IV",
+   "lines": [
+    2453,
+    2498
+   ],
+   "anchor": {
+    "line": 2454,
+    "words": "Cuando el Evangelismo toca"
+   },
+   "speaker": "Braga",
+   "questions": [
+    "C12.S6",
+    "C12.S1"
+   ],
+   "establishes": "He says the convert may meet boycott and family strain, leaves dances and popular songs, takes up hymn singing and Sunday observance, and rejects the sexual double standard.",
+   "limit": "A general portrait by an advocate, with broad statements about other Latin Americans. It is not a study of particular converts."
+  },
+  {
+   "id": "p4",
+   "label": "What the churches hold essential",
+   "ref": "Second part, ch. I",
+   "lines": [
+    2862,
+    3032
+   ],
+   "anchor": {
+    "line": 2876,
+    "words": "Los elementos esenciales de la fé evangélica"
+   },
+   "speaker": "Braga, setting out the message the churches hope to carry",
+   "questions": [
+    "C1.S2",
+    "C1.S3",
+    "C5.S1d"
+   ],
+   "establishes": "Christ is God made flesh and Saviour, whose death atoned for sins; he alone heads the Church; no authority may add to or take from the Bible on what salvation needs.",
+   "limit": "A summary of a shared Protestant message, with quoted lines and a footnote to the Congress report. It is not a statement of each church's whole teaching."
+  },
+  {
+   "id": "p5",
+   "label": "The Caldwell Declaration and the reaction",
+   "ref": "Second part, ch. I",
+   "lines": [
+    3473,
+    3513
+   ],
+   "anchor": {
+    "line": 3492,
+    "words": "Pareció a muchos que la"
+   },
+   "speaker": "Braga",
+   "questions": [],
+   "establishes": "A statement promised to recognise good in any religious form and to be neither critical nor hostile. Many feared compromise; the Catholic bishop of Panama protested, and the meetings moved to a hotel.",
+   "limit": "A brief report of the reaction; neither the objectors nor the bishop are quoted at length."
+  },
+  {
+   "id": "p6",
+   "label": "How should missions approach Roman Catholics?",
+   "ref": "Second part, ch. II",
+   "lines": [
+    6674,
+    6800
+   ],
+   "anchor": {
+    "line": 6681,
+    "words": "Con qué espíritu deben las misiones"
+   },
+   "speaker": "Braga reporting Dr. Charles L. Thompson, with unsigned footnotes",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Thompson asks for a positive message without seeking controversy, and sees no present hope of cooperating with Rome as a body, though he will not call that final.",
+   "limit": "Keep the voices apart: the text summarises Congress opinion through Thompson; the footnotes add that most Latin American evangelicals hope for no cooperation with Rome or its faithful members."
+  },
+  {
+   "id": "p7",
+   "label": "The religion of the conquest",
+   "ref": "Third part, ch. II",
+   "lines": [
+    7894,
+    7948
+   ],
+   "anchor": {
+    "line": 7937,
+    "words": "Diéronle una cruz pero nunca le permitieron"
+   },
+   "speaker": "Braga",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says a rigid religious power came with the conquerors' swords, and that Latin America was given a cross and asked for obedience without being shown a living Christ.",
+   "limit": "A Protestant advocate's sweeping verdict on Catholic history, made in the course of arguing for missions. Test its history elsewhere."
+  }
+ ]
+}

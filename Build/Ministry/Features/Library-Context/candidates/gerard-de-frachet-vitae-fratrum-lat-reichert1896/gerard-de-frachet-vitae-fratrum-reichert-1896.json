@@ -211,12 +211,24 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 125,
+     "words": "LOVANII TYPIS  E.  GIIARPENTIKR"
+    },
+    {
+     "line": 131,
+     "words": "MDCGCXGVI VENIT  ROMAE"
+    },
+    {
      "line": 173,
      "words": "Quum  R.  P.  Reichert  illud  optimi"
     },
     {
      "line": 601,
      "words": "Fr.  J.  J.  Berthier,"
+    },
+    {
+     "line": 1078,
+     "words": "lectiones  variantes  fidelissime  notare"
     }
    ]
   },
@@ -357,7 +369,7 @@
     "C7.S3"
    ],
    "establishes": "It describes early brothers' confessions with tears, night prayer, self-discipline with rods, devotion to Mary, and many volunteering for dangerous missions.",
-   "limit": "An idealised picture of the first years, meant for imitation; it does not show how every house or brother lived."
+   "limit": "An idealised picture, meant for imitation; it does not show how every house or brother lived. By the editor's dates, the mission stories run on into the 1250s, under Humbert."
   },
   {
    "id": "p5",
@@ -394,7 +406,7 @@
    "questions": [
     "C12.S7"
    ],
-   "establishes": "When new novices laugh helplessly during Compline, Jordan stops a companion from scolding them and bids them laugh, since they have left the devil's prison.",
+   "establishes": "When new novices laugh helplessly during Compline, Jordan rebukes a companion who tried to hush them and bids them laugh, since they have left the devil's prison. Comforted, they could no longer laugh wildly.",
    "limit": "One anecdote about one master; it shows a welcomed joy, not a general licence in the order."
   },
   {
@@ -433,7 +445,7 @@
     "C13.S1",
     "C13.S5"
    ],
-   "establishes": "A prior at York cries out at demons come to take his soul, says Mary drove them away, and dies in peace.",
+   "establishes": "A dying prior at York curses the hour he became a religious, then blesses it. He explains that demons had come for his soul and Mary drove them away, and dies in peace.",
    "limit": "Reported by brothers at the bedside, as the collection gives it; an experience of dying, not a teaching about who is saved."
   }
  ]

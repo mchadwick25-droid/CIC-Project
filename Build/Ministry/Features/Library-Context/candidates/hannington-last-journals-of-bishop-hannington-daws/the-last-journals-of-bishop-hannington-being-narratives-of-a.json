@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "hannington-last-journals-of-bishop-hannington-daws/the-last-journals-of-bishop-hannington-being-narratives-of-a",
+ "file": "hannington_last-journals-of-bishop-hannington_dawson1888.txt",
+ "title": "The Last Journals of Bishop Hannington, edited by E. C. Dawson",
+ "row_ids": [
+  "hannington_last-journals-of-bishop-hannington_dawson1888--the-last-journals-of-bishop-hannington-being-narratives-of-a"
+ ],
+ "work_lines": [
+  62,
+  7727
+ ],
+ "in_brief": "Diaries of the English bishop James Hannington, edited by an admirer in 1888: a tour of Palestine in 1884 and the 1885 march toward U-Ganda. The last entries were written as a prisoner; he was then put to death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book prints Bishop James Hannington's diaries, edited by E. C. Dawson, who adds linking passages where he thinks the sense requires them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "EDITED    BY"
+    },
+    {
+     "line": 4719,
+     "words": "I  have  connected"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives journeys through Palestine in 1884 and through Masai-Land and U-Soga in 1885; the book was published in London by Seeley in 1888.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "A  Journey  through  Palestine  in  1884"
+    },
+    {
+     "line": 103,
+     "words": "SEELEY  &  CO.,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It joins an account of Hannington's time at home, a Palestine journal and the last journal of his march toward U-Ganda, mostly as dated diary entries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 508,
+     "words": "a  popular  edition  of  it."
+    },
+    {
+     "line": 510,
+     "words": "together  with  the  Palestine  Journal"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Dawson judges that the Palestine journal was written later, during the African march or imprisonment, probably mostly from memory. It breaks off unfinished, and he made a few emendations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "evidently  compiled  either  during  his  journey"
+    },
+    {
+     "line": 446,
+     "words": "It   was  probably  jotted down    mostly  from   memory"
+    },
+    {
+     "line": 434,
+     "words": "It  was  not  concluded"
+    },
+    {
+     "line": 451,
+     "words": "few    emendations"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Dawson says the daily African diary was recovered from King Mwanga on 19 June 1886 and reached England on 25 October, after his Life of Hannington was written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 480,
+     "words": "This  latter  diary  was  recovered from  King  Mwanga"
+    },
+    {
+     "line": 482,
+     "words": "reach  home  until  October"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He published it in full because few beyond readers of Church Missionary Society periodicals had seen it, so that those interested in Hannington's career could hear the story in his own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "African  journal  has  been  read  by  few  outside"
+    },
+    {
+     "line": 510,
+     "words": "in  order  that  all  those"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Dawson addresses those who were interested in Hannington's career as told in his earlier Life, and hopes for a popular readership.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "interested  in  the  career  of  Bishop"
+    },
+    {
+     "line": 508,
+     "words": "a  popular  edition  of  it."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The book supplements Dawson's earlier Life and Work of James Hannington, which had used only a few extracts from the African diary, though it printed the last leaves in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "Life  was  fully  written"
+    },
+    {
+     "line": 490,
+     "words": "than  supplement  Mr.  Jones'  account"
+    },
+    {
+     "line": 94,
+     "words": "The    Life  and  Work  of  James  Hannington,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Hannington writes as an English missionary bishop: he accepted the see of Eastern Equatorial Africa from the Archbishop in 1884 and was consecrated at Lambeth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 837,
+     "words": "offering  me  the  Bishopric  of  E.  Eq.  Africa."
+    },
+    {
+     "line": 851,
+     "words": "The  consecration  to  the  office  of  Bishop"
+    },
+    {
+     "line": 534,
+     "words": "NOVEMBER  5th,  1884."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Dawson writes as an admirer, calling the march a heroic endeavour and Hannington a hero.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "the  details  of  his  last  heroic"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The journal's judgements of African peoples are one traveller's, under strain; it calls some of them savages. They are not those peoples' own account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7421,
+     "words": "The  savages  who  guard  me  keep  up"
+    },
+    {
+     "line": 5831,
+     "words": "midst  of  these  savages"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The account of the walk to death rests on Ukutu, one of the boys who escaped the killing of the porters, as reported in a letter of Hannington's successor, Bishop Parker.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7687,
+     "words": "extract  from  a  recent  letter  of  his"
+    },
+    {
+     "line": 7695,
+     "words": "Ukutu,*  who  was  with  the  Bishop  constantly"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "Life,  may  hear  the  details  of  his  last"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file is unaltered scan text of the 1888 London printing, with page headings and footnotes running into the diary and some words misread.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 7695,
+     "words": "Ukutu,*  who  was  with  the  Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Dawson says King Mwanga ordered the arrest near the Nile. Hannington's own entry says the local 'sultan' had him seized and would hold him until word came from Mwanga.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4711,
+     "words": "there  arrested  by  order  of  King  Mwanga,  and,"
+    },
+    {
+     "line": 7346,
+     "words": "I  had  been  seized"
+    },
+    {
+     "line": 7355,
+     "words": "word  from  Mwanga"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Dawson says Hannington kept two diaries of the march: one of facts useful to later travellers, one of each day's events. The second is the one recovered and printed here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "he  kept  two  diaries"
+    },
+    {
+     "line": 479,
+     "words": "general  events  of  each  day"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, introductory and chapter headings, lines 62-530, for where Dawson prepared the edition"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sunday rest and a deacon's sermon on the march",
+   "ref": "Chapter VII, 16 August 1885",
+   "lines": [
+    5070,
+    5081
+   ],
+   "anchor": {
+    "line": 5070,
+    "words": "Sunday,  August  i6th."
+   },
+   "speaker": "Hannington",
+   "questions": [],
+   "establishes": "On a quiet Sunday the party held its two usual services, and Jones, the native deacon, preached both times, here on the house built on sand.",
+   "limit": "A short diary note; it gives the sermon's text and setting, not what Jones said about it."
+  },
+  {
+   "id": "p2",
+   "label": "Ordaining in Jerusalem",
+   "ref": "Chapter VI, December 1884",
+   "lines": [
+    4110,
+    4166
+   ],
+   "anchor": {
+    "line": 4137,
+    "words": "'  Beginning  at Jerusalem"
+   },
+   "speaker": "Hannington",
+   "questions": [],
+   "establishes": "He chose the Church Missionary Society's church over the Jews' Society church, held his first ordination there, and linked the new deacons with the first deacons of Acts.",
+   "limit": "An Anglican bishop's own feeling about his office, set down in a travel journal."
+  },
+  {
+   "id": "p3",
+   "label": "Seized near the Nile",
+   "ref": "Chapter X, 21 October 1885",
+   "lines": [
+    7294,
+    7381
+   ],
+   "anchor": {
+    "line": 7330,
+    "words": "I  sang  '  Safe  in  the  arms  of  Jesus,'"
+   },
+   "speaker": "Hannington, with Dawson's note on Masudi",
+   "questions": [
+    "C9.S1",
+    "C7.S3"
+   ],
+   "establishes": "He is violently seized and stripped of his valuables, expects death, commits himself to God aloud, sings a hymn and learns the chief will hold him until Mwanga answers.",
+   "limit": "His own account, written in captivity. He first took his captors for robbers, so use it with care as evidence of persecution for faith. The note about who enticed him is the editor's.",
+   "read_with": "Read on to the diary of the following days, from line 7382."
+  },
+  {
+   "id": "p4",
+   "label": "Forgiving his captors, yet weighing justice",
+   "ref": "Chapter X, 23 and 24 October 1885",
+   "lines": [
+    7428,
+    7494
+   ],
+   "anchor": {
+    "line": 7478,
+    "words": "Personally  I  quite  forgave"
+   },
+   "speaker": "Hannington",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Angry at his captor, he reads Matthew 5:44-45 and feels refreshed. Next day he writes that he forgave him, yet leaves 'the brethren' to act as they think best, for other white travellers' safety.",
+   "limit": "Two days' entries. The forgiveness he records is for his rough treatment by the old chief and his agents. Earlier on the 23rd he had expected to be murdered."
+  },
+  {
+   "id": "p5",
+   "label": "The last days: fever, fear and the Psalms",
+   "ref": "Chapter X, 27 to 29 October 1885",
+   "lines": [
+    7613,
+    7683
+   ],
+   "anchor": {
+    "line": 7678,
+    "words": "Thursday,  October  29///."
+   },
+   "speaker": "Hannington",
+   "questions": [
+    "C7.S3",
+    "C9.S2",
+    "C14.S8"
+   ],
+   "establishes": "Low, sleepless and feverish, he prays for release, considers fleeing, and finds comfort and strength in Psalms 27, 28 and 30.",
+   "limit": "The prisoner's own words up to the last entry; he does not yet know what Mwanga has ordered."
+  },
+  {
+   "id": "p6",
+   "label": "How he went to his death",
+   "ref": "Chapter X, Bishop Parker's letter and after",
+   "lines": [
+    7684,
+    7727
+   ],
+   "anchor": {
+    "line": 7695,
+    "words": "Ukutu,*  who  was  with  the  Bishop  constantly"
+   },
+   "speaker": "Dawson, quoting Bishop Parker, who reports Ukutu",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Ukutu reported that Hannington sang hymns most of the way, the name Jesus coming often; Dawson adds that Mwanga's soldiers speared him.",
+   "limit": "Second-hand: Ukutu did not understand the English hymns. The closing reflection on his gain is Dawson's."
+  },
+  {
+   "id": "p7",
+   "label": "At the Jews' wailing place in Jerusalem",
+   "ref": "Chapter VI, December 1884",
+   "lines": [
+    4092,
+    4107
+   ],
+   "anchor": {
+    "line": 4093,
+    "words": "The  wailing  struck  me  as  a  hollow  sham."
+   },
+   "speaker": "Hannington",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He calls the wailing 'a hollow sham', then allows there may be mourning hearts that only God sees, and pities the Jews as despised and oppressed in their own city.",
+   "limit": "An English bishop's passing impression as a visitor, probably written from memory. It is not how the worshippers saw themselves."
+  }
+ ]
+}

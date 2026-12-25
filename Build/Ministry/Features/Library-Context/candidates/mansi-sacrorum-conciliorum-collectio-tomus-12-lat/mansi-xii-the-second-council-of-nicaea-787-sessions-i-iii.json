@@ -251,7 +251,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The two letters of Gregory II carry editors' doubts. Their first editor found much in them incoherent; Pagi argues for 730, where the margin has 726; Labbe holds them Gregory's.",
+   "statement": "Editors' notes differ on Gregory II's two letters. Ducaeus, publishing them, warned that much in the first does not hang together; Pagi argues for 730, where the margin has 726; Labbe holds them Gregory's.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -370,7 +370,7 @@
    "label": "Bishops who opposed images are asked to explain themselves",
    "ref": "Session I, questioning of bishops",
    "lines": [
-    105040,
+    104981,
     105302
    ],
    "anchor": {
@@ -383,7 +383,7 @@
     "C6.S8"
    ],
    "establishes": "The bishops admit they sinned and blame ignorance and bad teachers. Tarasius asks why one long in office had not obeyed; they are told bishops should teach others, not need teaching.",
-   "limit": "An examination by the winning side; the answers are those of men asking to keep their sees."
+   "limit": "An examination by the winning side; the answers are those of accused men hoping for pardon."
   },
   {
    "id": "p4",

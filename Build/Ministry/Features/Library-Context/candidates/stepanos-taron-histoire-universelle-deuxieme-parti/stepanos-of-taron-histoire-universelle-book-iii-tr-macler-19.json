@@ -212,7 +212,7 @@
   {
    "id": "c14",
    "field": "place",
-   "statement": "He says he wrote some of his notes on the monasteries while staying with monks during Lent. The words follow his account of the monastery of Khladsor.",
+   "statement": "He says he wrote 'these few words' of remembrance while staying with monks during Lent. The words follow his account of the monastery of Khladsor.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -225,26 +225,34 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Macler lists nine manuscripts from the Armenian editor Malkhasiants, whose 1885 text rests on a copy made in 1668.",
+   "statement": "Macler lists nine manuscripts from Malkhasiants, whose 1885 edition of the text rests on a copy made in 1668.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 292,
      "words": "Le n° 8, le manuscrit d’Ezeants sur lequel"
+    },
+    {
+     "line": 377,
+     "words": "La deuxième édition fut donnée en 1885"
     }
    ]
   },
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "A German translation of 1907 by Gelzer and Burckhardt is also held. Macler quotes Meillet's review, which says it has very many errors and must be checked against the original.",
+   "statement": "A German translation of 1907 by Gelzer and Burckhardt is also held. Macler quotes Meillet's review: its errors are very numerous, and it must be checked against the original or at least Emin's Russian translation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 416,
      "words": "plète, mais elle n’est pas satisfaisante."
+    },
+    {
+     "line": 420,
+     "words": "Les fautes sont très nombreuses"
     },
     {
      "line": 1,

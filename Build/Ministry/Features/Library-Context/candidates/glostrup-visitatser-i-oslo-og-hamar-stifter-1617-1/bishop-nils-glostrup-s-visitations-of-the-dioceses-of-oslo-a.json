@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "glostrup-visitatser-i-oslo-og-hamar-stifter-1617-1/bishop-nils-glostrup-s-visitations-of-the-dioceses-of-oslo-a",
+ "file": "glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895.txt",
+ "title": "Bishop Nils Glostrup's visitations of the dioceses of Oslo and Hamar, 1617-1637",
+ "row_ids": [
+  "glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895--bishop-nils-glostrup-s-visitations-of-the-dioceses-of-oslo",
+  "glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895--bishop-nils-glostrup-s-visitations-of-the-dioceses-of-oslo-2"
+ ],
+ "work_lines": [
+  1045,
+  6976
+ ],
+ "in_brief": "A Lutheran bishop's working notes on parish visits in Norway's Oslo and Hamar dioceses, in Latin and Danish, with letters to the king's chancellor. They record children's catechism knowledge, church repairs and discipline. The 1895 editors add an introduction and notes. The scanned text has many misreadings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The visitation record is headed as visitations made at various times from 1617 by Nicolaus Simonis Glostrup, superintendent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1045,
+     "words": "VISITATIONES"
+    },
+    {
+     "line": 1061,
+     "words": "NICOLAUM SIMONIS GLOSTRUPIUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Daae, an editor, says the king gave Glostrup the Oslo see by letter of 6 June 1617, calling him from a parish in Helsingør.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "den 6 Juni 1617 gav Eongen"
+    },
+    {
+     "line": 333,
+     "words": "St. Olai Kirke i Helsing0r"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title gives 1617 to 1637. Daae says Glostrup is not seen to have visited after February 1637, and died on 6 January 1639.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "1617 — 1637"
+    },
+    {
+     "line": 773,
+     "words": "Efter Februar 1637"
+    },
+    {
+     "line": 790,
+     "words": "Den 6 Januar 1639 afgik"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a parish-by-parish record of visitations, set down as short reports and rulings; the editors print letters to the Danish chancery after it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1262,
+     "words": "Visitatio anni 1621."
+    },
+    {
+     "line": 6474,
+     "words": "Indkomne Breve til daneke Kancelli"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Many parish reports, especially on catechism, are in Latin; cases, rulings and letters are largely in Danish.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "Uic aliqvalis negligentia"
+    },
+    {
+     "line": 1222,
+     "words": "wdi mange aar icke haflfuer ganged till Sacramentet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The visits test how well each parish's young know the catechism, and settle local matters by the Church Ordinance, such as churchyard upkeep, seating, and people who stay away from church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "Uic aliqvalis negligentia"
+    },
+    {
+     "line": 1286,
+     "words": "Med denne articel schaall forholldis"
+    },
+    {
+     "line": 1292,
+     "words": "Dissze gudtz ordtz forachttere"
+    },
+    {
+     "line": 1298,
+     "words": "Om Stolestaad schall Prsepositus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Daae judges the style dry and businesslike, and says pastors are mostly unnamed, and named chiefly when something in their life is faulted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 934,
+     "words": "ganske t0rt, ulitersert"
+    },
+    {
+     "line": 960,
+     "words": "der fortjente Dadel"
+    },
+    {
+     "line": 913,
+     "words": "naevnes hyppigst ikke"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Daae values the care with which Glostrup records his verdict on young people's knowledge of the faith in each parish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 951,
+     "words": "Omhyggelighed, hvormed han"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Daae supposes such visitation books were treated as a bishop's private notes, though he finds one trace that Glostrup expected readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "betragtedes ganske vist altid som Vedkommendes private"
+    },
+    {
+     "line": 935,
+     "words": "at bans Optegnelser"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Daae and Huitfeldt-Kaas edited it in 1895. Huitfeldt-Kaas did most of the text; Daae wrote the introduction and notes. They used the original manuscript in proof.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 979,
+     "words": "Huitfeldt-Kaas overtog det"
+    },
+    {
+     "line": 996,
+     "words": "udarbeidede af mig"
+    },
+    {
+     "line": 1009,
+     "words": "Originalbaandskriftet"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Daae says Glostrup is the only Norwegian bishop of that century whose visitation book has survived complete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 871,
+     "words": "hvis ban ikke bavde va^ret den eneste af"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Daae contrasts it with the travel and visitation notes from the time of an earlier bishop, Jens Nilssen, which tell far more about places and pastors' households.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 909,
+     "words": "Forskjellen er stor og ieinefaldende"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "In the Jesuit examination the place where one man studied is hard to read; Daae suggests Olmütz, or possibly Vilnius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1789,
+     "words": "haflfve studerit Ulmse"
+    },
+    {
+     "line": 7126,
+     "words": "maa betyde Olmiitz"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: ø often reads as 0, letters are doubled or misread, and page heads break in. Check wording against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "negligentia in juventuHs informatiane"
+    },
+    {
+     "line": 1260,
+     "words": "i major dUigentia"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The book is arranged by district, not in one run of years, so the years start again in each section. Check the district and year heading before dating an entry.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2358,
+     "words": "4. Nedre Tellemarchen."
+    },
+    {
+     "line": 2913,
+     "words": "Visitatio anni 1622."
+    },
+    {
+     "line": 2795,
+     "words": "Visitatio Anni I6IB."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Requests for the Telemark churches to the king's officer",
+   "ref": "Visitations of 1618, memorial from Skien, 8 September",
+   "lines": [
+    2395,
+    2474
+   ],
+   "anchor": {
+    "line": 2440,
+    "words": "s0mmelige forelldre offuer all Tellemaarken"
+   },
+   "speaker": "Glostrup, writing to Alexander Rabe, the king's officer",
+   "questions": [
+    "C7.S4",
+    "C7.S2",
+    "C8.S7"
+   ],
+   "establishes": "He asks for chalices, font basins, candlesticks, vestments, children sent for teaching, public confession by killers whom judgment had let go, and an end to a drunken Easter fair at Tuddal or no communion then.",
+   "limit": "One region, as the bishop reported it, with requests; the passage does not show what was done."
+  },
+  {
+   "id": "p2",
+   "label": "Two brothers examined as followers of the Jesuits",
+   "ref": "Actio Jesuitica, Tønsberg, 25 February 1622",
+   "lines": [
+    1766,
+    1852
+   ],
+   "anchor": {
+    "line": 1779,
+    "words": "I. Att di haffuer studerit paa di Jesvitische"
+   },
+   "speaker": "Glostrup, reporting the charges and the brothers' answers",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Accused of holding the Jesuit religion, two brothers admit Jesuit schooling and not taking the sacrament in Norway. They deny holding that religion or converting anyone, and are given time to reconsider under royal mandates.",
+   "limit": "The bishop's own record of his inquiry; the brothers speak only through it, and it gives no final outcome here."
+  },
+  {
+   "id": "p3",
+   "label": "The sick seek a crucifix at Røldal",
+   "ref": "Visitations, Upper Telemark, 1622",
+   "lines": [
+    2978,
+    2987
+   ],
+   "anchor": {
+    "line": 2981,
+    "words": "att der driffvis en stor affguderi"
+   },
+   "speaker": "Glostrup, reporting what a pastor told him",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A pastor reports that people who fall ill go to a crucifix in the annex church at Røldal; the bishop sharply condemns this as idolatry and says a remedy will be devised.",
+   "limit": "A second-hand report on a church in the neighbouring Stavanger diocese. Daae's note calls it the oldest known witness to the pilgrimages there.",
+   "read_with": "Daae's note, lines 7212-7232, on the royal ban that followed."
+  },
+  {
+   "id": "p4",
+   "label": "No pay or house for parish clerks",
+   "ref": "Letter to the chancellor, Oslo, 13 April 1620",
+   "lines": [
+    6476,
+    6533
+   ],
+   "anchor": {
+    "line": 6496,
+    "words": "thi degnene her wdi"
+   },
+   "speaker": "Glostrup, to Christian Friis",
+   "questions": [
+    "C10.S6",
+    "C12.S3"
+   ],
+   "establishes": "The bishop says parish clerks (degne) lack the houses and pay the Ordinance requires, so farmers, tailors and shoemakers take the post, and the young are poorly taught the catechism.",
+   "limit": "A petition seeking money, from one bishop about his own dioceses."
+  },
+  {
+   "id": "p5",
+   "label": "A pastor questioned over drinking",
+   "ref": "Visitations of 1626, Modum, 12 January",
+   "lines": [
+    1466,
+    1503
+   ],
+   "anchor": {
+    "line": 1488,
+    "words": "dricke beelle wgger"
+   },
+   "speaker": "Glostrup, with the answer of parishioners",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The bishop publicly asked for complaints against a pastor, then questioned twelve leading men about drinking and neglected services; they defended him, and the bishop still warned him against drunkenness.",
+   "limit": "One parish inquiry; the parishioners' answer is as the bishop wrote it."
+  },
+  {
+   "id": "p6",
+   "label": "Making peace between a pastor and his people",
+   "ref": "Visitations of 1620, Sødenes, 24 June",
+   "lines": [
+    5960,
+    5990
+   ],
+   "anchor": {
+    "line": 5969,
+    "words": "Her paamindede ieg Allmuen"
+   },
+   "speaker": "Glostrup",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He urged the people to keep peace with their pastor, privately told the pastor not to let feelings rule his preaching, and publicly absolved a man long absent from the sacrament.",
+   "limit": "A brief note on one parish. The bishop adds that no complaint against the pastor came before him there."
+  },
+  {
+   "id": "p7",
+   "label": "Why the town schools are weak",
+   "ref": "Letter to the chancellor, Oslo, 1 April 1630",
+   "lines": [
+    6843,
+    6925
+   ],
+   "anchor": {
+    "line": 6865,
+    "words": "fische eller taage waare paa deris saugbrug"
+   },
+   "speaker": "Glostrup, to Christian Friis",
+   "questions": [
+    "C12.S3",
+    "C8.S7"
+   ],
+   "establishes": "The bishop blames weak schools on parents who move children away or put them to fishing and sawmills, and on income too small to pay assistant teachers.",
+   "limit": "His explanation for particular towns in his dioceses, in a letter seeking help. The letter then turns to another matter, a plea for a doctor and teacher, Peter Adolphi."
+  }
+ ]
+}

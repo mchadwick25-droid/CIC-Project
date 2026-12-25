@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-maii-tomus-5-lat-palme1866/maffeo-vegio-life-of-bernardino-of-siena-acta-sanctorum-may",
+ "file": "acta-sanctorum_maii-tomus-5-lat_palme1866.txt",
+ "title": "Maffeo Vegio's Life of Bernardino of Siena",
+ "row_ids": [
+  "acta-sanctorum_maii-tomus-5-lat_palme1866--maffeo-vegio-life-of-bernardino-of-siena-acta-sanctorum-may-v"
+ ],
+ "work_lines": [
+  24605,
+  28479
+ ],
+ "in_brief": "A Latin saint's Life of the Franciscan preacher Bernardino of Siena by Maffeo Vegio, who heard him as a boy. The editors report it was finished in Rome in 1453. It praises his holiness and preaching, records miracles, and reports attacks made on him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Maffeo Vegio of Lodi as author and calls him an eyewitness of much of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24607,
+     "words": "Auctore Maphieo Veghio Laudensi"
+    },
+    {
+     "line": 24608,
+     "words": "ribus oculato teste"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Vegio says that as a boy of about twelve he saw and heard Bernardino in Milan, trusting his grammar teacher's high opinion of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26846,
+     "words": "dum puer essem duodecim circiter annos"
+    },
+    {
+     "line": 26867,
+     "words": "judicio magistri mei fretus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Besides his own hearing, Vegio gives things Bernardino told him and at least one story heard from a companion of Bernardino.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26460,
+     "words": "et memini.ab eo mihi dictum fuisse"
+    },
+    {
+     "line": 26672,
+     "words": "sicuti referentem socium quem dam ejus audivi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "For the miracles he records, Vegio says they were examined and written down by appointed judges with witnesses, and that he passes over popular reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28372,
+     "words": "Sunt vero ea quz scripsimus"
+    },
+    {
+     "line": 28373,
+     "words": "Judicum ad id demandatorum cura"
+    },
+    {
+     "line": 28375,
+     "words": "Nam cetera quie vulgo fantum referuntur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Bollandist editors report that Vegio says he finished this Life on 1 June 1453, three full years after the canonisation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18364,
+     "words": "testatur etiam. se scripsisse"
+    },
+    {
+     "line": 18366,
+     "words": "tribus post Canonizationem annis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The editors report that Vegio says he wrote the Life in Rome, at Saint Peter's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18364,
+     "words": "testatur etiam. se scripsisse"
+    },
+    {
+     "line": 18365,
+     "words": "apud S. Petrum, et absolvisse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's Life: birth, schooling, friar's life, preaching, trials, death, miracles and canonisation, closing with an epitaph.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24605,
+     "words": "VITA II ANTIQUIOR"
+    },
+    {
+     "line": 28468,
+     "words": "Quod vero restabat Epitaphium"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The portrait is admiring. Vegio writes of Bernardino as a canonised saint and ranks his good done to many peoples above the severities of hermits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25898,
+     "words": "qui toties illum audivimus ea pronuntiationis gratia"
+    },
+    {
+     "line": 28459,
+     "words": "annumerandum eum reliquo probatorum"
+    },
+    {
+     "line": 26217,
+     "words": "Hzc enim longe majoris meriti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Vegio reports that some of Bernardino's own brothers, claiming a stricter observance, schemed against him, and that others accused him of heresy before Pope Martin V.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27100,
+     "words": "item Fratribus ejus, qui sub observantioris"
+    },
+    {
+     "line": 27078,
+     "words": "adeo ut Martinus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editors print an earlier Life by Barnabas of Siena and this one, but place a third, later Life first because it reads better.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18474,
+     "words": "vetustiores du, a Barnabzo Senensi"
+    },
+    {
+     "line": 18478,
+     "words": "ultimam tempore, decrevimus ponere in fronte"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors say they copied this Life in Rome from a manuscript in the Vallicellian library of the Oratorians, and printed it as previously unpublished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18325,
+     "words": "Altera Vita, quam damus hactenus"
+    },
+    {
+     "line": 18359,
+     "words": "Romz in bibliotheca. Vallicellana"
+    },
+    {
+     "line": 24610,
+     "words": "MS. Vallicellano. Patrum Congregationis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Latin printed in Acta Sanctorum, May volume five, in Palme's 1866 reprint; the held file is uncorrected scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Maii tomus quintus"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Life is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 24673,
+     "words": "Senis clarissima Hetruria civitate"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan runs the two columns together. The Life's opening is tangled with miracle reports belonging to the Life before it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "its start mixed with the end of the first"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The notes headed ANNOTATA between chapters are the editors', drawing on other manuscripts and authors. They are not Vegio's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25212,
+     "words": "In MS. Rubez-vallis additur"
+    },
+    {
+     "line": 25283,
+     "words": "Surius ista addit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the Life's opening (lines 24605-24760), its closing pages (lines 28372-28480) and the editors' commentary (lines 18315-18500)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "a stated reason for writing: the Life's opening and closing pages (lines 24605-24760, 28372-28480) and the editors' commentary (lines 18315-18500)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A boy raised by devout women of his family",
+   "ref": "Vita II, Liber 1",
+   "lines": [
+    24673,
+    25115
+   ],
+   "anchor": {
+    "line": 24745,
+    "words": "prudens femina instruebat"
+   },
+   "speaker": "Vegio narrating",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Orphaned young, Bernardino is brought up by aunts, who teach him modesty, prayer, devotion to Mary and whom to keep company with.",
+   "limit": "One saint's upbringing, told in praise. It shows what Vegio held up as good training, not how children generally lived."
+  },
+  {
+   "id": "p2",
+   "label": "Serving the plague-stricken in Siena",
+   "ref": "Vita II, chapter 2",
+   "lines": [
+    25336,
+    25450
+   ],
+   "anchor": {
+    "line": 25343,
+    "words": "Nondum vigesimum annum"
+   },
+   "speaker": "Vegio narrating",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "In the plague of 1400 a young Bernardino and companions take over hospital care: food, wounds, sacraments and burial, against his relatives' scorn.",
+   "limit": "Told some fifty years later by an admirer; the numbers of dead staff are his, not checked here."
+  },
+  {
+   "id": "p3",
+   "label": "Bernardino's voice and way of preaching",
+   "ref": "Vita II, Liber 2",
+   "lines": [
+    25882,
+    26030
+   ],
+   "anchor": {
+    "line": 25898,
+    "words": "qui toties illum audivimus"
+   },
+   "speaker": "Vegio, speaking as one who often heard him",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Vegio describes a clear, strong voice, wit mixed into serious teaching, gesture, and rebuke aimed at sins more than at persons.",
+   "limit": "A hearer's praise shaped by classical rhetoric. It is not a transcript of any sermon."
+  },
+  {
+   "id": "p4",
+   "label": "Vanities, charms and dice given up",
+   "ref": "Vita II, Liber 2",
+   "lines": [
+    26060,
+    26180
+   ],
+   "anchor": {
+    "line": 26097,
+    "words": "Nec minus superstitiosa"
+   },
+   "speaker": "Vegio narrating",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Vegio says hearers burned adornments, cosmetics and magical writings naming demons, gave up dice, fraud and feuds, and turned to better lives.",
+   "limit": "General claims of reform by an admirer, without places or numbers here. They show what preaching aimed to change."
+  },
+  {
+   "id": "p5",
+   "label": "Refusing to be made a bishop",
+   "ref": "Vita II, chapter on honours",
+   "lines": [
+    26447,
+    26646
+   ],
+   "anchor": {
+    "line": 26568,
+    "words": "Verum illud memorabilius"
+   },
+   "speaker": "Vegio, quoting Bernardino and a simple brother",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Cities, especially Siena, want him as bishop; he refuses, joking with a brother and warning that higher offices bring greater danger.",
+   "limit": "One friar's refusal, reported by an admirer. The dialogue is Vegio's telling."
+  },
+  {
+   "id": "p6",
+   "label": "Years unnoticed, then fame in Milan",
+   "ref": "Vita II, chapter 5",
+   "lines": [
+    26836,
+    27050
+   ],
+   "anchor": {
+    "line": 26846,
+    "words": "dum puer essem duodecim"
+   },
+   "speaker": "Vegio, in the first person, recalling his grammar teacher",
+   "questions": [],
+   "establishes": "Bernardino is little known for years; Vegio hears him in Milan; after a Lent course his name spreads, and many young men join the friars.",
+   "limit": "A childhood memory written decades later, coloured by what followed."
+  },
+  {
+   "id": "p7",
+   "label": "Accused of heresy and cleared at Rome",
+   "ref": "Vita II, chapter 5",
+   "lines": [
+    27052,
+    27165
+   ],
+   "anchor": {
+    "line": 27078,
+    "words": "adeo ut Martinus"
+   },
+   "speaker": "Vegio narrating, quoting Bernardino's replies",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Accusers carry charges to Martin V, who gives them to cardinals; they find him sound. Bernardino answers insults mildly.",
+   "limit": "A defender's account. It presents the accusers as envious and their charges as false."
+  },
+  {
+   "id": "p8",
+   "label": "Death on the road to Aquila",
+   "ref": "Vita II, Liber 4",
+   "lines": [
+    27380,
+    27500
+   ],
+   "anchor": {
+    "line": 27459,
+    "words": "rogavit omnia Ecclesi Sacramenta"
+   },
+   "speaker": "Vegio narrating",
+   "questions": [],
+   "establishes": "Ill and carried to Aquila, he asks for all the sacraments, urges his brothers to keep their way of life, lies on the ground and dies in 1444.",
+   "limit": "An idealised holy death in a Life written to honour him."
+  }
+ ]
+}

@@ -57,13 +57,17 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "The editor says the \"fonte\" poem, \"Vivo sin vivir\" and both sets of romances, on the Gospel and the psalm, were also written in prison at Toledo.",
+   "statement": "The editor says the \"fonte\" poem, \"Vivo sin vivir\" and the romances on the Gospel and the psalm were written in prison at Toledo. He thinks John added two \"fonte\" stanzas late in life.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 7499,
      "words": "Todas estas composiciones poéticas fueron también escritas en la"
+    },
+    {
+     "line": 7513,
+     "words": "De esto infiero que el Místico Doctor"
     }
    ]
   },
@@ -87,10 +91,14 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editor dates the Living Flame poem to Granada, between 1581 and 1584.",
+   "statement": "The editor dates the Living Flame poem to Granada, between 1581 and 1584. He thinks it very probable that the Dark Night poem was written, like the Canticle, in the Toledo prison.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 7408,
+     "words": "La. primera de estas poesías es muy probable que se escribiera"
+    },
     {
      "line": 7411,
      "words": "La segunda fué compuesta en Granada"
@@ -223,7 +231,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The editor doubts one stanza of the Babylon romance, the eighth, which he knows from only one manuscript.",
+   "statement": "The editor doubts the eighth stanza of the Babylon romance, which he knows from only one manuscript, and also some marked lines of the ninth.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -247,6 +255,52 @@
     {
      "line": 7536,
      "words": "si podría disputarse es, si San Juan de la Cruz se inspiró en la de"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "An earlier biographer, Father José de Santa Teresa, doubted that John wrote the romances. The editor rejects this, citing a nun's testimony and a Sanlúcar manuscript he says John corrected.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7566,
+     "words": "Acerca de los Romances hay que decir que el Padre José de Santa"
+    },
+    {
+     "line": 7575,
+     "words": "Sacó el Santo Padre cuando salió de la"
+    },
+    {
+     "line": 7603,
+     "words": "venido a sus manos el manucristo de las Carmelitas Descalzas de"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "\"Del agua de la vida\" is printed at fifty-two stanzas, but the editor thinks the long description of heaven, beginning at the fourth stanza, was probably added by another hand.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7785,
+     "words": "ción larguísima del cielo y de la gloria de los bienaventurados"
+    },
+    {
+     "line": 7786,
+     "words": "auténticas esas estrofas? Me parece lo más probable que no"
+    },
+    {
+     "line": 10037,
+     "words": "Aquí empiezan las estrofas que yo creo interpoladas"
+    },
+    {
+     "line": 10503,
+     "words": "De Ti si me olvidare"
     }
    ]
   }
@@ -294,7 +348,7 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "It voices a longing for an absent God, a search through creation, and then a shared life with the Beloved.",
+   "establishes": "It voices longing for a Beloved who has gone, a search for him through creation, and then a shared life with him.",
    "limit": "Poetic dialogue with scan errors and editorial corrections. Check the page image before quoting."
   },
   {
@@ -387,9 +441,7 @@
     "words": "Un Pastorcico solo está penado"
    },
    "speaker": "A narrator, with the shepherd's lament",
-   "questions": [
-    "C1.S3"
-   ],
+   "questions": [],
    "establishes": "A shepherd, grieved that his beloved has forgotten him, climbs a tree, opens his arms and dies there.",
    "limit": "The heading reads the song as about Christ and the soul. It is an allegory, not a teaching on what the death achieved."
   },

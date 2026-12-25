@@ -44,6 +44,11 @@
     {
      "line": 6613,
      "words": "the 12th of March, 1622"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1298,
+     "words": "placed in the first edition of Bacci"
     }
    ]
   },
@@ -86,7 +91,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "A Venetian editor's preface, printed in volume I, says Bacci himself revised six early impressions, adding to them and correcting mistakes.",
+   "statement": "The preface to a 1794 Venice edition, printed in volume I, says Bacci himself revised six early impressions, adding to them and correcting mistakes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -191,7 +196,7 @@
   {
    "id": "c11",
    "field": "occasion",
-   "statement": "The dedication says the Life was being published for the spiritual profit of many, and asks Gregory XV to bring the canonization to its end.",
+   "statement": "The dedication says the Life was being published for the spiritual profit of many, and hopes Gregory XV will soon bring the canonization to its end.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -250,6 +255,25 @@
      "words": "the more to confirm"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Volume I's preface says additions from other Lives, by Gallonio, Bernabei, Ricci and others, entered the text of the 1851 Florence edition and were inserted in the second English edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 398,
+     "words": "the Lives of the Saint by Fathers Gallonio, Bernabei"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 417,
+     "words": "various additions made in the Florence edition"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -278,7 +302,6 @@
    "speaker": "Bacci, reporting Philip's maxims, with a priest's quoted testimony",
    "questions": [
     "C7.S5",
-    "C4.S4",
     "C10.S7"
    ],
    "establishes": "Advice reported as Philip's on confessors, vows, keeping to one's calling, holiness at home and in trade, recovery after a fall, and women staying at home.",
@@ -300,7 +323,7 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "Philip is shown testing visions and reputations for holiness, chiefly by humiliations; a pope is said to have asked him to judge one woman's ecstasies.",
+   "establishes": "Philip is shown testing ecstasies and reputations for holiness, chiefly by humiliations; a pope is said to have chosen him to judge one woman's ecstasies.",
    "limit": "Stories told to show Philip's gift of discernment. The harsh methods and their good outcomes are the biographer's account."
   },
   {
@@ -317,7 +340,7 @@
    },
    "speaker": "Bacci, narrating",
    "questions": [],
-   "establishes": "Philip hears confessions, says Mass, has saints' lives read to him, and dies with the fathers round him; his wills ask the Congregation to love poverty.",
+   "establishes": "Philip hears confessions, says Mass, has saints' lives read to him, and dies with the fathers round him; his will of 1582 had asked them to love poverty.",
    "limit": "A devotional death account by his own Congregation, shaped to show he foreknew his death."
   },
   {
@@ -337,7 +360,7 @@
     "C13.S3"
    ],
    "establishes": "A Roman nun is quoted saying many miracle stories are exaggerated and she is not yet satisfied of Philip's sanctity; a vision then changes her mind.",
-   "limit": "The doubt survives inside an account written to overturn it. It is one reported conversation and one dream."
+   "limit": "The doubt survives inside an account written to overturn it. It is one reported conversation and one vision."
   },
   {
    "id": "p5",

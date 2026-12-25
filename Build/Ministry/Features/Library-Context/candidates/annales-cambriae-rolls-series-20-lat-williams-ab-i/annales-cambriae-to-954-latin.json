@@ -11,7 +11,7 @@
   2339,
   3961
  ],
- "in_brief": "Brief Latin annals of British, Irish and English events, year by year, in an edition of 1860 that dates the oldest copy to the tenth or eleventh century. Its A.D. years are the editor's reckoning, and entries on early centuries were set down long afterwards.",
+ "in_brief": "Brief Latin annals of British, Irish and English events, year by year, in an edition of 1860 whose editor dates the oldest copy to the tenth or eleventh century. The A.D. years are his reckoning, and the words in brackets come from later copies.",
  "claims": [
   {
    "id": "c1",
@@ -58,9 +58,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor dates the oldest copy to the late tenth or early eleventh century. Its last year is what he reckons as A.D. 954.",
+   "statement": "The editor dates the oldest copy to the late tenth or early eleventh century, and thinks the chronicle was compiled under Owain, son of Howel. Its last year he reckons as A.D. 954.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 380,
@@ -69,6 +69,10 @@
     {
      "line": 833,
      "words": "last date in the clironicle is equivalent to A.D."
+    },
+    {
+     "line": 565,
+     "words": "compiled during the sway of that prince"
     }
    ]
   },
@@ -132,7 +136,7 @@
    "field": "dependency",
    "statement": "The editor concludes the compiler used an Irish chronicle, also used by Tigernach and the Annals of Ulster, because Irish and Scottish notices are unusually many, especially early on.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 859,
@@ -151,7 +155,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "This Rolls Series edition of 1860 follows the oldest copy, collated with two later ones, and prints some of their extra matter in brackets.",
+   "statement": "This Rolls Series edition of 1860 follows the oldest copy, collated with two others, and prints some of their extra matter in brackets.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -215,6 +219,57 @@
      "words": "3,859, on venum, in octavo, of tlie iatter part of"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The bracketed additions come from two copies the editor dates to the end of the thirteenth century. He says both draw briefly on Geoffrey of Monmouth in their early portions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1638,
+     "words": "inserted throughout in brackets,"
+    },
+    {
+     "line": 1529,
+     "words": "the end of the thirteenth century, probably in the"
+    },
+    {
+     "line": 1544,
+     "words": "The citation from Geofirey of Monmouth here"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor suspects the chronicle was first written in Welsh and that the Latin is a translation. He thinks Arthur's cross on his shoulders at Badon may come from misreading a Welsh word for shield.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1296,
+     "words": "was originally written in Welsh"
+    },
+    {
+     "line": 1326,
+     "words": "It is very probable that the original word was"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The third copy, at the death of Bede, says Bede compiled this book of chronicles year by year. The editor reports this as that copy's own statement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1538,
+     "words": "Beda presbyter moritur, qui hunc librum"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -231,7 +286,7 @@
   {
    "id": "p1",
    "label": "Easter change, Badon, Camlann and the great plague",
-   "ref": "Years 453 to 547",
+   "ref": "Years 444 to 547",
    "lines": [
     2344,
     2413
@@ -245,12 +300,12 @@
     "C7.S6"
    ],
    "establishes": "Brief notices give the Easter change under Pope Leo, Brigid, Patrick, Arthur at Badon and Camlann, and a great death in which Maelgwn of Gwynedd dies.",
-   "limit": "Written down long afterwards; the years are the editor's reckoning, and bracketed words come from later copies."
+   "limit": "The oldest copy is centuries later than these events; the years are the editor's reckoning, and bracketed words come from later copies."
   },
   {
    "id": "p2",
    "label": "Caer Legion, Edwin's baptism and other notices",
-   "ref": "Years 601 to 627",
+   "ref": "Years 601 to 629",
    "lines": [
     2564,
     2600
@@ -269,8 +324,8 @@
    "label": "The Britons change Easter under Elbodug",
    "ref": "Year 768",
    "lines": [
-    2976,
-    2992
+    2977,
+    2988
    ],
    "anchor": {
     "line": 2984,
@@ -282,6 +337,23 @@
    ],
    "establishes": "The entry says Easter was changed among the Britons, with Elbodug, called a man of God, making the correction.",
    "limit": "One short notice; the year is the editor's reckoning, and the bracketed words about Sunday are not from the oldest copy."
+  },
+  {
+   "id": "p4",
+   "label": "Pagan and Saxon attacks, and vengeance for Rhodri",
+   "ref": "Years 856 to 880",
+   "lines": [
+    3428,
+    3566
+   ],
+   "anchor": {
+    "line": 3558,
+    "words": "877. ccccxxxm. Annus. ^Rotri, et"
+   },
+   "speaker": "The annalist, with bracketed additions from later copies",
+   "questions": [],
+   "establishes": "Short entries record York laid waste, Alt Clut broken by pagans, Rhodri and his son killed by Saxons, and a battle at Conway called God's vengeance for Rhodri.",
+   "limit": "Bare notices from the Welsh side. The words on vengeance are the annalist's judgement, and the scan mixes the entries with footnotes."
   }
  ]
 }

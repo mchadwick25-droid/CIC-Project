@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-becket-epistolae-with-vitae-pl190-lat-migne/thomas-becket-letters-and-the-early-lives-of-thomas-pl-190",
+ "file": "thomas-becket_epistolae-with-vitae-pl190-lat_migne1893.txt",
+ "title": "Thomas Becket's letters and the early Lives of Thomas (Patrologia Latina 190)",
+ "row_ids": [
+  "thomas-becket_epistolae-with-vitae-pl190-lat_migne1893--thomas-becket-letters-and-the-early-lives-of-thomas-pl-190"
+ ],
+ "work_lines": [
+  146,
+  117738
+ ],
+ "in_brief": "A large Latin collection on Thomas Becket, archbishop of Canterbury: early Lives of him, historical documents, letters by and to him, and writings of Gilbert Foliot, Herbert of Bosham and Alan. Many writers speak here, including a bishop who opposed Thomas. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds Lives by contemporaries, historical documents, letters by and to Thomas, letters of Gilbert Foliot, Herbert of Bosham's Life, Book of Melodies and letters, and Alan's letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "Vita  S.  Thomrc  ab  auctoribus  contemporaneis  scripta."
+    },
+    {
+     "line": 202,
+     "words": "Epistolae variorum ad S, Thomam et alios."
+    },
+    {
+     "line": 229,
+     "words": "Liber  Melorum."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Edward Grim's Life says the sword blow that wounded Thomas's head also cut the arm of the man now telling it, who held Thomas while others fled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3954,
+     "words": "eodcm ictu preeciso brachio haec"
+    },
+    {
+     "line": 3955,
+     "words": "referenlis. Is etenim, fugientibus tam monachis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "William Fitzstephen says he was Thomas's clerk, drafted letters in his chancery, served him as subdeacon, saw his suffering, and learned some matters from people who knew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8036,
+     "words": "ejusdem domini mei concivis clericus et convictor"
+    },
+    {
+     "line": 8055,
+     "words": "passionem ej us Cantuariae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The writer of the second Life says he served Thomas in exile and was ordained priest by him, and records only what he saw or heard from reliable witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4584,
+     "words": "suiministravimus, quinque sacra manum"
+    },
+    {
+     "line": 4589,
+     "words": "nihil omnino inserentes, nisi quod vel ipsi vidimus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The edition prints that second Life under Roger of Pontigny, though Giles's preface says the work itself does not show its author.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4518,
+     "words": "AUCTORE ROGERIO DE PONTINIACO"
+    },
+    {
+     "line": 352,
+     "words": "ex opereipsoomu no latet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Giles says it is unclear when most of the biographers wrote; he holds Grim earlier than Herbert, who worked in the fifth year after Thomas's death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Constat suam navasse operam Herbertura anno post Thomae obitum quinto."
+    },
+    {
+     "line": 495,
+     "words": "Hoc tantumanimadvertas, EdwardumGrim scilicetquum prius vita"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The volume gives two years for the death: Grim's Life dates it 29 December 1171, while the edition's chronological table enters it under 1170.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4029,
+     "words": "nasciturquartoKalendas Januarii"
+    },
+    {
+     "line": 759,
+     "words": "iv Kal. Januarii trucidatur"
+    },
+    {
+     "line": 757,
+     "words": "1170. — iv Non. Dec."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Grim says he wrote for people eager to know the martyr's deeds, using reports from those close to Thomas and what he himself had seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 848,
+     "words": "vel nos ipsi perspeximus"
+    },
+    {
+     "line": 845,
+     "words": "qui gesta martyris pretiosi plenius nosse solliciti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Readers differ by piece: Herbert addresses his Life to Archbishop Baldwin of Canterbury and successors; the seventh Life's compiler writes to the abbot of Croyland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80461,
+     "words": "AD BALDEWINUM CANTUARIENSEM ARCHIEPISCOPUM"
+    },
+    {
+     "line": 18739,
+     "words": "abbati Croylandi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Grim's Life presents Thomas as a soldier of Christ, an outstanding martyr and a model of justice and truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 818,
+     "words": "A Christi miles, et martyr egregius beatus Thomas"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The collection also carries an opponent's voice: Gilbert Foliot, bishop of London, writes to Thomas answering his attacks and reproaching his conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66045,
+     "words": "EPISTOLA CXCIV."
+    },
+    {
+     "line": 66118,
+     "words": "difficile est ut sileamus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Alan's preface says John of Salisbury's short account was followed by Thomas's letters, gathered from scattered sheets into one body and arranged in five parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14500,
+     "words": "quee scripsit super hoc vir"
+    },
+    {
+     "line": 14513,
+     "words": "Epistolee vero vario et disperso per schedulas"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Migne's 1893 reprint of J. A. Giles's Oxford edition of 1845. The held file is uncorrected scan text of two-column pages, so words are often damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "JUXTA EDITIONEM V. GL. J. A. GILLES"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Giles says he set aside the older time order of the letters and arranged them by the rank of each writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 662,
+     "words": "aliam secuti sumus viam"
+    },
+    {
+     "line": 663,
+     "words": "eo dignitatis vel gradus ordine propalamus htteras"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The collection is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 818,
+     "words": "A Christi miles, et martyr egregius beatus Thomas"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "The seventh Life's prologue says its maker compiled it from earlier writers. Giles prints the prologue but says the work matches the Quadrilogus, a later compilation treated elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18778,
+     "words": "Ita explicit prologus"
+    },
+    {
+     "line": 18767,
+     "words": "utin scriptis singulorum codicibus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and Giles's preface, lines 146-690; no single place of writing for the whole collection is stated there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Thomas was chosen archbishop",
+   "ref": "Vita I (Edward Grim)",
+   "lines": [
+    1273,
+    1367
+   ],
+   "anchor": {
+    "line": 1273,
+    "words": "Sortitus est interea finem temporalis vitae"
+   },
+   "speaker": "Edward Grim, reporting the king's envoys, the prior and the bishop of Winchester",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "The king intends the see for his chancellor; envoys say the monks are free to choose but should please the king; only the bishop of London objects.",
+   "limit": "An admirer's account of one election in England. The words put in the envoys' and others' mouths are Grim's report."
+  },
+  {
+   "id": "p2",
+   "label": "Grim on the new archbishop's changed life",
+   "ref": "Vita I (Edward Grim)",
+   "lines": [
+    1367,
+    1608
+   ],
+   "anchor": {
+    "line": 1367,
+    "words": "venerabilis quoquearchiepiscopusmoxin seipsum reversus"
+   },
+   "speaker": "Edward Grim, with a meditation he puts in Thomas's mind",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Grim describes penance, a hair shirt, study and prayer, generous daily alms to many poor, and efforts to recover church property.",
+   "limit": "A hagiographer's portrait of one archbishop. The inner deliberation is Grim's rendering, not a record of Thomas's words."
+  },
+  {
+   "id": "p3",
+   "label": "Thomas puts his case to Pope Alexander",
+   "ref": "Letters of Thomas, Epistola II",
+   "lines": [
+    31811,
+    31889
+   ],
+   "anchor": {
+    "line": 31816,
+    "words": "Adaudientiam tuam,Pater,sanctissime,confugio"
+   },
+   "speaker": "Thomas, writing to Pope Alexander",
+   "questions": [
+    "C6.S7",
+    "C9.S4",
+    "C6.S2"
+   ],
+   "establishes": "Thomas says he resisted to guard church liberty, was called before the king like a layman, was deserted by bishops, and denies that every royal demand is Caesar's due.",
+   "limit": "One party's plea in an open quarrel, asking the pope to act against the other side."
+  },
+  {
+   "id": "p4",
+   "label": "Gilbert Foliot answers Thomas",
+   "ref": "Letters of Gilbert Foliot, Epistola CXCIV",
+   "lines": [
+    66045,
+    66470
+   ],
+   "anchor": {
+    "line": 66272,
+    "words": "cancellariam illam"
+   },
+   "speaker": "Gilbert Foliot, bishop of London, writing to Thomas",
+   "questions": [
+    "C6.S1",
+    "C6.S7",
+    "C6.S8"
+   ],
+   "establishes": "Foliot says Thomas bought the chancellorship and reached Canterbury through royal pressure, and that at Clarendon Thomas gave way and told the bishops to do likewise.",
+   "limit": "A hostile witness defending himself. His charges are his own; the letter runs on well beyond these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Grim's account of the killing in the cathedral",
+   "ref": "Vita I (Edward Grim)",
+   "lines": [
+    3530,
+    4080
+   ],
+   "anchor": {
+    "line": 3881,
+    "words": "Ubi est Thomas Beketh"
+   },
+   "speaker": "Edward Grim narrating; knights, monks and Thomas speak within it",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The king rages; four knights cross to England and confront Thomas; monks pull him into the church; he forbids barring it, refuses to lift censures, and is killed.",
+   "limit": "A wounded companion reading the death as martyrdom. Grim says the knights misread the king and acted without his knowledge. The scan's two columns interleave in places."
+  },
+  {
+   "id": "p6",
+   "label": "The body, the hair shirt and first healings",
+   "ref": "Vita I (Edward Grim)",
+   "lines": [
+    4081,
+    4196
+   ],
+   "anchor": {
+    "line": 4093,
+    "words": "MIRACULUM PRIMUM."
+   },
+   "speaker": "Edward Grim",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Grim reports healings and visions, a threat against the body, a hidden hair shirt found on it, and monks keeping the blood, which brought cures.",
+   "limit": "Claims of healing as an admiring writer gives them; they show belief and early veneration, not independent proof."
+  },
+  {
+   "id": "p7",
+   "label": "King Henry's penance at the tomb",
+   "ref": "Continuation under Vita I",
+   "lines": [
+    4272,
+    4402
+   ],
+   "anchor": {
+    "line": 4272,
+    "words": "Denique conscius sibi rexipse sanguinis"
+   },
+   "speaker": "The continuator narrating; the bishop of London speaks for the king",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The king walks barefoot to the tomb; the bishop of London says he neither ordered nor knew of the killing; the king is scourged and fasts overnight.",
+   "limit": "Printed after the closing of Grim's account of the death; a church writer's telling that presents the penance as winning God's favour."
+  },
+  {
+   "id": "p8",
+   "label": "Games and holy plays in twelfth-century London",
+   "ref": "Vita III (William Fitzstephen), prologue",
+   "lines": [
+    8358,
+    8525
+   ],
+   "anchor": {
+    "line": 8376,
+    "words": "Londonia pro spectaculis theatralibus"
+   },
+   "speaker": "William Fitzstephen",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He describes plays of saints' miracles and martyrdoms, cockfights for schoolboys, ball games, horse and boat contests, dancing, and skating on the frozen marsh.",
+   "limit": "A proud townsman's praise of his own city; it shows one city's pastimes as he chose to present them."
+  }
+ ]
+}

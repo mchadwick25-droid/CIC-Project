@@ -197,7 +197,7 @@
    "field": "date",
    "statement": "Bernard Gui, quoted by the editors, says Jordan wrote the book before Dominic was canonized. The editors put it a few years after Dominic's death.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 61641,
@@ -233,7 +233,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "That sentence is scraped but still partly legible in the Osma manuscript, so the editors judge the copy was made before 1242.",
+   "statement": "That sentence is scraped but can still be made out in the Osma manuscript, so the editors think it most likely that the copy was made before 1242.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

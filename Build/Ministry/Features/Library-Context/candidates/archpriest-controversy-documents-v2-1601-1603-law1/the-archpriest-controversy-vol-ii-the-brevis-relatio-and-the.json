@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "archpriest-controversy-documents-v2-1601-1603-law1/the-archpriest-controversy-vol-ii-the-brevis-relatio-and-the",
+ "file": "archpriest-controversy_documents-v2-1601-1603_law1898.txt",
+ "title": "The Archpriest Controversy, volume II: the narrative of the appeal at Rome and the Latin and Italian memorials, 1602",
+ "row_ids": [
+  "archpriest-controversy_documents-v2-1601-1603_law1898--the-archpriest-controversy-vol-ii-the-brevis-relatio-and-the-latin-and"
+ ],
+ "work_lines": [
+  3073,
+  8031
+ ],
+ "in_brief": "Latin and Italian papers from the 1602 appeal to Rome over the Archpriest set over English Catholic clergy. A narrative by one of the four appealing priests is followed by petitions and memorials, some from their opponents. Law edited them in 1898.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Thomas Graves Law edited these papers from the Petyt manuscripts of the Inner Temple for the Camden Society; the volume is dated 1898.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "FROM THE PETYT MSS."
+    },
+    {
+     "line": 27,
+     "words": "THOMAS GRAVES LAW"
+    },
+    {
+     "line": 39,
+     "words": "BOMBAY ft U /' 1898"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The group opens with a narrative of the priests' appeal at Rome and then gives petitions, memorials, answers and a letter on the case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3076,
+     "words": "Breuis veraque admodum relatio"
+    },
+    {
+     "line": 5805,
+     "words": "Petitiones Sacerdotum Anglorum"
+    },
+    {
+     "line": 7707,
+     "words": "Admodum Reuerdi in Xpo Patres fratresque"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The narrative says one of the four appealing priests faithfully collected it. The narrative names the four as Cecil, Bluet, Mush and Champney.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3080,
+     "words": "ab uno ex ipsis sacerdotibus fideliter"
+    },
+    {
+     "line": 3083,
+     "words": "Joannes nimirum Cecilius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Law thinks the narrative is not improbably by Dr. Cecil.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "not improbably from the pen of Dr. Cecil"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Law says the narrative shows signs of having been prepared as a record to submit to some French dignitary.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 271,
+     "words": "to some French dignitary as a record of the proceedings"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The narrative covers the appellants' time in Rome from February to October 1602. A note in another hand is dated 4 November 1602.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3078,
+     "words": "1602 quo Romam appulerunt usque ad diem octobris"
+    },
+    {
+     "line": 3932,
+     "words": "faict a Rome le 4e nouebre 1602"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The narrative is in Latin, some memorials are in Italian, and Law supplies English headings for documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3076,
+     "words": "Breuis veraque admodum relatio"
+    },
+    {
+     "line": 4424,
+     "words": "che uedendo hora la Reina col suo molto"
+    },
+    {
+     "line": 4420,
+     "words": "Memorial, setting forth on the part of the Jesuits"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The four say they were sent to clear themselves of schism and disobedience, have the dispute decided, report on the English church and seek relief from persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3173,
+     "words": "Sanctitatem suam de innocentia sua"
+    },
+    {
+     "line": 3175,
+     "words": "controuersiam illam determinari"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The narrative takes the appellants' side. It says their opponent Parsons and his helpers attack the priests to the Cardinals with a thousand calumnies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3151,
+     "words": "pene Cardinales, tarn uiua uoce"
+    },
+    {
+     "line": 3152,
+     "words": "mille calumniis onerant"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The group also holds papers against the appellants, such as an Italian memorial on the Jesuits' side and an answer by Parsons to their proposals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4420,
+     "words": "Memorial, setting forth on the part of the Jesuits"
+    },
+    {
+     "line": 6644,
+     "words": "ad Consider ationes quasdam a presbiteris"
+    },
+    {
+     "line": 6901,
+     "words": "Refutatio Responsi P. Personij"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The closing list of rash propositions is drawn mostly from books that Law says are attributed to William Watson and were disowned by the delegates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7772,
+     "words": "all four attributed to William"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Law says the documents are arranged without regard to subject or date and are by no means complete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "without any regard to subject or chronological order"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Law describes the narrative as a copy made by an Italian clerk in three sections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "copy made by an Italian clerk in three sections"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The priests say the Pope had forbidden them to meddle in politics. Law writes in a note that he knows of no such prohibition.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3806,
+     "words": "interdictum fuisse ne rebus se"
+    },
+    {
+     "line": 3824,
+     "words": "I do not know of any such papal prohibition"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Law's introduction, lines 250-310; headings of the group, lines 3073-8031; papers may come from several places"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The priests' first audience with the Pope",
+   "ref": "Brevis Relatio, the first audience",
+   "lines": [
+    3170,
+    3240
+   ],
+   "anchor": {
+    "line": 3196,
+    "words": "multa uobis objiciuntur"
+   },
+   "speaker": "The narrator, one of the four priests, reporting the Pope and Dr. Cecil",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "In this account the Pope greeted the priests with charges that the Queen had sent them, and Cecil replied that they came to have the question of obedience to the Apostolic See decided.",
+   "limit": "An appellant's report of a private audience, not an official record. The Pope's words are as the priest reports them."
+  },
+  {
+   "id": "p2",
+   "label": "Six petitions of the appealing priests",
+   "ref": "Brevis Relatio, no. 17, 6 March",
+   "lines": [
+    5805,
+    5827
+   ],
+   "anchor": {
+    "line": 5821,
+    "words": "Constitutione episcoporum uel suffraganeorum"
+   },
+   "speaker": "The English priests petitioning, in their own name",
+   "questions": [
+    "C6.S1",
+    "C9.S6"
+   ],
+   "establishes": "The priests asked for a ruling on schism, relief from persecution, a ban on clergy meddling in politics, bishops or suffragans for England, and a duty to reveal plots against the Queen.",
+   "limit": "What one party asked of Rome. It is not what was granted."
+  },
+  {
+   "id": "p3",
+   "label": "A statement of the penal laws on English Catholics",
+   "ref": "Brevis Relatio, no. 22",
+   "lines": [
+    6428,
+    6459
+   ],
+   "anchor": {
+    "line": 6440,
+    "words": "Pena Capitis est Ecclesiae Romanse reconciliari"
+   },
+   "speaker": "A declaration on the state of Catholics in England since 1587, among the appellants' papers",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "It states that Catholics had no church or chapel, paid fines for refusing Protestant sermons, and that reconciliation to Rome or sheltering a priest carried death.",
+   "limit": "A brief statement to Rome by an interested party, not a text of the statutes or a count of those who suffered."
+  },
+  {
+   "id": "p4",
+   "label": "A proposal to replace the single Archpriest",
+   "ref": "Brevis Relatio, no. 23",
+   "lines": [
+    6485,
+    6594
+   ],
+   "anchor": {
+    "line": 6492,
+    "words": "ordinaria Episcoporum Hierarchia"
+   },
+   "speaker": "The appealing priests' proposals to the Pope",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "They left it to the Pope whether bishops would suit better, and meanwhile proposed visitors, several archpriests with assistants, limits on Jesuit involvement and elections for set terms.",
+   "limit": "A plan from one side, printed from a damaged manuscript. It was a proposal and not a settlement."
+  },
+  {
+   "id": "p5",
+   "label": "A case against toleration on conditions",
+   "ref": "Italian memorial, no. 10",
+   "lines": [
+    4420,
+    4508
+   ],
+   "anchor": {
+    "line": 4488,
+    "words": "sanguis enim martyrum semen est Ecclesiae"
+   },
+   "speaker": "An unsigned memorial that Law's heading puts on the Jesuits' side",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "It argues that liberty granted on the conditions proposed, including an oath to defend the Queen against the Pope, would harm the church more than persecution, under which it had grown.",
+   "limit": "A polemical memorial naming its opponents' proposals as they present them. It is one side's forecast."
+  },
+  {
+   "id": "p6",
+   "label": "The four priests report the ruling on schism",
+   "ref": "Brevis Relatio, no. 26, Rome, 15 April 1602",
+   "lines": [
+    7707,
+    7750
+   ],
+   "anchor": {
+    "line": 7716,
+    "words": "nee scismatici nee rebelles aut"
+   },
+   "speaker": "The four appellants writing to their brethren in England",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "They report that the Cardinals told them their delay in obeying the Archpriest had not made them schismatics, rebels or disobedient, and that silence was imposed on the dispute.",
+   "limit": "The winning side's own report of the ruling. Law notes that another account omits the command of silence."
+  }
+ ]
+}

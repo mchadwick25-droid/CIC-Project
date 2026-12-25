@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "trigault-de-christiana-expeditione-apud-sinas-lat/de-christiana-expeditione-apud-sinas-trigault-from-ricci",
+ "file": "trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt",
+ "title": "On the Christian Expedition to China (Trigault, from Ricci)",
+ "row_ids": [
+  "trigault_de-christiana-expeditione-apud-sinas-lat_1615--de-christiana-expeditione-apud-sinas-trigault-from-ricci-2",
+  "trigault_de-christiana-expeditione-apud-sinas-lat_1615--de-christiana-expeditione-apud-sinas-trigault-from-ricci"
+ ],
+ "work_lines": [
+  23,
+  31860
+ ],
+ "in_brief": "A Latin account in five books of the Jesuit mission in China, printed in 1615. Nicolas Trigault made it from Matteo Ricci's Italian memoirs and added to them. It is the missionaries' own telling, and the held copy is a rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Trigault's preface says Ricci wrote commentaries in Italian, and that Trigault decided to work through the autograph again and turn it into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "Autographosipfios  Patris  Matth&i  RiciJ  Comcntarios"
+    },
+    {
+     "line": 327,
+     "words": "in  latinumfiennonem  conuertendosputaui"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Trigault says he filled gaps and added much that Ricci had left out or only touched on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 331,
+     "words": "lacuna,  vt  dixi  erant  explenda"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "For what he added, Trigault appeals to his own observation, the reports of companions, or the testimony of the mission's annual letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 358,
+     "words": "mihifujfeexploratum  vcloctdistcfitbus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The preface says Ricci finished his commentaries a few months or days before his death, leaving some gaps to be filled from the residences' annual reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "Hos  comentarios paucis  anteobitn"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Trigault's preface is dated at Rome on the fourteenth day before the Kalends of February 1615.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "Vale  Rom<z  dectmo  quarto  Kalendas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first chapter says the book was written to save the mission's beginnings in China from oblivion, using Ricci's commentaries left at his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "Quamobrem^vtfocietatisnoftr^ingreffuminocclufos"
+    },
+    {
+     "line": 825,
+     "words": "terituvindicarem,aggreffusfumea5cnixa"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book is dedicated to Pope Paul V, offered as a gift from the small band of Jesuits in China.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "PAVLO  QVINTO"
+    },
+    {
+     "line": 141,
+     "words": "ftrae  tenuis apud Sinas  manipulus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The first chapter says the whole work is meant for Europe, so it explains China's setting, customs and laws before telling the mission story.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 862,
+     "words": "Europx foli  dedicetur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is presented as a historical narrative drawn from commentaries; the writer says it does not try to record or exhaust everything that happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 827,
+     "words": "hiftorica  narratione  c  omple&i"
+    },
+    {
+     "line": 855,
+     "words": "nim  inftituti  noftri  eft"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks as Jesuits who say they have lived thirty years in China and rank their account above writers who never got in and relied on hearsay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "iam  annos  omnino  tri-"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "place",
+   "statement": "The dedication says part was written at sea between India and Hormuz, and the rest hurriedly at Rome after a near-fatal illness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "huiustumultuari^fcriptionialterapars"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Latin, made from the Italian of Ricci's commentaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "in  latinumfiennonem  conuertendosputaui"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held copy is the 1615 print made at Augsburg by Christopher Mang.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31839,
+     "words": "apud  ChriftophorumMangium"
+    },
+    {
+     "line": 4,
+     "words": "apud Christophorum Mangium, 1615"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Because Trigault added to Ricci's text, a sentence here should not be quoted as Ricci's own words without checking Ricci's Italian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 331,
+     "words": "lacuna,  vt  dixi  erant  explenda"
+    },
+    {
+     "line": 327,
+     "words": "in  latinumfiennonem  conuertendosputaui"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This digital copy is a raw scan reading with run-together and garbled words; check any quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "Quamobrem^vtfocietatisnoftr^ingreffuminocclufos"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the book was made and why to trust it",
+   "ref": "Preface to the reader",
+   "lines": [
+    226,
+    432
+   ],
+   "anchor": {
+    "line": 325,
+    "words": "Autographosipfios  Patris  Matth&i  RiciJ  Comcntarios"
+   },
+   "speaker": "Trigault, in his own name",
+   "questions": [
+    "C16.S4",
+    "C16.S1"
+   ],
+   "establishes": "Trigault tells of Ricci's life and Italian commentaries, his own translating and additions, his grounds for trusting them, and faults in earlier reports about China.",
+   "limit": "An editor's defence of his own book. It does not mark which later sentences are his additions."
+  },
+  {
+   "id": "p2",
+   "label": "The ancient Chinese and salvation",
+   "ref": "Book I, ch. 10",
+   "lines": [
+    5588,
+    5657
+   ],
+   "anchor": {
+    "line": 5624,
+    "words": "faciajutcm  ln-legenatura:falutem  inuenifle"
+   },
+   "speaker": "The narrator of the book",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "The writer reads old Chinese books as showing worship of one supreme power, and says one may hope many ancients were saved under the natural law with God's help.",
+   "limit": "A hope argued by Jesuit observers from their reading of Chinese classics. It is not a ruling of the church, nor a Chinese account of their religion."
+  },
+  {
+   "id": "p3",
+   "label": "Rites for parents and honours to Confucius",
+   "ref": "Book I, ch. 10",
+   "lines": [
+    5752,
+    5860
+   ],
+   "anchor": {
+    "line": 5774,
+    "words": "ab  omni  fuperftitionis  labe  purum"
+   },
+   "speaker": "The narrator of the book",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "The writer judges the offerings to dead parents free of idolatrous worship, perhaps of all superstition, yet thinks converts do better to give alms instead. He then describes honours to Confucius.",
+   "limit": "The judgement on the ancestor rites is hedged with 'perhaps'. It gives the Jesuits' view of what participants meant."
+  },
+  {
+   "id": "p4",
+   "label": "A Jew's report of people who honoured the cross",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    6462,
+    6582
+   ],
+   "anchor": {
+    "line": 6471,
+    "words": "eflet  ,Ifraelitaillenarrauic"
+   },
+   "speaker": "The narrator, relaying a Jewish visitor",
+   "questions": [],
+   "establishes": "A Jewish informant reports people in some Chinese cities, of foreign descent, who revered the cross without knowing why; the writer guesses where they came from.",
+   "limit": "Second-hand report followed by conjecture. It does not show that a continuous church had survived."
+  },
+  {
+   "id": "p5",
+   "label": "The missionaries take the dress of scholars",
+   "ref": "Book III, ch. 9",
+   "lines": [
+    13940,
+    14075
+   ],
+   "anchor": {
+    "line": 13952,
+    "words": "Chriitiana  videri ,  fi  barbam  capillitiumq;  alerenr"
+   },
+   "speaker": "The narrator, reporting Ricci's advice to the Visitor",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Ricci advises growing beard and hair and dressing like the literati, so as not to be taken for priests of idols; the Visitor approves.",
+   "limit": "The mission's own account of its reasons for adapting. How Chinese observers saw the change is told only through the Jesuits."
+  },
+  {
+   "id": "p6",
+   "label": "Ricci disputes with a priest of the idols at a banquet",
+   "ref": "Book IV, ch. 7",
+   "lines": [
+    17968,
+    18310
+   ],
+   "anchor": {
+    "line": 18062,
+    "words": "c clcbrem  euocauit  ldolorum  iacrihcuJum"
+   },
+   "speaker": "The narrator; Ricci and his opponent speak within the story",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "At Nanjing Ricci argues with a learned priest of the idol sect over the maker of heaven and earth and over human nature, before an audience of scholars.",
+   "limit": "Told by Ricci's side, which gives him the better of it. The opponent's case is known only as reported here."
+  },
+  {
+   "id": "p7",
+   "label": "A household gives up its images and is baptised",
+   "ref": "Book V",
+   "lines": [
+    23855,
+    23945
+   ],
+   "anchor": {
+    "line": 23916,
+    "words": "natos  dominoftraearderevoluit"
+   },
+   "speaker": "The narrator of the book",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Urged by her sons, a widow related to a royal-clan convert burns her images, is taught through a curtain, and is baptised with women of her household after questioning.",
+   "limit": "A missionary success story about one high-ranking household. It does not show how ordinary converts were prepared."
+  },
+  {
+   "id": "p8",
+   "label": "Ricci's last days and death",
+   "ref": "Book V, ch. 20",
+   "lines": [
+    28990,
+    29145
+   ],
+   "anchor": {
+    "line": 29032,
+    "words": "advndecimam  Maijdiemperuenit"
+   },
+   "speaker": "The narrator; the dying Ricci is quoted within it",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Ricci speaks to his companions, dies on 11 May, and is mourned by converts; a coffin is provided and church rites are held.",
+   "limit": "A memorial portrait by fellow Jesuits, with the dying words as they report them."
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-22-lat/mansi-xxii-the-fourth-lateran-council-1215",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-22-lat_welter-facsimile1903.txt",
+ "title": "The Fourth Lateran Council of 1215: letters, sermons and decrees (Mansi, volume 22)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-22-lat_welter-facsimile1903--mansi-xxii-the-fourth-lateran-council-1215"
+ ],
+ "work_lines": [
+  92791,
+  106033
+ ],
+ "in_brief": "Mansi prints material on Innocent III's council of 1215: a historical preface, letters, sermons, seventy decrees in Latin with Greek, a crusade decree and later editors' notes. The decrees cover belief, heresy, confession, Jews, relics and much else, in the Roman church's own voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The entry gathers a historical preface, letters of Innocent III, his sermons, the council's decrees, a ruling on the Toulouse lands, and later editors' notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92964,
+     "words": "INNOCENTII PAP"
+    },
+    {
+     "line": 94259,
+     "words": "In concilio generali Lateranenfi habitus"
+    },
+    {
+     "line": 95394,
+     "words": "DECRETA GENER ALIS CONCILII"
+    },
+    {
+     "line": 104345,
+     "words": "Quantum ecclefia laboravit per"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface quotes the abbot of Ursperg: the council met in the Lateran church in November 1215. Mansi's own discussion gives three sessions, the first on 11 November, the last on Saint Andrew's day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92907,
+     "words": "Anno ab incarnatione Verbs"
+    },
+    {
+     "line": 92910,
+     "words": "menfe Novembri, prafidente domino Inno"
+    },
+    {
+     "line": 105668,
+     "words": "fefta S. Martini XI. novembris"
+    },
+    {
+     "line": 105689,
+     "words": "tertia, die fefto S$. Andree"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Innocent's opening sermon says he called the council chiefly for two things: reform of the whole church and freeing the Holy Land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94336,
+     "words": "aut gloriam temporalem, fed propter reforma"
+    },
+    {
+     "line": 94339,
+     "words": "cipaliter & pracipue hoc facrum concilium con"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface says Innocent wrote two years beforehand to all patriarchs and bishops to attend, and asked the emperor and kings to send envoys.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92900,
+     "words": "Scripfit igitur omnibus patriarchis"
+    },
+    {
+     "line": 92902,
+     "words": "Scripfit quoque impe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The abbot of Ursperg, quoted in the preface, counts 412 bishops and over 800 abbots and priors, with many rulers' envoys.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92912,
+     "words": "gua fuerunt epifcopt 412"
+    },
+    {
+     "line": 92920,
+     "words": "abbates © priores ultra o¢tin"
+    },
+    {
+     "line": 92924,
+     "words": "Legatorum vero regis Sicilie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The decrees are headed as made under Pope Innocent III. They speak as \"we\", with the approval of the holy and universal council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95791,
+     "words": "Nos autem, facro & univerfali concilio"
+    },
+    {
+     "line": 95398,
+     "words": "fab Innocentio Papa III"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The decrees speak for the Roman church, which they call mother and teacher of all Christ's faithful. One heading speaks of the pride of the Greeks against the Latins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96430,
+     "words": "IV. De fuperbia Gracorum contra Latinos"
+    },
+    {
+     "line": 96472,
+     "words": "fti fidelium & magiftra"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The decrees are printed in Latin beside a Greek version from the council's age. The editorial note calls the Greek inelegant and often barbarous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95623,
+     "words": "Ea grace ac latine damus ex codice Mazarino"
+    },
+    {
+     "line": 95632,
+     "words": "quamvis ineleganter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editorial note says the Mazarin manuscript used for Greek and Latin is defective, so chapter one, part of chapter two and some other matter appear in Latin only.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95623,
+     "words": "Ea grace ac latine damus ex codice Mazarino"
+    },
+    {
+     "line": 95627,
+     "words": "quia iis partibus mancus eft"
+    },
+    {
+     "line": 95635,
+     "words": "Latine tantum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The preface says the council's decisions, divided into seventy chapters, are contained in the decretal collection of Gregory IX.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92950,
+     "words": "que omnia capitibus feptuaginta"
+    },
+    {
+     "line": 92951,
+     "words": "ac inGregorii noni decretalium collectione"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The entry also prints a ruling, taken from d'Achery, that removes Raymond of Toulouse from his lands after the campaign against heretics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104341,
+     "words": "Preftat autem decretum ipfum edere"
+    },
+    {
+     "line": 104354,
+     "words": "cilio ita duximus providendum"
+    },
+    {
+     "line": 104358,
+     "words": "certis indiciis eft compertum , ab ejus do"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "An appended critical note weighs whether there were seventy-two chapters rather than seventy, and concludes that nothing is missing from the printed ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105692,
+     "words": "Hujus concilii canones LXX. editi funt"
+    },
+    {
+     "line": 105715,
+     "words": "Quidguid tamen de difpofitione fir"
+    },
+    {
+     "line": 105718,
+     "words": "72. pertingebant; omnes tamen funt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume 22 of Mansi's collection, a Venice printing by Antonio Zatta, reproduced in facsimile for H. Welter in 1903.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "APUD ANTONIUM ZATTA"
+    },
+    {
+     "line": 79,
+     "words": "H. WELTER, Eprrevur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: Latin and Greek columns, margin notes and page headings are interleaved, and Greek is badly garbled. Check wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98006,
+     "words": "Omnis utriufque fexus fidelis, poftquam"
+    },
+    {
+     "line": 98046,
+     "words": "Ive cy ruts exxanctous"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Binius's note quotes Matthew Paris, who says sixty chapters were read out in full council, and that some welcomed them while others found them burdensome. The printed text has seventy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 105636,
+     "words": "reestata funt in pleno"
+    },
+    {
+     "line": 105637,
+     "words": "concslio capstula fexaginta"
+    },
+    {
+     "line": 105692,
+     "words": "Hujus concilii canones LXX. editi funt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editorial note calls the Mazarin manuscript as old as the council, and says one look at it can answer those who deny credit to these decrees.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 95623,
+     "words": "qui ejufdem eft atque concilium etatis"
+    },
+    {
+     "line": 95628,
+     "words": "convincere facile poteft eos"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the preface and notes, lines 92791-92961 and 105285-106033, for who drafted the chapters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The confession of faith",
+   "ref": "Decrees, chapter 1",
+   "lines": [
+    95638,
+    95699
+   ],
+   "anchor": {
+    "line": 95683,
+    "words": "Una vero eft fidelium univerfalis ecclefia"
+   },
+   "speaker": "The council, under Innocent III",
+   "questions": [
+    "C2.S3",
+    "C2.S7",
+    "C4.S5",
+    "C7.S2",
+    "C11.S5"
+   ],
+   "establishes": "One God in three persons; devils made good and fell; no salvation outside the church; bread and wine transubstantiated; baptism for infants and adults; penance restores.",
+   "limit": "The official Latin definition of 1215; it does not show what ordinary people understood or believed."
+  },
+  {
+   "id": "p2",
+   "label": "What is to be done with heretics",
+   "ref": "Decrees, chapter 3",
+   "lines": [
+    96134,
+    96429
+   ],
+   "anchor": {
+    "line": 96231,
+    "words": "Si vero dominus temporalis requifitus"
+   },
+   "speaker": "The council, under Innocent III",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Condemned heretics go to secular power for punishment; negligent lords may lose their vassals and lands; crusaders against heretics get indulgence; unlicensed preaching is excommunicated.",
+   "limit": "What was ordered, not how far it was carried out. The Greek column and margin notes are mixed into the Latin."
+  },
+  {
+   "id": "p3",
+   "label": "Greeks, Latins and the rank of patriarchs",
+   "ref": "Decrees, chapters 4-5",
+   "lines": [
+    96430,
+    96518
+   ],
+   "anchor": {
+    "line": 96445,
+    "words": "Volentes ergo tantum ab ecclefia Dei fcandalum"
+   },
+   "speaker": "The council, under Innocent III",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Greeks who wash altars after Latins or rebaptise are to stop on pain of excommunication; other patriarchs rank after Rome and receive the pallium from it.",
+   "limit": "A Latin account of Greek conduct, not the Greeks' own voice. The text at the page break is broken."
+  },
+  {
+   "id": "p4",
+   "label": "Yearly confession and Easter communion",
+   "ref": "Decrees, chapter 21",
+   "lines": [
+    98000,
+    98255
+   ],
+   "anchor": {
+    "line": 98226,
+    "words": "Caveat autem omnino, ne verbo"
+   },
+   "speaker": "The council, under Innocent III",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "All faithful of age must confess to their own priest yearly and receive at Easter; priests must heal carefully and never betray a confession.",
+   "limit": "A rule laid on the Latin church; it does not show how often people had confessed or obeyed."
+  },
+  {
+   "id": "p5",
+   "label": "Rules on Jews, with Muslims in one",
+   "ref": "Decrees, chapters 67-70",
+   "lines": [
+    102887,
+    103303
+   ],
+   "anchor": {
+    "line": 102951,
+    "words": "flianis, ne a Judzis immaniter aggra"
+   },
+   "speaker": "The council, under Innocent III",
+   "questions": [
+    "C11.S1",
+    "C10.S5"
+   ],
+   "establishes": "Limits on heavy usury; distinct dress for Jews and Saracens; Jews kept from public on the Passion mourning days and from office; converts barred from old rites.",
+   "limit": "Hostile church legislation; it shows what the council ordered and alleged, not Jewish life or views."
+  },
+  {
+   "id": "p6",
+   "label": "The crusade decree",
+   "ref": "Expedition for the Holy Land",
+   "lines": [
+    103305,
+    104205
+   ],
+   "anchor": {
+    "line": 103745,
+    "words": "potuimus refervare , triginta millia li"
+   },
+   "speaker": "Pope Innocent III with the council",
+   "questions": [
+    "C9.S4",
+    "C4.S7"
+   ],
+   "establishes": "Crusaders are to gather by 1 June; clergy pay a twentieth for three years; tournaments are banned; those who go, or send fighters at their cost, are promised full pardon of confessed sins.",
+   "limit": "A call to war from its promoters; it does not show the response. The Greek column interrupts the Latin."
+  },
+  {
+   "id": "p7",
+   "label": "Innocent on reform and a corrupt clergy",
+   "ref": "First sermon at the council",
+   "lines": [
+    94257,
+    94740
+   ],
+   "anchor": {
+    "line": 94646,
+    "words": "in populo corruptela principaliter"
+   },
+   "speaker": "Pope Innocent III, preaching",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The pope calls for a passage to better life and crusade, applies Ezekiel's marking of the faithful, and says the people's corruption comes chiefly from the clergy.",
+   "limit": "A sermon by the pope who called the council; rhetoric and scripture, not a survey of clergy conduct."
+  },
+  {
+   "id": "p8",
+   "label": "Relics, alms-collectors and limits on indulgences",
+   "ref": "Decrees, chapter 62",
+   "lines": [
+    102318,
+    102483
+   ],
+   "anchor": {
+    "line": 102346,
+    "words": "fanctorum reliquias exponunt venales"
+   },
+   "speaker": "The council, under Innocent III",
+   "questions": [
+    "C13.S5",
+    "C4.S7"
+   ],
+   "establishes": "Old relics are not to be shown outside their cases or sold; new ones need the pope's approval; alms-collectors need letters; indulgences are capped at a year for a church's dedication, forty days otherwise.",
+   "limit": "It names abuses the council wished to stop; it is not evidence for how common they were."
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "ehrle-denifle-archiv-literatur-kirchengeschichte-m/archiv-f-r-literatur-und-kirchengeschichte-des-mittelalters-3",
+ "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd3-deu-lat_1887.txt",
+ "title": "Archive for the Literature and Church History of the Middle Ages, volume 3 (1887)",
+ "row_ids": [
+  "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd3-deu-lat_1887--archiv-fur-literatur-und-kirchengeschichte-des-mittelalters"
+ ],
+ "work_lines": [
+  20,
+  35549
+ ],
+ "in_brief": "A learned journal volume edited by Denifle and Ehrle: German studies around printed documents, mostly Latin. Much of it concerns the Franciscan quarrel over poverty, including Ubertino of Casale's statements to the pope and the Community's replies. Other articles treat Bologna's law statutes and further subjects.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is a scholarly journal of text editions and studies, holding separate articles, among them Denifle's study of the statutes of Bologna's law students.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "Textpublikationen und Studien."
+    },
+    {
+     "line": 109,
+     "words": "Die Statuten der Juristen-Universität Bologna"
+    },
+    {
+     "line": 211,
+     "words": "Mittheilungen."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Heinrich Denifle and Franz Ehrle edited it and wrote its articles; the Spiritual Franciscan material is Ehrle's work, printing documents by medieval friars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "HERAUSGEGEBEN"
+    },
+    {
+     "line": 146,
+     "words": "Petrus Johannis Olivi, sein Leben und seine Schriften, von Ehrle"
+    },
+    {
+     "line": 2914,
+     "words": "Responsio sanctissimo patri domino nostro domino"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume is dated 1887. The Franciscan documents it prints around the Council of Vienne come from the early fourteenth century.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "DRITTER BAND. BERLIN WEIDMANNSCHE BUCHHANDLUNG. 1887."
+    },
+    {
+     "line": 2382,
+     "words": "4. Die Vorarbeiten zur Constitution Exivi de paradiso"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The editors write in German; the medieval documents are chiefly Latin. The held file is a scan with occasional misread letters, so quoted Latin needs checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: deu (mixed: German studies with Latin documents)"
+    },
+    {
+     "line": 9,
+     "words": "with occasional umlaut and accent errors"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Ehrle says that in autumn 1309 the Provencal Spirituals' representatives, summoned by Pope Clement V, were given four questions to answer: on a heretical sect, decline of discipline, mistreatment, and Olivi.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2757,
+     "words": "Kaum waren im Herbst 1309 die von Clemens berufenen"
+    },
+    {
+     "line": 2770,
+     "words": "Fragen waren vortrefflich formuliert. Die erste betraf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Ubertino of Casale's answer to the four questions is addressed to Pope Clement V. Ehrle dates it to January 1310 at the latest and prints it from a Basel manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2914,
+     "words": "Responsio sanctissimo patri domino nostro domino"
+    },
+    {
+     "line": 2822,
+     "words": "spütestens im Januar 1310"
+    },
+    {
+     "line": 2876,
+     "words": "Bisher fand ich die genannte Schrift Ubertinos nur in cod."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Ehrle knew Raymund of Fronsac's collection of acts only as the author's detailed draft in one Paris manuscript, and doubted the full collection was ever carried out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "die Actensammlung selbst, sondern nur ein allerdings"
+    },
+    {
+     "line": 281,
+     "words": "(ehemals cod. 4467 der Colbertina)."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The draft's compiler wrote for the Community, the Order's main body, to arm its representatives in case the beaten Spirituals revived the struggle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "Eventualität will der Verf. den Vertretern der Communität die"
+    },
+    {
+     "line": 548,
+     "words": "contra filios alienos in sua"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "authorship",
+   "statement": "The draft names no author. Ehrle judges it most likely Raymund of Fronsac, the Order's procurator, perhaps with Bonagratia of Bergamo sharing in it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "Der Verfasser ist nirgends genannt. Doch lässt uns, wie mir"
+    },
+    {
+     "line": 355,
+     "words": "zur Seite gestellt worden. Für die Autorschaft Raymunds spricht"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Ehrle argues that Ubertino's second paper, the list of breaches of the Rule, served as the chief groundwork for Clement V's constitution Exivi de paradiso.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5130,
+     "words": "Ein Vergleich der päpstlichen Constitution mit dieser zweiten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Within Ubertino's list of charges Ehrle inserts, in brackets, passages from the Community's replies. A reader must not take those bracketed words as Ubertino's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5277,
+     "words": "sein kann und füge es in Klammern an den betreffenden Stellen"
+    },
+    {
+     "line": 5382,
+     "words": "[Erwiderung der Communität. — Prolog: (f 18a) Sapientia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Ehrle prints Ubertino's list of charges mainly from a Florence manuscript, using a Padua copy only for occasional correction and filling of gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5190,
+     "words": "Ich fand das nun mitzutheilende Actenstück in zwei Hss."
+    },
+    {
+     "line": 5195,
+     "words": "daher denselben meinem Abdruck zu Grunde gelegt und die Paduaner"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Ehrle holds Angelo da Clarino to be by far the likeliest author of the History of the Tribulations. He is answering the doubts of Professor Tocco.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22844,
+     "words": "mich noch mehr als bisher berechtigt, diese Ansicht als die ‘weitaus"
+    },
+    {
+     "line": 22707,
+     "words": "gegen die Autorschaft Angelos in dieser Zsch. ertheilt habe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Ehrle warns that Angelo's History is a party writing, to be used with care, especially for the Order's earliest decades.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32917,
+     "words": "als Parteischrift schon im Allgemeinen mit Vorsicht zu benützen,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Ehrle says his article on Olivi is not a rounded biography but a gathering of the surviving source statements, followed by a list of Olivi's writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22878,
+     "words": "detes, lesbares Lebensbild, was ich hier biete"
+    },
+    {
+     "line": 22885,
+     "words": "zumessen kann. Hierauf lasse ich ein genaues"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The held text is the third volume of the journal, published in Berlin by Weidmann in 1887.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "DRITTER BAND."
+    },
+    {
+     "line": 43,
+     "words": "WEIDMANNSCHE BUCHHANDLUNG."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ehrle introduces Raymund's draft collection of acts",
+   "ref": "Vorgeschichte, section 2 (pp. 1-6)",
+   "lines": [
+    252,
+    411
+   ],
+   "anchor": {
+    "line": 276,
+    "words": "die Actensammlung selbst, sondern nur ein allerdings"
+   },
+   "speaker": "Franz Ehrle, editor",
+   "questions": [],
+   "establishes": "The manuscript, purpose, likely author and approximate date of the Community's draft record of the dispute.",
+   "limit": "An 1887 scholar's reasoning; authorship and date are his inference."
+  },
+  {
+   "id": "p2",
+   "label": "The compiler's preface: victory over the rebels and plan of five parts",
+   "ref": "Raymund's draft, f. 3a",
+   "lines": [
+    511,
+    642
+   ],
+   "anchor": {
+    "line": 573,
+    "words": "Huius autem opusculi volumen in V partes dividitur"
+   },
+   "speaker": "The draft's compiler, for the Franciscan Community",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "How a Community spokesman praised John XXII and told of burnings, exile and prison for the Spirituals he calls rebels.",
+   "limit": "A victor's partisan account of his opponents, not their own voice.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Ubertino answers the pope's four questions and begins on poverty",
+   "ref": "Ubertino's Responsio, f. 111b onward",
+   "lines": [
+    2906,
+    3092
+   ],
+   "anchor": {
+    "line": 2914,
+    "words": "Responsio sanctissimo patri domino nostro domino"
+   },
+   "speaker": "Ubertino of Casale",
+   "questions": [],
+   "establishes": "The four questions and Ubertino's account of the Order's ideal of poverty, with Francis's refusal of papal privileges as he reports it. He accepts the pope's ruling that Francis's Testament does not bind.",
+   "limit": "A reform-party advocate's submission. He takes the words on preaching from Brother Leo's writings; Ehrle notes that he stretches the Rule's chapter on property too far."
+  },
+  {
+   "id": "p4",
+   "label": "Ubertino on lawsuits, amassing goods and punishment of objectors",
+   "ref": "Ubertino's Responsio, section on poverty",
+   "lines": [
+    3094,
+    3221
+   ],
+   "anchor": {
+    "line": 3154,
+    "words": "danter, et si diceret, quod nollet in hoe obedire"
+   },
+   "speaker": "Ubertino of Casale",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "His charge that friars pursued litigation and gathered temporal goods, and that a brother who objected was treated as disobedient and punished, some being called heretics.",
+   "limit": "One side's accusation in a live dispute; the Community answered such charges.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "Ehrle on Ubertino's list of charges and the constitution Exivi",
+   "ref": "Vorgeschichte, section 4b (pp. 89-93)",
+   "lines": [
+    5086,
+    5282
+   ],
+   "anchor": {
+    "line": 5130,
+    "words": "Ein Vergleich der päpstlichen Constitution mit dieser zweiten"
+   },
+   "speaker": "Franz Ehrle, editor",
+   "questions": [],
+   "establishes": "The date, the later exchange of replies and the link Ehrle sees between the charges and Exivi de paradiso.",
+   "limit": "His reconstruction of a paper trail, much of which he knew only by opening and closing words."
+  },
+  {
+   "id": "p6",
+   "label": "Olivi's death as the Beguins read it, and his hidden body",
+   "ref": "Olivi article, section 1",
+   "lines": [
+    22955,
+    23005
+   ],
+   "anchor": {
+    "line": 22961,
+    "words": "Notandum est autem incidenter in hoc loco, quod Bequini et Bequine"
+   },
+   "speaker": "Bernard Gui's inquisition handbook, quoting a Beguin booklet, as printed by Ehrle",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "That Beguins read a short account of Olivi's death in their gatherings and believed it, and that his body was later removed and hidden.",
+   "limit": "Reaches us through an inquisition handbook; it shows one group's veneration."
+  },
+  {
+   "id": "p7",
+   "label": "Who wrote the History of the Tribulations",
+   "ref": "Mittheilungen (p. 406-408)",
+   "lines": [
+    22704,
+    22848
+   ],
+   "anchor": {
+    "line": 22707,
+    "words": "gegen die Autorschaft Angelos in dieser Zsch. ertheilt habe"
+   },
+   "speaker": "Franz Ehrle, editor",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Ehrle's answer to Tocco, using a 1334 inquisition record on a friar's change of name, and his verdict that Angelo is the likeliest author.",
+   "limit": "A scholarly dispute of 1887, not a settled finding."
+  },
+  {
+   "id": "p8",
+   "label": "The reform party and the limits of Angelo's account",
+   "ref": "Die Spiritualen, part 1, section 6",
+   "lines": [
+    32904,
+    32975
+   ],
+   "anchor": {
+    "line": 32917,
+    "words": "als Parteischrift schon im Allgemeinen mit Vorsicht zu benützen,"
+   },
+   "speaker": "Franz Ehrle, editor",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Ehrle's description of the Spirituals and his judgment that Angelo coloured early events with the concerns of his own day.",
+   "limit": "The editor's assessment; read the sources he names before relying on it."
+  }
+ ]
+}

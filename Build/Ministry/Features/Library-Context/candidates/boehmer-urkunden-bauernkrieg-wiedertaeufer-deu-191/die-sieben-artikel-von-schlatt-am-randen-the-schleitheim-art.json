@@ -15,17 +15,17 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The articles speak in the voice of brothers and sisters who had met at Schlatt am Randen and agreed together.",
+   "statement": "The articles speak as \"we\" who had met at Schlatt am Randen and agreed together, God's obedient children separated from the world. They address the readers as brothers and sisters.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1841,
-     "words": "Sieben ln-i'ii?ev uut» fdMüeftevn / wir tie ba oerfanUet feint aewefen im"
+     "line": 1842,
+     "words": "Jperni ftU edUaten am Stauten"
     },
     {
-     "line": 1842,
-     "words": "Jperni ftU edUaten am Stauten ' miteinanber in - iTncfen mi articfeln"
+     "line": 1844,
+     "words": "tie qeborfamen ®pttef fintcr"
     }
    ]
   },
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Böhmer dates the adoption to 24 February 1527, at a meeting of Upper German Anabaptists in the village of Schlatt, then in Baden.",
+   "statement": "Böhmer dates the adoption to 24 February 1527, at a meeting of Upper German Anabaptists in Schlatt, in Baden when he wrote. The text's own closing line gives the feast of Matthias as its date.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -60,30 +60,34 @@
     {
      "line": 1714,
      "words": "deutscher täufer  in  dem  jetzigen  badischen  dorfe  Schlatt,"
+    },
+    {
+     "line": 2253,
+     "words": "9lcta ednaten am JHanben / anff"
     }
    ]
   },
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The opening greets lovers of God and children of light, and then addresses brothers and sisters.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The letter greets all who love God and the children of light, scattered everywhere, and then addresses dear brothers and sisters in the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 1810,
-     "words": "e>)nigun(i bef; Mut? (2(n't(Ti 3ffii / mit M'upt be» O^^Ihmi beß gei)fte ,' ber"
+     "line": 1812,
+     "words": "3ei mit allen licM)abevu"
     },
     {
-     "line": 1832,
-     "words": "ecr »nb »nferem ^ej)t / *i{men."
+     "line": 1818,
+     "words": "l'ieben in bem .'öerrn bruber »nb fd^wejlern"
     }
    ]
   },
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The text says false brothers had brought great offence: some had left the faith, claiming freedom of the Spirit, and fallen into freedom of the flesh.",
+   "statement": "The text says false brothers among them had caused great offence: some had left the faith, claiming the freedom of the Spirit, and were given over to the freedom of the flesh.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -134,7 +138,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The articles are in early German. Zwingli translated one recension of the articles word for word into Latin in July 1527, to answer them.",
+   "statement": "The articles are in early German. Böhmer says Zwingli put one version of them word for word into Latin in July 1527 and published it with a long refutation in August.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -172,7 +176,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Böhmer says handwritten copies spread very widely at once, apparently mostly of the articles alone; Zwingli received them in April 1527 as the Bern Anabaptists' confession.",
+   "statement": "Böhmer says handwritten copies spread very widely at once, apparently mostly of the articles alone; Zwingli was sent them in April 1527 as the Bern Anabaptists' confession.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -227,7 +231,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Böhmer judges that a phrase near the opening stands in the wrong place through the typesetter's error.",
+   "statement": "Böhmer thinks a phrase near the opening, about the articles, probably stands in the wrong place through the typesetter's error.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -238,6 +242,67 @@
     {
      "line": 1889,
      "words": "gehört  nach:"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The text rejects papal works and others Zwingli's Latin calls \"second-papist\". Zwingli, an opponent, took this to mean churches like his own, which Rome called heretical but which kept infant baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1980,
+     "words": "Pub wiberbäp)'{lid>e"
+    },
+    {
+     "line": 1995,
+     "words": "'secundopapistica"
+    },
+    {
+     "line": 1997,
+     "words": "ut qui baptismum infantiura"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Böhmer gives 21 May 1527 as the date of Sattler's martyrdom. The German printings carried the articles together with Sattler's letter to Horb and an account of his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1733,
+     "words": "Geraume zeit nach Sattlers märtyrertod, 21 Mai 1527"
+    },
+    {
+     "line": 1761,
+     "words": "war A samt einem sendbriefe Sattlers"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The held sources disagree on printing. McGlothlin, whose 1911 English follows Zwingli's Latin, says the articles were never printed, so far as known; Böhmer describes two surviving German printings.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 488,
+     "words": "So far as known, they"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 513,
+     "words": "A translation of his translation follows"
+    },
+    {
+     "line": 1765,
+     "words": "Zwei dieser drucke"
     }
    ]
   }
@@ -275,9 +340,9 @@
     "line": 1853,
     "words": "Cr^ ilT i>on etlid>en falfd>en bn'ibern iMiter une iHift (!i^pf;e eniernuf; in="
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [],
-   "establishes": "The meeting's own account of why it agreed: offence from members who claimed spiritual freedom and fell into licence, followed by the seven headings.",
+   "establishes": "The meeting's own account of what it agreed and why: offence from members who claimed spiritual freedom and fell into licence, followed by the seven headings.",
    "limit": "The meeting's view of those it calls false brothers; their own case is not given here. The scan is badly garbled."
   },
   {
@@ -292,7 +357,7 @@
     "line": 1881,
     "words": "in ber roar^cpt / ia\\, jbre"
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [
     "C7.S1"
    ],
@@ -311,11 +376,11 @@
     "line": 1904,
     "words": "2. 3nm anbern: @int miv fevennigt wovben oon bem 33ann alfo:"
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Members who fall into sin are warned twice privately, then publicly, before the bread; only those first united by baptism may break it together.",
+   "establishes": "Members who slip into sin are warned twice privately, and the third time publicly rebuked or banned, before the bread is broken; only those first united by baptism may break it together.",
    "limit": "A rule laid down by this group, not evidence of how often it was followed. Read the garbled German on the page images."
   },
   {
@@ -330,12 +395,12 @@
     "line": 1956,
     "words": "4. Büm uievben: feint wir i'erennigt werben i'on ber atumbiung '."
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [
     "C9.S4"
    ],
    "establishes": "Members are to separate from what they call evil, including papal and counter-papal worship, wine houses and civic ties, and to give up weapons of violence.",
-   "limit": "A call to the group's own members, in polemical terms for other churches. The scan is garbled and runs into footnotes."
+   "limit": "A call to the group's own members, in polemical terms for other churches. Footnotes interrupt the text and the scan is garbled."
   },
   {
    "id": "p6",
@@ -349,12 +414,12 @@
     "line": 2010,
     "words": "5. 3nm fünften: feint wiv i'ei*ei)niiit lüovbcn oon ben Jpivten in bev"
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [
     "C6.S1",
     "C10.S6"
    ],
-   "establishes": "The shepherd reads, teaches, disciplines and breaks bread; the congregation that chose him supports his need; witnesses are required against him, and a successor follows at once.",
+   "establishes": "The shepherd reads, teaches, disciplines and breaks bread; the congregation that chose him supports his need; accusing him takes two or three witnesses; if he is driven out or killed, another is appointed at once.",
    "limit": "The order this meeting agreed for its own congregations. It does not show how any particular shepherd was chosen or kept."
   },
   {
@@ -369,7 +434,7 @@
     "line": 2031,
     "words": "H. Bnm fed>|Ten : feint ipiv pevei)nigt ipovben Pon bem fdnpevt alfo :"
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [
     "C9.S4",
     "C9.S3"
@@ -389,7 +454,7 @@
     "line": 2128,
     "words": "7. Biim ftebenben feint wir pereijnigt werben pon bem 6j)b a(fo:"
    },
-   "speaker": "The assembled brothers and sisters, speaking together.",
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
    "questions": [],
    "establishes": "All swearing is refused on Christ's words; objections from God's oath and the apostles are answered; the close asks readers to keep the agreed articles.",
    "limit": "The meeting's own reading of these scriptures, answering objections it reports rather than quoting named opponents. Garbled scan."

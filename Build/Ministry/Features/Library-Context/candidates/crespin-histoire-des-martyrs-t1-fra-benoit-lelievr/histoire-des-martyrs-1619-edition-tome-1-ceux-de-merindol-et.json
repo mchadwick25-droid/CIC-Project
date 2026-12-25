@@ -82,7 +82,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "A narrative history built around documents, which Crespin says it needs. It prints the 1540 decree, the petitioners' confession of faith, and speeches given only in substance.",
+   "statement": "A narrative history built around documents, which Crespin says it needs. It prints the 1540 decree and the petitioners' confession of faith, and gives part of the elders' speeches in substance.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -270,10 +270,14 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The letter calls d'Oppede a Jew as an insult. A marginal note says he was held to be the son of a circumcised man. Do not take this as fact about him.",
+   "statement": "The letter calls d'Oppede a Jew as an insult, and the son of a circumcised Jew of Avignon. A marginal note says people held this. Do not take it as fact about him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 65623,
+     "words": "eft  fils  d'vn  luif  retaillé  d'Auignon"
+    },
     {
      "line": 66060,
      "words": "defpleut au tyran * luif"

@@ -237,7 +237,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The author says the Lima crowd mistook a sermon on the soul's ruin for a threat to the city's buildings. Some, he adds, say God changed the words in their ears.",
+   "statement": "The author says God let the Lima crowd mistake a sermon on the soul's ruin for a threat to the city's buildings. Some, he adds, say God changed the words in their ears.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -258,7 +258,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "The printing licence says the book had been printed before in the City of the Kings, in Peru, which is Lima.",
+   "statement": "The licence from the Franciscan commissary general of the Indies says the book had been printed before in the City of the Kings, in Peru, which is Lima.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

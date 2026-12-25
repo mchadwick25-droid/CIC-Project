@@ -181,9 +181,9 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The text names Urban as pope when a letter of apology was drawn up for Rome. Possinus holds that it was Nicholas III, a slip found in all the copies.",
+   "statement": "The text names Urban as pope when a letter of reply was drawn up for Rome. Possinus holds that it was Nicholas III, a slip found in all the copies.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 27092,
@@ -211,12 +211,72 @@
      "words": "402 GEORGI ΡΑΓΒΥΜΈΕΒΙΒ"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The author appears in his own story. When Patriarch John Bekkos moved to resign, he told the writer of this history to draft the resignation; the emperor made a show of refusing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26739,
+     "words": "λίβελλον γράφειν τῷ συγγραφεῖ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The author writes looking back from a time of calamity after calm, and says he would not have begun had he not expected worse still to come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1190,
+     "words": "ἂν τῇ γραφῇ, ἤν μοι"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He tells how the emperor pressed the clergy to accept union with Rome, how they answered him, and how the split grew once the pope was named in the liturgy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22547,
+     "words": "καταναγκάζων τὴν πρᾶξιν"
+    },
+    {
+     "line": 22840,
+     "words": "ἀπέλεγε καὶ τὰ τρία"
+    },
+    {
+     "line": 23402,
+     "words": "ἤρετο δὲ μεῖζον τὸ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Book VI closes with the emperor Michael's death, so these six books in their finished form are later than that.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31216,
+     "words": "ϑνήσκει δὲ Σκιρροφοριῶνος"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "Book I, ch. 1, lines 1105-1215; Possinus's dedication and preface, lines 182-540"
+   "looked_in": "a year of writing: Book I, ch. 1, lines 1105-1215; Possinus's dedication and preface, lines 182-540"
   },
   {
    "field": "audience",
@@ -234,7 +294,7 @@
    "ref": "Book I, ch. 1",
    "lines": [
     1105,
-    1184
+    1199
    ],
    "anchor": {
     "line": 1137,
@@ -253,7 +313,7 @@
    "ref": "Book V, ch. 11",
    "lines": [
     21669,
-    21762
+    21787
    ],
    "anchor": {
     "line": 21721,
@@ -263,7 +323,7 @@
    "questions": [
     "C6.S7"
    ],
-   "establishes": "Gregory, newly called to be pope, sends word wishing for church peace. The author says the emperor sought it out of fear of Charles, while Gregory's side sought the union for its own good.",
+   "establishes": "Gregory, newly called to be pope, sends word wishing for church peace. The author says the emperor sought it only from fear of Charles, and Gregory's side for the good of peace itself.",
    "limit": "The motives are the historian's judgement of the two sides, not a statement by the emperor or the pope."
   },
   {
@@ -303,7 +363,7 @@
     "C6.S2",
     "C6.S7"
    ],
-   "establishes": "The emperor argues that papal primacy, appeal to Rome and naming the pope cost little and avert war. Clergy answer in different ways, one rejecting all three.",
+   "establishes": "The emperor argues that papal primacy, appeal to Rome and naming the pope cost little and avert war. One cleric rejects all three; others would allow the first two, but not the naming.",
    "limit": "Speeches as the historian reports them. The emperor's case is pressure from a ruler, and the replies are not one agreed clergy position."
   },
   {
@@ -323,7 +383,7 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "The emperor has clergy sign a statement of loyalty, then examines their houses, brings some to trial for treason and exiles others to islands and towns; some give way and return.",
+   "establishes": "The emperor has clergy sign a statement of loyalty, then has their homes searched and goods listed. Some are tried for treason; some are exiled to islands and towns; some give way and return.",
    "limit": "One historian's account of pressure on the clergy of Constantinople during the union talks. It gives no count of those punished."
   },
   {
@@ -331,7 +391,7 @@
    "label": "The pope is named in the liturgy, and the church splits",
    "ref": "Book V, ch. 22-23",
    "lines": [
-    23380,
+    23338,
     23548
    ],
    "anchor": {
@@ -342,7 +402,7 @@
    "questions": [
     "C15.S4"
    ],
-   "establishes": "The patriarch Joseph is set aside, Gregory is named as pope at a liturgy read in Greek and Latin, and people refuse communion and even greetings with one another.",
+   "establishes": "The patriarch Joseph is set aside. At a service with the readings in Greek and Latin, Gregory is named as pope. People then refuse communion, shared cups and even greetings with one another.",
    "limit": "The historian's own account of Constantinople. He laments the split and blames some people for making it worse than it needed to be."
   },
   {
@@ -351,7 +411,7 @@
    "ref": "Book VI, ch. 14-17",
    "lines": [
     26746,
-    27140
+    27150
    ],
    "anchor": {
     "line": 26978,

@@ -112,7 +112,7 @@
   {
    "id": "c6",
    "field": "dependency",
-   "statement": "Westman says the short catechism of 1526 closely translates a Low German, Lutheran-revised form of a Bohemian Brethren teaching book; Olavus as translator is usually assumed.",
+   "statement": "Westman says the short catechism of 1526 closely translates a Low German, Lutheran-revised form of a Bohemian Brethren teaching book. Olavus is usually assumed to be translator; if not, someone close to him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -127,6 +127,10 @@
     {
      "line": 647,
      "words": "Öfversättningen är anonym. Man har vanligen antagit,"
+    },
+    {
+     "line": 648,
+     "words": "att Olavus Petri vore öfversättaren"
     }
    ]
   },
@@ -277,6 +281,44 @@
      "words": "doch foractar han noghra böker ther aff, serdelis them som äre"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Westman says the first part of the New Testament preface is translated from Luther's, leaving out Luther's harsh summary on James, evidently to avoid offence. The second part is Olavus's own work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 583,
+     "words": "Förspråkets första afdelning"
+    },
+    {
+     "line": 586,
+     "words": "är endast ett stycke på slutet utlämnadt"
+    },
+    {
+     "line": 599,
+     "words": "Förspråkets senare afdelning"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Only the preface and one woodcut from the 1526 Swedish New Testament are printed here, not the translation itself, which Westman says was reissued in 1893.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 573,
+     "words": "stafstroget aftryck af denna öfversättning utgafs 1893"
+    },
+    {
+     "line": 575,
+     "words": "Här är endast träsnittet på titelbladets baksida"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -287,7 +329,7 @@
    "ref": "Een nyttigh vnderwijsning, Om Troona",
    "lines": [
     2411,
-    2715
+    2691
    ],
    "anchor": {
     "line": 2623,
@@ -325,7 +367,7 @@
    "ref": "Reply to an unchristian letter, pp. 165-169",
    "lines": [
     9144,
-    9420
+    9432
    ],
    "anchor": {
     "line": 9320,
@@ -346,16 +388,14 @@
    "ref": "Coronation exhortation, 1528",
    "lines": [
     16278,
-    16500
+    16496
    ],
    "anchor": {
     "line": 16341,
     "words": "for folkit skul, och icke folket for konungens skul, konungen 4r"
    },
-   "speaker": "Olavus Petri.",
-   "questions": [
-    "C9.S3"
-   ],
+   "speaker": "Olavus Petri; the title page has only the initials \"O. P.\"",
+   "questions": [],
    "establishes": "Rulers are God's order to curb violence; a king serves the people, not the reverse, must study God's law, and may not tyrannise his brothers.",
    "limit": "One preacher's charge to Gustaf at his coronation; it says what a king ought to be, not how Gustaf ruled."
   },
@@ -365,7 +405,7 @@
    "ref": "A book on the sacraments, The sacrament in wine and bread",
    "lines": [
     19928,
-    20189
+    20230
    ],
    "anchor": {
     "line": 20027,
@@ -384,7 +424,7 @@
    "ref": "A book on the sacraments, on prayer for the dead",
    "lines": [
     21080,
-    21308
+    21273
    ],
    "anchor": {
     "line": 21095,
@@ -403,7 +443,7 @@
    "ref": "On marriage, exhortation to bishops and clergy",
    "lines": [
     23028,
-    23249
+    23257
    ],
    "anchor": {
     "line": 23157,
@@ -413,7 +453,7 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "He urges bishops to allow clergy to marry, and tells priests without the gift of chastity they must marry even if bishops refuse.",
+   "establishes": "He urges bishops to allow clergy to marry, and tells priests without the gift of chastity that they are bound to marry, even if bishops refuse, but in an orderly way and with good advice.",
    "limit": "An appeal of 1528 to Swedish bishops and clergy; it does not show how many priests married."
   },
   {
@@ -431,8 +471,7 @@
    "speaker": "Olavus Petri.",
    "questions": [
     "C6.S4",
-    "C7.S4",
-    "C7.S6"
+    "C7.S4"
    ],
    "establishes": "No creature may bind the soul. Human inventions, such as pilgrimages, relics and treating churches as God's dwelling, are not all to be dropped at once, for weaker neighbours' sake.",
    "limit": "His principle and counsel at the end of 1528, not a record of what congregations then kept or dropped."

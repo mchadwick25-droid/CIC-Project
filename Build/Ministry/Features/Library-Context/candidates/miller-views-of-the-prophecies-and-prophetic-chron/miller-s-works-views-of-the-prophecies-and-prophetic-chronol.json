@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "miller-views-of-the-prophecies-and-prophetic-chron/miller-s-works-views-of-the-prophecies-and-prophetic-chronol",
+ "file": "miller_views-of-the-prophecies-and-prophetic-chronology_himes1842.txt",
+ "title": "Miller's Views of the Prophecies and Prophetic Chronology, Volume I",
+ "row_ids": [
+  "miller_views-of-the-prophecies-and-prophetic-chronology_himes1842--miller-s-works-views-of-the-prophecies-and-prophetic"
+ ],
+ "work_lines": [
+  138,
+  12631
+ ],
+ "in_brief": "Writings of William Miller, edited by his supporter Joshua V. Himes: memoir, rules for reading the Bible, his beliefs, lectures, reviews and letters. Miller expected the saints to be raised and judged about 1843. The book gives his side and his editor's, before that date had come.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume is selected from William Miller's manuscripts, with a memoir, and edited by Joshua V. Himes, who published it in Boston.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "SELECTED FROM MANUSCRIPTS OP"
+    },
+    {
+     "line": 163,
+     "words": "EDITED 9Y JOSHUA V, HIMES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The printed year is garbled in this text; the held file's header gives 1842, read from the page image. Several letters inside are dated 1840.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1842"
+    },
+    {
+     "line": 10244,
+     "words": "Low Hampton, Oct. 20, 1840."
+    },
+    {
+     "line": 11677,
+     "words": "March 31, 1840."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It gathers a memoir, rules of interpretation, a list of prophetic figures, a statement of belief, chronology, an address, lectures, reviews, letters and appendices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "An Address to the Believers in the"
+    },
+    {
+     "line": 406,
+     "words": "REVIEWS AND LETTERS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Himes says he publishes Miller's writings to spread them, after an edition of the Lectures and essays in the Signs of the Times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "view in all that we have done to give publicity to Mr."
+    },
+    {
+     "line": 257,
+     "words": "We are now induced to add a second volume on similar"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Himes commends it to all, saints or sinners, for serious examination; Miller's address speaks to believers in the near Advent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "whether saints or sinners. If, indeed, the grand drama"
+    },
+    {
+     "line": 3223,
+     "words": "TO THE BELIEVERS IN THE SECOND"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Himes writes as a sympathiser: he shares belief in a near end and much of Miller's theory, but calls himself unqualified to decide the chronology firmly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 283,
+     "words": "On the question of"
+    },
+    {
+     "line": 292,
+     "words": "the last year. We, however, believe in the definiteness of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Himes says those who believe in prophetic periods agree they are nearly complete but differ on the year: some fix on 1866, some on 1847, Miller on 1843.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "in prophetic periods agree. Some have fixed upon the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Miller sets the end about 1843 and says that if it does not come, he will still wait and look for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1931,
+     "words": "raised and judged about the year 1843 ; according"
+    },
+    {
+     "line": 1945,
+     "words": "I believe it will"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The memoir's first-person account of Miller's youth and conversion was made up from his letters to the editors, mostly in his own words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "We gather the following facts relating to his post"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The editor says the work is in plain English and claims no literary merit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 334,
+     "words": "The work claims nothing of literary merit. It is given"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Miller reads the papacy as the prophesied 'abomination' that took over from pagan Rome, a polemic against the Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3031,
+     "words": "ning at the setting up of Papacy, A. D. 538, when the"
+    },
+    {
+     "line": 3035,
+     "words": "of the pagan beast before him. Papacy now killed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Miller departs from Ussher's chronology on the length of the Judges' rule, preferring the 450 years he finds in Acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12056,
+     "words": "chronology, by Usher, fixes the time of me Judges'"
+    },
+    {
+     "line": 12073,
+     "words": "for Usher and others agree with neither."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The text here is uncorrected scan text, with garbled words, broken tables and page headings mixed into the sentences.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "William Milleb was bom at Fittsfield, Mass.,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Two pages of Miller's own story are missing from this text. The memoir breaks off on page 11 and resumes on page 14, in the middle of his argument about scoffers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 688,
+     "words": "lasting gratitude to God, that the Bible contained a"
+    },
+    {
+     "line": 698,
+     "words": "14 MEMOm OF WILLIAM MILLEB."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Himes reports that ministers called Miller's lectures demoralising and judged them unfavourably. He answers with testimony that they led to orderly revivals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 764,
+     "words": "Mr. Miller's lectures. An orthodox clergyman ot"
+    },
+    {
+     "line": 983,
+     "words": "The above testimony to the salutary influence of Mr. Miller's labors"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From Deist to Bible student",
+   "ref": "Memoir",
+   "lines": [
+    550,
+    690
+   ],
+   "anchor": {
+    "line": 555,
+    "words": "'' In my youth, between the years of seven and ten,"
+   },
+   "speaker": "Miller, as given in the memoir",
+   "questions": [
+    "C14.S4",
+    "C5.S2a"
+   ],
+   "establishes": "Miller's account of childhood concern, years as a Deist, despair, conversion, and study of the Bible without commentaries.",
+   "limit": "His own recollection, arranged by the editor from letters and told in the light of his later convictions. The next two printed pages are missing from this text."
+  },
+  {
+   "id": "p2",
+   "label": "Rules for reading the Bible",
+   "ref": "Rules of Interpretation",
+   "lines": [
+    989,
+    1336
+   ],
+   "anchor": {
+    "line": 993,
+    "words": "In studying the Bible, I have foijndthe followmg"
+   },
+   "speaker": "Miller",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Scripture explains itself; read literally where sense allows, trace figures through the Bible; sincere believers without Hebrew or Greek will not err far.",
+   "limit": "One teacher's method, with proof texts; table layout is damaged in this scan."
+  },
+  {
+   "id": "p3",
+   "label": "A summary of Miller's beliefs",
+   "ref": "Synopsis of Mr. Miller's Views",
+   "lines": [
+    1791,
+    1965
+   ],
+   "anchor": {
+    "line": 1932,
+    "words": "raised and judged about the year 1843 ; according"
+   },
+   "speaker": "Miller",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6",
+    "C4.S2",
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "Sin and grace, Christ, a literal return, two resurrections a thousand years apart, unending torment, and saints raised about 1843.",
+   "limit": "Miller's own statement of faith in a letter; it is not a church's confession."
+  },
+  {
+   "id": "p4",
+   "label": "Counting the years to 1843",
+   "ref": "Dissertation on Prophetic Chronology",
+   "lines": [
+    2911,
+    3106
+   ],
+   "anchor": {
+    "line": 3101,
+    "words": "When will the end of these days be? you may"
+   },
+   "speaker": "Miller",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "Miller reads the papacy as the 'abomination' that followed pagan Rome. He dates the end of paganism to 508 and papal rule from 538 to 1798, then adds 1335 years to 508 to reach 1843.",
+   "limit": "His calculation and reading of history; the passage shows how he argued, not that the history is right."
+  },
+  {
+   "id": "p5",
+   "label": "Opposition, rumours and what Miller asked of followers",
+   "ref": "Address to Believers in the Second Advent near",
+   "lines": [
+    3262,
+    3415
+   ],
+   "anchor": {
+    "line": 3360,
+    "words": "make no divisions m your churches or sects ; that"
+   },
+   "speaker": "Miller",
+   "questions": [],
+   "establishes": "He answers charges of greed, ambition and insanity and denies wanting a new sect. He says he advised people not to separate from their brethren if they could live among them.",
+   "limit": "Miller's self-defence; the reports he denies are known here only as he gives them."
+  },
+  {
+   "id": "p6",
+   "label": "Against a special return of the Jews",
+   "ref": "Letter II, on the Return of the Jews",
+   "lines": [
+    11369,
+    11677
+   ],
+   "anchor": {
+    "line": 11445,
+    "words": "If then the Jew, as a Jew in the flesh, must have"
+   },
+   "speaker": "Miller",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Miller argues that the Jews have no further national restoration and that the Gospel makes no difference between Jew and Gentile.",
+   "limit": "A polemical letter against named opponents, one side of a dispute among Christians. It calls the Jews a sample of God's wrath on the ungodly."
+  },
+  {
+   "id": "p7",
+   "label": "When will the door of mercy close?",
+   "ref": "Letter IV, on the door of mercy, the millennium and the chronology",
+   "lines": [
+    11987,
+    12088
+   ],
+   "anchor": {
+    "line": 11999,
+    "words": "To say positively when the door wijl be shut,"
+   },
+   "speaker": "Miller",
+   "questions": [
+    "C5.S5"
+   ],
+   "establishes": "Miller has little or no doubt that the seventh trumpet has begun to sound, but cannot say when the door will be shut. He then defends his chronology.",
+   "limit": "A letter written before 1843; it shows one teacher's view of the closing 'door' at that time."
+  }
+ ]
+}

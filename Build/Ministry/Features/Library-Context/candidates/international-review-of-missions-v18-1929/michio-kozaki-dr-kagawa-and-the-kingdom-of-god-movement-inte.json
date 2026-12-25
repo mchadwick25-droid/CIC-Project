@@ -1,0 +1,295 @@
+{
+ "schema_version": 1,
+ "work_key": "international-review-of-missions-v18-1929/michio-kozaki-dr-kagawa-and-the-kingdom-of-god-movement-inte",
+ "file": "international-review-of-missions_v18_1929.txt",
+ "title": "Dr Kagawa and the Kingdom of God Movement",
+ "row_ids": [
+  "international-review-of-missions_v18_1929--kozaki-dr-kagawa-and-the-kingdom-of-god-movement"
+ ],
+ "work_lines": [
+  39628,
+  40249
+ ],
+ "in_brief": "A 1929 article in a missionary quarterly by Michio Kozaki. It describes Toyohiko Kagawa's social work and his plan for nation-wide evangelism in Japan, which church leaders had newly accepted. Kozaki warmly supports it and argues that it must serve the denominations, not try to control them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The article is by Michio Kozaki, B.D.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39632,
+     "words": "By MICHIO KOZAKI, B.D."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It appeared in the 1929 volume of the International Review of Missions and reports events up to June 1929 and a conference held that August.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39672,
+     "words": "INTERNATIONAL REVIEW OF MISSIONS"
+    },
+    {
+     "line": 40007,
+     "words": "from June 1928 to June 1929"
+    },
+    {
+     "line": 40030,
+     "words": "held in Tokyo in August, began this process."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Kozaki says the article tries to show Kagawa's methods of evangelism and what the movement implies and is likely to produce.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39644,
+     "words": "This article is an endeavour to show what are these"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In early summer 1929 Kagawa's suggestions on evangelism were adopted as the whole Church's plan for a nation-wide campaign, through conferences with Dr Mott and officially by the National Christian Council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39638,
+     "words": "in the early summer of the present year"
+    },
+    {
+     "line": 40008,
+     "words": "When Dr Mott was in Japan the conferences gathered to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Kozaki writes as a supporter inside the Japanese church: he says \"we\" must shoulder its denominational divisions, and hopes Japan may be glorified through Kagawa.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40102,
+     "words": "we must now shoulder the heavy spiritual burden of our"
+    },
+    {
+     "line": 40242,
+     "words": "by the Spirit of God working through His servant,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is printed in English in a quarterly published by the International Missionary Council, so its readers are presumably people concerned with missions beyond Japan.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "The International Review of Missions is published by the International Missionary"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The article is in English. It explains that the Japanese word for church means 'teaching society'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40036,
+     "words": "word for ‘church’ in Japanese is ‘teaching society,’"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held copy is uncorrected OCR of the whole 1929 volume, published in London and New York. Some figures look misread; the text prints 'January 1980' for the campaign's next phase.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40131,
+     "words": "January 1980."
+    },
+    {
+     "line": 37,
+     "words": "419 FOURTH AVENUE, NEW YORK CITY"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Kozaki reports from his own visit to the government's Social Bureau, where he heard Kagawa's report on the Loo Choo Islands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39767,
+     "words": "Recently the writer made such a visit, to hear"
+    },
+    {
+     "line": 39769,
+     "words": "Islands) Kagawa’s report to the Head of the Relief"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The article reports a night vision, and funds provided \"through miracles\", as things that happened to Kagawa. These are Kozaki's account, not Kagawa's own words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39996,
+     "words": "At this time of special prayer for guidance a heavenly"
+    },
+    {
+     "line": 40005,
+     "words": "anxiety for his co-workers. By friends and through miracles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Kozaki says the campaign is still almost wholly ahead and that its plans are not yet intelligible to the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40013,
+     "words": "Here we stand now, and almost everything remains to be"
+    },
+    {
+     "line": 40023,
+     "words": "intelligible to the churches and need to be interpreted"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the article, lines 39628-40249"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Kagawa's slum work, labour unions and farmers' union",
+   "ref": "IRM 18, pp. 573-574",
+   "lines": [
+    39648,
+    39709
+   ],
+   "anchor": {
+    "line": 39648,
+    "words": "The central passion of Kagawa San’s life is for"
+   },
+   "speaker": "Michio Kozaki",
+   "questions": [
+    "C10.S4",
+    "C9.S6"
+   ],
+   "establishes": "How Kozaki describes Kagawa's Christian social action: church as settlement in the slums, then organising factory labourers and tenant farmers into unions.",
+   "limit": "A supporter's summary of one man's work; the figures on farming are Kozaki's and are not checked here."
+  },
+  {
+   "id": "p2",
+   "label": "The call to win a million: Kagawa's night vision",
+   "ref": "IRM 18, pp. 578-579",
+   "lines": [
+    39947,
+    40011
+   ],
+   "anchor": {
+    "line": 39996,
+    "words": "At this time of special prayer for guidance a heavenly"
+   },
+   "speaker": "Michio Kozaki",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Kozaki's account of how Kagawa weighed his settlements against nation-wide evangelism, received a night vision in 1928, and had his plan accepted by church leaders.",
+   "limit": "Told by a sympathiser, not in Kagawa's words; it is one man's experience of guidance."
+  },
+  {
+   "id": "p3",
+   "label": "A church that can receive labourers",
+   "ref": "IRM 18, pp. 580-581",
+   "lines": [
+    40032,
+    40098
+   ],
+   "anchor": {
+    "line": 40040,
+    "words": "that such a Church will not win the manual labourers."
+   },
+   "speaker": "Michio Kozaki",
+   "questions": [
+    "C10.S7",
+    "C7.S4"
+   ],
+   "establishes": "Kagawa's view, as Kozaki reports it, that the Japanese church is too Confucian and class-bound, and needs pastors who visit, mutual aid and co-operatives.",
+   "limit": "It mixes reported views of Kagawa with Kozaki's own appeal; it is a programme for 1929 Japan, not a description of what churches were doing."
+  },
+  {
+   "id": "p4",
+   "label": "Denominations and the movement",
+   "ref": "IRM 18, pp. 581-582",
+   "lines": [
+    40100,
+    40152
+   ],
+   "anchor": {
+    "line": 40103,
+    "words": "unhappy denominational divisions."
+   },
+   "speaker": "Michio Kozaki",
+   "questions": [],
+   "establishes": "Kozaki's view that the movement must humbly serve the denominations, some of which missionaries had forced on believers who wished to be one church.",
+   "limit": "One Japanese writer's judgment; he does not name the groups or cases where denominations were forced."
+  },
+  {
+   "id": "p5",
+   "label": "Government service and political organising",
+   "ref": "IRM 18, pp. 574-577",
+   "lines": [
+    39711,
+    39891
+   ],
+   "anchor": {
+    "line": 39820,
+    "words": "Kagawa, who will not take political office"
+   },
+   "speaker": "Michio Kozaki",
+   "questions": [
+    "C15.S5",
+    "C9.S3"
+   ],
+   "establishes": "How Kozaki presents a Christian serving on government commissions and helping organise voters while refusing office and party membership.",
+   "limit": "Kozaki's favourable report of Kagawa's dealings with government up to 1929; it does not set out a general teaching on church and state."
+  }
+ ]
+}

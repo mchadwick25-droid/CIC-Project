@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "peeters-histoires-monastiques-georgiennes-in-anale/giorgi-merchule-life-of-grigol-of-khandzta-latin-tr-peeters",
+ "file": "peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919.txt",
+ "title": "Giorgi Merchule, Life of Grigol of Khandzta (Peeters's Latin translation)",
+ "row_ids": [
+  "peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919--giorgi-merchule-life-of-grigol-of-khandzta-latin-tr-peeters"
+ ],
+ "work_lines": [
+  11994,
+  17804
+ ],
+ "in_brief": "A Georgian Life of Grigol, founder of monasteries at Khandzta and Shatberdi in Klarjeti, written in the ninetieth year after his death, about 951 by Peeters's reckoning. Peeters translates it into Latin with a French introduction. He warns that it reads much like a saint's romance and was later retouched.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The text is a saint's Life: it narrates the ascetic labours of Gregory, archimandrite and founder of Khandzta, in Klarjeti, and of Shatberdi, and of the fathers with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12494,
+     "words": "Labor ac certamen probatae vitae sancti beatique patris"
+    },
+    {
+     "line": 12496,
+     "words": "conditoris, et plurimorum qui cum eo erant beatorum"
+    },
+    {
+     "line": 11998,
+     "words": "monastere de Khandztha en. Clargéthi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The closing note says the Life was written down by the abbot of Khandzta, his brother John and George Mertzul, the writer of the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17634,
+     "words": "Haec porro vita beati Gregorii a Chandzthae hegumeno, a"
+    },
+    {
+     "line": 17635,
+     "words": "Iohanne eius fratre et a Georgio Mertzul"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Peeters argues George was the only author, who out of courtesy named two collaborators, and that a later reviser clumsily added George's own name beside theirs.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12207,
+     "words": "rédacleur. du présent livre"
+    },
+    {
+     "line": 12209,
+     "words": "l'auteur. unique, s'éla$t sans doute effacé devant ses. collaborateurs,"
+    },
+    {
+     "line": 17634,
+     "words": "Haec porro vita beati Gregorii a Chandzthae hegumeno, a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Life says it was written in the ninetieth year after Gregory's death. Peeters dates it 951, though his own note turns the Life's year of the world into 949-950.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17593,
+     "words": "Scripta autem fuit haec vita eius, anno ab eius obitu"
+    },
+    {
+     "line": 12475,
+     "words": "que la Vie de S. Grégoire de Khandztha a été rédigée en 951,"
+    },
+    {
+     "line": 17606,
+     "words": "quae dicitur Constantinopolitana, an. 6458"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Peeters says the only known and probably sole copy is a Jerusalem patriarchate manuscript, from which N. Marr published the Georgian text in 1911.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12004,
+     "words": "plaire, probablement unique, que la Vie de S. Grégoire de Khandz"
+    },
+    {
+     "line": 12005,
+     "words": "tha a été publiée en 1911, par M. N. I. Marr"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Peeters says the text was reworked and interpolated within sixteen years, on the order of the ruler Bagrat, to add miracles the first writer had left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12177,
+     "words": "Moins de seize ans apres sa composition"
+    },
+    {
+     "line": 12197,
+     "words": "Khandztha fut « remise à neuf », autrement dit. inlerpolée"
+    },
+    {
+     "line": 12199,
+     "words": "curopalale', qui prit. soia. d'y faire ajouter. ceriains | msracles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Peeters judges that the Life has too much the colour of a hagiographic romance and probably reflects tenth-century customs rather than ninth- or eighth-century ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12305,
+     "words": "ble que ln. Vie a. trop la couleur du roman hagtographique"
+    },
+    {
+     "line": 12306,
+     "words": "peinture du. milieu. social ou. religieux, elle refléte probablement les"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The writer says he tells the saint's life as disciples, and disciples of disciples, faithfully reported it, and laments that much was never written down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12535,
+     "words": "cumque potero, ad eruditionem audientium enarrare, qualis a dis"
+    },
+    {
+     "line": 12546,
+     "words": "maximam partem perscripta non fuerunt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Peeters says Gregory's memory had become legend by the time of writing, and he cannot see what written sources the biographer used beyond a few kinds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12251,
+     "words": "donc passé à l'état de légende. En fait de sources écréles"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is Peeters's Latin translation from the Georgian, checked against Marr's Russian version; his introduction is in French. The held scan's OCR is imperfect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12466,
+     "words": "La traduction ct-apres a. été faite sur le texte géorgten"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: good for the Latin; the Georgian script poor."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is from Analecta Bollandiana volumes 36-37, dated 1917-1919; the header reports that the title page shows it appeared in 1922.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1917-1919 (the volume); 'a paru en 1922'"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The author writes as a devoted follower, calling Gregory his blessed father and asking to share in his intercession and that of the other saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12533,
+     "words": "hominum beati patris nostri Gregorii eiusque sodalium ac dis"
+    },
+    {
+     "line": 17582,
+     "words": "patrocinium, in tuis precibus posita est spes nostra, sancte"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The writer speaks of telling the story for the instruction of hearers, and ends by urging faithful Christians to good works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12535,
+     "words": "cumque potero, ad eruditionem audientium enarrare"
+    },
+    {
+     "line": 17587,
+     "words": "carissimi, nos quoque decet cum divina misericordia sancto"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "He says he writes because the fathers' deeds were mostly never recorded and their memory was fading, to the loss of the Georgian land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12546,
+     "words": "maximam partem perscripta non fuerunt"
+    },
+    {
+     "line": 12547,
+     "words": "beriae .detrimentum cessit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Peeters doubts a letter the Life quotes in full from Gregory to dead nuns, saying it weakens the case for two other letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12285,
+     "words": "Nous n'en dirons pas autant de l'épitre que S. Grégoire aurait écrite"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Marr identified Khandzta with a small cliff church called Nouka kilisse. Peeters finds the site very hard to square with the Life's descriptions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12412,
+     "words": "La localité ou M. Marr a cru reconnaitre Khandxiha"
+    },
+    {
+     "line": 12426,
+     "words": "pour le reste, l'aspect. des lieux s'accorde"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peeters weighs the Life as history",
+   "ref": "Introduction, pp. 210-213",
+   "lines": [
+    12177,
+    12329
+   ],
+   "anchor": {
+    "line": 12305,
+    "words": "ble que ln. Vie a. trop la couleur du roman hagtographique"
+   },
+   "speaker": "Paul Peeters, translator",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "His reasons for reading the Life with reserve: late writing, a revised text, legend and thin sources.",
+   "limit": "One Bollandist's assessment from about 1920."
+  },
+  {
+   "id": "p2",
+   "label": "The preface: how the fathers' memory faded, and Gregory's youth",
+   "ref": "Chapters 1-2",
+   "lines": [
+    12494,
+    12646
+   ],
+   "anchor": {
+    "line": 12534,
+    "words": "cipulorum laudabilem vitam, cum gratia auxilioque Dei"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C16.S3"
+   ],
+   "establishes": "Why the writer took up the task, whose reports he relies on, and how he pictures Gregory's birth and upbringing.",
+   "limit": "A hagiographer's prologue; its complaint of lost records is also a common kind of opening."
+  },
+  {
+   "id": "p3",
+   "label": "Gregory is ordained priest and flees being made bishop",
+   "ref": "Chapters 3-4",
+   "lines": [
+    12647,
+    12785
+   ],
+   "anchor": {
+    "line": 12722,
+    "words": "rius, et, numine divino, presbyter consecratus est"
+   },
+   "speaker": "The hagiographer, with Gregory's speech",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How the Life presents the choice of a priest by princes and family, his reluctance, and his flight from a bishopric.",
+   "limit": "The speeches are composed by a later writer; one saint's story, not a rule of church practice."
+  },
+  {
+   "id": "p4",
+   "label": "The monastic rule at Khandzta",
+   "ref": "Chapters 16-18",
+   "lines": [
+    13775,
+    13926
+   ],
+   "anchor": {
+    "line": 13891,
+    "words": "gorii asperrima erat regula discipulis eius"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C3.S5",
+    "C12.S1"
+   ],
+   "establishes": "The writer's account of rules for prayer, vigils, fasts, funeral offices for the dead and the austere cells of the first disciples.",
+   "limit": "He says only a few rules are kept here; it may reflect his own century's practice."
+  },
+  {
+   "id": "p5",
+   "label": "Gregory describes his solitudes to a king",
+   "ref": "Chapter 22",
+   "lines": [
+    14106,
+    14225
+   ],
+   "anchor": {
+    "line": 14209,
+    "words": "debitum. Verum fideles genuinique monachi nullius potestati"
+   },
+   "speaker": "Gregory, in a speech the hagiographer gives him to King Demetrius",
+   "questions": [],
+   "establishes": "An ideal of the monks' land and life, and of monks as set apart from worldly power while kings build cathedrals.",
+   "limit": "A speech within a saint's Life; not a record of what Gregory said."
+  },
+  {
+   "id": "p6",
+   "label": "The repudiated queen, the prince's illness and the nuns",
+   "ref": "Chapters 56-58",
+   "lines": [
+    16200,
+    16436
+   ],
+   "anchor": {
+    "line": 16201,
+    "words": "summo principi, qui AÁsotii curopalatae alter filius erat"
+   },
+   "speaker": "The hagiographer, with speeches and letters of Gregory and Febronia",
+   "questions": [
+    "C8.S4",
+    "C13.S5"
+   ],
+   "establishes": "A story of a prince who cast off his wife on a false charge for his mistress, the healing won through the wronged queen, and dead nuns asked to intercede for the mistress.",
+   "limit": "Miracle narrative with letters Peeters in part doubts; it shows what the writer held up as just."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer to Gregory, the date of writing and the authors",
+   "ref": "Chapters 82-83",
+   "lines": [
+    17574,
+    17643
+   ],
+   "anchor": {
+    "line": 17593,
+    "words": "Scripta autem fuit haec vita eius, anno ab eius obitu"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The closing prayer to Gregory, the dating by patriarchs and rulers, and the statement of who wrote the Life.",
+   "limit": "Peeters holds the authorship line was retouched, and his dates for the writing differ slightly between introduction and note.",
+   "read_with": "p1"
+  }
+ ]
+}

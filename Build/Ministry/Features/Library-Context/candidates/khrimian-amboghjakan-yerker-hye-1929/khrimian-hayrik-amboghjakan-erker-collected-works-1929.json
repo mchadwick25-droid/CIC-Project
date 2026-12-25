@@ -240,13 +240,21 @@
   {
    "id": "c14",
    "field": "authorship",
-   "statement": "A chronology printed in the book, taken from Bishop Torgom Gushakian's life of him, has him elected Patriarch of Constantinople, later resign, and afterwards become Catholicos of All Armenians.",
+   "statement": "A chronology printed in the book, taken from Bishop Torgom Gushakian's book on Khrimian, has him elected Patriarch of Constantinople, later resign, and afterwards become Catholicos of All Armenians.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 324,
-     "words": "ԺԱՄԱՆԱԿԱԳՐԱԿԱՆ ՈՒՐՈՒԱԳԻԾ"
+     "line": 361,
+     "words": "պառորիարջ կ- Պոլսոյ"
+    },
+    {
+     "line": 363,
+     "words": "Գասորիարջութենէ կը Հրաժոարի"
+    },
+    {
+     "line": 375,
+     "words": "Քաղուած Թորգոմ Եպս"
     },
     {
      "line": 422,

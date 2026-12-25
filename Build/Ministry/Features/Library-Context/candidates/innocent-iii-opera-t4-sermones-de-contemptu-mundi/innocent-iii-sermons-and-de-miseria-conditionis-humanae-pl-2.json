@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   24915,
-  55788
+  55899
  ],
  "in_brief": "Latin sermons by Pope Innocent III, two of them given at the Lateran council he called, and a treatise on human misery written before he was pope. They show a preacher on sin, judgment, riches, clergy and papal authority.",
  "claims": [
@@ -103,13 +103,17 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The collection of sermons is sent with a prologue to Arnulf, a Cistercian abbot.",
+   "statement": "The sermon collection is sent to Arnulf, a Cistercian abbot, at his request. Its prologue says the sermons were given to clergy and people.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 24948,
      "words": "Innocentius episcopus, servus servorum Dei, dileclo filio Arnulpho"
+    },
+    {
+     "line": 25009,
+     "words": "quosdam sermones ad clerum et populum"
     }
    ]
   },
@@ -133,13 +137,17 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The works are in Latin.",
+   "statement": "The works are in Latin. Innocent says he gave some of the sermons in Latin and some in the common tongue.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 52508,
      "words": "Modicum otii, quod intermultas angustias nuper"
+    },
+    {
+     "line": 25010,
+     "words": "nunc litterali, nunc vulgari lingua proposui et dictavi"
     }
    ]
   },
@@ -248,7 +256,7 @@
     "C11.S4"
    ],
    "establishes": "He names the council's aims, urges priests to aid the Holy Land with persons and goods, offers to travel to rouse rulers, and speaks harshly of Muhammad.",
-   "limit": "A call to crusade from its chief promoter. Its language about Muslims is polemic, not information about them."
+   "limit": "A call to crusade from the pope who summoned the council. Its language about Muslims is polemic, not information about them."
   },
   {
    "id": "p3",

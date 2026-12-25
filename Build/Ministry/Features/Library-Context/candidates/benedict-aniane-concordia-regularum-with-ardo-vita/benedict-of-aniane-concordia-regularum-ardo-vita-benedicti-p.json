@@ -10,7 +10,7 @@
   28357,
   125348
  ],
- "in_brief": "Latin works in one Migne volume: Ardo's admiring Life of his teacher Benedict of Aniane, a collection of whole monastic rules, and Benedict's Concordia, which sets passages from other rules beside Saint Benedict's. The held scan is rough.",
+ "in_brief": "Latin works in one Migne volume: Ardo's admiring Life of his teacher Benedict of Aniane, a collection of monastic rules, and Benedict's Concordia, which sets passages from other rules beside Saint Benedict's. The held scan is rough.",
  "claims": [
   {
    "id": "c1",
@@ -261,7 +261,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Between the Life and the Concordia the volume prints the Codex regularum, a collection of whole rules headed as gathered by Benedict of Aniane, from Holste's edition as reissued in 1759.",
+   "statement": "Between the Life and the Concordia is the Codex regularum, headed as gathered by Benedict of Aniane, from Holste's edition as reissued in 1759. Many rules are only headings pointing to other Migne volumes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -278,8 +278,8 @@
      "words": "Lucz Holstenij"
     },
     {
-     "line": 30937,
-     "words": "Eo in cotlice Regulz"
+     "line": 48114,
+     "words": "(Vide tom. LXVI hujus Patrologie"
     }
    ]
   },

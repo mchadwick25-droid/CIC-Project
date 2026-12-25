@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-the-cross-dark-night-canticle-living-flame/instructions-and-precautions-letters-i-xviii-censure-of-a-nu",
+ "file": "john-of-the-cross_dark-night-canticle-living-flame_lewis1891.txt",
+ "title": "Instructions, letters, a judgment on a nun's prayer, and Spiritual Maxims of John of the Cross",
+ "row_ids": [
+  "john-of-the-cross_dark-night-canticle-living-flame_lewis1891--letters"
+ ],
+ "work_lines": [
+  20536,
+  24347
+ ],
+ "in_brief": "Short practical writings of John of the Cross in David Lewis's English: rules for a religious, eighteen letters, a judgment on one nun's prayer, and numbered sayings. They urge detachment, obedience and faith over spiritual feelings. Much of it is addressed to people under religious vows.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This part of the volume holds instructions for a religious, eighteen letters, a judgment on a nun's way of prayer, numbered maxims and a closing prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20539,
+     "words": "INSTRUCTIONS AND PRECAUTIONS"
+    },
+    {
+     "line": 20841,
+     "words": "LETTER I. to mother catherine of"
+    },
+    {
+     "line": 21964,
+     "words": "CENSURE AND JUDGMENT OF THE BLESSED FATHER"
+    },
+    {
+     "line": 24266,
+     "words": "PRAYER OF THE ENAMOURED SOUL."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letters are signed Fr. John of the Cross, and the volume presents these writings as his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20868,
+     "words": "Fr. John of the Cross."
+    },
+    {
+     "line": 20870,
+     "words": "From Baeza : the 6th of July, 1581."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The instructions address a religious seeking perfection; the letters include ones to Carmelite nuns, prioresses, a prior, a young woman hoping to join the order and a woman penitent in Granada.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20541,
+     "words": "TO BE CONTINUALLY OBSERVED BY HIM WHO SEEKS TO"
+    },
+    {
+     "line": 20843,
+     "words": "to mother catherine of jesus, barefooted carme"
+    },
+    {
+     "line": 21188,
+     "words": "TO F. AMBROSE MARIANO OF ST. BENEDICT, PRIOR OF"
+    },
+    {
+     "line": 21238,
+     "words": "TO A YOUNG LADY AT MADRID"
+    },
+    {
+     "line": 21651,
+     "words": "to dona juana de pedraga, a penitent"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The dated letters run from 6 July 1581 to 21 September 1591. They are not printed in strict date order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20870,
+     "words": "From Baeza : the 6th of July, 1581."
+    },
+    {
+     "line": 21958,
+     "words": "From Pf.uuela: Sept. 21, 1591."
+    },
+    {
+     "line": 21178,
+     "words": "From Seville : June, 1586."
+    },
+    {
+     "line": 21018,
+     "words": "From Granada, the 22nd of Nov. 1587"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Letter XVI was written to console a nun who had hoped John would be chosen superior; he says being set aside leaves him free of the care of souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21803,
+     "words": "to mother ANNE OF JESUS, A BAREFOOTED CARMELITE"
+    },
+    {
+     "line": 21806,
+     "words": "He consoles her on his not having been chosen superior."
+    },
+    {
+     "line": 21829,
+     "words": "for being free and without the care of souls"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Many maxims carry a tag pointing to the Ascent, Dark Night, Canticle, Living Flame or a letter; a note says earlier editions numbered only one hundred.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22030,
+     "words": "L. F., Living Flame. Lett., the Letters."
+    },
+    {
+     "line": 22031,
+     "words": "of the sentences in the earlier editions, which contained only one hundred."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A footnote says Letter II was first printed, from the original kept at Pastrana, in a life of John published at Jaen in 1875.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20909,
+     "words": "* This letter appeared for the first time"
+    },
+    {
+     "line": 20911,
+     "words": "Garnica, Canon of Jaen, Jaen, 1875"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A recurring counsel is detachment from persons, goods and spiritual pleasures, with obedience to a superior and to a director.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20582,
+     "words": "withdraw your"
+    },
+    {
+     "line": 20718,
+     "words": "it may seem, either to yourself or to any other"
+    },
+    {
+     "line": 21332,
+     "words": "In order then to annihilate and mortif"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The rules on family, silence and obedience are written for members of a religious community. Do not read them as advice to all Christians.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20541,
+     "words": "TO BE CONTINUALLY OBSERVED BY HIM WHO SEEKS TO"
+    },
+    {
+     "line": 20542,
+     "words": "BE A TRUE RELIGIOUS AND TO ARRIVE QUICKLY AT"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "These are English translations by David Lewis. A 1914 Spanish edition is also held; it prints the precautions from old copies, not from the usual printed text, so its wording can differ.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 1527,
+     "words": "Para librarte perfectamente del daño que te puede hacer el"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 295,
+     "words": "más fe merecen los"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 319,
+     "words": "poner el otro texto por vía de Apéndice"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The volume is Lewis's second revised edition, London, 1891, as its file header records.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "translated by David Lewis, M.A. (1814-1895); second edition, revised"
+    },
+    {
+     "line": 3,
+     "words": "London: Thomas Baker, Soho Square, 1891"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The 1914 Spanish editor says the precautions were written at the request of the Carmelite nuns of Beas, and thinks 1578-1579 a fairly probable date.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 235,
+     "words": "escrito a instancias de las Carmelitas Descal"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 238,
+     "words": "puede colocarse con bastante probabilidad"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The 1914 editor, citing an older biography, says Doria, head of the reformed Carmelites, doubted a nun's spirit, had her write down her experiences and sent the paper to John for judgment.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 6241,
+     "words": "El motivo de haber dado el Santo esta Censura"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 6246,
+     "words": "no satisfaciéndose de su espíritu"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 6250,
+     "words": "mandó a la religiosa que escribiese"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1914 editor says earlier printed collections of 365 maxims altered John's wording, and that some sayings were extracted from his books. Lewis's collection also numbers 365.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 1138,
+     "words": "no como las publicó la edición sevillana de 1701"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 1323,
+     "words": "No entran en esta cuenta las Sentencias que se"
+    },
+    {
+     "line": 24259,
+     "words": "365. Such is the nature"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1914 editor says most of John's letters are lost. Many were burned by their owners, frightened by an inquiry against him, so these eighteen are a small remnant.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 4630,
+     "words": "la mayor parte de esas joyas místicas han desaparecido"
+    },
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 4800,
+     "words": "Tanto terror causaron estas informaciones"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The 1914 editor says Letter X, apart from its beginning and end, matches word for word two chapters he printed at the end of the Ascent of Mount Carmel's third book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+     "line": 5424,
+     "words": "El contenido de esta Carta, excepción hecha"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for the censure and for the gathering of these maxims: their headings and openings (lines 21964-21975, 22015-22060) and closing lines (22000-22012)"
+  },
+  {
+   "field": "place",
+   "looked_in": "for the instructions, censure and maxims: lines 20536-20565, 21964-22060 and 24260-24347"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Obedience and the superior as standing for God",
+   "ref": "Precautions against the devil",
+   "lines": [
+    20697,
+    20790
+   ],
+   "anchor": {
+    "line": 20746,
+    "words": "upon your superior, be he who he may"
+   },
+   "speaker": "John of the Cross",
+   "questions": [],
+   "establishes": "A religious should undertake nothing outside obedience unless the order's rule requires it, and should see the superior as standing in God's place, without weighing the superior's character.",
+   "limit": "Counsel for members of an order living under a rule and vows. It is one director's teaching for them, not a rule for Christians in general."
+  },
+  {
+   "id": "p2",
+   "label": "Love of God is more than sweet feelings",
+   "ref": "Letter X, to a spiritual son",
+   "lines": [
+    21307,
+    21489
+   ],
+   "anchor": {
+    "line": 21406,
+    "words": "by that sweetness he feels, he casts that sweetness away"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God cannot be grasped by taste or feeling; the will is joined to him by an act of love, and losing sweetness does not mean God has gone.",
+   "limit": "One director's letter to one man in religion, on advanced prayer."
+  },
+  {
+   "id": "p3",
+   "label": "When God seems to fail you",
+   "ref": "Letter XIV, to Doña Juana de Pedraza",
+   "lines": [
+    21649,
+    21735
+   ],
+   "anchor": {
+    "line": 21668,
+    "words": "are failing you ; nor is this wonderful, since you think God"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "He reads her darkness as poverty of spirit, not abandonment, and sends her to the commandments, the Church, faith, hope, love and communion.",
+   "limit": "Advice to one penitent about her own state; we have his side only."
+  },
+  {
+   "id": "p4",
+   "label": "Testing a claimed gift of prayer",
+   "ref": "Censure of a nun's prayer",
+   "lines": [
+    21964,
+    22018
+   ],
+   "anchor": {
+    "line": 21971,
+    "words": "way : and a true spirit practises"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He does not judge the nun's spirit good: he finds self-will, overconfidence, a wish to be admired, no fruits of humility and affected speech, and urges sharp tests of humility and obedience.",
+   "limit": "A severe judgment on one nun. Her claims reach us here through his assessment of them."
+  },
+  {
+   "id": "p5",
+   "label": "Do not look for new revelations",
+   "ref": "Maxims 30-36",
+   "lines": [
+    22249,
+    22297
+   ],
+   "anchor": {
+    "line": 22258,
+    "words": "31. He who should now enquire of God by vision or"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He warns against taking one's own longing for God's voice and says Christ and the Church's teaching are sufficient guides.",
+   "limit": "Short sayings drawn from longer works; read the tagged source before leaning on one."
+  },
+  {
+   "id": "p6",
+   "label": "Being passed over for office",
+   "ref": "Letters XVI and XVII",
+   "lines": [
+    21801,
+    21912
+   ],
+   "anchor": {
+    "line": 21835,
+    "words": "And others, also, will be the better by my being set"
+   },
+   "speaker": "John of the Cross",
+   "questions": [],
+   "establishes": "He tells two nuns not to grieve that he was not made superior: God orders it, and he himself is freer for solitude.",
+   "limit": "His own view, given briefly in two private letters."
+  }
+ ]
+}

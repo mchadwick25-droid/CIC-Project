@@ -290,10 +290,14 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "Von Walter judges that Erasmus never got beyond wavering between the views of Thomas, Alexander and Duns Scotus on grace.",
+   "statement": "Von Walter finds Erasmus on the whole nearer the Thomist view of grace than the Scotist, but judges that he never got beyond wavering between Thomas, Alexander and Duns Scotus.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 1423,
+     "words": "Gedanken näher steht als den skotistischen"
+    },
     {
      "line": 1436,
      "words": "Schwanken zwischen Thomas, Alexander und Duns Scotus"

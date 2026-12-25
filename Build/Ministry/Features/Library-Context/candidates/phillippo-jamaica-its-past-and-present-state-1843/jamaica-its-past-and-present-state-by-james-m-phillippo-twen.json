@@ -231,7 +231,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Phillippo calls George Lisle a slave brought to Jamaica by his master. Lisle's own account, printed by Rippon, says his master had freed him and he came as an indentured servant.",
+   "statement": "Phillippo calls George Lisle a slave brought to Jamaica by his master. Rippon's earlier account says his master had already freed him, and quotes Lisle that he came as an indentured servant.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -254,7 +254,7 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "He writes as an open enemy of slavery, calling it a monster and praising emancipation as a glorious act.",
+   "statement": "He writes as an open enemy of slavery, calling it a monster and the day of full freedom in 1838 glorious.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

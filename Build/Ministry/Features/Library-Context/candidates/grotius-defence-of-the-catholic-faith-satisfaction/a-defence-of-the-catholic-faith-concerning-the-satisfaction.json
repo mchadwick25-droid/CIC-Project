@@ -287,7 +287,7 @@
     {
       "id": "c16",
       "field": "uncertainty",
-      "statement": "Foster reports Baur's judgment that Grotius set out to defend the church's satisfaction theory but ended with something different. Foster replies that Grotius meant to present his own theory from the first.",
+      "statement": "Foster reports Baur's judgment that Grotius meant to defend the church's satisfaction theory but ended with something different. Foster partly agrees, but holds that Grotius knew this and meant his own theory from the first.",
       "basis": "editor",
       "confidence": "Contested",
       "anchors": [
@@ -298,6 +298,10 @@
         {
           "line": 12628,
           "words": "purpose from the first to present and"
+        },
+        {
+          "line": 12608,
+          "words": "but it seems gratuitous to imply that Grotius did not"
         }
       ]
     }

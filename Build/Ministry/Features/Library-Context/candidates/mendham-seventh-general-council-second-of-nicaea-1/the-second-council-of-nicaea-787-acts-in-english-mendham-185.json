@@ -218,10 +218,14 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The council claims delegates from every quarter. Mendham denies it: he says the bishops were mainly eastern, and that two monks only posed as legates of Alexandria and Antioch.",
+   "statement": "The sovereigns' letter to the council says east, north, west and south are represented. Mendham denies it: he says the bishops were mainly eastern, and two monks merely posed as legates of Alexandria and Antioch.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 6206,
+     "words": "Chiefs  of  the  Sacerdotal  Order  of"
+    },
     {
      "line": 6218,
      "words": "That this boast, more than once repeated in this Council"

@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "pascal-thoughts-letters-minor-works-trotter-booth/thoughts-letters-and-minor-works-harvard-classics-vol-48-191",
+ "file": "pascal_thoughts-letters-minor-works_trotter-booth-wight1910.txt",
+ "title": "Pascal's Thoughts, letters and minor works (Harvard Classics, 1910)",
+ "row_ids": [
+  "pascal_thoughts-letters-minor-works_trotter-booth-wight1910--thoughts-letters-and-minor-works-harvard-classics-vol-48"
+ ],
+ "work_lines": [
+  236,
+  21762
+ ],
+ "in_brief": "A 1910 English collection of Pascal: the Thoughts, compiled after his death from notes for a defence of Christianity, with family and spiritual letters and shorter pieces. He writes from Port-Royal's circle. The held scan is uncorrected, and two minor works have doubted authorship or authenticity.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers the Thoughts in fourteen sections, a set of Pascal's letters, and minor works including a prayer, discourses, a reported conversation and scientific pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "THOUGHTS ON MIND AND STYLE"
+    },
+    {
+     "line": 137,
+     "words": "PRAYER, TO ASK OF GOD THE PROPER USE OF SICKNESS"
+    },
+    {
+     "line": 98,
+     "words": "APPENDIX : POLEMICAL FRAGMENTS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writings are presented as Pascal's. W. F. Trotter translated the Thoughts, M. L. Booth the letters and O. W. Wight the minor works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "TRANSLATED BY W F TROTTER"
+    },
+    {
+     "line": 27,
+     "words": "TRANSLATED BY M L BOOTH"
+    },
+    {
+     "line": 31,
+     "words": "TRANSLATED BY O W WIGHT"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is the 1910 Harvard Classics volume. Its Thoughts follow Brunschvicg's text; square brackets mark passages Pascal erased and words the text's editor added or corrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "Copyright, 1910"
+    },
+    {
+     "line": 162,
+     "words": "Passages erased by Pascal are enclosed in square brackets"
+    },
+    {
+     "line": 164,
+     "words": "The translation is from the text of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The volume's introduction says the Port-Royalists compiled the Thoughts from Pascal's notes for a planned defence of Christianity. The early texts were much tampered with and often rearranged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "It was from the notes for his contemplated"
+    },
+    {
+     "line": 220,
+     "words": "The early texts were much tampered"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The pieces come from different years; dated letters here run from 1643 to 1661 and are not printed wholly in date order. The introduction puts Pascal's death in 1662.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16923,
+     "words": "ROUEN, Saturday, the last of January, 1643"
+    },
+    {
+     "line": 16821,
+     "words": "FRAGMENT OF A LETTER TO M. PERIER 1661."
+    },
+    {
+     "line": 216,
+     "words": "lie died in his fortieth year"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "According to the introduction, Pascal planned an Apology for the Christian Religion and spent the rest of his life making notes for it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "Pascal now formed the plan of writing an"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters go to particular people, among them his sisters, his brother-in-law Perier, the Marchioness de Sable, Mademoiselle de Roannez and Queen Christina.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "To His SISTER JACQUELINE"
+    },
+    {
+     "line": 115,
+     "words": "To THE MARCHIONESS DE SABLE"
+    },
+    {
+     "line": 128,
+     "words": "To MLLE. DE ROANNEZ"
+    },
+    {
+     "line": 130,
+     "words": "To QUEEN CHRISTINA"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The introduction calls Pascal an ardent convert to Jansenism, centred at Port-Royal. In 1648 Pascal writes of letting a Port-Royal confessor understand that 'we were of their sentiments'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "and Blaise became an ardent"
+    },
+    {
+     "line": 15818,
+     "words": "we were of their sentiments"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Writing to Mademoiselle de Roannez, Pascal affirms that virtues and good works are useless outside the Church and communion with the pope, and prays never to leave it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17057,
+     "words": "We know that all the virtues, martyrdom"
+    },
+    {
+     "line": 17060,
+     "words": "I will never separate myself from his"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The introduction says Pascal attacked Jesuit morality in eighteen pseudonymous Provincial Letters. In a polemical fragment here Pascal answers a condemnation of 'my Letters' at Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "series of eighteen letters"
+    },
+    {
+     "line": 15611,
+     "words": "If my Letters are condemned at Rome"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The conversation with M. de Saci is told by a narrator who reports both men's words; it should not be read as an essay written out by Pascal.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18838,
+     "words": "M. PASCAL came, too, at this time"
+    },
+    {
+     "line": 18887,
+     "words": "He led him to this"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Footnotes to two minor works raise doubts: some scholars give On the Conversion of the Sinner to Mademoiselle Pascal, and the Discourse on the Passion of Love has disputed authenticity.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18684,
+     "words": "this fragment is attributed to Mile. Pascal"
+    },
+    {
+     "line": 20065,
+     "words": "The authenticity of this fragment is disputed"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A note signed W. says parts of the 1651 letter on his father's death had often been printed as Thoughts upon Death, until Cousin found the letter itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16235,
+     "words": "Fragments of this letter have figured"
+    },
+    {
+     "line": 16238,
+     "words": "Cousin, upon this indication, sought for and found the letter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The volume is an English translation, with scattered Latin quotations that footnotes render into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "The translation is from the text of"
+    },
+    {
+     "line": 3191,
+     "words": "Quid fict hominibiis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text of the 1910 printing, so words and numbers can be garbled, and page headings and footnotes break into the prose.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The introduction says Jansenism was attacked as heretical, especially by the Jesuits, and that the civil power moved to crush it. Pascal wrote as a party to that struggle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "Jansenism was attacked as heretical"
+    },
+    {
+     "line": 194,
+     "words": "disbanding the nuns of Port-Royal"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of writing for the collection: title pages, contents and introductory note, lines 12-232"
+  },
+  {
+   "field": "date",
+   "looked_in": "dates for the individual minor works and Thoughts: contents, introductory note and the openings of the minor works, lines 48-232 and 17763-18850"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The wager",
+   "ref": "Thoughts, Section III, no. 233",
+   "lines": [
+    3867,
+    4060
+   ],
+   "anchor": {
+    "line": 3950,
+    "words": "Yes ; but you must wager. It is not optional."
+   },
+   "speaker": "Pascal, answering an imagined objector",
+   "questions": [
+    "C2.S1",
+    "C14.S4"
+   ],
+   "establishes": "Reason, Pascal argues, cannot decide whether God is, yet one must wager. He advises someone unable to believe to lessen the passions and act as believers do.",
+   "limit": "A working note in dialogue form; the quoted objections are the imagined unbeliever's. It argues for staking one's life on God, not a demonstration that God exists."
+  },
+  {
+   "id": "p2",
+   "label": "The Mystery of Jesus",
+   "ref": "Thoughts, Section VII, no. 553",
+   "lines": [
+    8488,
+    8671
+   ],
+   "anchor": {
+    "line": 8490,
+    "words": "The Mystery of Jesus. — Jesus suffers in His passion"
+   },
+   "speaker": "Pascal meditating, with words he sets in Jesus' mouth and his own replies",
+   "questions": [
+    "C1.S8",
+    "C1.S3"
+   ],
+   "establishes": "A meditation on Jesus alone in the garden, followed by an exchange in which Christ reassures a troubled soul that it was thought of in his agony.",
+   "limit": "A private devotion. The words given to Christ are part of the meditation, not quotations from the gospels throughout."
+  },
+  {
+   "id": "p3",
+   "label": "Consolation on his father's death",
+   "ref": "Letter to Madame Perier and her husband, 17 October 1651",
+   "lines": [
+    16208,
+    16735
+   ],
+   "anchor": {
+    "line": 16608,
+    "words": "It is not that I wish that you should be without feeling"
+   },
+   "speaker": "Pascal to his sister and brother-in-law",
+   "questions": [
+    "C12.S5",
+    "C3.S5",
+    "C14.S1"
+   ],
+   "establishes": "He reads the death as God's decree and as a sacrifice joined to Christ's, allows grief with Christian consolation, commends prayer for the dead, and urges following the father's counsel.",
+   "limit": "One family's loss, argued from one theology of providence and sin. It shows what Pascal urged, not how mourners in general behaved."
+  },
+  {
+   "id": "p4",
+   "label": "A prayer for the right use of sickness",
+   "ref": "Minor Works 2",
+   "lines": [
+    17804,
+    18189
+   ],
+   "anchor": {
+    "line": 17821,
+    "words": "Thou gavest me health to serve thee"
+   },
+   "speaker": "Pascal, praying",
+   "questions": [
+    "C14.S1",
+    "C7.S3"
+   ],
+   "establishes": "He confesses misusing health, asks that sickness turn his heart to God, asks for neither health nor sickness, and joins his sufferings to Christ's.",
+   "limit": "A personal prayer, not a treatise. It treats the sickness of the one praying as God's just correction, and also says that bodily ills are the punishment and symbol of the soul's ills."
+  },
+  {
+   "id": "p5",
+   "label": "Early Christians and those of his own day",
+   "ref": "Minor Works 3",
+   "lines": [
+    18192,
+    18376
+   ],
+   "anchor": {
+    "line": 18195,
+    "words": "In early times, Christians were perfectly instructed"
+   },
+   "speaker": "Pascal",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "He contrasts long instruction before baptism in early times with infant baptism followed by neglected instruction. The Church, he says, hastened baptism to free children from Adam's curse, and has not changed in spirit.",
+   "limit": "A seventeenth-century reformer's picture of the early Church, drawn to rebuke his own time. It is not evidence from the early period."
+  },
+  {
+   "id": "p6",
+   "label": "Epictetus and Montaigne",
+   "ref": "Conversation with M. de Saci",
+   "lines": [
+    18833,
+    19471
+   ],
+   "anchor": {
+    "line": 19428,
+    "words": "I find in Epictetus an incom"
+   },
+   "speaker": "A narrator reporting M. de Saci and Pascal",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Pascal weighs Epictetus, who knows duty but breeds pride, against Montaigne, who humbles reason; read together with care they check each other. De Saci had read them little; the two end agreed.",
+   "limit": "A reported conversation between two men at Port-Royal. The verdicts on the philosophers are Pascal's as the narrator gives them."
+  },
+  {
+   "id": "p7",
+   "label": "Rank, wealth and how to use them",
+   "ref": "Discourses on the Condition of the Great, I-III",
+   "lines": [
+    18379,
+    18642
+   ],
+   "anchor": {
+    "line": 18411,
+    "words": "Do not imagine that it is less an accident"
+   },
+   "speaker": "Pascal, addressing a duke's son",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Rank and wealth come by chance and human law, are lawfully held and prove no natural superiority; their holder should meet others' needs without harshness and aspire beyond this to charity.",
+   "limit": "Counsel to one young man of rank about his own position. It does not say that holding wealth is in itself a sin, and calls stopping at honest use insufficient."
+  },
+  {
+   "id": "p8",
+   "label": "Speaking on after a condemnation",
+   "ref": "Thoughts, Section XIV, no. 920",
+   "lines": [
+    15572,
+    15638
+   ],
+   "anchor": {
+    "line": 15585,
+    "words": "Silence is the greatest persecution"
+   },
+   "speaker": "Pascal, in polemical notes against the Jesuits",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He holds that when Rome is thought to have condemned the truth one must cry out the louder, until a Pope hears both sides and consults antiquity.",
+   "limit": "Rough notes from one side of a live quarrel. They show Pascal's stance, not the judgement of Rome or of the whole Church."
+  }
+ ]
+}

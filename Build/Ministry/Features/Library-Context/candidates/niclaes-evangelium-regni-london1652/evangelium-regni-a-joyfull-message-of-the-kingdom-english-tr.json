@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "niclaes-evangelium-regni-london1652/evangelium-regni-a-joyfull-message-of-the-kingdom-english-tr",
+ "file": "niclaes_evangelium-regni_london1652.txt",
+ "title": "A Joyful Message of the Kingdom (Evangelium Regni)",
+ "row_ids": [
+  "niclaes-evangelium-regni-london1652-evangelium-regni-a-joyfull-message-of-the-kingdom-english-translation-1652"
+ ],
+ "work_lines": [
+  25,
+  12348
+ ],
+ "in_brief": "A book set out by \"H.N.\" in an English translation, reprinted in 1652. H.N. says God raised him up to publish the last message of the Kingdom, retells the Bible's history as figures now fulfilled, and calls readers into the service of love.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the book is set forth by H.N., and in chapter one H.N. speaks of himself as raised up by God to minister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "Serforthby H. XN."
+    },
+    {
+     "line": 235,
+     "words": "HN Z: the holy Spiric of the love"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "An editor's note of 1891 names Henry Nicholas, born in Amsterdam, as author of books Christopher Vivet translated into English, among them the Evangelium Regni.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32808,
+     "words": "rose up one Henry Nicholas, born in Amsterdam",
+     "file": "rutherford_letters_bonar1891.txt"
+    },
+    {
+     "line": 32812,
+     "words": "books of Henry Nicholas, among which was his",
+     "file": "rutherford_letters_bonar1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The preface presents it as a joyful message of the Kingdom, yet says it is not the only such testimony: all those brought forth through holy ones and through H.N. are too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "present testimonies , alone the Evangelie of the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses lovers of the truth of every nation and religion, naming Christians, Jews, Muslims and heathen, and pastors, scholars and rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "Nro the lovers of the Truth"
+    },
+    {
+     "line": 325,
+     "words": "Chriftians, Jews, Mahomites or Turks"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "H.N. says the river and the Spirit of God are flowing, so he cannot keep silence but must make the hidden mystery of God known.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "So cannot I refraine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It gives the founder's own claim: God raised him from the dead, anointed him, and made him a living dwelling, so that the Kingdom be published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9817,
+     "words": "raised up me HN"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The title page says the book was translated out of Base-Almayn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "Transltedowof Basc-Almayn"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "John Rogers, a hostile writer of 1579, says many of Nicholas's books were in English, translated, as was supposed, by Christopher Vittel.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 895,
+     "words": "many also are in a Dutch letter",
+     "file": "rogers-john_displaying-of-an-horrible-secte_bishop1579.txt"
+    },
+    {
+     "line": 898,
+     "words": "translated ( as is supposed)",
+     "file": "rogers-john_displaying-of-an-horrible-secte_bishop1579.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is a London print of 1652 of the English version; its title page speaks of the work as perused anew and more distinctly declared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "sed anew, and more distintly declared"
+    },
+    {
+     "line": 3,
+     "words": "1652 reprint of the Elizabethan English translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The closing chapter speaks of the elders of the family of love and of Fidelitas, a fellow elder whose declaration it cites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12174,
+     "words": "tet forth * by Fidelitas"
+    },
+    {
+     "line": 12217,
+     "words": "we elders in the family of love"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It reads Old and New Testament events and services as figures that point to the service of love now declared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8769,
+     "words": "Which figurative services"
+    },
+    {
+     "line": 11027,
+     "words": "do reach unto this day"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is a rough scan of microfilm with broken words and garbled margin references; check any quotation against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "HN Z: the holy Spiric of the love"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Words such as baptism, supper or resurrection may carry H.N.'s own inward meaning, so read each in its setting before comparing it with other churches' use.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5576,
+     "words": "the Baptism of John 1s notin such"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For when the work was first written: title page, preface and closing chapter (lines 25-230 and 11955-12348)."
+  },
+  {
+   "field": "place",
+   "looked_in": "Title page lines 25-84 and closing chapter, lines 11955-12348."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To whom the message is sent",
+   "ref": "Chapter I and its superscription",
+   "lines": [
+    228,
+    420
+   ],
+   "anchor": {
+    "line": 325,
+    "words": "Chriftians, Jews, Mahomites or Turks"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "H.N. says God raised him up to publish glad tidings, and addresses people of every nation and religion, calling all who love truth into the service of love.",
+   "limit": "H.N.'s own claim and address. The openness to many religions stands within a summons to join his service of love."
+  },
+  {
+   "id": "p2",
+   "label": "John's baptism and inward washing",
+   "ref": "Chapter XIX",
+   "lines": [
+    5515,
+    5651
+   ],
+   "anchor": {
+    "line": 5576,
+    "words": "the Baptism of John 1s notin such"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Water alone does not make a Christian; the washing of John is read as repentance flowing inwardly, and no one is said to have understood John's or Christ's baptism before this day of love.",
+   "limit": "H.N.'s reading of the gospel story. It does not say here what his followers did about water baptism."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture learning and obedience",
+   "ref": "Chapter XX",
+   "lines": [
+    5652,
+    5780
+   ],
+   "anchor": {
+    "line": 5730,
+    "words": "but unto the Disciples in the obedience of"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Those most learned in scripture rejected Jesus; holy understanding comes by obedience to the requiring of the word, not by scripture learning; Scripture and the ceremonies of the service of love point towards that obedience.",
+   "limit": "A polemic against learned interpreters, built on the gospel story and aimed at H.N.'s own day."
+  },
+  {
+   "id": "p4",
+   "label": "Ceremonies, purgatory and sacraments after the apostles",
+   "ref": "Chapter XXX",
+   "lines": [
+    8306,
+    8540
+   ],
+   "anchor": {
+    "line": 8428,
+    "words": "The Cleansing, which is called Purgatory"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "After the apostles, ceremonies taught outward good order; purgatory is explained as believers' purging through affliction; set above what they signify, the ceremonies lack force.",
+   "limit": "H.N.'s own scheme of church history, not a report of what churches taught about purgatory."
+  },
+  {
+   "id": "p5",
+   "label": "Quarrels, false hearts and persecution",
+   "ref": "Chapter XXXIII",
+   "lines": [
+    9521,
+    9680
+   ],
+   "anchor": {
+    "line": 9572,
+    "words": "Magistrates of the world were occasioned"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "H.N. blames false hearts and rival religions accusing one another for moving magistrates to persecute and put many to death, and warns readers off contention.",
+   "limit": "A broad judgement on divided Christians, without named cases."
+  },
+  {
+   "id": "p6",
+   "label": "H.N. raised up in the last time",
+   "ref": "Chapter XXXIV",
+   "lines": [
+    9776,
+    9900
+   ],
+   "anchor": {
+    "line": 9817,
+    "words": "raised up me HN"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "H.N. says God heard the sighing and prayer of the poor and raised him, the least of the holy ones, to publish the Kingdom.",
+   "limit": "The founder's account of his own calling. It is a claim of revelation, not a record of events."
+  },
+  {
+   "id": "p7",
+   "label": "The invitation to join",
+   "ref": "Chapter XLII",
+   "lines": [
+    11955,
+    12348
+   ],
+   "anchor": {
+    "line": 12135,
+    "words": "the principallest of the family of love"
+   },
+   "speaker": "H.N.",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Readers are asked to write or come to the chief of the family of love or its ministers and say whether they agree; elders offer instruction.",
+   "limit": "An invitation in print. It does not describe what happened to those who answered."
+  }
+ ]
+}

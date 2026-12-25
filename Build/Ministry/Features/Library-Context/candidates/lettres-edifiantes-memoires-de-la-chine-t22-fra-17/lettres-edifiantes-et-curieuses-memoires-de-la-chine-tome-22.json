@@ -10,7 +10,7 @@
   32,
   15999
  ],
- "in_brief": "A French collection printed in Paris in 1781, mostly Jesuit letters from China in the 1730s and 1740s. They report converts, expulsion and persecution, and also Chinese learning. From printed page 402 the scan appears to carry other matter, including a dialogue and letters from Tonkin and Siam.",
+ "in_brief": "A French collection printed in Paris in 1781, mostly Jesuit letters from China in the 1730s and 1740s. They report baptisms, expulsion and persecution, and also Chinese learning. From printed page 402 the scan appears to carry pages of another volume, with a dialogue and letters from Tonkin and Siam.",
  "claims": [
   {
    "id": "c1",
@@ -86,7 +86,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The China letters read here carry dates from October 1731 into the 1740s, written at Peking or Macao.",
+   "statement": "Dated China letters run from October 1731 into the 1740s, written at Peking or Macao.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -208,7 +208,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Parennin's letter of 1734 shows one route to print: he sends a copy ahead because his correspondent would otherwise see it late, with the public, after Duhalde had read it.",
+   "statement": "Parennin's letter of 1734 shows how copies travelled: he encloses his letter to Duhalde, since otherwise his correspondent would see it only late, along with the public.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -246,7 +246,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The closing contents table lists Fleury pieces and dialogues from page 111, unlike this volume's opening. So the pages from 402 onward probably belong to another volume.",
+   "statement": "The closing contents table begins with pieces by Fleury, unlike this volume's opening, but its last dialogue and two letters match the pages from 402 onward. Those pages probably belong to another volume.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -255,12 +255,12 @@
      "words": "J_jETTK'E  de  M.  VAhhc  de  Fleury"
     },
     {
-     "line": 15921,
-     "words": "Entretiens  d'un  Lettré  Cliinois"
+     "line": 15954,
+     "words": "Entretien.  Qiielle  ejl  la  conduite"
     },
     {
-     "line": 122,
-     "words": "6  Lettres  édifiantes"
+     "line": 101,
+     "words": "Du  Pcrc    de  Mailla"
     }
    ]
   },
@@ -278,6 +278,40 @@
     {
      "line": 6868,
      "words": "ce  8  o6lobre  i73.^v"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Two pieces printed after page 402 are later than the dated China letters: the Tonkin extract is dated 11 July 1774, and the Siam letter tells of events in the 1770s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15075,
+     "words": "en  date  du  11  Juillet  1774"
+    },
+    {
+     "line": 15567,
+     "words": "chaînes  jufqu'au  a  du  m.ois"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The report on religion in China in 1738 sets out to tell of a new persecution that arose in 1737, set off by a catechist's arrest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8767,
+     "words": "lettres  ,  qu'il  s'en  éleva  une  nouvelle"
+    },
+    {
+     "line": 8800,
+     "words": "Licou- eiil^  catéchifte  des  Pères  Po^-*"
     }
    ]
   }
@@ -371,13 +405,13 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Christians who signed a promise not to enter the religion, meaning privately no rebaptism, were treated as apostates by their missionary and refused church and sacraments; they repented and offered to retract.",
-   "limit": "One local incident and one missionary's discipline, told approvingly. The same page tells of a Christian military official who got the declaration back."
+   "establishes": "Christians signed a promise not to enter the religion, privately meaning no second baptism. Their missionary treated them as apostates, refusing church and sacraments. They repented publicly and offered to retract.",
+   "limit": "One local incident and one missionary's discipline, told approvingly. The same page tells of a Christian military official who demanded the signed paper, after which the magistrate promised to leave the Christians alone."
   },
   {
    "id": "p5",
    "label": "Why the world went wrong, and the incarnation",
-   "ref": "Dialogue of a Chinese scholar and a European doctor (pages 407-411)",
+   "ref": "Dialogue of a Chinese scholar and a European doctor, last conversation (pages 408-411)",
    "lines": [
     14680,
     14800
@@ -391,7 +425,7 @@
     "C4.S2"
    ],
    "establishes": "The Doctor says the first man's revolt wounded human nature, so all are born stained; nature stays good in itself, and with God's help one can amend. God then came as Jesus.",
-   "limit": "A teaching dialogue, not a letter from this volume's China series. These lines do not name its author or date."
+   "limit": "A dialogue set out to teach Christian doctrine; both speakers' words come from its writer. It stands among the pages that appear to belong to another volume."
   },
   {
    "id": "p6",
@@ -410,8 +444,8 @@
     "C9.S2",
     "C11.S2"
    ],
-   "establishes": "Three Christian officials refused to drink the oath water at a pagoda and swore as Christians instead; they were chained and beaten, and the missionaries were seized and bound with them, then later released.",
-   "limit": "A participant's account of one episode in Siam, not China. It stands in the pages of this scan that appear to belong to another volume; the year in the heading is unreadable."
+   "establishes": "Three Christian officials refused the pagoda's oath water, swore as Christians, and were chained and beaten. The three missionaries were seized too, given a hundred strokes each next day, held nearly a year, then freed.",
+   "limit": "A participant's account of one episode in Siam in the 1770s, not China. It stands in pages that appear to belong to another volume; the year at the letter's close is garbled in the scan."
   }
  ]
 }

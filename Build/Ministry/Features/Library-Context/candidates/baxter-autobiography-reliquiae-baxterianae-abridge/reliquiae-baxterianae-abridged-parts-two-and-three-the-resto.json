@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "baxter-autobiography-reliquiae-baxterianae-abridge/reliquiae-baxterianae-abridged-parts-two-and-three-the-resto",
+ "file": "baxter_autobiography-reliquiae-baxterianae-abridged_lloyd-thomas1925.txt",
+ "title": "Baxter's life story, abridged: Parts Two and Three (concord, Savoy, ejection, persecution)",
+ "row_ids": [
+  "baxter_autobiography-reliquiae-baxterianae-abridged_lloyd-thomas1925--reliquiae-baxterianae-abridged-parts-two-and-three-the-restoration-the",
+  "baxter_autobiography-reliquiae-baxterianae-abridged_lloyd-thomas1925--reliquiae-baxterianae-abridged-parts-two-and-three-the-restoration-the-2"
+ ],
+ "work_lines": [
+  8706,
+  14563
+ ],
+ "in_brief": "Richard Baxter's own account of the Savoy Conference, the silencing of ministers in 1662 and later persecution, with a look back to earlier efforts for church unity, as abridged and modernised in 1925. He writes as a Nonconformist taking part in the disputes. The selection, chapter divisions and some dates are the editor's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Baxter's first-person narrative. It was published in 1696, five years after his death, by Matthew Sylvester, to whom Baxter left his manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "Baxteriane was published in 1696, five years after the death"
+    },
+    {
+     "line": 547,
+     "words": "By his will, dated 27 July, 1689, and proved 23 December,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Lloyd Thomas's 1925 abridgment modernises spelling and punctuation and marks omissions with dots. The chapter divisions and some dates are his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "Omissions are indicated in the text by dots"
+    },
+    {
+     "line": 645,
+     "words": "modernising the spelling and punctuation"
+    },
+    {
+     "line": 656,
+     "words": "I have divided the book into chapters"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor reports that comparing the printed folio with surviving manuscript shows suppressions and changes. He prints a few restored passages in square brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "a comparison of the Folio with the portions"
+    },
+    {
+     "line": 609,
+     "words": "A few of these are published in square brackets in the text"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Part Two closes dated from Hampden, 28 September 1665. The editor reports Baxter's sub-heading to Part Three, that he began adding its memorials on 16 November 1670.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11613,
+     "words": "Hampden, Septemb. 28,"
+    },
+    {
+     "line": 16748,
+     "words": "Novemb. 16, 1670. I began to add the memorials following."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Part Three opens by saying that, God having added years to his life, he will add an account of God's dealings with him and his people in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11635,
+     "words": "SEEING God hath been pleased to add these few years"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He has later readers in view: he addresses \"Reader\" and writes so that posterity may not be deceived by printed falsehoods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14173,
+     "words": "Only that posterity may not be deluded by credulity"
+    },
+    {
+     "line": 12739,
+     "words": "Reader, I do but transcribe these three counsels"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Personal narrative and church history together. The 1925 editor says it has some of the characteristics of memoir and diary; it covers conferences, laws, public events and reflections on parties.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 675,
+     "words": "This book is intended for the general reader who loves an"
+    },
+    {
+     "line": 10099,
+     "words": "To return at last to our treaty with the bishops"
+    },
+    {
+     "line": 10862,
+     "words": "AnD here I think it meet, before I proceed, to open"
+    },
+    {
+     "line": 12682,
+     "words": "I was troubled this year with multitudes of melancholy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Baxter writes as a silenced Nonconformist who says he and his colleagues were called Presbyterians but had pleaded for Primitive Episcopacy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10566,
+     "words": "We were called all by the name of Presbyterians"
+    },
+    {
+     "line": 10568,
+     "words": "but pleaded for Primitive Episcopacy"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He was a chief disputant at the Savoy and himself says a historian so much concerned in the business is apt to be suspected of partiality.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10394,
+     "words": "Were it not a thing in which an historian so much"
+    },
+    {
+     "line": 10511,
+     "words": "why I spake so much was because it was the desire of my"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "In a note on Baxter's account of the Titus Oates plot years, the 1925 editor judges him too credulous there, and once or twice elsewhere, about panic reports against Roman Catholics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17000,
+     "words": "shows himself too credulous in accepting panic-reports"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Part Two's first chapter looks back to ministers' associations formed while there were no diocesan bishops, and to Cromwell's rule, so not all of Part Two concerns the years after 1660.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8721,
+     "words": "In the time of the late unhappy wars in these kingdoms"
+    },
+    {
+     "line": 8877,
+     "words": "all this was when diocesans"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Baxter's narrative is in English; this edition keeps a few old spellings but modernises the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 645,
+     "words": "modernising the spelling and punctuation"
+    },
+    {
+     "line": 650,
+     "words": "modern work. A few archaisms even in spelling"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The 1925 editor says the narrative breaks off abruptly in January 1685. The last pages tell of court hearings on 11 December and 17 January.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14597,
+     "words": "THE Autobiography breaks off abruptly in January 1685"
+    },
+    {
+     "line": 14533,
+     "words": "December 11th, I was forced in all my pain"
+    },
+    {
+     "line": 14550,
+     "words": "January 17th, I was forced again"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Sylvester, the first editor, admitted that some loose papers could not be found when needed. Lloyd Thomas says he failed to bring the materials into good order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 593,
+     "words": "there were several papers loosely laid"
+    },
+    {
+     "line": 574,
+     "words": "failed to reduce his materials"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's note, lines 505-700, and the chapter openings and endings between lines 8706 and 14563: no single place of writing for the whole"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Church concord: ministers' associations, essentials of faith, Cromwell",
+   "ref": "Part Two, ch. 1",
+   "lines": [
+    8709,
+    9065
+   ],
+   "anchor": {
+    "line": 8722,
+    "words": "controversies about Church government were in most"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "Baxter describes uniting ministers on shared discipline, argues the Creed, Lord's Prayer and Decalogue suffice as essentials, and tells Owen that Christ was preached savingly before the New Testament was written.",
+   "limit": "His own account of his part, looking back to the Commonwealth. It gives his side of disputes with Owen and Cromwell."
+  },
+  {
+   "id": "p2",
+   "label": "The Savoy Conference and the reformed liturgy",
+   "ref": "Part Two, ch. 4",
+   "lines": [
+    10088,
+    10553
+   ],
+   "anchor": {
+    "line": 10099,
+    "words": "To return at last to our treaty with the bishops"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He relates the debates over the Prayer Book, his drafting of additional forms, his appeal against imposing one liturgy, his sketches of the bishops, and the failure to agree.",
+   "limit": "A leading participant's account of his opponents. He held the Prayer Book lawful to join in when nothing better could be had; he was not arguing against all set forms."
+  },
+  {
+   "id": "p3",
+   "label": "Silenced: St Bartholomew's Day 1662 and its aftermath",
+   "ref": "Part Two, ch. 5",
+   "lines": [
+    10554,
+    10851
+   ],
+   "anchor": {
+    "line": 10801,
+    "words": "When Bartholomew Day came, about one thousand"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He tells how he was barred from preaching, what the Act of Uniformity required, the numbers cast out, the families' poverty, and divisions over attending parish worship or preaching openly.",
+   "limit": "A sufferer's account. The figure of 1,800 or 2,000 silenced ministers is his own estimate, not a count checked here."
+  },
+  {
+   "id": "p4",
+   "label": "The sorts of Conformists and Nonconformists, and the case against diocesans",
+   "ref": "Part Two, ch. 6",
+   "lines": [
+    10852,
+    11308
+   ],
+   "anchor": {
+    "line": 10862,
+    "words": "AnD here I think it meet, before I proceed, to open"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He sorts both sides into several kinds, then sets out the Nonconformists' objections to English diocesan bishops, contrasting them with early bishops of single churches.",
+   "limit": "A partisan's classification; he praises his own reconcilers and the Presbyterians most. The historical claims about early bishops are part of his argument."
+  },
+  {
+   "id": "p5",
+   "label": "Watched meetings, the Conventicle Act, Quakers, occasional communion",
+   "ref": "Part Two, ch. 7",
+   "lines": [
+    11309,
+    11622
+   ],
+   "anchor": {
+    "line": 11318,
+    "words": "On the 26th of Decemb"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He records a raid on a prayer meeting, ministers jailed, the 1663 law against private meetings, Quakers' open assemblies, and his own practice of joining parish and dissenting worship.",
+   "limit": "Events as he saw or heard them. The wording of the law is his summary, not the statute."
+  },
+  {
+   "id": "p6",
+   "label": "Preaching through the plague, and the Five Mile Act",
+   "ref": "Part Three, ch. 1",
+   "lines": [
+    11635,
+    11785
+   ],
+   "anchor": {
+    "line": 11677,
+    "words": "But one great benefit the plague brought to the city"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He says most conforming ministers fled the London plague while some silenced ones preached; an Act then kept those refusing an oath five miles from towns.",
+   "limit": "A Nonconformist's contrast between the two sides. His death toll and account of who fled are not checked here."
+  },
+  {
+   "id": "p7",
+   "label": "Counsel on melancholy",
+   "ref": "Part Three, ch. 3",
+   "lines": [
+    12682,
+    12745
+   ],
+   "anchor": {
+    "line": 12682,
+    "words": "I was troubled this year with multitudes of melancholy"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Many melancholy people came to him. He warns against taking their impressions for God's Spirit, tells the young to shun lust and its beginnings, and puts duty and love before fears, tears and scruples.",
+   "limit": "One pastor's counsel from his own cases in 1671, shaped by seventeenth-century ideas of melancholy. It is not medical advice."
+  },
+  {
+   "id": "p8",
+   "label": "Goods seized and bonds in old age",
+   "ref": "Part Three, ch. 7",
+   "lines": [
+    14365,
+    14563
+   ],
+   "anchor": {
+    "line": 14365,
+    "words": "But after this, when I had ceased preaching"
+   },
+   "speaker": "Baxter, in his own narrative",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Officers seize him, though a doctor's oath keeps him from jail, and sell his goods and books. He describes constant pain, his New Testament paraphrase, and being bound over though told of no fault.",
+   "limit": "His own account of what was done to him, from one side. It breaks off while he is still under bond."
+  }
+ ]
+}

@@ -10,12 +10,12 @@
   969,
   9644
  ],
- "in_brief": "Two polemical letters in the tsar's name answering Prince Kurbsky, who wrote from Volmar. They defend autocracy as God-given and inherited, and accuse Kurbsky, Sylvester, Adashev and the boyars. They are one side of a quarrel, in a 1914 Russian edition from copies.",
+ "in_brief": "Two polemical letters in the tsar's name answering Prince Kurbsky, who wrote from Volmar. They defend autocracy as God-given and inherited, and accuse Kurbsky, Sylvester, Adashev and the boyars. They are one side of a quarrel, in a 1914 Russian edition from copies. Their authenticity is contested.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Both epistles speak in the name of Tsar Ivan Vasilyevich, and the 1914 Commission edition prints them as the tsar's. This record does not test that attribution.",
+   "statement": "Both epistles speak in the name of Tsar Ivan Vasilyevich, and the 1914 Commission edition prints them as the tsar's.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -49,8 +49,8 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The second is dated in the year 7086 from creation. A heading recorded from one manuscript copy puts it in September 1577.",
-   "basis": "text",
+   "statement": "The second is dated in the year 7086 from creation. The editors note an added heading in a copy made for N. G. Ustryalov that puts it in September 1577.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -60,6 +60,10 @@
     {
      "line": 9268,
      "words": "1577, въ Сентябр"
+    },
+    {
+     "line": 172,
+     "words": "царя Ивана Васильевича, списанная для Н. Г. Устрялова"
     }
    ]
   },
@@ -197,7 +201,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The preface lists the manuscripts used. Those whose script it describes are mostly seventeenth-century hands, so the text rests on copies.",
+   "statement": "The preface lists the manuscripts used. Those whose script it describes are mostly in seventeenth-century hands, so the printed text rests largely on later copies.",
    "basis": "inference",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -261,16 +265,42 @@
      "words": "сю отпись на нынешнюю"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The first epistle closes as given from the throne city of Moscow. The second closes as written in the city of Volmar, in what the tsar calls his Livonian patrimony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8916,
+     "words": "престольнаго града Москвы"
+    },
+    {
+     "line": 9636,
+     "words": "Писанъ въ нашеи отчинз"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The library's header to this file warns that scholars contest the authenticity and dating of the whole correspondence, citing Keenan (1971), and that this 1914 edition does not discuss the dispute.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The authenticity and dating of this correspondence are contested in scholarship"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "uncertainty",
-   "looked_in": "the preface and contents summary, lines 56-515, for any discussion of whether the correspondence is genuine"
-  },
-  {
-   "field": "place",
-   "looked_in": "the headings and closing lines of the first epistle, lines 969-1030 and 8900-8920, for a single settled place of composition beyond the dating formulas"
+   "looked_in": "the preface and contents summary, lines 94-515, for the arguments for and against authenticity"
   }
  ],
  "passages": [
@@ -326,16 +356,16 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "He repeats Kurbsky's charge that the tsar killed his commanders and shed their blood in churches. He denies killing them and says rulers are free to reward their servants and free to execute them.",
+   "establishes": "He repeats Kurbsky's charge that he killed his commanders and shed their blood in churches. He denies it, and says he is free to reward his own servants and free to execute them.",
    "limit": "The charge is quoted to be rejected. The tsar's denial is not evidence of what happened."
   },
   {
    "id": "p4",
    "label": "Heavenly intercessors, and why priests should not rule",
-   "ref": "First epistle, against Sylvester",
+   "ref": "First epistle, against Sylvester (third redaction)",
    "lines": [
     1950,
-    1996
+    2132
    ],
    "anchor": {
     "line": 1978,
@@ -345,8 +375,8 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "He claims archangels, prophets, apostles, martyrs and saints as Christian intercessors, then argues from Moses and Aaron that priests should not govern, blaming the priest Sylvester.",
-   "limit": "A political argument from the Old Testament by an injured party; it is not a church ruling."
+   "establishes": "He names archangels, prophets, apostles, martyrs and others as Christian intercessors. He accuses Kurbsky's side of ruling with the priest Sylvester, and argues from Moses, Aaron and Eli that priests should not do kings' work.",
+   "limit": "A political argument from the Old Testament by an injured party; it is not a church ruling. The two columns are interleaved here."
   },
   {
    "id": "p5",
@@ -373,7 +403,7 @@
    "ref": "Second epistle, first half",
    "lines": [
     9188,
-    9450
+    9458
    ],
    "anchor": {
     "line": 9355,
@@ -391,7 +421,7 @@
    "label": "Second epistle: the dynasty, victories and Volmar",
    "ref": "Second epistle, second half",
    "lines": [
-    9450,
+    9458,
     9644
    ],
    "anchor": {
@@ -400,7 +430,7 @@
    },
    "speaker": "Tsar Ivan IV, writing against Kurbsky",
    "questions": [],
-   "establishes": "He defends his birthright against Prince Vladimir's claim, says the life-giving cross now takes German towns, notes that he has reached Volmar, and tells Kurbsky to think on his soul.",
+   "establishes": "He defends his birthright against those wanting Prince Vladimir on the throne, says the life-giving cross now takes German towns, notes that he has reached Volmar, and tells Kurbsky to think on his soul.",
    "limit": "Triumphal claims made during a campaign; they show how the tsar framed success, not the course of the war."
   }
  ]

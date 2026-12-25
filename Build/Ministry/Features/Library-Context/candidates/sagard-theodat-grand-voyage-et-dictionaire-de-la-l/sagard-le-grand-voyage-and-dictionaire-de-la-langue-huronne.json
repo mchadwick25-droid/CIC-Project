@@ -276,9 +276,9 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "An 1890s editor calls Sagard a lay brother who stayed among the Hurons nearly one year. He later published a Histoire du Canada (1636), which the Library also holds.",
+   "statement": "An 1890s editor calls Sagard a lay brother who stayed among the Hurons nearly one year, and says he also published a Histoire du Canada in 1636. The Library holds that book too.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
@@ -289,6 +289,11 @@
      "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
      "line": 11069,
      "words": "with whom he remained nearly one year"
+    },
+    {
+     "file": "sagard-theodat_histoire-du-canada-fra_sonnius1636.txt",
+     "line": 1,
+     "words": "Histoire du Canada et Voyages"
     }
    ]
   }

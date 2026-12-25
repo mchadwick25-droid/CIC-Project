@@ -10,7 +10,7 @@
   2469,
   2884
  ],
- "in_brief": "A Dutch minister in New Netherland describes the country and the Mohawks in 1644: their dress, customs, religion and government, his struggle with their language, and their response to his preaching. It is an outsider's account, often harsh. This Dutch scan is poor; a 1909 English translation is held.",
+ "in_brief": "A Dutch minister in New Netherland describes the country and the Mohawks in 1644: their dress, customs, religion and government, and his struggle to learn their language so that he could preach to them. It is an outsider's account, often harsh. This Dutch scan is poor; a 1909 English translation is held.",
  "claims": [
   {
    "id": "c1",
@@ -259,6 +259,25 @@
      "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 1909 editor says he began preaching to the Indians in 1643. In the 1644 account he says he intends in time to preach to them in their own country, once he knows their language.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7906,
+     "words": "He  began  preaching  to  the  Indians  in",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 8427,
+     "words": "that  I  intend  in  process  of  time  to  preach  the",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -302,8 +321,8 @@
    "questions": [
     "C11.S8"
    ],
-   "establishes": "He says they have no religion, then describes a being held in God's place, offerings and a prayer to Aireskuoni, thanks for a cool wind, and their explanation of pain.",
-   "limit": "An outside Christian's account; naming their being the Devil is his. The prayers come in his Dutch rendering. Read with the translation, Jameson lines 8388-8413.",
+   "establishes": "He says they have no religion, then describes a being held in God's place, offerings, a prayer to Aireskuoni confessing captives left uneaten, thanks for a cool wind, and their explanation of pain.",
+   "limit": "An outside Christian's account; naming their being the Devil is his. The longer prayer comes only in his Dutch rendering. Read with the translation, Jameson lines 8388-8413.",
    "read_with": "Jameson 1909 translation, lines 8388-8413"
   },
   {
@@ -320,11 +339,10 @@
    },
    "speaker": "Megapolensis, reporting what Mohawk listeners said",
    "questions": [
-    "C11.S6",
-    "C7.S4"
+    "C11.S6"
    ],
-   "establishes": "Some laugh at prayer. A few attend sermons, smoking, and ask what he wants. He says he means to preach to them; they approve his teaching Christians, but ask why Christians do these things.",
-   "limit": "The listeners' words reach us only through the preacher. It shows one exchange pattern in one colony, not Mohawk opinion as a whole.",
+   "establishes": "Some laugh at prayer; some are astonished. A few attend sermons, smoking, and ask what he wants. They approve his teaching Christians, but ask why so many Christians do what he forbids.",
+   "limit": "The listeners' words reach us only through the preacher. It shows what he met in one colony, not Mohawk opinion as a whole.",
    "read_with": "Jameson 1909 translation, lines 8412-8441"
   },
   {
@@ -341,7 +359,7 @@
    },
    "speaker": "Megapolensis",
    "questions": [],
-   "establishes": "He says chiefs are poorest because they give, murder is avenged or settled by presents, and, without laws or punishments, there are not half as many villainies and murders as among Christians.",
+   "establishes": "He says chiefs are generally the poorest because they must give, murder is avenged until settled by presents, and, without laws or punishments, there are not half as many villainies and murders as among Christians.",
    "limit": "His comparison is an impression, set against murders at home despite severe laws; it is not a count. The same account describes great cruelty to war captives.",
    "read_with": "Jameson 1909 translation, lines 8481-8521"
   }

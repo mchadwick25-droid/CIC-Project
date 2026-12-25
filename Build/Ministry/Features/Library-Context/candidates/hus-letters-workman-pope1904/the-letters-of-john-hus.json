@@ -205,7 +205,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "The 1904 editors accept Loserth's finding that Hus depended deeply on Wyclif, and argue he leaned equally on Gratian's Decretum. They say he did not know the Fathers at first hand.",
+   "statement": "The 1904 editors accept Loserth's finding that Hus depended deeply on Wyclif, and think their notes will show equal dependence on Gratian's Decretum. They say he did not know the Fathers at first hand.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -290,7 +290,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Workman gives sources in his notes to the letters but none for the life of Hus told in his introductions; he refers readers to his own Age of Hus.",
+   "statement": "The preface says Workman's notes to the letters give authorities but his introductions do not, and refers readers to his Age of Hus. Some introductions do name a source in passing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -301,6 +301,10 @@
     {
      "line": 220,
      "words": "no  authorities  are  given"
+    },
+    {
+     "line": 8408,
+     "words": "(Mladenowic's  Relatio  in  Doc."
     }
    ]
   }

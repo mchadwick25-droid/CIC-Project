@@ -10,7 +10,7 @@
   1,
   40959
  ],
- "in_brief": "Two Latin works by a head of the Dominican order: a letter to his friars on their vows and virtues, and a long commentary on the Rule of Augustine. They show how one leader wanted friars to live. The 1888 editor gives only tentative dates.",
+ "in_brief": "Two Latin works by Humbert, once head of the Dominican order: a letter to his friars on their vows and virtues, and a long commentary on the Rule of Augustine. They show how one leader wanted friars to live. The 1888 editor gives only tentative dates.",
  "claims": [
   {
    "id": "c1",
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "The letter greets all members of the Order of Preachers. The commentary's prologue sends the work to brethren to examine before it is published to the friars.",
+   "statement": "The letter greets all members of the Order of Preachers. The commentary's prologue asks its first readers to examine it before it reaches the friars; the editor takes them as the General Chapter.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -64,6 +64,10 @@
     {
      "line": 4295,
      "words": "Quae redacta in scripto dilectioni vestrae"
+    },
+    {
+     "line": 1190,
+     "words": "eo  quod  in  Hpistola  eidem  expositioni  praemissa"
     }
    ]
   },
@@ -126,7 +130,7 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "The volume holds a short letter on the three vows of religion with some virtues, and a chapter-by-chapter commentary on the Rule of Saint Augustine.",
+   "statement": "The volume holds a letter on the three vows of religion with some virtues, and a commentary that works through the Rule of Saint Augustine phrase by phrase.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -167,6 +171,10 @@
     {
      "line": 35978,
      "words": "De secundo loquens, idem"
+    },
+    {
+     "line": 4557,
+     "words": "beati Gregorii dicentis: In contemplatione"
     }
    ]
   },
@@ -223,6 +231,27 @@
     {
      "line": 1587,
      "words": "Humbcrtus, eiusdem Ordinis Magister"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor's figures for Humbert's last years do not agree. He puts the resignation in 1263 and says Humbert lived eleven years more, yet quotes a death date of 1277.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 864,
+     "words": "Anno autem MCCLXOi, in Capitulo Londonensi, sponte"
+    },
+    {
+     "line": 867,
+     "words": "Annos undecim supervixit"
+    },
+    {
+     "line": 872,
+     "words": "a. d. mcclxxvii, pridie idus Julii"
     }
    ]
   }
@@ -315,7 +344,7 @@
    "label": "Against superiors who live more comfortably than their brothers",
    "ref": "Commentary on the Rule, on superiors who live delicately",
    "lines": [
-    35940,
+    35978,
     36101
    ],
    "anchor": {

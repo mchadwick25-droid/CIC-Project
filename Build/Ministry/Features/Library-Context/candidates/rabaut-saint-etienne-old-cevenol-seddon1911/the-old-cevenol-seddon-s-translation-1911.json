@@ -10,7 +10,7 @@
   135,
   3791
  ],
- "in_brief": "A story about an invented French Protestant, Ambroise Borely, who meets the laws against his people across a long life. Its translator attributes it to the preacher Rabaut Saint-Etienne. It argues against those laws, often with irony. The English follows a later edition and mixes in editors' remarks.",
+ "in_brief": "A story about an invented French Protestant, Ambroise Borely, who suffers under the laws against his people. Its translator attributes it to the preacher Rabaut Saint-Etienne. It argues against those laws, often with irony. The English follows a later edition and mixes in remarks by its editor and translator.",
  "claims": [
   {
    "id": "c1",
@@ -234,6 +234,23 @@
      "words": "These  royal  decrees  have  been  the  cause"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Seddon adds his own polemic against the Church of Rome, saying \"it is estimated\" that seventy thousand died for conscience under Henry VIII. The words are his, not Rabaut's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 917,
+     "words": "Here  the  translator  would  like  to  add  his  remark"
+    },
+    {
+     "line": 920,
+     "words": "It  is  estimated  that  seventy"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -275,12 +292,12 @@
     "line": 413,
     "words": "profession  of  the  law  was"
    },
-   "speaker": "The narrator and characters, including a lawyer and an apothecary",
+   "speaker": "The narrator and characters, including a lawyer, a doctor and an apothecary",
    "questions": [
     "C12.S6"
    ],
    "establishes": "The story's account of professions forbidden to Protestants, and the advantage open to those who would comply with a Catholic rite against conscience.",
-   "limit": "Told through a fictional young man's visits. The apothecary's praise of the bans is satire, not the book's own view."
+   "limit": "Told through a fictional young man's visits. The doctor's and apothecary's praise of the bans is satire, not the book's own view."
   },
   {
    "id": "p3",
@@ -315,8 +332,7 @@
    },
    "speaker": "The narrator; Ambroise's mother; a surgeon and a friend; then chapter notes",
    "questions": [
-    "C9.S1",
-    "C7.S4"
+    "C9.S1"
    ],
    "establishes": "Secret prayer in the woods attacked by soldiers, laws that pursue the dying, and notes listing decrees and soldiers firing on meetings.",
    "limit": "The mother's death is fiction. The notes make historical claims in an advocate's voice."
@@ -327,19 +343,19 @@
    "ref": "Chapter XII",
    "lines": [
     2479,
-    2620
+    2654
    ],
    "anchor": {
     "line": 2541,
     "words": "singing  of  psalms"
    },
-   "speaker": "The narrator, with an appended note from the French editor",
+   "speaker": "The narrator, then a note from the French editor giving a royal decree",
    "questions": [
     "C9.S1",
-    "C7.S3"
+    "C9.S3"
    ],
-   "establishes": "The story shows prisoners for religion singing psalms, recalling Scripture, and praying for those who beat them.",
-   "limit": "An idealised scene in an invented story. It shows what the book holds up as faithful conduct."
+   "establishes": "The story shows prisoners for religion singing psalms, recalling Scripture, and praying for those who beat them. The note gives a 1685 decree on women who refuse to convert.",
+   "limit": "An idealised scene in an invented story: what the book holds up as faithful conduct. The editor warns that the decree will not be found in the parliamentary registers."
   },
   {
    "id": "p6",
@@ -347,18 +363,18 @@
    "ref": "Chapter XVI, the gathering",
    "lines": [
     2931,
-    3010
+    3049
    ],
    "anchor": {
     "line": 2940,
     "words": "into  a  desert  place  of"
    },
-   "speaker": "The narrator, then travellers and company in discussion",
+   "speaker": "The narrator, then a young traveller and a Protestant of the company",
    "questions": [
     "C7.S4"
    ],
-   "establishes": "The story's picture of a large summer assembly with public prayers, praise and a discourse urging a virtuous life.",
-   "limit": "A fictional scene; the figure of about four thousand belongs to it. The discussion after it is philosophical talk by visitors.",
+   "establishes": "The story's picture of a large summer assembly with public prayers, praise and a discourse urging a virtuous life. A Protestant then defends Marot's psalms, Goudimel's music and worship in a language people understand.",
+   "limit": "A fictional scene; the figure of about four thousand belongs to it. The defence of the psalms is a character's speech.",
    "read_with": "p7"
   },
   {
@@ -366,19 +382,19 @@
    "label": "Why meet publicly; a time without ministers",
    "ref": "Chapter XVI, the debate",
    "lines": [
-    3200,
-    3417
+    3193,
+    3415
    ],
    "anchor": {
     "line": 3311,
     "words": "performed  the  office  of  minister"
    },
-   "speaker": "A traveller and a Protestant company, including Ambroise",
+   "speaker": "Two travellers and a Protestant company, including Ambroise",
    "questions": [
     "C7.S4",
     "C2.S4"
    ],
-   "establishes": "A speaker says deprived people met in secret and prophets arose, which he calls fanaticism, until regular worship returned. Ambroise defends loyal, open assemblies.",
+   "establishes": "A Protestant says people deprived of ministers met in secret and prophets arose, which he calls fanaticism, until regular worship returned. Ambroise defends open assemblies as loyal.",
    "limit": "One speaker's hostile account of the prophets, inside invented dialogue. It reflects the book's preference for ordered worship."
   },
   {
@@ -387,19 +403,19 @@
    "ref": "Chapter XVII",
    "lines": [
     3418,
-    3650
+    3673
    ],
    "anchor": {
     "line": 3483,
     "words": "there  can  be  no  legal"
    },
-   "speaker": "The narrator; a lawyer; Ambroise",
+   "speaker": "The narrator; a lawyer; Ambroise; his judges",
    "questions": [
     "C8.S4",
     "C12.S6"
    ],
    "establishes": "The story's case that French law recognised only Catholic marriage, so a Protestant couple's child was declared illegitimate.",
-   "limit": "A fictional lawsuit used to argue against the law. The legal opinions cited are part of the story."
+   "limit": "A fictional lawsuit used to argue against the law. The legal opinions are reported inside the story and are not checked here."
   }
  ]
 }

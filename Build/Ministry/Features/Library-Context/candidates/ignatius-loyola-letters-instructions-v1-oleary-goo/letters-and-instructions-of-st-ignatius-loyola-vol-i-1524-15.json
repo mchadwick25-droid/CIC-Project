@@ -247,20 +247,32 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "The dating of the letters rests on Spanish editors, whose corrected dates the book prints without giving their reasons.",
+   "statement": "The introduction credits corrected dates to the Spanish editors and leaves their reasons out there. The notes at the end do argue the date of some letters, such as VII and XXIII.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 289,
      "words": "These are all due to the Spanish editors, who have"
+    },
+    {
+     "line": 293,
+     "words": "It has not been thought necessary to"
+    },
+    {
+     "line": 5646,
+     "words": "For the date, since Caraffa was created Cardinal"
+    },
+    {
+     "line": 5892,
+     "words": "The date of this letter is not"
     }
    ]
   },
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Letter VII is headed to Giovanni Pietro Caraffa, later Pope Paul IV. The notes call its place, date and recipient uncertain, though the Spanish editors have no doubt about Caraffa.",
+   "statement": "Letter VII is headed to Giovanni Pietro Caraffa, later Pope Paul IV. The notes call its place, date and recipient uncertain, but say the Spanish editors have no doubt about Caraffa, and argue for him.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

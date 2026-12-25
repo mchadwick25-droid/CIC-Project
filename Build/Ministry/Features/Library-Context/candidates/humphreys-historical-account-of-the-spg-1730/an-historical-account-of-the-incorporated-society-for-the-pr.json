@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "humphreys-historical-account-of-the-spg-1730/an-historical-account-of-the-incorporated-society-for-the-pr",
+ "file": "humphreys_historical-account-of-the-spg_1730.txt",
+ "title": "Humphreys, An Historical Account of the Society for the Propagation of the Gospel",
+ "row_ids": [
+  "humphreys_historical-account-of-the-spg_1730--an-historical-account-of-the-incorporated-society-for-the"
+ ],
+ "work_lines": [
+  79,
+  14098
+ ],
+ "in_brief": "The secretary of the Society for the Propagation of the Gospel tells of its founding and its missions in the American colonies, largely from its own papers. The book includes rules for missionaries, work among enslaved and Iroquois people, and the Bishop of London's letters. It speaks for the institution and for the Church of England.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as David Humphreys, D.D., Secretary to the Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "By DAFID HU M P H R E TS, D,D."
+    },
+    {
+     "line": 104,
+     "words": "Secretary to the Honourable Society."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The account reports events as late as 1728. The scan garbles the printed year and gives the title's closing year as 1718; the held file's header dates the book 1730.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5353,
+     "words": "their Minifter. Upon the repeated Defires"
+    },
+    {
+     "line": 4970,
+     "words": "Office, till the Year 1728, in which he"
+    },
+    {
+     "line": 99,
+     "words": "Colonies, to the Year 1718."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1730"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is the Society's own narrative of its founding and missions, compiled from papers sent by governors, people of note, congregations and missionaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "compiled from Taper s^, tranfmitted to the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says short annual accounts gave only an imperfect view, and a general one was wanted so the work might be better encouraged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "JJoort Accounts of the Society's Troceedings^"
+    },
+    {
+     "line": 148,
+     "words": "JFork^ it hath heen 7tow thought"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to the public, to inform it of the Society's establishment, labours and success.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "Treatife^ is to inform the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is an institution reporting on itself. Its preface sees no reason to question its reporters' truthfulness or exactness on material points.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "ftody i nor doth there appear any Reajon"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The preface says it covers the colonies on the American continent and gives no account of General Codrington's Barbados plantations bequest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "Notice is taken in the following Account"
+    },
+    {
+     "line": 249,
+     "words": "queathed ly General Codrington, they"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The book prints King William III's charter creating the Society, which names Thomas, Archbishop of Canterbury, as its first president.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 793,
+     "words": "the faid Socicty, fliall be Thomas^"
+    },
+    {
+     "line": 1037,
+     "words": "Our Self at Weftminfter the Sixteenth"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Besides missionaries' papers it draws on other accounts, including George Keith's published account of his travels and a New England historian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3675,
+     "words": "England, and publiflied a full Account of"
+    },
+    {
+     "line": 11199,
+     "words": "The New-England Hiftorian* writes thus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Its language about Native peoples is harsh: it calls the northern peoples bordering the British colonies utterly barbarian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11123,
+     "words": "Colonies were utterly Barbarian^"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "HB Defign of the following"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is uncorrected scan text: the long s often reads as f, and printed marginal notes are run into the body, breaking sentences.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1153,
+     "words": "Severalemi- 2. In this dafk State of Things"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "Beside the colony-by-colony story it sets out the rules given to missionaries, work among enslaved people and the Iroquois, and two letters by the Bishop of London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3508,
+     "words": "The Society advife their Miffionaries"
+    },
+    {
+     "line": 9602,
+     "words": "neral Order mentioned before, to all their"
+    },
+    {
+     "line": 10395,
+     "words": "Letter to the"
+    },
+    {
+     "line": 10915,
+     "words": "Exhorting them to gwe their"
+    },
+    {
+     "line": 11047,
+     "words": "horder on New- York and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It writes from the Church of England's side, counting the settling of that church in the colonies as part of spreading the Christian faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14065,
+     "words": "The Propagation of the Gofpel, the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "It urges that enslaved people be taught and baptised, yet prints the Bishop of London's assurance that baptism changes nothing in masters' property or slaves' duties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9490,
+     "words": "their firft Inftitution, ftrove to promote"
+    },
+    {
+     "line": 10682,
+     "words": "and the embracing of"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Society arose",
+   "ref": "Chapter I",
+   "lines": [
+    1059,
+    1523
+   ],
+   "anchor": {
+    "line": 1106,
+    "words": "a further difficulty arofe"
+   },
+   "speaker": "Humphreys",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Colonies lacked settled ministry amid many denominations; bequests, royal bounties and Bishop Compton's efforts came before the charter.",
+   "limit": "The Society secretary's own story of its origins, from a Church of England standpoint toward other Christians."
+  },
+  {
+   "id": "p2",
+   "label": "Choosing missionaries and the rules given them",
+   "ref": "Chapter IV",
+   "lines": [
+    3364,
+    3631
+   ],
+   "anchor": {
+    "line": 3505,
+    "words": "them, with a Spirit of Meeknefs and"
+   },
+   "speaker": "Humphreys, reporting the Society's rules",
+   "questions": [
+    "C6.S1",
+    "C11.S6"
+   ],
+   "establishes": "Testimonials and checks required of candidates, then instructions: avoid meddling in government, win dissenters by meekness, preach, catechise, visit.",
+   "limit": "Rules as issued; they show what was asked of missionaries, not how each behaved."
+  },
+  {
+   "id": "p3",
+   "label": "George Keith's preaching tour and the Quakers",
+   "ref": "Chapter IV",
+   "lines": [
+    3643,
+    3882
+   ],
+   "anchor": {
+    "line": 3712,
+    "words": "feparatift fakers or Keithians, who had"
+   },
+   "speaker": "Humphreys, summarising Keith's account",
+   "questions": [],
+   "establishes": "Keith, a travelling preacher, is welcomed by Keithians who had left the Quakers. With John Talbot he baptises at least 200 in the middle colonies. He meets reviling language from other Quakers.",
+   "limit": "A summary of one missionary's own report, told by the body that sent him."
+  },
+  {
+   "id": "p4",
+   "label": "Why so few enslaved people were instructed",
+   "ref": "Chapter X",
+   "lines": [
+    9408,
+    9600
+   ],
+   "anchor": {
+    "line": 9582,
+    "words": "But the greateft Obftrudion is,"
+   },
+   "speaker": "Humphreys",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The Society directs missionaries to instruct enslaved people; lack of time, distance and above all the masters hinder it.",
+   "limit": "The Society aims at conversion and order; the passage does not let enslaved people speak for themselves."
+  },
+  {
+   "id": "p5",
+   "label": "Elias Neau's school and the 1712 New York plot",
+   "ref": "Chapter X",
+   "lines": [
+    9601,
+    9956
+   ],
+   "anchor": {
+    "line": 9757,
+    "words": "In the Year 1712, a confiderable Number"
+   },
+   "speaker": "Humphreys",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Neau teaches enslaved people in New York. After a violent plot to gain freedom his school is blamed and night movement restricted, though few of his scholars were charged; the governor then backs him.",
+   "limit": "The account of plot and trials is the Society's, defending its own catechist; it is not a court record."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism does not change a slave's civil state",
+   "ref": "Bishop of London's letter to masters",
+   "lines": [
+    10393,
+    10906
+   ],
+   "anchor": {
+    "line": 10682,
+    "words": "and the embracing of"
+   },
+   "speaker": "Edmund Gibson, Bishop of London",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The bishop urges masters to have enslaved people taught. He answers that baptism leaves property, sale and obedience as they were, and leaves masters to judge when severity is needed.",
+   "limit": "One bishop's letter, reprinted by the Society; it urges instruction while accepting slavery."
+  },
+  {
+   "id": "p7",
+   "label": "The Mohawk mission and why it was given up",
+   "ref": "Chapter XI",
+   "lines": [
+    11876,
+    12439
+   ],
+   "anchor": {
+    "line": 12401,
+    "words": "Mr. Andrews wrote feveral Accounts"
+   },
+   "speaker": "Humphreys, drawing on the missionary's reports",
+   "questions": [
+    "C11.S6",
+    "C5.S6"
+   ],
+   "establishes": "Andrews teaches through an interpreter and translated scripture; parents resist English schooling, distrust grows, and the Society finally lets the mission end.",
+   "limit": "The missionaries' and Society's view of the Iroquois, with contemptuous descriptions; Iroquois reasons come only through them."
+  }
+ ]
+}

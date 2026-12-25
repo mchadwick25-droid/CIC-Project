@@ -208,7 +208,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Patriarch Parthenius confirmed only the text in his own language. He says he had not read the Latin translation on the facing pages.",
+   "statement": "Patriarch Parthenius and his synod confirmed only the text in their own language. Their letter says they had not read the Latin translation on the facing pages.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -225,7 +225,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The text approved was not simply the one sent from Kyiv. Nectarius says the Moldavian meeting purged it of foreign doctrines; the 1672 Synod of Jerusalem says Meletius Syrigus corrected it.",
+   "statement": "Nectarius says the delegates in Moldavia purged the book of foreign doctrines before the patriarchs approved it. The 1672 Synod of Jerusalem says Meletius Syrigus revised and corrected it where needed.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -263,7 +263,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "John Covel, a Cambridge critic writing in 1722, argued that Syrigus had remodelled Mogila's book to match the Council of Trent, above all on the Eucharist. This is a hostile judgement.",
+   "statement": "John Covel, a hostile Cambridge critic, argued in a book of 1722 that Syrigus had remodelled Mogila's book to match the Council of Trent, above all on the Eucharist.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [

@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "The prologue's writer names himself John Michaelensis. He says the council and the abbot of Clairvaux ordered him to serve as its scribe.",
+   "statement": "The prologue's writer names himself John Michaelensis. He was its scribe, he says, by order of the council and the abbot of Clairvaux, to whom the task had been entrusted.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -112,7 +112,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The prologue says matters the council could not settle from memory or reckoning were left to Pope Honorius and Patriarch Stephen of Jerusalem, with the Templar chapter's assent.",
+   "statement": "The prologue says matters the council could not properly report and weigh were left to Pope Honorius and Patriarch Stephen of Jerusalem, with the Templar chapter's assent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -133,10 +133,14 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The Rule speaks for the churchmen of the council in favour of the new knighthood. The prologue lists a papal legate, archbishops, bishops, abbots including Bernard, and lay witnesses.",
+   "statement": "The prologue speaks as \"we\", the churchmen gathered at Troyes, who welcome the new knighthood. It lists a papal legate, archbishops, bishops, abbots including Bernard, and lay witnesses.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 34537,
+     "words": "Nos ergo cum omni gratulatione"
+    },
     {
      "line": 34573,
      "words": "Primus quidem refedit Mattheus"
@@ -144,6 +148,10 @@
     {
      "line": 34483,
      "words": "fupra nominatus abbas Bernar"
+    },
+    {
+     "line": 34490,
+     "words": "Caterum vero de non litteratis"
     }
    ]
   },
@@ -263,10 +271,6 @@
   {
    "field": "uncertainty",
    "looked_in": "the entry, lines 34372-35917, for a note weighing which chapters were added after the council"
-  },
-  {
-   "field": "place",
-   "looked_in": "nothing sought beyond Troyes, named at lines 34382-34383 and 34543"
   }
  ],
  "passages": [
@@ -318,11 +322,11 @@
     "line": 34665,
     "words": "Quando vero quilibet fratrum remanentium"
    },
-   "speaker": "The council, as the Rule",
+   "speaker": "The Rule, as issued by the council",
    "questions": [
     "C7.S3",
     "C3.S5",
-    "C10.S4"
+    "C10.S2"
    ],
    "establishes": "Knights hear the daily office or say set Lord's Prayers; for a dead brother there are Mass, a hundred Lord's Prayers, and food for a poor man for forty days.",
    "limit": "Rules for one military order; they show what was prescribed, not what was done. The columns are interleaved."
@@ -330,19 +334,20 @@
   {
    "id": "p4",
    "label": "Meals, fasting, reading and bread for the poor",
-   "ref": "Rule, chapters on the table",
+   "ref": "Rule, chapters 8-15",
    "lines": [
-    34764,
-    34935
+    34696,
+    34959
    ],
    "anchor": {
     "line": 34780,
     "words": "In hebdomada namque"
    },
-   "speaker": "The council, as the Rule",
+   "speaker": "The Rule, as issued by the council",
    "questions": [
     "C7.S5",
-    "C12.S1"
+    "C12.S1",
+    "C10.S2"
    ],
    "establishes": "Meals in silence with holy reading, meat normally three times a week, vegetable days, Friday Lenten food in season, and a tenth of the bread for alms.",
    "limit": "A rule for these knights; lay or monastic diet elsewhere cannot be read from it."
@@ -359,7 +364,7 @@
     "line": 35460,
     "words": "atque increduios, qui femper Vir"
    },
-   "speaker": "The council, as the Rule",
+   "speaker": "The Rule, as issued by the council",
    "questions": [
     "C9.S4"
    ],
@@ -378,18 +383,17 @@
     "line": 35603,
     "words": "Sorores quidem amplius periculofum"
    },
-   "speaker": "The council, as the Rule",
+   "speaker": "The Rule, as issued by the council",
    "questions": [
-    "C8.S4",
     "C8.S7"
    ],
-   "establishes": "Married men may share the brotherhood without the white mantle; no more sisters are to be taken; children wait until they can bear arms.",
+   "establishes": "Married men may share the brotherhood without the white mantle, but not live in the same house as the celibate brothers; no more sisters are to be taken; children wait until they can bear arms.",
    "limit": "Discipline of one order; its warning about women reflects the lawgivers' view. Two columns are interleaved."
   },
   {
    "id": "p7",
-   "label": "White for knights, black or brown for others",
-   "ref": "Rule, chapters on dress",
+   "label": "White for knights, black or plain cloth for others",
+   "ref": "Rule, chapters 20-22",
    "lines": [
     34938,
     35061
@@ -398,12 +402,12 @@
     "line": 35046,
     "words": "montanis partibus quidam pfeudofratres"
    },
-   "speaker": "The council, as the Rule",
+   "speaker": "The Rule, as issued by the council",
    "questions": [
-    "C10.S7"
+    "C12.S2"
    ],
-   "establishes": "Professed knights wear white for chastity; squires and servants wear black or brown, because false brothers in white had caused scandal.",
-   "limit": "Shows rank inside the order as ruled; it does not describe how members were recruited by class."
+   "establishes": "Professed knights wear white as a sign of chastity. Squires and servants wear black or cheap one-coloured cloth, because white on servants had brought harm and false brothers had claimed the Temple's name.",
+   "limit": "Dress inside one order, as ruled; it does not show what was worn elsewhere or how far the rule was kept."
   }
  ]
 }

@@ -268,14 +268,14 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The marginal notes beside the acts in volume 4 are also hostile: they call Candidianus's and the bishops' charges false. They are the edition's voice, not part of the minutes.",
+   "statement": "Volume 4's marginal notes are hostile too: one says Candidianus lies shamelessly, another that what the bishops allege is false or happened because of their open heresy. This is the edition's voice, not the minutes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
-     "line": 111007,
-     "words": "Falfa quoque"
+     "line": 111000,
+     "words": "Im pudenciffime"
     },
     {
      "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",

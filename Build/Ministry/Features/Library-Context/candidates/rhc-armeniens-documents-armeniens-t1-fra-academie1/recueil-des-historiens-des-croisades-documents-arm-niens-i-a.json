@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "rhc-armeniens-documents-armeniens-t1-fra-academie1/recueil-des-historiens-des-croisades-documents-arm-niens-i-a",
+ "file": "rhc-armeniens_documents-armeniens-t1-fra_academie1869.txt",
+ "title": "Recueil des historiens des croisades, Armenian Documents, volume 1 (Armenian writers in French, 1869)",
+ "row_ids": [
+  "rhc-armeniens_documents-armeniens-t1-fra_academie1869--recueil-des-historiens-des-croisades-documents-armeniens-i",
+  "rhc-armeniens_documents-armeniens-t1-fra_academie1869--recueil-des-historiens-des-croisades-documents-armeniens-i-2"
+ ],
+ "work_lines": [
+  253,
+  80530
+ ],
+ "in_brief": "Édouard Dulaurier's 1869 volume gives Armenian writers on the crusade era and Cilician Armenia in French, some whole and some in extracts. He says most were contemporaries. The later appendix is his own reconstruction, and the Armenian text is unreadable in this scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is the first volume of Armenian documents in the Recueil of crusade historians, published for the Académie des inscriptions, Paris, Imperial Press, 1869.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "DOCUMENTS ARMÉNIENS"
+    },
+    {
+     "line": 225,
+     "words": "DE L’ACADÉMIE DES INSCRIPTIONS ET BELLES-LETTRES"
+    },
+    {
+     "line": 238,
+     "words": "M DCCC LXIX"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Édouard Dulaurier, to whom the Academy entrusted it, assembled and translated the volume; its chronicles, poems and letters are by various Armenian authors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "Lun des deux volumes dont l'Académie"
+    },
+    {
+     "line": 907,
+     "words": "ÉD. DULAURIER"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It gathers Armenian accounts of the crusades and of the Cilician Armenians' part in them, some given in extracts of varying length and some entire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "arméniens nous ont laissés sur les croisades"
+    },
+    {
+     "line": 266,
+     "words": "été reproduits 1c1 par extraits"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Dulaurier says nearly all these writers were contemporaries, close to and often facing the events they recorded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "uon sont dus, presque tous, à des contemporains"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Dulaurier says the Armenian writers take the story to 1340 at the latest; his appendix carries it through the Lusignan kings to the kingdom's destruction in 1375.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74708,
+     "words": "d'Ani s'arrêter à l'année 789"
+    },
+    {
+     "line": 74714,
+     "words": "époque où le royaume de la Petite Arménie fut détruit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "For the Lusignan period Dulaurier had no Armenian historians to follow, so the appendix is his own reconstruction from foreign writers, papal and royal papers and Armenian copyists' notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 608,
+     "words": "reste aucun souvenir historique de provenance nationale"
+    },
+    {
+     "line": 74744,
+     "words": "souvent interrompues. J'ai glané tout ce que"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Dulaurier says nearly all the works were unpublished when printed, and that he sought or had copied manuscripts not held in Paris libraries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 863,
+     "words": "Les ouvrages que j'ai rassemblés étaient"
+    },
+    {
+     "line": 866,
+     "words": "au loin ou faire copier à grands frais"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The originals are Armenian, printed along with Dulaurier's French; in this scan the Armenian is mostly unreadable, so wording cannot be checked from it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 881,
+     "words": "a occasionné des difhicultés et des lenteurs"
+    },
+    {
+     "line": 882,
+     "words": "regard jeté sur l'écriture arménienne"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Dulaurier admits likely errors of printing and of interpretation in obscure or damaged passages, giving as a specimen the badly mutilated funeral oration for Count Baldwin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 889,
+     "words": "J'ai commis aussi sans doute plus d'une erreur"
+    },
+    {
+     "line": 894,
+     "words": "funèbre du comte Baudouin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "From the two elegies on Edessa and Jerusalem he kept historical details and left out the long attacks on Muslims and the theological and devotional digressions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "trait de ces deux compositions tout ce qu'elles"
+    },
+    {
+     "line": 478,
+     "words": "ainsi que les longues digressions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Dulaurier reads the material from a Western crusade viewpoint, speaking of 'our holy wars' and 'our ancestors'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10874,
+     "words": "nos guerres saintes d'outre-mer"
+    },
+    {
+     "line": 10876,
+     "words": "où nos ancêtres vinrent jouer un rôle si glorieux"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Dulaurier sees two parties in these writings: king and nobles joining Rome for political ends, and lower clergy and people resisting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 573,
+     "words": "se dessiner au vif l'antagonisme des deux partis"
+    },
+    {
+     "line": 577,
+     "words": "populaires repousser ces tentatives"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "He wrote for modern students of the crusades who could not read the original texts, setting Armenian evidence beside other sources in his notes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "biité de recourir aux lexles originaux"
+    },
+    {
+     "line": 820,
+     "words": "les témoignages arméniens avec ceux que j'ai"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Dulaurier says the Académie des inscriptions et belles-lettres had entrusted him, some years before, with publishing this volume and one other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "Lun des deux volumes dont l'Académie"
+    },
+    {
+     "line": 260,
+     "words": "lettres m'a fait l'honneur de me confier la publication"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The extract from Michael the Syrian is not by an Armenian: it comes from an Armenian translation of his Syriac chronicle, whose original Dulaurier in 1869 believed lost or not yet found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41590,
+     "words": "telle qu'elle existe aujourd'hui en langue armé"
+    },
+    {
+     "line": 41592,
+     "words": "nous ne possédons plus l'original"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Not every piece is from the period: the rhymed list of kings by Mardiros gives its own date, which Dulaurier works out as 1671 to 1672.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74008,
+     "words": "De moi, Mardiros"
+    },
+    {
+     "line": 74021,
+     "words": "5 octobre 1671"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dulaurier on how he built the collection",
+   "ref": "Préface",
+   "lines": [
+    259,
+    313
+   ],
+   "anchor": {
+    "line": 268,
+    "words": "pour le sujet auquel ce livre est consacré"
+   },
+   "speaker": "Édouard Dulaurier, the editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The authors are ordered by period, given in extracts or whole, and their overlapping accounts are deliberately kept separate, not merged.",
+   "limit": "The 1869 editor describing his own method and judging his authors' closeness to events."
+  },
+  {
+   "id": "p2",
+   "label": "Nerses: we are not the only people of Christ",
+   "ref": "Réflexions, I",
+   "lines": [
+    65283,
+    65343
+   ],
+   "anchor": {
+    "line": 65336,
+    "words": "Je n'admets pas le moins du monde"
+   },
+   "speaker": "Saint Nerses of Lampron, in a dialogue with John",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Nerses reports monastic customs of Franks, Greeks and Syrians and rejects the claim that Armenians alone are Christ's people.",
+   "limit": "One Armenian churchman's side in a quarrel among Armenians; John states the opposing view, and this is an extract."
+  },
+  {
+   "id": "p3",
+   "label": "Nerses on unleavened bread and unmixed wine",
+   "ref": "Réflexions, II",
+   "lines": [
+    65414,
+    65471
+   ],
+   "anchor": {
+    "line": 65458,
+    "words": "Les Franks et nous autres Arméniens"
+   },
+   "speaker": "Saint Nerses of Lampron",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "How Franks, Greeks and Armenians differ at mass: Franks and Armenians use unleavened bread, Greeks leavened, and Armenians add no water.",
+   "limit": "One Armenian writer's comparison for his own time, argued to show the customs serve one end."
+  },
+  {
+   "id": "p4",
+   "label": "Nerses answers King Leo's order",
+   "ref": "Lettre au roi Léon II",
+   "lines": [
+    66078,
+    66234
+   ],
+   "anchor": {
+    "line": 66081,
+    "words": "arriva notre prince Héthoum"
+   },
+   "speaker": "Saint Nerses of Lampron, to King Leo II",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Ordered to give up his ways or lose his honours, he accepts humiliation, says he received opponents as brothers, offers to answer them, and says he will suffer death for the truth.",
+   "limit": "His own defence in a live dispute; the opponents' case appears only as he reports it. Dulaurier says he was regarded as leader of the party favouring the Latins."
+  },
+  {
+   "id": "p5",
+   "label": "Mekhithar tells a papal legate Peter was judged",
+   "ref": "Conference at Acre, 1262",
+   "lines": [
+    74600,
+    74686
+   ],
+   "anchor": {
+    "line": 74600,
+    "words": "D'où l'Église de Rome, continuai-je"
+   },
+   "speaker": "Mekhithar of Daschir, reporting his own debate",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He argues from Acts that the other apostles judged Peter, so Rome cannot judge other apostolic sees while escaping their judgment.",
+   "limit": "The Armenian envoy's own account of the debate, in a work its title says King Hethum ordered; it is not the legate's record."
+  },
+  {
+   "id": "p6",
+   "label": "Matthew of Edessa on the Franks' arrival (1096)",
+   "ref": "First Crusade extract, ch. I",
+   "lines": [
+    12670,
+    12686
+   ],
+   "anchor": {
+    "line": 12670,
+    "words": "En l'année 545 de l'ère arménienne"
+   },
+   "speaker": "Matthew of Edessa, the chronicler",
+   "questions": [],
+   "establishes": "Matthew reads the western expedition as fulfilling a prophecy of the patriarch Nerses and Daniel's vision, God using them to fight the Persians.",
+   "limit": "One Armenian cleric's interpretation; the editor says he uses 'Persians' for the Seljuk Turks."
+  },
+  {
+   "id": "p7",
+   "label": "Sempad on Leo's coronation",
+   "ref": "Sempad's chronicle, years 646-647",
+   "lines": [
+    69542,
+    69660
+   ],
+   "anchor": {
+    "line": 69627,
+    "words": "Le 6 janvier, jour de la fête"
+   },
+   "speaker": "The Constable Sempad, the chronicler",
+   "questions": [],
+   "establishes": "Nerses's embassy to Constantinople, the crown from the German emperor, and Leo's consecration as king under Roman church and German overlordship.",
+   "limit": "The editor says Sempad was born in 1208, after these events; his footnote dates the coronation a year earlier than the text's heading."
+  },
+  {
+   "id": "p8",
+   "label": "Hethum II, Rome and the date of Easter",
+   "ref": "Editor's note on Hethum's poem",
+   "lines": [
+    63056,
+    63120
+   ],
+   "anchor": {
+    "line": 63108,
+    "words": "Héthoum rassembla les évêques et les docteurs"
+   },
+   "speaker": "Édouard Dulaurier, the editor",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The king's ties with the pope, the deposed catholicos, and his council's choice of the Greek and Latin Easter date, resisted in Greater Armenia.",
+   "limit": "The editor's summary of later history, not words of Hethum or his contemporaries."
+  }
+ ]
+}

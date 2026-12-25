@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "theiner-vetera-monumenta-slavorum-meridionalium-v1/vetera-monumenta-slavorum-meridionalium-tomus-i-theiner-1863",
+ "file": "theiner_vetera-monumenta-slavorum-meridionalium-v1-lat_1863.txt",
+ "title": "The Bosnian priors' undertaking to Rome, 1203, in Theiner's Vatican documents on the south Slavs, volume 1",
+ "row_ids": [
+  "theiner_vetera-monumenta-slavorum-meridionalium-v1-lat_1863--vetera-monumenta-slavorum-meridionalium-tomus-i-theiner-1863"
+ ],
+ "work_lines": [
+  5912,
+  5999
+ ],
+ "in_brief": "Theiner's 1863 volume of Vatican documents prints the 1203 undertaking in which Bosnian priors, known as Christians, promised obedience to Rome before a papal envoy and Ban Culin. Nearby letters show the pope's suspicion of them. It is a pledge made under threat, in Latin, read here from an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Document XXXV is a solemn undertaking in the first person plural, dated, sworn before witnesses and subscribed, printed among papal register letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5964,
+     "words": "promittimus  coram  deo  et  sanctis  eius"
+    },
+    {
+     "line": 5991,
+     "words": "Marinus  archidiaconus  Ragusii  subscripsimus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The speakers are the priors of men in Bosnia called by the special privilege of the Christian name, acting for all their brotherhood before the papal chaplain John de Casamaris.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5960,
+     "words": "Nos  Priores  illorum  hominum,  qui  hactenus"
+    },
+    {
+     "line": 5961,
+     "words": "singulariter  Christiani  nominis  prerogativa  vocati"
+    },
+    {
+     "line": 5962,
+     "words": "in  presentia  dui  1.  de  Casamaris"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The undertaking is dated 1203, the sixth year of Innocent III, on the sixth day before the Ides of April (8 April).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5959,
+     "words": "Anno  ab  ipsius  incarnatione  m.cc.iii."
+    },
+    {
+     "line": 5991,
+     "words": "sexto  Idus  Aprilis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "It was made in Bosnia beside a river at a place called Bolino Poili, with Ban Culin present as patron.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5990,
+     "words": "iuxta  flumen  loco  qui  vocatur  Bolino"
+    },
+    {
+     "line": 5963,
+     "words": "presente  patrono  Bano  Culino  domino Bosne"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Lubin and Brageta then went to the king of Hungary and swore to it for all. The scan damages that date; Theiner's list of contents gives 30 April.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5992,
+     "words": "nos  Lubin  et  Brageta  ex  voluntate  omnium  fratrum"
+    },
+    {
+     "line": 5997,
+     "words": "Actum  in  Insula  Regia"
+    },
+    {
+     "line": 341,
+     "words": "30.  April  Monachi  schismatici  Bosnensos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The priors promise to obey the Roman church, renounce the schism they are reputed to hold, and receive no Manichaean or other heretic to live with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5967,
+     "words": "abrenuntiamus  Bcismati,  quo  ducimur  infamati"
+    },
+    {
+     "line": 5983,
+     "words": "Manicheum  vel  alium  hereticum  ad  habitandum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The words were pledged to Rome under penalty: their places and goods were put at stake should they follow heresy. They are not a free statement of belief.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5966,
+     "words": "loca  nostra  cum  possessionibus  et  rebus  omnibus"
+    },
+    {
+     "line": 5967,
+     "words": "si  aliquo  tempore  deinceps  sectati  fuerimus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "In 1200 Innocent III urged the Hungarian king to act against Culin unless he banished heretics, who Innocent had heard were honoured by Culin and called Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5464,
+     "words": "vocans  eos  antonomasice  Christianos"
+    },
+    {
+     "line": 5467,
+     "words": "nisi  Banus  prodictus  universos  hereticos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "A 1202 papal letter says Culin answered that he believed these people Catholic and asked for an examiner. Innocent sent Casamaris with the archbishop of Split.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5618,
+     "words": "quod  eos  non  hereticos,  sed  catholicos  esse  credebat"
+    },
+    {
+     "line": 5623,
+     "words": "ut  aliquem  virum  idoneum  de  latere"
+    },
+    {
+     "line": 5628,
+     "words": "te,  fili  lobannes,  ad  huiusmodi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Augustin Theiner's collection, printed at Rome in 1863 from Vatican records; Theiner signs as editor and dedicates it to Bishop Strossmayer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "AUGUSTINO  THEINER"
+    },
+    {
+     "line": 103,
+     "words": "DOMINO  JOSEPHO  GEORGIO  STROSSMAYEE"
+    },
+    {
+     "line": 87,
+     "words": "ROMAE  TTPIB  VATICANIS  1863"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Theiner says he compared Innocent's letters on the Slavs with the reading of the original Vatican register. This document is cited as year six, letter 141.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "ad  genuinam  codicis  originalis  Vaticani"
+    },
+    {
+     "line": 5957,
+     "words": "R*g  An  VI.  *p.  141"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is papal-register Latin. This copy is an uncorrected scan, badly damaged in headings and some words, so exact wording needs the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5957,
+     "words": "Instrumenlum.  quo  Bo  Boiac  monachi"
+    },
+    {
+     "line": 5992,
+     "words": "Deinde  nos  Lubin  et  Brageta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Casamaris, reporting to the pope, speaks of the business of those former Patarines in Bosnia as dealt with, and proposes Latin and new bishoprics there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5917,
+     "words": "Tractato  negotio  illorum  quondam  Patarinorum"
+    },
+    {
+     "line": 5929,
+     "words": "aliquis  Latinus  ibi  poneretur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The undertaking is addressed to the Roman church: the priors promise before God and the saints to stand by its ordering and commands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5964,
+     "words": "promittimus  coram  deo  et  sanctis  eius  stare"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The priors' undertaking to the Roman church, 1203",
+   "ref": "Doc. XXXV",
+   "lines": [
+    5955,
+    5999
+   ],
+   "anchor": {
+    "line": 5960,
+    "words": "Nos  Priores  illorum  hominum,  qui  hactenus"
+   },
+   "speaker": "The priors of the Bosnian brotherhood, in a papal-register Latin text",
+   "questions": [
+    "C6.S1",
+    "C7.S2",
+    "C7.S3",
+    "C7.S4",
+    "C6.S5",
+    "C12.S2"
+   ],
+   "establishes": "The priors pledge prayer hours, altars and crosses, both Testaments, communion seven times yearly, fasts, separate quarters for women, plain habit and a prelate confirmed by Rome.",
+   "limit": "These are promises made to a papal envoy, so they do not show what the brotherhood had practised or believed before.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p2",
+   "label": "Casamaris reports on the former Patarines and Bosnia's bishopric",
+   "ref": "Doc. XXXIV",
+   "lines": [
+    5912,
+    5932
+   ],
+   "anchor": {
+    "line": 5917,
+    "words": "Tractato  negotio  illorum  quondam  Patarinorum"
+   },
+   "speaker": "John de Casamaris, papal legate, writing to the pope",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The legate reports the Patarine business handled, says Culin's realm has a single bishopric now vacant, and suggests a Latin and three or four new bishops.",
+   "limit": "A Roman envoy's brief report on his mission; it names these people from outside.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Innocent III asks the king of Hungary to act against Culin",
+   "ref": "Doc. XX, 1200",
+   "lines": [
+    5417,
+    5478
+   ],
+   "anchor": {
+    "line": 5464,
+    "words": "vocans  eos  antonomasice  Christianos"
+   },
+   "speaker": "Pope Innocent III, to the king of Hungary",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Innocent sets out penalties for heretics and asks the king to drive out Culin and the heretics unless the ban banishes them.",
+   "limit": "A hostile account built on what the pope had heard; its picture of their teaching is polemic.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Commission to examine Culin's people, 1202",
+   "ref": "Doc. XXV",
+   "lines": [
+    5605,
+    5641
+   ],
+   "anchor": {
+    "line": 5618,
+    "words": "quod  eos  non  hereticos,  sed  catholicos  esse  credebat"
+   },
+   "speaker": "Pope Innocent III, to the archbishop of Split and Casamaris",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The pope reports Culin's defence and orders an inquiry into the faith and life of Culin, his wife and people, with power to proceed against heresy.",
+   "limit": "The ban's answer reaches us only as the pope repeats it; the suspicion of Cathar heresy is the pope's wording.",
+   "read_with": "p1"
+  }
+ ]
+}

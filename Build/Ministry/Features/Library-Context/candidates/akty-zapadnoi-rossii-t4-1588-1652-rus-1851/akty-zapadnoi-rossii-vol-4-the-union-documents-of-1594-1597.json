@@ -273,7 +273,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The editors think number 104, the Orthodox act deposing the metropolitan, is a summary of a synod decree with the marks of translation from Greek. They report another historian's date of 10 October.",
+   "statement": "The editors think number 104, the Orthodox act deposing the metropolitan, is a summary of a synod decree with marks of translation from Greek. They date it 8 October or later; another historian, 10 October.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -284,6 +284,14 @@
     {
      "line": 53449,
      "words": "слишкомъ  замѣтенъ  характеръ  Греческой"
+    },
+    {
+     "line": 14008,
+     "words": "1596  Октября  8,  или  позже"
+    },
+    {
+     "line": 53452,
+     "words": "что  эта  грамота  состоялась"
     }
    ]
   }

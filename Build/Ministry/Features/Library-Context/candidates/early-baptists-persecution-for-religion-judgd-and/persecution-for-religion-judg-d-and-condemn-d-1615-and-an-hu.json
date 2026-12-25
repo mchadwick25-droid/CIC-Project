@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "early-baptists-persecution-for-religion-judgd-and/persecution-for-religion-judg-d-and-condemn-d-1615-and-an-hu",
+ "file": "early-baptists_persecution-for-religion-judgd-and-condemnd_1662.txt",
+ "title": "Persecution for Religion Judged and Condemned (1615), with An Humble Supplication to the King (1620)",
+ "row_ids": [
+  "early-baptists_persecution-for-religion-judgd-and-condemnd_1662--persecution-for-religion-judg-d-and-condemn-d-1615-and-an"
+ ],
+ "work_lines": [
+  15,
+  3968
+ ],
+ "in_brief": "Two early English Baptist pleas for freedom of conscience, reprinted in 1662. A dialogue argues that no one should be forced to worship, and that only baptized believers form the church. A petition to King James complains of long imprisonment. It is signed only collectively.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book holds a dialogue between an 'Antichristian' and a Christian, joined at times by an 'Indifferent man', followed by a humble supplication to the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "In a Discourse between an__"
+    },
+    {
+     "line": 707,
+     "words": "'Indifferent man. 1 have heard you all this while"
+    },
+    {
+     "line": 42,
+     "words": "An bumble SU PP DICATION"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The opening epistle is signed collectively, by Christ's unworthy witnesses and the king's faithful subjects, 'commonly (but most falsely) called' Anabaptists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "fairhful SubjeHts"
+    },
+    {
+     "line": 292,
+     "words": "Commonly ( but niofl ally) called"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "W. T. Whitley in 1909 gives the 1615 dialogue to John Murton, a London General Baptist leader.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "general-baptist-assembly_minutes-v1-1654-1728_whitley1909.txt",
+     "line": 607,
+     "words": "Murton, a young furrier from Gainsborough"
+    },
+    {
+     "file": "general-baptist-assembly_minutes-v1-1654-1728_whitley1909.txt",
+     "line": 610,
+     "words": "Murton in 161 5"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A 1922 history also names Murton, but says authorship of these tracts is questioned, though the work is from his congregation. The scan's source record reports an attribution to Thomas Helwys.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
+     "line": 8993,
+     "words": "JOHN  MURTON,  who  replaced  Thomas  Helwys"
+    },
+    {
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
+     "line": 9007,
+     "words": "Yet the authorship of all these tracts is questioned"
+    },
+    {
+     "line": 2,
+     "words": "the host attributes it to Thomas Helwys"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title page says the pieces were printed in 1615 and 1620 and reprinted in 1662; the supplication's own heading says it was presented in 1620.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "Printed in the years, 1615.and 1620"
+    },
+    {
+     "line": 2630,
+     "words": "As it was preſented, 1620"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The epistle addresses all who wish Jerusalem well; the supplication addresses King James, Prince Charles, the nobility, judges and gentry assembled in Parliament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "Toalfthat truly wish Jeru/alem's Profperi"
+    },
+    {
+     "line": 2633,
+     "words": "Tothe High and Mighty Kina, JAMES"
+    },
+    {
+     "line": 2644,
+     "words": "afſemblecd 1a this preſent P arliamenr"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The writers speak as people under punishment for religion: the supplication describes long imprisonments in which many have died, leaving widows and children, and goods taken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2671,
+     "words": "Onr miſeries are long and-lingring Impriſounents"
+    },
+    {
+     "line": 2674,
+     "words": "for many. years -in drvers Counties"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writers baptize only on repentance and faith, reject the label Anabaptist, and attack England's church power as the image of the Beast of Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2604,
+     "words": "baptizing of flare ai confeſs with the-mouth"
+    },
+    {
+     "line": 2605,
+     "words": "And if they be Anabaptiſts that deny Baptiſm"
+    },
+    {
+     "line": 31,
+     "words": "Proving alſo, That the Spiritual Power in England, is the Image of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "They profess obedience to the king with body and goods, but deny that any mortal, king included, may rule conscience or head the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 533,
+     "words": "body, goods,and all thar I have"
+    },
+    {
+     "line": 581,
+     "words": "God forbid that any mortal man ſhould ſo equalize himſelf with"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The 'Antichristian' is a constructed opponent who voices the case to be answered; his lines are not the authors' view. The epistle says dialogue form lets objections be set down and answered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 369,
+     "words": "Hy come you not to Church"
+    },
+    {
+     "line": 262,
+     "words": "Becanſe all the Objeftions that we"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The argument leans on Scripture and on King James's own words about allegiance, and later cites Protestant and older writers, as these authors report them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1528,
+     "words": "In. his Apology forthe Oath of Allegiance"
+    },
+    {
+     "line": 3549,
+     "words": "Illary againſt Auxentins"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The dialogue points readers to the group's own printed Confession, published a few years before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2582,
+     "words": "may fe in our Confeſſion i in print"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "English, scanned from the 1662 printing with no correction; the scan is often badly garbled, so quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "Printed in the years, 1615.and 1620"
+    },
+    {
+     "line": 7,
+     "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The 1662 reprint was made, its title page says, to establish some and convince others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "And now Reprinted"
+    },
+    {
+     "line": 56,
+     "words": "for the Eſtabliſhing ſome, and Convincing others, 1662"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the title page, lines 15-60, and the end of the supplication, lines 3930-3970, for a place or printer"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Forced worship is not accepted by God; king and conscience",
+   "ref": "Dialogue, opening",
+   "lines": [
+    362,
+    720
+   ],
+   "anchor": {
+    "line": 431,
+    "words": "None ſhould be compelled to worſhip God"
+   },
+   "speaker": "The Christian, answering the Antichristian; the Indifferent man assents at the end",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Worship without faith is sin, so compulsion cannot produce it. The king commands body and goods; the soul belongs to another King.",
+   "limit": "The writers' case in a staged debate; the opponent's lines are theirs to answer."
+  },
+  {
+   "id": "p2",
+   "label": "Freedom for all religions, and the case of Catholics and Jews",
+   "ref": "Dialogue, on permitting all religions",
+   "lines": [
+    723,
+    975
+   ],
+   "anchor": {
+    "line": 935,
+    "words": "we are to wait for the Jews Converſion, and not to deſtroy them"
+   },
+   "speaker": "The Christian, answering the Antichristian and the Indifferent man",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "The writers argue freedom would not endanger the state if subjects are loyal, would calm Catholics, and that Jews are to be awaited in conversion, not destroyed.",
+   "limit": "The wording about Catholics and Jews is hostile; the plea is for no force, not for their beliefs."
+  },
+  {
+   "id": "p3",
+   "label": "Attending the state church from fear, and returning",
+   "ref": "Dialogue, on weakness",
+   "lines": [
+    2066,
+    2124
+   ],
+   "anchor": {
+    "line": 2090,
+    "words": "through weakneſs, there is mexcy"
+   },
+   "speaker": "The Christian, answering the Indifferent man",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Going back to state worship from fear is called sin, but with unfeigned repentance there is mercy, even many times over.",
+   "limit": "One group's counsel to a waverer; the dialogue is staged."
+  },
+  {
+   "id": "p4",
+   "label": "Believers' baptism and who may baptize",
+   "ref": "Dialogue, on baptism",
+   "lines": [
+    2125,
+    2447
+   ],
+   "anchor": {
+    "line": 2292,
+    "words": "let me hear jour confirmation of your praftice"
+   },
+   "speaker": "The Christian, answering the Indifferent man",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The writers require baptism on faith, reject Roman and English infant baptism, and hold that a disciple who preaches and converts may also baptize.",
+   "limit": "A contested position argued against named rivals; their opponents' views appear only as these writers state them."
+  },
+  {
+   "id": "p5",
+   "label": "Against fleeing abroad from persecution",
+   "ref": "Dialogue, on flight",
+   "lines": [
+    2495,
+    2578
+   ],
+   "anchor": {
+    "line": 2503,
+    "words": "hath been the overthrow of Religion in this Land"
+   },
+   "speaker": "The Christian, answering the Indifferent man",
+   "questions": [],
+   "establishes": "The writers blame those who left for other countries for weakening the faithful at home, and argue that God's people should stay and witness.",
+   "limit": "A dispute among Separatists seen from one side; 'flyers' is the writers' own word."
+  },
+  {
+   "id": "p6",
+   "label": "The supplication's plea to the king",
+   "ref": "Supplication, opening",
+   "lines": [
+    2621,
+    2770
+   ],
+   "anchor": {
+    "line": 2746,
+    "words": "your power to compel the heart"
+   },
+   "speaker": "The supplicants",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "They report years of imprisonment and loss, affirm loyalty and daily prayer for the rulers, and ask repeal of laws that persecute for conscience.",
+   "limit": "The petitioners' own account of their suffering; no reply is printed here."
+  },
+  {
+   "id": "p7",
+   "label": "The Spirit teaches the simple and poor",
+   "ref": "Supplication, chapter on who knows Scripture",
+   "lines": [
+    3024,
+    3130
+   ],
+   "anchor": {
+    "line": 3032,
+    "words": "Our Saviour faith, The Poor receive the"
+   },
+   "speaker": "The supplicants",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "They hold that those who fear God, mostly poor and simple, receive the Spirit to understand Scripture, and cite older and Protestant writers that ordinary people could read it.",
+   "limit": "Their argument; the quotations from earlier writers are as they relate them."
+  },
+  {
+   "id": "p8",
+   "label": "Persecution is against Christ's teaching",
+   "ref": "Supplication, chapter 6",
+   "lines": [
+    3422,
+    3478
+   ],
+   "anchor": {
+    "line": 3423,
+    "words": "the Doftrine' of Telus"
+   },
+   "speaker": "The supplicants",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "From the wheat and tares, Christ's rebuke of fire on the Samaritans and Paul's gentleness, they argue that carnal force has no place in Christ's kingdom.",
+   "limit": "The supplicants' reading of Scripture, addressed to the king."
+  }
+ ]
+}

@@ -218,7 +218,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is the 1762 London printing, signed only 'the Translator'. An 1898 notice says the version is attributed to Philip Lodvel, and dates its first publication 1772.",
+   "statement": "This is the 1762 London printing, which identifies its translator only as 'the Translator'. An 1898 notice says the version is attributed to Philip Lodvel, and dates its first publication 1772.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [

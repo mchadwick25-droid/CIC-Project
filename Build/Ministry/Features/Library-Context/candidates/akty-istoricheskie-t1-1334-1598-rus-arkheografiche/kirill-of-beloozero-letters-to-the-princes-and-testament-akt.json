@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "akty-istoricheskie-t1-1334-1598-rus-arkheografiche/kirill-of-beloozero-letters-to-the-princes-and-testament-akt",
+ "file": "akty-istoricheskie_t1-1334-1598-rus_arkheograficheskaia-kommissiia1841.txt",
+ "title": "Kirill of Beloozero: three letters to princes and his testament",
+ "row_ids": [
+  "akty-istoricheskie_t1-1334-1598-rus_arkheograficheskaia-kommissiia1841--kirill-of-beloozero-letters-to-the-princes-and-testament-akty-istoricheskie-i-nos-12-16-27-and-the-testament-of-1427"
+ ],
+ "work_lines": [
+  2720,
+  7399
+ ],
+ "in_brief": "Kirill, a monastery head, writes to three princes about peace with kin, ruling justly, and a wife's illness. In his testament he names a successor and asks a prince to protect the house. The pieces are in old Russian, in an 1841 printing whose scan has many errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The four pieces are three letters from Kirill to princes and his spiritual testament, printed apart from one another as numbers in an 1841 collection of state and church documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2723,
+     "words": "ЗЕРСКАГО МОНАСТЫРЯ ИГУМЕНА К приала"
+    },
+    {
+     "line": 3166,
+     "words": "16. — 1408 пли 1415. Носланак Бы"
+    },
+    {
+     "line": 6501,
+     "words": "в 1422. ПосланиЕ"
+    },
+    {
+     "line": 7255,
+     "words": "Тоня 9. Духовная"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Each piece speaks in Kirill's own name. The testament calls him hegumen, or head of the monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2739,
+     "words": "ло черньчищо многогрьшный сь своею"
+    },
+    {
+     "line": 3178,
+     "words": "Кирнаъ черньчище, грьшный"
+    },
+    {
+     "line": 7294,
+     "words": "Се ‘азъ Кирило пгуменъ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1841 editors date the letter to Grand Prince Vasilii 1399-1402 and the letter to Prince Georgii 1422.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2774,
+     "words": "1399 — 1402."
+    },
+    {
+     "line": 6501,
+     "words": "в 1422. ПосланиЕ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors give the letter to Prince Andrei as 1408 or a later year; the scan prints the second year unclearly, as 1415 or 1443.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3166,
+     "words": "16. — 1408 пли 1415."
+    },
+    {
+     "line": 3175,
+     "words": "1408 пли 1443."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The testament is headed 1427, 9 June. The editors' note gives the same day for Kirill's death, though the scan garbles digits in both places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7255,
+     "words": "52. — 1127 Тоня 9."
+    },
+    {
+     "line": 7389,
+     "words": "Списано св бумажнаго подлинника"
+    },
+    {
+     "line": 66669,
+     "words": "чался 1497 г. Поня 9"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The letters go to Grand Prince Vasilii Dmitrievich, to Prince Andrei Dmitrievich of Mozhaisk and to Prince Georgii Dmitrievich. The testament entrusts the monastery to Prince Andrei.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2739,
+     "words": "Князю Великому Василью Диинтреевичю"
+    },
+    {
+     "line": 3166,
+     "words": "1408 пли 1415. Носланак"
+    },
+    {
+     "line": 6512,
+     "words": "Лмитреевичю, Кирилище черньчище грышный"
+    },
+    {
+     "line": 7300,
+     "words": "Великому, сыну своему, Андрею"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The letters answer particular matters: a quarrel with the Suzdal princes, Andrei's report of a miracle of the Virgin, and the illness of Georgii's wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2859,
+     "words": "есми, господине Князь Велики, что смущеше"
+    },
+    {
+     "line": 3186,
+     "words": "преславномь чюдеси Пречистыа Богородица"
+    },
+    {
+     "line": 6532,
+     "words": "КнягинЬ, что въ недузБ лежить"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Kirill writes as a sinful monk whose community receives princes' alms and grants. The testament says their only protection against wrongdoers is God, the Virgin and the prince's grant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2793,
+     "words": "не забываеши въ пустомъ семь мет"
+    },
+    {
+     "line": 7341,
+     "words": "намь твопив нищимь ньчимь боронитиел"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The pieces are in old Russian with much church phrasing. In this scan the yat letter is often misread and headings are badly garbled, so quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7260,
+     "words": "Во имя Сватыя ШЖивоначальныя Тропца"
+    },
+    {
+     "line": 8,
+     "words": "yat read as a soft or hard sign"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors took the letters to Vasilii and Georgii from a sixteenth-century collection, and the letter to Andrei from a fifteenth-century one, formerly in the Kirillov monastery archive. They note many modernisations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2906,
+     "words": "почерковъ, ХУТ вЪка, л. 288"
+    },
+    {
+     "line": 3336,
+     "words": "черковь, ХУ вБка, л. 295"
+    },
+    {
+     "line": 6666,
+     "words": "почерковь, ХУТ вька, л. 292 об."
+    },
+    {
+     "line": 3344,
+     "words": "однако встрается множество подиовлений"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The testament was copied from the paper original kept at the Kirillov monastery. The editors say the earlier printing in the History of the Russian Hierarchy is full of gross errors, omissions and modernisations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7389,
+     "words": "Списано св бумажнаго подлинника"
+    },
+    {
+     "line": 7392,
+     "words": "Терархш ч. ГУ. стр. 418"
+    },
+    {
+     "line": 7393,
+     "words": "грубыми ошибками, пропускани"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editors think Kirill was interceding for the sons of Dmitrii Konstantinovich when he wrote to Vasilii about the Suzdal princes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 66559,
+     "words": "Преподобный Кириаль ходатайствоваль, кажется, за дьтей"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Kirill's words about his own great sinfulness stand in letters and a testament that use set forms of monastic humility. They are not a record of particular wrongs.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6619,
+     "words": "человькь окаяннЪе п грышифе"
+    },
+    {
+     "line": 7263,
+     "words": "Азъ грышный Вирило игумень"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the four pieces (lines 2720-2910, 3166-3345, 6501-6675, 7255-7399) and the editors' notes, lines 66550-66675, for where each was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Counsel to the Grand Prince on rule and peace with kinsmen",
+   "ref": "No. 12, letter to Grand Prince Vasilii Dmitrievich",
+   "lines": [
+    2720,
+    2907
+   ],
+   "anchor": {
+    "line": 2859,
+    "words": "есми, господине Князь Велики, что смущеше"
+   },
+   "speaker": "Kirill, with his brethren",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "A ruler's sin harms all under him. Hearing of bloody strife with the Suzdal princes, Kirill urges Vasilii to yield where they are right, stand where he is, and love them.",
+   "limit": "One abbot's advice to one prince in one quarrel. He says he has only heard of the dispute. It shows what he urged, not what the prince did."
+  },
+  {
+   "id": "p2",
+   "label": "Counsel to Prince Andrei on judging, taverns, tolls, violence, foul speech and alms",
+   "ref": "No. 16, letter to Prince Andrei of Mozhaisk",
+   "lines": [
+    3166,
+    3345
+   ],
+   "anchor": {
+    "line": 3229,
+    "words": "и ты, господине, смотри того : властелинъ еси въ"
+   },
+   "speaker": "Kirill, with his brethren",
+   "questions": [
+    "C9.S4",
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "Kirill asks for unbribed judges, no taverns, tolls, robbery or foul language, and the prince's own hearing of cases. Alms can make up for weak fasting and prayer.",
+   "limit": "Moral counsel from one monk to a ruling prince. It shows what Kirill wanted stopped or done, not how the principality was in fact run."
+  },
+  {
+   "id": "p3",
+   "label": "How to stand in church",
+   "ref": "No. 16, end of the letter to Prince Andrei",
+   "lines": [
+    3296,
+    3345
+   ],
+   "anchor": {
+    "line": 3312,
+    "words": "земное небо, въ нейже съвершаются Христова"
+   },
+   "speaker": "Kirill, with his brethren",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Kirill asks for supplication services in the churches, urges the prince not to be lazy in attending, and to stand in fear, as in heaven, without idle talk, forbidding it in others too.",
+   "limit": "A call to a prince about conduct in church. It does not describe the order of the service.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "A sick wife: repentance, hope of healing, and hope beyond death",
+   "ref": "No. 27, letter to Prince Georgii",
+   "lines": [
+    6501,
+    6600
+   ],
+   "anchor": {
+    "line": 6532,
+    "words": "КнягинЬ, что въ недузБ лежить"
+   },
+   "speaker": "Kirill, with his brethren",
+   "questions": [
+    "C14.S1",
+    "C3.S6",
+    "C12.S4"
+   ],
+   "establishes": "Kirill reads the illness as God's loving correction and calls the couple to repent, saying God will then heal her. If she stays ill, perhaps God means to take her to rest among the saints.",
+   "limit": "A pastoral letter to one family. Its link between repentance and healing is Kirill's counsel in this case; he also allows that she may not recover."
+  },
+  {
+   "id": "p5",
+   "label": "Kirill asks a prince not to visit him",
+   "ref": "No. 27, second part of the letter to Prince Georgii",
+   "lines": [
+    6595,
+    6662
+   ],
+   "anchor": {
+    "line": 6603,
+    "words": "давна жадаю видьтиея ев тобою"
+   },
+   "speaker": "Kirill, answering Georgii's wish to see him",
+   "questions": [],
+   "establishes": "Georgii had longed to see Kirill. Kirill begs him not to come, threatens to leave the monastery, refuses to be thought holy, and warns that people would talk.",
+   "limit": "Kirill's reply in one case. The reasons are his own as stated here, including that the monastery lies in Prince Andrei's land, not Georgii's.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "The testament: a successor, the prince's protection, and brothers who will not obey",
+   "ref": "Testament of 1427",
+   "lines": [
+    7255,
+    7399
+   ],
+   "anchor": {
+    "line": 7294,
+    "words": "Се ‘азъ Кирило пгуменъ"
+   },
+   "speaker": "Kirill",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Old and ill, Kirill hands the monastery to God, the Virgin and Prince Andrei, blesses Innokentii to take his place, and asks the prince to expel brothers who reject his rule and the hegumen.",
+   "limit": "A founder's last wishes for one house. It shows his chosen successor and the prince's role he asked for, not what happened after his death."
+  }
+ ]
+}

@@ -247,9 +247,9 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "Only the French is usable here; the Ge'ez pages are unreadable in this scan. The translator put added words in italics, which the scan does not show, so check the page image.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The Ge'ez pages are unreadable in this scan, so use the French. The translator says words he added are in italics; the scan does not mark these, so check the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 18053,
@@ -298,13 +298,17 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "The second Jewish war is printed twice. The main text follows the Oxford manuscript; a separate translation of the differing Paris text comes after the chronicle's end. They are two versions of the same events.",
+   "statement": "One stretch, from the second Jewish war to the baptism of Enarya's chief, is printed twice. The main text follows the Oxford manuscript; a translation of the differing Paris text comes after the chronicle's end.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 14841,
      "words": "le texte des manuscrits de"
+    },
+    {
+     "line": 15974,
+     "words": "partir d'ici les manuscrits"
     },
     {
      "line": 17047,

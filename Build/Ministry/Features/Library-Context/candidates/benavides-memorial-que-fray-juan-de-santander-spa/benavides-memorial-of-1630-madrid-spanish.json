@@ -159,7 +159,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The presenting letter claims 500,000 converted souls and over 86,000 baptised. The 1916 introduction by Lummis says to discount such population figures heavily.",
+   "statement": "The presenting letter claims 500,000 converted souls and over 86,000 baptised; the 1627 royal order it quotes counts 34,320 Indians. Lummis's 1916 introduction discounts such figures by sixty per cent or more.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -170,6 +170,10 @@
     {
      "line": 167,
      "words": "de las ochenta y feis mil"
+    },
+    {
+     "line": 104,
+     "words": "y los Indios que alli ay fon trei nta"
     },
     {
      "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
@@ -255,6 +259,24 @@
      "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
      "line": 8690,
      "words": "within four years it appeared in four other languages"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The Jumanos say the woman who preached to them dressed as in Mother Luisa de Carrión's portrait, but was young and beautiful. Hodge says she was later asserted to be María de Jesús of Ágreda.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2396,
+     "words": "que vna muger como aquella"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 13624,
+     "words": "young and beautiful nun was afterward asserted to be"
     }
    ]
   }
@@ -344,7 +366,7 @@
   },
   {
    "id": "p5",
-   "label": "A Navajo Apache peace, and the Mass refused",
+   "label": "A Navajo Apache peace, and a captain kept from Mass",
    "ref": "Apaches of Navajo",
    "lines": [
     1819,
@@ -380,7 +402,7 @@
     "C8.S3",
     "C9.S6"
    ],
-   "establishes": "He says the Spanish governor, wanting slaves to sell, sent an Indian captain who killed a chief pledged to be Christian, and the province rose.",
+   "establishes": "He says the Spanish governor, wanting slaves to sell, sent an Indian captain, who killed a chief pledged to become Christian. Amid the outcry the governor refused the captives, and the province rose.",
    "limit": "A friar's charge against a governor, told from one side."
   },
   {

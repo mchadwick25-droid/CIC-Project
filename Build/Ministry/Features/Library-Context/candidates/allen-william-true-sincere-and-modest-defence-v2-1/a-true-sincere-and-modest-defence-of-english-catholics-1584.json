@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "allen-william-true-sincere-and-modest-defence-v2-1/a-true-sincere-and-modest-defence-of-english-catholics-1584",
+ "file": "allen-william_true-sincere-and-modest-defence-v2_1914.txt",
+ "title": "Allen's Defence of English Catholics (1584), volume II: chapters V to IX",
+ "row_ids": [
+  "allen-william_true-sincere-and-modest-defence-v2_1914--a-true-sincere-and-modest-defence-of-english-catholics-1584-vol-ii-cha",
+  "allen-william_true-sincere-and-modest-defence-v2_1914--a-true-sincere-and-modest-defence-of-english-catholics-1584-vol-ii-cha-2"
+ ],
+ "work_lines": [
+  141,
+  5805
+ ],
+ "in_brief": "The second half of William Allen's answer to an English pamphlet defending the action taken against Catholics. He openly argues that heresy can cost a prince his crown and that war for the Catholic faith is just, denies that the executed priests had a part in the Irish war, and takes up toleration.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1914 reprint names William Allen as author. Its editor says the original edition, which appeared in 1584, bore no date, place or author's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "BY WILLIAM ALLEN"
+    },
+    {
+     "line": 290,
+     "words": "THE  text  from  which  this  edition  is  reprinted  bears",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1914 preface says Allen, born in Lancashire in 1532, left England for good in 1565 and began a college at Douai in 1568.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "Allen,  born  in  Lancashire",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    },
+    {
+     "line": 97,
+     "words": "he  settled  at  Douai,  and  there",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1914 preface says Allen wrote the treatise at Rheims in 1584, having left Douai for Rheims.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "Rheims,  and  it  was  there  that,  in  1584,  he  wrote",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The work answers a pamphlet, 'The Execution of Justice', which defended action against Catholics in England and accused those at home and abroad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "ALBEIT  the  late  pamphlet,  entitled",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    },
+    {
+     "line": 370,
+     "words": "them  at  home  as  of  us  their  fellows  in  faith  abroad",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The 1914 preface says the pamphlet appeared without a name but was by William Cecil, Lord Burghley, Elizabeth's chief minister.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "it  is  known  that  it  was  written  by  William  Cecil",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Allen asks a hearing from the whole Church and Christian world and from those in power, and hopes for fairness from Catholic or Protestant readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "ence; which  audience  we  crave  with  tears",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    },
+    {
+     "line": 482,
+     "words": "we  trust  in  the  reader's  equity,  be  he",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a reply that answers the pamphlet's charges, which Allen models on the early Christian apologies of Justin, Tertullian, Athanasius and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "We  have  in  this  case  examples  enough  of",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    },
+    {
+     "line": 431,
+     "words": "Fathers  in  Christ  his  Church,  as  of  St.  Justin",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "This volume takes up deposing princes, the pope as judge between rulers and peoples, the Irish wars, the cause of the realm's fears, and toleration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "OF  EXCOMMUNICATION  AND  DEPRIVATION  OF"
+    },
+    {
+     "line": 105,
+     "words": "OF  THE  LATE  WARS  IN  IRELAND"
+    },
+    {
+     "line": 132,
+     "words": "CHAPTER   IX."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Allen writes as one of the Catholics abroad, defending them and those at home. It is a party's case in a live quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 370,
+     "words": "us  their  fellows  in  faith  abroad",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is in English; this printing modernises the spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "been  thought  better  to  modernize  the  spelling",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Catholic Library reprint, London, 1914. Its editor left out the marginal notes and headings, and says the printed version does not match the author's manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "B.  HERDER,  68,  GREAT  RUSSELL  STREET"
+    },
+    {
+     "line": 295,
+     "words": "is  well  known  that  the  printed  version  by  no  means",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    },
+    {
+     "line": 300,
+     "words": "The  marginal  notes  and  headings  have",
+     "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It argues from scripture, the Fathers and histories of emperors and kings. For the defence of the seminaries it refers readers to the Apology by the men of those orders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 816,
+     "words": "For  that  case  also  in  Deuteronomy  express"
+    },
+    {
+     "line": 1241,
+     "words": "And  Zonoras  writeth  that"
+    },
+    {
+     "line": 3399,
+     "words": "St.  Augustine"
+    },
+    {
+     "line": 2096,
+     "words": "our  hands  plentifully  in  their  Apology"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Chapter V holds that heresy can cost a prince his crown and praises war for the Catholic faith. Read the denials of treason alongside this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 775,
+     "words": "There  is  no  war  in  the  world  so  just"
+    },
+    {
+     "line": 1324,
+     "words": "Therefore  let  no  man  marvel  that,  in  case  of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A 1588 tract by 'the Cardinal of Englande', held as Allen's Admonition, supports the King of Spain's war to carry out the papal sentence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "made for the execution bf his",
+     "file": "allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt"
+    },
+    {
+     "line": 35,
+     "words": "a the CARDINAL of Enelande",
+     "file": "allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt"
+    },
+    {
+     "line": 4208,
+     "words": "aydes they caa make, of men, munition, and",
+     "file": "allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Allen calls Catholics far the greater part of the realm. That is his claim in a plea for liberty, not a count.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5670,
+     "words": "Catholics  (being  far  the  greater"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Allen denies that any of the executed priests had a part in the Irish war. He says he will neither defend nor condemn the pope's action there, but goes on to excuse it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2153,
+     "words": "any  Jesuit,  priest,  or  seminary  man  of  all  those"
+    },
+    {
+     "line": 2190,
+     "words": "will  neither  defend  nor  condemn  it"
+    },
+    {
+     "line": 2198,
+     "words": "it  may  be  he  was  moved  with  compassion"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "War for religion declared just",
+   "ref": "Chapter V",
+   "lines": [
+    757,
+    852
+   ],
+   "anchor": {
+    "line": 775,
+    "words": "There  is  no  war  in  the  world  so  just"
+   },
+   "speaker": "William Allen",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "He holds no war more just than one for the Catholic faith when supreme pastors warrant it, condemns Protestant risings, and cites Old Testament death penalties for leading people to other gods.",
+   "limit": "One controversialist's doctrine, argued from his side of a religious conflict. It is not evidence of what most English Catholics thought."
+  },
+  {
+   "id": "p2",
+   "label": "A heretic prince loses his right to rule",
+   "ref": "Chapter V, end",
+   "lines": [
+    1178,
+    1352
+   ],
+   "anchor": {
+    "line": 1261,
+    "words": "and  their  people  may,  and  by  order  of"
+   },
+   "speaker": "William Allen",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He argues kings are received on an oath to keep the faith, and that if they break it their people may, and must at the chief Pastor's order, break with them.",
+   "limit": "His theory of papal deprivation, the very point the government treated as treason. It shows the argument, not how far Catholics acted on it."
+  },
+  {
+   "id": "p3",
+   "label": "The pope's power over princes is indirect",
+   "ref": "Chapter VI",
+   "lines": [
+    1444,
+    1521
+   ],
+   "anchor": {
+    "line": 1461,
+    "words": "may  only  intermeddle  indirectly  with  temporal"
+   },
+   "speaker": "William Allen",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He says the pope cannot depose at pleasure or rule kingdoms directly, but may admonish and excommunicate princes for heresy and other grave faults; those who scorn this are unworthy to rule.",
+   "limit": "Allen's reply to the pamphlet's warning that popes make and unmake kings at pleasure. The indirect power still reaches deprivation."
+  },
+  {
+   "id": "p4",
+   "label": "The priests had no part in the Irish war",
+   "ref": "Chapter VII",
+   "lines": [
+    2146,
+    2212
+   ],
+   "anchor": {
+    "line": 2182,
+    "words": "it  is  too  unreasonable ;  and  to  murder"
+   },
+   "speaker": "William Allen",
+   "questions": [],
+   "establishes": "He challenges the pamphleteer to show any executed priest joined the Irish war. He says he will neither defend nor condemn the pope's action, though he goes on to offer excuses for it.",
+   "limit": "An advocate's denial. He allows that the government may have laws to punish two doctors, Morton and Sanders, and separates the executed priests from them."
+  },
+  {
+   "id": "p5",
+   "label": "The See of Rome as the rock that endures",
+   "ref": "Chapter VIII",
+   "lines": [
+    3360,
+    3451
+   ],
+   "anchor": {
+    "line": 3402,
+    "words": "These  be  his  words :  \"  Count  the  priests"
+   },
+   "speaker": "William Allen",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He says those who refuse the Church's rule reject Christ, and, quoting Augustine, that the See and succession of Rome is the rock hell cannot overcome. It has outlasted emperors and heretics.",
+   "limit": "A polemical use of scripture and the Fathers against English Protestants."
+  },
+  {
+   "id": "p6",
+   "label": "What toleration might have prevented",
+   "ref": "Chapter IX",
+   "lines": [
+    5446,
+    5511
+   ],
+   "anchor": {
+    "line": 5482,
+    "words": "testants; or  half  the  freedom  that  the  Huguenots"
+   },
+   "speaker": "William Allen",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says that had Catholics been allowed even a few places of worship, or some of the freedom others have, there would have been no colleges abroad and no troubles.",
+   "limit": "A retrospective argument by one exile. His statement that tribute was often offered is his own report."
+  },
+  {
+   "id": "p7",
+   "label": "Secret ministry, an offer of openness, and suffering",
+   "ref": "Chapter IX",
+   "lines": [
+    5530,
+    5734
+   ],
+   "anchor": {
+    "line": 5645,
+    "words": "all  His  saints,  that  we  will,  upon  any  reasonable"
+   },
+   "speaker": "William Allen",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He defends disguise by biblical and early examples, offers open ministry given safety and liberty of conscience, and wants England restored to the Church or, failing that, some liberty. Yet God may judge persecution better.",
+   "limit": "A public offer on stated conditions, made in controversy."
+  }
+ ]
+}

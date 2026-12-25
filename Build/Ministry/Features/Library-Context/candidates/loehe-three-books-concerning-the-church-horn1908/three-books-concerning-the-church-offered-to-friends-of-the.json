@@ -10,7 +10,7 @@
   36,
   7553
  ],
- "in_brief": "A Lutheran pastor's case, prefaced December 1844, about the one Church, the divided churches, and the Lutheran Church. He argues that the apostles' clear written word unites the Church and that the Lutheran confession is the purest. This is Edward Horn's English translation of 1908.",
+ "in_brief": "A Lutheran pastor's case, prefaced December 1844, about the one Church, the divided churches, and the Lutheran Church. He argues that God's clear Word makes the Church one, and that the Lutheran Church is the purest in doctrine and confession. This is Edward Horn's English translation of 1908.",
  "claims": [
   {
    "id": "c1",
@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Horn says he added no notes, felt his English sentences had injured the original, and holds that the book was written early in Loehe's career.",
+   "statement": "Horn says he added no notes, feels his English sentences have injured the original, and says the book was written early in Loehe's career.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -211,6 +211,57 @@
      "words": "the doctrines of the Roman"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Loehe holds that there is one Church, visible and invisible at once, made one by the clear Word of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2810,
+     "words": "One eternally, always, everywhere, made"
+    },
+    {
+     "line": 2811,
+     "words": "One by the clear Word of God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Horn published the translation for his own church's use too: as a tribute at the centennial of Loehe's birth and as a reply to Roman claims such as Cardinal Gibbons's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "on the centennial of his birth"
+    },
+    {
+     "line": 321,
+     "words": "such claims as the Roman Church is put"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Horn says colonies Loehe founded and ministers he sent helped form the Lutheran Synod of Missouri, and that the Synod of Iowa was his foundation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "he founded and the ministers he sent con"
+    },
+    {
+     "line": 233,
+     "words": "Synod of Iowa is his foundation"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -239,7 +290,7 @@
    "speaker": "Loehe",
    "questions": [
     "C6.S4",
-    "C5.S1"
+    "C5.S1d"
    ],
    "establishes": "Loehe argues that Scripture states all that salvation needs, and that no usable apostolic tradition or agreed voice of the Fathers exists to interpret it.",
    "limit": "A nineteenth-century Lutheran argument against Roman claims; it reports opponents' positions in order to answer them."
@@ -259,10 +310,11 @@
    "speaker": "Loehe, setting his church's doctrine against predestinationism",
    "questions": [
     "C4.S3",
+    "C4.S6",
     "C3.S7"
    ],
    "establishes": "He holds that God wills all to be saved, calls every people, and that the lost are lost through disregard of that call.",
-   "limit": "His dogmatic position; he grants that history cannot show the call reaching every people."
+   "limit": "His dogmatic position, set above history: he grants that historical proof of the call may be lacking in some cases."
   },
   {
    "id": "p3",
@@ -301,8 +353,8 @@
     "C6.S4"
    ],
    "establishes": "He holds that Baptism and fragments of the Word in other communions, even heretical ones, can bring people to salvation.",
-   "limit": "He calls those communions defective; the claim is about possibility, not their equality with his own.",
-   "read_with": "The appendix that follows (from line 3035) is Nicolai speaking."
+   "limit": "He speaks of these communions as mixed with error; the claim is about possibility only.",
+   "read_with": "Book II, chapter 2 (from line 3249), which calls this a hope to cling to when all else fails. The appendix between them (from line 3035) is Nicolai speaking."
   },
   {
    "id": "p5",
@@ -329,7 +381,7 @@
    "ref": "Book II, chapter 8",
    "lines": [
     4891,
-    5180
+    5369
    ],
    "anchor": {
     "line": 4960,
@@ -337,9 +389,10 @@
    },
    "speaker": "Loehe, stating the Roman case before rejecting it",
    "questions": [
-    "C6.S2"
+    "C6.S2",
+    "C6.S4"
    ],
-   "establishes": "He argues that unity with the Pope is no mark of the Church and that Scripture and antiquity do not support a Roman primacy.",
+   "establishes": "He argues that unity with the Pope is no mark of the Church, that Scripture and antiquity do not support a Roman primacy, and that true succession is of doctrine.",
    "limit": "A Lutheran controversialist's case; he grants early Rome honour and prefers episcopal polity without claiming divine right for it.",
    "read_with": "A footnote at line 5158 refers to the Vatican Council of 1870, later than the 1844 preface."
   },
@@ -361,7 +414,7 @@
     "C15.S4"
    ],
    "establishes": "He presents Luther's reform as keeping the church's inherited life wherever Scripture did not oppose it, while putting away novelties.",
-   "limit": "A Lutheran's own account of the Reformation, sharply critical of Rome and of the more radical reformers."
+   "limit": "A Lutheran's own account of the Reformation, sharply critical of Rome; it contrasts Luther's way with Carlstadt's."
   }
  ]
 }

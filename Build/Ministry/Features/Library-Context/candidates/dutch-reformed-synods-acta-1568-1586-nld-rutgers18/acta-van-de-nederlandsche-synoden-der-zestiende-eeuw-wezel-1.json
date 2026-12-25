@@ -240,7 +240,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Rutgers says Dordrecht 1574 is the only one of these synods whose complete acts survive, and in the original. The authentic acts of 1578 give only the church order, a small part of the business.",
+   "statement": "Rutgers says Dordrecht 1574 is the only one of these synods whose complete acts survive, and in the original. The signed acts of 1578 hold only the church order, but most other decisions survive separately.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -251,13 +251,17 @@
     {
      "line": 10678,
      "words": "slechts een betrekkelijk klein gedeelte"
+    },
+    {
+     "line": 10684,
+     "words": "Van de verdere besluiten is echter het grootste"
     }
    ]
   },
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Rutgers warns against calling Emden a national synod. He says it saw itself as a synod of only two of the three provinces into which the Netherlandish churches were divided.",
+   "statement": "Rutgers calls the title of national synod, given to Emden in a 1612 print, less correct. It saw itself, he says, as the synod of only two of the three provinces of Netherlandish churches.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

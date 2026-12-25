@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "rosenius-believer-free-from-the-law-hult1923/rosenius-the-believer-free-from-the-law-english-hult-1923",
+ "file": "rosenius_believer-free-from-the-law_hult1923.txt",
+ "title": "Rosenius, The Believer Free from the Law (Hult's English translation, 1923)",
+ "row_ids": [
+  "rosenius_believer-free-from-the-law_hult1923--rosenius-the-believer-free-from-the-law-english-hult-1923"
+ ],
+ "work_lines": [
+  106,
+  4588
+ ],
+ "in_brief": "Nine chapters by the Swedish lay preacher C. O. Rosenius on how believers are free from the Law's condemnation yet still guided by its commandments. He writes to comfort consciences troubled by their sins. This is Adolf Hult's English translation of 1923, with an admiring introduction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by C. O. Rosenius, translated with an introduction by Adolf Hult.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "TRANSLATED,  WITH  AN  INTRODUCTION"
+    },
+    {
+     "line": 32,
+     "words": "C.  O.  ROSENIUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Hult calls Rosenius a Lutheran lay-preacher and leader of a great spiritual awakening. He gives his birth as 1816 in northern Sweden and his death as 1868.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "Lutheran  lay-preacher  and  leader"
+    },
+    {
+     "line": 247,
+     "words": "was  born  in  romantic"
+    },
+    {
+     "line": 622,
+     "words": "When  Rosenius  died  February  24,  1868"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This English book is from 1923: it carries that year's copyright, and Hult's introduction is dated Epiphany 1923.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "COPYRIGHT,  1923"
+    },
+    {
+     "line": 666,
+     "words": "Epiphany,  1923."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Rosenius opens by saying he has already expounded the Ten Commandments, and now turns to what God would do for those stricken and frightened by the Law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 680,
+     "words": "since  we  have  already  in  an  exposition  of"
+    },
+    {
+     "line": 685,
+     "words": "for  them  who  are  stricken  by  the  Law"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He takes up the subject because he finds it important and comforting, yet little known, misunderstood and passed over in silence. To many pious people it seems a dangerous novelty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 789,
+     "words": "but  one  also  very  unknown,  misunderstood"
+    },
+    {
+     "line": 843,
+     "words": "yes,  perhaps  a  danger"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He says this freedom is not proclaimed to hard, presumptuous souls, nor to those who keep an evangelical confession while wanting freedom to live as they please.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4488,
+     "words": "is  not  at  all  proclaimed  to"
+    },
+    {
+     "line": 4491,
+     "words": "with  a  pretty  evangelical  confession"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Nine chapters of devotional teaching argued from Scripture. Hult calls it a masterpiece of intensive Bible study and ranks it among devotional classics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "A  spiritual  masterpiece  of  clear,  deep"
+    },
+    {
+     "line": 113,
+     "words": "among  devotional  classics"
+    },
+    {
+     "line": 103,
+     "words": "The  Final  Application"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Rosenius teaches that believers are free from the moral Law as a condition of salvation and as ruler of the conscience, while its commandments remain their rule of conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "altogether  free  from  the  Law’s  condition  of"
+    },
+    {
+     "line": 964,
+     "words": "Only  as  a  rule  and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Hult presents him as firmly and strictly Lutheran, a disciple of Luther, and a Pietist without the legalism of extreme Pietism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "and  inflexibly  Lutheran"
+    },
+    {
+     "line": 413,
+     "words": "Pietist,  without  the  legal"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Near the end Rosenius quotes Spener at length on the believer's forgiveness, then draws on a Luther sermon for the third Sunday after Trinity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4175,
+     "words": "The  pious  Spener  has  spoken  of  this"
+    },
+    {
+     "line": 4287,
+     "words": "third  Sunday  after  Trinity"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Hult says Rosenius assisted Scott, an English pastor of another creed, and co-edited The Pietist with him. After Scott had to leave Sweden, Rosenius edited it alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "he  became  the  assistant  of  Scott"
+    },
+    {
+     "line": 337,
+     "words": "became  joint-editor  with  Scott"
+    },
+    {
+     "line": 343,
+     "words": "Scott  had  to  leave  the  country"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Hult calls this the first writing of Rosenius turned into English. That the original was Swedish is our inference from his Swedish life and work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 655,
+     "words": "in  this  first  writ"
+    },
+    {
+     "line": 248,
+     "words": "Northern  Sweden  at  Nysaetra"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Published by Augustana Book Concern, Rock Island. Hult says he mostly let Rosenius speak for himself without elucidation, and kept most of the original's underlinings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "AUGUSTANA  BOOK  CONCERN."
+    },
+    {
+     "line": 655,
+     "words": "ner  of  Rosenius  speak  for  itself"
+    },
+    {
+     "line": 657,
+     "words": "quent  underscorings  of  the  original  are  retained"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A footnote says Rosenius follows an older Bible version at one point, so the English Scripture quotations may not match the wording he argued from.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1832,
+     "words": "Rosenius  uses  here  an  older  Version"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Hult writes to commend the author. He also admits that a few sentences are not clearly worked out and that translating Rosenius is hard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 553,
+     "words": "failed  to  work  out"
+    },
+    {
+     "line": 559,
+     "words": "make  translation  of  Rosenius"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "date of the original work: Hult's introduction, lines 106-670, the opening of chapter I, lines 672-700, and the ending, lines 4470-4588"
+  },
+  {
+   "field": "place",
+   "looked_in": "place of writing: Hult's introduction, lines 106-670, and the ending, lines 4470-4588"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What freedom from the Law means",
+   "ref": "Chapter II",
+   "lines": [
+    799,
+    1118
+   ],
+   "anchor": {
+    "line": 876,
+    "words": "altogether  free  from  the  Law’s  condition  of"
+   },
+   "speaker": "Rosenius",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Those driven to Christ by the Law are no longer judged by it, though its commandments still guide them; sins are chastened but do not condemn while faith holds.",
+   "limit": "One Lutheran lay preacher's reading of Paul, argued for believers; chapter II also says conscience's sense of this freedom stays imperfect."
+  },
+  {
+   "id": "p2",
+   "label": "Who has this freedom, and three signs of those who do not",
+   "ref": "Chapter III",
+   "lines": [
+    1119,
+    1452
+   ],
+   "anchor": {
+    "line": 1341,
+    "words": "The  second  sign  is  that  they  cannot  com"
+   },
+   "speaker": "Rosenius",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Freedom belongs to those whose self-reliance the Law has broken; he names signs of pious people still under the Law, including fear that free grace invites sin.",
+   "limit": "His test of true Christianity, aimed at respectable piety; it is not how those so described saw themselves."
+  },
+  {
+   "id": "p3",
+   "label": "Saints still sin: holding on to grace",
+   "ref": "Chapter V",
+   "lines": [
+    1658,
+    2221
+   ],
+   "anchor": {
+    "line": 1748,
+    "words": "there  are  in  the  saints"
+   },
+   "speaker": "Rosenius",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "A believer who finds real sin within should not conclude he is outside Christ: biblical saints kept the old nature, and the Spirit shows itself in struggle against it.",
+   "limit": "Counsel to troubled believers built on biblical examples; it also warns that this gives no comfort to those who treat sin as harmless."
+  },
+  {
+   "id": "p4",
+   "label": "Why good works need this freedom",
+   "ref": "Chapter VI",
+   "lines": [
+    2222,
+    2603
+   ],
+   "anchor": {
+    "line": 2282,
+    "words": "What  you  lack  is  this"
+   },
+   "speaker": "Rosenius, at one point voicing the freed believer",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Deeds done from command, threat or promise are not true sanctification; works that please God spring from grace and love, with the Law still guiding and chastening.",
+   "limit": "A theological argument about motive; the same pages admit that believers often feel dry and have to force themselves."
+  },
+  {
+   "id": "p5",
+   "label": "When the believer cannot feel forgiven",
+   "ref": "Chapter VII, opening",
+   "lines": [
+    2604,
+    2766
+   ],
+   "anchor": {
+    "line": 2628,
+    "words": "ceaselessly  accused  and  judged"
+   },
+   "speaker": "Rosenius, first voicing a troubled reader's objection",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "To the reader who feels still accused, he answers that the remedy is to keep considering what the freedom rests on: God's will and Christ's work, not feeling.",
+   "limit": "The opening lines of the objection are the imagined reader's voice, not Rosenius's own view; the answer continues beyond this span."
+  },
+  {
+   "id": "p6",
+   "label": "Answering the Law and the devil in the conscience",
+   "ref": "Chapter IX",
+   "lines": [
+    4265,
+    4558
+   ],
+   "anchor": {
+    "line": 4377,
+    "words": "If  my  sin  even  were  still"
+   },
+   "speaker": "Rosenius, quoting Luther and giving a believer's replies to the devil and the Law",
+   "questions": [
+    "C4.S4",
+    "C13.S1",
+    "C14.S8"
+   ],
+   "establishes": "In conscience before God the believer refuses the Law's condemnation and pleads Christ; in daily conduct he accepts its correction; those who fall are to flee to their Advocate.",
+   "limit": "Devotional counsel on religious despair over sin, not on illness; the closing hymn's signature line is damaged in the scan."
+  }
+ ]
+}

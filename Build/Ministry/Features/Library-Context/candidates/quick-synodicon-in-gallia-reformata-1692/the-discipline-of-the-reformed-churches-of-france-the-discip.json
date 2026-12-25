@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "quick-synodicon-in-gallia-reformata-1692/the-discipline-of-the-reformed-churches-of-france-the-discip",
+ "file": "quick_synodicon-in-gallia-reformata_1692.txt",
+ "title": "The Discipline of the Reformed Churches of France",
+ "row_ids": [
+  "quick_synodicon-in-gallia-reformata_1692--the-discipline-of-the-reformed-churches-of-france-2",
+  "quick_synodicon-in-gallia-reformata_1692--the-discipline-of-the-reformed-churches-of-france"
+ ],
+ "work_lines": [
+  1775,
+  5274
+ ],
+ "in_brief": "The church rule of the French Reformed churches, in numbered canons on ministers, elders, deacons, church courts, sacraments, marriage and conduct. It was drafted in 1559 and revised by later synods. John Quick gives it in English in 1692, with notes on differences between editions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Quick says the first National Synod drew up a short draft of the Discipline, which twenty-three synods then altered and enlarged into its finished form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1741,
+     "words": "a Draught of their Church-Discipline"
+    },
+    {
+     "line": 1743,
+     "words": "in three and twenty Synods alter, add, amend"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The first National Synod met at Paris in 1559; its acts list a first draft of the Discipline in forty canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13445,
+     "words": "At PARIS, in the Year of our Lord, 1559"
+    },
+    {
+     "line": 13463,
+     "words": "Draught of the Church-"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The printed text holds later matter, such as a form of excommunication decreed at the Synod of Alez in 1620 and added at Charenton.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3131,
+     "words": "decreed by the Synod of Alez, 1620"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Quick says the reformers brought in the Discipline together with sound doctrine and worship, to revive and restore the ancient discipline.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1746,
+     "words": "pious Reformers saw a great neceslity"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Quick reports that the canons were to be read in consistories when the Lord's Supper was held, and officers were charged to see them carried out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1753,
+     "words": "Canons of Church-Discipline should"
+    },
+    {
+     "line": 1758,
+     "words": "expreflly injoined"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a church law in chapters and numbered canons; its own last canon calls them articles contained in the Book of Discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5266,
+     "words": "These Articles contained in this Book of Discipline"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The articles may be changed for the churches' good, but only with the advice or consent of a National Synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5267,
+     "words": "among vs in such a manner"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It gives the rule the French Reformed synods set for their own churches; it states what should be done, which is not proof that it was.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2988,
+     "words": "Churches Government shall be regulated"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Quick writes as an admirer: he calls it the established order, reports divines praising it as a masterpiece, and laments that later generations slackened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1748,
+     "words": "as a Master-Piece"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Quick speaks of his own translation and lists an English version apart from editions of Paris, Geneva and Quevilly; we infer the original was French.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2409,
+     "words": "an English Translation of the Discipline"
+    },
+    {
+     "line": 2413,
+     "words": "Translation I made of it"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is John Quick's English version in his Synodicon of 1692, which also prints notes on where editions of the Discipline differ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2407,
+     "words": "NB. The lait Clause of this Canon is not in four Copies"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1692"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some clauses are found only in certain editions; Quick marks them by different type, which the plain scan text does not show.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4801,
+     "words": "middle (lause in another Charaiter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Quick's own commentary resumes after the last canon of chapter fourteen; what follows there is not part of the Discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5277,
+     "words": "His is the Discipline of those famous Churches"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text is a rough scan with margin headings mixed into the canons; check quotations against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2722,
+     "words": "Chap 111. be there composed"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For who penned the first draft of the Discipline: Quick's remarks at lines 1739-1766 and the chapter I canons; no single drafter found there."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Choosing, examining and ordaining a minister",
+   "ref": "Chap. I, canons I-X",
+   "lines": [
+    1778,
+    2000
+   ],
+   "anchor": {
+    "line": 1836,
+    "words": "The Minister presented shall be examined"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Candidates are examined in conduct, scripture and languages; the people are given time to object, and ordination is by prayer and laying on of hands.",
+   "limit": "A rule for how ministers should be admitted. It does not show how often the steps were followed."
+  },
+  {
+   "id": "p2",
+   "label": "No minister above another",
+   "ref": "Chap. I, canons XVI-XVIII",
+   "lines": [
+    2075,
+    2105
+   ],
+   "anchor": {
+    "line": 2076,
+    "words": "No Ministcr shall claim or exercise any Primacy"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No minister may claim primacy over another; they preside by turns, and offices such as superintendent are rejected.",
+   "limit": "The churches' own principle of parity, stated as law."
+  },
+  {
+   "id": "p3",
+   "label": "Elders and deacons and their work",
+   "ref": "Chaps. III-IV",
+   "lines": [
+    2682,
+    2885
+   ],
+   "anchor": {
+    "line": 2765,
+    "words": "The Deacon's Office is to colle"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "Elders oversee the church with the pastors; deacons gather and give out money for the poor, sick and prisoners; poor travellers carry letters.",
+   "limit": "Prescribed duties. The office is said to be not perpetual, and some arrangements answer to a time of distress."
+  },
+  {
+   "id": "p4",
+   "label": "Suspension and excommunication",
+   "ref": "Chap. V, canons XV-XVIII",
+   "lines": [
+    3057,
+    3200
+   ],
+   "anchor": {
+    "line": 3130,
+    "words": "The Form of Excommunication to be used"
+   },
+   "speaker": "The French synods' canons, with the form read to the congregation",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Discipline moves from suspension to public warnings over several Sundays and then excommunication, with a set form of words pronounced before the church.",
+   "limit": "The severest end of the process, as prescribed. The form was added by a later synod."
+  },
+  {
+   "id": "p5",
+   "label": "Who may be baptised and where",
+   "ref": "Chap. XI, opening canons",
+   "lines": [
+    4121,
+    4215
+   ],
+   "anchor": {
+    "line": 4133,
+    "words": "A Jew or Pagan of what age soever he be"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Baptism by an unordained person is void; Jews and pagans are instructed first; godparents are urged but not commanded; rules cover whose children may be presented and where.",
+   "limit": "A rule of one church body in a setting of rival churches. Quick says he has not copied out related matter from the 1644 synod."
+  },
+  {
+   "id": "p6",
+   "label": "Admission to the Lord's Supper",
+   "ref": "Chap. XII",
+   "lines": [
+    4361,
+    4500
+   ],
+   "anchor": {
+    "line": 4371,
+    "words": "Children under twelve years of Age"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Children under twelve are not admitted; Roman clergy must first acknowledge past errors; rules cover visitors, a deaf man, and those who cannot drink wine.",
+   "limit": "Conditions of admission as laid down. Some clauses appear only in certain editions."
+  },
+  {
+   "id": "p7",
+   "label": "Consent to marriage",
+   "ref": "Chap. XIII, first canons",
+   "lines": [
+    4505,
+    4540
+   ],
+   "anchor": {
+    "line": 4507,
+    "words": "Uch as are under Age shall nor"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Minors may not marry without parents' or guardians' consent; where parents refuse out of hatred of the religion, the couple may go to the magistrate.",
+   "limit": "A church rule that also leans on civil authority. It does not show how cases turned out."
+  },
+  {
+   "id": "p8",
+   "label": "Dancing, plays and games",
+   "ref": "Chap. XIV, canons XXVII-XXIX",
+   "lines": [
+    5166,
+    5200
+   ],
+   "anchor": {
+    "line": 5168,
+    "words": "All Dances shall be supprest"
+   },
+   "speaker": "The French synods' canons, in Quick's English",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Dances are to be suppressed, stage plays and games of chance forbidden, with a narrow allowance for history plays in a college.",
+   "limit": "What the synods forbade. Repeated exhortation to enforce it suggests nothing certain about actual behaviour."
+  }
+ ]
+}

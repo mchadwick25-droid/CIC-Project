@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "rhc-historiens-occidentaux-t3-fulcher-robert-raymo/robert-the-monk-raymond-of-aguilers-tudebode-and-the-gesta-f",
+ "file": "rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt",
+ "title": "Latin histories of the First Crusade: Tudebode, the Gesta Francorum, Raymond of Aguilers and Robert the Monk",
+ "row_ids": [
+  "rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866--robert-the-monk-raymond-of-aguilers-tudebode-and-the-gesta"
+ ],
+ "work_lines": [
+  4564,
+  61793
+ ],
+ "in_brief": "Latin accounts of the First Crusade in one Academy volume, with related texts. They are not all independent. The 1866 editors call the Gesta a shortening of Tudebode; a 1921 translator says Tudebode copied the Gesta. Robert reworked an earlier history. Raymond writes for Count Raymond's army and the Antioch lance.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors name the first author Peter Tudebode, a priest of Civray in Poitou, and argue against a scholar of their day who denied he was a priest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 288,
+     "words": "Pierre  Tudebœuf  ou  Tuebœuf"
+    },
+    {
+     "line": 288,
+     "words": "qualifier,  sans  témérité"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Which came first is disputed. The 1866 editors say an anonymous writer shortened Tudebode into the Gesta Francorum. The 1921 translator says recent criticism reversed this: Tudebode is almost a verbatim copy of the Gesta.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 772,
+     "words": "A  peine  l'ouvrage  de  Tuebœuf  fut-il  sorti  de  ses  mains"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 721,
+     "words": "This  work,  once  regarded  as  the  original"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 722,
+     "words": "dethroned  from  that  position  by  recent  criticism"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editors date the third piece, a history printed from Mabillon's Monte Cassino text that draws on Tudebode and others, at least forty years after Jerusalem's capture, about 1140.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1020,
+     "words": "histoire  de  la  première  Croisade  a  été  rédigée  quarante  ans  au  moins"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Raymond, a canon of Le Puy, opens his history with a greeting in his own name and that of Pons of Balazun.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19307,
+     "words": "Episcopo  Vivariensia  domino  meo"
+    },
+    {
+     "line": 19308,
+     "words": "canonicus  Podiensis,  salutem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Raymond's history is addressed to the bishop of Viviers and all the orthodox, to tell those beyond the Alps what God did with the army.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19307,
+     "words": "Episcopo  Vivariensia  domino  meo.  et  omnibus  orthodoxis"
+    },
+    {
+     "line": 19309,
+     "words": "Necessarium  duximus  vobis  et  Transalpinis  omnibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Raymond says he writes chiefly because faint-hearted men who had left the army were trying to set up falsehood in place of truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19311,
+     "words": "imbelles  et  pavidi,  recedentes  a  nobis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Raymond is no neutral witness: he chose to write about Count Raymond, the bishop of Le Puy and their army, and himself proclaimed the terms of the lance ordeal to the crowd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19317,
+     "words": "dimissis  aliis,  de  comite7b,  et  episcopo  Podiensi"
+    },
+    {
+     "line": 22521,
+     "words": "dixi  ego  Raimundus  coram  omni  multitudine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The last author names himself Robert and says he wrote in a cell of Saint-Remi in the diocese of Reims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52236,
+     "words": "claustrum  cujusdam  celiae  Sancti  Remigiib"
+    },
+    {
+     "line": 52239,
+     "words": "Si  nomen  auctoris  exigitur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Robert says an abbot showed him a history that lacked the Clermont council and was rough in style, and ordered him, as a man present there, to supply and rewrite it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52177,
+     "words": "probitatepraeditus,  ostendit  mihi"
+    },
+    {
+     "line": 52181,
+     "words": "Praecepit  igitur  mihi  ut"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The editors doubt that Robert went on the crusade, though he attended Clermont; others, including Mabillon, held that he did.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3071,
+     "words": "Son  récit  est-il  celui  d'un  témoin"
+    },
+    {
+     "line": 3084,
+     "words": "Mabillon,  à  son  tour"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editors judge that Robert mostly adorns the bare narrative of the Gesta, though he adds some facts of his own. Agreement between the two is therefore often not independent confirmation.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3132,
+     "words": "souvent  qu'à  parer  et  embellir"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "These are prose histories of one expedition by different hands, printed with chapter divisions and, for several, variant readings in the notes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Nous  publions  ici  Tuebœuf"
+    },
+    {
+     "line": 893,
+     "words": "porte  pour  titre  :  Gesta  Francorum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The texts are in Latin. Robert asks pardon for any unpolished wording and says he preferred plain speech to obscure learning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52175,
+     "words": "rint,  concédant  veniam"
+    },
+    {
+     "line": 52229,
+     "words": "plus  justo  in  ea  rusticaverimus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The Academy's Recueil, Western Historians volume III (Paris, 1866), begins the First Crusade historians, planned as eyewitnesses first, then other contemporaries, then later writers. Its preface has a French notice on each author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "d'abord  les  témoins  oculaires"
+    },
+    {
+     "line": 164,
+     "words": "Nous  publions  ici  Tuebœuf"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The 1866 editors hold that Raymond noted events as they happened. The 1921 translator puts his book possibly no earlier than 1102, based on notes from the journey, and Robert's before 1107.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1646,
+     "words": "c'est  un  témoin  qui  voit,  et  qui"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 625,
+     "words": "written  possibly  no  earlier  than  1102"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 823,
+     "words": "sometime  before  1107"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editors report a large gap in their base manuscript of the Gesta, around the finding of the lance, and say the Ascalon battle printed after Raymond's text is not his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 897,
+     "words": "ce  manuscrit  une  lacune  considérable"
+    },
+    {
+     "line": 900,
+     "words": "la  découverte  de  la  sainte  lance,  la  fuite"
+    },
+    {
+     "line": 1626,
+     "words": "la  bataille  d'Ascalon,  imprimé  par  Bongars"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' preface on the Gesta, Tudebode and Raymond, lines 760-1700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Robert: why and how he wrote",
+   "ref": "Robert, apologetic preface and prologue",
+   "lines": [
+    52171,
+    52294
+   ],
+   "anchor": {
+    "line": 52181,
+    "words": "Praecepit  igitur  mihi  ut"
+   },
+   "speaker": "Robert the Monk",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Robert says he rewrote an existing history on an abbot's order, adding the Clermont council he had attended, and claims to tell only what is true.",
+   "limit": "The author's own account of his method. It shows a reworking of earlier material, not a fresh record of the expedition."
+  },
+  {
+   "id": "p2",
+   "label": "Urban's speech at Clermont, as Robert gives it",
+   "ref": "Robert, Book I, ch. 1-2",
+   "lines": [
+    52371,
+    52539
+   ],
+   "anchor": {
+    "line": 52392,
+    "words": "«Gens14  Francorum,  gens  transmontana"
+   },
+   "speaker": "Pope Urban II, as Robert reports him",
+   "questions": [
+    "C9.S4",
+    "C4.S7"
+   ],
+   "establishes": "The speech recounts atrocities against eastern Christians and holy places, tells the Franks to end private wars, and offers the journey for remission of sins; the crowd cries that God wills it.",
+   "limit": "Robert's literary version, written after the crusade. Its atrocity reports are the speech's claims, not verified events. Compare Fulcher's version."
+  },
+  {
+   "id": "p3",
+   "label": "Who may take the cross, and the absolution",
+   "ref": "Robert, Book I, ch. 2-3",
+   "lines": [
+    52540,
+    52604
+   ],
+   "anchor": {
+    "line": 52547,
+    "words": "ordinis  absque  episcoporum  suorum  licentia  non  licet  ire"
+   },
+   "speaker": "Pope Urban II, then Robert narrating",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "The old, the weak and women without husband, brother or guardian are not urged to go; clergy need their bishop's leave, laymen a priest's blessing; those who vow wear the cross; those present receive absolution.",
+   "limit": "Robert's account of one council. It describes rules as announced, not how far they were followed."
+  },
+  {
+   "id": "p4",
+   "label": "Raymond: letter of purpose and the march through Slavonia",
+   "ref": "Raymond, preface and ch. 1",
+   "lines": [
+    19307,
+    19398
+   ],
+   "anchor": {
+    "line": 19363,
+    "words": "erui  oculos  aliorum4,  et  aliorum  pedes  abscidi  jussit"
+   },
+   "speaker": "Raymond of Aguilers; the opening letter also in the name of Pons of Balazun",
+   "questions": [
+    "C16.S1",
+    "C9.S4"
+   ],
+   "establishes": "The letter states why the history is written. Raymond then tells how the count, surrounded by Slavs, had captives blinded and maimed so that he could get away, and praises the deed.",
+   "limit": "A follower of the count reporting and praising his lord's act. He says the Slavs had been killing the army's weak and sick; their side is not heard."
+  },
+  {
+   "id": "p5",
+   "label": "Raymond: the ordeal of the lance-finder and his death",
+   "ref": "Raymond, ch. XVIII",
+   "lines": [
+    22503,
+    22816
+   ],
+   "anchor": {
+    "line": 22521,
+    "words": "dixi  ego  Raimundus  coram  omni  multitudine"
+   },
+   "speaker": "Raymond of Aguilers, with Peter Bartholomew speaking",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Raymond says Peter came through the fire with slight burns, which Peter blamed on his own doubt, was badly injured by the crowd, and later died denying any invention.",
+   "limit": "Told by a committed believer in the lance. Fulcher reports the same ordeal as proving the finder guilty.",
+   "read_with": "Fulcher, Book I, ch. 18"
+  },
+  {
+   "id": "p6",
+   "label": "Raymond: the capture of Jerusalem",
+   "ref": "Raymond, ch. XX",
+   "lines": [
+    23575,
+    23669
+   ],
+   "anchor": {
+    "line": 23643,
+    "words": "tabatur  in  sanguine  usque5  ad  genua"
+   },
+   "speaker": "Raymond of Aguilers",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "Raymond describes beheadings and torture, blood up to knees and bridles in the Temple of Solomon, calls this God's just judgment, and tells of the pilgrims' joy at the Sepulchre.",
+   "limit": "A participant's triumphant account. He says himself that the truth about the Temple would pass belief; the depth of blood should not be taken as a measurement."
+  },
+  {
+   "id": "p7",
+   "label": "The Gesta: the capture of Jerusalem",
+   "ref": "Gesta Francorum, ch. L-LI",
+   "lines": [
+    14645,
+    14734
+   ],
+   "anchor": {
+    "line": 14682,
+    "words": "occiderunt  quos  voluerunt"
+   },
+   "speaker": "The anonymous author of the Gesta",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "The author tells of a procession and fasting, the assault, killing in the Temple, captives kept or killed at will, a further killing on the roof that angered Tancred, plunder, and heaps of corpses.",
+   "limit": "Anonymous and told from the attackers' side. Tudebode's text shares much of this account, and one copied from the other, so the two are not separate witnesses."
+  }
+ ]
+}

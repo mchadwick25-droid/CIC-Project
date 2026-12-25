@@ -274,7 +274,7 @@
   {
    "id": "c16",
    "field": "edition",
-   "statement": "The first printing, made at Geneva for Jean de Tournes in 1644, is also held, as a rougher scan. It can be used to check the wording of this 1881 text.",
+   "statement": "A Geneva printing for Jean de Tournes, dated 1644, is also held as a rougher scan. Its file header calls it the first printing; Lantaret names a 1643 edition. It helps check wording.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -282,6 +282,15 @@
      "file": "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644.txt",
      "line": 83,
      "words": "Pour  Iean  de"
+    },
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644.txt",
+     "line": 9,
+     "words": "The first printing of the work"
+    },
+    {
+     "line": 61,
+     "words": "1643  et  1655"
     }
    ]
   }

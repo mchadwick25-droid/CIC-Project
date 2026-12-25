@@ -109,7 +109,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "All are in letter form, but they range from short notes to long works of instruction. Jerome himself calls his advice to the presbyter Nepotian a little book.",
+   "statement": "All stand under letter headings, but they range from short notes to Bible commentary and long works of instruction. Jerome himself calls his advice to the presbyter Nepotian a little book.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -118,8 +118,12 @@
      "words": "libellum hunc libello illius copulato"
     },
     {
-     "line": 24424,
-     "words": "Breuis epistula longas explanare non ualet quaestiones"
+     "line": 2098,
+     "words": "Chartae exiguitas indicium solitudinis est"
+    },
+    {
+     "line": 3923,
+     "words": "antequam de uisione dicamus, pertractandum"
     }
    ]
   },

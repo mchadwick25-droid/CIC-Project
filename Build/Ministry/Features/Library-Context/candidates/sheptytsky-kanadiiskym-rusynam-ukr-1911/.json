@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "sheptytsky-kanadiiskym-rusynam-ukr-1911/",
+ "file": "sheptytsky_kanadiiskym-rusynam-ukr_1911.txt",
+ "title": "To the Ruthenians of Canada (Metropolitan Andrey Sheptytsky, 1911)",
+ "row_ids": [
+  "sheptytsky_kanadiiskym-rusynam-ukr_1911--work"
+ ],
+ "work_lines": [
+  13,
+  3864
+ ],
+ "in_brief": "A Ukrainian booklet by Metropolitan Andrey Sheptytsky for Ruthenian settlers in Canada, written in 1911 after he travelled among them. It urges them to keep faith, rite and families, warns against rival churches and socialists, and summarises Catholic teaching.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Metropolitan Andrey Sheptytsky as writer. He speaks in the first person as one who visited the readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Митрополит Андрей Шептицкий",
+     "line": 19
+    },
+    {
+     "words": "Я обіцяв, будучи в Канаді",
+     "line": 30
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The colophon says it was written at Lavriv in February 1911 and printed at Zhovkva by the Basilian Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Писано в Лаврові в лютім",
+     "line": 3863
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The foreword says he had promised to send more priests, and to write a booklet setting out the faith and the advice he had given them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "щоб біль-\nше наших сьвящеників",
+     "line": 31
+    },
+    {
+     "words": "Бо я й се обіцяв, що напишу",
+     "line": 37
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses Ruthenians in Canada as brothers and sisters. Parts speak directly to students at teachers' schools and to those who joined the Independent church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "мої дорогі братя, мої дорогі",
+     "line": 61
+    },
+    {
+     "words": "До молодіжи в середних і висших",
+     "line": 252
+    },
+    {
+     "words": "До вас тепер звертаю ся, що ви",
+     "line": 837
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A pastoral booklet in short titled sections: warnings, practical advice on schools, church property and priests, a summary of Catholic belief, and counsel on marriage, feasts, fasts and citizenship.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Найбільша потреба",
+     "line": 58
+    },
+    {
+     "words": "Запис церквей",
+     "line": 1464
+    },
+    {
+     "words": "коротенько представити найголовнійші",
+     "line": 2805
+    },
+    {
+     "words": "Будьте добрими горожанами",
+     "line": 3800
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer holds that Rome heads the church and that the eastern rite must be kept. He treats Orthodox as separated and Presbyterian-backed preachers as enemies of the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "наслідник сьв. Петра",
+     "line": 2883
+    },
+    {
+     "words": "Держіть ся воїх добрих старих",
+     "line": 3814
+    },
+    {
+     "words": "суть відірвані",
+     "line": 1243
+    },
+    {
+     "words": "взя-\nтих і могучих противників",
+     "line": 312
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "His account of Seraphim, the Independent church and Presbyterian funding is polemic by an opponent. It retells a Presbyterian secretary's newspaper articles in his own mocking words, so do not quote them as the secretary's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Нещасливий Серафим",
+     "line": 372
+    },
+    {
+     "words": "тай вам по нашому виясню",
+     "line": 1058
+    },
+    {
+     "line": 1055,
+     "words": "часописях тоді пописав в імени бвого"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The section on socialists says their highest leaders and organisers are Jews who seek power over Christians. This is a hostile generalisation about Jews, not evidence about them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "коменданти та організатори",
+     "line": 2437
+    },
+    {
+     "words": "социялівму то жиди",
+     "line": 2438
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The booklet is in Ukrainian, which the writer calls Ruthenian, in an older spelling with Church Slavonic scripture quotations.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "Не забувайте бесіди",
+     "line": 3812
+    },
+    {
+     "words": "анї рускої мови",
+     "line": 3815
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held file is a machine-read text of the 1911 Zhovkva printing. Letters are often misread and the Church Slavonic quotations are badly garbled, so check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "Печатня 00. Василиян",
+     "line": 23
+    },
+    {
+     "line": 882,
+     "words": "не дай то Боже"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He says he wrote a booklet, Truths of the Faith, for these readers in 1902, and hopes to revise and expand it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "В році 1902 я написав для вас",
+     "line": 2793
+    },
+    {
+     "words": "А єсли Бог поможе ї поблагословить",
+     "line": 2800
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He reports writing a pastoral letter to his own diocese that year asking prayer for Canadian Ruthenians who had joined the Orthodox or the Independents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Я сего року в пастирокім",
+     "line": 780
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title page, foreword, colophon and file header, lines 1-60 and 3855-3965"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Distance, scarce priests and children growing up without catechism",
+   "ref": "sections 'The greatest need' to 'One request'",
+   "lines": [
+    58,
+    249
+   ],
+   "anchor": {
+    "words": "Але що буде з Вашої молодіжи",
+    "line": 147
+   },
+   "speaker": "Sheptytsky",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He sees youth missing from church, fears thousands never learn the catechism, and tells parents and lay readers to teach children with good books.",
+   "limit": "One bishop's picture of one immigrant community and his advice to it; the figures are his impression."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops, apostolic succession and the Canadian 'Seraphim' church",
+   "ref": "sections on Seraphim and episcopacy",
+   "lines": [
+    360,
+    577
+   ],
+   "anchor": {
+    "words": "Чин єпископекий установлений",
+    "line": 436
+   },
+   "speaker": "Sheptytsky",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "He separates the power to ordain from the power to govern, and says Catholic bishops have both, Orthodox the first only, Anglicans and Presbyterians neither.",
+   "limit": "A Catholic controversial account, given to discredit a rival; it does not report how those churches see themselves."
+  },
+  {
+   "id": "p3",
+   "label": "How to treat neighbours who left, and an appeal to them",
+   "ref": "sections on the Independents",
+   "lines": [
+    748,
+    900
+   ],
+   "anchor": {
+    "words": "Крім того потягайте їх до себе",
+    "line": 791
+   },
+   "speaker": "Sheptytsky",
+   "questions": [
+    "C14.S7",
+    "C14.S5"
+   ],
+   "establishes": "He asks for prayer and love without insults, forbids shared worship, and calls those who left to repent like the prodigal son, warning of judgment.",
+   "limit": "His own counsel to the faithful and his own appeal, with sharp warnings. Those who left do not speak here."
+  },
+  {
+   "id": "p4",
+   "label": "Who governs a church building the people paid for",
+   "ref": "section 'Registering churches'",
+   "lines": [
+    1460,
+    1633
+   ],
+   "anchor": {
+    "words": "Громада не може ока",
+    "line": 1587
+   },
+   "speaker": "Sheptytsky",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "He wants churches registered to church authority, and says lay committees may help but cannot choose or reject the priest, whom the bishop assigns.",
+   "limit": "His side of a live dispute. He says some fear to sign a church over, and that people would do so if Rome gave them a Ruthenian bishop."
+  },
+  {
+   "id": "p5",
+   "label": "The duty to support a priest in Canada",
+   "ref": "section 'The duty to maintain a priest'",
+   "lines": [
+    1758,
+    1880
+   ],
+   "anchor": {
+    "words": "Той обовязок удержаня",
+    "line": 1823
+   },
+   "speaker": "Sheptytsky",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Unlike Galicia, priests in Canada depend on the people. He calls support a grave duty, says others give more, and says priests could refuse sacraments to those who knowingly will not pay.",
+   "limit": "He adds that priests rarely use that right. The amounts are his own estimates."
+  },
+  {
+   "id": "p6",
+   "label": "A short statement of Catholic faith and the sacraments",
+   "ref": "'Truths of the faith' and 'Holy sacraments'",
+   "lines": [
+    2802,
+    3182
+   ],
+   "anchor": {
+    "words": "сьв. Євхаристиї принимаємо",
+    "line": 2987
+   },
+   "speaker": "Sheptytsky, speaking as 'we believe'",
+   "questions": [
+    "C7.S2",
+    "C3.S5",
+    "C6.S2"
+   ],
+   "establishes": "Sets out Trinity, church and papal infallibility, seven sacraments, the bread and wine changed into Christ's body and blood, purgatory and prayer for the dead.",
+   "limit": "A summary for lay readers in Catholic form; it states doctrine and does not argue it or describe practice."
+  },
+  {
+   "id": "p7",
+   "label": "Marriage, the Christian household and choosing a spouse",
+   "ref": "sections on marriage",
+   "lines": [
+    3170,
+    3405
+   ],
+   "anchor": {
+    "words": "Молодці! коли маєте вибирати",
+    "line": 3327
+   },
+   "speaker": "Sheptytsky",
+   "questions": [
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "Calls marriage a sacrament, rejects marriages before Protestant or Independent ministers, sets roles for wife and husband, and advises young people with parents' counsel.",
+   "limit": "An ideal urged by one bishop; it does not show how households lived."
+  },
+  {
+   "id": "p8",
+   "label": "Feast days and fasting for labourers abroad",
+   "ref": "sections on feasts and fasts",
+   "lines": [
+    3618,
+    3794
+   ],
+   "anchor": {
+    "words": "звільнив від давної строгости",
+    "line": 3719
+   },
+   "speaker": "Sheptytsky, reporting the 1891 Lviv synod",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "Holds Sunday worship a grave duty, but excuses labourers from other feasts, asking for Christmas and Theophany if possible. Excuses workers who cannot easily find fasting food, and gives the 1891 Lviv synod's milder rules.",
+   "limit": "Concessions for this church and these circumstances, as he applies them to Canada."
+  }
+ ]
+}

@@ -58,7 +58,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The sentence is addressed with the holy council then present in view, for a lasting record.",
+   "statement": "The sentence is headed as given with the holy council present, for a lasting record of the matter.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -135,8 +135,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 40835,
-     "words": "fecit per regnum Sicilie cum laudibus"
+     "line": 40836,
+     "words": "sicut fertur, honorifice suscipi"
     },
     {
      "line": 40840,
@@ -236,6 +236,44 @@
      "words": "imperatorem potius per solum sermonem"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The second piece narrates the council's sessions, reporting the pope's words and the answers of Thaddeus, one of the emperor's envoys and a judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40963,
+     "words": "Quibus peractis incepit predicare"
+    },
+    {
+     "line": 41057,
+     "words": "unus de nuntiis imperatoris surrexit et fere"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The account says the pope had a privilege read out that Frederick granted to Honorius. The editor knows of none such, and thinks the name slipped in and privileges given to Innocent III are meant.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40987,
+     "words": "ab eodem imperatore, cum esset rex, Honorio"
+    },
+    {
+     "line": 41024,
+     "words": "Talia privilegia a Friderico Honorio III. papae data esse"
+    },
+    {
+     "line": 41025,
+     "words": "Perperam nomen Honorii hic irrepsisse"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -329,7 +367,7 @@
    "speaker": "The chancery account, reporting Thaddeus, a bishop, a Spanish archbishop and the pope",
    "questions": [],
    "establishes": "Thaddeus answered the pope point by point and many liked his reply; a bishop attacked Frederick's life and aims; Thaddeus won a delay of the third session against many prelates' wishes.",
-   "limit": "Reported speech from the papal side. The opponents' charges about Frederick's aims are accusations, not his own words."
+   "limit": "Reported speech from the papal side. The opponents' charges about Frederick's aims are accusations, not Frederick's own words."
   },
   {
    "id": "p6",

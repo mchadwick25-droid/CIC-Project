@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "domentijan-zivot-svetoga-simeuna-i-svetoga-save-ch/domentijan-life-of-st-simeon-and-life-of-st-sava-dani-i-1865",
+ "file": "domentijan_zivot-svetoga-simeuna-i-svetoga-save-chu_danicic1865.txt",
+ "title": "Domentijan, Lives of St Simeon and St Sava (Daničić's 1865 edition)",
+ "row_ids": [
+  "domentijan_zivot-svetoga-simeuna-i-svetoga-save-chu_danicic1865--domentijan-life-of-st-simeon-and-life-of-st-sava-dani-i-1865"
+ ],
+ "work_lines": [
+  757,
+  17102
+ ],
+ "in_brief": "Two Church Slavonic lives of the Serbian saints Simeon and Sava by the monk Domentijan, Sava's last disciple, written on Mount Athos. They praise a ruler turned monk and Serbia's first archbishop. Daničić printed them from a later copy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author names himself in the colophons: the hieromonk Domentijan, last disciple of Sava. In the Sava colophon he calls himself sinful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17086,
+     "words": "посл«дкН№моу оууеннкоу, гр«шк"
+    },
+    {
+     "line": 17087,
+     "words": "номоу геромондхоу Доменктн1дноу"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Simeon colophon dates the writing to the third year of the Greek emperor Michael Palaeologus, when he took Constantinople from the Latins. Sava II was then third archbishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6257,
+     "words": "Мнхлилд ПдЛбОАОГА 84 ТрбТНК AftTO"
+    },
+    {
+     "line": 6258,
+     "words": "OTk ДДТНН4, Н ЦА^кСТКО^СОШТОу"
+    },
+    {
+     "line": 6272,
+     "words": "тдиежде BkNovRov скетддго Снмсоид"
+    },
+    {
+     "line": 6273,
+     "words": "BkTOf OMOV KHf 4 Сдкк , Д Tf 6THKMOV"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Sava colophon places the writing under the Greek emperor Kaloioan, while Arsenije was second archbishop. The year numeral is not safely readable in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17057,
+     "words": "цдркство Блдговкркнддго цдрд кнрк Кдлоно*"
+    },
+    {
+     "line": 17079,
+     "words": "штоу КОГОНОСБНОМОу OTbl)Oy НАШбМОу BbTOpOMOV"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The colophons say the Simeon life was written on the Holy Mountain at Hilandar, in the Transfiguration tower, and the Sava life at Karyes, in Sava's own hermitage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6314,
+     "words": "СКСТААГО K^KOAKNNKMh TftMb HfOHNCANO RUCTb Kb Скетгн"
+    },
+    {
+     "line": 6315,
+     "words": "ХнЛАНћДАрН Rb стлкпоу"
+    },
+    {
+     "line": 17091,
+     "words": "пропнсдно eucTb Rb сдмон Свст«н Гор«"
+    },
+    {
+     "line": 17092,
+     "words": "peKOM«Mb Bb Кдр«к\\хк"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Simeon colophon says the book was sent as a blessing from the Holy Mountain to the Serbian land, to a man who seems to be King Stefan Uroš, whom it has just praised.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6265,
+     "words": "KfAAJO СтбфлнО^"
+    },
+    {
+     "line": 6319,
+     "words": "NA БЛАГОСЛОКСННК OTb CkCTUM TofU Kb CfbRbCH0y«0 "
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Sava colophon says that, because of King Stefan Uroš's faith and great love for Sava, God sent him a perfect prayer, and this book became a gift of grace to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17096,
+     "words": "^д Бллгиге в«ри rero н ;д лгосове велнкоу"
+    },
+    {
+     "line": 17098,
+     "words": "BtpbHUH ГОСПОДННк HAUIh СтефДНБ крдлв 0 vpoitlb"
+    },
+    {
+     "line": 17100,
+     "words": "то хдрн^мд icuov вистк тд кннгд"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are two saints' lives: of Simeon, once ruler of Serbia under the name Nemanja, and of Sava, first archbishop of the Serbian land. Each opens with a feast-month heading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 759,
+     "words": "iii его СнмеонА виккШААго Ncmahk прквлдго"
+    },
+    {
+     "line": 6327,
+     "words": "М*сбцд генкклрд .д|. денк"
+    },
+    {
+     "line": 6330,
+     "words": "Н nOUOpfcCKUK ДркХИКПИСКОН д Сдки"
+    },
+    {
+     "line": 6269,
+     "words": "П^КОСКбШТбНААГО ПјККДАГО"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer is a disciple writing in praise. He opens by asking the Holy Spirit for speech and presents Simeon as a new myrrh-giver and great wonderworker.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 761,
+     "words": "MHpOTOYkl|A Н ВеЛНКААГО уоудотв 0 р k l| А"
+    },
+    {
+     "line": 774,
+     "words": "ТкЖДб ддрк СВ6ТААГ0 ДОуХД ДА Н HAMh "
+    },
+    {
+     "line": 17086,
+     "words": "посл«дкН№моу оууеннкоу, гр«шк"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in medieval Church Slavonic, printed in Cyrillic. Daničić restored many spellings of his manuscript to what he took to be Domentijan's own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: chu"
+    },
+    {
+     "line": 421,
+     "words": "ирема времену Доментијанову"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Đura Daničić published this edition in Belgrade in 1865 from a manuscript in the Vienna court library, number 57, on paper, probably of the sixteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Belgrade: Državna štamparija"
+    },
+    {
+     "line": 407,
+     "words": "царској дворској библиотеци под бројем 57"
+    },
+    {
+     "line": 413,
+     "words": "прилици XVI вијека"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The printed text rests on a later copy, which Daničić corrected in places. This file is also a scan whose Cyrillic has look-alike letter errors, so names and numbers need checking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "Саио ваља имати на уиу да се штампа из познијега"
+    },
+    {
+     "line": 8,
+     "words": "the Cyrillic is readable but has lookalike substitutions"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Daničić says a second, reworked life descends from this one. A later manuscript title names Theodosije as reworker; Daničić dates the reworking to the first half of the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "нема сумње да је прерађено од овога првога"
+    },
+    {
+     "line": 349,
+     "words": "да је дјело Доментијаново прерадио Теодосије"
+    },
+    {
+     "line": 370,
+     "words": "прерађено дјело Доментијаново постало XIV вијека"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Daničić reports that Šafarik put the reworking in the eighteenth century and judged it harshly. Daničić rejects both points, finding it no poorer in sense or beauty.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "XVIII вијека није постало Друго дјело"
+    },
+    {
+     "line": 390,
+     "words": "рђавијех разлика ја не налазим"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Daničić notes that this life says more about Stefan the First-Crowned's coronation than the reworked one, but lacks King Vladislav's lament at Sava's tomb in Trnovo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "више о крунисању крал>а"
+    },
+    {
+     "line": 398,
+     "words": "прекраснога плача крал»а"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Daničić copied the first 79 leaves himself in Vienna; he thanks Miklošič and Bogišić, who saw that the rest was faithfully copied for him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "лани у Бечу преписах сам првијех 79 листа"
+    },
+    {
+     "line": 411,
+     "words": "Миклошићу и В. Богишићу"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a calendar year for either life: both colophons, lines 6254-6321 and 17055-17102 (year numerals garbled), and Daničić's preface, lines 200-600"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "sources Domentijan used: the Simeon opening, lines 757-900, the Sava opening, lines 6327-6500, and both colophons"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nemanja hands over rule and becomes the monk Simeon",
+   "ref": "Life of Simeon",
+   "lines": [
+    2676,
+    2880
+   ],
+   "anchor": {
+    "line": 2682,
+    "words": "синд свогего Стефднд , н сктворн гего"
+   },
+   "speaker": "Domentijan narrating, with speeches he gives to the ruler",
+   "questions": [],
+   "establishes": "Domentijan tells how the ruler gives his throne to his son Stefan with a long blessing, takes monk's dress as Simeon, and goes to Studenica.",
+   "limit": "A disciple of Sava's praising account, with composed speeches full of scripture. It is not a record of the words spoken."
+  },
+  {
+   "id": "p2",
+   "label": "Sava's father's men find him; he becomes a monk",
+   "ref": "Life of Sava",
+   "lines": [
+    6637,
+    6832
+   ],
+   "anchor": {
+    "line": 6732,
+    "words": "0СТрНЖ€Н0у, Н НА C6Et f)H?U Yf)bllbYbCKUK"
+   },
+   "speaker": "Domentijan narrating, with the young man's words",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The youth shows his father's men that he now wears a monk's dress and sends his cut hair home to his parents; later at Vatopedi he receives the angelic habit and the name Sava.",
+   "limit": "A saint's life praising the choice to leave. The parents' side is told only through this narrator."
+  },
+  {
+   "id": "p3",
+   "label": "Myrrh flows at Simeon's tomb on the Holy Mountain",
+   "ref": "Life of Sava",
+   "lines": [
+    9604,
+    9725
+   ],
+   "anchor": {
+    "line": 9636,
+    "words": "МНрО БЛАГООуХАНкНОК"
+   },
+   "speaker": "Domentijan narrating, with Sava's and others' words",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "After Sava and the brothers keep an all-night vigil, sweet-smelling myrrh flows from Simeon's tomb and from his image on the wall. Those gathered give praise, and sick people are said to be healed.",
+   "limit": "A miracle as told in a saint's life by a disciple of Sava. It shows what was proclaimed and honoured, not independent testimony."
+  },
+  {
+   "id": "p4",
+   "label": "Sava is made archbishop of the Serbian land",
+   "ref": "Life of Sava",
+   "lines": [
+    11047,
+    11262
+   ],
+   "anchor": {
+    "line": 11152,
+    "words": "ПАТ|» HIAfbXA KbCCAKHbCKA АГО TKfbMAHA"
+   },
+   "speaker": "Domentijan narrating, with words of Sava, emperor and patriarch",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Sava asks the emperor for an archbishop for his homeland. The emperor chooses Sava, and Patriarch Germanos consecrates him. Sava also wins leave for later Serbian archbishops to be consecrated by their own bishops.",
+   "limit": "The Serbian side's account, shaped to praise Sava. The dialogue is the narrator's, and parts of this scan are badly damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Sava teaches the new flock the faith",
+   "ref": "Life of Sava",
+   "lines": [
+    11859,
+    12258
+   ],
+   "anchor": {
+    "line": 11925,
+    "words": "AIOBORHH) ДВГОШТН ; RtpOyiCMK оуко Rb откцд н синд н"
+   },
+   "speaker": "Sava, as Domentijan reports his preaching",
+   "questions": [
+    "C2.S3",
+    "C4.S1",
+    "C6.S3"
+   ],
+   "establishes": "In the speech Sava sets out the Trinity and Christ, names the church councils, curses heretics, and insists that faith needs good works.",
+   "limit": "A long sermon placed in Sava's mouth by his disciple, written after Sava's death. It shows the teaching Domentijan presents as Sava's."
+  },
+  {
+   "id": "p6",
+   "label": "King Vladislav brings Sava's body home from Trnovo",
+   "ref": "Life of Sava",
+   "lines": [
+    16597,
+    16843
+   ],
+   "anchor": {
+    "line": 16608,
+    "words": "крадк Владислакк"
+   },
+   "speaker": "Domentijan narrating, with the king's and tsar's words",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "Vladislav asks his father-in-law Tsar Asen for the body; Trnovo resists; after a vision the tsar agrees; the body is found whole and healings are told.",
+   "limit": "A saint's life: the vision, the incorrupt body and the cures are the narrator's claims. It also shows two realms valuing the relics."
+  }
+ ]
+}

@@ -162,6 +162,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 23,
+     "words": "XV Kalend. Decembr. M. DCCC. LXXXVII."
+    },
+    {
      "line": 180,
      "words": "D. Carolus Le Couteulx in Domo Borboniensi anno"
     },

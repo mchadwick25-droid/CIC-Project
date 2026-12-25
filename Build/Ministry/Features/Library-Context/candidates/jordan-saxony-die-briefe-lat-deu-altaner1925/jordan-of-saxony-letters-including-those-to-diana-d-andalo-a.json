@@ -265,7 +265,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The letter numbers do not follow date. Altaner prints the letters in the order of the Bologna manuscripts and gives his dated order in a separate list.",
+   "statement": "The letter numbers do not follow date. Altaner prints the Bologna letters in the order of the manuscripts, adds the other six after them, and gives his dated order in a separate list.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -282,7 +282,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Six letters reached print by other routes: four from a manuscript at Metz, one found in the Würzburg manuscript, and one, to the Paris brothers, from a manuscript in Paris.",
+   "statement": "Six letters came to print from outside the Bologna manuscripts: four from a manuscript at Metz, one found in the Würzburg manuscript, and one, to the Paris brothers, from a manuscript in Paris.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

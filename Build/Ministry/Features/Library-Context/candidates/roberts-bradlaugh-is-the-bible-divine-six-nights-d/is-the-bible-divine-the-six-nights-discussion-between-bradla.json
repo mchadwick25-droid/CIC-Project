@@ -10,15 +10,19 @@
   838,
   9920
  ],
- "in_brief": "A shorthand report of a public debate in Leicester and Birmingham in June 1876. Robert Roberts, a Christadelphian editor, affirms that the Scriptures are a reliable record of divine revelation; Charles Bradlaugh, an atheist, denies it. Each speaker must be quoted as himself.",
+ "in_brief": "A shorthand report of a public debate in Leicester and Birmingham in June 1876. Robert Roberts, a Christadelphian editor, affirms that the Scriptures are the reliable and authentic record of divine revelation; Charles Bradlaugh, an atheist, denies it. Each speaker must be quoted as himself.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The book is a report of a six nights' public discussion on the proposition that the Scriptures are the reliable record of divine revelation, Roberts affirming and Bradlaugh denying.",
+   "statement": "The book reports a six nights' public discussion on the proposition that the Scriptures are the reliable and authentic record of divine revelation, Roberts affirming and Bradlaugh denying.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 182,
+     "words": "That the SeHfturM are the reUabU"
+    },
     {
      "line": 842,
      "words": "TUESDAY, 13th JUNE, 1876,"
@@ -70,7 +74,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "By Roberts's preface, he challenged Bradlaugh in February 1876. After a dispute with Bradlaugh's Leicester agent over the town, Roberts reluctantly accepted a divided debate.",
+   "statement": "By the letters in Roberts's preface, he challenged Bradlaugh in February 1876, wanting Birmingham. Bradlaugh insisted he had been challenged in Leicester, and Roberts reluctantly accepted two towns.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -81,6 +85,10 @@
     {
      "line": 766,
      "words": "Mr. Roberts accepts your compromise, but with regret"
+    },
+    {
+     "line": 783,
+     "words": "right.  I  did  not  challenge"
     }
    ]
   },
@@ -117,10 +125,14 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "Roberts is identified with the Christadelphians: a letter in the preface reports Bradlaugh saying he knew Roberts only as a Christadelphian.",
-   "basis": "editor",
+   "statement": "Roberts is identified with the Christadelphians: the title page calls him editor of The Christadelphian, and a letter in the preface reports Bradlaugh knowing him only as a Christadelphian.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 175,
+     "words": "Ov BiBMXNOKAV, (Edxtob OF The ChrutadelpMan"
+    },
     {
      "line": 446,
      "words": "saying that he only knew Mr. Roberts as a Christudelphian"
@@ -147,7 +159,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The debate is in English. Bradlaugh held that the English Authorised Version had been agreed as the text; Roberts later said he meant that version and its original.",
+   "statement": "The debate is in English. Bradlaugh held that the English Authorised Version had been agreed as the text; Roberts said he had understood that version together with its original.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +257,23 @@
      "words": "Ov BiBMXNOKAV, (Edxtob OF The ChrutadelpMan"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Roberts's preface says Bradlaugh sold his interest in the report to Mr. Hodgkinson, who published it jointly with Roberts. Hodgkinson had earlier carried Roberts's challenge to Bradlaugh's Birmingham meeting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 808,
+     "words": "Towards the close of the discussion Mr. Bradlaugh sold"
+    },
+    {
+     "line": 741,
+     "words": "propose a six nights' discussion in Birmingham"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -313,7 +342,7 @@
    "ref": "Third night, closing speeches",
    "lines": [
     5656,
-    5860
+    5872
    ],
    "anchor": {
     "line": 5667,
@@ -334,7 +363,7 @@
    "ref": "Fourth night, Birmingham, Roberts",
    "lines": [
     5985,
-    6125
+    6152
    ],
    "anchor": {
     "line": 6000,
@@ -342,10 +371,9 @@
    },
    "speaker": "Robert Roberts",
    "questions": [
-    "C1.S5",
-    "C16.S5"
+    "C1.S5"
    ],
-   "establishes": "Roberts traces the New Testament back from about 150, citing Tatian, Theophilus, Athenagoras, Irenaeus, Melito and Papias, then Justin Martyr.",
+   "establishes": "Roberts argues the New Testament existed by 150, citing Tatian, Theophilus, Athenagoras, Irenaeus, Melito and Papias, then goes back through Justin Martyr, Polycarp, Ignatius, Hermas and Clement to Barnabas.",
    "limit": "His dates and counts are those of an 1876 debater, and Bradlaugh challenged his citations. Check each writer before repeating anything."
   },
   {
@@ -373,7 +401,7 @@
    "ref": "Fifth night, Bradlaugh questions Roberts",
    "lines": [
     8090,
-    8192
+    8232
    ],
    "anchor": {
     "line": 8122,
@@ -384,7 +412,7 @@
     "C5.S7a",
     "C8.S3"
    ],
-   "establishes": "Under questioning on Deuteronomy 21 and the servant laws, Roberts affirms the law of Moses is divine, objects to the modern sense of slave, and says killing at God's command is not murder.",
+   "establishes": "Questioned on Deuteronomy 21 and servant laws, Roberts calls the law of Moses divine, objects to the word slave with its modern associations, and says killing at God's command is not murder, even today.",
    "limit": "Short answers drawn by an opponent's cross-examination. Roberts says Bradlaugh did not revise the report of this night."
   },
   {

@@ -4,6 +4,7 @@
  "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
  "title": "Theologia Deutsch, the Middle High German text (Pfeiffer's edition of 1851)",
  "row_ids": [
+  "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851--theologia-deutsch-the-text-luther-edited-in-1516-and-1518",
   "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851--theologia-deutsch-pfeiffer-s-1851-edition-middle-high-german"
  ],
  "work_lines": [
@@ -49,9 +50,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Pfeiffer dates the work, with what he calls fair certainty, to the end of the fourteenth century, linking it to the Friends of God.",
+   "statement": "Pfeiffer dates the work, with fair certainty, to the end of the fourteenth century. Winkworth's introduction reasons instead from its naming Tauler as already well known; the year it gives is damaged in the scan.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 507,
@@ -60,13 +61,23 @@
     {
      "line": 508,
      "words": "Schluß dieſes Jahrhunderts geſetzt werden."
+    },
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 1347,
+     "words": "was probably"
+    },
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 1349,
+     "words": "as already well known"
     }
    ]
   },
   {
    "id": "c4",
-   "field": "audience",
-   "statement": "The preface says the book teaches especially how to tell the true friends of God from the false free spirits who harm the holy church.",
+   "field": "perspective",
+   "statement": "The preface says the book teaches especially how to tell the true, righteous friends of God from the unrighteous, false free spirits who do great harm to the holy church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -100,7 +111,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The work is a spiritual treatise in numbered chapters with headings, teaching how a person is to be emptied of self and united with God.",
+   "statement": "The work is a spiritual treatise in numbered chapters with headings. It teaches giving up self and one's own will, taking on the life of Christ, and union with God.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -111,6 +122,14 @@
     {
      "line": 643,
      "words": "Anctus Paulus ſpricht alſs wenne das"
+    },
+    {
+     "line": 3012,
+     "words": "Wie man das leben Kriſti an ſich nemen ſol"
+    },
+    {
+     "line": 4711,
+     "words": "gen und alle dink durch get vorläßen und unfern eigen"
     }
    ]
   },
@@ -155,10 +174,14 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Pfeiffer printed from a paper manuscript written in 1497, the only one then known to him. He says it is fuller than the printed editions, especially in the first third and near the end.",
+   "statement": "Pfeiffer printed from a paper manuscript of 1497, the only one then known to him. He says it is fuller than the printed editions, especially in the first third and near the end.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 96,
+     "words": "nach der einzigen bis jetzt bekannten"
+    },
     {
      "line": 455,
      "words": "ziemlich jungen Urſprungs und erſt im Jahre 1497 geſchrieben."
@@ -181,8 +204,12 @@
      "words": "Anfänglich erſchien bloß ein Theil desſelben (ungeführ ein"
     },
     {
-     "line": 553,
-     "words": "Er rührt von Luther ſelbſt her, der in der erſten Vor⸗"
+     "line": 261,
+     "words": "Dieſe erſchien im Jahre 1518 mit einer neuen"
+    },
+    {
+     "line": 404,
+     "words": "Alle dieſe Ausgaben leiten"
     }
    ]
   },
@@ -217,6 +244,10 @@
     {
      "line": 470,
      "words": "bald erſehen wird. Auch die Kapiteleintheilung iſt zum Theil eine"
+    },
+    {
+     "line": 472,
+     "words": "wo ſie abweicht, in Klammern beigefügt."
     }
    ]
   },
@@ -236,12 +267,56 @@
      "words": "Das rij. Capitel."
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Pfeiffer says the title Theologia deutsch goes back to Luther. The manuscript calls the work the Franckforter, and it already holds the preface that some had credited to Luther.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 552,
+     "words": "Er rührt von Luther ſelbſt her"
+    },
+    {
+     "line": 569,
+     "words": "Den Frankfurter"
+    },
+    {
+     "line": 474,
+     "words": "in der Vorrede darüber geſagt wird."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Winkworth's English version is based on Pfeiffer's edition. It puts passages missing from Luther's edition in brackets and corrects one or two places from Luther's text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 563,
+     "words": "The passages not"
+    },
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 560,
+     "words": "merely correcting from the former, one"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "occasion",
    "looked_in": "Pfeiffer's preface (lines 179-608), the manuscript preface and the opening and closing chapters of the treatise"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the manuscript preface (lines 616-630), the opening chapters, chapters 11-14 and the closing chapter; Pfeiffer's preface, lines 473-608"
   }
  ],
  "passages": [
@@ -262,7 +337,7 @@
     "C2.S6"
    ],
    "establishes": "The perfect Being cannot be grasped or named by a creature as creature; it is known and tasted in the soul as creatureliness and self are given up.",
-   "limit": "One anonymous German treatise's teaching. The passage runs on into chapter two; read it with the pages that follow."
+   "limit": "One anonymous German treatise's opening teaching. The short preface speaks of the author as a man of former times, so it reads as another writer's."
   },
   {
    "id": "p2",
@@ -281,8 +356,8 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "Adam fell by claiming things for himself, not by the apple. Mending needs God to become man in me; here I can add nothing but suffer God's work.",
-   "limit": "One author's account of fall and restoration. It speaks of self-claiming, not of guilt inherited by infants."
+   "establishes": "Adam fell by claiming things for himself, not by the apple. Mending needs God to become man in me; I can add nothing but suffer God's work, and my unwillingness hinders it.",
+   "limit": "One author's account of fall and restoration, put in terms of self-claiming rather than the wording of a church definition."
   },
   {
    "id": "p3",
@@ -298,11 +373,10 @@
    },
    "speaker": "The treatise's author",
    "questions": [
-    "C14.S8",
-    "C4.S4"
+    "C14.S8"
    ],
-   "establishes": "A person who sees their unworthiness passes through an inner hell where no comfort is possible, then through God into peace; both can come and go, unbidden.",
-   "limit": "Describes inner states of a devout person in this life. It is not an argument about the existence or length of hell after death."
+   "establishes": "Someone who truly sees their sin feels rightly damned and beyond comfort, and accepts it. God then takes them into peace. Hell and heaven alternate in this life, unbidden, and both are safe ways.",
+   "limit": "Devotional language for inner states in this life. The saying that hell has no release is applied to that state; it is not argued as a teaching on hell after death."
   },
   {
    "id": "p4",
@@ -321,7 +395,7 @@
     "C14.S8"
    ],
    "establishes": "Christ's peace is not outward ease; his disciples suffered. No one on earth has unbroken rest, so give yourself to what must be borne and seek the heart's peace.",
-   "limit": "Devotional counsel to a reader under trial. It does not explain why God allows suffering."
+   "limit": "Devotional counsel to people under trial, on how to bear trouble rather than on why God allows it."
   },
   {
    "id": "p5",
@@ -361,11 +435,11 @@
   },
   {
    "id": "p7",
-   "label": "Why keep the order of the church if it does not earn heaven",
+   "label": "Why keep order and law if they do not earn heaven",
    "ref": "ch. 38-39",
    "lines": [
     3009,
-    3200
+    3158
    ],
    "anchor": {
     "line": 3127,
@@ -396,7 +470,7 @@
     "C7.S2"
    ],
    "establishes": "Where Christ's life is, there Christ is; whoever receives it in the holy sacrament has truly received Christ, and the more of that life received, the more of Christ.",
-   "limit": "A brief remark within a chapter on Christ's life, not a doctrine of the eucharist."
+   "limit": "One sentence on the sacrament within a chapter on Christ's life, not a worked-out teaching on the eucharist."
   }
  ]
 }

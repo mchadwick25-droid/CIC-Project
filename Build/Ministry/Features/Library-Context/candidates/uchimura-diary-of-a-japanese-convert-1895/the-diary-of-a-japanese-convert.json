@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "uchimura-diary-of-a-japanese-convert-1895/the-diary-of-a-japanese-convert",
+ "file": "uchimura_diary-of-a-japanese-convert_1895.txt",
+ "title": "The Diary of a Japanese Convert",
+ "row_ids": [
+  "uchimura_diary-of-a-japanese-convert_1895--the-diary-of-a-japanese-convert"
+ ],
+ "work_lines": [
+  38,
+  8478
+ ],
+ "in_brief": "Kanzo Uchimura's account in English, built on his diary, of how he became a Christian, from childhood worship of many gods through student days in Japan and years in America to his return home. He separates Christianity from Christendom and addresses Western Christians about their missions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Kanzo Uchimura. The preface is signed \"K. U.\", and the narrator appears under the name Jonathan, which he says he took at baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "By    KANZO    UCHIMURA"
+    },
+    {
+     "line": 207,
+     "words": "trade  by  which  I  live  in  this  world.  K.  U."
+    },
+    {
+     "line": 956,
+     "words": "myself  Jonathan"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a conversion account built on the author's diary. He proposes to tell how he became a Christian, not why, and follows dated entries with comment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "I  propose  to  write  how  I  became  a  Christian  and"
+    },
+    {
+     "line": 251,
+     "words": "will  onlj  describe"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface is dated May 1, 1895, and this Revell printing carries an 1895 copyright notice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "May  1,  1895."
+    },
+    {
+     "line": 117,
+     "words": "Copyright, 1895.  by  Fleming  H.  Revell  Company."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface recalls religious gatherings in America asking him to tell how he was converted, and says he could not do it in fifteen minutes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "\"O  just  tell  us  how  you  were  converted.\""
+    },
+    {
+     "line": 172,
+     "words": "always  at  a  loss  how  to  comply"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The publisher's note expects American readers. Within the book the author speaks directly to Christians who send missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "a  wide  circle  of  American  readers."
+    },
+    {
+     "line": 8202,
+     "words": "Then,  when  you  come  to  us,  come  with  strong"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "He wrote in English, not his mother tongue. The publisher says the work is issued as written except in a few unclear places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "as  it  is  not  the  tongue  that  I  learned  from  my"
+    },
+    {
+     "line": 153,
+     "words": "Except  in  a  few  instances  when  the  meaning  might  not"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He looks back on a slow conversion: long after baptism, he says, he lacked beliefs he now holds essential to calling himself a Christian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "conversion  was  a  slow  gradual  process."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He counts it a privilege to have been born a \"heathen\", and insists on separating Christianity itself from the Christianity its professors have dressed up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7402,
+     "words": "but  I  rather  reckoned  my  heathen  relationship"
+    },
+    {
+     "line": 7448,
+     "words": "distiiU'Hon between  Christianity  pure  and  simple,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The diary begins only a few months before he accepted Christianity, so what it tells of his childhood is later recollection.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "ins  only  a  few  months  'before  1  accepted"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Diary entries and the author's later remarks stand side by side, and the remarks can judge an entry. Read the two layers apart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 867,
+     "words": "Not  very  puritanic  way  of  keeping  Sabbath."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Two commendations printed before the text, by Chas. F. Thwing and J. D. Davis, are not Uchimura's. Davis places the student believers at Sapporo's Agricultural College.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "CHAS.   F.  THWING."
+    },
+    {
+     "line": 101,
+     "words": "of  work  which  President  Clark  did  in  Sapporo,"
+    },
+    {
+     "line": 111,
+     "words": "J.  D.  DAVIS,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He says Albert Barnes's commentaries were specially useful to the young converts, and that Barnes's theological stamp was never removed from his mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1248,
+     "words": "lamented  Rev.  Albert  Barnes  of  Philadelphia."
+    },
+    {
+     "line": 1256,
+     "words": "stamp  of  this  w^orthy  divine  has  never  been"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "How I Became a Christian, also held in a 1922 Tokyo printing, has the same preface, there signed \"Jonathan X.\"",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "uchimura_how-i-became-a-christian_1922.txt",
+     "line": 87,
+     "words": "answer  I received  was,  uO  just  tell  us  how  you  were"
+    },
+    {
+     "file": "uchimura_how-i-became-a-christian_1922.txt",
+     "line": 122,
+     "words": "Jonathan  X.,  the  Author."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is uncorrected OCR of the Revell printing, with garbled words and misprints, so quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1582,
+     "words": "beljexeJJiat"
+    },
+    {
+     "line": 56,
+     "words": "NEW   YOHK  CHICAGO  TOROWTO"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, preface and ending, lines 38-210 and 8320-8478, for where the book was written; the preface gives only 'An Isle in the Pacific'"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Forced into a covenant, then baptized",
+   "ref": "Chapter II, covenant and diary",
+   "lines": [
+    583,
+    975
+   ],
+   "anchor": {
+    "line": 682,
+    "words": "They  forced  me  to  sign  the  covenant"
+   },
+   "speaker": "Uchimura as narrator and diarist; the covenant was framed in English by an American teacher",
+   "questions": [
+    "C7.S1",
+    "C11.S6"
+   ],
+   "establishes": "How older students pressed him at sixteen to sign a covenant, the relief he found in one God, and his baptism with six others.",
+   "limit": "One convert's memory of one college circle. The covenant's words, including its threat of punishment, are the American drafter's."
+  },
+  {
+   "id": "p2",
+   "label": "A little church where each led in turn",
+   "ref": "Chapter III",
+   "lines": [
+    1149,
+    1226
+   ],
+   "anchor": {
+    "line": 1151,
+    "words": "Our  Sunday  services  were  conducted  on  this"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C6.S1",
+    "C7.S4"
+   ],
+   "establishes": "The seven students stood on one footing and took turns as pastor, with prayer, Bible reading, talks and refreshments.",
+   "limit": "One small student group in its first months; the claim that this was apostolic is their own."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching to his family",
+   "ref": "Chapter III, summer 1879",
+   "lines": [
+    1559,
+    1598
+   ],
+   "anchor": {
+    "line": 1579,
+    "words": "I  often  retired  to"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C3.S7",
+    "C12.S6"
+   ],
+   "establishes": "As a new convert he believed the unbaptized were in danger of hell and pressed the faith on his family, who were indifferent, opposed or scornful.",
+   "limit": "It states what he believed as a student, recalled years later, not necessarily his view in 1895."
+  },
+  {
+   "id": "p4",
+   "label": "The church becomes independent",
+   "ref": "Chapter IV",
+   "lines": [
+    2939,
+    3300
+   ],
+   "anchor": {
+    "line": 3237,
+    "words": "They  do  err  who  think  that  our"
+   },
+   "speaker": "Uchimura, with diary entries",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The believers paid back a Methodist mission loan to stand on their own, and he defends this as self-reliance, not rebellion.",
+   "limit": "A leading participant's defence of his church's step; the missionaries' side appears only through their letters as he reports them."
+  },
+  {
+   "id": "p5",
+   "label": "First sight of Christendom",
+   "ref": "Chapter VI",
+   "lines": [
+    4015,
+    4585
+   ],
+   "anchor": {
+    "line": 4223,
+    "words": "In  no  other  respect,  however,  did  Christendom"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "His disillusion in America with money, theft and race prejudice, above all toward the Chinese, and his resolve never to argue for Christianity from Western civilisation.",
+   "limit": "A Japanese visitor's observations and polemic from the 1880s; his cry of doubt voices a stage of the story, not his conclusion.",
+   "read_with": "Chapter X, from line 7372, for his settled judgment on Christendom."
+  },
+  {
+   "id": "p6",
+   "label": "The atonement made clear",
+   "ref": "Chapter VIII, diary for March 8",
+   "lines": [
+    5986,
+    6030
+   ],
+   "anchor": {
+    "line": 5993,
+    "words": "March  8. — Very  important  day  in  my  life."
+   },
+   "speaker": "Uchimura, diary entry and later comment",
+   "questions": [
+    "C4.S1",
+    "C1.S3"
+   ],
+   "establishes": "He records that the crucifixion of the Son of God answered his difficulties, and replies to readers who call that faith a worn-out tradition.",
+   "limit": "His own experience and his own defence of it."
+  },
+  {
+   "id": "p7",
+   "label": "What Christianity adds to Heathenism",
+   "ref": "Chapter X",
+   "lines": [
+    7531,
+    7645
+   ],
+   "anchor": {
+    "line": 7585,
+    "words": "Christianity  is  more  and  higher  than"
+   },
+   "speaker": "Uchimura",
+   "questions": [
+    "C11.S8",
+    "C4.S1"
+   ],
+   "establishes": "He praises the moral teaching of Buddha and Confucius, and holds that Christianity goes further because it gives power to keep the law.",
+   "limit": "His judgment from inside Christian faith in 1895, not a neutral comparison of religions."
+  },
+  {
+   "id": "p8",
+   "label": "Why missions, and what he asks of missionaries",
+   "ref": "Chapter X",
+   "lines": [
+    8048,
+    8320
+   ],
+   "anchor": {
+    "line": 8202,
+    "words": "Then,  when  you  come  to  us,  come  with  strong"
+   },
+   "speaker": "Uchimura, addressing Christian readers",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He defends foreign mission as belonging to Christianity itself, but asks for missionaries with common sense and their own struggles, without foreign isms or hasty conversions.",
+   "limit": "One convert's counsel to Western Christians; it does not report what other Japanese thought."
+  }
+ ]
+}

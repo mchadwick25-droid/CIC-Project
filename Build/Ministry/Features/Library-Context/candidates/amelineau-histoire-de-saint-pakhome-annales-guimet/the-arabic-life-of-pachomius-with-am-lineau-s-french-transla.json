@@ -294,7 +294,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The Library's note on the held file says only its French can be used. The Arabic printed beside it is scrambled by the scan and cannot be quoted or searched.",
+   "statement": "The Library's note on the held file says its French can be quoted after a check against the page image. It calls the scanned Arabic garbage, not to be quoted or searched.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -386,7 +386,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "He asks them to keep his rules. He says he never treated anyone harshly, moved no one without knowing it would help them, and did not return evil for evil.",
+   "establishes": "He asks them to keep his rules. He says he treated no one harshly, as if with authority, moved no one without knowing it would help, and did not return evil for evil.",
    "limit": "A farewell speech in a Life written to honour him; it shows the ideal of leadership the narrator holds up."
   },
   {

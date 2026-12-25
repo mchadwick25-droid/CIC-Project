@@ -173,7 +173,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "At the end of the preface he offers, if this work pleases and God allows, some hundreds more paradoxes from ancient writers and Scripture, and a chronicle of Germany.",
+   "statement": "At the end of the preface he offers, if this work pleases and God allows, some hundreds more paradoxes from ancient and recent writers and Scripture, and a chronicle of Germany.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -190,10 +190,15 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Dirk Philips, in the held English translation, replies to a book by Franck and rejects its view that ceremonies should cease. The cited lines do not show it was this book.",
+   "statement": "Dirk Philips, in the held English translation, answers a different printed text, headed as two letters by Franck, and rejects its view that ceremonies should cease after the church's decay.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "dirk-philips_enchiridion_kolb1910.txt",
+     "line": 24577,
+     "words": "LETTERS BY SEBASTIAN FRANCK"
+    },
     {
      "file": "dirk-philips_enchiridion_kolb1910.txt",
      "line": 24554,
@@ -209,13 +214,34 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "This digital text is a damaged scan of a German black-letter print: even the author's name is broken. Check any quotation against page images.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "This digital text is a damaged scan of a German black-letter print; the file's own header advises checking quotations against page images. Even the author's name is broken.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS for exact wording"
+    },
     {
      "line": 101,
      "words": "ben / durch Sebastianum Srans"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He holds that Scripture without the light, life and explanation of the Spirit is a dead letter and a dark lantern, and that heresies and sects come from its letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Sie Schꝛifft ist on das liecht"
+    },
+    {
+     "line": 178,
+     "words": "Ketzerey vnd Secten auß dem"
     }
    ]
   }
@@ -285,7 +311,7 @@
     "C6.S4"
    ],
    "establishes": "Franck rejects founding new sects: the true church is Christ's scattered, invisible body, which he believes he is in wherever he is, and only God knows its members.",
-   "limit": "One writer's doctrine of the church, set against gathered groups. Not the teaching of any church body."
+   "limit": "One writer's doctrine of the church, argued in his own name against gathered groups."
   },
   {
    "id": "p4",

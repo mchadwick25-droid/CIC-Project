@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   1760,
-  9628
+  9624
  ],
- "in_brief": "Letters and orders from the Jesuit and Archpriest side of a quarrel among English Catholic clergy, 1598 to 1601. Garnet, Parsons, Blackwell and Holtby defend the new archpriest and treat resistance as disobedience. The pope later ruled it was not schism.",
+ "in_brief": "Letters and orders from the Jesuit and Archpriest side of a quarrel among English Catholic clergy, 1598 to 1601. Garnet, Parsons, Blackwell and Holtby defend the new archpriest and treat resistance as disobedience. The editor reports that the pope confirmed the office but later cleared the resisters of schism.",
  "claims": [
   {
    "id": "c1",
@@ -40,7 +40,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The pieces run from Garnet's circular of 1 March 1598 to Holtby's letter of 30 June 1601.",
+   "statement": "The dated pieces run from Garnet's circular of 1 March 1598 to Holtby's letter of 30 June 1601.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -70,6 +70,10 @@
      "words": "4. Copy of Letter from Blackwell"
     },
     {
+     "line": 7467,
+     "words": "11. Faculties for the Clergy communicated by Blackwell"
+    },
+    {
      "line": 8534,
      "words": "Good Madam, though of late I haue"
     }
@@ -78,21 +82,21 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The editor says Parsons in 1598 suggested and obtained Blackwell's appointment as archpriest, told in grave cases to follow the Jesuit superior's advice. Some secular priests resisted it.",
+   "statement": "Law says Parsons suggested and obtained Blackwell's appointment in 1598, and that some priests held off. Garnet reports the charge that Jesuits devised the office, and treats it as a pretence.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 526,
      "words": "suggested and"
     },
     {
-     "line": 531,
-     "words": "cases of gravity to follow the advice"
+     "line": 556,
+     "words": "They considered"
     },
     {
-     "line": 530,
-     "words": "was to be provided with twelve assistants"
+     "line": 4359,
+     "words": "Some have refused to acknowledge this heade"
     }
    ]
   },
@@ -252,6 +256,44 @@
      "words": "Reuerendis Dominis Presbyteris"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Law reports that a papal brief of April 1599 declared the appointment valid from the beginning. A later one, signed in August 1601, reproved both Blackwell and the appellants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 598,
+     "words": "On April 6 the papal Brief was issued"
+    },
+    {
+     "line": 746,
+     "words": "Blackwell published a Brief of the pope"
+    },
+    {
+     "line": 751,
+     "words": "The Brief reproved both Blackwell and the appellants"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Law says the resisters submitted when the brief reached England in May 1599. The quarrel then reopened when Blackwell demanded they admit to schism, which they refused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "May 19 the Brief arrived in England"
+    },
+    {
+     "line": 619,
+     "words": "announced that his former opponents"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -281,7 +323,7 @@
    "ref": "I, no. 8 (Parsons to Garnet, Naples, July 1598)",
    "lines": [
     1917,
-    1999
+    2004
    ],
    "anchor": {
     "line": 1962,
@@ -316,7 +358,7 @@
   },
   {
    "id": "p4",
-   "label": "Garnet tells Clark that refusal cuts off from the head",
+   "label": "Garnet urges Clark to unite with the archpriest",
    "ref": "II, no. 7 (11 November 1598)",
    "lines": [
     4319,
@@ -395,7 +437,7 @@
    "ref": "IV, no. 11 (June 1601)",
    "lines": [
     8529,
-    8872
+    8874
    ],
    "anchor": {
     "line": 8534,
@@ -406,7 +448,7 @@
     "C6.S1"
    ],
    "establishes": "Holtby tells a lady the archpriest was lawful from the start, cites Scripture on obeying superiors, and says the resistance tended to schism.",
-   "limit": "A Jesuit's argument to win a laywoman; he does not insist on the word schism in its strictest sense. Law reports the pope later cleared the priests."
+   "limit": "A Jesuit's argument to win a laywoman, and only part of a longer letter; he does not insist on the word schism in its strictest sense. Law reports the pope later cleared the priests."
   }
  ]
 }

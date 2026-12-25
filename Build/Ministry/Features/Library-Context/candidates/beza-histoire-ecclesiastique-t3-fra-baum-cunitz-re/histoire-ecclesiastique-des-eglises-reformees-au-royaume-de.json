@@ -11,12 +11,12 @@
   4047,
   35724
  ],
- "in_brief": "The last volume of a French Protestant church history printed in 1580, gathering local accounts of persecution, civil war and church life, mainly of 1562-1563. Its authorship is disputed. The nineteenth-century editor finds it a collective work, gathered under Beza's direction.",
+ "in_brief": "The last volume of a French Protestant church history printed in 1580, gathering local accounts of persecution, civil war and church life. Most stop at the peace edict of March 1563; the Metz book runs on to 1577. Its authorship is disputed. The 1889 editor finds it a collective work, compiled under Beza's direction.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1580 work names no author. Reuss, finishing this edition in 1889, finds it a collective work of French Protestant churches, compiled at Geneva under Beza's close direction but not by Beza himself.",
+   "statement": "The 1580 work names no author. Reuss, completing this edition in 1889, finds it a collective work, compiled at Geneva by others under Beza's close direction, with some chapters doubtless from Beza's own memories.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -31,6 +31,10 @@
     {
      "line": 2002,
      "words": "Ce ne fut pas, à coup sûr,"
+    },
+    {
+     "line": 2008,
+     "words": "Il y contribua sans doute par quelques"
     }
    ]
   },
@@ -58,7 +62,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The work appeared early in 1580. Reuss finds its parts were written at different times; one passage in this volume mentions Charles IX's death, so it dates from 1574 or later.",
+   "statement": "The work appeared early in 1580. Reuss finds its parts were written at widely different dates; he places the Metz book, Book XVI, much later than the rest, after February 1577.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -71,8 +75,8 @@
      "words": "férentes parties de V Histoire ecclésiastique ont été rédigées"
     },
     {
-     "line": 2235,
-     "words": "on fait mention de la mort de Charles IX"
+     "line": 2240,
+     "words": "rédigé visiblement beaucoup plus"
     }
    ]
   },
@@ -96,10 +100,14 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Reuss reads the very compact printing as meant to make the volumes easier to smuggle into France.",
+   "statement": "Reuss thinks the work was finished to revive the Huguenots' zeal, by showing a new generation what their fathers had been. He reads its compact printing as meant for secret entry into France.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 1993,
+     "words": "on comprit qu'il fallait raviver"
+    },
     {
      "line": 420,
      "words": "afin d'en faciliter l'introduction clandestine en France"
@@ -143,7 +151,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It tells events from the Reformed churches' side. Reuss calls it not impartial, yet sincere; that is a nineteenth-century Protestant editor's verdict.",
+   "statement": "It tells events from the Reformed churches' side. Reuss says it is not impartial in the absolute sense, yet highly sincere; that is a sympathetic nineteenth-century editor's verdict.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -188,6 +196,10 @@
     {
      "line": 95,
      "words": "EDITION  NOUVELLE  AVEC  COMMENTAIRE"
+    },
+    {
+     "line": 188,
+     "words": "fermait les yeux, une double besogne"
     }
    ]
   },
@@ -220,13 +232,17 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Though the title page ends the story at the first peace edict, the Metz book carries events on to the 1570s, including preaching there from July 1576.",
+   "statement": "The title page ends the story at the first peace edict. Reuss says most local histories stop there, in March 1563, but the Metz book goes on to February 1577.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4057,
      "words": "tenant la continuation des premières"
+    },
+    {
+     "line": 1907,
+     "words": "la plupart des histoires particulières"
     },
     {
      "line": 35692,
@@ -254,6 +270,23 @@
      "words": "Tout dépendra de"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Many passages here match the Histoire des Martyrs begun by Jean Crespin. Reuss thinks that, for volumes two and three, the martyr book's later editor may have borrowed from this work or its sources.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2844,
+     "words": "Pour ce qui est des très-nombreux passages"
+    },
+    {
+     "line": 2848,
+     "words": "c'est le continuateur de Crespin qui"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -278,10 +311,11 @@
     "C7.S6",
     "C8.S7",
     "C12.S5",
-    "C10.S6"
+    "C10.S6",
+    "C10.S4"
    ],
    "establishes": "Twenty elders confirmed before the people, collectors and deacons; consistory twice weekly; Supper every two months after censures; baptisms, children's catechism, funerals, feast days dropped except Sunday.",
-   "limit": "One town's arrangements, in a book Reuss dates much later than the rest. The scan garbles the year of the start."
+   "limit": "One town's arrangements from 1561, in a book Reuss dates after February 1577. The scan garbles the year of the start."
   },
   {
    "id": "p2",
@@ -297,9 +331,9 @@
    },
    "speaker": "The narrator, reporting the Montauban consistory's replies",
    "questions": [
-    "C6.S7"
+    "C9.S4"
    ],
-   "establishes": "It says civil and church jurisdiction are distinct, though it would not physically resist him; argues against parleying with besiegers; defends publicly rebuking public sins from the pulpit.",
+   "establishes": "It says civil and church jurisdiction are distinct, though it would not resist him if he insisted; argues against parleying with besiegers; defends publicly rebuking public sins from the pulpit.",
    "limit": "One consistory's answer in a siege, told by a sympathetic narrator; the lieutenant's own case is only summarised."
   },
   {
@@ -338,8 +372,8 @@
     "C9.S1"
    ],
    "establishes": "Victims, mostly named, listed under kinds of death, including mutilation, burial alive, exhumation, starvation and drowning. Contains very graphic violence.",
-   "limit": "A partisan catalogue of one province; individual cases are not tested here, and Reuss's notes flag a repeated entry.",
-   "read_with": "Reuss's notes at the foot of these pages."
+   "limit": "A partisan catalogue of one province; individual cases are not tested here. The edition's footnotes add places and correct some names.",
+   "read_with": "The edition's footnotes on these pages, which compare the Histoire des Martyrs."
   },
   {
    "id": "p5",
@@ -358,8 +392,8 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "A church with ministry and discipline from 1557 survives informers; an armourer keeps a jailed minister alive; executions are foiled until a court president lets him flee.",
-   "limit": "One short, providential account from the churches' side; the narrator reads the rescue as God's doing."
+   "establishes": "A church set up in 1557 survives informers. An armourer keeps a condemned minister from a nearby valley alive until a court president lets him flee. Turin's own minister escapes arrest, then is ordered out.",
+   "limit": "One short account from the churches' side; the narrator reads the escapes as God's doing and calls an anti-Trinitarian visitor a wretched heretic."
   },
   {
    "id": "p6",
@@ -377,7 +411,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "When Poncenat's Reformed troops took Cluny, soldiers destroyed the library of old manuscripts, taking them for Mass books; the narrator blames their insolence and ignorance.",
+   "establishes": "When Poncenat's Reformed troops took Cluny, soldiers destroyed the library of old manuscripts, saying they were all Mass books; the narrator blames their insolence and ignorance.",
    "limit": "One episode. It shows this narrator condemning his own side's soldiers, not what all Reformed churches held."
   }
  ]

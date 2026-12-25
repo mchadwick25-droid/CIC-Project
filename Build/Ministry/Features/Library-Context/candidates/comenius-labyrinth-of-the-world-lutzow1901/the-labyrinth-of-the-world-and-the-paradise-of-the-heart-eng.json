@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "comenius-labyrinth-of-the-world-lutzow1901/the-labyrinth-of-the-world-and-the-paradise-of-the-heart-eng",
+ "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+ "title": "The Labyrinth of the World and the Paradise of the Heart (Lutzow's English, 1901)",
+ "row_ids": [
+  "comenius_labyrinth-of-the-world_lutzow1901--the-labyrinth-of-the-world-and-the-paradise-of-the-heart-eng",
+  "comenius_labyrinth-of-the-world_lutzow1901--the-labyrinth-of-the-world-and-the-paradise-of-the-heart-eng-2"
+ ],
+ "work_lines": [
+  2195,
+  12812
+ ],
+ "in_brief": "Comenius's allegory, dedicated in 1623, in Lutzow's English of 1901. A pilgrim sees the world's follies and vanity, then finds happiness by turning inward to Christ. Comenius says it draws mainly on his own life, and Lutzow warns that parts were added later.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as John Amos Komensky (Comenius), with Count Lutzow as editor and translator. The dedication is signed by Comenius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "John Amos Komensky (Comenius); edited and translated by Count Lutzow"
+    },
+    {
+     "line": 2267,
+     "words": "Written under the hill of Klopota, on the Ides of"
+    },
+    {
+     "line": 2271,
+     "words": "J. A. COMENTIUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedication is dated under the hill of Klopota on the Ides of December 1623, that is 13 December. Lutzow says the book was finished in 1623.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2267,
+     "words": "Written under the hill of Klopota, on the Ides of"
+    },
+    {
+     "line": 2268,
+     "words": "December, 1623."
+    },
+    {
+     "line": 2025,
+     "words": "finished in 1623, the book, as already mentioned, was"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Comenius tells his patron that, in retreat and painful inactivity, cut off from the cares of his calling, he began to reflect on the vanity of the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2211,
+     "words": "and my painful inactivity, separated as I am from the cares"
+    },
+    {
+     "line": 2213,
+     "words": "reflect on the vanity of the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Lutzow says Spanish troops took Fulneck in 1621, Comenius's house and library burned, and he fled to Charles of Zerotin at Brandeis, where he wrote the book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1464,
+     "words": "and—to him almost a greater loss—his library and"
+    },
+    {
+     "line": 1470,
+     "words": "refuge with Charles, Lord of Zerotin, at Brandeis"
+    },
+    {
+     "line": 1514,
+     "words": "Komensky wrote the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The book is dedicated to Charles of Zerotin. A preface then speaks to any reader and ends by addressing that reader as a dear Christian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2197,
+     "words": "To the Illustrious and truly noble Lord, LORD CHARLES"
+    },
+    {
+     "line": 2401,
+     "words": "Farewell, dear Christian"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "An allegory of a pilgrim's journey in two parts: the world's follies and vanity, then the happiness of God's children, found as the pilgrim turns inward to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2217,
+     "words": "depicts the follies and inanity of the world"
+    },
+    {
+     "line": 2340,
+     "words": "show it to others, I have imagined this pilgrimage"
+    },
+    {
+     "line": 10488,
+     "words": "I have brought thee to thy own self"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Comenius says the book contains true matter, mainly adventures from his own life, with some seen in others. It is still told as an imagined pilgrimage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2360,
+     "words": "contains true matter; understanding me, you will"
+    },
+    {
+     "line": 2363,
+     "words": "I have mainly depicted the adventures that I have"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Lutzow says that to Comenius a \"true Christian\" always meant a member of the Unity of Brethren, and that the quiet group in chapter 18 is a perhaps slightly idealised picture of it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1983,
+     "words": "words after they have become “true Christians,” a"
+    },
+    {
+     "line": 1984,
+     "words": "term which, to Komensky, always meant a member"
+    },
+    {
+     "line": 6998,
+     "words": "idealised description of the community to which he himself"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Comenius warns that the happiness of devoted hearts is described \"in idea\", and that he does not claim all of it befalls every chosen person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2396,
+     "words": "that are devoted to God, this is deseribed rather"
+    },
+    {
+     "line": 2397,
+     "words": "and I do not wish to infer that all this"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original is Czech, which Lutzow calls Bohemian, with a Latin dedication. This is his English rendering, which keeps some archaic turns of speech.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2023,
+     "words": "and that the Bohemian language in which it is"
+    },
+    {
+     "line": 2133,
+     "words": "have therefore not hesitated in using some words"
+    },
+    {
+     "line": 2180,
+     "words": "translated into English his Latin dedication of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Lutzow says he translates from the Amsterdam text of 1663, which has additions. He marks with asterisks a few words and one longer passage he left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7081,
+     "words": "from which I translate, contains additions"
+    },
+    {
+     "line": 2166,
+     "words": "one somewhat longer passage. I have marked"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Lutzow says the book was first printed in 1631, enlarged at Amsterdam in 1663, and that the censor-approved Prague edition of 1809 was suppressed in 1820.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2026,
+     "words": "first printed in 1631."
+    },
+    {
+     "line": 2026,
+     "words": "A second enlarged edition"
+    },
+    {
+     "line": 2033,
+     "words": "pressed in 1820"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "In 1901 Lutzow said it was not yet certain which chapters belonged to the book as first written; he reports one scholar's doubt about chapters 29 to 35.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2001,
+     "words": "yet quite certain what chapters"
+    },
+    {
+     "line": 2005,
+     "words": "suggests that chapters xxix. to xxxv. did not form"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Lutzow holds that works by Johann Valentin Andreae influenced the book most, and calls its first chapter little but a paraphrase of one. He still credits Comenius with originality of thought.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "The books, however, that influenced Komensky"
+    },
+    {
+     "line": 714,
+     "words": "It is certain that the first chapter of"
+    },
+    {
+     "line": 721,
+     "words": "detracts from Komensky’s originality of thought"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Not everything here dates from 1623. Lutzow says the shipwreck first appears in the later Amsterdam edition, and he guesses that the pilgrim's failed time among the clergy in chapter 18 was also added.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2008,
+     "words": "The description of a shipwreck in chapter"
+    },
+    {
+     "line": 7075,
+     "words": "Though this is a mere conjecture"
+    },
+    {
+     "line": 7079,
+     "words": "But it is"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To the reader: where can rest be found",
+   "ref": "To the Reader",
+   "lines": [
+    2274,
+    2413
+   ],
+   "anchor": {
+    "line": 2315,
+    "words": "3. But that that cannot be found there"
+   },
+   "speaker": "Comenius, to the reader",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "People seek quiet of mind in riches, pleasure, honour and learning; Comenius says it is not there but in God, and that he imagined this pilgrimage to show it.",
+   "limit": "The author's own framing of his allegory, in Lutzow's English."
+  },
+  {
+   "id": "p2",
+   "label": "The pilgrim sees the Christian religion",
+   "ref": "ch. 18",
+   "lines": [
+    6477,
+    7101
+   ],
+   "anchor": {
+    "line": 6573,
+    "words": "Dissoluteness among the Christians"
+   },
+   "speaker": "The pilgrim narrating, with his guide and interpreter",
+   "questions": [
+    "C14.S5",
+    "C6.S8"
+   ],
+   "establishes": "After baptism and a shared holy feast he sees open vice, weak preaching, worldly clergy, money-minded bishops, fierce disputes and sects, and a mocked quiet group he passes by.",
+   "limit": "Satire by a member of the Unity, favouring the quiet group; the guides' answers are the world's excuses, not the author's view. Lutzow guesses the closing section was added after 1623."
+  },
+  {
+   "id": "p3",
+   "label": "The estate of soldiers",
+   "ref": "ch. 20",
+   "lines": [
+    7541,
+    7744
+   ],
+   "anchor": {
+    "line": 7659,
+    "words": "Description of a Battle"
+   },
+   "speaker": "The pilgrim narrating, with the interpreter defending war",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Recruiting, weapons, licence, hardship, slaughter and maimed men horrify the pilgrim; the interpreter says lords with no judge above them must settle quarrels by the sword.",
+   "limit": "A satirical vision of soldiering. It shows the pilgrim's horror, not a rule about whether a Christian may serve."
+  },
+  {
+   "id": "p4",
+   "label": "Despair at the world's end, and a call home",
+   "ref": "chs. 36-37",
+   "lines": [
+    10245,
+    10439
+   ],
+   "anchor": {
+    "line": 10261,
+    "words": "Thousandfold do I prefer to die"
+   },
+   "speaker": "The pilgrim narrating, then a voice calling him back",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "The pilgrim would rather die than see the world's cruelty, faces the dark beyond death, cries for mercy, and is told to return into the house of his heart.",
+   "limit": "Allegory, not a report of an event, and not advice for a person in distress. The rescue comes at once in the story."
+  },
+  {
+   "id": "p5",
+   "label": "Christ claims the pilgrim",
+   "ref": "ch. 39",
+   "lines": [
+    10525,
+    10896
+   ],
+   "anchor": {
+    "line": 10560,
+    "words": "This only I demand of thee"
+   },
+   "speaker": "Christ speaking to the pilgrim in the allegory; the pilgrim answers",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Christ asks him to leave everything and cling to him, do his one calling quietly, seek the lowest place, serve without binding ceremonies, and find peace.",
+   "limit": "Words Comenius puts in Christ's mouth; they show his ideal of the inward Christian, not how a community lived."
+  },
+  {
+   "id": "p6",
+   "label": "Contentment with little or much",
+   "ref": "ch. 46",
+   "lines": [
+    11767,
+    11848
+   ],
+   "anchor": {
+    "line": 11774,
+    "words": "THE world is full of Marthas"
+   },
+   "speaker": "The pilgrim narrating",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The devoted have riches or almost nothing and are alike content, since true wealth is knowing how to be content and trusting God to provide.",
+   "limit": "An idealised picture within the allegory's second part; it allows that some of the chosen are rich."
+  },
+  {
+   "id": "p7",
+   "label": "Magistrates, scholars and preachers among true Christians",
+   "ref": "ch. 50",
+   "lines": [
+    12304,
+    12478
+   ],
+   "anchor": {
+    "line": 12410,
+    "words": "Of priests and preachers I saw a certain"
+   },
+   "speaker": "The pilgrim narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Magistrates act like parents; scholars are humble; preachers dress simply and set an example first. One of them refuses his title of rank and asks to be called \"servant of God\" or \"my father\".",
+   "limit": "An ideal drawn against the failings shown earlier; the footnote explains the title as preacher or priest."
+  },
+  {
+   "id": "p8",
+   "label": "How faithful Christians die",
+   "ref": "ch. 51",
+   "lines": [
+    12479,
+    12526
+   ],
+   "anchor": {
+    "line": 12485,
+    "words": "Death walked about among them also"
+   },
+   "speaker": "The pilgrim narrating",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Death comes gently; angels guard the grave and keep the body's dust, and other angels carry the soul up with rejoicing.",
+   "limit": "A visionary picture in an allegory, short, and not a doctrinal statement on the state of the dead."
+  }
+ ]
+}

@@ -11,7 +11,7 @@
   90,
   4432
  ],
- "in_brief": "A Huguenot schoolmaster tells his children of persecution in Poitou and the flight to Holland, and records his own abjuration with shame. This English of 1852 comes from a French book that was itself translated from an English one, so its wording is not Migault's.",
+ "in_brief": "A Huguenot schoolmaster tells his children of persecution in Poitou and the flight to Holland, and records his own abjuration with shame. This English of 1852 comes from a French book said to be itself translated from English, so it stands at several removes from Migault's own words.",
  "claims": [
   {
    "id": "c1",
@@ -177,7 +177,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Anderson reports the French preface: a poor man in Spitalfields, London, had the manuscript from a forefather, and it was revised and published in Paris.",
+   "statement": "Anderson reports the French preface: a poor man in Spitalfields, London, had an old French manuscript written by a forefather, and it was revised and published in Paris.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -215,13 +215,17 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The note supposes barbarous treatment drove him to sign. Where Migault's text resumes, he gives fear for his own safety and alarm for his family as his reasons.",
+   "statement": "The note supposes barbarous treatment, with worry for two hidden children, forced him to sign. Where Migault's text resumes, he names fear for his own safety and alarm for his family.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2714,
      "words": "abjuration; being, no doubt, forced to the"
+    },
+    {
+     "line": 2716,
+     "words": "Rochelle, added to anxiety for his two children who"
     },
     {
      "line": 2750,
@@ -317,8 +321,8 @@
    "label": "Dragoons are billeted on Protestants to force conversion",
    "ref": "First account, Mougon, August 1681",
    "lines": [
-    845,
-    1043
+    848,
+    954
    ],
    "anchor": {
     "line": 853,
@@ -334,11 +338,11 @@
   },
   {
    "id": "p2",
-   "label": "His wife is tortured by fire and rescued by Catholics",
+   "label": "His wife is held at a blazing fire and rescued by Catholics",
    "ref": "First account, 22 August 1681",
    "lines": [
-    1044,
-    1320
+    956,
+    1321
    ],
    "anchor": {
     "line": 1165,
@@ -348,8 +352,8 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "Soldiers held his weakened wife in the chimney to make her renounce; a vicar and two Catholic ladies got her away.",
-   "limit": "He was hidden at the time and tells it from report. Catholics appear as rescuers, while a parish priest is blamed for the attack."
+   "establishes": "Soldiers held his weakened wife in the chimney-place to make her renounce Protestantism; a vicar and Catholic women next door got her away.",
+   "limit": "He was hidden at the time and tells the worst of it from report. Catholics appear as rescuers, while his neighbours blame the plan on the parish priest."
   },
   {
    "id": "p3",
@@ -365,8 +369,7 @@
    },
    "speaker": "Migault",
    "questions": [
-    "C12.S5",
-    "C7.S4"
+    "C12.S5"
    ],
    "establishes": "She died a week after childbirth, firm in faith; she knew the psalms so well that she sang them even in illness.",
    "limit": "A widower's tribute, written weeks later and meant as an example to his children."
@@ -376,8 +379,8 @@
    "label": "Crowds come to Mauzé as other churches are closed",
    "ref": "Second account, before the Revocation",
    "lines": [
-    2056,
-    2135
+    2045,
+    2139
    ],
    "anchor": {
     "line": 2074,
@@ -385,10 +388,9 @@
    },
    "speaker": "Migault",
    "questions": [
-    "C7.S2",
-    "C7.S4"
+    "C7.S2"
    ],
-   "establishes": "Protestants from churches under interdict filled Mauzé to hear preaching, and tokens for the Lord's table were given to people no one could know.",
+   "establishes": "Protestants from churches under interdict filled Mauzé to hear preaching, so many that the church there could not know everyone to whom they gave tokens for the Lord's table.",
    "limit": "One town that escaped for a time, which he credits to a duchess's intercession."
   },
   {
@@ -415,8 +417,8 @@
    "label": "Abjuration, shame and welcome back",
    "ref": "Second account, La Rochelle and after",
    "lines": [
-    2723,
-    2848
+    2725,
+    2854
    ],
    "anchor": {
     "line": 2745,
@@ -435,8 +437,8 @@
    "label": "A failed night escape from the coast",
    "ref": "Second account, January 1688",
    "lines": [
-    3574,
-    3745
+    3564,
+    3742
    ],
    "anchor": {
     "line": 3702,
@@ -446,7 +448,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Would-be emigrants waited at night on the shore, lost their passage, and saw guard boats approach; those who aided flight risked death.",
+   "establishes": "Dozens gathered on the shore at night. Many were ferried to the ship, but Migault's party was left, and daybreak showed guard boats; aiding such flight was punishable by death.",
    "limit": "One attempt, which he follows with his own complaint against the King's policy."
   },
   {

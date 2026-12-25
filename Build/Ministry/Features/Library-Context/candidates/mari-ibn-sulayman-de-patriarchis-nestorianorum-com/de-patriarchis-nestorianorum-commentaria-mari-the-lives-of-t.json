@@ -305,9 +305,9 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Labourt (1904) gives the lists of the earliest bishops no authority. He quotes Westphal, who judged the lives of Abres, Abraham and James legendary, filling a gap between Mari and Papa.",
+   "statement": "Labourt (1904) gives the lists of the earliest bishops no authority. He quotes Westphal, who judged the lives of Abres, Abraham and James legendary, though Westphal accepted Abres as a historical person.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",

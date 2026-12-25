@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "borromeo-ammaestramenti-alle-persone-religiose-ita/ammaestramenti-di-san-carlo-borromeo-alle-persone-religiose",
+ "file": "borromeo_ammaestramenti-alle-persone-religiose-ita_1902.txt",
+ "title": "Carlo Borromeo's sermons to the Angeliche nuns of Milan (Ammaestramenti, 1902)",
+ "row_ids": [
+  "borromeo_ammaestramenti-alle-persone-religiose-ita_1902--ammaestramenti-alle-persone-religiose"
+ ],
+ "work_lines": [
+  260,
+  12243
+ ],
+ "in_brief": "Seventeen Italian sermons by Carlo Borromeo to nuns in Milan, written down by one of them, Angelica Agata Sfondrati. This 1902 edition lightly modernises the wording and adds three discourses its editors translated from Latin, with a letter on his death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermons are Carlo Borromeo's preaching as written down by Angelica Agata Sfondrati, a nun of the house, who says she gathered them over time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 560,
+     "words": "sacra milizia, di raccogliere in iscritto"
+    },
+    {
+     "line": 711,
+     "words": "3 di Agosto 1585"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "She says she worked night and day, was improving the text when Borromeo died, and finished it afterwards at her aunt's urging.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 588,
+     "words": "fra notte e giorno, mi trovo averli raccolti"
+    },
+    {
+     "line": 613,
+     "words": "andava riducendo a miglior"
+    },
+    {
+     "line": 632,
+     "words": "l'ho ridotta al fine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The preface says this Milan edition gives the seventeen sermons in full, with spelling lightly modernised and some obsolete or unclear phrases changed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "Diciassette sono i sermoni che essa"
+    },
+    {
+     "line": 340,
+     "words": "solo lievemente l'ortografia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The three discourses in the appendix are the editors' Italian translation of Latin texts by Giovanni B. Possevino, so their wording is not Borromeo's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "rono scritti in lingua latina da Giovanni"
+    },
+    {
+     "line": 354,
+     "words": "noi li diamo tradotti in lingua volgare"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The preface is signed by P. Pio Mauri, a Barnabite.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "P. Pio Mauri, Barnabita"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The sermons were preached to the Angeliche, the nuns of the monastery of S. Paolo in Milan, whom he addresses as beloved daughters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "Sermoni che il grande"
+    },
+    {
+     "line": 754,
+     "words": "solevamo adempire in mezzo a voi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The dedicatory letter is dated 3 August 1585 and speaks of Borromeo's death nine months before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 711,
+     "words": "addi 3 di Agosto 1585"
+    },
+    {
+     "line": 529,
+     "words": "oggi sono nove mesi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Headings date sermons to days in the early 1580s, such as a profession in January 1582 and a sermon of 30 May 1584.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1319,
+     "words": "naio 1582, nella professione"
+    },
+    {
+     "line": 7050,
+     "words": "30 Maggio 1584"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The scan's headings give doubtful years, such as 1557 for the plague sermon and 1588 for one after his death. Check them against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 735,
+     "words": "l'anno 1557, mentre ancora durava la peste"
+    },
+    {
+     "line": 9029,
+     "words": "Parma alli 30 Ottobre 1588"
+    },
+    {
+     "line": 12235,
+     "words": "gli 8 Dicembre 1084"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "These are spoken sermons to a religious community, tied to feast days and to ceremonies such as a profession of vows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1319,
+     "words": "nella professione dalla Madre Angelica"
+    },
+    {
+     "line": 733,
+     "words": "festa della conversione"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The first sermon was given on the feast of St Paul's conversion, the nuns' patron, while the plague still lasted in Milan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 733,
+     "words": "festa della conversione"
+    },
+    {
+     "line": 735,
+     "words": "mentre ancora durava la peste in Milano"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The recorder wrote with deep veneration. She says being in his presence seemed like paradise and she treasured his words like relics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 547,
+     "words": "mi pareva d'essere in paradiso"
+    },
+    {
+     "line": 554,
+     "words": "come preziosissime reliquie"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The sermons are in Italian, with Latin Scripture quotations often followed by an Italian rendering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2150,
+     "words": "accepi a Domino quod et tradidi"
+    },
+    {
+     "line": 971,
+     "words": "Questa peste non é ella una"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "preface and dedicatory letter, lines 260-713; passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the nun wrote the sermons down",
+   "ref": "Dedicatory letter, 3 August 1585",
+   "lines": [
+    522,
+    668
+   ],
+   "anchor": {
+    "line": 560,
+    "words": "sacra milizia, di raccogliere in iscritto"
+   },
+   "speaker": "Angelica Agata Sfondrati, writing to her aunt and the nuns",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Sfondrati says Borromeo confirmed, veiled and professed her, that she wrote his sermons down despite difficulty and little time, and finished them after his death.",
+   "limit": "Her own account, written with strong devotion. It does not show how closely the text follows what he said."
+  },
+  {
+   "id": "p2",
+   "label": "The plague as a voice calling Milan to repent",
+   "ref": "Discorso I",
+   "lines": [
+    961,
+    1022
+   ],
+   "anchor": {
+    "line": 971,
+    "words": "Questa peste non é ella una"
+   },
+   "speaker": "Borromeo preaching to the nuns",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "He calls the plague God's loud voice to the city, grieves that people who lost whole families have not changed, and asks the nuns to pray for their conversion.",
+   "limit": "One preacher's reading of an epidemic, in an exhortation. The nuns' or townspeople's own responses are not heard."
+  },
+  {
+   "id": "p3",
+   "label": "A temptation that looked like a good work",
+   "ref": "Discorso III, on a day of profession",
+   "lines": [
+    1368,
+    1418
+   ],
+   "anchor": {
+    "line": 1403,
+    "words": "Voleva il demonio sotto questo pretesto"
+   },
+   "speaker": "Borromeo speaking of himself",
+   "questions": [
+    "C13.S1",
+    "C7.S3"
+   ],
+   "establishes": "He says the devil tempted him, under a show of good, to stay home and study for the sermon instead of going to matins with the clergy, and that he resisted.",
+   "limit": "His own account to nuns, used as a lesson in discernment."
+  },
+  {
+   "id": "p4",
+   "label": "Prayer and separation before Pentecost",
+   "ref": "Discorso IV, closing part",
+   "lines": [
+    1972,
+    2050
+   ],
+   "anchor": {
+    "line": 1980,
+    "words": "è utile in ogni cosa e massimamente"
+   },
+   "speaker": "Borromeo to the nuns",
+   "questions": [
+    "C7.S3",
+    "C8.S1"
+   ],
+   "establishes": "He urges more prayer before the feast, for the Spirit, for himself, the diocese and the world, and says enclosure and separation from family help them seek God alone.",
+   "limit": "A bishop's ideal for enclosed nuns. It is not a description of how they lived or felt."
+  },
+  {
+   "id": "p5",
+   "label": "Christ present in the Sacrament in their church",
+   "ref": "Discorso V, on the Eucharist",
+   "lines": [
+    2264,
+    2298
+   ],
+   "anchor": {
+    "line": 2287,
+    "words": "fetto qui vi siete rinchiuse per pascervi"
+   },
+   "speaker": "Borromeo to the nuns",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He tells the nuns to meditate often on the Sacrament and says they are blessed to go to church when they wish to see and adore the Saviour's body there.",
+   "limit": "Devotional teaching to an enclosed community, not a treatise on how Christ is present."
+  },
+  {
+   "id": "p6",
+   "label": "Beggars who need light and grace",
+   "ref": "Discorso XI, on the two blind men of Jericho",
+   "lines": [
+    4905,
+    4998
+   ],
+   "anchor": {
+    "line": 4914,
+    "words": "Tutta la nostra vita, dilettissime, è un continuo"
+   },
+   "speaker": "Borromeo to the nuns",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He says people beg constantly for light, grace, good will and even the wish to be saved, and that no good work, however small, is done without God's help.",
+   "limit": "A sermon on humility and prayer. It should not be read as a full account of grace and works."
+  },
+  {
+   "id": "p7",
+   "label": "Life as a continual vigil of suffering",
+   "ref": "Discorso XIII, on the eve of St Lawrence",
+   "lines": [
+    5705,
+    5841
+   ],
+   "anchor": {
+    "line": 5711,
+    "words": "continua vigilia la nostra vita"
+   },
+   "speaker": "Borromeo to the nuns",
+   "questions": [
+    "C14.S1",
+    "C9.S2"
+   ],
+   "establishes": "He calls this life a vigil of trials and the next a feast, holds up Lawrence's torments, and says the way to heaven passes through suffering, as Christ's did.",
+   "limit": "Preaching that commends austerity to nuns. It draws on traditions about the martyr and does not treat suffering outside religious life."
+  },
+  {
+   "id": "p8",
+   "label": "The night of Borromeo's death in the convent",
+   "ref": "Letter of Sfondrati after the sermons, dated 8 December (year misread in the scan)",
+   "lines": [
+    11832,
+    12118
+   ],
+   "anchor": {
+    "line": 12051,
+    "words": "interiore la coscienza mia pur troppo consapevole"
+   },
+   "speaker": "Angelica Agata Sfondrati, writing to nuns in Cremona",
+   "questions": [
+    "C12.S5",
+    "C8.S1"
+   ],
+   "establishes": "She tells of the community learning of his illness and death, praying and doing penance through the night, and mourning at his portrait next morning.",
+   "limit": "One nun's grieving account, some of it from others. It is printed here as an appendix to the sermons."
+  }
+ ]
+}

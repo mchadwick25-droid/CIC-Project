@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t11-summa-theologiae-la/thomas-aquinas-opera-omnia-leonine-edition-tomus-11-summa-th",
+ "file": "thomas-aquinas_opera-omnia-t11-summa-theologiae-lat_leonine1903.txt",
+ "title": "Thomas Aquinas, Summa theologiae, Third Part, questions 1 to 59 (Leonine edition, volume 11, Latin)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t11-summa-theologiae-lat_leonine1903--thomas-aquinas-opera-omnia-leonine-edition-tomus-11-summa-theolo"
+ ],
+ "work_lines": [
+  11,
+  106706
+ ],
+ "in_brief": "Thomas Aquinas's Latin questions on the incarnation and on what Christ did and suffered, in the unfinished Third Part of his Summa. Printed in Rome in 1903 with Cajetan's commentary, which is a different voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this volume as Thomas Aquinas's Third Part of the Summa, with Cardinal Cajetan's commentaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "THOMAE AQUINATIS ORDINIS PRAEDICATORUM"
+    },
+    {
+     "line": 49,
+     "words": "TERTIA PARS SUMMAE THEOLOGIAE"
+    },
+    {
+     "line": 57,
+     "words": "THOMAE DE VIO CAIETANI ORDINIS PRAEDICATORUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The Third Part's prologue turns to the Saviour: the incarnation and what he did and suffered, then his sacraments, then immortal life. This volume holds questions 1 to 59.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7203,
+     "words": "de ipso omnium Salvatore ac bene"
+    },
+    {
+     "line": 7208,
+     "words": "Circa quam, primo considerandum occurrit de"
+    },
+    {
+     "line": 7215,
+     "words": "prima est de ipso incarnationis mysterio"
+    },
+    {
+     "line": 51,
+     "words": "A QUAESTIONE I AD QUAESTIONEM LIX"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Articles open with arguments Thomas will answer, then a contrary text, his own answer (\"Respondeo\") and replies. The opening arguments are not his view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8719,
+     "words": "D TERTiuM sic PROCEDiTUR. Videtur quod, si homo"
+    },
+    {
+     "line": 8828,
+     "words": "Respondeo dicendum quod aliqui circa hoc di"
+    },
+    {
+     "line": 8859,
+     "words": "Ad primum ergo dicendum quod omnes aliae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Summa's opening prologue, printed in Tomus 4, says it sets out Christian teaching in a way suited to instructing beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 867,
+     "words": "propositum nostrae intentionis"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 869,
+     "words": "congruit ad eruditionem incipientium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The same prologue says beginners were hindered by useless questions, by material taught out of proper order, and by repetition that bred weariness and confusion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 873,
+     "words": "vitios , in his quae a diversis conscripta sunt"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 883,
+     "words": "secundum ordinem disciplinae"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 887,
+     "words": "fastidium et confusionem generabat"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Thomas reasons as a theologian from Scripture and church authorities. On what rests on God's will alone, he says we know only what Scripture hands down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8833,
+     "words": "Ea enim quae ex sola Dei voluntate proveniunt"
+    },
+    {
+     "line": 8835,
+     "words": "possunt nisi quatenus in sacra Scriptura"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is in Latin, and the commentary printed with it is in Latin too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7194,
+     "words": "Salvator noster Dominus lesus"
+    },
+    {
+     "line": 7251,
+     "words": "Debitum divo Thomae"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is Tomus 11 of the Leonine Opera omnia, printed in Rome in 1903 by the Propaganda Fide press, checked against Vatican manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "TOMUS UNDECIMUS"
+    },
+    {
+     "line": 53,
+     "words": "AD CODICES MANUSCRIPTOS VATICANOS EXACTA"
+    },
+    {
+     "line": 69,
+     "words": "DE PROPAGANDA FIDE MCMIII"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The editor says nine parchment manuscripts and three early printed editions served for his text of the Third Part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "sequentes novem codices pergameni"
+    },
+    {
+     "line": 91,
+     "words": "et tres editiones antiquae inservierunt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The editor, weighing a manuscript's age, calls this Third Part a work born as its century, the thirteenth, was waning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "ubi agitur de opere labente saeculo nato"
+    },
+    {
+     "line": 115,
+     "words": "saeculo xiii adscribendus sit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A manuscript colophon, quoted by the editor, says Thomas could not finish this Third Part because death overtook him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "quam perficere non potuit morte preventus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor argues that the oldest class of manuscripts goes back to a single copy made from Thomas's own text, with its copying errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 798,
+     "words": "ad unum solum supremum exemplar ex"
+    },
+    {
+     "line": 799,
+     "words": "autographo exemplatum vinculantur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Heading lines under the articles list parallel places in his other works, such as his commentary on the Sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8716,
+     "words": "III Sent., dist. i, qu. i, art. 3"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Cajetan's commentary follows the articles on the same pages. It is a later commentator's voice and must not be quoted as Thomas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8956,
+     "words": "Commentaria Cardinalis Caietani"
+    },
+    {
+     "line": 55,
+     "words": "CUM COMMENTARIIS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output, rated clean to fair. Letters are often garbled, so wording should be checked against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered: the item's own djvu.txt"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: clean to fair"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and editor's preface, lines 20-900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Would God have become man if no one had sinned?",
+   "ref": "III q.1 a.3",
+   "lines": [
+    8713,
+    8955
+   ],
+   "anchor": {
+    "line": 8832,
+    "words": "magis assentiendum videtur"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [],
+   "establishes": "Thomas reports both opinions and prefers that without sin there would have been no incarnation, since Scripture gives sin as its reason, though God's power was not so limited.",
+   "limit": "He calls his answer the more fitting one, not certain. The arguments at the start are for the other view."
+  },
+  {
+   "id": "p2",
+   "label": "Is an image of Christ to be worshipped?",
+   "ref": "III q.25 a.3",
+   "lines": [
+    56463,
+    56670
+   ],
+   "anchor": {
+    "line": 56523,
+    "words": "motus animae in imaginem"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Thomas holds that the honour given an image of Christ passes to Christ, so it receives the worship due him; he appeals also to unwritten apostolic tradition.",
+   "limit": "A medieval Latin defence. Its report that Luke painted an image of Christ is tradition as he received it, not established history."
+  },
+  {
+   "id": "p3",
+   "label": "Why did Christ write nothing?",
+   "ref": "III q.42 a.4",
+   "lines": [
+    80971,
+    81112
+   ],
+   "anchor": {
+    "line": 81037,
+    "words": "conveniens fuisse Christum"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [],
+   "establishes": "Thomas holds it fitting that Christ wrote no books: he taught hearts directly, his teaching exceeds writing, and it was to reach all through his disciples.",
+   "limit": "A theologian's argument of fitness, not historical inquiry. The opening arguments that Christ should have written are objections."
+  },
+  {
+   "id": "p4",
+   "label": "Did Christ have to suffer?",
+   "ref": "III q.46 a.1",
+   "lines": [
+    84866,
+    85057
+   ],
+   "anchor": {
+    "line": 84950,
+    "words": "necessarium necessitate finis"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ was not forced to suffer; it was necessary for an end: to free us, to win his exaltation and to fulfil Scripture. Satisfaction showed fuller mercy than bare forgiveness.",
+   "limit": "Thomas's doctrinal account of why the death was needed. It is theology, not an inquiry into the events that led to the cross."
+  },
+  {
+   "id": "p5",
+   "label": "Did those who crucified Christ know who he was?",
+   "ref": "III q.47 a.5",
+   "lines": [
+    89368,
+    89566
+   ],
+   "anchor": {
+    "line": 89430,
+    "words": "ignorantia affectata"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Leaders, he says, knew him as the promised Christ but not his divinity; wilful ignorance did not excuse them. Most people were misled, though some believed. His last reply calls the Jews crucifiers of God.",
+   "limit": "A medieval Christian judgment blaming Jews for the crucifixion. It is not history, and a speaker should not voice it as settled truth."
+  },
+  {
+   "id": "p6",
+   "label": "How did Christ's passion reconcile us to God?",
+   "ref": "III q.49 a.4",
+   "lines": [
+    91990,
+    92093
+   ],
+   "anchor": {
+    "line": 92044,
+    "words": "sacrificium ac"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The passion reconciles by removing sin and as a sacrifice most pleasing to God. It did not make God begin to love humanity, which he already loved.",
+   "limit": "One theologian's account of the atonement; the opening arguments against it are answered in the replies."
+  },
+  {
+   "id": "p7",
+   "label": "Did Christ descend to the hell of the damned?",
+   "ref": "III q.52 a.2",
+   "lines": [
+    95047,
+    95297
+   ],
+   "anchor": {
+    "line": 95145,
+    "words": "quemlibet in"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Christ's effect reached every part of the underworld, but his soul went only where the just were held; those in purgatory received hope of glory.",
+   "limit": "Presents the scholastic map of the dead: the damned, purgatory and the Fathers. It is doctrine, not description."
+  }
+ ]
+}
