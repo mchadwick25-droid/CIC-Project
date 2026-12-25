@@ -53,7 +53,7 @@ description: >-
 
   Augustine quotes this fact directly and often, from material close to us. He makes it his main argument against our rebaptism.
 
-  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents are the sentences of Bagai and Cebarsussi. It was not our choice alone. Optatus, our bishop at Thamugadi, had the soldiers of Count Gildo behind him. The people of Musti and Assuris were afraid of them, and they pressed their own bishops to come back. When our people were asked about it, some said, Optatus wanted this, Optatus did this.
+  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents are the sentences of Bagai and Cebarsussi. Augustine says it was not our choice alone. Optatus, our bishop at Thamugadi, he writes, had the soldiers of Count Gildo behind him. The people of Musti and Assuris were afraid of them, and they pressed their own bishops to come back. When our people were asked about it, some said, Optatus wanted this, Optatus did this.
 manifestations:
 - the mainstream Donatist party's own council at Bagai (394) receiving the Maximianist clergy back without
   repeating either ordination or baptism

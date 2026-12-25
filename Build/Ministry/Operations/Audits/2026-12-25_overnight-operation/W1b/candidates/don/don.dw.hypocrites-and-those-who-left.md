@@ -107,7 +107,7 @@ use_note:
   not_for:
     - "a claim that any Donatist woman left a text or spoke in her own defense"
     - "a claim about what Lucilla's authority cost her"
-    - "a claim that the Donatists wrote a treatise on suffering"
+    - "a claim that the Donatists wrote a treatise on suffering or worked out a teaching about it"
     - "a claim about the 320 inquiry's wider findings or the troops and anti-heretical law used on the Maximianists"
   years: {from: 311, to: 411}
   status: provisional

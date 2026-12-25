@@ -47,7 +47,7 @@ relations:
 - type: associated-with
   target: don.term.caecilianist
 plain_meaning: Our clergy signed a formal petition as bishops 'of the party of Donatus'. Our rival seized
-  on that and said we had named a man instead of Christ's church. Among ourselves we claimed another name. In 411 our bishops wrote as bishops of the catholic truth, which suffers persecution and does not inflict it.
+  on that and said we had named a man instead of Christ's church. We also claimed another name. In 411 our bishops wrote as bishops of the catholic truth, which suffers persecution and does not inflict it.
 world_word: pars Donati
 false_friend:
 - '''Donatist'' as a neutral scholarly label with no side taken'

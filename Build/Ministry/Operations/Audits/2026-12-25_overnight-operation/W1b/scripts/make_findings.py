@@ -7,7 +7,7 @@ def f(world,item,claim,problem,dtype,sev,sf,sl,passage,supp,conf_ev,conf,unc,kno
     c=f'candidates/{world}/{item}.md' if cand else None
     F.append(dict(id=f'W1b-{len(F)+1:03d}',world=world,record_id=item,original_claim=claim,problem=problem,defect_type=dtype,severity=sev,source_file=sf,source_lines=sl,source_passage=passage,supporting_evidence=supp,conflicting_evidence=conf_ev,proposed_wording=prop or ('see candidate_file' if cand else None),confidence=conf,remaining_uncertainty=unc,dependencies=deps,known_or_new=known,status=status or ('candidate_prepared' if cand else 'source_verified'),candidate_file=c))
 exec((O/'scripts/findings_data.py').read_text(encoding='utf-8'))
-REV={'W1b-013':'major','W1b-061':'major'}  # reviewer's grade, accepted after re-reading
+REV={'W1b-013':'major','W1b-061':'major','W1b-155':'major'}  # reviewer's grade, accepted after re-reading
 HELD={'W1b-071','W1b-072','W1b-123'}
 for x in F:
     if x['id'] in REV: x['severity']=REV[x['id']]; x['remaining_uncertainty']+=' First graded blocking; lowered to major on the reviewer\'s argument, which I accept.'

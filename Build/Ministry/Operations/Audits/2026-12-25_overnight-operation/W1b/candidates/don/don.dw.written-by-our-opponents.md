@@ -23,6 +23,9 @@ sources:
 - source_id: don.source.gesta-collationis-carthaginiensis-411
   locus: 'act III.258, the letter of Januarianus and the other Donatist bishops, read out on the third day: a defence of their case from scripture, with a list of those who had persecuted them -- cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129601-130040; a cleaner extract is quoted in cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 230-240'
   license: public-domain
+- source_id: don.source.acta-saturnini-abitinian-martyrs
+  locus: 'the closing sections, which take the Donatist side; authorship disputed -- cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, lines 2120-2350'
+  license: public-domain
 - source_id: don.core.donatism
   locus: the concentration of opponent authorship as the central problem; the four texts that
     speak as us; the unread material
@@ -60,10 +63,8 @@ text: >-
   of a man who needed it to land a blow.
 
 
-  Four things escape that, and only four, and each is short. A sermon
-  preached at a martyr's grave. A passion of one of our clergy. One
-  bishop's own letter to the church at Carthage. And one book of
-  interpretation by a man our own council is reported to have condemned.
+  A few things escape that, and most of them are short. A sermon preached at a martyr's grave. A passion of one of our clergy. One
+  bishop's own letter to the church at Carthage. And one book of interpretation by a man our own council is reported to have condemned. The acts of the martyrs of 304 also come down in a form that takes our side, though scholars dispute who wrote it.
   Add to that the transcript of the great conference, where a notary took our bishops down verbatim with no adversary choosing which words to keep. In it stands the longest thing we wrote together, a letter our bishops had read out in their own defence. They called themselves bishops of the catholic truth, which suffers persecution and does not inflict it.
 
 
@@ -91,7 +92,7 @@ text: >-
   among us. The rooms we met in. Our own account of Rome and Arles.
 positions:
 - "almost all that was written about us came from our opponents. We have our own writers mostly as quotes inside their refutations."
-- exactly four texts speak as us, not about us. Each is short or written for one occasion. A conference
+- a handful of texts speak as us, not about us. Most are short or written for one occasion. A conference
   transcript also keeps our bishops' words exactly as they spoke them
 - "the one wholly unmediated witness is epigraphic, which means cut in stone. It is a two-word acclamation. So what we shouted is better kept than anything we explained."
 - our martyr accounts were written to be read at a graveside and should not be weighed as reporting, while
@@ -104,7 +105,7 @@ tensions:
   the silence of ordinary members is not a thin margin of the record but most of it
 relations: []
 use_note:
-  means: "Almost everything known of the Donatists passed through two opponents, only four short texts, the damaged 411 transcript and the Deo laudes stones escape them, and the unflattering founding transcripts are the most checkable."
+  means: "Almost everything known of the Donatists passed through two opponents, a handful of texts, the damaged 411 transcript with the bishops' own letter, and the Deo laudes stones escape them, and the unflattering founding transcripts are the most checkable."
   not_for:
     - "a claim that the martyr accounts should be weighed as reporting"
     - "a claim that this self-assessment stands outside the corpus it describes"

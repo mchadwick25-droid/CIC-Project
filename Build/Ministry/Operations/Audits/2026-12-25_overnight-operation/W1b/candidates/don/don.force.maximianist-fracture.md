@@ -54,7 +54,7 @@ description: >-
 
   Afterward we received the Maximianist clergy back, and we repeated neither their ordination nor their baptism.
 
-  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet when some of those clergy came back, two or three years later, no one repeated the rebaptism we otherwise insisted on. The soldiers behind Optatus of Thamugadi had frightened their towns into it. The texts state this plainly, the same texts that state the doctrine at its most absolute. They do not treat the two as canceling each other out. Augustine quotes the sentences of Cebarsussi and Bagai again and again.
+  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet when some of those clergy came back, two or three years later, no one repeated the rebaptism we otherwise insisted on. Augustine says the soldiers behind Optatus of Thamugadi had frightened their towns into it. The texts state this plainly, the same texts that state the doctrine at its most absolute. They do not treat the two as canceling each other out. Augustine quotes the sentences of Cebarsussi and Bagai again and again.
 
   This affair is one of the deep strains in our life, between strict purity and taking people back. It bent the purity doctrine but did not break it, and it was also one of the times we turned to the state's power, this time against our own. The conference of 411 pressed the affair against us once more.
 manifestations:

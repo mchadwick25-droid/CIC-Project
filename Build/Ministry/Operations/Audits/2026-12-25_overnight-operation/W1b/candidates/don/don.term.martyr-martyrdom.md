@@ -71,7 +71,7 @@ false_friend:
 - relic veneration treated as superstition, rather than as the community's proof of its own claim
 - a settled category both sides recognize -- here the rival refuses the word outright
 senses:
-  informational: 'Two repressions supplied the best-known dead. In the earlier one, under the count Leontius and the duke Ursatius, with Caecilian blamed for it, a tribune''s sword grazed the throat of a bishop of Sicilibba, and the bishop of Advocata was killed with many of his faithful in a basilica at Carthage. In 347-348 the commissioners Paul and Macarius came to enforce unity across Africa, and Marculus, Isaac and Maximianus died. Each death produced a text,
+  informational: 'Two repressions supplied the best-known dead. In the earlier one, under the count Leontius and the duke Ursatius, with Caecilian blamed for it, a tribune''s sword grazed the throat of a bishop of Sicilibba, and the bishop of Advocata was killed with many of the faithful in a basilica at Carthage. In 347-348 the commissioners Paul and Macarius came to enforce unity across Africa, and Marculus, Isaac and Maximianus died. Each death produced a text,
     read aloud again at the grave on the appointed day. The Diocletianic persecution, suffered alongside the eventual rival, is held apart from the later ones, suffered at that rival''s instigation.'
   evidential: 'This is the one channel where the record speaks in its own voice at volume. Three Donatist-voiced
     or -authored texts survive -- the commemorative sermon, the Passio Marculi, and Macrobius''s letter -- alongside

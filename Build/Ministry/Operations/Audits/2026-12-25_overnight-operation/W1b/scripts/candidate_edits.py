@@ -804,7 +804,7 @@ rec('don/world_core/don.core.donatism.md',
   "No Donatist chronicle or administrative paper on these events can be shown. There are the martyr narratives, and the letter of defence by Januarianus and the other bishops in the acts of 411."),
  sources=[JAN], note=JANN+f" Appeal after Arles: {OP}, lines 7123-7139.")
 WHY="Now and then our own people said why they wrote. The preacher of the yearly sermon says these things are written down and read out each year to honor the martyrs and to build up believers. He adds that sly tricks should be written down too, to warn plain people. The writer of the Passio Marculi says such accounts are read in church to stir courage. How they thought their books would last, they do not say."
-WHYN=f"Passio Donati I, {PL8}, lines 262-275 (\"in honorem martyrum et aedificationem credentium anniversaria solemnitate leguntur\"); Passio Marculi, same file, lines 878-885 (\"ad incentivum virtutis et laudis Ecclesiae semper auribus recitantur\"). OCR corrected."
+WHYN=f"Passio Donati I, {PL8}, lines 246-250 (\"in honorem martyrum et aedificationem credentium anniversaria solemnitate leguntur\"); Passio Marculi, same file, lines 878-885 (\"ad incentivum virtutis et laudis Ecclesiae semper auribus recitantur\"). OCR corrected."
 rec('don/force/don.force.transmission-hostile-manuscript-tradition.md',
  ("What survives is only the martyr cult's narrative response to that repression. This is a genuine absence, not a silence we have filled. We cannot know what this world thought it was doing when it produced its texts. Its own view of how they would or would not survive cannot be recovered from what remains.",
   "What survives is the martyr narratives, and a long letter of defence that Donatist bishops had read out at Carthage in 411. "+WHY),
@@ -848,7 +848,7 @@ rec('don/term/don.term.concilium.md',
  ("Beyond that the conciliar life of this church is invisible: no acta of its own survive, so how often it met, how it deliberated, and what else it decided are not recoverable from the vendored corpus.",
   "Beyond that there are glimpses. Augustine preserves the letter the Cebarsussi council sent out against Primian. Tyconius told of a council of 270 bishops at Carthage that sat for seventy-five days and let traditors be received without baptism (Augustine, Letter 93.43). Cresconius said that councils had forbidden self-sought deaths (Contra Cresconium III.49.54). No full acts survive."),
  sources=[W270], note=f"The Cebarsussi letter: cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 28049-28130 (on Psalm 36, sermon 2).")
-OG="It was not our choice alone. Optatus, our bishop at Thamugadi, had the soldiers of Count Gildo behind him. The people of Musti and Assuris were afraid of them, and they pressed their own bishops to come back. When our people were asked about it, some said, Optatus wanted this, Optatus did this."
+OG="Augustine says it was not our choice alone. Optatus, our bishop at Thamugadi, he writes, had the soldiers of Count Gildo behind him. The people of Musti and Assuris were afraid of them, and they pressed their own bishops to come back. When our people were asked about it, some said, Optatus wanted this, Optatus did this."
 OGN=f"Contra Cresconium III.60.66 and IV.25.32, {PL43}, lines 34914-34932 and 37192-37206 (\"Optatus hoc voluit, Optatus hoc fecit\"). Gildo held imperial command in Africa."
 for p_ in ('don/gravity/don.gravity.rigor-against-reception.md','don/gravity/don.gravity.purity-rigor-vs-institutional-reception.md'):
     rec(p_, ("The strain came from inside our councils. No outside force caused it.", OG),
@@ -856,7 +856,7 @@ for p_ in ('don/gravity/don.gravity.rigor-against-reception.md','don/gravity/don
      sources=[('don.source.augustine-contra-cresconium', f'III.60.66 and IV.25.32, the towns\' fear of Gildo\'s soldiers -- {PL43}, lines 34914-34932 and 37192-37206')], note=OGN)
 rec('don/term/don.term.martyr-martyrdom.md',
  ("The imperial commissioners Paul and Macarius came in 347-348 to enforce unity across Africa. A bishop of Sicilibba was gravely wounded; the bishop of Advocata was killed with many of his faithful and buried near the altar; Marculus, Isaac and Maximianus died in the same repression.",
-  "Two repressions supplied the best-known dead. In the earlier one, under the count Leontius and the duke Ursatius, with Caecilian blamed for it, a tribune''s sword grazed the throat of a bishop of Sicilibba, and the bishop of Advocata was killed with many of his faithful in a basilica at Carthage. In 347-348 the commissioners Paul and Macarius came to enforce unity across Africa, and Marculus, Isaac and Maximianus died."),
+  "Two repressions supplied the best-known dead. In the earlier one, under the count Leontius and the duke Ursatius, with Caecilian blamed for it, a tribune''s sword grazed the throat of a bishop of Sicilibba, and the bishop of Advocata was killed with many of the faithful in a basilica at Carthage. In 347-348 the commissioners Paul and Macarius came to enforce unity across Africa, and Marculus, Isaac and Maximianus died."),
  ("Two persecutions are held distinct in memory: the Diocletianic one, suffered alongside the eventual rival, and the Macarian one, suffered at that rival''s instigation.",
   "The Diocletianic persecution, suffered alongside the eventual rival, is held apart from the later ones, suffered at that rival''s instigation."),
  note=f"Leontius, Ursatius and Caecilian: Passio Donati II, {PL8}, lines 325-332. The sword \"did not go in, but pricked\" (chapter VII).")
@@ -878,7 +878,7 @@ rec('don/term/don.term.primas.md',
  ("So there were two primates in one city, as there were two bishops in every town.", "So there were two primates in one city, as there were two bishops in many towns."),
  note=f"In the roll-call of 411 a bishop often says the other side has no one in his town: {G11}, lines 121350-121375.")
 rec('don/term/don.term.pars-donati.md',
- ("Whether we named ourselves that way among ourselves, we cannot say.", "Among ourselves we claimed another name. In 411 our bishops wrote as bishops of the catholic truth, which suffers persecution and does not inflict it."),
+ ("Whether we named ourselves that way among ourselves, we cannot say.", "We also claimed another name. In 411 our bishops wrote as bishops of the catholic truth, which suffers persecution and does not inflict it."),
  ("What is thin is the other side of the pair: no vendored source gives this communion''s own everyday self-naming in its own words.",
   "The other side of the pair is on record too: the letter of Januarianus and the other bishops, read at Carthage in 411, calls them \"bishops of the catholic truth, which suffers persecution and does not inflict it\". What ordinary members said is not known."),
  sources=[JAN], note=JANN)
@@ -906,7 +906,7 @@ rec('don/force/don.force.oscillating-imperial-policy.md',
  ("Yet three times we turned to that same power, when its swing offered something: in 313, in 361 and in the 390s.", "Yet we turned to that same power when its swing offered something: in 313, again after Arles, in 361 and in the 390s."),
  sources=[APP], note=APPN)
 rec('don/force/don.force.maximianist-fracture.md',
- ("Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on.", "Yet when some of those clergy came back, two or three years later, no one repeated the rebaptism we otherwise insisted on. The soldiers behind Optatus of Thamugadi had frightened their towns into it."),
+ ("Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on.", "Yet when some of those clergy came back, two or three years later, no one repeated the rebaptism we otherwise insisted on. Augustine says the soldiers behind Optatus of Thamugadi had frightened their towns into it."),
  ("and it was also one of the three times we turned to the state's power, this time against our own.", "and it was also one of the times we turned to the state's power, this time against our own."),
  note=OGN)
 for p_ in ('don/gravity/don.gravity.parallel-hierarchy.md','don/gravity/don.gravity.parallel-institutional-hierarchy.md'):
@@ -921,7 +921,7 @@ rec('don/demonstration/don.demo.death-wish.md',
  ("We can neither repeat that portrait as fact nor produce a better one,", "We can neither repeat that portrait as fact nor draw a full one of our own,"), note=CRFN)
 rec('don/demonstration/don.demo.power-against-dissenters.md',
  ("When our own council at Bagai condemned the breakaway party and then decided to take two of its bishops back, one of our own bishops, Optatus Gildonianus, came with soldiers and enforced the reconciliation.",
-  "Our own council at Bagai condemned the breakaway party. Two or three years later two of its bishops came back, because one of our own bishops, Optatus Gildonianus, had soldiers behind him and their towns were afraid."),
+  "Our own council at Bagai condemned the breakaway party. Two or three years later two of its bishops came back. Augustine says that one of our own bishops, Optatus Gildonianus, had soldiers behind him, and that their towns were afraid."),
  ("We can show you not one page from anyone on our side explaining how those two things go together. We are not going to invent the page.",
   "One of ours, Cresconius, tried to explain the return. The council had given them time to come back, he said. No one of ours that we can show explained the use of the law. We are not going to invent the page."),
  ("a charge that named four hundred pieces of silver,", "a charge that named four hundred bags of coin,"), note=OGN+" "+CRN)
@@ -1114,3 +1114,29 @@ rec('gallic/story/gallic.story.paesius-and-john.md',
  sources=[('gallic.source.cassian-institutes', 'V.27 in Latin: "ab eodem velut antiquissimo sodali perquireret quidnam ... in solitudine ... egisset, numquam me sol, ait, reficientem vidit. et ille, nec me, inquit, iratum" (OCR corrected) -- cic/texts/cassian_institutes-and-contra-nestorium_petschenig1888.txt, lines 13296-13303')],
  note="The English of the exchange is this record's own rendering of Petschenig's Latin. Gibson's English has John \"asked\"; the Latin has him asking.")
 more('gallic/story/gallic.story.paesius-and-john.md', ("and the hermit answers, \"nor me angry.\"", "and the abbot of many answers, \"nor me angry.\""))
+
+# ---------------------------------------------------------------- final pass: reviewer's second round, and guards restored
+more('don/doctrinal_witness/don.dw.written-by-our-opponents.md',
+ ("Four things escape that, and only four, and each is short. A sermon preached", "A few things escape that, and most of them are short. A sermon preached"),
+ ("And one book of interpretation by a man our own council is reported to have condemned.", "And one book of interpretation by a man our own council is reported to have condemned. The acts of the martyrs of 304 also come down in a form that takes our side, though scholars dispute who wrote it."),
+ ("exactly four texts speak as us, not about us. Each is short or written for one occasion.", "a handful of texts speak as us, not about us. Most are short or written for one occasion."),
+ ("only four short texts, the damaged 411 transcript and the Deo laudes stones escape them,", "a handful of texts, the damaged 411 transcript with the bishops' own letter, and the Deo laudes stones escape them,"),
+ sources=[('don.source.acta-saturnini-abitinian-martyrs', 'the closing sections, which take the Donatist side; authorship disputed -- '+PL8A+', lines 2120-2350')])
+redo('don/doctrinal_witness/don.dw.the-line-we-actually-drew.md', "- \"a claim that any one person is lost, or that every Donatist spoke as Petilian did\"",
+ "- \"a claim that any one person is lost, or that every Donatist spoke as Petilian did, or that calling a baptism empty meant calling the person damned\"")
+redo('don/doctrinal_witness/don.dw.hypocrites-and-those-who-left.md', "- \"a claim that the Donatists wrote a treatise on suffering\"",
+ "- \"a claim that the Donatists wrote a treatise on suffering or worked out a teaching about it\"")
+redo('don/doctrinal_witness/don.dw.not-a-death-wish.md', "- \"a claim that the wording of the councils that condemned self-sought deaths is known,",
+ "- \"a claim that any Donatist set down a rule defining the martyr ideal, that the wording of the councils that condemned self-sought deaths is known,")
+rec('don/gravity/don.gravity.circumcellion-agonistici.md',
+ ("the only rank of ten fined in silver rather than gold", "the only one of the ten groups in that law fined in silver rather than gold"),
+ ("with no attested reach to Carthage, Cirta or Hippo", "in the country around Hippo too, by Augustine's letters, with no attested reach to Carthage or Cirta known here"))
+rec('don/demonstration/don.demo.bagai-unresolved.md',
+ ("We never settled which was the truer face of us.'", "It was not the only exception. Tyconius, one of ours, tells of an early council of two hundred and seventy of our bishops. It let men who had given up the scriptures back in, even if they would not be baptized. We never settled which was the truer face of us.'"),
+ sources=[W270], note=W270N)
+rec('don/story/don.story.passio-donati-sermon.md',
+ ("A bishop arriving from Advocata to see what was happening was killed before", "A bishop who had come from Advocata as a guest was killed before"))
+rec('lpc/force/lpc.force.manichaeism-and-pelagian-anthropology.md',
+ ("This force directly and entirely produces the world's teaching on grace and human incapacity. The anti-Pelagian writings are our single densest body of text.",
+  "This force drew out most of what this world wrote on grace and human incapacity. It did not start it. Augustine says he had already found the answer in his books to Simplicianus, written at the very beginning of his time as bishop. The anti-Pelagian writings are our single densest body of text."),
+ sources=[('lpc.source.augustine-anti-pelagian-corpus', f'On the Predestination of the Saints, chapter 8 [IV]: the question "solved" in the first book to Simplicianus, "in the very beginning of my episcopate" -- {P5}, lines 20950-20953')])

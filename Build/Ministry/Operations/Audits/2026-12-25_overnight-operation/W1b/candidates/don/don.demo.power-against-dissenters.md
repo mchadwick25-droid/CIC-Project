@@ -29,7 +29,7 @@ exchange:
     We will not try to defend it.
 
 
-    Our own council at Bagai condemned the breakaway party. Two or three years later two of its bishops came back, because one of our own bishops, Optatus Gildonianus, had soldiers behind him and their towns were afraid. When
+    Our own council at Bagai condemned the breakaway party. Two or three years later two of its bishops came back. Augustine says that one of our own bishops, Optatus Gildonianus, had soldiers behind him, and that their towns were afraid. When
     the same party would not be dislodged, we went to the imperial and
     proconsular authorities and used the law against heretics on them — the
     very law and the very machinery we had spent a century saying had no

@@ -5,16 +5,16 @@ All commands run from the repository root. No model, key or paid service was use
 | Step | Command | Result |
 |---|---|---|
 | Screen | `python3 W1b/scripts/screen.py W1b/screening.csv` | 412 claim records: gallic 156, don 153, lpc 103 |
-| Build candidates | `python3 W1b/scripts/build_candidates.py` | 159 written (156 candidates, 3 held for Mark), 0 failed edits. Each edit is an exact replacement in the current record and must match once. |
+| Build candidates | `python3 W1b/scripts/build_candidates.py` | 163 written (160 candidates, 3 held for Mark), 0 failed edits. Each edit is an exact replacement in the current record and must match once. |
 | Gates | `python3 W1b/scripts/run_gates.py lpc` (also `don`, `gallic`) | table below |
-| New quotations | `python3 W1b/scripts/check_new_quotes.py` | 60 found in a cited file, 54 reported as not found. I read them. They are stretches of text between two quotations, my own renderings from Latin (listed below), or real quotations that a footnote or an ellipsis breaks up, which I checked by eye in the source. |
+| New quotations | `python3 W1b/scripts/check_new_quotes.py` | 60 found in a cited file, 56 reported as not found. I read them. They are stretches of text between two quotations, my own renderings from Latin (listed below), or real quotations that a footnote or an ellipsis breaks up, which I checked by eye in the source. |
 
 `run_gates.py` runs the engine's own battery (`engine.m1.gates.run_all`, every gate registered in `GATES`) twice per world: once on the unchanged records and once with the candidates laid over them in memory. Nothing under `records/` was written.
 
 | World | Candidates | Findings before | Findings after | New findings |
 |---|---|---|---|---|
-| lpc | 23 | 56 | 78 | 22, all `status-ready` |
-| don | 98 | 239 | 302 | 79 `status-ready`, 2 readability; 18 readability findings cleared |
+| lpc | 24 | 56 | 79 | 23, all `status-ready` |
+| don | 101 | 239 | 305 | 82 `status-ready`, 2 readability; 18 readability findings cleared |
 | gallic | 35 | 172 | 201 | 32, all `status-ready`; 3 readability findings cleared |
 
 The `status-ready` findings are expected: a draft may not compile into a package. Records the gate exempts do not raise it.
@@ -45,3 +45,15 @@ Every false-silence finding was compared with the world's source records and `ci
 
 ## Random second look
 `scripts/sample_correct.py` draws the sample. Result: 4 of 45 faulty (W1b-156, 158, 159, 161). The 95% range, by the exact binomial method, is 2% to 21%.
+
+## Final pass on the reviewer's second round
+- Changed as asked: W1b-092 (no longer says "only four"), 093, 104, 105, 106, 117, 120. W1b-155 is now graded major. The line reference in W1b-090 and 091 is corrected to 246-250.
+- Added, because the reviewer found them among records I had judged correct: W1b-162 to 165.
+
+## Guards and limits
+`scripts/check_guards.py` lists every guard in a live record that its draft no longer carries word for word. I read the list for all 163 drafts. Most differences are the corrected claims themselves. The reviewer found no guard missing; I restored three that I judged worth keeping beside the new wording:
+- `don.dw.the-line-we-actually-drew`: calling a baptism empty did not mean calling the person damned.
+- `don.dw.hypocrites-and-those-who-left`: no claim that the Donatists worked out a teaching about suffering.
+- `don.dw.not-a-death-wish` (held for Mark): no claim that any Donatist set down a rule defining the martyr ideal.
+
+No draft touches a guard about the Jews.

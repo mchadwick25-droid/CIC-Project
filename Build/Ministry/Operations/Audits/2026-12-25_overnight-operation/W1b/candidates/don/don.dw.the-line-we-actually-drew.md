@@ -94,7 +94,7 @@ relations: []
 use_note:
   means: "Donatist exclusivity ran through the middle of the church, at the rival communion's bishops, orders and font, not around it at outsiders; Petilian also warned that those who stayed with the traditors would perish."
   not_for:
-    - "a claim that any one person is lost, or that every Donatist spoke as Petilian did"
+    - "a claim that any one person is lost, or that every Donatist spoke as Petilian did, or that calling a baptism empty meant calling the person damned"
     - "a claim about Donatist views on whether Christianity is one way among many"
     - "a claim about Donatist teaching on divorce and remarriage"
     - "a claim about the washing as the rite of entry"

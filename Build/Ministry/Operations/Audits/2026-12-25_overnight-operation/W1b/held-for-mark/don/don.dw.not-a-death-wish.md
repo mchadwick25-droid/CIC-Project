@@ -97,7 +97,7 @@ use_note:
   means: "Donatist martyr texts praise settled readiness and a life already formed rather than an appetite for death, and the charge that Circumcellions sought death rests almost wholly on hostile portraits."
   not_for:
     - "a claim that the polemical portrait of the rural Circumcellions, including the charge that they killed themselves, is established fact"
-    - "a claim that the wording of the councils that condemned self-sought deaths is known, or that the martyr texts tell how Donatists actually behaved"
+    - "a claim that any Donatist set down a rule defining the martyr ideal, that the wording of the councils that condemned self-sought deaths is known, or that the martyr texts tell how Donatists actually behaved"
     - "a claim about the eternal fate of any person who died by suicide"
     - "a claim about which Donatist texts escape hostile hands"
   years: {from: 311, to: 412}

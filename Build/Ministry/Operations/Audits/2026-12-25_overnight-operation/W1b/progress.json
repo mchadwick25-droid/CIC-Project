@@ -1,19 +1,20 @@
 {
  "workstream": "W1b",
- "updated_utc": "2026-12-25T06:49Z",
+ "updated_utc": "2026-12-25T09:00Z",
  "done": [
   "screening of 412 claim records",
   "source opened for 411 of 412",
-  "161 findings",
-  "156 candidates and 3 texts held for Mark",
+  "165 findings",
+  "160 candidates and 3 texts held for Mark",
   "one correction pass on the reviewer's verdicts",
   "loose re-search of absence claims",
   "random second look at 45 records first judged correct",
-  "gate comparison and quotation check"
+  "gate comparison and quotation check",
+  "final pass on the second review; dropped guards checked, three restored"
  ],
  "in_progress": [],
  "remaining": [
-  "independent review of every finding (none done in this workstream)",
+  "review of the six findings from the random second look (W1b-156 to 161)",
   "second Latin reading of W1b-001 and of the renderings listed in validation.md",
   "the modern literature for W1b-031 (lpc.figure.pontius)"
  ],
@@ -23,31 +24,31 @@
   "examined": 412,
   "source_opened_records": 411,
   "independently_checked": 0,
-  "candidate_prepared": 156,
+  "candidate_prepared": 160,
   "source_verified": 4,
   "unresolved": 1,
   "not_examined": 0,
-  "findings": 161,
-  "blocking": 23,
-  "major": 83,
-  "minor": 55,
-  "root_faults": 75,
+  "findings": 165,
+  "blocking": 22,
+  "major": 84,
+  "minor": 59,
+  "root_faults": 77,
   "per_world": {
    "lpc": {
     "records": 103,
     "source_opened": 102,
-    "correct": 79,
-    "faulty": 23,
+    "correct": 78,
+    "faulty": 24,
     "blocking_or_major": 16,
-    "root_faults": 16
+    "root_faults": 17
    },
    "don": {
     "records": 153,
     "source_opened": 153,
-    "correct": 52,
-    "faulty": 101,
+    "correct": 49,
+    "faulty": 104,
     "blocking_or_major": 73,
-    "root_faults": 43
+    "root_faults": 44
    },
    "gallic": {
     "records": 156,

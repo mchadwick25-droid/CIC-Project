@@ -1,11 +1,12 @@
 
-== lpc: 23 candidates; findings baseline 56, candidate 78
-  [status-ready] new 22, cleared 0
+== lpc: 24 candidates; findings baseline 56, candidate 79
+  [status-ready] new 23, cleared 0
      + lpc.contested.compel-coercion-development: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.contested.grace-pelagius-characterization: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.core.latin-pastoral-congregational-christianity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.demo.compel-three-phase: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.force.donatist-schism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + lpc.force.manichaeism-and-pelagian-anthropology: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.force.plague-of-cyprian: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.force.transmission-asymmetric-span-133-year-silence: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.gravity.collegial-communion-preserved: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
@@ -24,11 +25,11 @@
      + lpc.witness.the-pattern-we-are-modelled-on: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + lpc.witness.tradition-tested-by-apostolic-warrant: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
 
-== don: 98 candidates; findings baseline 239, candidate 302
+== don: 101 candidates; findings baseline 239, candidate 305
   [readability] new 2, cleared 18
      + don.force.caecilianist-victory-selects-survivors: description scores FRE 48.9, below the floor of 60
      + don.core.donatism: formation_logic scores FRE 51.2, below the floor of 60
-  [status-ready] new 79, cleared 0
+  [status-ready] new 82, cleared 0
      + don.contested.bishop-count-411-conference: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.contested.church-of-the-martyrs: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.contested.circumcellion-agonistici: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
@@ -39,6 +40,7 @@
      + don.contested.refusal-of-imperial-legitimacy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.contested.rigor-against-reception: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.core.donatism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.demo.bagai-unresolved: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.demo.born-again: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.demo.came-to-believe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.demo.did-the-empire-change-you: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
@@ -81,6 +83,7 @@
      + don.force.maximianist-fracture: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.force.oscillating-imperial-policy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.force.sustained-purity-and-rebaptism: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.gravity.circumcellion-agonistici: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.gravity.ministerial-purity: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.gravity.parallel-hierarchy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.gravity.rebaptism-boundary: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
@@ -96,6 +99,7 @@
      + don.story.gesta-apud-zenophilum: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.story.lucilla-affair: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.story.macrobius-letter: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
+     + don.story.passio-donati-sermon: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.term.catholicus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.term.concilium: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
      + don.term.episcopus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic
