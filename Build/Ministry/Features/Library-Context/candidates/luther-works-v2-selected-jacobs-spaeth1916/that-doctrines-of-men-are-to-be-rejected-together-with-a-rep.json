@@ -1,0 +1,346 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/that-doctrines-of-men-are-to-be-rejected-together-with-a-rep",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther, That Doctrines of Men Are to Be Rejected (1522)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--that-doctrines-of-men-are-to-be-rejected-together-with-a"
+ ],
+ "work_lines": [
+  15816,
+  16823
+ ],
+ "in_brief": "Luther's 1522 booklet argues that rules made by people must not bind consciences. He gathers scripture against them, then answers texts quoted in their defence. It is sharp polemic, and the editor warns it is not his final view of scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Martin Luther names himself as publisher of the book. W. A. Lambert introduces it in this volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15902,
+     "words": "I, Martin Luther, have published this brief book"
+    },
+    {
+     "line": 15888,
+     "words": "W. A. LAMBERT."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume dates the work 1522. The editor says Luther sent the first part to Spalatin on 28 March 1522.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15844,
+     "words": "on the 28th of March sent the first part of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor traces it to Hans von Berlepsch, Luther's host at the Wartburg, who wanted to know about the authority of Roman teachings without direct warrant in Scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15840,
+     "words": "To this desire of von Berlepsch we can trace the origin of our"
+    },
+    {
+     "line": 15837,
+     "words": "particularly concerning the authority of the teachings of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Luther writes for consciences held in bondage by human laws in monasteries and convents, so they can arm themselves with God's word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15902,
+     "words": "comfort and\nsaving of the poor consciences"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Luther warns that his words are not meant for the unruly who show their Christianity only by eating forbidden foods, skipping confession and breaking images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15906,
+     "words": "But those who are overbold and\nunruly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It first gathers scripture passages against human doctrines, then answers texts that others quoted in their defence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15922,
+     "words": "_That the doctrines of men are to be rejected: proof from the"
+    },
+    {
+     "line": 16521,
+     "words": "A REPLY TO TEXTS QUOTED IN DEFENSE OF THE DOCTRINES OF MEN"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editor says the second part, the reply to texts quoted in defence of human doctrines, was added in a second edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15847,
+     "words": "was added in a second edition"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It was written in German; the editor points to the original German in the Weimar, Erlangen and Berlin editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15885,
+     "words": "The treatise is found in the original German"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English text is in volume II of the Holman Works of Martin Luther (1916), introduced by W. A. Lambert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15840,
+     "words": "To this desire of von Berlepsch we can trace"
+    },
+    {
+     "line": 15890,
+     "words": "South Bethlehem, PA."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is sharp polemic against the pope, clergy and monastic orders, whose binding rules Luther calls devilish and blasphemous.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16046,
+     "words": "all the laws of monks and of men concerning food"
+    },
+    {
+     "line": 16190,
+     "words": "just as devilish and unchristian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Luther says he condemns human doctrines not because people speak them but because they contradict the Gospel and Scripture and bind consciences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16745,
+     "words": "But we do not condemn the doctrines of men because they are the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor warns against taking this as Luther's final view of Scripture's authority. He judges that Luther here still stands largely on medieval ground.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15856,
+     "words": "not to think of Luther's occasional statements"
+    },
+    {
+     "line": 15858,
+     "words": "largely upon medieval ground"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "For more from the prophets, especially Jeremiah, Luther points readers to what he had written in his treatise on confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16514,
+     "words": "of which I have written in the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This transcription drops letters in places, for example 'its' for 'fits' and 'ables' for 'fables'. Check wording before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16099,
+     "words": "this passage its them and is"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 15825-15891, and the end of the work, lines 16743-16775"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Purpose and first proof",
+   "ref": "Preface and texts I-II",
+   "lines": [
+    15893,
+    15956
+   ],
+   "anchor": {
+    "line": 15932,
+    "words": "nothing new has been"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "States whom the book is for and argues that nothing may be added to Moses' word, since all scripture teaches one thing pointing to Christ.",
+   "limit": "The editor cautions that this is not Luther's final view of scripture; it is his argument of 1522."
+  },
+  {
+   "id": "p2",
+   "label": "Food and fasting are free",
+   "ref": "Text III, fast-days and orders",
+   "lines": [
+    15957,
+    16068
+   ],
+   "anchor": {
+    "line": 15998,
+    "words": "Fasting should be free and voluntary"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Argues from Matthew 15 that no food defiles, that required fast-days are an error, and that fasting should be free.",
+   "limit": "Luther's polemic against church and monastic rules; he does not here forbid fasting itself."
+  },
+  {
+   "id": "p3",
+   "label": "Forbidding marriage and food",
+   "ref": "Text IV, points VII-VIII",
+   "lines": [
+    16152,
+    16207
+   ],
+   "anchor": {
+    "line": 16154,
+    "words": "They forbid to marry"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Applies 1 Timothy 4 to the required celibacy of priests and monks and answers the defence that Paul meant ancient heretics.",
+   "limit": "A hostile application by one side; the opponents' defence appears only as Luther reports it."
+  },
+  {
+   "id": "p4",
+   "label": "Hearing Christ and Moses' seat",
+   "ref": "Reply, first and second texts",
+   "lines": [
+    16521,
+    16624
+   ],
+   "anchor": {
+    "line": 16550,
+    "words": "Who hears you, hears"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Answers claims from Luke 10:16 and Matthew 23 that church leaders may impose laws: they may teach only the Gospel and God's word.",
+   "limit": "Luther's replies to arguments he attributes to the papal side; their case is given in his words."
+  },
+  {
+   "id": "p5",
+   "label": "Augustine and the church's authority",
+   "ref": "Reply, St. Augustine",
+   "lines": [
+    16625,
+    16706
+   ],
+   "anchor": {
+    "line": 16628,
+    "words": "I would not believe the Gospel if I did"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Answers the use of Augustine's saying on believing the Gospel: it means the whole church as outward proof, not Rome above scripture.",
+   "limit": "Luther's reading of Augustine in a dispute; it is not evidence of what Augustine himself meant."
+  },
+  {
+   "id": "p6",
+   "label": "Were the apostles only men?",
+   "ref": "Reply, the apostles",
+   "lines": [
+    16707,
+    16775
+   ],
+   "anchor": {
+    "line": 16734,
+    "words": "were commanded them"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Meets the objection that apostles were also men: God commanded and confirmed their words; human doctrines are rejected for contradicting scripture.",
+   "limit": "Luther's argument for scripture's authority over human rules; the objection is quoted to be refuted."
+  }
+ ]
+}

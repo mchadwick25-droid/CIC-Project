@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/against-the-sabellians",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "Against the Sabellians (a fragment of Dionysius, bishop of Rome)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--against-the-sabellians"
+ ],
+ "work_lines": [
+  12309,
+  12342
+ ],
+ "in_brief": "A short extract in which Dionysius, bishop of Rome, rejects both merging Father and Son and splitting God into three, and denies that the Son was made. It survives here as quoted by Athanasius against the Arians. The editors differ on how sharp the dispute with Alexandria was.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this as a fragment of Dionysius, bishop of Rome. Athanasius quotes the same words as his, written against the Sabellians.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12315,
+     "words": "A fragment of an epistle or treatise of Dionysius"
+    },
+    {
+     "line": 28471,
+     "words": "here you may see in the words",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The text reaches us here as an extract quoted by Athanasius in his defence of the Nicene decrees, chapter 26.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12315,
+     "words": "From the epistle of St. Athanasius"
+    },
+    {
+     "line": 28475,
+     "words": "Next, I may reasonably turn to those who",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The American editor relays Waterland's argument for its genuineness: Athanasius did not wholly approve of it and would not have forged an interpretation unlike his own.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12278,
+     "words": "its genuineness cannot be suspected"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The volume calls it a fragment of an epistle or treatise. It argues doctrine and speaks directly to readers as ye and you.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12315,
+     "words": "A fragment of an epistle or treatise"
+    },
+    {
+     "line": 12325,
+     "words": "since ye are men filled with the Spirit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses people among whom some catechists and teachers of the divine word hold the view being attacked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12319,
+     "words": "some who preach and teach the word of God among you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The editor of Athanasius describes it as a letter to Alexandria, drawn up after a synod at Rome, rebuking among others unnamed Alexandrian catechists.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29234,
+     "words": "Accordingly he assembled a synod",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 29237,
+     "words": "including under this category certain",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Athanasius says Dionysius of Alexandria, writing against Sabellius, was suspected of calling the Son a thing made, and wrote to the Roman bishop in his own defence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28435,
+     "words": "Next, Dionysius, who was Bishop",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 28441,
+     "words": "to allege in",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The American editor gives Dionysius the years 259-269. The editor of Athanasius puts the complaint brought to Rome against the Alexandrian bishop at about 260.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12276,
+     "words": "259-269.] Dionysius"
+    },
+    {
+     "line": 29228,
+     "words": "went to Rome",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer rejects both Sabellius, who says the Son is the Father, and teachers who divide the unity into three gods. He also rejects calling the Son created.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12319,
+     "words": "he blasphemes in saying that the Son Himself is the Father"
+    },
+    {
+     "line": 12321,
+     "words": "who think that the Son was a creation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The American editor states that what survives from Dionysius is written in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12276,
+     "words": "what we have from him is written in the Greek language"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English text in Ante-Nicene Fathers volume 7. The Nicene and Post-Nicene volume of Athanasius gives a second English rendering of the passage.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12313,
+     "words": "Against the Sabellians."
+    },
+    {
+     "line": 28529,
+     "words": "I am told that some among you",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Athanasius uses the passage against the Arians, to argue that the Council of Nicaea's teaching had been handed down from earlier fathers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28368,
+     "words": "Know then, O Arians",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 28702,
+     "words": "transmitted from father to father",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He attacks dividing God into three hypostases. The editor of Athanasius notes that Dionysius of Alexandria insisted on three hypostases, so do not read the word in its later sense.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12317,
+     "words": "three powers, and distinct substances"
+    },
+    {
+     "line": 30024,
+     "words": "while Dionysius of Alexandria",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The American editor says there was no controversy between the two Dionysii, only brotherly explanation. The editor of Athanasius describes a controversy that the Alexandrian's reply ended.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12457,
+     "words": "there was no controversy whatever between the two Dionysii"
+    },
+    {
+     "line": 29244,
+     "words": "explained his language, and stated his belief in a manner which put an",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the American editor's notice, lines 12270-12300, the fragment, and Athanasius, De Decretis 25-26 as held"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against three gods, and against Sabellius",
+   "ref": "Section 1",
+   "lines": [
+    12317,
+    12320
+   ],
+   "anchor": {
+    "line": 12319,
+    "words": "announce three gods"
+   },
+   "speaker": "Dionysius of Rome",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He opposes dividing the divine monarchy into three powers and three deities, rejects Sabellius too, and holds the Trinity gathered into one God.",
+   "limit": "One Roman bishop's correction of teachers he has only heard about; their view is given in his words."
+  },
+  {
+   "id": "p2",
+   "label": "The Son begotten, not made",
+   "ref": "Section 2",
+   "lines": [
+    12321,
+    12336
+   ],
+   "anchor": {
+    "line": 12327,
+    "words": "there is more than one signification of the word"
+   },
+   "speaker": "Dionysius of Rome",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C5.S8"
+   ],
+   "establishes": "He argues that if the Son was made there was a time God lacked Word and Wisdom, and reads Proverbs 8:22 'created' as 'set over', not 'made'.",
+   "limit": "An argument against opponents, using their disputed verse. It shows one way of reading it, before the Council of Nicaea."
+  },
+  {
+   "id": "p3",
+   "label": "Unity and Trinity kept together",
+   "ref": "Section 3",
+   "lines": [
+    12337,
+    12342
+   ],
+   "anchor": {
+    "line": 12337,
+    "words": "must neither be separated into three divinities"
+   },
+   "speaker": "Dionysius of Rome",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He sums up: neither three divinities nor a created Son, but belief in the Father, Christ Jesus his Son and the Holy Spirit, one with God.",
+   "limit": "A brief closing statement within an excerpt. It is not a full creed or a developed account of the Trinity."
+  }
+ ]
+}

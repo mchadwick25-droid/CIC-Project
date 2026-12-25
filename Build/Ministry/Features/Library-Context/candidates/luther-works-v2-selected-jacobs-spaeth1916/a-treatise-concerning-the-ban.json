@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/a-treatise-concerning-the-ban",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther, A Treatise Concerning the Ban (1520)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--a-treatise-concerning-the-ban"
+ ],
+ "work_lines": [
+  1140,
+  1757
+ ],
+ "in_brief": "Luther's short treatise on excommunication, in English. He argues that the ban cuts a person off from outward fellowship, not from Christ, and should only correct. He attacks its use for money and debts, yet tells people to bear it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1916 volume prints this as Luther's treatise; its introduction presents it as his own pastoral and personal answer on excommunication.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1092,
+     "words": "The inception of our treatise is to be found"
+    },
+    {
+     "line": 1095,
+     "words": "quiet the consciences both embittered and distressed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The work is dated 1520. The editor says the Grunberg text he mostly follows bears that date and must have appeared at the end of 1519 or beginning of 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1109,
+     "words": "The Grunberg text given in Clemen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor traces it to a 1518 Wittenberg sermon. Luther wrote that hostile reports misrepresented it, so he had to publish it; a Latin form appeared that August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1092,
+     "words": "sermon preached in"
+    },
+    {
+     "line": 1104,
+     "words": "misrepresented and spread by unfriendly spies"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The editor calls it a popular-form expansion of that Latin treatise, so it was probably written in German; the English is J. J. Schindel's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1107,
+     "words": "an elaboration in popular form of this Latin treatise"
+    },
+    {
+     "line": 1118,
+     "words": "J. J. SCHINDEL."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor says Luther's concern for people embittered and troubled by unjust use of excommunication made him speak, and adds that Luther's own expected ban must have weighed too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1095,
+     "words": "quiet the consciences both embittered and distressed"
+    },
+    {
+     "line": 1097,
+     "words": "personal interest in the ban certain to fall on him"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The treatise sets out how the people should be taught about the ban, and speaks to those who impose it as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1516,
+     "words": "Therefore the people should be taught in some such way"
+    },
+    {
+     "line": 1281,
+     "words": "Let every bishop, provost or official"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a treatise in twenty-one numbered sections on the meaning, use and abuse of excommunication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1148,
+     "words": "We have seen[1] that the sacrament"
+    },
+    {
+     "line": 1692,
+     "words": "21. Whether one be justly or unjustly"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It builds on the treatise on the Blessed Sacrament before it: the ban is the opposite of the fellowship that sacrament signifies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1148,
+     "words": "We have seen[1] that the sacrament"
+    },
+    {
+     "line": 1154,
+     "words": "because the one is the opposite of the other"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It is Luther's view, sharply critical of church officials who use the ban for money, debts and power, while still telling people to bear it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1291,
+     "words": "who for the sake of money have brought things"
+    },
+    {
+     "line": 1516,
+     "words": "Therefore the people should be taught"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Editor's footnotes say a statement in section 14 was condemned in the papal bull, as was Luther's statement that burning heretics is against the Holy Spirit's will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1748,
+     "words": "This statement also was condemned in the papal bull."
+    },
+    {
+     "line": 1721,
+     "words": "Luther's statement that to burn heretics is"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor defends Luther warmly against his vilifiers; the introduction is itself a partisan Lutheran reading.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1068,
+     "words": "the immoral monster his vilifiers have tried to make"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Its counsel to endure has limits the editor marks as important: not where authority forces one against God, or where complying means sin or harm to a neighbour.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1558,
+     "words": "when it does not force us to do what is"
+    },
+    {
+     "line": 1614,
+     "words": "unless we cannot do so without sin"
+    },
+    {
+     "line": 1753,
+     "words": "A very important limitation for Luther's position."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is J. J. Schindel's English, mostly following the Grunberg text given in Clemen's edition, in Works of Martin Luther, Volume II (Philadelphia, 1916).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1109,
+     "words": "The Grunberg text given in Clemen"
+    },
+    {
+     "line": 56,
+     "words": "Translation (J. J. Schindel)"
+    },
+    {
+     "line": 40,
+     "words": "PHILADELPHIA"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction and the end of the treatise, lines 1046-1137 and 1690-1757"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Inner fellowship and outward ban",
+   "ref": "Sections 1-3",
+   "lines": [
+    1148,
+    1199
+   ],
+   "anchor": {
+    "line": 1159,
+    "words": "There is a twofold fellowship"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2",
+    "C9.S5"
+   ],
+   "establishes": "No bishop or pope can cut a believer off from inward fellowship with Christ; the ban excludes outwardly, and the temporal sword does not belong to the clergy.",
+   "limit": "Luther's argument, against practice he reports; it is not a description of how every ban was applied."
+  },
+  {
+   "id": "p2",
+   "label": "The ban is for correction, not destruction",
+   "ref": "Sections 4-10",
+   "lines": [
+    1201,
+    1360
+   ],
+   "anchor": {
+    "line": 1306,
+    "words": "From this there follows the truth"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2",
+    "C6.S5"
+   ],
+   "establishes": "Scripture's ban aims at correcting a sinner as a brother; one may be banned yet inwardly secure, and those who ban for gain endanger themselves.",
+   "limit": "His reading of Matthew 18 and Paul, with complaint against officials; the complaints are his."
+  },
+  {
+   "id": "p3",
+   "label": "Must an unjust ban be feared?",
+   "ref": "Sections 11-13",
+   "lines": [
+    1361,
+    1462
+   ],
+   "anchor": {
+    "line": 1361,
+    "words": "They have devised a saying"
+   },
+   "speaker": "Luther, answering a saying of church officials",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "He grants that any ban is to be borne, but says an unjust one harms those who lay it, who should fear more.",
+   "limit": "Addressed partly to prelates; it counsels enduring, and offers no remedy a wronged person could enforce."
+  },
+  {
+   "id": "p4",
+   "label": "Bearing bad rulers, but not against God",
+   "ref": "Sections 16-17",
+   "lines": [
+    1516,
+    1595
+   ],
+   "anchor": {
+    "line": 1557,
+    "words": "cannot and will not permit authority"
+   },
+   "speaker": "Luther, proposing how people should be taught",
+   "questions": [
+    "C9.S3",
+    "C6.S8"
+   ],
+   "establishes": "Bad rulers, spiritual or temporal, are to be borne as God's chastisement and prayed for and rebuked from Scripture, unless they force one against God.",
+   "limit": "Teaching about church and civil authority in 1520; it should not be applied to counsel anyone to stay under abuse."
+  },
+  {
+   "id": "p5",
+   "label": "Dying under an unjust ban",
+   "ref": "Sections 18-19",
+   "lines": [
+    1597,
+    1662
+   ],
+   "anchor": {
+    "line": 1631,
+    "words": "19. The unjust ban then is much more"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C3.S7",
+    "C14.S7",
+    "C7.S2"
+   ],
+   "establishes": "Truth must not be given up to regain the sacrament or burial; even under a just ban the repentant are not damned.",
+   "limit": "Consolation for those banned; it still tells them not to despise authority."
+  },
+  {
+   "id": "p6",
+   "label": "Debts, and the ban that must not shut out hearing",
+   "ref": "Sections 20-21",
+   "lines": [
+    1664,
+    1706
+   ],
+   "anchor": {
+    "line": 1664,
+    "words": "20. The ban should be applied not only"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4",
+    "C7.S2"
+   ],
+   "establishes": "He objects to banning people for small debts, and says no one under a ban may be kept from hearing the Gospel and sermon.",
+   "limit": "A complaint and a rule he argues for; the passage shows what he says was done, not how often."
+  }
+ ]
+}

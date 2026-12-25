@@ -211,16 +211,16 @@
     "C6.S1",
     "C6.S3"
    ],
-   "establishes": "He rules on priests who communicated with Arians and on individual clergy, and wants ordinations made openly, with the people asked for their testimony.",
+   "establishes": "He rules on priests who communicated with Arians and on individual clergy; ordination is not to be private, and one procedure asks the people's testimony.",
    "limit": "Orders for particular local cases. The text is compressed, and Canon VI is hard to follow in places."
   },
   {
    "id": "p3",
-   "label": "Offerings, the steward, widows and the poor",
-   "ref": "Commonitory, Canons VII-X",
+   "label": "Offerings, the poor, penance and Novatian clergy",
+   "ref": "Commonitory, Canons VII-X; to Agatho, to Menas, on the Cathari",
    "lines": [
     44263,
-    44281
+    44309
    ],
    "anchor": {
     "line": 44264,
@@ -229,30 +229,12 @@
    "speaker": "Theophilus, in Johnson's epitome",
    "questions": [
     "C10.S6",
-    "C10.S4"
-   ],
-   "establishes": "Leftover offerings go to clergy and communicants, not catechumens; a steward is to be appointed; widows, poor and travellers are not to be troubled.",
-   "limit": "Directions for a particular church situation. They show what was ordered, not what was done."
-  },
-  {
-   "id": "p4",
-   "label": "Penance, restoration and Novatian clergy",
-   "ref": "To Agatho, to Menas, and on the Cathari",
-   "lines": [
-    44284,
-    44309
-   ],
-   "anchor": {
-    "line": 44296,
-    "words": "Theophilus was informed, that the priest"
-   },
-   "speaker": "Theophilus, in Johnson's epitome",
-   "questions": [
+    "C10.S4",
     "C7.S5",
     "C8.S4"
    ],
-   "establishes": "A man in an unlawful marriage is set among catechumens; an excluded woman is readmitted on repentance; upright Novatian clergy may be ordained.",
-   "limit": "Three brief decisions on particular cases, known here only in summary."
+   "establishes": "Leftover offerings are not for catechumens; widows, poor and travellers are not to be troubled; penance and restoration are ruled on; upright Novatian clergy may be ordained.",
+   "limit": "Orders on particular local cases, known here in summary. They show what was ordered, not what was done."
   }
  ]
 }

@@ -1,0 +1,322 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-and-martyrdom-of-the-holy-apostle-andrew",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts and Martyrdom of the Holy Apostle Andrew",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-and-martyrdom-of-the-holy-apostle-andrew"
+ ],
+ "work_lines": [
+  49713,
+  50188
+ ],
+ "in_brief": "A letter in the name of the presbyters and deacons of Achaia telling how the apostle Andrew debated the proconsul of Patras and died on a cross. It claims eyewitness, but the translator in this volume reports long dispute over its origin and date.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is framed as a letter from the presbyters and deacons of the churches of Achaia, telling Andrew's passion, mostly as debate and speeches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49718,
+     "words": "What we have all, both"
+    },
+    {
+     "line": 49727,
+     "words": "whose passion also we, having seen it"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writers claim to have seen with their own eyes what they describe, and name themselves only as presbyters and deacons of Achaia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49719,
+     "words": "presbyters and deacons of the churches of Achaia, beheld"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letter is addressed to all the churches established in Christ's name, east and west, north and south.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49720,
+     "words": "written to all the churches established"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writers say they write so that, with the faith learned from Andrew, his passion may be known.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49726,
+     "words": "faith we have learned from the blessed Andrew"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The narrative is set at Patras in Achaia and ends on the day before the kalends of December, 30 November.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50174,
+     "words": "in the city of Patras on the day before the kalends"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The opening confesses the Trinity, with the Holy Spirit proceeding from the Father and abiding in the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49723,
+     "words": "true Holy Spirit proceeding from"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Views reported by the translator: Woog dated it about 80, Baronius and Bellarmine to the apostolic age, Fabricius much later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36287,
+     "words": "edited in Greek by Woog in 1749"
+    },
+    {
+     "line": 36292,
+     "words": "Cardinals Baronius and Bellarmine assign the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The translator thinks the book was probably written by Leucius from earlier traditions, then revised by an orthodox hand; Innocent I had named other authors.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36295,
+     "words": "probability is that the book was written by Leucius"
+    },
+    {
+     "line": 36283,
+     "words": "Innocentius I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The translator finds no undoubted quotation of the book before the eighth and tenth centuries, though some traditions in it appear in the early fifth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36298,
+     "words": "some of the traditions mentioned in the book"
+    },
+    {
+     "line": 36300,
+     "words": "undoubted quotation of it before the eighth"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The translator reports an Acts of Andrew condemned under Gelasius and favoured, says Epiphanius, by Encratites and others; Augustine says Manichaeans valued Leucius's apostolic Acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36275,
+     "words": "In the decree of Pope Gelasius"
+    },
+    {
+     "line": 36277,
+     "words": "states that the Acts of Andrew were in"
+    },
+    {
+     "line": 36279,
+     "words": "mentions that the Acts of the Apostles"
+    },
+    {
+     "line": 36282,
+     "words": "estimation by the Manichæans"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The translator calls the Greek of the original good of its kind, showing considerable rhetorical skill.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36305,
+     "words": "The Greek of the original is good of the kind"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The text is edited chiefly from two manuscripts, of the eleventh and fourteenth centuries. Notes show a Bodleian manuscript and the Latin version differing in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36303,
+     "words": "The text is edited chiefly from two mss"
+    },
+    {
+     "line": 50186,
+     "words": "This is the ending of the Latin version"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Alexander Walker's English translation, one of the apocrypha translated from Tischendorf's critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Andrew and the proconsul on the cross and sacrifice",
+   "ref": "Opening debate",
+   "lines": [
+    49730,
+    49883
+   ],
+   "anchor": {
+    "line": 49803,
+    "words": "This punishment is the"
+   },
+   "speaker": "Andrew and the proconsul Aegeates, in dialogue",
+   "questions": [
+    "C1.S3",
+    "C7.S2"
+   ],
+   "establishes": "Andrew is made to say Christ suffered willingly to restore humanity, and that the faithful eat the sacrificed Lamb, who remains alive and whole.",
+   "limit": "Speeches composed in a passion narrative of disputed date. They give the author's theology, not Andrew's recorded words."
+  },
+  {
+   "id": "p2",
+   "label": "Andrew forbids a rising to free him",
+   "ref": "The night in prison",
+   "lines": [
+    49884,
+    49910
+   ],
+   "anchor": {
+    "line": 49891,
+    "words": "Do not stir up the peace"
+   },
+   "speaker": "The narrator; Andrew to the crowd",
+   "questions": [
+    "C9.S2",
+    "C3.S1"
+   ],
+   "establishes": "Andrew tells the crowd not to riot or hinder his martyrdom, and to fear everlasting torment more than passing suffering.",
+   "limit": "One narrative's ideal of the martyr. It does not show how crowds or condemned Christians usually behaved."
+  },
+  {
+   "id": "p3",
+   "label": "Andrew greets his cross",
+   "ref": "At the place of execution",
+   "lines": [
+    49968,
+    50006
+   ],
+   "anchor": {
+    "line": 49974,
+    "words": "goes up to the cross, and says to it"
+   },
+   "speaker": "Andrew, addressing the cross",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Andrew welcomes the cross with joy as consecrated by Christ's body, and is tied to it with ropes.",
+   "limit": "A stylised speech of eagerness for death. A note calls the Greek about the binding obscure."
+  },
+  {
+   "id": "p4",
+   "label": "Andrew refuses release and dies in light",
+   "ref": "The fourth day",
+   "lines": [
+    50067,
+    50141
+   ],
+   "anchor": {
+    "line": 50110,
+    "words": "Do not suffer Andrew, bound upon Thy tree"
+   },
+   "speaker": "Andrew, to Aegeates and in prayer",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Andrew prays not to be taken down, the executioners cannot touch him, and he dies as a great light surrounds him.",
+   "limit": "Legendary narrative of a sought martyrdom; its wonders are the story's own claims."
+  },
+  {
+   "id": "p5",
+   "label": "Maximilla buries Andrew; Aegeates dies",
+   "ref": "Burial and aftermath",
+   "lines": [
+    50142,
+    50178
+   ],
+   "anchor": {
+    "line": 50148,
+    "words": "and with reverence took down the body"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C12.S5",
+    "C8.S4"
+   ],
+   "establishes": "Maximilla prepares the body with spices and lays it in her own tomb; she had parted from Aegeates for a holy, quiet life.",
+   "limit": "A story's portrait of one woman. A note says one manuscript calls her the proconsul's wife."
+  }
+ ]
+}

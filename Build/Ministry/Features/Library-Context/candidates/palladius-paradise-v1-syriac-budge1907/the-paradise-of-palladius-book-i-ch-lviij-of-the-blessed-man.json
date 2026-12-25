@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "work_key": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man",
+ "file": "palladius_paradise-v1-syriac_budge1907.txt",
+ "title": "Palladius, Paradise, Book I, ch. lviij: Ephraim, deacon of Edessa (Syriac version, Budge 1907)",
+ "row_ids": [
+  "fleet-sweep-additions-budge-v1--the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man"
+ ],
+ "work_lines": [
+  1289,
+  1295
+ ],
+ "in_brief": "A short life of Ephraim from Palladius' Paradise, in a Syriac version translated by Budge. It tells of his ascetic life, his relief work during a famine at Edessa, and his death. It also reports two dream visions that Clarke's Greek-based chapter does not have.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is chapter lviij of Book I, which the closing line of the held text calls histories compiled by Palladius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1365,
+     "words": "which were compiled by Palladius"
+    },
+    {
+     "line": 1289,
+     "words": "Of the Blessed Man Ephraim, the Deacon of the Church of Edessa"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Budge says Palladius composed the Paradise in the year 420 at the request of Lausus.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "composed by Palladius in the year 420"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Budge says he translates the Syriac version owed to Anan-Isho, a Mesopotamian monk of the later sixth and earlier seventh century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "who flourished in Northern Mesopotamia in the latter half of the sixth"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Budge worked from a copy made of a Mosul manuscript that he judged probably of the thirteenth or fourteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "written probably in the thirteenth or fourteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The held chapter is English from Syriac. Budge refers readers to the work's original Greek text and numbers this chapter 40 there.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "the original Greek text of the work"
+    },
+    {
+     "line": 257,
+     "words": "who made an open-air hospital (Greek text, chap. 40)"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 8,
+     "words": "Series I: Greek Texts"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Budge's 1907 popular edition revises his privately printed translation of 1904, using recently acquired manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "I therefore revised my translation, which had appeared in 1904"
+    },
+    {
+     "line": 45,
+     "words": "being printed for private circulation only"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book to which this chapter belongs is addressed by Palladius, as bishop, to Lausus the prefect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "PALLADIUS the Bishop to LAUSUS the prefect"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The book's heading says Lausus asked Palladius to write an account of the lives and deeds of monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "who asked him to write for him an account of the lives and deeds"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The chapter is a short holy life: a dream about Ephraim, his asceticism, his famine relief, his death, and a youthful vision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1291,
+     "words": "saw in a dream the company of the holy angels"
+    },
+    {
+     "line": 1293,
+     "words": "a mighty famine lay over the city of Edessa"
+    },
+    {
+     "line": 1295,
+     "words": "a vine grew up out of his tongue"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Both visions are given at a remove: one is seen by an unnamed holy man, the other introduced by \"It is said concerning him\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1291,
+     "words": "ACERTAIN man among the holy Fathers saw in a dream"
+    },
+    {
+     "line": 1295,
+     "words": "It is said concerning him that when he was a youth"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Clarke's Greek-based chapter shares the ascetic road, famine relief, death and writings, but it has neither the angels' roll nor the vine.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 471,
+     "words": "You must have heard particulars about Ephraim"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 471,
+     "words": "most of which deserve to be studied"
+    },
+    {
+     "line": 1291,
+     "words": "held in his hand a roll"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The townspeople's answer reads \"thou art God\" in Budge's Syriac-based English but \"a man of God\" in Clarke's. Name the version when quoting either.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1293,
+     "words": "O man, we know that thou art God"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 471,
+     "words": "We know you to be a man of God"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Budge's Preface and Introduction (lines 43-123), the book's opening (lines 721-805) and the chapter (lines 1289-1295), for where Palladius wrote."
+  },
+  {
+   "field": "dependency",
+   "looked_in": "The chapter (lines 1289-1295), Budge's Introduction (lines 101-257) and Clarke's chapter XL (lines 469-473), for where the two visions came from."
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "Budge's chapter (line 1293), his Introduction and Clarke's chapter XL and its notes, for why the townspeople's answer differs."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Angels find only Ephraim fit for the roll",
+   "ref": "Book I, ch. lviij",
+   "lines": [
+    1289,
+    1291
+   ],
+   "anchor": {
+    "line": 1291,
+    "words": "No man is fit to be entrusted with this thing except Ephraim"
+   },
+   "speaker": "Narrator, with angels speaking inside an old man's dream",
+   "questions": [],
+   "establishes": "In the dream, angels name many saints but give the written roll to Ephraim; the dreamer concludes that Ephraim's words come from the Holy Spirit.",
+   "limit": "A dream told to honour Ephraim, seen by an unnamed man. It is not found in Clarke's Greek-based chapter."
+  },
+  {
+   "id": "p2",
+   "label": "Ephraim leaves his cell to relieve a famine",
+   "ref": "Book I, ch. lviij",
+   "lines": [
+    1293,
+    1295
+   ],
+   "anchor": {
+    "line": 1293,
+    "words": "he provided with great care three hundred beds"
+   },
+   "speaker": "Narrator, with words of Ephraim and the townspeople",
+   "questions": [
+    "C10.S4",
+    "C10.S1"
+   ],
+   "establishes": "Ephraim rebukes those hoarding grain, is trusted with their money, sets up three hundred beds, tends the starving until plenty returns, and dies a month later.",
+   "limit": "One holy man's action in one Edessan famine, told briefly as praise. It gives no date for the famine."
+  },
+  {
+   "id": "p3",
+   "label": "The vine that grew from Ephraim's tongue",
+   "ref": "Book I, ch. lviij, ending",
+   "lines": [
+    1295,
+    1295
+   ],
+   "anchor": {
+    "line": 1295,
+    "words": "wherein a vine grew up out of his tongue"
+   },
+   "speaker": "Narrator, reporting what is said about Ephraim",
+   "questions": [],
+   "establishes": "A youthful vision is reported: a vine from his tongue fills all under heaven, birds eat from it, and its clusters keep growing.",
+   "limit": "Hearsay, introduced by \"It is said\". The passage does not itself interpret the vine."
+  }
+ ]
+}

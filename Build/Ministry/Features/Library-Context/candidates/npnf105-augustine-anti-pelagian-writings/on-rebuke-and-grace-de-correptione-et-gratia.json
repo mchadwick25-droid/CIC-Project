@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-rebuke-and-grace-de-correptione-et-gratia",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On Rebuke and Grace",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-rebuke-and-grace-de-correptione-et-gratia"
+ ],
+ "work_lines": [
+  19795,
+  20773
+ ],
+ "in_brief": "Augustine's treatise of 426 or 427 to Valentine and the monks with him, answering the claim that people should be prayed for but not rebuked. It argues that grace and rebuke belong together, and sets out his teaching on perseverance and predestination.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. His later review of his works says he wrote this second treatise to the same persons and entitled it On Rebuke and Grace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19815,
+     "words": "I Wrote again to the same persons"
+    },
+    {
+     "line": 19818,
+     "words": "which I entitled On Rebuke and Grace"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1887 volume dates it to 426 or 427.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19831,
+     "words": "a.d. 426 or 427"
+    },
+    {
+     "line": 654,
+     "words": "Written in 426 or 427"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It answers Valentine, whom Augustine calls brother, and those serving God with him. The volume identifies them as monks of Adrumetum.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19845,
+     "words": "my dearly beloved brother, and you who are associated with him"
+    },
+    {
+     "line": 19829,
+     "words": "addressed to valentine, and with him to the monks of adrumetum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says he wrote because he was told someone there held that people should not be rebuked for breaking God's commands, only prayed for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19818,
+     "words": "because I had been told that some one there had said"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "It follows a longer treatise already sent to them, which he urges them to reread. The editor identifies the earlier one as On Grace and Free Will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19849,
+     "words": "all that I have already transmitted to you"
+    },
+    {
+     "line": 650,
+     "words": "Two Letters from Augustin to Valentinus and the Monks of Adrumetum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A single book of argument that opens as a reply to Valentine's letter, states an objection to rebuke in the objectors' voice, and answers it from scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19845,
+     "words": "I Have read your letter"
+    },
+    {
+     "line": 19929,
+     "words": "let those who are over us only prescribe to us"
+    },
+    {
+     "line": 19961,
+     "words": "To this we answer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The objectors speak here only as Augustine words their case. He had the report at second hand, so read their position with care.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19818,
+     "words": "because I had been told that some one there had said"
+    },
+    {
+     "line": 19945,
+     "words": "is it my fault that I have not what I have not received"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He leans on the apostle's letters and other scripture, and cites Cyprian on the Lord's Prayer to show that perseverance is asked from God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20063,
+     "words": "For the blessed Cyprian also understands this in this manner"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "In On the Gift of Perseverance Augustine later refers back to this treatise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22552,
+     "words": "Of Rebuke and Grace"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Augustine wrote in Latin; the title is De correptione et gratia. This volume gives an English translation revised against the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 656,
+     "words": "De Correptione et Gratiâ"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Nicene and Post-Nicene Fathers, series I, volume V (1887). Robert Ernest Wallis translated this treatise, and Benjamin Warfield revised the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "asterisk above were translated by Dr. Wallis"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED, AND AN INTRODUCTION PREFIXED"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The teaching on a fixed number of the predestined is Augustine's argument in this dispute. It is not evidence of what churches generally believed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20581,
+     "words": "whose number is so certain that one can neither be added"
+    },
+    {
+     "line": 20175,
+     "words": "which you defend, not in accordance with God"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Retractations extract and argument, lines 19805-19840; the opening, lines 19843-19860; the ending, lines 20740-20773"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Law, grace and free choice in brief",
+   "ref": "Chs. 2-3",
+   "lines": [
+    19859,
+    19904
+   ],
+   "anchor": {
+    "line": 19873,
+    "words": "free choice to do both evil and good"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "He calls it catholic faith that we have free choice for evil and good, but do good only when freed by Christ, whose grace enables doing with love.",
+   "limit": "Augustine's own summary of the faith, offered to monks in a dispute. It is one bishop's formulation."
+  },
+  {
+   "id": "p2",
+   "label": "Why rebuke someone who lacks the grace to obey?",
+   "ref": "Chs. 5-7",
+   "lines": [
+    19927,
+    19977
+   ],
+   "anchor": {
+    "line": 19961,
+    "words": "you must be rebuked even for that very reason"
+   },
+   "speaker": "Augustine, with the objectors' case in their voice",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Against the plea to be prayed for and not rebuked, he says teachers command, rebuke and pray; rebuke rightly given can move a person to repent, if God grants it.",
+   "limit": "The objection is worded by Augustine. The passage shows his reasoning about discipline, not how any community practised it."
+  },
+  {
+   "id": "p3",
+   "label": "Why some persevere and others do not",
+   "ref": "Chs. 17-19",
+   "lines": [
+    20166,
+    20226
+   ],
+   "anchor": {
+    "line": 20168,
+    "words": "I answer that I do not know"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C3.S7"
+   ],
+   "establishes": "He confesses he cannot say why God gives perseverance to some and not others; he includes unbaptised infants of believers who are shut out of the kingdom.",
+   "limit": "A severe position stated by Augustine as God's hidden judgement. Its claim about unbaptised infants is his, in this dispute."
+  },
+  {
+   "id": "p4",
+   "label": "Can the predestined fall away?",
+   "ref": "Chs. 13-16",
+   "lines": [
+    20101,
+    20165
+   ],
+   "anchor": {
+    "line": 20133,
+    "words": "If any one of these perishes, God is mistaken"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "None of those called according to God's purpose perishes; some who believe and live well for a time are not of that number and will fall away.",
+   "limit": "Augustine's doctrine of election in this work. It should not be taken as the view of the church of his time."
+  },
+  {
+   "id": "p5",
+   "label": "No one can be sure of being among the chosen",
+   "ref": "Chs. 39-40",
+   "lines": [
+    20579,
+    20612
+   ],
+   "anchor": {
+    "line": 20597,
+    "words": "can presume, so long as he is living"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "He says the number of the predestined is fixed, and that no believer in this life may presume to belong to it; the secrecy guards against pride.",
+   "limit": "Augustine's argument. It speaks of certainty about one's own final salvation as he understood it."
+  },
+  {
+   "id": "p6",
+   "label": "What grace Adam had and what the saints now receive",
+   "ref": "Chs. 31-34",
+   "lines": [
+    20440,
+    20493
+   ],
+   "anchor": {
+    "line": 20480,
+    "words": "ability not to sin, the ability not to die"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Adam had help without which he could not persevere, yet could forsake it; the predestined now receive perseverance itself, so that they do persevere.",
+   "limit": "A theological comparison internal to Augustine's argument, resting on his reading of scripture."
+  },
+  {
+   "id": "p7",
+   "label": "How can God will all to be saved?",
+   "ref": "Ch. 44",
+   "lines": [
+    20658,
+    20675
+   ],
+   "anchor": {
+    "line": 20666,
+    "words": "that all the predestinated may be understood by it"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He offers one reading of 'He wills all men to be saved': it means all the predestined, among whom is every kind of person.",
+   "limit": "One reading among several he says are possible; chapter 47 gives another."
+  },
+  {
+   "id": "p8",
+   "label": "Rebuke, excommunication and hope for the offender",
+   "ref": "Ch. 46",
+   "lines": [
+    20703,
+    20726
+   ],
+   "anchor": {
+    "line": 20708,
+    "words": "than which there is no greater punishment in the Church"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Leaders should rebuke with love by the size of the fault; a bishop's condemnation is the heaviest penalty, yet no one is to be despaired of before death.",
+   "limit": "A bishop's counsel on how discipline should be used. It does not record particular cases."
+  }
+ ]
+}

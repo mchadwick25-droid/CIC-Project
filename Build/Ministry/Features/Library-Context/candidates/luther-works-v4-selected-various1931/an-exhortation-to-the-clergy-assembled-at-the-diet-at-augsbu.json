@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/an-exhortation-to-the-clergy-assembled-at-the-diet-at-augsbu",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "Luther's Exhortation to the Clergy Assembled at the Diet of Augsburg (1530)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--exhortation-to-the-clergy-at-augsburg"
+ ],
+ "work_lines": [
+  15631,
+  18690
+ ],
+ "in_brief": "Luther, kept at Coburg, urges the clergy at the 1530 Diet of Augsburg not to waste it. He attacks indulgences, private masses, saint worship and forced celibacy, then offers peace if Lutherans may preach the Gospel freely.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as Martin Luther's exhortation to the clergy; the Contents give this English translation to C. M. Jacobs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15747,
+     "words": "EXHORTATION OF MARTIN LUTHER"
+    },
+    {
+     "line": 166,
+     "words": "Translation (C. M. Jacobs)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Jacobs says Luther began it soon after settling at Coburg, sent it to the printer on May 12, 1530, and that it was on sale in Augsburg before June 7.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15668,
+     "words": "He began work on the Exhortation as soon as he was"
+    },
+    {
+     "line": 15670,
+     "words": "On May 12 he sent the"
+    },
+    {
+     "line": 15672,
+     "words": "before June 7 it was on sale in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Jacobs says Luther wrote at Coburg castle, having been left behind because he was under the ban of the empire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15662,
+     "words": "leaving Luther behind. He was under"
+    },
+    {
+     "line": 15664,
+     "words": "he took up his residence at the castle"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses all the clergy gathered at the Diet of Augsburg in 1530.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15745,
+     "words": "TO ALL THE CLERGY ASSEMBLED AT"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says conscience drives him to urge the clergy not to waste the diet, which he sees as a God-given chance through Emperor Charles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15762,
+     "words": "The reason is that my conscience drives me to pray"
+    },
+    {
+     "line": 15765,
+     "words": "For God, through our most"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an open written message of admonition, which he sends in place of appearing in person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15752,
+     "words": "It is not fitting, dear sirs, that I should appear in person"
+    },
+    {
+     "line": 15759,
+     "words": "among you with this mute and feeble written"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Luther speaks for the Lutheran side to clergy of the pope's party, mixing sharp accusation with offers of peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16027,
+     "words": "But some will say here"
+    },
+    {
+     "line": 17987,
+     "words": "that in us you have not enemies, but friends"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Jacobs says it may be regarded as Luther's own Augsburg Confession, written alongside the Confession and treating many of the same abuses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15681,
+     "words": "This treatise may be regarded as Luther"
+    },
+    {
+     "line": 15708,
+     "words": "but it deals with many of the subjects which the Confession treats"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Jacobs says the material is evidently suggested by the Torgau Articles, and that the later part rests on notes Luther apparently made for that conference.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15712,
+     "words": "material is quite evidently suggested by the Torgau Articles"
+    },
+    {
+     "line": 15715,
+     "words": "The latter part of the work is based on notes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Jacobs reports that Cardinal Campeggio ordered a Latin translation, and that it is not known whether it was ever made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15675,
+     "words": "Cardinal Campeggio ordered it translated into Latin"
+    },
+    {
+     "line": 15676,
+     "words": "though we do not know whether the work was ever done"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "A translator's note says the common English wording of the sixth commandment loses the point of Luther's German argument about the marriage vow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17560,
+     "words": "Du sollst nicht ehcbrechen. The accepted Engli"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Jacobs's English of 1931, made from Clemen's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15721,
+     "words": "The translation is made from the text of Clemen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Speeches beginning 'say you' or 'you allege' are objections Luther puts in the clergy's mouths in order to answer them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16832,
+     "words": "these things are now accepted and in"
+    },
+    {
+     "line": 17377,
+     "words": "You allege that without the consent of the Church"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The language about opponents is often abusive, including calling their church the devil's church; its account of them is an adversary's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17388,
+     "words": "are the Church,— the devirs church"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, so page headings and marginal notes break into sentences and some words are misread.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Raw djvu OCR with this header prepended"
+    },
+    {
+     "line": 9,
+     "words": "The OCR is readable with occasional misreadings"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against the indulgence trade",
+   "ref": "Concerning Indulgences",
+   "lines": [
+    16145,
+    16282
+   ],
+   "anchor": {
+    "line": 16168,
+    "words": "They sold the indulgence as the divine grace which"
+   },
+   "speaker": "Luther, to the clergy",
+   "questions": [
+    "C4.S7",
+    "C3.S5"
+   ],
+   "establishes": "Luther lists charges against indulgence selling, including that it sold souls out of purgatory and replaced repentance with money, and blames all the clergy.",
+   "limit": "A Lutheran polemicist's catalogue in 1530; it is not a neutral record of what indulgence preaching taught."
+  },
+  {
+   "id": "p2",
+   "label": "Confession, penance and satisfaction",
+   "ref": "Concerning Confession; Penance",
+   "lines": [
+    16332,
+    16500
+   ],
+   "anchor": {
+    "line": 16361,
+    "words": "You taught us that by our works we ought to make"
+   },
+   "speaker": "Luther, to the clergy",
+   "questions": [
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "He objects to forced listing of all sins and to works as satisfaction before God, and values absolution and satisfaction made before the Church.",
+   "limit": "His account of the opponents' teaching; he calls the error old, naming Origen, Jerome and Gregory."
+  },
+  {
+   "id": "p3",
+   "label": "Private masses",
+   "ref": "Concerning the Sale of Masses",
+   "lines": [
+    16503,
+    16587
+   ],
+   "anchor": {
+    "line": 16505,
+    "words": "You yourselves know, dear sirs, what a scandalous"
+   },
+   "speaker": "Luther, to the clergy",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Luther attacks masses said for money and private masses as a sacrifice, and contrasts them with communion in the early Church as he understands it.",
+   "limit": "His reading of the ancient canons and early practice, offered in argument."
+  },
+  {
+   "id": "p4",
+   "label": "Saints, pilgrimages and Mary",
+   "ref": "Innovations before the Gospel",
+   "lines": [
+    16589,
+    16764
+   ],
+   "anchor": {
+    "line": 16752,
+    "words": "For we all know"
+   },
+   "speaker": "Luther, to the clergy",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "He lists new saint cults, rosaries and pilgrimages, and says he too had held Mary to be refuge and Christ an angry judge.",
+   "limit": "Luther's memory and criticism; the lists and judgments are those of a reformer looking back."
+  },
+  {
+   "id": "p5",
+   "label": "Both kinds, and who is the Church",
+   "ref": "On Two Kinds in the Sacrament",
+   "lines": [
+    17341,
+    17443
+   ],
+   "anchor": {
+    "line": 17377,
+    "words": "You allege that without the consent of the Church"
+   },
+   "speaker": "Luther, to the clergy",
+   "questions": [
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "He calls giving only one kind an innovation, and says the true Church is the one that holds to God's Word and suffers for it.",
+   "limit": "One side of the dispute in 1530, stated as a challenge to the bishops."
+  },
+  {
+   "id": "p6",
+   "label": "Forbidding clergy to marry",
+   "ref": "On the Unmarried State",
+   "lines": [
+    17453,
+    17592
+   ],
+   "anchor": {
+    "line": 17455,
+    "words": "Coelibatus, that is the unmarried state"
+   },
+   "speaker": "Luther, to the clergy",
+   "questions": [
+    "C6.S6",
+    "C8.S5"
+   ],
+   "establishes": "Luther calls compulsory celibacy a papal innovation against God's creation, and argues that the commandment permits every man a wife of his own.",
+   "limit": "His argument for clerical marriage, with harsh charges about opponents' conduct."
+  },
+  {
+   "id": "p7",
+   "label": "The offer: let us preach the gospel",
+   "ref": "Four offers to the bishops",
+   "lines": [
+    17943,
+    18049
+   ],
+   "anchor": {
+    "line": 17982,
+    "words": "In the third place"
+   },
+   "speaker": "Luther, speaking for the Lutherans",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "He offers to do the bishops' preaching work without pay and leave them lordship and property, if the Gospel is left free.",
+   "limit": "An offer on stated conditions from one side; he calls the opponents' cause utterly bad."
+  },
+  {
+   "id": "p8",
+   "label": "Church customs kept as children's play",
+   "ref": "What to do with the customs",
+   "lines": [
+    18578,
+    18630
+   ],
+   "anchor": {
+    "line": 18586,
+    "words": "To speak my mind briefly, this is the sum of what I"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "He is glad the Latin seasonal songs were kept, and would tolerate childish customs such as the palm-ass for the young, not as articles of faith.",
+   "limit": "His view in 1530 of customs he judges tolerable; it follows a long list he mostly rejects."
+  }
+ ]
+}

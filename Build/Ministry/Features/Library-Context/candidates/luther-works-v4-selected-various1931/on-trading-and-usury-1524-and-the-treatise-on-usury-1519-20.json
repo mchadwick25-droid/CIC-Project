@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/on-trading-and-usury-1524-and-the-treatise-on-usury-1519-20",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "On Trading and Usury (1524), with the Treatise on Usury (1519-20)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--on-trading-and-usury"
+ ],
+ "work_lines": [
+  174,
+  3602
+ ],
+ "in_brief": "Luther sets out how a Christian merchant should price, lend and give, and attacks surety, monopolies and the buying of income. He calls for lending without charge, care for the poor in each town, and strict government for those who will not follow the Gospel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks in the first person, saying he has been urged and begged to expose some of the financial misdoings of merchants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "Nevertheless I have been urged"
+    },
+    {
+     "line": 392,
+     "words": "and begged to touch upon these financial misdoings"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume presents both pieces as Luther's work, with introduction and English translation by C. M. Jacobs from Clemen's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "work On Trading and Usury"
+    },
+    {
+     "line": 320,
+     "words": "The translation is made from the text of"
+    },
+    {
+     "line": 333,
+     "words": "CHARLES M. JACOBS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Jacobs dates On Trading and Usury to some time before the end of June 1524.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "some time before the end of June, 1524"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Jacobs says a brief tract On Usury appeared in autumn 1519, and Luther's revision and expansion of it, completed in December 1519, was published early in 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "In the Autumn of 1519 he had published"
+    },
+    {
+     "line": 249,
+     "words": "lished early in 1520"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Jacobs says Luther in 1524 republished the longer usury treatise with a new conclusion and prefaced it with the new treatise on trading; both are translated here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "He now republished the longer treatise On Usury"
+    },
+    {
+     "line": 252,
+     "words": "a new treatise On Trading"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "An editor's note marks the closing passage on abuses in Saxony, Lueneburg and Holstein as an addition to the 1520 treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3496,
+     "words": "an addition to the treatise of 1520"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Jacobs thinks the requests Luther mentions likely arose from discussion of monopolies at the Diet of Nuremberg in 1524, though he says the source is unknown.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "not unlikely that they arose out of the discussion"
+    },
+    {
+     "line": 196,
+     "words": "Concerning the source of the requests we are not in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Luther says he writes for those merchants who belong to Christ, so that some at least may be delivered from avarice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "there are some who belong to Christ and would rather be poor"
+    },
+    {
+     "line": 400,
+     "words": "For their sake"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The first part treats abuses and sins of trade as they concern conscience; the second sets out degrees of dealing with goods, then buying income.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 476,
+     "words": "It is our purpose here to speak about the abuses"
+    },
+    {
+     "line": 1793,
+     "words": "It should be known that there are three different"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Jacobs gives the German title of the trading treatise as Von Kauffshandlung und Wucher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "Kauffshandlung und Wucher"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Jacobs judges Luther's view of property thoroughly mediaeval, like the scholastics', and without sympathy or understanding for the new economic developments around him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "shows himself entirely without either sympathy"
+    },
+    {
+     "line": 269,
+     "words": "His view of property is thoroughly mediaeval"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Luther holds that the world cannot be ruled by the Gospel, so rulers must use strict law and the sword to make the wicked repay and not steal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1003,
+     "words": "the world needs a strict, hard temporal government"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Jacobs explains that Zinskauf, which he renders as buying income, was in fact a loan disguised as a sale that evaded the mediaeval law against usury.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "It was, in fact, a loan disguised as a sale"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Several passages state other people's maxims and objections in order to reject them, such as the merchants' rule that they may sell as dear as they can.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 485,
+     "words": "goods as dear as I can. This they think"
+    },
+    {
+     "line": 2786,
+     "words": "Here we meet two objections"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Luther calls the rule of selling as dear as one can unchristian, and condemns standing surety and the trading companies' monopolies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "The rule ought to be, not"
+    },
+    {
+     "line": 1658,
+     "words": "companies are nothing else than mere monopolies"
+    },
+    {
+     "line": 754,
+     "words": "Why, then, is it condemned"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He calls for lending without charge, for every town to care for its own poor, and says buying income should be hated and opposed for many reasons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2582,
+     "words": "we willingly and gladly"
+    },
+    {
+     "line": 2474,
+     "words": "every town and village should build its own churches"
+    },
+    {
+     "line": 2882,
+     "words": "to be hated and opposed for many reasons"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What price may a merchant ask?",
+   "ref": "On Trading, first error",
+   "lines": [
+    527,
+    710
+   ],
+   "anchor": {
+    "line": 527,
+    "words": "The rule ought to be, not : I may sell my"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "A merchant may sell only as dear as is right, covering costs, trouble, labor and risk; ideally wise officials would fix prices.",
+   "limit": "Luther's ethical advice for his own market; he grants that the exact profit cannot be fixed."
+  },
+  {
+   "id": "p2",
+   "label": "Four Christian ways of dealing with goods",
+   "ref": "On Trading, after surety",
+   "lines": [
+    866,
+    1163
+   ],
+   "anchor": {
+    "line": 869,
+    "words": "There are four Christian ways of trading external"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S2",
+    "C10.S5"
+   ],
+   "establishes": "Luther lists suffering robbery, giving freely, lending without expecting more, and cash trade, and says the unchristian world still needs the sword.",
+   "limit": "An ideal he himself says few keep; the government's force is for those who are not Christians."
+  },
+  {
+   "id": "p3",
+   "label": "Monopolies, trading companies and price tricks",
+   "ref": "On Trading, the companies",
+   "lines": [
+    1654,
+    1776
+   ],
+   "anchor": {
+    "line": 1658,
+    "words": "companies are nothing else than mere monopolies"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "He condemns the great trading companies as monopolies that ruin small merchants, and says rulers ought to forbid them but, as he hears, share an interest in them.",
+   "limit": "His polemic against companies of his day; the report that rulers have an interest is hearsay he passes on."
+  },
+  {
+   "id": "p4",
+   "label": "Letting goods be taken is a command",
+   "ref": "Treatise, first degree",
+   "lines": [
+    1781,
+    2066
+   ],
+   "anchor": {
+    "line": 1793,
+    "words": "that there are three different"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther says Christ commands, not merely counsels, that Christians let goods be taken without demanding them back, and rejects the usual ways of explaining this away.",
+   "limit": "His reading of Matthew 5 against views he describes; he also says rulers must still punish evil and rescue the oppressed."
+  },
+  {
+   "id": "p5",
+   "label": "Give to the needy; end begging",
+   "ref": "Treatise, second degree",
+   "lines": [
+    2145,
+    2580
+   ],
+   "anchor": {
+    "line": 2145,
+    "words": "we give our"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Giving freely to need is required; lavish giving to church ornaments and endowments neglects the poor, and each town should care for its own poor and end begging.",
+   "limit": "A reform proposal by Luther, not a report of any town's practice."
+  },
+  {
+   "id": "p6",
+   "label": "Lending without charge; who is a usurer",
+   "ref": "Treatise, third degree",
+   "lines": [
+    2581,
+    2848
+   ],
+   "anchor": {
+    "line": 2581,
+    "words": "We come now to the third degree of dealing"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Christians should lend without charge, even to enemies and the needy; whoever takes more back than he lent is a usurer, against Gospel and natural law.",
+   "limit": "Luther's teaching; the editor judges his economics mediaeval."
+  },
+  {
+   "id": "p7",
+   "label": "Churches and clergy that take interest",
+   "ref": "Buying of income",
+   "lines": [
+    3379,
+    3484
+   ],
+   "anchor": {
+    "line": 3379,
+    "words": "The churches and the clergy do this"
+   },
+   "speaker": "Luther, answering a stated excuse",
+   "questions": [
+    "C10.S5",
+    "C10.S6"
+   ],
+   "establishes": "He rejects the excuse that churches take such income for God's service: God's service is keeping commandments, giving and lending to the needy.",
+   "limit": "His rebuke of church practice; the excuse is quoted to be refuted."
+  },
+  {
+   "id": "p8",
+   "label": "A tithe as the fair charge",
+   "ref": "Addition of 1524",
+   "lines": [
+    3485,
+    3602
+   ],
+   "anchor": {
+    "line": 3517,
+    "words": "there is no better advice than to follow the law"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Luther proposes that charges on land be a share of the yield, such as a tithe, so that the lender shares the risk in bad years.",
+   "limit": "A proposal for rulers drawn from the law of Moses; no sign here that it was adopted."
+  }
+ ]
+}

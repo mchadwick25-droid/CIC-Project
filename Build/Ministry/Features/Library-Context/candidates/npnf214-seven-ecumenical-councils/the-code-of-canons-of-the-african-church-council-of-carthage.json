@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor dates the council at which the earlier canons were reviewed to 25 May 419.",
+   "statement": "The introduction, quoting Beveridge, dates the council that reviewed the earlier canons to 25 May 419.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -144,7 +144,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The editor says the canons were first adopted and confirmed in Latin, and had been put into Greek before the Council in Trullo, at an uncertain date.",
+   "statement": "Beveridge, quoted in the introduction, says the canons were adopted in Latin and put into Greek at an uncertain date before the Council in Trullo.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -178,7 +178,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Johnson, quoted by the editor, says the numbering seems to come from an unlearned hand, and that poor copying has obscured the sense of some canons.",
+   "statement": "Johnson, quoted by the editor, says the numbering seems to come from an unlearned hand, and that probably poor copying has obscured the sense of some canons.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,13 +195,13 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Who compiled the collection is disputed: Hefele calls it put together by Dionysius Exiguus, while Van Espen argues it was the council's official work.",
+   "statement": "The collection's origin was disputed: the introduction reports Van Espen arguing, against De Marca, that it was the council's official work, not Dionysius Exiguus's private one.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 32214,
-     "words": "the collection of those African Canons put together in"
+     "line": 32265,
+     "words": "that the collection was not the private work of Dionysius"
     },
     {
      "line": 32263,
@@ -212,7 +212,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Canon II of the Council in Trullo sets its seal on the canons of Carthage, and the editor says they entered the Greek church's law.",
+   "statement": "Canon II of the Council in Trullo sets its seal on the canons of Carthage, and the introduction, quoting Beveridge, says they entered the Greek church's law.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -303,7 +303,7 @@
     "C5.S1b"
    ],
    "establishes": "Nothing but canonical Scripture is to be read in church as divine; the books are listed, and Boniface of Rome is to be asked to confirm.",
-   "limit": "The African list. The editor traces it to Hippo in 393 and notes that the Maccabees appear only in one copy."
+   "limit": "The African list. The notes trace it to Hippo in 393; Johnson says the Maccabees appear only in Dionysius's copy."
   },
   {
    "id": "p4",
@@ -343,7 +343,7 @@
     "C11.S2",
     "C12.S1"
    ],
-   "establishes": "The bishops ask the Emperors to remove remaining idols and temples, ban pagan feasts, and move theatrical shows off Sundays and holy days.",
+   "establishes": "The bishops ask the Emperors to remove remaining idols and out-of-the-way temples, ban pagan feasts, and move theatrical shows off Sundays and holy days.",
    "limit": "Requests to the state by one side. Their account of pagan feasts is hostile, and the passage does not show what was granted."
   },
   {
@@ -362,7 +362,7 @@
    "questions": [
     "C8.S3"
    ],
-   "establishes": "The bishops approve seeking the Emperor's permission for publishing the freeing of slaves in church.",
+   "establishes": "Under a heading about asking the Emperor's leave, the bishops agree to follow Italian colleagues, if they publish manumissions in church.",
    "limit": "It concerns a church ceremony for manumission, not a judgment on slavery. That the custom was new in Africa is Johnson's inference."
   },
   {
@@ -402,7 +402,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "After the Apiarius case the bishops ask Rome not to hear appeals from Africa, arguing from Nicaea that cases be settled where they arise.",
+   "establishes": "After the Apiarius case the bishops ask Rome not readily to hear appeals from Africa, arguing from Nicaea that cases be settled where they arise.",
    "limit": "One side's letter in a live dispute, with harsh charges against Apiarius. It does not record Rome's answer."
   }
  ]

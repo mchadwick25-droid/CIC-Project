@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/on-infants-early-deaths",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "On infants who die early (On Infants' Early Deaths)",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-infants-early-deaths"
+ ],
+ "work_lines": [
+  32849,
+  33737
+ ],
+ "in_brief": "A treatise answering a patron who asked what becomes of those who die almost as soon as they are born. It holds that such an infant is free of evil's sickness, shares in God only as far as it can yet receive, and grows. It also offers reasons, as conjecture, why providence lets some die early.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this treatise to Gregory of Nyssa; its editor's note says it was written for Hierius, in Gregory's old age.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33553,
+     "words": "This treatise is written for Hierius, in Gregory's old age."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The editor reports that Oudin thought it spurious because of an inserted passage about purgatorial fire, and that Tillemont, Semler and Schroeckh showed no grounds for that.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33554,
+     "words": "has been thought to be spurious (Oudin, p. 605), because of Fronto"
+    },
+    {
+     "line": 33556,
+     "words": "Semler, and Schroeckh have shown that there are no grounds for this"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor's chronology places the treatise in 395. The author's own opening speaks of old age and a veteran pen.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 443,
+     "words": "395. On Infant's Early Deaths."
+    },
+    {
+     "line": 32867,
+     "words": "and age compels it to yield the course to the professors"
+    },
+    {
+     "line": 32912,
+     "words": "But our pen, veteran as it now is, is to rouse itself only so far"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The recipient had set the author a problem: what to think of those taken early, whose birth almost coincides with their death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32914,
+     "words": "problem which your wisdom has proposed; namely,"
+    },
+    {
+     "line": 32916,
+     "words": "moment of whose birth almost coincides with that of their death."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to one person, hailed as \"most Excellent\" and praised for intellect and for rejecting worldly wealth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32853,
+     "words": "Every essayist and every pamphleteer will have you, most Excellent, to"
+    },
+    {
+     "line": 32901,
+     "words": "rejection of worldly abundance has enriched thee?"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a reasoned inquiry: after an ornate opening it states objections, lays down premises about why humanity exists, and then answers the question.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33038,
+     "words": "with a view to our getting, by dint of a closely-reasoned inquiry, some"
+    },
+    {
+     "line": 33060,
+     "words": "First, we want to"
+    },
+    {
+     "line": 33178,
+     "words": "Now that we have laid down these premisses, it is time to examine in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author says reason must grope in the dark on why particular children die, so he offers several conjectures and holds only that these things happen for the best.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33449,
+     "words": "our Reason in this matter has to grope in the dark"
+    },
+    {
+     "line": 33466,
+     "words": "to acknowledge that these"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The line that such infants \"pass to the blessed lot at once\" states a view under objection, which the writer tests; it is not his conclusion as it stands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33030,
+     "words": "nothing of that sort; but they pass to the blessed lot at once, if"
+    },
+    {
+     "line": 33037,
+     "words": "For these and such-like reasons you bid me sift the matter,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He says purgation for deep sin \"will be extended into infinity\". The editor says such lines must be weighed against others, such as in On the Soul and the Resurrection, on universal restoration.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33324,
+     "words": "extended into infinity"
+    },
+    {
+     "line": 33687,
+     "words": "must be set against others in Gregory, such as the concluding part of the De Animâ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor reports that the Paris edition's text carries an added Greek \"Explicatio\" reading the purging fire as suffering after incomplete repentance, which the editor takes to be Roman Purgatory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33592,
+     "words": "Edition the following \"Explicatio,\" in Greek."
+    },
+    {
+     "line": 33601,
+     "words": "words, the commentator sees here the doctrine of Purgatory, as held by"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The text names Plato, who spoke through one returned to life about judgment in the other world but left this question unsolved; the editor identifies that figure as Er.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32916,
+     "words": "The cultured heathen Plato spoke, in the person of one who had come to life"
+    },
+    {
+     "line": 33569,
+     "words": "i.e.Er the Armenian. See Plato, Repub. x."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The editor's notes quote the treatise's Greek wording; this volume gives it in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33687,
+     "words": "eis apeiron parateinetai."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The translation is from the volume by William Moore and Henry Austin Wilson. It lists a Turin manuscript among important ones for this treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices,"
+    },
+    {
+     "line": 2682,
+     "words": "ms. Turin (Royal Library)."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 32849-33737; the editor's chronology, lines 385-450"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The problem and the objection",
+   "ref": "On Infants' Early Deaths (question)",
+   "lines": [
+    32955,
+    33040
+   ],
+   "anchor": {
+    "line": 32969,
+    "words": "wherefore it is that, while the life of one is lengthened into old age"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C3.S7",
+    "C4.S2",
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Sets out why an early death is hard: an infant has done nothing to be judged or rewarded, yet calling it blessed seems to make virtue worthless.",
+   "limit": "This is the difficulty being posed, including views the writer goes on to qualify. It is not yet his answer.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "What the infant enjoys",
+   "ref": "On Infants' Early Deaths (answer)",
+   "lines": [
+    33178,
+    33328
+   ],
+   "anchor": {
+    "line": 33178,
+    "words": "Now that we have laid down these premisses"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C3.S7",
+    "C4.S2",
+    "C3.S6"
+   ],
+   "establishes": "Answers that the infant has no sickness of evil to be purged and shares in God as far as it can receive, growing; its state is not equal to the virtuous adult's.",
+   "limit": "One theologian's reasoned answer, built on analogies of eyes and nursing; it speaks of infants dying early, and is no church ruling."
+  },
+  {
+   "id": "p3",
+   "label": "Why some die so young",
+   "ref": "On Infants' Early Deaths (providence)",
+   "lines": [
+    33328,
+    33458
+   ],
+   "anchor": {
+    "line": 33328,
+    "words": "ask the reason why so"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Proposes that God, foreseeing a life of evil, may withdraw a child early, and asks why others are left to become wicked.",
+   "limit": "Offered as conjecture. It also speaks of infants exposed or made away with, whose deaths it lays to human wrongdoing."
+  },
+  {
+   "id": "p4",
+   "label": "The author's summary",
+   "ref": "On Infants' Early Deaths (conclusion)",
+   "lines": [
+    33459,
+    33550
+   ],
+   "anchor": {
+    "line": 33459,
+    "words": "That nothing happens without God we know from many sources"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C14.S1",
+    "C3.S7",
+    "C4.S2"
+   ],
+   "establishes": "Sums up: an early death is no grievous misfortune for the infant, though not equal to a life purified by virtue, and providence limits sin.",
+   "limit": "A summary of one treatise's argument, including hard reasoning about the punishment of the wicked."
+  }
+ ]
+}

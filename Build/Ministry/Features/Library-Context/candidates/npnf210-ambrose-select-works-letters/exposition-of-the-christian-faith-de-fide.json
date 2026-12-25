@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/exposition-of-the-christian-faith-de-fide",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On the Faith, to the emperor Gratian, five books (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--exposition-of-the-christian-faith-de-fide",
+  "npnf210_ambrose--exposition-of-the-christian-faith-de-fide-2"
+ ],
+ "work_lines": [
+  20228,
+  32458
+ ],
+ "in_brief": "Ambrose's defence of the Son's full divinity, written at the emperor Gratian's request. It takes Nicaea as its guide and argues from scripture against those he calls Arians, whose views are heard here through him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ambrose, bishop of Milan, wrote the work. He says the emperor had commanded him to write a treatise on the Faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25207,
+     "words": "your most gracious Majesty had laid command upon me to write"
+    },
+    {
+     "line": 20248,
+     "words": "the Bishop of Milan composed a treatise"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the first two books to 378. For Books III to V its preface says 379, while its introduction to Ambrose says 379 or 380.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20244,
+     "words": "of preservative against the corrupting influence of Arianism"
+    },
+    {
+     "line": 20254,
+     "words": "Ambrose in 379, but the additional Books dealt"
+    },
+    {
+     "line": 1137,
+     "words": "III.–V. were written in 379 or"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says Gratian asked for the work as a safeguard against Arianism when about to go East to help Valens against the Goths.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20239,
+     "words": "On the eve of setting out"
+    },
+    {
+     "line": 20243,
+     "words": "object in making this request was to secure some sort"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The work addresses the emperor Gratian. By the fifth book Ambrose also speaks to 'my brethren' and to those who hear or read his words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20355,
+     "words": "Your sacred Majesty, being about to go"
+    },
+    {
+     "line": 29649,
+     "words": "Neither do I, my brethren, with greedy"
+    },
+    {
+     "line": 29624,
+     "words": "Ye who hear or read these words"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A defence in five books of the Son's full divinity, argued mainly by gathering and interpreting passages of scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20385,
+     "words": "reasoning and disputing concerning the Faith as gathering"
+    },
+    {
+     "line": 20261,
+     "words": "The object of the Exposition is, as has"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Ambrose says the Council of Nicaea, of three hundred and eighteen bishops, will be his chief guide.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20389,
+     "words": "Of the Acts of Councils, I shall let that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A polemic from the Nicene side. Ambrose's opponents' teaching appears as he states and answers it, often in harsh language.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20973,
+     "words": "They say that the Son of God is unlike"
+    },
+    {
+     "line": 21171,
+     "words": "The Arians reject the person of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He names Eunomius, Aetius, Palladius, Demophilus and Auxentius among the leaders or groups of the party he calls Arian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21171,
+     "words": "The Arians reject the person of"
+    },
+    {
+     "line": 21178,
+     "words": "Palladius or Demophilus and Auxentius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Latin; a note says Ambrose here put the Nicene anathema into Latin.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22633,
+     "words": "Ambrose has here rendered into Latin the anathema appended"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The translation's note says notes on the first four books are partly taken from Hurter's edition, and Ambrose's Bible quotations are translated as he gave them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20281,
+     "words": "The notes to the first"
+    },
+    {
+     "line": 20288,
+     "words": "The citations from Scripture embodied in the text have"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "His account of Arius' death is told as a judgment like that of Judas. A note suggests the cause was an illness such as cholera.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22710,
+     "words": "bowels also gushed"
+    },
+    {
+     "line": 22716,
+     "words": "Arius seems to have been"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nicaea as the chief guide",
+   "ref": "Book I, prologue",
+   "lines": [
+    20379,
+    20423
+   ],
+   "anchor": {
+    "line": 20389,
+    "words": "Of the Acts of Councils, I shall let that"
+   },
+   "speaker": "Ambrose, to Gratian",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Ambrose says he will gather scripture witnesses, take the Council of Nicaea as his chief guide, and sees God's hand in its number of 318.",
+   "limit": "His estimate of the council some fifty years later; the number symbolism is his own reading."
+  },
+  {
+   "id": "p2",
+   "label": "The faith stated against several errors",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    20451,
+    20554
+   ],
+   "anchor": {
+    "line": 20451,
+    "words": "declaration of our Faith, that we say that God is One"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Ambrose states that God is one without confusing Father and Son, and sets this against pagans, Jews, Sabellius, Photinus and Arius.",
+   "limit": "A confession framed by its opponents; their views are given as he summarises them."
+  },
+  {
+   "id": "p3",
+   "label": "The Nicene anathema and Ariminum",
+   "ref": "Book I, ch. 18",
+   "lines": [
+    22585,
+    22652
+   ],
+   "anchor": {
+    "line": 22629,
+    "words": "runs the decree"
+   },
+   "speaker": "Ambrose, quoting the decree of Nicaea",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Ambrose quotes the Nicene words on the Son and the curse on those who deny them, and says the bishops recorded the errors to expose Arius.",
+   "limit": "His report of the decree and its purpose, given in his own Latin rendering."
+  },
+  {
+   "id": "p4",
+   "label": "'The Father is greater than I'",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    24031,
+    24113
+   ],
+   "anchor": {
+    "line": 24054,
+    "words": "How, indeed, can He be a lesser God when"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Ambrose explains the saying of Christ's humanity: as man the Son is less than the Father, while as God he is not inferior.",
+   "limit": "The Nicene reading, argued against an opposing use of the same text."
+  },
+  {
+   "id": "p5",
+   "label": "Victory over the Goths promised",
+   "ref": "Book II, ch. 16",
+   "lines": [
+    25089,
+    25181
+   ],
+   "anchor": {
+    "line": 25106,
+    "words": "That Gog is the Goth, whose coming"
+   },
+   "speaker": "Ambrose, to Gratian",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "Ambrose reads Ezekiel's Gog as the Goths, blames Rome's disasters on Eastern heresy, and assures the Catholic emperor of victory.",
+   "limit": "A bishop's wartime reading of prophecy, joining right belief to imperial success; it is not a general teaching on war."
+  },
+  {
+   "id": "p6",
+   "label": "Why Nicaea said 'of one substance'",
+   "ref": "Book III, ch. 15",
+   "lines": [
+    27012,
+    27050
+   ],
+   "anchor": {
+    "line": 27041,
+    "words": "is betrayed in the letter of Eusebius of"
+   },
+   "speaker": "Ambrose, quoting a letter of Eusebius of Nicomedia",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Ambrose says the bishops at Nicaea adopted 'of one substance' after hearing Eusebius of Nicomedia's letter, because they saw it troubled their opponents.",
+   "limit": "Ambrose's account from the Nicene side; the letter reaches us here only in the words he quotes."
+  },
+  {
+   "id": "p7",
+   "label": "Why the day of judgment is hidden",
+   "ref": "Book V, ch. 17",
+   "lines": [
+    32076,
+    32130
+   ],
+   "anchor": {
+    "line": 32099,
+    "words": "Therefore I have said that it was not"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C3.S8",
+    "C1.S2"
+   ],
+   "establishes": "Ambrose argues that the Son knows the day but withholds it, so that people in every age keep watch.",
+   "limit": "Part of a defence of the Son's knowledge against Arians, not a forecast of when the end comes."
+  }
+ ]
+}

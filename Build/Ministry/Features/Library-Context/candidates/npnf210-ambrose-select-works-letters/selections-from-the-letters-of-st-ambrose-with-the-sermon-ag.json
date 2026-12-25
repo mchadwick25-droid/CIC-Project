@@ -1,0 +1,561 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/selections-from-the-letters-of-st-ambrose-with-the-sermon-ag",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "Selected letters of Ambrose of Milan, with his Sermon Against Auxentius",
+ "row_ids": [
+  "npnf210_ambrose--selections-from-the-letters-of-st-ambrose-with-the-sermon"
+ ],
+ "work_lines": [
+  40335,
+  46093
+ ],
+ "in_brief": "An English selection of letters and one sermon by Ambrose, bishop of Milan, on clashes with rulers over an altar, a basilica, a synagogue and a massacre, among other matters. It gives his side, though Symmachus's opposing plea is printed too. The editor's dates run from 384 to 396.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ambrose writes as bishop of Milan's church; several letters to emperors open with his own name and the title bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40425,
+     "words": "Bishop, to the most"
+    },
+    {
+     "line": 41850,
+     "words": "Bishop, to the most"
+    },
+    {
+     "line": 44450,
+     "words": "the Church of Milan, entrusted to me"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Not everything here is Ambrose's. The Memorial of Symmachus, a pagan prefect's plea for the Altar of Victory, is printed between Letters 17 and 18.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40657,
+     "words": "The Memorial of Symmachus, Prefect of the City."
+    },
+    {
+     "line": 40659,
+     "words": "Symmachus addresses his memorial"
+    },
+    {
+     "line": 40374,
+     "words": "Prefect of the city, and other heathen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The short summaries at the head of the letters and sermon speak of Ambrose from outside. They are the edition's English summaries, not his words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41437,
+     "words": "St. Ambrose relates to his sister the events"
+    },
+    {
+     "line": 41839,
+     "words": "St. Ambrose excuses himself"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Those addressed include the emperors Valentinian II, Theodosius and Eugenius, Ambrose's sister, and the church at Vercellae. The sermon addresses a congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40425,
+     "words": "blessed Prince and most Christian Emperor Valentinian"
+    },
+    {
+     "line": 43069,
+     "words": "Bishop, to the most"
+    },
+    {
+     "line": 44258,
+     "words": "Bishop, to the most"
+    },
+    {
+     "line": 42707,
+     "words": "To the lady, his sister"
+    },
+    {
+     "line": 44568,
+     "words": "to the Church of Vercell"
+    },
+    {
+     "line": 42096,
+     "words": "are unusually disturbed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor dates Letters 17-18 to 384, 20 to 385, 21-22 to 386, 40-41 to 388, 51 to 390, 57 to 393, 61-62 to 394 and 63 to 396.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "Ambrose, a.d. 384."
+    },
+    {
+     "line": 1422,
+     "words": "20. To his sister, Marcellina"
+    },
+    {
+     "line": 1429,
+     "words": "judges. a.d. 386."
+    },
+    {
+     "line": 1433,
+     "words": "Written a.d. 386."
+    },
+    {
+     "line": 1474,
+     "words": "the two letters is"
+    },
+    {
+     "line": 1497,
+     "words": "To Theodosius, after the massacre at"
+    },
+    {
+     "line": 1527,
+     "words": "reply. Written a.d. 393."
+    },
+    {
+     "line": 1543,
+     "words": "Written a.d. 394."
+    },
+    {
+     "line": 44564,
+     "words": "written a.d. 396"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The editor's time table puts the sermon and Letter 21 under 385; his list of letters dates Letter 21 to 386. He says the Benedictine editors' years are often less sure than they look.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 700,
+     "words": "385. Priscillian and his companions"
+    },
+    {
+     "line": 705,
+     "words": "[Sermon against Auxentius and"
+    },
+    {
+     "line": 1429,
+     "words": "judges. a.d. 386."
+    },
+    {
+     "line": 1356,
+     "words": "in many cases the exact year"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Letters 17 and 18 answer Symmachus's request to restore the Altar of Victory. Ambrose first wrote at once, then replied point by point after asking for a copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40926,
+     "words": "Since the illustrious Symmachus, Prefect of the"
+    },
+    {
+     "line": 40931,
+     "words": "I presented a request the moment I heard of it"
+    },
+    {
+     "line": 40938,
+     "words": "I am replying in this document"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Letter 20 tells how a Milan basilica was demanded and Ambrose refused to give it up. The summary says the Arians made the demand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41437,
+     "words": "Milan connected with the demand of the Arians"
+    },
+    {
+     "line": 41462,
+     "words": "temple of God could not be surrendered"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Letter 40 protests an order that a bishop rebuild a burnt synagogue; 41 tells how Ambrose held back the offering; 51 was written after the Thessalonica massacre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43163,
+     "words": "A report was made by the military Count"
+    },
+    {
+     "line": 43566,
+     "words": "an order was made while I was at Aquileia"
+    },
+    {
+     "line": 43989,
+     "words": "And so I went to the altar"
+    },
+    {
+     "line": 44074,
+     "words": "There was that done in the city"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The selection mixes letters to rulers, letters to his sister, a sermon against Auxentius and a letter to a church. Some letters carry whole addresses inside them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42069,
+     "words": "Sermon Against Auxentius on the Giving Up"
+    },
+    {
+     "line": 41589,
+     "words": "I then commenced the following"
+    },
+    {
+     "line": 42754,
+     "words": "addressed the people then as follows"
+    },
+    {
+     "line": 43570,
+     "words": "delivered this discourse"
+    },
+    {
+     "line": 44568,
+     "words": "to the Church of Vercell"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "These are Ambrose's accounts of quarrels he was a party to. Apart from Symmachus's Memorial, opponents mostly appear as he describes or quotes them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41815,
+     "words": "I am called a tyrant"
+    },
+    {
+     "line": 42450,
+     "words": "Does he, a man full of blood"
+    },
+    {
+     "line": 40659,
+     "words": "Symmachus addresses his memorial"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The editor chose only a few letters, those he thought would best show the bishop's energy and fearless constancy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40347,
+     "words": "Only a few are here presented"
+    },
+    {
+     "line": 40350,
+     "words": "these would give the best"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is an English translation in the Nicene and Post-Nicene Fathers, second series, volume 10, by H. de Romestin with E. de Romestin and H. T. F. Duckworth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "Ambrose: Select Works and"
+    },
+    {
+     "line": 309,
+     "words": "The Rev. H. De Romestin"
+    },
+    {
+     "line": 317,
+     "words": "The Rev. E. De Romestin"
+    },
+    {
+     "line": 324,
+     "words": "H. T. F. Duckworth"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The text here is English. The translator's notes point to Ambrose's Latin, for instance a wordplay on losing and guarding in the sermon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "The Rev. H. De Romestin"
+    },
+    {
+     "line": 42221,
+     "words": "are repeated by St."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor says the Benedictine editors counted 91 letters genuine. The sermon against Auxentius is usually printed among them, between Letters 21 and 22.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40341,
+     "words": "the 91 Epistles considered"
+    },
+    {
+     "line": 1329,
+     "words": "Contra Auxentium. A sermon"
+    },
+    {
+     "line": 1331,
+     "words": "usually inserted between the twenty-first"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Letters 40 and 41 speak harshly of Jews. Letter 40 calls the synagogue a house of impiety; Letter 41 sets the Church against the Synagogue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43280,
+     "words": "a home of unbelief, a house of impiety"
+    },
+    {
+     "line": 43768,
+     "words": "Synagogue has not a kiss, but the Church has"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translator's preface, note on the letters (40335-40353) and the editor's list of letters (1350-1550); places are not set out letter by letter"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A bishop's case against restoring the Altar of Victory",
+   "ref": "Letter 17, sections 7-13",
+   "lines": [
+    40497,
+    40591
+   ],
+   "anchor": {
+    "line": 40583,
+    "words": "If it were a civil cause"
+   },
+   "speaker": "Ambrose, writing to Valentinian II",
+   "questions": [
+    "C6.S7",
+    "C11.S2"
+   ],
+   "establishes": "Ambrose tells the emperor that in religion he must look to God, that Christian senators would be forced to a pagan altar, and that bishops will resist a grant.",
+   "limit": "One bishop's pressure on a young emperor in one dispute. It gives his side; Symmachus's Memorial gives the other.",
+   "read_with": "The Memorial of Symmachus, which follows this letter"
+  },
+  {
+   "id": "p2",
+   "label": "Refusing to hand over a basilica at Milan",
+   "ref": "Letter 20, sections 8-19",
+   "lines": [
+    41525,
+    41697
+   ],
+   "anchor": {
+    "line": 41529,
+    "words": "money, or whatever of this kind was my own"
+   },
+   "speaker": "Ambrose, writing to his sister, with his own address quoted",
+   "questions": [
+    "C6.S7",
+    "C9.S4"
+   ],
+   "establishes": "He says his own goods may be taken but not what is God's: palaces belong to the emperor, churches to the bishop. Soldiers surround the basilica.",
+   "limit": "Ambrose's own account of a conflict he led. His remarks on the court's motives and on women are his polemic.",
+   "read_with": "Letter 21 and the Sermon Against Auxentius"
+  },
+  {
+   "id": "p3",
+   "label": "Bishops, not laymen or emperors, judge matters of faith",
+   "ref": "Letter 21, sections 2-7",
+   "lines": [
+    41860,
+    41933
+   ],
+   "anchor": {
+    "line": 41895,
+    "words": "When have you heard, most gracious Emperor"
+   },
+   "speaker": "Ambrose, writing to Valentinian II",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "He refuses a hearing before the emperor and lay judges, cites Valentinian I's refusal to judge bishops, and says the people may hear and choose in church.",
+   "limit": "A bishop's argument for refusing one summons. Its account of the earlier emperor serves his case.",
+   "read_with": "The Sermon Against Auxentius"
+  },
+  {
+   "id": "p4",
+   "label": "The Church belongs to God, and the emperor is within it",
+   "ref": "Sermon Against Auxentius, sections 33-36",
+   "lines": [
+    42605,
+    42671
+   ],
+   "anchor": {
+    "line": 42663,
+    "words": "For the Emperor is within the Church"
+   },
+   "speaker": "Ambrose, preaching",
+   "questions": [
+    "C6.S7",
+    "C9.S4",
+    "C7.S4"
+   ],
+   "establishes": "Tribute and Church lands may go to Caesar, but not God's temple. Ambrose defends his hymns praising the Trinity and his spending on the poor.",
+   "limit": "A sermon in the heat of the quarrel, from one side. Its picture of crowd singing and of opponents is the preacher's."
+  },
+  {
+   "id": "p5",
+   "label": "Finding the bodies of Gervasius and Protasius",
+   "ref": "Letter 22, sections 1-19",
+   "lines": [
+    42710,
+    42988
+   ],
+   "anchor": {
+    "line": 42712,
+    "words": "we have found some bodies of holy martyrs"
+   },
+   "speaker": "Ambrose, to his sister, quoting his own addresses",
+   "questions": [
+    "C13.S5",
+    "C13.S3",
+    "C13.S2"
+   ],
+   "establishes": "He reports the discovery, the move to the Ambrosian basilica, evil spirits crying out, healings including a blind butcher named Severus, and Arian denial.",
+   "limit": "Ambrose's own report and preaching, meant to argue against Arians. The healings are as he tells them."
+  },
+  {
+   "id": "p6",
+   "label": "Protesting the order to rebuild a synagogue",
+   "ref": "Letter 40, sections 8-15",
+   "lines": [
+    43189,
+    43304
+   ],
+   "anchor": {
+    "line": 43204,
+    "words": "I declare that I set fire to"
+   },
+   "speaker": "Ambrose, writing to Theodosius",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Ambrose takes the blame on himself, argues that no Christian money or person should restore the synagogue, and cites churches burnt by Jews under Julian.",
+   "limit": "His claim to have set the fire is a way of standing in for the accused bishop. The language against Jews is severe.",
+   "read_with": "Letter 41, which tells the outcome"
+  },
+  {
+   "id": "p7",
+   "label": "Calling Theodosius to repentance after Thessalonica",
+   "ref": "Letter 51, sections 11-15",
+   "lines": [
+    44159,
+    44226
+   ],
+   "anchor": {
+    "line": 44183,
+    "words": "I dare not offer the sacrifice"
+   },
+   "speaker": "Ambrose, writing privately to Theodosius",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Ambrose says sin is removed only by penitence, and that he dare not offer the sacrifice if the emperor means to be present. He reports a dream.",
+   "limit": "A private letter from one bishop to one emperor. It states what Ambrose asks; it is not a record of what followed."
+  },
+  {
+   "id": "p8",
+   "label": "Choosing a bishop for a divided church",
+   "ref": "Letter 63, sections 1-3",
+   "lines": [
+    44572,
+    44613
+   ],
+   "anchor": {
+    "line": 44608,
+    "words": "Where the demand of all is unanimous"
+   },
+   "speaker": "Ambrose, writing to the church at Vercellae",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He grieves that quarrels keep the see empty, recalls how their forebears chose Eusebius, and treats a unanimous demand as coming from the Lord.",
+   "limit": "One bishop's counsel to one church; the translator's note adds that the clergy then elected if they thought well."
+  }
+ ]
+}

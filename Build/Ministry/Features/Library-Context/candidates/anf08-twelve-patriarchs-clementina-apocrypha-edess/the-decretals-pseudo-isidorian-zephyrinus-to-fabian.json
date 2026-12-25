@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-decretals-pseudo-isidorian-zephyrinus-to-fabian",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Forged papal letters in the names of third-century bishops of Rome (False Decretals, Zephyrinus to Fabian)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-decretals-pseudo-isidorian-zephyrinus-to-fabian"
+ ],
+ "work_lines": [
+  57657,
+  60402
+ ],
+ "in_brief": "Letters and decrees under the names of bishops of Rome from Zephyrinus to Fabian. The notes printed with the letters call them ninth-century forgeries. They treat the trial of bishops, appeals to Rome, church property, marriage and worship. Read them as witnesses to the forgers' time, not the third century.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume's notes call these letters forgeries of the collection ascribed to 'Isidore'. Milman, as quoted in the introduction, says the author or authors are unknown.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 57668,
+     "words": "forgeries. They belong to the famous collection of False"
+    },
+    {
+     "line": 57635,
+     "words": "The author or authors of this"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Milman, as quoted, places the collection after the Council of Paris of 829, and says it was known to Benedict of Mentz, whose supplement dates from 840 to 847.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 57642,
+     "words": "They contain words manifestly used at the Council of Paris"
+    },
+    {
+     "line": 57643,
+     "words": "They were known to the Levite Benedict of Mentz"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Milman, as quoted, says it did not come from Rome and was composed, or first issued, at Mentz. Dupin, also quoted, thinks some German or Frenchman began it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 57639,
+     "words": "The False Decretals came not from Rome"
+    },
+    {
+     "line": 57645,
+     "words": "The city of Mentz is designated"
+    },
+    {
+     "line": 57397,
+     "words": "no Spaniard, but rather some German or Frenchman"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Dupin, as quoted, says the letters are pieced together from Fathers, councils, papal letters and imperial laws later than the third century, down to the mid-ninth.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 57424,
+     "words": "because they are made up of a contexture of passages out of Fathers"
+    },
+    {
+     "line": 57426,
+     "words": "have appeared after the third century, down to the middle of the ninth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letters are addressed to groups such as the bishops of Sicily, Egypt, Gaul or the East, or to single persons. These addresses belong to the forged frame.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57674,
+     "words": "To All the Bishops of Sicily"
+    },
+    {
+     "line": 58135,
+     "words": "To All the Bishops of Gaul"
+    },
+    {
+     "line": 58810,
+     "words": "To Felix Subscribonius"
+    },
+    {
+     "line": 57668,
+     "words": "The two letters bearing his name are"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Several letters present themselves as answers to reports or questions, such as delegates reporting that bishops were being expelled. Since the letters are forged, these occasions are not evidence of third-century events.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57821,
+     "words": "It has been reported at the seat of the apostles"
+    },
+    {
+     "line": 58157,
+     "words": "Now we have heard that the crime of conspiracies"
+    },
+    {
+     "line": 57668,
+     "words": "The two letters bearing his name are"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "They are written as papal letters of ruling, with greetings, headed topics and consular dates, followed by short 'Decrees of Fabian'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57678,
+     "words": "city of Rome, to all the bishops settled in Sicily"
+    },
+    {
+     "line": 58119,
+     "words": "Given on the 21st day of November in the consulship"
+    },
+    {
+     "line": 60284,
+     "words": "Decrees of Fabian."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Dupin, as quoted, holds that much in the collection was framed to favour the court of Rome against the rights of bishops and the liberties of churches.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 57602,
+     "words": "In them are many things that clash with the known history"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Dupin, as quoted, faults their style as barbarous and their scripture as following Jerome's Vulgate. The translator gives Latin terms in brackets. The letters therefore appear to be Latin compositions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57428,
+     "words": "The citations of Scripture in all these letters follow the Vulgate"
+    },
+    {
+     "line": 57441,
+     "words": "Their style is extremely barbarous"
+    },
+    {
+     "line": 57699,
+     "words": "enemies (<i>auctores inimicorum</i>)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 8 text, translated by S. D. F. Salmond. Its introduction says the Edinburgh editors gave only a specimen of the forged series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57087,
+     "words": "Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 57099,
+     "words": "The learned editors of the Edinburgh series"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The 'Decrees of Fabian' at the end come from other places: one set from Gratian's Decretal, another from a Codex of Decrees in sixteen books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60288,
+     "words": "Taken from the Decretal of Gratian"
+    },
+    {
+     "line": 60379,
+     "words": "the Same, from the Codex of Decrees in Sixteen Books"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The volume's introduction and notes argue sharply against the papacy. Weigh their historical judgements apart from their polemic.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57103,
+     "words": "the manufactured product of the ninth century"
+    },
+    {
+     "line": 57129,
+     "words": "The Decretals had created the Papacy"
+    },
+    {
+     "line": 57964,
+     "words": "against the claims of the Paparchy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An American editor's note warns that the letters mix good matter with forgery and are made plausible by piety and scripture. Fabian himself should not be thought less of for them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60269,
+     "words": "It should be borne in mind by the reader"
+    },
+    {
+     "line": 60274,
+     "words": "they are made specious by piety and texts of Scripture"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Accused bishops and the last word of Rome",
+   "ref": "Zephyrinus, First Epistle",
+   "lines": [
+    57673,
+    57781
+   ],
+   "anchor": {
+    "line": 57716,
+    "words": "The end of his case, however, should be remitted"
+   },
+   "speaker": "A forger writing as Zephyrinus of Rome",
+   "questions": [
+    "C6.S2",
+    "C16.S2"
+   ],
+   "establishes": "Claims that an accused bishop's case should end at the apostolic seat, that the oppressed may appeal there, and that bishops enjoy strict protections against accusers.",
+   "limit": "Ninth-century claim under a third-century name. It shows what the forger wanted held, not how Rome judged bishops in Zephyrinus's day."
+  },
+  {
+   "id": "p2",
+   "label": "Expelled bishops must first be restored",
+   "ref": "Zephyrinus, Second Epistle, I",
+   "lines": [
+    57819,
+    57917
+   ],
+   "anchor": {
+    "line": 57836,
+    "words": "It has been ordained, indeed, in the ancient statutes"
+   },
+   "speaker": "A forger writing as Zephyrinus",
+   "questions": [],
+   "establishes": "Says expelled and despoiled bishops must have churches and property restored before they answer any charge, and urges others to help them.",
+   "limit": "Forged ruling. The appeal to ancient statutes is the letter's own claim."
+  },
+  {
+   "id": "p3",
+   "label": "A primate may not intrude on another bishop's church",
+   "ref": "Callistus, Second Epistle, III",
+   "lines": [
+    58214,
+    58291
+   ],
+   "anchor": {
+    "line": 58224,
+    "words": "Moreover, let no primate or metropolitan invade"
+   },
+   "speaker": "A forger writing as Callistus of Rome",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Forbids judging or ordaining in another bishop's district, pictures a bishop's church as his wife, and allows a move for the church's good only by invitation and with Rome's sanction.",
+   "limit": "Ninth-century rule under a third-century name; it does not show third-century practice."
+  },
+  {
+   "id": "p4",
+   "label": "Priests who fell may return to office",
+   "ref": "Callistus, Second Epistle, VI",
+   "lines": [
+    58408,
+    58465
+   ],
+   "anchor": {
+    "line": 58410,
+    "words": "For those are in error who think that the priests"
+   },
+   "speaker": "A forger writing as Callistus",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Argues from the power of the keys and from David and the prophets that priests and other believers may return to their honours after proper satisfaction.",
+   "limit": "Forged letter. It is one argument on restoration, not evidence of what Callistus taught."
+  },
+  {
+   "id": "p5",
+   "label": "Common life and the Church's property",
+   "ref": "Epistle of Urban, I-III",
+   "lines": [
+    58562,
+    58684
+   ],
+   "anchor": {
+    "line": 58605,
+    "words": "was left in the hands of the bishops"
+   },
+   "speaker": "A forger writing as Urban of Rome",
+   "questions": [
+    "C10.S3",
+    "C10.S6"
+   ],
+   "establishes": "Traces church property to the sharing in Acts, places it under the bishops for the common life and the poor, and threatens those who divert it.",
+   "limit": "A later defence of church property in an early bishop's voice. Its history of how the Church came to own land is not reliable testimony."
+  },
+  {
+   "id": "p6",
+   "label": "The bishop's hand after baptism",
+   "ref": "Epistle of Urban, VII",
+   "lines": [
+    58775,
+    58792
+   ],
+   "anchor": {
+    "line": 58777,
+    "words": "For all the faithful ought to receive the Holy"
+   },
+   "speaker": "A forger writing as Urban",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Says all the faithful ought to receive the Holy Spirit after baptism through the bishops' laying on of hands, to be Christians fully.",
+   "limit": "Forged; shows the forger's teaching, not third-century Roman rite."
+  },
+  {
+   "id": "p7",
+   "label": "Communion three times a year, offering each Sunday",
+   "ref": "Decrees of Fabian",
+   "lines": [
+    60351,
+    60395
+   ],
+   "anchor": {
+    "line": 60352,
+    "words": "Every one of the faithful should communicate three"
+   },
+   "speaker": "Decrees attributed to Fabian in later canon-law collections",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "One decree asks lay people to communicate at least at Easter, Pentecost and the Nativity; another orders men and women to offer bread and wine each Lord's day.",
+   "limit": "Taken from later collections under Fabian's name. Not evidence for the third century."
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-grace-of-christ-and-on-original-sin-de-gratia-christi",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Grace of Christ, and on Original Sin",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-grace-of-christ-and-on-original-sin-de-gratia-christi"
+ ],
+ "work_lines": [
+  10595,
+  12299
+ ],
+ "in_brief": "Two books of 418 by Augustine to Albina, Pinianus and Melania, who asked about Pelagius's assurances. He argues that Pelagius's words on grace mean less than they seem and that he denies original sin, quoting Pelagius and Coelestius at length.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. His later review says that after Pelagius's condemnation he wrote two books, On the Grace of Christ and On Original Sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10615,
+     "words": "After the conviction and condemnation"
+    },
+    {
+     "line": 10621,
+     "words": "I wrote two books against them"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1887 volume dates it to 418. Augustine places it after the Roman bishops Innocent and then Zosimus had condemned the Pelagians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10632,
+     "words": "in the year a.d. 418"
+    },
+    {
+     "line": 10621,
+     "words": "first Innocent, and then Zosimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Albina, Pinianus and Melania, who had written to Augustine for advice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10648,
+     "words": "Albina, Pinianus, and Melania"
+    },
+    {
+     "line": 10651,
+     "words": "the matters on which you consulted us"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "They reported that Pelagius, at their request, had condemned in front of them the view that grace is not needed for every act.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10658,
+     "words": "you had entreated Pelagius to express in writing his condemnation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "He wrote while a messenger was waiting to leave, amid business at Carthage that took more of him there than anywhere else.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10651,
+     "words": "while our messenger was in a hurry to be gone"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Two books of argument: the first on what Pelagius means by grace, the second showing that he denies original sin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10640,
+     "words": "Wherein he shows that Pelagius is disingenuous"
+    },
+    {
+     "line": 11516,
+     "words": "Pelagius really differs in no respect"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is an opponent's case against Pelagius and Coelestius, calling Pelagius's statements deliberately double. Weigh his readings of them with that in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10661,
+     "words": "cannot fail to regard these statements with suspicion"
+    },
+    {
+     "line": 11738,
+     "words": "retreats for his false doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It quotes Pelagius directly and at length, including his defence of free will and his letter and statement of faith to Pope Innocent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10695,
+     "words": "I beg of you to consider his own actual words"
+    },
+    {
+     "line": 10708,
+     "words": "third book of his treatise in defence of the liberty"
+    },
+    {
+     "line": 11153,
+     "words": "both a letter and an exposition of his belief"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "It reproduces passages from the record of Coelestius's hearing at Carthage and from the proceedings of the synod in Palestine that heard Pelagius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11542,
+     "words": "we copy the following account of his words"
+    },
+    {
+     "line": 11649,
+     "words": "A Portion of the Proceedings of the Synod of Palestine"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "It quotes Ambrose of Milan, whom Pelagius had praised highly, to argue that Ambrose taught against Pelagius on grace and original sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12264,
+     "words": "faith is proclaimed by Pelagius to be the most perfect"
+    },
+    {
+     "line": 12291,
+     "words": "are contradicted by Pelagius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The 1887 introduction says Pinianus and Melania were husband and wife who left Rome, lived in Africa as Augustine's friends, and then moved to Palestine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1340,
+     "words": "Pinianus and Melania, the daughter of Albina, were husband and wife"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Augustine reports that Pelagius deceived the council in Palestine. That council had cleared Pelagius, so its outcome and Augustine's reading of it differ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11614,
+     "words": "although he deceived the council in Palestine"
+    },
+    {
+     "line": 11619,
+     "words": "by which Pelagius boasts of having been acquitted"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Augustine wrote in Latin; the volume gives the Latin title and an English translation revised against the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2108,
+     "words": "De Gratia Christi, et De Peccato originali"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Nicene and Post-Nicene Fathers, series I, volume V (1887). Peter Holmes translated this work, and Benjamin Warfield revised the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "asterisk above were translated by Dr. Wallis"
+    },
+    {
+     "line": 2139,
+     "words": "made from the tenth volume of the Antwerp reprint"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED, AND AN INTRODUCTION PREFIXED"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pelagius's condemnation of his opponents, and how to read it",
+   "ref": "Book I, chs. 1-3",
+   "lines": [
+    10646,
+    10681
+   ],
+   "anchor": {
+    "line": 10658,
+    "words": "you had entreated Pelagius to express in writing"
+   },
+   "speaker": "Augustine, quoting Pelagius as the addressees reported him",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Pelagius anathematised those who deny grace is needed for every act; Augustine argues the words can still mean only forgiveness, example and teaching.",
+   "limit": "Augustine's suspicious reading of a statement, supported from Pelagius's books as he understands them."
+  },
+  {
+   "id": "p2",
+   "label": "Capacity, will and action: Pelagius in his own words",
+   "ref": "Book I, chs. 4-7",
+   "lines": [
+    10682,
+    10729
+   ],
+   "anchor": {
+    "line": 10695,
+    "words": "We distinguish"
+   },
+   "speaker": "Augustine, quoting Pelagius's defence of free will",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Pelagius is quoted placing ability in nature from God and willing and doing in ourselves; Augustine answers that God works both willing and doing.",
+   "limit": "The quotation is Pelagius's as Augustine gives it; the conclusions drawn from it are Augustine's."
+  },
+  {
+   "id": "p3",
+   "label": "Love comes first from God, before any merit",
+   "ref": "Book I, ch. 27",
+   "lines": [
+    11079,
+    11106
+   ],
+   "anchor": {
+    "line": 11086,
+    "words": "we were loved while as yet we had no love"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Knowing is not loving; the love by which anyone does good is God's gift, not earned, since God loved first.",
+   "limit": "A short statement of Augustine's view of grace, set against Pelagius's account."
+  },
+  {
+   "id": "p4",
+   "label": "Can anyone in this life be without sin?",
+   "ref": "Book I, chs. 53-54",
+   "lines": [
+    11449,
+    11489
+   ],
+   "anchor": {
+    "line": 11454,
+    "words": "although this cannot be denied if God wills it"
+   },
+   "speaker": "Augustine, quoting Ambrose",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Praise of Zacharias and Elisabeth as blameless means upright conduct among people, not final purity; Ambrose is quoted saying no one in this world is sinless.",
+   "limit": "Augustine's interpretation of Ambrose, answering Pelagius's use of the same author."
+  },
+  {
+   "id": "p5",
+   "label": "Coelestius questioned at Carthage",
+   "ref": "Book II, chs. 2-3",
+   "lines": [
+    11534,
+    11567
+   ],
+   "anchor": {
+    "line": 11548,
+    "words": "Let what follows be recited"
+   },
+   "speaker": "The record of the Carthage hearing, as Augustine copies it",
+   "questions": [
+    "C4.S2",
+    "C6.S5"
+   ],
+   "establishes": "Bishop Aurelius and the deacon Paulinus press Coelestius on whether infants are born as Adam was before sinning; he calls it an open question.",
+   "limit": "Extracts chosen by Augustine from a hearing, not the whole record. They show one inquiry, led by the accuser and bishop."
+  },
+  {
+   "id": "p6",
+   "label": "Which questions can be left open, and which cannot",
+   "ref": "Book II, chs. 26-27",
+   "lines": [
+    11811,
+    11843
+   ],
+   "anchor": {
+    "line": 11833,
+    "words": "he is greatly mistaken in this opinion"
+   },
+   "speaker": "Augustine, quoting Coelestius and Pelagius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Against the plea that original sin is an open question, he lists matters where Christians may be unsure, such as where Paradise or Elijah is.",
+   "limit": "One bishop's line between tolerable uncertainty and heresy, drawn in a dispute where he wanted this question closed."
+  },
+  {
+   "id": "p7",
+   "label": "Marriage is good; the sin is not its doing",
+   "ref": "Book II, chs. 38-42",
+   "lines": [
+    12102,
+    12186
+   ],
+   "anchor": {
+    "line": 12118,
+    "words": "Marriage, therefore, is a good in all the things"
+   },
+   "speaker": "Augustine, answering an objection",
+   "questions": [
+    "C8.S5",
+    "C4.S2"
+   ],
+   "establishes": "Marriage is good for offspring, chastity and union, and existed before sin; lust, which he ties to sin, is not marriage's fault.",
+   "limit": "Augustine's theology of marriage and desire. It does not report how married Christians lived or thought."
+  },
+  {
+   "id": "p8",
+   "label": "Why even the children of the baptised need baptism",
+   "ref": "Book II, chs. 44-45",
+   "lines": [
+    12202,
+    12239
+   ],
+   "anchor": {
+    "line": 12224,
+    "words": "seeds, not only of a wild olive"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C7.S1"
+   ],
+   "establishes": "Baptised parents pass on birth, not rebirth, so their infants need baptism; he points to the exorcism and breathing-out performed on infants.",
+   "limit": "The rite he mentions is evidence of practice he knew. His explanation of it is his argument for original sin."
+  }
+ ]
+}

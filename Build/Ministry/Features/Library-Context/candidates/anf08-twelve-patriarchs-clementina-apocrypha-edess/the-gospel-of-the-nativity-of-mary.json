@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-gospel-of-the-nativity-of-mary",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Gospel of the Nativity of Mary",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-gospel-of-the-nativity-of-mary"
+ ],
+ "work_lines": [
+  38756,
+  39098
+ ],
+ "in_brief": "A short Latin story of Mary from her parents' childlessness to the birth of Jesus. It tells of angels' messages, her upbringing in the temple, her vow of virginity and her betrothal to Joseph. The volume's translator thinks it later than Pseudo-Matthew and by another author.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator says its differences from Pseudo-Matthew point to a different author.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 35997,
+     "words": "yet differs from it in several important"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says it appears later than Pseudo-Matthew. He notes it was taken almost entire into the Golden Legend in the late thirteenth century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 35998,
+     "words": "indicating a later date and a different author"
+    },
+    {
+     "line": 35999,
+     "words": "acquired great celebrity from having been transferred almost entire"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The translator says the original is Latin, not a direct translation from Greek, and in many places follows the Vulgate very closely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36003,
+     "words": "The original is in Latin, and is not a direct"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a narrative in ten chapters, from the parents of Mary to the birth of her son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38765,
+     "words": "The blessed and glorious ever-virgin Mary"
+    },
+    {
+     "line": 39089,
+     "words": "brought forth her first-born son"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It honours Mary as ever-virgin and presents her birth to a barren couple as God's gift.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38765,
+     "words": "The blessed and glorious ever-virgin Mary"
+    },
+    {
+     "line": 38831,
+     "words": "so that that which is born may be acknowledged"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The translator says it is in substance the same as the earlier part of Pseudo-Matthew. The narrator passes briefly over what the Gospels tell more fully.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35996,
+     "words": "which is in substance the same as the"
+    },
+    {
+     "line": 39052,
+     "words": "omitting those things which have been more fully written"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translator says medieval poetry and sacred art owe much to its pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36001,
+     "words": "Mediæval poetry and sacred art have"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 8 translation, made from Tischendorf's critical edition, which leaves out the variant readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Professor Riddle, introducing the Apocrypha, says none of these writings ever gained general recognition among Christians or a place in the New Testament canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Translator's notice, lines 35995-36005, and the whole text, lines 38756-39098."
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Translator's notice, lines 35995-36005, and the whole text, lines 38756-39098; the narrator's remark at 39050-39055 is about what he leaves out."
+  },
+  {
+   "field": "place",
+   "looked_in": "Translator's notice, lines 35995-36005, and the whole text, lines 38756-39098."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Joachim's shame and the angel's promise",
+   "ref": "chs. 1-3",
+   "lines": [
+    38764,
+    38861
+   ],
+   "anchor": {
+    "line": 38829,
+    "words": "avenger of sin, not of nature"
+   },
+   "speaker": "Narrator, the priest Issachar and an angel",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "A childless couple, who give one part of their goods to strangers and the poor, are scorned at the temple; an angel promises them Mary.",
+   "limit": "A story. The priest's curse and the angel's argument are speeches within it."
+  },
+  {
+   "id": "p2",
+   "label": "Mary's vow and the search for a husband",
+   "ref": "chs. 7-8",
+   "lines": [
+    38936,
+    39001
+   ],
+   "anchor": {
+    "line": 38949,
+    "words": "but Mary alone, the virgin of the Lord"
+   },
+   "speaker": "Narrator, with Mary and the high priest",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Mary refuses marriage because of her vow; the high priest consults God, and the aged Joseph is chosen by the sign of a dove.",
+   "limit": "Legend beyond the canonical Gospels. It shows the honour this author gave a vow of virginity."
+  },
+  {
+   "id": "p3",
+   "label": "The angel's message and Joseph's doubt",
+   "ref": "chs. 9-10",
+   "lines": [
+    39007,
+    39095
+   ],
+   "anchor": {
+    "line": 39040,
+    "words": "without any intercourse with man, thou, a virgin"
+   },
+   "speaker": "Narrator, the angel Gabriel, Mary and an angel to Joseph",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Gabriel explains a virgin conception by the Holy Spirit, and an angel reassures Joseph, who takes Mary and keeps her chaste.",
+   "limit": "An expansion of Gospel scenes. It shows this author's teaching on the virgin birth, not new evidence for it."
+  }
+ ]
+}

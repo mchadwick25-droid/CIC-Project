@@ -1,0 +1,362 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-paul-and-thecla",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of Paul and Thecla",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-paul-and-thecla"
+ ],
+ "work_lines": [
+  47699,
+  48208
+ ],
+ "in_brief": "A story of Thecla of Iconium, who hears Paul preach chastity, refuses marriage, survives fire and wild beasts, baptises herself and goes on to teach. Tertullian says an Asian presbyter composed a writing about her and lost his office. The story is legend, not a record of Paul.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a narrative of miraculous escapes built around one woman: Thecla survives a pyre and wild beasts, and later enters a rock to escape attackers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47906,
+     "words": "they lighted them.  And though a great fire was blazing"
+    },
+    {
+     "line": 48015,
+     "words": "lions and bears and a fierce lioness were let loose"
+    },
+    {
+     "line": 48117,
+     "words": "into the rock alive, and went under ground"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Tertullian says a presbyter in Asia composed the writing, admitted he had done it out of love for Paul, and was removed from office.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 57782,
+     "words": "let them know that, in Asia, the"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 57788,
+     "words": "and confessing that he had done it from love of Paul"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Jerome repeats Tertullian's account and adds that John convicted the presbyter. He counts the Acts of Paul and Thecla among the apocryphal writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39502,
+     "words": "Therefore the Acts of Paul and Thecla"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39514,
+     "words": "convicted by John of having been the author of the book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Tertullian rejects appeals to Thecla as a warrant for women to teach and baptise, saying the writings that make them wrongly go under Paul's name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 57780,
+     "words": "But if the writings which wrongly go"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 57781,
+     "words": "claim Thecla"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The translator judges that it was written to glorify Paul and to support women teaching and baptising. Tertullian, as printed here, names only love of Paul as motive.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36234,
+     "words": "seems reason to accept the account of it given by Tertullian"
+    },
+    {
+     "line": 36237,
+     "words": "support of the heretical opinion that women may teach"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 57788,
+     "words": "and confessing that he had done it from love of Paul"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The translator calls the book of undoubted antiquity and says many Latin and Greek Fathers mention and quote it. That does not show the printed text is unchanged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36233,
+     "words": "This book is of undoubted antiquity"
+    },
+    {
+     "line": 36238,
+     "words": "It is expressly mentioned and quoted by a long line of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translation follows Tischendorf's text from three Paris manuscripts of the eleventh century. Grabe's manuscript has a different, longer ending, which is also printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36244,
+     "words": "text is from a recension of"
+    },
+    {
+     "line": 48131,
+     "words": "Instead of the last two sections, the ms. which Dr. Grabe used"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is Alexander Walker's English translation in the Ante-Nicene Fathers, made from Tischendorf's critical edition. Notes give some manuscript variants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 47962,
+     "words": "add:  A widow, very rich."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The narrator sides wholly with Thecla: God puts out the fire, protects her among the beasts and shelters her. Her chastity is treated as holy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47907,
+     "words": "for God, having compassion upon her"
+    },
+    {
+     "line": 48186,
+     "words": "Fear not, Thecla, my true servant"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Ambrose, writing in praise of virginity, holds Thecla up beside Mary as a model of how to offer oneself.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf210_ambrose-select-works-letters.xml",
+     "line": 37696,
+     "words": "Mary instruct you in the discipline of life, and Thecla teach you how"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The claim that there is no resurrection without chastity is put by Demas and Ermogenes, hostile companions of Paul, when they report his teaching to Thecla's betrothed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47808,
+     "words": "Ermogenes said to him:  Who this is, indeed, we do not know"
+    },
+    {
+     "line": 47811,
+     "words": "is for you a resurrection in no other way, unless you remain chaste"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A note in another volume of this series says the Acts of Paul and Thecla was a different work from the Acts of Paul.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 23066,
+     "words": "was a different work from the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36232-36246, the work's opening and ending, and Tertullian, On Baptism, chapter 17"
+  },
+  {
+   "field": "language",
+   "looked_in": "the translator's notice, lines 36232-36246 and 36179-36216, for the language the story was first written in"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Paul preaches self-control and Thecla listens at the window",
+   "ref": "opening",
+   "lines": [
+    47735,
+    47800
+   ],
+   "anchor": {
+    "line": 47750,
+    "words": "blessed are the bodies of the virgins"
+   },
+   "speaker": "the narrator, with Paul's blessings and Thecla's family",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "In this story Paul blesses virgins and those who keep the flesh chaste, and Thecla is captivated, to the alarm of her mother and her betrothed.",
+   "limit": "The words are the story's Paul, not Paul's letters. One narrative's ideal of virginity."
+  },
+  {
+   "id": "p2",
+   "label": "Thecla refuses marriage and is condemned",
+   "ref": "Iconium",
+   "lines": [
+    47801,
+    47911
+   ],
+   "anchor": {
+    "line": 47887,
+    "words": "Burn the wicked wretch"
+   },
+   "speaker": "the narrator, with Thamyris, Paul, the governor and Theocleia",
+   "questions": [
+    "C8.S4",
+    "C12.S6"
+   ],
+   "establishes": "Her betrothed accuses Paul, her own mother calls for her death, and the governor condemns her to burn; rain and hail put out the fire.",
+   "limit": "A legend. It shows how the story imagines the cost of refusing marriage, not court practice."
+  },
+  {
+   "id": "p3",
+   "label": "Thecla prays for a dead girl",
+   "ref": "Antioch",
+   "lines": [
+    47957,
+    47989
+   ],
+   "anchor": {
+    "line": 47986,
+    "words": "grant to this woman according to her wish"
+   },
+   "speaker": "Tryphaena, her dead daughter in a dream, and Thecla",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Tryphaena asks Thecla to pray so that her dead daughter Falconilla may pass to the place of the just, and Thecla does so.",
+   "limit": "One scene in a legend; the manuscripts word the prayer differently. It is not a teaching statement about the dead."
+  },
+  {
+   "id": "p4",
+   "label": "Thecla in the arena baptises herself",
+   "ref": "Antioch arena",
+   "lines": [
+    47999,
+    48083
+   ],
+   "anchor": {
+    "line": 48027,
+    "words": "In the name of Jesus Christ I am baptized"
+   },
+   "speaker": "the narrator and Thecla",
+   "questions": [
+    "C7.S1",
+    "C8.S2"
+   ],
+   "establishes": "Facing death without baptism, Thecla throws herself into a pool in Christ's name, is protected, is released and then instructs Tryphaena's household.",
+   "limit": "A story of an emergency act. Tertullian rejected using Thecla to justify women baptising."
+  },
+  {
+   "id": "p5",
+   "label": "Paul sends Thecla to teach",
+   "ref": "after the release",
+   "lines": [
+    48084,
+    48111
+   ],
+   "anchor": {
+    "line": 48096,
+    "words": "Go, and teach the word of"
+   },
+   "speaker": "the narrator, with Thecla and Paul",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Thecla reports her baptism, Paul accepts it and tells her to go and teach, and she enlightens many.",
+   "limit": "The story's Paul, not Paul's own letters. It shows how this legend imagines a woman sent to teach, not church practice.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Grabe's ending: Thecla in her mountain cave",
+   "ref": "alternative ending",
+   "lines": [
+    48131,
+    48166
+   ],
+   "anchor": {
+    "line": 48139,
+    "words": "women, having learned about the virgin Thecla"
+   },
+   "speaker": "the narrator of the variant ending",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "In this ending women of good birth join Thecla in an ascetic life, and the sick are brought to her for healing.",
+   "limit": "Found in a different manuscript from the main text. It is not writing by women, and may be later."
+  }
+ ]
+}

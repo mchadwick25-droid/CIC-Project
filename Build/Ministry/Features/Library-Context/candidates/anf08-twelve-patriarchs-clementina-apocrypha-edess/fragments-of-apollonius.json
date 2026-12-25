@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-apollonius",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of Apollonius against the Montanists",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-apollonius-2",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-apollonius"
+ ],
+ "work_lines": [
+  72748,
+  72860
+ ],
+ "in_brief": "Five extracts from a book by Apollonius attacking the Montanist prophets, taken from Eusebius. They charge the movement's leaders and confessors with taking money and living badly. They are an opponent's case, and McGiffert, Eusebius's translator, doubts its accuracy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The American editor says Apollonius was eloquent according to Jerome, and that we cannot affirm he held any office in the Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72751,
+     "words": "He was a"
+    },
+    {
+     "line": 72762,
+     "words": "We cannot affirm that he was invested with"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Held editors differ on office: a Jerome footnote calls him bishop; McGiffert reports a fifth-century author naming him bishop of Ephesus, whose authority he rejects.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40300,
+     "words": "Bishop about 196, flourished 210."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30188,
+     "words": "The author of Prædestinatus (in the fifth century)"
+    },
+    {
+     "line": 72762,
+     "words": "We cannot affirm that he was invested with"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "These extracts come from Eusebius's Church History, book 5, chapter 18.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72764,
+     "words": "Concerning Montanism."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30216,
+     "words": "fragments of Apollonius’ work, preserved by Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Five extracts are printed here. Eusebius's chapter also reports Apollonius on Zoticus, Thraseas, a twelve-year command to stay in Jerusalem, and the Revelation of John.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72848,
+     "words": "If they deny that their prophets have taken gifts"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30461,
+     "words": "And he says also that"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30471,
+     "words": "He speaks, moreover, of a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Apollonius said he wrote in the fortieth year after Montanus began to prophesy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30456,
+     "words": "This same Apollonius states"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The translator's notice gives probably 210. McGiffert says Montanism probably began before Eusebius's date of 172, so the forty years may count from earlier than that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 69993,
+     "words": "Apollonius wrote a work against the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30200,
+     "words": "Eusebian date for its beginning (172)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is polemic: a refutation of the Phrygian movement that corrects its prophecies and attacks its founders' way of life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30220,
+     "words": "also, an ecclesiastical writer, undertook its refutation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is a hostile opponent's account. McGiffert calls it very bitter and not over-scrupulous, and holds that little reliance can be placed on its discrediting reports.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30197,
+     "words": "very bitter in tone and not over-scrupulous"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30348,
+     "words": "anonymous, and hence little reliance can be placed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translation here is Pratten's, and its notes give some of the underlying Greek words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    },
+    {
+     "line": 72787,
+     "words": "covetousness,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jerome says Tertullian added a seventh book to his work on ecstasy, directed especially against Apollonius, to defend what Apollonius had attacked.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40315,
+     "words": "Tertullian added to the six volumes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Translations differ: where this one reads that Apollonius's opponent \"inculcated fasting\", the Eusebius translation held here says he \"made laws for fasting\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72769,
+     "words": "he who taught the dissolution of marriage"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30237,
+     "words": "who made laws for"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the fragments and headnote, lines 72749-72860; Eusebius 5.18 in npnf201, lines 30184-30486"
+  },
+  {
+   "field": "place",
+   "looked_in": "lines 72749-72860; npnf201 lines 30184-30486; Jerome, npnf203 lines 40297-40319"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "lines 72749-72860; npnf201 lines 30184-30223, which give only that the movement was still flourishing in Phrygia"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges against Montanus",
+   "ref": "Fragment I",
+   "lines": [
+    72764,
+    72775
+   ],
+   "anchor": {
+    "line": 72767,
+    "words": "But who is this new"
+   },
+   "speaker": "Apollonius, attacking Montanus",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "One opponent charges that Montanus taught the dissolution of marriage, urged fasting, called two Phrygian towns Jerusalem, appointed money collectors and paid those who spread his teaching.",
+   "limit": "A hostile summary in brief form; the movement's own account is not given here."
+  },
+  {
+   "id": "p2",
+   "label": "Prophetesses, gifts and Themison",
+   "ref": "Fragments II and III",
+   "lines": [
+    72776,
+    72799
+   ],
+   "anchor": {
+    "line": 72777,
+    "words": "We declare to you, then, that these first prophetesses"
+   },
+   "speaker": "Apollonius, attacking the prophetesses and Themison",
+   "questions": [
+    "C2.S4",
+    "C6.S8"
+   ],
+   "establishes": "Apollonius says the first prophetesses left their husbands, argues that a prophet may not receive gifts, and accuses Themison of buying release and then boasting as a martyr.",
+   "limit": "One polemicist's accusations against named opponents; no reply from them appears here."
+  },
+  {
+   "id": "p3",
+   "label": "Alexander the so-called martyr",
+   "ref": "Fragment IV",
+   "lines": [
+    72800,
+    72847
+   ],
+   "anchor": {
+    "line": 72824,
+    "words": "he was condemned by Æmilius Frontinus, proconsul at"
+   },
+   "speaker": "Apollonius, attacking Alexander and the prophetess",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Apollonius says Alexander was condemned for robbery, not for Christ's name, and that prophets and martyrs take money even from orphans and widows.",
+   "limit": "An opponent's charges, with an appeal to public records; the passage does not show the records."
+  },
+  {
+   "id": "p4",
+   "label": "How a prophet should be tested",
+   "ref": "Fragment V",
+   "lines": [
+    72848,
+    72860
+   ],
+   "anchor": {
+    "line": 72852,
+    "words": "It is proper, too, that all the fruits of"
+   },
+   "speaker": "Apollonius",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Apollonius asks whether a prophet may take gifts, dye his hair, play dice or lend at interest, and says he will prove these happened among them.",
+   "limit": "It shows the test one critic applied; his claim that the practices occurred is unproved here."
+  }
+ ]
+}

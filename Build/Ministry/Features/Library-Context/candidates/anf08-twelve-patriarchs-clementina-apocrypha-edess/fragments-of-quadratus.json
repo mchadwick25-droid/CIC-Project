@@ -1,0 +1,263 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-quadratus",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The surviving fragment of Quadratus's Apology",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-quadratus"
+ ],
+ "work_lines": [
+  70010,
+  70039
+ ],
+ "in_brief": "A few lines from a lost defence of the Christian faith, kept by Eusebius, who says Quadratus addressed it to the emperor Hadrian. It argues that the Saviour's works were real: some people he healed or raised lived a long time afterwards. Whether this Quadratus was later bishop of Athens is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eusebius names the author Quadratus and says he addressed a defence of the Christian religion to the emperor Hadrian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20994,
+     "words": "To him Quadratus addressed a discourse containing an"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Only these few lines of the Apology are known to the Eusebius editor, who says they are preserved in Eusebius's history. Eusebius says the work was still circulating in his own day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21002,
+     "words": "and of the Apology of Quadratus we have"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21050,
+     "words": "The work is still in the hands of a great many"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The American editor gives A.D. 126. The Eusebius editor holds 125 correct, and cites a modern study placing Hadrian in Athens in 125 to 126 and again in 129 to 130.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70017,
+     "words": "126.] Quadratus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21005,
+     "words": "of the Chronicle gives the date as 125"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21007,
+     "words": "Hadrian was in Athens from the fall"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The translator reports a tradition that Quadratus presented the work while Hadrian was in Athens for the Eleusinian mysteries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69958,
+     "words": "He is said to have presented his apology to Hadrian"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21004,
+     "words": "Eusebius says that Quadratus and Aristides addressed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Eusebius says Quadratus wrote because certain wicked people had tried to trouble the Christians.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21045,
+     "words": "because certain"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21049,
+     "words": "had attempted to trouble the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The work was addressed to the emperor Hadrian, according to Eusebius; the fragment itself names no reader.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21074,
+     "words": "an apology for"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20994,
+     "words": "To him Quadratus addressed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an apology, a defence of the Christian religion. These lines argue from people healed and raised by the Saviour.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 70026,
+     "words": "From the Apology for the Christian"
+    },
+    {
+     "line": 70030,
+     "words": "for they were real, consisting"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks as a Christian defending the Saviour's works as real, and says some of those healed or raised survived even to the writer's own times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70036,
+     "words": "departure; and, indeed, some of them have survived"
+    },
+    {
+     "line": 70036,
+     "words": "some of them have survived even down to our own"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Jerome identifies this writer with the Quadratus who became bishop of Athens. The Eusebius editor rejects that; J. Rendel Harris, in 1893, thought it might be right.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39893,
+     "words": "Publius bishop of Athens had been crowned"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21018,
+     "words": "apologist Quadratus who"
+    },
+    {
+     "file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt",
+     "line": 1000,
+     "words": "of the bishop Quadratus with the Apologist"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Jerome's later summary says Quadratus had seen many who were healed or raised. The fragment quoted by Eusebius says only that some survived to his times.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39904,
+     "words": "he says that he has seen many who"
+    },
+    {
+     "line": 70036,
+     "words": "some of them have survived even down to our own"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The fragment is Greek in origin: the Eusebius editor quotes its opening words in Greek.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21057,
+     "words": "The fragment begins τοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is in the Ante-Nicene Fathers volume 8, in Remains of the Second and Third Centuries, translated by B. P. Pratten.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69914,
+     "words": "Remains of the Second and Third Centuries."
+    },
+    {
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the fragment and its notes, lines 70010-70039, and Eusebius IV.3 with notes, npnf201 lines 20990-21072"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Those healed and raised were still to be seen",
+   "ref": "Apology, fragment",
+   "lines": [
+    70026,
+    70037
+   ],
+   "anchor": {
+    "line": 70029,
+    "words": "Our Saviour’s works,"
+   },
+   "speaker": "Quadratus, as quoted by Eusebius",
+   "questions": [
+    "C1.S5",
+    "C13.S3"
+   ],
+   "establishes": "Quadratus argues that the Saviour's healings and raisings were real, because those helped stayed visible long afterwards, some even into his own times.",
+   "limit": "A short quotation from a lost defence, preserved by Eusebius. It is one apologist's claim; he does not say here that he met them."
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-acts-of-barnabas",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Acts of Barnabas (the journeys and martyrdom of Barnabas)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-acts-of-barnabas"
+ ],
+ "work_lines": [
+  48213,
+  48487
+ ],
+ "in_brief": "A story told in the voice of John Mark: his conversion, Paul's quarrel with Barnabas, a mission through Cyprus and Barnabas's death at Salamis. The translator thought it seems to have been written before 478.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The narrator calls himself John, once servant of a priest of Jupiter, baptised at Iconium, whose name was changed to Mark. This is the story's own claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48227,
+     "words": "I John, accompanying the holy apostles Barnabas"
+    },
+    {
+     "line": 48478,
+     "words": "changed my name to Mark in the water of baptism"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says it seems to have been written before 478, the year in which Barnabas's body is said to have been found in Cyprus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36251,
+     "words": "have been written at all events before 478"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The translator judged it more believable than the other apocryphal Acts in the volume, with little extravagance and correct geography showing the writer knew Cyprus well.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36248,
+     "words": "book has more an air of truth about it than any of the others"
+    },
+    {
+     "line": 36250,
+     "words": "correct, showing that the writer knew Cyprus well"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a first-person travel and martyrdom narrative: a vision, a quarrel, stages of a journey through Cyprus, healings, a death and an escape.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48218,
+     "words": "The Journeyings and Martyrdom of St"
+    },
+    {
+     "line": 48482,
+     "words": "The journeyings and martyrdom of the holy apostle"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "It retells the split between Paul and Barnabas over John Mark that the footnote links to Acts 15:39, adding that Paul was angry about parchments kept in Pamphylia.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 48273,
+     "words": "was unable to prevail upon him about myself; for his great grievance"
+    },
+    {
+     "line": 48287,
+     "words": "arose between them"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The story casts Jews, stirred up by Barjesus, as blocking the mission and burning Barnabas to death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48416,
+     "words": "gained over the nation of the Jews"
+    },
+    {
+     "line": 48451,
+     "words": "they burned him with fire, so that even his bones"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The narrator says that, having served Christ, he judged it necessary to give an account of the mysteries he heard and saw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48225,
+     "words": "zealously served Him, I have deemed it necessary to give account of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Papebroche first edited it in 1698 from an imperfect Vatican manuscript. Tischendorf's text comes from a Paris manuscript of the end of the ninth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36253,
+     "words": "Papebroche first edited the book in the Acta"
+    },
+    {
+     "line": 36256,
+     "words": "one. Tischendorf’s text is from a Parisian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Alexander Walker's translation from Tischendorf's edition, in the Ante-Nicene Fathers volume, with footnotes noting some other manuscript readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 48461,
+     "words": "adds: on the 17th of the month"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work appears to be Greek: the translator reports that its first editor printed it with a Latin translation, and Walker's aim was to render each original literally.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36254,
+     "words": "in 1698, with a Latin translation"
+    },
+    {
+     "line": 35932,
+     "words": "has been to give a rendering of the original as literal as possible"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Manuscripts differ in places, for example on whether John stayed in Iconium or Jerusalem and in the exact date given for the death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48253,
+     "words": "which suits the geography better"
+    },
+    {
+     "line": 48461,
+     "words": "adds: on the 17th of the month"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the work, lines 48213-48487, and the translator's notice, lines 36247-36256"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36247-36256 (it speaks of the writer's knowledge of Cyprus, not of where he wrote)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Paul and Barnabas part over John Mark",
+   "ref": "The quarrel",
+   "lines": [
+    48263,
+    48318
+   ],
+   "anchor": {
+    "line": 48295,
+    "words": "If thou wilt take John who also is surnamed Mark with thee, go another"
+   },
+   "speaker": "The narrator, with Paul and Barnabas speaking",
+   "questions": [],
+   "establishes": "John begs Paul's pardon and is refused; the two part with tears and prayers, Barnabas for Cyprus and Paul for Jerusalem.",
+   "limit": "A later storyteller's expansion of the quarrel, not independent evidence of what happened."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism at Anemurium and healing with Matthew's book",
+   "ref": "Early stages of the journey",
+   "lines": [
+    48333,
+    48370
+   ],
+   "anchor": {
+    "line": 48350,
+    "words": "he baptized them into the name of Father, and Son, and Holy"
+   },
+   "speaker": "The narrator, with Barnabas speaking",
+   "questions": [
+    "C7.S1",
+    "C13.S3"
+   ],
+   "establishes": "Two Greeks come to believe, are baptised at a fountain in the threefold name and receive robes; Barnabas heals the sick by laying a book from Matthew on them.",
+   "limit": "Events inside a narrative. It shows how this writer imagined baptism and healing."
+  },
+  {
+   "id": "p3",
+   "label": "A mission among temples and festivals",
+   "ref": "Across Cyprus",
+   "lines": [
+    48371,
+    48428
+   ],
+   "anchor": {
+    "line": 48400,
+    "words": "And Barnabas turning, rebuked it; and the western part fell, so"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Barnabas ordains Heracleides, rebukes a naked religious race so that part of the place falls and many die, and the party shakes off dust against temples.",
+   "limit": "A hostile picture of local worship from a Christian story; it is not a description by those worshippers."
+  },
+  {
+   "id": "p4",
+   "label": "Death at Salamis and the hidden ashes",
+   "ref": "Martyrdom",
+   "lines": [
+    48429,
+    48481
+   ],
+   "anchor": {
+    "line": 48452,
+    "words": "And straightway that night, having taken his dust"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "After Barnabas teaches in the synagogue, Jews led on by Barjesus burn him; John hides the ashes with Matthew's documents, escapes and reaches Alexandria.",
+   "limit": "A martyrdom story that blames Jews. It cannot be used by itself to establish what Jews of Salamis did."
+  }
+ ]
+}

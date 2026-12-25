@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf207-cyril-jerusalem-gregory-nazianzen/select-orations-of-saint-gregory-nazianzen",
+ "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+ "title": "Selected orations of Gregory of Nazianzus",
+ "row_ids": [
+  "npnf207_cyril-jerusalem-gregory-nazianzen--select-orations-of-saint-gregory-nazianzen"
+ ],
+ "work_lines": [
+  22241,
+  44385
+ ],
+ "in_brief": "A selection of speeches and sermons by Gregory of Nazianzus, in English with editors' introductions. It includes funeral speeches, festival sermons, defences of his own conduct and the five Theological Orations. It gives one bishop's voice on ministry, grief, suffering, baptism and marriage.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The orations are by Gregory of Nazianzus, born near Nazianzus in Cappadocia and later bishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22250,
+     "words": "Saint Gregory Nazianzen"
+    },
+    {
+     "line": 22287,
+     "words": "He was born at Arianzus, a country estate belonging"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's introductions date them across his ministry: the first at Easter 362, the Caesarius panegyric probably in 369, the baptism sermon in January 381.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23599,
+     "words": "side before Easter"
+    },
+    {
+     "line": 26004,
+     "words": "The date of this Oration is probably the spring"
+    },
+    {
+     "line": 37800,
+     "words": "Preached at Constantinople Jan. 6, 381"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The volume disagrees about Gregory's death: its life of him says 391, while the introduction to the last Easter oration says 389 or 390.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23245,
+     "words": "He died in 391"
+    },
+    {
+     "line": 43354,
+     "words": "dying there in 389 or 390"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The editors place speeches at Nazianzus, at Constantinople, and the last Easter sermon in the village church of Arianzus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23585,
+     "words": "criticised by his friends at Nazianzus"
+    },
+    {
+     "line": 34879,
+     "words": "Delivered at Constantinople about the middle of the year"
+    },
+    {
+     "line": 43347,
+     "words": "The Second was delivered in the Church of Arianzus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Hearers differ by speech: local congregations, his family's mourners, and in the Farewell the assembled Eastern bishops with his own flock.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40116,
+     "words": "Bishops of the Eastern Church who took part in the Council"
+    },
+    {
+     "line": 27553,
+     "words": "The people flocked to the church"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Occasions include his unwilling ordination, family deaths, a ruinous hailstorm, church festivals and his resignation at Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23589,
+     "words": "feeling assured of his fitness for the sacred"
+    },
+    {
+     "line": 27553,
+     "words": "The people flocked to the church"
+    },
+    {
+     "line": 40128,
+     "words": "perceiving that he himself and his position were made"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "This is a selection from forty-five orations: theological discourses, festival sermons, moral addresses and funeral panegyrics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23296,
+     "words": "forty-five in number"
+    },
+    {
+     "line": 23361,
+     "words": "Funeral Orations on Eminent"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Not all are records of speaking. The editors say the long defence of his flight was probably not spoken, and was enlarged if it was.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23322,
+     "words": "probable that this discourse was never actually spoken"
+    },
+    {
+     "line": 23582,
+     "words": "It is generally agreed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The hail sermon was given without preparation; the editors report a suggestion that its present form comes from later polishing of notes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27556,
+     "words": "The occasion gave no time for"
+    },
+    {
+     "line": 27560,
+     "words": "may be due to a later polishing of notes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The funeral speeches praise the dead, often Gregory's own family. Of his sister he insists the praise is true, not family partiality.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26793,
+     "words": "sister, I shall pay honour to one of my own family"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Gregory speaks as a party in the church's quarrels, defending the Nicene side against those he calls Arians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34876,
+     "words": "Against The Arians, and Concerning"
+    },
+    {
+     "line": 34882,
+     "words": "who reproach us with our poverty"
+    },
+    {
+     "line": 30534,
+     "words": "maintain the Nicene Faith of the Trinity"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Gregory wrote in Greek; a Greek text of the orations is held in Migne's edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Greek original behind the English",
+     "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is by Charles Gordon Browne and James Edward Swallow, and gives only a selection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22246,
+     "words": "Select Orations"
+    },
+    {
+     "line": 22257,
+     "words": "Charles Gordon Browne"
+    },
+    {
+     "line": 22264,
+     "words": "James Edward Swallow"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editors note that John Chrysostom and Gregory the Great used his defence of his flight in their own books on the priesthood.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23332,
+     "words": "Priesthood, and was made use of by S. Chrysostom"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory on unworthy ministers and why he fled",
+   "ref": "Oration II, secs. 8-9",
+   "lines": [
+    23788,
+    23845
+   ],
+   "anchor": {
+    "line": 23796,
+    "words": "they push and"
+   },
+   "speaker": "Gregory, defending himself after fleeing ordination",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He says many seize holy office unfit, treating it as a livelihood or as power, and that he did not think himself qualified to lead souls.",
+   "limit": "One man's charge, made while defending his own conduct; it names nobody and does not measure how common this was."
+  },
+  {
+   "id": "p2",
+   "label": "Mourning a brother and hoping to see him again",
+   "ref": "Oration VII, secs. 20-22",
+   "lines": [
+    26577,
+    26691
+   ],
+   "anchor": {
+    "line": 26652,
+    "words": "himself, no longer in exile"
+   },
+   "speaker": "Gregory, at his brother Caesarius's funeral",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "Gregory believes a God-loved soul enjoys bliss at once on death, later receives its body again, and that he will see his brother.",
+   "limit": "A consolation speech; he offers it as his belief and hope, leaning on 'the words of the wise'."
+  },
+  {
+   "id": "p3",
+   "label": "Gorgonia's healing at the altar",
+   "ref": "Oration VIII, secs. 17-18",
+   "lines": [
+    27187,
+    27228
+   ],
+   "anchor": {
+    "line": 27204,
+    "words": "during a slight intermission of the disease, she"
+   },
+   "speaker": "Gregory, praising his dead sister",
+   "questions": [
+    "C2.S6",
+    "C7.S2"
+   ],
+   "establishes": "He tells how his sick sister went to the altar by night, anointed herself with the eucharist kept in her hand, mingled with tears, and recovered.",
+   "limit": "Her brother's account, told after her death as a secret kept; it shows what he believed and praised."
+  },
+  {
+   "id": "p4",
+   "label": "Why disaster strikes: the hail sermon",
+   "ref": "Oration XVI, secs. 4-6",
+   "lines": [
+    27639,
+    27750
+   ],
+   "anchor": {
+    "line": 27678,
+    "words": "Tell us whence come such blows and scourges"
+   },
+   "speaker": "Gregory, before his father and a stricken congregation",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He asks whether calamity is chance, test or chastisement, rejects a world without a ruler, and calls the loss a gentle warning inviting repentance.",
+   "limit": "A pastoral speech in one local disaster; the reasons for suffering are partly left as questions."
+  },
+  {
+   "id": "p5",
+   "label": "One rule of chastity for husbands and wives",
+   "ref": "Oration XXXVII, secs. 6-7",
+   "lines": [
+    35861,
+    35903
+   ],
+   "anchor": {
+    "line": 35868,
+    "words": "he has no account"
+   },
+   "speaker": "Gregory, preaching on Jesus's words about divorce",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "He rejects law and custom that punish a wife's adultery but not a husband's, says men made such law, and demands equal honour.",
+   "limit": "One preacher's protest against civil law and custom; he still speaks of wives reverencing husbands."
+  },
+  {
+   "id": "p6",
+   "label": "Should infants be baptised?",
+   "ref": "Oration XL, sec. 28",
+   "lines": [
+    38706,
+    38730
+   ],
+   "anchor": {
+    "line": 38709,
+    "words": "Certainly, if any danger"
+   },
+   "speaker": "Gregory, answering an imagined question",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptise infants if there is danger; otherwise he advises waiting until about three, when they can hear and answer a little.",
+   "limit": "Gregory's advice in one sermon, not a church rule."
+  },
+  {
+   "id": "p7",
+   "label": "Basil's new city for the sick poor",
+   "ref": "Oration XLIII, secs. 63-64",
+   "lines": [
+    42734,
+    42800
+   ],
+   "anchor": {
+    "line": 42741,
+    "words": "freed from the power of the moth"
+   },
+   "speaker": "Gregory, praising Basil after his death",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He describes a place outside the city where the wealthy's goods went to care for the sick, and says Basil greeted lepers as brothers.",
+   "limit": "A funeral panegyric by a friend; it praises and defends Basil."
+  },
+  {
+   "id": "p8",
+   "label": "Basil answers the emperor's prefect",
+   "ref": "Oration XLIII, secs. 48-51",
+   "lines": [
+    42305,
+    42397
+   ],
+   "anchor": {
+    "line": 42345,
+    "words": "Confiscation"
+   },
+   "speaker": "Gregory, narrating Basil's interview with the prefect Modestus",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "In this telling Basil refuses the emperor's religion, says a man with nothing cannot be threatened, and the emperor forbids violence against him.",
+   "limit": "Dialogue retold in praise by a friend; not a transcript of the hearing."
+  }
+ ]
+}

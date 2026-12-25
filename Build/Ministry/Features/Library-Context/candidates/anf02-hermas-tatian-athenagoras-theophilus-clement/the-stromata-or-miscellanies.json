@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-stromata-or-miscellanies",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Clement of Alexandria, The Stromata, or Miscellanies",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--the-stromata-or-miscellanies"
+ ],
+ "work_lines": [
+  27250,
+  54276
+ ],
+ "in_brief": "Clement's long, deliberately mixed collection of notes on faith, philosophy, the Church and the mature believer he calls the 'gnostic'. It moves from subject to subject. This edition gives Book III, on marriage, only in Latin, and quotes rival teachers in order to answer them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 volume's editorial matter gives the Stromata to Clement of Alexandria as one of his three great works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14886,
+     "words": "His three great works, The Exhortation"
+    },
+    {
+     "line": 14893,
+     "words": "are among the most valuable remains of Christian antiquity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Clement describes these notes as varied and patched together, passing constantly from one thing to another, and hinting at one thing while demonstrating another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37560,
+     "words": "Let these notes of ours, as we have often said"
+    },
+    {
+     "line": 37562,
+     "words": "be of varied character"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says these memoranda are stored up against old age as a remedy for forgetfulness, an outline of discourses he was privileged to hear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27478,
+     "words": "but my memoranda are stored up against old age, as a remedy against"
+    },
+    {
+     "line": 27479,
+     "words": "forgetfulness, truly an image and outline"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "He speaks of several teachers in Greece, Magna Graecia and the East who preserved teaching received from the apostles; the last, found in Egypt, gave him rest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27489,
+     "words": "When I came upon the last"
+    },
+    {
+     "line": 27497,
+     "words": "they preserving the tradition of the blessed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "A footnote in the volume identifies that last teacher as most likely Pantaenus, master of the catechetical school in Alexandria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27489,
+     "words": "Most likely Pantænus, master of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Book I reckons years to the death of Commodus, so that part was written after it; the editor's notice reports Eusebius placing the work under Severus.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 30603,
+     "words": "and from Adam to the death of Commodus, five thousand"
+    },
+    {
+     "line": 14989,
+     "words": "concludes that he wrote this work during the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Clement says the notes serve recollection for a reader able to investigate, and are purposely mixed to conceal their teaching from those who would steal it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37570,
+     "words": "in the case of him who is able to investigate with reason."
+    },
+    {
+     "line": 53098,
+     "words": "fruit-bearing and fruitless trees, since the composition aims at"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He holds that before the Lord's coming philosophy was necessary to the Greeks for righteousness and was a preparation for Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27881,
+     "words": "philosophy was necessary to the Greeks for righteousness."
+    },
+    {
+     "line": 27893,
+     "words": "was a preparation, paving the way for him who is perfected in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "'Gnostic' here is Clement's own name for the truly pious believer he commends, so it should not be read as meaning the rival sects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44887,
+     "words": "Gnostic is in his life, proceed to show the philosophers that he is by"
+    },
+    {
+     "line": 44888,
+     "words": "no means impious, as they suppose"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Views of teachers such as Basilides and Valentinus reach the reader here through Clement, who reports them in order to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38949,
+     "words": "Idea of Martyrdom Refuted."
+    },
+    {
+     "line": 39087,
+     "words": "Vagaries About the Abolition of Death Refuted."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "All of Book III, on marriage and the answer to licentious teachers, is printed only in Latin in this edition, by the translation editors' decision.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35140,
+     "words": "Book III. After much consideration, the Editors have"
+    },
+    {
+     "line": 35141,
+     "words": "deemed it best to give the whole of this book in Latin."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The editor's notice reports the full Greek title given by Eusebius and Photius; the volume's text is a translation from Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14940,
+     "words": "according to Eusebius and Photius, was"
+    },
+    {
+     "line": 14950,
+     "words": "Clement’s miscellaneous collections of speculative"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The opening of Book I is missing; the editor's notice says the original eighth book is lost and the text now under that name is unconnected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27264,
+     "words": "Wants the beginning"
+    },
+    {
+     "line": 14956,
+     "words": "of eight books. The eighth book is lost;"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor reads the Stromata as leading to higher knowledge those whom the discipline of The Instructor had trained for it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14955,
+     "words": "those who, by the discipline of the Pædagogus,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Bracketed notes and the Elucidations are the American editor's comments, some arguing later church controversies; they are not Clement's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54227,
+     "words": "On the 18th of July, 1870, Pius the Ninth,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Introductory Note on Clement (lines 14713-15090); Book I preface (27261-27530); the notice infers composition near the Alexandrian library from the work's learning, lines 14999-15004"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Philosophy as preparation for Christ",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    27879,
+    27914
+   ],
+   "anchor": {
+    "line": 27881,
+    "words": "philosophy was necessary to the Greeks for righteousness."
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C11.S3",
+    "C4.S6"
+   ],
+   "establishes": "Clement says philosophy was needed by the Greeks before the Lord came, prepares those who reach faith through demonstration, and is one of the streams into the one way of truth.",
+   "limit": "One teacher's defence of philosophy. He also warns in the same chapter against lingering in secular learning."
+  },
+  {
+   "id": "p2",
+   "label": "A second repentance after baptism",
+   "ref": "Book II, ch. 13",
+   "lines": [
+    33173,
+    33236
+   ],
+   "anchor": {
+    "line": 33186,
+    "words": "being very merciful, He has vouch-safed, in the case of"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "After the first forgiveness one should sin no more, yet God mercifully allows a second repentance; repeated repentings are only a semblance of repentance.",
+   "limit": "Clement's teaching. It does not describe a church procedure; the bracketed note on penance is the editor's."
+  },
+  {
+   "id": "p3",
+   "label": "One virtue for women and men, slave and free",
+   "ref": "Book IV, ch. 8",
+   "lines": [
+    38567,
+    38607
+   ],
+   "anchor": {
+    "line": 38581,
+    "words": "the woman does not possess one nature, and the man exhibit another,"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Clement says women and men, slave and free, share one nature of soul and the same virtue and may philosophize without learning, while bodily differences fit women for childbearing and housekeeping.",
+   "limit": "Equality of virtue is joined with differing roles; both belong to what he says."
+  },
+  {
+   "id": "p4",
+   "label": "Against giving oneself up to persecutors",
+   "ref": "Book IV, ch. 10",
+   "lines": [
+    38873,
+    38894
+   ],
+   "anchor": {
+    "line": 38882,
+    "words": "he also who presents himself before the"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Clement says fleeing persecution is commanded care, and that one who offers himself for arrest or provokes it shares in the persecutor's guilt.",
+   "limit": "An argument aimed at rash volunteers. It implies some did this, but not how many."
+  },
+  {
+   "id": "p5",
+   "label": "The Gospel preached to the dead",
+   "ref": "Book VI, ch. 6",
+   "lines": [
+    46430,
+    46530
+   ],
+   "anchor": {
+    "line": 46456,
+    "words": "Wherefore the Lord preached the Gospel to those in"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C3.S7",
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "Clement argues that the Lord preached in Hades to Jews and righteous Gentiles, and that the apostles did too, so that those willing could repent and be saved.",
+   "limit": "He marks part of it as his own opinion. It is one writer's argument from Scripture and fairness."
+  },
+  {
+   "id": "p6",
+   "label": "Praying through the whole of life",
+   "ref": "Book VII, ch. 7",
+   "lines": [
+    50695,
+    50735
+   ],
+   "anchor": {
+    "line": 50707,
+    "words": "during his whole life, the Gnostic in every place,"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Clement's mature believer honours God not only at set places or days but always and everywhere, praising while farming or sailing.",
+   "limit": "A portrait of an ideal, not a report of common practice. The footnote softening 'not' to 'not merely' is the editor's."
+  },
+  {
+   "id": "p7",
+   "label": "No temple of human making",
+   "ref": "Book VII, ch. 5-6",
+   "lines": [
+    50394,
+    50556
+   ],
+   "anchor": {
+    "line": 50414,
+    "words": "Now the images and temples constructed by mechanics are made"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Clement says made images and buildings cannot be holy and God needs no sacrificial food; the altar on earth is the congregation gathered in prayer.",
+   "limit": "Apologetic argument against pagan worship, quoting pagan poets. It states his view of worship, not the arrangement of meeting places."
+  },
+  {
+   "id": "p8",
+   "label": "The one ancient Church and the later sects",
+   "ref": "Book VII, ch. 17",
+   "lines": [
+    52888,
+    53012
+   ],
+   "anchor": {
+    "line": 52903,
+    "words": "For that the human assemblies which they held were"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C6.S4",
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "Clement argues that the true Church is one and older than the heresies, which arose later and break from the apostles' single tradition.",
+   "limit": "A partisan argument against rivals, with his own reckoning of dates; the rivals do not speak for themselves here."
+  }
+ ]
+}

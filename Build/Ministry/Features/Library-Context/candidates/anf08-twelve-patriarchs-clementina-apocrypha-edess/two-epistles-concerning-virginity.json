@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/two-epistles-concerning-virginity",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Two Epistles Concerning Virginity (attributed to Clement of Rome)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--two-epistles-concerning-virginity"
+ ],
+ "work_lines": [
+  4629,
+  5965
+ ],
+ "in_brief": "Two letters to Christian celibates of both sexes, preserved in Syriac and attributed to Clement of Rome. They praise virginity, warn against living alongside the other sex, and give rules for visiting and travelling. The edition's American editor rejects Clement's authorship.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters end by naming Clement, disciple of Peter. Professor Riddle judged the evidence against that claim conclusive; some scholars, the translator reports, defended it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5945,
+     "words": "Here endeth the Second Epistle of Clement"
+    },
+    {
+     "line": 4655,
+     "words": "genuineness seems conclusive"
+    },
+    {
+     "line": 4733,
+     "words": "Both have argued strenuously for the genuineness"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Riddle reports Uhlhorn's view that they were written shortly before Cyprian's time, and finds this very probable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4660,
+     "words": "Uhlhorn, in view"
+    },
+    {
+     "line": 4664,
+     "words": "this seems very probable"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Riddle argues from silence before later writers, the strong asceticism, developed church order and a later manner of using Scripture that Clement did not write them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4670,
+     "words": "Early works of this character would not have"
+    },
+    {
+     "line": 4680,
+     "words": "A second argument against the genuineness is"
+    },
+    {
+     "line": 4687,
+     "words": "The use of Scripture in these letters seems to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Jerome, writing against Jovinian, says Clement, successor of Peter, wrote letters almost wholly about virgin purity to those who held themselves eunuchs for the kingdom.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 34758,
+     "words": "they to whom Clement, who was the successor of the Apostle Peter"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 34760,
+     "words": "the whole of his discourse to the subject of virgin purity"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first letter greets men and women who have devoted themselves to virginity for the kingdom of heaven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4763,
+     "words": "love of God; to the blessed"
+    },
+    {
+     "line": 4768,
+     "words": "virginity “for the sake of the kingdom of heaven"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are two letters of moral instruction, with rules of conduct for celibates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4755,
+     "words": "The First Epistle of the Blessed"
+    },
+    {
+     "line": 5396,
+     "words": "you know, my brethren, of what sort is our conduct"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The first letter speaks out because of evil reports about men who, on a pretext of piety, live with unmarried women and walk alone with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5143,
+     "words": "the evil rumours and reports concerning shameless men"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks as one of the celibate holy men and sets out how \"we\" behave, ranking virgins above those who have lived holy married lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4903,
+     "words": "better than the place of those who have passed a wedded life"
+    },
+    {
+     "line": 5399,
+     "words": "Now we, if God help us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It is generally admitted, the translator says, that the letters were first written in Greek; what survives and is used here is Syriac.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4727,
+     "words": "that Greek was the original language of these epistles"
+    },
+    {
+     "line": 4715,
+     "words": "of the Syriac Peschito version of the New Testament"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Wetstein found the letters appended to a copy of the Syriac New Testament and published them in 1752 with his own Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4714,
+     "words": "unexpectedly discovered them appended to a copy"
+    },
+    {
+     "line": 4717,
+     "words": "soon afterwards (1752) published them in Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "B. P. Pratten's English, the first, is made from Beelen's text of 1856, with Wetstein's chapter divisions, in Ante-Nicene Fathers volume 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4638,
+     "words": "Translated by the Rev. B. P."
+    },
+    {
+     "line": 4742,
+     "words": "translation is made from the text of Beelen"
+    },
+    {
+     "line": 4743,
+     "words": "division into chapters is due to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The translator notes places where the Syriac may be faulty, including a passage Beelen thought the Syrian translator had misunderstood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5250,
+     "words": "An obscure clause"
+    },
+    {
+     "line": 5517,
+     "words": "has probably mistaken the meaning"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of writing: the introductory notices, lines 4645-4744; the translator elsewhere reports a suggested Eastern origin"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Virginity needs works and is ranked above marriage",
+   "ref": "First Epistle, chs. 3-4",
+   "lines": [
+    4822,
+    4906
+   ],
+   "anchor": {
+    "line": 4827,
+    "words": "and to those who shall believe.  The name alone"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C4.S1",
+    "C8.S5"
+   ],
+   "establishes": "The name of virgin or believer without works cannot save; those who keep virginity for God are promised a place better than that of the holy married.",
+   "limit": "One ascetic writer's teaching, wrongly or doubtfully given Clement's name; it shows an ideal, not the view of all churches."
+  },
+  {
+   "id": "p2",
+   "label": "Scandal of shared houses, and idle teachers",
+   "ref": "First Epistle, chs. 10-11",
+   "lines": [
+    5132,
+    5254
+   ],
+   "anchor": {
+    "line": 5143,
+    "words": "the evil rumours and reports concerning shameless men"
+   },
+   "speaker": "The writer",
+   "questions": [],
+   "establishes": "Celibates living or travelling with maidens are condemned, as are idle people going house to house, teaching and exorcising for gain, and those eager to be teachers.",
+   "limit": "A polemic against behaviour the writer had heard of by report. It implies such practices existed but not how common they were."
+  },
+  {
+   "id": "p3",
+   "label": "Visiting the poor and sick, and exorcism",
+   "ref": "First Epistle, ch. 12",
+   "lines": [
+    5260,
+    5332
+   ],
+   "anchor": {
+    "line": 5269,
+    "words": "visit those who are harassed by evil spirits"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C13.S2",
+    "C10.S4"
+   ],
+   "establishes": "Visit orphans, widows and the poor; pray over those troubled by spirits with fasting and prayer, not showy words; healing is a gift freely given.",
+   "limit": "Instruction for celibate visitors in this writer's circle; it prescribes conduct and records no particular case."
+  },
+  {
+   "id": "p4",
+   "label": "How travelling celibates lodge, pray and greet",
+   "ref": "Second Epistle, chs. 1-4",
+   "lines": [
+    5389,
+    5541
+   ],
+   "anchor": {
+    "line": 5400,
+    "words": "with maidens we do not dwell"
+   },
+   "speaker": "The writer, speaking as \"we\"",
+   "questions": [
+    "C12.S3",
+    "C7.S4"
+   ],
+   "establishes": "Travelling holy men gather believers for exhortation and Scripture, lodge apart from women, and greet women with the hand wrapped in a garment.",
+   "limit": "Rules presented as the writer's own practice. An editor finds their minuteness a sign of a later age."
+  },
+  {
+   "id": "p5",
+   "label": "Conduct among non-Christians",
+   "ref": "Second Epistle, ch. 6",
+   "lines": [
+    5602,
+    5652
+   ],
+   "anchor": {
+    "line": 5626,
+    "words": "Therefore do we not sing"
+   },
+   "speaker": "The writer, speaking as \"we\"",
+   "questions": [
+    "C11.S2",
+    "C7.S4"
+   ],
+   "establishes": "Among non-Christians they behave with restraint, do not minister during drunken feasts, and refuse to sing psalms or read Scripture to them for food or wine.",
+   "limit": "One group's rule about performing sacred things for unbelievers; it does not describe all Christian dealings with outsiders."
+  },
+  {
+   "id": "p6",
+   "label": "Jesus as the example for keeping apart",
+   "ref": "Second Epistle, ch. 15",
+   "lines": [
+    5879,
+    5924
+   ],
+   "anchor": {
+    "line": 5884,
+    "words": "when He was sending them out, He sent them out two and two"
+   },
+   "speaker": "The writer",
+   "questions": [],
+   "establishes": "Argues from the disciples sent in pairs and the words to Mary after the resurrection that holy men should not live with or be waited on by women.",
+   "limit": "The writer's reading of the Gospels in support of his rule. He grants that women ministered to Jesus of their substance, living apart."
+  }
+ ]
+}

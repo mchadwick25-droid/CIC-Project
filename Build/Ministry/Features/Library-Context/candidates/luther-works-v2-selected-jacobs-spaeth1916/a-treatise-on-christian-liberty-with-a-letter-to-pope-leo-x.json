@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/a-treatise-on-christian-liberty-with-a-letter-to-pope-leo-x",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther, On Christian Liberty, with a Letter to Pope Leo X (1520)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--a-treatise-on-christian-liberty-with-a-letter-to-pope-leo-x"
+ ],
+ "work_lines": [
+  11013,
+  13024
+ ],
+ "in_brief": "Luther's 1520 treatise says a Christian is free from all and servant of all: faith alone justifies, and good works flow to the neighbour. A covering letter to Pope Leo X attacks the Roman Curia but denies attacking Leo himself. Lambert's translation is from the Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The covering letter speaks in Martin Luther's own name to Leo X and presents this treatise as his gift. W. A. Lambert introduces and translates it in this volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11232,
+     "words": "Martin Luther wishes thee salvation in"
+    },
+    {
+     "line": 11576,
+     "words": "this little treatise published under thy name"
+    },
+    {
+     "line": 11191,
+     "words": "W. A. LAMBERT."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The letter is signed at Wittenberg, September 6, 1520. The editor says it was agreed to backdate it, so it would not look forced by the papal bull.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11587,
+     "words": "Wittenberg, September 6, 1520."
+    },
+    {
+     "line": 11081,
+     "words": "and to date it back to September 6th"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor places publication of the treatise in mid-November 1520, with the German version appearing first, before November 16.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11171,
+     "words": "that of the\nLiberty, middle of November"
+    },
+    {
+     "line": 11174,
+     "words": "first, before November 16th"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says the letter was written at the suggestion of the papal envoy Miltitz. The planned historical account became part of the letter, and the treatise went with it as a gift.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11023,
+     "words": "was written\nat the suggestion of Carl von Miltitz"
+    },
+    {
+     "line": 11087,
+     "words": "a treatise of far different tone was"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letter is addressed to Pope Leo X. The treatise itself says it aims to make the way easier for the unlearned, whom alone its author serves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11232,
+     "words": "To Leo the Tenth, Pope at Rome"
+    },
+    {
+     "line": 11614,
+     "words": "for only such do I"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "An open statement of Christian living in brief, built on two paired propositions: the Christian is free lord of all, and dutiful servant of all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11581,
+     "words": "it is the whole of Christian living in brief form"
+    },
+    {
+     "line": 11615,
+     "words": "I set down first these two propositions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Luther's side of a live quarrel. The letter blames Eck and Cajetan, calls the Roman Curia utterly corrupt, and says he never thought evil of Leo's person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11430,
+     "words": "all the blame is\nCajetan's"
+    },
+    {
+     "line": 11308,
+     "words": "more corrupt than any Babylon or"
+    },
+    {
+     "line": 11297,
+     "words": "never thought evil of thy person"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The treatise teaches that faith alone, without works, justifies, makes free and saves, and that good works then follow freely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11780,
+     "words": "faith alone, without works,\njustifies, makes free and saves"
+    },
+    {
+     "line": 12316,
+     "words": "but as faith makes a man a believer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor reports rival judgments: Grisar found it the most mischievous of the three great 1520 writings, while the French Catholic Cristiani praised its religious spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11143,
+     "words": "considers the book on Christian Liberty as the most mischievous"
+    },
+    {
+     "line": 11147,
+     "words": "A truly religious spirit breathes in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The translation here is made from the Latin. The editor says the German is partly translation and partly abbreviation and rewriting, and was compared where it really translates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11172,
+     "words": "The German, although a translation in"
+    },
+    {
+     "line": 11180,
+     "words": "Our translation is made from the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Volume II of Works of Martin Luther (Holman, 1916). Lambert consulted modern English and German translations but could not get two sixteenth-century English ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11187,
+     "words": "Unfortunately, neither of these was accessible"
+    },
+    {
+     "line": 11188,
+     "words": "Modern translations, into English by Wace and Buchheim"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor says it is uncertain whether the pope ever received the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11092,
+     "words": "It is again a question whether the pope received this letter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor sets it after the Address to the Christian Nobility and the Babylonian Captivity, as a quiet voice after their thunder.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11130,
+     "words": "After the mighty thunder of the Address to the Christian Nobility"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The treatise argues from Paul and other scripture. The letter also says Luther follows the example of Bernard's book of counsel to Pope Eugene.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11625,
+     "words": "For they are both Paul's own"
+    },
+    {
+     "line": 11556,
+     "words": "But I am following the example of St. Bernard"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This transcription drops letters in places, for example 'or' for 'for', 'ind' for 'find' and 'easts' for 'feasts'. Check wording before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11794,
+     "words": "help which he does not ind in himself"
+    },
+    {
+     "line": 12883,
+     "words": "easts the test of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Only the letter's Wittenberg signature was found; no separate statement of where the treatise was written, in the introduction, lines 11019-11195, and the end of the work, lines 12940-13024"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Luther's terms to the pope",
+   "ref": "Letter to Leo X, appeal",
+   "lines": [
+    11505,
+    11550
+   ],
+   "anchor": {
+    "line": 11512,
+    "words": "I will accept no rules for the interpretation"
+   },
+   "speaker": "Luther, to Pope Leo X",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Luther refuses to recant or accept rules for interpreting God's word, and denies that the pope stands above a council or alone interprets scripture.",
+   "limit": "Luther's plea and warning in a 1520 quarrel; it is polemic from one party, not Rome's account of the papal office."
+  },
+  {
+   "id": "p2",
+   "label": "Two propositions; faith alone and the Word",
+   "ref": "Opening, to Justification by Faith",
+   "lines": [
+    11612,
+    11772
+   ],
+   "anchor": {
+    "line": 11615,
+    "words": "I set down first these two propositions"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "States the free-lord and servant paradox, the inner and outer person, and that the soul needs only God's word, received by faith and not by works.",
+   "limit": "Luther's own teaching; the half on the inner person must be read with the later half on works and the neighbour."
+  },
+  {
+   "id": "p3",
+   "label": "Commands and promises",
+   "ref": "Faith and Works",
+   "lines": [
+    11773,
+    11852
+   ],
+   "anchor": {
+    "line": 11782,
+    "words": "the Scriptures of God are"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1",
+    "C5.S2a"
+   ],
+   "establishes": "Divides scripture into commands, which show human inability, and promises, which give in Christ what the commands require.",
+   "limit": "Luther's way of reading scripture as argued here, including his equating commands with Old Testament and promises with New."
+  },
+  {
+   "id": "p4",
+   "label": "Faith joins the soul to Christ",
+   "ref": "Faith Unites with Christ",
+   "lines": [
+    11906,
+    11967
+   ],
+   "anchor": {
+    "line": 11908,
+    "words": "unites the\nsoul with Christ as a bride"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1",
+    "C1.S3"
+   ],
+   "establishes": "Uses marriage imagery: Christ takes the believer's sin, death and hell, and the believer receives his grace, life and salvation.",
+   "limit": "A devotional image from Luther's treatise; it gives one account of what Christ's death did, not a full doctrine of atonement."
+  },
+  {
+   "id": "p5",
+   "label": "All believers are priests",
+   "ref": "Priesthood and Distinctions",
+   "lines": [
+    12061,
+    12122
+   ],
+   "anchor": {
+    "line": 12063,
+    "words": "Not only are we the freest of kings"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Says all believers are priests, while not all may publicly minister; those called popes and bishops are properly servants and stewards of the word.",
+   "limit": "Luther's 1520 argument from scripture; it describes what he held, not how churches then actually ordered their ministry."
+  },
+  {
+   "id": "p6",
+   "label": "Good works and the body",
+   "ref": "Outward Man to Works Neither Save nor Damn",
+   "lines": [
+    12172,
+    12370
+   ],
+   "anchor": {
+    "line": 12289,
+    "words": "Good works do not make a good"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "Answers the charge of idleness: works discipline the body by fasting and labour and follow from a person made good by faith, but do not justify.",
+   "limit": "Luther's reasoning against an objection he quotes; the objector's words at the start are not his view."
+  },
+  {
+   "id": "p7",
+   "label": "Serving the neighbour",
+   "ref": "Works of Love to Christian Serves Freely",
+   "lines": [
+    12434,
+    12587
+   ],
+   "anchor": {
+    "line": 12441,
+    "words": "lives only for others"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Teaches that faith flows into free service of the neighbour, working to help the needy and becoming as a Christ to one another.",
+   "limit": "An ideal for Christian life argued from Paul; Luther himself says this life is unknown and unpreached in his day."
+  },
+  {
+   "id": "p8",
+   "label": "Freedom, fasting and the weak",
+   "ref": "Closing section on liberty and ceremonies",
+   "lines": [
+    12740,
+    12877
+   ],
+   "anchor": {
+    "line": 12806,
+    "words": "Hence, the Christian must take a middle course"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "Rejects both contempt for ceremonies and trust in them; resist stubborn ceremonialists, but keep fasts for the sake of the weak until they are taught.",
+   "limit": "Luther's counsel in 1520; his harsh words on popes and on those he calls ceremonialists are polemic."
+  }
+ ]
+}

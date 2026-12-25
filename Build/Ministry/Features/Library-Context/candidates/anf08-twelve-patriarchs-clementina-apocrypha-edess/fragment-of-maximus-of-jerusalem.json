@@ -1,0 +1,283 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragment-of-maximus-of-jerusalem",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragment of Maximus on matter and the origin of evil",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragment-of-maximus-of-jerusalem"
+ ],
+ "work_lines": [
+  71878,
+  72420
+ ],
+ "in_brief": "A piece of a Greek dialogue arguing that matter is not uncreated and cannot explain evil without making God its cause. It is preserved through Eusebius. The held texts disagree on whether this Maximus was a bishop of Jerusalem.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition heads it Maximus, bishop of Jerusalem, but its editor says it seems uncertain whether the author was the Jerusalem bishop Eusebius mentions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71879,
+     "words": "Maximus, Bishop of"
+    },
+    {
+     "line": 71899,
+     "words": "Whether Maximus was the bishop"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A note to Eusebius in another volume calls the identification with the bishop baseless, since Eusebius never calls this writer a bishop.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31841,
+     "words": "neither in this chapter nor in his"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31842,
+     "words": "and hence Gallandius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The American editor dates him 185-196 and reports from Jerome that he lived under Commodus and Severus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71882,
+     "words": "He was a noted"
+    },
+    {
+     "line": 71883,
+     "words": "living, according to Jerome, under Commodus and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a dialogue in questions and answers about whether matter is uncreated. A note to Eusebius describes three speakers, two inquirers and one orthodox Christian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31815,
+     "words": "must have been taken from this work"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31817,
+     "words": "written in the form of a dialogue between three speakers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The origin of evil was a much-disputed question; a speaker says his partner treats matter as uncreated so that God need not be evil's author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71884,
+     "words": "He wrote on the inveterate question"
+    },
+    {
+     "line": 71998,
+     "words": "For you contend that matter is"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The main argument rejects a second uncreated substance beside God and holds that God can make both qualities and substances out of nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71907,
+     "words": "That there cannot"
+    },
+    {
+     "line": 72088,
+     "words": "If, then, we have shown that this is the case with man"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The extract comes from Eusebius's Preparation for the Gospel. The same passage appears in Origen's Philocalia, copied from Eusebius, according to its editors.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71903,
+     "words": "From the Book Concerning Matter"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31818,
+     "words": "The same fragment of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31821,
+     "words": "copied by them from Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The American editor regards Maximus as the original of the dialogue on free will ascribed to Methodius; a Eusebius note says Methodius made large use of it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71893,
+     "words": "where I have spoken of Maximus as the original"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31823,
+     "words": "made large use of this work of Maximus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is Greek: the translation notes discuss Greek readings, and the Eusebius note quotes its title in Greek.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71953,
+     "words": "the reading of one"
+    },
+    {
+     "line": 72001,
+     "words": "added from Migne"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is B. P. Pratten's translation among the Remains of the Second and Third Centuries in Ante-Nicene Fathers volume 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69914,
+     "words": "Remains of the Second and Third Centuries."
+    },
+    {
+     "line": 69915,
+     "words": "Translated by the Rev. B. P."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "It is an extract from a longer work, and speakers change without names, so a sentence may belong to the side being answered.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72022,
+     "words": "You assert, then, that matter"
+    },
+    {
+     "line": 72026,
+     "words": "Such is my opinion"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "headnote and fragment (lines 71879-72020, 72094-72126) and the Eusebius note (31800-31843 of the Eusebius volume)"
+  },
+  {
+   "field": "place",
+   "looked_in": "headnote (lines 71879-71902) and the Eusebius note (31837-31843)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two uncreated things cannot solve evil",
+   "ref": "opening of the extract",
+   "lines": [
+    71907,
+    72021
+   ],
+   "anchor": {
+    "line": 71998,
+    "words": "For you contend that matter is"
+   },
+   "speaker": "A speaker arguing against uncreated matter",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "God and uncreated matter would be one substance, or need a third between them, or one would hold the other, leaving God confined or evil's home.",
+   "limit": "A philosophical argument from one side of a dialogue, answering a partner; it argues from reason about substance."
+  },
+  {
+   "id": "p2",
+   "label": "Evil is what agents do, not a substance",
+   "ref": "middle of the extract",
+   "lines": [
+    72094,
+    72201
+   ],
+   "anchor": {
+    "line": 72155,
+    "words": "they receive their existence,—things evil will"
+   },
+   "speaker": "Speakers in the dialogue",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Evils such as murder are actions, not substances. A person, or any other being, is called evil from what he does, not from his substance.",
+   "limit": "One dialogue's analysis, preserved as an extract; speakers change within these lines and are not named."
+  },
+  {
+   "id": "p3",
+   "label": "Could God remove evil, and would not?",
+   "ref": "on God's changing of matter",
+   "lines": [
+    72269,
+    72349
+   ],
+   "anchor": {
+    "line": 72306,
+    "words": "the power, but not the will, you must admit"
+   },
+   "speaker": "The questioner pressing the other speaker",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "If God could end evil and would not, he seems its cause; if he could not, he seems weak. The questioner presses this against uncreated matter.",
+   "limit": "A dilemma put to an opponent's position, not the author's own conclusion that God is weak or guilty."
+  }
+ ]
+}

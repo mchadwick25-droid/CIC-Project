@@ -1,0 +1,499 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-hymns-bacon-allen/dr-martin-luther-s-deutsche-geistliche-lieder-the-hymns-of-m",
+ "file": "luther_hymns_bacon-allen.txt",
+ "title": "Luther's hymns in German and English, with his hymn-book prefaces (Bacon and Allen)",
+ "row_ids": [
+  "luther_hymns_bacon-allen--dr-martin-luther-s-deutsche-geistliche-lieder-the-hymns-of"
+ ],
+ "work_lines": [
+  53,
+  4658
+ ],
+ "in_brief": "Thirty-six hymns under Luther's name, in German with singable English, plus his prefaces on why and what to sing. Several rework older hymns. The English is made for singing and can soften the sense, so check the German. The editor, Bacon, adds history and testimony about the hymns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book gives thirty-six hymns under Luther's name, but several rework older material, for example an ancient German Christmas stanza and a first stanza to which Luther added others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "XXXVI. - Der du bist drei in Einigkeit."
+    },
+    {
+     "line": 2178,
+     "words": "The first stanza an ancient German Christmas Hymn. Six"
+    },
+    {
+     "line": 3187,
+     "words": "The first stanza from an ancient German hymn. The other"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Luther says a funeral song bearing his name, \"Nun lasst uns den Leib begraben\", is not his but by Johannes Weis; a footnote says he meant Michael Weysse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1147,
+     "words": "I must give notice that the song which is sung at funerals"
+    },
+    {
+     "line": 1153,
+     "words": "it was made by a good poet, Johannes Weis"
+    },
+    {
+     "line": 1177,
+     "words": "*Luther's mistake for _Michael Weysse_"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bacon traces the hymns' order through hymn-books, among them Wittenberg and Erfurt in 1524, Walter's in 1525, the German Mass of 1526, and Klug's of 1535 and 1543.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 687,
+     "words": "published at Wittenberg in 1524, and contained _eight_ hymns"
+    },
+    {
+     "line": 699,
+     "words": "not found in print until the _Enchiridion_"
+    },
+    {
+     "line": 704,
+     "words": "In the hymn-book published in 1525 by the composer"
+    },
+    {
+     "line": 710,
+     "words": "successive editions of Joseph Klug's hymn-book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "On \"Ein' feste Burg\" the text disagrees: a quoted writer, Heine, says Luther composed it going to Worms; Bacon dates it 1529 and explains the popular story from a parallel saying.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 597,
+     "words": "The hymn which he composed on his way to Worms"
+    },
+    {
+     "line": 856,
+     "words": "2 The popular impression that the hymn \"Ein' feste Burg\" was"
+    },
+    {
+     "line": 861,
+     "words": "time of its composition was in the year 1529"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Luther's first preface says the songs were set in four parts because he wanted to give young people something better than love songs to learn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 918,
+     "words": "These songs have been set in four parts, for no other"
+    },
+    {
+     "line": 922,
+     "words": "amorous and carnal songs, and in their stead learn something"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Luther says he and others put together a few hymns to bring the gospel into play, which by God's grace had risen again, and to encourage abler writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 909,
+     "words": "Accordingly, to make a good beginning and to encourage"
+    },
+    {
+     "line": 911,
+     "words": "put together a few hymns, in order to bring into full play the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A bilingual hymnal: German hymns with English verse, headings naming melodies and harmonizers, an editor's introduction, and Luther's prefaces from several hymn-books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "With an English Version"
+    },
+    {
+     "line": 845,
+     "words": "is to add the successive prefaces from"
+    },
+    {
+     "line": 1264,
+     "words": "FIRST MELODY, _Wittenberg,_ 1524. _Harmony by_"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The hymns are printed in German, and several are drawn from Latin hymns, such as \"Veni, Redemptor, gentium\" and \"A solis ortus cardine\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1995,
+     "words": "_From the Ambrosian Christmas Hymn, \"Veni,"
+    },
+    {
+     "line": 2088,
+     "words": "_From the Hymn \"A solis ortus cardine.\"_"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The English had to fit beside the German and under the music. Bacon says this often forced him to depart from earlier translators, and sometimes to write a new version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "the translation was to be printed over against the original"
+    },
+    {
+     "line": 830,
+     "words": "have found myself compelled, in most cases, to give up the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Check doctrine against the German. In hymn XI the German says Christ bore God's wrath for us; the English says he bore our transgression's wound.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2526,
+     "words": "Trug fuer uns Gottes Zorn"
+    },
+    {
+     "line": 2507,
+     "words": "Bore our transgression's wound."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The voice is that of Luther's reforming side and is sharply against Rome: one preface rejects \"popish horrors\", and a children's song asks God to restrain Pope and Turk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 975,
+     "words": "Accordingly have we, in our churches, abolished, done"
+    },
+    {
+     "line": 4375,
+     "words": "Restrain the murderous Pope and Turk"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "In 1543 Luther complains that others kept altering the hymns as they were reprinted. He says he revised the book and set their own hymns apart, with names attached.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1064,
+     "words": "that there is no limit to this perpetual amending by every one"
+    },
+    {
+     "line": 1082,
+     "words": "In order as far as may be to avoid this evil, I have once"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "This file is a plain-text transcription made for Project Wittenberg. It has visible errors: hymn XIV's German reads \"kein Blut\" where the English has \"my blood\".",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4660,
+     "words": "This text was converted to ascii format for Project Wittenberg"
+    },
+    {
+     "line": 2836,
+     "words": "Und zu trinken kein Blut im Wein."
+    },
+    {
+     "line": 2785,
+     "words": "Drink my blood in this wine, he said."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Edited by Leonard Woolsey Bacon, assisted by Nathan H. Allen. Bacon calls it a \"Birthday Edition\" and says the hymns are arranged in chronological order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "Edited by Leonard Woolsey Bacon"
+    },
+    {
+     "line": 712,
+     "words": "present edition that in it the hymns should be disposed in"
+    },
+    {
+     "line": 819,
+     "words": "It is needless to say that the materials of this Birthday"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Bacon says the printed tunes were set to the hymns in Luther's lifetime, some being older. The harmonies come from later arrangers, mostly older masters, some from the nineteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 715,
+     "words": "The TUNES which are here printed with the hymns of Luther"
+    },
+    {
+     "line": 835,
+     "words": "In the choice of harmonies for these ancient tunes, he has"
+    },
+    {
+     "line": 1652,
+     "words": "FIRST MELODY, 1525. _Harmonized by_ JOH. SEB. BACH."
+    },
+    {
+     "line": 1653,
+     "words": "SECOND MELODY, 1544. _Harmonized by_ A. HAUPT, 1869."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The contents page reports, as something \"said\", that Luther wrote the Christmas song \"Vom Himmel hoch\" for his little son Hans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 423,
+     "words": "\"A Children's Christmas Song of the little child Jesus"
+    },
+    {
+     "line": 425,
+     "words": "from the second chapter of Luke, by Dr. Martin Luther.\" Said"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "year of publication and publisher: file header and title, lines 1-70; introduction, lines 517-849; end of file, lines 4640-4667"
+  },
+  {
+   "field": "language",
+   "looked_in": "translator of Luther's prose prefaces: introduction, lines 817-849; prefaces, lines 890-1181"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why sing: Luther's first hymn-book preface",
+   "ref": "First Preface (1525)",
+   "lines": [
+    890,
+    938
+   ],
+   "anchor": {
+    "line": 896,
+    "words": "That it is good, and pleasing to God, for us to sing"
+   },
+   "speaker": "Martin Luther, in English translation",
+   "questions": [
+    "C7.S4",
+    "C8.S7"
+   ],
+   "establishes": "Luther grounds singing in scripture and church practice, wants the gospel spread by song and the young taught, and rejects the idea that the gospel should end the arts.",
+   "limit": "One reformer's aims for a hymn-book; it does not show how congregations actually sang."
+  },
+  {
+   "id": "p2",
+   "label": "Funeral hymns without purgatory",
+   "ref": "Second Preface (1542)",
+   "lines": [
+    940,
+    1057
+   ],
+   "anchor": {
+    "line": 975,
+    "words": "Accordingly have we, in our churches, abolished, done"
+   },
+   "speaker": "Martin Luther, in English translation",
+   "questions": [
+    "C3.S5",
+    "C7.S7",
+    "C12.S5"
+   ],
+   "establishes": "Luther calls death a sleep, says their churches ended masses for the dead and purgatory, and describes singing comfort at graves while keeping old melodies with new words.",
+   "limit": "A polemical account of his own side's practice and of Catholic rites; how widely it was followed is not shown."
+  },
+  {
+   "id": "p3",
+   "label": "Johann Walter remembers the first German Mass",
+   "ref": "Introduction, Walter's letter",
+   "lines": [
+    736,
+    796
+   ],
+   "anchor": {
+    "line": 743,
+    "words": "\"It is to my certain knowledge,\" writes Walter"
+   },
+   "speaker": "Johann Walter, composer, as quoted by the editor Bacon",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Walter recalls Luther's delight in music, his work on the chant for the German Mass, and Latin songs kept for students beside German hymns.",
+   "limit": "A friend's memory written decades later, admiring in tone, reaching this file through later printings and Bacon's quotation."
+  },
+  {
+   "id": "p4",
+   "label": "\"Dear Christians\": rescue told as a story",
+   "ref": "Hymn I",
+   "lines": [
+    1258,
+    1430
+   ],
+   "anchor": {
+    "line": 1284,
+    "words": "3. My good works could avail me naught,"
+   },
+   "speaker": "The hymn's narrator, with God and Christ speaking within it",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C1.S3"
+   ],
+   "establishes": "The hymn sings that works and free will could not save, and that the Son was born, bore sin and sends the Spirit.",
+   "limit": "A sung confession, not a treatise; the English is adapted, so check wording against the German below it."
+  },
+  {
+   "id": "p5",
+   "label": "The two martyrs burnt at Brussels",
+   "ref": "Hymn V",
+   "lines": [
+    1741,
+    1991
+   ],
+   "anchor": {
+    "line": 1749,
+    "words": "1. By help of God I fain would tell"
+   },
+   "speaker": "Luther's ballad, taking the side of the two burnt men",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A ballad praising two young men burnt at Brussels as true martyrs, mocking their adversaries and denying the report that they recanted.",
+   "limit": "Partisan verse against Louvain theologians, written from one side; not an independent record of the trial or deaths."
+  },
+  {
+   "id": "p6",
+   "label": "Communion hymn: body, blood and who should come",
+   "ref": "Hymn XIV",
+   "lines": [
+    2768,
+    2879
+   ],
+   "anchor": {
+    "line": 2783,
+    "words": "Take my flesh, he said, and eat it,"
+   },
+   "speaker": "The hymn's voice, giving Christ's invitation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ's flesh is eaten and blood drunk in bread and wine; the unworthy are warned, and the sin-burdened who believe and confess are welcomed.",
+   "limit": "The heading calls it improved from a hymn of John Huss. It is singing, not a doctrinal definition."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's Prayer paraphrased",
+   "ref": "Hymn XXXI",
+   "lines": [
+    4157,
+    4293
+   ],
+   "anchor": {
+    "line": 4166,
+    "words": "1. Our Father, thou in heaven above,"
+   },
+   "speaker": "A congregation praying, in Luther's verse paraphrase",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Each petition is expanded: praying from the heart, guarding against false teaching, patience, daily needs, forgiveness, temptation and a good death.",
+   "limit": "Shows how one hymn taught the prayer; it does not show how or how often people used it."
+  },
+  {
+   "id": "p8",
+   "label": "Baptism hymn: water and Word, faith and inborn sin",
+   "ref": "Hymn XXXIV",
+   "lines": [
+    4407,
+    4558
+   ],
+   "anchor": {
+    "line": 4430,
+    "words": "That we should water use, the Lord"
+   },
+   "speaker": "The hymn's teaching voice",
+   "questions": [
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "Baptism is water joined with God's word; the believing and baptized gain life, while the unbeliever stays in inborn sin and cannot help himself.",
+   "limit": "A sung teaching in adapted English; check the German below it for exact wording."
+  }
+ ]
+}

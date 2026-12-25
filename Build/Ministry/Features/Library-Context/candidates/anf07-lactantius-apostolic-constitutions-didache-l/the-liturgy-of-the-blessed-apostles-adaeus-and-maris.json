@@ -1,0 +1,337 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-liturgy-of-the-blessed-apostles-adaeus-and-maris",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Liturgy of the Blessed Apostles (Adaeus and Maris)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-liturgy-of-the-blessed-apostles-adaeus-and-maris"
+ ],
+ "work_lines": [
+  20958,
+  21540
+ ],
+ "in_brief": "A communion service with prayers, responses and directions, headed with the names of Adaeus and Maris, teachers of the Easterns. This English version was made from a Latin translation. Its age is disputed, and the American editor says none of the manuscripts behind these liturgies represents the time before Nicaea.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading credits St. Adaeus and St. Maris, teachers of the Easterns. That is the heading's claim; the American editor says no manuscript behind these liturgies represents the time before Nicaea.",
+   "basis": "text",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20964,
+     "words": "Composed by St."
+    },
+    {
+     "line": 18495,
+     "words": "not one of which has any claim to represent the Ante-Nicene period"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The notice quotes Neale: one of the earliest, perhaps the very earliest, such forms. Neale says Renaudot alone seems to have acknowledged something of its great antiquity.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18575,
+     "words": "Renaudot alone seems to have been prepared to acknowledge in some degree its great antiquity"
+    },
+    {
+     "line": 18577,
+     "words": "perhaps the very earliest, of the many formularies"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The American editor says none of the manuscripts behind the liturgies printed here can claim to represent the period before Nicaea.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18495,
+     "words": "not one of which has any claim to represent the Ante-Nicene period"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The section introduction names it as one of three Nestorian liturgies, with those of Nestorius and of Theodore the interpreter.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18579,
+     "words": "It is one of the three Nestorian liturgies"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a service order: prayers said aloud or in secret, people's and deacons' responses, and directions for bread, cup and movement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21048,
+     "words": "The Deacons say"
+    },
+    {
+     "line": 21068,
+     "words": "place the disk and the chalice upon the altar"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is a script for a priest, deacons and people, with parts that change on common days, fast days, saints' commemorations and the Lord's day.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20976,
+     "words": "On common days."
+    },
+    {
+     "line": 21482,
+     "words": "On the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The prayers present the rite as celebrating holy mysteries given for the renewal and salvation of human nature, in remembrance of Christ's death and resurrection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20974,
+     "words": "administer the holy mystery which has been given for the renovation and salvation"
+    },
+    {
+     "line": 21078,
+     "words": "commanded us to commemorate His death and His resurrection"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English is from Renaudot's Latin version. The edition credits the translation to Dr. Donaldson and notes slight corrections after Renaudot as given in Hammond.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18583,
+     "words": "It is from this version that our translation is made"
+    },
+    {
+     "line": 18379,
+     "words": "that of the Holy Apostles by Dr. Donaldson"
+    },
+    {
+     "line": 20970,
+     "words": "I have made slight corrections, after Renaudot"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "A quoted note mentions a Syriac copy, and the American editor speaks of Syriac or Coptic originals for these liturgies. This English was made from a Latin translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21098,
+     "words": "In the Syriac copy, 70"
+    },
+    {
+     "line": 18581,
+     "words": "A Latin translation of it is given in Renaudot"
+    },
+    {
+     "line": 18377,
+     "words": "the originals in Syriac or Coptic"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Many prayers and hymns are given only by their opening words. The section introduction says the directions for action are probably much later than the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18583,
+     "words": "Several prayers and hymns are indicated only by the initial words"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A footnote says the manuscript followed leaves out the whole recitation of Christ's words through a copyist's fault. The printed text marks the defect with asterisks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21340,
+     "words": "the whole recitation of the words of Christ is omitted through the fault of the transcriber"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A prayer asking Christ's mother to plead for the priest is printed in brackets. A note says it is from another manuscript and is evidently corrupt and medieval.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21178,
+     "words": "Evidently corrupt and mediæval"
+    },
+    {
+     "line": 21180,
+     "words": "O mother of our Lord Jesus Christ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "liturgy, lines 20958-21540; introductory notices, lines 18367-18600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The unbaptised and the offering",
+   "ref": "sections VII",
+   "lines": [
+    21062,
+    21083
+   ],
+   "anchor": {
+    "line": 21064,
+    "words": "He who has not received baptism"
+   },
+   "speaker": "Deacons and priest, as directed",
+   "questions": [
+    "C7.S7",
+    "C7.S2"
+   ],
+   "establishes": "As the service turns to the offering, deacons say words beginning 'He who has not received baptism', and the priest asks Christ to receive the sacrifice.",
+   "limit": "The dismissal is cut off with 'etc.'; a note supplies 'let him depart' from the Malabar Liturgy. Undated."
+  },
+  {
+   "id": "p2",
+   "label": "Peace, thanksgiving and the Holy, holy, holy",
+   "ref": "sections X-XI",
+   "lines": [
+    21146,
+    21238
+   ],
+   "anchor": {
+    "line": 21154,
+    "words": "And they give the (kiss of) peace to each other"
+   },
+   "speaker": "Priest, deacon and people",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "The kiss of peace, the call to lift up minds, and a thanksgiving to Father, Son and Holy Ghost leading to the angels' Holy, holy, holy.",
+   "limit": "A Latin-based English text of an undated rite; it shows this order of service, not how widely it was used."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer for the church and the dead",
+   "ref": "section XII",
+   "lines": [
+    21256,
+    21281
+   ],
+   "anchor": {
+    "line": 21264,
+    "words": "for all the dead that have gone from amongst us"
+   },
+   "speaker": "The priest, in a low voice",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The offering is prayed for the whole church, for martyrs, the sick and oppressed, and for all the dead who have gone from among them.",
+   "limit": "One liturgy's prayer. It does not explain what the prayer does for the dead, and its date is unsettled."
+  },
+  {
+   "id": "p4",
+   "label": "Asking the Spirit to rest on the offering",
+   "ref": "sections XII-XIII",
+   "lines": [
+    21272,
+    21293
+   ],
+   "anchor": {
+    "line": 21282,
+    "words": "rest upon this oblation of Thy servants"
+   },
+   "speaker": "The priest",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest asks that the Holy Spirit come to bless and sanctify the offering, for forgiveness, hope of resurrection and new life.",
+   "limit": "This prayer does not say how bread and cup change; read the words over the breaking of bread alongside it. Undated.",
+   "read_with": "Sections XVI, lines 21350-21377"
+  },
+  {
+   "id": "p5",
+   "label": "Breaking and mingling bread and cup",
+   "ref": "section XVI",
+   "lines": [
+    21350,
+    21377
+   ],
+   "anchor": {
+    "line": 21354,
+    "words": "the body and blood of our Life-giver, Jesus Christ"
+   },
+   "speaker": "The priest, with directions",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest breaks the bread, signs bread and cup with each other and calls them the body and blood of Christ.",
+   "limit": "Directions are probably much later than the prayers, according to the section introduction. This is one rite's wording."
+  },
+  {
+   "id": "p6",
+   "label": "The Lord's Prayer before communion",
+   "ref": "section XVIII",
+   "lines": [
+    21414,
+    21437
+   ],
+   "anchor": {
+    "line": 21422,
+    "words": "and say thus: Our Father"
+   },
+   "speaker": "Priest and people",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Priest and people say the Our Father together before communion, followed by a prayer to be delivered from the evil one.",
+   "limit": "The prayer's words are given only as 'Our Father, etc.'; this shows its use in this rite."
+  }
+ ]
+}

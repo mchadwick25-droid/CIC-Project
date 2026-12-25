@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf207-cyril-jerusalem-gregory-nazianzen/the-catechetical-lectures-procatechesis-catecheses-i-xviii-m",
+ "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+ "title": "Cyril of Jerusalem's lectures to baptismal candidates and the newly baptised",
+ "row_ids": [
+  "npnf207_cyril-jerusalem-gregory-nazianzen--the-catechetical-lectures-procatechesis-catecheses-i-xviii"
+ ],
+ "work_lines": [
+  455,
+  22240
+ ],
+ "in_brief": "A course of lectures by Cyril of Jerusalem: an opening address, eighteen lectures for people preparing for baptism, and five on its rites for the newly baptised. It shows what one Jerusalem teacher taught about belief, scripture and worship. The editor dates it about 348.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor, Gifford, holds that Cyril gave these lectures as a priest, before he became bishop in 350 or early 351. The headings call him Archbishop of Jerusalem.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 740,
+     "words": "he was a Priest of some years"
+    },
+    {
+     "line": 767,
+     "words": "He must therefore have been consecrated in 350"
+    },
+    {
+     "line": 6209,
+     "words": "Archbishop of Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Gifford places the course in Lent of 348, following Touttée's argument from a remark on Mani; he notes that Tillemont had supposed 347.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4170,
+     "words": "vi. § 20, where speaking of Manes"
+    },
+    {
+     "line": 4178,
+     "words": "decides, that of 348, not of 347"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A note in one older manuscript says these lectures were taken down in a year equal to 360. The edition's note rejects so late a date.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20598,
+     "words": "computation of the Greeks is the year 360"
+    },
+    {
+     "line": 20602,
+     "words": "The date at which the Lectures were"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The editor concludes the eighteen lectures were given in Constantine's great church at Jerusalem, and the five on the sacraments at the Holy Sepulchre itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3916,
+     "words": "they were delivered in the great Basilica"
+    },
+    {
+     "line": 3943,
+     "words": "The Mystagogic Lectures were delivered not in the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The main lectures address people enrolled for baptism; the last five address the newly baptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6211,
+     "words": "To those who are to be Enlightened"
+    },
+    {
+     "line": 20617,
+     "words": "TO THE nEWLY bAPTIZED"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The teaching was guarded. A note to the reader allows lending it to candidates and the baptised, but not to catechumens or other non-Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6190,
+     "words": "These Catechetical Lectures for those who are to"
+    },
+    {
+     "line": 6195,
+     "words": "neither to Catechumens, nor to any others"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The lectures prepared candidates during the forty days of Lent for baptism at Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20462,
+     "words": "in these past days of Lent"
+    },
+    {
+     "line": 20465,
+     "words": "holy day of the Passover is at hand"
+    },
+    {
+     "line": 4192,
+     "words": "Thou hast forty days for"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "They are teaching addresses that follow the Jerusalem creed clause by clause, framed by an opening exhortation and lectures on the sacraments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4362,
+     "words": "traverses the whole ground of Theology as expressed in the Creed of"
+    },
+    {
+     "line": 4354,
+     "words": "After the Procatechesis, which is simply an introductory"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "One older Munich manuscript adds that many lectures were given year by year, but these were taken down from speech by some earnest students.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20590,
+     "words": "Many other Lectures were delivered year by"
+    },
+    {
+     "line": 20592,
+     "words": "taken down when spoken and written"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Cyril's authorship, above all of the five sacramental lectures, was attacked from the seventeenth century; some manuscripts name John of Jerusalem. Gifford holds all are Cyril's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5199,
+     "words": "doubted before the seventeenth century"
+    },
+    {
+     "line": 5207,
+     "words": "in a MS. of the Library of Augsburg the"
+    },
+    {
+     "line": 5266,
+     "words": "many other arguments drawn from internal"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Cyril tells hearers that no teaching on the faith should be given without Scripture, and that they should not simply take his own word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7895,
+     "words": "concerning the divine and holy mysteries of the"
+    },
+    {
+     "line": 7898,
+     "words": "Even to me, who tell thee these things"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The lectures speak harshly of Jews and of other groups. Cyril says the Jews were cast away from grace and calls sectarian meetings dens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20321,
+     "words": "the Jews for the plots which they made"
+    },
+    {
+     "line": 20360,
+     "words": "the other sects of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The lectures come down in Greek; this is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5317,
+     "words": "Our earliest information concerning the Greek text"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is Gifford's 1893 revision of the Library of the Fathers translation, which was almost wholly the work of the man later known as Dean Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "revision of the English translation published in the"
+    },
+    {
+     "line": 499,
+     "words": "translation “that for almost the whole of it the Editors were"
+    },
+    {
+     "line": 539,
+     "words": "26 May, 1893"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyril receives the candidates: motives, secrecy and conduct",
+   "ref": "Procatechesis, secs. 1-14",
+   "lines": [
+    5674,
+    6077
+   ],
+   "anchor": {
+    "line": 5996,
+    "words": "Guard the mystery for Him who gives"
+   },
+   "speaker": "Cyril, to those newly enrolled for baptism",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Candidates have forty days; mixed motives are accepted as a start; they must not tell catechumens what is taught; men and women sit apart during exorcisms.",
+   "limit": "One Jerusalem teacher's instructions to his own class. They show what he asked, not what everyone did."
+  },
+  {
+   "id": "p2",
+   "label": "Is baptism needed for salvation?",
+   "ref": "Lecture III, secs. 10-12",
+   "lines": [
+    7205,
+    7260
+   ],
+   "anchor": {
+    "line": 7205,
+    "words": "If any man receive not Baptism, he hath"
+   },
+   "speaker": "Cyril, to candidates",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Cyril says nobody without baptism has salvation, except martyrs; Jesus was baptised to give grace; the one baptised goes down dead in sins and rises righteous.",
+   "limit": "Cyril's teaching in an exhortation to people about to be baptised."
+  },
+  {
+   "id": "p3",
+   "label": "Which books to read as Scripture",
+   "ref": "Lecture IV, secs. 33-36",
+   "lines": [
+    8283,
+    8456
+   ],
+   "anchor": {
+    "line": 8313,
+    "words": "Read the Divine Scriptures, the"
+   },
+   "speaker": "Cyril, to candidates",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "He lists twenty-two Old Testament books and the New Testament books, leaving out Revelation, and tells hearers to avoid apocryphal books and books not read in church.",
+   "limit": "The list of one Jerusalem teacher and church; it does not show that all churches agreed."
+  },
+  {
+   "id": "p4",
+   "label": "Antichrist and whether the end is near",
+   "ref": "Lecture XV, secs. 9-12",
+   "lines": [
+    16808,
+    17022
+   ],
+   "anchor": {
+    "line": 16972,
+    "words": "Antichrist is to come"
+   },
+   "speaker": "Cyril, to candidates",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Cyril reads quarrels and false teaching as the falling away, expects Antichrist at the end of Roman rule, and admits he does not know whether it will be in hearers' lifetimes.",
+   "limit": "Cyril's reading of Daniel and Paul in his own time. It is an expectation, not a report."
+  },
+  {
+   "id": "p5",
+   "label": "What happened at baptism, explained afterwards",
+   "ref": "Lecture XX (Mysteries II), secs. 2-7",
+   "lines": [
+    20999,
+    21180
+   ],
+   "anchor": {
+    "line": 21071,
+    "words": "that saving confession, and descended three times into the water"
+   },
+   "speaker": "Cyril, to the newly baptised",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Candidates stripped, were anointed with exorcised oil, confessed Father, Son and Holy Ghost, and went three times into the water, which Cyril calls both grave and mother.",
+   "limit": "The rite as practised in Jerusalem and Cyril's interpretation of it."
+  },
+  {
+   "id": "p6",
+   "label": "The bread and wine as Christ's body and blood",
+   "ref": "Lecture XXII (Mysteries IV)",
+   "lines": [
+    21489,
+    21708
+   ],
+   "anchor": {
+    "line": 21629,
+    "words": "Consider therefore the Bread and the Wine not"
+   },
+   "speaker": "Cyril, to the newly baptised",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Cyril tells them to treat the bread and wine as Christ's body and blood, whatever the taste suggests, on the strength of Christ's own words.",
+   "limit": "One teacher's explanation; he also speaks of figure and spiritual sense, so later debates should not be read into it."
+  },
+  {
+   "id": "p7",
+   "label": "The order of the eucharist, with prayer for the dead",
+   "ref": "Lecture XXIII (Mysteries V)",
+   "lines": [
+    21740,
+    22238
+   ],
+   "anchor": {
+    "line": 21976,
+    "words": "weave a crown and offer it to him"
+   },
+   "speaker": "Cyril, to the newly baptised",
+   "questions": [
+    "C7.S2",
+    "C7.S3",
+    "C3.S5",
+    "C7.S4"
+   ],
+   "establishes": "He walks through handwashing, kiss, thanksgiving, calling on the Spirit, intercessions including for the dead, the Lord's Prayer and how to receive bread and cup.",
+   "limit": "A description of Jerusalem's service by its teacher; other churches' orders may differ."
+  },
+  {
+   "id": "p8",
+   "label": "What 'catholic church' means",
+   "ref": "Lecture XVIII, secs. 23-27",
+   "lines": [
+    20271,
+    20389
+   ],
+   "anchor": {
+    "line": 20359,
+    "words": "not simply where the Lord"
+   },
+   "speaker": "Cyril, to candidates",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Cyril explains 'catholic' as worldwide, teaching all doctrine and healing all sins, and tells travellers to ask for the Catholic Church, not merely a church.",
+   "limit": "Cyril's argument against rival groups; it includes a harsh claim that the Jews were cast off."
+  }
+ ]
+}

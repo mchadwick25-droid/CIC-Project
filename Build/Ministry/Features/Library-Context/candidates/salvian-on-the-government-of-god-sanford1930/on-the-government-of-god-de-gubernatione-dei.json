@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "salvian-on-the-government-of-god-sanford1930/on-the-government-of-god-de-gubernatione-dei",
+ "file": "salvian_on-the-government-of-god_sanford1930.txt",
+ "title": "On the Government of God, by Salvian of Marseilles",
+ "row_ids": [
+  "salvian_on-the-government-of-god_sanford1930--on-the-government-of-god-de-gubernatione-dei"
+ ],
+ "work_lines": [
+  1878,
+  10325
+ ],
+ "in_brief": "Salvian, a presbyter of Marseilles, argues that God still governs and judges the world, and that Rome's disasters answer Christians' sins. He contrasts Roman vice with barbarian conduct. It is a one-sided polemic, read here in a 1930 English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work's Preface is from Salvian to the bishop Salonius. The editor quotes Gennadius, a late fifth-century writer, who calls Salvian presbyter of Marseilles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1883,
+     "words": "To THE HOLY BISHOP SALONIUS, SALVIAN SENDS GREETINGS"
+    },
+    {
+     "line": 592,
+     "words": "Salvian, presbyter of Marseilles, learned in human and divine letters"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The editor says Salvian spent years at the island monastery of Lérins and later lived in Marseilles. Just when or why he moved, the editor does not know.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "they went soon to the islands of the Lérins"
+    },
+    {
+     "line": 868,
+     "words": "Just when Salvian moved"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Salvian calls the Gallic states his own country and says he himself saw dead bodies lying after a city's sack. Later he addresses the citizens of Trèves directly about their sacked city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8091,
+     "words": "in my own country,** in the Gallic states"
+    },
+    {
+     "line": 8256,
+     "words": "a sight that I myself endured"
+    },
+    {
+     "line": 8300,
+     "words": "long for circuses when you have been plundered"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor dates composition between 439 and 450; the book discusses Litorius's defeat of 439 but not the 455 sack of Rome, and the editor thinks it probably preceded 451.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1156,
+     "words": "cusses the defeat of Litorius"
+    },
+    {
+     "line": 658,
+     "words": "evidently composed between"
+    },
+    {
+     "line": 1166,
+     "words": "been finished after 451"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Salvian dedicates the work to Salonius and says he will address his argument to Christians rather than pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1883,
+     "words": "To THE HOLY BISHOP SALONIUS"
+    },
+    {
+     "line": 3711,
+     "words": "I shall address my words to Christians"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Salvian answers people who say God neglects human affairs, since the good are now generally wretched and the wicked happy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1950,
+     "words": "By certain men God is said to be careless and neglectful"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The Preface offers the work as healing remedy rather than elegant writing. The 1930 editor calls it essentially a polemic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1929,
+     "words": "praise, but for salutary prescriptions"
+    },
+    {
+     "line": 565,
+     "words": "book was essentially a polemic"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The editor outlines it: the first books argue God's judgment from Scripture, the third sets out Christian duty, and the last five picture the life of the times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 519,
+     "words": "The third book builds on this foundation"
+    },
+    {
+     "line": 528,
+     "words": "the work lies in the picture of the times given in the last five"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Salvian argues that Romans' own vicious lives, not barbarian strength, brought their defeat, and holds up barbarians' conduct to shame them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9977,
+     "words": "vicious lives alone that have conquered us"
+    },
+    {
+     "line": 9790,
+     "words": "unlike the Romans did these barbarians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that the book shows only one side of life and rarely admits exceptions to Roman corruption, though he judges it rarely in conflict with other contemporary evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 560,
+     "words": "only one side of life"
+    },
+    {
+     "line": 566,
+     "words": "rarely in conflict with"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Salvian wrote in Latin. This volume is an English translation, made from Pauly's Latin text with occasional changes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1772,
+     "words": "Pauly’s text throughout, except for occasional emendations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Eva M. Sanford's translation of 1930. She usually gives biblical quotations in King James wording, altering it where Salvian's text or use differs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "translated by Eva M. Sanford"
+    },
+    {
+     "line": 1680,
+     "words": "familiar and beautiful text of the King James Version"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translator's footnotes and page headings stand inside the running text, and the scan is uncorrected, so a reader must separate her words from Salvian's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Not otherwise re-transcribed or corrected"
+    },
+    {
+     "line": 1918,
+     "words": "In these notes,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Gennadius speaks of five books, but the manuscripts give eight. The text stops in Book VIII; the editor cannot say whether chapters were lost or never written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1154,
+     "words": "but which the manuscripts offer us as eight"
+    },
+    {
+     "line": 10321,
+     "words": "ends the text as it is preserved in the MSS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The editor says Salvian made direct use of Lactantius in the first two books, and draws Bible quotations mostly from old Latin versions, sometimes from Jerome's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1635,
+     "words": "direct and purposed use of Lactantius"
+    },
+    {
+     "line": 1673,
+     "words": "old Itala versions"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editor shows that the earlier work Against Avarice, which Salvian had issued under the name Timothy, is quoted in Book IV.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1031,
+     "words": "Address of Timotheus to the Church against Avarice"
+    },
+    {
+     "line": 1117,
+     "words": "The quotation occurs in Book IV.1"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the book itself was written: the editor's introduction, lines 433-1878, and Salvian's Preface, lines 1880-1945"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "'I do not know' why the good suffer",
+   "ref": "Book III, ch. 1",
+   "lines": [
+    3627,
+    3715
+   ],
+   "anchor": {
+    "line": 3633,
+    "words": "Perhaps a rational and fairly consistent answer would be"
+   },
+   "speaker": "Salvian, answering a question raised against him",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Asked why good people fare worse, Salvian says he does not know God's secrets; God's word that he rules and judges all is enough.",
+   "limit": "One author's answer. Elsewhere in the book he also offers reasons, chiefly that Romans' sufferings match their sins."
+  },
+  {
+   "id": "p2",
+   "label": "Faith without good works is empty",
+   "ref": "Book IV, chs. 1-2",
+   "lines": [
+    4508,
+    4697
+   ],
+   "anchor": {
+    "line": 4625,
+    "words": "without good works a man should claim no merit"
+   },
+   "speaker": "Salvian, addressing Christians",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A Christian name without keeping Christ's commands is worthless; Salvian argues from James that faith without works cannot help, and reads suffering as merciful correction.",
+   "limit": "A preacher's polemic against complacent Christians, not a treatise on grace."
+  },
+  {
+   "id": "p3",
+   "label": "Slaves' faults and masters' crimes",
+   "ref": "Book IV, chs. 3-5",
+   "lines": [
+    4698,
+    4967
+   ],
+   "anchor": {
+    "line": 4707,
+    "words": "slaves, if they are thieves, are usually forced into"
+   },
+   "speaker": "Salvian, answering an imagined rich man",
+   "questions": [
+    "C8.S3",
+    "C8.S4"
+   ],
+   "establishes": "Slaves' theft, flight and lying come from hunger and cruelty; rich masters do worse, taking the poor's property, killing slaves and using household slaves for sex.",
+   "limit": "A moral attack that compares slaves with masters to shame the rich; slaves' theft, flight and lies are still treated as faults, though largely excused by need.",
+   "read_with": "Book IV, ch. 6, where he adds that slaves are generally agreed to be wicked."
+  },
+  {
+   "id": "p4",
+   "label": "Heretic barbarians who err in good faith",
+   "ref": "Book V, ch. 2",
+   "lines": [
+    6104,
+    6198
+   ],
+   "anchor": {
+    "line": 6156,
+    "words": "So they are heretics, but"
+   },
+   "speaker": "Salvian, answering an opponent's objection",
+   "questions": [
+    "C6.S5",
+    "C3.S7"
+   ],
+   "establishes": "Barbarians who rank the Son below the Father hold a false faith through their teachers, believing they honour God; how they will be judged only the Judge knows.",
+   "limit": "He still says their Scriptures are corrupted and truth is on the Nicene side. One writer's view of Goths and Vandals, not a church ruling."
+  },
+  {
+   "id": "p5",
+   "label": "Silent clergy, and Romans fleeing to the barbarians",
+   "ref": "Book V, chs. 5-6",
+   "lines": [
+    6357,
+    6569
+   ],
+   "anchor": {
+    "line": 6416,
+    "words": "They seek among"
+   },
+   "speaker": "Salvian",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Most clergy, he says, stay silent or speak to no effect, many from caution, while the poor are robbed; Romans flee to Goths or Bagaudae to escape extortion.",
+   "limit": "A polemical picture from Gaul and Spain; the silence of the clergy and the scale of flight are his claims."
+  },
+  {
+   "id": "p6",
+   "label": "Public shows against the baptismal renunciation",
+   "ref": "Book VI, chs. 6-7",
+   "lines": [
+    7522,
+    7674
+   ],
+   "anchor": {
+    "line": 7555,
+    "words": "I renounce the devil, his pomps and spectacles"
+   },
+   "speaker": "Salvian, addressing Christians",
+   "questions": [
+    "C12.S1",
+    "C7.S1"
+   ],
+   "establishes": "Christians renounce the devil and his spectacles at baptism, so returning to the shows abandons the creed; crowds leave church for games on feast days.",
+   "limit": "He favours innocent laughter but condemns the public shows. The wording of the vow is as he quotes it; the translator notes 'spectacles' was not in the formula."
+  },
+  {
+   "id": "p7",
+   "label": "Circuses asked for a ruined city",
+   "ref": "Book VI, ch. 15",
+   "lines": [
+    8226,
+    8338
+   ],
+   "anchor": {
+    "line": 8264,
+    "words": "few men of rank who had survived destruction"
+   },
+   "speaker": "Salvian, as one who says he saw the sack",
+   "questions": [],
+   "establishes": "After repeated sacks, he says, the city was strewn with dead, and the surviving men of rank asked the emperors for circuses.",
+   "limit": "An eyewitness claim shaped as a sermon. The name Trèves appears where he addresses its citizens; the description of the destruction is his."
+  },
+  {
+   "id": "p8",
+   "label": "Vandal laws on prostitution and marriage",
+   "ref": "Book VII, ch. 22",
+   "lines": [
+    9786,
+    9849
+   ],
+   "anchor": {
+    "line": 9809,
+    "words": "all prostitutes to marry"
+   },
+   "speaker": "Salvian",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Salvian praises the Vandals in Africa for compelling prostitutes to marry, punishing unchastity, and allowing husbands no licence that wives lack.",
+   "limit": "Praise written to shame Romans; it reports laws as he describes them and does not show how they worked or how the women fared."
+  }
+ ]
+}

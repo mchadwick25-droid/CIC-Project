@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-pilate-cycle-letters-reports-and-legends-of-pilate",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Pilate cycle: letters, reports and legends about Pilate",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-pilate-cycle-letters-reports-and-legends-of-pilate"
+ ],
+ "work_lines": [
+  45638,
+  46839
+ ],
+ "in_brief": "Seven apocryphal pieces about Pilate and the death of Jesus: a letter and reports in Pilate's name, stories of his fate, a tale told as Joseph of Arimathaea, and a revenge legend. The translator finds some late or impossible to date. Several blame the Jews harshly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The group holds a letter and two Greek forms of a report in Pilate's name, two accounts of his end, Joseph of Arimathaea's narrative and the Avenging of the Saviour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45642,
+     "words": "Which He Wrote to the Roman Emperor"
+    },
+    {
+     "line": 45681,
+     "words": "First Greek Form."
+    },
+    {
+     "line": 45915,
+     "words": "Giving Up of Pontius Pilate."
+    },
+    {
+     "line": 46153,
+     "words": "Narrative of Joseph of Arimathæa"
+    },
+    {
+     "line": 46474,
+     "words": "Here Beginneth the Avenging of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pieces speak as Pilate or Joseph, or tell legends about them. Their Christian confessions point to unnamed Christian writers, not to the people in whose voices they speak.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45690,
+     "words": "the governor of the East sends greeting"
+    },
+    {
+     "line": 45668,
+     "words": "signify, to their own destruction"
+    },
+    {
+     "line": 46444,
+     "words": "And I, having seen these things, have written them down"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "For the two Reports of Pilate the translator says it does not seem possible to assign a date; the earliest of the five manuscripts used is twelfth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36133,
+     "words": "Tischendorf has made use of five"
+    },
+    {
+     "line": 36133,
+     "words": "not seem possible to assign the date"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator judges the Latin Death of Pilate late, from its language, and the Avenging of the Saviour probably of the seventh or eighth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36151,
+     "words": "language shows it to be of a late date"
+    },
+    {
+     "line": 46462,
+     "words": "in very barbarous Latin, probably of the seventh or eighth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The translator says the Letter's text is formed from four witnesses, none ancient; the oldest manuscripts used for the Paradosis and Joseph's narrative are twelfth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36127,
+     "words": "The text is formed from four authorities"
+    },
+    {
+     "line": 36146,
+     "words": "of which the earliest belongs to the twelfth"
+    },
+    {
+     "line": 36157,
+     "words": "of which the oldest belongs to the twelfth"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The pieces are not in one language: the Reports have Greek forms, while the Death of Pilate and the Avenging of the Saviour come from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45681,
+     "words": "First Greek Form."
+    },
+    {
+     "line": 36149,
+     "words": "is published for the first time by Tischendorf from a Latin"
+    },
+    {
+     "line": 46461,
+     "words": "This version of the legend of Veronica is written"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Alexander Walker translated the apocrypha in this volume. The American introduction says they follow Tischendorf's critical edition, without its variant readings in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 35831,
+     "words": "It was found impossible to introduce the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "An editor's note compares the Letter with Pilate's letter to Claudius in the Acts of Peter and Paul and a similar one in the Gospel of Nicodemus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45646,
+     "words": "translation of the letter of Pilate to Claudius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor calls the Avenging of the Saviour a version of the Veronica legend, joined somewhat clumsily to a second legend about Nathan's embassy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46461,
+     "words": "This version of the legend of Veronica is written"
+    },
+    {
+     "line": 46469,
+     "words": "The reader will observe that there are in this document"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Pilate's fate differs between pieces: in the Giving Up he prays, is accepted and beheaded; in the Death of Pilate he kills himself in disgrace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46010,
+     "words": "And, behold, when Pilate had finished his prayer"
+    },
+    {
+     "line": 46117,
+     "words": "Pilate, hearing this, killed himself with his own knife"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Several pieces put the guilt for the crucifixion on the Jews; the Giving Up and the Avenging tell of their enslavement or slaughter as deserved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45934,
+     "words": "the multitude of the Jews are violent and guilty"
+    },
+    {
+     "line": 45982,
+     "words": "and scatter them, and make them slaves among all"
+    },
+    {
+     "line": 46622,
+     "words": "Titus and Vespasian seized them, and some they stoned"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Footnotes report very corrupt text in places, in the first Greek Report, in Caesar's decree and in the Avenging of the Saviour.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45753,
+     "words": "thunders that fell upon it. The text here is"
+    },
+    {
+     "line": 45985,
+     "words": "seen at all, because they are full of wickedness. The text is very"
+    },
+    {
+     "line": 46717,
+     "words": "through His own holy affection. A few lines of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36076-36171, the American introduction, lines 35820-35920, and the seven pieces"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the same notices and the pieces; Joseph's narrative states a purpose for itself (lines 46444-46449)"
+  },
+  {
+   "field": "place",
+   "looked_in": "the same notices and the pieces"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pilate's letter to Tiberius",
+   "ref": "The Letter of Pontius Pilate",
+   "lines": [
+    45644,
+    45670
+   ],
+   "anchor": {
+    "line": 45650,
+    "words": "Upon Jesus Christ, whose case I had clearly set"
+   },
+   "speaker": "A writer in Pilate's name",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The letter has Pilate call Jesus pious and innocent, and lay his death on the efforts of the people and their leaders.",
+   "limit": "A text under Pilate's name with no ancient manuscript among its witnesses; it is not evidence of what Pilate wrote or thought."
+  },
+  {
+   "id": "p2",
+   "label": "Pilate's report of miracles, death and signs",
+   "ref": "Report of Pilate, first Greek form",
+   "lines": [
+    45682,
+    45795
+   ],
+   "anchor": {
+    "line": 45743,
+    "words": "that I should try him."
+   },
+   "speaker": "A writer in Pilate's name, after a short preface",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The report has a Roman governor relate the miracles, the darkness and the rising from the dead, and dwell on Jewish guilt.",
+   "limit": "Undated apocryphal writing with a corrupt text; a Christian story put in a Roman mouth, not outside testimony."
+  },
+  {
+   "id": "p3",
+   "label": "Caesar tries Pilate and punishes the Jews",
+   "ref": "The Giving Up of Pontius Pilate",
+   "lines": [
+    45918,
+    46024
+   ],
+   "anchor": {
+    "line": 45997,
+    "words": "Just as he laid hands upon the just man named Christ"
+   },
+   "speaker": "The narrator, with Caesar, Pilate and a heavenly voice speaking",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The story has Caesar order the Jews scattered and enslaved, and has Pilate die forgiven, counted as a witness to Christ.",
+   "limit": "A legendary trial and decree, hostile to Jews; it is not evidence of what any emperor did."
+  },
+  {
+   "id": "p4",
+   "label": "Veronica's picture and Pilate's end",
+   "ref": "The Death of Pilate",
+   "lines": [
+    46034,
+    46141
+   ],
+   "anchor": {
+    "line": 46067,
+    "words": "painter to be painted, my Lord met me"
+   },
+   "speaker": "The narrator, with Volusianus, Veronica, Pilate and Tiberius speaking",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "The story tells of a cloth bearing Jesus' face that heals Tiberius, and of Pilate's suicide and troubled corpse.",
+   "limit": "A Latin legend the translator judges late; it shows a devotion to an image, not where the image came from."
+  },
+  {
+   "id": "p5",
+   "label": "The robber in paradise",
+   "ref": "Narrative of Joseph, chapters 3-5",
+   "lines": [
+    46286,
+    46450
+   ],
+   "anchor": {
+    "line": 46327,
+    "words": "And the robber having thus spoken, Jesus says to"
+   },
+   "speaker": "A writer speaking as Joseph of Arimathaea, with the robbers, Jesus and cherubim",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The narrative expands the pardoned robber: he enters paradise at once, and it is his alone until the great day.",
+   "limit": "A story under Joseph's name that is also hostile to Jews; one imagining of paradise, not a church's teaching statement."
+  },
+  {
+   "id": "p6",
+   "label": "Titus, Vespasian and the fall of Jerusalem",
+   "ref": "The Avenging of the Saviour, the siege",
+   "lines": [
+    46563,
+    46629
+   ],
+   "anchor": {
+    "line": 46597,
+    "words": "And Titus and Vespasian took"
+   },
+   "speaker": "The narrator, with Titus, Vespasian and the besieged speaking",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The legend turns the Roman war into revenge for Christ, with Jews killed and sold and the soldiers' acts approved.",
+   "limit": "A late legend with its own history, such as a seven-year siege; it records hostility, not events."
+  },
+  {
+   "id": "p7",
+   "label": "Velosianus finds the portrait and Tiberius is healed",
+   "ref": "The Avenging of the Saviour, the ending",
+   "lines": [
+    46692,
+    46835
+   ],
+   "anchor": {
+    "line": 46803,
+    "words": "gold on which the portrait of the Lord had been imprinted"
+   },
+   "speaker": "The narrator, with Velosianus, Veronica and Tiberius speaking",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "The legend has the emperor adore Christ's imprinted image, be healed, baptized and instructed in the faith.",
+   "limit": "A late Latin legend; its healing image and converted Tiberius are story, not history."
+  }
+ ]
+}

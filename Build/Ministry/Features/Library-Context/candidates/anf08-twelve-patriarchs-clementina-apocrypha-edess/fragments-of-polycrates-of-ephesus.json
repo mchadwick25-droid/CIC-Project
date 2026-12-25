@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-polycrates-of-ephesus",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Polycrates of Ephesus, from his letter to Victor of Rome on the Passover",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-polycrates-of-ephesus"
+ ],
+ "work_lines": [
+  72521,
+  72632
+ ],
+ "in_brief": "Part of a letter from the bishop of Ephesus to Victor and the Roman church, defending the Asian custom of keeping Passover on the fourteenth day. He appeals to Philip, John, Polycarp and his own family of bishops. The ANF footnote traces it to Eusebius.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself Polycrates, says seven relatives were bishops and he is the eighth, and speaks as sixty-five years old in the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72614,
+     "words": "Moreover I also, Polycrates"
+    },
+    {
+     "line": 72616,
+     "words": "seven of my relatives were bishops"
+    },
+    {
+     "line": 72619,
+     "words": "sixty-five years old in the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "It survives here as an extract that the footnote takes from Eusebius's Church History, book five, chapter 24.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72576,
+     "words": "Eusebius, Hist. Eccl"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The extract is from a letter to Victor and the Roman church about the day of keeping the Passover.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72575,
+     "words": "From His Epistle to Victor and the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31315,
+     "words": "letter which he addressed to Victor and the church of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says Victor had asked him to call the Asian bishops together, and that they approved the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72624,
+     "words": "associated with me, whom it was your own desire"
+    },
+    {
+     "line": 72629,
+     "words": "signified their united approval of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The American editor says Polycrates seems to have presided over a synod in 196; the translator says Polycrates died about 200.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72563,
+     "words": "known Polycarp, and Irenæus also.  He seems to have presided"
+    },
+    {
+     "line": 69986,
+     "words": "about 200 a.d."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues for one side: Polycrates says these forebears kept the fourteenth day according to the Gospel, and that threats do not frighten him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72610,
+     "words": "These all kept the"
+    },
+    {
+     "line": 72621,
+     "words": "am not frightened at the things"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Eusebius says Victor at once tried to cut off the Asian churches. The 1890 translator of Eusebius says other churches did not support Victor's severity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31416,
+     "words": "immediately attempted to cut off from"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31184,
+     "words": "did not sympathize with the severe measures of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A letter written by a bishop in a dispute, appealing to the graves of respected leaders and to family custom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72586,
+     "words": "saints.  I speak of Philip"
+    },
+    {
+     "line": 72615,
+     "words": "in accordance with the tradition of my relatives"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The footnote warns that great confusions surround the name Philip, whom the letter calls one of the twelve apostles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72586,
+     "words": "Philip, one of the twelve"
+    },
+    {
+     "line": 72588,
+     "words": "Great confusions adhere to this name."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The footnotes give Greek words behind the translation, which shows the English is made from a Greek text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72579,
+     "words": "᾽Αῤῥαδιούργητον"
+    },
+    {
+     "line": 72599,
+     "words": "priest wearing the mitre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The American editor says the translator of these Remains is B. P. Pratten.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69936,
+     "words": "collaborator, the Rev. B. P. Pratten"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The great lights who rest in Asia",
+   "ref": "Letter to Victor, first part",
+   "lines": [
+    72575,
+    72613
+   ],
+   "anchor": {
+    "line": 72586,
+    "words": "saints.  I speak of Philip"
+   },
+   "speaker": "Polycrates, for the Asian churches",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Polycrates names Philip and his daughters, John, Polycarp, Thraseas, Sagaris, Papirius and Melito as keepers of the fourteenth day.",
+   "limit": "His side of a dispute, and his memory of past generations; the identity of Philip is questioned in the footnote."
+  },
+  {
+   "id": "p2",
+   "label": "Family custom, scripture and obedience to God",
+   "ref": "Letter to Victor, second part",
+   "lines": [
+    72614,
+    72632
+   ],
+   "anchor": {
+    "line": 72616,
+    "words": "seven of my relatives were bishops"
+   },
+   "speaker": "Polycrates",
+   "questions": [
+    "C7.S6",
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "An Asian bishop answers Rome: he follows inherited custom, has read all Scripture, will obey God rather than men, and has his fellow bishops' approval.",
+   "limit": "One party to the quarrel. It does not record Victor's reply or how the matter ended."
+  }
+ ]
+}

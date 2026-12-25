@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/on-the-decease-of-his-brother-satyrus-de-excessu-fratris",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On the Death of His Brother Satyrus (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--on-the-decease-of-his-brother-satyrus-de-excessu-fratris"
+ ],
+ "work_lines": [
+  16972,
+  20227
+ ],
+ "in_brief": "Two addresses Ambrose gave on losing his brother. The first mourns and praises Satyrus at the funeral; the second, at the grave on the seventh day, argues for the resurrection. The 1896 introduction says Ambrose revised both.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The books are headed as Ambrose's. The speaker calls the dead man his brother, speaks of a sister who is a virgin, and calls himself a priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17028,
+     "words": "The Two Books of St. Ambrose, Bishop of Milan"
+    },
+    {
+     "line": 17815,
+     "words": "man in age between a brother and a sister, the one a virgin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction says Satyrus died on 17 October 379, with the first address given at the funeral and the second a week later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16998,
+     "words": "task, he succumbed to a severe illness October 17"
+    },
+    {
+     "line": 17002,
+     "words": "discourse delivered at the funeral of Satyrus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A family death. The second address says they have returned to the grave on the seventh day, and turns from the brother to a general exhortation on resurrection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18189,
+     "words": "him wholly, now, inasmuch as on the seventh day"
+    },
+    {
+     "line": 18191,
+     "words": "thoughts somewhat from my brother to a general exhortation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A funeral oration followed by an address on belief in the resurrection. The introduction says Ambrose revised the two, and they have come down as two books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17005,
+     "words": "St. Ambrose subsequently revised these two"
+    },
+    {
+     "line": 18174,
+     "words": "On the Belief in the Resurrection"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Spoken to a gathered congregation addressed as dearest brethren, including rich and poor, old and young; parts speak directly to the dead brother and to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17035,
+     "words": "hither, dearest brethren, my sacrifice"
+    },
+    {
+     "line": 17095,
+     "words": "strengthen faith and bring consolation. You who are rich weep"
+    },
+    {
+     "line": 18157,
+     "words": "And now to Thee, Almighty God, I commend"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "A grieving brother praising his own kin. The portrait of Satyrus's virtues is offered in mourning and honour, and should be read as such.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17771,
+     "words": "my grief, if I allow myself to speak somewhat fully"
+    },
+    {
+     "line": 17774,
+     "words": "led by weak feelings, but by sound judgment"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The speaker writes amid fear of barbarian attack on Italy, and counts his brother happy to be spared the violence that he describes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17043,
+     "words": "be to God, that in this time of common fear"
+    },
+    {
+     "line": 17483,
+     "words": "that Italy was now oppressed by the nearness"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Ambrose argues from scripture, quoting 2 (4) Esdras as sacred Scripture, and also draws examples from nature and from common report, such as the phoenix.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17976,
+     "words": "I seek again, then, O sacred Scripture"
+    },
+    {
+     "line": 17984,
+     "words": "time, and shalt be praised among women"
+    },
+    {
+     "line": 18992,
+     "words": "That bird in the country of Arabia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an English translation from Latin: an editor's note on a play on words prints the Latin original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17177,
+     "words": "other passages, a play upon words cannot be translated"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "English by H. de Romestin, assisted by E. de Romestin and H. T. F. Duckworth, in volume ten of the Nicene and Post-Nicene Fathers, second series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Translated by The Rev. H. De Romestin"
+    },
+    {
+     "line": 315,
+     "words": "with the Assistance of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Ambrose says Satyrus managed their affairs and settled differences between him and their sister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17610,
+     "words": "business of this world? For thou wast the manager"
+    },
+    {
+     "line": 17614,
+     "words": "between me and my holy sister on any matter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The introduction names the sister Marcellina and says Satyrus had practised as an advocate and held office before managing his brother's secular affairs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16984,
+     "words": "Besides his elder sister"
+    },
+    {
+     "line": 16992,
+     "words": "Satyrus had in his earlier years"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the introduction, lines 16982-17025, and the survey of writings, lines 1326-1337, beyond the note that Ambrose revised the addresses"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Sacrament in a napkin at shipwreck",
+   "ref": "Book I, sections 43-48",
+   "lines": [
+    17641,
+    17749
+   ],
+   "anchor": {
+    "line": 17646,
+    "words": "depart this life without the Mystery"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C6.S4"
+   ],
+   "establishes": "Tells how Satyrus, not yet baptised, got the Sacrament from the initiated, tied it round his neck in shipwreck, and later sought baptism outside any schism.",
+   "limit": "A brother's funeral account of one man's conduct; it is praise, and not a rule about how the eucharist was to be used."
+  },
+  {
+   "id": "p2",
+   "label": "Tears are not unbelief",
+   "ref": "Book I, sections 70-72",
+   "lines": [
+    18013,
+    18057
+   ],
+   "anchor": {
+    "line": 18015,
+    "words": "between believers and unbelievers. Let them"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C12.S5",
+    "C14.S2"
+   ],
+   "establishes": "Says Christians should mourn differently from those without hope of resurrection, while admitting his tears keep returning and that sleep brings his brother back.",
+   "limit": "His own grief and counsel; it sets up an ideal and contrasts it with his picture of pagan mourning."
+  },
+  {
+   "id": "p3",
+   "label": "Meeting the dead brother in sleep",
+   "ref": "Book I, sections 72-75",
+   "lines": [
+    18039,
+    18102
+   ],
+   "anchor": {
+    "line": 18064,
+    "words": "And so when, as a certain evening was drawing on"
+   },
+   "speaker": "Ambrose, addressing Satyrus",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Describes his brother returning to him in sleep and in memory, and asks him to visit and lighten his sorrow.",
+   "limit": "Personal language of mourning in an oration; it is not a general teaching about apparitions."
+  },
+  {
+   "id": "p4",
+   "label": "The last farewell and commending the soul",
+   "ref": "Book I, sections 78-80",
+   "lines": [
+    18133,
+    18165
+   ],
+   "anchor": {
+    "line": 18157,
+    "words": "And now to Thee, Almighty God, I commend"
+   },
+   "speaker": "Ambrose, to Satyrus and to God",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Gives the farewell and last kiss before going to the tomb, and offers the brother's soul to God as a sacrifice.",
+   "limit": "Shows one bishop's prayer at his brother's funeral; it is not a fixed funeral liturgy."
+  },
+  {
+   "id": "p5",
+   "label": "Against excessive mourning; keeping the day of death",
+   "ref": "Book II, sections 5-13",
+   "lines": [
+    18231,
+    18360
+   ],
+   "anchor": {
+    "line": 18237,
+    "words": "And we too forget the birthdays of the departed"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Says Christians keep the day of death, urges restraint in grief, criticises women's public wailing, and advises giving the heir's share to the poor.",
+   "limit": "Moral exhortation; the remarks on women are his judgement. The editors' note about eucharistic offerings is theirs, not the text's."
+  },
+  {
+   "id": "p6",
+   "label": "Can scattered bodies rise? Nature and creation",
+   "ref": "Book II, sections 58-60",
+   "lines": [
+    18974,
+    19040
+   ],
+   "anchor": {
+    "line": 18974,
+    "words": "We come now to a point which much troubles"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Answers a pagan doubt about bodies lost at sea or eaten by beasts, then argues from God's power, the phoenix and human birth from seed.",
+   "limit": "Apologetic argument of its time; the phoenix is taken on common report and writings, not observation."
+  },
+  {
+   "id": "p7",
+   "label": "Better with angels than as beasts; hope of reunion",
+   "ref": "Book II, sections 126-135",
+   "lines": [
+    20087,
+    20227
+   ],
+   "anchor": {
+    "line": 20214,
+    "words": "For what comfort have I left but that I hope"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C13.S5"
+   ],
+   "establishes": "Rejects the transmigration of souls, holds the resurrection to restore the whole person, and hopes his brother's intercessions will soon call him.",
+   "limit": "His account of philosophers is polemical; the hope of a brother's intercession is personal and brief."
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-and-martyrdom-of-st-matthew-the-apostle",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts and Martyrdom of St. Matthew the Apostle",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-and-martyrdom-of-st-matthew-the-apostle"
+ ],
+ "work_lines": [
+  51143,
+  51727
+ ],
+ "in_brief": "A wonder story in which Christ, appearing as a child, sends Matthew to the city of man-eaters, where the king burns him and is afterwards converted. The translator in this volume calls it a much later work than the Acts of Andrew and Matthias, in bad Greek.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The story tells of Matthew's mission to Myrna, the city of man-eaters, his death by fire, the wonders around his body, and the king's conversion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51193,
+     "words": "go into Myrna, the"
+    },
+    {
+     "line": 51461,
+     "words": "he resolved to put him to death by fire"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The telling passes into the first person at Matthew's ascension, saying \"we all saw\"; a note remarks on the change of person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51561,
+     "words": "all saw Matthew rising up"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator judges this a much later production than the Acts of Andrew and Matthias.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36334,
+     "words": "VIII. Acts of Matthew"
+    },
+    {
+     "line": 36335,
+     "words": "much later production than the last"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The translator says the book is written in bad Greek, in a style made cumbrous by participial phrases.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36336,
+     "words": "later production than the last, written in bad Greek"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The translator says Tischendorf published it first, from two manuscripts: a Parisian one of the eleventh century and a later Viennese one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36335,
+     "words": "book is edited by Tischendorf for the first time"
+    },
+    {
+     "line": 36344,
+     "words": "The text is edited from two mss"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The manuscripts differ. The Paris one is usually followed, but the three closing paragraphs come from the Vienna one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51721,
+     "words": "The Paris ms. is usually followed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The translator says confusion between the names Matthew and Matthias probably explains much of the uncertainty in traditions about Matthew.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36338,
+     "words": "Matthew, not Matthias, is the name here"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The story looks back to an earlier mission: Christ sends Matthew to plant a rod by the gate of the church that he and Andrew had founded.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51194,
+     "words": "plant it by the gate of the church"
+    },
+    {
+     "line": 51198,
+     "words": "and Andrew founded; and as soon as thou"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The translator says Nicephorus, in an extract Tischendorf gives, showed acquaintance with this book or something very like it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36341,
+     "words": "Tischendorf gives, in his Prolegomena"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The text dates Matthew's death to 16 November; the Paris manuscript instead gives a commemoration on 14 Gorpiaeus, a month falling partly in August and September.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51711,
+     "words": "the month of November, our Lord Jesus Christ reigning"
+    },
+    {
+     "line": 51719,
+     "words": "shall be the fourteenth of the month of Gorpiæus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A professor's introduction to these apocrypha says none of them ever won general recognition among Christians, still less a place in the New Testament canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The story approves compulsion: the converted king orders every idol destroyed and says anyone found serving or hiding idols shall be punished by the sword.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51689,
+     "words": "break to pieces and destroy every idol"
+    },
+    {
+     "line": 51691,
+     "words": "concealing them, let such an one be subjected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Alexander Walker's English translation, one of the apocrypha translated from Tischendorf's critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "an author's name: the work, lines 51143-51727, and the translator's notice on the Acts of Matthew, lines 36334-36345"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the opening and ending of the work, lines 51143-51180 and 51660-51727, and the translator's notice, lines 36334-36345"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why it was written: the work's ending, lines 51690-51727, and the translator's notice, lines 36334-36345"
+  },
+  {
+   "field": "place",
+   "looked_in": "where it was composed: the translator's notice, lines 36217-36345, and the work's notes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The tree, the baptisms and the night of communion",
+   "ref": "Matthew at the church in Myrna",
+   "lines": [
+    51235,
+    51292
+   ],
+   "anchor": {
+    "line": 51283,
+    "words": "apostle to give them the seal in Christ"
+   },
+   "speaker": "The narrator; Matthew preaching",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "In the story the queen and her household ask for the seal, are baptized in the threefold name, then share the holy mysteries and sing through the night.",
+   "limit": "A wonder tale's picture of rites, from a text its translator judges late. Not evidence for apostolic practice."
+  },
+  {
+   "id": "p2",
+   "label": "Matthew dies and the fire turns on the idols",
+   "ref": "Matthew's martyrdom",
+   "lines": [
+    51453,
+    51546
+   ],
+   "anchor": {
+    "line": 51511,
+    "words": "And Matthew, having looked up to heaven"
+   },
+   "speaker": "The narrator; Matthew and the king",
+   "questions": [],
+   "establishes": "In the story the first fire turns to dew; a greater one leaves Matthew, melts the king's gods and chases him, before Matthew dies.",
+   "limit": "Miracle narrative. It shows what such a story celebrated, not what happened in a persecution."
+  },
+  {
+   "id": "p3",
+   "label": "The offering made for the martyr",
+   "ref": "After the body is sunk at sea",
+   "lines": [
+    51580,
+    51622
+   ],
+   "anchor": {
+    "line": 51584,
+    "words": "sing the Alleluia, and read the Gospel"
+   },
+   "speaker": "The narrator, with a voice directing Bishop Plato",
+   "questions": [
+    "C7.S2",
+    "C13.S5"
+   ],
+   "establishes": "The story shows bishop and people singing psalms, reading the Gospel and offering bread and cup for Matthew, then receiving his coffin from the sea.",
+   "limit": "A legendary scene. It reflects the author's idea of worship at a martyr's death, at an unsettled date."
+  },
+  {
+   "id": "p4",
+   "label": "The king is baptized and his family ordained",
+   "ref": "The conversion of King Fulvanus",
+   "lines": [
+    51623,
+    51674
+   ],
+   "anchor": {
+    "line": 51665,
+    "words": "Matthew appointed the king a presbyter"
+   },
+   "speaker": "The narrator; Bishop Plato and the appearing Matthew",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "The story has the king examined, confess, be anointed, baptized in the sea and given communion; Matthew makes him presbyter, his son deacon, their wives presbyteress and deaconess.",
+   "limit": "Instant ordinations by an apparition, in a tale. A note says a Vienna manuscript calls both women deaconesses."
+  },
+  {
+   "id": "p5",
+   "label": "The king decrees the end of idols",
+   "ref": "The king's decree",
+   "lines": [
+    51675,
+    51696
+   ],
+   "anchor": {
+    "line": 51689,
+    "words": "break to pieces and destroy every idol"
+   },
+   "speaker": "The king in the story",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The story has the converted king order idols destroyed, with the sword for anyone still serving them, and all obey rejoicing.",
+   "limit": "A fictional king's decree. It shows what the narrative approved, not a law that was passed."
+  }
+ ]
+}

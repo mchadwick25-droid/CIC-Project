@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "palladius-lausiac-history-clarke1918/lausiac-history",
+ "file": "palladius_lausiac-history_clarke1918.txt",
+ "title": "The Lausiac History: lives of desert and other ascetics, by Palladius",
+ "row_ids": [
+  "palladius_lausiac-history--lausiac-history",
+  "palladius_lausiac-history--lausiac-history-2",
+  "palladius_lausiac-history--lausiac-history-3",
+  "palladius_lausiac-history--lausiac-history-4",
+  "palladius_lausiac-history--lausiac-history-5",
+  "palladius_lausiac-history--lausiac-history-6"
+ ],
+ "work_lines": [
+  165,
+  1363
+ ],
+ "in_brief": "Palladius, a bishop who had lived among Egyptian monks, wrote these short lives of holy men and women for the court official Lausus, about 419-420 on the translator's reckoning. Some he saw himself; others he heard about. He admires ascetics, takes sides, and tells wonders. This is Clarke's 1918 English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The covering letter is headed as written by Palladius the bishop. The writer speaks in the first person of his journeys and of meeting many holy people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "COPY OF A LETTER WRITTEN BY PALLADIUS THE BISHOP TO LAUSUS"
+    },
+    {
+     "line": 187,
+     "words": "have been in contact with many of the saints"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "He says he writes in his thirty-third year among the brethren, the twentieth of his episcopate and the fifty-sixth of his life. The translator takes this as 419-420.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "the twentieth year of my episcopate, and the fifty-sixth"
+    },
+    {
+     "line": 657,
+     "words": "13. 4 I.e. 419-420."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The book is addressed to Lausus, who had asked for it. The translator identifies him as chamberlain at the court of Theodosius II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "reverencing the command of your magnanimity"
+    },
+    {
+     "line": 643,
+     "words": "Lausus was praepositus (i.e. sacri cubiculi) at the court of Theodosius II"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Lausus wanted accounts of holy men and women. Palladius offers them to him as a reminder against forgetfulness and a help to growth in piety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "You were asking for accounts of the fathers, both male and female"
+    },
+    {
+     "line": 185,
+     "words": "an unfailing cure for forgetfulness"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A collection of short lives and anecdotes about ascetics, told to benefit the reader, drawn both from people Palladius saw and from reports he had heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "both those whom I had seen and those about whom I had heard"
+    },
+    {
+     "line": 187,
+     "words": "not to glorify them, but to benefit their readers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Palladius writes from inside the desert movement. He lived in Egyptian monastic settlements, including nine years at Cellia, and says he belonged to Evagrius' circle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "I sojourned in this Cellia nine years"
+    },
+    {
+     "line": 423,
+     "words": "I confessed that I belonged to Evagrius' society"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He says he became caught up in the trouble around \"the blessed John\", whom the translator identifies as Chrysostom, and later went to Rome on John's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "having become embroiled in the disturbance connected with the blessed John"
+    },
+    {
+     "line": 583,
+     "words": "went to Rome because of the blessed bishop John"
+    },
+    {
+     "line": 1113,
+     "words": "238. 2 Chrysostom."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His judgement of Jerome is severe: he says Jerome's temper overshadowed his achievements and that jealousy held Paula back. The translator says the dislike was mutual.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "showed qualities of temper so disastrous"
+    },
+    {
+     "line": 475,
+     "words": "he hindered her by his jealousy"
+    },
+    {
+     "line": 1119,
+     "words": "Palladius' unfavourable opinion of Jerome was reciprocated"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is W. K. Lowther Clarke's English. His notes show a Greek original, and name Butler's Greek text, sometimes departing from its readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 655,
+     "words": "the long and involved sentence of the original"
+    },
+    {
+     "line": 891,
+     "words": "in place of w(j e)pi\\ i(ere/wn of Butler's text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held file is Clarke's 1918 translation (SPCK and Macmillan), with footnotes moved to the end. One note cites an Introduction, but the file opens with Palladius' own introductory pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Clarke, W.K. Lowther (Translator)"
+    },
+    {
+     "line": 631,
+     "words": "[Footnotes renumbered and moved to the end]"
+    },
+    {
+     "line": 1029,
+     "words": "See Introduction, p. 23"
+    },
+    {
+     "line": 165,
+     "words": "INTRODUCTORY PIECES"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Clarke reports that the Preface is considered spurious by Butler, and that some manuscripts leave out the chapter on Evagrius because of his link with Origen's teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 633,
+     "words": "Butler prints this Preface, but considers it spurious"
+    },
+    {
+     "line": 1149,
+     "words": "the present chapter is omitted in some MSS. of Palladius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Some passages, including the one on Paula in chapter XLI, stand in square brackets. Clarke says these translate Butler's Greek where it is a critical reconstruction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "Among them was the Roman lady Paula"
+    },
+    {
+     "line": 1189,
+     "words": "Passages enclosed in square brackets are translations of Butler's Greek text"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Not every detail holds as history, on the translator's showing: he calls the story of Athanasius hiding six years with a virgin unhistorical, and says Potamiaena's date must be mistaken.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1343,
+     "words": "the story as it stands is unhistorical"
+    },
+    {
+     "line": 729,
+     "words": "must have been mistaken as to the date"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The translator notes that Palladius' version of Pachomius' rule is disputed: Ladeuze rates it below the Lives, while Butler calls it probably the most authentic summary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1033,
+     "words": "the Rule in its various recensions to be inferior in authority"
+    },
+    {
+     "line": 1049,
+     "words": "probably the most authentic epitome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, letter and prologue (lines 165-193), chapter XXXV, and the footnotes on the prologue and date, for where the book was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes, and counsel on fasting and wine",
+   "ref": "Prologue",
+   "lines": [
+    183,
+    193
+   ],
+   "anchor": {
+    "line": 189,
+    "words": "to drink wine with reason is better than to drink water with pride"
+   },
+   "speaker": "Palladius, to Lausus",
+   "questions": [
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "Palladius states his aim and sources, and urges reason over vows: eating or abstaining matters less than faith working through love.",
+   "limit": "One writer's advice to one court official. It does not show what monasteries required about food or vows."
+  },
+  {
+   "id": "p2",
+   "label": "Daily life and order on the mountain of Nitria",
+   "ref": "Ch. VII",
+   "lines": [
+    223,
+    227
+   ],
+   "anchor": {
+    "line": 225,
+    "words": "On the mountain live some 5000 men with different modes of life"
+   },
+   "speaker": "Palladius, from his year there",
+   "questions": [
+    "C12.S1",
+    "C12.S3",
+    "C7.S4"
+   ],
+   "establishes": "Varied ways of living, manual work, psalm singing, eight priests, church on Saturday and Sunday, hospitality to strangers and whipping of offenders.",
+   "limit": "An eyewitness's picture of one settlement, written many years later. The numbers are his round estimates."
+  },
+  {
+   "id": "p3",
+   "label": "Amoun and his wife choose a celibate marriage",
+   "ref": "Ch. VIII",
+   "lines": [
+    229,
+    233
+   ],
+   "anchor": {
+    "line": 231,
+    "words": "Let us then do well by sleeping in future each of us separately"
+   },
+   "speaker": "Palladius, repeating what Arsisius used to say",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "A young man pressed into marriage persuades his wife to live in virginity; after eighteen years, at her proposal, they live apart.",
+   "limit": "A second-hand story told in admiration of ascetics. It does not show how ordinary Christian marriages were expected to go."
+  },
+  {
+   "id": "p4",
+   "label": "The rule and the monasteries of Pachomius",
+   "ref": "Ch. XXXII",
+   "lines": [
+    397,
+    405
+   ],
+   "anchor": {
+    "line": 401,
+    "words": "Thou shalt allow each man to eat and drink according to his strength"
+   },
+   "speaker": "Palladius, quoting a rule said to be given by an angel",
+   "questions": [
+    "C12.S1",
+    "C7.S3",
+    "C10.S4"
+   ],
+   "establishes": "Food and work fitted to strength, fixed numbers of prayers, three years' probation, many trades, and surplus supplying women's houses and prisons.",
+   "limit": "Palladius' version of the rule; the translator's notes record dispute over its accuracy and correct some figures.",
+   "read_with": "Clarke's notes on this chapter"
+  },
+  {
+   "id": "p5",
+   "label": "The women's monastery: a slander, two suicides, a hidden saint",
+   "ref": "Ch. XXXIII-XXXIV",
+   "lines": [
+    407,
+    417
+   ],
+   "anchor": {
+    "line": 411,
+    "words": "he ordered first that the sacrifice should not be offered for either of them"
+   },
+   "speaker": "Palladius",
+   "questions": [
+    "C3.S7",
+    "C7.S2",
+    "C8.S1"
+   ],
+   "establishes": "After two sisters took their lives, a priest refused the offering for both and barred accomplices from Communion. A despised sister is honoured by an anchorite.",
+   "limit": "Stories told by a man about a women's house; the women do not write. It does not show a general church rule."
+  },
+  {
+   "id": "p6",
+   "label": "Ephraim organises relief in a famine",
+   "ref": "Ch. XL",
+   "lines": [
+    469,
+    471
+   ],
+   "anchor": {
+    "line": 471,
+    "words": "partitioned the porticoes and made up some 300 beds"
+   },
+   "speaker": "Palladius",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Palladius tells how Ephraim the deacon of Edessa rebuked the rich, raised money, nursed the starving, buried the dead and died soon after.",
+   "limit": "A brief account by an admirer who introduces it as something the reader must have heard. It is not Ephraim's own testimony."
+  },
+  {
+   "id": "p7",
+   "label": "Melania the younger renounces marriage and wealth",
+   "ref": "Ch. LXI",
+   "lines": [
+    579,
+    583
+   ],
+   "anchor": {
+    "line": 581,
+    "words": "she freed 8000 slaves who wished freedom"
+   },
+   "speaker": "Palladius, quoting Melania's words to her husband",
+   "questions": [
+    "C8.S3",
+    "C8.S4",
+    "C8.S5",
+    "C10.S2"
+   ],
+   "establishes": "Married at thirteen, she gave up marriage after losing two sons, gave away wealth and freed 8000 slaves; the rest, he says, preferred to serve her brother.",
+   "limit": "An admiring account by a man her household had hosted. The figures are his, and the slaves' own views are not heard directly."
+  },
+  {
+   "id": "p8",
+   "label": "Evagrius: his flight from Constantinople and his desert struggles",
+   "ref": "Ch. XXXVIII",
+   "lines": [
+    453,
+    459
+   ],
+   "anchor": {
+    "line": 457,
+    "words": "prayed to God in supplication that he would put some obstacle"
+   },
+   "speaker": "Palladius, partly reporting what Evagrius told him",
+   "questions": [
+    "C13.S1",
+    "C13.S2"
+   ],
+   "establishes": "A deacon flees his desire for a high-ranking woman after a vision, takes up monastic life through Melania, and fights demons through severe discipline and prayer.",
+   "limit": "A disciple's admiring portrait of his teacher. Visions and demonic attacks are reported as Palladius and Evagrius understood them.",
+   "read_with": "Clarke's note on the manuscripts that omit this chapter"
+  }
+ ]
+}

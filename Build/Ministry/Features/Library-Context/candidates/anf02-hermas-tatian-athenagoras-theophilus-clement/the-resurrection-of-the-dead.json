@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-resurrection-of-the-dead",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Athenagoras, On the Resurrection of the Dead",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--the-resurrection-of-the-dead"
+ ],
+ "work_lines": [
+  13454,
+  14703
+ ],
+ "in_brief": "A treatise by Athenagoras on the resurrection of the dead. It first answers disbelief and doubt, including an objection about bodies that have been eaten, and then argues that the resurrection is true. Its exact date is not known.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as the treatise of Athenagoras, Athenian, philosopher and Christian, on the resurrection of the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13459,
+     "words": "The Athenian, Philosopher and Christian,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The introductory notice holds it certain that Athenagoras was an Athenian philosopher who had embraced Christianity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11362,
+     "words": "We know with certainty regarding"
+    },
+    {
+     "line": 11363,
+     "words": "Athenagoras, that he was an Athenian philosopher who had"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The notice thinks it was probably written somewhat after his Apology, which it dates to about 177; the exact date cannot be determined.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11366,
+     "words": "was presented to the Emperors Aurelius and Commodus about"
+    },
+    {
+     "line": 11369,
+     "words": "this work was composed somewhat later than the Apology"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The Apology breaks off by putting off a discourse on the resurrection; an editorial note there infers that this treatise was written afterwards.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13412,
+     "words": "But let us defer the discourse"
+    },
+    {
+     "line": 13414,
+     "words": "[It is a fair inference that The Discourse was written after"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The treatise has two parts: arguments in defence of the truth, answering disbelief, and then arguments about the truth itself, showing that the resurrection is so.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13484,
+     "words": "bestow attention on such subjects should adopt two lines of argument, one"
+    },
+    {
+     "line": 13954,
+     "words": "must now pass on to what we proposed, and show the truth of the doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Athenagoras writes because some wholly disbelieve the resurrection, others doubt it, and even some who accept the first principles do not know what to believe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13510,
+     "words": "in regard to this subject also we find some utterly disbelieving,"
+    },
+    {
+     "line": 13512,
+     "words": "some who are as much at a loss what to believe as those"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "A remark that he speaks for those present and others who may attend suggests that hearers were in view as well as readers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14616,
+     "words": "those present, therefore, and of others who may pay attention to this"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says proof must start not from what certain people think or have thought, but from the common and natural notion of the matter or from first truths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14106,
+     "words": "confidence in what is said, must begin, not from anything without, nor"
+    },
+    {
+     "line": 14111,
+     "words": "but from the common and natural notion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Chapter 4 states the objectors' case about bodies eaten by animals and by people; its words are not Athenagoras's own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13618,
+     "words": "These persons, to wit, say that many bodies of those"
+    },
+    {
+     "line": 13642,
+     "words": "they establish, as they suppose, the impossibility of the resurrection,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His answer in chapters 5 to 7 rests on an account of how food is digested and joined to the body, the physiology he had to hand.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13672,
+     "words": "even everything which has been digested in the stomach and received the"
+    },
+    {
+     "line": 13695,
+     "words": "it follows that whatever is alien from the nourishment"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The editor's note compares the English with the Greek original and finds the English too weak at one point.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14107,
+     "words": "Not strong enough for the force of the original:"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text is the English of the Rev. B. P. Pratten in volume II of the Ante-Nicene Fathers, with bracketed notes by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11210,
+     "words": "[Translated by the Rev. B. P. Pratten.]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The notice observes that early writers scarcely name Athenagoras: only two references to him and his writings had been found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11347,
+     "words": "the name of Athenagoras is scarcely ever mentioned. Only two references"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Introductory Note on Athenagoras (lines 11203-11400); chapters 1 and 25 of the treatise; the heading calls him Athenian but the passages read do not say where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A resurrection is not impossible for God",
+   "ref": "On the Resurrection, ch. 2-3",
+   "lines": [
+    13523,
+    13611
+   ],
+   "anchor": {
+    "line": 13582,
+    "words": "that His power is sufficient for the"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He argues that God knows where every part of a dissolved body goes and that the power which first made bodies can raise them again.",
+   "limit": "A philosophical argument that grants God as Creator; it is aimed at people who accept that premise or must answer it."
+  },
+  {
+   "id": "p2",
+   "label": "Bodies eaten and rebuilt: the objection and the reply",
+   "ref": "On the Resurrection, ch. 4-7",
+   "lines": [
+    13616,
+    13792
+   ],
+   "anchor": {
+    "line": 13654,
+    "words": "But it appears to me that such persons, in the first"
+   },
+   "speaker": "Objectors in ch. 4; Athenagoras from ch. 5",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Objectors say human flesh passes into other bodies and cannot be restored to both; Athenagoras answers that only fitting food is truly joined to a body, and each body rises from its own proper parts.",
+   "limit": "Chapter 4 is the opponents' case. The reply depends on ancient ideas of nourishment."
+  },
+  {
+   "id": "p3",
+   "label": "Why humans were made: to continue for ever",
+   "ref": "On the Resurrection, ch. 12-13",
+   "lines": [
+    13966,
+    14091
+   ],
+   "anchor": {
+    "line": 14065,
+    "words": "our belief rests on a most infallible guarantee"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C3.S6",
+    "C12.S7"
+   ],
+   "establishes": "He argues that God made humans neither in vain nor for his own need, but to live on and contemplate him, so the maker's purpose guarantees the resurrection.",
+   "limit": "An argument from purpose by one Christian philosopher. The bracketed praise is the editor's."
+  },
+  {
+   "id": "p4",
+   "label": "Death and sleep",
+   "ref": "On the Resurrection, ch. 16",
+   "lines": [
+    14223,
+    14272
+   ],
+   "anchor": {
+    "line": 14257,
+    "words": "of the physical powers, which naturally takes place in sleep"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Life interrupted by death may still be called one life, as we count life broken by sleep; the body reaches immortality through change.",
+   "limit": "An analogy offered in support, not a proof on its own."
+  },
+  {
+   "id": "p5",
+   "label": "Judgment must reach soul and body together",
+   "ref": "On the Resurrection, ch. 18",
+   "lines": [
+    14313,
+    14384
+   ],
+   "anchor": {
+    "line": 14359,
+    "words": "if the righteous judgment awards to both together"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Since soul and body act together, a just judgment must reward or punish both; this does not happen in this life, so the dead must be raised.",
+   "limit": "His argument from justice; it assumes that God judges. He cites the apostle's words only at the close."
+  },
+  {
+   "id": "p6",
+   "label": "The final end of human life",
+   "ref": "On the Resurrection, ch. 24-25",
+   "lines": [
+    14605,
+    14676
+   ],
+   "anchor": {
+    "line": 14666,
+    "words": "cause of an intelligent life and rational judgment"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C12.S7",
+    "C3.S6"
+   ],
+   "establishes": "The human end is not freedom from pain or bodily pleasure, but delighting without ceasing in the contemplation of God, which requires body and soul reunited.",
+   "limit": "A philosophical statement of the goal of life. He adds that most people pass through life without attaining it."
+  }
+ ]
+}

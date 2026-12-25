@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/a-discussion-of-confession",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "A Discussion of Confession (Luther, 1520)",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--a-discussion-of-confession"
+ ],
+ "work_lines": [
+  2856,
+  3993
+ ],
+ "in_brief": "Luther's 1520 Latin advice on how to confess. He asks penitents to rest on God's promise of pardon, confess briefly by the Commandments, and not try to list every sin. He criticises church rules that trouble consciences and questions self-chosen vows.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1915 volume presents this as Martin Luther's work, translated by C. M. Jacobs, with an introduction by H. E. Jacobs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "DISCUSSION OF CONFESSION (1520)"
+    },
+    {
+     "line": 57,
+     "words": "Introduction (H. E. Jacobs)\n    Translation (C. M. Jacobs)\nTHE FOURTEEN"
+    },
+    {
+     "line": 3088,
+     "words": "Henry E. Jacobs."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the treatise 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2857,
+     "words": "(CONFITENDI RATIO)\n1520"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "H. E. Jacobs places it at the end of a series of tracts on the confessional, after October 1517 and before Luther's final break with Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2860,
+     "words": "culmination of a series of tracts"
+    },
+    {
+     "line": 2862,
+     "words": "before his final breach with Rome"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Luther opens by saying that human doctrines have led almost all consciences of his age into false trust in their own righteousness and works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3176,
+     "words": "consciences of almost all have been led"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a set of practical directions under numbered heads for someone going to confession, with advice for confessors and complaints against current rules.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3179,
+     "words": "for him who is about\nto go to confession"
+    },
+    {
+     "line": 3857,
+     "words": "My advice is that the confessor beware"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "H. E. Jacobs judges that, being in Latin, it was meant more for educated readers than as a popular presentation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2886,
+     "words": "intended\nmore for the educated man"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work, titled Confitendi Ratio, is a Latin reworking; the volume's translators worked from Latin and German texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2885,
+     "words": "of which\nthis is a Latin re-elaboration"
+    },
+    {
+     "line": 186,
+     "words": "the Latin of the German\nUniversities"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "H. E. Jacobs calls it a Latin reworking of Luther's German instruction on how to confess, dating that 1519 in his text but 1518 in his footnote.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2885,
+     "words": "wie man beichten soll_ of 1519"
+    },
+    {
+     "line": 3111,
+     "words": "prepared by request of Spalatin"
+    },
+    {
+     "line": 3113,
+     "words": "Published 1518. Contains eight introductory"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Luther argues in his own voice against confession practice as then taught, especially long catalogues of sins and church-made rules treated as weightier than God's commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3523,
+     "words": "That hateful and\nwearisome catalogue of distinctions"
+    },
+    {
+     "line": 3581,
+     "words": "to distinguish with\ngreat care between sins committed"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He draws on Augustine's Confessions and John Gerson's advice, and says the book On True and False Penitence is falsely ascribed to Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3325,
+     "words": "For thus St. Augustine prays"
+    },
+    {
+     "line": 3664,
+     "words": "as John Gerson[20] used to advise"
+    },
+    {
+     "line": 3574,
+     "words": "by a\nlying title, to St. Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Luther leaves some points open: whether hidden sins of the heart belong to sacramental confession, and whether the guilt of any sin can be reserved to higher authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3362,
+     "words": "is more than I can say. I should prefer"
+    },
+    {
+     "line": 3728,
+     "words": "I am in doubt, and have not yet"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The introduction's contrast between Roman Catholic and Lutheran confession is a 1915 editor's reading, citing later Lutheran confessional documents; it is not part of Luther's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2938,
+     "words": "radical difference between the"
+    },
+    {
+     "line": 2981,
+     "words": "as the Augsburg Confession\ndeclares"
+    },
+    {
+     "line": 3088,
+     "words": "Henry E. Jacobs."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English omits the paraphrase of the apocryphal Prayer of Manasseh that the original appends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3881,
+     "words": "paraphrase of the apocryphal\nPrayer of Manasseh"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text's numbered heads run from Third to Fifth with no Fourth heading, so the numbering should be checked against another printing before being cited.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3252,
+     "words": "THIRD\n\n[Sidenote: The Purpose of a Better Life--Its Necessity]"
+    },
+    {
+     "line": 3327,
+     "words": "FIFTH\n\n[Sidenote: The Purpose of a Better Life--Its Nature]"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction by H. E. Jacobs and the translated text, lines 2856-3882"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Trust God's promise, not your own confession",
+   "ref": "First and Second",
+   "lines": [
+    3165,
+    3251
+   ],
+   "anchor": {
+    "line": 3181,
+    "words": "place his trust in his confession"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "Luther teaches that the penitent must trust God's promise of pardon, not the worth or completeness of the confession, and supports the promise from scripture.",
+   "limit": "Luther's own instruction in 1520; it shows what he urged, not how penitents then behaved."
+  },
+  {
+   "id": "p2",
+   "label": "Purpose to amend, and honesty before God",
+   "ref": "Third and following",
+   "lines": [
+    3252,
+    3326
+   ],
+   "anchor": {
+    "line": 3281,
+    "words": "it were better for"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "One should confess first to God without pretence; who lacks any wish for a better life had better stay away, whatever the church commands.",
+   "limit": "Read to the end: the person troubled by lacking that wish is told to pray for it. One reformer's advice."
+  },
+  {
+   "id": "p3",
+   "label": "Hidden sins of the heart",
+   "ref": "Sixth and Seventh",
+   "lines": [
+    3356,
+    3422
+   ],
+   "anchor": {
+    "line": 3360,
+    "words": "Whether the hidden sins of the heart"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Luther doubts that secret sins of the heart must be confessed to a priest; at most, those where the will fully consented.",
+   "limit": "He says plainly he cannot settle the question. His suspicion about prelates' motives is polemic."
+  },
+  {
+   "id": "p4",
+   "label": "Not every mortal sin can be told",
+   "ref": "Eighth",
+   "lines": [
+    3423,
+    3507
+   ],
+   "anchor": {
+    "line": 3443,
+    "words": "ever confess all his\nmortal sins"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "No one can know or confess all his sins; the yearly duty to confess all must be read loosely, as covering what conscience actually accuses.",
+   "limit": "Argues against the distinction of mortal and venial sins as theologians then drew it; their side is heard only through him."
+  },
+  {
+   "id": "p5",
+   "label": "Short confession guided by the Commandments",
+   "ref": "Ninth",
+   "lines": [
+    3508,
+    3576
+   ],
+   "anchor": {
+    "line": 3551,
+    "words": "Confession should be brief"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Luther rejects elaborate catalogues of sins and asks for a brief confession by the Commandments, leaving out the last two.",
+   "limit": "His proposal for practice; the catalogues he mocks are described by an opponent of them."
+  },
+  {
+   "id": "p6",
+   "label": "Communion now and then without confession",
+   "ref": "Eleventh",
+   "lines": [
+    3660,
+    3708
+   ],
+   "anchor": {
+    "line": 3666,
+    "words": "without confession, even if he"
+   },
+   "speaker": "Martin Luther, following advice he ascribes to John Gerson",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "He advises going to the sacrament occasionally without prior confession, to learn trust in God's mercy, while saying one should not always do so.",
+   "limit": "Advice for troubled consciences, with lesser faults in view; not a rejection of confession."
+  },
+  {
+   "id": "p7",
+   "label": "Vows of pilgrimage and fasting against baptismal vows",
+   "ref": "Last",
+   "lines": [
+    3751,
+    3839
+   ],
+   "anchor": {
+    "line": 3782,
+    "words": "except those which we take in baptism"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Luther ranks self-chosen vows such as pilgrimages below God's commands and baptismal vows, denies popes special power to dispense vows to God, and questions childhood vows of chastity.",
+   "limit": "His wishes and opinions in 1520; he does not here call all existing vows void."
+  },
+  {
+   "id": "p8",
+   "label": "Penances that forbid marital relations",
+   "ref": "Last, abuses of penance",
+   "lines": [
+    3840,
+    3882
+   ],
+   "anchor": {
+    "line": 3847,
+    "words": "deprive him of the right to pay the debt of matrimony"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Luther attacks a penance, set in cases of incest, that barred a spouse from marital relations while forbidding separation, and tells confessors to impose another penance or none.",
+   "limit": "His report and judgment of a practice; it does not show how often the penance was imposed."
+  }
+ ]
+}

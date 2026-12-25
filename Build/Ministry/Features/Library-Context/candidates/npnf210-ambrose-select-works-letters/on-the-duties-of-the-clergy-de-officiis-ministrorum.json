@@ -1,0 +1,359 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/on-the-duties-of-the-clergy-de-officiis-ministrorum",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On the Duties of the Clergy, three books (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--on-the-duties-of-the-clergy-de-officiis-ministrorum"
+ ],
+ "work_lines": [
+  1713,
+  10402
+ ],
+ "in_brief": "A bishop's three books of moral teaching for his clergy, built on the plan of Cicero's work on duties and argued from scripture. They treat what is virtuous, what is useful, and how the two meet.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as Ambrose's, bishop of Milan. The speaker says he was taken from a judge's seat into the priesthood and had to teach before he had learned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1782,
+     "words": "Three Books on the Duties of the Clergy"
+    },
+    {
+     "line": 1844,
+     "words": "For I was carried off from the judgment seat"
+    },
+    {
+     "line": 1854,
+     "words": "not yet learnt. So it happened that I began to teach"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction says the treatise was probably composed about 391.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1775,
+     "words": "treatise was probably composed about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Ambrose writes to those he calls his children, begotten in the Gospel, and at points addresses them as Levites and priests. The introduction understands them as his own clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2201,
+     "words": "children. For I love you, whom I have begotten"
+    },
+    {
+     "line": 5718,
+     "words": "ought ye Levites no longer to be bound down"
+    },
+    {
+     "line": 1724,
+     "words": "very highly the dignity of the ministerial office"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ambrose says that meditating on Psalm 39, with its lessons on silence and contempt of riches, moved him to write on duties for his children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2186,
+     "words": "this psalm, it has come to my mind to write"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A moral handbook in three books: the first on what is becoming, the second on what is expedient, the third on the two together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1737,
+     "words": "teaching in the first"
+    },
+    {
+     "line": 1762,
+     "words": "In the third book he treats of duties of perfection"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Ambrose says Cicero wrote on duties for his son and that he does the same for his children. He holds that philosophers took their best ideas from scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2198,
+     "words": "myself. And as Cicero wrote for the instruction of his"
+    },
+    {
+     "line": 3950,
+     "words": "But whence have they got such ideas but"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A Christian bishop correcting philosophers: he measures duty by eternal life and counts earthly wealth and advantage as burdens if not given up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2281,
+     "words": "But we measure nothing at all but that which"
+    },
+    {
+     "line": 2286,
+     "words": "advantages in opportunities and in the wealth"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The story of breaking up church vessels to ransom captives is Ambrose's defence of his own act, which he says gave the Arians something to blame.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7956,
+     "words": "case, or to suffer odium rather than"
+    },
+    {
+     "line": 7958,
+     "words": "once brought odium on myself because I broke up"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an English translation; an editor's note on the work quotes its Latin text and reports variant readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5003,
+     "words": "The Latin text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "English by H. de Romestin, assisted by E. de Romestin and H. T. F. Duckworth, in volume ten of the Nicene and Post-Nicene Fathers, second series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Translated by The Rev. H. De Romestin"
+    },
+    {
+     "line": 315,
+     "words": "with the Assistance of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The volume's survey reports a separate edition of the work by Krabinger in 1857 with considerable improvements in the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "Latinæ Selecta, Leipzig, Tauchnitz. The"
+    },
+    {
+     "line": 426,
+     "words": "Krabinger, Tübingen, 1857"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A bishop who had to learn while teaching",
+   "ref": "Book I, chapter 1",
+   "lines": [
+    1794,
+    1860
+   ],
+   "anchor": {
+    "line": 1844,
+    "words": "For I was carried off from the judgment seat"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Says he was carried from public office into the priesthood and began teaching his people before he had learned.",
+   "limit": "His own modest account at the opening of a treatise; it does not describe how his election happened."
+  },
+  {
+   "id": "p2",
+   "label": "Ordinary and perfect duties; mercy to the poor",
+   "ref": "Book I, chapter 11",
+   "lines": [
+    2392,
+    2455
+   ],
+   "anchor": {
+    "line": 2399,
+    "words": "Every duty is"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C10.S2",
+    "C4.S1"
+   ],
+   "establishes": "Distinguishes keeping the commandments from the perfect way of giving all, and says mercy to the poor helps the giver's salvation.",
+   "limit": "One bishop's moral teaching with its own language of reward; it should not be read through later disputes about merit."
+  },
+  {
+   "id": "p3",
+   "label": "Nature gave all things in common",
+   "ref": "Book I, chapter 28",
+   "lines": [
+    3909,
+    4018
+   ],
+   "anchor": {
+    "line": 3938,
+    "words": "with nature, for nature has poured forth all things"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C10.S1",
+    "C10.S3"
+   ],
+   "establishes": "Teaches that the earth was given as a common possession and that greed made it the right of a few.",
+   "limit": "A principle about justice and mutual help; these lines do not set out a rule that Christians must give up property."
+  },
+  {
+   "id": "p4",
+   "label": "The clergy's marriage and purity",
+   "ref": "Book I, chapter 50",
+   "lines": [
+    5747,
+    5784
+   ],
+   "anchor": {
+    "line": 5767,
+    "words": "But ye know that the ministerial office"
+   },
+   "speaker": "Ambrose, to clergy",
+   "questions": [
+    "C6.S6",
+    "C8.S5"
+   ],
+   "establishes": "Bars the twice-married from ordination, expects ministers to abstain from marital intercourse, and complains that in remote places some priests have had children.",
+   "limit": "A bishop's demand of his clergy; the complaint itself shows that practice differed in places."
+  },
+  {
+   "id": "p5",
+   "label": "Church gold broken up to ransom captives",
+   "ref": "Book II, chapter 28",
+   "lines": [
+    7940,
+    8070
+   ],
+   "anchor": {
+    "line": 7958,
+    "words": "once brought odium on myself because I broke up"
+   },
+   "speaker": "Ambrose; Lawrence's saying is quoted",
+   "questions": [
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "Defends melting consecrated vessels to redeem captives and feed the poor, and sets rules for which vessels may be used.",
+   "limit": "A defence of his own disputed act; the story of Lawrence is told as an example, not examined."
+  },
+  {
+   "id": "p6",
+   "label": "A Christian may not kill to save his life",
+   "ref": "Book III, chapter 4",
+   "lines": [
+    8621,
+    8698
+   ],
+   "anchor": {
+    "line": 8674,
+    "words": "yet I do not think that a Christian, a just and a wise man"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Holds that a just Christian should not save his life by another's death, nor return an armed robber's blows.",
+   "limit": "Said of self-defence in this moral argument; the same work praises some courage in war, so it is not a whole teaching on arms."
+  },
+  {
+   "id": "p7",
+   "label": "Feeding strangers in a famine",
+   "ref": "Book III, chapter 7",
+   "lines": [
+    8964,
+    9089
+   ],
+   "anchor": {
+    "line": 8977,
+    "words": "who would forbid the city to strangers"
+   },
+   "speaker": "Ambrose; an unnamed prefect's speech is reported",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Condemns expelling strangers in famine, praises a prefect who raised money to feed them, and contrasts a recent expulsion at Rome.",
+   "limit": "An example told to show virtue and usefulness agree; the prefect's speech is Ambrose's telling."
+  },
+  {
+   "id": "p8",
+   "label": "Clerics and money",
+   "ref": "Book III, chapter 9",
+   "lines": [
+    9139,
+    9182
+   ],
+   "anchor": {
+    "line": 9157,
+    "words": "Hence rise inheritances sought by cunning"
+   },
+   "speaker": "Ambrose, to clergy",
+   "questions": [
+    "C10.S7",
+    "C6.S8"
+   ],
+   "establishes": "Warns clergy against trade, scheming for inheritances and meddling in money suits, and says a priest should harm no one.",
+   "limit": "Rules for clergy; the warnings suggest dangers he saw, not how common they were."
+  }
+ ]
+}

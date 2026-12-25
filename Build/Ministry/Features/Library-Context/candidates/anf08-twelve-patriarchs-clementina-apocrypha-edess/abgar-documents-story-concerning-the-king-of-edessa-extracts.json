@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/abgar-documents-story-concerning-the-king-of-edessa-extracts",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Abgar documents: the story of the King of Edessa, and extracts about Abgar and Addaeus",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--abgar-documents-story-concerning-the-king-of-edessa-extracts"
+ ],
+ "work_lines": [
+  60979,
+  61561
+ ],
+ "in_brief": "A Syriac copy of Eusebius's story of King Abgar's letters with Jesus and Thaddaeus's mission to Edessa, followed by short extracts from various manuscripts about Abgar and Addaeus. Whether the letters and much else are genuine was disputed by the scholars this volume quotes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Two groups of pieces: the story of the King of Edessa with the two letters, then numbered extracts from various books about Abgar and the apostle Addaeus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60996,
+     "words": "Concerning the King of Edessa"
+    },
+    {
+     "line": 61349,
+     "words": "Extracts from Various Books Concerning"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The story is an extract from Eusebius of Caesarea's Church History, book 1, chapter 13, copied in a Syriac manuscript numbered 14,639.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60986,
+     "words": "Church. By Eusebius"
+    },
+    {
+     "line": 60989,
+     "words": "taken is numbered 14,639"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The extracts come from different sources, among them teaching and a letter ascribed to Addaeus, a homily of Mar Jacob, and an apocryphal work on Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61398,
+     "words": "From the epistle of Addæus the apostle"
+    },
+    {
+     "line": 61522,
+     "words": "From the homily composed by the holy Mar Jacob"
+    },
+    {
+     "line": 61449,
+     "words": "It consists of an apocryphal work on the Virgin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Eusebius presents the story as written evidence from the record books kept at Edessa, with the letters translated from Aramaic into Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61055,
+     "words": "which is taken from the Book of Records"
+    },
+    {
+     "line": 61073,
+     "words": "this effect, translated from Aramaic into Greek"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The story dates its events to the year 340. A note identifies this, by the Edessene reckoning, with the fifteenth year of Tiberius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61261,
+     "words": "These things were done in the year 340"
+    },
+    {
+     "line": 61264,
+     "words": "therefore, with the fifteenth year of Tiberius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The volume quotes Lardner's judgment that the whole history is the fiction of a Christian at Edessa, made in Eusebius's time or not long before.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60828,
+     "words": "fiction of some Christian at Edessa"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The American editor calls these Syriac documents neither wholly genuine nor authentic in detail, with later interpolations, yet thinks Thaddaeus's mission seems historical.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60785,
+     "words": "neither wholly genuine nor in details"
+    },
+    {
+     "line": 60799,
+     "words": "of Thaddæus seems a historical fact"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "On the letters, Cureton was persuaded they were genuine. The translator's notice sides with Lardner and Neander: nothing written by Christ could have stayed unknown until Eusebius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60875,
+     "words": "was himself firmly persuaded"
+    },
+    {
+     "line": 60889,
+     "words": "Lardner and Neander, that it is inconceivable"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A note says another piece, the Teaching of Addaeus, keeps part of the original Syriac from which Eusebius's Greek was made.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61186,
+     "words": "piece, The Teaching of Addæus"
+    },
+    {
+     "line": 61188,
+     "words": "a portion of the original Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The story here is Syriac, a version of Eusebius's Greek, which itself claims to translate Aramaic. A note speaks of the Syrian re-translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61073,
+     "words": "translated from Aramaic into Greek"
+    },
+    {
+     "line": 61244,
+     "words": "the Syrian re-translator rendered literally"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The pilgrim Egeria records that Edessa's bishop showed her Abgar's palace and read her the letters, telling her the Lord's letter had driven off Persian besiegers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3432,
+     "words": "He thereupon led me first to the palace",
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
+    },
+    {
+     "line": 3464,
+     "words": "holding the open letter in his uplifted hands",
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
+    },
+    {
+     "line": 3519,
+     "words": "made a prayer and read us the letters",
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The accounts differ on how Addaeus died. Extract IV says Abgar's son Severus had him slain; the Doctrine of Addai says he fell ill and departed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 61427,
+     "words": "among the Zophenians, Severus the son of Abgar sent"
+    },
+    {
+     "line": 75,
+     "words": "he became ill with the disease, by which he departed",
+     "file": "addai_doctrine-of-addai.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The pieces speak for Edessa's claim to early faith, and several blame the Jews for the crucifixion; Abgar is shown wishing to destroy Jerusalem or its crucifiers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61178,
+     "words": "desired to take an army and extirpate those Jews"
+    },
+    {
+     "line": 61500,
+     "words": "wishing to go up against Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Cureton selected these Syriac documents from manuscripts the British Museum acquired from the Nitrian monastery in Egypt, and died before writing a preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60853,
+     "words": "selected by the late Dr. Cureton"
+    },
+    {
+     "line": 60857,
+     "words": "closing days of his life"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Pratten's English translation, made with Cureton's version in sight. The translator says notes marked Tr. are his; others, unless indicated, are in substance Cureton's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60941,
+     "words": "The translation of the Syriac portions"
+    },
+    {
+     "line": 60963,
+     "words": "The notes marked Tr"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "intended readers of the story and extracts: lines 60979-61561 and the introductory notices, lines 60783-60975"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why the extracts were originally gathered: the introductory notices, lines 60852-60965, and the notes to the extracts, lines 61349-61561"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abgar writes to Jesus, and Jesus replies",
+   "ref": "Story of the King of Edessa, the two letters",
+   "lines": [
+    61054,
+    61127
+   ],
+   "anchor": {
+    "line": 61117,
+    "words": "Blessed is he that hath believed in me"
+   },
+   "speaker": "The narrator, then the letters ascribed to Abgar and to Jesus",
+   "questions": [
+    "C1.S7",
+    "C1.S2"
+   ],
+   "establishes": "Edessene tradition preserved a letter in which Abgar calls Jesus God or Son of God and asks healing, and a reply promising a disciple after the ascension.",
+   "limit": "Traditional letters whose genuineness this volume itself disputes. Not evidence of anything Jesus wrote."
+  },
+  {
+   "id": "p2",
+   "label": "Thaddaeus heals Abgar and outlines his preaching",
+   "ref": "Story of the King of Edessa",
+   "lines": [
+    61130,
+    61270
+   ],
+   "anchor": {
+    "line": 61227,
+    "words": "been sent to preach the word of God"
+   },
+   "speaker": "The narrator, quoting Thaddaeus and Abgar",
+   "questions": [
+    "C6.S9",
+    "C10.S6"
+   ],
+   "establishes": "The story has Thaddaeus heal Abgar, promise to preach Christ's humbling, cross, descent to Hades and ascension, and refuse gold and silver.",
+   "limit": "A founding story as Edessa told it, through Eusebius; the healing and dialogue are not independently attested here."
+  },
+  {
+   "id": "p3",
+   "label": "What becomes of souls at death",
+   "ref": "Extract II",
+   "lines": [
+    61376,
+    61391
+   ],
+   "anchor": {
+    "line": 61379,
+    "words": "Ye know that I said unto you"
+   },
+   "speaker": "Ascribed to Addaeus",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The extract teaches that souls live on after death with knowledge and places of rest, but receive recompense only together with the body.",
+   "limit": "A short extract ascribed to an apostle; the attribution and date are not established by these lines."
+  },
+  {
+   "id": "p4",
+   "label": "A charge to those who hold the ministry",
+   "ref": "Extract III",
+   "lines": [
+    61398,
+    61415
+   ],
+   "anchor": {
+    "line": 61402,
+    "words": "Give heed to this ministry which ye hold"
+   },
+   "speaker": "Ascribed to Addaeus, addressing ministers",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Ministers are told to serve daily with care, keep praising and praying, guard the teaching received, and expect to answer to Christ for it.",
+   "limit": "An exhortation ascribed to Addaeus, not a description of how any church chose or ran its leaders."
+  },
+  {
+   "id": "p5",
+   "label": "Abgar asks Tiberius to judge Jerusalem",
+   "ref": "Extract VI",
+   "lines": [
+    61446,
+    61515
+   ],
+   "anchor": {
+    "line": 61498,
+    "words": "From Abgar, the king of the city of Edessa"
+   },
+   "speaker": "A narrator from an apocryphal work on Mary, quoting Abgar's letter",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The story has Abgar ask Tiberius to punish Jerusalem for killing Christ, and Tiberius wish to destroy the Jews.",
+   "limit": "An apocryphal tale, which the note dates to the fifth or sixth century. It shows hostility to Jews, not events."
+  },
+  {
+   "id": "p6",
+   "label": "Addaeus and Abgar build; the apostles' lots",
+   "ref": "Extracts VII and VIII",
+   "lines": [
+    61522,
+    61561
+   ],
+   "anchor": {
+    "line": 61529,
+    "words": "The apostle Addæus stood in it like a builder"
+   },
+   "speaker": "Mar Jacob in verse, then a homily about Antioch",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Later verse pictures apostle and king building the church together; another homily assigns Addaeus the country of the Assyrians.",
+   "limit": "Homiletic memory, written long after the events it pictures. The bracketed note on Peter is an editor's."
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther, To the Christian Nobility of the German Nation (1520)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--an-open-letter-to-the-christian-nobility-of-the-german"
+ ],
+ "work_lines": [
+  1787,
+  6322
+ ],
+ "in_brief": "Luther's 1520 appeal to the emperor and German nobility to reform the church when the clergy will not. It attacks three \"walls\" that shield Rome, then lists abuses and remedies for councils or temporal powers to take up. It is sharp polemic from one side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Doctor Martin Luther signs the covering letter to Nicholas von Amsdorf and the address to the emperor and nobility. C. M. Jacobs introduces the work in this volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2013,
+     "words": "Doctor Martin Luther.\nThe grace and peace of God"
+    },
+    {
+     "line": 1948,
+     "words": "CHARLES M. JACOBS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The covering letter is dated at Wittenberg on 23 June 1520.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2051,
+     "words": "(June 23d), in the year fifteen hundred and twenty"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says the first edition of 4000 copies was printed by Melchior Lotther at Wittenberg before 18 August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1869,
+     "words": "The first edition of 4000 copies came off the press"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to the emperor and to the Christian nobility of the German nation. The editor says the German knights were counted among that nobility.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2055,
+     "words": "His Most Illustrious and Mighty Imperial Majesty"
+    },
+    {
+     "line": 1865,
+     "words": "who formed the patriotic party in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says the clergy have grown indifferent to reform, so he lays the matter before the nobility, hoping God may help the church through the laity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2022,
+     "words": "through the efforts\nof the laity, since the clergy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The editor finds its germ in Luther's tract on the papacy at Rome, and says Leo X signed the bull of excommunication while the letter was being written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1834,
+     "words": "This passage may fairly be regarded as the germ"
+    },
+    {
+     "line": 1859,
+     "words": "Leo X signed the bull of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A reform appeal: first it attacks three \"walls\" that shield Rome, then lists abuses and remedies that councils, or failing them the temporal powers, should take up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2121,
+     "words": "have built three walls about"
+    },
+    {
+     "line": 2541,
+     "words": "We shall now look at the matters which should be discussed in the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is one party's polemic against Rome. It calls Rome's claims devilish and says those who act on them belong to Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2334,
+     "words": "On this accursed and devilish foundation they build at Rome"
+    },
+    {
+     "line": 2536,
+     "words": "they are in truth the communion of Antichrist"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Luther himself grants that he has pitched his song high, proposed much that will be thought impossible, and attacked many things too sharply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5020,
+     "words": "I think too that I have pitched my song in a high key"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor says its material comes from hearsay, observation, histories, councils and diets, with some passages resembling Hutten's Vadiscus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1907,
+     "words": "The materials of the work are drawn from many sources"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "An enlarged second edition soon followed, with three passages not in the first. The editor says notes in this edition mark them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1875,
+     "words": "contained\nthree passages not included in the first"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The original was German. The volume's notes quote Luther's German wording behind the English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6303,
+     "words": "_Sie wollen ausbuben, so sich's vielmehr hineinbubt_"
+    },
+    {
+     "line": 5057,
+     "words": "_Unserm furnchmen nach_"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Jacobs's English translation is based on Clemen's text, in volume II of the Holman Works of Martin Luther (1916).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1938,
+     "words": "The present translation is based on the text of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Charges about Roman money and offices are Luther's case as he makes it; for one large sum he says only that some estimate it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2659,
+     "words": "some estimate that every year more than three hundred thousand gulden"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This transcription drops letters in places, for example 'or' for 'for' and 'act' for 'fact'. Check wording before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2270,
+     "words": "act that the temporal power has a smaller place"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "All Christians are priests",
+   "ref": "First wall",
+   "lines": [
+    2157,
+    2255
+   ],
+   "anchor": {
+    "line": 2163,
+    "words": "all Christians are truly of the"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Says baptism makes all Christians priests, a minister is an office-holder chosen by the community, and one deposed is again like other people.",
+   "limit": "Luther's 1520 argument against a sacred clerical estate; his claim about how early bishops were chosen is his own reading."
+  },
+  {
+   "id": "p2",
+   "label": "Who may interpret scripture",
+   "ref": "Second wall",
+   "lines": [
+    2349,
+    2437
+   ],
+   "anchor": {
+    "line": 2352,
+    "words": "The second wall is still more flimsy"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Denies that only the pope may interpret scripture or cannot err, says the keys were given to the whole community, and lets ordinary believers judge.",
+   "limit": "Polemic from one side; the Roman claims appear in Luther's wording, written to be refuted."
+  },
+  {
+   "id": "p3",
+   "label": "Who may call a council",
+   "ref": "Third wall",
+   "lines": [
+    2438,
+    2537
+   ],
+   "anchor": {
+    "line": 2440,
+    "words": "falls of itself when the first two"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S3",
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "Argues that any member, above all the temporal authorities, may bring about a free council, citing Acts 15 and Constantine's calling of Nicaea.",
+   "limit": "Luther's use of history for a present dispute; not an account of how councils were in fact governed."
+  },
+  {
+   "id": "p4",
+   "label": "Clergy should be free to marry",
+   "ref": "Proposal 14",
+   "lines": [
+    3646,
+    3800
+   ],
+   "anchor": {
+    "line": 3652,
+    "words": "according to the institution of Christ"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Proposes that each town choose its minister and leave him free to marry, and advises a priest and woman who mean to live faithfully together to count themselves married.",
+   "limit": "Luther's advice against the church law of his day; his history of how celibacy was imposed is his own."
+  },
+  {
+   "id": "p5",
+   "label": "Pilgrim shrines and new saints",
+   "ref": "Proposal 20",
+   "lines": [
+    3985,
+    4081
+   ],
+   "anchor": {
+    "line": 3987,
+    "words": "The forest chapels and rustic churches"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Attacks new pilgrimage shrines and canonisation for money, and tells people to stay in their own parish, while granting canonising may once have been good.",
+   "limit": "Luther's charges and remedies in 1520; this passage does not give the shrine-goers' own view."
+  },
+  {
+   "id": "p6",
+   "label": "Ending begging, caring for the poor",
+   "ref": "Proposal 21",
+   "lines": [
+    4129,
+    4173
+   ],
+   "anchor": {
+    "line": 4131,
+    "words": "abolition of all begging"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Proposes that each city support its own poor, with an overseer who knows them, and bar outside beggars, including mendicant monks.",
+   "limit": "A reform proposal, not a record of a system in force; it carries his hostility to the mendicant orders."
+  },
+  {
+   "id": "p7",
+   "label": "Hus, the Bohemians and heretics",
+   "ref": "Proposal 24",
+   "lines": [
+    4299,
+    4456
+   ],
+   "anchor": {
+    "line": 4351,
+    "words": "We should vanquish heretics with books"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S5",
+    "C7.S2"
+   ],
+   "establishes": "Says Hus was burned unjustly, heretics need books not fire, Bohemians may keep both kinds, and differing views on whether bread remains should be tolerated.",
+   "limit": "Luther's view in 1520, when he says he has not yet found errors in Hus; his view of the sacrament here is also that stage."
+  },
+  {
+   "id": "p8",
+   "label": "Scripture in schools, girls too",
+   "ref": "On schools",
+   "lines": [
+    4638,
+    4689
+   ],
+   "anchor": {
+    "line": 4642,
+    "words": "would to God that every town had a"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Asks that scripture be the chief study in all schools, wishes every town had a girls' school, and urges teaching children the Gospel.",
+   "limit": "A wish and a proposal; it does not show how many children were then taught."
+  }
+ ]
+}

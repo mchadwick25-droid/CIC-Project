@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-hegesippus",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of Hegesippus: memories of the early church",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-hegesippus"
+ ],
+ "work_lines": [
+  71396,
+  71706
+ ],
+ "in_brief": "Surviving pieces of Hegesippus's five books on the church's history, in English: the death of James, the Lord's relatives before Domitian, the death of Symeon, a journey to Rome and a list of sects. The ANF notes point to Eusebius for them. Some parts are Eusebius reporting, not Hegesippus's own words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The fragments are headed as coming from Hegesippus's five books of Commentaries on the Acts of the Church. The ANF editor calls him a chronicler rather than a historian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71443,
+     "words": "Fragments from His Five Books of"
+    },
+    {
+     "line": 71411,
+     "words": "chroniclers—we can hardly call him a historian."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The ANF footnotes point to Eusebius for these pieces. The 1890 Eusebius translator says the five books are lost, with a few fragments preserved by Eusebius and one by Photius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71448,
+     "words": "Eusebius, Hist. Eccl"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24601,
+     "words": "Hegesippus in the five books of Memoirs"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24603,
+     "words": "fragments are preserved by Eusebius, and one by Photius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The writer speaks in his own person of notes he wrote earlier, a voyage to Rome and time spent with the Corinthian church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71485,
+     "words": "have been before described by me"
+    },
+    {
+     "line": 71661,
+     "words": "I had some intercourse with"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The ANF editor dates him about 170. The 1890 Eusebius translator says he apparently wrote while Eleutherus was bishop of Rome, 175 to 189.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71402,
+     "words": "a.d. 170.] One of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24610,
+     "words": "apparently wrote his work during the episcopate of Eleutherus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Both old editors take him to be a Jewish Christian; the ANF editor says he looks at the church from the standpoint of James.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71416,
+     "words": "reality one of his greatest merits as a witness:  he was a Hebrew,"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24624,
+     "words": "there is no reason to doubt that he was a Hebrew Christian"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The James story explains a name by what it signifies in Greek, and the ANF footnotes quote Greek wording. This suggests the English rests on a Greek text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71482,
+     "words": "signifies in Greek Defence of the People"
+    },
+    {
+     "line": 71637,
+     "words": "preaching of salvation,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The relatives story runs on as one piece here. The 1890 Eusebius translator says direct quotation ends with their own labour, and the rest is Eusebius's retelling.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71570,
+     "words": "and that they supported themselves by their own labour."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16906,
+     "words": "thirty-nine acres, and from which they raised their taxes"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 16906,
+     "words": "Most editors (including Valesius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "In the Symeon section the narrator speaks of \"the same writer\" and \"the same historian\". Those framing sentences are Eusebius speaking about Hegesippus, not Hegesippus himself.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 71607,
+     "words": "says the same writer"
+    },
+    {
+     "line": 71615,
+     "words": "The same historian mentions others also"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19373,
+     "words": "The same historian says that"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The picture of the church as a pure virgin until the apostles died appears in Eusebius as his indirect report of Hegesippus, though ANF prints it without that frame.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19413,
+     "words": "the same man, while recounting the events of that period, records that"
+    },
+    {
+     "line": 71634,
+     "words": "like a virgin pure and uncorrupted"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Whether he says he drew up a list of Roman bishops is disputed. The 1890 translator judges the Greek text probably corrupt and that it first meant he stayed until Anicetus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71665,
+     "words": "On my arrival at Rome, I drew up a list of the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24647,
+     "words": "of this sentence is greatly disputed."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24696,
+     "words": "is now very widely adopted"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The American editor says the translator of these Remains is B. P. Pratten, in the Ante-Nicene Fathers series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69936,
+     "words": "collaborator, the Rev. B. P. Pratten"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A note in the 1890 Eusebius quotes Schaff: the account of James is an overdrawn picture from the mid second century, coloured by Judaizing traits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 13289,
+     "words": "dramatic account of James by Hegesippus is an overdrawn"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 13290,
+     "words": "picture from the middle of the second century"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "headnote and fragments, lines 71396-71706; 1890 Eusebius note on HE iv. 22 (npnf201 lines 24600-24640)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "headnote and fragments, lines 71396-71706; translator's notice, lines 69949-69972"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The life and death of James the Just",
+   "ref": "Fragment on James, from Book V",
+   "lines": [
+    71445,
+    71548
+   ],
+   "anchor": {
+    "line": 71451,
+    "words": "brother, succeeds to the government of the Church"
+   },
+   "speaker": "Hegesippus, as quoted by Eusebius",
+   "questions": [
+    "C6.S1",
+    "C9.S3"
+   ],
+   "establishes": "How this writer remembered James: leading the church with the apostles, living austerely, witnessing to Jesus at Passover, and praying for those who stoned him.",
+   "limit": "One later writer's account, with a Jewish Christian outlook according to its editors. A note in the 1890 Eusebius quotes Schaff calling it an overdrawn picture."
+  },
+  {
+   "id": "p2",
+   "label": "The grandsons of Judas before Domitian",
+   "ref": "Concerning the relatives of our Saviour",
+   "lines": [
+    71554,
+    71592
+   ],
+   "anchor": {
+    "line": 71557,
+    "words": "There still survived of the kindred of the Lord"
+   },
+   "speaker": "Hegesippus, then Eusebius retelling him (per the 1890 translator)",
+   "questions": [
+    "C9.S1",
+    "C3.S8",
+    "C10.S7"
+   ],
+   "establishes": "A story of two relatives of the Lord who showed their worked hands, said Christ's kingdom was heavenly and would come at the end, and were released.",
+   "limit": "Only the opening is direct quotation according to the 1890 Eusebius translator. The claim that Domitian stopped the persecution belongs to the retold part.",
+   "read_with": "Caution on Eusebius's retelling"
+  },
+  {
+   "id": "p3",
+   "label": "The death of Symeon",
+   "ref": "Concerning the martyrdom of Symeon",
+   "lines": [
+    71598,
+    71633
+   ],
+   "anchor": {
+    "line": 71601,
+    "words": "Some of these heretics, forsooth, laid an"
+   },
+   "speaker": "Eusebius reporting, then quoting Hegesippus from line 71620",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Hegesippus is reported to say that Symeon, aged 120, was accused as David's descendant and a Christian, tortured and crucified under Trajan.",
+   "limit": "Mixed voices: the lines before the quotation, including the argument that Symeon had seen the Lord, are Eusebius's. The age is the account's own figure."
+  },
+  {
+   "id": "p4",
+   "label": "The church before and after the apostles",
+   "ref": "Fragment on the virgin church",
+   "lines": [
+    71634,
+    71648
+   ],
+   "anchor": {
+    "line": 71634,
+    "words": "Up to that period the Church had remained"
+   },
+   "speaker": "Eusebius reporting Hegesippus",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "A view that open false teaching arose only after the apostles and their hearers had died.",
+   "limit": "An indirect report in Eusebius, and a retrospective picture of an earlier age; it is not proof that no disputes existed then."
+  },
+  {
+   "id": "p5",
+   "label": "Corinth, Rome and succession",
+   "ref": "Concerning his journey to Rome",
+   "lines": [
+    71654,
+    71677
+   ],
+   "anchor": {
+    "line": 71657,
+    "words": "And the church of the Corinthians continued in the"
+   },
+   "speaker": "Hegesippus",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "He reports finding the Corinthian church orthodox, and says that in every succession and city things accord with the Law, the Prophets and the Lord. Symeon became bishop after James.",
+   "limit": "One traveller's judgment. The words about drawing up a bishop list rest on a disputed text."
+  },
+  {
+   "id": "p6",
+   "label": "How the sects began",
+   "ref": "Concerning the Jewish sects",
+   "lines": [
+    71678,
+    71706
+   ],
+   "anchor": {
+    "line": 71680,
+    "words": "Thebulis it was who,"
+   },
+   "speaker": "Hegesippus",
+   "questions": [
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "He says Thebulis, displeased at not being made bishop, first corrupted the church, and traces rival groups, including Marcionites and Valentinians, back to the seven Jewish sects.",
+   "limit": "A hostile account of opponents by someone on the other side; it does not give their own voice."
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-predestination-of-the-saints-de-praedestinatione-sanc",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Predestination of the Saints",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-predestination-of-the-saints-de-praedestinatione"
+ ],
+ "work_lines": [
+  20774,
+  21640
+ ],
+ "in_brief": "Augustine's answer of 428 or 429 to Prosper and Hilary, about Christians who held that the beginning of faith is our own. He argues that faith from its first step is God's gift, admits he once thought otherwise, and sets out his teaching on grace and predestination.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives the work to Augustine of Hippo, and the author speaks in the first person of small works he wrote before he was a bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20786,
+     "words": "by aurelius augustin, bishop of hippo"
+    },
+    {
+     "line": 20919,
+     "words": "works of mine written before my episcopate"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The printed heading dates the first book to 428 or 429, and Warfield says the two books were written in those years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20795,
+     "words": "a.d. 428 or 429"
+    },
+    {
+     "line": 1707,
+     "words": "These books were written in 428–429"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Augustine writes to Prosper and Hilary, whom he calls his dearest sons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20817,
+     "words": "my dearest sons, Prosper and Hilary"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Their letters moved him to write again about Christians who, they reported, held that faith begins from ourselves and only its increase comes from God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20817,
+     "words": "your zeal and brotherly affection"
+    },
+    {
+     "line": 20851,
+     "words": "who say that the divine testimonies which I have adduced"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Warfield places the people in question at Marseilles and elsewhere in southern Gaul, and calls Prosper and Hilary laymen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1681,
+     "words": "at Marseilles and elsewhere in Southern Gaul"
+    },
+    {
+     "line": 1682,
+     "words": "by two laymen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Warfield thinks this Hilary is probably the man who had written to Augustine from Sicily, but says that is not certain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "It is, of course, not certain that this is the same Hilary"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a treatise of argument written as an answer to letters. Warfield says its second book is usually known as The Gift of Perseverance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1692,
+     "words": "a work in two books"
+    },
+    {
+     "line": 20818,
+     "words": "I write to you again"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is Augustine's side. The other position reaches us through what Prosper and Hilary wrote to him, as he restates and answers it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20827,
+     "words": "on consideration of your letters"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Augustine does not treat these people as Pelagians outright: he says they accept inherited sin and that grace comes before human will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20840,
+     "words": "men’s wills are anticipated by God’s grace"
+    },
+    {
+     "line": 20841,
+     "words": "abundantly distinguish them from the error of the Pelagians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The names semi-Pelagians and Massilians stand in the printed summary and chapter headings. Treat them as labels added around the work, not as Augustine's wording.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20799,
+     "words": "against the semi-Pelagians"
+    },
+    {
+     "line": 20822,
+     "words": "To What Extent the Massilians"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Augustine says he once held that believing was our own doing, and names works from before he was a bishop that show this error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20918,
+     "words": "when I was in a similar error"
+    },
+    {
+     "line": 20919,
+     "words": "this my error is sufficiently indicated"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He leans on Paul, above all 'what have you that you did not receive', on Cyprian, on the book of Wisdom and on his own earlier books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20978,
+     "words": "it was chiefly by this apostolic testimony"
+    },
+    {
+     "line": 21327,
+     "words": "the judgment of the book of Wisdom ought not to be repudiated"
+    },
+    {
+     "line": 20975,
+     "words": "the martyr Cyprian was also desirous"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The contents give the Latin title De Praedestinatione Sanctorum; we take Latin as the original language of this translated work.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "De Prædestinatione Sanctorum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is by Robert Wallis, revised for the 1887 American volume with Benjamin Warfield, as the asterisk and note in the contents show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "were translated by Dr. Wallis"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the two sides already agree on",
+   "ref": "Chapters 1-2",
+   "lines": [
+    20807,
+    20846
+   ],
+   "anchor": {
+    "line": 20840,
+    "words": "that the human race is born obnoxious"
+   },
+   "speaker": "Augustine, to Prosper and Hilary",
+   "questions": [
+    "C4.S1",
+    "C4.S2"
+   ],
+   "establishes": "Augustine says the people in question accept inherited sin, rescue only through Christ, and grace going before the will, and hopes God will show them the rest.",
+   "limit": "His account of their position, drawn from the letters he received. It is not their own statement."
+  },
+  {
+   "id": "p2",
+   "label": "Augustine says he used to think otherwise",
+   "ref": "Chapters 7-8",
+   "lines": [
+    20908,
+    20983
+   ],
+   "anchor": {
+    "line": 20918,
+    "words": "thinking that faith whereby we believe on God is not God’s gift"
+   },
+   "speaker": "Augustine, quoting his own Retractations",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Augustine admits he once held that faith came from ourselves, and says a saying of Paul, also used by Cyprian, convinced him it is God's gift.",
+   "limit": "His own account of his change of mind, offered to persuade readers in this dispute."
+  },
+  {
+   "id": "p3",
+   "label": "Why faith is given to some and not to others",
+   "ref": "Chapters 14-16",
+   "lines": [
+    21095,
+    21157
+   ],
+   "anchor": {
+    "line": 21148,
+    "words": "is given to some, while to some it is not given"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Augustine holds that all who learn from the Father come to Christ, that faith is given to some only, and that God's reason is hidden but not unjust.",
+   "limit": "His position as argued here. He says the brethren concerned were still in the dark about predestination."
+  },
+  {
+   "id": "p4",
+   "label": "Those who never heard the gospel",
+   "ref": "Chapters 17-19",
+   "lines": [
+    21159,
+    21192
+   ],
+   "anchor": {
+    "line": 21162,
+    "words": "it was after so long a time that Christ came"
+   },
+   "speaker": "Augustine, quoting his earlier answer to Porphyry's question",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "Augustine quotes his earlier answer that Christ was preached where some would believe, then says worthiness itself comes from divine grace or predestination.",
+   "limit": "The quoted answer was written earlier and, as he says, left the question of grace aside. Read it with his gloss."
+  },
+  {
+   "id": "p5",
+   "label": "Infants are not judged by what they would have done",
+   "ref": "Chapters 23-25",
+   "lines": [
+    21263,
+    21303
+   ],
+   "anchor": {
+    "line": 21279,
+    "words": "and he did not add, “or would have done.”"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S7",
+    "C4.S2"
+   ],
+   "establishes": "Augustine denies that infants are saved or lost for deeds foreseen but never done, and holds that they pass on according to whether original sin is forgiven.",
+   "limit": "Argument against a view Prosper and Hilary reported to him, which he finds hard to believe anyone holds."
+  },
+  {
+   "id": "p6",
+   "label": "Early death, the book of Wisdom and Cyprian",
+   "ref": "Chapters 26-29",
+   "lines": [
+    21305,
+    21358
+   ],
+   "anchor": {
+    "line": 21327,
+    "words": "deserved to be read in the Church of Christ"
+   },
+   "speaker": "Augustine, quoting Cyprian",
+   "questions": [
+    "C5.S1a",
+    "C3.S6"
+   ],
+   "establishes": "Augustine defends Wisdom's authority, against brethren said to reject it as outside the canon, and quotes Cyprian that early death shelters people from sin, and that many dear ones await believers.",
+   "limit": "Shows the book's standing was disputed in this exchange. Augustine's claim that it was read in church is his testimony."
+  },
+  {
+   "id": "p7",
+   "label": "Christ as the clearest case of predestination",
+   "ref": "Chapters 30-31",
+   "lines": [
+    21362,
+    21388
+   ],
+   "anchor": {
+    "line": 21364,
+    "words": "Light of predestination and grace is the Saviour"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Augustine argues that the man Jesus did nothing beforehand to earn union with the Word, and that believers likewise are reborn without earning it.",
+   "limit": "A theological comparison by one author, made to support his case about grace."
+  },
+  {
+   "id": "p8",
+   "label": "Chosen that we might believe",
+   "ref": "Chapter 38",
+   "lines": [
+    21512,
+    21532
+   ],
+   "anchor": {
+    "line": 21529,
+    "words": "not because we believed, but that we might believe"
+   },
+   "speaker": "Augustine, first stating the other side's view",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Augustine rejects choosing on the ground of foreseen holiness or foreseen faith: God chooses people so that they may become holy and may believe.",
+   "limit": "The opposing words are given as what these brethren 'perhaps' say, so they are Augustine's version of them."
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/constitutions-of-the-holy-apostles-apostolic-constitutions",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "Apostolic Constitutions (Constitutions of the Holy Apostles), with the Apostolic Canons",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--constitutions-of-the-holy-apostles-apostolic-constitutions"
+ ],
+ "work_lines": [
+  13327,
+  17562
+ ],
+ "in_brief": "A large church order in eight books, written as if the apostles were speaking, with rules for Christian life, clergy and worship and a closing list of canons. The held editors see it as a compilation of sources of different ages, and dispute its date and place.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work presents itself as the commands of the apostles, speaking by name, and its closing list calls it eight books dedicated to bishops by 'me Clement'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16692,
+     "words": "we, the twelve apostles of the Lord"
+    },
+    {
+     "line": 17548,
+     "words": "me Clement, in eight books"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's editors treat it as a compilation from sources of different ages, not as the apostles' own writing; who compiled it they reported as unsettled.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13268,
+     "words": "The Apostolic Constitutions are a compilation"
+    },
+    {
+     "line": 13298,
+     "words": "great diversity of opinion as to the author"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The American annotator says the Teaching of the Twelve Apostles, published in 1883, is recognised as the basis of the seventh book.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13264,
+     "words": "is recognised as the basis of the seventh book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The 1903 translator of the Didascalia, an older church order, calls the Apostolic Constitutions an amplification of it.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "which are an amplification of the",
+     "file": "didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Dates proposed in the held editions range from the third century to the fifth for parts. The 1886 annotator holds the whole no later than the fourth, the eighth book latest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13272,
+     "words": "the entire work is not later than the fourth century"
+    },
+    {
+     "line": 13270,
+     "words": "The eighth book is of latest date"
+    },
+    {
+     "line": 13302,
+     "words": "end of the fourth or beginning of the fifth"
+    },
+    {
+     "line": 13276,
+     "words": "the second half of the third century"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Place is disputed. One scholar cited thinks the first six books mainly Syrian; Bunsen puts them in Asia Minor and denies they belong to Antioch.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13276,
+     "words": "as of Eastern origin (mainly Syrian)"
+    },
+    {
+     "line": 13312,
+     "words": "that they belong neither to Antioch nor to Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a church order in eight books: rules for lay people, clergy, widows, the poor, feasts and worship, with prayers and ordination forms, then a list of canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13337,
+     "words": "Concerning the Laity"
+    },
+    {
+     "line": 16581,
+     "words": "Concerning Gifts, and Ordinations, and the Ecclesiastical Canons"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It opens to Gentile believers in Jesus Christ, and much of it then speaks directly to bishops, presbyters and deacons about running their churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13343,
+     "words": "to all those who from among the Gentiles"
+    },
+    {
+     "line": 16930,
+     "words": "do ordain for you, the bishops, presbyters"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The American annotator says it was then generally held that the aim was simply to give clergy and laity a manual of instruction, worship, order and usage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13282,
+     "words": "merely to present a manual of instruction"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks for a church led by bishops: a bishop governs those under him and is not to be governed by any lay person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13753,
+     "words": "nor any of the laity his bishop"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text edited was Greek. The editor says Lagarde brought in some readings from Syriac, Arabic, Ethiopic and Coptic forms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13318,
+     "words": "The Greek was first edited"
+    },
+    {
+     "line": 13318,
+     "words": "readings from the Syriac, Arabic"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Ante-Nicene Fathers volume 7 gives James Donaldson's edition, a considerably altered form of Whiston's translation, with notes mostly by M. B. Riddle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13238,
+     "words": "Edited, with Notes, by James Donaldson"
+    },
+    {
+     "line": 13318,
+     "words": "It is his translation which we have republished"
+    },
+    {
+     "line": 13254,
+     "words": "invoke the aid of Professor Riddle"
+    },
+    {
+     "line": 13256,
+     "words": "task of annotation almost exclusively to another"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Council in Trullo, as held, confirmed eighty-five apostolic canons but rejected the Constitutions, saying heretics had introduced adulterated matter into them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26718,
+     "words": "that the eighty-five canons, received and ratified",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+     "line": 26723,
+     "words": "Constitutions of the Holy Apostles [written] by Clement",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+     "line": 26727,
+     "words": "We therefore reject these",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Wording differs between manuscripts and versions. In one place the editor records that a variant reading has been judged an orthodox correction of an Arian opinion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13942,
+     "words": "orthodox correction of an Arian opinion"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The work is hostile to Jews and heretics in places; its canons forbid praying in their synagogues and keeping Jewish feasts with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17468,
+     "words": "enters into a synagogue of the Jews or heretics to pray"
+    },
+    {
+     "line": 17488,
+     "words": "fasts with the Jews, or keeps the festivals with them"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The annotator reports a strengthened opinion that the hand which enlarged Ignatius's letters also adapted earlier matter here, and notes that Lightfoot opposes this view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13264,
+     "words": "the same hand enlarged the Ignatian Epistles"
+    },
+    {
+     "line": 13310,
+     "words": "Bishop Lightfoot opposes this view"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Choosing and ordaining a bishop",
+   "ref": "Book VIII, ch. 4-5",
+   "lines": [
+    16694,
+    16716
+   ],
+   "anchor": {
+    "line": 16698,
+    "words": "chosen by the whole people"
+   },
+   "speaker": "The work, in the name of the apostle Peter",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A bishop is to be chosen by the whole people, asked about three times with presbyters and people, and ordained with prayer by bishops on the Lord's day.",
+   "limit": "A written rule under apostolic names. It shows what the compiler required, not how every church chose its bishop."
+  },
+  {
+   "id": "p2",
+   "label": "The thanksgiving, the offering and communion",
+   "ref": "Book VIII, ch. 12-13",
+   "lines": [
+    16818,
+    16911
+   ],
+   "anchor": {
+    "line": 16906,
+    "words": "The body of Christ; and let him that receiveth say, Amen"
+   },
+   "speaker": "The work, in the name of the apostle James",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Unbelievers and catechumens leave; a long prayer recalls creation and Christ, asks the Spirit to show bread and cup as his body and blood, and all receive in order.",
+   "limit": "A model liturgy in a compiled book. It does not prove that any church used these exact words."
+  },
+  {
+   "id": "p3",
+   "label": "The church gathered like a ship",
+   "ref": "Book II, ch. 57",
+   "lines": [
+    14303,
+    14320
+   ],
+   "anchor": {
+    "line": 14305,
+    "words": "first, let the building be long, with its head to the east"
+   },
+   "speaker": "The work, addressing a bishop",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "It orders an eastward building, seating by age, sex and office, readings from both Testaments, psalms with responses, preaching, the kiss, prayer and Eucharist.",
+   "limit": "An ideal of good order. It is not a description of one actual building or congregation."
+  },
+  {
+   "id": "p4",
+   "label": "Receiving those who repent",
+   "ref": "Book II, ch. 15-16",
+   "lines": [
+    13757,
+    13780
+   ],
+   "anchor": {
+    "line": 13773,
+    "words": "two, three, five, or seven weeks"
+   },
+   "speaker": "The work, addressing a bishop",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "The bishop must neither overlook sin nor reject the penitent: the offender is put out, others plead for him, he fasts for some weeks and is received again.",
+   "limit": "A rule for discipline as the compiler wished it. The length of fasting is tied to the offence."
+  },
+  {
+   "id": "p5",
+   "label": "Who may be admitted, and when slaves rest",
+   "ref": "Book VIII, ch. 32-33",
+   "lines": [
+    17074,
+    17101
+   ],
+   "anchor": {
+    "line": 17094,
+    "words": "Let the slaves work five days"
+   },
+   "speaker": "The work, in the names of Paul, then Peter and Paul",
+   "questions": [
+    "C10.S7",
+    "C8.S3",
+    "C7.S1"
+   ],
+   "establishes": "Candidates are examined about work and status; some trades must be given up; a Christian master vouches for a slave; slaves are to rest on Sabbath, Lord's day and festivals.",
+   "limit": "Rules that accept slavery and regulate it. They show demands made, not how far masters obeyed."
+  },
+  {
+   "id": "p6",
+   "label": "Praying for the dead and keeping their memory",
+   "ref": "Book VIII, ch. 41-43",
+   "lines": [
+    17154,
+    17187
+   ],
+   "anchor": {
+    "line": 17158,
+    "words": "may forgive him every sin, voluntary and involuntary"
+   },
+   "speaker": "The work, giving prayers for deacon and bishop",
+   "questions": [
+    "C3.S5",
+    "C12.S5",
+    "C10.S2"
+   ],
+   "establishes": "The church asks God to forgive the departed believer and give rest; set days are kept with psalms and alms; such gifts are said not to help the ungodly.",
+   "limit": "Prayers and rules from the latest book. They are one church order's practice, not a full doctrine of the intermediate state."
+  },
+  {
+   "id": "p7",
+   "label": "Women forbidden to teach or baptize",
+   "ref": "Book III, ch. 6 and 9",
+   "lines": [
+    14507,
+    14556
+   ],
+   "anchor": {
+    "line": 14549,
+    "words": "as to women’s baptizing"
+   },
+   "speaker": "The work, in the apostles' name",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Women are not to teach in church or to baptize; the reasons given are the man's headship, the order of creation and that Christ sent no women to do these.",
+   "limit": "The compiler's rule and reasons. The same work provides elsewhere for ordaining deaconesses."
+  },
+  {
+   "id": "p8",
+   "label": "The list of books to be honoured",
+   "ref": "Book VIII, Canon 85",
+   "lines": [
+    17548,
+    17551
+   ],
+   "anchor": {
+    "line": 17548,
+    "words": "take care that your young persons learn the Wisdom of the very learned Sirach"
+   },
+   "speaker": "The canon, in Clement's name",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "It lists Old and New Testament books, including Judith and three Maccabees, commends Sirach for the young, and counts two Epistles of Clement and these Constitutions.",
+   "limit": "One list from a disputed, compiled collection of canons. It is not the list of every church."
+  }
+ ]
+}

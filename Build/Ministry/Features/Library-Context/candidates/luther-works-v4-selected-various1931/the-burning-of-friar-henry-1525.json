@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/the-burning-of-friar-henry-1525",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "The Burning of Friar Henry in Dithmarschen (1525)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--burning-of-friar-henry"
+ ],
+ "work_lines": [
+  8527,
+  9562
+ ],
+ "in_brief": "Luther writes to the Christians at Bremen about their preacher Henry of Zutphen, burned in Dithmarschen in December 1524. A letter of comfort leads into a narrative of his work and death. It is a partisan martyr account by Henry's side, told from gathered witnesses.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prefatory letter is headed by Martin Luther, preacher at Wittenberg. In it he says he gathered Henry's history from trustworthy witnesses and resolved to publish it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8690,
+     "words": "Martin Luther, Preacher at Wittenberg"
+    },
+    {
+     "line": 8697,
+     "words": "Having gathered from"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The 1931 introduction says Luther relied on a letter from Jacob Propst and other information. A footnote names Pastor Freest of Bremen among the witnesses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8619,
+     "words": "relying on the data in Propst"
+    },
+    {
+     "line": 8720,
+     "words": "Among others. Pastor Freest of Bremen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1931 introduction dates the writing to February or March 1525. Henry had been burned on 10 December 1524.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8630,
+     "words": "whose date is either February or March, 1525"
+    },
+    {
+     "line": 8601,
+     "words": "December 10, was burned at the stake"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letter greets the friends of God in Christ at Bremen, whose evangelist Henry had been.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8691,
+     "words": "to all beloved and elect friends of God in Christ"
+    },
+    {
+     "line": 8698,
+     "words": "trustworthy and upright witnesses"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The introduction says Propst sent Luther the news and asked for a letter of consolation to the church at Bremen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8605,
+     "words": "immediately communicated to Luther by"
+    },
+    {
+     "line": 8610,
+     "words": "besought him to send a letter of consolation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A letter of comfort and exhortation comes first, then a narrative headed as the history of Friar Henry Zutphen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8815,
+     "words": "the narrative of his"
+    },
+    {
+     "line": 8866,
+     "words": "THE HISTORY OF FRIAR HENRY ZUTPHEN"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Luther writes wholly on Henry's side: he calls him a martyr for God's Word, and blames monks, priests and their allies for a murder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8699,
+     "words": "martyrdom of your evangelist, the blessed Friar Henry"
+    },
+    {
+     "line": 8819,
+     "words": "those murderers, they have already suffered"
+    },
+    {
+     "line": 9397,
+     "words": "The Jacobins or preaching friars provided"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The introduction calls Henry an Augustinian from the Netherlands who studied at Wittenberg and became an intimate friend of Luther and Melanchthon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8560,
+     "words": "entered the Augustinian order"
+    },
+    {
+     "line": 8563,
+     "words": "In 1520 he returned to Wittenberg"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The introduction gives the work's German title, beginning Von Bruder Henrico; what is held here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8625,
+     "words": "Thus Von Bruder Henrico"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Philadelphia Edition, volume IV (1931), with A. T. W. Steinhaeuser's translation and introduction. Luther's exposition of Psalm 9 is left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "THE BURNING OF FRIAR HENRY (1525)"
+    },
+    {
+     "line": 8675,
+     "words": "A. T. W. STEINHAEUSER"
+    },
+    {
+     "line": 8877,
+     "words": "Here follows a devotional exposition of Psalm ix"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The notes report that Propst told it differently in places: Henry dragged tied to a horse's tail, and Maes not then magistrate, though paid for his part.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9427,
+     "words": "Propst, in his letter to Luther, tells"
+    },
+    {
+     "line": 9520,
+     "words": "Maes did not hold the office of magistrate"
+    },
+    {
+     "line": 9435,
+     "words": "from having walked and been led"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The narrative reports opponents' private plans and motives in direct speech, and reads events as God's doing. Read these as the account of Henry's supporters.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9344,
+     "words": "you must go"
+    },
+    {
+     "line": 9059,
+     "words": "He sent him into the midst of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Luther wrote it: introduction and prefatory letter, lines 8527-8865"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What a preacher's death for the Word means",
+   "ref": "Prefatory letter to Bremen",
+   "lines": [
+    8690,
+    8809
+   ],
+   "anchor": {
+    "line": 8749,
+    "words": "is certain that God is suffering them to die"
+   },
+   "speaker": "Luther, writing to Christians at Bremen",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Luther says God lets believers die, amid new divisions, to warn and to witness that their teaching is true; he denies such glory to teachers of works and free will.",
+   "limit": "One reformer's reading of persecution, written in sharp dispute with Rome and with rival reformers. It interprets the death; it does not report it."
+  },
+  {
+   "id": "p2",
+   "label": "Do not speak ill of the murderers",
+   "ref": "Prefatory letter, closing",
+   "lines": [
+    8811,
+    8863
+   ],
+   "anchor": {
+    "line": 8816,
+    "words": "in order to admonish you in Christ not to mourn"
+   },
+   "speaker": "Luther, writing to Christians at Bremen",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He asks them to rejoice, not mourn or revile; to pray for the killers' conversion; and to win Dithmarschen with a kind and gentle spirit.",
+   "limit": "Pastoral counsel to one church after one death. It shows what Luther urged, not what Bremen did."
+  },
+  {
+   "id": "p3",
+   "label": "Bremen parish and council refuse to give up their preacher",
+   "ref": "History of Friar Henry, Bremen",
+   "lines": [
+    8868,
+    9055
+   ],
+   "anchor": {
+    "line": 8914,
+    "words": "The trustees of the parish replied"
+   },
+   "speaker": "The narrative, reporting parish trustees, city council and bishop's envoys",
+   "questions": [
+    "C6.S5",
+    "C6.S1"
+   ],
+   "establishes": "Accused of heresy, Henry is kept: trustees and council demand proof from Scripture or a disputation before they will dismiss him or hand him over.",
+   "limit": "One city's case, told by supporters. The replies of the bishop's side are given only as this account reports them."
+  },
+  {
+   "id": "p4",
+   "label": "A parish's right to choose its own preacher",
+   "ref": "History of Friar Henry, Meldorf",
+   "lines": [
+    9141,
+    9243
+   ],
+   "anchor": {
+    "line": 9198,
+    "words": "For ever since its adoption by the"
+   },
+   "speaker": "The narrative, reporting the pastor, Henry and Meldorf parish",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Regents order Henry expelled; the pastor and parish answer that each parish may appoint and dismiss its preacher, and vote to keep him.",
+   "limit": "A claim about Dithmarschen's custom as Henry's side states it. It is one province's usage, not a general rule."
+  },
+  {
+   "id": "p5",
+   "label": "An elder asks to wait for a church council",
+   "ref": "History of Friar Henry, Meldorf delegates",
+   "lines": [
+    9245,
+    9292
+   ],
+   "anchor": {
+    "line": 9264,
+    "words": "Since there is great dissension in all lands"
+   },
+   "speaker": "Peter Detleves, an elder, speaking before the regents",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He says unlearned people cannot settle disputes of faith, so judgement should wait for a coming council; meanwhile clearer teaching should not be forbidden.",
+   "limit": "One elder's proposal as the narrator gives it. The account says it pleased all present; the burning followed anyway."
+  },
+  {
+   "id": "p6",
+   "label": "The night seizure and the burning",
+   "ref": "History of Friar Henry, conclusion",
+   "lines": [
+    9373,
+    9562
+   ],
+   "anchor": {
+    "line": 9534,
+    "words": "Now the fire would not burn"
+   },
+   "speaker": "The narrative of Henry's supporters",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "About five hundred peasants seize Henry at night; he is condemned without a hearing, prays for forgiveness for his killers, and dies after prolonged violence.",
+   "limit": "A martyr account of one killing, shaped to honour the dead. Its details rest on witnesses it does not name here, and Propst's letter differs in places."
+  }
+ ]
+}

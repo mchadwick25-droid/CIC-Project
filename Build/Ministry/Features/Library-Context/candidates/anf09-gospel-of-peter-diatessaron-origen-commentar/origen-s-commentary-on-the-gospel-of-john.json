@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/origen-s-commentary-on-the-gospel-of-john",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "Origen's Commentary on the Gospel of John",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--origen-s-commentary-on-the-gospel-of-john"
+ ],
+ "work_lines": [
+  20318,
+  29539
+ ],
+ "in_brief": "Origen explains John's Gospel at great length for his patron Ambrosius, begun in Alexandria and continued at Caesarea. He looks past the plain story to a spiritual sense and argues with Heracleon, an earlier commentator. Only parts survive, and this volume prints only some of them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume presents the commentary as Origen's. Its editor calls the Commentary on John the first great work of Christian interpretation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19897,
+     "words": "Part of the Commentary on John, the first great work of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The author writes to Ambrosius by name, calling him a man of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20415,
+     "words": "will ask when you read these words, Ambrosius, thou who art truly a man"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Origen says Ambrosius's encouragement made him decide to build up this exposition of the Gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24713,
+     "words": "It is at your sacred encouragement that I"
+    },
+    {
+     "line": 24714,
+     "words": "have made up my mind to build up in writing the tower of the Gospel"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The editor says Ambrosius, a rich friend, urged the work and paid for shorthand writers and copyists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20008,
+     "words": "He was enabled to devote himself to this labour by the"
+    },
+    {
+     "line": 20010,
+     "words": "and provided funds for the payment of shorthand writers and"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says the first five books were written at Alexandria before 231, and the volumes from the twenty-second onward after the persecution of 238.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20127,
+     "words": "The first five books on"
+    },
+    {
+     "line": 20134,
+     "words": "The work was again interrupted by the persecution"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Origen reports reaching the fifth volume during a storm in Alexandria, then leaving Egypt. His first draft of book six had not come with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24727,
+     "words": "proceeded as far as the fifth volume in spite of the obstacles"
+    },
+    {
+     "line": 24752,
+     "words": "And be assured that it is with great readiness that I"
+    },
+    {
+     "line": 24754,
+     "words": "what I wrote before at Alexandria has not, I know not by what chance,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a long commentary that raises many questions on each passage. The editor calls it more a collection of materials than a finished treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20109,
+     "words": "the work as a whole is rather a great collection of materials for"
+    },
+    {
+     "line": 20106,
+     "words": "it is rather that of a student groping his way, and"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Origen holds that where the Gospels seem to clash, their truth is to be sought beyond the outward, material letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27412,
+     "words": "of them to be his guide; or he will accept the four, and will consider"
+    },
+    {
+     "line": 27413,
+     "words": "that their truth is not to be sought for in the outward and material"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He works over the comments of Heracleon, an earlier Valentinian commentator on John, whom he often quotes in order to answer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19909,
+     "words": "Heracleon the Gnostic"
+    },
+    {
+     "line": 19911,
+     "words": "with by Origen, as he follows him over the same ground, belonged to the"
+    },
+    {
+     "line": 23161,
+     "words": "Heracleon’s View that the Logos is Not the Agent of Creation."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that Origen often treats Heracleon rather unfairly. Heracleon's views here come through his opponent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19910,
+     "words": "commentator on John, who is often cited and often rather unfairly dealt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "How long the work was is disputed. This editor thinks thirty-nine books; a note to Eusebius cites Jerome and Rufinus for thirty-two.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20140,
+     "words": "In the time of Eusebius only twenty-two books survived out"
+    },
+    {
+     "line": 35990,
+     "words": "but Jerome, in his catalogue of Origen’s works",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 35996,
+     "words": "Rufinus likewise",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This volume prints books one, two, six and ten, with fragments of four and five. The editor lists further surviving books it does not print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20141,
+     "words": "of the whole number, which seems to have been thirty-nine. We now"
+    },
+    {
+     "line": 20142,
+     "words": "possess books i., ii., vi., x., xiii., xix., xx., xxviii., xxxii., some"
+    },
+    {
+     "line": 24363,
+     "words": "Fragments of the Fourth Book."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is made from Lommatzsch's text, which the editor calls very defective in many places. A newer Greek text came too late to use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20168,
+     "words": "The present translations are"
+    },
+    {
+     "line": 20171,
+     "words": "revised text of the Commentary of Origen on St. John’s Gospel (2"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work was written in Greek; the editor speaks of sixteenth-century Latin translations made from it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20154,
+     "words": "Two Latin translations of Origen’s John were made"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Scripture quotations are translated from Origen's own text. His Old Testament is the Septuagint and often reads unfamiliarly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20069,
+     "words": "quotations from his text. As he used the Septuagint version of"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Four Gospels, John first, and who can grasp it",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    20544,
+    20612
+   ],
+   "anchor": {
+    "line": 20547,
+    "words": "Now the Gospels are four. These four are, as it"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C1.S7",
+    "C5.S2a"
+   ],
+   "establishes": "Origen says the Gospels are four, calls John their first fruits, and says its interpreter needs the mind of Christ.",
+   "limit": "One teacher's ranking and theory of reading, set out to open his own commentary on John."
+  },
+  {
+   "id": "p2",
+   "label": "A bodily and a spiritual Gospel",
+   "ref": "Book I, ch. 9",
+   "lines": [
+    20702,
+    20751
+   ],
+   "anchor": {
+    "line": 20744,
+    "words": "must, therefore, be Christians both somatically and spiritually, and"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "He distinguishes a plain Gospel for those still immature from a spiritual one, and says a teacher must use both.",
+   "limit": "Origen's view of levels of understanding; it does not report how most believers saw themselves."
+  },
+  {
+   "id": "p3",
+   "label": "In what way the Word is God",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    22516,
+    22564
+   ],
+   "anchor": {
+    "line": 22533,
+    "words": "great perplexity. They are afraid that they may be proclaiming"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "He calls the Father God in the full sense and the Word God by being with the Father, rejecting two other accounts of the Son.",
+   "limit": "Origen's own argument in his own terms; it is not a church decision or creed."
+  },
+  {
+   "id": "p4",
+   "label": "Was the Holy Spirit made through the Word?",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    22924,
+    23067
+   ],
+   "anchor": {
+    "line": 22974,
+    "words": "hypostases, the Father and the Son and the Holy Spirit; and at the same"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "He affirms three hypostases, holds only the Father uncreated, and places the Spirit first among what was made through Christ.",
+   "limit": "He weighs three positions and gives his preference; it shows his teaching, not a settled church doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "Elijah, John the Baptist and the soul passing into another body",
+   "ref": "Book VI, ch. 7",
+   "lines": [
+    25182,
+    25393
+   ],
+   "anchor": {
+    "line": 25221,
+    "words": "transcorporation as a false one, and does not admit that the soul of"
+   },
+   "speaker": "Origen, staging an exchange between a believer in transcorporation and a churchman",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The passage sets out arguments for and against the soul passing into another body, then says the question needs separate treatment.",
+   "limit": "Each side's words are placed in an imagined speaker; do not take either side alone as Origen's verdict here."
+  },
+  {
+   "id": "p6",
+   "label": "The martyrs' deaths and the death of the Lamb",
+   "ref": "Book VI, ch. 36-37",
+   "lines": [
+    26997,
+    27195
+   ],
+   "anchor": {
+    "line": 27072,
+    "words": "great things must be said of the Lamb of God, who was sacrificed for"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "He says martyrs' deaths weaken evil powers and benefit others, and that Christ's death takes away the world's sin and defeats his enemies.",
+   "limit": "Origen offers this as higher speculation; he says the martyrs' benefit works in a way he cannot describe."
+  },
+  {
+   "id": "p7",
+   "label": "When the Gospel accounts do not agree",
+   "ref": "Book X, ch. 2-4",
+   "lines": [
+    27361,
+    27540
+   ],
+   "anchor": {
+    "line": 27487,
+    "words": "material. The spiritual truth was often preserved, as one might"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S3a",
+    "C5.S2b"
+   ],
+   "establishes": "He says the Gospels cannot all be harmonised literally, and that the Evangelists preferred spiritual truth where both were not possible.",
+   "limit": "Origen's own solution, argued from John against the other three; others he mentions reject a spiritual answer."
+  },
+  {
+   "id": "p8",
+   "label": "Taking the work up again after leaving Egypt",
+   "ref": "Book VI, ch. 1",
+   "lines": [
+    24672,
+    24760
+   ],
+   "anchor": {
+    "line": 24728,
+    "words": "presented by the storm in Alexandria, and spoke what was given us to"
+   },
+   "speaker": "Origen",
+   "questions": [],
+   "establishes": "Origen tells Ambrosius how conflict in Alexandria stopped the work, that his shorthand writers failed to appear, and that he now resumes.",
+   "limit": "His own side of a dispute, told briefly and in figurative language of storms and enemies."
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf107-augustine-homilies-john-soliloquies/tractates-on-the-gospel-of-john-in-evangelium-ioannis-tracta",
+ "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+ "title": "Tractates on the Gospel of John (Augustine)",
+ "row_ids": [
+  "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis"
+ ],
+ "work_lines": [
+  455,
+  13625
+ ],
+ "in_brief": "Augustine's 124 sermon-like expositions of John's Gospel for his people, arguing among other things against Donatists and Arians. The 1888 preface places them at Hippo about 416 or later. The English is by John Gibb and James Innes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These 124 tractates are Augustine's expositions of John's Gospel, delivered to his people; the general preface says his sermons were taken down by scribes and slightly revised by him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 403,
+     "words": "The Homilies or Tractates on the Gospel of John"
+    },
+    {
+     "line": 397,
+     "words": "taken down by scribes and slightly revised"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "A title in copies used by the Benedictine editors, quoted in a note, says he preached these to the people and afterwards dictated them word for word from scribes' record.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 405,
+     "words": "quas ipse colloqendo prius ad populum habuit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1888 general preface says Augustine delivered them to his flock at Hippo about 416 or later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "delivered them to his flock at Hippo about"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Tractate 120 speaks of the revealing of Stephen's body; an editor's note dates that discovery to late 415, so this tractate at least is presumably later.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13162,
+     "words": "in the revelation of the body of the most blessed Stephen"
+    },
+    {
+     "line": 13164,
+     "words": "is referred to the close of the year 415"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Sermon-like exposition that follows the Gospel passage by passage, speaking directly to listeners as brethren and returning to what had just been read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "When I give heed to what we have just read"
+    },
+    {
+     "line": 1355,
+     "words": "I Confess to you, holy brethren"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preaching was part of church gatherings; one tractate on a day of heathen spectacles says the preacher spoke longer so that the dangerous hours might pass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1822,
+     "words": "the design was that the dangerous hours might pass"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "A mixed congregation that could hold people drawn to amulets and diviners; the preacher says he finds such things daily among Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1656,
+     "words": "Daily do I find these things"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher argues for the Catholic church against the Donatists, especially over who gives baptism and over the force used by Christian rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2461,
+     "words": "For though the party of Donatus has at times suffered"
+    },
+    {
+     "line": 2457,
+     "words": "there is one true baptism"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He also argues against Arians and Eunomians about the Son's equality with the Father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9991,
+     "words": "what cannot be gainsaid by Arians and Eunomians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "An English translation from Latin: John Gibb did Tractates 1 to 37 and James Innes 38 to 124.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "Professor in the Presbyterian Theological College at London"
+    },
+    {
+     "line": 407,
+     "words": "Tractates 38 to 124"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The translation was published by T. & T. Clark, Edinburgh, 1873; the general preface places the Latin text in volume three of the Benedictine edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "published by T. & T. Clark, Edinburgh, 1873"
+    },
+    {
+     "line": 406,
+     "words": "The Latin text is in the third Tome of the Benedictine edition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Augustine's homilies on 1 John were preached as a break in this series, which he calls his usual subject of discourse in the course of lessons.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13737,
+     "words": "the Gospel according to John, read in orderly course of lessons"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Donatists and other opponents are heard here only through the preacher who is answering them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2460,
+     "words": "These men, too, dare to say"
+    },
+    {
+     "line": 2483,
+     "words": "yet they complain that they themselves suffer temporal deaths"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement in the tractates themselves naming the town: a search of lines 483-13625 for Hippo and the opening of Tractates I and VI; Hippo rests on the general preface, line 406"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Amulets and diviners when the head aches",
+   "ref": "Tractate VII, 7",
+   "lines": [
+    1652,
+    1666
+   ],
+   "anchor": {
+    "line": 1656,
+    "words": "When our head aches, let us not have recourse"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C13.S6",
+    "C12.S4"
+   ],
+   "establishes": "He tells Christians not to turn to diviners or charms in sickness, and complains that he finds this daily and has not yet persuaded them to hope in God.",
+   "limit": "A preacher's rebuke; it shows that some of his hearers did this, not how many."
+  },
+  {
+   "id": "p2",
+   "label": "Christ is the one who baptizes",
+   "ref": "Tractate VI, 7-8",
+   "lines": [
+    1414,
+    1431
+   ],
+   "anchor": {
+    "line": 1420,
+    "words": "Peter may baptize"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C4.S5",
+    "C6.S8"
+   ],
+   "establishes": "The minister's worth does not change what is received in baptism, since Christ baptizes, whether the minister is a saint or a bad man.",
+   "limit": "An argument made in the quarrel with the Donatists; it concerns baptism and does not excuse bad ministers."
+  },
+  {
+   "id": "p3",
+   "label": "Christian rulers and the Donatists",
+   "ref": "Tractate XI, 13-15",
+   "lines": [
+    2460,
+    2488
+   ],
+   "anchor": {
+    "line": 2471,
+    "words": "it concerns Christian kings of this world to wish their mother the Church"
+   },
+   "speaker": "Augustine preaching, reporting Donatist complaints",
+   "questions": [
+    "C9.S5",
+    "C9.S3"
+   ],
+   "establishes": "He defends the action of Christian rulers against the Donatists, calling their suffering bodily only, and rejects their account of their martyrs' deaths.",
+   "limit": "A partisan defence; he says he does not know what happened to the two Donatists named and repeats his own side's version."
+  },
+  {
+   "id": "p4",
+   "label": "No one comes unless the Father draws",
+   "ref": "Tractate XXVI, 2-7",
+   "lines": [
+    4607,
+    4660
+   ],
+   "anchor": {
+    "line": 4628,
+    "words": "thou art drawn even by delight"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Faith is willing, yet none come unless drawn; he says drawing works through delight, love and teaching within, and tells hearers not to judge why some are drawn.",
+   "limit": "One sermon on one verse; it is not his full teaching on grace and choice."
+  },
+  {
+   "id": "p5",
+   "label": "The bread from heaven and the sacrament",
+   "ref": "Tractate XXVI, 11-18",
+   "lines": [
+    4679,
+    4735
+   ],
+   "anchor": {
+    "line": 4681,
+    "words": "the sacrament is one thing, the virtue of the sacrament another"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He distinguishes the visible sacrament from its power, calls it a sign of unity in Christ's body, warns the unforgiving, and says it is kept daily in some places.",
+   "limit": "A sermon on John 6 whose stress is spiritual eating and unity; some words in square brackets may not be the text, so check them."
+  },
+  {
+   "id": "p6",
+   "label": "\"The Father is greater than I\"",
+   "ref": "Tractate LXXVIII, 1-3",
+   "lines": [
+    9970,
+    10006
+   ],
+   "anchor": {
+    "line": 9985,
+    "words": "Let the Arian attend to this"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "He explains the saying of Christ's human nature as a servant, while as God the Son is equal with the Father.",
+   "limit": "Written against Arian readings; it gives one side of that dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Word and water make the sacrament",
+   "ref": "Tractate LXXX, 3",
+   "lines": [
+    10111,
+    10131
+   ],
+   "anchor": {
+    "line": 10111,
+    "words": "The word is added to the element, and there results the Sacrament"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "The word, believed, gives baptismal water its cleansing power, and this reaches even an infant who cannot yet believe or confess.",
+   "limit": "A short theological explanation; it describes no full rite."
+  },
+  {
+   "id": "p8",
+   "label": "Peter, the rock and the keys",
+   "ref": "Tractate CXXIV, 5",
+   "lines": [
+    13526,
+    13589
+   ],
+   "anchor": {
+    "line": 13569,
+    "words": "received from Him the keys of the kingdom of heaven in the person of Peter"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The rock is Christ, whom Peter confessed; Peter stands for the whole church, which receives the keys to bind and loose sins.",
+   "limit": "His reading of the passage in this sermon; it does not by itself settle what he thought about the bishop of Rome."
+  }
+ ]
+}

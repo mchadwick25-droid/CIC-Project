@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/exhortation-to-the-heathen-protrepticus",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Clement of Alexandria, Exhortation to the Heathen (Protrepticus)",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--exhortation-to-the-heathen-protrepticus"
+ ],
+ "work_lines": [
+  15093,
+  18628
+ ],
+ "in_brief": "Clement of Alexandria urges Greeks to leave idols, mysteries and ancestral custom for the Word, Christ. He mocks pagan myth and images, finds some truth in Plato and the poets, and appeals to Scripture. The older notice places it before his other great works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this as Clement of Alexandria's work; the older notice calls him head of the catechetical school there and originally a pagan philosopher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14886,
+     "words": "His three great works, The Exhortation"
+    },
+    {
+     "line": 14839,
+     "words": "the illustrious head of the Catechetical School"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The older notice says the Exhortation was written shortly before the Instructor, which shortly preceded the Miscellanies, whose first part it dates about 194.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 14993,
+     "words": "of the Pædagogus preceded by a short time that of the"
+    },
+    {
+     "line": 14995,
+     "words": "and the Cohortatio was written a short time"
+    },
+    {
+     "line": 14983,
+     "words": "the first part of it was given"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It speaks to Greeks who worship the gods, pressing them to leave idols and mysteries and listen to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15098,
+     "words": "Exhortation to Abandon the Impious Mysteries of Idolatry"
+    },
+    {
+     "line": 17888,
+     "words": "wise God and Christ should be followed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A hearer's objection that one should not overturn ancestral customs is answered directly; the aim is to win pagans from custom to faith.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17730,
+     "words": "But you say it is not creditable to subvert the"
+    },
+    {
+     "line": 14896,
+     "words": "the object of which is to win"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an exhortation to conversion that mocks pagan myths, rites and images, weighs philosophers and poets, and then appeals to Scripture and Christ.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15450,
+     "words": "gods of yours, whose are the mystic rites"
+    },
+    {
+     "line": 17421,
+     "words": "It is now time, as we have despatched in order the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The older notice gives the work's title in Greek, which points to a Greek original.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14886,
+     "words": "His three great works, The Exhortation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Clement writes as a Christian insider, using 'we' for those who know God and 'you' for the Greeks he urges.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17594,
+     "words": "are first-born sons, who are reared by God"
+    },
+    {
+     "line": 17890,
+     "words": "have faith in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The older notice sees the Exhortation, Instructor and Miscellanies as parts of one whole, centred on the Word who draws, trains and leads to knowledge.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 15006,
+     "words": "three compositions are really parts of one whole"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The work draws heavily on Greek writers, quoting poets, historians and philosophers such as Plato, alongside the Old and New Testaments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17087,
+     "words": "We do not, if you have no objection, wholly disown Plato."
+    },
+    {
+     "line": 16481,
+     "words": "Demetrius, in the second book of his"
+    },
+    {
+     "line": 17422,
+     "words": "other points, to go to the prophetic Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is William Wilson's translation in the American reprint, with an introductory note and bracketed notes by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14834,
+     "words": "rest shall be narrated by our translator, Mr. Wilson."
+    },
+    {
+     "line": 185,
+     "words": "AMERICAN REPRINT"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The older notice says the state of the text of Clement's works is difficult and greatly needs correction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15078,
+     "words": "The works of Clement present considerable difficulties"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Clement calls on the Sibyl as a 'prophetess' next to the Scriptures; readers should not take those verses as biblical text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17430,
+     "words": "us from pernicious deceit, and clearly exhort us"
+    },
+    {
+     "line": 17434,
+     "words": "prophetess, then, be the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Clement's introductory note, lines 14713-15086, and chapters I and XII, for where this work was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The New Song: the Word who became man",
+   "ref": "Ch. I",
+   "lines": [
+    15268,
+    15353
+   ],
+   "anchor": {
+    "line": 15281,
+    "words": "and of our well-being, this very Word has now appeared as man"
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C1.S1",
+    "C1.S2"
+   ],
+   "establishes": "Clement calls the Word God from the beginning, now appeared as man, 'both God and man', teacher and saviour, who became man so man may learn to become God.",
+   "limit": "One Alexandrian teacher's language to outsiders; do not read later creedal definitions into it."
+  },
+  {
+   "id": "p2",
+   "label": "Against images and worship of creation",
+   "ref": "Ch. IV",
+   "lines": [
+    16925,
+    16972
+   ],
+   "anchor": {
+    "line": 16925,
+    "words": "For we are expressly prohibited from"
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C2.S8",
+    "C11.S2"
+   ],
+   "establishes": "Clement says making likenesses is forbidden, calls pagan gods images of demons, and tells hearers to worship the maker, not sun or heavens.",
+   "limit": "Aimed at pagan cult images and nature worship; it is not by itself a ruling on all later Christian pictures."
+  },
+  {
+   "id": "p3",
+   "label": "Plato and the poets sometimes touched truth",
+   "ref": "Ch. VI",
+   "lines": [
+    17068,
+    17142
+   ],
+   "anchor": {
+    "line": 17087,
+    "words": "We do not, if you have no objection, wholly disown Plato."
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Clement rejects myth and star worship but says a divine effluence leads thinking people, reluctantly, to confess one God, and draws on Plato.",
+   "limit": "One author's generous view of philosophy; other Christians of his time were harsher."
+  },
+  {
+   "id": "p4",
+   "label": "Must we keep our fathers' customs?",
+   "ref": "Ch. X",
+   "lines": [
+    17728,
+    17796
+   ],
+   "anchor": {
+    "line": 17730,
+    "words": "But you say it is not creditable to subvert the"
+   },
+   "speaker": "Clement, answering a Greek objection",
+   "questions": [
+    "C11.S6",
+    "C11.S2"
+   ],
+   "establishes": "Clement argues that people leave infant habits and harmful ways, so they should leave ancestral custom for God, who seeks them like a parent bird.",
+   "limit": "The objection is one Clement voices in order to answer it; it is an advocate's case for conversion."
+  },
+  {
+   "id": "p5",
+   "label": "A free gift, with warning and invitation",
+   "ref": "Ch. X",
+   "lines": [
+    17825,
+    17875
+   ],
+   "anchor": {
+    "line": 17862,
+    "words": "men, the divine promise of grace; you have heard, on the other hand,"
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C4.S1",
+    "C3.S1"
+   ],
+   "establishes": "Clement says God freely offers salvation, saves by fear and grace, warns of punishment, and ties the good things to obedience and willingness.",
+   "limit": "An evangelistic appeal; it should not be turned into a worked-out doctrine of grace and works.",
+   "read_with": "Ch. XI, on grace and effort together."
+  },
+  {
+   "id": "p6",
+   "label": "Believe, all people; the laws of God's people",
+   "ref": "Ch. X",
+   "lines": [
+    18140,
+    18195
+   ],
+   "anchor": {
+    "line": 18143,
+    "words": "Believe Him who is man and"
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Clement calls slaves and all humanity to believe in the God of all and lists the commands of those who join God's people.",
+   "limit": "His summary for hearers not yet members; the call to slaves says nothing about ending slavery."
+  },
+  {
+   "id": "p7",
+   "label": "Adam's fall and the Lord's rescue",
+   "ref": "Ch. XI",
+   "lines": [
+    18242,
+    18265
+   ],
+   "anchor": {
+    "line": 18243,
+    "words": "The first man, when in Paradise, sported free,"
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C4.S2",
+    "C1.S3"
+   ],
+   "establishes": "Clement tells of the first man, free as a child, falling through pleasure, and the Lord taking flesh, defeating the serpent and death.",
+   "limit": "A brief, figurative account; he calls the serpent an allegory of pleasure and says nothing here about inherited guilt."
+  },
+  {
+   "id": "p8",
+   "label": "Both effort and grace are needed",
+   "ref": "Ch. XI",
+   "lines": [
+    18401,
+    18425
+   ],
+   "anchor": {
+    "line": 18423,
+    "words": "not the work alone, but also the grace of God; and both are requisite,"
+   },
+   "speaker": "Clement, to Greeks",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Clement urges imitating God, cleansing the temple, self-command and willing choice, saying both the work and God's grace are required.",
+   "limit": "One teacher's brief formula in an appeal; later disputes about grace are not in view."
+  }
+ ]
+}

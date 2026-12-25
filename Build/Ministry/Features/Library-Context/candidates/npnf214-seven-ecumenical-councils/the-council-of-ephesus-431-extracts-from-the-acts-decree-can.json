@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-council-of-ephesus-431-extracts-from-the-acts-decree-can",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Council of Ephesus (431): extracts from its acts, the decree against Nestorius, and its canons",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-council-of-ephesus-431-extracts-from-the-acts-decree-can",
+  "npnf214_seven-ecumenical-councils--the-council-of-ephesus-431-extracts-from-the-acts-decree-can-2"
+ ],
+ "work_lines": [
+  15308,
+  18935
+ ],
+ "in_brief": "Extracts from the record of the council that deposed Nestorius at Ephesus in 431, with its canons and letters. It gives the case as Cyril's side recorded it. The editor warns that parts of the acts seem to be missing or damaged, and adds introductions and notes by older writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The canons and synodal letters speak for the bishops gathered at Ephesus; a letter of Pope Celestine stands within the acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17707,
+     "words": "The holy and ecumenical Synod, gathered together in"
+    },
+    {
+     "line": 17394,
+     "words": "The Letter of Pope Cœlestine to the Synod of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume dates the council 431. Hefele, quoted in a note section, puts the first session on 22 June and John of Antioch's arrival on 26 or 27 June.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15312,
+     "words": "The Third Ecumenical Council. The Council of Ephesus. a.d. 431."
+    },
+    {
+     "line": 17807,
+     "words": "The first session of the Council of Ephesus had already"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The council tells Celestine it sat in the great church of Ephesus, which bears the name of Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18598,
+     "words": "the Holy Council sat in the great church of Ephesus,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letter that opens the canons is addressed to the bishops, presbyters, deacons and all the people in every province and city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17708,
+     "words": "Ephesus by the decree of our most religious Emperors, to the bishops,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The council says it met by the emperors' orders, judged Nestorius's letter alien to apostolic faith, and then deposed him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18564,
+     "words": "by the will of Christ the Saviour of us all, and in accordance"
+    },
+    {
+     "line": 18621,
+     "words": "was of opinion that those things which were taught in it were wholly"
+    },
+    {
+     "line": 18628,
+     "words": "a just sentence of deposition was pronounced"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are extracts from minutes, with sentences, letters and canons. Bracketed summaries often stand in place of speeches and readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15664,
+     "words": "Extracts from the Acts."
+    },
+    {
+     "line": 17231,
+     "words": "No action is recorded in the Acts as having been"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is chiefly the record of Cyril's side. John of Antioch's rival meeting appears through the council's canons and letter and through Hefele's account, which quotes its sentence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18650,
+     "words": "For as soon as he was come to Ephesus, before he had"
+    },
+    {
+     "line": 17884,
+     "words": "The assembly approved of this proposal, and John then"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The historical introduction is abridged from Bossuet and argues a point: a pope's judgment on faith was still examined by a general council. It is argument, not the council's record.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15373,
+     "words": "Abridged. Translation by Allies.)"
+    },
+    {
+     "line": 15527,
+     "words": "that, therefore, was not a final and irreversible"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Celestine's letter was read first in Latin and then in Greek. The decision on the Messalians is headed as found in Latin only.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17378,
+     "words": "We have taken care that this be done, and that the Latin be"
+    },
+    {
+     "line": 18767,
+     "words": "Found in Latin only"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Percival's volume, its preface dated 1899, mostly reuses other scholars' translations of the texts and follows, usually, the Latin and Greek collection of Labbe and Cossart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "and as a general rule even the translation"
+    },
+    {
+     "line": 453,
+     "words": "convenience rather than for any other reason) the text contained in"
+    },
+    {
+     "line": 583,
+     "words": "Henry R. Percival."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Percival thinks something has dropped out of the first session before the sentence, probably the discussion of Cyril's twelve anathemas, and suspects the acts are not in good shape.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17253,
+     "words": "subscriptions. It seems almost certain that something has"
+    },
+    {
+     "line": 17374,
+     "words": "will induce the curious reader to suspect that the Acts are not"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Collections differ on the canons: some hold only six, others add two decrees as seventh and eighth, and the Roman collection of Dionysius Exiguus has none.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18132,
+     "words": "In the Vatican books and in some others only these six"
+    },
+    {
+     "line": 18143,
+     "words": "for the Roman Church by Dionysius Exiguus, none of these canons are"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The canons say John's party numbered a little more than thirty, as does the letter to Celestine; Hefele gives forty-three, John included.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17711,
+     "words": "little more than thirty in number, withdrew from amongst us"
+    },
+    {
+     "line": 17852,
+     "words": "synod, of which John speaks in such grandiloquent terms, numbered only"
+    },
+    {
+     "line": 18654,
+     "words": "of Christ, and gathering as a college to himself, I suppose, thirty"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The canons' covering letter says John's party was promoting Nestorius's opinions. The editor, citing Tillemont, says they did not theologically agree with Nestorius's heresy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17730,
+     "words": "they were all promoting the opinions of Nestorius and Celestius"
+    },
+    {
+     "line": 17804,
+     "words": "pointed out, they did not theologically agree with the heresy of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "The acts extracts, canons and editor's notes, lines 15308-18935, were not searched for links beyond the people named in the claims."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The letters of Cyril and Nestorius judged against Nicaea",
+   "ref": "Session I",
+   "lines": [
+    15808,
+    15864
+   ],
+   "anchor": {
+    "line": 15816,
+    "words": "wrote to the most religious Nestorius, defending the right faith."
+   },
+   "speaker": "The minutes: Cyril, other bishops, the assembly",
+   "questions": [
+    "C2.S5",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The council tested both letters against the Nicene creed, approved Cyril's and shouted anathema on Nestorius.",
+   "limit": "Minutes of the side that condemned him, with individual opinions left out by the editor; Nestorius was not present."
+  },
+  {
+   "id": "p2",
+   "label": "The sentence deposing Nestorius",
+   "ref": "Decree against Nestorius",
+   "lines": [
+    17259,
+    17280
+   ],
+   "anchor": {
+    "line": 17263,
+    "words": "As, in addition to other things, the impious Nestorius"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The stated grounds: Nestorius ignored the summons and held impious doctrine; canons and Celestine's letter compelled the sentence of exclusion.",
+   "limit": "The judges' own wording; it does not set out Nestorius's defence."
+  },
+  {
+   "id": "p3",
+   "label": "The council tells Celestine what happened",
+   "ref": "Letter of the Synod to Pope Celestine",
+   "lines": [
+    18547,
+    18640
+   ],
+   "anchor": {
+    "line": 18574,
+    "words": "John bishop of Antioch stopped behind; not in singleness of heart, nor"
+   },
+   "speaker": "The council, writing to the Bishop of Rome",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The council's account: the wait for John, the summons to Nestorius, the reading of the letters, and the deposition.",
+   "limit": "A party's report defending its own conduct; its motives for John's delay are accusations."
+  },
+  {
+   "id": "p4",
+   "label": "The council's notice of its action against John's party",
+   "ref": "Canons, covering letter and Canon I",
+   "lines": [
+    17707,
+    17751
+   ],
+   "anchor": {
+    "line": 17712,
+    "words": "little more than thirty in number, withdrew from amongst us"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "The council deposed those who withdrew and stripped any metropolitan who joined them of authority over his province's bishops.",
+   "limit": "One of two rival meetings speaking about the other; the other had declared Cyril and Memnon deposed."
+  },
+  {
+   "id": "p5",
+   "label": "No rival creed to that of Nicaea",
+   "ref": "Canon VII",
+   "lines": [
+    18157,
+    18178
+   ],
+   "anchor": {
+    "line": 18160,
+    "words": "forward, or to write, or to compose a different"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The council forbade composing or offering to converts a different faith from that set out at Nicaea, with penalties.",
+   "limit": "Later readers disputed whether this bars additions to the creed; the excursus printed after it argues it does not."
+  },
+  {
+   "id": "p6",
+   "label": "A papal legate on Peter and his successors",
+   "ref": "Session III",
+   "lines": [
+    17629,
+    17659
+   ],
+   "anchor": {
+    "line": 17630,
+    "words": "There is no doubt, and in fact it has been known in all"
+   },
+   "speaker": "Philip and Arcadius, legates of Pope Celestine",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Philip states that Peter received the keys and lives and judges in his successors, and that Celestine holds his place.",
+   "limit": "A Roman legate's claim, recorded in the acts; the lines do not show each bishop's view of it."
+  },
+  {
+   "id": "p7",
+   "label": "Cyprus keeps the right to ordain its own bishops",
+   "ref": "Canon VIII",
+   "lines": [
+    18395,
+    18427
+   ],
+   "anchor": {
+    "line": 18405,
+    "words": "mouth that the Bishop of Antioch"
+   },
+   "speaker": "The council, on the petition of Cypriot bishops",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Cypriot bishops keep the ordination of their own bishops; no bishop may take over a province not historically under his see.",
+   "limit": "A ruling on a petition that reports one side's complaint against Antioch."
+  },
+  {
+   "id": "p8",
+   "label": "How to deal with the Messalians",
+   "ref": "Definition against the Messalians",
+   "lines": [
+    18763,
+    18803
+   ],
+   "anchor": {
+    "line": 18771,
+    "words": "common the case of the Messalians, that is the Euchetes or Enthusiasts,"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Those suspected could keep rank or communion by written anathema; those refusing were cast out; convicted persons could not rule monasteries.",
+   "limit": "Condemners' view of the group, preserved in Latin; it says little about what the Messalians themselves taught."
+  }
+ ]
+}

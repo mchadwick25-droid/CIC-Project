@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-infancy-gospel-of-thomas-three-forms",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Infancy Gospel of Thomas (three forms)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-infancy-gospel-of-thomas-three-forms"
+ ],
+ "work_lines": [
+  39674,
+  40575
+ ],
+ "in_brief": "Tales of the boy Jesus working wonders, some of them harsh, told under the name of Thomas. The book survives here in two Greek forms and one Latin. Its early history is uncertain, and old references to a Gospel of Thomas need care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Stories of the boy Jesus working wonders, in three forms: a first Greek form reaching age twelve, a shorter second Greek form, and a Latin form that opens with the flight into Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39958,
+     "words": "And when He was twelve years old His"
+    },
+    {
+     "line": 40107,
+     "words": "And when Jesus had come to the eighth year of"
+    },
+    {
+     "line": 40144,
+     "words": "When a commotion took place in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first Greek form names its writer as Thomas, an Israelite; the Latin form's text calls Thomas an apostle. These are the book's own claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39682,
+     "words": "1. I Thomas , an"
+    },
+    {
+     "line": 40211,
+     "words": "It is glorious that Thomas the Israelite and apostle of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Cyril of Jerusalem warned against a Gospel according to Thomas as a Manichaean disciple's work. The translator and a later editor reject that origin, the book being older.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36029,
+     "words": "Cyril of Jerusalem"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 10035,
+     "words": "Thomas, and Baddas, and Hermas. Let none read the Gospel"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 10039,
+     "words": "Clark’s Ante-Nicene Library. The work is wrongly attributed"
+    },
+    {
+     "line": 36031,
+     "words": "This fact, of course, indicates that Cyril"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator calls the book certainly ancient, citing Origen, Irenaeus and the author of the Philosophumena. He also says it cannot be shown any such book then had its present form.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36026,
+     "words": "Thomas is of undoubted antiquity. It is mentioned by name by"
+    },
+    {
+     "line": 35952,
+     "words": "these traditions in the second century, though it cannot be made out"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Irenaeus reports that the Marcosians used a story of the boy Jesus answering a teacher about Alpha and Beta, which resembles the lesson stories here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 32811,
+     "words": "Among other things, they bring forward that false and wicked"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 32821,
+     "words": "“Pronounce Alpha,” replied [as He was bid]"
+    },
+    {
+     "line": 39764,
+     "words": "ignorant of the nature of the Alpha, how canst thou teach others the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The translator counts the Naassenes' use of a Gospel of Thomas as early witness to this book; an editor of Hippolytus says the words they quoted are not in it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 5298,
+     "words": "words do not occur in the “Gospel of Thomas concerning the"
+    },
+    {
+     "line": 36028,
+     "words": "says that it was used by the Nachashenes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The translator treats Greek as the original, calls that Greek poor, and says the Latin translator often mistook the meaning of common Greek words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36056,
+     "words": "The Greek of the original is by no means good"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The translator lists late witnesses, including a Sinai manuscript of the fourteenth or fifteenth century for the second Greek form and a Vatican manuscript for the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36042,
+     "words": "The second Greek form is published for the first"
+    },
+    {
+     "line": 36046,
+     "words": "The Latin form is also published for the first"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Alexander Walker's English translation in volume 8 of the Ante-Nicene Fathers, from Tischendorf's critical edition; the volume's introduction says variant readings were not included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 35831,
+     "words": "It was found impossible to introduce the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Both Greek forms address brothers from among the heathen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39683,
+     "words": "all the brethren from among the"
+    },
+    {
+     "line": 40001,
+     "words": "known to all the brethren of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The writer says he writes so that these readers may know the miracles Jesus did in his childhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39684,
+     "words": "may know the miracles of our Lord Jesus Christ in His infancy"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The child is shown with divine knowledge and power, both to harm those who cross him and to heal or raise others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39709,
+     "words": "now thou shalt be dried up like a tree"
+    },
+    {
+     "line": 39851,
+     "words": "laid hold of the young man’s wounded foot"
+    },
+    {
+     "line": 39793,
+     "words": "born before the creation of the world"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The translator judged from the contents that the author was a Gnostic, a Docetist and a Marcosian. That is his reading, not a fact the book states.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36051,
+     "words": "It seems pretty clear, from the contents of the book"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The edition's notes say this narrative is generally agreed to be older than Pseudo-Matthew and one of its sources, and that the Arabic Infancy Gospel draws on it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39750,
+     "words": "ship. But it is generally agreed that this narrative is"
+    },
+    {
+     "line": 36062,
+     "words": "piled from the Gospel of Thomas"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A note calls one passage on the first letter in the Latin form hopelessly corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40335,
+     "words": "hopelessly corrupt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the three forms, lines 39674-40575, and the translator's notice, lines 36024-36058, for a place of composition"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sparrows on the Sabbath and the first curses",
+   "ref": "First Greek form, ch. 1-5",
+   "lines": [
+    39680,
+    39751
+   ],
+   "anchor": {
+    "line": 39691,
+    "words": "He fashioned out of it twelve sparrows"
+   },
+   "speaker": "A narrator calling himself Thomas",
+   "questions": [
+    "C1.S6",
+    "C1.S7"
+   ],
+   "establishes": "The five-year-old Jesus makes clay sparrows fly, withers a boy, strikes another dead and blinds accusers; Joseph rebukes him.",
+   "limit": "A pseudonymous wonder tale about Jesus' childhood. It shows what some readers circulated, not what any church taught."
+  },
+  {
+   "id": "p2",
+   "label": "The teacher Zacchaeus and the letter Alpha",
+   "ref": "First Greek form, ch. 6-8",
+   "lines": [
+    39752,
+    39823
+   ],
+   "anchor": {
+    "line": 39764,
+    "words": "ignorant of the nature of the Alpha"
+   },
+   "speaker": "A narrator, with the child Jesus and Zacchaeus speaking",
+   "questions": [
+    "C1.S2",
+    "C1.S7"
+   ],
+   "establishes": "The child confounds his teacher, who says he was born before creation; Jesus then heals those under his curse.",
+   "limit": "A character's astonishment within a story; the difficult lines about the letter were variously explained by annotators."
+  },
+  {
+   "id": "p3",
+   "label": "A raised child, a healed foot, water in a cloak",
+   "ref": "First Greek form, ch. 9-11",
+   "lines": [
+    39824,
+    39864
+   ],
+   "anchor": {
+    "line": 39834,
+    "words": "cried with a loud voice"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Jesus raises a fallen playmate, heals a woodcutter's foot and carries water to his mother in his cloak.",
+   "limit": "Miracle stories of the same pseudonymous book, set beside its harsher episodes."
+  },
+  {
+   "id": "p4",
+   "label": "Jesus at twelve in the temple",
+   "ref": "First Greek form, ch. 19",
+   "lines": [
+    39958,
+    39988
+   ],
+   "anchor": {
+    "line": 39965,
+    "words": "third day they found Him in the temple"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "The first Greek form closes its childhood stories with a retelling close to Luke's account of the boy in the temple.",
+   "limit": "It repeats a canonical story; it is no separate witness to the event."
+  },
+  {
+   "id": "p5",
+   "label": "Jesus says he is before the ages",
+   "ref": "Second Greek form, ch. 6-7",
+   "lines": [
+    40045,
+    40076
+   ],
+   "anchor": {
+    "line": 40051,
+    "words": "for I am before the"
+   },
+   "speaker": "The child Jesus, within the story",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The child claims to exist before the ages and to know when the world was made, and points ahead to his cross.",
+   "limit": "Words put on Jesus' lips by an apocryphal story; the form is known to the translator from a late manuscript."
+  },
+  {
+   "id": "p6",
+   "label": "Thomas' closing claim to have seen",
+   "ref": "Latin form, ch. 15",
+   "lines": [
+    40546,
+    40571
+   ],
+   "anchor": {
+    "line": 40557,
+    "words": "And all these things I Thomas the Israelite have"
+   },
+   "speaker": "The narrator calling himself Thomas",
+   "questions": [],
+   "establishes": "The Latin form ends by claiming Thomas wrote what he had seen and confessing Jesus as Son of God and judge.",
+   "limit": "A claim of eyewitness made by a pseudonymous book about events of Jesus' childhood; it is not verification."
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-serapion-of-antioch",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of Serapion, bishop of Antioch",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-serapion-of-antioch"
+ ],
+ "work_lines": [
+  72678,
+  72741
+ ],
+ "in_brief": "Two short pieces kept by Eusebius. One calls the New Prophecy a lying movement rejected by the brotherhood. The other explains why the bishop, after first allowing it to be read, found fault with a Gospel bearing Peter's name used at Rhossus. The second passage is damaged and translated differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The pieces are by Serapion, bishop of Antioch, whom the American editor counts as its eighth bishop.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72683,
+     "words": "He was the eighth bishop of Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Held editors give different years: about 190 to 211 here, 190 to 203 in another volume, and a note on Jerome dates his episcopate from 199.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72683,
+     "words": "190–200–211."
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 446,
+     "words": "Bishop of Antioch 190–203"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40326,
+     "words": "Bishop 199, died 211"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Only the two extracts quoted by Eusebius survive, the Eusebius editor says, though Eusebius knew of other letters and writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30530,
+     "words": "There are preserved to us only the two fragments"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 30528,
+     "words": "These were the only writings of his"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The first extract is from a letter to Caricus and Ponticus. Eusebius says the work on the Gospel of Peter was for some at Rhossus who had been led astray.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72696,
+     "words": "From the Epistle to Caricus and"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33696,
+     "words": "He wrote this last to refute"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33697,
+     "words": "on account of some in the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In the second extract Serapion says he had allowed the Gospel to be read, then learned that its users were secretly holding some heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72719,
+     "words": "If this is the"
+    },
+    {
+     "line": 72721,
+     "words": "learnt from what has been told me that their mind was secretly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The pieces are an extract from a letter against the New Prophecy and one from a work on the Gospel of Peter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72696,
+     "words": "From the Epistle to Caricus and"
+    },
+    {
+     "line": 72706,
+     "words": "From the Book Concerning the Gospel of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He receives Peter and the other apostles as Christ, but rejects writings falsely carrying their names, knowing that such were not handed down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72709,
+     "words": "For we, brethren, receive both Peter"
+    },
+    {
+     "line": 72711,
+     "words": "which are falsely inscribed with their name"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The text here names Marcion's heresy. The Eusebius translation reads Marcianus, and its editor thinks identifying him with Marcion improbable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72729,
+     "words": "of heresy Marcion adhered, and seen how he contradicted"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33717,
+     "words": "that we perceived the nature of the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33736,
+     "words": "We must, in fact, regard the identification as"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The second extract is damaged: a note here says one construction is never resumed, and another held translation says the text is faulty at that point.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72731,
+     "words": "been written to you"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 463,
+     "words": "Here follows a sentence where the text is"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Here he found some things in the Gospel inconsistent with the orthodox account; two other held translations say some things were added.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72738,
+     "words": "the orthodox account of the Saviour, we found some things inconsistent"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 469,
+     "words": "but some things were additions"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33814,
+     "words": "some things added to that doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The first extract sends letters of Claudius Apollinaris, bishop of Hierapolis, to support the rejection of the New Prophecy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72703,
+     "words": "I have sent you letters of the most blessed Claudius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Edessene documents in this volume say Serapion ordained Palut of Edessa. A note calls one such paragraph a much later interpolation.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62494,
+     "words": "and received ordination to the priesthood from Serapion bishop of"
+    },
+    {
+     "line": 62483,
+     "words": "is a barefaced interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The originals were Greek: the translator's notes quote the Greek wording.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72713,
+     "words": "instead of ὁνόματα"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is from the Ante-Nicene Fathers volume 8, within Remains of the Second and Third Centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69914,
+     "words": "Remains of the Second and Third Centuries."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the two extracts and introduction, lines 72678-72741, and Eusebius V.19 and VI.12 in npnf201"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The New Prophecy rejected by the brotherhood",
+   "ref": "Letter to Caricus and Ponticus",
+   "lines": [
+    72696,
+    72704
+   ],
+   "anchor": {
+    "line": 72699,
+    "words": "That ye may see also that"
+   },
+   "speaker": "Serapion, as quoted by Eusebius",
+   "questions": [
+    "C2.S4",
+    "C6.S5"
+   ],
+   "establishes": "Serapion calls the New Prophecy a lying confederacy abominated throughout the brotherhood, and sends Apollinaris's letters as support.",
+   "limit": "One bishop's polemic in a short extract. His claim of worldwide rejection is his own; the prophets do not speak here."
+  },
+  {
+   "id": "p2",
+   "label": "Why he turned against the Gospel of Peter",
+   "ref": "On the Gospel of Peter",
+   "lines": [
+    72706,
+    72740
+   ],
+   "anchor": {
+    "line": 72718,
+    "words": "Peter which was brought forward by them"
+   },
+   "speaker": "Serapion, writing to the believers concerned",
+   "questions": [
+    "C5.S1c",
+    "C1.S7"
+   ],
+   "establishes": "He receives Peter and the apostles as Christ, rejects writings falsely under their names, and after first permitting reading found the Gospel partly inconsistent.",
+   "limit": "One bishop's judgement about one book in one community. The extract is damaged in the middle and does not include his list of faults."
+  }
+ ]
+}

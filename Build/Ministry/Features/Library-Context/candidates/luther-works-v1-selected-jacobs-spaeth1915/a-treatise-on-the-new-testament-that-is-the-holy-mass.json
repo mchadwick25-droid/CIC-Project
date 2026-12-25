@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/a-treatise-on-the-new-testament-that-is-the-holy-mass",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "A Treatise on the New Testament, that is, the Holy Mass (Luther, 1520)",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--a-treatise-on-the-new-testament-that-is-the-holy-mass"
+ ],
+ "work_lines": [
+  10629,
+  12210
+ ],
+ "in_brief": "Luther's 1520 treatise on the Lord's Supper. The mass is Christ's last testament, promising forgiveness and sealed with his body and blood, and is received by faith. It is not a work or sacrifice offered to God, and every believer is a priest.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1915 volume presents this as Luther's treatise, translated by J. J. Schindel, with an introduction by J. L. Neve.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "Introduction (J. L. Neve)\n    Translation (J. J. Schindel)"
+    },
+    {
+     "line": 10829,
+     "words": "J. L. NEVE."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Neve says it was published in 1520, ready by 3 August, between the Address to the Christian Nobility and the Babylonian Captivity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10639,
+     "words": "was published in the year 1520"
+    },
+    {
+     "line": 10647,
+     "words": "on Aug. 3 it was\nalready finished"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The treatise's own heading in the held text reads 1519, against 1520 in the introduction and contents page; 1519 looks like a scanning or printing fault.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10907,
+     "words": "THAT IS THE HOLY MASS\n\n1519"
+    },
+    {
+     "line": 10639,
+     "words": "was published in the year 1520"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Neve says Luther had touched on the mass in the Address to the Christian Nobility and promised to take the question up later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10643,
+     "words": "promising to take up this question later"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Neve calls it a quiet, mainly constructive devotional tract: a numbered treatise on what the Lord's Supper is and on its abuses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10651,
+     "words": "Its tone\nis remarkably quiet"
+    },
+    {
+     "line": 10672,
+     "words": "This treatise is divided into sections"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It speaks to Christians at large, addressing a \"dear Christian\" and speaking of \"we Germans\".",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11017,
+     "words": "O dear\nChristian, to have many masses"
+    },
+    {
+     "line": 11358,
+     "words": "would to God that we Germans could say mass in German"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It was evidently written in German: Luther speaks as a German to Germans, and Neve gives its German title, Sermon von dem neuen Testament.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11358,
+     "words": "we Germans could say mass"
+    },
+    {
+     "line": 10665,
+     "words": "_Sermon\nvon dem neuen Testament_"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther argues that the mass is Christ's testament and sacrament, received by faith, and not a good work or a sacrifice offered to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11439,
+     "words": "the mass is nothing else than a testament and sacrament"
+    },
+    {
+     "line": 11549,
+     "words": "the mass dare not and cannot be called or be a\nsacrifice"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He argues from scripture, above all the words of institution, and also appeals to Augustine, Monica's death-bed wish and Cyprian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11032,
+     "words": "But these are the words"
+    },
+    {
+     "line": 11832,
+     "words": "St. Monica, St Augustine's mother"
+    },
+    {
+     "line": 12081,
+     "words": "Do we not read of St. Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "At the end Luther refers readers to his own book Of Good Works for more on how faith makes deeds acceptable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12106,
+     "words": "in\nmy little book \"Of Good Works.\""
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Neve says Luther's teaching on the Lord's Supper developed gradually, so this treatise shows one stage of it and predates the Babylonian Captivity's attack on transubstantiation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10687,
+     "words": "developed his doctrine of the\nLord's Supper gradually"
+    },
+    {
+     "line": 10713,
+     "words": "comes out\nfor the first time with an attack"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Neve reads the wording here as already pointing to bread and wine remaining with Christ's body and blood, while the 1519 Sermon still held transubstantiation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10722,
+     "words": "he already\nholds the opinion which he soon afterward expressed"
+    },
+    {
+     "line": 10706,
+     "words": "still held even to the conception of transubstantiation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Neve reports that the sections run to number 40 with section 32 omitted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10672,
+     "words": "ending with number 40,\nbut section 32 is omitted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text numbers the section on masses for the dead 39, between 28 and 30; cite it by heading, since 29 was evidently meant.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11767,
+     "words": "[Sidenote: Masses for the Dead]\n\n39. It has become"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction and treatise, lines 10636-12110"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "introduction, lines 10636-10900, beyond the early printings listed in its first footnote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ's simple mass and the additions of men",
+   "ref": "Sections 3 and 4",
+   "lines": [
+    10971,
+    11019
+   ],
+   "anchor": {
+    "line": 10975,
+    "words": "abolished the whole law of Moses"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S4",
+    "C7.S8"
+   ],
+   "establishes": "Christ and the apostles celebrated with thanksgiving and the sacrament only; vestments, singing and differing Roman and Greek forms were added later.",
+   "limit": "Luther's account of early practice, offered in argument and without evidence here; he does not demand that all additions be discarded."
+  },
+  {
+   "id": "p2",
+   "label": "What the testament gives, and its sign",
+   "ref": "Sections 10 to 12",
+   "lines": [
+    11147,
+    11230
+   ],
+   "anchor": {
+    "line": 11149,
+    "words": "What then is this testament"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The mass bequeaths forgiveness and eternal life; the sign given with the words is Christ's true body and blood under bread and wine.",
+   "limit": "His teaching in 1520; it does not settle how later Lutherans or he himself explained the presence."
+  },
+  {
+   "id": "p3",
+   "label": "Faith as preparation; who is worthy",
+   "ref": "Sections 13 to 15",
+   "lines": [
+    11232,
+    11334
+   ],
+   "anchor": {
+    "line": 11251,
+    "words": "the first and by\nfar the best preparation"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S2",
+    "C4.S4"
+   ],
+   "establishes": "The best preparation is a hungry soul that believes Christ's words; a timid conscience should claim the gift despite feeling unworthy.",
+   "limit": "Pastoral counsel. He allows praying, fasting and confession but calls them self-deception without the words."
+  },
+  {
+   "id": "p4",
+   "label": "Words hidden from the laity; word and sign",
+   "ref": "Sections 16 and 17",
+   "lines": [
+    11335,
+    11395
+   ],
+   "anchor": {
+    "line": 11338,
+    "words": "they have hidden these words"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S4",
+    "C7.S2"
+   ],
+   "establishes": "Luther says the words of institution are kept from lay people, wants them spoken aloud in German, and ranks them above the bread and wine.",
+   "limit": "His complaint about practice as he knew it. The claim that one might be saved without the sacrament is his."
+  },
+  {
+   "id": "p5",
+   "label": "Offerings, alms and the word sacrifice",
+   "ref": "Sections 21 to 23",
+   "lines": [
+    11491,
+    11580
+   ],
+   "anchor": {
+    "line": 11493,
+    "words": "made a sacrifice of the mass"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S2",
+    "C10.S4"
+   ],
+   "establishes": "He explains the language of offering from early gifts of food and money for the needy, and says church wealth no longer reaches the poor.",
+   "limit": "A historical explanation he argues from Acts, Paul and the liturgy; not checked against other evidence here."
+  },
+  {
+   "id": "p6",
+   "label": "All Christians, men and women, are priests",
+   "ref": "Sections 25 to 28",
+   "lines": [
+    11616,
+    11765
+   ],
+   "anchor": {
+    "line": 11750,
+    "words": "All such, then, wherever they may be"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "The sacrifice left in the mass is prayer, praise and self-offering through Christ, which every believer, woman or man, makes as a priest.",
+   "limit": "A spiritual priesthood of faith; these lines do not say women may hold church office or preside."
+  },
+  {
+   "id": "p7",
+   "label": "Masses for the dead",
+   "ref": "Sections marked 39 and 30",
+   "lines": [
+    11767,
+    11828
+   ],
+   "anchor": {
+    "line": 11769,
+    "words": "wide-spread custom to found masses"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C3.S5",
+    "C7.S2"
+   ],
+   "establishes": "The mass is no work that pays for souls; believers may still pray in faith at mass for the departed in purgatory.",
+   "limit": "In 1520 he still speaks of purgatory and prayer for souls; do not read later positions into it, or these into later ones."
+  },
+  {
+   "id": "p8",
+   "label": "Troubled consciences and the deaf and dumb",
+   "ref": "Sections 37 to 39",
+   "lines": [
+    12022,
+    12089
+   ],
+   "anchor": {
+    "line": 12026,
+    "words": "what is the best\npreparation for it"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S2",
+    "C14.S8"
+   ],
+   "establishes": "The sacrament is for troubled, hungry souls, to be approached the more when despairing; deaf and dumb people who understand and desire it should receive it.",
+   "limit": "Despair here is unrest of conscience. His report that Cyprian communed children is a passing appeal to history."
+  }
+ ]
+}

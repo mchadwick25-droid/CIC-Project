@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+ "file": "optatus_against-the-donatists.txt",
+ "title": "The dossier of documents on the Donatist quarrel (Appendices I-XVI to Optatus)",
+ "row_ids": [
+  "optatus_against-the-donatists--appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+  "optatus_against-the-donatists--appendix-of-documents-the-anti-donatist-dossier-appendices-i-2"
+ ],
+ "work_lines": [
+  5467,
+  7595
+ ],
+ "in_brief": "Sixteen court records, council papers and official letters about the African quarrel over Caecilian, printed in English after Optatus's books. They come by different routes, some are damaged, and the translator argues the Catholic side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The dossier holds sixteen documents: two court records, ten letters or decrees of Constantine, letters from a council, prefects and a proconsul, and minutes of a bishops' meeting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5468,
+     "words": "ACTA PURGATIONIS FELICIS EPISCOPI AUTUMNITANI"
+    },
+    {
+     "line": 5930,
+     "words": "GESTA APUD ZENOPHILUM"
+    },
+    {
+     "line": 7101,
+     "words": "EPISTOLA CONCILII ARELATENSIS"
+    },
+    {
+     "line": 7151,
+     "words": "EXEMPLUM EPISTOLAE PRAEFECTORUM PRAETORIO"
+    },
+    {
+     "line": 7228,
+     "words": "ACTA CONCILII CIRTENSIS"
+    },
+    {
+     "line": 7330,
+     "words": "RELATIO ANULINI PROCONSULIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The documents are by many hands: court scribes, Constantine or his secretaries, bishops gathered at Arles, two praetorian prefects and the proconsul Anulinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7115,
+     "words": "we have been brought to the City of Arles"
+    },
+    {
+     "line": 7160,
+     "words": "PETRONIUS ANNIANUS AND JULIANUS"
+    },
+    {
+     "line": 7338,
+     "words": "amongst the acts of my insignificance"
+    },
+    {
+     "line": 5946,
+     "words": "Thamagudi being the secretary"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "By the headings and dates here, the pieces run from the bishops' meeting at Cirta, headed 305, to a rescript of Constantine headed 330.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7228,
+     "words": "ACTA CONCILII CIRTENSIS. A.D. 305"
+    },
+    {
+     "line": 7195,
+     "words": "SIBI LOCUM VEL DOMUM EIS DENT. A.D. 330"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The Cirta meeting is headed 305 but dated 303 in another introduction. Its minutes read 4 March, where Optatus gives 13 May.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7228,
+     "words": "ACTA CONCILII CIRTENSIS. A.D. 305"
+    },
+    {
+     "line": 5935,
+     "words": "in the year 303, met at Cirta"
+    },
+    {
+     "line": 7238,
+     "words": "on March 4, after Secundus"
+    },
+    {
+     "line": 183,
+     "words": "gathered together on the thirteenth of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The pieces bear on the African quarrel over Caecilian of Carthage and on charges that various bishops had handed over scriptures or goods during persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5535,
+     "words": "the seniors of the Christian people of the Catholic Law"
+    },
+    {
+     "line": 6198,
+     "words": "Silvanus of Cirta is a Betrayer"
+    },
+    {
+     "line": 7099,
+     "words": "Caecilian the Bishop of Carthage"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Optatus says he added records at the end of his books to prove his account; the translator supplies the Cirta minutes from a work of Augustine.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "for in the Appendix to these books"
+    },
+    {
+     "line": 7235,
+     "words": "as it is to be found almost in its entirety"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translator takes the proconsul's report and the letter to Probianus from Augustine, and notes that Eusebius preserves the letters to Miltiades and, about church property and clergy, to Anulinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7335,
+     "words": "from which source I have made my translation"
+    },
+    {
+     "line": 7343,
+     "words": "preserved for us by Eusebius"
+    },
+    {
+     "line": 7353,
+     "words": "St. Augustine gives us the complete text"
+    },
+    {
+     "line": 7361,
+     "words": "It has been preserved by Eusebius"
+    },
+    {
+     "line": 7369,
+     "words": "This letter has been preserved by Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The texts are damaged. Felix's court record has lost its beginning, the inquiry before Zenophilus breaks off unfinished, and the notes often report a corrupt manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5813,
+     "words": "The early part of the MS. is lost"
+    },
+    {
+     "line": 6860,
+     "words": "What followed in the manuscript is lost"
+    },
+    {
+     "line": 7426,
+     "words": "This is manifestly corrupt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Readers differ from piece to piece: there are court records, and letters to a vicar of Africa, to Silvester of Rome, to Catholic or Donatist bishops, or to Africa's Catholic people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7097,
+     "words": "CONSTANTINE THE EMPEROR TO AELAFIUS"
+    },
+    {
+     "line": 7113,
+     "words": "To the most beloved Pope Silvester"
+    },
+    {
+     "line": 7146,
+     "words": "CONSTANTINE AUGUSTUS TO THE DONATIST BISHOPS"
+    },
+    {
+     "line": 7189,
+     "words": "to the people of the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "These are courts', emperor's, officials' and bishops' documents, offered by Optatus to support his case. Constantine's words against the schismatics are one side's official voice.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "to certify the truth of my statements"
+    },
+    {
+     "line": 7220,
+     "words": "heresies and schism have come from the devil"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The translator's introductions argue the Catholic side; he says there can be no question of Felix's innocence or of the justice of the verdict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5483,
+     "words": "there can be no question"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The translator reports objections to the letters to Aelafius and to the Catholic bishops. He holds the first genuine; the second, he allows, a secretary may have touched up.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7091,
+     "words": "against the authenticity of the Letter to Aelafius"
+    },
+    {
+     "line": 7095,
+     "words": "there is no room for genuine doubt"
+    },
+    {
+     "line": 7126,
+     "words": "have been brought against the authenticity of this letter"
+    },
+    {
+     "line": 7130,
+     "words": "touched up by an ecclesiastical secretary"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "These are English translations from Latin; the notes discuss the Latin readings of the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7400,
+     "words": "translation of a sentence twenty lines long in the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "They are printed in a 1917 London volume with Optatus's books. This online copy moves and renumbers the notes, and its text names no translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Print Basis: London: Longmans, Green & Co., 1917"
+    },
+    {
+     "line": 8,
+     "words": "bibliographic grounds; not confirmed from this file's"
+    },
+    {
+     "line": 7376,
+     "words": "Footnotes have been moved to the end and renumbered"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when and by whom the sixteen were put together as one set: the appendix introductions, lines 5469-7369, their notes, and Optatus I.14, line 183"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A magistrate's letter about Felix is found to be falsified",
+   "ref": "Appendix I",
+   "lines": [
+    5531,
+    5793
+   ],
+   "anchor": {
+    "line": 5705,
+    "words": "I did add to this letter"
+   },
+   "speaker": "Proconsul Aelianus, Alfius Caecilianus, Ingentius and counsel in court",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Caecilianus recalls scriptures burnt under the emperor's decree; Ingentius, racked and threatened, admits adding to Caecilianus's letter; the proconsul declares Felix clear.",
+   "limit": "A Roman court on one charge against one bishop, in a damaged record. Caecilianus here is a town magistrate, not the bishop."
+  },
+  {
+   "id": "p2",
+   "label": "The Cirta church searched in the persecution",
+   "ref": "Appendix II",
+   "lines": [
+    6022,
+    6183
+   ],
+   "anchor": {
+    "line": 6026,
+    "words": "When they came to the house in which the Christians"
+   },
+   "speaker": "A city record from the persecution, read out in Zenophilus's court",
+   "questions": [
+    "C9.S1",
+    "C7.S4"
+   ],
+   "establishes": "Officials demand the scriptures at the Christians' meeting house; vessels, lamps and clothing are listed; books are taken from several houses.",
+   "limit": "One town's search, known through a later court reading. It does not show how other places fared."
+  },
+  {
+   "id": "p3",
+   "label": "The case against Silvanus: letters, election and money",
+   "ref": "Appendix II",
+   "lines": [
+    6196,
+    6860
+   ],
+   "anchor": {
+    "line": 6198,
+    "words": "a thief of the goods of the poor"
+   },
+   "speaker": "Nundinarius, bishops' letters, and witnesses questioned by Zenophilus",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C10.S6",
+    "C14.S6"
+   ],
+   "establishes": "Bishops' letters urge a quiet settlement. Witnesses tell of a disputed election, payment to be made presbyter, and Lucilla's money that the people never received.",
+   "limit": "Testimony in one hostile hearing against a Donatist bishop. The judgement is wanting and the record breaks off."
+  },
+  {
+   "id": "p4",
+   "label": "Bishops at Cirta question one another",
+   "ref": "Appendix XI",
+   "lines": [
+    7237,
+    7328
+   ],
+   "anchor": {
+    "line": 7308,
+    "words": "Yes, I did kill"
+   },
+   "speaker": "Secundus of Tigisis and the bishops he questions",
+   "questions": [
+    "C9.S2",
+    "C6.S8"
+   ],
+   "establishes": "Bishops are charged with handing over scriptures, one also with killing; Secundus is warned of a schism and leaves the matter to God.",
+   "limit": "Translated from Augustine's quotation, a Catholic disputant's copy. The translator says it is almost, not quite, entire."
+  },
+  {
+   "id": "p5",
+   "label": "The Council of Arles reports its rulings to Silvester",
+   "ref": "Appendix IV",
+   "lines": [
+    7112,
+    7121
+   ],
+   "anchor": {
+    "line": 7115,
+    "words": "we have been brought to the City of Arles"
+   },
+   "speaker": "Bishops gathered at Arles, writing to Silvester of Rome",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C7.S6",
+    "C9.S4",
+    "C10.S7"
+   ],
+   "establishes": "They ask Silvester to publish rulings: one Easter day; exclusion for actors, and for those throwing down arms in peace; no rebaptism of heretics baptised in the Trinity.",
+   "limit": "One western council. The text breaks off with 'and the rest', and the ruling on arms is too brief to settle its sense alone."
+  },
+  {
+   "id": "p6",
+   "label": "Constantine on the Donatist appeal to him",
+   "ref": "Appendix V",
+   "lines": [
+    7132,
+    7139
+   ],
+   "anchor": {
+    "line": 7135,
+    "words": "They ask judgement from me"
+   },
+   "speaker": "Constantine, writing to the Catholic bishops",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He says bishops' judgement should be regarded as the Lord's own, condemns the appeal to his court, and orders the offenders brought to him.",
+   "limit": "An emperor's letter favouring one side; its authenticity has been questioned, and the translator allows a secretary may have touched it up."
+  },
+  {
+   "id": "p7",
+   "label": "Constantine tells Catholics to endure without retaliation",
+   "ref": "Appendix IX",
+   "lines": [
+    7188,
+    7191
+   ],
+   "anchor": {
+    "line": 7189,
+    "words": "In no way let wrong be returned to wrong"
+   },
+   "speaker": "Constantine, writing to Africa's Catholic bishops and people",
+   "questions": [
+    "C9.S3",
+    "C9.S5"
+   ],
+   "establishes": "His efforts for peace having failed, he asks patience, leaves vengeance to God, and says what they suffer will count before God as martyrdom.",
+   "limit": "An imperial instruction at one stage of the quarrel. It shows what was asked, not how people behaved."
+  },
+  {
+   "id": "p8",
+   "label": "Catholic clergy freed from public duties",
+   "ref": "Appendix XVI",
+   "lines": [
+    7366,
+    7374
+   ],
+   "anchor": {
+    "line": 7374,
+    "words": "exempt from all public offices"
+   },
+   "speaker": "Constantine, writing to the proconsul Anulinus",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Constantine exempts clergy of the Catholic Church under Caecilian from public offices, so that they may serve God without disturbance, for the state's good.",
+   "limit": "A decree for one province, naming the church over which Caecilian presides. It states the emperor's reasons, not their effect."
+  }
+ ]
+}

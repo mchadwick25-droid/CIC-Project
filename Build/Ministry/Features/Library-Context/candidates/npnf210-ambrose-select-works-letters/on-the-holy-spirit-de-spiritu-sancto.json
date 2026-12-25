@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/on-the-holy-spirit-de-spiritu-sancto",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On the Holy Spirit, three books to the Emperor Gratian (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--on-the-holy-spirit-de-spiritu-sancto",
+  "npnf210_ambrose--on-the-holy-spirit-de-spiritu-sancto-2"
+ ],
+ "work_lines": [
+  10403,
+  16971
+ ],
+ "in_brief": "Three books written for the Emperor Gratian arguing that the Holy Spirit is not a creature but truly God, one with the Father and the Son. The 1896 volume dates them to 381 and reports an old quarrel over Ambrose's use of Greek writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as three books of Ambrose, bishop of Milan, and in its first preface the writer names himself among those who minister but do not of themselves cleanse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10494,
+     "words": "Three Books of St. Ambrose, Bishop of Milan"
+    },
+    {
+     "line": 10772,
+     "words": "Damasus cleansed not, Peter cleansed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction dates the work to 381, some years after the books on the Faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10419,
+     "words": "treatise is separate, and the De Spiritu Sancto"
+    },
+    {
+     "line": 10420,
+     "words": "years later, a.d. 381."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to the Emperor Gratian, whom the writer speaks to directly as gracious and most merciful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10499,
+     "words": "To the Emperor Gratian."
+    },
+    {
+     "line": 10889,
+     "words": "gracious Emperor, to be a full account"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The introduction calls it a sequel to the books on the Faith; the survey of Ambrose's writings says it answered a request from Gratian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10415,
+     "words": "Holy Spirit are, as St. Ambrose says himself, a sequel"
+    },
+    {
+     "line": 1146,
+     "words": "above treatise, and were also addressed to Gratian"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A theological argument from scripture in three books, replying to objections one by one to show that the Spirit is God.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10426,
+     "words": "Passing to his more immediate subject, he proves"
+    },
+    {
+     "line": 10447,
+     "words": "The third book continues the same argument"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "A partisan in a live dispute: he calls those who reckon the Spirit among created things heretics and impious, and at points addresses them as Arians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10890,
+     "words": "impious it does not seem so. Observe what they are striving"
+    },
+    {
+     "line": 10892,
+     "words": "For the heretics are wont to say"
+    },
+    {
+     "line": 15427,
+     "words": "Which passage you, Arians, so"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The editor says Ambrose, a good Greek scholar, studied earlier writers on the Spirit and used what Basil, Didymus and others had urged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10476,
+     "words": "The truth is"
+    },
+    {
+     "line": 10479,
+     "words": "and made use of what had been urged by SS. Basil"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The work's originality was disputed in antiquity: the editor reports Jerome attacking it as plagiarism from the Greek, Rufinus defending Ambrose, and Augustine praising its plain style.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10457,
+     "words": "There can be but little doubt that this is the"
+    },
+    {
+     "line": 10468,
+     "words": "Rufinus vigorously defends St. Ambrose"
+    },
+    {
+     "line": 10480,
+     "words": "others. The opinion of the great St. Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an English translation from Latin: the editor quotes Jerome's charge that the book put into Latin things taken from Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10461,
+     "words": "writing “bad"
+    },
+    {
+     "line": 10462,
+     "words": "things in Latin taken from good things in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "English by H. de Romestin, assisted by E. de Romestin and H. T. F. Duckworth, in volume ten of the Nicene and Post-Nicene Fathers, second series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Translated by The Rev. H. De Romestin"
+    },
+    {
+     "line": 315,
+     "words": "with the Assistance of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Its remarks on Jews, such as that the dew of faith dried up in them and passed to the Gentiles, are Christian polemic and should be read as such.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10613,
+     "words": "the fountain of living water"
+    },
+    {
+     "line": 10617,
+     "words": "that now the whole world is moistened with the dew"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the introduction, lines 10409-10487, and the survey of writings, lines 1144-1152"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The ministry is ours, the sacraments are Christ's",
+   "ref": "Book I, preface",
+   "lines": [
+    10697,
+    10790
+   ],
+   "anchor": {
+    "line": 10776,
+    "words": "for ours is the ministry, but the"
+   },
+   "speaker": "Ambrose, praying to Christ",
+   "questions": [
+    "C7.S1",
+    "C2.S4"
+   ],
+   "establishes": "After reflecting on foot washing, says neither Damasus, Peter, Ambrose nor Gregory cleansed anyone: the gift is God's and the Spirit acts freely.",
+   "limit": "A devotional prayer within a theological work; it speaks of what ministers do, not of who may be a minister."
+  },
+  {
+   "id": "p2",
+   "label": "Gratian's restored basilica",
+   "ref": "Book I, chapter 1",
+   "lines": [
+    10803,
+    10828
+   ],
+   "anchor": {
+    "line": 10812,
+    "words": "So, then, we have received the grace of your"
+   },
+   "speaker": "Ambrose, to Gratian",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Thanks the emperor for restoring a church building he had sequestered, and reads both acts as showing his faith.",
+   "limit": "Courteous praise addressed to a ruler at the start of a dedication; it does not give the dispute's history."
+  },
+  {
+   "id": "p3",
+   "label": "The sin against the Holy Spirit",
+   "ref": "Book I, chapter 3",
+   "lines": [
+    11175,
+    11213
+   ],
+   "anchor": {
+    "line": 11195,
+    "words": "why the Lord"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C4.S8"
+   ],
+   "establishes": "Explains the unforgivable blasphemy as denying the Spirit's majesty and ascribing his works to Beelzebub.",
+   "limit": "Used here to prove that the Spirit is God, aimed at theological opponents; it is not pastoral advice to the anxious."
+  },
+  {
+   "id": "p4",
+   "label": "Water and the Spirit in baptism",
+   "ref": "Book I, chapter 6",
+   "lines": [
+    11487,
+    11534
+   ],
+   "anchor": {
+    "line": 11491,
+    "words": "Nor do they observe that we are buried"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Says the water shows burial and the Spirit gives life; any grace in the water comes from the Spirit's presence, who seals the heart.",
+   "limit": "A doctrinal argument against levelling Spirit and water, not a description of the rite."
+  },
+  {
+   "id": "p5",
+   "label": "The Creator Spirit, and differing manuscripts",
+   "ref": "Book II, chapter 5",
+   "lines": [
+    13113,
+    13179
+   ],
+   "anchor": {
+    "line": 13171,
+    "words": "But if any one disputes because of the"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Argues from Matthew and Job that the Spirit is Creator; where Latin copies of a Philippians verse differ, some falsified by heretics, sends readers to the Greek.",
+   "limit": "His argument about particular verses; the claim of falsification is his charge against opponents."
+  },
+  {
+   "id": "p6",
+   "label": "A charge of erasing a verse",
+   "ref": "Book III, chapter 10",
+   "lines": [
+    15424,
+    15478
+   ],
+   "anchor": {
+    "line": 15427,
+    "words": "Which passage you, Arians, so"
+   },
+   "speaker": "Ambrose, to Arians",
+   "questions": [
+    "C5.S3a",
+    "C6.S5"
+   ],
+   "establishes": "Accuses Arians of removing 'The Spirit is God' from their copies, and says the same falsification reached church books.",
+   "limit": "A polemical accusation by one side; the opponents' account is not given, and the lines do not prove who altered the books."
+  },
+  {
+   "id": "p7",
+   "label": "Do you make three Gods?",
+   "ref": "Book III, chapter 13",
+   "lines": [
+    15956,
+    15978
+   ],
+   "anchor": {
+    "line": 15968,
+    "words": "But let us free you from the charge of"
+   },
+   "speaker": "Ambrose, answering an objection",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Answers that confessing Father, Son and Spirit as God does not make three, because Godhead names one nature and power, not one person.",
+   "limit": "A brief reply to opponents within a long argument, using the terms of that dispute."
+  },
+  {
+   "id": "p8",
+   "label": "Four marks of the Godhead",
+   "ref": "Book III, chapter 18",
+   "lines": [
+    16510,
+    16560
+   ],
+   "anchor": {
+    "line": 16514,
+    "words": "God is known by these marks"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "Sums up: God is sinless, forgives sin, is Creator not creature, and receives worship; he sets out to test the Spirit by these marks.",
+   "limit": "Only the opening of the closing summary; the proof of the marks continues past these lines."
+  }
+ ]
+}

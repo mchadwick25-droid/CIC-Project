@@ -143,13 +143,21 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "J. R. King's English translation, slightly revised by Hartranft after comparison with the Latin, in the volume whose editor's preface is dated 1887.",
+   "statement": "J. R. King's translation (preface dated 1870), which he believed was the first of these treatises in English, slightly revised by Hartranft against the Latin for this volume (editor's preface, 1887).",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 555,
      "words": "These were well translated by the Rev. J. R. King"
+    },
+    {
+     "line": 10747,
+     "words": "no treatises of this series have ever before been translated into English"
+    },
+    {
+     "line": 10752,
+     "words": "March , 1870"
     },
     {
      "line": 565,
@@ -160,7 +168,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "The work quotes and examines Cyprian's letter to Jubaianus and the opinions given at Cyprian's council, and tells readers to read the whole letter.",
+   "statement": "The work quotes and examines letters of Cyprian, especially the one to Jubaianus, and the opinions given at his council. Augustine asks his readers to read that letter whole.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -171,6 +179,10 @@
     {
      "line": 11650,
      "words": "I would have every one read it"
+    },
+    {
+     "line": 12676,
+     "words": "He examines the last part of the epistle of Cyprian to Jubaianus"
     }
    ]
   },
@@ -190,7 +202,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Augustine puts Donatist arguments into the work in order to answer them, for instance their claim from Cyprian's council that the baptised outside must be rebaptised.",
+   "statement": "Augustine puts Donatist arguments into the work in order to answer them, for instance their appeal to Cyprian's council, that people baptised by heretics or schismatics must be baptised in the Church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -207,26 +219,64 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The 1870 translator judges that Augustine practically begs the question by assuming that he, not the Donatists, is in the Catholic communion.",
+   "statement": "The 1870 translator says Augustine practically begs the question by assuming that he, not the Donatists, is in the Catholic communion, though his argument is conducted independently of that premise.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10717,
      "words": "He practically begs the very point at issue"
+    },
+    {
+     "line": 10717,
+     "words": "though his argument is conducted independently of this premise"
     }
    ]
   },
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Asked about baptism received as a jest, outside any church, Augustine says he would pray for God's judgment and defer to those deciding after him.",
+   "statement": "On a baptism done wholly as a jest, by people without belief, Augustine says he would urge prayer for a revelation of God's judgment, deferring to those who would speak after him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 15272,
      "words": "we ought to pray for the declaration of God’s judgment"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Augustine cites the thief on the cross as saved without baptism. A note says his later Retractations doubt whether the thief may not have been baptised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12602,
+     "words": "though he was not baptized"
+    },
+    {
+     "line": 12607,
+     "words": "Augustin expresses a doubt whether the thief may not have been baptized"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He argues that people baptised in schism are not baptised again when they return, and that what profited them nothing outside begins to profit them through reconciliation to unity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10828,
+     "words": "that begins to be profitable which without it was given to no profit"
+    },
+    {
+     "line": 10839,
+     "words": "they are guilty of impiety who endeavor to rebaptize"
     }
    ]
   }
@@ -256,8 +306,7 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C7.S1",
-    "C4.S5"
+    "C7.S1"
    ],
    "establishes": "Augustine argues that baptism and the power to give it survive schism, so those returning are not rebaptised, any more than ordained men are ordained again.",
    "limit": "His side of a live quarrel; it also uses the Donatists' own readmission of Maximian's followers against them."
@@ -321,7 +370,7 @@
     "C7.S8"
    ],
    "establishes": "Faith and conversion of heart can supply baptism when necessity prevents it, never when it is despised; the whole Church's custom of baptising infants, not from councils, is rightly held apostolic.",
-   "limit": "Augustine's view, argued from Cyprian, Cornelius, the thief and circumcision."
+   "limit": "Augustine's view, argued from Cyprian, Cornelius, the thief and circumcision. A note says he later doubted whether the thief was unbaptised."
   },
   {
    "id": "p5",
@@ -356,10 +405,8 @@
     "words": "the safe course for us is"
    },
    "speaker": "Augustine",
-   "questions": [
-    "C7.S1"
-   ],
-   "establishes": "He holds baptism is had by those receiving it anywhere in gospel words, undeceitfully with some faith, and even deceitfully within the Church; without charity it does not save.",
+   "questions": [],
+   "establishes": "Baptism, he holds, is real wherever received in gospel words with some faith, even deceitfully within the Church or what its members think is the Church; without charity it does not save.",
    "limit": "His own opinion, offered without prejudice to higher authority; a baptism staged as a farce he leaves to God's revelation."
   }
  ]

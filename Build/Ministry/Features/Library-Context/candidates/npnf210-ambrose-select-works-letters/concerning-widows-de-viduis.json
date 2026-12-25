@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/concerning-widows-de-viduis",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On Widows (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--concerning-widows-de-viduis"
+ ],
+ "work_lines": [
+  38761,
+  40334
+ ],
+ "in_brief": "Ambrose's treatise in praise of widowhood, written soon after his books on virgins. He advises widows against remarrying without forbidding it, and urges them to hospitality, prayer and giving.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ambrose wrote this work, which opens by saying he has already treated virgins in three books.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38826,
+     "words": "Since I have"
+    },
+    {
+     "line": 38827,
+     "words": "treated of the honour of virgins in three books"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction dates the treatise not long after the books on virgins, that is, soon after 377.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38802,
+     "words": "The treatise was written not long after that"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The introduction says a widow in Ambrose's diocese, with daughters married or of age to marry, was thinking of remarrying. He wrote partly for her, partly so none would think he had advised it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38777,
+     "words": "A certain widow who had several daughters, some married"
+    },
+    {
+     "line": 38780,
+     "words": "partly that it might not be supposed that he had"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The work addresses his brethren and then widows, sometimes as 'my daughters', and at times speaks to one widow he does not name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38827,
+     "words": "treated of the honour of virgins in three books"
+    },
+    {
+     "line": 39335,
+     "words": "Strive to equal her, my daughters"
+    },
+    {
+     "line": 39868,
+     "words": "cannot take it ill that I have not spared her"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A treatise of exhortation in praise of widowhood, argued from biblical examples such as the widow of Sarepta, Anna, Naomi, Judith and Deborah.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38871,
+     "words": "attentive, although the simplicity itself of the understanding has"
+    },
+    {
+     "line": 38905,
+     "words": "But how holy was that widow, who, when pinched"
+    },
+    {
+     "line": 39421,
+     "words": "By the example of Judith is shown that courage is not"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Ambrose ranks widowhood above a second marriage. He says this is counsel and not command, and that he does not forbid second marriages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39901,
+     "words": "This, however, I say as a counsel, we do"
+    },
+    {
+     "line": 39903,
+     "words": "For I do not forbid second marriages, only I do not"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It is a companion to Concerning Virgins: Ambrose says widows should follow virgins in order, since the Apostle joins the two.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38828,
+     "words": "brethren, that a treatise concerning widows should come in order"
+    },
+    {
+     "line": 38830,
+     "words": "since the voice of the Apostle has"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A note in the chapter on eunuchs says some words seem to have been lost from the text at that point.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40069,
+     "words": "will, that is, not of necessity"
+    },
+    {
+     "line": 40070,
+     "words": "which were made eunuchs of men"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A note says Ambrose seems to misread the purpose of a Roman law penalising celibacy and widowhood, which the note takes to be aimed at licentious living.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40216,
+     "words": "reference would seem to be to the"
+    },
+    {
+     "line": 40219,
+     "words": "Ambrose seems to imply, to check celibacy"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the introduction and opening, lines 38769-38868, and the translator's preface, lines 341-370"
+  },
+  {
+   "field": "edition",
+   "looked_in": "the introduction, lines 38769-38806, and the translator's preface, lines 341-370"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The widow of Sarepta and the common earth",
+   "ref": "Ch. 1",
+   "lines": [
+    38855,
+    38914
+   ],
+   "anchor": {
+    "line": 38886,
+    "words": "property when this world is common"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Ambrose praises the widow who gave all her food to the prophet, and asks why people call the fruits of a common earth private.",
+   "limit": "A moral appeal within praise of widows; it sets out no rule about owning property."
+  },
+  {
+   "id": "p2",
+   "label": "What makes a widow indeed",
+   "ref": "Ch. 2",
+   "lines": [
+    38932,
+    39019
+   ],
+   "anchor": {
+    "line": 38981,
+    "words": "Nor in truth is any one excluded from the"
+   },
+   "speaker": "Ambrose, expounding Paul",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Following 1 Timothy, Ambrose lists a widow's duties of family, prayer, hospitality and mercy, and says a twice-married woman widowed again is not shut out.",
+   "limit": "An ideal drawn from scripture; it does not describe how widows in Milan were enrolled or supported."
+  },
+  {
+   "id": "p3",
+   "label": "The widow's two mites",
+   "ref": "Ch. 5",
+   "lines": [
+    39257,
+    39350
+   ],
+   "anchor": {
+    "line": 39277,
+    "words": "Why do you, rich woman, boast yourself"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Ambrose holds that a gift is measured by what remains to the giver, rebukes a rich woman's boasting, and urges widows to works of mercy.",
+   "limit": "Preaching on a gospel story; it also reads the two coins symbolically as the two Testaments."
+  },
+  {
+   "id": "p4",
+   "label": "Asking apostles, angels and martyrs to pray",
+   "ref": "Ch. 9",
+   "lines": [
+    39684,
+    39732
+   ],
+   "anchor": {
+    "line": 39716,
+    "words": "The angels must be entreated for us, who have"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C13.S5",
+    "C13.S4",
+    "C7.S7"
+   ],
+   "establishes": "Ambrose tells widows to seek the prayers of the apostles, to entreat angels and martyrs as intercessors, and to persist in their own prayer.",
+   "limit": "One bishop's encouragement to widows; it shows what he urged, not how widely such prayer was made."
+  },
+  {
+   "id": "p5",
+   "label": "Second marriage: advised against, not forbidden",
+   "ref": "Ch. 11",
+   "lines": [
+    39892,
+    39971
+   ],
+   "anchor": {
+    "line": 39913,
+    "words": "It is then lawful to marry, but it is"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Ambrose counsels widows not to remarry, calls marriage a mutual bond, and says no woman should carry a burden of continence beyond her strength.",
+   "limit": "His counsel and his reading of Paul. He aims warnings at those who demand more than people can bear."
+  }
+ ]
+}

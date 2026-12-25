@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf207-cyril-jerusalem-gregory-nazianzen/the-five-theological-orations-orations-27-31",
+ "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+ "title": "Gregory of Nazianzus's Five Theological Orations (Orations 27-31)",
+ "row_ids": [
+  "npnf207_cyril-jerusalem-gregory-nazianzen--the-five-theological-orations-orations-27-31-2",
+  "npnf207_cyril-jerusalem-gregory-nazianzen--the-five-theological-orations-orations-27-31"
+ ],
+ "work_lines": [
+  30486,
+  34872
+ ],
+ "in_brief": "Five connected sermons by Gregory of Nazianzus at Constantinople on how to speak of God, God's unknowability, the Son and the Holy Spirit. They defend the Nicene teaching of the Trinity, chiefly against Eunomians and Macedonians. The opponents appear only as Gregory presents them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors give these as Gregory of Nazianzus's own, and say they won him the title 'The Theologian'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30524,
+     "words": "have gained for their author"
+    },
+    {
+     "line": 23299,
+     "words": "The Five Theological"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's introduction dates the preaching between 379 and 381.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30524,
+     "words": "between 379 and 381"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "They were preached in the church called Anastasia at Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30522,
+     "words": "preached in the Church called Anastasia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Gregory addresses friends and fellow believers, and also people who pride themselves on argument and may be listening in order to attack.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30910,
+     "words": "against persons who pride themselves on their eloquence"
+    },
+    {
+     "line": 31334,
+     "words": "What is this that has happened to me, O"
+    },
+    {
+     "line": 30971,
+     "words": "for gainsaying and railing at us"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editors say the chief opponents were followers of Eunomius and of Macedonius, who denied the Son's or the Spirit's full Godhead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30529,
+     "words": "His principal opponents were"
+    },
+    {
+     "line": 30580,
+     "words": "object he entered into conflict with the heretics"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are a linked series: a preliminary discourse, one on God, two on the Son and one on the Holy Spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23303,
+     "words": "First and Second he treats of the existence"
+    },
+    {
+     "line": 23307,
+     "words": "In the Fifth he similarly maintains the Deity"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side of a dispute. Gregory states opponents' objections in order to answer them, often sharply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33918,
+     "words": "But, they go on, what have you to say about the"
+    },
+    {
+     "line": 33953,
+     "words": "should know that they are afraid"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Gregory grants that Scripture does not very clearly or often call the Spirit God in express words, and argues from other grounds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34517,
+     "words": "fact, that Scripture does not very clearly or very often write Him God"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The introduction describes Eunomius as a pupil of Aetius who taught that the Son is wholly unlike the Father.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30586,
+     "words": "he was a pupil"
+    },
+    {
+     "line": 30596,
+     "words": "Unlikeness of the Being of the Father and of the Son"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original is Greek; a Greek text with the heading of the third oration is held in Migne's edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6844,
+     "words": "ΘΕΟΛΟΓΙΚΟΣ ΤΡΙΤΟΣ",
+     "file": "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is from Browne and Swallow's Select Orations, with an editorial introduction that quotes reference works and other writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22257,
+     "words": "Charles Gordon Browne"
+    },
+    {
+     "line": 30490,
+     "words": "It has been said"
+    },
+    {
+     "line": 30492,
+     "words": "Nazianzus in the Dictionary of Christian Biography"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who may argue about God, and when",
+   "ref": "Oration XXVII, secs. 3-5",
+   "lines": [
+    30979,
+    31083
+   ],
+   "anchor": {
+    "line": 30985,
+    "words": "Not to all men, because it is permitted only to those"
+   },
+   "speaker": "Gregory, opening the series",
+   "questions": [],
+   "establishes": "He limits theological talk to the prepared, in fit settings and within hearers' grasp, while urging everyone to remember God constantly.",
+   "limit": "A preacher's rule aimed at a city's quarrelsome talk, not a ban on thinking about God."
+  },
+  {
+   "id": "p2",
+   "label": "God's existence is plain; God's being is beyond us",
+   "ref": "Oration XXVIII, secs. 3-6",
+   "lines": [
+    31334,
+    31449
+   ],
+   "anchor": {
+    "line": 31424,
+    "words": "Now our very eyes and the Law of Nature"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "He says sight and reason show that God exists and holds all things, but that no one can express or fully conceive what God is.",
+   "limit": "A philosophical and biblical argument by one theologian, partly drawing on a Greek teacher."
+  },
+  {
+   "id": "p3",
+   "label": "One rule of three without division",
+   "ref": "Oration XXIX, secs. 2-3",
+   "lines": [
+    32372,
+    32458
+   ],
+   "anchor": {
+    "line": 32380,
+    "words": "But Monarchy is that which we hold in"
+   },
+   "speaker": "Gregory, stating his own position",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "He sets out one rule shared by Father, Son and Spirit, with the Son begotten and the Spirit proceeding, and no time when any was not.",
+   "limit": "A compact statement within a polemic; the language is technical."
+  },
+  {
+   "id": "p4",
+   "label": "'The Father is greater' and 'my God'",
+   "ref": "Oration XXX, secs. 7-8",
+   "lines": [
+    33392,
+    33431
+   ],
+   "anchor": {
+    "line": 33402,
+    "words": "and the evident solution is that the Greater refers to origination"
+   },
+   "speaker": "Gregory, answering opponents' Bible texts",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He answers that 'greater' concerns the Son's origin, 'equal' his nature, and that 'my God' is said of the Son as human.",
+   "limit": "Gregory's answer to particular proof texts used against him."
+  },
+  {
+   "id": "p5",
+   "label": "Why the Spirit's Godhead was revealed gradually",
+   "ref": "Oration XXXI (Fifth), secs. 26-27",
+   "lines": [
+    34641,
+    34706
+   ],
+   "anchor": {
+    "line": 34654,
+    "words": "The Old Testament proclaimed the Father openly"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S4",
+    "C2.S5",
+    "C5.S2"
+   ],
+   "establishes": "He says the Old Testament showed the Father, the New the Son, and that the Spirit now shows himself more clearly, step by step.",
+   "limit": "His own explanation of Scripture's reserve; he offers one part as his own thought."
+  },
+  {
+   "id": "p6",
+   "label": "Worshipping the Spirit, and the Bible's testimony",
+   "ref": "Oration XXXI (Fifth), secs. 28-29",
+   "lines": [
+    34708,
+    34790
+   ],
+   "anchor": {
+    "line": 34730,
+    "words": "worshipped, how can He deify me by Baptism"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "He argues that if the Spirit gives new birth and deifies in baptism he must be God, then gathers Scripture's titles and acts of the Spirit.",
+   "limit": "A theologian's case against those who denied it."
+  },
+  {
+   "id": "p7",
+   "label": "Why pictures of the Trinity fail",
+   "ref": "Oration XXXI (Fifth), secs. 31-33",
+   "lines": [
+    34812,
+    34870
+   ],
+   "anchor": {
+    "line": 34832,
+    "words": "Again I thought of the sun and a ray and"
+   },
+   "speaker": "Gregory, closing the series",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He tries spring, sun and light as likenesses, finds each misleading, and chooses to keep few words and worship Father, Son and Spirit as one Godhead.",
+   "limit": "His judgement about these comparisons; other writers used them."
+  }
+ ]
+}

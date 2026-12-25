@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-peter-and-andrew",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of Peter and Andrew (a fragment)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-peter-and-andrew"
+ ],
+ "work_lines": [
+  50976,
+  51138
+ ],
+ "in_brief": "A short Christian legend that follows on from Andrew's escape from the man-eaters. In a new city Peter sows a field, a rich man rebels at giving up everything, and Peter sends a camel through a needle's eye. The only copy used breaks off in mid-sentence, and one passage seems lost.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a narrative of two apostles, told as a chain of miracles: wheat sown in a field, healings, and a camel passing through the eye of a needle.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 51040,
+     "words": "of Peter's hand, and sowed the wheat, saying"
+    },
+    {
+     "line": 51105,
+     "words": "the eye of the needle was opened like"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The story begins where Andrew leaves the city of the man-eaters. The translator says these Acts are printed as an appendix to the Acts of Andrew and Matthias.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50988,
+     "words": "It came to pass when Andrew the"
+    },
+    {
+     "line": 36331,
+     "words": "The Acts of Peter and Andrew, from the Bodleian"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The text is printed from a Bodleian manuscript. It stops partway through a sentence spoken by Onesiphorus, with a note that the manuscript ends there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50979,
+     "words": "From a Bodleian"
+    },
+    {
+     "line": 51137,
+     "words": "In the n"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "At the words \"because of the saying of the woman\" a note says something seems to have fallen out, so the text there is likely incomplete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51048,
+     "words": "And many of the multitude believed in Christ,"
+    },
+    {
+     "line": 51049,
+     "words": "Something seems to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "An editor's note says the Greek text of this fragment is printed by Tischendorf in a supplement to his collection of apocryphal apocalypses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50981,
+     "words": "The Greek text of this fragment is given by Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The English stands in the Apocrypha of the New Testament section of this volume, which the section's title page says Alexander Walker translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 50986,
+     "words": "Acts of the Holy Apostles Peter and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "An unnamed narrator writes from the apostles' side. Jesus appears as a child to encourage them and hails Peter as bishop of his whole Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51003,
+     "words": "And while he was thus speaking, the Lord Jesus"
+    },
+    {
+     "line": 51005,
+     "words": "Hail, Peter, bishop of the whole of my Church!"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The story turns the gospel saying about the camel and the needle into a literal miracle, after a rich man calls Peter a sorcerer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51071,
+     "words": "it is easier for a camel to"
+    },
+    {
+     "line": 51105,
+     "words": "Then the eye of the needle was opened like"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "In this story following the apostles means leaving wife, children and goods. Andrew puts this to Onesiphorus as the condition for working miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51060,
+     "words": "Andrew says to him:  If thou wilt forsake"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The rich man Onesiphorus shares a name with a householder in the Acts of Paul and Thecla. This fragment, set in a barbarian city, gives no ground for treating them as one.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51057,
+     "words": "And there was a certain rich man in the city, by"
+    },
+    {
+     "line": 47716,
+     "words": "And a certain man, by name Onesiphorus, hearing"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the printed title and notes, lines 50976-50985, and the translator's notice, lines 36307-36333"
+  },
+  {
+   "field": "date",
+   "looked_in": "the printed title and notes, lines 50976-50985, and the translator's notice, lines 36307-36333"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the printed title and notes, lines 50976-50985, the translator's notice, lines 36307-36333, and the fragment itself"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the printed title and notes, lines 50976-50985, the translator's notice, lines 36307-36333, and the fragment itself"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter and Andrew at the plough",
+   "ref": "arrival at the city",
+   "lines": [
+    51013,
+    51047
+   ],
+   "anchor": {
+    "line": 51033,
+    "words": "It is not right"
+   },
+   "speaker": "the narrator, with Peter and Andrew",
+   "questions": [],
+   "establishes": "Coming to a new city, Peter refuses to sit idle while an old man works for them, and both apostles plough and sow.",
+   "limit": "A small scene in a legend. It shows an ideal the story puts in Peter's mouth, not apostolic history."
+  },
+  {
+   "id": "p2",
+   "label": "A rich man, the camel and the needle",
+   "ref": "to the end of the fragment",
+   "lines": [
+    51057,
+    51138
+   ],
+   "anchor": {
+    "line": 51071,
+    "words": "it is easier for a camel to"
+   },
+   "speaker": "the narrator, with Onesiphorus, Peter and Andrew",
+   "questions": [
+    "C10.S1",
+    "C13.S3"
+   ],
+   "establishes": "Peter quotes the camel saying to a rich man, proves it by a literal miracle, and the man offers his goods to the poor.",
+   "limit": "The literal camel is the story's reading. The copy breaks off, so the outcome for the man is not preserved."
+  }
+ ]
+}

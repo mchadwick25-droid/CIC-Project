@@ -67,7 +67,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The argument is addressed directly to Manichaeans, whom he questions and urges to leave the sect.",
+   "statement": "The argument is addressed directly to Manichaeans, whom he urges to leave the sect. He also hopes that people untouched by their errors will read it and be kept from them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -78,6 +78,10 @@
     {
      "line": 2468,
      "words": "Better still, leave the sect"
+    },
+    {
+     "line": 2304,
+     "words": "who are still untainted with your errors"
     }
    ]
   },
@@ -144,13 +148,17 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The same editor's preface warns that Manichaean teaching is known only through quotations and hostile criticism by its adversaries.",
+   "statement": "The preface to these writings says Mani's teaching is known only through hostile adversaries. The American editor's essay in the same volume disagrees in practice, building its account on the Arabic Fihrist.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1238,
      "words": "the fragmentary quotations and hostile criticism"
+    },
+    {
+     "line": 841,
+     "words": "Here, too, we must make the account given by the Fihrist fundamental"
     }
    ]
   },
@@ -217,6 +225,23 @@
      "words": "rev. richard stothert"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Augustine wrote here that fallen things are ordered until they return to where they fell from. A note quotes his later correction: not all things return, as Origen believed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2359,
+     "words": "till in the order of their movements they return to that from which they fell away"
+    },
+    {
+     "line": 2361,
+     "words": "This must not be understood to mean that all things return"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -253,7 +278,7 @@
    "ref": "ch. 8",
    "lines": [
     2381,
-    2395
+    2396
    ],
    "anchor": {
     "line": 2386,

@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On Marriage and Concupiscence",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+ ],
+ "work_lines": [
+  12300,
+  14165
+ ],
+ "in_brief": "In two books to Count Valerius, Augustine answers the Pelagian charge that his teaching on original sin condemns marriage. Marriage and its children are good, he says, but the disordered desire that came with sin is evil. The second book answers extracts from Julian.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says in his Retractations, quoted at the head, that he addressed two books to Count Valerius, entitled On Marriage and Concupiscence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12320,
+     "words": "Addressed two books to the Illustrious Count Valerius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The advertisement places Book I at the close of 418 or early 419, and judges that Book II must belong to 420.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12340,
+     "words": "either at the close of the year 418, or in the beginning of the year 419"
+    },
+    {
+     "line": 12353,
+     "words": "must be assigned to the year 420"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Both books address Count Valerius, whom Augustine describes as occupied with public and military duties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12421,
+     "words": "my dearest son Valerius"
+    },
+    {
+     "line": 13189,
+     "words": "amidst your military duties and the cares"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine wrote because the Pelagians were saying that, by teaching original sin, he condemned marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12320,
+     "words": "how, for instance, we condemned marriage by maintaining Original Sin"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Book II answers sentences that someone had culled from Julian's four books against Book I and sent to Valerius, who passed them on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12324,
+     "words": "somebody extracted sundry passages, and sent them to Count Valerius"
+    },
+    {
+     "line": 13182,
+     "words": "which had been culled by some unknown author"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A treatise in two books sent to one reader: the first sets out a position, the second takes an opponent's extracts and replies to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12391,
+     "words": "turn to the book which I send with it"
+    },
+    {
+     "line": 13191,
+     "words": "to reply to their taunts with all the truthfulness"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine states his aim as distinguishing the evil of fleshly desire, through which original sin is contracted, from the good of marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12432,
+     "words": "to distinguish between the evil of carnal concupiscence"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Julian's words reach the reader through an unknown excerptor. A letter of Augustine's, quoted before Book II, says that person rearranged them considerably.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13173,
+     "words": "did not arrange them in the order in which he found them"
+    },
+    {
+     "line": 13197,
+     "words": "wanted to make his extracts out of the books he does not name"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A passage from Augustine's Unfinished Work, quoted before Book II, says Julian replied to the second book with eight books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13168,
+     "words": "in reply to this Julianus has drawn up to eight books"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Augustine calls on Ambrose, the bishop who baptised him, and on Cyprian, to show that original sin was taught in the church before this dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13134,
+     "words": "by whose priestly office I received the washing of regeneration"
+    },
+    {
+     "line": 14018,
+     "words": "he so vigorously maintains original sin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work has a Latin title, De nuptiis et concupiscentia; this is an English translation of the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12316,
+     "words": "De nuptiis et concupiscentia."
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Peter Holmes's translation from the Edinburgh series, revised by Benjamin Warfield for the Nicene and Post-Nicene Fathers, with a preface dated 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "translated by Dr. Wallis; the others by Dr. Holmes"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    },
+    {
+     "line": 702,
+     "words": "New York, September, 1887."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Retractations extract, advertisement and letter to Valerius, lines 12310-12394, the close of Book I, lines 13144-13148, and the notes before Book II, lines 13152-13185"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why teaching original sin does not condemn marriage",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    12419,
+    12436
+   ],
+   "anchor": {
+    "line": 12432,
+    "words": "to distinguish between the evil of carnal concupiscence"
+   },
+   "speaker": "Augustine, opening the work",
+   "questions": [
+    "C4.S2",
+    "C8.S5"
+   ],
+   "establishes": "Infants are born with original sin and need Christ, yet the human being born of marriage is God's work; marriage would have existed without sin.",
+   "limit": "Augustine's statement of his own case, with his opponents described in his words."
+  },
+  {
+   "id": "p2",
+   "label": "Whether unbelievers can be truly chaste",
+   "ref": "Book I, ch. 4-5",
+   "lines": [
+    12464,
+    12494
+   ],
+   "anchor": {
+    "line": 12474,
+    "words": "God forbid, then, that a man be truly called chaste"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "Faithfulness in unbelievers is a gift of God badly used; chastity not devoted to the true God he will not call true chastity.",
+   "limit": "A severe argument made in this controversy; it does not say such people do no outward good."
+  },
+  {
+   "id": "p3",
+   "label": "Men, women and why one husband",
+   "ref": "Book I, ch. 10",
+   "lines": [
+    12574,
+    12590
+   ],
+   "anchor": {
+    "line": 12578,
+    "words": "that men should bear rule over women, than women over men"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S2",
+    "C8.S4"
+   ],
+   "establishes": "He explains the patriarchs' many wives by the need for children, holds one man and one wife better, and calls men's rule over women natural.",
+   "limit": "One bishop's argument about the order of nature; it shows teaching, not how households ran."
+  },
+  {
+   "id": "p4",
+   "label": "No divorce and remarriage for Christians",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    12593,
+    12618
+   ],
+   "anchor": {
+    "line": 12610,
+    "words": "it is never permitted one to put away even an unfruitful wife"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The bond lasts while both live; an unfruitful wife may not be replaced, and the church's rule differs from the world's law, which allows divorce.",
+   "limit": "What Augustine teaches the baptised should do; the same passage allows separation for fornication."
+  },
+  {
+   "id": "p5",
+   "label": "Sex, childbearing and killing unwanted children",
+   "ref": "Book I, ch. 16-17",
+   "lines": [
+    12709,
+    12750
+   ],
+   "anchor": {
+    "line": 12745,
+    "words": "they are betrayed into exposing their children"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Intercourse for children is sinless, for pleasure alone a pardonable sin; preventing birth, abortion and abandoning infants he condemns as cruelty.",
+   "limit": "Moral teaching from one bishop; that he denounces these practices does not show how common they were."
+  },
+  {
+   "id": "p6",
+   "label": "Unbaptised infants and the exorcism at baptism",
+   "ref": "Book I, ch. 22",
+   "lines": [
+    12838,
+    12847
+   ],
+   "anchor": {
+    "line": 12845,
+    "words": "and that they renounce him by the hearts and mouths"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S7",
+    "C4.S2",
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Infants, even of baptised parents, are held under the devil by original sin until baptised; others answer for them as they renounce him.",
+   "limit": "Augustine appeals to the church's rite as proof; the reading of the rite is his side of the dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism, later sins and daily forgiveness",
+   "ref": "Book I, ch. 38-39",
+   "lines": [
+    13105,
+    13129
+   ],
+   "anchor": {
+    "line": 13115,
+    "words": "baptism is to be repeated as often as sin is repeated"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "Baptism is given once; sins committed afterwards are still forgiven, with the Lord's Prayer as daily cleansing, and the church is not yet spotless.",
+   "limit": "A brief account within the argument; it does not describe public penance."
+  },
+  {
+   "id": "p8",
+   "label": "We do not deny free will",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    13281,
+    13306
+   ],
+   "anchor": {
+    "line": 13283,
+    "words": "We do not deny free will"
+   },
+   "speaker": "Augustine, answering a preface of Julian that he has just quoted",
+   "questions": [
+    "C4.S3",
+    "C4.S2"
+   ],
+   "establishes": "He affirms free will and God as creator, but denies that anyone can do good without God's help or that infants need no redeemer.",
+   "limit": "Polemical reply; the charges it answers are Julian's as copied out by the excerptor.",
+   "read_with": "Book II, ch. 7, where Julian's words are quoted (lines 13262-13278)"
+  }
+ ]
+}

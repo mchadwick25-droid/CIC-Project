@@ -1,0 +1,323 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-the-holy-apostle-thaddaeus",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of the Holy Apostle Thaddaeus",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-the-holy-apostle-thaddaeus"
+ ],
+ "work_lines": [
+  53692,
+  53835
+ ],
+ "in_brief": "A short Greek account of Thaddaeus and Edessa. King Abgar writes to Christ, receives an image on linen, and is baptised by Thaddaeus, who then preaches in Mesopotamia and Syria. The translator thinks the Greek text probably dates from the sixth or seventh century.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short third-person narrative of one apostle's life: his call, the letter of King Abgar of Edessa to Christ, his mission, and his death and burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53702,
+     "words": "Thaddæus, was of the city of Edessa"
+    },
+    {
+     "line": 53718,
+     "words": "sent a letter to Christ by Ananias the"
+    },
+    {
+     "line": 53825,
+     "words": "he fell asleep on the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator judges, from allusions to the synagogue, hours of prayer and the Sabbath, that the Greek text seems to have been written by a Jew.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36404,
+     "words": "seems, from allusions to the synagogue, the hours of"
+    },
+    {
+     "line": 36406,
+     "words": "to have been written by a Jew"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator dates the Greek text probably to the sixth or seventh century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36404,
+     "words": "The Greek text, which is probably of the sixth or"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The Abgar letters are disputed. The translator puts them probably in third-century Syriac; McGiffert thinks them very likely forged; Cureton's editor reports that Cureton firmly held them genuine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36398,
+     "words": "They were probably written"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9463,
+     "words": "Soon after the time of this Abgar the pretended"
+    },
+    {
+     "line": 60875,
+     "words": "He was himself firmly persuaded"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The translator suggests the letters were written by a native of Edessa who wished to add to the importance of his city and the antiquity of his church.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36399,
+     "words": "by some native of Edessa, who wished to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Eusebius gives Jesus a written reply and says Thomas sent Thaddaeus, one of the seventy. Here the reply is a spoken message, and Thaddaeus is one of the twelve.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9573,
+     "words": "The answer of Jesus to the ruler Abgarus by the courier"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9482,
+     "words": "apostles, under divine impulse sent Thaddeus"
+    },
+    {
+     "line": 53740,
+     "words": "saying:  Give this, and take back this message"
+    },
+    {
+     "line": 53709,
+     "words": "and He chose him as one of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The held Doctrine of Addai also has a likeness of Jesus, but there the king's painter paints it. In this Acts, Christ's face is imprinted on a linen cloth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "addai_doctrine-of-addai.txt",
+     "line": 29,
+     "words": "he took and painted a likeness of Jesus"
+    },
+    {
+     "line": 53739,
+     "words": "He wiped His face with it"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The translator calls the story of the portrait a later invention, found also in Pseudo-Abdias and at length in Nicephorus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36395,
+     "words": "The story of the portrait was a later"
+    },
+    {
+     "line": 36396,
+     "words": "It is found in Pseudo-Abdias"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The story presents Thaddaeus' teaching as joined to Jewish practice: he gives the converts the law of Moses to keep, and they gather yearly for the passover.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53758,
+     "words": "delivered to them to keep and observe the law of"
+    },
+    {
+     "line": 53760,
+     "words": "For year by year they came together to the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text here is Greek, while the translator thinks the letters were probably first written in Syriac.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36398,
+     "words": "They were probably written"
+    },
+    {
+     "line": 36404,
+     "words": "The Greek text, which is probably of the sixth or"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Alexander Walker's English in the Ante-Nicene Fathers. The translator says this text is the first printed edition, from a Paris manuscript of the eleventh century and a later Vienna one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 36390,
+     "words": "of which our text is the"
+    },
+    {
+     "line": 36407,
+     "words": "is edited from a Paris ms."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The manuscripts differ. The Vienna manuscript calls Thaddaeus one of the seventy in its title and adds a sermon at Berytus, given in a footnote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53694,
+     "words": "enough, the Vienna ms."
+    },
+    {
+     "line": 53814,
+     "words": "into it, he preached Christ, saying"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The story blames Jews for Jesus' death: Abgar's letter speaks of the wicked Jews, and the preaching has the chief priests take the blood upon themselves and their children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53730,
+     "words": "wicked Jews, which through envy they set in motion"
+    },
+    {
+     "line": 53782,
+     "words": "the chief priests answered and said, His blood be upon us"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36389-36408, and the whole work, lines 53692-53831"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abgar's letter and the image on linen",
+   "ref": "the letter to Christ",
+   "lines": [
+    53712,
+    53749
+   ],
+   "anchor": {
+    "line": 53739,
+    "words": "He wiped His face with it"
+   },
+   "speaker": "the narrator, quoting Abgar's letter and Christ's spoken reply",
+   "questions": [
+    "C1.S6",
+    "C2.S8"
+   ],
+   "establishes": "Abgar asks to know Jesus' appearance. The messenger cannot fix it in mind; Jesus wipes his face on linen, and Abgar is healed adoring the likeness.",
+   "limit": "A later legend; the translator calls the portrait story an invention. It is not evidence of what Jesus looked like."
+  },
+  {
+   "id": "p2",
+   "label": "Thaddaeus founds the church at Edessa",
+   "ref": "Edessa",
+   "lines": [
+    53750,
+    53766
+   ],
+   "anchor": {
+    "line": 53756,
+    "words": "having anointed them with the holy perfume"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C6.S9"
+   ],
+   "establishes": "Thaddaeus baptises Abgar and many others, anoints them, gives the mysteries, the law of Moses and apostolic teaching, and ordains a bishop, presbyters and deacons.",
+   "limit": "A later founding story. It shows how the writer pictured a beginning, not what Edessa's first Christians are known to have done."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching and healing in the synagogue at Amis",
+   "ref": "mission to Amis",
+   "lines": [
+    53765,
+    53804
+   ],
+   "anchor": {
+    "line": 53775,
+    "words": "how through hatred the chief priests delivered Him to"
+   },
+   "speaker": "Thaddaeus, a character, and the narrator",
+   "questions": [
+    "C11.S1",
+    "C13.S2",
+    "C1.S4"
+   ],
+   "establishes": "Thaddaeus tells the synagogue of the trial, death and resurrection and of the apostles' commission, then heals the sick and demoniacs.",
+   "limit": "A speech composed within a legend. Its account of the Jewish leaders is the story's own and is hostile."
+  }
+ ]
+}

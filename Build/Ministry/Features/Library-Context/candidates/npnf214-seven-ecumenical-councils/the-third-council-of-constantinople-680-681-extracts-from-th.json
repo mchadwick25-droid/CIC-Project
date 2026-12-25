@@ -133,6 +133,10 @@
     {
      "line": 24559,
      "words": "Abstract of the"
+    },
+    {
+     "line": 24565,
+     "words": "The Imperial Edict in"
     }
    ]
   },
@@ -241,7 +245,7 @@
    "label": "Agatho: Christ's two wills and the prayer in the garden",
    "ref": "Letter of Pope Agatho",
    "lines": [
-    25012,
+    25009,
     25124
    ],
    "anchor": {
@@ -261,7 +265,7 @@
    "label": "Agatho on the Roman see's faith",
    "ref": "Letter of Pope Agatho",
    "lines": [
-    24902,
+    24890,
     24963
    ],
    "anchor": {
@@ -335,7 +339,7 @@
     "C6.S3",
     "C6.S5"
    ],
-   "establishes": "The bishops call Agatho bishop of the first see, say they condemned those his letter named, Honorius among them, and ask him to confirm their decree.",
+   "establishes": "The bishops call Agatho bishop of the first see, say they anathematized named teachers, Honorius among them, and ask him to confirm their decree.",
    "limit": "Courteous formal address after the decision. It shows how the council presented its relation to Rome, not later claims on either side."
   },
   {
@@ -371,13 +375,13 @@
     "line": 26234,
     "words": "fact condemned by the Sixth Ecumenical Council."
    },
-   "speaker": "Henry Percival, the editor, in 1900",
+   "speaker": "Henry Percival, the editor",
    "questions": [
     "C6.S2",
     "C6.S5"
    ],
-   "establishes": "Percival lists evidence from the Acts, later popes and Roman liturgical texts that Honorius was anathematized, and reports the ways writers have answered it.",
-   "limit": "A modern editor's essay, written with later controversy over papal authority in view. Not a text of the council."
+   "establishes": "Percival lists evidence from the Acts, the next council, Pope Leo II and Roman liturgical texts that Honorius was anathematized, and reports the ways writers have answered it.",
+   "limit": "The editor's essay, written with later controversy over papal authority in view. Not a text of the council."
   }
  ]
 }

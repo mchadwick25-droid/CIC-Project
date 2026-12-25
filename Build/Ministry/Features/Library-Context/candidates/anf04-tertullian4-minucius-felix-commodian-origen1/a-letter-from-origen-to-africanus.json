@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/a-letter-from-origen-to-africanus",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Origen's reply to Africanus defending the story of Susanna",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--a-letter-from-origen-to-africanus"
+ ],
+ "work_lines": [
+  35126,
+  35733
+ ],
+ "in_brief": "Writing from Nicomedia, Origen answers Africanus point by point. He defends Susanna as Scripture used in the churches, although the Hebrew Daniel lacks it. He reports how the church's copies differ from the Hebrew, what Jews told him, and why he thinks the story true.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter opens in Origen's name, to Africanus, a beloved brother. He says Ambrosius wrote it at his dictation and corrected it as he pleased.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35131,
+     "words": "Origen to Africanus, a"
+    },
+    {
+     "line": 35726,
+     "words": "My lord and dear brother Ambrosius, who"
+    },
+    {
+     "line": 35727,
+     "words": "has written this at my dictation, and has, in looking over it,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "Origen says he had spent a few days in Nicomedia, and that the shortness of his stay limited his answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35144,
+     "words": "to your letter; and that the more, that the few days I have spent in"
+    },
+    {
+     "line": 35145,
+     "words": "Nicomedia have been far from sufficient"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letter gives no date. McGiffert thinks it probably belongs around Origen's second visit to Athens, which Eusebius would place under Gordian (238-244).",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36749,
+     "words": "visit to Nicomedia was made on his way to or from his second visit to"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36854,
+     "words": "reign of Gordian (238–244)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Origen had used the Susanna story from Daniel in a discussion with Bassus, and Africanus wrote objecting that this part of the book was spurious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35150,
+     "words": "You begin by saying, that when, in my"
+    },
+    {
+     "line": 35151,
+     "words": "discussion with our friend Bassus, I used the Scripture which contains"
+    },
+    {
+     "line": 35153,
+     "words": "did this as if it had escaped me that this part of the book was"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It answers Africanus, who had written that the Susanna passage in Daniel, used in the churches, was a forgery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35132,
+     "words": "beloved brother in God the Father"
+    },
+    {
+     "line": 35133,
+     "words": "Child, greeting. Your letter, from which I learn what you think"
+    },
+    {
+     "line": 35134,
+     "words": "of the Susanna in the Book of Daniel, which is used in the Churches,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a long letter of defence that quotes Africanus's objections and answers them; Origen calls it his defence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35599,
+     "words": "You raise another objection, which I give in"
+    },
+    {
+     "line": 35719,
+     "words": "This, then, is my defence."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Origen holds that the church's copies should not be thrown out because Jewish copies differ, and appeals to God's providence for the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35246,
+     "words": "forsooth, when we notice such things, we are forthwith to reject as"
+    },
+    {
+     "line": 35250,
+     "words": "free from forgery!"
+    },
+    {
+     "line": 35251,
+     "words": "in the sacred Scriptures has ministered to the edification of all the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He draws on his own comparison of Hebrew and Greek copies, including the versions of Aquila, the Seventy and Theodotion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35167,
+     "words": "places when with my little strength I was collating the Hebrew copies"
+    },
+    {
+     "line": 35187,
+     "words": "For so Aquila, following the Hebrew reading,"
+    },
+    {
+     "line": 35192,
+     "words": "readings I gave, one follows the Seventy, and the other Theodotion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He reports consulting several Jews about the Hebrew tree names, and hearing traditions about the two elders from Hebrews he knew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35300,
+     "words": "I consulted not a few Jews about it, asking them the Hebrew words for"
+    },
+    {
+     "line": 35321,
+     "words": "Moreover, I remember hearing from a"
+    },
+    {
+     "line": 35345,
+     "words": "And I knew another Hebrew, who told about"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A later editor, McGiffert, judges that Origen showed himself inferior to Africanus in critical judgment on this question.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36745,
+     "words": "considerable length, maintaining the authenticity of the passage, and"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36746,
+     "words": "thereby showing himself inferior to Africanus in critical judgment."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is that of the Ante-Nicene Fathers volume 4. Its editorial note describes Origen's long work comparing the Septuagint with the Hebrew and other Greek versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35263,
+     "words": "Origen’s most"
+    },
+    {
+     "line": 35265,
+     "words": "to rectify the text of the Septuagint by collating it with the Hebrew"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "His statements about Jewish leaders hiding passages are his own argument for why Susanna is missing from the Hebrew, offered as an inference from other texts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35420,
+     "words": "Scripture.  Wherefore I think no other supposition is possible,"
+    },
+    {
+     "line": 35422,
+     "words": "elders, took away from the people every passage which might bring them"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Origen reports that the church's copies and the Hebrew differ widely, in Daniel and in many other books, sometimes with more and sometimes with less.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35168,
+     "words": "For in Daniel itself I found the word"
+    },
+    {
+     "line": 35197,
+     "words": "And in many other of the sacred books I found"
+    },
+    {
+     "line": 35198,
+     "words": "sometimes more in our copies than in the Hebrew, sometimes less."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the letter, lines 35126-35732; the Life of Origen in the same volume, lines 22000-22045 and 22136-22142"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Susanna is in the churches' copies but not the Hebrew",
+   "ref": "Letter to Africanus, section 2",
+   "lines": [
+    35150,
+    35196
+   ],
+   "anchor": {
+    "line": 35161,
+    "words": "Susanna, which is found in every Church of Christ in that Greek copy"
+   },
+   "speaker": "Origen; he first restates Africanus's objection",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "Origen says every church has Susanna in its Greek copy, though the Hebrew lacks it and two other passages at Daniel's end.",
+   "limit": "His report about churches he knew of, early third century. It concerns these additions to Daniel, not a full list of books."
+  },
+  {
+   "id": "p2",
+   "label": "Church copies and Hebrew copies differ widely",
+   "ref": "Letter to Africanus, sections 3-4",
+   "lines": [
+    35197,
+    35245
+   ],
+   "anchor": {
+    "line": 35197,
+    "words": "And in many other of the sacred books I found"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S3",
+    "C5.S1"
+   ],
+   "establishes": "From his own collation Origen gives examples from Esther, Job, Jeremiah, Genesis and Exodus where Greek and Hebrew copies differ.",
+   "limit": "His comparison of the copies available to him. It is evidence of textual differences, not a judgment that either form is in error."
+  },
+  {
+   "id": "p3",
+   "label": "Keep the church's books, but know the Jews' readings",
+   "ref": "Letter to Africanus, sections 4-5",
+   "lines": [
+    35246,
+    35290
+   ],
+   "anchor": {
+    "line": 35256,
+    "words": "In all these cases consider whether it"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S1",
+    "C11.S1"
+   ],
+   "establishes": "Origen would not discard the churches' books, yet studies Jewish readings so that he can argue with Jews from their own copies.",
+   "limit": "One scholar's policy. His talk of Jews scorning Gentile believers belongs to controversy and is one side only."
+  },
+  {
+   "id": "p4",
+   "label": "Charge that Jewish elders removed scandalous passages",
+   "ref": "Letter to Africanus, section 9",
+   "lines": [
+    35360,
+    35447
+   ],
+   "anchor": {
+    "line": 35363,
+    "words": "is, that they hid from the knowledge of the people as many of the"
+   },
+   "speaker": "Origen, answering an imagined objection",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Origen argues that Jewish rulers hid stories that shamed elders, citing Isaiah's death and sayings of Jesus, Stephen and Paul.",
+   "limit": "A polemical inference by a Christian writer about Jews. It is not evidence that any Jewish authority removed Susanna."
+  },
+  {
+   "id": "p5",
+   "label": "Origen tests the wordplay by asking Jews",
+   "ref": "Letter to Africanus, section 6",
+   "lines": [
+    35291,
+    35320
+   ],
+   "anchor": {
+    "line": 35305,
+    "words": "(for the truth’s dear sake) put before them pieces of the"
+   },
+   "speaker": "Origen, reporting what Jews told him",
+   "questions": [],
+   "establishes": "Origen asked Jews for Hebrew names of the two trees; they could not give them with certainty, and he stays cautious about the Hebrew pun.",
+   "limit": "His own report of consultations. It leaves the question open."
+  }
+ ]
+}

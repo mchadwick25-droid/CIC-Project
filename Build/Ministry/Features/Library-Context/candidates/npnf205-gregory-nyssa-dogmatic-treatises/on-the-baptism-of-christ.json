@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/on-the-baptism-of-christ",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "On the Baptism of Christ: a sermon for the Day of Lights (Gregory of Nyssa)",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-the-baptism-of-christ"
+ ],
+ "work_lines": [
+  46225,
+  46853
+ ],
+ "in_brief": "A festival sermon to a crowded church of baptized and unbaptized. It explains how water and the Spirit give new birth, why there are three immersions, how Old Testament scenes foreshadowed baptism, and insists that the baptized must show a changed life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this sermon as Gregory of Nyssa's; its date table lists it among his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "On the Baptism of Christ."
+    },
+    {
+     "line": 46225,
+     "words": "On the Baptism of Christ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 volume's table of dates, based on Heyns and Rupp, puts this sermon in 376.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "376. Letters vii. xiv. On the Baptism of Christ."
+    },
+    {
+     "line": 387,
+     "words": "(Based on Heyns and Rupp.)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preacher addresses a congregation crowding the church and its precincts, both the initiated and the uninitiated whom they bring with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46235,
+     "words": "the multitude that can find no place within"
+    },
+    {
+     "line": 46265,
+     "words": "the uninitiated to the perfect reception of the faith"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It was preached for the Day of the Lights, which the editor identifies as Epiphany, the Eastern commemoration of Christ's baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46229,
+     "words": "A Sermon for the Day of the Lights."
+    },
+    {
+     "line": 46736,
+     "words": "for the Festival of the Epiphany or Theophany"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a sermon for a feast. The preacher says each festival needs its own treatment, so he keeps to baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46275,
+     "words": "for each festival demands its own treatment"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The preacher speaks as the pastor of this people, saying he recognizes his own flock and feels a shepherd's affections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46231,
+     "words": "Now I recognize my own flock"
+    },
+    {
+     "line": 46239,
+     "words": "feel a shepherd's affections"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The editor's notes point to Greek words and readings behind the English, which indicates that the sermon translated here was composed in Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46767,
+     "words": "i.e.regeneration perceived by the mind (noeten)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The volume names William Moore and Henry Austin Wilson as translators. Its editor's preface, signed by Henry Wace, is dated November 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "William Moore, M.A.,"
+    },
+    {
+     "line": 107,
+     "words": "Henry Austin Wilson, M.A.,"
+    },
+    {
+     "line": 86,
+     "words": "Kings College, London, 6th November, 1892."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor notes that one passage on the newly regenerated, read strictly, seems to deny original sin, though perhaps it is not meant that way.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46743,
+     "words": "seems to imply a denial of original sin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that the illustration of three ransomers is not to be pressed into three Gods: it may illustrate only moral obligation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46779,
+     "words": "not to be so pressed as to imply tritheism"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor takes the remark on the wood of the Cross as probably an early reference to miracles worked through pieces of it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46765,
+     "words": "earliest references to miracles worked by their means"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The preacher teaches that water and Spirit give new birth, explains three immersions, reads Old Testament scenes as foreshadowings, and demands a changed life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46400,
+     "words": "cleansing is effected by"
+    },
+    {
+     "line": 46458,
+     "words": "the ancient Scripture everywhere prefigured"
+    },
+    {
+     "line": 46632,
+     "words": "the change in your ways that should follow it"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the sermon and its notes, lines 46225-46853"
+  },
+  {
+   "field": "place",
+   "looked_in": "the sermon, lines 46225-46733, and its notes: the city of preaching is not identified there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "New birth by water and Spirit",
+   "ref": "early part",
+   "lines": [
+    46297,
+    46332
+   ],
+   "anchor": {
+    "line": 46298,
+    "words": "purification from sins, a remission of trespasses"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "Baptism cleanses from sin and gives a new birth; the Spirit, not the water itself, frees, while water serves to express cleansing.",
+   "limit": "Festival preaching. The editor cautions about reading the infant comparison as a teaching on original sin."
+  },
+  {
+   "id": "p2",
+   "label": "Common things made mighty: water, altar, bread, priest",
+   "ref": "middle",
+   "lines": [
+    46330,
+    46376
+   ],
+   "anchor": {
+    "line": 46338,
+    "words": "when the sacramental action consecrates it"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "Gregory says blessing changes what stone, bread, oil, wine and a man ordained priest can do, the bread becoming the Body of Christ.",
+   "limit": "A comparison made to defend the use of water; it is not a full teaching on the eucharist or ordination."
+  },
+  {
+   "id": "p3",
+   "label": "Why water, and why three immersions",
+   "ref": "middle",
+   "lines": [
+    46400,
+    46440
+   ],
+   "anchor": {
+    "line": 46401,
+    "words": "to what purpose are the three immersions received"
+   },
+   "speaker": "Gregory, reporting what the fathers taught",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C2.S3"
+   ],
+   "establishes": "Going three times under water imitates Christ's burial and three-day resurrection, while the three divine names are spoken; the Persons sanctify equally.",
+   "limit": "The preacher's explanation of the practice in his church; the closing questions address an opponent of the Spirit's honour."
+  },
+  {
+   "id": "p4",
+   "label": "Old Testament foreshadowings of baptism",
+   "ref": "middle to later part",
+   "lines": [
+    46456,
+    46516
+   ],
+   "anchor": {
+    "line": 46458,
+    "words": "the ancient Scripture everywhere prefigured"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C5.S2",
+    "C5.S2c"
+   ],
+   "establishes": "Gregory reads earlier scripture as prefiguring baptism, beginning with the well shown to Hagar; many further types follow.",
+   "limit": "A sample from a long series of figurative readings, made for a festival congregation."
+  },
+  {
+   "id": "p5",
+   "label": "The new birth must show in conduct",
+   "ref": "after the scripture proofs",
+   "lines": [
+    46630,
+    46672
+   ],
+   "anchor": {
+    "line": 46632,
+    "words": "the change in your ways that should follow it"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C4.S1",
+    "C4.S5",
+    "C10.S2"
+   ],
+   "establishes": "Since the body looks unchanged, the proof of new birth is a changed life: honesty, sobriety, contentment and giving to the poor.",
+   "limit": "An exhortation to the baptized; it says what the preacher expected, not how hearers behaved."
+  },
+  {
+   "id": "p6",
+   "label": "The devil attacks the newly baptized",
+   "ref": "near the end",
+   "lines": [
+    46681,
+    46706
+   ],
+   "anchor": {
+    "line": 46682,
+    "words": "plots more vehemently against us"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C13.S1",
+    "C4.S1"
+   ],
+   "establishes": "After adoption the devil tempts more fiercely; the baptized answer that they have died with Christ to sin and promised to despise torment and pleasure.",
+   "limit": "Pastoral encouragement in a sermon; the words put in the newly baptized person's mouth are the preacher's model."
+  }
+ ]
+}

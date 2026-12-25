@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The preface says early writers who knew Augustine's work, Possidius and Fulgentius among them, expressly call this a treatise on the perfection of man's righteousness among his writings.",
+   "statement": "The preface says Possidius and Fulgentius, early writers closely acquainted with Augustine's works, expressly name this work on the perfection of man's righteousness as his.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "At the close Augustine says he need not strongly contest that some may have lived without sin, a view he cannot defend. Rejecting prayer against temptation he condemns outright.",
+   "statement": "At the close Augustine argues against claims of sinless lives, yet will not press one form of the claim, which he cannot defend. Denying the need to pray against temptation he condemns.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -361,7 +361,7 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "No one but Christ has lived without needing forgiveness; on whether some have since lived without sin he does not press, but denying the need for God's help he condemns.",
+   "establishes": "No one but Christ has lived without needing forgiveness; one narrower claim of sinlessness he will not press, but denying the need for God's help he condemns.",
    "limit": "His position at this date; the preface in this edition says he later spoke more sharply."
   }
  ]

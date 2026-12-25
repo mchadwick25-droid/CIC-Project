@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-doctrina-christiana-enchiridion-lat-brud/on-christian-doctrine-de-doctrina-christiana-books-i-iv",
+ "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+ "title": "On Christian Doctrine (De Doctrina Christiana), Books I to IV",
+ "row_ids": [
+  "augustine_doctrina-christiana-enchiridion-lat_bruder1838--on-christian-doctrine-de-doctrina-christiana-books-i-iv"
+ ],
+ "work_lines": [
+  1637,
+  8961
+ ],
+ "in_brief": "Augustine's Latin handbook on how to understand scripture and how to teach what has been understood. The first three books treat understanding and the fourth treats speaking. He left it unfinished in Book III and completed it later. This copy is an 1838 non-critical printing with scanning errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, reviewing his own writings, says he found the books On Christian Doctrine unfinished and completed them, finishing the third book and adding a fourth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9275,
+     "words": "Libros de doctrina Christiana cum inperfectos conperissem"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9276,
+     "words": "perficere malui quam eis sic relictis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1838 editor dates the start to about 397, shortly after Augustine became bishop, and says it was broken off in Book III, chapter 25, and left unfinished.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "inchoaverat paulo post"
+    },
+    {
+     "line": 120,
+     "words": "397., uti ex Uetract. 2, 6. adparet"
+    },
+    {
+     "line": 121,
+     "words": "ad cap. 25. libri IH. perduxisset"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The first version stopped in Book III, at the saying about the woman who hid leaven in three measures of meal; the rest was added later.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9277,
+     "words": "qui scriptus fuerat usque ad eum"
+    },
+    {
+     "line": 1584,
+     "words": "ubi commemoratum est ex evangelio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Augustine writes for people willing and able to learn rules for handling the scriptures, so that they can also open them to others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1652,
+     "words": "sed et aliis ipsi"
+    },
+    {
+     "line": 1653,
+     "words": "Haec tradere institui"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface answers critics in advance, including some who held that understanding obscure passages is a divine gift that needs no rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1656,
+     "words": "videtur mihi respondendum esse his"
+    },
+    {
+     "line": 1676,
+     "words": "gonus est reprehensoium, qui divinas scripturas"
+    },
+    {
+     "line": 1804,
+     "words": "ceptis instructumdi^ino munere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work sets out two tasks: finding what is to be understood in scripture, and putting across what has been understood. Three books take the first, the fourth the second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6672,
+     "words": "modus inveniendi quae"
+    },
+    {
+     "line": 6676,
+     "words": "tria de hac una"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Augustine says Book IV is not a manual of the rhetoric he once learned and taught in secular schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6684,
+     "words": "quae in scholis saecularibus et didici et docui"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks as a defender of right faith: its ideal expounder of scripture is a teacher who defends the faith and fights error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6831,
+     "words": "C. iV. Debet igiturdi"
+    },
+    {
+     "line": 6832,
+     "words": "tor et doctor, defensor rectae fidei"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Augustine explains seven interpretive rules of Tyconius, a Donatist who wrote against the Donatists, praising them as useful but warning that he claims too much and sometimes speaks as a heretic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6074,
+     "words": "Tichonius quidam qui contra"
+    },
+    {
+     "line": 6143,
+     "words": "sicut Donatista haereticus loquitur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is written in Latin for Latin readers, and urges them to learn Greek and Hebrew to settle differences among Latin translations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3419,
+     "words": "dium est linguarum cognitio"
+    },
+    {
+     "line": 3421,
+     "words": "duabus aliis ad scripturarum divinarum cognitionem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Bruder's 1838 Tauchnitz printing follows the Benedictine text, compared with Erasmus and Calixtus. His preface says the Tauchnitz series does not issue critical editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "Instituti Tauchnitiani non"
+    },
+    {
+     "line": 213,
+     "words": "prinium textum ex recensionc Benedict."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "A note in this edition reckons Book IV to about 426, since Augustine says some eight or more years have passed since he preached at Caesarea in Mauretania.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 8625,
+     "words": "Et ccce iam ferme octo"
+    },
+    {
+     "line": 8660,
+     "words": "Ex iioc locn ndparet"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 48169,
+     "words": "fourth was added 426"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned Latin is heavily garbled in places, with wrong letters, broken words and footnotes run into the text; check wording against a clean edition before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6675,
+     "words": "ferendo p ostea disseremus"
+    },
+    {
+     "line": 8668,
+     "words": "ad p e rsuasion cm, finis autem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface (lines 47-330), prologue, the opening and close of Book IV (lines 6663-6700, 8930-8965)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why rules help, against claims to need no human teacher",
+   "ref": "Prologue",
+   "lines": [
+    1647,
+    1856
+   ],
+   "anchor": {
+    "line": 1713,
+    "words": "propterea sibi ab Antonio sancto"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S6a"
+   ],
+   "establishes": "He tells those who rely on divine gift alone that they learned their letters from people, unlike Antony, said to know scripture by hearing; God teaches through humans.",
+   "limit": "The Antony and servant stories are reports Augustine passes on; he does not insist on their truth against doubters."
+  },
+  {
+   "id": "p2",
+   "label": "Love of God and neighbour as the test of interpretation",
+   "ref": "Book I, chs. 35-40",
+   "lines": [
+    2858,
+    3009
+   ],
+   "anchor": {
+    "line": 2858,
+    "words": "C. XXXV. Omnium igitur, quae dicta sunt"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Scripture's aim is love of God and neighbour. A reading that builds love but misses the writer's meaning is not deadly error, yet should be corrected.",
+   "limit": "Augustine's own principle for readers and teachers; it does not license ignoring what the writer meant."
+  },
+  {
+   "id": "p3",
+   "label": "Which books are canonical, and how to weigh disputed ones",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    3282,
+    3365
+   ],
+   "anchor": {
+    "line": 3292,
+    "words": "In canonicis autem scripturis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "He ranks books by how many and how weighty the catholic churches receiving them are, then lists forty-four Old Testament books and the New Testament books.",
+   "limit": "One bishop's list and method; he later corrected remarks about Wisdom's author and the phrase Old Testament."
+  },
+  {
+   "id": "p4",
+   "label": "Latin translations, Greek and Hebrew, and the Septuagint",
+   "ref": "Book II, chs. 11-15",
+   "lines": [
+    3418,
+    3715
+   ],
+   "anchor": {
+    "line": 3660,
+    "words": "C. XV. In ipsis autem interpretationibus Itala"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "He reports countless Latin translators, prefers the Itala among Latin versions, and gives the Septuagint authority even where Hebrew copies differ.",
+   "limit": "His judgement about texts he knew; the story of the seventy translators' agreement he gives as report."
+  },
+  {
+   "id": "p5",
+   "label": "Taking what is true from pagan learning",
+   "ref": "Book II, ch. 40",
+   "lines": [
+    4873,
+    4931
+   ],
+   "anchor": {
+    "line": 4873,
+    "words": "C. XL. Philusophi autem qui vocantur"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "As Israel took Egypt's gold, Christians should claim true teaching from philosophers, especially Platonists, and useful arts, while rejecting pagan superstition.",
+   "limit": "An argument by one author using an Exodus image; it approves use, not pagan worship."
+  },
+  {
+   "id": "p6",
+   "label": "Telling figurative from literal, including troubling deeds",
+   "ref": "Book III, chs. 10-18",
+   "lines": [
+    5406,
+    5748
+   ],
+   "anchor": {
+    "line": 5409,
+    "words": "quasi figuratam velimus accipere. Demonstrandus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S7a"
+   ],
+   "establishes": "What cannot be referred literally to good conduct or true faith is figurative. Customs differ by time and place, and old practices are not to be copied now.",
+   "limit": "Augustine's rule; he also defends some acts of the patriarchs, such as having several wives, as literal and blameless then."
+  },
+  {
+   "id": "p7",
+   "label": "Preaching against a yearly stone fight at Caesarea",
+   "ref": "Book IV, ch. 24",
+   "lines": [
+    8597,
+    8645
+   ],
+   "anchor": {
+    "line": 8602,
+    "words": "Denique quum apud Caesaream"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He recalls preaching in the grand style against a deadly yearly fight, judging success by the hearers' tears rather than their applause.",
+   "limit": "His own recollection of his own sermon, told some years later to illustrate a point of style."
+  },
+  {
+   "id": "p8",
+   "label": "Preaching sermons others wrote, and praying first",
+   "ref": "Book IV, chs. 29-30",
+   "lines": [
+    8867,
+    8950
+   ],
+   "anchor": {
+    "line": 8870,
+    "words": "Sunt sane quidam, qui"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "A preacher who speaks well but cannot compose may memorise and deliver another's sound sermon without wrong; every speaker should pray before speaking.",
+   "limit": "Advice from one author on preachers; it does not show how widely borrowed sermons were used."
+  }
+ ]
+}

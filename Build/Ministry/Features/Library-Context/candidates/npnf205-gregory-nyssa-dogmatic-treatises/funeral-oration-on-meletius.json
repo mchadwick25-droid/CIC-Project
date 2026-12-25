@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/funeral-oration-on-meletius",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "Funeral oration on Meletius, bishop of Antioch",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--funeral-oration-on-meletius"
+ ],
+ "work_lines": [
+  45711,
+  46224
+ ],
+ "in_brief": "A speech of mourning for Meletius, bishop of Antioch, whose body is about to be carried home. It grieves a lost guide in a time of conflict over doctrine, then turns to comfort: the dead man now intercedes before God. The volume's editors give it as Gregory of Nyssa's, delivered at Constantinople in 381.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this oration among Gregory of Nyssa's works, and its chronology and introduction say Gregory preached it.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 874,
+     "words": "further that he preached the funeral oration, which has"
+    },
+    {
+     "line": 425,
+     "words": "381. Gregory present at the Second Council. Oration on Meletius."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor's note says Meletius died in 381 at Constantinople, where he had gone to attend the second ecumenical council.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46005,
+     "words": "Meletius, Bishop of Antioch, died at Constantinople, whither he"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The speaker mourns a bishop who has died and addresses those who are about to convey his bones to their home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45974,
+     "words": "do ye, who are conveying the bones of our Joseph to the"
+    },
+    {
+     "line": 45727,
+     "words": "our Leader is no more."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The editor reads the address to \"your nation\" as aimed at Antiochenes: probably neighbouring bishops and Christians of Meletius's diocese then present in the capital.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46120,
+     "words": "Gregory is here addressing men of Antioch"
+    },
+    {
+     "line": 45902,
+     "words": "made our own the glory of your nation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a funeral sermon: the speaker says joy has turned to lamentation and that he is clothed in the preacher's black robe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45752,
+     "words": "But now our delight has been changed to lamentation"
+    },
+    {
+     "line": 45756,
+     "words": "clothed instead with the black robe of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The speaker is a mourner on Meletius's side: he calls him \"our Father\" and a new apostle, and speaks of a war of heresy around the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45720,
+     "words": "Most blessed, indeed, is our Father for this his joining the"
+    },
+    {
+     "line": 45727,
+     "words": "the war of heresy, encompasses us"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The speaker says an earlier sermon had already recounted Meletius's struggles, so this oration adds only a little on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45857,
+     "words": "how a previous sermon to ours related to you the contests of the man"
+    },
+    {
+     "line": 45864,
+     "words": "Yet it may not be out of place to add just so much as"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "An editor's footnote calls Paulinus and Demophilus two Arians. The next note describes Antioch's Catholics as divided between Meletius and Paulinus, so the first label needs checking.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46108,
+     "words": "He alludes here to Paulinus and Demophilus, two Arians mentioned"
+    },
+    {
+     "line": 46113,
+     "words": "Even the Catholics of Antioch had been divided, between Meletius and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume gives this oration in English; its editor says the Greek text of Krabinger was followed for it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2550,
+     "words": "Catechetical Oration, and the Funeral Oration on Meletius, John George"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The translation is from a volume by William Moore and Henry Austin Wilson. The Greek followed is Krabinger's, using three Munich manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices,"
+    },
+    {
+     "line": 2571,
+     "words": "On Meletius. 2 mss. of 16th Cent., 1 of 10th Cent. All at Munich."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor judges that Gregory misapplied two verses about wine, from Psalm 104 and Proverbs 31, in the closing exhortation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46212,
+     "words": "S. Gregory has misapplied both this passage from Ps. civ. 15"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The dead bishop intercedes",
+   "ref": "Funeral Oration on Meletius (consolation)",
+   "lines": [
+    45952,
+    45975
+   ],
+   "anchor": {
+    "line": 45952,
+    "words": "Our Bridegroom has not been taken from us"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C7.S7",
+    "C13.S5",
+    "C3.S6"
+   ],
+   "establishes": "A preacher tells mourners that the dead bishop stands before God face to face and intercedes for them and for the people's sins.",
+   "limit": "One preacher's consolation over one bishop; it shows no settled rule about prayer to the saints."
+  },
+  {
+   "id": "p2",
+   "label": "The procession and the relics",
+   "ref": "Funeral Oration on Meletius (close)",
+   "lines": [
+    45973,
+    46003
+   ],
+   "anchor": {
+    "line": 45973,
+    "words": "Having therefore, brethren, this"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Describes a vast funeral procession with lamps, the emperor's grief, and cloths from the dead man's face taken as amulets by the faithful.",
+   "limit": "A rhetorical report of one public funeral for a prominent bishop, not of ordinary burial."
+  },
+  {
+   "id": "p3",
+   "label": "Grief and the loss of a guide",
+   "ref": "Funeral Oration on Meletius (opening)",
+   "lines": [
+    45715,
+    45744
+   ],
+   "anchor": {
+    "line": 45715,
+    "words": "The number of the Apostles has been enlarged"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Holds together the belief that the dead man is with Christ and open lament that the living are left orphaned and without counsel.",
+   "limit": "A public oration in formal style; it shows how grief was voiced on this occasion."
+  }
+ ]
+}

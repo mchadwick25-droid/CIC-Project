@@ -10,7 +10,7 @@
   37853,
   42287
  ],
- "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, twenty-two canons and the synod's letter. The iconoclast case survives here inside its refutation. Percival's introduction and essays argue for the council's standing.",
+ "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, the canons and the synod's letter. The iconoclast case survives here inside its refutation. Percival's introduction and essays argue for the council's standing.",
  "claims": [
   {
    "id": "c1",
@@ -58,10 +58,14 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The imperial letter says schism over images and the request of Tarasius, the new patriarch, led the rulers to call an ecumenical council.",
+   "statement": "The imperial letter says Patriarch Paul's deathbed distress over the attack on images, then the request of his successor Tarasius amid schism, led to the council.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 38462,
+     "words": "a certain synod hath been held here in order"
+    },
     {
      "line": 38503,
      "words": "earnestly entreated our peace-making and pious Sovereignty that an Ecumenical Council"
@@ -88,7 +92,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The council speaks against the image-breakers, calling their definition blasphemy and their bishops priests in name only.",
+   "statement": "The council speaks against the image-breakers, calling their definition blasphemy and those who attacked images priests in name only.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -379,13 +383,13 @@
     "line": 38171,
     "words": "The Greek language has in this respect a great advantage"
    },
-   "speaker": "Henry Percival, the editor, in 1900",
+   "speaker": "Henry Percival, the editor",
    "questions": [
     "C2.S8",
     "C13.S5"
    ],
    "establishes": "Percival explains that the council allowed veneration to images and reserved adoration to God, and sets out his English for the Greek terms.",
-   "limit": "A modern editor's explanation and defence, not a text of the council."
+   "limit": "The editor's explanation and defence, not a text of the council."
   }
  ]
 }

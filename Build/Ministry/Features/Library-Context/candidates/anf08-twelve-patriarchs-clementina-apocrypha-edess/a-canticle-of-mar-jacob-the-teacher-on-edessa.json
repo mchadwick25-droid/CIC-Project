@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/a-canticle-of-mar-jacob-the-teacher-on-edessa",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "A Canticle of Mar Jacob the Teacher on Edessa",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--a-canticle-of-mar-jacob-the-teacher-on-edessa"
+ ],
+ "work_lines": [
+  61275,
+  61337
+ ],
+ "in_brief": "A short poem, given as extracts, in which Edessa, speaking as a bride and a church of the peoples, begs Christ to come to her. It borrows the language of the Song of Songs and retells the story of King Abgar's message.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The piece is a poem of longing in which Edessa asks Christ by letter and messenger to come and enlighten her, and to turn from Zion to the peoples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61283,
+     "words": "sent to Christ by an"
+    },
+    {
+     "line": 61287,
+     "words": "She despatched a messenger to Him"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The heading names the author as Mar Jacob the Teacher. A translator's note says Mar may mean \"My Lord\" or \"Mr.\"",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61279,
+     "words": "A Canticle of Mar"
+    },
+    {
+     "line": 61280,
+     "words": "Jacob the Teacher on Edessa"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "This volume elsewhere speaks of Mar Jacob, bishop of Sarug (born 452, died 521). That he wrote this canticle is our identification from the shared name.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 66374,
+     "words": "Mar Jacob, bishop of Sarug"
+    },
+    {
+     "line": 66377,
+     "words": "bishop of Sarug a.d. 519, and died"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "A note says the piece is taken from a manuscript, Cod. Add. 17,158, folio 56, which adds the words \"when she sent to our Lord to come to her\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61281,
+     "words": "Cod. Add. 17, 158, fol. 56, where is added"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The closing line calls what is printed here extracts from a canticle on Edessa, so this is not offered as the whole poem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61334,
+     "words": "end the Extracts from the Canticle on"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The poem's subject is Edessa's appeal to Christ through King Abgar the Black, asking him to come and visit her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61321,
+     "words": "by the hands of Abgar the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The poem speaks in the words of the Song of Songs: the Bridegroom's kiss, love better than wine, and \"Black am I, yet comely\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61300,
+     "words": "Let the much-desired Bridegroom kiss me"
+    },
+    {
+     "line": 61326,
+     "words": "Black am I, yet comely"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The speaker is a church drawn from the peoples, who says she loved the Only-begotten whom his betrothed hated. A bracketed note says it shows the Song was understood as about Christ and his Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61320,
+     "words": "A church am I from among the peoples"
+    },
+    {
+     "line": 61336,
+     "words": "that book was understood, as of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The poem sets the loving Gentile church against Zion and the Jewish people, described as having hated Christ. Read it as a polemical contrast, not as a report about Jews.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61285,
+     "words": "that He would leave Zion"
+    },
+    {
+     "line": 61289,
+     "words": "that He would depart from the Jewish"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The volume prints this piece among documents its translator describes as translated from Syriac.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 60941,
+     "words": "The translation of the Syriac portions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English of B. P. Pratten in the Ante-Nicene Fathers volume of Memoirs of Edessa and other Syriac documents, drawn from manuscripts selected by Cureton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60770,
+     "words": "Translated by the Rev. B. P. Pratten"
+    },
+    {
+     "line": 60853,
+     "words": "selected by the late Dr. Cureton"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a composition date for this canticle: the heading and notes, lines 61275-61337, the introductory notices, lines 60783-60975, and the note on Mar Jacob, lines 66371-66392"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the text of the canticle and its notes, lines 61275-61337, and the introductory notice, lines 60932-60965"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Edessa asks the Bridegroom to come",
+   "ref": "Opening stanzas",
+   "lines": [
+    61283,
+    61319
+   ],
+   "anchor": {
+    "line": 61300,
+    "words": "Let the much-desired Bridegroom kiss me"
+   },
+   "speaker": "Edessa, personified in the poet's voice",
+   "questions": [
+    "C5.S2",
+    "C11.S1"
+   ],
+   "establishes": "A Syriac poem reads Song of Songs imagery as a city's longing for Christ, who gathers the lost sheep and gives new life by the cup of his blood.",
+   "limit": "One poet's figurative reading, in extracts. Its contrast with Zion and the Jewish people is polemic."
+  },
+  {
+   "id": "p2",
+   "label": "The church from the peoples, washed in baptism",
+   "ref": "Closing stanzas",
+   "lines": [
+    61320,
+    61337
+   ],
+   "anchor": {
+    "line": 61330,
+    "words": "Black was I in sins, but I am comely"
+   },
+   "speaker": "Edessa as a church from among the peoples",
+   "questions": [
+    "C4.S5",
+    "C11.S1"
+   ],
+   "establishes": "The speaker says she repented, put off in baptism a hateful hue, and was washed in the Saviour's blood, while Christ's betrothed hated him.",
+   "limit": "Poetic speech. It uses blackness as an image for sin, and sets the church against a Jewish \"betrothed\"."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/appendix-of-poems-ascribed-to-tertullian-strains-of-jonah-so",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Five Latin poems once ascribed to Tertullian (Jonah, Sodom, Genesis, the Judgment, Against Marcion)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--appendix-of-poems-ascribed-to-tertullian-strains-of-jonah",
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--appendix-of-poems-ascribed-to-tertullian-strains-of-jonah-2"
+ ],
+ "work_lines": [
+  11874,
+  17033
+ ],
+ "in_brief": "Five Christian poems, translated from Latin, printed after Tertullian's works: on Jonah, on Sodom, on Genesis, on the Judgment, and five books against Marcion. Four are headed as of uncertain author. The translator often corrects a damaged or obscure Latin text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The poems on Sodom, Genesis and the Judgment and the books against Marcion are each headed 'Author Uncertain'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12139,
+     "words": "(Author Uncertain.)"
+    },
+    {
+     "line": 12555,
+     "words": "(Author Uncertain.)"
+    },
+    {
+     "line": 12914,
+     "words": "(Author Uncertain.)"
+    },
+    {
+     "line": 13695,
+     "words": "(Author Uncertain.)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's editor quotes Dupin: these verses are no more Tertullian's than Virgil's, and Genesis and the Judgment poem may belong to others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16957,
+     "words": "it is enough to say of them, with Dupin,"
+    },
+    {
+     "line": 16959,
+     "words": "The poem called Genesis seems to be that which Gennadius"
+    },
+    {
+     "line": 16961,
+     "words": "Judgment of God was, perhaps, composed by Verecundus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A footnote reports Rigault's observation that the list of Roman bishops, compared with Tertullian's own, seems to show the poem against Marcion cannot be his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15667,
+     "words": "comparison of the list of bishops of Rome here given with that given by"
+    },
+    {
+     "line": 15669,
+     "words": "this metrical piece cannot be his."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "They are verse: retellings of Jonah, Sodom and Genesis, a poem on the Judgment, and a five-book reply to Marcion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11884,
+     "words": "1.  A Strain of Jonah the"
+    },
+    {
+     "line": 12137,
+     "words": "2.  A Strain of"
+    },
+    {
+     "line": 12913,
+     "words": "A Strain of the Judgment of the Lord."
+    },
+    {
+     "line": 13693,
+     "words": "5.  Five Books"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The poems were written in Latin; the translator discusses the Latin readings and says he has turned verse into verse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12127,
+     "words": "curious enough to compare the translation"
+    },
+    {
+     "line": 12129,
+     "words": "alteration or adaptation is necessary in turning verse into verse."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The reply to Marcion attacks him as a pest who came to Rome and was rejected, and defends one God, the resurrection of the flesh and the harmony of the Testaments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15671,
+     "words": "Marcion here coming, the new Pontic pest,"
+    },
+    {
+     "line": 13696,
+     "words": "Book I.—Of the Divine Unity, and"
+    },
+    {
+     "line": 14912,
+     "words": "Book III.—Of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The translation is by the Rev. S. Thelwall in the Ante-Nicene Fathers volume 4.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11880,
+     "words": "[Translated by the Rev. S. Thelwall.]"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Thelwall says it was impossible to note all the changes he made to the Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16941,
+     "words": "(N.B.—It has been impossible to"
+    },
+    {
+     "line": 16943,
+     "words": "Latin.  In some cases they will suggest themselves"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The translator says the text of Book IV against Marcion is in places so bad that his renderings are little better than guesswork.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15685,
+     "words": "IV.—Of Marcion’s Antitheses. The state of the text"
+    },
+    {
+     "line": 15688,
+     "words": "passages—indeed, the renderings are in these cases little better"
+    },
+    {
+     "line": 15689,
+     "words": "than guess-work"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "The translator notes that the writer of the Judgment poem is, or pretends to be, an African.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12939,
+     "words": "The writer is (or feigns to be) an African."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the headings and openings of the five poems, the translator's note and the elucidations, lines 11874-12000, 12136-12180, 12911-12945, 16940-17010"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the openings and closings of the Jonah and Judgment poems and the reply to Marcion, lines 11884-11960, 13441-13685, 16860-16935"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the openings of the five poems, lines 11884-11940, 12137-12160, 12554-12580, 12912-12975, 13696-13750"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jonah in the whale as a sign of the Lord",
+   "ref": "A Strain of Jonah, end",
+   "lines": [
+    12095,
+    12131
+   ],
+   "anchor": {
+    "line": 12119,
+    "words": "In putrid disintegrity:  in life"
+   },
+   "speaker": "The poet, unnamed",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "The poem reads Jonah's time in the fish as a sign of the Lord to come, pointing to death's repulse.",
+   "limit": "A poem of unknown date. The translator says one line here was added by him."
+  },
+  {
+   "id": "p2",
+   "label": "The last judgment and fire for the wicked",
+   "ref": "A Strain of the Judgment of the Lord, late section",
+   "lines": [
+    13441,
+    13600
+   ],
+   "anchor": {
+    "line": 13444,
+    "words": "The just, then comes a pitiable crowd"
+   },
+   "speaker": "The poet, describing the Judgment",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "The poem pictures the wicked hurled into fire and endless punishment, with repentance then too late.",
+   "limit": "Poetic picture by an unknown writer, of unknown date. It is not a church ruling on hell."
+  },
+  {
+   "id": "p3",
+   "label": "Flesh rises with the soul",
+   "ref": "Against Marcion, Book I, part II",
+   "lines": [
+    14098,
+    14245
+   ],
+   "anchor": {
+    "line": 14100,
+    "words": "The whole man, then, believes; the"
+   },
+   "speaker": "The poet, arguing against Marcion's side",
+   "questions": [
+    "C3.S6",
+    "C11.S7"
+   ],
+   "establishes": "The poet argues that the body shared the soul's struggles and so shares its reward in the resurrection.",
+   "limit": "One side of a quarrel, in verse. The translator alters the Latin in several lines."
+  },
+  {
+   "id": "p4",
+   "label": "Succession of Roman bishops from Peter's chair",
+   "ref": "Against Marcion, Book III",
+   "lines": [
+    15595,
+    15681
+   ],
+   "anchor": {
+    "line": 15612,
+    "words": "Of whom the first"
+   },
+   "speaker": "The poet against Marcion",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "The poem traces teaching from apostles to a list of Roman bishops from Linus, placing Marcion's arrival under Anicetus.",
+   "limit": "A poem of unknown date. Its list splits Cletus and Anacletus, which the editor calls making two bishops of one."
+  },
+  {
+   "id": "p5",
+   "label": "The Jewish people pictured as the expelled slave",
+   "ref": "Against Marcion, Book III, opening",
+   "lines": [
+    14912,
+    14945
+   ],
+   "anchor": {
+    "line": 14915,
+    "words": "Barren, giv’n birth"
+   },
+   "speaker": "The poet against Marcion",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The poem casts the Christians as the free woman's children and Abraham's heirs, and the others as the expelled slave who leaves the living water.",
+   "limit": "A Christian poet's polemical figure; the footnote identifies the expelled as the Jewish people. No Jewish voice is heard."
+  },
+  {
+   "id": "p6",
+   "label": "Christ goes down to the bound souls",
+   "ref": "Against Marcion, Book V, end",
+   "lines": [
+    16868,
+    16935
+   ],
+   "anchor": {
+    "line": 16899,
+    "words": "Seeks the infern! here souls, bound for their crime,"
+   },
+   "speaker": "The poet against Marcion",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The poem says Christ after death sought the underworld, admitted souls bound there to the saints' rest, rose on the third day and ascended.",
+   "limit": "One poet's account of the descent. The translator sees an idea later called the limbus patrum; that label is his."
+  }
+ ]
+}

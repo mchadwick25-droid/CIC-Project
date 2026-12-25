@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-history-of-joseph-the-carpenter",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The History of Joseph the Carpenter",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-history-of-joseph-the-carpenter",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-history-of-joseph-the-carpenter-2"
+ ],
+ "work_lines": [
+  39099,
+  39669
+ ],
+ "in_brief": "An apocryphal story in which Jesus tells his disciples about Joseph's life, illness, death and burial. It asks for a yearly commemoration of Joseph. This English version rests on a Latin rendering of the Arabic; the translator says the original was Coptic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative of the life and death of Joseph the carpenter, told mostly as a speech by Jesus to his disciples on the Mount of Olives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39107,
+     "words": "The History of the death of our father, the holy old"
+    },
+    {
+     "line": 39115,
+     "words": "Christ Himself who related this history to His holy disciples"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The work presents itself as Jesus' own account, preserved by the apostles and left in the library at Jerusalem. That is the text's claim about itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39117,
+     "words": "holy apostles have preserved this conversation"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator reports that Tischendorf argued for the fourth century, and that most authorities seemed to place the book within the first four centuries.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36016,
+     "words": "Tischendorf employs various arguments in support of his"
+    },
+    {
+     "line": 35955,
+     "words": "however, seem to agree in assigning to the first four centuries"
+    },
+    {
+     "line": 35957,
+     "words": "The History of Joseph the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The translator says the original language was Coptic, and that the history was then translated from Coptic into Arabic.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36007,
+     "words": "The original language of this history is"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The translator says Wallin published the Arabic in 1722 with a Latin translation; Tischendorf adopted an amended form of that version. Chapters 14 to 23 also survive in Sahidic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36009,
+     "words": "Arabic was published by Wallin in 1722"
+    },
+    {
+     "line": 36012,
+     "words": "amended form of Wallin’s version is the text adopted by"
+    },
+    {
+     "line": 36013,
+     "words": "Chapters xiv.–xxiii. have been published in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Alexander Walker's English translation in volume 8 of the Ante-Nicene Fathers, made from Tischendorf's critical edition. The introduction says variant readings were not included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 35831,
+     "words": "It was found impossible to introduce the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The closing chapters have the apostles say Jesus told them to relate Joseph's death and keep a yearly feast for him, which suggests the book served such a commemoration.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39622,
+     "words": "Relate to them the death of my father Joseph, and celebrate"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The opening blessing addresses hearers as brothers, and the story promises rewards to those who keep Joseph's memory or copy his history.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39109,
+     "words": "May his blessings and prayers preserve us all"
+    },
+    {
+     "line": 39543,
+     "words": "whosoever shall write the history of thy life"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jesus speaks in the first person as divine Son, calling Joseph his father after the flesh and Mary his virgin mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39173,
+     "words": "father after the flesh, and the spouse of my mother Mary"
+    },
+    {
+     "line": 39264,
+     "words": "and my virgin mother. I moreover dwelt along with them"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The narrating voice slips from Jesus' 'I' into speaking of Christ in the third person at one point; the edition's note marks the change.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39326,
+     "words": "thus assuredly it pleased"
+    },
+    {
+     "line": 39327,
+     "words": "Note the change"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The edition's footnotes report places where Coptic or Sahidic witnesses differ from the text translated, including the chapter summarising Joseph's life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39337,
+     "words": "Here the Coptic has"
+    },
+    {
+     "line": 39423,
+     "words": "The Sahidic has"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "An edition note judges that the clause in Joseph's prayer about a sea of fire every soul must pass through looks like an interpolation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39310,
+     "words": "This clause looks like an interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume's introducer says no New Testament apocryphon ever won general recognition among Christians, still less a place in the canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "At Joseph's dream and the command to take Mary, the edition's notes point to the matching account in Matthew's first chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39212,
+     "words": "fear not to take Mary as thy wife"
+    },
+    {
+     "line": 39218,
+     "words": "Matt. i. 20–24"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work, lines 39099-39669, and the translator's notice, lines 36006-36023, for a place of composition"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Joseph's first family and Mary's entrustment to him",
+   "ref": "ch. 2-4",
+   "lines": [
+    39163,
+    39200
+   ],
+   "anchor": {
+    "line": 39168,
+    "words": "Moreover, he begot for"
+   },
+   "speaker": "Jesus, as the narrator",
+   "questions": [],
+   "establishes": "Joseph has four sons and two daughters by an earlier wife; priests give Mary into his care; she brings up James.",
+   "limit": "This work's account of Jesus' household, told in Jesus' name. It is narrative tradition, not independent evidence about the family."
+  },
+  {
+   "id": "p2",
+   "label": "Jesus as an obedient son in Joseph's house",
+   "ref": "ch. 11",
+   "lines": [
+    39260,
+    39272
+   ],
+   "anchor": {
+    "line": 39266,
+    "words": "But I passed all my life without fault"
+   },
+   "speaker": "Jesus, as the narrator",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Jesus is pictured living as one of Joseph's sons, obeying Mary and Joseph without fault and cherishing them.",
+   "limit": "An imagined portrait in an apocryphal work, placed on Jesus' own lips."
+  },
+  {
+   "id": "p3",
+   "label": "Joseph's prayer as death draws near",
+   "ref": "ch. 12-13",
+   "lines": [
+    39273,
+    39320
+   ],
+   "anchor": {
+    "line": 39286,
+    "words": "send me, I beseech Thee, the great Michael"
+   },
+   "speaker": "Joseph, within Jesus' narrative",
+   "questions": [
+    "C3.S5",
+    "C13.S4"
+   ],
+   "establishes": "Joseph asks for Michael and his guardian angel to escort his soul past demons, doorkeepers and a sea of fire.",
+   "limit": "A prayer written for a character. An edition note suspects the sea of fire clause is a later insertion."
+  },
+  {
+   "id": "p4",
+   "label": "Joseph's death and the angels who take his soul",
+   "ref": "ch. 18-23",
+   "lines": [
+    39432,
+    39496
+   ],
+   "anchor": {
+    "line": 39489,
+    "words": "Therefore Michael and Gabriel came to the soul"
+   },
+   "speaker": "Jesus, as the narrator",
+   "questions": [
+    "C3.S5",
+    "C13.S4"
+   ],
+   "establishes": "Death and Gehenna approach; Jesus drives them back and prays; angels receive Joseph's soul and guard it to the dwelling of the pious.",
+   "limit": "A story of one holy man's death in a single apocryphal work, not a general teaching set out as doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "Promises to those who honour Joseph's memory",
+   "ref": "ch. 26",
+   "lines": [
+    39520,
+    39559
+   ],
+   "anchor": {
+    "line": 39531,
+    "words": "whosoever shall make an offering on the day of thy remembrance"
+   },
+   "speaker": "Jesus, addressing the dead Joseph",
+   "questions": [
+    "C13.S5",
+    "C4.S7"
+   ],
+   "establishes": "Offerings, feeding the needy in Joseph's name and copying his history are promised blessing; the copyist's sins are to be burned.",
+   "limit": "The work's own promises, which appear to promote a commemoration of Joseph. They do not show how widely this was practised."
+  },
+  {
+   "id": "p6",
+   "label": "Burial, mourning, and why all must die",
+   "ref": "ch. 27-29",
+   "lines": [
+    39560,
+    39611
+   ],
+   "anchor": {
+    "line": 39591,
+    "words": "because Adam did not the will of my Father"
+   },
+   "speaker": "Jesus, as the narrator",
+   "questions": [
+    "C12.S5",
+    "C4.S2"
+   ],
+   "establishes": "The townsmen bury Joseph in a family tomb; Jesus weeps and says death came on all people through Adam's disobedience.",
+   "limit": "The passage speaks of death passing to all; it does not here argue about inherited guilt or infants."
+  },
+  {
+   "id": "p7",
+   "label": "Enoch, Elias and the Antichrist",
+   "ref": "ch. 30-32",
+   "lines": [
+    39612,
+    39669
+   ],
+   "anchor": {
+    "line": 39653,
+    "words": "For Antichrist will slay"
+   },
+   "speaker": "The apostles ask; Jesus answers",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Even Enoch and Elijah must return and die at the end; Antichrist will kill them along with two others.",
+   "limit": "One apocryphal work's end-time expectation, given as Jesus' reply to a question about Joseph."
+  }
+ ]
+}

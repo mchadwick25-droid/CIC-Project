@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-testaments-of-the-twelve-patriarchs",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Testaments of the Twelve Patriarchs",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-testaments-of-the-twelve-patriarchs"
+ ],
+ "work_lines": [
+  598,
+  3787
+ ],
+ "in_brief": "Twelve farewell speeches put in the mouths of Jacob's sons, with moral teaching and foretellings of Christ. The translator takes the author for a Jewish convert to Christianity writing to win Jews; his date and standpoint are debated.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It presents itself as the dying words of Jacob's twelve sons: life stories beyond Genesis, moral precepts for descendants, and visions of the future ending in hope of a Messiah.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 756,
+     "words": "professes to be, as"
+    },
+    {
+     "line": 760,
+     "words": "various moral precepts for the guidance of their descendants"
+    },
+    {
+     "line": 761,
+     "words": "book partakes also of the nature of an Apocalypse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator Sinker judged there was little or no doubt that the author was a Jew converted to Christianity, using the patriarchs' names.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 766,
+     "words": "There can be little or no doubt that the author was a"
+    },
+    {
+     "line": 769,
+     "words": "patriarchs as a vehicle for conveying instruction"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The writer's standpoint is disputed: Cave called him a Judaizing Christian, the American editor a Christianizing Jew, and Sinker doubted it could be fixed exactly.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 649,
+     "words": "as Cave imagined, but the"
+    },
+    {
+     "line": 650,
+     "words": "a Christianizing Jew"
+    },
+    {
+     "line": 831,
+     "words": "It seems doubtful how far we can attempt with safety to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Sinker holds that the author sought to win over his fellow Jews, the patriarchs' names gaining the teaching a first welcome.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 768,
+     "words": "countrymen to the same faith"
+    },
+    {
+     "line": 770,
+     "words": "as winning by this means for his teaching"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Sinker places the writing between the late first century and the Bar-Cochba revolt of 135, after Jerusalem's destruction.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 799,
+     "words": "the Testaments is to be placed in a period ranging from late in"
+    },
+    {
+     "line": 783,
+     "words": "subsequent to that event"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Cave dated the Testaments to about 192, while allowing that the first part of the work is much older.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "Cave placed the composition of the"
+    },
+    {
+     "line": 634,
+     "words": "a much earlier origin to the first portion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Sinker reports that Origen cites the Testaments by name and that Tertullian almost certainly quotes them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 775,
+     "words": "almost certainly quoted by Tertullian"
+    },
+    {
+     "line": 779,
+     "words": "cites the Testaments by name"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Sinker held the original was Hellenistic Greek, not a translation, though he could not say whether a Hebrew work lay behind it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 804,
+     "words": "The language in which the Testaments were"
+    },
+    {
+     "line": 807,
+     "words": "the present was modelled"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Sinker lists four Greek manuscripts, at Cambridge, Oxford, the Vatican and Patmos; Robert Grosseteste's Latin translation brought the work to western Europe in the thirteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 900,
+     "words": "Four Greek mss. of the"
+    },
+    {
+     "line": 857,
+     "words": "Europe by Robert Grosseteste, Bishop of Lincoln"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Robert Sinker's English, made from his 1869 Cambridge edition of the Cambridge manuscript with Oxford variants, with his 1871 preface, in Ante-Nicene Fathers volume 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "Translated by the Rev. Robert Sinker"
+    },
+    {
+     "line": 963,
+     "words": "myself, Cambridge, 1869; from this"
+    },
+    {
+     "line": 961,
+     "words": "text of the Cambridge"
+    },
+    {
+     "line": 1006,
+     "words": "February 21, 1871"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The two main manuscripts differ considerably: the Oxford copy has many omissions, some as large as whole chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 925,
+     "words": "The amount of difference between"
+    },
+    {
+     "line": 928,
+     "words": "A large number of omissions occur in it"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The patriarchs often appeal to books of Enoch. An editorial note says most of these citations are not found in the Enoch that survives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1599,
+     "words": "This document is"
+    },
+    {
+     "line": 1602,
+     "words": "Most of these citations, however, are not to be"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The work speaks of Christ as priest and king, God appearing as man, and foretells that Levi's descendants will act against him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1192,
+     "words": "times of Christ, the High"
+    },
+    {
+     "line": 1434,
+     "words": "Nevertheless thy sons shall lay hands upon Him to crucify Him"
+    },
+    {
+     "line": 3688,
+     "words": "God in the flesh, they believed Him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The American editor called it an ill-advised romance, yet valuable as a relic showing the convictions of early Jewish believers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "It appears to"
+    },
+    {
+     "line": 682,
+     "words": "work itself, seeing it exists, I must acknowledge that it seems"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Benjamin foretells one from his line who will bring new knowledge to the Gentiles; a note reads this as Paul and says Tertullian quotes it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3710,
+     "words": "my seed in the latter times, beloved of the Lord"
+    },
+    {
+     "line": 3699,
+     "words": "This passage, referring to St."
+    },
+    {
+     "line": 3700,
+     "words": "is quoted by Tertullian"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "whether Christian wording was added to an earlier Jewish work: introductory notices, lines 611-1005, closing note, lines 3741-3787"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "a particular event that prompted the writing: the introductory notices, lines 611-1005"
+  },
+  {
+   "field": "place",
+   "looked_in": "the introductory notices, lines 611-1005, and the closing note, lines 3741-3787"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reuben warns against fornication and speaks of women",
+   "ref": "Testament of Reuben, chs. 3-6",
+   "lines": [
+    1074,
+    1199
+   ],
+   "anchor": {
+    "line": 1140,
+    "words": "Hurtful are women, my children; because, since"
+   },
+   "speaker": "Reuben to his sons",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Reuben confesses his sin with Bilhah, urges guarding the senses, says women are more overcome by fornication and use adornment to deceive, and blames them for drawing the Watchers.",
+   "limit": "A character's speech in a work of moral teaching. It shows this writer's view of women, not the church's settled teaching."
+  },
+  {
+   "id": "p2",
+   "label": "Levi foretells how his sons will treat the Saviour",
+   "ref": "Testament of Levi, chs. 14-16",
+   "lines": [
+    1654,
+    1706
+   ],
+   "anchor": {
+    "line": 1698,
+    "words": "Most High will ye call a deceiver"
+   },
+   "speaker": "Levi to his sons",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Levi accuses his priestly descendants of corruption and of slaying the man who renews the law, foretells desolation and scattering, and hope of being taken back through faith and water.",
+   "limit": "A Christian writer's charge against Jewish priests, cast as prophecy after the events. It is polemic, not evidence of what happened."
+  },
+  {
+   "id": "p3",
+   "label": "Two spirits wait upon every person",
+   "ref": "Testament of Judah, ch. 20",
+   "lines": [
+    2116,
+    2127
+   ],
+   "anchor": {
+    "line": 2118,
+    "words": "that two spirits wait upon man"
+   },
+   "speaker": "Judah to his sons",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "A spirit of truth and a spirit of error attend each person, the understanding turns whichever way it will, and no deed is hidden from the Lord.",
+   "limit": "One brief statement; the translator's note says the Oxford manuscript omits the whole chapter."
+  },
+  {
+   "id": "p4",
+   "label": "Zebulun on mercy to every person",
+   "ref": "Testament of Zebulun, chs. 5-8",
+   "lines": [
+    2448,
+    2499
+   ],
+   "anchor": {
+    "line": 2481,
+    "words": "compassion and mercy impartially to all men, and give to every man"
+   },
+   "speaker": "Zebulun to his sons",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Keep God's commands with mercy to all, even beasts; feed stranger, sick and aged; clothe the naked; weep with one you cannot help; bear no grudge.",
+   "limit": "Moral teaching in a patriarch's voice. It states an ideal, with rewards promised, and does not show practice."
+  },
+  {
+   "id": "p5",
+   "label": "Dan on anger, Satan and the Saviour",
+   "ref": "Testament of Dan, chs. 5-6",
+   "lines": [
+    2622,
+    2690
+   ],
+   "anchor": {
+    "line": 2668,
+    "words": "take heed unto yourselves of Satan and his spirits"
+   },
+   "speaker": "Dan to his sons",
+   "questions": [
+    "C13.S1",
+    "C13.S4"
+   ],
+   "establishes": "Avoid wrath and lying; draw near to God and the interceding Angel; a saviour from Judah and Levi will war on Beliar and the saints will rest in the new Jerusalem.",
+   "limit": "A prophetic speech. The interceding Angel called a mediator is this text's own language; read later doctrine into it only with care."
+  },
+  {
+   "id": "p6",
+   "label": "Gad on forgiving one who wrongs you",
+   "ref": "Testament of Gad, chs. 6-7",
+   "lines": [
+    2992,
+    3032
+   ],
+   "anchor": {
+    "line": 3000,
+    "words": "and if a man sin against thee, tell him"
+   },
+   "speaker": "Gad to his sons",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Speak gently to the wrongdoer; forgive if he repents; do not quarrel if he denies it; if he persists, still forgive from the heart and leave vengeance to God.",
+   "limit": "One counsel among brothers, in a patriarch's voice. The translator notes the Oxford manuscript omits from mid-chapter 6."
+  },
+  {
+   "id": "p7",
+   "label": "Asher on two ways and two faces",
+   "ref": "Testament of Asher, chs. 1-3",
+   "lines": [
+    3051,
+    3105
+   ],
+   "anchor": {
+    "line": 3055,
+    "words": "will declare to you all that is right in the sight of God"
+   },
+   "speaker": "Asher to his sons",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God gives two ways, good and evil, and two minds that distinguish them; mixed conduct is wholly evil; hold to goodness only.",
+   "limit": "Moral instruction; an editor's note points to the Two Ways. Chapter 4 goes on to call some two-sided acts wholly good."
+  },
+  {
+   "id": "p8",
+   "label": "Benjamin on the resurrection and judgment",
+   "ref": "Testament of Benjamin, ch. 10",
+   "lines": [
+    3668,
+    3697
+   ],
+   "anchor": {
+    "line": 3679,
+    "words": "Then shall ye see Enoch,"
+   },
+   "speaker": "Benjamin to his sons",
+   "questions": [
+    "C3.S6",
+    "C3.S1"
+   ],
+   "establishes": "The patriarchs will rise in gladness and worship the King who appeared in humility; all will rise, some to glory and some to shame; Israel is judged first.",
+   "limit": "The hope of one writer, voiced by a patriarch, with a harsh judgment on Israel's unbelief."
+  }
+ ]
+}

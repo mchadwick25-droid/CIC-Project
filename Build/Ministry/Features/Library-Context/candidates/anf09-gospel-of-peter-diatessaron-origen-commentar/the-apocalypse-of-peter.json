@@ -1,0 +1,337 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apocalypse-of-peter",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Apocalypse (Revelation) of Peter",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-apocalypse-of-peter"
+ ],
+ "work_lines": [
+  10459,
+  10920
+ ],
+ "in_brief": "An early Christian writing in Peter's name, surviving as a broken fragment and a few quotations. Jesus shows the disciples the righteous in a bright country, and then sinners punished according to their sins. Its editor says it was widely read, then rejected from the canon.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work goes under Peter's name, and its narrator speaks as one of the twelve disciples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10703,
+     "words": "The Apocalypse of"
+    },
+    {
+     "line": 10725,
+     "words": "we, the twelve disciples,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The ANF editor infers it was written before the middle of the second century, because the Muratorian list, which he dates to that century's third quarter, includes it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10574,
+     "words": "must have been written before the middle"
+    },
+    {
+     "line": 10492,
+     "words": "assigned on internal"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a revelation: Jesus answers the disciples and shows them visions of the blessed and of the punished.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10726,
+     "words": "that he would show us one of our brethren"
+    },
+    {
+     "line": 10782,
+     "words": "it was the place of punishment"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The translated fragment was found in 1886 at Akhmim in Upper Egypt, published in 1892, in a manuscript held to date between the eighth and twelfth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10479,
+     "words": "discovered in 1886 by the French"
+    },
+    {
+     "line": 10485,
+     "words": "has been held to be of a date"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The fragment begins inside a discourse of Jesus and breaks off within the list of punishments. The editor estimates it holds about half the book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10676,
+     "words": "The fragment begins in the middle"
+    },
+    {
+     "line": 10685,
+     "words": "fragment contains about"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Andrew Rutherford's translation is made from Harnack's edition of the text, second edition, Leipzig 1893, and prints extra quotations from Clement, Macarius Magnes and Methodius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10687,
+     "words": "made from Harnack"
+    },
+    {
+     "line": 10467,
+     "words": "Andrew Rutherford"
+    },
+    {
+     "line": 10887,
+     "words": "Fragments of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Akhmim parchment that held this fragment probably carried it in Greek; a held introduction names it beside a Book of Enoch fragment 'in Greek'.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 441,
+     "words": "fragment of the Revelation of Peter and a fragment of the Book of Enoch"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The editor reports that Clement of Alexandria commented on it, that Eusebius called it spurious, and that Sozomen knew it read yearly in certain Palestinian churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10501,
+     "words": "gave “abridged accounts"
+    },
+    {
+     "line": 10525,
+     "words": "expressly mentions the"
+    },
+    {
+     "line": 10549,
+     "words": "read in certain churches of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A list the editor quotes from the Muratorian fragment receives the apocalypses of John and Peter, while saying some would not have Peter's read in church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10496,
+     "words": "only do we receive, which (latter)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor finds its closest scriptural kinship in Second Peter and sees Greek ideas of the afterlife behind, perhaps as sources for, its pictures of reward and punishment.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10666,
+     "words": "remarkable kinship in"
+    },
+    {
+     "line": 10602,
+     "words": "But the true"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The later Arabic Apocalypse of Peter is a different book; the editor says it has no connection with this one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10689,
+     "words": "another and later Apocalypse of Peter"
+    },
+    {
+     "line": 10699,
+     "words": "no connection with the present work"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In the first Clement quotation, the editor's note says Harnack gives the bracketed part to Clement himself, not to the Apocalypse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10898,
+     "words": "is assigned by Harnack to Clement"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction and translation, lines 10470-10884"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction and translation, lines 10470-10884"
+  },
+  {
+   "field": "perspective",
+   "looked_in": "introduction and translation, lines 10470-10884; only the text's own first-person voice as a disciple"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 10470-10700; only places of discovery and of later reading"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Early lists and writers who mention the book",
+   "ref": "Introduction, 1-10",
+   "lines": [
+    10488,
+    10580
+   ],
+   "anchor": {
+    "line": 10504,
+    "words": "and that called the Revelation of Peter"
+   },
+   "speaker": "the ANF editor",
+   "questions": [
+    "C5.S1a",
+    "C16.S4"
+   ],
+   "establishes": "The editor gathers early witnesses: some received or quoted the book, others counted it disputed or spurious.",
+   "limit": "An 1890s editor's summary of other writers; check each witness in its own text before quoting it."
+  },
+  {
+   "id": "p2",
+   "label": "The disciples see the righteous and their country",
+   "ref": "vv. 4-19",
+   "lines": [
+    10721,
+    10780
+   ],
+   "anchor": {
+    "line": 10764,
+    "words": "a very great country outside"
+   },
+   "speaker": "Peter, as narrator",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The righteous shine, white and ruddy, in a bright, fragrant land with angels, and sing praise together.",
+   "limit": "One writing's picture of the blessed, in a fragment; not a statement of what churches generally held."
+  },
+  {
+   "id": "p3",
+   "label": "Punishments matched to sins",
+   "ref": "vv. 20-28",
+   "lines": [
+    10781,
+    10849
+   ],
+   "anchor": {
+    "line": 10790,
+    "words": "these were the blasphemers of the way"
+   },
+   "speaker": "Peter, as narrator",
+   "questions": [
+    "C3.S1",
+    "C8.S5"
+   ],
+   "establishes": "It pictures particular punishments for particular sins, including adultery, murder, abortion, persecution, slander and false witness.",
+   "limit": "One visionary writing in Peter's name; its pictures are not shown here to be any church's official teaching."
+  },
+  {
+   "id": "p4",
+   "label": "The rich, usurers, sexual sins and idol makers",
+   "ref": "vv. 29-33",
+   "lines": [
+    10850,
+    10884
+   ],
+   "anchor": {
+    "line": 10853,
+    "words": "the rich who trusted in their riches"
+   },
+   "speaker": "Peter, as narrator",
+   "questions": [
+    "C3.S1",
+    "C10.S1",
+    "C10.S5",
+    "C8.S6"
+   ],
+   "establishes": "Punishment falls on the pitiless rich, usurers, men and women in same-sex acts, idol makers and those leaving God's way.",
+   "limit": "Says nothing kinder or fuller on these matters; the fragment breaks off mid-list. It is one writing's vision."
+  },
+  {
+   "id": "p5",
+   "label": "Infants who die early or are exposed",
+   "ref": "Fragments 1-5",
+   "lines": [
+    10886,
+    10920
+   ],
+   "anchor": {
+    "line": 10912,
+    "words": "delivered to a care-taking angel"
+   },
+   "speaker": "quotations in Clement, Macarius and Methodius",
+   "questions": [
+    "C3.S7",
+    "C8.S5"
+   ],
+   "establishes": "Quotations say infants born untimely or exposed are given to a care-taking angel and reach a better lot.",
+   "limit": "Known only through later writers' quotations; part of the first is assigned to Clement himself."
+  }
+ ]
+}

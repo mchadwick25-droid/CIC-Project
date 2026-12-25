@@ -1,0 +1,337 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/concerning-virgins-de-virginibus",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On Virgins, three books to his sister Marcellina (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--concerning-virgins-de-virginibus"
+ ],
+ "work_lines": [
+  36359,
+  38760
+ ],
+ "in_brief": "Three books in which Ambrose, not yet three years a bishop, praises consecrated virginity, gives examples for virgins to follow and recalls the address at his sister's veiling. He ranks virginity above marriage without condemning marriage.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ambrose wrote these books as a bishop. They are headed to Marcellina, his sister, and he speaks to her in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36452,
+     "words": "Three Books Concerning Virgins"
+    },
+    {
+     "line": 36627,
+     "words": "love of purity draws me on, and you, my holy sister"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "In the second book Ambrose says he has been a bishop not yet three years. The introduction dates the work to the year 377.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38034,
+     "words": "been not yet three years a bishop"
+    },
+    {
+     "line": 36443,
+     "words": "The writer himself states that this treatise was"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Ambrose says virgins asked this of him, and that many who were absent wanted the use of his words, so he compiled the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37493,
+     "words": "because I thought that I ought not to"
+    },
+    {
+     "line": 37508,
+     "words": "because many who were absent desired to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The books speak to Marcellina and to consecrated virgins, and at points turn to parents, especially widowed mothers who hold daughters back.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37341,
+     "words": "that even they who hear me"
+    },
+    {
+     "line": 36952,
+     "words": "O parents, in what virtues and pursuits you ought to train your"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Three books built from spoken addresses. The first praises virginity, the second teaches by examples, and the third recalls Bishop Liberius's address to Marcellina when she received the veil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37509,
+     "words": "have the use of my discourse, I compiled this book"
+    },
+    {
+     "line": 37481,
+     "words": "inasmuch as I am feeble in advising and"
+    },
+    {
+     "line": 38128,
+     "words": "to reconsider those precepts of Liberius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The words given to Liberius in the third book reach us through Ambrose, who says he talked them over with Marcellina. They are his report, written years later.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38133,
+     "words": "of blessed memory which you used to talk"
+    },
+    {
+     "line": 38368,
+     "words": "fashion did Liberius of holy memory address you"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A bishop urging the virgin life. He says he does not discourage marriage and condemns those who do, while ranking virginity as the more excellent good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36976,
+     "words": "Some one may say, Do you, then,"
+    },
+    {
+     "line": 36998,
+     "words": "good things with good things, that it may be clear"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The introduction says Jerome and Augustine both quote the treatise with approval.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36444,
+     "words": "and it is quoted with approval by St. Jerome"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Ambrose holds up Agnes, Mary, Thecla and Pelagia as examples, and names the martyr Sotheris as an ancestor of himself and Marcellina.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36548,
+     "words": "It is the birthday of a martyr"
+    },
+    {
+     "line": 38739,
+     "words": "why use instances of people of another"
+    },
+    {
+     "line": 38747,
+     "words": "For how could it come to pass that holy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The introduction says scholars differ over how early virgins made public vows or lived together. It holds that Marcellina's kind of public profession existed alongside private vows.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36373,
+     "words": "but learned men have differed in their opinions"
+    },
+    {
+     "line": 36391,
+     "words": "There would seem to have been some who publicly"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the volume's translator's preface and the work's introduction, lines 333-370 and 36369-36447"
+  },
+  {
+   "field": "edition",
+   "looked_in": "the work's introduction, lines 36369-36447, and the translator's preface, lines 341-370"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Agnes, martyred at twelve",
+   "ref": "Book I, ch. 2",
+   "lines": [
+    36545,
+    36616
+   ],
+   "anchor": {
+    "line": 36567,
+    "words": "She is said to have suffered martyrdom"
+   },
+   "speaker": "Ambrose, on the feast of Agnes",
+   "questions": [],
+   "establishes": "Ambrose tells how Agnes faced death as a young virgin and martyr, and holds her up to every state of life.",
+   "limit": "A sermon of praise. He says 'she is said to have' of her age; it is not a court record."
+  },
+  {
+   "id": "p2",
+   "label": "Virginity set beside marriage",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    36834,
+    37002
+   ],
+   "anchor": {
+    "line": 36995,
+    "words": "I do not then discourage marriage, but"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Ambrose calls marriage good and virginity better, and lists the pains and subjection he sees in a wife's life.",
+   "limit": "One bishop's advocacy. His picture of married women is argument for virginity, not their own account."
+  },
+  {
+   "id": "p3",
+   "label": "Virgins come from far; mothers hold back",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    37332,
+    37377
+   ],
+   "anchor": {
+    "line": 37341,
+    "words": "that even they who hear me"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C8.S1",
+    "C8.S4"
+   ],
+   "establishes": "Ambrose says women come from Placentia, Bononia and Mauritania to be veiled, some mothers prevent daughters, and twenty virgins at Bononia work to support themselves.",
+   "limit": "His report in a work of exhortation; the women do not speak here themselves."
+  },
+  {
+   "id": "p4",
+   "label": "A girl takes refuge at the altar",
+   "ref": "Book I, ch. 12",
+   "lines": [
+    37400,
+    37459
+   ],
+   "anchor": {
+    "line": 37427,
+    "words": "Within my memory a girl once noble in the"
+   },
+   "speaker": "Ambrose, quoting the young woman and a kinsman",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Ambrose tells of a noble girl who fled to the altar to escape a marriage her family pressed, and kept her inheritance.",
+   "limit": "A story told to encourage daughters and warn parents; the speeches are as Ambrose gives them."
+  },
+  {
+   "id": "p5",
+   "label": "Silence at the Mysteries",
+   "ref": "Book III, ch. 3",
+   "lines": [
+    38303,
+    38355
+   ],
+   "anchor": {
+    "line": 38303,
+    "words": "The virtue of silence, especially in Church"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Ambrose asks virgins to keep quiet while scripture is read and the Mystery celebrated, and complains that many people will not.",
+   "limit": "Rules addressed to virgins, with a general complaint; it does not describe a whole service."
+  },
+  {
+   "id": "p6",
+   "label": "Fasting, psalms, the Lord's Prayer and the Creed",
+   "ref": "Book III, ch. 4",
+   "lines": [
+    38368,
+    38460
+   ],
+   "anchor": {
+    "line": 38452,
+    "words": "We ought, also, specially to repeat the Creed"
+   },
+   "speaker": "Ambrose, to Marcellina",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Ambrose advises his sister to ease her long fasts, pray at set points of the day, say psalms with the Lord's Prayer, and repeat the Creed before light.",
+   "limit": "Counsel to a consecrated virgin with a demanding discipline; it is not the practice expected of every believer."
+  },
+  {
+   "id": "p7",
+   "label": "Virgins who chose death: Pelagia",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    38652,
+    38737
+   ],
+   "anchor": {
+    "line": 38652,
+    "words": "near the close of my address, you make a good suggestion"
+   },
+   "speaker": "Ambrose, answering Marcellina; Pelagia and her family speak",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Asked about women who killed themselves to escape violation, Ambrose answers with Pelagia, her mother and sisters, and treats their deaths as martyrdom.",
+   "limit": "It concerns virgins under persecution only. The speeches are his telling; a note reports Augustine's hesitation on the question."
+  }
+ ]
+}

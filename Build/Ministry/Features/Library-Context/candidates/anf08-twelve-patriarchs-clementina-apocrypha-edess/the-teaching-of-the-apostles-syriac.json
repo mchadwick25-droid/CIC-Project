@@ -1,0 +1,374 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-teaching-of-the-apostles-syriac",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Teaching of the Apostles (Syriac)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-teaching-of-the-apostles-syriac"
+ ],
+ "work_lines": [
+  62571,
+  63149
+ ],
+ "in_brief": "A Syriac church-order text presented as the apostles' own. It tells of the Ascension and Pentecost, sets out twenty-seven rules for worship and ministry, and lists which apostle gave ordination to each region. Its age is unsettled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work joins a narrative of the Ascension and Pentecost to twenty-seven numbered ordinances, then an account of the apostles' successors and mission regions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62594,
+     "words": "and the Ordinances and Laws of the Church; and whither each one"
+    },
+    {
+     "line": 62669,
+     "words": "1.  The apostles therefore appointed:"
+    },
+    {
+     "line": 62895,
+     "words": "27.  The apostles further appointed:"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The work presents its rules as the apostles' appointment, and says Luke wrote down the Acts, the ministry's ordinances and laws, and where each apostle went.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62666,
+     "words": "they appointed Ordinances and Laws"
+    },
+    {
+     "line": 63123,
+     "words": "Luke, moreover, the evangelist had such diligence"
+    },
+    {
+     "line": 63125,
+     "words": "ordinances and laws of the ministry of their priesthood"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Editors compare three Syriac manuscripts; one cites the piece as Canons of the Apostles, and one ends by calling it the treatise of Addaeus the apostle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62578,
+     "words": "taken, and printed verbatim, from the same"
+    },
+    {
+     "line": 62581,
+     "words": "with a third, in which the piece is quoted as Canons of the"
+    },
+    {
+     "line": 63144,
+     "words": "Here endeth the treatise of Addæus the apostle"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Pratten's English in Ante-Nicene Fathers volume 8, with notes reporting variant readings. The editors note earlier printings by de Lagarde and Mai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60770,
+     "words": "Translated by the Rev. B. P. Pratten"
+    },
+    {
+     "line": 62583,
+     "words": "comparison has also been made of De Lagarde"
+    },
+    {
+     "line": 62585,
+     "words": "Ebediesu Metropolitæ Sobæ et Armeniæ collectio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The English is translated from Syriac; the volume's translator describes his version of the Syriac documents as made with Cureton's in sight but independent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60941,
+     "words": "The translation of the Syriac portions, although"
+    },
+    {
+     "line": 60943,
+     "words": "be considered as independent"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A note on the title Guide and Ruler says the text seems older than the time when Bishop had become the usual title in the East.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62972,
+     "words": "have been written anterior to the time when the title of Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Bracketed editorial notes pull two ways: one treats it as a relic of an original older than itself; another sees medieval corruption where Paul is left out.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62589,
+     "words": "fragment are alike relics of some original older than both"
+    },
+    {
+     "line": 63065,
+     "words": "reference to St. Paul is a token of a corrupt and mediæval text"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The manuscript these pieces are taken from appears, an editor's note says, to be of the sixth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 62578,
+     "words": "taken, and printed verbatim, from the same"
+    },
+    {
+     "line": 61677,
+     "words": "Cod. Add. 14,644.  It is one of those which were"
+    },
+    {
+     "line": 61679,
+     "words": "It appears to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The text says the apostles made these laws for those who would come after them, fearing that wolves in sheep's clothing would arise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62899,
+     "words": "All these things did the apostles appoint, not"
+    },
+    {
+     "line": 62902,
+     "words": "time to come wolves would put on sheep"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It writes for a church with ordained ministers, sharply set against Jews and pagans: friends of either are barred from ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62816,
+     "words": "That whosoever loveth the Jews"
+    },
+    {
+     "line": 62820,
+     "words": "should not suffer him to remain"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A bracketed editorial note links it with the Bryennios fragment and calls it a natural preface to that text's form and the Apostolic Constitutions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62588,
+     "words": "It seems to me that this and the Bryennios"
+    },
+    {
+     "line": 62591,
+     "words": "called, this is a natural preface"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Ascension here falls at the end of Pentecost, on a first day of the week. A note suggests the day of Pentecost has been put for the Ascension.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62606,
+     "words": "which is the first day of the week, and the end of Pentecost"
+    },
+    {
+     "line": 62607,
+     "words": "Pentecost seems to be put for that of the Ascension"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The manuscripts differ on figures and words: the opening year, the day of the month, and whether Ascension is kept fifty or forty days after the resurrection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62599,
+     "words": "They are supplied from B."
+    },
+    {
+     "line": 62605,
+     "words": "day of the same,"
+    },
+    {
+     "line": 62771,
+     "words": "days after His"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "a named recipient or community: lines 62571-63149 and the introductory notices, lines 60776-60978"
+  },
+  {
+   "field": "place",
+   "looked_in": "a place of composition: lines 62571-63149 and lines 60776-60978"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The apostles receive the gift of tongues",
+   "ref": "Opening narrative",
+   "lines": [
+    62593,
+    62668
+   ],
+   "anchor": {
+    "line": 62646,
+    "words": "this matter, how we shall preach His Gospel, pertaineth not to us, but"
+   },
+   "speaker": "Narrator, with Simon Cephas",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Christ lays hands on the eleven, giving priesthood; the Spirit comes as fire, voice and sweet odour, and each receives the language of the land he is to go to.",
+   "limit": "A telling that differs from Acts in order and detail. It shows how this church grounded its ministry and mission."
+  },
+  {
+   "id": "p2",
+   "label": "Rules for prayer, weekly worship, festivals and reading",
+   "ref": "Ordinances 1-10",
+   "lines": [
+    62669,
+    62778
+   ],
+   "anchor": {
+    "line": 62682,
+    "words": "2.  The apostles further appointed:  On"
+   },
+   "speaker": "The apostles, as the text presents them",
+   "questions": [
+    "C7.S6",
+    "C7.S3",
+    "C7.S4",
+    "C6.S1"
+   ],
+   "establishes": "Prayer eastward; services on Sunday, Wednesday and the eve of the Sabbath; elders, deacons and an overseer; Epiphany as chief festival; forty days' fast; the Gospel heard standing; limits on public reading.",
+   "limit": "Rules claimed as apostolic by an unknown compiler. They state what should be done, not how widely or when it was."
+  },
+  {
+   "id": "p3",
+   "label": "Who may stay in ministry, and converts who go back",
+   "ref": "Ordinances 11-27",
+   "lines": [
+    62780,
+    62898
+   ],
+   "anchor": {
+    "line": 62823,
+    "words": "16.  The apostles further appointed:"
+   },
+   "speaker": "The apostles, as the text presents them",
+   "questions": [
+    "C6.S1",
+    "C10.S5",
+    "C11.S1",
+    "C14.S7",
+    "C13.S6"
+   ],
+   "establishes": "Ministers are removed for lying, magic, usury or friendship with Jews or pagans; the Guide must act with the others; a convert who goes back and then returns is not received again.",
+   "limit": "One church order's demands. The harsh line on Jews and pagans is the compiler's polemic, not a neutral report."
+  },
+  {
+   "id": "p4",
+   "label": "Persecution, successors and the apostles' writings",
+   "ref": "After the ordinances",
+   "lines": [
+    62915,
+    63031
+   ],
+   "anchor": {
+    "line": 62977,
+    "words": "and, whatsoever the apostles had committed to them and they had"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C5.S1",
+    "C6.S4",
+    "C9.S1"
+   ],
+   "establishes": "Guides hand on the apostles' teaching; writings from James, Simon, John, Mark and others are read in churches; persecution is met with gladness and congregations grow.",
+   "limit": "An idealised account of a unified beginning. The list of writings reflects this text; an editor notes Paul's letters and Jude are not named in it."
+  },
+  {
+   "id": "p5",
+   "label": "Which apostle gave priesthood to each region",
+   "ref": "The list of regions",
+   "lines": [
+    63032,
+    63122
+   ],
+   "anchor": {
+    "line": 63092,
+    "words": "9.  Edessa, and all the countries round about"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Ten regions are each traced to a named founder: Rome to Simon Cephas, Edessa and Mesopotamia to Addaeus, Persia to Aggaeus, among others.",
+   "limit": "A claim of origins made by the text, not evidence of the missions. An editor treats the silence on Paul as a mark of a corrupt text."
+  }
+ ]
+}

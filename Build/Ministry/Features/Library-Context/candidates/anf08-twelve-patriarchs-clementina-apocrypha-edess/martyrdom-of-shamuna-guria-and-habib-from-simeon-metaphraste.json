@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-shamuna-guria-and-habib-from-simeon-metaphraste",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Martyrdom of Shamuna, Guria and Habib, as told by Simeon Metaphrastes",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--martyrdom-of-shamuna-guria-and-habib-from-simeon"
+ ],
+ "work_lines": [
+  65365,
+  65843
+ ],
+ "in_brief": "A later Byzantine telling of three Edessene martyrs: Shamuna and Guria, beheaded under Diocletian, and the deacon Habib, burned under Licinius. The English was made from a Latin translation. It praises the martyrs and gives long courtroom speeches.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition assigns this piece to Simeon Metaphrastes. A translator's note, citing a dictionary, calls him a Byzantine writer of the ninth and tenth centuries who paraphrased saints' lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65370,
+     "words": "of the Holy Confessors Shamuna, Guria,"
+    },
+    {
+     "line": 65376,
+     "words": "Metaphrastes is a celebrated"
+    },
+    {
+     "line": 65377,
+     "words": "who lived in the ninth and tenth centuries"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The translator took the piece from Surius's collection of saints' lives, where it stands in Latin. The note says it does not appear who made that Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65373,
+     "words": "is taken from the well-known work of Surius"
+    },
+    {
+     "line": 65374,
+     "words": "It does not appear who made this Latin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The English here is made from Latin. The translator's note treats the Latin as a servile copy of Greek words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65525,
+     "words": "if per ligni inobedientiam are the real words of the Latin"
+    },
+    {
+     "line": 65528,
+     "words": "seems to have made a servile copy of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "This is a martyrdom narrative: arrests, examinations with long speeches and tortures, then deaths and burial, closing with praise of the Trinity.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 65401,
+     "words": "At this period it was that an accusation was"
+    },
+    {
+     "line": 65729,
+     "words": "kneeled down along with Guria, and they were beheaded"
+    },
+    {
+     "line": 65830,
+     "words": "the Father, and of the Son, and of the Holy Spirit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The narrator sides wholly with the martyrs. He calls them holy, champions and saints, and calls the governor a tyrant and the advocate of impiety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65536,
+     "words": "The tyrant said:"
+    },
+    {
+     "line": 65641,
+     "words": "Addressing them both, the advocate of impiety"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The story dates the persecution by the six hundredth year from Alexander's empire and Diocletian's ninth year. It puts Habib's death later, under Licinius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65382,
+     "words": "In the six hundredth year"
+    },
+    {
+     "line": 65742,
+     "words": "invested with the sacred office of the diaconate"
+    },
+    {
+     "line": 65833,
+     "words": "close of the life of the martyr Habib in the time of Licinius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The telling looks back from after the events: it reports that Licinius's power waned and calls Constantine the first emperor who openly professed piety.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 65836,
+     "words": "afterwards the power of Licinius waned"
+    },
+    {
+     "line": 65838,
+     "words": "first of the emperors who openly professed piety"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "A translator's note says Metaphrastes evidently used the Syriac Acts of Habib, and probably also the copy of the Acts of Guria and Shamuna that Theophilus mentions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65328,
+     "words": "of Guria and Shamuna,"
+    },
+    {
+     "line": 65329,
+     "words": "evidently made use of these Acts of"
+    },
+    {
+     "line": 65331,
+     "words": "narrative of the martyrdom of Guria and Shamuna also was founded"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Here Habib dies on the day of the others' martyrdom, which the translator takes as the anniversary. The Syriac Acts of Habib put his burning on the second of Ilul.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 65736,
+     "words": "journey, and on the very day"
+    },
+    {
+     "line": 65310,
+     "words": "the month Ilul"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The text says Guria came from Sarcigitua and Shamuna from Ganas, yet later says Habib came from the same place as they, the village of Thelsaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65403,
+     "words": "was a native of Sarcigitua, and the latter"
+    },
+    {
+     "line": 65738,
+     "words": "the same place as they, namely of the village of Thel"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A bracketed note calls the story's mention of monks a token of medieval origin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65389,
+     "words": "while the priests and the"
+    },
+    {
+     "line": 65390,
+     "words": "mediæval origin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In one long speech the saints' argument about Peter, James and Stephen follows the governor's words with only 'said he' to mark the change, so speakers are easy to confuse.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 65668,
+     "words": "I have patiently endured hitherto"
+    },
+    {
+     "line": 65672,
+     "words": "submit, said he, to death which is only for a time"
+    },
+    {
+     "line": 65683,
+     "words": "Again the governor said:  It is not that you may"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the piece and its opening notes, lines 65365-65843, and the translator's introduction, lines 60850-60975"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the piece and its notes, lines 65365-65843"
+  },
+  {
+   "field": "place",
+   "looked_in": "the piece and its notes, lines 65365-65843: the events are set at Edessa; where it was written was not found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The persecution and the charge against Guria and Shamuna",
+   "ref": "Opening",
+   "lines": [
+    65382,
+    65447
+   ],
+   "anchor": {
+    "line": 65401,
+    "words": "At this period it was that an accusation was"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The story says teaching and encouraging others around Edessa brought the charge, and that the governor flogged and tortured some and sent others home.",
+   "limit": "A later, admiring narrator's account. Its list of martyrs in other provinces and its figures are his, not checked evidence."
+  },
+  {
+   "id": "p2",
+   "label": "First examination: sacrifice to Jupiter or die",
+   "ref": "First trial before Antonius",
+   "lines": [
+    65448,
+    65476
+   ],
+   "anchor": {
+    "line": 65452,
+    "words": "Our most divine emperor commands you to renounce"
+   },
+   "speaker": "The narrator, the governor Antonius, Shamuna and Guria",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The martyrs refuse to offer incense to Jupiter, citing Christ's words about confessing him before others, and say obeying would destroy them.",
+   "limit": "Courtroom dialogue in a later Byzantine retelling. It shows how endurance was praised, not a transcript of what was said."
+  },
+  {
+   "id": "p3",
+   "label": "Body and soul under threat of torture",
+   "ref": "Before Musonius",
+   "lines": [
+    65486,
+    65553
+   ],
+   "anchor": {
+    "line": 65498,
+    "words": "Shamuna answered:  We dread"
+   },
+   "speaker": "Musonius and the two martyrs",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The martyrs answer threats by saying torture reaches only the body, and that they hope for a lasting dwelling in heaven.",
+   "limit": "Speeches the narrative gives its heroes. They show the teller's ideal of a confessor."
+  },
+  {
+   "id": "p4",
+   "label": "Hanging, prison and Shamuna's prayer",
+   "ref": "Torture and prayer",
+   "lines": [
+    65553,
+    65626
+   ],
+   "anchor": {
+    "line": 65611,
+    "words": "But, lifting his eyes to heaven, he prayed to God"
+   },
+   "speaker": "The narrator, with Shamuna's prayer",
+   "questions": [
+    "C9.S1",
+    "C7.S3"
+   ],
+   "establishes": "The story describes hanging with weights, days in a dark cell without food, and a prayer asking God to keep the lamp of his commandments alight.",
+   "limit": "Torture details and prayer come from a later hagiographic telling; the claim that a scribe wrote the prayer down is the story's own."
+  },
+  {
+   "id": "p5",
+   "label": "Habib gives himself up",
+   "ref": "Habib under Licinius",
+   "lines": [
+    65732,
+    65776
+   ],
+   "anchor": {
+    "line": 65757,
+    "words": "of martyrdom, he went of"
+   },
+   "speaker": "The narrator, Habib and Theotecnus",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Habib hears he is sought, fears to leave the ranks of martyrdom, presents himself, and refuses an officer's offer to let him slip away.",
+   "limit": "One story's praise of one deacon's self-surrender; it is not a general rule of the church about seeking martyrdom."
+  },
+  {
+   "id": "p6",
+   "label": "Habib's burning, burial and the rise of Constantine",
+   "ref": "Ending",
+   "lines": [
+    65796,
+    65839
+   ],
+   "anchor": {
+    "line": 65825,
+    "words": "the fire; and, when he had opened his mouth"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C12.S5"
+   ],
+   "establishes": "Habib is burned; relatives wrap and anoint him, sing psalms and hymns and bury him beside Shamuna and Guria. Constantine's rule is welcomed.",
+   "limit": "A later writer's view, including his verdict on Constantine. The burial customs are those his narrative describes."
+  }
+ ]
+}

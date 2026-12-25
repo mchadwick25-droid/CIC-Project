@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-1-340-lat-migne-pl38/augustine-s-sermones-1-340-maurist-text-migne-pl-38",
+ "file": "augustine_sermones-1-340-lat_migne-pl38.txt",
+ "title": "Augustine's sermons 1 to 340, in Latin (Maurist text reprinted by Migne)",
+ "row_ids": [
+  "augustine_sermones-1-340-lat_migne-pl38--augustine-s-sermones-1-340-maurist-text-migne-pl-38"
+ ],
+ "work_lines": [
+  158,
+  104430
+ ],
+ "in_brief": "Augustine's Latin sermons to the people, numbers 1 to 340, in the Maurist edition reprinted by Migne. They cover Scripture, church seasons and saints' days. The editors weighed which were genuine and admit they could err. The scan is often garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume presents these as sermons to the people by Augustine, bishop of Hippo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 913,
+     "words": "S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI SERMONES AD POPULUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Maurist editors judged authorship by style, manuscripts, Possidius's catalogue and early collections, among other tests. They kept doubtful and spurious sermons apart from those they accepted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "Primum omnium stili"
+    },
+    {
+     "line": 678,
+     "words": "Alia nobis Possidii suppeditavit Indiculus"
+    },
+    {
+     "line": 531,
+     "words": "ordinem Sermonum dubiorum"
+    },
+    {
+     "line": 686,
+     "words": "Insuper Bedae ac Flori"
+    },
+    {
+     "line": 692,
+     "words": "innumeros manuscriptos quos consuluimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The editors say it would be arrogant to think they never misjudged authorship, though they trust they counted nothing plainly false as true, or the reverse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 773,
+     "words": "nonnullis in locis aberraverint"
+    },
+    {
+     "line": 774,
+     "words": "Attamen confidimus factum ut nec ullum inter falsos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor, following Possidius, says hearers had notaries take down what Augustine said. He also says many discourses were dictated, to be read in his church or used by others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "notarios adhibent"
+    },
+    {
+     "line": 379,
+     "words": "etiam postquam ens jam pronuntiasset"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Sermon 323's printed text notes, in the third person, the people shouting from Saint Stephen's memorial as Augustine spoke; sermon 324 completes the interrupted discourse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101691,
+     "words": "populus de memoria"
+    },
+    {
+     "line": 101716,
+     "words": "Debet a nobis hesternus sermo compleri"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The editors say Augustine's sermons in one older set of fifty homilies are mostly cut down and reframed, and they reassign many sermons to Caesarius of Arles, who reused Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 453,
+     "words": "sermones ut plurimum truncati sunt"
+    },
+    {
+     "line": 723,
+     "words": "Huic igitur ingentem sermonum numerum restituimus"
+    },
+    {
+     "line": 751,
+     "words": "Exscribebat atque imitabatur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The editor explains the sermons' plain form: mostly simple homilies, like a pastor's familiar talk, or spoken without preparation, or aimed at changing hearers more than winning applause.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "simplices homilias"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The editor, drawing on Possidius, says Augustine preached not only to his own people at Hippo but often at Carthage and among other African peoples.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 322,
+     "words": "Itaque non apud suos tantum Hipponenses"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The sermons are grouped by use: on Scripture, on the church's seasons, and on saints' days. This first part of tome five holds those three classes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "IN I PARTE"
+    },
+    {
+     "line": 924,
+     "words": "PRIMA CLASSE CONTINENTUR SERMONES"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The editors say Augustine's sermons span forty years. Some date from his time as a priest; others come from his later years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "per quadraginta annos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Some sermons can be placed closely. The editors assign sermon 294, preached on a martyr's feast, to the year 413.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93889,
+     "words": "anuum 413. Quia ibi testatur"
+    },
+    {
+     "line": 93798,
+     "words": "Habitus in basilica Majorum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "A bishop speaks to his people from inside the office: in sermon 340 he says he is bishop for them and a Christian with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104343,
+     "words": "Vobis enim sum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Some sermons argue against opponents, such as the Manichees in sermon 1 and the Pelagians in sermons 131 and 294. There the opponents' views come through the preacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "contra Manichaeos"
+    },
+    {
+     "line": 93801,
+     "words": "De Baptismo parvulorum, contra Pelagianos"
+    },
+    {
+     "line": 51051,
+     "words": "contra Pelagianos (b)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The sermons are printed in Latin, with Latin headings, editors' footnotes and subheadings around them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 935,
+     "words": "CLASSIS PRIMA"
+    },
+    {
+     "line": 942,
+     "words": "Manichaeorum in veterem Legem calumniae"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the Benedictine Maurist text reissued by J.-P. Migne in Paris as tome five, first part. The held scan shows two title pages, printed 1845 and 1841.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "TOMUS QUINTUS"
+    },
+    {
+     "line": 230,
+     "words": "MONACHORUM ORDINIS SANCTI BENEDICTI"
+    },
+    {
+     "line": 236,
+     "words": "ACCURANTE J.-P. MIGNE"
+    },
+    {
+     "line": 177,
+     "words": "1845 Digitized by"
+    },
+    {
+     "line": 256,
+     "words": "1841 Digitized by"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is from two-column pages and is often misread: headings, numbers and words are garbled, and footnotes sit among the text. Check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74313,
+     "words": "SERMO CCXU *. (o)"
+    },
+    {
+     "line": 104290,
+     "words": "SERMO CCCXL * (a). Iu dic ordiaatiouis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For dates of individual sermons: preface (lines 300-780) and the headings and notes of sermons 9, 131, 212, 272, 294, 302, 322-323 and 340; other sermons not checked."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Husbands bound to the same chastity as wives",
+   "ref": "Sermon 9, nn. 11-13",
+   "lines": [
+    5184,
+    5348
+   ],
+   "anchor": {
+    "line": 5191,
+    "words": "Nolite moechari post"
+   },
+   "speaker": "Augustine, preaching on the ten-stringed harp; he voices husbands' excuses to answer them",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "He forbids husbands sex with others, including their own slave women, and rejects the double standard that shames a chaste man.",
+   "limit": "One preacher's rebuke; its complaint implies many men did otherwise. He also calls the woman weaker and more closely guarded."
+  },
+  {
+   "id": "p2",
+   "label": "Grace against the Pelagians, and Rome's replies",
+   "ref": "Sermon 131, nn. 9-10",
+   "lines": [
+    51371,
+    51423
+   ],
+   "anchor": {
+    "line": 51418,
+    "words": "de hac causa duo concilia"
+   },
+   "speaker": "Augustine; the Pelagians are described, not speaking",
+   "questions": [
+    "C6.S2",
+    "C6.S5",
+    "C4.S1"
+   ],
+   "establishes": "Two councils' findings went to the Apostolic See and replies came back; he declares the case finished and asks hearers to refute objectors and bring the resistant to him.",
+   "limit": "His account of one dispute at that moment. It does not set out in general what authority Rome had."
+  },
+  {
+   "id": "p3",
+   "label": "Handing the creed to those preparing for baptism",
+   "ref": "Sermon 212, nn. 1-2",
+   "lines": [
+    74313,
+    74482
+   ],
+   "anchor": {
+    "line": 74319,
+    "words": "Symbolum unde dictum"
+   },
+   "speaker": "Augustine, to candidates receiving the creed",
+   "questions": [
+    "C7.S1",
+    "C2.S3",
+    "C5.S1e"
+   ],
+   "establishes": "He expounds the creed, including Father, Son and Spirit as one God, and says to learn it by ear, never write it, its content being in Scripture.",
+   "limit": "Instruction in one church's rite. The editors' footnote says customs for handing over the creed varied between churches."
+  },
+  {
+   "id": "p4",
+   "label": "The newly baptised told what the bread and cup are",
+   "ref": "Sermon 272",
+   "lines": [
+    87536,
+    87646
+   ],
+   "anchor": {
+    "line": 87539,
+    "words": "Ad Infantes, de Sacramento"
+   },
+   "speaker": "Augustine, at Pentecost, to the newly baptised",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls the bread Christ's body and the cup his blood, says one thing is seen and another understood, and tells them they are what they receive.",
+   "limit": "A short address to new members. Its footnotes say Fulgentius quoted it whole and the editors checked it against him."
+  },
+  {
+   "id": "p5",
+   "label": "Why infants are baptised, against the Pelagians",
+   "ref": "Sermon 294, nn. 1-6",
+   "lines": [
+    93796,
+    94044
+   ],
+   "anchor": {
+    "line": 93858,
+    "words": "nos dicimus eos aliter salutem"
+   },
+   "speaker": "Augustine; he reports the Pelagian view and puts words to an imagined objector",
+   "questions": [
+    "C4.S2",
+    "C7.S1",
+    "C3.S7"
+   ],
+   "establishes": "Both sides baptise infants, he says, but disagree why. He holds that without baptism they have no salvation and rejects any middle place.",
+   "limit": "Argument in a live dispute. The other side is known here only through him; the imagined speaker near the end is not his view."
+  },
+  {
+   "id": "p6",
+   "label": "Against mob killing of a hated man",
+   "ref": "Sermon 302, nn. 10-21",
+   "lines": [
+    97543,
+    97854
+   ],
+   "anchor": {
+    "line": 97615,
+    "words": "Ordinata est"
+   },
+   "speaker": "Augustine, after a popular killing; he quotes hearers' complaints to answer them",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Only lawful authority may punish; private killing is murder even of the condemned. Christians must restrain their households, and he describes pleading with officials for them.",
+   "limit": "Preached after one outbreak. The editors' footnote says the man, ill-deserving of the people, died by popular fury, not lawful power."
+  },
+  {
+   "id": "p7",
+   "label": "A healing at Stephen's memorial, read out and preached",
+   "ref": "Sermons 322-323",
+   "lines": [
+    101465,
+    101708
+   ],
+   "anchor": {
+    "line": 101473,
+    "words": "Exemplar libelli a Paulo"
+   },
+   "speaker": "First Paulus's written statement read aloud (sermon 322), then Augustine",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Paulus tells of a mother's curse, his trembling and his cure; Augustine draws lessons and the crowd shouts when the sister is healed.",
+   "limit": "Testimony gathered and published within the church that honoured the shrine; it shows how a cure was reported and received, not independent proof."
+  },
+  {
+   "id": "p8",
+   "label": "A bishop on the weight of his office",
+   "ref": "Sermon 340",
+   "lines": [
+    104293,
+    104429
+   ],
+   "anchor": {
+    "line": 104343,
+    "words": "Vobis enim sum"
+   },
+   "speaker": "Augustine, on the anniversary of his ordination",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He calls the office a heavy load and a danger, asks prayers, and sets being bishop for the people beside being Christian with them.",
+   "limit": "One bishop on himself. The editors' closing footnote judges that section 2 sounds less like Augustine than Caesarius."
+  }
+ ]
+}

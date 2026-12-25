@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "possidius-vita-augustini-weiskotten1919/sancti-augustini-vita-life-of-augustine",
+ "file": "possidius_vita-augustini_weiskotten1919.txt",
+ "title": "Possidius, Life of Augustine (Weiskotten's 1919 Latin and English edition)",
+ "row_ids": [
+  "possidius_vita-augustini_weiskotten1919--sancti-augustini-vita-life-of-augustine"
+ ],
+ "work_lines": [
+  1483,
+  5062
+ ],
+ "in_brief": "A Latin life of Augustine by Possidius, a bishop and his friend of almost forty years, written from the Catholic side. It does not aim to cover all that the Confessions tell. Weiskotten's 1919 edition adds an English version; its chapter headings are later.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life is by Possidius, a bishop, who writes that he lived with Augustine in intimate friendship, without bitter disagreement, for almost forty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1517,
+     "words": "WRITTEN BY THE BISHOP POSSIDIUS"
+    },
+    {
+     "line": 5057,
+     "words": "as by the grace of God I have lived"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Possidius is known as bishop of Calama; the 1919 editor adds that he succeeded Megalius there, probably in 397.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "Megalius, Bishop of Calama and Primate of Numidia"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 360,
+     "words": "Freunde, Bischof Possidius von Calama"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor gives 432 or soon after as probable. His nearest certain range is 432 to 439, before Carthage fell, which had not happened when Possidius wrote.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 652,
+     "words": "The date generally given for the composition"
+    },
+    {
+     "line": 665,
+     "words": "proximation attainable is 432-439"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Possidius says he resolved not to keep silent about Augustine's life and character, telling what he saw in him and heard from him, to build up the Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1524,
+     "words": "the edification of the holy and true Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes for members of the Church, hoping not to disappoint its good sons, and closes by asking readers, present and future, to give thanks and pray with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1588,
+     "words": "seeming in any"
+    },
+    {
+     "line": 5052,
+     "words": "Now I earnestly ask your grace who read these words"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a bishop's life in the manner Possidius says devout Catholic writers had used before, setting out Augustine's origin, career and end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1529,
+     "words": "very thing was often done in"
+    },
+    {
+     "line": 1540,
+     "words": "to set forth the origin, career and end"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Possidius does not aim to cover everything Augustine told of himself in the Confessions; he sets out what he learned from Augustine and observed over many years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "It is not my purpose to touch on all those things"
+    },
+    {
+     "line": 1540,
+     "words": "as I have learned them from him and observed them"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Possidius writes as a devoted Catholic ally: he calls the Donatist bishops unrighteous men and presents their condemnation at Carthage as an advance for the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2545,
+     "words": "This was especially advanced after the conference"
+    },
+    {
+     "line": 2553,
+     "words": "these unrighteous men were condemned"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Chapter XXX reproduces Augustine's letter to Bishop Honoratus on whether clergy should flee the invaders; within that letter the speaker is Augustine, not Possidius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4207,
+     "words": "to have that letter of his included"
+    },
+    {
+     "line": 4210,
+     "words": "To our holy brother and fellow-bishop Honoratus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editor finds Possidius corroborated wherever Augustine or council acts can check him, and rejects L. R. Holme's published call for caution in taking him literally.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 595,
+     "words": "wherever Possidius's statements can be"
+    },
+    {
+     "line": 601,
+     "words": "No Vandal writer ever arose to give a second"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Possidius wrote in Latin. The editor judges it plain narrative Latin of his time, by a man of only fair ability and education.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 730,
+     "words": "His Latinity is that of his own time"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Herbert T. Weiskotten's 1919 Princeton dissertation gives a revised Latin text and an English version; its ten collated manuscripts were studied in photostat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "A DISSERTATION"
+    },
+    {
+     "line": 82,
+     "words": "Accordingly ten of the older MSS."
+    },
+    {
+     "line": 54,
+     "words": "NOTES, AND AN ENGLISH VERSION"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor follows chiefly a Chartres manuscript. He reports no long gaps or corrupt passages, but about eight hundred disputable words out of over twelve thousand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 965,
+     "words": "Accordingly A has been adopted"
+    },
+    {
+     "line": 1421,
+     "words": "is only about eight hundred words"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The chapter headings are not Possidius's: the editor says Salinas added them in 1731, and the manuscripts he consulted have no chapter divisions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1355,
+     "words": "Salinas also added"
+    },
+    {
+     "line": 771,
+     "words": "without any division into chapters"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Possidius says he added a list (Indiculus) of Augustine's books, homilies and letters. Bardenhewer reports that Weiskotten's edition leaves this list out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3089,
+     "words": "to add also an Indiculus"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 480,
+     "words": "aber mit Weglassung"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and chapters XXVIII-XXXI, lines 1516-1600 and 3922-5062; editor's introduction on date and style, lines 640-740"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Seized and made presbyter, then a house holding all in common",
+   "ref": "Chapters IV-V",
+   "lines": [
+    1802,
+    1930
+   ],
+   "anchor": {
+    "line": 1867,
+    "words": "Soon after he had been made presbyter he established a"
+   },
+   "speaker": "Possidius, partly reporting what Augustine told him",
+   "questions": [
+    "C6.S1",
+    "C10.S3"
+   ],
+   "establishes": "In Possidius's account the Hippo congregation seizes Augustine for ordination; as presbyter he founds a monastery holding all in common, and Valerius lets him preach before the bishop.",
+   "limit": "A disciple's account of one church. Possidius calls preaching by a presbyter before the bishop contrary to African custom."
+  },
+  {
+   "id": "p2",
+   "label": "Violence on the roads and the law turned on the Donatists",
+   "ref": "Chapter XII",
+   "lines": [
+    2399,
+    2537
+   ],
+   "anchor": {
+    "line": 2469,
+    "words": "further hindered, the defender of the Church was not silent"
+   },
+   "speaker": "Possidius",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Circumcellion ambushes, then a case declaring Bishop Crispinus a heretic; the Emperor applied the heresy laws to Donatists, and Catholic bishops got the resulting fines withdrawn.",
+   "limit": "The Catholic side's account of its opponents; Donatist protests appear only as Possidius reports them."
+  },
+  {
+   "id": "p3",
+   "label": "The bishop as judge between disputing parties",
+   "ref": "Chapter XIX",
+   "lines": [
+    3136,
+    3211
+   ],
+   "anchor": {
+    "line": 3151,
+    "words": "heard their cases carefully and dutifully"
+   },
+   "speaker": "Possidius",
+   "questions": [],
+   "establishes": "Augustine heard cases brought by Christians and others, sometimes fasting all day, taught the parties, and regarded this work as a kind of conscription.",
+   "limit": "One bishop's practice as his companion describes it, not a rule for every church."
+  },
+  {
+   "id": "p4",
+   "label": "Food, wine, tableware and talk at Augustine's table",
+   "ref": "Chapter XXII",
+   "lines": [
+    3325,
+    3407
+   ],
+   "anchor": {
+    "line": 3394,
+    "words": "At the table he loved"
+   },
+   "speaker": "Possidius, quoting Augustine's Confessions in the middle",
+   "questions": [
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "A frugal table with vegetables, meat for guests or the weak, and wine; silver spoons only; reading and discussion; a verse forbidding gossip about the absent.",
+   "limit": "One bishop's household, held up as a model by an admirer."
+  },
+  {
+   "id": "p5",
+   "label": "Church money, accounts, gifts and legacies",
+   "ref": "Chapters XXIII-XXIV",
+   "lines": [
+    3408,
+    3611
+   ],
+   "anchor": {
+    "line": 3460,
+    "words": "The care of the church building and all its property"
+   },
+   "speaker": "Possidius",
+   "questions": [
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Clergy kept the accounts. Augustine bought no property, refused some legacies for heirs' sake, returned a regretted gift, and had church vessels melted down for captives and the needy.",
+   "limit": "Practice at Hippo under Augustine. The chapters also show clergy jealousy over church possessions and lay unwillingness to take them back."
+  },
+  {
+   "id": "p6",
+   "label": "Last illness, prayer over demoniacs and a sick man",
+   "ref": "Chapter XXIX",
+   "lines": [
+    4134,
+    4196
+   ],
+   "anchor": {
+    "line": 4151,
+    "words": "I know also that both while he was presbyter and"
+   },
+   "speaker": "Possidius, with Augustine's words reported",
+   "questions": [
+    "C13.S2",
+    "C13.S3"
+   ],
+   "establishes": "Augustine falls ill in the siege's third month. Possidius says demons left men when he prayed, and that a sick man was healed when he laid hands on him.",
+   "limit": "Possidius's testimony; the healing story includes the sick man's reported dream."
+  },
+  {
+   "id": "p7",
+   "label": "Should bishops and clergy flee the invaders?",
+   "ref": "Chapter XXX (Augustine's letter to Honoratus)",
+   "lines": [
+    4197,
+    4915
+   ],
+   "anchor": {
+    "line": 4250,
+    "words": "For I said that those who desire to"
+   },
+   "speaker": "Augustine, in a letter Possidius copies in",
+   "questions": [],
+   "establishes": "Clergy may flee if personally hunted while others serve, or if no flock remains; otherwise they must stay, since people need baptism, reconciliation and the Eucharist.",
+   "limit": "One bishop's counsel to another during an invasion. It quotes Honoratus's objections in order to answer them."
+  },
+  {
+   "id": "p8",
+   "label": "Augustine's penitence, death and burial",
+   "ref": "Chapter XXXI",
+   "lines": [
+    4916,
+    5062
+   ],
+   "anchor": {
+    "line": 4925,
+    "words": "For he commanded that the shortest penitential"
+   },
+   "speaker": "Possidius",
+   "questions": [
+    "C7.S5",
+    "C12.S5"
+   ],
+   "establishes": "Augustine had penitential psalms hung by his bed and asked for solitude to pray; after his death a service was offered and he was buried; he left no will.",
+   "limit": "An eyewitness's account of one bishop's death. The stated view on repentance before death is Augustine's as Possidius reports it."
+  }
+ ]
+}

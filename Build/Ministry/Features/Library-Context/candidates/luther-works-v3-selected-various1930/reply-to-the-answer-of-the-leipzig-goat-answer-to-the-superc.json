@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v3-selected-various1930/reply-to-the-answer-of-the-leipzig-goat-answer-to-the-superc",
+ "file": "luther_works-v3-selected_various1930.txt",
+ "title": "Luther against Emser: the Reply to the Leipzig Goat and the Answer to his book, with a reply to Murner (1521)",
+ "row_ids": [
+  "luther_works-v3-selected_various1930--reply-to-the-answer-of-the-leipzig-goat-answer-to-the"
+ ],
+ "work_lines": [
+  14929,
+  20624
+ ],
+ "in_brief": "Two sharp polemics by Luther against Jerome Emser, the second ending with a reply to Thomas Murner. Luther defends his words at Leipzig, then argues for one plain sense of Scripture, the priesthood of all Christians and a church not bound to any place. Opponents appear mainly through Luther's quotations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Reply opens in the name of Doctor Martinus, and the second treatise is headed Dr. Martin Luther's Answer to Emser.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14949,
+     "words": "Doctor MarrTINUS to the gracious and worthy H. E."
+    },
+    {
+     "line": 15840,
+     "words": "DR. MARTIN LUTHER’S ANSWER TO THE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says Luther's Answer to Emser's main book was in print by the end of March 1521.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14577,
+     "words": "prepared a reply which was in print by the end of March"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The Reply is addressed to H. E.; the editor reports a guess that this means Emser, rejects it, and follows scholars who name Haugold von Einsiedel.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14562,
+     "words": "An interesting question in connection with this treatise is its dedication"
+    },
+    {
+     "line": 14568,
+     "words": "unite in designating Haugold von Einsiedel"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Reply answers Emser's pamphlet To the Wittenberg Bull, and the Answer replies to Emser's book attacking Luther's letter to the German nobility.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14551,
+     "words": "Emser replied at once, before his larger treatise appeared"
+    },
+    {
+     "line": 14573,
+     "words": "Emser’s main treatise in this controversy"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The editor says the quarrel grew from Luther's statement at the Leipzig debate in July 1519 that not all of Hus's condemned teachings were heretical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14466,
+     "words": "It was Luther’s public utterance on July 5, 1519"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Both are controversial writings that take up an opponent's claims and answer them, the second with sections such as the letter and the spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14967,
+     "words": "First, he wants to show what kind of bird I"
+    },
+    {
+     "line": 17755,
+     "words": "The Letter and the Spirit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The voice is Luther's, full of mockery and abuse; Emser and Murner are heard here mainly through Luther's restatements and the editor's notes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17590,
+     "words": "Emser’s words were:"
+    },
+    {
+     "line": 17759,
+     "words": "the spirit giveth life.’ This my Emser explains to mean"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "On letter and spirit Luther points his opponent to Augustine's De Spiritu et Litera as the best earlier teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18061,
+     "words": "teacher except St. Augustine, if perchance you have read"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "These are A. Steimle's introduction and the English of the Philadelphia Edition, volume three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14685,
+     "words": "A. STEIMLE. ALLENTOWN, Pa."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Luther took a Latin attack printed under the name Thomas Rhadinus to be Emser's work; the editor says he was wrong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14824,
+     "words": "Luther erred in ascribing this book to Emser."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "editor's introduction, lines 14438-14685, and the openings of both treatises"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What Luther says he meant at Leipzig",
+   "ref": "Reply",
+   "lines": [
+    14995,
+    15116
+   ],
+   "anchor": {
+    "line": 15020,
+    "words": "that came from a sorrowful heart"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther says his words about the disputation not beginning in God's name were aimed at Eck, Emser and the Leipzig theologians, not at himself.",
+   "limit": "His own account against Emser's, written after the event."
+  },
+  {
+   "id": "p2",
+   "label": "Why the word of God brings strife",
+   "ref": "Reply",
+   "lines": [
+    15594,
+    15706
+   ],
+   "anchor": {
+    "line": 15687,
+    "words": "That is a blessed dissension, disturbance, and commotion"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther argues that the gospel must cause dissension, and reads the uproar over his teaching as a sign in its favour.",
+   "limit": "His argument about his own cause; dissension alone would not prove anyone right."
+  },
+  {
+   "id": "p3",
+   "label": "One plain sense of Scripture",
+   "ref": "Answer: The Letter and the Spirit",
+   "lines": [
+    17755,
+    18054
+   ],
+   "anchor": {
+    "line": 17956,
+    "words": "The Holy Spirit is the plainest writer and speaker in"
+   },
+   "speaker": "Luther, answering Emser",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Luther rejects a life-giving hidden sense beside a killing literal one, and holds that the Spirit's words have one simple sense, while allowing figures of speech.",
+   "limit": "His case in this quarrel; Emser's view is as Luther states it, and Luther admits he once held it."
+  },
+  {
+   "id": "p4",
+   "label": "All Christians are priests",
+   "ref": "Answer",
+   "lines": [
+    16700,
+    16853
+   ],
+   "anchor": {
+    "line": 16741,
+    "words": "Ordination does not make a priest, but a servant of priests."
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Luther argues that all believers are priests, and that ordination makes some of them servants and officers who can be removed or moved.",
+   "limit": "Luther's position against Emser's twofold priesthood; not a description of how any church then ordered itself."
+  },
+  {
+   "id": "p5",
+   "label": "Burning heretics and killing priests",
+   "ref": "Answer",
+   "lines": [
+    17624,
+    17695
+   ],
+   "anchor": {
+    "line": 17635,
+    "words": "And since I do not approve of burning the heretics"
+   },
+   "speaker": "Luther, quoting Emser",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Luther says he does not approve of burning heretics or killing any Christian, and that his talk of bloodshed only showed what papists would deserve.",
+   "limit": "His defence of his own earlier words; he still says Emser and the pope would deserve death if heretics deserve burning."
+  },
+  {
+   "id": "p6",
+   "label": "Priests who marry",
+   "ref": "Answer: The Marriage of Priests",
+   "lines": [
+    19599,
+    19696
+   ],
+   "anchor": {
+    "line": 19602,
+    "words": "I gave the advice! that a good priest who, being weak"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Luther defends advising a weak but honest priest with a partner and child to marry her, citing 1 Timothy against forbidding marriage.",
+   "limit": "His advice and argument; he says it was not meant for priests who keep harlots."
+  },
+  {
+   "id": "p7",
+   "label": "A church not bound to a place or person",
+   "ref": "Reply to Murner",
+   "lines": [
+    20272,
+    20445
+   ],
+   "anchor": {
+    "line": 20376,
+    "words": "My conclusion is, therefore, that the Christian Church"
+   },
+   "speaker": "Luther, answering Murner",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Luther holds that the holy church is believed, not seen, and is bound to no place, person or the pope.",
+   "limit": "His view of the church against Murner's, which is given in Luther's words."
+  },
+  {
+   "id": "p8",
+   "label": "The rock of Matthew 16",
+   "ref": "Reply to Murner",
+   "lines": [
+    20466,
+    20557
+   ],
+   "anchor": {
+    "line": 20500,
+    "words": "Christ says, Matthew xvi: “The gates of hell shall not"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Luther argues that the rock cannot be a sinful pope or papacy, since the gates of hell prevail against these.",
+   "limit": "One side of the argument; he grants that Murner can quote many fathers for the other reading.",
+   "read_with": "p7"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/a-treatise-on-the-holy-sacrament-of-baptism",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "A Treatise on the Holy Sacrament of Baptism (Luther, 1519)",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--a-treatise-on-the-holy-sacrament-of-baptism"
+ ],
+ "work_lines": [
+  1957,
+  2855
+ ],
+ "in_brief": "Luther's 1519 treatise on what baptism means. The sign is plunging and raising; it pictures dying to sin and rising new. This is only begun at baptism and finished at death, so the baptised should fight sin and take comfort in God's covenant.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1915 volume presents this as Luther's treatise, translated by C. M. Jacobs, with an introduction by H. E. Jacobs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "Introduction (H. E. Jacobs)\n    Translation (C. M. Jacobs)\nDISCUSSION"
+    },
+    {
+     "line": 2180,
+     "words": "HENRY E. JACOBS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "H. E. Jacobs dates its publication to November 1519, with a Latin translation shortly after.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1970,
+     "words": "Published in November, 1519"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The heading in the held text reads 1529, against 1519 in the introduction and contents page; 1529 looks like a scanning or printing fault.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1957,
+     "words": "A TREATISE ON THE HOLY SACRAMENT OF BAPTISM\n1529"
+    },
+    {
+     "line": 53,
+     "words": "TREATISE ON BAPTISM (1519)"
+    },
+    {
+     "line": 1970,
+     "words": "Published in November, 1519"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Jacobs says it was not preached: it is a carefully prepared discussion of what baptism signifies, practical rather than polemical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1964,
+     "words": "It was not preached"
+    },
+    {
+     "line": 1974,
+     "words": "The treatment is not polemical"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jacobs reads it as written to show the baptised how to regard their baptism, drawing on Luther's own inner struggle, before the Anabaptist controversy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "The Anabaptist controversy was still\nin the future"
+    },
+    {
+     "line": 1980,
+     "words": "a problem of\nLuther's own inner life"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It addresses baptised Christians in general, speaking to \"you\" about how baptism helps and comforts someone who still sins.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2411,
+     "words": "But you ask, \"How does baptism help me"
+    },
+    {
+     "line": 2709,
+     "words": "this is an easy question to\nanswer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It was evidently written in German: the text explains the German word Taufe, and the editor speaks of a Latin translation following.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2256,
+     "words": "even in the German tongue the word"
+    },
+    {
+     "line": 1970,
+     "words": "shortly afterward in a\nLatin translation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther argues that baptism begins a lifelong drowning of sin completed only at death, against the view that the baptised are thereafter without sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2299,
+     "words": "is not fulfilled completely in this life"
+    },
+    {
+     "line": 2540,
+     "words": "they greatly err who think that through baptism"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The 1915 introduction sets Luther's view against scholastic and Roman teaching, which it reports in order to reject it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2058,
+     "words": "This\nis in glaring contrast with the scholastic doctrine"
+    },
+    {
+     "line": 2111,
+     "words": "Mediæval theory of any _opus operatum_"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Luther says the sacrament of penance, of which he has already spoken, rests on baptism and renews it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2586,
+     "words": "For the sacrament of\npenance also"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He draws chiefly on scripture, and quotes Augustine that sin is forgiven in baptism, not as absent but as not counted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2471,
+     "words": "There is a fine sentence of St. Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The introduction cites Luther's later writings on faith and Anabaptism and his Large Catechism; those views should not be read back into this treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2119,
+     "words": "treatise, _Von der Wiedertaufe_, may,\ntherefore"
+    },
+    {
+     "line": 2163,
+     "words": "Thus the Large Catechism declares"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This English version is in Works of Martin Luther, volume I, Philadelphia 1915; the introduction lists the Weimar, Erlangen, St. Louis and Clemen texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "Print Basis: Philadelphia: A. J. Holman Company, 1915"
+    },
+    {
+     "line": 2176,
+     "words": "The treatise is found in _Weimar Ed._"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction and treatise, lines 1961-2810; only the editor's signature names a place"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "introduction, lines 1961-2183"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Plunging into the water, and what it signifies",
+   "ref": "Sections I to III",
+   "lines": [
+    2245,
+    2295
+   ],
+   "anchor": {
+    "line": 2248,
+    "words": "which means to plunge something"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Luther wants infants wholly plunged, though he notes pouring is common in many places; the sign means dying to sin and a new birth.",
+   "limit": "His stated preference and reasoning in 1519. His word derivation of Taufe is his own claim."
+  },
+  {
+   "id": "p2",
+   "label": "Sin remains after baptism until death",
+   "ref": "Sections IV to VIII",
+   "lines": [
+    2296,
+    2408
+   ],
+   "anchor": {
+    "line": 2299,
+    "words": "is not fulfilled completely in this life"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "Baptism's meaning is fulfilled only at death and resurrection; the baptised are pure sacramentally yet sinful appetites stay active as long as they live.",
+   "limit": "Luther's theological account, argued from scripture; it does not show what baptised people then believed."
+  },
+  {
+   "id": "p3",
+   "label": "The covenant: God's pledge and the baptised person's",
+   "ref": "Sections IX to XI",
+   "lines": [
+    2409,
+    2493
+   ],
+   "anchor": {
+    "line": 2414,
+    "words": "God allies Himself"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "God pledges not to condemn remaining sin while the baptised strive against it; one who falls should not despair but remember baptism.",
+   "limit": "The comfort is conditional: he adds that one must not consent to sin or remain in it."
+  },
+  {
+   "id": "p4",
+   "label": "Faith, the ground of comfort",
+   "ref": "Sections XII and XIII",
+   "lines": [
+    2494,
+    2554
+   ],
+   "anchor": {
+    "line": 2496,
+    "words": "to discuss the third thing"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Faith believes that baptism signifies and truly begins the new life; holding to it, a troubled person can face sins and terrors of conscience.",
+   "limit": "It runs into section XIII, which warns those who think baptism made them wholly pure and do not fight sin."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism and the sacrament of penance",
+   "ref": "Sections XIV to XV",
+   "lines": [
+    2555,
+    2623
+   ],
+   "anchor": {
+    "line": 2557,
+    "words": "think to blot out and put"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "Falling into sin sends a person back to baptism, not to self-made satisfactions; absolution renews baptism's promise, and faith receives it.",
+   "limit": "His answer to the penitential teaching he opposes, which is described here only by him."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism makes suffering and death serve their end",
+   "ref": "Section XVI",
+   "lines": [
+    2624,
+    2655
+   ],
+   "anchor": {
+    "line": 2626,
+    "words": "makes all sufferings and"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Since baptism aims at killing sin, suffering and death become useful to it; marriage, clergy and rule are places to learn this.",
+   "limit": "A theological reading of suffering for the baptised; it does not explain where suffering comes from."
+  },
+  {
+   "id": "p7",
+   "label": "The baptismal vow and other vows",
+   "ref": "Section XVIII",
+   "lines": [
+    2702,
+    2759
+   ],
+   "anchor": {
+    "line": 2704,
+    "words": "whether baptism"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C8.S5",
+    "C4.S5"
+   ],
+   "establishes": "No vow is greater than baptism's; marriage, chastity and church office are different roads to its goal, the spiritual estate meant for more suffering.",
+   "limit": "He still calls the spiritual order higher in exercise if it is as it ought to be; this is his 1519 view."
+  },
+  {
+   "id": "p8",
+   "label": "Joy in baptism without false security",
+   "ref": "Sections XIX and XX",
+   "lines": [
+    2760,
+    2810
+   ],
+   "anchor": {
+    "line": 2787,
+    "words": "no false\nsecurity creeps in"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "The baptised should be joyful and thankful, yet must not sin on purpose counting on baptism, lest faith fail when it is needed.",
+   "limit": "A warning from one preacher; he leaves the outcome for the presumptuous to God's judgment."
+  }
+ ]
+}

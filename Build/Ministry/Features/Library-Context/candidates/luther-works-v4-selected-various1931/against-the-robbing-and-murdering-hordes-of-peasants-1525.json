@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/against-the-robbing-and-murdering-hordes-of-peasants-1525",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "Luther's Against the Robbing and Murdering Hordes of Peasants (1525)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--against-the-robbing-and-murdering-hordes"
+ ],
+ "work_lines": [
+  11802,
+  12263
+ ],
+ "in_brief": "A short, violent tract of 1525 against peasants in armed revolt. Luther says they have broken their oaths, rebelled and blasphemed, and tells rulers to pray, offer terms if they are Christian, and then use the sword. It gave great offence.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The tract is headed with Luther's own name as its author; the Contents give this English translation to C. M. Jacobs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11876,
+     "words": "Against the rioting peasants, Martin Luther"
+    },
+    {
+     "line": 145,
+     "words": "Translation (C M. Jacobs)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Jacobs says the exact writing date cannot be fixed; he thinks it likely about May 4, 1525, because it closely resembles a letter of that day.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11841,
+     "words": "The exact date of its writing cannot be determined"
+    },
+    {
+     "line": 11844,
+     "words": "It is likely, therefore, that the two"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Jacobs says it was certainly published before the middle of May 1525, and that the first edition also reprinted the Admonition to Peace.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11846,
+     "words": "It was certainly before the middle of"
+    },
+    {
+     "line": 11847,
+     "words": "The first edition contains a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Luther says the peasants forgot their offer to be corrected and turned to violence and robbery, so he must now write of them differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11895,
+     "words": "But before I look around they go on"
+    },
+    {
+     "line": 11907,
+     "words": "I too must write of them otherwise than I have"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jacobs says Luther had late reports from the south while in Thuringia, and wrote against peasants already in arms, murdering, burning and robbing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11830,
+     "words": "Luther received belated reports of conditions in the South"
+    },
+    {
+     "line": 11832,
+     "words": "It was against the peasants in arms"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He first sets the peasants' sin before them, hoping some may repent, and then instructs the rulers how to act.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11908,
+     "words": "begin by setting their sin before them"
+    },
+    {
+     "line": 11910,
+     "words": "Then I must instruc"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Jacobs calls it a little tract; its violent language contrasts with the dispassionate tone of the earlier Admonition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11833,
+     "words": "burning and robbing, that he wrote the little tract"
+    },
+    {
+     "line": 11834,
+     "words": "dispassionate tone of the Admonition is entirely abandoned"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It takes the rulers' side wholly against the armed peasants, urging those who can to strike and kill rebels.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11958,
+     "words": "Therefore let everyone"
+    },
+    {
+     "line": 12159,
+     "words": "The rulers, then, should go on unconcerned"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Luther refers back to the Admonition, where he had not ventured to judge the peasants because they offered to be instructed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11892,
+     "words": "In the former book"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jacobs says it gave great offence, even to friends, and that Luther answered the charge of harshness in an Open Letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12298,
+     "words": "utterances gave great offence"
+    },
+    {
+     "line": 12305,
+     "words": "all sides he was accused"
+    },
+    {
+     "line": 12340,
+     "words": "In the Open Letter Luther upholds the views"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The argument rests largely on Romans 13 and Christ's words about rendering to Caesar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11932,
+     "words": "obedient, to their rulers, as Christ commands"
+    },
+    {
+     "line": 12111,
+     "words": "For a prince and lord must remember"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "A translator's footnote gives Obrigkeit as the German behind the word for government or rulers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11972,
+     "words": "rulers,” Obrigkeit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Jacobs's English of 1931 from Clemen's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11852,
+     "words": "The translation is"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Jacobs says the war was practically over by the time the tract circulated widely, so it seemed to defend the victors' cruelties, though written in a different situation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12280,
+     "words": "The tract Against the Robbing and Murdering"
+    },
+    {
+     "line": 12294,
+     "words": "Luther’s tract seemed"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, so page headings and marginal notes break into sentences and some words are misread.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Raw djvu OCR with this header prepended"
+    },
+    {
+     "line": 9,
+     "words": "The OCR is readable with occasional misreadings"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 11809-11864, and the tract, lines 11871-12263"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The peasants' three sins and the call to strike",
+   "ref": "The three sins",
+   "lines": [
+    11892,
+    11969
+   ],
+   "anchor": {
+    "line": 11914,
+    "words": "The peasants have taken on themselves the burden of three"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "He charges the peasants with breaking their oaths, rebellion and blasphemy, and urges everyone who can to smite, slay and stab rebels.",
+   "limit": "Written against armed revolt in 1525; very violent language, one side of the conflict only."
+  },
+  {
+   "id": "p2",
+   "label": "The gospel does not make goods common",
+   "ref": "Against the peasants' claim",
+   "lines": [
+    12047,
+    12069
+   ],
+   "anchor": {
+    "line": 12059,
+    "words": "For baptism does not make men free in body and property"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "He says baptism frees souls, not bodies or property, and that sharing as in Acts was voluntary and of one's own goods.",
+   "limit": "A polemical answer to the peasants' claim as he reports it."
+  },
+  {
+   "id": "p3",
+   "label": "How a ruler should act",
+   "ref": "Instruction to rulers",
+   "lines": [
+    12071,
+    12157
+   ],
+   "anchor": {
+    "line": 12095,
+    "words": "But if the ruler is a Christian and tolerates the Gospel"
+   },
+   "speaker": "Luther, to rulers",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A Christian ruler should first confess, pray and offer terms even to the unworthy; if that fails, take up the sword without delay.",
+   "limit": "Counsel to rulers in open revolt; he does not oppose a ruler hostile to the gospel punishing without trial."
+  },
+  {
+   "id": "p4",
+   "label": "Death in the ruler's cause as martyrdom",
+   "ref": "After the rulers' prayer",
+   "lines": [
+    12181,
+    12204
+   ],
+   "anchor": {
+    "line": 12181,
+    "words": "Thus it may be that one who is killed fighting on the"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "Luther says one killed fighting for the ruler with such a conscience may be a true martyr, while a peasant who dies is lost.",
+   "limit": "A claim of this tract about this conflict, tied to the conscience he has just described."
+  },
+  {
+   "id": "p5",
+   "label": "Rescue those forced into the league",
+   "ref": "Last appeal",
+   "lines": [
+    12206,
+    12263
+   ],
+   "anchor": {
+    "line": 12206,
+    "words": "Finally, there is another thing that ought to move the"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "He argues that rulers should fight to rescue people the peasants forced to join, and calls on all who can to strike them.",
+   "limit": "Luther's justification of force in 1525; he grants that some may think it too hard."
+  }
+ ]
+}

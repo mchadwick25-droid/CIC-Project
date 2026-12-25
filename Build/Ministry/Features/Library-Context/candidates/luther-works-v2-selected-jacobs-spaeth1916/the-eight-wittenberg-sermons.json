@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/the-eight-wittenberg-sermons",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther, The Eight Wittenberg Sermons (Lent 1522)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--the-eight-wittenberg-sermons"
+ ],
+ "work_lines": [
+  14403,
+  15815
+ ],
+ "in_brief": "Eight sermons Luther preached at Wittenberg in Lent 1522, after returning from the Wartburg to disorder over reforms. He largely accepts several changes but rejects forcing them, and urges patience with the weak. They survive from a hearer's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are sermons Luther preached at Wittenberg. A. Steimle, who introduces them here, says Luther did not publish them himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14625,
+     "words": "EIGHT SERMONS BY DR. MARTIN LUTHER"
+    },
+    {
+     "line": 14524,
+     "words": "Luther did not publish these sermons himself."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Steimle says the printed editions rest on a hearer's notes, and that the earlier, Gospel-based part of the first sermon has not survived.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14531,
+     "words": "The notes of a hearer of these sermons"
+    },
+    {
+     "line": 14511,
+     "words": "This earlier portion of the sermon has not come down to us."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Steimle says Luther preached them on Sunday 9 March 1522 and the seven days following.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14424,
+     "words": "9th, and the seven days following to preach"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The same introduction later calls the first Sunday of preaching 6 March, after giving 6 March as the Thursday he arrived.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14504,
+     "words": "arrived in\nWittenberg on Thursday, March 6th"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Steimle says that during Luther's Wartburg stay radical changes and disorder, led by Carlstadt and Zwilling, broke out; council and university turned to Luther.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14439,
+     "words": "Melanchthon, ardent in the beginning, could not hold back"
+    },
+    {
+     "line": 14491,
+     "words": "The council and the university turned to Luther."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Luther speaks to his own Wittenberg hearers, rebuking them for lacking love and for forcing changes on the weak.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14681,
+     "words": "Let us beware lest Wittenberg become Capernaum."
+    },
+    {
+     "line": 14727,
+     "words": "What you did was good, but you have\ngone too fast."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Eight short sermons on things that are necessary and things left free: the mass, images, meats, both kinds in the sacrament and confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14630,
+     "words": "Treating Briefly of the Mass, Images, Both Kinds In The Sacrament"
+    },
+    {
+     "line": 14790,
+     "words": "Take note of these two things, \"must\" and \"free.\""
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther agrees with several of the changes in substance, such as abolishing the private mass, but rejects imposing them by force or law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14850,
+     "words": "the private mass must be abolished"
+    },
+    {
+     "line": 14924,
+     "words": "I will\nconstrain no man by force"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Steimle tells the story favourably to Luther, as guiding a turbulent popular movement into channels of faith and love.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14425,
+     "words": "guiding the turbulent waves of popular uprising into"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Steimle says Aurifaber's 1564 edition freely expanded the older text, yet remained the standard for two centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14538,
+     "words": "free\namplification of the older text"
+    },
+    {
+     "line": 14542,
+     "words": "two centuries this edition remained the standard"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This translation follows the older text in the Weimar edition, compared with other editions, in volume II of the Holman Works (1916).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14550,
+     "words": "The translation which follows is based on the older text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Steimle says Luther developed these principles in a treatise on receiving both kinds, published a few weeks later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14526,
+     "words": "The Reception of both Kinds in the Sacrament"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Steimle notes that early printings call the eighth sermon a brief summary, although he says it is longer than the seventh.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14513,
+     "words": "it is called \"a brief summary\""
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This transcription drops letters in places, for example 'all' for 'fall' and 'or' for 'for'. Check wording before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14885,
+     "words": "and all away from the mass"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "introduction, lines 14409-14573, and the sermon headings and notes, lines 14625-15815, for a statement of the language preached or first printed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith, love and patience with the weak",
+   "ref": "First sermon",
+   "lines": [
+    14634,
+    14746
+   ],
+   "anchor": {
+    "line": 14726,
+    "words": "I would not have gone so far as you"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Sets out the chief things: sin, faith in Christ, love and patience, and says faith must stay firm while love bends to weaker neighbours.",
+   "limit": "Luther's pastoral rebuke to one town in one crisis; the facts of what had been done there come from his side."
+  },
+  {
+   "id": "p2",
+   "label": "Preach, but force no one",
+   "ref": "Second sermon",
+   "lines": [
+    14832,
+    14962
+   ],
+   "anchor": {
+    "line": 14924,
+    "words": "but I will\nconstrain no man by force"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calls the private mass evil and to be abolished, but says only preaching should do it, since faith cannot be compelled.",
+   "limit": "Said to reformers in Wittenberg about worship practices; it is not a general statement on how civil power should treat dissent."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage, vows and the cloister",
+   "ref": "Third sermon, first part",
+   "lines": [
+    14979,
+    15057
+   ],
+   "anchor": {
+    "line": 14991,
+    "words": "should marry, and\nthus relieve the burden"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Holds that priests, monks and nuns may marry when unable to keep chastity, that vows against this liberty do not bind, and none must be forced.",
+   "limit": "Luther's advice in 1522; he also insists each person be sure from scripture and not merely copy others."
+  },
+  {
+   "id": "p4",
+   "label": "Images: free, though better removed",
+   "ref": "Third and fourth sermons",
+   "lines": [
+    15060,
+    15219
+   ],
+   "anchor": {
+    "line": 15159,
+    "words": "who have not the wrong opinion of them"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Says images are unnecessary and often abused, but may be useful to some, so should be taught against, not torn down.",
+   "limit": "Luther's view against image-breaking in Wittenberg; his summary of the old image controversy is brief and his own."
+  },
+  {
+   "id": "p5",
+   "label": "Meat, fasting rules and weak consciences",
+   "ref": "Fourth sermon, on meats",
+   "lines": [
+    15220,
+    15284
+   ],
+   "anchor": {
+    "line": 15222,
+    "words": "we are free to eat any manner of food"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Teaches freedom to eat any food: defy those who make abstaining a law, but forgo it for the weak who are not yet taught.",
+   "limit": "Luther's counsel on conduct amid dispute; it treats required abstinence, not voluntary fasting."
+  },
+  {
+   "id": "p6",
+   "label": "Handling the elements and both kinds",
+   "ref": "Fifth sermon",
+   "lines": [
+    15285,
+    15422
+   ],
+   "anchor": {
+    "line": 15379,
+    "words": "it must not be\nmade compulsory"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Allows that touching the sacrament is no sin and holds both kinds necessary by Christ's institution, yet forbids compelling either.",
+   "limit": "Luther's ruling for Wittenberg at that moment, to avoid offence; it was not offered as a permanent order of worship."
+  },
+  {
+   "id": "p7",
+   "label": "Who is worthy to receive",
+   "ref": "Sixth sermon",
+   "lines": [
+    15423,
+    15542
+   ],
+   "anchor": {
+    "line": 15442,
+    "words": "the right use"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2",
+    "C4.S4"
+   ],
+   "establishes": "Distinguishes outward from inward reception, says faith is required, and that troubled consciences are the fittest, receiving a seal of God's promises.",
+   "limit": "One preacher's teaching to his congregation; it does not report how people in Wittenberg then received."
+  },
+  {
+   "id": "p8",
+   "label": "Confession, public and private",
+   "ref": "Eighth sermon",
+   "lines": [
+    15611,
+    15737
+   ],
+   "anchor": {
+    "line": 15678,
+    "words": "I will let no man take private confession"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Describes public accusation before the congregation, confession to God, and private confession, which he values highly but would force on no one.",
+   "limit": "Survives as a short summary according to its heading; Luther says public discipline was then not practised there."
+  }
+ ]
+}

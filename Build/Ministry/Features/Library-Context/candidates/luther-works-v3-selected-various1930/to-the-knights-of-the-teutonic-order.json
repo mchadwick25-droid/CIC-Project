@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v3-selected-various1930/to-the-knights-of-the-teutonic-order",
+ "file": "luther_works-v3-selected_various1930.txt",
+ "title": "To the Knights of the Teutonic Order (Luther's exhortation to marry)",
+ "row_ids": [
+  "luther_works-v3-selected_various1930--to-the-knights-of-the-teutonic-order"
+ ],
+ "work_lines": [
+  20627,
+  21918
+ ],
+ "in_brief": "In 1523 Luther urged the knights of the Teutonic Order, a military order under monastic vows, to give up celibacy and marry. He argues that God's word on marriage outranks vows, tradition and councils. The attack on papal teaching is fierce.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is headed with Martin Luther's name and speaks in the first person to the knights.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20882,
+     "words": "MARTIN LUTHER"
+    },
+    {
+     "line": 20887,
+     "words": "Marvel not, dear Knights of the Teutonic Order"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It is dated 1523. Older collected editions give March 28; Lambert's introduction follows Kawerau in thinking it unlikely before the last month of 1523, perhaps December 12.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20776,
+     "words": "older collected editions of Luther’s works date"
+    },
+    {
+     "line": 20778,
+     "words": "the treatise was written before the last month of 1523"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It addresses the knights of the Teutonic Order, a military order that Luther says was founded to make war against unbelievers and also keeps monastic vows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20896,
+     "words": "founded for the purpose of making"
+    },
+    {
+     "line": 20898,
+     "words": "be a secular order at the same time"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Lambert's introduction says grand master Albert sought Luther's advice in June 1523; meeting in November, Luther advised him to throw aside the order's rules, marry and turn its religious state into a secular one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20762,
+     "words": "June, 1523, Albert secretly turned to Luther"
+    },
+    {
+     "line": 20765,
+     "words": "foolish and absurd rules of the Order, to marry"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says he hopes the order will set an example for other orders by giving up vowed celibacy first, leading to less unchastity and more fruit of the Gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20926,
+     "words": "a strong opinion and a great hope that your order can set"
+    },
+    {
+     "line": 20928,
+     "words": "It might lead to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exhortation in the form of a letter, giving first practical reasons, then arguments from God's word, then answers to objections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21016,
+     "words": "We will therefore set down several arguments"
+    },
+    {
+     "line": 21854,
+     "words": "that this letter may not grow too lengthy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Luther argues that a vow of celibacy made against God's word \"It is not good that the man be alone\" does not bind, unless God gives someone a special gift.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21056,
+     "words": "vows and commands when they are set up against this word"
+    },
+    {
+     "line": 21701,
+     "words": "made contrary to God’s Word is no vow"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The language is fiercely polemical: the pope is mocked, and those who forbid marriage are called wolves, thieves, murderers and seducers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21455,
+     "words": "have been no bishops and teachers, but wolves, thieves"
+    },
+    {
+     "line": 21053,
+     "words": "a poor maggot-bag or two like the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Opponents' arguments from ancient tradition, councils and the church's authority appear here only as Luther reports them, in order to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21127,
+     "words": "Their favorite arguments, of which they boast loudly"
+    },
+    {
+     "line": 21227,
+     "words": "They have another very fine way of proving their"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Luther says keeping a prostitute is a smaller sin than marrying only on a council's authority while knowing God allows it, since that puts men above God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21369,
+     "words": "how much nearer to God’s mercy"
+    },
+    {
+     "line": 21345,
+     "words": "he exalts men above"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Luther says he has already written much against vows of chastity in other books; the editor points to his Treatise on Monastic Vows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20904,
+     "words": "I have in other books written quite enough"
+    },
+    {
+     "line": 20911,
+     "words": "Treatise on Monastic Vows, Vol. IV"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Lambert's introduction reports that Albert later carried out Luther's suggestion: Prussia became a duchy under Poland, and Albert married in 1526.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20786,
+     "words": "grand master returned to Prussia and carried out Luther’s suggestion"
+    },
+    {
+     "line": 20789,
+     "words": "1526, Albert was married to Dorothea"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in German; Lambert's introduction lists where the German text is printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20838,
+     "words": "The German text is found in Weimar"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the English translation with introduction by W. A. Lambert, in volume three of the 1930 Philadelphia Edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20863,
+     "words": "W. A. LAMBERT"
+    },
+    {
+     "line": 64,
+     "words": "THE PHILADELPHIA EDITION"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the order should lead the way",
+   "ref": "Opening",
+   "lines": [
+    20885,
+    21014
+   ],
+   "anchor": {
+    "line": 20891,
+    "words": "advise you to give up your unchaste chastity and to marry"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Luther urges the knights to marry and gives worldly reasons: their wealth can support households, they would be less suspected by subjects, and they need not fear attack.",
+   "limit": "Luther says himself these are human considerations; his theological case follows."
+  },
+  {
+   "id": "p2",
+   "label": "\"It is not good that the man be alone\"",
+   "ref": "First argument from God's word",
+   "lines": [
+    21016,
+    21124
+   ],
+   "anchor": {
+    "line": 21017,
+    "words": "to prove that the estate of marriage is"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6",
+    "C8.S5"
+   ],
+   "establishes": "From Genesis, Luther argues that God instituted marriage, so a vow to go without a helper contradicts God unless God works a miracle.",
+   "limit": "Luther's polemic; his claim about the pope's law is not shown here from the law itself."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture against tradition and councils",
+   "ref": "Answer to opponents' arguments",
+   "lines": [
+    21126,
+    21325
+   ],
+   "anchor": {
+    "line": 21142,
+    "words": "God is more ancient than all their councils and fathers"
+   },
+   "speaker": "Luther, quoting opponents in order to answer them",
+   "questions": [
+    "C6.S3",
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Where God's word is plain, Luther says, believers should not wait for councils; councils may decide temporal matters or what is not yet clearly set forth.",
+   "limit": "Luther's position in 1523; the opposing case is given only in his summary."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage and household as good work",
+   "ref": "On the Fourth Commandment",
+   "lines": [
+    21583,
+    21679
+   ],
+   "anchor": {
+    "line": 21618,
+    "words": "a precious and noble"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Luther calls raising children, governing a household and earning a living a precious good work, and ranks marriage as the highest estate next to the Gospel.",
+   "limit": "Said in an argument against monastic celibacy."
+  },
+  {
+   "id": "p5",
+   "label": "Broken vows and waiting for others",
+   "ref": "Two last objections",
+   "lines": [
+    21681,
+    21852
+   ],
+   "anchor": {
+    "line": 21700,
+    "words": "often shall I say that a vow which cannot be kept"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S6",
+    "C8.S5"
+   ],
+   "establishes": "An impossible vow against God's word need not be kept, and no one should wait for others to marry first, though slandered for it.",
+   "limit": "Exhortation to knights and clergy; it shows Luther's argument, not what they did."
+  }
+ ]
+}

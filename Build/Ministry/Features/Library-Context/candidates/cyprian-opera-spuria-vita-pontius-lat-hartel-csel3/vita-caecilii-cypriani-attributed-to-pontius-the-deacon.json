@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-opera-spuria-vita-pontius-lat-hartel-csel3/vita-caecilii-cypriani-attributed-to-pontius-the-deacon",
+ "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+ "title": "The Life of Cyprian, attributed to Pontius the deacon",
+ "row_ids": [
+  "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3--vita-caecilii-cypriani-attributed-to-pontius-the-deacon"
+ ],
+ "work_lines": [
+  40258,
+  41410
+ ],
+ "in_brief": "A Latin life of Cyprian, bishop of Carthage, centred on his conversion, leadership, exile and death. The writer says he shared the exile and admires Cyprian without reserve. The name Pontius comes from Jerome; Hartel calls the attribution the common one.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Hartel's heading calls the Life commonly ascribed to Pontius the deacon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40260,
+     "words": "Pontio diacono iiiilgo adscripta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Harnack knows no manuscript that names Pontius; the name comes from Jerome, whose report Harnack sees no reason to doubt.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 331,
+     "words": "In keiner der uns erhaltenen Handschriften"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 334,
+     "words": "Pontius, diaconus Cypriani, usque"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 357,
+     "words": "verlässigkeit wir aber zu bezweifeln"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The writer says he was one of Cyprian's household companions and went with him into exile by choice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41013,
+     "words": "nam et me inter domesticos comites dignatio caritatis eius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Harnack dates the writing to 259, within about a year of Cyprian's death, and calls this the prevailing view in 1913.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 372,
+     "words": "schwerlich später als ein Jahr nach dem Martyrium Cyprians"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 380,
+     "words": "irren, wenn man das Jahr 259 als Jahr der Abfassung feststellt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says accounts had honoured even lay people and catechumens who were martyred, so Cyprian's suffering should not be passed over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40271,
+     "words": "maiores nostri plebeiis et"
+    },
+    {
+     "line": 40275,
+     "words": "qui nondum nati fuimus peruenirent"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He writes for hearers who long to know much about Cyprian, and for later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40268,
+     "words": "sed ut ad"
+    },
+    {
+     "line": 40316,
+     "words": "desideratis audire"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a selective life and passion account: the writer says he writes briefly, to hand on a great example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40267,
+     "words": "placuit summatim pauca conscribere"
+    },
+    {
+     "line": 40269,
+     "words": "incomparabile et grande documentum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer praises Cyprian as an incomparable example, and passes over his studies and accomplishments before his conversion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40330,
+     "words": "tamen illa praetereo"
+    },
+    {
+     "line": 40269,
+     "words": "incomparabile et grande documentum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Life is written in Latin, in an elaborate rhetorical style.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40262,
+     "words": "Cyprianus religiosus antistes ac testis Dei gloriosus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Hartel printed it in 1871 after his preface, giving some later manuscripts more weight here than for Cyprian's own writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39335,
+     "words": "Praefatioui liuic adiungam Cypriani uitam"
+    },
+    {
+     "line": 39346,
+     "words": "uenerunt, quare eis maiorem auctoritatem in hoc opusculo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Harnack counts 23 manuscripts, and finds the Life already listed among Cyprian's works in the Cheltenham list of 359.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 261,
+     "words": "Cheltenhamer Verzeichnis vom J. 359"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 264,
+     "words": "uns die Vita nachweislich in 23 Handschriften"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Life refers readers to official records for what Cyprian answered the proconsul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40900,
+     "words": "quid sacerdos Dei proconsule interrogante respon"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Harnack finds that, besides the Bible, the writer demonstrably used the hearing records of 257 and 258 and drew on the Acts of Perpetua.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 5288,
+     "words": "der Bibel hat Pontius nachweisbar nur die Acten"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 5291,
+     "words": "die Acta Perpetuae et Felicitatis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "It is an admirer's portrait, and the scan mixes Hartel's textual notes into the Latin, sometimes garbling words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40260,
+     "words": "Pontio diacono iiiilgo adscripta"
+    },
+    {
+     "line": 40277,
+     "words": "Incipit Cecili Cypriani antestis dei T"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Life, lines 40258-41410, and Harnack lines 255-385, for where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Conversion, chastity and giving to the poor",
+   "ref": "Vita 2",
+   "lines": [
+    40326,
+    40427
+   ],
+   "anchor": {
+    "line": 40376,
+    "words": "rapuit quod inuenit promerendo Domino profuturum"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "The writer says that, newly converted, Cyprian chose continence, sold property and gave nearly all the price to the needy, even before maturity in the faith.",
+   "limit": "An admirer's account of one wealthy convert, offered as exceptional; it states no rule for all."
+  },
+  {
+   "id": "p2",
+   "label": "Chosen bishop by popular demand",
+   "ref": "Vita 5",
+   "lines": [
+    40548,
+    40614
+   ],
+   "anchor": {
+    "line": 40550,
+    "words": "satis esse, quod iudicio Dei et plebis fauore"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Cyprian is chosen bishop while still a recent convert, by God's judgment and the people's favour; he withdraws, the people besiege his house, and some oppose him.",
+   "limit": "One election in Carthage, told by a partisan who presents the opposition as overcome."
+  },
+  {
+   "id": "p3",
+   "label": "Why he withdrew from persecution",
+   "ref": "Vita 7-8",
+   "lines": [
+    40666,
+    40781
+   ],
+   "anchor": {
+    "line": 40740,
+    "words": "uere fuisse diuinum"
+   },
+   "speaker": "The writer, defending Cyprian",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "The writer argues that Cyprian's withdrawal was God's command, not fear, so that he could care for the fallen, the penitent and the divided.",
+   "limit": "A defence, showing that the withdrawal needed one; it gives the friendly side only."
+  },
+  {
+   "id": "p4",
+   "label": "Care in the plague, for enemies too",
+   "ref": "Vita 9-10",
+   "lines": [
+    40782,
+    40896
+   ],
+   "anchor": {
+    "line": 40783,
+    "words": "lues dira et detestabilis morbi uastitas nimia"
+   },
+   "speaker": "The writer, reporting Cyprian's teaching",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "During a plague people fled and abandoned the sick; Cyprian urged care not only for fellow Christians, and work was shared out according to means.",
+   "limit": "A panegyric account of one city; it describes the appeal and organising, not measured results."
+  },
+  {
+   "id": "p5",
+   "label": "Exile at Curubis",
+   "ref": "Vita 11-12",
+   "lines": [
+    40897,
+    41009
+   ],
+   "anchor": {
+    "line": 40913,
+    "words": "mundus una domus est"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "The writer says exile is no punishment to a Christian, for whom the whole world is one house, and describes the pleasant retreat and visiting brothers.",
+   "limit": "A rhetorical consolation by one companion; it does not show how other exiles fared."
+  },
+  {
+   "id": "p6",
+   "label": "The vision of his death",
+   "ref": "Vita 12-13",
+   "lines": [
+    41010,
+    41141
+   ],
+   "anchor": {
+    "line": 41016,
+    "words": "apparuit mihi"
+   },
+   "speaker": "Cyprian's vision, quoted by the writer, who then interprets it",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Cyprian tells of a vision before a proconsul, foretelling death and a day's delay, which the writer reads as a year.",
+   "limit": "The reading of the day as a year is the writer's own interpretation, made after the death."
+  },
+  {
+   "id": "p7",
+   "label": "Last day, sentence and death",
+   "ref": "Vita 16-19",
+   "lines": [
+    41263,
+    41410
+   ],
+   "anchor": {
+    "line": 41359,
+    "words": "o beatum ecclesiae populum"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "Crowds follow him; a former Christian offers dry clothes, to keep the sweat-soaked ones as the writer supposes; the people wish to die with him.",
+   "limit": "An admirer's telling; he calls Cyprian the first bishop-martyr in Africa, and the motive about the clothes is the writer's own reading."
+  }
+ ]
+}

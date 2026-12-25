@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-syriac-recension",
+ "file": "palladius_paradise-v1-syriac_budge1907.txt",
+ "title": "Palladius, The Paradise, Book I (Syriac version, translated by Budge, 1907)",
+ "row_ids": [
+  "palladius_paradise-v1-syriac_budge1907--the-paradise-of-palladius-book-i-syriac-recension"
+ ],
+ "work_lines": [
+  715,
+  1365
+ ],
+ "in_brief": "Palladius' short histories of monks and holy women, written for Lausus, in a Syriac version that Budge put into English. It mixes what Palladius says he saw with what others told him and some written sources. Compare it with the Greek-based English before quoting it as Palladius' own wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening letter presents the book as the work of Palladius, bishop of Helenopolis, writing to Lausus the prefect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "The Epistle of Palladius, the Bishop of the city of Helenopolis"
+    },
+    {
+     "line": 1365,
+     "words": "which were compiled by Palladius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The book's heading says Lausus asked Palladius to write him an account of the lives and deeds of the monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "who asked him to write for him an account of the lives and deeds"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The book is addressed to Lausus, and its plan also urges \"us\" to imitate the lives it records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "PALLADIUS the Bishop to LAUSUS the prefect"
+    },
+    {
+     "line": 733,
+     "words": "Let us emulate their example"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Budge dates the composition of the Paradise to 420.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "composed by Palladius in the year 420"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Palladius says he travelled among cities, villages and monks' dwellings, setting down what he saw and what he heard from the holy Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 739,
+     "words": "I have set down in writing with exactness the things which I have seen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a collection of holy lives of men and women, including some who fell through pride, told so that readers may learn humility.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "were brought down to the lowest depths of Sheol"
+    },
+    {
+     "line": 1113,
+     "words": "of those who have fallen away from a straight rule of life"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Besides his own visits and informants, Palladius cites written sources, including a book ascribed to Hippolytus and Athanasius' Life of Anthony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1141,
+     "words": "IN the ancient book which was ascribed to Hippolytus"
+    },
+    {
+     "line": 875,
+     "words": "in the book which he composed about the life and deeds of the blessed Anthony"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Palladius says he belonged, as it were, to Olympias' household, and that he journeyed to Rome on behalf of the bishop John.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1181,
+     "words": "I was, as it were, a member of her household"
+    },
+    {
+     "line": 1171,
+     "words": "on our way to Rome on behalf of the blessed man John the Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The text gives monastic life to age thirty-three, twenty years as bishop, and totals fifty-six; a printed note says the numbers are mistaken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 781,
+     "words": "until the thirty-third year of my age"
+    },
+    {
+     "line": 803,
+     "words": "There is some mistake in the numbers here given"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is English from a Syriac version; Budge refers separately to the work's original Greek text.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "the original Greek text of the work"
+    },
+    {
+     "line": 105,
+     "words": "are made from the fullest Syriac versions"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 8,
+     "words": "Series I: Greek Texts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Budge says the Syriac is Anan-Isho's arrangement; he quotes Thomas of Marga that its first part held histories by Palladius and Jerome.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "namely, those which we owe to Rabban"
+    },
+    {
+     "line": 119,
+     "words": "composed by Palladius and Hieronymus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The copied text carries variant matter, including a second version of the two Macarii and a passage marked as another manuscript's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "another manuscript I have found a different version"
+    },
+    {
+     "line": 1343,
+     "words": "In another manuscript the following is written"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Budge's 1907 popular edition revises his privately printed 1904 translation; the held file has Book I only.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "I therefore revised my translation, which had appeared in 1904"
+    },
+    {
+     "line": 1365,
+     "words": "Here endeth the first Book of the histories"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In this held copy the chapter on Paul the Simple is printed twice, and chapter numbers are irregular. Cite chapters by title as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 989,
+     "words": "Chapter xix. Of the Blessed Man Paul the Simple"
+    },
+    {
+     "line": 1001,
+     "words": "Chapter xix. Of the Blessed Man Paul the Simple"
+    },
+    {
+     "line": 1051,
+     "words": "Chapter xxiij: Of a certain Woman who fell and repented"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Square brackets add names, dates and notes, such as the reign under which Potamiaena died. Do not quote these as Palladius.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 835,
+     "words": "Potamiaena was martyred, with her mother Marcella"
+    },
+    {
+     "line": 807,
+     "words": "Bishop of Hermopolis Parva (Damanhur) in Lower Egypt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The portrait of Hieronymus, whom Budge identifies as Saint Jerome, is hostile: it rests on Possidonius' report and Palladius' own opinion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1233,
+     "words": "he possessed the vices of envy and evil-eyedness"
+    },
+    {
+     "line": 1233,
+     "words": "according to my opinion"
+    },
+    {
+     "line": 83,
+     "words": "he became acquainted with St. Jerome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Budge's Preface and Introduction (lines 43-123) and the book's opening (lines 715-805), for where Palladius wrote."
+  },
+  {
+   "field": "date",
+   "looked_in": "Budge's Preface and Introduction (lines 43-123), for when the manuscript's Syriac translation was first made, apart from Anan-Isho's later arrangement."
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "Budge's Introduction, line 103, which refers the difficulties of the Greek text and versions to Butler's work, not read for this record."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Palladius says he gathered these lives",
+   "ref": "Prologue",
+   "lines": [
+    737,
+    741
+   ],
+   "anchor": {
+    "line": 739,
+    "words": "the things which I have heard from the holy Fathers"
+   },
+   "speaker": "Palladius to Lausus",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Palladius admits his limited skill, then says he travelled widely, recorded exactly what he saw, and also set down what he heard from holy men.",
+   "limit": "His own assurance of accuracy. It does not mark, in every later story, which parts he witnessed."
+  },
+  {
+   "id": "p2",
+   "label": "Wine, food and abstinence in moderation",
+   "ref": "Counsels to Lausus",
+   "lines": [
+    795,
+    799
+   ],
+   "anchor": {
+    "line": 795,
+    "words": "It is better to drink wine in moderation"
+   },
+   "speaker": "Palladius to Lausus",
+   "questions": [
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "Drinking wine moderately is better than proud water-drinking; what counts is faith and love shown in works, not eating or abstaining; the sick may use meat and drink as medicine.",
+   "limit": "Palladius' counsel to one high official. It sits beside many lives praising severe fasting."
+  },
+  {
+   "id": "p3",
+   "label": "Potamiaena dies rather than submit to her master",
+   "ref": "Book I, ch. iij",
+   "lines": [
+    833,
+    837
+   ],
+   "anchor": {
+    "line": 835,
+    "words": "I am the handmaiden of Christ"
+   },
+   "speaker": "Narrator, with words of Potamiaena, her master and the prefect",
+   "questions": [
+    "C8.S3",
+    "C9.S1"
+   ],
+   "establishes": "A Christian serving-woman resists her master, who denounces her to a prefect; she refuses under torture and dies in boiling pitch.",
+   "limit": "A martyr story told briefly and in praise. The bracketed note on her mother and Septimius Severus is editorial."
+  },
+  {
+   "id": "p4",
+   "label": "Daily life and discipline on Mount Nitria",
+   "ref": "Book I, ch. vii",
+   "lines": [
+    861,
+    867
+   ],
+   "anchor": {
+    "line": 865,
+    "words": "In this mountain is a great church"
+   },
+   "speaker": "Palladius, partly reporting Arsisius",
+   "questions": [
+    "C12.S1",
+    "C12.S3",
+    "C7.S6"
+   ],
+   "establishes": "Palladius describes bakers, physicians, weaving, wine on sale, whips for offenders, guest rules, evening psalms, and monks coming to church on Sabbath and First Day.",
+   "limit": "One settlement as Palladius describes it. It should not be taken as the pattern for all monks."
+  },
+  {
+   "id": "p5",
+   "label": "Valens is deceived by a false Christ",
+   "ref": "Book I, on Valens the Palestinian",
+   "lines": [
+    1027,
+    1031
+   ],
+   "anchor": {
+    "line": 1031,
+    "words": "made unto himself a form wherein he resembled our Redeemer"
+   },
+   "speaker": "Narrator, with words of Macarius, a phantom angel and Valens",
+   "questions": [
+    "C13.S1",
+    "C13.S3"
+   ],
+   "establishes": "Pride leads Valens to despise the Eucharist and worship a devil posing as Christ; the fathers chain him for a year and heal him through humble work.",
+   "limit": "A warning tale about pride. The restraint described is what these monks did in one case."
+  },
+  {
+   "id": "p6",
+   "label": "A nuns' community: a tragedy and a despised sister",
+   "ref": "Book I, ch. xxxiij",
+   "lines": [
+    1105,
+    1109
+   ],
+   "anchor": {
+    "line": 1109,
+    "words": "this woman is your Mother and mine"
+   },
+   "speaker": "Narrator, with words of Piterius and the sisters",
+   "questions": [
+    "C8.S1",
+    "C14.S5"
+   ],
+   "establishes": "Two nuns drown themselves after a false accusation; another, mocked and struck by her sisters, is revealed to Piterius as holier than he.",
+   "limit": "Women's lives as told by a man. The stories show praised humility and real cruelty in one Tabennesi nunnery."
+  },
+  {
+   "id": "p7",
+   "label": "Melania the Younger gives up marriage and wealth",
+   "ref": "Book I, ch. xlj",
+   "lines": [
+    1165,
+    1171
+   ],
+   "anchor": {
+    "line": 1167,
+    "words": "Of those who wished to be free among her servants"
+   },
+   "speaker": "Narrator, with words of Melania",
+   "questions": [
+    "C8.S3",
+    "C8.S4",
+    "C10.S2"
+   ],
+   "establishes": "Married young, she asks for a life of purity, her husband joins her, and she gives vast sums away, frees those servants who wished it, and sells estates.",
+   "limit": "Praise by a writer who says her husband's community helped him. The huge figures are his, unchecked here."
+  },
+  {
+   "id": "p8",
+   "label": "Thais burns her wealth and does penance",
+   "ref": "Book I, ch. xxx",
+   "lines": [
+    1061,
+    1069
+   ],
+   "anchor": {
+    "line": 1069,
+    "words": "God hath not forgiven thee thy sins because of thy repentance"
+   },
+   "speaker": "Narrator, with words of Thais, Bessarion, Paul and a heavenly voice",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Thais leaves prostitution, burns her earnings, lives about three years enclosed saying one short prayer, and is shown in vision a crowned couch in heaven.",
+   "limit": "A penitent's story with severe measures set by one holy man. It is not a general church rule."
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/a-plea-for-the-christians",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Athenagoras, A Plea for the Christians",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--a-plea-for-the-christians"
+ ],
+ "work_lines": [
+  11404,
+  13437
+ ],
+ "in_brief": "Athenagoras, an Athenian Christian philosopher, petitions Marcus Aurelius and Commodus. He asks that Christians be judged by their deeds, answers charges of atheism, cannibalism and incest, and describes their teaching and conduct. The older notice dates it about 177.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work's heading names Athenagoras the Athenian, philosopher and Christian; the older notice says he was an Athenian philosopher who had embraced Christianity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11408,
+     "words": "By Athenagoras the Athenian: Philosopher and Christian"
+    },
+    {
+     "line": 11363,
+     "words": "Athenagoras, that he was an Athenian philosopher"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The plea is addressed to the emperors Marcus Aurelius and Lucius Aurelius Commodus, praised as philosophers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11412,
+     "words": "To the Emperors Marcus Aurelius Anoninus"
+    },
+    {
+     "line": 11414,
+     "words": "more than all, philosophers."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The older notice says it was presented to those emperors about A.D. 177.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11366,
+     "words": "was presented to the Emperors Aurelius and Commodus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Athenagoras says Christians are harassed, plundered and killed for their name alone, and asks for the same legal treatment as others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11451,
+     "words": "you allow us to be harassed, plundered"
+    },
+    {
+     "line": 11505,
+     "words": "we also may feel grateful to you"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He answers three charges: atheism, Thyestean feasts (eating human flesh) and incestuous intercourse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11553,
+     "words": "Three things are alleged against us: atheism, Thyestean"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a reasoned defence in the form of a petition to rulers, arguing from poets, philosophers, prophets and Christian conduct.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11453,
+     "words": "venture, therefore, to lay a statement of our case before you"
+    },
+    {
+     "line": 11810,
+     "words": "If we satisfied ourselves with advancing such"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for Christians to outsiders in power, presenting them as loyal, chaste and gentle; read its picture of conduct as a defence, not a survey.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11450,
+     "words": "of all men most piously and righteously disposed towards the Deity"
+    },
+    {
+     "line": 13426,
+     "words": "that we are pious, and gentle, and temperate"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The American editor speaks of having the Greek of Athenagoras, and the title word is given as Greek for 'embassy'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11307,
+     "words": "Greek of Tatian, Theophilus, and Athenagoras"
+    },
+    {
+     "line": 11365,
+     "words": "styles it, “Embassy”"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is B. P. Pratten's English translation, with bracketed notes by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11210,
+     "words": "[Translated by the Rev. B. P. Pratten.]"
+    },
+    {
+     "line": 11343,
+     "words": "The following is the original Introductory Notice"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The older notice says Athenagoras is scarcely ever mentioned by early writers; it knows only two references and notes Eusebius's silence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11346,
+     "words": "is one of the most singular facts in early ecclesiastical history"
+    },
+    {
+     "line": 11357,
+     "words": "is very remarkable that Eusebius should have been altogether silent"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The older notice says the only other work of his that survives is On the Resurrection, probably written somewhat after this plea.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11367,
+     "words": "but the only other production"
+    },
+    {
+     "line": 11369,
+     "words": "this work was composed somewhat later than the Apology"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The notice thinks Philip of Side's claim that Athenagoras headed the Alexandrian school is probably wrong, and says Eusebius contradicts it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11370,
+     "words": "Philip of Side also"
+    },
+    {
+     "line": 11372,
+     "words": "but this is probably incorrect"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The bracketed notes add the editor's own polemic and moral advice, for example against Latin Eucharistic teaching; these are not Athenagoras.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12013,
+     "words": "as the Latins now teach, was unknown to Athenagoras"
+    },
+    {
+     "line": 13354,
+     "words": "book of my own, rebuking this inquity"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory note, lines 11204-11396, and the opening and ending of the plea"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the introductory note, lines 11204-11396, for written sources the plea draws on beyond the poets, philosophers and scriptures it quotes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Punished for a name: the plea opens",
+   "ref": "Chs. I-II",
+   "lines": [
+    11419,
+    11520
+   ],
+   "anchor": {
+    "line": 11451,
+    "words": "you allow us to be harassed, plundered"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Athenagoras says other peoples follow their own customs freely, while Christians are persecuted for their name and should be judged by their acts like anyone else.",
+   "limit": "An advocate's account to the emperors; it shows how he described the pressure, not how many suffered or where."
+  },
+  {
+   "id": "p2",
+   "label": "One God, the Son as his Logos, the Spirit",
+   "ref": "Ch. X",
+   "lines": [
+    11838,
+    11887
+   ],
+   "anchor": {
+    "line": 11850,
+    "words": "concerning either God the Father or the Son."
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "He confesses one uncreated God, a Son who is the Father's Logos, the Spirit as an effluence of God, and many angels as ministers.",
+   "limit": "An early defence in philosophers' terms, before the later creeds; do not read later Trinitarian definitions into it."
+  },
+  {
+   "id": "p3",
+   "label": "Love of enemies, shown by uneducated people and old women",
+   "ref": "Chs. XI-XII",
+   "lines": [
+    11892,
+    11966
+   ],
+   "anchor": {
+    "line": 11921,
+    "words": "But among us you"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C9.S3",
+    "C10.S7",
+    "C3.S1"
+   ],
+   "establishes": "He quotes the command to love and pray for persecutors, says artisans and old women show it in deeds, and gives God's judgment as the reason.",
+   "limit": "Written to persuade rulers of Christian innocence; it states an ideal he claims is practised."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage for children, virginity, no second marriage",
+   "ref": "Ch. XXXIII",
+   "lines": [
+    13244,
+    13281
+   ],
+   "anchor": {
+    "line": 13248,
+    "words": "reckoning her his wife whom he has married"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He says Christians marry to have children, that many men and women stay unmarried, and that a second marriage is 'specious adultery'.",
+   "limit": "One apologist's strict statement of Christian practice; others judged remarriage differently, and it should not be taken as a universal rule."
+  },
+  {
+   "id": "p5",
+   "label": "No bloodshed: gladiators, abortion, exposing infants, slaves",
+   "ref": "Ch. XXXV",
+   "lines": [
+    13317,
+    13365
+   ],
+   "anchor": {
+    "line": 13324,
+    "words": "And yet we have slaves, some more and some fewer"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C8.S5",
+    "C9.S4",
+    "C8.S3",
+    "C12.S1"
+   ],
+   "establishes": "He says Christians own slaves, will not watch a man put to death, shun gladiatorial shows, and call abortion and exposing infants murder.",
+   "limit": "A defence against the cannibalism charge; it mentions slaveholding in passing and does not argue whether slavery is right.",
+   "read_with": "Skip the long bracketed editorial notes."
+  },
+  {
+   "id": "p6",
+   "label": "Why hope of judgment keeps them from wrong",
+   "ref": "Ch. XXXI",
+   "lines": [
+    13134,
+    13179
+   ],
+   "anchor": {
+    "line": 13168,
+    "words": "persuaded that when we are removed from the present life we shall live"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C3.S1",
+    "C3.S4"
+   ],
+   "establishes": "He says the faithful will live a heavenly life with God, others a worse one in fire, and that humans are not made to be annihilated.",
+   "limit": "His argument that such a hope makes wrongdoing unlikely; a brief statement, not a full account of judgment."
+  },
+  {
+   "id": "p7",
+   "label": "Resurrection bodies and the charge of eating flesh",
+   "ref": "Ch. XXXVI",
+   "lines": [
+    13370,
+    13417
+   ],
+   "anchor": {
+    "line": 13372,
+    "words": "Who, then, that believes in a resurrection, would make"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He argues that those who expect bodies to rise would not eat them, and that the body will be punished along with the soul.",
+   "limit": "A short argument against the cannibalism charge; he puts the fuller discussion of resurrection off.",
+   "read_with": "His separate work On the Resurrection of the Dead, in this volume."
+  },
+  {
+   "id": "p8",
+   "label": "Prayer for the emperors and their rule",
+   "ref": "Ch. XXXVII",
+   "lines": [
+    13422,
+    13437
+   ],
+   "anchor": {
+    "line": 13429,
+    "words": "the things they ask, than those who, like us, pray for your government"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C9.S3",
+    "C7.S3"
+   ],
+   "establishes": "He says Christians pray that the emperors' rule pass from father to son and grow, so that they may live quietly and obey.",
+   "limit": "A closing appeal to the rulers being petitioned; it shows the public stance offered to them."
+  }
+ ]
+}

@@ -165,7 +165,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The Roman legate Paschasinus spoke in Latin, which was interpreted, and the judges' and bishops' proceedings also survive in Greek.",
+   "statement": "The Roman legate Paschasinus spoke in Latin, and his words were interpreted or translated into Greek for the council.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -348,7 +348,7 @@
     "C6.S3"
    ],
    "establishes": "Christ is perfect in Godhead and manhood, consubstantial with the Father and with us, acknowledged in two natures united in one Person.",
-   "limit": "The council's own statement, binding in its view. The wording in two natures is disputed textually; many later rejected the Definition."
+   "limit": "The council's own statement, binding in its view. The wording in two natures is disputed textually; the notes report Severus of Antioch attacking it."
   },
   {
    "id": "p6",
@@ -367,7 +367,7 @@
     "C6.S6",
     "C8.S2"
    ],
-   "establishes": "Women are ordained deaconesses only from forty, after examination, and may not then marry; dedicated virgins and monks may not marry, though bishops may show indulgence.",
+   "establishes": "A woman may be ordained deaconess only from forty, after examination, and may not then marry; dedicated virgins and monks may not marry, though bishops may show indulgence.",
    "limit": "These are rules. They do not show how many deaconesses there were or how the rules were applied."
   },
   {

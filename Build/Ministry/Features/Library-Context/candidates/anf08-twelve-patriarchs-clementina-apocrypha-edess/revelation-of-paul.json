@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-paul",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Revelation of Paul (the Apocalypse of Paul)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--revelation-of-paul"
+ ],
+ "work_lines": [
+  55024,
+  55612
+ ],
+ "in_brief": "A tour of heaven and hell told in Paul's name, with a story of its discovery under his house at Tarsus. Augustine calls a Revelation of Paul forged; Sozomen says most monks of his day esteemed it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book presents itself as the Apostle Paul's record of what he saw when caught up to heaven. Augustine calls a Revelation of Paul forged and full of fables.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55030,
+     "words": "Apostle Paul: the things which were revealed to him when he went"
+    },
+    {
+     "line": 11361,
+     "words": "have forged a Revelation of Paul, crammed with all manner of fables",
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Dates given: Tischendorf, followed by this translator's notice, says 380; the editor of the Latin version says about 388, when the book claims it was found.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36496,
+     "words": "Tischendorf,"
+    },
+    {
+     "line": 10982,
+     "words": "The book was probably composed, or rather compiled",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 10983,
+     "words": "it is largely indebted to previous Apocalyptic writings, about the time",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The opening story says an angel made a nobleman at Tarsus dig up the revelation from under Paul's house, and it was sent to the emperor Theodosius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55033,
+     "words": "There dwelt a certain nobleman in the city of"
+    },
+    {
+     "line": 55046,
+     "words": "having taken it, he showed it to the ruler of the city"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Sozomen reports the discovery story and says a very old presbyter of Tarsus, Cilix, told him it was false.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41837,
+     "words": "found during this reign, by Divine revelation, in a marble box",
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+     "line": 41839,
+     "words": "informed that this report is false by Cilix",
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Sozomen says the Apocalypse of the Apostle Paul was unrecognised by the ancients but still esteemed by most monks. The translator identifies this text with it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41835,
+     "words": "the Apostle Paul,” though unrecognized by the ancients, is still",
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+     "line": 36484,
+     "words": "There seems to be no doubt that the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a tour of heaven, paradise and places of punishment, with an angel guiding and explaining, after an opening complaint of creation against human sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55122,
+     "words": "And I was in the Holy Spirit, and an angel says to"
+    },
+    {
+     "line": 55361,
+     "words": "he said to me: Follow me, that I may show thee where the souls of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The revelation opens with a message to be spoken to this people and repeatedly calls on the sons of men to bless God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55054,
+     "words": "to this people, Till when do you sin"
+    },
+    {
+     "line": 55119,
+     "words": "Know, sons of men, that all that is done by you day by day"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It honours those living in deserts and fasting, condemns drunken or uncaring clergy, and consigns to a sealed well those denying Mary as mother of God or the eucharist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55103,
+     "words": "world for Thy holy name’s sake, who in deserts, and mountains"
+    },
+    {
+     "line": 55393,
+     "words": "And he said to me: This whom thou seest was a bishop"
+    },
+    {
+     "line": 55437,
+     "words": "and as many as have professed that the holy Mary is not"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "It speaks harshly against Jews: it blames them for the crucifixion, pronounces everlasting fire on them, and has Paul give thanks for being delivered from the race of the Hebrews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55554,
+     "words": "mourned with a great lamentation, but the impious and insensate Jews"
+    },
+    {
+     "line": 55569,
+     "words": "had delivered me from the race of the Hebrews"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The translation is from Greek. The translator notes versions in Coptic, Syriac and Arabic, and thinks the Syriac later and fuller than the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36490,
+     "words": "There appear to be versions of it in Coptic"
+    },
+    {
+     "line": 36500,
+     "words": "The Syriac seems to be later than the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor of the Latin version, in another volume, judges differently: the Latin and Syriac are fuller, and the Greek, as it now stands, has been abbreviated.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10995,
+     "words": "Of the three main versions, the Latin and Syriac are",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 10996,
+     "words": "longer and fuller than the Greek, which in its present form has been",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Tischendorf found the text in 1843 and published it in 1866, from a Milan manuscript no earlier than the fifteenth century, with another two centuries older.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36485,
+     "words": "present text, discovered by Tischendorf in 1843"
+    },
+    {
+     "line": 36498,
+     "words": "It is from a Milan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Greek breaks off abruptly while Elijah is speaking; a footnote gives the ending from the Syriac. There is also a gap earlier, filled from the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55597,
+     "words": "abruptly ends. The Syriac thus"
+    },
+    {
+     "line": 55245,
+     "words": "The hiatus is thus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Alexander Walker's translation from Tischendorf's edition. A different translation of the Latin version, called the Vision of Paul, is in another volume of the series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 10946,
+     "words": "The present translation of the",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 10947,
+     "words": "Vision of Paul is made from the text of a Latin version",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36480-36501, and the other volume's introduction, anf09 lines 10946-11002 (that editor suggests Jerusalem only as probable)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Angels report human deeds to God each day",
+   "ref": "Opening message",
+   "lines": [
+    55053,
+    55121
+   ],
+   "anchor": {
+    "line": 55083,
+    "words": "this hour all the angels come to God to adore Him, and they bring"
+   },
+   "speaker": "The word of the Lord, with the sun, moon, sea and angels speaking",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "Creation asks to punish human sin and God waits for repentance; angels bring each person's deeds, glad or grieving, and are told to keep serving sinners.",
+   "limit": "A visionary frame in Paul's name. It shows how this writer pictured guardian angels and God's patience."
+  },
+  {
+   "id": "p2",
+   "label": "How the righteous and the sinner die",
+   "ref": "The two deaths",
+   "lines": [
+    55141,
+    55230
+   ],
+   "anchor": {
+    "line": 55155,
+    "words": "This is a righteous man, and, behold, all his works stand"
+   },
+   "speaker": "Paul narrating; angels, souls and the Judge speaking",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "Good and evil angels come at death; the righteous soul is welcomed, the sinner's soul is questioned, accused and handed to a punishing angel until judgment.",
+   "limit": "An imagined scene in an apocryphal work, not a church's formal teaching about the state after death."
+  },
+  {
+   "id": "p3",
+   "label": "Repentance, the Acherusian lake and the city of God",
+   "ref": "The land of the righteous",
+   "lines": [
+    55264,
+    55301
+   ],
+   "anchor": {
+    "line": 55286,
+    "words": "All are not permitted to"
+   },
+   "speaker": "Paul and the angel",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Those who repent are given to Michael, cast into the lake and brought into the city, where those who denied themselves receive a great reward.",
+   "limit": "One writer's picture of reward, shaped by praise of self-denial."
+  },
+  {
+   "id": "p4",
+   "label": "Torments, including those of clergy",
+   "ref": "Places of punishment",
+   "lines": [
+    55361,
+    55425
+   ],
+   "anchor": {
+    "line": 55388,
+    "words": "This old man whom thou seest was a presbyter"
+   },
+   "speaker": "Paul and the angel, with victims' cries",
+   "questions": [
+    "C3.S1",
+    "C6.S8",
+    "C8.S5"
+   ],
+   "establishes": "Sinners stand in rivers of fire and pits; a presbyter, bishop and deacon are punished; women who killed their infants are beaten and the infants cry out.",
+   "limit": "Lurid visionary warning from one anonymous writer. It shows what this writer condemned, not how often such things happened."
+  },
+  {
+   "id": "p5",
+   "label": "The sealed well and a day of rest for the damned",
+   "ref": "Gabriel's plea and the Lord's answer",
+   "lines": [
+    55426,
+    55491
+   ],
+   "anchor": {
+    "line": 55487,
+    "words": "of Paul my beloved, I give you a night and the day of the holy"
+   },
+   "speaker": "Paul, the angel, Gabriel, the damned and the Son of God",
+   "questions": [
+    "C3.S2",
+    "C3.S1",
+    "C7.S2"
+   ],
+   "establishes": "Some are beyond any angel's pleading; for others, at Gabriel's and Paul's plea, the Son of God grants rest for the night and day of the Lord's day.",
+   "limit": "The passage grants a rest, not release. It is this book's vision and does not speak for the church generally."
+  },
+  {
+   "id": "p6",
+   "label": "Moses and the prophets on the Jews",
+   "ref": "Meeting the patriarchs and prophets",
+   "lines": [
+    55534,
+    55572
+   ],
+   "anchor": {
+    "line": 55550,
+    "words": "For, when the Jews hanged the Son of God upon the"
+   },
+   "speaker": "Moses, Isaiah, Jeremiah and Ezekiel as this author makes them speak",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Moses weeps over his people and says everlasting fire awaits those who did not understand the crucifixion; the prophets say the Jews persecuted them and stayed stony-hearted.",
+   "limit": "Words put into biblical figures by a later anonymous writer. Read as anti-Jewish polemic, not as anything those figures said."
+  }
+ ]
+}

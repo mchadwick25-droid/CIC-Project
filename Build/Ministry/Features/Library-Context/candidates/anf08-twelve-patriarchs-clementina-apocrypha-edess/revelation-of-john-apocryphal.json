@@ -1,0 +1,318 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-john-apocryphal",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Apocryphal Revelation of John",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--revelation-of-john-apocryphal"
+ ],
+ "work_lines": [
+  55617,
+  56059
+ ],
+ "in_brief": "A question-and-answer vision told in John's name, about the end of the world, Antichrist, resurrection and judgment. A ninth-century note, reported by the translator, calls it spurious. The manuscripts are comparatively recent and differ widely.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work speaks as John, alone on Mount Tabor. An old scholion, reported by the translator, calls a work of this name spurious and distinguishes it from the Patmos book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55625,
+     "words": "Lord Jesus Christ, I John was alone upon Mount Tabor"
+    },
+    {
+     "line": 36506,
+     "words": "there is another called the Apocalypse of John the"
+    },
+    {
+     "line": 36508,
+     "words": "forbid, for it is most true; but of a supposititious and spurious"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator calls a note on Dionysius the Thracian's grammar, ascribed to the ninth century, the oldest reference to this book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36503,
+     "words": "the scholia to the Grammar of Dionysius the Thracian, ascribed to the"
+    },
+    {
+     "line": 36509,
+     "words": "This is the oldest reference to this"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a revelation in dialogue: after seven days of prayer John is caught up, and a heavenly voice answers one question after another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55635,
+     "words": "And I spent seven days praying; and after this a"
+    },
+    {
+     "line": 55722,
+     "words": "righteous John. Then all the human race shall die"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Near the end the voice tells John to pass these things to faithful men, so that they may teach others, and not to cast them before swine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55993,
+     "words": "Behold, thou hast heard all these things, righteous John; deliver them"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Within the story, John asks to be taught about the Lord's coming and what will then happen to heaven, earth, sun and moon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55630,
+     "words": "teach me about Thy"
+    },
+    {
+     "line": 55632,
+     "words": "happen? The heaven and the earth, and the sun and the moon"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The answering voice speaks as the crucified Lord. It sends to Hades those who disbelieve the resurrection or will not confess Father, Son and Spirit, sends the Hebrews to Tartarus, and examines the baptised separately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55918,
+     "words": "resurrection, and who have not confessed the Father, and the Son"
+    },
+    {
+     "line": 55926,
+     "words": "race of the Hebrews shall be examined"
+    },
+    {
+     "line": 55938,
+     "words": "Then the race of the Christians shall be examined"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This English was made by Alexander Walker from Tischendorf's critical edition; the translator's notice speaks of the Greek text of this Apocalypse as printed before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 36443,
+     "words": "Of these, the Greek text of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The Ante-Nicene Fathers volume prints a main text with some variant readings in footnotes. Its introduction says it could not give the various readings and manuscript evidence in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35831,
+     "words": "It was found impossible to introduce the"
+    },
+    {
+     "line": 55652,
+     "words": "ms. B adds"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Birch first edited it in 1804 from a Vatican manuscript compared with a Vienna one. Tischendorf compared five more, from the fourteenth to sixteenth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36512,
+     "words": "The document was first edited by Birch in 1804"
+    },
+    {
+     "line": 36514,
+     "words": "For his edition Tischendorf collated"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It draws openly on scripture: David and Paul are quoted, and a Lamb with seven eyes opens a sealed book, as in the canonical Revelation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 55776,
+     "words": "The prophet David speaks, saying"
+    },
+    {
+     "line": 55882,
+     "words": "looked, and saw a Lamb having seven eyes and seven horns"
+    },
+    {
+     "line": 55933,
+     "words": "the Apostle Paul said"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Some manuscripts add long passages that stand only in footnotes, including more on Antichrist and a lurid scene of punishments from one manuscript. Do not quote these as the main text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55693,
+     "words": "description of Antichrist, ms. E adds"
+    },
+    {
+     "line": 56006,
+     "words": "Tischendorf gives the following extracts from the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Manuscripts disagree on details: for the depth the earth is burnt, two give 8500 cubits and four give other figures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55806,
+     "words": "they shall burn up the earth eight thousand five hundred"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work, lines 55617-56059, and the translator's notice, lines 36440-36520 (Mount Tabor is the story's setting, not a place of writing)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the historical reason for writing: the translator's notice, lines 36440-36520, and Riddle's introduction, lines 35819-35906"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Antichrist and the three short years",
+   "ref": "Questions on Antichrist",
+   "lines": [
+    55672,
+    55720
+   ],
+   "anchor": {
+    "line": 55674,
+    "words": "Then shall appear the denier"
+   },
+   "speaker": "John asking; the heavenly voice answering, with footnoted additions from other manuscripts",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Antichrist is described bodily; drought follows; his three years are shortened; Enoch and Elijah convict him and he kills them.",
+   "limit": "One late apocryphal vision in John's name. The bracketed footnote material about Antichrist comes from particular manuscripts, not the main text."
+  },
+  {
+   "id": "p2",
+   "label": "What the risen will be like, and who will know whom",
+   "ref": "Questions on the resurrection",
+   "lines": [
+    55752,
+    55783
+   ],
+   "anchor": {
+    "line": 55771,
+    "words": "To the righteous there is recognition"
+   },
+   "speaker": "John asking; the heavenly voice answering",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "All rise aged thirty, alike in appearance and stature; the righteous recognise one another and sinners do not. A further question on memory is answered with psalm verses.",
+   "limit": "This text's own picture, including a saying that all arise 'without bodies'. It should not be taken as the common teaching of any church."
+  },
+  {
+   "id": "p3",
+   "label": "The order of judgment",
+   "ref": "Questions on judgment",
+   "lines": [
+    55901,
+    55962
+   ],
+   "anchor": {
+    "line": 55937,
+    "words": "Then the race of the Christians shall be examined"
+   },
+   "speaker": "John asking; the heavenly voice answering",
+   "questions": [
+    "C3.S1",
+    "C3.S7",
+    "C11.S1"
+   ],
+   "establishes": "Evil spirits are judged first, then unbelieving nations and heretics, then the Hebrews, then the baptised. Sinful kings and clergy are punished too.",
+   "limit": "A hostile verdict on Jews, pagans and heretics from one anonymous writer in John's name. It shows that writer's view only."
+  },
+  {
+   "id": "p4",
+   "label": "Paradise on the renewed earth",
+   "ref": "Closing answers",
+   "lines": [
+    55963,
+    55998
+   ],
+   "anchor": {
+    "line": 55965,
+    "words": "shall paradise be revealed; and the whole world and paradise shall be"
+   },
+   "speaker": "John asking; the heavenly voice answering",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Paradise and the world become one, the righteous live on the earth with angels, and pain, envy, hatred, the devil and death are gone.",
+   "limit": "A visionary picture in one apocryphal text, built largely from scripture phrases."
+  }
+ ]
+}

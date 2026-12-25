@@ -1,0 +1,492 @@
+{
+ "schema_version": 1,
+ "work_key": "anan-isho-paradise-v2-sayings-budge1907/the-paradise-of-the-holy-fathers-volume-ii-the-sayings-of-th",
+ "file": "anan-isho_paradise-v2-sayings_budge1907.txt",
+ "title": "The Paradise of the Holy Fathers, Volume II: Sayings of the Fathers of Egypt",
+ "row_ids": [
+  "anan-isho_paradise-v2-sayings_budge1907--the-paradise-of-the-holy-fathers-volume-ii-the-sayings-of",
+  "anan-isho_paradise-v2-sayings_budge1907--the-paradise-of-the-holy-fathers-volume-ii-the-sayings-of-2"
+ ],
+ "work_lines": [
+  42,
+  2950
+ ],
+ "in_brief": "Sayings, stories and questions and answers of monks, in Budge's 1907 English from the Syriac version of Anan-Isho. The voice is monastic, though some stories honour married people highly. Budge doubts that all are early or Egyptian.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1907 translator, E. A. Wallis Budge, says he translated the Syriac version owed to Anan-Isho, a monk of northern Mesopotamia in the latter sixth and first half of the seventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 105,
+     "words": "from the fullest Syriac versions of these works known to us"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 105,
+     "words": "a monk who flourished in Northern Mesopotamia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The book names Palladius in its first chapter heading and a closing note. Budge says Anan-Isho credits him with all, but that he very doubtfully collected more than a few.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "Composed By Bishop Palladius For The Prefect Lausus"
+    },
+    {
+     "line": 2722,
+     "words": "composed by the holy and excellent Palladius"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "it is very doubtful if more than a few of them were collected by him"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Budge judges it almost certain that sayings were first written down in the fifth century. He also judges it impossible that all those Anan-Isho collected are so early or Egyptian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "first collected and done into writing in the fifth century"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "to belong to this early period or to be of Egyptian origin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Thomas of Marga reports that Anan-Isho, undertaking to arrange the Fathers' book for Mar George, made two parts: histories by Palladius and Jerome, then questions and narratives he had brought together.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8279,
+     "words": "and to Mar George in"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8392,
+     "words": "and in the second part were the questions and the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Thomas of Marga, as Budge renders him, says the arrangement let a brother struggling in spiritual warfare find counsel on his trouble close at hand.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 115,
+     "words": "if a brother was labouring in any [spiritual] warfare"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Thomas of Marga says Anan-Isho arranged the book on an order from the Patriarch Mar George, after asking the prayers of the Catholicus and the old men of his community.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 115,
+     "words": "an order which he received from the Patriarch"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8281,
+     "words": "And having asked for the prayers of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "This volume holds short sayings and stories in fourteen chapters by theme, followed by further stories, then questions put by brothers with answers from old men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "Chapter I: Of Flight From Men"
+    },
+    {
+     "line": 1350,
+     "words": "Chapter XIV: Of The Greatness Of The Sublime Rule"
+    },
+    {
+     "line": 1362,
+     "words": "Questions And Answers On The Rule Of Life"
+    },
+    {
+     "line": 2476,
+     "words": "Questions By The Pupils And The Answers"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Numbering starts again after number 635 ends chapter fourteen, and runs on to 706, so a bare saying number can point to two places. Cite the part as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1360,
+     "words": "635. Abbâ John used to say"
+    },
+    {
+     "line": 1366,
+     "words": "2. They say concerning Abbâ Anthony"
+    },
+    {
+     "line": 2948,
+     "words": "706. The brethren said"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The voice is monastic. One answer holds that even a beginning monk is more excellent than a person in the world who keeps every just demand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2754,
+     "words": "he is still more excellent than the man in the world"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "One story has Macarius conclude that virginity, marriage, the monk's life and life in the world are nothing by themselves; God looks for a person's desire.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1370,
+     "words": "Verily, virginity by itself is nothing, nor marriage"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Mother Sarah is quoted among the men. Budge says she is one of the few women whose sayings were included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2438,
+     "words": "Mother Sarah used to say to her brethren"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 585,
+     "words": "one of the few women whose"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The English is Budge's translation from Syriac. He says many of the sayings are also found in Greek manuscripts of the sixth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 105,
+     "words": "made from the fullest Syriac versions"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 479,
+     "words": "Large numbers of them are found in Greek manuscripts of the sixth century"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Budge's popular edition of 1907, revising his privately printed 1904 translation. That one rested on a copy of a Mosul manuscript he dated to the thirteenth or fourteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 43,
+     "words": "probably in the thirteenth or fourteenth century"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 47,
+     "words": "I therefore revised my translation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Thomas of Marga says Anan-Isho added a discourse of John Chrysostom on the monks of Egypt, questions of Abraham of Nephthar, and examples he collected from the Fathers' writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8321,
+     "words": "order. ^ And he took from the Commentary on the"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8345,
+     "words": "of the Egyptian ascetics,' and the Questions of the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Chapter counts differ: Budge's 1893 translation of Thomas reads 600 in fifteen divisions, noting another reading of 615 in fourteen; his 1907 introduction gives 615.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8306,
+     "words": "arranged and fitted together in smooth order, six hundred"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8327,
+     "words": "AssemanJ has **Divisit autem universum opus in sexcenta et"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 115,
+     "words": "615 ‘Heads’ (or Chapters)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Budge held that early monks trusted very largely to their own works for salvation. Answer 617 here says passions cannot be purged without the Spirit's power given in baptism. Weigh both.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 491,
+     "words": "trusted very largely to the efficacy of their own works for salvation"
+    },
+    {
+     "line": 2768,
+     "words": "Without the power of the Spirit which our Lord gave us in baptism"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who first put the Greek sayings into Syriac: volume I preface and introduction, lines 43-51, 105-125 and 476-480"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "which manuscript each part of this volume follows: volume I preface, lines 43-51; this file's headings and ending, lines 42-52 and 2722-2950"
+  },
+  {
+   "field": "date",
+   "looked_in": "an exact year for Anan-Isho's compilation: volume I introduction, lines 105-121; Thomas of Marga Book II, ch. 15, around lines 8255-8400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Wandering thoughts and staying in the cell",
+   "ref": "Ch. I, sayings 38-39",
+   "lines": [
+    130,
+    132
+   ],
+   "anchor": {
+    "line": 130,
+    "words": "my thoughts wander about into every place"
+   },
+   "speaker": "An unnamed old man to a troubled brother; then Bessarion to another",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "A brother whose wandering thoughts drive him to despair is told this is Satan's attack, and to stay in his cell and pray for patience.",
+   "limit": "Counsel to a monk tempted to leave the ascetic life, in a collection of sayings. It is not advice to people outside that life."
+  },
+  {
+   "id": "p2",
+   "label": "Weeping, judgment and mercy",
+   "ref": "Ch. IV, sayings 136-157",
+   "lines": [
+    330,
+    374
+   ],
+   "anchor": {
+    "line": 336,
+    "words": "how can I escape from the river of fire"
+   },
+   "speaker": "Various old men; Sisoes in saying 138; a compiler's frame",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Judgment and punishment are pictured vividly and used to call monks to weep for sin. Sisoes answers fearful men that he believes God is merciful.",
+   "limit": "A chapter chosen around mourning, so it gathers that theme. Sisoes' answer goes on to praise the others' remembrance of punishment; read all of saying 138."
+  },
+  {
+   "id": "p3",
+   "label": "Falling and rising again",
+   "ref": "Ch. XII, sayings 598-607",
+   "lines": [
+    1280,
+    1300
+   ],
+   "anchor": {
+    "line": 1296,
+    "words": "I did rise up, but I fell again"
+   },
+   "speaker": "Several old men, including Anthony, Poemen and Sisoes",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "These sayings tell monks who have fallen to repent and begin again. Sisoes says to rise each time, and Anthony urges a monastery to take back a fallen brother.",
+   "limit": "Addressed mainly to monks, chiefly about sexual sin and leaving the monk's life. It is not a church rule on penance."
+  },
+  {
+   "id": "p4",
+   "label": "Is the bread truly Christ's body?",
+   "ref": "Questions and Answers, saying 22",
+   "lines": [
+    1414,
+    1416
+   ],
+   "anchor": {
+    "line": 1414,
+    "words": "is not in very truth the Body of Christ, but a similitude"
+   },
+   "speaker": "Abba Daniel tells it; two old men answer a simple man of Scete",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A man of Scete holds the bread to be a likeness only. Two fathers answer from what the Holy Catholic Church handed down, and a shared vision convinces him.",
+   "limit": "A miracle story told to correct a view, so it also shows that the view was voiced. It is one tradition's telling, preserved in Syriac, with square-bracketed words in the translation."
+  },
+  {
+   "id": "p5",
+   "label": "Married and working people matched with great monks",
+   "ref": "Questions and Answers, sayings 1-4",
+   "lines": [
+    1364,
+    1370
+   ],
+   "anchor": {
+    "line": 1364,
+    "words": "one portion [we devote] to charity"
+   },
+   "speaker": "Unnamed narrator; heavenly voices to Anthony, Macarius and others",
+   "questions": [
+    "C10.S2",
+    "C8.S5"
+   ],
+   "establishes": "A shepherd couple, a tailor, a physician and two wives equal or surpass great monks. Macarius concludes that neither virginity nor marriage counts by itself. The shepherd gives a third to charity.",
+   "limit": "Teaching stories that humble monks. The shepherd couple live in continence; the two wives had wished to become virgins. Another answer here ranks a beginning monk above a righteous layperson.",
+   "read_with": "Questions and Answers, saying 612 (line 2754)"
+  },
+  {
+   "id": "p6",
+   "label": "Possessions, books and the poor",
+   "ref": "Ch. V, sayings 158-169",
+   "lines": [
+    376,
+    400
+   ],
+   "anchor": {
+    "line": 384,
+    "words": "the greatest of them all is voluntary poverty"
+   },
+   "speaker": "Several old men and a bishop, Serapion",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Sayings praising voluntary poverty. One monk sells useful books for the poor, and a bishop rebukes another's stored books as taken from orphans and widows.",
+   "limit": "Counsel given within monastic life, to people who had taken up voluntary poverty. It is not a rule set for ordinary believers."
+  },
+  {
+   "id": "p7",
+   "label": "Praying always and seeing God",
+   "ref": "Questions and Answers, numbers 578-598",
+   "lines": [
+    2624,
+    2704
+   ],
+   "anchor": {
+    "line": 2692,
+    "words": "thou shalt not let prayer be remote from thy heart"
+   },
+   "speaker": "An unnamed old man answering a brother",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "A brother asks how to pray without stopping and how the mind can see God. The answer keeps prayer in the heart during work and follows Scripture's visions.",
+   "limit": "Questions of a contemplative monk to one teacher. The Lord's Prayer is named as the prayer to pray. It is a section of this Syriac collection, not an early dated record."
+  },
+  {
+   "id": "p8",
+   "label": "Labour is not enough: baptism and Eucharist",
+   "ref": "Questions and Answers, number 617",
+   "lines": [
+    2766,
+    2768
+   ],
+   "anchor": {
+    "line": 2768,
+    "words": "confirmed in us each day by the taking of His Body and Blood"
+   },
+   "speaker": "An unnamed old man explaining a saying about Abba Isidore and Abba Moses",
+   "questions": [
+    "C4.S1",
+    "C7.S2"
+   ],
+   "establishes": "The answer says many monks thought labour would heal their passions. Without the Spirit given in baptism and confirmed by daily communion, monks cannot be purified.",
+   "limit": "A later explanation of an older story, given by an unnamed teacher. It shows this answerer's view and not one rule for all the monks."
+  }
+ ]
+}

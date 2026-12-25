@@ -1,0 +1,277 @@
+{
+ "schema_version": 1,
+ "work_key": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-iii-the-symbolical-homily-on-the",
+ "file": "pachomius_rules-ethiopic_schodde1885.txt",
+ "title": "The Rules of Pachomius, Part III: homily on the good and evil companies of monks",
+ "row_ids": [
+  "pachomius_rules-ethiopic_schodde1885--the-rules-of-pachomius-part-iii-the-symbolical-homily-on-the"
+ ],
+ "work_lines": [
+  208,
+  250
+ ],
+ "in_brief": "A third ordinance in the Ethiopic rules sets penances, rites for a dead brother, and a vision likening monks to five evil and five good kinds of animals. Schodde judges it late, while reporting another view, and knew no copy in any other language.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Schodde calls this part a kind of symbolical homily on the character and duty of monks, not really a collection of rules.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "only a kind of symbolical homily on the character and duty"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The part does set out penances, with days of fasting and counted prostrations, before turning to a vision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "let him prostrate himself each day three hundred times"
+    },
+    {
+     "line": 224,
+     "words": "the Lord in heaven showed to me"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The text speaks in the first person of what the Lord showed. Schodde treats the three parts as differing in origin, and vouches for Pachomian wording only regarding the first.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "that the Lord in heaven showed to me"
+    },
+    {
+     "line": 162,
+     "words": "which are undoubtedly different in origin and date"
+    },
+    {
+     "line": 162,
+     "words": "The first part is, as we have seen, the same as the Greek form"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Schodde accepts Dillmann's view that it is late, since its talk of false members suggests the institution had begun to degenerate; he also reports Mangold finding an ancient character in it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "recentioris utique sed scite compositae"
+    },
+    {
+     "line": 162,
+     "words": "while Mangold says it has an"
+    },
+    {
+     "line": 162,
+     "words": "the institution had already commenced to degenerate"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The homily addresses the brethren as its children and urges them to keep the ordinance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "May it be very well with you, O brethren"
+    },
+    {
+     "line": 250,
+     "words": "Blessed are ye, my children. If ye observe this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It judges failures from inside the monastic life: some are monks in name only, while others are praised as united, gentle and tireless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "as far as their names are concerned, but their actions are like those of the hyena"
+    },
+    {
+     "line": 240,
+     "words": "with love [for each other] like one soul"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Schodde says no copy of this part in any other language is known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "of it no copy in any other language is known to exist"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Schodde translated it in 1885 from Dillmann's Ethiopic text; he suggests its keeping by the Ethiopic Church reflects that people's liking for ascetic and allegorical writing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "Its reception and retention by the Ethiopic Church"
+    },
+    {
+     "line": 158,
+     "words": "which are here for the first time presented in an English dress"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The scan breaks some sentences: 'and', 'if' and 'any one does this' are split into separate paragraphs, and a stray stop falls in the line on praying for the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "quarreling and clamor and crying aloud; and"
+    },
+    {
+     "line": 220,
+     "words": "prostrate themselves for him that is dead. according to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Schodde's introduction, lines 158-164, and Part III, lines 208-250, for a stated reason for composing it"
+  },
+  {
+   "field": "place",
+   "looked_in": "Schodde's introduction, lines 158-164, and Part III, lines 208-250, for where it was composed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Penances for quarrels, absence and curses",
+   "ref": "Part III, opening",
+   "lines": [
+    210,
+    218
+   ],
+   "anchor": {
+    "line": 218,
+    "words": "curses another, naming him by the generation of his birth"
+   },
+   "speaker": "The homily's first-person voice",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Penances for quarrelling, leaving to eat without leave, missing night or ninth-hour church, and cursing a brother by his birth; some are barred from the Holy Supper.",
+   "limit": "A late homily's stated penalties, not Pachomius' rule and not a record that they were carried out."
+  },
+  {
+   "id": "p2",
+   "label": "Absolving and mourning a dead brother",
+   "ref": "Part III",
+   "lines": [
+    220,
+    220
+   ],
+   "anchor": {
+    "line": 220,
+    "words": "goes in to his rest they shall absolve him"
+   },
+   "speaker": "The homily",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "A dead brother is absolved at the time of incense; on the fortieth day priests, deacons and holy men keep a night of prostration, tears and incense.",
+   "limit": "One late homily's prescription; the scan's punctuation is faulty here."
+  },
+  {
+   "id": "p3",
+   "label": "Five evil companies of monks",
+   "ref": "Part III, the vision",
+   "lines": [
+    224,
+    236
+   ],
+   "anchor": {
+    "line": 224,
+    "words": "one association of hyenas"
+   },
+   "speaker": "The first-person voice and the one who appeared to him",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Hyenas, dogs, wolves, jackals and goats stand for monks who commit fornication, hoard, slander, eat alone, or follow others into sin.",
+   "limit": "Symbolic warnings, sharply worded; they do not show how common these failings were."
+  },
+  {
+   "id": "p4",
+   "label": "Five good companies of monks",
+   "ref": "Part III, the vision",
+   "lines": [
+    240,
+    246
+   ],
+   "anchor": {
+    "line": 242,
+    "words": "those who revile and slander them, they love"
+   },
+   "speaker": "The one who appeared, answering the first-person voice",
+   "questions": [
+    "C7.S4",
+    "C14.S5"
+   ],
+   "establishes": "Sheep, doves, turtle-doves, bees and deer stand for monks who keep together, forgive revilers, sing psalms humbly, gather others' good deeds and serve tirelessly.",
+   "limit": "An ideal held up in a late homily, not a description of particular people."
+  },
+  {
+   "id": "p5",
+   "label": "Serving the brethren is serving God",
+   "ref": "Part III, close",
+   "lines": [
+    246,
+    250
+   ],
+   "anchor": {
+    "line": 250,
+    "words": "does not serve man, but serves God"
+   },
+   "speaker": "The homily's voice",
+   "questions": [],
+   "establishes": "Service inside and outside the house is service to God, and Christ, called the Head of the association, is present among those at table.",
+   "limit": "Closing exhortation and blessing; it promises the Lord's help to do the commandment and speaks of the coming judgment."
+  }
+ ]
+}

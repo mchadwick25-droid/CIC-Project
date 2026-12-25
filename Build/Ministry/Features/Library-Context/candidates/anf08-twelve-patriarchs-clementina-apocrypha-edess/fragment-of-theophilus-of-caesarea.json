@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragment-of-theophilus-of-caesarea",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragment of the Caesarea synod's letter on the Passover (Theophilus of Caesarea)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragment-of-theophilus-of-caesarea"
+ ],
+ "work_lines": [
+  72640,
+  72672
+ ],
+ "in_brief": "A few closing lines of a letter from bishops in Palestine about the date of the Christian Passover. They ask for copies to go to all the churches and say Alexandria keeps the same day. Eusebius preserves the words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition heads the lines as from Theophilus's letter written in the name of the synod of Caesarea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72660,
+     "words": "From His Epistle on the Question of the"
+    },
+    {
+     "line": 72661,
+     "words": "Passover, Written in the Name of the Synod of Cæsarea."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Eusebius presents the words as added by Narcissus, Theophilus, Cassius, Clarus and those meeting with them, at the close of their writing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31679,
+     "words": "Those in Palestine whom we have recently mentioned"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31686,
+     "words": "tradition concerning the passover which had come to them"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The American editor places Theophilus at 180. A note to Eusebius says the councils are commonly dated 198, without particular authority, sometime under Victor of Rome.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72642,
+     "words": "When Eusebius says that the churches"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31241,
+     "words": "The date of all of these councils is commonly given"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31246,
+     "words": "We can say only that the synods took place"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Churches disagreed about when to end the paschal fast: Asian churches kept the fourteenth day of the moon, others the day of the resurrection.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31136,
+     "words": "A question of no small importance arose"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31218,
+     "words": "But it was not the custom of the churches"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The lines ask the recipients to send copies of the letter to every church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72663,
+     "words": "Endeavour also to send"
+    },
+    {
+     "line": 72664,
+     "words": "abroad copies of our epistle among all the churches"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short extract from the end of a synodal letter, not the whole letter or a record of the debate.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31687,
+     "words": "at the close of their writing add these words"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writers claim that Alexandria keeps the holy day on the same day as they do, with paschal letters passing between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72666,
+     "words": "that in Alexandria"
+    },
+    {
+     "line": 72668,
+     "words": "festival on the same day as ourselves"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Eusebius names Theophilus of Caesarea and Narcissus of Jerusalem as presiding over the Palestinian bishops; the American editor says Theophilus presided, assisted by Narcissus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72651,
+     "words": "over a council in Cæsarea"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31269,
+     "words": "and Narcissus, bishop of Jerusalem, presided"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Eusebius quotes the lines in his Church History; a note there says the paschal letters of this time are otherwise lost.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31676,
+     "words": "How All came to an Agreement"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31696,
+     "words": "These epistles, like all the rest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is B. P. Pratten's translation among the Remains of the Second and Third Centuries in Ante-Nicene Fathers volume 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69914,
+     "words": "Remains of the Second and Third Centuries."
+    },
+    {
+     "line": 69915,
+     "words": "Translated by the Rev. B. P."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The headnote's wider points, that this usage rests on Alexandria's authority and was general by Nicaea, are the editor's argument, going beyond the fragment's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72654,
+     "words": "is cited by Theophilus as authority for this custom"
+    },
+    {
+     "line": 72656,
+     "words": "quite correct to say that the Western usage"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "headnote and fragment (lines 72641-72670), translator's notice (69949-69990) and Eusebius V.22-25 with notes (Eusebius volume 31055-31700)"
+  },
+  {
+   "field": "place",
+   "looked_in": "headnote and fragment (lines 72641-72670); the synod of Caesarea is named in the heading"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Keeping the Passover on the same day",
+   "ref": "the whole fragment",
+   "lines": [
+    72660,
+    72670
+   ],
+   "anchor": {
+    "line": 72668,
+    "words": "festival on the same day as ourselves"
+   },
+   "speaker": "Bishops of the synod, in a letter",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The writers want their letter sent to all churches and say Alexandria and they exchange paschal letters so as to keep the day together.",
+   "limit": "The closing lines of one regional synod's letter; the day and the reasons for it have to be learned from Eusebius's account.",
+   "read_with": "Eusebius, Church History V.23 and V.25, in the Eusebius volume."
+  }
+ ]
+}

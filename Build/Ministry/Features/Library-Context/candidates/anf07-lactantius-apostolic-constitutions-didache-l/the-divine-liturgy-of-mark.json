@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-divine-liturgy-of-mark",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Liturgy of St. Mark (the Greek eucharistic service of Alexandria)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-divine-liturgy-of-mark"
+ ],
+ "work_lines": [
+  20047,
+  20957
+ ],
+ "in_brief": "An Alexandrian service for the Eucharist, printed in English under Mark's name, with words for priest, deacon, clergy and people. It rests on a single late manuscript. The volume's notes mark parts from well after apostolic times, and its age and origin are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The liturgy bears Mark's name. The introduction says opinion divides on its age and genuineness as it does for the liturgy of James, where many scholars deny any apostolic origin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18565,
+     "words": "The same difference of opinion exists"
+    },
+    {
+     "line": 18547,
+     "words": "entirely destitute of any claim to an apostolic origin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Neale, quoted in the introduction, thought it nearly as old as James's. A note says the hymn \"Only-begotten Son\", cited here, must be later than 431.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18533,
+     "words": "nearly coeval with that of St. James"
+    },
+    {
+     "line": 20205,
+     "words": "must be dated later than the Council of Ephesus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Notes read the prayers for the ruler differently: one says a phrase suits Diocletian's first years, another marks \"Christ-loving sovereign\" as evidently after Constantine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20115,
+     "words": "Suits the first years of Diocletian"
+    },
+    {
+     "line": 20533,
+     "words": "Evidently after Constantine"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The introduction calls it the liturgy of the church of Alexandria, used in Egypt. Its prayers ask that the city be defended for the sake of the martyr and evangelist Mark.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18565,
+     "words": "the liturgy of the church of Alexandria"
+    },
+    {
+     "line": 20313,
+     "words": "for the sake of the martyr and evangelist Mark"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "\"Liturgy\" in these documents means the service used in celebrating the Eucharist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18501,
+     "words": "It denotes the service used in the celebration of the Eucharist"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an order of service with prayers, responses and directions for priest, deacon, people and clergy, running from opening prayers through communion to dismissal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20077,
+     "words": "We give Thee thanks, yea, more than thanks"
+    },
+    {
+     "line": 20469,
+     "words": "The Priest begins the Anaphoral prayer"
+    },
+    {
+     "line": 20949,
+     "words": "The Priest dismisses them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The deacon warns that none of the catechumens should be there for what follows; a note says a word such as \"remain\" has been left out of the sentence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20355,
+     "words": "Take care that none of the catechumens"
+    },
+    {
+     "line": 20357,
+     "words": "Some such word as remain"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The prayers speak for a church calling itself Catholic and orthodox, praying for a Christian ruler and asking that idolatry be uprooted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20531,
+     "words": "our orthodox and Christ-loving sovereign"
+    },
+    {
+     "line": 20605,
+     "words": "Utterly uproot idolatry"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "It survives in a single manuscript, usually dated to the twelfth century, the Codex Rossanensis; it was first published at Paris in 1583.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20053,
+     "words": "a single codex of the twelfth century"
+    },
+    {
+     "line": 18571,
+     "words": "There is only one manuscript"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The introduction reports Neale's view that the Liturgy of St. Cyril is practically the same, and that the present Mark liturgy probably came from Cyril's hands.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18567,
+     "words": "to all intents and purposes the same"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text read here is an English translation by George Ross Merry. The notes quote its Greek wording, so it was a Greek liturgy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18379,
+     "words": "George Ross Merry"
+    },
+    {
+     "line": 20419,
+     "words": "ὲπι τὸν ἄρτον"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 7 printing of the Edinburgh translation, with notes added by the American editor, who sometimes supplies words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18381,
+     "words": "ventured to reduce a word or two"
+    },
+    {
+     "line": 20489,
+     "words": "Here I supply an omission"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is damaged or shortened in places: a note says it is defective at one prayer, and some set texts, such as the creed and Lord's Prayer, appear only by opening words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20181,
+     "words": "The text here is defective"
+    },
+    {
+     "line": 20237,
+     "words": "Amen. Holy God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Notes mark some words as later, such as \"consubstantial\" and an inserted salutation of Mary. These are the editor's judgments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20543,
+     "words": "Here is interpolated"
+    },
+    {
+     "line": 20795,
+     "words": "past finding out, consubstantial"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praying for the ruler",
+   "ref": "Prayer for the king",
+   "lines": [
+    20097,
+    20123
+   ],
+   "anchor": {
+    "line": 20111,
+    "words": "we pray and beseech Thee to grant that our king"
+   },
+   "speaker": "The priest, after the deacon's call",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The church prays that the king have peace, justice and courage and victory over enemies, so that it may live quietly and reverently.",
+   "limit": "A set prayer of disputed date. A note says \"king\" may mean emperor; it shows prayer, not a theory of the state."
+  },
+  {
+   "id": "p2",
+   "label": "Prayers for the sick, captives, travellers and the river",
+   "ref": "Intercessions",
+   "lines": [
+    20487,
+    20537
+   ],
+   "anchor": {
+    "line": 20505,
+    "words": "Have mercy on all who are in prison"
+   },
+   "speaker": "The priest",
+   "questions": [
+    "C7.S3",
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "It asks healing for the sick, relief for prisoners and those in bondage, safety for travellers, rain and river flood, and provision for poor, widow, orphan and stranger.",
+   "limit": "Words of a set prayer in this rite. They show what was asked for, not what help was given."
+  },
+  {
+   "id": "p3",
+   "label": "Remembering the departed, Mark and Mary",
+   "ref": "Commemorations",
+   "lines": [
+    20539,
+    20571
+   ],
+   "anchor": {
+    "line": 20539,
+    "words": "give peace to the souls of our fathers"
+   },
+   "speaker": "The priest and deacon",
+   "questions": [
+    "C3.S5",
+    "C7.S7"
+   ],
+   "establishes": "The priest asks rest and the kingdom for those who died in the Lord, naming Mark and Mary among them, and the deacon reads the names of the dead.",
+   "limit": "The notes mark a salutation of Mary as interpolated. The prayers come from one late manuscript."
+  },
+  {
+   "id": "p4",
+   "label": "Words over bread and cup and calling the Spirit",
+   "ref": "The Anaphora",
+   "lines": [
+    20653,
+    20721
+   ],
+   "anchor": {
+    "line": 20697,
+    "words": "the Paraclete Himself"
+   },
+   "speaker": "The priest, with people and deacon",
+   "questions": [
+    "C7.S2",
+    "C2.S4"
+   ],
+   "establishes": "It recounts Christ's supper and asks the Father to send the Spirit to make the bread Christ's body and the cup his blood.",
+   "limit": "Liturgical wording as received. It is prayer asking for the change, not an explanation of how it happens."
+  },
+  {
+   "id": "p5",
+   "label": "Holy things for the holy, and thanksgiving after",
+   "ref": "Communion",
+   "lines": [
+    20803,
+    20915
+   ],
+   "anchor": {
+    "line": 20805,
+    "words": "Holy things for the holy"
+   },
+   "speaker": "The priest, clergy and people",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread is broken and shared, clergy receive, and thanks are given asking that communion bring faith, love, holiness and eternal life.",
+   "limit": "The directions are brief and partly abbreviated, so they give limited detail about how communion was received."
+  }
+ ]
+}

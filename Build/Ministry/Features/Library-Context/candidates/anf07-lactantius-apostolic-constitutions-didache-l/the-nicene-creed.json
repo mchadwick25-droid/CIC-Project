@@ -1,0 +1,277 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-nicene-creed",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Nicene Creed (325, with the additions of 381)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-nicene-creed"
+ ],
+ "work_lines": [
+  18268,
+  18358
+ ],
+ "in_brief": "The creed set out at Nicaea in 325, with its condemnations of Arian sayings, followed by the clauses the edition lists as authorised at Constantinople in 381. Held editors disagree about which older creed it was built from.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition heads the text as the creed of the Nicene Council, set forth at Nicaea in 325.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18272,
+     "words": "Nicene Council"
+    },
+    {
+     "line": 18278,
+     "words": "As set forth at Nic"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The main text is dated 325. A separate list of added clauses is headed as authorised at Constantinople in 381.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18278,
+     "words": "As set forth at Nic"
+    },
+    {
+     "line": 18308,
+     "words": "As Authorized at Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Editors disagree on its base. This edition calls it the old Creed of Jerusalem slightly amended; Schaff and an Athanasius editor say Eusebius of Caesarea's creed was the basis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18280,
+     "words": "It was the old Creed of Jerusalem slightly amended"
+    },
+    {
+     "line": 2403,
+     "words": "was  the  basis  of  it",
+     "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
+    },
+    {
+     "line": 2113,
+     "words": "which was the basis of that finally adopted",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a confession of faith in 'we believe' form, followed by a ratification that condemns named sayings about the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18282,
+     "words": "We believe in one God, the Father Almighty"
+    },
+    {
+     "line": 18304,
+     "words": "the Catholic and Apostolic Church anathematizes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The closing condemnations reject saying that the Son once did not exist, was made from nothing, was of another substance or could change.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18304,
+     "words": "There was a time when He was not"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "An editor of Athanasius says the added condemnations were aimed at all the leading Arian teachings.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2098,
+     "words": "Addition of anathematisms directed against",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The condemnations speak in the name of the Catholic and Apostolic Church. They state one side's verdict and do not report the opponents' own arguments.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18304,
+     "words": "the Catholic and Apostolic Church anathematizes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "This edition calls it the creed made the liturgical symbol of Christendom and the expression of catholic orthodoxy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18280,
+     "words": "made the liturgic symbol of Christendom"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Eusebius of Caesarea sent his people both the creed he had offered and the council's formula, which he says added to his words.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19566,
+     "words": "which [the Fathers] put forth with some additions to our words",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The 325 text breaks off at 'And in the Holy Ghost, etc.'; the note reads this as a known form left unfinished. Eusebius's copy of the council's formula ends the clause at 'Holy Ghost.'",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18298,
+     "words": "And in the Holy Ghost, etc."
+    },
+    {
+     "line": 18300,
+     "words": "a known form is begun and left imperfect"
+    },
+    {
+     "line": 19685,
+     "words": "And in the Holy Ghost.",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The 381 material is printed as a lettered list of additions, not as a complete creed. It should not be read as the whole text of that year.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18310,
+     "words": "Of heaven and earth."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "An edition of the council documents says the creed is found in the Acts of Ephesus and Chalcedon, in Eusebius, Athanasius, Theodoret and Socrates, with unimportant variations.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2397,
+     "words": "Found in the Acts of the Ecumenical Councils",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "creed and its notes, lines 18268-18358"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The creed of 325",
+   "ref": "The Creed",
+   "lines": [
+    18276,
+    18301
+   ],
+   "anchor": {
+    "line": 18286,
+    "words": "being of one substance with the Father"
+   },
+   "speaker": "The council's confession",
+   "questions": [
+    "C1.S2",
+    "C2.S5",
+    "C2.S3"
+   ],
+   "establishes": "The Son is begotten not made, of one substance with the Father, came down, became man, suffered, rose and will come to judge.",
+   "limit": "The printed English breaks off the Spirit clause with 'etc.'. It states belief and gives no argument for it."
+  },
+  {
+   "id": "p2",
+   "label": "The condemned sayings",
+   "ref": "The Ratification",
+   "lines": [
+    18302,
+    18305
+   ],
+   "anchor": {
+    "line": 18304,
+    "words": "There was a time when He was not"
+   },
+   "speaker": "The council, condemning opponents",
+   "questions": [
+    "C6.S5",
+    "C2.S5"
+   ],
+   "establishes": "The sayings rejected: that the Son once was not, came from nothing, is of another substance, or can change.",
+   "limit": "These are opponents' positions as summed up by those condemning them; the creed does not name who held them.",
+   "read_with": "The creed above, lines 18276-18301"
+  },
+  {
+   "id": "p3",
+   "label": "The clauses added in 381",
+   "ref": "Addenda",
+   "lines": [
+    18306,
+    18342
+   ],
+   "anchor": {
+    "line": 18324,
+    "words": "The Lord, the Giver of life"
+   },
+   "speaker": "Clauses listed as authorised at Constantinople",
+   "questions": [
+    "C2.S3",
+    "C2.S4",
+    "C4.S5"
+   ],
+   "establishes": "Added clauses on the Spirit as Lord and giver of life, one catholic and apostolic church, one baptism and the coming life.",
+   "limit": "A list of additions only. The note on 'proceedeth from the Father' calls the western Filioque true but without authority here, the editor's view."
+  }
+ ]
+}

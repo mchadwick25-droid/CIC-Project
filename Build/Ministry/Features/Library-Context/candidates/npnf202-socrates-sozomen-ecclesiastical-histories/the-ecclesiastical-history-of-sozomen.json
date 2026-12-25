@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf202-socrates-sozomen-ecclesiastical-histories/the-ecclesiastical-history-of-sozomen",
+ "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+ "title": "The Church History of Sozomen",
+ "row_ids": [
+  "npnf202_socrates-sozomen-ecclesiastical-histories--the-ecclesiastical-history-of-sozomen",
+  "npnf202_socrates-sozomen-ecclesiastical-histories--the-ecclesiastical-history-of-sozomen-2"
+ ],
+ "work_lines": [
+  21633,
+  45399
+ ],
+ "in_brief": "A nine-book Greek church history by Sozomen, an advocate with family roots near Gaza, dedicated to the emperor Theodosius. It covers councils and emperors, monks and Persian martyrs. The reviser of this translation judges that it drew on Socrates and is unfinished.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Sozomen wrote it. He says his grandfather, of pagan parentage, was among the first in Bethelia near Gaza to become Christian, and that ancestors fled under Julian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36359,
+     "words": "village to village. My grandfather and many of my ancestors were"
+    },
+    {
+     "line": 36361,
+     "words": "with his own family and that of Alaphion, had been the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "He practised as an advocate: while writing, he says that Aquilinus is an advocate in the same court of justice as his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28468,
+     "words": "even at the present time residing with us, and who is an advocate in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The editors disagree on his birth. Hartranft places it between 370 and 380; the memoir printed with the text says about the beginning of the fifth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21792,
+     "words": "We may place the date of"
+    },
+    {
+     "line": 26015,
+     "words": "Our author himself seems to have been born about the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Hartranft argues that the work was begun about the latter part of 443 and probably finished by 447 or 448. The memoir also puts its start about 443.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 22476,
+     "words": "Taking all these points together, it would seem that the work was begun"
+    },
+    {
+     "line": 22483,
+     "words": "years, and the end was reached before any considerable outbreak of the"
+    },
+    {
+     "line": 26033,
+     "words": "The work before us seems to have been commenced about the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Sozomen proposed to reach the seventeenth consulship of Theodosius, 439. Hartranft judges the work unfinished, running continuously only to Honorius's death in 423.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24822,
+     "words": "That it is unfinished cannot be doubted"
+    },
+    {
+     "line": 23762,
+     "words": "The work was to have covered the time from 323 to 439"
+    },
+    {
+     "line": 26189,
+     "words": "and stretches to thy seventeenth consulship."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The memoir says the work is generally admitted to have suffered alterations and mutilations. Hartranft thinks it more likely that we have all Sozomen wrote.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26035,
+     "words": "generally admitted to have suffered many alterations and mutilations"
+    },
+    {
+     "line": 24862,
+     "words": "That we have all that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He dedicates the history to the emperor Theodosius and asks him to examine it and correct it by adding or removing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26178,
+     "words": "whom can I do this more appropriately"
+    },
+    {
+     "line": 26184,
+     "words": "facts and purify it by thy labors, out of thy accurate knowledge,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "He gives as his motive the marvelous change by which ancient cults had fallen into contempt, asking why he should not write a history of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26348,
+     "words": "Since then so divine and marvelous a change has taken"
+    },
+    {
+     "line": 26354,
+     "words": "why should not I rise above myself, and write a history of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A church history in nine books. He says it also takes in religion among Persians and barbarians, and the founders of monasticism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26195,
+     "words": "I deemed it proper to divide the whole work into nine parts"
+    },
+    {
+     "line": 26431,
+     "words": "but it seemed more advisable to include, as far as"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He says he used his own experience, reports of those who knew, laws on religion, synod proceedings and letters of rulers and priests, often summarising documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26384,
+     "words": "I shall record the transactions with which I have been"
+    },
+    {
+     "line": 26388,
+     "words": "amongst the established laws appertaining to religion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Hartranft concludes that Sozomen took Socrates as his main guide, while consulting sources himself and adding much, and rejects calling him a mere plagiarist.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 24664,
+     "words": "Sozomen took Socrates for a guide in the main"
+    },
+    {
+     "line": 24632,
+     "words": "To assail Sozomen as if he were a deliberate thief"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He writes as an adherent of the Catholic Church, whose doctrine he calls shown to be the most genuine, and faults sects for collecting only documents that favoured them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26421,
+     "words": "to regard everything as secondary in importance to truth; moreover, the"
+    },
+    {
+     "line": 26407,
+     "words": "the time to side with them. Intent upon maintaining the orthodoxy of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He admires the monks, and wishes to leave a record of their way of life so that others may follow their example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26441,
+     "words": "towards them, nor willing to consign their virtue to oblivion"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Hartranft warns that vague phrases such as 'it is said' often leave no way to judge his sources, and grants critics some justice for this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24586,
+     "words": "One has no assurance of either the method or the"
+    },
+    {
+     "line": 24589,
+     "words": "general worth, and it must be conceded with some degree of justice"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The work was written in Greek and is read here in English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21650,
+     "words": "translated from the greek."
+    },
+    {
+     "line": 21834,
+     "words": "The main body of his studies was conducted in the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is a translation revised by Chester D. Hartranft of Hartford Theological Seminary, printed with his long introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21652,
+     "words": "Revised by Chester d. Hartranft,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a direct statement of where the history was written: Hartranft's introduction on his life, lines 21661-22140, the memoir, lines 25992-26056, and Book I, ch. 1"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How he gathered evidence and weighed partisan records",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    26384,
+    26427
+   ],
+   "anchor": {
+    "line": 26397,
+    "words": "tend to the elucidation of truth. If any one who is ignorant of past"
+   },
+   "speaker": "Sozomen, in his own voice",
+   "questions": [],
+   "establishes": "He lists his sources, warns that each party collected letters favouring its own view and left out the rest, and says truth comes first.",
+   "limit": "A statement of intent, made from the Catholic side. It does not show how well each later chapter meets it."
+  },
+  {
+   "id": "p2",
+   "label": "Differences of custom between churches",
+   "ref": "Book VII, ch. 19",
+   "lines": [
+    41764,
+    41849
+   ],
+   "anchor": {
+    "line": 41813,
+    "words": "In some churches the interval called Quadragesima, which occurs before"
+   },
+   "speaker": "Sozomen, surveying customs, partly from what he had seen",
+   "questions": [
+    "C7.S6",
+    "C7.S4",
+    "C7.S5",
+    "C6.S1"
+   ],
+   "establishes": "He reports agreement to differ over the Passover date, and varied practice in bishops, deacons, preaching, fasting before Easter, times of assembly and books read.",
+   "limit": "A survey partly from observation and partly from report. The 1890 notes correct some details, including which bishop of Rome dealt with Polycarp."
+  },
+  {
+   "id": "p3",
+   "label": "Symeon and Usthazanes die under Sapor",
+   "ref": "Book II, chs. 9-10",
+   "lines": [
+    28869,
+    28999
+   ],
+   "anchor": {
+    "line": 28896,
+    "words": "was his aim. Afterwards, however, he commanded that the priests and"
+   },
+   "speaker": "Sozomen, narrating, with speeches by Symeon and Usthazanes",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "He tells of heavy taxes, the killing of clergy, a eunuch who repents of worshiping the sun and dies, and Symeon's execution after a hundred others.",
+   "limit": "A Greek writer's account from outside Persia; an 1890 note supposes an early translation of Persian acts. It blames Jews along with the magi."
+  },
+  {
+   "id": "p4",
+   "label": "Ephraim's hymns and his relief of famine sufferers",
+   "ref": "Book III, ch. 16",
+   "lines": [
+    32042,
+    32179
+   ],
+   "anchor": {
+    "line": 32141,
+    "words": "the solitary ceil in which he pursued philosophy, and rebuked the rich"
+   },
+   "speaker": "Sozomen, praising Ephraim",
+   "questions": [
+    "C10.S4",
+    "C7.S4"
+   ],
+   "establishes": "He says Ephraim wrote hymns to counter songs carrying other teaching, rebuked Edessa's rich during famine, and used their money to tend the sick, natives and foreigners.",
+   "limit": "Admiring biography from a later writer, with anecdotes marked as hearsay. He says Ephraim rose no higher than deacon."
+  },
+  {
+   "id": "p5",
+   "label": "What the monks' 'philosophy' was and where it began",
+   "ref": "Book I, ch. 12",
+   "lines": [
+    27197,
+    27303
+   ],
+   "anchor": {
+    "line": 27244,
+    "words": "inure themselves through the whole of life to be content with little"
+   },
+   "speaker": "Sozomen, describing the monks",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He praises their restraint of bodily desires, patience, poverty and help for those in need, and reports differing accounts of how this life began.",
+   "limit": "An idealised portrait by an admirer, not a description of any one community. His reading of Philo as describing Jews who had become Christians is his own conclusion."
+  },
+  {
+   "id": "p6",
+   "label": "Ambrose bars Theodosius after the Thessalonica killings",
+   "ref": "Book VII, ch. 25",
+   "lines": [
+    42147,
+    42221
+   ],
+   "anchor": {
+    "line": 42163,
+    "words": "multitude, “Stand back! a man defiled by sin, and with hands"
+   },
+   "speaker": "Sozomen, narrating, with words he gives to Ambrose",
+   "questions": [
+    "C7.S5",
+    "C9.S4"
+   ],
+   "establishes": "In this account Ambrose refuses the emperor entry; Theodosius confesses, does penance, and enacts a thirty-day delay before death sentences are carried out.",
+   "limit": "Told by an eastern writer decades later. The speech is as he reports it; an 1890 note says the law is not extant."
+  },
+  {
+   "id": "p7",
+   "label": "John advises Olympias on how to give",
+   "ref": "Book VIII, ch. 9",
+   "lines": [
+    43201,
+    43248
+   ],
+   "anchor": {
+    "line": 43217,
+    "words": "I applaud your intentions; but would have you know that those"
+   },
+   "speaker": "Sozomen, reporting John Chrysostom's counsel to Olympias",
+   "questions": [
+    "C10.S2",
+    "C6.S6"
+   ],
+   "establishes": "Olympias, a widow ordained deaconess, gave freely to any who asked; John urged her to give according to need, and this fed hostility towards him.",
+   "limit": "One exchange between a bishop and a wealthy woman, told inside the story of John's enemies. It is not a general rule of giving."
+  },
+  {
+   "id": "p8",
+   "label": "Julian's letter on Christian care for strangers and the poor",
+   "ref": "Book V, ch. 16",
+   "lines": [
+    36406,
+    36515
+   ],
+   "anchor": {
+    "line": 36459,
+    "words": "effected? Ought we not rather to consider that the progress of Atheism"
+   },
+   "speaker": "The emperor Julian, in a letter Sozomen quotes, after Sozomen's introduction",
+   "questions": [
+    "C10.S4",
+    "C11.S2"
+   ],
+   "establishes": "Julian attributes Christianity's growth to kindness to strangers, care for the dead and seeming gravity of life, and tells a pagan high priest to set up hostels and share out supplies.",
+   "limit": "An opponent's view, meant to stir pagans to compete; 'Atheism' and 'Galileans' are his words for Christianity and Christians."
+  }
+ ]
+}

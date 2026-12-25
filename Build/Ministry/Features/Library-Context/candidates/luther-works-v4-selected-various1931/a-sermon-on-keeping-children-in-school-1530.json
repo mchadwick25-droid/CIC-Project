@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/a-sermon-on-keeping-children-in-school-1530",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "Luther's Sermon on Keeping Children in School (1530)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--keeping-children-in-school"
+ ],
+ "work_lines": [
+  6204,
+  8523
+ ],
+ "in_brief": "Luther's 1530 exhortation to pastors and parents to keep children in school. It argues that the church needs preachers and teachers, and that worldly government needs educated jurists and secretaries. It ends by saying government should compel parents to keep children, especially able ones, in school.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Martin Luther writes in his own name; the dedicatory letter is signed 'Mart. Luther'. The volume's Contents give this English translation to C. M. Jacobs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6314,
+     "words": "I have composed a sermon to the preachers here and there"
+    },
+    {
+     "line": 6483,
+     "words": "MART. LUTHER."
+    },
+    {
+     "line": 109,
+     "words": "Translation (CM* JfAcoss)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Jacobs, the 1931 introducer, says the start date is unknown, the work was finished on July 15, 1530, and it was first printed on August 1, 1530.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6237,
+     "words": "We do not know the date when"
+    },
+    {
+     "line": 6238,
+     "words": "it was completed July 15th and the first edition came from the press August 1st"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Jacobs says Luther wrote it at the castle of Coburg, while the diet was sitting at Augsburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6235,
+     "words": "was in session at Augsburg, and he spent the time at the castle of"
+    },
+    {
+     "line": 6236,
+     "words": "Coburg, where he had greater leisure than in Wittenberg"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The sermon goes out to pastors and preachers, so that they will urge their people to keep their children in school.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6490,
+     "words": "TO ALL MY DEAR FRIENDS"
+    },
+    {
+     "line": 6314,
+     "words": "I have composed a sermon to the preachers here and there, to the effect that they shall exhort their people"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Luther dedicates it to Lazarus Spengler, of the city of Nuremberg, hoping that his name will win it respect and readers among the city's burghers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6304,
+     "words": "Lazarus Spengler"
+    },
+    {
+     "line": 6320,
+     "words": "I have published it under your name"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Luther says people, thinking the old careers of monk, nun and priest offer no more hope, take children from school and turn them to making a living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6510,
+     "words": "He puts the mischievous idea into their minds that because there is no hope for monkery"
+    },
+    {
+     "line": 6618,
+     "words": "the common people are indifferent to the maintenance of the schools"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an exhortation in sermon form, giving preachers material. Luther says it grew almost into a book; he also says he has preached it more than once.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6316,
+     "words": "The thing has grown under my hands and become almost a book"
+    },
+    {
+     "line": 6596,
+     "words": "I have sent you this sermon of mine, which I have preached more than once"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Luther refers to his earlier book to city councillors. Jacobs says that one argues for founding schools and this one for using them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6593,
+     "words": "I have previously published a book to the Councillors"
+    },
+    {
+     "line": 6252,
+     "words": "two works are complementary. The earlier argues for the establishment"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks for the Lutheran side: it rejects the monastic and mass-priest clergy of the time and puts the office of preaching and sacraments in their place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6666,
+     "words": "I am not thinking, however, of the present spiritual estate"
+    },
+    {
+     "line": 6676,
+     "words": "But the estate of which I am thinking is that which has the office of preach"
+    },
+    {
+     "line": 7067,
+     "words": "The sophists accuse us Lutherans of not teaching good"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "A translator's note on a pun quotes Luther's own words in German, the language this English renders.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7676,
+     "words": "The play on words cannot he rendered into English. Luther writes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Philadelphia Edition's English of 1931, made from Clemen's text; Jacobs also notes an earlier English translation by F. V. N. Painter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6276,
+     "words": "There is an English translation in F. V. N."
+    },
+    {
+     "line": 6277,
+     "words": "The following translation is from the text of Clemen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, so page headings and marginal notes break into sentences and some words are misread.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Raw djvu OCR with this header prepended"
+    },
+    {
+     "line": 9,
+     "words": "The OCR is readable with occasional misreadings"
+    },
+    {
+     "line": 6529,
+     "words": "Keepinr Children Out af Schoul"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Luther's numbers of parishes and pupils are his own rough estimates, partly from what he heard as a student.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7321,
+     "words": "When I was a young student, I heard it said that"
+    },
+    {
+     "line": 7338,
+     "words": "I estimate that there are scarcely eight hundred"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The devil's new trick: taking children out of school",
+   "ref": "Preface to the pastors",
+   "lines": [
+    6490,
+    6607
+   ],
+   "anchor": {
+    "line": 6506,
+    "words": "Among his wiles, one of the very greatest"
+   },
+   "speaker": "Luther, to pastors and preachers",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Luther sees parents' neglect of schooling as the devil's work and tells pastors they must warn and press their people.",
+   "limit": "Luther's own reading of his moment, in polemical terms; not a measured account of why enrolment fell."
+  },
+  {
+   "id": "p2",
+   "label": "The office of preaching, not monastic clergy",
+   "ref": "First part: the spiritual estate",
+   "lines": [
+    6635,
+    6744
+   ],
+   "anchor": {
+    "line": 6676,
+    "words": "But the estate of which I am thinking is that which has the office of preach"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Luther counts pastors, teachers, preachers, lectors, chaplains, sacristans and school-teachers within the estate that serves Word and sacraments.",
+   "limit": "A Lutheran argument against monastic clergy; its account of earlier priesthood is an opponent's."
+  },
+  {
+   "id": "p3",
+   "label": "Parents owe a child to God's service",
+   "ref": "First part",
+   "lines": [
+    6746,
+    6850
+   ],
+   "anchor": {
+    "line": 6769,
+    "words": "He has not given you children and the means to support"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He tells parents that children are more God's than theirs, and that withholding an able child from ministry brings guilt and judgment.",
+   "limit": "Sharp preaching aimed at parents who can afford it and whose child is able or willing."
+  },
+  {
+   "id": "p4",
+   "label": "Not every boy a preacher, but ordinary pastors needed",
+   "ref": "First part: education not for the ministry only",
+   "lines": [
+    7194,
+    7258
+   ],
+   "anchor": {
+    "line": 7194,
+    "words": "By what I have said I do not want to insist that every man"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "Luther wants able boys, especially poor ones, kept at study, others taught some Latin, and ordinary pastors who can use Latin.",
+   "limit": "Concerns boys; he excludes heirs of lords. His remark about women and children concerns learning from German books and sermons."
+  },
+  {
+   "id": "p5",
+   "label": "Worldly government as God's ordinance",
+   "ref": "Second part: temporal profit and loss",
+   "lines": [
+    7471,
+    7660
+   ],
+   "anchor": {
+    "line": 7494,
+    "words": "Nevertheless it is a glorious ordinance of God"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Luther ranks government far below preaching yet calls it God's gift that protects life, family and property, and needs wisdom and law.",
+   "limit": "One theologian's case for training jurists in Germany under imperial law."
+  },
+  {
+   "id": "p6",
+   "label": "Luther begged bread as a schoolboy",
+   "ref": "Second part",
+   "lines": [
+    8190,
+    8219
+   ],
+   "anchor": {
+    "line": 8193,
+    "words": "I too was such a"
+   },
+   "speaker": "Luther, about himself",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Luther says that as a schoolboy he got bread at house doors, especially at Eisenach, and that his father later kept him at Erfurt university.",
+   "limit": "His own brief recollection, told to persuade; the sense of the nickname is given in a note."
+  },
+  {
+   "id": "p7",
+   "label": "The schoolmaster's work",
+   "ref": "Second part: other kinds of scholars",
+   "lines": [
+    8270,
+    8310
+   ],
+   "anchor": {
+    "line": 8298,
+    "words": "I myself, if I could leave the"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Luther says a faithful schoolmaster can never be repaid enough, and ranks teaching boys next to preaching.",
+   "limit": "Personal judgement in an exhortation; 'boys' is the word the translation uses."
+  },
+  {
+   "id": "p8",
+   "label": "Government may compel schooling and help the poor",
+   "ref": "Conclusion",
+   "lines": [
+    8470,
+    8516
+   ],
+   "anchor": {
+    "line": 8470,
+    "words": "But I hold that it is the duty of the government to compel"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "Luther holds that government should compel parents to keep children, especially able ones, in school, help poor ones from church property, and that the rich should leave bequests.",
+   "limit": "His proposal, addressed to rulers and the wealthy; it shows no law passed or practice followed."
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf107-augustine-homilies-john-soliloquies/ten-homilies-on-the-first-epistle-of-john-in-epistulam-ioann",
+ "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+ "title": "Ten Homilies on the First Epistle of John (Augustine)",
+ "row_ids": [
+  "npnf107_augustine-homilies-john-soliloquies--ten-homilies-on-the-first-epistle-of-john-in-epistulam"
+ ],
+ "work_lines": [
+  13626,
+  16508
+ ],
+ "in_brief": "Augustine's sermons on 1 John, begun in Easter week, with love as their main theme and repeated arguments against the Donatists. The held editors put them about 416 or later. The exposition breaks off before the end of the letter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are Augustine's sermons on 1 John. The general preface says his homilies were delivered without a written text, taken down by scribes and slightly revised by him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "taken down by scribes and slightly revised"
+    },
+    {
+     "line": 409,
+     "words": "The Homilies on the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Augustine interrupted his preaching on John's Gospel for the holy days after Easter and chose this letter as something that might be finished within that week.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13737,
+     "words": "the Gospel according to John, read in orderly course of lessons"
+    },
+    {
+     "line": 13741,
+     "words": "as might be finished in these seven or eight days"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The held editors give different indications: the general preface puts them about 416 or later, or shortly afterwards; another introduction in the series gives 417.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "delivered them to his flock at Hippo about"
+    },
+    {
+     "line": 412,
+     "words": "were preached about the same time as those on the Gospel"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2558,
+     "words": "ten Homilies on the First Epistle of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "A church congregation at Easter time. It includes people just baptised, called infants, whose sins the preacher says have been cleansed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13893,
+     "words": "even now, in the name of Christ whom these"
+    },
+    {
+     "line": 13899,
+     "words": "have all their sins been cleansed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Preached exposition of the letter, verse by verse in order, with love as the chief theme from the start.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13742,
+     "words": "charity is above all commended"
+    },
+    {
+     "line": 14983,
+     "words": "nothing in it is so commended as charity"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The preacher argues for the Catholic side against the Donatists, whom he charges with breaking from the church spread through the whole world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14173,
+     "words": "there are but these two tongues on the side of Donatus"
+    },
+    {
+     "line": 14511,
+     "words": "they went out from us, and turned Donatists"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Donatist replies appear only as the preacher reports them in order to answer them, for instance that they are the persecuted and not the persecutors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16308,
+     "words": "We are the persecuted, not the persecutors"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The exposition breaks off: the editor says the rest of Homily X is missing from all manuscripts and that Augustine seems not to have completed the whole letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16333,
+     "words": "The remainder of the Homily is wanting in all the manuscripts"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The extracts printed after Homily X come from other works of Augustine, added by the editor; they are not part of these sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16334,
+     "words": "the following extracts from other works of St. Augustin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is an English translation from Latin by H. Browne, revised by J. H. Myers; the introduction says omissions found against the Latin were supplied.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "The translation by Rev. H. Browne is taken from the Oxford Library of the Fathers"
+    },
+    {
+     "line": 13679,
+     "words": "several omissions, twelve at least, have been discovered"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The introduction says the homilies give a nearly complete text of the epistle and that Augustine followed an old Latin version of the New Testament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13678,
+     "words": "He followed the old Itala"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The title addresses the letter \"to the Parthians\". The editor says Augustine's manuscripts agree on it and that Possidius lists the work so, and Augustine nowhere explains it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13705,
+     "words": "the manuscript copies of St. Augustin all agree"
+    },
+    {
+     "line": 13705,
+     "words": "the Indiculus of Posidius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The sermons stand beside the homilies on John's Gospel: Augustine says he will not leave John's side by preaching on his epistle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13741,
+     "words": "the order which we had undertaken is of necessity for a little while intermitted"
+    },
+    {
+     "line": 13742,
+     "words": "we may in discoursing upon his Epistle not go from his side"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement naming the town of preaching: the introduction and prologue, lines 13659-13749, and the general preface, lines 397-416, which names Hippo for the Gospel tractates"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sins after baptism: confess and love",
+   "ref": "Homily I, 5-7",
+   "lines": [
+    13858,
+    13939
+   ],
+   "anchor": {
+    "line": 13884,
+    "words": "And what are we to do about our sins"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C4.S4",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "Past sins are pardoned in baptism; later sins remain even in the faithful, to be met by confession, humility, love and Christ as advocate, without presuming on pardon.",
+   "limit": "One preacher's teaching to his congregation on this text; it concerns owning oneself a sinner before God and others, and should not be read as a church procedure for penance."
+  },
+  {
+   "id": "p2",
+   "label": "Those who went out: antichrists and the Donatists",
+   "ref": "Homily III, 4-8",
+   "lines": [
+    14445,
+    14541
+   ],
+   "anchor": {
+    "line": 14504,
+    "words": "all who go out from the Church"
+   },
+   "speaker": "Augustine preaching; he voices a difficulty about what the other side confesses",
+   "questions": [
+    "C6.S5",
+    "C14.S7"
+   ],
+   "establishes": "He calls all who leave the church's unity antichrists, applies this to Donatists, then widens it to anyone who denies Christ by deeds.",
+   "limit": "A partisan sermon in a live dispute; the other side appears only as the preacher reports it.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p3",
+   "label": "Baptism without love",
+   "ref": "Homily V, 6-7",
+   "lines": [
+    14974,
+    15009
+   ],
+   "anchor": {
+    "line": 14996,
+    "words": "all be baptized"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Baptism is a great and holy sacrament, yet without love it does not show a person born of God; love alone marks God's children.",
+   "limit": "A sermon's argument with the quarrel over unity behind it; he still calls baptism a great and holy sacrament."
+  },
+  {
+   "id": "p4",
+   "label": "Asking and not receiving",
+   "ref": "Homily VI, 5-8",
+   "lines": [
+    15192,
+    15262
+   ],
+   "anchor": {
+    "line": 15215,
+    "words": "Because it was not good for him"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "Using Paul's thorn and the devil's request for Job, he argues God may refuse a wish while hearing the person for salvation.",
+   "limit": "A pastoral explanation from one preacher, resting on his reading of these scriptures."
+  },
+  {
+   "id": "p5",
+   "label": "Tongues then and now",
+   "ref": "Homily VI, 10",
+   "lines": [
+    15285,
+    15301
+   ],
+   "anchor": {
+    "line": 15290,
+    "words": "That thing was done for a betokening, and it passed away"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He says speaking in tongues was a sign for its time and passed away; the Spirit's presence is now known by love of the brothers and of the church's peace.",
+   "limit": "One bishop's view in his own day, not a statement about what all Christians then believed or experienced."
+  },
+  {
+   "id": "p6",
+   "label": "Love is God; love, and do what thou wilt",
+   "ref": "Homily VII, 5-8",
+   "lines": [
+    15481,
+    15532
+   ],
+   "anchor": {
+    "line": 15530,
+    "words": "Love, and do what thou wilt"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "He explains how love is from God and is God, then argues that intention distinguishes deeds: a father's beating and a kidnapper's caress.",
+   "limit": "The famous saying belongs to this argument about discipline done out of love; it should not be quoted apart from it."
+  },
+  {
+   "id": "p7",
+   "label": "Fear of judgment and the love that casts it out",
+   "ref": "Homily IX, 4-6",
+   "lines": [
+    15926,
+    15978
+   ],
+   "anchor": {
+    "line": 15956,
+    "words": "Fear is the healing operation"
+   },
+   "speaker": "Augustine preaching",
+   "questions": [
+    "C3.S1",
+    "C4.S4"
+   ],
+   "establishes": "Fear of punishment comes first and makes room for love; a second, lasting fear is the fear of losing God, shown by two wives.",
+   "limit": "A preacher's teaching using the marriage image of his time; the image is an illustration, not a teaching about marriage."
+  },
+  {
+   "id": "p8",
+   "label": "Honouring the Head and trampling the members",
+   "ref": "Homily X, 8-10",
+   "lines": [
+    16266,
+    16330
+   ],
+   "anchor": {
+    "line": 16279,
+    "words": "If thou hast cut thyself off from His Body"
+   },
+   "speaker": "Augustine preaching; the other side's reply is quoted",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Christ's body is spread over the whole earth, so love confined to one region, Africa, divides it; those who leave persecute his members.",
+   "limit": "Directed against the Donatists; the homily breaks off soon after.",
+   "read_with": "p2"
+  }
+ ]
+}

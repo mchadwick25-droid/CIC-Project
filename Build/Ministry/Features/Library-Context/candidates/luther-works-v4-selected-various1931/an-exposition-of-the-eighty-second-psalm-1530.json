@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/an-exposition-of-the-eighty-second-psalm-1530",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "An Exposition of the Eighty-Second Psalm (1530)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--exposition-of-the-eighty-second-psalm"
+ ],
+ "work_lines": [
+  13622,
+  15630
+ ],
+ "in_brief": "Luther explains Psalm 82 as counsel for rulers and preachers. Rulers hold God's office and must be obeyed, yet preachers must rebuke them openly. A good ruler protects God's Word, gives the poor justice and keeps peace. Luther also argues that rulers should punish seditious and blasphemous teachers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks as a preacher in Wittenberg and a Doctor of Holy Scripture, answering an objection to his own teaching by books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15201,
+     "words": "Wittenberg?’' I answer : I have never wanted to"
+    },
+    {
+     "line": 15204,
+     "words": "Doctor of Holy Scripture against my will"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This English is by Charles M. Jacobs, translated from the Weimar edition's text, and printed in volume four of the 1931 Philadelphia Edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13696,
+     "words": "translation is made from the Weimar text"
+    },
+    {
+     "line": 13701,
+     "words": "CHARLES M. JACOBS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Jacobs says Luther was working on it before March 17, 1530, and finished before April 12, probably before leaving Wittenberg for Coburg on April 13.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13684,
+     "words": "working at it before March 17, 1530"
+    },
+    {
+     "line": 13687,
+     "words": "work was completed before April 12"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jacobs judges that the treatise seems to owe its origin to the visitation of the Saxon churches and what it revealed about actual conditions there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13668,
+     "words": "seems to have owed its"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Jacobs says the section on tolerating false doctrine was inserted, apparently at Lazarus Spengler's suggestion, passed to Luther through Veit Dietrich.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13684,
+     "words": "The section on the toleration of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Jacobs reports that the first Wittenberg edition sold out before June 3, and two Latin translations appeared before the end of 1531.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13690,
+     "words": "edition was sold out before June 3rd"
+    },
+    {
+     "line": 13691,
+     "words": "two different Latin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The work prints Psalm 82 and then explains it verse by verse, turning it into counsel on what rulers and preachers should and should not do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13714,
+     "words": "THE \n\nEIGHTY-SECOND PSALM \n\nTRANSLATED AND EXPLAINED"
+    },
+    {
+     "line": 14660,
+     "words": "These three verses, then, include all the princely virtues"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Jacobs calls it a \"Mirror for Magistrates\" and says Luther was not a scientific exegete in any modern sense but aimed at existing problems.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13657,
+     "words": "A Mirror for Magistrates"
+    },
+    {
+     "line": 13643,
+     "words": "was not a scientific exegete in any modern sense"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The argument addresses both rulers and preachers: it tells princes to keep its verses before them, and warns pastors and rulers about uncalled preachers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14285,
+     "words": "prince should have painted on the wall of his chamber"
+    },
+    {
+     "line": 15164,
+     "words": "to warn both pastors and rulers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Luther argues against two sides at once: rulers who will not be rebuked, and preachers such as Muenzer and Carlstadt who court the peasants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14265,
+     "words": "They are poisonous and dangerous preachers who take the"
+    },
+    {
+     "line": 14267,
+     "words": "the peasants like Muenzer"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The editor's notes quote Luther's German words behind the English, and say his word Gemeine means both \"congregation\" and \"community\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13993,
+     "words": "means both ‘‘congregation” and “community”"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He says rulers must punish seditious teachers and blasphemers, and that one who will neither prove a call nor keep silent should be handed to \"Master Hans\", the executioner or jailer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14874,
+     "words": "to be punished by the rulers"
+    },
+    {
+     "line": 15194,
+     "words": "hand the knave over to the right"
+    },
+    {
+     "line": 15228,
+     "words": "The jailer or executioner"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The speeches beginning \"Will you rebuke us\" or \"Do we not recognize\" are voices Luther puts in rulers' mouths to answer them, not his own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13834,
+     "words": "Will you rebuke us and teach us"
+    },
+    {
+     "line": 15455,
+     "words": "Do we not recognize that we have this"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Luther holds that rulership is God's ordinance and rulers must be obeyed, but that preachers holding office must rebuke them openly by God's Word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13890,
+     "words": "and that men ought to obey them, as His officers"
+    },
+    {
+     "line": 14215,
+     "words": "shall rebuke and judge their gods"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He names three virtues of a ruler: furthering God's Word, making just laws for the poor, and keeping peace against violence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14384,
+     "words": "The second virtue of a prince is to help the poor"
+    },
+    {
+     "line": 14605,
+     "words": "These, then, are the three chief virtues of the gods"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Psalm: rulers who reject the Gospel's rebuke",
+   "ref": "Preface",
+   "lines": [
+    13753,
+    13852
+   ],
+   "anchor": {
+    "line": 13799,
+    "words": "they will not allow it to rebuke their wickedness"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther says the Gospel freed rulers from clergy domination and taught that temporal rule is God's ordinance, and that rulers now refuse its rebuke.",
+   "limit": "His polemical account of his own time, not a neutral history of church and state."
+  },
+  {
+   "id": "p2",
+   "label": "Rulers as gods: obey them, God judges them",
+   "ref": "Verse 1",
+   "lines": [
+    13853,
+    14059
+   ],
+   "anchor": {
+    "line": 13944,
+    "words": "Let no one undertake to judge the gods"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Rulers hold God's office and must be obeyed; subjects may not take the sword to judge them, because God himself will punish wicked rulers.",
+   "limit": "Luther's exposition of one psalm verse, written for his own day; it answers revolt and self-willed rulers together."
+  },
+  {
+   "id": "p3",
+   "label": "A called preacher must rebuke rulers openly",
+   "ref": "Verse 1",
+   "lines": [
+    14163,
+    14280
+   ],
+   "anchor": {
+    "line": 14215,
+    "words": "shall rebuke and judge their gods"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A preacher in office must rebuke rulers openly by God's Word; those without the office should stop criticising, and secret complaint only breeds rebellion.",
+   "limit": "Luther's rule for preachers and subjects; it restricts public rebuke to those holding an office."
+  },
+  {
+   "id": "p4",
+   "label": "A prince's virtues: the Word, justice for the poor",
+   "ref": "Verses 2-4",
+   "lines": [
+    14281,
+    14487
+   ],
+   "anchor": {
+    "line": 14384,
+    "words": "The second virtue of a prince is to help the poor"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Luther ranks supporting preachers and making just laws for the poor, widows and orphans above building splendid churches or endowing a few hospitals.",
+   "limit": "An ideal for rulers; later in the work he says princes mostly do the opposite."
+  },
+  {
+   "id": "p5",
+   "label": "Should rulers punish false teaching?",
+   "ref": "After verses 2-4",
+   "lines": [
+    14862,
+    15042
+   ],
+   "anchor": {
+    "line": 14864,
+    "words": "Are they also to put"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Rulers should punish seditious teachers and blasphemers, hear disputes where two parties claim Scripture, and silence quarrels over mere custom; he says no one is forced to believe.",
+   "limit": "Luther's own position in 1530 on coercing teachers; the distinction between forbidding teaching and forcing belief is his."
+  },
+  {
+   "id": "p6",
+   "label": "No preaching without a call; corner preachers",
+   "ref": "After verses 2-4",
+   "lines": [
+    15043,
+    15198
+   ],
+   "anchor": {
+    "line": 15043,
+    "words": "What I say about public preaching"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1",
+    "C9.S5"
+   ],
+   "establishes": "Private and secret preaching is not to be tolerated; hearers must report uninvited preachers, and though all Christians are priests, not all are pastors.",
+   "limit": "His answer to the unauthorised preachers he names and fears; it does not describe how any town actually enforced this."
+  },
+  {
+   "id": "p7",
+   "label": "Objections: Luther's books, the Jews, persecutors",
+   "ref": "After verses 2-4",
+   "lines": [
+    15199,
+    15293
+   ],
+   "anchor": {
+    "line": 15249,
+    "words": "tolerate the Jews, who blaspheme the Lord Christ"
+   },
+   "speaker": "Luther, after stating each objection",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Asked why Jews are tolerated, he answers they are outside the Church, hold no public office and may not blaspheme publicly; he defends punishing false prophets despite persecutors.",
+   "limit": "The objections are stated to be answered. His words on Jews are one polemical answer from 1530."
+  }
+ ]
+}
