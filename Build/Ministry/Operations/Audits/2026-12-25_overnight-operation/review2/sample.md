@@ -38,3 +38,9 @@ Seed: `20261225` (Python `random.Random`), used once for W1c and once for W2.
 - 15 of the 53 new passages, by seed: syr-016, gallic-016, alx-019, witt-015, lpc-020, syr-015, ijc-026, syr-013, don-010, lpc-022, pahc-019, don-009, syr-014, pahc-018, lpc-018. Also rzg-047 and findings F15 to F17, as the coordinator asked.
 - 10 of the 87 rows called answered, by seed, with every passage behind them: lpc C13.S1, S2 and S6, ijc C11.S3, cappadocian C4.S3 and C13.S6, rzg C11.S1 and C13.S3, witt C5.S8 and C10.S6.
 - 5 of the 41 rows with no answer, by seed: ijc C8.S8, rzg C11.S4, syr C8.S7, don C8.S8, cappadocian C13.S2.
+
+**W2, third round** (at `c66c2464`, seed 2026122507)
+- All 15 new passages with a sensitivity note, 12 of the other 21 by seed, and F18: lpc-025, rzg-048, lpc-027, don-016, syr-019, gallic-019, cappadocian-025, don-012, syr-017, ijc-027, lpc-024, desert-018.
+
+**W1c third batch, the rest**
+- The 13 major findings not yet reviewed, so all 27 are done.

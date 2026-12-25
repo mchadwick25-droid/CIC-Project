@@ -1,15 +1,15 @@
 # Second review: W1c, W2 and W4c (eras 6 to 10)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `f05a327d`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `c66c2464`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
 | | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
 |---|---|---|---|---|---|---|
 | W1c blocking | 23 of 23 | 9 | 5 | 9 | 0 | 0 |
 | W1c major | 39 of 39 | 18 | 14 | 5 | 2 | 0 |
 | W1c third batch, blocking | 4 of 4 | 2 | 0 | 2 | 0 | 0 |
-| W1c third batch, major | 14 of 27 | 11 | 2 | 1 | 0 | 0 |
-| W2 passages | 89 of 275 | 79 | 10 | 0 | 0 | 0 |
-| W2 findings | 17 of 17 | 16 | 1 | 0 | 0 | 0 |
+| W1c third batch, major | 27 of 27 | 17 | 7 | 3 | 0 | 0 |
+| W2 passages | 116 of 311 | 99 | 17 | 0 | 0 | 0 |
+| W2 findings | 18 of 18 | 16 | 2 | 0 | 0 | 0 |
 | W4c era 7, blocking | 8 of 8 | 3 | 4 | 1 | 0 | 0 |
 | W4c era 7, major | 19 of 19 | 14 | 1 | 2 | 1 | 1 |
 | W4c eras 8 and 9, blocking | 5 of 5 | 3 | 0 | 2 | 0 | 0 |
@@ -55,11 +55,20 @@ Correct these first, since they are live:
 14. **Ambrosi of Georgia** (109): his famous answer was in print before the trial where the story sets it.
 
 ## W2: is "no answer found" safe?
-Not yet. I tested 5 of the 41 rows, and two do have something:
-- **Cappadocians on exorcism:** Gregory of Nazianzus, Oration 40.27, tells converts not to refuse it. W2 searched only Basil and Gregory of Nyssa.
-- **Zurich and Geneva on Muslims:** Calvin, *Institutes* II.6.4. The scan prints "Tiu:ks", so a search misses it.
+Safer now. I tested 5 of its first 41 rows and overturned two. W2 then searched author by author and found something for 27 of the 41. The 13 left mean "not found in our English texts", never "this world never said".
 
-The other rows that were searched and not read should be searched again, author by author. Of 10 rows called answered, 9 hold. Philosophy in the imperial church (C11.S3) is only partly answered. Many "answers" cover one part of a broad question.
+Of 10 rows called answered, 9 hold. Philosophy in the imperial church (C11.S3) is only partly answered.
+
+## Are the guards on harsh passages adequate?
+**For 10 of the 15 new passages with a sensitivity note, yes.** Luther on Amalek and Jerome on a mother's grief are well guarded. Five are too thin. They name the danger and do not say what to do:
+- **don-013**, hell. **don-015**, Petilian's charge against the Jews. **hal-020**, a named man in torment days after he died. **rzg-049**, Calvin on the Turks. **witt-020**, Old Testament killing.
+- Until a rule exists, make don-015, hal-020 and rzg-049 research entries and not quote records, as W2 did for Jerome's letter to the grieving mother.
+- **cappadocian-024 has an error of fact.** It says that Basil does not blame demons for sickness here. A few lines on he says that some sickness comes "at the request of the evil one".
+
+## Petilian, the Donatist voice (W2-F18)
+Confirmed, with two changes. Augustine copies the letter under Petilian's name and says that he leaves nothing out. No other copy survives, so that is his word alone. The passages do name him as the copyist.
+- **It is not a new discovery.** The project's own source record already calls Petilian this world's fullest voice. The gap is in October's maps and the quote records.
+- **"Documented" is too high.** The source record says Widely Accepted for the quoted words and Inferential for the shape of his argument.
 
 ## Do not apply
 - **W4c-139, the return to Etchmiadzin, not yet.** One study says that Tovma backed the man elected, against the story. His own notices on the election are not held.
@@ -89,4 +98,4 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - Whether to widen the licences named above.
 
 ## Limits
-Not reviewed: 13 major and all minor findings of W1c's third batch, 7 earlier minor W1c findings, 5 major W4c findings of eras 8 and 9 (in stories already confirmed as faulty), all minor W4c findings, five stories W4c added later as correct, 186 W2 passages (a script matched the wording of all 275 against the cited lines), and most W2 rows. One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors, for its third batch and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.
+Not reviewed: the minor findings of W1c's third batch, 7 earlier minor W1c findings, 5 major W4c findings of eras 8 and 9 (in stories already confirmed as faulty), all minor W4c findings, five stories W4c added later as correct, 195 W2 passages (a script matched the wording of all 311 against the cited lines), and most W2 rows. One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors, for its third batch and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.
