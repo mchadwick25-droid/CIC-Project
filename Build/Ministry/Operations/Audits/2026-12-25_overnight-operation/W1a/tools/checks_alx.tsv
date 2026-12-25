@@ -1,0 +1,84 @@
+alx.dw.councils	correct	npnf201_eusebius-church-history-life-of-constantine.xml	33209-33233, 41342-41380	
+alx.dw.doubt	correct	npnf201_eusebius-church-history-life-of-constantine.xml	41342-41380	The Arsinoe account is the bishop's own; see the finding on alx.demo.couldnt-believe
+alx.dw.one-church	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	32104-32722	
+alx.dw.resurrection	correct	anf04_tertullian4-minucius-felix-commodian-origen1-2.xml	41591-41602	Also npnf204 17430-17480
+alx.dw.suffering	correct	npnf201_eusebius-church-history-life-of-constantine.xml	41058-41126	Also Philocalia XXVII
+alx.story.john-young-robber	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	57240-57340	
+alx.story.origen-daring-deed	correct	npnf201_eusebius-church-history-life-of-constantine.xml	33193-33240	
+alx.story.origen-demetrius	correct	npnf201_eusebius-church-history-life-of-constantine.xml	33209-33233, 36336	
+alx.story.potamiaena	correct	npnf201_eusebius-church-history-life-of-constantine.xml	32928-32990	
+alx.demo.someone-like-me	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	38575-38590	Clement says slave, woman and unlettered may all seek wisdom
+alx.demo.who-was-jesus	correct	npnf204_athanasius-select-works-letters.xml	18744	
+alx.contested.didaskaleion-institution	correct	npnf201_eusebius-church-history-life-of-constantine.xml	28482-28520, 32796-32800	
+alx.contested.allegory-from-within	correct	npnf201_eusebius-church-history-life-of-constantine.xml	41227-41380	
+alx.contested.desert-attribution	correct	npnf204_athanasius-select-works-letters.xml	30690-32060 (sampled)	Rubenson is in copyright
+alx.contested.ecology-wide-primacy	correct	npnf204_athanasius-select-works-letters.xml	35419-35475	
+alx.contested.origen-positions	correct	npnf206_jerome-principal-works.xml	19795-19860	Could cite the condemnation at Alexandria in 400
+alx.limit.f5-women-own-words	correct	npnf201_eusebius-church-history-life-of-constantine.xml	32928-32990, 37876-38012	No text by an Alexandrian woman found in the Library
+alx.limit.faith-alone-later-frame	correct	origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt	13333-13338	Also anf02 56873-56885
+alx.figure.antony	correct	npnf204_athanasius-select-works-letters.xml	30690-32060 (sampled)	
+alx.figure.athanasius	correct	npnf202_socrates-sozomen-ecclesiastical-histories.xml	13310-13322	
+alx.figure.clement	correct	npnf203_theodoret-jerome-gennadius-rufinus.xml	40249	
+alx.figure.demetrius	correct	npnf201_eusebius-church-history-life-of-constantine.xml	36336	
+alx.figure.didymus	correct	npnf203_theodoret-jerome-gennadius-rufinus.xml	41448-41467	
+alx.figure.dionysius	correct	npnf201_eusebius-church-history-life-of-constantine.xml	41227-41380	
+alx.figure.gregory-thaumaturgus	correct	anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml	3655-3690	
+alx.figure.origen	correct	npnf201_eusebius-church-history-life-of-constantine.xml	32560-33240	
+alx.figure.pantaenus	correct	npnf201_eusebius-church-history-life-of-constantine.xml	28482-28520	Also anf02 27490-27502
+alx.force.apostolic-tradition	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	27497-27502	
+alx.force.arian-controversy	correct	npnf204_athanasius-select-works-letters.xml	19065, 41800-42090 (sampled)	
+alx.force.neoplatonic-challenge	correct	npnf201_eusebius-church-history-life-of-constantine.xml	34847-34990	
+alx.force.origen-demetrius-conflict	correct	npnf201_eusebius-church-history-life-of-constantine.xml	33209-33233, 36336	
+alx.force.post-nicene-authority-shift	correct	npnf204_athanasius-select-works-letters.xml	22738-22762	
+alx.force.knowing-impulse	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	40510-40585	
+alx.force.scripture-ongoing	uncheckable			A statement of the build's own reading; no single passage to test
+alx.force.septuagint-inheritance	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	30726-30745	
+alx.force.philonic-inheritance	uncheckable			A modern account of influence; Philo is in the Library but dependence is argued from in-copyright studies
+alx.force.platonic-environment	uncheckable			A modern account of influence
+alx.force.teacher-bishop-ongoing	correct	npnf201_eusebius-church-history-life-of-constantine.xml	32796-33233	
+alx.force.transmission-ongoing	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	27490-27502	
+alx.force.transmission-ending	correct	npnf206_jerome-principal-works.xml	19585-19860	
+alx.force.chalcedonian-fracture	uncheckable			After this world's years; marked so
+alx.force.arab-conquest	uncheckable			After this world's years; marked so
+alx.gravity.divine-pedagogy	correct	origen_philocalia_lewis1911.txt	436	
+alx.gravity.learning-community-tension	uncheckable			A modern classification; the record says so
+alx.gravity.learning-formation	correct	anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml	3655-3690	
+alx.gravity.logos-unity	uncheckable			A modern classification
+alx.gravity.scripture-formative	uncheckable			A modern classification
+alx.gravity.soul-transformation	correct	npnf204_athanasius-select-works-letters.xml	18744	
+alx.gravity.speculative-doctrinal-tension	correct	npnf206_jerome-principal-works.xml	19585-19860	
+alx.term.autexousia	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	56380-56386	
+alx.term.eikon	correct	npnf204_athanasius-select-works-letters.xml	16708-16725	'Never destroy' is a gloss on the portrait image; Athanasius does say the likeness was effaced
+alx.term.homoiosis	correct	npnf204_athanasius-select-works-letters.xml	16708-16725	
+alx.term.restoration	correct	npnf204_athanasius-select-works-letters.xml	16708-16725	
+alx.term.incarnation	correct	npnf204_athanasius-select-works-letters.xml	16708-16725, 18744	
+alx.term.methexis	correct	npnf204_athanasius-select-works-letters.xml	18744	
+alx.term.theosis	correct	npnf204_athanasius-select-works-letters.xml	18744	
+alx.term.elpis	correct	npnf204_athanasius-select-works-letters.xml	17430-17480	
+alx.term.hamartia	correct	npnf204_athanasius-select-works-letters.xml	17012-17040	Weaker than the registry card already reported: 'more a wound than only a debt'
+alx.term.photismos	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	19292	
+alx.term.baptism	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	19292	
+alx.term.kanon-pisteos	correct	anf04_tertullian4-minucius-felix-commodian-origen1-2.xml	22505-22513	
+alx.term.catechetical-school	correct	npnf202_socrates-sozomen-ecclesiastical-histories.xml	13797-13815	
+alx.term.lapsi	correct	npnf201_eusebius-church-history-life-of-constantine.xml	38823-38865	
+alx.term.allegoria	correct	npnf201_eusebius-church-history-life-of-constantine.xml	41227-41380	
+alx.term.homoousios	correct	npnf202_socrates-sozomen-ecclesiastical-histories.xml	13321	Forty-six years confirmed
+alx.term.oikos	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	25900-26729	
+alx.term.agape	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	47090-47125	
+alx.term.eucharistia	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	21715-21720	
+alx.term.fasting	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	47770, 51903-51910	
+alx.term.logikos	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	17944-17948	
+alx.term.logos	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	17944-17948	
+alx.term.nous	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	20520, 21220	
+alx.term.arete	correct	anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml	28068, 34132	
+alx.term.son-of-god	correct	npnf204_athanasius-select-works-letters.xml	42087, 43571	
+alx.term.thanatos	correct	npnf204_athanasius-select-works-letters.xml	16230-16240	
+alx.term.paideia	correct	origen_philocalia_lewis1911.txt	436	
+alx.term.christ	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.christological-reading	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.interpretation	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.scripture-as-address	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.transformation	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.word-of-god	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.oikonomia	uncheckable			A broad summary of several works; no single claim that one passage could prove or break
+alx.term.fall-descent	uncheckable			A broad summary of several works; no single claim that one passage could prove or break

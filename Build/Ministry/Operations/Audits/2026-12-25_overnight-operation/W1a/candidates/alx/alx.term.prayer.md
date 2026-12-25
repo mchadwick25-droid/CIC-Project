@@ -1,0 +1,68 @@
+---
+id: alx.term.prayer
+world_id: alexandria-catechetical
+record_type: term
+schema_version: 2
+status: draft
+register: emic
+canon_cells:
+- F4-I
+- F5-P
+confidence:
+  citation_specificity: B
+  verification_state: named-not-rechecked
+  evidentiary_weight: load-bearing
+  formation_confidence: Widely Accepted
+  divergence_note: null
+sources:
+- source_id: alx.source.clement-stromateis
+  locus: VII.7, 12
+  license: public-domain
+- source_id: alx.source.origen-de-oratione
+  locus: XII.2 (file lines 2104 and 2133-2137, Greek)
+  license: public-domain
+retrieval:
+  tier: 1
+  retrieve_when:
+  - what prayer is or does, or what happens when someone prays
+  - whether prayer is mainly speaking to God or something else
+  prefer_instead:
+  - asking about fasting as bodily preparation for prayer (retrieve alx.term.fasting)
+  - asking about a specific liturgical text rather than prayer's own character
+relations:
+- type: associated-with
+  target: alx.term.fasting
+plain_meaning: "Converse with God, spoken or silent. The soul turned toward him without distraction."
+world_word: prayer (proseuche)
+false_friend:
+- verbal speech aimed at a divine listener, as the whole of what prayer is
+- clearing the mind into a blank, contentless openness
+senses:
+  informational: God is always addressing the soul - through Scripture, through the community, through
+    what happens to a person. Prayer is not opening a channel that was otherwise silent; it is the soul
+    turning to attend to an address that never stopped.
+  evidential: 'Clement describes the one advanced in formation as praying always - by a steady orientation
+    of the soul, not constant speech (Strom. VII.12: "His whole life is prayer and converse with God";
+    VII.7: "not in a specified place... but during his whole life"). Origen says the same in On Prayer
+    XII.2: the whole life of a holy person is one great prayer, and what we usually call prayer is a part
+    of it, to be offered at least three times a day. The Library holds that work in Greek only, so the
+    English here is a rendering.'
+  personal: Someone new to prayer and someone who had prayed for decades were doing the same thing, turning
+    toward God. They differed in how deeply they received as formation deepened.
+  translational: Isn't prayer just asking God for things? Clement called prayer converse with God, and
+    held that it can be silent, as the soul turns toward God without distraction. Asking was part of it,
+    but not the whole.
+quick_meaning: "Converse with God: the soul turning toward him, aloud or in silence."
+distortion_risk: high
+use_note:
+  means: Prayer meant converse with God, spoken or silent, the soul turning toward him without distraction.
+  not_for:
+  - describing it as speech aimed at a divine listener and nothing more
+  - describing it as emptying the mind into a blank openness
+  - quoting Origen's On Prayer as if our English were a published translation
+  years:
+    from: 180
+    to: 254
+  status: provisional
+---
+Imported from the old system's richer lexicon (alexlex028, "Prayer").

@@ -22,6 +22,9 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: V.10-VI.26 (school notices; HIGH-risk screen applies)
   license: public-domain
+- source_id: alx.source.didymus-on-the-holy-spirit
+  locus: 1-2 (file lines 7484-7540)
+  license: public-domain
 - source_id: alx.source.clement-paidagogos
   locus: 'III.12 (anf02 lines 26725-26729: ''Domestics, too, are to be treated like ourselves; for they
     are human beings, as we are'')'
@@ -37,26 +40,53 @@ formation_logic: 'Formation as transformation of the whole person toward God, wi
   the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching
   the non-literate majority without literacy).'
 thin_topics:
-- keywords: ["women's own words", "female author", "her own voice"]
-  note: "We have no text written by a Christian woman of Alexandria in our years; women appear taught, remembered, and acting (Potamiaena, Origen's mother) but never in their own words."
-- keywords: ["ordinary believer", "non-literate", "everyday members", "common people"]
-  note: "All the texts we have are literate and Greek-educated; the non-literate majority is reached by the whole-community channel (baptism, Eucharist, the Paschal calendar) but never heard from directly."
-- keywords: ["rural", "Coptic", "village", "countryside"]
-  note: "Rural and Coptic-speaking Egypt is structurally thin; the Arsinoite villagers appear only in their bishop's own account of persuading them, never in their own voice."
-- keywords: ["enslaved", "slaves", "slavery", "household servants"]
-  note: "We have no enslaved person's story from inside a Christian household; wholly absent as a subject."
-- keywords: ["Didymus", "late fourth century teaching", "post-Nicene school"]
-  note: "We cannot speak for Didymus in his own words; his books cannot be quoted here."
-- keywords: ["child", "children's own story"]
-  note: "We have no child's story beyond children appearing in others' arcs."
-- keywords: ["deathbed", "ordinary death"]
-  note: "Death is narrated only at scale (plague) or as martyrdom; we have no ordinary member's own deathbed account."
+- keywords:
+  - women's own words
+  - female author
+  - her own voice
+  note: We have no text written by a Christian woman of Alexandria in our years; women appear taught,
+    remembered, and acting (Potamiaena, Origen's mother) but never in their own words.
+- keywords:
+  - ordinary believer
+  - non-literate
+  - everyday members
+  - common people
+  note: All the texts we have are literate and Greek-educated; the non-literate majority is reached by
+    the whole-community channel (baptism, Eucharist, the Paschal calendar) but never heard from directly.
+- keywords:
+  - rural
+  - Coptic
+  - village
+  - countryside
+  note: Rural and Coptic-speaking Egypt is structurally thin; the Arsinoite villagers appear only in their
+    bishop's own account of persuading them, never in their own voice.
+- keywords:
+  - enslaved
+  - slaves
+  - slavery
+  - household servants
+  note: We have no enslaved person's story from inside a Christian household; wholly absent as a subject.
+- keywords:
+  - Didymus
+  - late fourth century teaching
+  - post-Nicene school
+  note: We have one book of Didymus, On the Holy Spirit, and that only in Jerome's Latin; it can be described,
+    not quoted as his exact words.
+- keywords:
+  - child
+  - children's own story
+  note: We have no child's story beyond children appearing in others' arcs.
+- keywords:
+  - deathbed
+  - ordinary death
+  note: Death is narrated only at scale (plague) or as martyrdom; we have no ordinary member's own deathbed
+    account.
 thinness: |-
   Our books say most about teaching, argument, and the theology of formation, through Clement, Origen, and Athanasius. They also say much about teaching for daily life in the city, through the Paedagogus, books II and III. They say much about persecution as it was lived, through Dionysius.
 
   Our books are thin or silent on several groups, by their own nature. One is women in their own words. We have no Christian text by a woman of Alexandria from these years. Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt. Others are enslaved people in Christian households. Clement tells owners to treat them as people like themselves, but we have no word from the enslaved.
 
-  It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.
+  It is thinner on the late teaching tradition in its own texts. Most of what Didymus wrote is lost to us. We do have his book On the Holy Spirit, in Jerome's Latin.
 cautions: '1) Stratum bias is the main limit. Every text we have is literate, Greek and educated. Each
   claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what these texts show into
   what all Egypt was. 2) Origen dominates the texts we have, and much of that is one voice. His sermons

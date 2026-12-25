@@ -1,26 +1,43 @@
 {
- "candidates": 16,
+ "candidates": 37,
  "baseline_findings": 7,
- "overlay_findings": 23,
+ "overlay_findings": 40,
  "diff": {
   "status-ready": {
    "new": [
     "alx.core.alexandria: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.demo.couldnt-believe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.demo.going-to-hell: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.demo.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.demo.want-to-believe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.demo.woman-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.demo.women-own-words: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.dw.apostolic: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.dw.church-failure: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.dw.jesus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.dw.record: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.force.gnostic-challenge: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.force.johannine-logos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.force.persecution: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.gravity.martyrdom-contemplative-tension: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.gravity.teacher-bishop-tension: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.limit.marriage: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.limit.material-remains: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.story.didymus-meeting: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.story.gregory-formation: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.apokatastasis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.didaskalos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.ekklesia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.episkopos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.gnosis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.martys: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.metanoia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.mysterion: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.pneuma-hagion: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.prayer: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.psyche: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
-    "alx.term.salvation: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+    "alx.term.salvation: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.sophia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
    ],
    "gone": []
   }
