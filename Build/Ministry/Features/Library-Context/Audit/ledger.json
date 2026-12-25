@@ -3555,6 +3555,28 @@
    "unusable": false
   }
  },
+ "augustine-sermones-guelferbytani-lat-morin1917/sermones-guelferbytani-thirty-three-tractatus-from-codex-gue": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 7,
+   "note": "Serious: p1 misread the closing line of the creed sermon (a slip in a word must not become a slip in faith); p4 limit made a false-absence claim; question link C6.S5 was removed from p5 and p6 because neither passage answers it. Added: the manuscript names no sure author, Morin names Caesarius as the likely compiler, and Morin's 1930 re-edition (held) accepts a thirty-fourth sermon. No claim or passage deleted; two question links removed.",
+   "passed_check": true,
+   "serious_fixed": 4,
+   "unusable": false
+  }
+ },
+ "augustine-sermones-guelferbytani-lat-morin1917/tractatus-novem-from-codex-guelferbytanus-4096-optatus-of-mi": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 10,
+   "note": "Serious: c4 gave Morin's 1917 guess that the seventh sermon was by Quodvultdeus, but his held 1930 edition prints it as Augustine's own; p1 limit made a false-absence claim. Added: 1930 acceptance of Optatus for the second sermon and Quodvultdeus for the ninth, Bardenhewer 1924 on the ninth being spoken at Carthage, and a new claim c16 on the seventh sermon's changed attribution.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
  "augustine-sermones-inediti-lat-caillau1842/sermones-inediti-caillau-1842": {
   "check": {
    "deleted": 0,
@@ -4023,6 +4045,58 @@
    "unusable": false
   }
  },
+ "cassian-institutes-and-contra-nestorium-petschenig/john-cassian-de-institutis-coenobiorum-the-institutes-latin": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 13,
+   "note": "All 16 claims and 8 passages were opened in the scan; none was wrong in a serious way. Fixed: c1 (John thought a later addition), c2 and c13 (better anchors), c7 (an anchor that did not bear on the claim), c8 (can no longer recall it all, not 'hardly'), c9 (field), c11 (basis; the held NPNF English leaves out Book VI, now anchored), c14 (who relied on hearsay), c16 (Prosper's criticism was aimed at the Conferences), p2 (Gloria custom added), p4 (limit had a false-absence risk), p7 (why Gallic monasteries stay small), p8 (grace ready once good will is offered).",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "chronica-minora-liber-genealogus-mommsen1892/liber-genealogus": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 25590-25595 (scan garbled): 'A Traiano vero usque ad Getham anni sunt CXIIII ... cuius persecutione ... passi sunt quos scire potuimus Saturus, Saturninus et Revocatus, Felicitas quoque et Vibia Perpetua ... in urbe Zefurino episcopo praesidente'. The parallel entry at lines 25618-25619 uses the same pattern: 'usque ad Valerianum anni sunt VII ... cuius persecutione passi sunt'. Monceaux, lines 13586-13588, also puts Perpetua and Felicity under Septimius Severus, not Trajan.",
+     "fix": "Change the label to 'Martyrs under Geta, Decius and Valerian'. In 'establishes', write: 'Names martyrs the compiler could learn of, besides very many others: Perpetua and Felicity under Geta, Montanus under Decius, Cyprian and Nemesianus under Valerian.'",
+     "item": "p4",
+     "kind": "wrong date (label)",
+     "severity": "serious",
+     "what": "The label 'Martyrs from Trajan's time to Valerian' places the first named martyrs in Trajan's time. The text only counts the years from Trajan to Geta and names the martyrs under Geta's persecution. No martyr in these lines is dated to Trajan. The error is in the label only; the 'establishes' and 'limit' texts are sound but do not correct it."
+    },
+    {
+     "evidence": "Lines 25524-25526: the Nero sum makes 'DCXVI'. Line 25529: 'Sed haec ad certum computationis numerum discrepare videtur'. Lines 25564-25566: 'collecta summa ex nomine Neronis ad numerum bestiae non conveniebat'.",
+     "fix": "In 'establishes', write: 'Says Nero's persecution will return under Enoch and Elijah. It reckons 616 from Nero's name, then, in the Florentine text, says this does not fit and offers other names, Gaiseric's among them, that make 666.'",
+     "item": "p3",
+     "kind": "missed nuance",
+     "severity": "minor",
+     "what": "The record says the text counts the number of the beast from Nero's name and Gaiseric's alike. The text itself says the Nero reckoning (616) does not fit the number, and that the other names, which come to 666, are added for that reason."
+    },
+    {
+     "evidence": "Monceaux lines 13528-13530: 'Sous sa forme première ... sans doute par Q. Julius Hilarianus'; lines 13524-13526: only the last five forms belong to 'l'Eglise dissidente'. Mommsen lines 22337-22339 weighs Hilarianus as author of the genealogies and does not discuss the party of the later versions there.",
+     "fix": "Delete the last sentence of c9 and its Mommsen anchor (line 22338). Claims c5 and c6 already cover Hilarianus.",
+     "item": "c9",
+     "kind": "false opposition",
+     "severity": "minor",
+     "what": "'Mommsen's introduction suggests Hilarianus instead' sets Hilarianus against the Donatist reading of the African versions. They answer different questions. Monceaux also gives the first form to Hilarianus and calls only the later African versions Donatist."
+    }
+   ],
+   "items_read": 22,
+   "useful": "Yes: it separates the versions, sets Mommsen against Monceaux fairly, and leads a writer to the passages that matter most, though the p4 label needs correcting first."
+  },
+  "check": {
+   "deleted": 1,
+   "items_opened": 21,
+   "minor_fixed": 11,
+   "note": "Serious: c10 misread Mommsen on spelling (he says it follows each copyist's own age, not the work's age). c9 gave Monceaux's 1922 reading as the dominant modern view; now Contested, with a 1924 reviewer and Mommsen set beside it. p1's limit dropped the Lucca clause charging Jews with killing Christ. p5 linked C9.S2, which it does not answer, and said the Lucca copy lacks words Mommsen marks as unreadable. Added: the Mommsen/Monceaux dispute over whether the St Gall or Turin text is nearest the original; Monceaux's view that 'Donatists' is a later Catholic copyist's change; Monceaux's guess at the readers, replacing the audience gap; and that Mommsen did not collate the Florentine text in full. Deleted the old c15 (the heading's mention of Cyprian): true, but a weak relationship claim, removed to stay within 16 claims. p2, p3, p4 and p6 line ranges trimmed to chapter boundaries. The scan is badly garbled, so chapters 620-626 were read through heavy damage.",
+   "passed_check": true,
+   "serious_fixed": 4,
+   "unusable": false
+  }
+ },
  "chronica-minora-pars-prior-versio-lat-guidi1903/chronicon-edessenum-guidi-s-latin-chronica-minora-i-csco-190": {
   "check": {
    "deleted": 0,
@@ -4031,6 +4105,167 @@
    "note": "Items opened: 16 claims (13 original, 3 added) and 7 passages. The whole Latin chronicle and Cowper's English were read. Serious fixes: p2 credited the baptistery to bishops, though the text names no builder; p3 linked C6.S7 (the emperor's say in belief), which a building order does not answer; c10 gave 'the last four months of the year' where the 312 subtraction applies to September-December. Added claims: c14 (Hallier's other sources, split from c5), c15 (the 739 sin entry and Assemani's doubt about the writer's leaning), c16 (Guidi's Latin repeats readings Cowper corrects or queries in Assemani's Latin). Also added: the disagreement over city versus church archive, the warning on the 309 birth year, and the disputed date of second Ephesus. One question link was removed; no claim or passage was deleted. For a person to check against the printed page: the scan's 9000 flood dead, which may be a misreading of 2000.",
    "passed_check": true,
    "serious_fixed": 3,
+   "unusable": false
+  }
+ },
+ "codex-canonum-ecclesiae-africanae-bruns-pars1-1839/the-code-of-canons-of-the-african-church-codex-canonum-eccle": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "In the main file, line 11928 heads the odd page after 168 (printed '409', i.e. 169) and line 11987 heads page 172. Line 11980 breaks off mid-sentence at 'Sed hoc majori fratrum'. Line 11990 resumes in another sentence, 'statu et salute ecclesiae. magis magisque ubique repellenda', followed by the subscription, and the next canon heading is LXVI (line 12015). The held English, npnf214_seven-ecumenical-councils.xml, lines 34628-34637, gives the real end of canon 57 with no subscription. Its canon 65, lines 34859-34865, reads 'his impudent unrest ought to be repelled everywhere more and more for the good estate and health of the Church. And they subscribed, I, Aurelius ...'.",
+     "fix": "Set lines to [11904, 11980]. Speaker: 'Aurelius of Carthage, addressing the council'. Establishes: delete 'The bishops subscribe.' Add to limit: 'The scan loses pages 170-171 here, so the end of this canon and canons 58-65 are missing; the signatures printed next belong to canon 65. See the held English in npnf214_seven-ecumenical-councils.xml.'",
+     "item": "p2",
+     "kind": "wrong link / missing leaf read as continuous text",
+     "severity": "serious",
+     "what": "The passage says 'the other bishops then subscribe' and 'The bishops subscribe' to Aurelius's canon 57. Two printed pages (170-171) are missing from the scan at this point. The subscription in lines 11991-11993 belongs to canon 65, on the condemned bishop Equitius, not to canon 57. The end of canon 57 and nearly all of canons 58-65 are lost in this file."
+    },
+    {
+     "evidence": "The page heads run from 169 (line 11928) to 172 (line 11987). The canon headings run from LVII (line 11946) to LXVI (line 12015). The text breaks between lines 11980 and 11990.",
+     "fix": "Add a caution claim, basis inference: 'Two printed pages (170-171) are missing from this scan: the end of canon 57 and nearly all of canons 58-65 are lost.' Anchors: line 11980 'Sed hoc majori fratrum' and line 11990 'statu et salute ecclesiae. magis magisque ubique repellenda'.",
+     "item": "c14",
+     "kind": "missed nuance (missing pages)",
+     "severity": "minor",
+     "what": "The caution about the scan mentions garbled words and intruding footnotes, but not that printed pages 170-171 are missing. A writer looking for canons 58-64 (idols, heathen feasts, spectacles, freeing slaves in church) will not find them here."
+    },
+    {
+     "evidence": "Lines 12979-12980: 'sed ita maneant aut sibimet reconcilientur ; quod si contempserint [scan: €oniempserini], ad poenitentiam redigantur'.",
+     "fix": "Write: 'Spouses who have parted may not marry another but must stay so or be reconciled; those who defy this are to be put to penance.'",
+     "item": "p8",
+     "kind": "loose wording that alters a clause",
+     "severity": "minor",
+     "what": "'must stay so or be reconciled, or do penance' makes penance a third choice. The canon imposes penance on those who defy the rule."
+    },
+    {
+     "evidence": "Lines 13799-13802: 'nullo modo nos talia, qualia commemorare jam nolumus, vel tolerare cogemur ... non sumus jam istum typhum passuri'. Lines 13835-13840 promise to observe the two rules meanwhile.",
+     "fix": "Replace the phrase with: 'with a complaint about arrogance they have had to bear, which they decline to describe'.",
+     "item": "p6",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "The limit says the letter carries 'a complaint about the envoys' demands'. The complaint is about unnamed treatment and arrogance that the Africans say they should not have to bear. It does not single out the envoys' demands, which the bishops agree to observe for the time being."
+    },
+    {
+     "evidence": "Lines 11052-11065: 'Nos integrum hunc codicem ad utramque editionem Justellianam et mss. nonnullos codices ... exactum hic repraesentamus ... Inde nos eum emendatiorem exhibemus, MaNsr.' (i.e. Mansi). Lines 233-242 say that Bruns takes the African councils from Mansi.",
+     "fix": "Write: 'A note signed by Mansi, whose text Bruns reprints, says Justel had published the collection from manuscripts, and that Mansi's text was checked against Justel's editions and further manuscripts.'",
+     "item": "c12",
+     "kind": "note not credited to its author",
+     "severity": "minor",
+     "what": "The collation is credited only to 'the editorial note'. The words 'we present' and the checking against manuscripts are signed by Mansi, whose text Bruns reprints. As worded, a reader would take the checking to be Bruns's own."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it guides a writer well to the Apiarius appeals dispute, the Donatist measures and the grace canons, but it must first correct the canon 57 passage and warn that pages 170-171 are missing."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 14,
+   "note": "Serious: p2 called the speaker unnamed. It is Aurelius of Carthage, so the passage now starts with his speech. Minor: c5 now covers both appeal rules and Sardica; c10 says the full wording is printed earlier in the volume; c11 says four Carthage councils come from the Spanish collection. Dropped the doubtful C6.S7 link on p4. Tightened several other claims, passages and in_brief. Added c15 (Hardouin's note on reused speeches) and c16 (an extra canon on unbaptised infants in an old manuscript).",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "codex-canonum-ecclesiae-africanae-bruns-pars1-1839/the-councils-of-toledo-iii-589-to-xvii-694-reccared-s-speech": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 12,
+   "note": "Serious: p4 left out Gregory's own advice against three immersions in Spain. Minor: p2 now includes the baptism of children of mixed unions; p6 lines now cover the exclusion of Suintila; p8 now gives the king's order and the claimed confessions, and points to the king's address exempting Gallic Jews; c13 notes the footnote listing what is omitted. Added C11.S1 links on the four passages about Jews, a pointer to Reccared's edict printed at the end of the section, and c16 on the Codex Vigilanus.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "commodian-carmen-apologeticum-lat-dombart1887-csel/carmen-apologeticum-commodian": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Main file, v. 1047-1048 (line 3303): 'Suscitat e(t illos), ut uideant gloriam eius, / Quem cruce fixerunt; sed denuo reddet in imis'. Line 3304: 'Vae miseris illis! Testis est necatus ab illis'. Line 3310: 'Cum iusti laetantur, <illi> in inferno cremantur', where 'illi' is Dombart's supplement and refers back to the same group. The unbelievers under the fire are at lines 3081-3082: 'ceteris poena letalis. Pars incredulorum seruatur molliter usta'.",
+     "fix": "establishes: 'Fire falls on the world; only those marked for Christ are helped. The righteous rise to meet him. Those who crucified him are raised to see his glory, then sent back down to burn.' Add to limit: 'The closing threat is aimed at those the poet blames for the crucifixion, and is hostile to Jews.'",
+     "item": "p8",
+     "kind": "missed nuance (who is condemned)",
+     "severity": "minor",
+     "what": "The summary ends 'while unbelievers burn below'. In the lines, the group raised to see Christ's glory, sent back to the depths and burning in hell while the just rejoice is 'those who fixed him on the cross'. The general unbelievers are the ones struck by the fire on earth. The limit also does not warn that this ending is aimed at those the poem blames for the crucifixion."
+    },
+    {
+     "evidence": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt, lines 24583-24585: 'Es wäre auch seltsam, wenn dieser waschechte Abendländer — denn als solcher erweist er sich — aus Gaza stammte!'",
+     "fix": "Add an anchor: file harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt, line 24585, words copied exactly from the file: 'aus  Gaza  stammte!' (the file has double spaces between words).",
+     "item": "c7",
+     "kind": "better anchor needed",
+     "severity": "minor",
+     "what": "The claim says 'Harnack rejects Gaza', but no anchor supports it. The only Harnack anchor (line 24902) covers the province that cannot be fixed. The claim is true, but a reader cannot check it from the anchors given."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it tells a writer plainly what the poem is, how unsettled its author, date and place are and who argues what, and it leads to the right lines on God, the cross, Jews, Antichrist and judgement."
+  },
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 9,
+   "note": "Serious: removed question link C12.S6 from p5, because one insulting name does not answer what belonging cost (this is the one deletion). Minor fixes: c1 Monceaux's wording; c5 now gives the manuscript's closing note as the basis for the bishop claim; c6 adds Harnack's narrower date; c7 adds the Gaza dispute; c10 adds the hidden, blameless Jewish people and a better anchor; c13 better anchor and clearer wording; c14 adds the list under Gelasius's name that rejects Commodian's works; p7 extended to cover the second Antichrist and the fall of Rome; p8 extended to the poem's end. No claims or passages were removed.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "commodian-carmina-lat-dombart-csel15/carmen-apologeticum-commodian": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 10,
+   "note": "Serious: c3 credited the English series editor's date (240) to Wallis; it also used an interim span from Harnack, now his stated verdict (260 to about 350). p2 said God is unseen by angels, but the text says he shows himself to them. p7 put on unbelievers in general what the text says of those who crucified Christ. Added: the worn closing note and the bishop question (c15), Brewer's view that the poem is teaching for beginners (c16), and the Lactantius dispute (c11). p6 now runs to the two Antichrists.",
+   "passed_check": true,
+   "serious_fixed": 3,
+   "unusable": false
+  }
+ },
+ "commodian-carmina-lat-dombart-csel15/the-instructions-of-commodianus-instructiones": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 10,
+   "note": "Serious: c3 and c4 credited Wallis with the English series editor's introductory note (date 240, North African bishop). Minor: p8 added a judgement that comes only in the next piece; p7 named a synagogue the lines do not name; question C4.S5 was taken off p1. Added: the 'Nomen Gasei' dispute (c16) and the Lactantius dispute (c10).",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "commodian-instructiones-lat-dombart1887-csel-tei/the-instructions-of-commodianus-instructiones": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 14,
+   "note": "Serious: c4 gave Harnack's date range as 250-350; his stated verdict is 260 to about 350, probably soon after Diocletian's persecution. Added from the held texts: the Harnack/Dombart disagreement over Lactantius (c11), Schanz's view that he was a layman (c6), Dombart's many conjectural readings (c14), the alphabet poem (c7), and Harnack's reading of 'synagogue' as church (p4). Other fixes were wording, sizing and anchors.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "corpus-reformatorum-v27-confutatio-et-apologia-con/confutatio-confessionis-augustanae-1530-latin-corpus-reforma": {
+  "audit": {
+   "errors": [],
+   "items_read": 24,
+   "useful": "Yes: it separates this Latin fifth form from the German read aloud on 3 August, warns about the bracketed earlier drafts and footnote variants, and takes a writer straight to the articles on sin, merit, the church, saints, communion and clerical marriage."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 6,
+   "note": "Fixed the wording of c8 and p1's limit (the shorter prologue is a bracketed block from two drafts, not footnotes). p3 and p4 now run to the end of the article; p6 now says many churches once gave lay people both kinds; p8's speaker corrected. Added three claims: c14 the Dessau copy's faults and later additions in other editions, c15 the conditions on which a copy was offered and refused, c16 differing counts of the authors (20 to 26).",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "corpus-reformatorum-v27-confutatio-et-apologia-con/melanchthon-apologia-confessionis-augustanae-with-the-confut": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 9,
+   "note": "Serious: p1 was linked to C16.S4 (sources and editions), which it does not answer; now linked to C6.S7 (the emperor's say in belief). Minor: a better anchor for c6; c10 reworded and rebased on the text; passage ranges that broke off mid-argument or ran over now end properly; p2 now says baptism removes guilt though desire remains; p8 now covers Latin readings and German songs. Added two claims: c14 the text was changed while being printed, c15 bracketed blocks hold variant wordings.",
+   "passed_check": true,
+   "serious_fixed": 1,
    "unusable": false
   }
  },
@@ -4059,12 +4294,111 @@
    "unusable": false
   }
  },
+ "cyprian-ad-donatum-lat-hartel1868-csel3-tei/ad-donatum-csel-3-latin-text-tei": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 8,
+   "note": "All 16 claims and 8 passages were opened. Serious: c6 gave one editor's view as the dominant reconstruction; it is now Inferential-Thin. Minor: c3, c4, c5, c9, c10, p3, p6 and p7. The old c4 (garden setting) was deleted and its point folded into c3. The new c4 records the dispute, reported by Bardenhewer, over whether Pontius dated the work after 250.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "cyprian-de-bono-patientiae-lat-hartel1868-csel3-te/de-bono-patientiae-csel-3-latin-text-tei": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 6,
+   "note": "Serious: c5 gave a disputed view (no allusion to the quarrel) as widely accepted, now Contested with Monceaux's opposite reading; p6 limit falsely said no particular sufferer is described, though Job and Tobias are. Minor: c1 anchor; c2 dropped the qualifier 'as far as he can'; c7 now gives Bardenhewer's view that it was addressed to clergy, against Monceaux and Benson; c14 now says where manuscript S begins and ends (from early in ch. 6 to ch. 20); p3 now notes the blame laid on Jews and links C11.S1; p8 now names the persecutors.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "cyprian-de-disciplina-et-habitu-virginum-lat-harte/de-habitu-virginum-the-tei-title-reads-de-disciplina-et-habi": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 21,
+   "minor_fixed": 8,
+   "note": "Serious: c3 gave the Schanz history's date as 248/49, but the damaged scan reads 'also ins Jahr 219', which I take as 249 (Monceaux also gives 249); p6's link to C8.S5 removed, because the passage ranks virgins below martyrs and does not compare them with marriage. Minor: c1, c6, c10, in_brief, p1, p3, p7 (range extended to line 906) and p8. Added three claims: c14 (contents, so in_brief is supported), c15 (Koch against Haussleiter on 'nulla uenia' in section 2) and c16 (manuscripts and varying title).",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "cyprian-de-dominica-oratione-lat-hartel1868-csel3/de-dominica-oratione-csel-3-latin-text-tei": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Benson lines 16628-16636: 'The clause Lead us not into temptation is explained by Tertullian as Suffer us not to be led, and without a hint of the genuine form Cyprian uses the Master's gloss as his own text of the prayer. Apparently he was the first'. The word 'Africans' at lines 17003-17004 concerns only 'Thy will be done in heaven and in earth'.",
+     "fix": "Reword: \"The prayer is not quoted in its common form. Benson calls 'your will be done in heaven and on earth' the Africans' own form, and says 'do not let us be led into temptation' takes over Tertullian's explanation.\" Keep the anchors.",
+     "item": "c16",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "The statement calls both quoted clauses 'an African form'. The passages it anchors in Benson use that word only for 'in heaven and on earth'. For 'do not let us be led into temptation', Benson says Cyprian took over Tertullian's explanation as his own prayer text, apparently the first to do so, though he adds that Augustine found the reading in many African Latin manuscripts."
+    },
+    {
+     "evidence": "Anchor at Koch line 7441: 'Sie stammt aus derselben Luft wie de lapsis, de unitate'. The persecution and church quarrels are named at the top of Koch's p. 138: 'Erfahrung, die er während der Decischen Verfolgung und in den ihr folgenden kirchlichen Streitigkeiten gemacht hat'.",
+     "fix": "Add a Koch anchor on the words 'die er während der Decischen Verfolgung' (just below the page heading '138 III. De zelo et livore und De dominica oratione', about line 7407). Keep the existing anchor.",
+     "item": "c5",
+     "kind": "better anchor",
+     "severity": "minor",
+     "what": "The anchored Koch line supports the link with On the Lapsed and On Unity, but does not itself show the Decian persecution. Koch says that earlier, so a reader opening the anchor will not find half the claim."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it gives a writer the date debate, the harsh words about Jews, the disputed reading in chapter 17 and the state of the transcription, and its eight passages lead accurately to the main teaching on prayer, Eucharist, forgiveness and set hours."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 7,
+   "note": "16 claims and 8 passages checked; the whole Latin text was read. Serious: (1) c3 used as evidence for this treatise's date a Koch sentence that dates a different work, De zelo et livore. I removed it, gave Koch's actual argument, and set out each scholar's view separately. (2) p5 was linked to C4.S1 (faith and works), which the passage does not answer. It now links to C14.S5 and C4.S8. Minor: c1 Hilary wording; c2 confidence set to Contested; c12 now says the Verona manuscript was lost and known to Hartel only through others; c16 better anchors, with Benson as the source for the comparison; limits of p5 and p6; wording of p8. Not added, because the record already holds the maximum of eight passages: ch. 19-21 on the danger of riches (lines 763-857), which would answer C10.S1.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "cyprian-de-exhortatione-martyrii-lat-hartel1868-cs/ad-fortunatum-the-tei-title-reads-de-exhortatione-martyrii-c": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 8,
+   "note": "All 14 claims and 8 passages were opened at their anchors; the record now has 16 claims. Minor mends: in_brief now names the three proposed persecutions. c3 gained an anchor for the thirteen headings. c10 was refiled as perspective. c13 now says where manuscript S begins (partway through ch. 4). p2 no longer says prayer is refused in every case it quotes, and its question link moved from C4.S4 to C4.S8. p3 now includes Mattathias. The place gap, which held a finding, became claim c15 (Benson: Curubis, set against Koch's 253 date). Claim c16 was added on the varying title.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
  "cyprian-de-lapsis-lat-hartel1868-csel3-tei/de-lapsis-csel-3-latin-text-tei": {
   "check": {
    "deleted": 0,
    "items_opened": 24,
    "minor_fixed": 8,
    "note": "All 16 claims and 8 passages were opened, and the full Latin text was read. No serious errors found. Minor fixes: c3 now gives Pearson's November date, which Benson rejects; c4 names the Decian persecution; c5 drops an added 'soon' from Koch's view and gives Benson's point that parts were spoken and parts written; c15 says the Verona manuscript is lost; p4 adds Castus and Aemilius and rewords a limit that read as a false absence; p6 corrects the food given to the girl (bread and wine), makes clear the writer claims to have been present for her story only, and narrows Koch's view to chapter 24; p7 adds that certificate holders' guilt is less; p8 gains the question link C10.S2 on alms and forgiveness.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "cyprian-de-mortalitate-lat-hartel1868-csel3-tei/de-mortalitate-csel-3-latin-text-tei": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 10,
+   "note": "Serious: c10 said the usual order rests on Pontius's list, but Koch says the early dating of To Demetrian rests only on its ch. 17. Reworded. Minor: c3, c5, c8, c13, c14 wording and anchors; limits or establishes in p2, p3, p4, p6; in_brief gave the work's main message with no claim behind it, so c15 was added. Added a place gap. No question links changed.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "cyprian-de-opere-et-eleemosynis-lat-hartel1868-cse/de-opere-et-eleemosynis-csel-3-latin-text-tei": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 20,
+   "minor_fixed": 10,
+   "note": "Opened all 14 claims and 6 passages and read the whole Latin text. No serious errors found. Minor fixes: c4 (customary, not older, view), c6 anchor, c9 basis, confidence and wording, c10 wording, c12 anchor, p3 and p4 question links (C10.S1 moved from p4 to p3), p5 range and limit wording, p6 crown wording. Added c15 (Watson's self-defence reading and Koch's rejection of it) and c16 (sharing as in Acts, which in_brief stated without a claim behind it). Both additions were written by the checker and have had no second reader.",
    "passed_check": true,
    "serious_fixed": 0,
    "unusable": false
@@ -4078,6 +4412,17 @@
    "note": "Serious fixes: (1) the letter does not send the treatise, it mentions books already sent; (2) chapter 4's two forms were called 'longer' and 'shorter', but Bardenhewer says they are roughly equal in length and d'Ales calls the Petrine form shorter (corrected in the transmission, uncertainty and p1 entries); (3) the season within 251 is disputed (Bardenhewer summer; d'Ales and Koch earlier), so the date is now Contested. Added: Hartel's own verdict of interpolation, Koch 1926 on the occasion, the council reading, the three manuscript forms, Bardenhewer's warning that Hartel's notes on chapter 4 are largely wrong, the 'three are one' caution, and a passage on chapters 10-11.",
    "passed_check": true,
    "serious_fixed": 3,
+   "unusable": false
+  }
+ },
+ "cyprian-de-zelo-et-livore-lat-hartel1868-csel3-tei/de-zelo-et-livore-csel-3-latin-text-tei": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 21,
+   "minor_fixed": 12,
+   "note": "Serious: removed the question link C3.S1 (hell and judgment) from p5, since one phrase about Gehenna does not answer it. Minor: tightened wording or anchors in c1, c2, c5, c7, c12, c14, p3, p4, p6 and p7, and corrected the basis on c4 and c6 from editor to other_source. Monceaux's view and Benson's fuller statement on who is meant were added to c14. Added c15, on the evidence behind the dating dispute (Pontius's order against the Cheltenham list of 359, as Koch reports it). No claim or passage was deleted.",
+   "passed_check": true,
+   "serious_fixed": 1,
    "unusable": false
   }
  },
@@ -4133,6 +4478,28 @@
    "unusable": false
   }
  },
+ "cyprian-opera-omnia-critical-hartel-csel3-pars1-2/an-address-to-demetrianus-ad-demetrianum": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 5,
+   "note": "Merged old c6 into c5; c6 is now a new transmission claim on the ch. 17 variant rerum/regum, which bears on the dating passage. Added Götz's interpolation guess (c1) and Benson's defence of Cyprian (c14). Softened 'warns' to 'observes' (c16). In p2 changed 'chains' to 'imprisons', and corrected the note on how the ANF reads the chapter.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "cyprian-opera-omnia-critical-hartel-csel3-pars1-2/s-thasci-caecili-cypriani-opera-omnia-hartel-s-critical-edit": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 8,
+   "note": "Serious: removed the heresy question link C6.S5 from p2, which argues for unity and does not say who decided heresy. Minor: c8 basis changed to inference and reworded; c13 dropped clause restored (editors' notes); c15 now says who holds which view; p8 limit no longer calls Fidus a colleague; confidence lowered on c5, c12 and c14, which rest on Bardenhewer alone. Added c16 on letter order and undatable letters, and to c12 Bardenhewer's judgement that Hartel's notes on Unity ch. 4 are largely wrong.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "cyprian-opera-spuria-vita-pontius-lat-hartel-csel3/acta-proconsularia-sancti-cypriani-cyprian-s-own-trial-and-m": {
   "check": {
    "deleted": 0,
@@ -4166,6 +4533,17 @@
    "unusable": false
   }
  },
+ "cyprian-quod-idola-dii-non-sint-lat-hartel1868-cse/quod-idola-dii-non-sint-csel-3-latin-text-tei": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 8,
+   "note": "Serious: the occasion gap was false. Koch's cited lines quote Monceaux on why the work was written, so the gap is now claim c16 (Contested). Added c15: Augustine quotes chapter 6 as Cyprian's. Minor: Novatian attribution added to c3; 'mainly' added to c4; c5 dates now say they assume Cyprian as author, with Schanz's third-century dating added and Koch's catechumen suggestion dropped for space; early fourth-century manuscript evidence added to c7; c14 wording; p1 and p4 limits (p4 made claims about what the text does not do); in_brief now names Augustine and says 'once kings'. The place gap stays. Items opened counts the 14 original claims, 2 new claims and 6 passages.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "cyprian-sententiae-episcoporum-lat-hartel1868-csel/sententiae-episcoporum-numero-lxxxvii-de-haereticis-baptizan": {
   "check": {
    "deleted": 2,
@@ -4174,6 +4552,72 @@
    "note": "Serious: the C7.S1 link on p6 (Adelphius) was misleading, so it was removed. Minor: c3, c6, c7, c9 and c14 reworded or re-anchored; p1, p2, p3 and p4 wording mended; an audience gap added. The old c4 (place) was merged into c3 and the old c15 (scan slips) into c14. Their ids now hold two missing points: c4, the disputed question whether the council answered Stephen's letter or met before it arrived (Koch 1910), and c15, von Soden's 1909 judgement that Hartel's edition of this text failed. Added p8, Clarus on bishops as successors of the apostles. The record now has 16 claims and 8 passages; the added items were written by the checker, so no second reader has seen them.",
    "passed_check": true,
    "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "cyprian-testimoniorum-libri-tres-adversus-judaeos/ad-quirinum-testimoniorum-libri-tres-adversus-judaeos-csel-3": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 12,
+   "note": "24 items = 16 claims and 8 passages in the finished record; one claim is new. Serious: c11 gave a disputed title as settled; Benson's contrary view (that 'Testimonies' was probably Cyprian's own title) is added and the claim is now Contested. Added c16: Koch and the Schanz handbook warn that Hartel's main text gives a corrected Bible wording, with Cyprian's own in the notes. That matters for quoting from this file. The scan of Koch's note reads 'Test. II', though his discussion there is of Book III. Minor: c6, c8, c9, c10, c12 and c15 (Bardenhewer's date and report of insertions, Monceaux on the later third book, better anchors, a lowered confidence), the limits of p2, p3, p5 and p6, and in_brief. The Schanz scan is badly damaged at the cited lines (c9, c12, c16). All question links were kept.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "didascalia-apostolorum-didascalia-apostolorum-in-e/the-didascalia-apostolorum-in-english-gibson-1903": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 2795-2796, inside p1: \"if all men testify about him, being proved by all the people; thus let him sit in peace\". Chapter III, line 2061, has \"already been chosen by all the people\".",
+     "fix": "Change the limit to: \"A rule for what should happen, not proof of how bishops were chosen. Here a youth must be 'proved by all the people'; the general rule that all the people choose stands in chapter III's block, which one manuscript lacks.\"",
+     "item": "p1",
+     "kind": "missed nuance in limit",
+     "severity": "minor",
+     "what": "The limit places the people's part in choosing a bishop only in chapter III's doubtful block. The cited chapter IV passage itself gives the people a part when a youth is made bishop."
+    },
+    {
+     "evidence": "Lines 6945-6949: \"if there be a man who has nothing, let him fast, and what he would have spent ... let him give to his brother. But if thou art rich, it is required of thee that thou serve them according to thy power, or even that thou give all thy property to redeem them\".",
+     "fix": "Replace with: \"Those with nothing are told to fast and give what they save; the rich are required to help as they are able, or even give all to redeem them.\"",
+     "item": "p6",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "\"The poor may fast to give; the rich may give all\" turns instructions into options."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it separates the apostolic voice from the editors' views, warns about the preface and the late material in chapter III, and points to well-chosen passages on bishops, penance, seating, widows, deaconesses, prisoners, fasting and reading."
+  },
+  "check": {
+   "deleted": 2,
+   "items_opened": 24,
+   "minor_fixed": 12,
+   "note": "Serious: removed the C4.S5 link from p2, because the penance passage does not address baptism or once-only repentance. Two claims were deleted as separate items: old c12 (restated c11) and old c16 (raw scan, merged into c15). Two cautions the record had left out took their ids: c12, the apostolic preface may not be in the oldest text (Codex Sangerman opens differently, and Harnack says the work begins with 'the planting of God'); and c16, Harnack asks whether the deaconesses are a later addition (now also in p5's limit). Minor: 'inserted block' in chapter III was stated as fact and now says only that one manuscript lacks it; wording, anchors and passage ranges tightened in the summary, c4, c7, c9, c11, c13, c15, p1 and p4 to p8.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "didymus-alexandria-de-trinitate-lat-grc-mingarelli/de-trinitate-on-the-trinity-three-books": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 21,
+   "minor_fixed": 10,
+   "note": "Serious: p3 was labelled 'baptizing again', but the author expressly denies that it is rebaptism. Minor: every passage's speaker field gave Didymus as settled author, though the attribution is argued by the 1769 editor; c13 gave only the case against Didymus; c10 left out the gaps in Book II; p1, p4 and p5 line ranges widened; p2, p6 and p7 wording and limits tightened, including the editor's own supplied words in p6 on women teaching in church. Deleted: question link C6.S5 on p6. Added two claims: c15 (a later marginal note names Cyril and the title is missing) and c16 (the editor's case that the author was an Alexandrian). items_opened counts the original 14 claims and 7 passages. In p5 (Book III ch. 18) long editorial footnotes break into the text; they were skimmed and are flagged in its limit.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "egeria-pilgrimage-of-etheria-mcclure-feltoe1919/peregrinatio-aetheriae-pilgrimage-of-etheria": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 6,
+   "note": "c2: removed 'praised' (the editors only say Valerius refers to her) and added the name variants Eucheria/Egeria. c3: added an anchor for the editors' own acceptance of the earlier date. c11: noted that Bernard's held 1896 volume prints the Latin. c12: added Peter the Deacon's use of the narrative. c14: added a title-page anchor for Feltoe. p5: limit reworded, because she herself says some Sunday customs were usual everywhere. All question links tested and kept.",
+   "passed_check": true,
+   "serious_fixed": 0,
    "unusable": false
   }
  },
@@ -4243,6 +4687,72 @@
    "unusable": false
   }
  },
+ "epiphanius-ancoratus-panarion-haer-1-33-gcs-bd1-gr/ptolemy-letter-to-flora-in-epiphanius-panarion-33-holl-1915": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 11,
+   "note": "Serious: c15 said Holl 'restores' a 'not'; he keeps one that Harnack and Wilamowitz struck out. The limits of p3 and p4 were absence claims and are now sized to the text. Minor: rewrote c3, c4 (now Holl's dating of the Panarion, 375-77), c7 (now supports in_brief), c12, c14 (the two manuscripts reported for the letter), c16, and the wording of p1, p2 and p6. The Irenaeus point in c11 was merged into c10. c11 now records Epiphanius's reply to the letter, which the record had left out.",
+   "passed_check": true,
+   "serious_fixed": 3,
+   "unusable": false
+  }
+ },
+ "eucherius-lyon-de-contemptu-mundi-vaughan1654/de-contemptu-mundi-the-world-contemned-an-epistle-to-his-kin": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 11,
+   "note": "Read the whole English letter and compared key places with a held Latin text the writer had missed (Barralis 1613, lines 35097-35721, poor scan). Serious fixes: c14 said the letter names Augustine, but the name is Vaughan's addition and the Latin has only 'one of ours'; c7 gave Vaughan's 'Christian religion' as the letter's own goal, where the Latin has 'our profession'. The old c14 point that the letter argues from Scripture was dropped to make room; the church-history citation is kept in p3. Added c16 (dispute over one or two men named Eucherius) and p8 (closing appeal). Minor fixes: c3, c9, c12, c13, c15, in_brief, the place gap, the limits of p2 and p3, and the line ranges of p1 and p7. File: /home/user/CIC-Project/Build/Ministry/Features/Library-Context/candidates/eucherius-lyon-de-contemptu-mundi-vaughan1654/de-contemptu-mundi-the-world-contemned-an-epistle-to-his-kin.json",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "eucherius-lyon-de-laude-eremi-migne-pl50/de-laude-eremi-ad-hilarium-lirinensem-presbyterum-in-praise": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 9,
+   "note": "The 14 claims and 7 passages the maker wrote were all opened, and none carried a serious error. The main lack was other held texts of the letter. Wotke's 1894 edition sits inside cic/texts/eucherius-lyon_formulae-and-instructiones_wotke1894.txt (lines 10189-11030), and the 1613 Lerins chronicle also prints it; both have the ending the Migne file lacks. Minor fixes: in_brief, c7, c13 (Migne 'father' against Wotke 'brother'), c14, the place gap, p3 (its limit fitted the text poorly), p4, p6 (range widened to begin at section 34), p7. Two claims were added: c15 on the manuscripts and the 1578 printing, c16 on Faucher's case for Eucherius as author. Every passage now points to Wotke's clearer Latin in read_with. Outside this task and not changed: the Wotke file's own header does not mention that it holds this letter.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "eunomius-first-apology-whiston1711/the-first-apology-liber-apologeticus": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 10,
+   "note": "Opened 14 claims and 8 passages as written, plus 2 claims I added (16 claims, 8 passages now). No serious errors found. Added c15: Basil (PG 29) calls the defence a pretence, and Gregory of Nyssa quotes Eunomius's answer that he was condemned by default; added c16: names signify substances. Mended: c5 (Gregory puts the work long after the trial), c8 (Apollinaris also wrote against it), c9 (who kept it secret, and how the work is identified), c10 (now anchored to Basil's Greek quotations instead of an inference), c12 (Whiston ascribes the appended creed to Eunomius), p6, p8 speaker, and in_brief. The place gap was only widened to say where I looked.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "eusebius-praeparatio-evangelica-t1-libri-1-9-grc-g/praeparatio-evangelica-vi-10-the-greek-extract-from-bardesan": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 21,
+   "minor_fixed": 11,
+   "note": "No wrong fact, speaker or question link found. Tightened c1, c3, c4 anchor, c5 (added the 1890 editor's dating), c9, c10 (absence wording removed), in_brief, p2 and p3 line ranges, p3 limit and p5. Replaced the generic ethnography caution c13 (already in p2's limit) with the missing caution on Bardesanes's Valentinian past and Nau's doubt. c16 now records that the quotation is an excerpt which, by Nau's account, Eusebius selected.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "eusebius-preparation-for-the-gospel-t3-pt1-books-1/preparation-for-the-gospel-vi-10-gifford-s-english-the-extra": {
+  "check": {
+   "deleted": 2,
+   "items_opened": 19,
+   "minor_fixed": 9,
+   "note": "All 16 claims and 3 passages opened. No serious error by the brief's definition. Two weaker claims (old c7, the 'Yesterday' and Abgar remark; old c10, the 'non-Christian writings' remark) were deleted and replaced with matters the record left out. New c7: Harnack 1904 and the 1890 note date the dialogue's writing after Bardesanes' death. New c10: the two disagree on whether this is Bardesanes' own On Fate. Minor fixes: c2 now sets out who says what on authorship; c3 has a further anchor; c4 now states the main argument, which in_brief had given without a claim behind it; c13 is narrowed to language and translation; c15 is clearer; in_brief reworded. In p2 the limit drops a trivial remark on a printed bracket. In p3 the speaker, establishes and limit now show Philip's objection, the closing lines on free will, and how Jews are mentioned. Judgement call for the auditor: p3's link to C11.S1 was kept, because a Christian speaker does describe Jewish circumcision and sabbath, but it bears only on what was said about Jews, not on blame or harm. Harnack's century figure is garbled in the scan, and c7 says so.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
  "evagrius-praktikos-dysinger/the-praktikos": {
   "check": {
    "deleted": 0,
@@ -4293,6 +4803,28 @@
    "items_opened": 23,
    "minor_fixed": 6,
    "note": "Serious: letter 3 was said to answer a 'friend', which the lines do not say; removed its Trinity link C2.S3 and linked C1.S6 instead. Minor: the advice on oaths now matches the text (avoid perjury if an oath is unavoidable); added the canon that clergy abstain from their wives, with link C6.S6; tightened the canon on older widows; claim c14 now says the digest's year is unknown; added link C1.S2 to letter 4; added a claim that Reginus first asked Fulgentius.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "faustus-riez-de-gratia-and-collected-works-engelbr/de-gratia-libri-duo-two-books-on-grace": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 9,
+   "note": "Serious: the p8 limit asserted a false-absence claim about unbelievers of Faustus's day. Minor: p3 widened to take in Book I ch. 2, where infant baptism is actually argued; p4 'grace comes first' corrected to grace ranked above effort; Job himself removed from the gentile examples; p5 start line; p7 limit; c10 and c16 wording and anchors. Added: the disputed Gelasian decree listing Faustus's works as apocryphal (c4; the old c4 on Lyons is merged into c3), and Maxentius's reports of lost passages (c13).",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "faustus-riez-de-gratia-and-collected-works-engelbr/ruricius-of-limoges-letters-c-485-507-including-two-to-caesa": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 10,
+   "note": "Serious: two question links that would mislead were removed (p1 C4.S1, p5 C6.S3), so p1 and p5 now carry no question. Minor: c3 'probably died'; c5 dropped 'magnates', which was unsupported; c6 gained an anchor for the consolation; p7 now names Eparchius, Ruricius's own son; limits on p1-p7 reworded away from absence claims. Added: the editor's identification of the missed synod as Agde, 506, and read_with pointers on p5 and p8.",
    "passed_check": true,
    "serious_fixed": 2,
    "unusable": false
@@ -4364,6 +4896,17 @@
    "unusable": false
   }
  },
+ "goodspeed-aeltesten-apologeten-grc-lat-deu-1914/the-apology-of-aristides-the-philosopher": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 13,
+   "note": "Serious: removed question link C8.S4 (marriage) from p3, which the passage does not answer; that link is the one deletion. Minor: added the Goodspeed/Kay disagreement on recovering the text (c14); added the apparatus notes that Pohlenz thought 15.8-9 and 17.7-8 ancient additions (p4, p6); noted witnesses for Hadrian in c2; tightened c7, c12, c15, in_brief, and the wording or line ranges of p1-p7. Added new passage p8 on ch. 12 (Egyptian gods), linked to C11.S2; I wrote it myself, so no second reader has checked it. All 16 original claims and 7 passages were opened, plus p8.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "gregory-nazianzen-epistulae-carmina-pg37-grc-lat-m/letters-and-poems-epistulae-carmina-pg-37-greek": {
   "check": {
    "deleted": 3,
@@ -4372,6 +4915,50 @@
    "note": "Record: /home/user/CIC-Project/Build/Ministry/Features/Library-Context/candidates/gregory-nazianzen-epistulae-carmina-pg37-grc-lat-m/letters-and-poems-epistulae-carmina-pg-37-greek.json. Serious: c8 said the historical poems speak in Gregory's own person, but section 2 has poems headed as spoken by Vitalianus's sons, Nicobulus's son and Nicobulus; p7 had a wrong name (Euprakius for Eupraxius). Minor: p7 left out the two girls bound to Russiana for life; p1 did not say that a rival bishop was wanted, or give Gregory's own proposal; p1, p3, p4 and p7 line ranges were adjusted; limits and in_brief were tightened. Deleted: the claims on letter style and on the will's episcopal witnesses, and the separate life-poem audience claim (merged into c5). Added from the held NPNF volumes: dates for Letters 202 and 130, Gregory's own letter collection, the will as only 'probably genuine', Ullmann's view that Gregory exaggerated Apollinarius's pamphlet, and Sozomen quoting Letter 202. The Greek is a rough scan and most Latin prefaces are unreadable, so dates of most pieces stay a gap.",
    "passed_check": true,
    "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "gregory-nazianzen-first-invective-against-julian-k/first-invective-against-julian-the-emperor-oration-4": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 9,
+   "note": "Serious: c4 called the ban on words Gregory's 'first charge' and left out the stated occasion, thanksgiving for Julian's fall and the restoration of Christian affairs. In the text, 'First and foremost' introduces a different charge, Julian's ingratitude to Constantius (section 21). Minor: c5 now carries Wright's caution that his version of the rescript is incomplete; c9 and c10 wording tightened; c11 now notes that the Greek is held in Migne 1857; the scan-error claim was merged into c12; c14 is now a new caution on Gregory's praise of Constantius against King's note; p1 widened to section 100; p5 now gives Gregory's answer about voluntary rules; in_brief and gaps corrected. Migne's Latin notes on the date are too damaged in the scan to read safely, so the year stays a gap.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "gregory-nazianzen-orationes-27-45-pg36-grc-lat-mig/orations-27-45-pg-36-greek": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 11,
+   "note": "Serious: p1 gave as Gregory's own view the Greek theologian's saying (God hard to conceive, impossible to express) that Gregory quotes in order to correct; he says conceiving is even less possible. Minor: c12 now states that correction; c4 narrowed to orations that touch quarrels; c5 adds the lay flock; the 1894 date for the translators is not in the held text, so they are now named as Browne and Swallow (c6, c7, c8); c11 anchored to the statement that Migne reprints the Benedictine edition; c15 now also covers the repeated stretches of Orations 28 and 38; line ranges of p3, p4 and p8 corrected; p8 gives the full reason. The old place claim c9 was merged into c7, and c9 now records that Oration 45 repeats passages of Oration 38 (also confirmed by comparing the Greek). Gap added: the editors' notice before Oration 35 seems to discuss its authorship, but the Latin is too garbled to rely on.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "gregory-nazianzen-orationes-pg35-grc-lat-migne1857/gregory-of-nazianzus-orations-pg-35-greek-including-oration": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 13,
+   "note": "All 16 claims and 8 passages were opened, in the Greek and in the held English. Nothing invented, and no wrong speaker or reversed clause found. Serious: c7, c11 and c12 rested on the old NPNF editors but were marked Widely Accepted, now Inferential-Thin; p8's link to C9.S1 (how dangerous it was) was removed, since the passage is about Julian shutting Christians out of Greek letters. Minor: c1's old anchor did not support it, so the statement was reworded and anchored to the headings; anchors added to c2, c3 and c12; c11 now notes that Oration 16 may be a later polishing of notes; c16 now names King's translation of Oration 5; p1, p2, p5 and p6 wording tightened (p2: Gregory says 'whatever her hand had kept', and it is one woman's act); p3 trimmed to whole section 6 and its C2.S3 link removed; p7's line range trimmed; p8 widened to section 4, where the 'common to all who reason' point stands; work_lines now ends before Migne's table of contents. No whole claim or passage was deleted; two question links were removed. The garbled Latin column, including Migne's own introductions to the orations, cannot be read in this scan, so any dating or dispute given there was not checked.",
+   "passed_check": true,
+   "serious_fixed": 4,
+   "unusable": false
+  }
+ },
+ "gregory-nazianzen-second-invective-against-julian/second-invective-against-julian-the-emperor-oration-5": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 6,
+   "note": "Read the whole oration and its notes; checked section 13 against the held Greek. Serious: removed the C16.S1 question link from p2, which only seemed to answer it. Minor: in_brief wrongly said the work ends on the plea against revenge, and named the Persian campaign without a supporting claim (c2 and c6 now support it). c15 missed a second comment printed inside King's section 13 (the closing 'concluding reflection' on the liver) and King's omission of the Greek report crediting a Saracen. p2 wording and limit sharpened; p7 limit no longer points to another section. Deleted c10 (differing death accounts) because it repeated p2, and used its place for a relationship claim: Socrates quotes section 23-24 as Gregory's Second Oration against the Pagans. The Latin column of the held Migne scan is unreadable, so its notes on date and occasion could not be used.",
+   "passed_check": true,
+   "serious_fixed": 1,
    "unusable": false
   }
  },
@@ -4386,6 +4973,28 @@
    "unusable": false
   }
  },
+ "gregory-nyssa-life-of-macrina-introduction-only-cl/the-life-of-st-macrina-clarke-s-introduction-only-not-the-bi": {
+  "check": {
+   "deleted": 2,
+   "items_opened": 17,
+   "minor_fixed": 10,
+   "note": "All 14 claims and 3 passages opened; no serious error found. Minor mends to c2, c4, c5, c8, c13, c14 and all three passages; the two exile-dating items below are additions. Deleted: the C6.S1 question link on p1 (only one sentence bears on it) and the forged-letter claim, whose substance moved to p1 read_with. Added three claims: exile dated 376 by Clarke but 374 in the NPNF table; Clarke says Olympius was with Gregory at the Council of Antioch, while Gregory's opening recalls meeting him in Antioch on the way to Jerusalem; Clarke's fuller 1925 discussion of double monasteries. Claims renumbered c1-c16. sheets.py check passes. File changed, not committed.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "gregory-nyssa-opera-omnia-pg44-grc-lat-migne1858/gregory-of-nyssa-pg-44-greek-homilies-on-ecclesiastes-and-th": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 7,
+   "note": "Serious: removed the C4.S1 question link from p1, whose own limit said it does not answer how one is saved. Minor: c1 now covers the headings of all the works (the Song heading, as scanned, reads only 'Gregory'); c3 has a better anchor; the ranges of p1, p2, p6 and p7 now start and end at whole sentences; p6 is extended to the end of its argument, adding prayer as conversation with God; p8 now includes evil having no existence outside choice, with a C2.S7 link. No serious error was found in the claims. A search of the NPNF volume of Gregory and the held Life of Macrina turned up no dating of these works, so the date gap stands.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "gregory-nyssa-opera-omnia-pg46-grc-lat-migne1863/gregory-of-nyssa-pg-46-greek-theodore-the-forty-martyrs-life": {
   "check": {
    "deleted": 1,
@@ -4394,6 +5003,145 @@
    "note": "All 14 claims and 8 passages were read against the Greek. No wrong speaker, reversed clause or invented fact was found. Mended: wording of c12 and c13; basis of c14; passage bounds of p3, p4, p6, p7 and p8, which began or ended mid-sentence; p7 now includes the persecution order. Limits of p3 (disease naming), p5 (he met the healed soldier) and p6 (creed disputed) were tightened, and the place gap corrected. Deleted: the weak C11.S2 question link on p8 (counted as the one deletion). Added c15, the dispute over whether the creed is the Wonderworker's (ANF 6 editor, Lardner, Cave), and c16, the heading that places the second Forty Martyrs homily in the martyrs' shrine. in_brief updated to match. The scan's Latin column and footnotes are unreadable, so Migne's own notes could not be checked.",
    "passed_check": true,
    "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "harris-odes-and-psalms-of-solomon-harris1911/the-odes-and-psalms-of-solomon-published-from-the-syriac-ver": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 1846-1854: 'It has been lying on my shelves for some time, perhaps for as long as two years, along with a heap of leaves from various Syriac MSS. written on paper, which came from the neighbourhood of the Tigris.'",
+     "fix": "Harris's Syriac manuscript is paper, perhaps three or four centuries old, and imperfect at both ends. It had lain on his shelves with leaves from other Syriac manuscripts that came from the region of the Tigris.",
+     "item": "c11",
+     "kind": "small addition",
+     "severity": "minor",
+     "what": "The claim says the manuscript 'came with leaves from the region of the Tigris'. Harris says only that it had lain on his shelves along with such leaves; he does not here say they arrived together."
+    },
+    {
+     "evidence": "Lines 2197-2199: 'These references to a 19th Ode betray a knowledge of the book from which the quotation was taken : on turning to the 19th Ode in our collection we find the very words quoted by Lactantius'.",
+     "fix": "Add an anchor: line 2199, words 'our collection we find the very words quoted by Lactantius'. Keep the statement as it is.",
+     "item": "c13",
+     "kind": "better anchor",
+     "severity": "minor",
+     "what": "The claim is true, but none of its three anchors shows that the Ode Lactantius quotes is Ode 19. Line 6500 says only 'the latest composition amongst them' and line 2229 only that he quotes in Latin."
+    }
+   ],
+   "items_read": 24
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 13,
+   "note": "All 14 original claims and 8 passages were opened. Serious fixes: (1) p5 (Ode 19) was linked to C2.S3, the Trinity in plain words. The Ode only gives a strange milk image that Harris calls tritheistic, so the link was removed. (2) The gaps said nothing was found on the Odes' occasion or audience, but the introduction discusses both. Added c15 (Bernard's theory that the Odes are for the newly baptized, with Headlam's objection and Harris withholding judgment) and an audience claim (Ode 8, possibly the Pella Christians). Also added c16 on place (Syro-Palestinian). The old c10 on the Psalms' language was merged into c9, and the id c10 now holds the audience claim. Minor fixes: in_brief, c2, c5, c9 and c13 reworded; better anchors on c6 and c8; wording, speaker or limits tightened on p2 to p7. One date gap remains: Harris's survey reports no agreed date for the Odes.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "herminjard-correspondance-des-reformateurs-t5-1538/letters-of-the-french-speaking-reformers-1538-1539-herminjar": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 20,
+   "minor_fixed": 6,
+   "note": "Fixed: the span of the main sequence and appendix (the appendix also holds 1538 pieces); publisher wording (published, not printed, by Georg, with Fischbacher added); audience anchors; two weak C14.S5 links replaced with C6.S8 (p3, p6); two passage ends that ran into the next letter's heading. Added two claims: Beza's date for a Calvin letter corrected by Herminjard, and the asterisk marking unpublished letters.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "herminjard-correspondance-des-reformateurs-t5-1538/marie-dentiere-epistre-tres-utile-to-marguerite-de-navarre-1": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 15199-15208: 'Singulièrement de ceux qui se disent conducteurs du peuple, comme sont évesques, prestres, moynes, prescheurs ... si aucun contredict, presche ou escril contre eux, il sera jugé soudainement hérétique ... auxquelz [devroient] résister par saine doctrine'. The editor's note naming the new ministers (15262-15263) is attached only to 'des nostres' at 15236. The note on Caroli (15368) belongs to the later passage at 15327-15335.",
+     "fix": "Limit: 'A partisan in Geneva's quarrel. The lines on heretics are aimed at bishops, priests, monks and preachers. The editor reads the later targets as the new Geneva ministers and Pierre Caroli; her accusations are untested here.'",
+     "item": "p3",
+     "kind": "missed nuance / targets",
+     "severity": "minor",
+     "what": "The limit says the editor reads the targets as the new Geneva ministers and Pierre Caroli. The passage opens on other targets, which the epistle names itself: bishops, priests, monks and preachers. They are the ones who have critics judged heretics and who should answer with doctrine, not sword or fire. As written, a reader could take the lines on heretics as aimed at the Geneva ministers."
+    },
+    {
+     "evidence": "Lines 15064-15067: 'combien que [ne] nous soit permiz de prescher es assemblées ... n'est pas deffendu d'escrire et admonester l'une l'aultre'. The nearest claim, c7, speaks only of encouraging other women.",
+     "fix": "Add to c10: 'She holds that women, though not permitted to preach in assemblies, may write to and admonish one another', anchored at line 15065, 'permiz de prescher es assemblées'. Split it into its own claim if the 35-word limit requires, merging another claim to stay within sixteen.",
+     "item": "in_brief",
+     "kind": "summary goes beyond the claims",
+     "severity": "minor",
+     "what": "The brief says the letter is 'defending women's writing'. That is true of the text, but no claim states it; it appears only in p1. The rule is that the brief says nothing the claims do not."
+    },
+    {
+     "evidence": "Lines 14958-14961 transcribe the title ('Contre Les Turcz, Juifs, Infidèles...'), and line 15098 is the epistle's own text ('Si avez l'Escriplure pour vous'). Neither is an editor's statement of genre.",
+     "fix": "Set basis to 'inference' and confidence to 'Widely Accepted'. Or keep 'Documented' and cut the statement to what the title page says: 'Its title calls it an epistle, against Turks, Jews, unbelievers, false Christians, Anabaptists and Lutherans.'",
+     "item": "c9",
+     "kind": "basis and confidence label",
+     "severity": "minor",
+     "what": "'An open letter in print, part counsel to a ruler and part polemic' is the record's own description, drawn from the wording. It is labelled basis 'editor', confidence 'Documented'. The anchors give only the title as the editor transcribes it and a line of the epistle, and an inference may not be Documented."
+    }
+   ],
+   "items_read": 19,
+   "useful": "Yes: it leads a writer quickly to the lines on women writing, preferment, images and coercion, and it sets out the authorship dispute, the seizure of the copies and the abridgement fairly and accurately."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 19,
+   "minor_fixed": 4,
+   "note": "Fixed: the figures for seized copies now say who gives which number; p3 question links (C14.S5 replaced with C6.S5 and C9.S5); p3 summary and limit now include her wish to see false teachers driven out, and Caroli as a target; p1 limit now says the editor supplied the word 'not' in the line on preaching. Added three claims: the antedated letter of 14 April 1538, the conflicting accounts of how she left her convent, and Comte's report to Bern.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "hilary-arles-sermo-de-vita-sancti-honorati-migne-p/sermo-de-vita-sancti-honorati-episcopi-arelatensis-sermon-on": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 1484-1485: \"Magni, inquit, viri multa patiuntur, el nt [et ut] alios pali [pati] doceant, nati sunt in exemplum.\" The verb \"pati\" depends on \"doceant\".",
+     "fix": "In establishes, replace \"Dying, Honoratus says great men suffer to teach others.\" with \"Dying, Honoratus says great men suffer much and are born as examples, to teach others to endure suffering.\"",
+     "item": "p7",
+     "kind": "dropped clause",
+     "severity": "minor",
+     "what": "\"Great men suffer to teach others\" drops the point of the saying: they suffer much and are born as an example to teach others to suffer (endure)."
+    },
+    {
+     "evidence": "Lines 1775-1779: \"CAPUT VIII. Hilarius successor. Honorati, ejus. consanguineus. — Invocatur Honoratus uti putronus\" is a heading in the third person. Hilary's words at 1811-1812 are \"quaeréns in me fidei, sicut sanguinis sui venam\".",
+     "fix": "Change the statement to: \"Hilary speaks as a follower whom Honoratus drew into monastic life and as his successor as bishop. The editor's chapter heading calls him a blood relative, and Hilary's own words hint at it.\"",
+     "item": "c7",
+     "kind": "editor's words anchored as the author's",
+     "severity": "minor",
+     "what": "The claim has basis \"text\" and says Hilary speaks as Honoratus's kinsman, but its plainest anchor for kinship (line 1778) is the chapter summary, not Hilary's words. The record's own p3 limit calls the chapter headings an editor's. Hilary's own line only compares seeking faith in him to seeking the vein of his own blood."
+    }
+   ],
+   "items_read": 24,
+   "useful": "Yes: it gives a writer a sound, well-sized guide to the sermon's speaker, setting, bias and damaged scan, and its eight passages lead straight to the conversion, island, almsgiving, episcopate, deathbed and tomb scenes."
+  },
+  "check": {
+   "deleted": 0,
+   "items_opened": 23,
+   "minor_fixed": 11,
+   "note": "Serious: c7 reversed Hilary's 'Nec verebor' (he says he will NOT fear seeming partial); p4 carried a misleading link to C12.S1 (ordinary day), now removed. Minor: c1, c3, c6, c10, c13, p1, p3, p5, p6, p7, p8. Added: c16 (Migne note dating Honoratus's election to the end of 426 or start of 427), Hilary's kinship with Honoratus (c7), the unreliable scanned year 450 (c3), the editor's note on Patroclus's money (p6), and a warning that the scan is badly damaged at lines 1718-1761 (p8).",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "john-chrysostom-homily-martyr-lucian-grc-lat-migne/in-sanctum-lucianum-martyrem": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 19,
+   "minor_fixed": 6,
+   "note": "All claims and passages opened. Minor fixes: c4 now rests on the printed note placing the 7 January feast at Antioch; c5 given a better anchor; c6 now carries the hunger and 'I am a Christian' content that in_brief used without a claim; c10 adds Eusebius's account of the defence before the ruler and imprisonment; p1 limit corrected (a footnote, not Greek, interrupts the Latin); p3 now includes the instruction to mock pagan errors. Added c16, Fronton du Duc's note that the sermon confirms the Acts of Lucian on the hunger and idol food. Place gap range widened.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "kempis-opera-omnia-vallis-liliorum-epistulae-lat-p/opera-omnia-vallis-liliorum-and-further-minor-works": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 8,
+   "note": "Serious: removed question link C12.S3 from p2; its questions are on schooling, travel, community size and letters, not book copying. Minor: c5 and in_brief now say some songs are agreed to be Thomas's; c8 heading restored in full; c7 gained an anchor for clerics; p3 lost an absence statement and its wording and lines were tightened; p4 reason corrected (no one knows what will become of him); p6 dropped an added 'brother' and its limit now notes the letter's hell warning; p7 speaker wording. Claims reshaped: c1 and c2 merged into c1, c12 and c13 merged into c12. The freed c2 now gives Pohl's date clue for the exemplar behind one manuscript of the solitude letter (first decades of the 15th century). The freed c13 records that old editions printed letters from this volume under Gerson's name. Still 16 claims and 8 passages.",
+   "passed_check": true,
+   "serious_fixed": 1,
    "unusable": false
   }
  },
@@ -4507,6 +5255,17 @@
    "unusable": false
   }
  },
+ "luther-letters-of-martin-luther-currie1908/luther-letters-in-english-currie": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 24,
+   "minor_fixed": 12,
+   "note": "All 14 claims and 8 passages opened. Added c15 (many letters are credited to Walch or Schuetze, and Schuetze's edition was itself a German translation from Latin) and c16 (set against the held De Wette vol. 4, three letters from 1530, 1531 and 1532 are cut without a mark). Mended wording, limits or anchors in c2, c7, c11, c13, c14, in_brief, p1 and p3 to p8.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
  "luther-small-catechism-smith1994/the-small-catechism-of-martin-luther": {
   "check": {
    "deleted": 0,
@@ -4526,6 +5285,28 @@
    "note": "Serious: the place gap was wrong (the text names Eisleben and Wittenberg), so I replaced it with a claim; p6 named Wittenberg where the entry only says 'this town'. I merged the two authorship claims (old c1 and c2) into c1 to make room, and c2 is now the place claim. Minor fixes: c5 implied Bell had given a cause for his imprisonment; the 1646 dating of the English was loose; p5 named the wrong speaker for the narration; Morley's remark that Bell's translation was not complete was missing; some anchors were weak; I added question links C6.S7 to p7 and C13.S3 to p8.",
    "passed_check": true,
    "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "luther-werke-kritische-gesamtausgabe-bd-30-abt-3-d/luther-writings-of-1529-1532-weimar-edition-30-3": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 21,
+   "minor_fixed": 8,
+   "note": "Opened all 14 claims and 7 passages. Tightened six passage ranges to whole units; the wedding passage now includes the altar readings and prayer. c7 now gives the rejected view that the litany was in print in 1528; c11 has better anchors. Reworked question links on p5 and p6. Added c15: the 1531 sermon on nuns' vows is not Luther's, and Denifle's suspicion of falsification is reported with the editor's reply.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "luther-werke-kritische-gesamtausgabe-bd-30-abt-3-d/the-marburg-colloquy-the-reports-of-hedio-the-anonymous-coll": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 11,
+   "note": "Opened all 14 claims and 8 passages. Serious: p8 left out that the signers agreed the sacrament is one of Christ's true body and blood; this is now stated, with the editor's note on Zwingli's reading. Minor: c13 said neither side changed its view, but the editor says this only of the Swiss spokesmen; p5 was unclear about who refused whom; p7 and other ranges started or ended mid-unit. Added c15 (Hedio's original is lost, known from a copy of a copy) and c16 (dispute over the additions missing from the Kassel original).",
+   "passed_check": true,
+   "serious_fixed": 1,
    "unusable": false
   }
  },
@@ -5051,6 +5832,50 @@
    "unusable": false
   }
  },
+ "mai-scriptorum-veterum-nova-collectio-tomus10-ebed/ebedjesu-s-collection-of-canons-with-the-acts-and-canons-of": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 10,
+   "note": "All 14 original claims and 8 passages opened against the text; none had a serious error. Minor fixes: c2, c3, c5, c10, c13, c14, p3, p8, in_brief and work_lines (now 1890-19045, taking in the apostolic epitome and the closing note). Added c15 (the preface and its note disagree on Ebedjesu's rank when he compiled), c16 (the epitome of apostolic canons placed before the collection), the critic's charge that two letters in tractate IX are forged (in c14), and a read_with on p8 pointing to the chapter 5 canon on Rome's power over all patriarchs.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/augustine-sermo-post-collationem-in-mansi-tom-4": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 18,
+   "minor_fixed": 5,
+   "note": "Mended c3 (the date of 411 is now Contested, with Baluze against Sirmond), c5, c12, p2 (range now takes in the whole rich fool parable) and p5 (added the 'outside the true unity' line and a link to C6.S4). Added c13 (Migne's note that an earlier printing ended early) and c14 (Mansi and Migne differ on 'troublesome' in the binding sentence).",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/hippo-regiense-council-in-mansi-tom-4": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 14,
+   "minor_fixed": 5,
+   "note": "Serious: removed question link C6.S1 from p1, since the canons do not say who led or how leaders were chosen. Deleted p2, which was the Carthage council of 421, a different work; it is now a read_with pointer on p1. Ferrandus's own text, held in Migne PL 67, supplies damaged canon VIII and confirms the source of the rules. Added c13 (Ferrandus credits Hippo Regius with a further rule).",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/the-synod-of-the-persian-bishops-under-the-catholicos-dadish": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 14,
+   "minor_fixed": 6,
+   "note": "Serious: the brief and p2 said the writer calls the whole ruling invented. He rejects only the bar on Western appeal and accepts that the synod forbade assemblies and accusations against the catholicos; both are corrected and c13 is added. Minor fixes to c2, c5, c6 (place, with Labourt's sequence), c11 (Assemani as probable writer, by inference), p1 and p2.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "marot-beze-pseaumes-mis-en-rime-francoise-fra-1562/les-pseaumes-mis-en-rime-francoise-the-genevan-psalter-compl": {
   "check": {
    "deleted": 0,
@@ -5081,6 +5906,17 @@
    "note": "Serious: (1) the Variata claim was anchored to a Jacobs footnote that belongs to the Apology, not the Confession; rebuilt on Reu alone. (2) p2 was linked to C6.S8 (failed leaders), which Articles VII-XIII do not answer; link removed. Added: Reu's report that condemnations in Articles 13 and 18 were not in the presented Latin copy; bracketed sentences matching the German text; the Emperor's refusal of the Apology; the Torgau Articles as a source; Article XVII on unending punishment (p3, C3.S1 and C3.S2); C7.S5 on p2. The Mainz manuscript claim is now Contested. Two authorship claims were merged, and the claim about a misprint and square brackets was replaced by the German-match claim. work_lines now end at 1567, so the last signers are included.",
    "passed_check": true,
    "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "monumenta-vetera-donatistarum-303-340-migne-pl8/monumenta-vetera-ad-donatistarum-historiam-pertinentia-303-3": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 10,
+   "note": "Serious: p4's lines left out the marriage-flight story it described (range widened to 3104-3311); p6 (Felix of Aptunga hearing) carried a misleading C9.S4 link; c12 called Eusebius's account of the edict the edict itself. Replaced p6 with the omitted search of the Christians' house at Cirta, lines 4477-4846; the Felix hearing is now a read_with pointer there. Added: Baluze's view that the original court record of the Saturninus acts was lost, Ruinart's preference for the August date of Felix's death, a third date (March 305) for the Cirta meeting, and a pointer to Mensurius's letter on volunteers for arrest. Not in the record: a dispute in Baluze's notes over the day of Felix of Aptunga's hearing.",
+   "passed_check": true,
+   "serious_fixed": 3,
    "unusable": false
   }
  },
@@ -5125,6 +5961,17 @@
    "note": "All 15 claims and 6 passages were opened, and one claim was added. No wrong facts, speakers or dates were found. Fixes: p4's range cut off mid-sentence, so it now runs to line 9602; its C3.S1 link was weak and is now C4.S1; p4's establishes and limit were rewritten to match. c5 no longer claims the place is unnamed. c8 now carries the content in_brief relied on. Better or added anchors on c1, c8, c10, c11, c12 and c13. c12 now gives Morison's statement that the works had never been put into English. c13 now gives Clarke's report that some manuscripts lack the Shorter preface. New c16 records that Morison and Clarke disagree on whether 'woe is unto me' shows Basil was ordained. p6's limit now notes Clarke's looser wording.",
    "passed_check": true,
    "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "nikodemos-hagiorite-synaxaristes-vol2-mar-aug-grc/synaxaristes-of-the-twelve-months-volume-2-march-to-august-g": {
+  "check": {
+   "deleted": 2,
+   "items_opened": 23,
+   "minor_fixed": 13,
+   "note": "Both gaps were false and were deleted. Volume one, past the publisher's preface, prints Nikodemos's own preface (from line 1514), a short Life dating his translation to 1805, and an 1867 ministry circular giving publication at Venice in 1819. Added from these: a date claim, his reason for the work, his readers, the origin of the verses, his star and cross signs, and Margounios's older translation. The publisher's warning about wrong dates was folded into the footnotes claim, and a new gap covers who wrote the closing prayer. Tightened the brief and passages p2 to p6. The volume one scan prints the year on Nikodemos's title-page line as 1849, against 1819 elsewhere; the record does not use it.",
+   "passed_check": true,
+   "serious_fixed": 2,
    "unusable": false
   }
  },
@@ -6934,6 +7781,50 @@
    "unusable": false
   }
  },
+ "npnf209-hilary-poitiers-john-damascus/an-exact-exposition-of-the-orthodox-faith-de-fide-orthodoxa": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 13,
+   "note": "Serious: c2 set two compatible death notices against each other as a dispute. Minor: c4 now carries the second Migne note (after 743), confidence labels lowered, essay named as Leo Allatius's, p1 and p3 widened to the chapters on proof of God and on predestination. Added a claim that much of Book I also stands under Cyril's name.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "npnf209-hilary-poitiers-john-damascus/de-synodis-on-the-councils": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 20,
+   "minor_fixed": 7,
+   "note": "Serious: the date was given as settled at 359, but Migne's Latin heading puts it about the end of 358; now Contested. That heading is a damaged scan reading 558, and the claim says so. Minor: c6 misstated what the bishops might differ from; in_brief said something no claim did. The deleted item is the transmission gap, replaced by a claim. Added claims on the one/similar substance argument and the Ariminum caution.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "npnf209-hilary-poitiers-john-damascus/de-trinitate-on-the-trinity": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 20,
+   "minor_fixed": 10,
+   "note": "Serious: p6 gave as Hilary's a closing paragraph the volume's note calls an interpolation, now flagged in the limit; the place gap was false, since the general introduction puts books IV-VII in Asia, so it was deleted. Minor: one question link (C2.S3) dropped from p7, a better anchor for p5, confidence labels lowered. Added claims on the date of books VIII-XII and on the untrustworthy text.",
+   "passed_check": true,
+   "serious_fixed": 2,
+   "unusable": false
+  }
+ },
+ "npnf209-hilary-poitiers-john-damascus/homilies-on-psalms-i-liii-cxxx": {
+  "check": {
+   "deleted": 2,
+   "items_opened": 15,
+   "minor_fixed": 9,
+   "note": "Serious: the occasion and place gaps were false, since the general introduction speaks to both; both deleted. Minor: Jerome's second statement on Origen added to c8, views now attributed to Watson, confidence labels lowered, limits of p3 and p4 grounded in the text. Added claims on delivery, on the two-part homily on Psalm 1, and on Hilary's denial that Christ felt pain.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "npnf210-ambrose-select-works-letters/concerning-repentance-de-paenitentia": {
   "check": {
    "deleted": 0,
@@ -7928,6 +8819,17 @@
    "unusable": false
   }
  },
+ "origen-commentarii-in-epistolam-ad-romanos-libri-1/commentary-on-the-epistle-to-the-romans-books-i-to-v-rufinus": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 24,
+   "minor_fixed": 15,
+   "note": "The first hand missed De la Rue's introduction, which is printed in the companion volume (Books VI to X, lines 136-425). From it I added the date of the Greek (about 246; the scan garbles the numeral), the dispute over how many volumes the Greek had, the old ascription of the translation to Jerome, and his criticism of Rufinus's version. This replaced a gap that said no date was found for the Greek. I removed the cross-reference to the John commentary and merged two pairs of claims (Philocalia with the editor's note, scan caution with edition) to stay within sixteen. The brief summary mentioned the fate of the soul, which no claim supported, so I rewrote it. Passage 6 had dropped a contrast between visible baptism and true baptism; it is restored. Six passage ranges were adjusted so each can be read whole.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
  "origen-philocalia-lewis1911/the-philocalia-of-origen": {
   "check": {
    "deleted": 1,
@@ -8057,6 +8959,39 @@
    "unusable": false
   }
  },
+ "philokalia-ton-ieron-neptikon-v2-grc-tzelatis1893/philokalia-ton-hieron-neptikon-vol-2-venice-1782-athens-2nd": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 16,
+   "minor_fixed": 5,
+   "note": "Serious: the date gap said only the repository header gives 1782; the held life of Nikodemos and Migne PG 150 both give it, so the gap is now a claim. Minor: c3 and c8 reworded; the p1 and p3 ranges stopped mid-text and were extended; 'second edition' removed from the title and in_brief because I could not read it in the scanned title page. Added four claims (c12-c15): Venice 1782 date, copies of the Venice printing hard to find, the compilers' dating of Peter of Damascus conflicts with his quoting the Metaphrast, and the preface's answer to an objection against publishing.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "philokalia-ton-ieron-neptikon-v2-grc-tzelatis1893/philokalia-vol-2-gregory-of-sinai-gregory-palamas-kallistos": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 18,
+   "minor_fixed": 5,
+   "note": "Serious: c5 dropped the tome heading's clause 'and disobedience to the saints' and read 'because of' as 'against'. Minor: c4, c9 and c10 reworded with better support; p2 end line and summary mended; p3 limit no longer passes judgement on fairness. Added two claims: the compilers' reign dates conflict with Budge's dates for Andronikos II (c14), and Migne printed Palamas's ascetic writings from the Venice 1782 Philokalia (c15).",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
+ "philostorgius-ecclesiastical-history-walford1855/ecclesiastical-history-surviving-only-as-photius-epitome": {
+  "check": {
+   "deleted": 1,
+   "items_opened": 25,
+   "minor_fixed": 9,
+   "note": "Items opened: 15 claims, 8 passages, 2 gaps. Serious: the record listed 'occasion' as a gap, but the held 2002 note (Quasten, line 50) gives the work's purpose. The gap is removed and c6 is now the occasion claim; Photius' verdict, formerly c6, is merged into c8. Minor: c7 loosened, since the lines do not firmly say he saw Eunomius at Constantinople. c11 now names the 1913 critical edition and the later-found fragments. c13 adds that bracketed words in the gaps come from Valesius' Latin. c14 no longer rests on an unanchored end date for Julian's reign. c15 is re-anchored to the heading of the fragments. c16 is new: Walford's caution on credulity and Gibbon's on bias. p3 wrongly gave 'sacrifice of the altar' where the text has 'mystic sacrifice'. p5 now says that 'the heathen' breaking the statue rests on an emendation. p7 (portrait of Eunomius, no question links, already covered by c7) was replaced by the Hypatia passage (Book VIII ch. 9, line 310), linked to C9.S5. The replacement p7, c16 and the rewritten claims have not been read by a second hand.",
+   "passed_check": true,
+   "serious_fixed": 1,
+   "unusable": false
+  }
+ },
  "possidius-vita-augustini-weiskotten1919/sancti-augustini-vita-life-of-augustine": {
   "check": {
    "deleted": 0,
@@ -8143,6 +9078,17 @@
    "items_opened": 24,
    "minor_fixed": 16,
    "note": "Opened all 16 claims and 8 passages. No serious errors found. Minor fixes: in_brief wording; c1 list now marked as partial; c2 adds the editor's corrections to Myconius's life; c3 says which of the two pieces goes to Erasmus and which to Blarer; c9 names the Schwyz addressees; c10 notes Conrad Grebel's closing verses; c11 has a better anchor; c12 restores that Zwingli himself kept away from Luther's books; c14 says the volume adds more than the 327 pages; p1 limit wording; p2, p3, p4, p5, p6 and p8 mended in bounds, wording, limits or question links. The old c15 and c16 were merged into c15, and c16 is now a new transmission claim: most translations were first made from the older Schuler and Schulthess text, then revised against the newer edition.",
+   "passed_check": true,
+   "serious_fixed": 0,
+   "unusable": false
+  }
+ },
+ "zwingli-latin-works-correspondence-vol3-heller1929/the-latin-works-of-huldreich-zwingli-vol-iii-de-vera-et-fals": {
+  "check": {
+   "deleted": 0,
+   "items_opened": 22,
+   "minor_fixed": 11,
+   "note": "All 14 claims and 8 passages were opened against the text, and every question link was tested and kept. No serious errors found. Minor fixes: in_brief credited the introductions to the volume's editor, but George Richards wrote them; c4 now covers both Latin originals and the English translation; c7 has a further anchor from Zwingli's own text; c10 lists the shared sections and warns that the Commentary only cross-refers to them; c13 basis and wording; c14 now has an anchor for the garbled Greek; p3, p5 and p6 had dropped nuances; p4 has a better range and anchor; p7 now has a read_with. Added c15 (the 1525 printings and Leo Jud's 1526 German translation) and c16 (whom the reply to Emser addresses, and why). The check was re-run and passes.",
    "passed_check": true,
    "serious_fixed": 0,
    "unusable": false
