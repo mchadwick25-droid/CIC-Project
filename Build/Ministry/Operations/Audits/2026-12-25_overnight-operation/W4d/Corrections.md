@@ -2,7 +2,7 @@
 
 Proposed work for Mark’s review. Nothing live was changed. Every entry gives the exact words on the page now and the words to put in their place. “Examined” means the correction rests on general knowledge, or on the text itself, and needs a source before release.
 
-## Major (15)
+## Major (18)
 
 ### W4d-001 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -124,7 +124,32 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Source:** `cic/texts/cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt; cic/texts/cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt`, 37766-37795 (chapter summary, book 6), 43108; 7596-7620, 8882: “Abiurati gli errori della passata vita, promulgansi dalla Regina rigorosi decreti per abolire le Leggi de’ Giaghi: e prende Marito conforme il rito della Chiesa Romana (OCR corrected)” (Documented; candidate_prepared)
 - **Still open:** Everything here comes from the Capuchins who served her. Read in the chapter summaries and in Labat’s French, not in every page of the story.
 
-## Minor (21)
+### W4d-037 · era 10 · The 1904-07 Revival Family (Wales; Mukti India; Pyongyang Korea) (`the-1904-07-revival-family-wales-mukti-india-pyo`, longDescription)
+
+- **Now:** Three revivals broke out within a few years of each other in three parts of the world, and none of them descended from the others or from Azusa Street.
+- **Fault:** The Mukti revival did take its start from news of Wales. Helen Dyer’s account of 1907 says that in January 1905 Ramabai told her pupils about the Welsh revival and called for volunteers to pray daily for the same in India. By June 550 were meeting twice a day. Dyer says the same of the Khasi Hills, a Welsh mission field.
+- **Write:** Three revivals broke out within a few years of each other in three parts of the world. News of the one in Wales helped to stir the one in India.
+- **Same fault elsewhere:** why: “Revival broke out almost at once in three unconnected places” Write: “Revival broke out almost at once in three places”. Its clause “none of the three descended from the others or from Azusa Street” should go, and so should “leaving three separate beginnings rather than one single source”. teaser: “three revivals that broke out independently of each other and of Azusa Street” Write: “three revivals within three years of each other”. legacy: “The three revivals together are the standing argument that revival is polygenetic: it broke out in unconnected places at nearly the same time, which is a harder and more honest fact than any single point of origin.” Write: “The three revivals were linked by news and prayer, yet each took its own shape in its own language.”
+- **Source:** `cic/texts/dyer_revival-in-india_1907.txt; cic/texts/macnicol_pandita-ramabai-builders-of-modern-india_1926.txt`, 1599-1615, 1081, 1111; 5183: “The news of the Revival in Wales brought gladness to Ramabai. In January, 1905, she told her pupils about it, and called for volunteers to meet with her daily for special prayer for a Revival in India.” (Documented; candidate_prepared)
+- **Still open:** That the news reached Pyongyang too is often said, but no held source was found for it, so the new wording does not name Korea. The claim about Azusa Street was not tested and is dropped here.
+
+### W4d-038 · era 10 · The 1904-07 Revival Family (Wales; Mukti India; Pyongyang Korea) (`the-1904-07-revival-family-wales-mukti-india-pyo`, longDescription)
+
+- **Now:** Three separate beginnings, recorded almost verbatim as they happened, which is why this map keeps them together rather than tracing them to a single source.
+- **Fault:** The same fault, in the closing line.
+- **Write:** Each had its own leaders and its own course, and each was written down as it happened. That is why this map tells them side by side.
+- **Source:** `cic/texts/dyer_revival-in-india_1907.txt`, 1599-1615: “called for volunteers to meet with her daily for special prayer for a Revival in India” (Documented; candidate_prepared)
+
+### W4d-039 · era 10 · The Chinese Church - Indigenous & Suffering (`the-chinese-church-indigenous-and-suffering`, longDescription)
+
+- **Now:** He was imprisoned from 1955 until 1980, and Watchman Nee from 1952 until 1972.
+- **Fault:** Wang Mingdao was arrested in August 1955, signed a confession and was let out in 1956, then took it back and was jailed again from 1958 to 1980. Nee did not come out in 1972: he died that year in a labor camp.
+- **Write:** He was jailed in 1955 and let out the next year after signing a confession. He took it back, and was in prison again from 1958 until 1980. Watchman Nee was jailed in 1952 and died in a labor camp in 1972.
+- **Same fault elsewhere:** why: “Nee was imprisoned from 1952 to 1972, and Wang Mingdao from 1955 to 1980.” Write: “Nee was jailed in 1952 and died in a labor camp in 1972. Wang Mingdao was in prison for most of the years from 1955 to 1980.”
+- **Source:** none opened (Widely Accepted; examined)
+- **Still open:** From general knowledge. The Library holds no work on either man’s imprisonment.
+
+## Minor (23)
 
 ### W4d-002 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -290,3 +315,20 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Same fault elsewhere:** why: “Further west in Java, a teacher known as Kiai Sadrach” Write: “Far to the south-east, in Java, a teacher known as Kiai Sadrach”.
 - **Source:** none opened (Documented; examined)
 - **Still open:** Any map shows it.
+
+### W4d-040 · era 10 · The Post-Vatican-II Parish Tradition (`the-post-vatican-ii-parish-world`, longDescription)
+
+- **Now:** In 1972 the Rite of Christian Initiation of Adults restored the ancient catechumenate — a first-century pattern coming back after fifteen centuries.
+- **Fault:** The catechumenate is not known from the first century. It took shape in the second and third, and it faded as infant baptism became the rule, around the sixth.
+- **Write:** In 1972 the Rite of Christian Initiation of Adults restored the ancient catechumenate, the long training for baptism that churches had used from about the second century to the sixth.
+- **Same fault elsewhere:** why: “bringing back a first-century pattern of preparing converts that had lain dormant for fifteen centuries” Write: “bringing back an ancient way of preparing converts, known from about the second century to the sixth”.
+- **Source:** none opened (Widely Accepted; examined)
+- **Still open:** From general knowledge. Justin and the Didascalia are held; neither was read through for this.
+
+### W4d-041 · era 10 · Chinese Catholicism — the First Chinese Bishops to the Divided Church (`chinese-catholicism-twentieth-century`, teaser)
+
+- **Now:** from their first Chinese bishops in 1926
+- **Fault:** Not the first. Luo Wenzao (Gregory López), a Dominican, was consecrated bishop at Canton in 1685. The six of 1926 were the first in more than two centuries. The entry’s own name repeats the slip (“the First Chinese Bishops to the Divided Church”).
+- **Write:** from the Chinese bishops of 1926, the first in more than two hundred years,
+- **Source:** none opened (Documented; examined)
+- **Still open:** From general knowledge. The main text does not say “first” and can stand.

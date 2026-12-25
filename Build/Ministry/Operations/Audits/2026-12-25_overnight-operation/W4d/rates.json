@@ -1,21 +1,21 @@
 {
  "all": {
-  "examined": 235,
-  "rated": 166,
-  "any_fault": 30,
+  "examined": 303,
+  "rated": 187,
+  "any_fault": 34,
   "any_pct": 18,
   "any_range": [
    13,
-   25
+   24
   ],
-  "serious": 13,
+  "serious": 15,
   "serious_pct": 8,
   "serious_range": [
    5,
    13
   ],
-  "sentences": 2247,
-  "checked": 815
+  "sentences": 2444,
+  "checked": 856
  },
  "by_era": {
   "1": {
@@ -175,19 +175,43 @@
    "checked": 112
   },
   "10": {
-   "examined": 0,
-   "rated": 0,
-   "any_fault": 0,
-   "any_pct": null,
-   "any_range": null,
-   "serious": 0,
-   "serious_pct": null,
-   "serious_range": null,
-   "sentences": 0,
-   "checked": 0
+   "examined": 68,
+   "rated": 21,
+   "any_fault": 4,
+   "any_pct": 19,
+   "any_range": [
+    8,
+    40
+   ],
+   "serious": 2,
+   "serious_pct": 10,
+   "serious_range": [
+    3,
+    29
+   ],
+   "sentences": 197,
+   "checked": 41
   }
  },
  "by_group": {
+  "era 10": {
+   "examined": 68,
+   "rated": 21,
+   "any_fault": 4,
+   "any_pct": 19,
+   "any_range": [
+    8,
+    40
+   ],
+   "serious": 2,
+   "serious_pct": 10,
+   "serious_range": [
+    3,
+    29
+   ],
+   "sentences": 197,
+   "checked": 41
+  },
   "no sources shown": {
    "examined": 80,
    "rated": 75,
@@ -244,11 +268,11 @@
   }
  },
  "severity": {
-  "major": 15,
-  "minor": 21
+  "major": 18,
+  "minor": 23
  },
  "finding_status": {
-  "candidate_prepared": 25,
-  "examined": 11
+  "candidate_prepared": 27,
+  "examined": 14
  }
 }
