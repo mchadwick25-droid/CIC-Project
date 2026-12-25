@@ -58,6 +58,10 @@ for rid, spec in mod.EDITS.items():
         if re.search(r"(?m)^sources: \[\]$", text): text = re.sub(r"(?m)^sources: \[\]$", lambda m: "sources:\n" + add.rstrip("\n"), text, count=1)
         else:
             m = re.search(r"(?m)^sources:\n(?:[- ].*\n)+", text); text = text[:m.end()] + add + text[m.end():]
+    if spec.get("cg"):
+        block = "".join(f'- "{x}"\n' for x in spec["cg"])
+        if re.search(r"(?m)^claim_guards:$", text): text = re.sub(r"(?m)^claim_guards:\n", lambda m: m.group(0) + block, text, count=1)
+        else: m = re.search(r"(?m)^sources:\n(?:[- ].*\n)+", text); text = text[:m.end()] + "claim_guards:\n" + block + text[m.end():]
     if spec.get("note"): text = text.rstrip("\n") + "\n" + spec["note"] + "\n"
     new, _ = front(text)
     a, b = dict(leaves(orig)), dict(leaves(new))

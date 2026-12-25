@@ -63,7 +63,8 @@ EDITS = {
  "rzg.force.bolsec-controversy": {
   "edits": [("It was no longer a settled doctrine alone.",
              "It was no longer a settled doctrine alone. Bolsec was put in prison the same day. Geneva asked the other Swiss churches for their judgment, and they did not all give the support it wanted. On 23 December 1551 the council banished him for life.")],
-  "sources": [(KE, "No. 313, extracts from the ministers' register, the reply of Bern, a letter of Calvin and the sentence (file lines 35284-35430)"), (C8, "the acts of the trial (file lines 10240-16960)")]},
+  "sources": [(KE, "No. 313, extracts from the ministers' register, the reply of Bern, a letter of Calvin and the sentence (file lines 35284-35430)"), (C8, "the acts of the trial (file lines 10240-16960)")],
+  "cg": ["must not praise prison or banishment for a belief, or offer it as something to copy"]},
  "rzg.witness.what-we-have-not-agreed": {
   "edits": [("Two things stand unresolved among us, and we will not pretend otherwise.", "Three things stand unresolved among us, and we will not pretend otherwise."),
             ("Does the 1549 text deepen the earlier one? Or does it merely restate it in careful language? We do not say with certainty.",
@@ -106,7 +107,8 @@ EDITS = {
  "rzg.force.perrinist-crisis": {
   "edits": [("The fight was won in Calvin's favor, in the main, only by 1555. This is the direct test of a claim. That claim was the independence set down at the founding of the 1541 Ordinances.",
              "The fight was won in Calvin's favor, in the main, only by 1555. The winners then banished some of their opponents and put others to death. This is the direct test of a claim. Calvin had pressed that claim since the 1541 Ordinances.")],
-  "sources": [(KE, "No. 316 and the editor's summary of the council's registers for 1555 (file lines 34784-34796, 35634-35673)")]},
+  "sources": [(KE, "No. 316 and the editor's summary of the council's registers for 1555 (file lines 34784-34796, 35634-35673)")],
+  "cg": ["must not praise the banishments and executions, or offer them as something to copy"]},
  "rzg.demo.why-we": {
   "edits": [("What came of that reading was tested aloud, article by article, before the council and six hundred priests and laymen. The council itself judged what the text had yielded. It bound every priest in its territory to preach it.",
              "He set out what came of that reading in sixty-seven articles. In 1523 he called on anyone to prove them wrong, before the council and six hundred priests and laymen. The council judged that no one had done so. It told him to go on. It told the other priests to preach only what Scripture could prove.")],

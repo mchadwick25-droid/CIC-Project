@@ -29,6 +29,9 @@ for w in ("rzg", "witt"):
         rec = next(iter(pathlib.Path("records", w).glob(f"*/{rid}.md")), None); assert rec, rid
         by.setdefault(rec.parent.name, [set(), set(), set()])[1].add(rid)
         co.append(dict(zip(("item", "claims_checked", "source_file", "source_lines", "note"), t)))
+    for t in getattr(m, "EXTRA", []):
+        d = dict(zip(KEYS, t)); n += 1; d["root_fault"] = d.pop("root") or f"W1e-{n:03d}"
+        fo.append({"id": f"W1e-{n:03d}", "world": w, **d, "confidence": "Documented", "known_or_new": "raised by the reviewer of W1c", "status": "source_verified", "candidate_file": "", "not_counted_in_rate": True})
     held = {t[0] for t in m.C}
     ser = [r for r, v in seen.items() if v != "minor"]
     N = len(seen) + len(held)

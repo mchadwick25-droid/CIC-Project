@@ -20,6 +20,8 @@ sources:
 - source_id: rzg.source.calvin-opera-vol8
   locus: "the acts of the trial (file lines 10240-16960)"
   license: public-domain
+claim_guards:
+- "must not praise prison or banishment for a belief, or offer it as something to copy"
 relations:
 - type: associated-with
   target: rzg.gravity.sovereignty-of-god-predestination-election

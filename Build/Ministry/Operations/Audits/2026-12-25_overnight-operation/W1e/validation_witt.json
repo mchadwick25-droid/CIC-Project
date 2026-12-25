@@ -1,0 +1,19 @@
+{
+ "world": "witt",
+ "laid_over": 33,
+ "baseline_findings": 106,
+ "overlay_findings": 132,
+ "new": {
+  "readability": [
+   "witt.core.witt: formation_logic scores FK grade 14.6, above the ceiling of 10",
+   "witt.core.witt: formation_logic scores FRE 50.9, below the floor of 60"
+  ]
+ },
+ "cleared": {
+  "readability": [
+   "witt.core.witt: formation_logic scores FK grade 17.0, above the ceiling of 10",
+   "witt.core.witt: formation_logic scores FRE 43.9, below the floor of 60"
+  ]
+ },
+ "expected_draft_status": 26
+}

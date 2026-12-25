@@ -18,6 +18,8 @@ sources:
 - source_id: rzg.source.kidd-documents-geneva-1536-1555
   locus: "No. 316 and the editor's summary of the council's registers for 1555 (file lines 34784-34796, 35634-35673)"
   license: public-domain
+claim_guards:
+- "must not praise the banishments and executions, or offer them as something to copy"
 relations:
 - type: associated-with
   target: rzg.gravity.consistorial-church-discipline

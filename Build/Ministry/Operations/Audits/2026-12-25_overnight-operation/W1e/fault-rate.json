@@ -41,5 +41,56 @@
     "held": 3
    }
   }
+ },
+ "witt": {
+  "source_opened": 102,
+  "held": 66,
+  "any_fault": 36,
+  "any_fault_pct": 35,
+  "serious_fault": 23,
+  "serious_fault_pct": 23,
+  "blocking": 1,
+  "major": 22,
+  "minor": 13,
+  "separate_faults_new_here": 14,
+  "faults_repeating_a_W1c_finding": 8,
+  "by_type": {
+   "contested_claim": {
+    "faulty": 1,
+    "held": 0
+   },
+   "demonstration": {
+    "faulty": 1,
+    "held": 2
+   },
+   "doctrinal_witness": {
+    "faulty": 5,
+    "held": 1
+   },
+   "figure": {
+    "faulty": 3,
+    "held": 1
+   },
+   "force": {
+    "faulty": 7,
+    "held": 8
+   },
+   "gravity": {
+    "faulty": 7,
+    "held": 2
+   },
+   "honest_limit": {
+    "faulty": 0,
+    "held": 1
+   },
+   "term": {
+    "faulty": 11,
+    "held": 51
+   },
+   "world_core": {
+    "faulty": 1,
+    "held": 0
+   }
+  }
  }
 }
