@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/fifteen-hymns-for-the-feast-of-the-epiphany",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Fifteen hymns for the feast of the Epiphany (printed as Ephraim's)",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--fifteen-hymns-for-the-feast-of-the-epiphany"
+ ],
+ "work_lines": [
+  20028,
+  21772
+ ],
+ "in_brief": "Fifteen Syriac hymns for the Epiphany, printed as Ephraim's and much concerned with baptism. They greet the newly baptized, explain the water and the anointing, and retell Christ's baptism and the visit of the Magi.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints these under Ephraim's name, and its dissertation cites the fourteenth and fifteenth of them as examples of his way of expanding Scripture stories.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12561,
+     "words": "Of such treatment, examples will be found"
+    },
+    {
+     "line": 12841,
+     "words": "The specimens of Ephraim"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor says hymns 1 to 14 come from two Nitrian manuscripts in the British Museum and the fifteenth from the Maronite Breviary; Professor Lamy printed them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12852,
+     "words": "and also (3) the Epiphany Hymns (with one exception)"
+    },
+    {
+     "line": 12853,
+     "words": "from the Maronite Breviary"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "A. Edward Johnston translated these hymns from Lamy's text, and John Gwynn revised the translation for this 1898 volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10475,
+     "words": "Hymns For the Epiphany which follow them, have been translated"
+    },
+    {
+     "line": 10482,
+     "words": "I have carefully revised and in parts rewritten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The hymns are translated from Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10445,
+     "words": "and are translated from Syriac texts"
+    },
+    {
+     "line": 10474,
+     "words": "of Ephraim (Mechlin, 1889).  These last"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says these hymns yield no internal evidence of their date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12891,
+     "words": "Of the compositions contained in this volume, none yields internal"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Many stanzas address people just baptized or about to be: sealed brethren, new lambs, those who have come up from the water.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20481,
+     "words": "Descend my sealed brethren"
+    },
+    {
+     "line": 20648,
+     "words": "enter and be mingled in the flock"
+    },
+    {
+     "line": 21297,
+     "words": "In the likeness of Angels, ye have come up"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The hymns celebrate the Epiphany and baptism. The editor says they are woven into the Syriac baptismal service.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20049,
+     "words": "praise from Thy flock in the day of Thy Epiphany"
+    },
+    {
+     "line": 12656,
+     "words": "The Epiphany Hymns (included in the present selection)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Verse hymns with responses; one is headed Hymn of the Baptized, and others set out dialogue, such as that between Christ and John at the Jordan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21291,
+     "words": "Hymn of the Baptized."
+    },
+    {
+     "line": 21386,
+     "words": "Resist My Will thou canst not"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The voice is a churchman's within a community with priests and teachers: one stanza asks its prayers for the speaker as its servant, and blesses author, teacher and priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20706,
+     "words": "For me who am servant of the community"
+    },
+    {
+     "line": 20708,
+     "words": "To the author who has toiled in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The second hymn is headed as nearly identical with the thirteenth hymn on the Nativity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20139,
+     "words": "(Nearly identical with Hymn XIII. On the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The hymns contrast the Jewish People with the baptized Gentiles in hard terms, saying the People has erred and come to nought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20338,
+     "words": "now when the People"
+    },
+    {
+     "line": 20775,
+     "words": "the peoples live, the People is come to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some lines are broken or uncertain: there are gaps marked by dots, and the editor calls the rendering of one line very conjectural.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21175,
+     "words": "The rendering of this"
+    },
+    {
+     "line": 21076,
+     "words": "are the fountains of its rays"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "the hymns and their notes, lines 20028-21772; dissertation on the selections and dates, lines 12838-12969; looked for doubts about authorship"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anointing and the seal",
+   "ref": "Hymn III",
+   "lines": [
+    20314,
+    20476
+   ],
+   "anchor": {
+    "line": 20340,
+    "words": "Of the dust of the pure soil"
+   },
+   "speaker": "The hymn-writer, to those being anointed",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Christ, by his servants' hands, seals the body with chrism, marking the baptized off from outsiders and admitting them to the Body and Blood.",
+   "limit": "One hymn's theology of the rite; it gives no order of service, and it sets the baptized against the Jewish People."
+  },
+  {
+   "id": "p2",
+   "label": "Pardon in the water, to be guarded",
+   "ref": "Hymn VI",
+   "lines": [
+    20619,
+    20720
+   ],
+   "anchor": {
+    "line": 20680,
+    "words": "The priest blots out"
+   },
+   "speaker": "The hymn-writer, to the newly baptized",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The priest blots out offences in water while Christ writes names in heaven; Hearers become Recipients, and the gift, once lost, cannot be sought again.",
+   "limit": "Exhortation at baptism; stanza 18 still speaks of washing clean by weeping, so read the warning with it."
+  },
+  {
+   "id": "p3",
+   "label": "Only one cleansing",
+   "ref": "Hymn VIII, stanzas 9 to 11",
+   "lines": [
+    20918,
+    20940
+   ],
+   "anchor": {
+    "line": 20930,
+    "words": "Turn not again to"
+   },
+   "speaker": "The hymn-writer, to the baptized",
+   "questions": [
+    "C4.S5",
+    "C4.S4"
+   ],
+   "establishes": "The baptized are warned not to return to sin, because the body has only one cleansing, and likened to a snake putting its old skin back on.",
+   "limit": "A sharp warning in a hymn; read it beside Hymn VI, which speaks of washing clean by weeping."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism received with understanding",
+   "ref": "Hymn IX",
+   "lines": [
+    21038,
+    21114
+   ],
+   "anchor": {
+    "line": 21080,
+    "words": "Baptism without understanding"
+   },
+   "speaker": "The hymn-writer, to the baptized",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The hidden might is the same for all, yet is small or great in each according to discernment and faith; baptism without understanding leaves a treasure unused.",
+   "limit": "'Infants' here sits in a contrast about understanding; the passage is not a ruling on baptising children."
+  },
+  {
+   "id": "p5",
+   "label": "God teaches and does not force",
+   "ref": "Hymn X, stanzas 12 to 16",
+   "lines": [
+    21170,
+    21196
+   ],
+   "anchor": {
+    "line": 21180,
+    "words": "Good is He, for lo"
+   },
+   "speaker": "The hymn-writer",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God will not force human freedom nor let it be abused, but teaches, chastens and wins; all should be baptized since Christ himself was.",
+   "limit": "A brief poetic statement, with one line the editor calls very conjectural."
+  },
+  {
+   "id": "p6",
+   "label": "Hymn of the Baptized",
+   "ref": "Hymn XIII",
+   "lines": [
+    21289,
+    21350
+   ],
+   "anchor": {
+    "line": 21295,
+    "words": "Your garments glisten, my brethren"
+   },
+   "speaker": "The hymn-writer, greeting the newly baptized",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The newly baptized in shining garments are told they have Adam's lost glory, the Spirit's armour and the fruit in their mouths, and must beware the Evil One.",
+   "limit": "Festal praise; it shows how the rite was celebrated in song rather than how every candidate experienced it."
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-neocaesarea",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The canons of the Council of Neocaesarea",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-of-neocaesarea"
+ ],
+ "work_lines": [
+  7729,
+  8346
+ ],
+ "in_brief": "Fifteen short church rules from a council at Neocaesarea in Pontus, dated about 315 by the editor. They deal with clergy marriage and misconduct, penance, catechumens, baptism and ordained ministry. Percival prints each with an old summary and later commentators' notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The volume's heading dates the council to about 315. It adds that Hefele thinks it somewhat later, but before 325.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7734,
+     "words": "a.d. 315 (circa)."
+    },
+    {
+     "line": 7736,
+     "words": "(Hefele thinks somewhat later, but"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "A note that the commentators Zonaras and Balsamon prefix to the canons places the synod at Neocaesarea, a city of Pontus, after Ancyra and before Nicaea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7747,
+     "words": "(Zonaras and Balsamon prefix to the canons this"
+    },
+    {
+     "line": 7749,
+     "words": "The Synod gathered together at Neocæsarea"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The canons go out in the name of the assembled fathers. The prefixed note names Basil, bishop of Amasea and martyr, as one of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7752,
+     "words": "among whom was the holy Martyr Basil, bishop of Amasea"
+    },
+    {
+     "line": 7760,
+     "words": "The Canons of the Holy and Blessed Fathers Who Assembled at Neocæsarea"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "They are disciplinary rulings: short cases that state what penance, exclusion or limit on ministry follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7769,
+     "words": "Canon I. If a presbyter marry, let him be removed"
+    },
+    {
+     "line": 8064,
+     "words": "Canon VIII. If the wife of a layman has"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The prefixed note says only that the fathers adopted canons to establish church order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7752,
+     "words": "adopted canons for the establishing of ecclesiastical order"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The editor's apparatus treats Greek as the council's own wording, and sets it beside Latin versions such as Isidore's and that of Dionysius Exiguus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8266,
+     "words": "The Greek of the council is"
+    },
+    {
+     "line": 7798,
+     "words": "nor in the version of Dionysius Exiguus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Henry R. Percival's English volume of conciliar canons. Each canon is followed by the Ancient Epitome and by notes from older and later commentators.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "Henry R. Percival, M.A.,"
+    },
+    {
+     "line": 7740,
+     "words": "The Canons with the Ancient Epitome"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The Council in Trullo's second canon, quoted by the editor, lists Neocaesarea among the councils whose canons it confirms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6625,
+     "words": "in its second canon, has enumerated these synods"
+    },
+    {
+     "line": 6630,
+     "words": "and by those who met at Neocæsarea"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Epitome and the notes are not the council's words. A note on Canon XV says the Quinisext council's canon 16 entirely misrepresents its meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8337,
+     "words": "but the sixteenth canon of the Quinisext Council expressly"
+    },
+    {
+     "line": 8341,
+     "words": "the meaning of the canon we are considering is entirely"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The printed note from Van Espen on Canon I reads as if it swaps the two penalties. The canon removes a marrying presbyter and casts out one who commits fornication or adultery.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7770,
+     "words": "If a presbyter marry, let him be"
+    },
+    {
+     "line": 7786,
+     "words": "For the former they declare shall simply be deposed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "A note on Canon IX finds its reasoning hard to follow and suggests something may have dropped out of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8127,
+     "words": "it is hard to grasp the logical connexion"
+    },
+    {
+     "line": 8129,
+     "words": "may possibly suggest that something has dropped out"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the prefixed note, title and canons, lines 7729-8346, and the introductory note, lines 6618-6712"
+  },
+  {
+   "field": "perspective",
+   "looked_in": "the prefixed note and canons, lines 7729-8346; no statement of the council's standpoint beyond the rules themselves was found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clergy marriage, repeated marriage and lust",
+   "ref": "Canons I-IV",
+   "lines": [
+    7769,
+    7967
+   ],
+   "anchor": {
+    "line": 7808,
+    "words": "If a woman shall have married two brothers"
+   },
+   "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C8.S4",
+    "C7.S5",
+    "C6.S6"
+   ],
+   "establishes": "The council bars a presbyter from marrying, excludes a woman married to two brothers, and speaks of set penance for many marriages that conduct and faith can shorten.",
+   "limit": "Rules of one regional council. The penance periods quoted in the notes come from later writers and commentators, not from these canons."
+  },
+  {
+   "id": "p2",
+   "label": "Catechumens who sin, and baptism in pregnancy",
+   "ref": "Canons V-VI",
+   "lines": [
+    7971,
+    8022
+   ],
+   "anchor": {
+    "line": 7999,
+    "words": "Concerning a woman with child"
+   },
+   "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C7.S1",
+    "C7.S5"
+   ],
+   "establishes": "Catechumens had graded places and could be moved down or cast out for sin. A pregnant woman might be baptized when she wished, since the profession is each person's own.",
+   "limit": "The account of catechumen ranks in the note is Zonaras's, a later commentator."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage and sexual conduct in the ministry",
+   "ref": "Canons VII-X",
+   "lines": [
+    8026,
+    8153
+   ],
+   "anchor": {
+    "line": 8065,
+    "words": "If the wife of a layman has"
+   },
+   "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "A presbyter is not to attend a second wedding feast. A wife's proven adultery bars or limits her husband's ministry, and earlier sexual sin restricts a presbyter or deacon.",
+   "limit": "Canon IX is obscure by the editor's own account. These are rules, not evidence of how often they were applied."
+  },
+  {
+   "id": "p4",
+   "label": "Who may be ordained and who may do what",
+   "ref": "Canons XI-XV",
+   "lines": [
+    8157,
+    8343
+   ],
+   "anchor": {
+    "line": 8243,
+    "words": "Country presbyters may not make"
+   },
+   "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Presbyters must be thirty, clinical baptism normally bars promotion, country presbyters and chorepiscopi have defined rights, and a city's deacons number seven, citing Acts.",
+   "limit": "Regional rules. Whether the chorepiscopi were true bishops is the commentators' question, which the canon does not state."
+  }
+ ]
+}

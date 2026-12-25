@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf106-augustine-sermon-mount-harmony-gospels-hom/our-lord-s-sermon-on-the-mount-de-sermone-domini-in-monte",
+ "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+ "title": "Augustine on the Lord's Sermon on the Mount (two books)",
+ "row_ids": [
+  "npnf106_augustine-sermon-mount-harmony-gospels-homilies--our-lord-s-sermon-on-the-mount-de-sermone-domini-in-monte"
+ ],
+ "work_lines": [
+  729,
+  3211
+ ],
+ "in_brief": "Augustine explains Matthew 5 to 7 in two books as a complete standard for Christian life, matching the Beatitudes to Isaiah's gifts of the Spirit. He later corrected some points in his Retractations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says in his Retractations that he wrote two books on the Lord's sermon on the mount according to Matthew.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6365,
+     "words": "Per idem tempus de sermone domini in monte secundum"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6366,
+     "words": "Matheum duo uolumina scripsi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The NPNF annotator says Augustine wrote this treatise about the year 393.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1513,
+     "words": "for Augustin wrote this treatise about the year 393"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Retractations dates it only loosely, 'about the same time', in a run of entries that includes his address on faith and the creed before a council at Hippo.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6128,
+     "words": "Per idem tempus coram episcopis hoc mihi iuhentibus"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6365,
+     "words": "Per idem tempus de sermone domini in monte secundum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A nearby later entry, on a letter of Donatus, speaks of 'the same time of my presbyterate', suggesting this work also belongs to his years as a presbyter.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6901,
+     "words": "eodem presbyterii mei tempore scripsi"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6365,
+     "words": "Per idem tempus de sermone domini in monte secundum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a running exposition of Matthew 5 to 7, which Augustine calls a perfect standard of the Christian life as regards the highest morals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 769,
+     "words": "a perfect standard of the Christian life"
+    },
+    {
+     "line": 763,
+     "words": "Explanation of the first part of the sermon"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Augustine arranges the Beatitudes as ascending stages and matches them to the sevenfold operation of the Spirit named by Isaiah.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "sevenfold operation of the Holy Ghost, of which Isaiah speaks"
+    },
+    {
+     "line": 929,
+     "words": "seems to me to correspond to these stages and sentences"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He answers in passing heretics who oppose the Old Testament, defending its punishments and its account of temptation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1746,
+     "words": "But if the heretics who are opposed to the Old Testament"
+    },
+    {
+     "line": 2361,
+     "words": "And the heretics who are opposed to the Old Testament"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Augustine wrote in Latin; its Latin title is De Sermone Domini in Monte secundum Matthaeum. This text is an English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 740,
+     "words": "De Sermone Domini in Monte secundum Matthaeum"
+    },
+    {
+     "line": 742,
+     "words": "translated by"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This NPNF text was translated by William Findlay and revised and annotated by D. S. Schaff.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 551,
+     "words": "Translated by the Rev. William Findlay"
+    },
+    {
+     "line": 553,
+     "words": "Revised and Annotated by the Rev. D. S. Schaff"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Augustine checks Latin readings against Greek copies, for example leaving out 'openly' and keeping 'right' with 'cheek'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2067,
+     "words": "because we have not found the word"
+    },
+    {
+     "line": 1639,
+     "words": "this is the reading we find in the Greek copies"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "An editor notes that the Retractations corrects a point here: the Greek manuscripts do not contain 'without cause' in the saying on anger.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "The Greek manuscripts do not contain"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In the Retractations Augustine returns to his words on the peacemakers and qualifies what can be reached in this life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6374,
+     "words": "prouenire in hac uita potest, ut lex repugnans"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6384,
+     "words": "repetens dixissem: beati pacifici"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The NPNF introductory essay says Augustine knew no Hebrew, only a little Greek, and relied mostly on the old Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "His knowledge of Greek was only superficial"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title and opening of Book I, lines 729-830; Retractations entry, lines 6363-6400"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "opening of Book I, lines 765-830; Retractations entry, lines 6363-6400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Beatitudes as seven stages toward wisdom",
+   "ref": "Book I, ch. 3-4",
+   "lines": [
+    906,
+    952
+   ],
+   "anchor": {
+    "line": 929,
+    "words": "seems to me to correspond to these stages and sentences"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Augustine reads the Beatitudes as ordered steps from humility to wisdom and pairs them with Isaiah's sevenfold Spirit.",
+   "limit": "His own ordering, offered as how it seems to him; it shows one way of reading numbers and sequence in Scripture."
+  },
+  {
+   "id": "p2",
+   "label": "When may a spouse be put away?",
+   "ref": "Book I, ch. 16",
+   "lines": [
+    1445,
+    1531
+   ],
+   "anchor": {
+    "line": 1447,
+    "words": "when the Lord allows a wife to be put away"
+   },
+   "speaker": "Augustine, with NPNF editors' notes in the file",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He argues that fornication includes unbelief and other unlawful lusts, and that a separated spouse should stay unmarried or be reconciled.",
+   "limit": "An exploratory argument by one writer; an editor's note says he later expressed misgivings about it."
+  },
+  {
+   "id": "p3",
+   "label": "Turning the other cheek and punishing in love",
+   "ref": "Book I, ch. 19-20",
+   "lines": [
+    1609,
+    1760
+   ],
+   "anchor": {
+    "line": 1620,
+    "words": "It is the lesser righteousness of the Pharisees"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He reads non-resistance as readiness of heart to bear more, while allowing those with rightful power to correct in love.",
+   "limit": "One theologian's exegesis of sayings about personal injury; the punishments by death he defends are acts of holy people in Scripture."
+  },
+  {
+   "id": "p4",
+   "label": "Is a slave property that can be surrendered?",
+   "ref": "Book I, ch. 19",
+   "lines": [
+    1674,
+    1680
+   ],
+   "anchor": {
+    "line": 1679,
+    "words": "For a Christian ought not to possess a slave"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says a Christian ought not to possess a slave as one owns a horse or money, and doubts such a slave should be given up like a garment.",
+   "limit": "A brief aside on Matthew 5:40; it imagines the slave staying with a master who trains him toward the fear of God."
+  },
+  {
+   "id": "p5",
+   "label": "Why pray if God already knows?",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    2074,
+    2125
+   ],
+   "anchor": {
+    "line": 2116,
+    "words": "what need there is for prayer itself"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer does not inform God; it calms and purifies the heart and turns it to receive what God is ready to give.",
+   "limit": "Augustine's reasoning on Matthew 6, not a record of how any congregation prayed."
+  },
+  {
+   "id": "p6",
+   "label": "What is the daily bread?",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    2267,
+    2305
+   ],
+   "anchor": {
+    "line": 2269,
+    "words": "Daily bread is put either for all those things"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He weighs three meanings, notes that many, mostly in the East, do not receive daily, prefers God's precepts, and allows all three taken together.",
+   "limit": "His interpretation and his report of Eastern practice; it is not a survey of how often churches held the meal."
+  },
+  {
+   "id": "p7",
+   "label": "Forgiving debts and those who do not ask",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    2309,
+    2335
+   ],
+   "anchor": {
+    "line": 2333,
+    "words": "then only are we convicted"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "All sins committed against us are to be forgiven, including those of enemies who have not asked pardon; money debts count only as such sins.",
+   "limit": "His reading of the fifth petition; it concerns the heart's forgiveness and leaves correction to the earlier discussion."
+  },
+  {
+   "id": "p8",
+   "label": "Led into temptation, or tempted?",
+   "ref": "Book II, ch. 9",
+   "lines": [
+    2341,
+    2444
+   ],
+   "anchor": {
+    "line": 2367,
+    "words": "the prayer is not, that we should not be tempted"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "God permits rather than leads into temptation; Satan acts only by the Lord's permission, to punish or to prove.",
+   "limit": "His theological answer, partly aimed at opponents of the Old Testament."
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-ancyra",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The canons of the Council of Ancyra",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-of-ancyra"
+ ],
+ "work_lines": [
+  6713,
+  7725
+ ],
+ "in_brief": "Twenty-five church rules from a council at Ancyra, which the editor dates to 314. Many set penance for Christians who sacrificed in persecution; others concern clergy, marriage, sex, killing and divination. Later notes are printed under each canon.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The canons are a council's decrees, speaking as a synod. The editor says only about a dozen bishops attended, and the presiding bishop is uncertain.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6737,
+     "words": "Only about a dozen bishops were present"
+    },
+    {
+     "line": 6743,
+     "words": "It is not certain whether Vitalis,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor dates the council to 314, after the death of the Emperor Maximin.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6716,
+     "words": "Ancyra. a.d. 314."
+    },
+    {
+     "line": 6732,
+     "words": "Soon after the death of the Emperor Maximin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The council met at Ancyra, which the editor calls the capital of Galatia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6736,
+     "words": "a council was held at Ancyra, the capital of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor calls these the first disciplinary decrees after the persecution ceased, providing for the treatment of the lapsed.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6747,
+     "words": "The disciplinary decrees of this council possess a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Disciplinary canons: each rules on a case or class of person, mostly fixing penance, loss of office or readmission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6787,
+     "words": "With regard to those presbyters"
+    },
+    {
+     "line": 7562,
+     "words": "If the wife of anyone has"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The canons guide bishops in applying them: bishops may lighten or lengthen some penances after examining a person's life.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6950,
+     "words": "But the bishops have the right,"
+    },
+    {
+     "line": 6838,
+     "words": "Nevertheless, if any of the bishops shall observe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The council weighs compulsion and grief: those who suffered force while still professing to be Christians are not to be kept from communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6879,
+     "words": "continually professing that they were Christians"
+    },
+    {
+     "line": 6881,
+     "words": "these persons, inasmuch as they"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The editor says the canons are found in Greek, with several Latin versions of different dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6781,
+     "words": "Greek text together with several Latin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Percival's volume prints each canon in English with a short Ancient Epitome and notes by later commentators. Those additions are not the council's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6723,
+     "words": "The Canons with the Ancient Epitome and"
+    },
+    {
+     "line": 6796,
+     "words": "Ancient Epitome to Canons I. and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The Council in Trullo, canon 2, names Ancyra among the councils whose canons it confirms.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26734,
+     "words": "Ancyra, further those at Neocæsarea"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A later commentator notes that Trullo's sixth canon annuls Ancyra's tenth, which let deacons marry after ordination if they had declared this beforehand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26985,
+     "words": "Aristenus points out how this canon annuls the tenth"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor says the appended lists of signatures are unreliable, being evidently of later authorship in their present form.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6738,
+     "words": "of subscriptions which are found appended"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Some readings are disputed or hard: the second part of canon XIII and the Greek text of canon XIV.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7212,
+     "words": "understand, the second, on the contrary, presents a great difficulty"
+    },
+    {
+     "line": 7275,
+     "words": "There is a serious dispute about the reading"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Ancient Epitome can differ from the canon: at canon IX a note says the two do not agree.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7088,
+     "words": "It will be noticed that this epitome does not agree"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clergy who sacrificed, and believers who were forced",
+   "ref": "Canons I-III",
+   "lines": [
+    6786,
+    6913
+   ],
+   "anchor": {
+    "line": 6788,
+    "words": "who have offered sacrifices and afterwards returned"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C6.S1"
+   ],
+   "establishes": "Presbyters and deacons who sacrificed but sincerely returned keep rank, not functions. Those forced while professing Christ are guiltless; such laymen, if upright, may be ordained.",
+   "limit": "One council's rule. The notes beneath are by later writers, and canon III's Greek is called obscure."
+  },
+  {
+   "id": "p2",
+   "label": "Graded penance for eating at sacrificial feasts and sacrificing",
+   "ref": "Canons IV-IX",
+   "lines": [
+    6917,
+    7098
+   ],
+   "anchor": {
+    "line": 6945,
+    "words": "mourning attire and sat down and ate"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C9.S2",
+    "C7.S5",
+    "C4.S4",
+    "C11.S2"
+   ],
+   "establishes": "Penance differs by cheerfulness or weeping, own food, threats, repeated sacrifice, and forcing others. Danger of death allows earlier, limited reception.",
+   "limit": "What the council ordered, not a record of how many lapsed or how penances were carried out."
+  },
+  {
+   "id": "p3",
+   "label": "Deacons who marry, and betrothed girls carried off",
+   "ref": "Canons X-XI",
+   "lines": [
+    7102,
+    7174
+   ],
+   "anchor": {
+    "line": 7103,
+    "words": "They who have been made deacons,"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "A deacon who declared at ordination he must marry may do so and serve; one who was silent loses the office. Abducted betrothed girls return.",
+   "limit": "Rules of this council. A later commentator, quoted elsewhere in the volume, says Trullo's sixth canon annulled the deacon rule."
+  },
+  {
+   "id": "p4",
+   "label": "Broken vows of virginity, adultery and abortion",
+   "ref": "Canons XIX-XXI",
+   "lines": [
+    7447,
+    7621
+   ],
+   "anchor": {
+    "line": 7604,
+    "words": "Concerning women who commit"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Broken virginity vows are treated as second marriage; adultery carries seven years. For abortion an earlier exclusion until death is reduced to ten years.",
+   "limit": "Penance rules with interpretive disputes in the notes, notably on who canon XX punishes."
+  },
+  {
+   "id": "p5",
+   "label": "Killing, divination and one tragic case",
+   "ref": "Canons XXII-XXV",
+   "lines": [
+    7625,
+    7725
+   ],
+   "anchor": {
+    "line": 7678,
+    "words": "They who practice divination,"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Wilful killers do penance until death; involuntary killing carries five years, divination and sorcery five; a seduction ending in suicide brings ten.",
+   "limit": "Penalties of one council; a note observes that penance for killing varied between churches."
+  }
+ ]
+}

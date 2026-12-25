@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/register-of-the-epistles-of-st-gregory-the-great-books-ix-xi",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Gregory the Great's letters: Register, Books IX to XIV (selection)",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--register-of-the-epistles-of-st-gregory-the-great-books-ix",
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--register-of-the-epistles-of-st-gregory-the-great-books-ix-2"
+ ],
+ "work_lines": [
+  826,
+  10409
+ ],
+ "in_brief": "A selection in English from Books IX to XIV of Gregory's letters as bishop of Rome, to bishops, rulers, monks and officials. A few letters are by other people, and the editor doubts some. They show his government and his claims for Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Most are letters in Gregory's name, but the collection also prints letters by others, such as one headed as from Columbanus and one from King Reccared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "Gregory to Januarius"
+    },
+    {
+     "line": 4174,
+     "words": "From S. Columbanus to Pope Gregory"
+    },
+    {
+     "line": 2254,
+     "words": "the epistle of Rechared, King of the Goths"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The editor considers Reccared's letter doubtful, and the letter to Felix of Messana open to grave suspicion, possibly an imitation of Gregory's style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2255,
+     "words": "letter is considered doubtful"
+    },
+    {
+     "line": 10226,
+     "words": "The genuineness"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Letters are dated by indiction and often the emperor's year. The editor's notes place examples in 601 and put the accession of Phocas, whom Gregory greets, in November 602.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7005,
+     "words": "Kalendas Julii, indict. 4"
+    },
+    {
+     "line": 9368,
+     "words": "Phocas succeeded Mauricius as Emperor in November"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The addressees include bishops, kings and queens, an emperor and empress, abbots, and officials who managed the Roman church's estates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 831,
+     "words": "To Januarius, Bishop of Caralis"
+    },
+    {
+     "line": 9512,
+     "words": "To Leontia, Empress"
+    },
+    {
+     "line": 9204,
+     "words": "to govern the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letters deal with business as it arose: discipline of clergy, church property, complaints from Jews, the mission to the English and disputes between churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 844,
+     "words": "before celebrating the solemnities of mass"
+    },
+    {
+     "line": 1028,
+     "words": "The Jews who have come hither"
+    },
+    {
+     "line": 8205,
+     "words": "considering with myself about the case of the Angli"
+    },
+    {
+     "line": 10083,
+     "words": "of thy Church.  Moved therefore by this reason"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are working letters and rulings, together with some longer letters of counsel.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1159,
+     "words": "exhort your Fraternity that, conforming to the custom"
+    },
+    {
+     "line": 6314,
+     "words": "I have to inform you, however"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gregory writes as holder of the Apostolic See, saying that the Church of Constantinople is subject to it, while also saying he will learn good practice from others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1605,
+     "words": "who can doubt"
+    },
+    {
+     "line": 1609,
+     "words": "I am prepared in what is good to imitate even my inferiors"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters were written in Latin; the editor quotes the Latin where the translation cannot keep a distinction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1567,
+     "words": "for lack of suitable words in English"
+    },
+    {
+     "line": 1560,
+     "words": "Orationem vero Dominicam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The translation and notes are by the late James Barmby. It is a selection: some letters are not translated, and at least one is cut short.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "Translated, with Notes and"
+    },
+    {
+     "line": 1659,
+     "words": "have not been translated"
+    },
+    {
+     "line": 10405,
+     "words": "long prolix epistle, not being of any peculiar interest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor lists manuscripts from the eighth century on, noting that Ewald held a Cologne manuscript to be the best, and calls Ewald's edition by far the best yet attempted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "Cologne 92. of the 8th cent"
+    },
+    {
+     "line": 761,
+     "words": "By far the best edition of the Epistol"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says the Answers to Augustine survive in differing forms, with Bede's copy perhaps the most authentic, and a preface found separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7299,
+     "words": "most authentic, having been brought to him from Rome"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Barmby calls Gregory's praise of the new emperor Phocas and empress Leontia adulation and a blot, while allowing he may not have known of Phocas's cruelties.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 23785,
+     "words": "The tone of high compliment"
+    },
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 23795,
+     "words": "not been fully informed of the cruelties"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Keep pictures, forbid their adoration",
+   "ref": "Book XI, Epistle XIII, to Serenus of Marseilles",
+   "lines": [
+    5461,
+    5551
+   ],
+   "anchor": {
+    "line": 5498,
+    "words": "For to adore a picture is one thing"
+   },
+   "speaker": "Gregory, to Serenus",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Gregory praises Serenus for forbidding adoration of images but blames him for breaking them, since pictures let those who cannot read learn the story.",
+   "limit": "A bishop of Rome's ruling to one bishop, written from reports; Serenus is heard here only through Gregory."
+  },
+  {
+   "id": "p2",
+   "label": "Temples to be cleansed, not destroyed",
+   "ref": "Book XI, Epistle LXXVI, to Mellitus",
+   "lines": [
+    8188,
+    8242
+   ],
+   "anchor": {
+    "line": 8205,
+    "words": "temples of idols in that nation should not be destroyed"
+   },
+   "speaker": "Gregory, to Mellitus for Augustine",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Idols are to be destroyed but well-built temples turned into churches, with feasts in place of sacrifices, since hard hearts change by steps.",
+   "limit": "Instruction for the English mission; an earlier letter to King Ethelbert had told him to overturn the temples."
+  },
+  {
+   "id": "p3",
+   "label": "Why Rome's liturgy does what it does",
+   "ref": "Book IX, Epistle XII, to John of Syracuse",
+   "lines": [
+    1497,
+    1612
+   ],
+   "anchor": {
+    "line": 1547,
+    "words": "we suppress some things that are usually said"
+   },
+   "speaker": "Gregory, answering reported critics",
+   "questions": [
+    "C7.S4",
+    "C7.S8",
+    "C7.S2"
+   ],
+   "establishes": "Gregory defends changes at mass, including the Lord's Prayer straight after the canon, denies copying Constantinople, and appeals to older and apostolic custom.",
+   "limit": "His account of custom, including what the apostles did; the editor says its source and value cannot be ascertained."
+  },
+  {
+   "id": "p4",
+   "label": "Let the Jews of Naples keep their feasts",
+   "ref": "Book XIII, Epistle XII, to Paschasius",
+   "lines": [
+    9160,
+    9192
+   ],
+   "anchor": {
+    "line": 9170,
+    "words": "Jews dwelling in Naples have complained"
+   },
+   "speaker": "Gregory, to the bishop of Naples",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jews are not to be hindered in their festivals; Gregory wants them won by reason and kindness from their own Scriptures, with conversion still the aim.",
+   "limit": "Protection joined to a wish to convert; it concerns a complaint from one city."
+  },
+  {
+   "id": "p5",
+   "label": "Signs, humility and the English",
+   "ref": "Book XI, Epistle XXVIII, to Augustine",
+   "lines": [
+    5630,
+    5765
+   ],
+   "anchor": {
+    "line": 5662,
+    "words": "drawn by outward miracles to inward"
+   },
+   "speaker": "Gregory, to Augustine",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Gregory rejoices that miracles are drawing the English to faith, but warns Augustine against pride, since not all the elect work signs and love marks disciples.",
+   "limit": "He takes the reported miracles as real; this is his counsel on them, not an eyewitness account."
+  },
+  {
+   "id": "p6",
+   "label": "Refusing the title universal bishop",
+   "ref": "Book IX, Epistle LXVIII, to eastern bishops",
+   "lines": [
+    2439,
+    2523
+   ],
+   "anchor": {
+    "line": 2488,
+    "words": "For if one, as he supposes, is universal bishop"
+   },
+   "speaker": "Gregory, to bishops of Thessalonica, Corinth, Crete and elsewhere",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "Gregory forbids them to accept the Constantinople bishop's title ecumenical, saying it would mean they are not bishops, and that nothing a synod passes has force without the Apostolic See.",
+   "limit": "One party's case in a dispute; he also links the title to the nearness of the world's end."
+  },
+  {
+   "id": "p7",
+   "label": "The end of the world is near, but not yet",
+   "ref": "Book XI, Epistle LXVI, to Ethelbert",
+   "lines": [
+    7919,
+    7994
+   ],
+   "anchor": {
+    "line": 7966,
+    "words": "Furthermore, we would have your Glory know"
+   },
+   "speaker": "Gregory, to the king of the English",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Gregory says the end is close and lists its signs, adding that they will not come in our days but after, and should make the king watchful.",
+   "limit": "Pastoral warning to a new convert king; it names no date."
+  },
+  {
+   "id": "p8",
+   "label": "Welcoming the emperor Phocas",
+   "ref": "Book XIII, Epistle XXXI, to Phocas",
+   "lines": [
+    9367,
+    9410
+   ],
+   "anchor": {
+    "line": 9387,
+    "words": "Benignity of your Piety has arrived at imperial supremacy"
+   },
+   "speaker": "Gregory, to the emperor",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Gregory greets the change of emperor as God's mercy after long affliction and hopes for an end to unjust lawsuits and forced gifts, and for liberty restored.",
+   "limit": "Diplomatic address to a new ruler; the editor calls Gregory's tone towards him adulatory and Phocas a usurper."
+  }
+ ]
+}

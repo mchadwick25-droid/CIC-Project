@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-council-of-chalcedon-451-extracts-from-the-acts-definiti",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Council of Chalcedon (451): acts, Definition of faith and canons",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-council-of-chalcedon-451-extracts-from-the-acts",
+  "npnf214_seven-ecumenical-councils--the-council-of-chalcedon-451-extracts-from-the-acts-2"
+ ],
+ "work_lines": [
+  18936,
+  22840
+ ],
+ "in_brief": "Extracts from the record of the council held at Chalcedon in 451: debates, the deposing of Dioscorus, a Definition of Christ in two natures, and canons. The one on Constantinople's rank drew Roman protest.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Definition speaks as the ecumenical synod assembled at Chalcedon by God's grace and the command of the emperors Marcian and Valentinian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20190,
+     "words": "The holy, great, and ecumenical synod, assembled by the"
+    },
+    {
+     "line": 20192,
+     "words": "Emperors, Marcian and Valentinian, Augusti"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume dates the council to AD 451.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18941,
+     "words": "The Council of Chalcedon."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The council met at Chalcedon in Bithynia, in the martyr church of Saint Euphemia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20079,
+     "words": "together at Chalcedon the city of"
+    },
+    {
+     "line": 20080,
+     "words": "Bithynia, in the martyry of the most holy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work joins minutes of speeches and acclamations, a sentence of deposition, a Definition of faith, decrees on particular sees and a set of canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19159,
+     "words": "Paschasinus, the most reverend bishop and legate of the"
+    },
+    {
+     "line": 20186,
+     "words": "The Definition"
+    },
+    {
+     "line": 20615,
+     "words": "Canons of the Holy and Fourth Synods"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "These are extracts from the acts. Percival calls them practically complete on all disputed points, while bracketed summaries stand in for many speeches and documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18989,
+     "words": "before my readers the Acts, practically complete on all disputed"
+    },
+    {
+     "line": 19221,
+     "words": "He then presented a petition, and the Acts of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The judges said the chief purpose of the assembled council was to decide how the true faith was to be established.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19300,
+     "words": "however the question to be enquired into, studied, and decided"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Definition is framed as a public declaration: the synod says it is publishing the faith of the Fathers to all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20209,
+     "words": "publishing to"
+    },
+    {
+     "line": 20210,
+     "words": "all men the Creed of the Three Hundred and Eighteen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the record of the council that deposed Dioscorus of Alexandria; his words reach the reader inside that record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20082,
+     "words": "We do you to wit that on the thirteenth day of the month"
+    },
+    {
+     "line": 19254,
+     "words": "And at this point of the reading, Dioscorus, the most"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The Definition upholds the creeds of Nicaea and Constantinople and receives Cyril's synodical letters and Leo's letter to Flavian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20259,
+     "words": "synodical letters of the Blessed Cyril"
+    },
+    {
+     "line": 20264,
+     "words": "doctrines, it has rightly added to these the letter of the President of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Roman legate Paschasinus spoke in Latin, which was interpreted, and the judges' and bishops' proceedings also survive in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20023,
+     "words": "the Apostolic see of old Rome, said in Latin"
+    },
+    {
+     "line": 20119,
+     "words": "When this had been translated into Greek by Beronician"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The Greek and Latin acts differ in places; at one point the translator follows the Latin as critics think it purer than the surviving Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22628,
+     "words": "I have followed the Latin as it is supposed by the critics"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The edition reads in two natures. Hefele says most recent scholars support this against the surviving Greek of two natures; he notes Baur and Dorner disagree.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20361,
+     "words": "The present Greek text has"
+    },
+    {
+     "line": 20430,
+     "words": "most scholars of recent times"
+    },
+    {
+     "line": 20452,
+     "words": "where it is maintained that"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Paschasinus read Nicaea's sixth canon with a clause on Roman primacy. Scholars cited here disagree whether the council accepted that version.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22718,
+     "words": "An attempt has been made to shew that this statement of"
+    },
+    {
+     "line": 22725,
+     "words": "But it is most ably defended by the Ballerini"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The general introduction largely quotes Bossuet, a French Gallican, on the council's handling of Leo's letter; that is a later interpretation, not the acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18992,
+     "words": "the deductions of the Eagle of Meaux, the famous Bossuet"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dioscorus challenged; bishops asked to state their faith",
+   "ref": "Session I",
+   "lines": [
+    19156,
+    19284
+   ],
+   "anchor": {
+    "line": 19160,
+    "words": "We received directions at the hands of the most blessed"
+   },
+   "speaker": "Roman legates, imperial judges, Dioscorus and other bishops",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The Roman legates demand Dioscorus be removed from his seat, speaking for Rome; the judges require specific charges and have bishops state their faith.",
+   "limit": "Extracts with much abridged. The legates' words about Rome's headship are Rome's claim as recorded."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops resist writing any new statement of faith",
+   "ref": "Session II",
+   "lines": [
+    19287,
+    19389
+   ],
+   "anchor": {
+    "line": 19340,
+    "words": "we make no new"
+   },
+   "speaker": "Imperial judges and bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C2.S5"
+   ],
+   "establishes": "The judges press for agreement on the faith; bishops answer that the Fathers' statements suffice, then the creeds of Nicaea and Constantinople are read.",
+   "limit": "It shows the opening mood, not the outcome: a Definition was drawn up later."
+  },
+  {
+   "id": "p3",
+   "label": "Leo's letter acclaimed and Dioscorus deposed",
+   "ref": "Sessions II-III",
+   "lines": [
+    19990,
+    20092
+   ],
+   "anchor": {
+    "line": 19997,
+    "words": "This is the faith of the fathers"
+   },
+   "speaker": "Bishops, Roman legates and the synod's written sentence",
+   "questions": [
+    "C6.S2",
+    "C6.S5",
+    "C6.S1"
+   ],
+   "establishes": "Bishops acclaim Leo's letter; some ask for delay; Dioscorus, summoned three times, is deposed, the sentence naming his disregard of canons and disobedience.",
+   "limit": "The victors' record of the deposition. Parts are bracketed summaries."
+  },
+  {
+   "id": "p4",
+   "label": "Pressure to agree a definition",
+   "ref": "Session V",
+   "lines": [
+    20139,
+    20184
+   ],
+   "anchor": {
+    "line": 20144,
+    "words": "If they do not agree to the letter"
+   },
+   "speaker": "Roman legates, bishops and imperial judges",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Legates and judges press for Leo's teaching; a threatened new council in the West, and a committee, lead to a revised definition of faith.",
+   "limit": "The middle of the debate is the editor's summary, not the recorded words."
+  },
+  {
+   "id": "p5",
+   "label": "The Definition of faith: one Christ in two natures",
+   "ref": "Session V, Definition",
+   "lines": [
+    20186,
+    20319
+   ],
+   "anchor": {
+    "line": 20278,
+    "words": "Following the holy Fathers we teach with one voice"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C2.S5",
+    "C1.S2",
+    "C1.S6",
+    "C6.S3"
+   ],
+   "establishes": "Christ is perfect in Godhead and manhood, consubstantial with the Father and with us, acknowledged in two natures united in one Person.",
+   "limit": "The council's own statement, binding in its view. The wording in two natures is disputed textually; many later rejected the Definition."
+  },
+  {
+   "id": "p6",
+   "label": "Deaconesses, consecrated virgins and monks",
+   "ref": "Canons XV-XVI",
+   "lines": [
+    21592,
+    21620
+   ],
+   "anchor": {
+    "line": 21594,
+    "words": "A woman shall not receive the"
+   },
+   "speaker": "The synod's canons",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "Women are ordained deaconesses only from forty, after examination, and may not then marry; dedicated virgins and monks may not marry, though bishops may show indulgence.",
+   "limit": "These are rules. They do not show how many deaconesses there were or how the rules were applied."
+  },
+  {
+   "id": "p7",
+   "label": "Constantinople's rank next after Rome",
+   "ref": "Canon XXVIII",
+   "lines": [
+    22215,
+    22242
+   ],
+   "anchor": {
+    "line": 22218,
+    "words": "decisions of the holy Fathers, and acknowledging the canon"
+   },
+   "speaker": "The synod's canon",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "New Rome receives equal privileges with old Rome, ranking next after it, and ordains metropolitans of Pontus, Asia and Thrace.",
+   "limit": "The canon grounds rank in the city's imperial standing. The Roman legates objected to it the next session."
+  },
+  {
+   "id": "p8",
+   "label": "The Roman legates protest and canons are read",
+   "ref": "Session XVI",
+   "lines": [
+    22573,
+    22819
+   ],
+   "anchor": {
+    "line": 22623,
+    "words": "Lucentius, the most reverend bishop and legate of the"
+   },
+   "speaker": "Legates, judges, Aetius and bishops, then editorial notes",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Legates call the decree forced and uncanonical; signers say they signed willingly; the judges keep first honour for Rome and confirm Constantinople's rights.",
+   "limit": "The notes after the speeches are modern argument about papal supremacy, not the council's words."
+  }
+ ]
+}

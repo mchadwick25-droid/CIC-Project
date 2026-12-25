@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-answers-of-timothy-of-alexandria",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Timothy of Alexandria's canonical answers",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-answers-of-timothy-of-alexandria"
+ ],
+ "work_lines": [
+  44104,
+  44200
+ ],
+ "in_brief": "Eighteen short questions and answers, mostly on church practice, headed with the name of Timothy, bishop of Alexandria. They deal with baptizing catechumens, who may receive communion, fasting, marriage, a suicide and personal guilt. They are printed in English among canons approved at the Council in Trullo.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives the answers to Timothy, bishop of Alexandria, and calls him one of the 150 fathers gathered at Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44106,
+     "words": "The Canonical Answers of Timothy the"
+    },
+    {
+     "line": 44107,
+     "words": "Who was One of the CL Fathers Gathered"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Socrates says Peter of Alexandria appointed his brother Timothy to succeed him, and records Timothy's death; the editor's note gives the year as 385.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 14608,
+     "words": "at his death appointed his"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 15481,
+     "words": "Timothy bishop of Alexandria died, and was succeeded"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 15478,
+     "words": "385 a.d. Timothy bishop of Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The work is a set of eighteen numbered questions, each with a brief answer, mostly on points of practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44111,
+     "words": "Question I. If a lad of seven years old"
+    },
+    {
+     "line": 44195,
+     "words": "Question XVIII. At what age are sins"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The heading speaks of questions concerning bishops and clerics, yet many answers concern catechumens, lay people, married couples and the sick.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44108,
+     "words": "to the Questions Proposed to Him concerning"
+    },
+    {
+     "line": 44112,
+     "words": "If a lad of seven years old, or a man, being a"
+    },
+    {
+     "line": 44157,
+     "words": "Is a sick man obliged to keep the Paschal fast?"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "These are rulings under one bishop's name; several turn on circumstances, such as possession, distraction or a person's understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44132,
+     "words": "He may, if he be not possessed."
+    },
+    {
+     "line": 44178,
+     "words": "Not except the case be very clear"
+    },
+    {
+     "line": 44197,
+     "words": "According to every one"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The Council in Trullo names the canons of Timothy, archbishop of Alexandria, among those it confirms.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26748,
+     "words": "of Timothy, Archbishop of Alexandria; of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The volume's editor says he reprinted Johnson's epitome of these non-conciliar decrees, supplying some omissions and adding a few notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson’s epitome of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A note attributed to Van Espen elsewhere in the volume cites the ninth answer to explain why heretics were kept out of the church's prayers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10700,
+     "words": "when Timothy, Archbishop of Alexandria, was consulted"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for when the answers themselves were given: lines 44104-44200 and their notes"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the answers and their heading, lines 44104-44200; the appendix's title page and prefatory note, lines 42290-42350"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the answers and their heading, lines 44104-44200; the Trullo canon 2 list, lines 26735-26760"
+  },
+  {
+   "field": "language",
+   "looked_in": "the answers and their notes, lines 44104-44200; the editor's list of Beveridge's contents, lines 1040-1085"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptizing catechumens and the possessed",
+   "ref": "Questions I-IV",
+   "lines": [
+    44111,
+    44132
+   ],
+   "anchor": {
+    "line": 44115,
+    "words": "Let him be illuminated, i.e."
+   },
+   "speaker": "The answers under Timothy's name, to questions put to him",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C13.S2"
+   ],
+   "establishes": "A catechumen who ate of the offering unknowingly is to be baptized; possession delays baptism and limits communion.",
+   "limit": "Short rulings under one Alexandrian bishop's name, in an English epitome; they give little reasoning."
+  },
+  {
+   "id": "p2",
+   "label": "Bodily purity, heretics and fitness for communion",
+   "ref": "Questions V-XIII",
+   "lines": [
+    44133,
+    44174
+   ],
+   "anchor": {
+    "line": 44151,
+    "words": "As to the divine oblation, the"
+   },
+   "speaker": "The answers under Timothy's name, to questions put to him",
+   "questions": [
+    "C7.S2",
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Marital relations, menstruation and childbed affect communion, baptism or fasting; heretics may attend the offering only if promising repentance.",
+   "limit": "One bishop's rulings on particular cases; they show what was advised, not what every church or household did."
+  },
+  {
+   "id": "p3",
+   "label": "Suicide, a possessed wife, and accountability for sin",
+   "ref": "Questions XIV-XVIII",
+   "lines": [
+    44175,
+    44200
+   ],
+   "anchor": {
+    "line": 44176,
+    "words": "Shall there be an oblation for him, who being"
+   },
+   "speaker": "The answers under Timothy's name, to questions put to him",
+   "questions": [
+    "C3.S7",
+    "C8.S4",
+    "C4.S2"
+   ],
+   "establishes": "No offering for a suicide unless clearly distracted; remarriage while a wife is possessed is adultery; sins are reckoned according to understanding.",
+   "limit": "Brief answers to single cases; the age of ten is offered as one example of differing capacity."
+  }
+ ]
+}

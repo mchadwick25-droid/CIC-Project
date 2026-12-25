@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-council-in-trullo-quinisext-692",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The canons of the Council in Trullo (the Quinisext Council)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-in-trullo-quinisext-692"
+ ],
+ "work_lines": [
+  26341,
+  30386
+ ],
+ "in_brief": "One hundred and two church rules from a council at Constantinople, which the editor places in 691 or 692. They cover clergy, monks, worship, fasting, marriage and penance, and several correct Roman or Armenian practice. Pope Sergius refused to sign them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The canons speak for a council that calls itself holy and ecumenical. The editor gives 211 bishops or representatives among the signatures.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 26814,
+     "words": "Since our pious and Christian"
+    },
+    {
+     "line": 26445,
+     "words": "the whole number being 211, bishops or representatives"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Fleury, quoted by the editor, says the fifth and sixth General Councils had made no canons, so Emperor Justinian II convoked this one to supply them.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 26383,
+     "words": "As the two last General Councils"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor calls the date less certain than it seems. Hefele, whom he quotes, places the opening between September 691 and September 692.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26408,
+     "words": "date of the synod.  This is"
+    },
+    {
+     "line": 26436,
+     "words": "but it belongs itself, to the Vth Indiction"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "It met at Constantinople, in the domed hall of the palace called Trullus, which gave the council its name.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 26398,
+     "words": "dome of the palace called in Latin Trullus"
+    },
+    {
+     "line": 28312,
+     "words": "150 Fathers assembled at the God-protected and imperial city"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Apart from accepting the earlier councils' doctrine in the first canon, the collection is disciplinary, in 102 canons.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 26540,
+     "words": "That save its acceptance of the dogmatic"
+    },
+    {
+     "line": 26405,
+     "words": "thenceforth for the whole Church, and it was distributed into 102"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The canons legislate for clergy and laity, and canon LVI wants one fasting rule for the Church in all the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29051,
+     "words": "seems good therefore that the whole Church of God"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The council rules from the East's side: it orders the Roman church to stop fasting on Lenten Saturdays.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29018,
+     "words": "it seemed good to the holy synod that also in the Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The English is translated from a Greek text: at canon LXIX the translation gives the Greek term in brackets.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29416,
+     "words": "to enter the sanctuary (Holy Altar, Gk.)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Percival prints the canons in English with an Ancient Epitome and notes from later writers. The council did not write those additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26353,
+     "words": "The Canons with the Ancient Epitome and"
+    },
+    {
+     "line": 26570,
+     "words": "Canon I. That order is best"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor says printing these canons among the ecumenical councils does not assert that they have ecumenical authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26362,
+     "words": "From the fact that the canons of the Council in Trullo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor says Pope Sergius refused to sign the canons, and later popes accepted them in part or, in Hadrian I's letter, wholly.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 26462,
+     "words": "Pope Sergius refused to sign the decrees"
+    },
+    {
+     "line": 26474,
+     "words": "All the holy six synods I receive with all their canons"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor says the Seventh Ecumenical Council ascribed these canons to the Sixth and recognised them in its own first canon.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 26484,
+     "words": "That the Seventh Ecumenical Council at Nice ascribed"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Canon 2 confirms the eighty-five Apostolic canons, earlier councils' canons and rulings of named fathers, and rejects the Apostolic Constitutions as corrupted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26717,
+     "words": "holy Council, that the eighty-five canons"
+    },
+    {
+     "line": 26727,
+     "words": "We therefore reject these"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor doubts whether any Patriarch but Paul of Constantinople was certainly present, though he judges their presence probable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26446,
+     "words": "It is not quite certain whether any of the Patriarchs"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the council receives: faith of six councils and canons",
+   "ref": "Canons I-II",
+   "lines": [
+    26570,
+    26761
+   ],
+   "anchor": {
+    "line": 26717,
+    "words": "holy Council, that the eighty-five canons"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "It reaffirms six councils' doctrine, names and anathematises condemned teachers, and lists the canons and fathers it confirms.",
+   "limit": "The council's own account of its authority; the editor's introduction disputes that it was ecumenical."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops and wives, and married presbyters and deacons",
+   "ref": "Canons XII-XIII",
+   "lines": [
+    27399,
+    27503
+   ],
+   "anchor": {
+    "line": 27470,
+    "words": "down as a rule of the Roman Church that those"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Bishops must no longer live with wives; presbyters, deacons and subdeacons keep lawful marriages, abstaining around their service. Rome's rule is named and set aside.",
+   "limit": "An Eastern council's position in 691/692, stated against Roman practice and some African and Libyan bishops' conduct."
+  },
+  {
+   "id": "p3",
+   "label": "Constantinople ranked second after Old Rome",
+   "ref": "Canon XXXVI",
+   "lines": [
+    28310,
+    28319
+   ],
+   "anchor": {
+    "line": 28315,
+    "words": "Constantinople shall have equal privileges"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Renewing earlier councils, it gives Constantinople equal privileges with Old Rome, second after it, then Alexandria, Antioch and Jerusalem.",
+   "limit": "A claim made at Constantinople by an Eastern council; it does not show that Rome agreed."
+  },
+  {
+   "id": "p4",
+   "label": "Lenten fasting: Roman Saturdays and Armenian eggs",
+   "ref": "Canons LV-LVI",
+   "lines": [
+    29013,
+    29070
+   ],
+   "anchor": {
+    "line": 29018,
+    "words": "it seemed good to the holy synod that also in the Church"
+   },
+   "speaker": "The council, with later commentators' notes below",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "It forbids Saturday fasting in Rome's Lent and eating eggs and cheese on Lenten weekends in Armenia and elsewhere.",
+   "limit": "Shows rules and the practices they opposed. The notes say Rome did not receive canon LV."
+  },
+  {
+   "id": "p5",
+   "label": "Women not to speak during the Liturgy",
+   "ref": "Canon LXX",
+   "lines": [
+    29456,
+    29463
+   ],
+   "anchor": {
+    "line": 29458,
+    "words": "Women are not permitted to speak"
+   },
+   "speaker": "The council, quoting Paul",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "The council forbids women to speak during the Divine Liturgy, citing Paul's words.",
+   "limit": "One canon about speech during the Liturgy; alone it does not describe women's roles elsewhere in church life."
+  },
+  {
+   "id": "p6",
+   "label": "Christ to be painted in human form, not as lamb",
+   "ref": "Canon LXXXII",
+   "lines": [
+    29802,
+    29818
+   ],
+   "anchor": {
+    "line": 29808,
+    "words": "patterns given to the Church, we prefer"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "Where icons showed a lamb pointed to by the Forerunner, Christ is now to be shown in human form, recalling his life, death and redemption.",
+   "limit": "A ruling on one image type; it assumes icons in use and does not argue the wider question of images."
+  },
+  {
+   "id": "p7",
+   "label": "Receiving people who come over from other groups",
+   "ref": "Canon XCV",
+   "lines": [
+    30100,
+    30131
+   ],
+   "anchor": {
+    "line": 30113,
+    "words": "But concerning the Paulianists it has been determined"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C7.S1",
+    "C6.S5"
+   ],
+   "establishes": "Some are anointed, Paulianists rebaptised, others received like pagans through instruction and baptism, others by written renunciation.",
+   "limit": "Procedure for converts from named groups; the labels are the council's own, applied to opponents."
+  },
+  {
+   "id": "p8",
+   "label": "Healing the sinner: how to measure penance",
+   "ref": "Canon CII",
+   "lines": [
+    30348,
+    30378
+   ],
+   "anchor": {
+    "line": 30352,
+    "words": "medicine suitable for the disease, lest if he"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Those with power to bind and loose must weigh the sin and the sinner's readiness, applying strictness or mildness as a physician would.",
+   "limit": "Instruction to pastors; it states an ideal and does not show how penance was actually given."
+  }
+ ]
+}

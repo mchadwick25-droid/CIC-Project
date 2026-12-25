@@ -10,7 +10,7 @@
   13417,
   13744
  ],
- "in_brief": "Ten short pieces about or from Papias, bishop of Hierapolis, gathered from later writers. They include his own preface, sayings about the coming age, and reports on Mark and Matthew. Much is the later writers' own wording, and some pieces are doubtful.",
+ "in_brief": "Ten short pieces about or from Papias, bishop of Hierapolis, gathered from later writers. Papias says he valued a living voice, learning from followers of the elders. Much is the later writers' own wording, and one piece is by a medieval namesake.",
  "claims": [
   {
    "id": "c1",
@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "The pieces come from Eusebius, Irenaeus, scholia of Maximus, Oecumenius, Andrew of Caesarea, Anastasius of Sinai and a Bodleian manuscript.",
+   "statement": "The ten pieces come from Eusebius, Irenaeus, scholia of Maximus, Oecumenius, Andrew of Caesarea, Anastasius of Sinai and a Bodleian manuscript.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -250,21 +250,25 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 20498,
-     "words": "These words have been interpreted by many critics"
+     "line": 20292,
+     "words": "λογίων κυριακῶν ἐξηγήσεις"
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Eusebius judges Papias very limited in understanding. McGiffert largely agrees; the American editor argues more may be said for him.",
+   "statement": "Eusebius judges Papias very limited in understanding. McGiffert largely agrees; the American editor credits reports of his learning and calls him only a narrator of millennial ideas.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 13372,
-     "words": "accept this estimate of our author. But more may be said"
+     "line": 13366,
+     "words": "Eusebius, that he was a learned man,"
+    },
+    {
+     "line": 13370,
+     "words": "of which he was but a narrator"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -349,7 +353,7 @@
     "C3.S8",
     "C5.S5"
    ],
-   "establishes": "A saying of immense fruitfulness and peace among animals, credited to the Lord through elders who saw John, and tied by Irenaeus to Isaiah.",
+   "establishes": "A saying of immense fruitfulness and peace among animals, credited to the Lord through elders who saw John, linked in the same passage to Isaiah's wolf and lamb.",
    "limit": "A report at several removes. The American editor dismisses such hearsay as evidence, and McGiffert calls the parable evidently apocryphal."
   },
   {

@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-third-council-of-constantinople-680-681-extracts-from-th",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Third Council of Constantinople (680-681): extracts from the Acts, Agatho's letters and the definition of faith",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-third-council-of-constantinople-680-681-extracts-from"
+ ],
+ "work_lines": [
+  24532,
+  26340
+ ],
+ "in_brief": "Percival gives extracts from the council that rejected the teaching of one will in Christ: the opening exchange, letters of Pope Agatho and his synod, the sentence, the definition of two wills and operations, letters, and an essay on Pope Honorius's condemnation. Several documents are abridged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section holds session extracts, two letters from Rome, a sentence, a definition of faith, addresses to emperor and pope, an essay and an imperial edict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24547,
+     "words": "The Letter of Pope Agatho to the"
+    },
+    {
+     "line": 24563,
+     "words": "Excursus on the Condemnation of Pope"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The historical introduction says the council first met on 7 November 680 and ended on 16 September of the next year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24572,
+     "words": "The Sixth Ecumenical Council met on November 7, 680, for"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The sessions were held in a domed hall or chapel of the imperial palace called Trullus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24596,
+     "words": "The sessions of the council were held in the domed hall"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The papal legates complain that for about forty-six years bishops of Constantinople and others had taught one will and one operation in the incarnate Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24647,
+     "words": "Since, then, during the past forty-six years, more or"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The documents have different authors: Agatho and his Roman synod, the council itself, and the emperor, whose edict Percival says is not the council's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26305,
+     "words": "will remember that it is an Edict of the Emperor and not anything"
+    },
+    {
+     "line": 24727,
+     "words": "Agatho a bishop and servant of the servants of God to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Agatho's letter is addressed to the emperor Constantine and to Heraclius and Tiberius; the council's letter is addressed to Agatho.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24729,
+     "words": "sons and lovers of God and of our Lord Jesus Christ, the Emperor"
+    },
+    {
+     "line": 26046,
+     "words": "A copy of the letter sent by the holy and Ecumenical"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The one-will party speaks briefly, at the opening and through Macarius. The rest largely presents the side that condemned them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24666,
+     "words": "We have brought out no new method of speech, but have"
+    },
+    {
+     "line": 25684,
+     "words": "I do not say that there are two wills or two operations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The texts are abridged: patristic quotation chains in Agatho's letter are left out, and the address to the emperor and the edict are given in abstract.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25125,
+     "words": "After this follows a catena of Patristic quotations"
+    },
+    {
+     "line": 24559,
+     "words": "Abstract of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator sometimes compares Latin and Greek, noting for one passage that the Latin appears corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25626,
+     "words": "This is the Latin, which appears to me to be"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The definition accepts the five earlier councils and adopts both Agatho's letter and that of his synod of 125 bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25843,
+     "words": "Following the five holy Ecumenical Councils and the holy and approved"
+    },
+    {
+     "line": 25835,
+     "words": "adopted that other synodal suggestion which was sent by the Council"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Percival reports that Baronius held the Acts were forged or corrupted about Honorius, and that others of his own church have rejected that view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26212,
+     "words": "Baronius moreover holds that Honorius’s letters have been"
+    },
+    {
+     "line": 26217,
+     "words": "absurdity, of Baronius’s view has been often exposed by those of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Whether Honorius's letters were official papal decrees or private opinion is disputed among Roman Catholic writers, Percival says. He declines to discuss it theologically.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26196,
+     "words": "state that Roman Catholic Curialist writers are not at one as to how"
+    },
+    {
+     "line": 26228,
+     "words": "were not his ex cathedrâ utterances as Doctor Universalis,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Percival holds that the Acts leave no room to question that the council condemned Honorius as a heretic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26289,
+     "words": "With such an array of proof no conservative historian,"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening dispute over one will",
+   "ref": "Session I",
+   "lines": [
+    24632,
+    24673
+   ],
+   "anchor": {
+    "line": 24647,
+    "words": "Since, then, during the past forty-six years, more or"
+   },
+   "speaker": "The papal legates, then the Monothelites",
+   "questions": [
+    "C6.S3",
+    "C1.S2"
+   ],
+   "establishes": "The legates call one-will teaching a novelty and ask its source; its holders answer that they received it from councils, fathers, bishops of Constantinople, Pope Honorius and Cyrus.",
+   "limit": "A brief exchange from the Acts. The legates' charge and the reply are each a party's claim."
+  },
+  {
+   "id": "p2",
+   "label": "Agatho: Christ's two wills and the prayer in the garden",
+   "ref": "Letter of Pope Agatho",
+   "lines": [
+    25012,
+    25124
+   ],
+   "anchor": {
+    "line": 25035,
+    "words": "Thus as man he prays to the Father to take away the"
+   },
+   "speaker": "Pope Agatho, quoting Ambrose, Athanasius and Augustine",
+   "questions": [
+    "C1.S6",
+    "C1.S2"
+   ],
+   "establishes": "Agatho argues from Christ's prayer and from John that he had a human will, sinless and obedient, as well as the divine will.",
+   "limit": "One side's argument, using older writers as proof. The quotations are as Agatho gives them."
+  },
+  {
+   "id": "p3",
+   "label": "Agatho on the Roman see's faith",
+   "ref": "Letter of Pope Agatho",
+   "lines": [
+    24902,
+    24963
+   ],
+   "anchor": {
+    "line": 24935,
+    "words": "For this is the rule of the true faith, which"
+   },
+   "speaker": "Pope Agatho",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Agatho claims that the church of Peter has never erred from the apostolic tradition and that his predecessors always strengthened their brethren.",
+   "limit": "Rome's claim in Rome's words, addressed to the emperor. The same council condemned an earlier pope, Honorius."
+  },
+  {
+   "id": "p4",
+   "label": "The sentence against the Monothelites",
+   "ref": "Session XIII",
+   "lines": [
+    25689,
+    25723
+   ],
+   "anchor": {
+    "line": 25693,
+    "words": "The holy council said:"
+   },
+   "speaker": "The holy council",
+   "questions": [
+    "C6.S5",
+    "C6.S2"
+   ],
+   "establishes": "The council rejects the letters of Sergius and Honorius, anathematizes the named teachers including Pope Honorius, and receives Sophronius's synodal letter as orthodox.",
+   "limit": "The judgment and its names. The condemned letters are not printed here in this extract."
+  },
+  {
+   "id": "p5",
+   "label": "The definition of two wills and two operations",
+   "ref": "Definition of Faith",
+   "lines": [
+    25759,
+    25925
+   ],
+   "anchor": {
+    "line": 25862,
+    "words": "are two natural wills and two natural operations"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C1.S2",
+    "C1.S6",
+    "C2.S5"
+   ],
+   "establishes": "The council confesses two natural wills and operations in the one Christ, not contrary, the human will subject to the divine, and forbids any other creed.",
+   "limit": "A conciliar definition. The two earlier creeds it cites are abbreviated here to their opening words."
+  },
+  {
+   "id": "p6",
+   "label": "The council writes to Pope Agatho",
+   "ref": "Letter of the Council to Agatho",
+   "lines": [
+    26041,
+    26165
+   ],
+   "anchor": {
+    "line": 26062,
+    "words": "thee, as to the bishop of the first see of the Universal Church, we"
+   },
+   "speaker": "The council's bishops",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The bishops call Agatho bishop of the first see, say they condemned those his letter named, Honorius among them, and ask him to confirm their decree.",
+   "limit": "Courteous formal address after the decision. It shows how the council presented its relation to Rome, not later claims on either side."
+  },
+  {
+   "id": "p7",
+   "label": "The emperor's edict and its penalties",
+   "ref": "Imperial Edict, Hefele's epitome",
+   "lines": [
+    26295,
+    26338
+   ],
+   "anchor": {
+    "line": 26309,
+    "words": "The heresy of Apollinaris, etc., has been renewed"
+   },
+   "speaker": "The emperor Constantine, in Hefele's epitome",
+   "questions": [
+    "C6.S7",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The emperor confirms the decrees and orders deposition, confiscation or banishment for those who disobey.",
+   "limit": "A short epitome of a long edict, not the council's act. It sets penalties; it does not show how they were enforced."
+  },
+  {
+   "id": "p8",
+   "label": "Percival's proofs that Honorius was condemned",
+   "ref": "Excursus on Pope Honorius",
+   "lines": [
+    26169,
+    26292
+   ],
+   "anchor": {
+    "line": 26234,
+    "words": "fact condemned by the Sixth Ecumenical Council."
+   },
+   "speaker": "Henry Percival, the editor, in 1900",
+   "questions": [
+    "C6.S2",
+    "C6.S5"
+   ],
+   "establishes": "Percival lists evidence from the Acts, later popes and Roman liturgical texts that Honorius was anathematized, and reports the ways writers have answered it.",
+   "limit": "A modern editor's essay, written with later controversy over papal authority in view. Not a text of the council."
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/concerning-faith-of-things-not-seen",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "Augustine, On Faith in Things Not Seen",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--concerning-faith-of-things-not-seen"
+ ],
+ "work_lines": [
+  28132,
+  28695
+ ],
+ "in_brief": "A short Latin defence of believing what cannot be seen. Augustine starts from trust between friends and family, then has the Church point to prophecies now fulfilled before the reader's eyes. It closes by urging believers to hold fast against several opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface reports that some thought the tract spurious, but holds it to be Augustine's because he mentions it in a letter to Darius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28140,
+     "words": "This tract was thought spurious by some"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "In Letter 231 to Darius, Augustine lists his work on Faith in Things Unseen among books he has sent though Darius had not asked for them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56744,
+     "words": "7. I have sent you also other books which you"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56745,
+     "words": "did not ask, that I might not rigidly restrict myself to what you"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56746,
+     "words": "works on Faith in Things Unseen, on Patience"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface, drawing on the Benedictine edition, says it seems to have been written after 399, because of what section 10 says about idols.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28142,
+     "words": "It seems to have been written after 399"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It existed by the time of Letter 231, which the letters' editor dates to 429, since that letter names it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56519,
+     "words": "d.</span> 429.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56746,
+     "words": "works on Faith in Things Unseen, on Patience"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers people who think Christianity is to be smiled at because it asks faith in things not seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28152,
+     "words": "There are those who think that the Christian religion is what we"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The argument is framed against doubters, but the close turns to hearers addressed as beloved, who have the faith or have newly begun to have it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28668,
+     "words": "who possess this faith, or who have begun now newly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a short piece of argument for the faith, moving from everyday trust to the witness of fulfilled prophecy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 28158,
+     "words": "yet do show unto human minds that even those things which are not"
+    },
+    {
+     "line": 28434,
+     "words": "both have been foretold long before, and are so clearly fulfilled"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Augustine argues from inside the catholic Church, warning against pagans, Jews, heretics and bad Christians within the Church itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28672,
+     "words": "Nor let them deceive you, either the vain heathen"
+    },
+    {
+     "line": 28674,
+     "words": "evil Christians, enemies by so much the more hurtful"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It is a Latin work: the volume gives it the Latin title De Fide Rerum Quae Non Videntur beside the English one.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 28137,
+     "words": "[De Fide Rerum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the English text in volume III of the Nicene and Post-Nicene Fathers, edited by Philip Schaff, with footnotes on readings and references.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 417,
+     "words": "EDITED BY PHILIP SCHAFF"
+    },
+    {
+     "line": 28135,
+     "words": "Concerning Faith of Things Not Seen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A footnote says one sentence about believing things not seen seems corrupt, and reports a different reading from a manuscript at Brasenose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28240,
+     "words": "The text seems corrupt. A ms"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In sections 5 to 7 the first-person voice is often the Church personified, addressing the unbeliever; it is Augustine's device, not a second author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28327,
+     "words": "The Church herself addresses you out of the mouth of a mother"
+    },
+    {
+     "line": 28448,
+     "words": "the Church says unto you"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Section 9 speaks of the Jews as enemies with darkened eyes, scattered by God so that their scriptures may serve as evidence for Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28570,
+     "words": "of our enemies the Jews"
+    },
+    {
+     "line": 28607,
+     "words": "were not slain, but scattered abroad"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface and the tract, lines 28132-28695, and Letter 231 to Darius"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Believing a friend's good will, which cannot be seen",
+   "ref": "Sections 1-4",
+   "lines": [
+    28150,
+    28310
+   ],
+   "anchor": {
+    "line": 28194,
+    "words": "what eyes seest thou? For no will can be seen"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "We believe unseen things daily, above all another's good will; without such belief friendship, marriage, family and society would fall apart.",
+   "limit": "An argument that faith is reasonable in human life; on its own it does not show that any particular claim about God is true."
+  },
+  {
+   "id": "p2",
+   "label": "The Church points to what was foretold and is now seen",
+   "ref": "Sections 5-8",
+   "lines": [
+    28312,
+    28564
+   ],
+   "anchor": {
+    "line": 28327,
+    "words": "The Church herself addresses you out of the mouth of a mother"
+   },
+   "speaker": "Augustine, largely in the voice of the Church",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Psalms and prophets are read as foretelling Christ and a worldwide Church, so what is now seen supports belief in what is past and still to come.",
+   "limit": "A Christian reading of Israel's scriptures, argued from the Church's spread as the writer saw it."
+  },
+  {
+   "id": "p3",
+   "label": "The Jews as keepers of the prophecies",
+   "ref": "Section 9",
+   "lines": [
+    28565,
+    28612
+   ],
+   "anchor": {
+    "line": 28595,
+    "words": "it was scattered abroad upon the earth"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S1",
+    "C5.S2d"
+   ],
+   "establishes": "To answer the charge that Christians wrote the prophecies, he points to Jewish copies, and says Jews were scattered, not destroyed, so as to witness.",
+   "limit": "One Christian theologian's account of Jews, hostile and theological; no Jewish voice is heard."
+  },
+  {
+   "id": "p4",
+   "label": "How the world was turned: dying, not killing",
+   "ref": "Section 10",
+   "lines": [
+    28613,
+    28666
+   ],
+   "anchor": {
+    "line": 28633,
+    "words": "strove not by returning evil, but by enduring"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Idols abandoned, a crucified man's unlearned disciples preaching, and endurance unto death are offered as reasons to believe; he asks how the Crucified could prevail had he not been God.",
+   "limit": "A persuasive summary made after the Church had grown large, not a history of how individuals were converted."
+  },
+  {
+   "id": "p5",
+   "label": "A lily among thorns: bad Christians within",
+   "ref": "Section 11",
+   "lines": [
+    28667,
+    28695
+   ],
+   "anchor": {
+    "line": 28679,
+    "words": "As a lily in the midst of thorns"
+   },
+   "speaker": "Augustine, to believers",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Believers are to feed their faith and expect evil Christians inside the Church, separating from them in heart and conduct, not by breaking the net.",
+   "limit": "Brief exhortation; it gives one stance on a mixed church and no procedure for discipline."
+  }
+ ]
+}

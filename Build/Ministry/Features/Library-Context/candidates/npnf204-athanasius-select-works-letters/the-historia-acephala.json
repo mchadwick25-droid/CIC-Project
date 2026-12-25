@@ -1,0 +1,351 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/the-historia-acephala",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "The Historia Acephala: an Alexandrian chronicle of Athanasius's exiles and returns",
+ "row_ids": [
+  "npnf204_athanasius--the-historia-acephala"
+ ],
+ "work_lines": [
+  61026,
+  61979
+ ],
+ "in_brief": "An unnamed annalist's dated record of Athanasius's exiles, returns and the struggle for the Alexandrian churches, down to his death and successors. It survives in an imperfect Latin copy, and the 1892 editor corrects several figures.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor calls the writer simply the annalist and gives no name. He says the man is no historian or stylist but understood what he was doing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61057,
+     "words": "The annalist evidently writes under the"
+    },
+    {
+     "line": 61508,
+     "words": "his work bears every trace of care and skill"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 editor says the annalist wrote under Theophilus, bishop of Alexandria from 385, so he may rank as a contemporary of Athanasius.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 61057,
+     "words": "The annalist evidently writes under the"
+    },
+    {
+     "line": 61506,
+     "words": "our annalist wrote in the time of Theophilus"
+    },
+    {
+     "line": 61976,
+     "words": "After him Theophilus from"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The annalist's work centres on Alexandria; the editor contrasts his firm touch on Alexandrian affairs with his vagueness in digressions elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61552,
+     "words": "The contrast between the vagueness of statement"
+    },
+    {
+     "line": 61554,
+     "words": "dealing with Alexandrian affairs is most significant"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a chronicle that dates events by Egyptian months and consuls and totals the lengths of Athanasius's exiles and quiet periods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61915,
+     "words": "From Coss. Gratian and Dagalaifus"
+    },
+    {
+     "line": 61927,
+     "words": "Moreover, he remained in quiet at"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer sides with Athanasius: he calls the opposing teaching the Arian heresy and calls Paul of Constantinople most blessed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61591,
+     "words": "sow the Arian heresy"
+    },
+    {
+     "line": 61588,
+     "words": "snares for the most blessed Paul"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "At the fortieth year of Athanasius's episcopate, June 368, the annalist pauses to reckon up his dates; the editor calls this passage the key to the chronology.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61059,
+     "words": "At the fortieth"
+    },
+    {
+     "line": 61061,
+     "words": "This passage is the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Scipio Maffei brought it to light in 1738 from a Latin parchment manuscript at Verona; the editor calls that Latin text very imperfect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61035,
+     "words": "This most important document was brought to light"
+    },
+    {
+     "line": 61042,
+     "words": "The Latin text"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The translation was made from Gallandi's edition. The editor has corrected corrupt figures and names from the writer's own later references, and says conjecture was really needed in only one passage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61039,
+     "words": "also in 1769 by"
+    },
+    {
+     "line": 61183,
+     "words": "I would add that the same obvious principle of"
+    },
+    {
+     "line": 61192,
+     "words": "In one passage alone"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor finds it independent of the Festal Index, and gives the greatest weight to points where the two agree.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61530,
+     "words": "is quite independent of the"
+    },
+    {
+     "line": 61535,
+     "words": "they agree, therefore, their evidence has the greatest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor's notes say Sozomen used several passages of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61616,
+     "words": "This passage (3–5), is used by Soz. iv."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor warns that the digressions on Eudoxius and the Anomoeans are less well informed than the Alexandrian material, though the statement of Anomoean belief quoted there is clearly authentic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61539,
+     "words": "It remains to notice shortly the two digressions"
+    },
+    {
+     "line": 61541,
+     "words": "Here the annalist is off his own"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor says the one just ground for distrusting its chronology is its systematic character, and weighs that against the writer's good opportunities.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61497,
+     "words": "In fact, the one just ground on which we"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction, lines 61030-61556, and the chronicle, lines 61561-61977; no readers were found named there"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction, lines 61030-61556, and the chronicle, lines 61561-61977; no reason for writing was found stated"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 61030-61556; no place of writing was found stated"
+  },
+  {
+   "field": "language",
+   "looked_in": "introduction, lines 61035-61055, and Prolegomena notice, lines 1225-1234; a Latin manuscript is described, and no original language was found stated"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Soldiers enter the church of Theonas by night",
+   "ref": "§§3-5",
+   "lines": [
+    61614,
+    61666
+   ],
+   "anchor": {
+    "line": 61651,
+    "words": "the Duke and the Notary"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "He records Constantius's officials pressing Athanasius to leave, then soldiers breaking into the church of Theonas in 356, and Athanasius escaping.",
+   "limit": "A dated entry by a writer on Athanasius's side; dates and figures in it have been corrected by the editor."
+  },
+  {
+   "id": "p2",
+   "label": "The killing of George",
+   "ref": "§8",
+   "lines": [
+    61710,
+    61726
+   ],
+   "anchor": {
+    "line": 61719,
+    "words": "nearly all the people of that town led forth George"
+   },
+   "speaker": "The annalist",
+   "questions": [],
+   "establishes": "He records that on news of Constantius's death George was jailed, then led out by nearly all the townspeople and killed with an official, and their bodies burnt.",
+   "limit": "A short dated entry; it calls those responsible citizens of Alexandria and people of the town."
+  },
+  {
+   "id": "p3",
+   "label": "Julian recalls the bishops, then expels Athanasius",
+   "ref": "§§9-11",
+   "lines": [
+    61728,
+    61758
+   ],
+   "anchor": {
+    "line": 61735,
+    "words": "given of the same Emperor Julian"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He records Julian's order letting exiled bishops return, Athanasius entering his church, and within the year an edict sending him out again.",
+   "limit": "A bare record of official orders and dates, from a writer on Athanasius's side."
+  },
+  {
+   "id": "p4",
+   "label": "The people resist a new order of expulsion",
+   "ref": "§§15-16",
+   "lines": [
+    61865,
+    61913
+   ],
+   "anchor": {
+    "line": 61879,
+    "words": "the Christian multitude resisting and gainsaying"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He records a 365 decree expelling returned bishops, a Christian crowd arguing it did not cover Athanasius, his secret withdrawal, and an imperial order restoring him.",
+   "limit": "The legal argument is the crowd's as the annalist reports it, favourable to Athanasius."
+  },
+  {
+   "id": "p5",
+   "label": "Lucius tries to enter the city",
+   "ref": "§18",
+   "lines": [
+    61940,
+    61970
+   ],
+   "anchor": {
+    "line": 61943,
+    "words": "arrived in the aforesaid consulship"
+   },
+   "speaker": "The annalist",
+   "questions": [],
+   "establishes": "He records that the Arian claimant Lucius slipped into Alexandria in 367, met loud public anger, and was taken by the Duke and handed to soldiers to be escorted out of Egypt.",
+   "limit": "The claim that Christians and pagans alike opposed him comes from a writer hostile to the Arians."
+  },
+  {
+   "id": "p6",
+   "label": "Peter is ordained before Athanasius dies",
+   "ref": "§19",
+   "lines": [
+    61972,
+    61977
+   ],
+   "anchor": {
+    "line": 61973,
+    "words": "he ordained Peter"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He records that five days before his death Athanasius ordained Peter, an older presbyter, as bishop, and names the successors Timothy and Theophilus.",
+   "limit": "One case of succession at Alexandria; it does not describe any election."
+  }
+ ]
+}

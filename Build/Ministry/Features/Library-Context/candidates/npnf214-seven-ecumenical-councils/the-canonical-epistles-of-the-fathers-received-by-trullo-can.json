@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-the-fathers-received-by-trullo-can",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Rulings of the church fathers received by the Council in Trullo (the collection)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-epistles-of-the-fathers-received-by-trullo"
+ ],
+ "work_lines": [
+  43097,
+  44376
+ ],
+ "in_brief": "Percival's appendix gathers rulings by named Eastern fathers that the Council in Trullo approved, from Dionysius of Alexandria to Gennadius of Constantinople. They treat the lapsed, penance, baptism, communion, ordination and the books of Scripture. Many are condensed summaries, not full translations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The appendix holds canons and rulings that did not come from councils but were approved by name in Canon II of the Synod in Trullo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42293,
+     "words": "but Approved by Name in Canon II. of the Synod in Trullo."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Trullo's Canon II seals the decretal letters or canons of these fathers and forbids anyone to overturn them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26742,
+     "words": "Likewise too the Canons [i.e. the"
+    },
+    {
+     "line": 26759,
+     "words": "attempting to overturn, any of the afore-mentioned"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's introduction to Trullo, quoting Fleury, places that council in the year 692.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 26385,
+     "words": "that is to say, the year 692"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Its parts go under Dionysius, Peter, Gregory Thaumaturgus, Athanasius, Basil, Gregory of Nyssa, Gregory Theologus, Amphilochius, Timothy, Theophilus, Cyril and Gennadius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42301,
+     "words": "I.  Dionysius of"
+    },
+    {
+     "line": 42321,
+     "words": "XII.  Gennadius of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The pieces come from different periods: Johnson's dates, as reported, include about 240 for Gregory Thaumaturgus and about 412 for Cyril.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43245,
+     "words": "was about the year of grace 240"
+    },
+    {
+     "line": 44316,
+     "words": "Johnson gives the date"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Percival says he reprinted Johnson's epitome, supplying omissions and adding notes, chiefly from the Greek commentators Zonaras and Balsamon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson’s epitome of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Many entries are condensed reports; one note says Johnson gave a canon's meaning as Greek commentators understood it instead of translating it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43143,
+     "words": "canon, as understood by the Greek scholiasts, rather than translated"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Several Athanasius and Basil items refer readers to full translations in other volumes of the same series.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43311,
+     "words": "translated in Vol. IV. of the"
+    },
+    {
+     "line": 43420,
+     "words": "translated in Volume VIII. of the Second Series"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Percival says he follows the order of Trullo's list, unlike Beveridge, whose order Johnson had followed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42323,
+     "words": "Beveridge does not follow, as I have done, the order"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editor notes that the approved lists of biblical books differ, and concludes that Trullo's approval must have been general rather than specific.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44098,
+     "words": "different canons of Holy Scripture, all having the"
+    },
+    {
+     "line": 44101,
+     "words": "approval given was not specific but general."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The volume's editor warns that Trullo's canons are not thereby affirmed to have ecumenical authority, and says the West never practically observed them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26364,
+     "words": "it is intended thereby to affirm that these canons have any ecumenical"
+    },
+    {
+     "line": 26379,
+     "words": "never practically observed by the West at all"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "These are church leaders' directions and advice about what discipline and belief should be; they do not by themselves show what people actually did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43241,
+     "words": "The Canonical Epistle of St. Gregory"
+    },
+    {
+     "line": 43551,
+     "words": "I made a canon, that they at Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The pieces include rules on the lapsed, penance, baptism and communion, ordination, and lists of the books of Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43167,
+     "words": "The fourth Easter from the beginning of the persecution"
+    },
+    {
+     "line": 44112,
+     "words": "If a lad of seven years old, or a man, being a"
+    },
+    {
+     "line": 44365,
+     "words": "so should we ordain the clergy"
+    },
+    {
+     "line": 43359,
+     "words": "what books have been"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "prefatory note and headings at lines 42288-42350 and endnotes in 43097-44376; original language of each piece not stated as a whole"
+  },
+  {
+   "field": "audience",
+   "looked_in": "prefatory note at 42328-42350 and headings in 43097-44376; recipients differ by piece and no single audience is stated"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "prefatory note at 42328-42350 and headings in 43097-44376; no single occasion for the pieces themselves is stated"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Penance for those who gave way in persecution",
+   "ref": "Peter of Alexandria",
+   "lines": [
+    43159,
+    43237
+   ],
+   "anchor": {
+    "line": 43167,
+    "words": "The fourth Easter from the beginning of the persecution"
+   },
+   "speaker": "Peter of Alexandria, as summarised by Johnson",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C8.S3"
+   ],
+   "establishes": "Peter grades penance by how people gave way, treats forced slaves more lightly than their masters, and does not blame those who paid or fled.",
+   "limit": "Summaries of one bishop's rules; the edition reports a corrupt Greek text at Canon XI."
+  },
+  {
+   "id": "p2",
+   "label": "After a barbarian raid",
+   "ref": "Gregory Thaumaturgus",
+   "lines": [
+    43239,
+    43300
+   ],
+   "anchor": {
+    "line": 43252,
+    "words": "That they who have been taken captives by the"
+   },
+   "speaker": "Gregory Thaumaturgus, as summarised by Johnson",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Gregory does not blame captives for eating with raiders, or raped women unless previously lewd; looters and collaborators face exclusion and penance.",
+   "limit": "A regional ruling in summary; Johnson thought the last canon, on penance stations, was added by another hand."
+  },
+  {
+   "id": "p3",
+   "label": "Athanasius lists the books of Scripture",
+   "ref": "Athanasius, Festal Letter 39",
+   "lines": [
+    43328,
+    43385
+   ],
+   "anchor": {
+    "line": 43359,
+    "words": "what books have been"
+   },
+   "speaker": "Athanasius, in Percival's own summary and translation",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "Athanasius lists the books he holds canonical and names others approved for reading by newcomers, apart from heretics' apocrypha.",
+   "limit": "One bishop's list; Percival abridges the New Testament list, and other approved lists in this collection differ."
+  },
+  {
+   "id": "p4",
+   "label": "Gregory of Nyssa on grades of penance",
+   "ref": "Canonical letter to Letoius",
+   "lines": [
+    43991,
+    44050
+   ],
+   "anchor": {
+    "line": 43997,
+    "words": "At Easter not only they who are transformed by the grace"
+   },
+   "speaker": "Gregory of Nyssa, as summarised by Johnson",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Penance is weighed by the sin and whether it was forced or freely confessed; Gregory thinks earlier fathers too gentle on some sins.",
+   "limit": "A summary of one bishop's recommendations, not a record of enforced practice."
+  },
+  {
+   "id": "p5",
+   "label": "Two more lists of biblical books",
+   "ref": "Gregory Theologus and Amphilochius",
+   "lines": [
+    44052,
+    44102
+   ],
+   "anchor": {
+    "line": 44094,
+    "words": "majority say that it is spurious."
+   },
+   "speaker": "Gregory Nazianzen and Amphilochius, abridged by Percival",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "Both lists leave Esther out of the Old Testament; Amphilochius says some add it, and that most call Revelation spurious.",
+   "limit": "The book names are replaced by Percival's bracketed summaries; the lists are two authors' views."
+  },
+  {
+   "id": "p6",
+   "label": "Questions about baptism and communion",
+   "ref": "Canonical Answers of Timothy",
+   "lines": [
+    44104,
+    44200
+   ],
+   "anchor": {
+    "line": 44112,
+    "words": "If a lad of seven years old, or a man, being a"
+   },
+   "speaker": "Timothy of Alexandria, answering questions",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C3.S7"
+   ],
+   "establishes": "Timothy answers practical cases on baptizing, communicating, marital abstinence, fasting, suicide and the age at which sins are counted.",
+   "limit": "One bishop's short answers to particular questions; they do not show how widely they applied."
+  },
+  {
+   "id": "p7",
+   "label": "Choosing clergy and guarding church goods",
+   "ref": "Theophilus, commonitory to Ammon",
+   "lines": [
+    44218,
+    44282
+   ],
+   "anchor": {
+    "line": 44252,
+    "words": "That all in holy orders unanimously choose those who are"
+   },
+   "speaker": "Theophilus of Alexandria, as summarised",
+   "questions": [
+    "C6.S1",
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Theophilus sets out how clergy and bishop choose and examine ordinands, asking the people's testimony in one form, and has a steward appointed for church goods.",
+   "limit": "Instructions for one local situation, known here in summary; not evidence of practice elsewhere."
+  },
+  {
+   "id": "p8",
+   "label": "No ordination for money",
+   "ref": "Encyclical of Gennadius",
+   "lines": [
+    44351,
+    44376
+   ],
+   "anchor": {
+    "line": 44364,
+    "words": "As our Lord without money and without price ordained his"
+   },
+   "speaker": "Gennadius of Constantinople and his synod",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Gennadius and his synod write that clergy must be ordained without payment, citing the Gospel and a Chalcedonian canon.",
+   "limit": "The text printed here is brief; it states the rule, not how common payment was."
+  }
+ ]
+}

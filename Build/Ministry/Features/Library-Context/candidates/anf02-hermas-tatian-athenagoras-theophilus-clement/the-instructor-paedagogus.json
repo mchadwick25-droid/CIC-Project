@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-instructor-paedagogus",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Clement of Alexandria, The Instructor (Paedagogus)",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--the-instructor-paedagogus"
+ ],
+ "work_lines": [
+  18645,
+  27249
+ ],
+ "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, from food and clothing to marriage and church. It gives one teacher's ideals and rebukes, not a survey of what Christians actually did.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 volume's editorial matter gives The Instructor to Clement of Alexandria, naming it among his three great works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14886,
+     "words": "His three great works, The Exhortation"
+    },
+    {
+     "line": 14891,
+     "words": "Instructor, or Pædagogus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Book VI of the Stromata, in the same volume, speaks of The Instructor in the first person as a work in three books already given.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44900,
+     "words": ", divided by us into three"
+    },
+    {
+     "line": 44901,
+     "words": "books, has already exhibited the training and nurture"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The editor reads it as the middle of three linked works: the Exhortation draws people to faith, The Instructor trains them, and the Stromata leads to higher knowledge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15009,
+     "words": "in the first work he exhibits drawing men"
+    },
+    {
+     "line": 15011,
+     "words": "precepts and discipline; and in the last"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor holds that The Instructor came shortly after the Exhortation and shortly before the Stromata, and that all three were likely finished before Clement left Alexandria in 202.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14991,
+     "words": "It is likely"
+    },
+    {
+     "line": 14994,
+     "words": "of the Pædagogus preceded by a short time that of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The work calls itself practical rather than theoretical: its aim is to improve the soul and train it to a virtuous life, not mainly to teach doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18691,
+     "words": "The Instructor being practical, not theoretical,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The editor describes a book on the Instructor's person and methods, followed by two books of rules for the Christian's life in its relations and circumstances.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14913,
+     "words": "In the first"
+    },
+    {
+     "line": 14919,
+     "words": "The second and third books lay down rules"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The editor says the work is addressed to people rescued from heathenism, as a guide to forming a Christian character and living a Christian life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14908,
+     "words": "to those who have been rescued from the darkness"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Clement answers people who take the name 'children' to mean an elementary education: at rebirth, he says, the baptised already received the perfection they sought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19265,
+     "words": "We have ample means of encountering those who are given"
+    },
+    {
+     "line": 19269,
+     "words": "Straightway, on our regeneration, we attained that perfection"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor's introduction says Clement was first a pagan philosopher and later headed the catechetical school at Alexandria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14839,
+     "words": ", the illustrious head of the Catechetical School"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The work ends its training by saying that a Teacher is now needed to expound the sacred words; the editorial note links that teaching to the Stromata.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26851,
+     "words": "the Instructor, to teach these any longer. But we need a Teacher"
+    },
+    {
+     "line": 26855,
+     "words": "and for you to listen to the Teacher"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The editor gives the work's Greek title beside the English one; the volume prints it in English translation, with much of Book II, chapter 10 in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14891,
+     "words": "Instructor, or Pædagogus"
+    },
+    {
+     "line": 23324,
+     "words": "Tempus autem opportunum conjunctionis solis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the text in volume II of the Ante-Nicene Fathers, an American reprint of the Edinburgh translation, with prefaces and notes by A. Cleveland Coxe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "AMERICAN REPRINT"
+    },
+    {
+     "line": 189,
+     "words": "chronologically arranged, with brief prefaces and occasional notes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The closing hymn's verse translation adds words for the sake of English verse; a literal translation follows it and is the safer one to quote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26954,
+     "words": "hymn literally. He has been obliged, however, to add somewhat"
+    },
+    {
+     "line": 27033,
+     "words": "We subjoin the following literal"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Introductory Note on Clement (lines 14713-15090); opening of Book I (18661-18729); end of Book III (26838-27106)"
+  },
+  {
+   "field": "place",
+   "looked_in": "Introductory Note on Clement (lines 14713-15090); the editor infers Alexandrian composition for the three works from their learning, lines 14999-15004, but the passages read of the work itself name no place of writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Men and women share one virtue",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    18898,
+    18937
+   ],
+   "anchor": {
+    "line": 18902,
+    "words": "woman is the same. For if the God of both is one"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Clement holds that men and women have the same virtue, one church, a common life and a common salvation.",
+   "limit": "One teacher's argument. The same work sets different dress, exercise and conduct for women; this chapter is about virtue and salvation."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism makes God's children complete",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    19263,
+    19417
+   ],
+   "anchor": {
+    "line": 19292,
+    "words": "Being baptized, we are illuminated"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Clement teaches that in baptism believers are enlightened, washed from sins, made sons and made perfect, with the end still awaited at the resurrection.",
+   "limit": "Argued against people who held some believers to be higher than others. It states his theology of baptism, not how the rite was performed."
+  },
+  {
+   "id": "p3",
+   "label": "Why a good God punishes",
+   "ref": "Book I, ch. 8",
+   "lines": [
+    20139,
+    20254
+   ],
+   "anchor": {
+    "line": 20198,
+    "words": "the Lord loves man, and is good, is He angry"
+   },
+   "speaker": "Clement, answering an objection he quotes",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Clement answers that reproof and punishment come from love and heal the passions, as surgery and medicine do.",
+   "limit": "The objectors speak in the question; the answer is Clement's. The chapter goes on beyond these lines."
+  },
+  {
+   "id": "p4",
+   "label": "Food, gluttony and the love-feast",
+   "ref": "Book II, ch. 1",
+   "lines": [
+    21205,
+    21345
+   ],
+   "anchor": {
+    "line": 21297,
+    "words": "called by ourselves, we name rightly suppers"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Clement asks for simple food, attacks luxury, and objects to calling lavish suppers 'agape': a supper is made for love but is not itself love.",
+   "limit": "A moralist's rebuke and advice. It shows that he knew of suppers called by that name, not how common they were."
+  },
+  {
+   "id": "p5",
+   "label": "Wine, water and the Eucharist",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    21673,
+    21760
+   ],
+   "anchor": {
+    "line": 21714,
+    "words": "And the mixture of both"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C7.S2",
+    "C12.S1"
+   ],
+   "establishes": "Clement speaks of a twofold blood of the Lord, of wine mixed with water, and of the mixture called Eucharist that sanctifies body and soul; he commends abstaining and keeping the young from wine.",
+   "limit": "His interpretation is dense and allusive; it does not settle later questions about real presence. The bracketed notes glossing it are the editor's."
+  },
+  {
+   "id": "p6",
+   "label": "Rich households, orphans and exposed children",
+   "ref": "Book III, ch. 4",
+   "lines": [
+    25100,
+    25220
+   ],
+   "anchor": {
+    "line": 25199,
+    "words": "they do not receive the orphan"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C10.S4",
+    "C8.S5"
+   ],
+   "establishes": "Clement rebukes rich women who keep exotic birds and buy entertainers while overlooking widows, orphans and the old, and speaks of them as exposing children born at home.",
+   "limit": "Satire aimed at luxury. It is not a measure of how often these things happened, nor of how far such households were Christian."
+  },
+  {
+   "id": "p7",
+   "label": "Faith without letters; honest trade",
+   "ref": "Book III, ch. 11 (Religion in Ordinary Life)",
+   "lines": [
+    26361,
+    26393
+   ],
+   "anchor": {
+    "line": 26367,
+    "words": "I have not learned letters"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C5.S6a",
+    "C10.S7"
+   ],
+   "establishes": "Clement says those who cannot read can still hear divine wisdom and live by it, and that buyers and sellers should name one honest price and not swear.",
+   "limit": "His counsel to believers. It shows that hearing was open to the unlettered, not how many could read."
+  },
+  {
+   "id": "p8",
+   "label": "Going to church and the kiss of love",
+   "ref": "Book III, ch. 11 (Going to Church; Love and the Kiss of Charity)",
+   "lines": [
+    26395,
+    26489
+   ],
+   "anchor": {
+    "line": 26452,
+    "words": "if we are called to the kingdom of God"
+   },
+   "speaker": "Clement",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Clement asks men and women to go to church modestly and silently, women veiled; he complains that some carry on differently afterwards and make the churches resound with kissing.",
+   "limit": "Instruction and complaint from one teacher. The editor takes 'church' here to mean the place of worship."
+  }
+ ]
+}

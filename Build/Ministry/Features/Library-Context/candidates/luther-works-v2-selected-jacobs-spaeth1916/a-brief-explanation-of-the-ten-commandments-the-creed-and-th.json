@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/a-brief-explanation-of-the-ten-commandments-the-creed-and-th",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther's Brief Explanation of the Ten Commandments, the Creed and the Lord's Prayer (1520)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--a-brief-explanation-of-the-ten-commandments-the-creed-and"
+ ],
+ "work_lines": [
+  13172,
+  14402
+ ],
+ "in_brief": "Luther's short German guide of 1520 to the Commandments, Creed and Lord's Prayer, here in English. It was written for ordinary Christians and reads partly as teaching, partly as self-examination and prayer. It keeps some older practices, such as prayer for souls in purgatory.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1916 volume presents this as Luther's work; its introduction calls it the most important of his catechetical works before the Catechisms of 1529.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13036,
+     "words": "The work here presented bears the German title"
+    },
+    {
+     "line": 13038,
+     "words": "It is the most important of Luther's catechetical works"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1916 editor says the Kurze Form was printed in 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13077,
+     "words": "In 1520 the Kurze Form came from the press."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The editor says the Commandments and Lord's Prayer sections reproduce earlier works of Luther's; the Creed section and the introduction on how the three belong together are new.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13080,
+     "words": "Commandments and the Lord's Prayer are reproductions"
+    },
+    {
+     "line": 13082,
+     "words": "The treatment of the Apostles' Creed is new"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The editor calls it popular, religious and mainly devotional teaching, not scholarly theology. Its list of sins and fulfilments shows it was meant as a manual for penitents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13086,
+     "words": "The work is not scientific and theological, but popular and religious."
+    },
+    {
+     "line": 13088,
+     "words": "catalogue of transgressions and fulfilments"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface speaks of the ordinary Christian who cannot read the Scriptures and must learn the Commandments, the Creed and the Lord's Prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13182,
+     "words": "The ordinary Christian, who cannot read the Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preface says these three hold everything a Christian needs to know, so briefly and plainly that no one can plead it is too long or too hard to remember.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13184,
+     "words": "these three contain fully and completely everything"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is Luther's own teaching: the Commandments show a person's sickness, the Creed where the remedy is found, and the Lord's Prayer how to ask for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13203,
+     "words": "_Commandments_ teach a man to know his illness"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was German; the editor gives its German title. This English is by C. M. Jacobs, who signs the introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13036,
+     "words": "bears the German title"
+    },
+    {
+     "line": 13131,
+     "words": "CHARLES M. JACOBS."
+    },
+    {
+     "line": 69,
+     "words": "Translation (C. M. Jacobs)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English text in Works of Martin Luther, Volume II (Philadelphia, A. J. Holman, 1916), with introduction and footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "WITH INTRODUCTIONS AND NOTES"
+    },
+    {
+     "line": 40,
+     "words": "PHILADELPHIA"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says Luther republished it in 1522 as the Betbuchlein, with slight changes and many additions, and that the book later grew much larger.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13103,
+     "words": "In 1522 Luther republished the _Kurze Form_"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor reports that its influence reached England, where Marshall's Goodly Primer offered a translation of the Betbuchlein without naming Luther.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13111,
+     "words": "influence extended to England"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text keeps practices later Protestant readers may not expect: it prays for souls in purgatory and names hearing mass as a way to prepare for God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14250,
+     "words": "poor souls in purgatory, especially N. and N."
+    },
+    {
+     "line": 13643,
+     "words": "To prepare oneself for God and to seek His grace"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Here the daily bread is Christ. A footnote says Luther gave up this reading in the catechisms of 1529.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14183,
+     "words": "The bread is our Lord Jesus Christ"
+    },
+    {
+     "line": 14396,
+     "words": "In the catechisms of 1529 Luther abandons"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The editor warns that the book's beauty may be clouded at times by the new language into which it has been put.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13098,
+     "words": "clouded at times, we fear, by the new language"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction, preface and end of the work, lines 13026-13219 and 14350-14402"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three things a person needs to know",
+   "ref": "Preface",
+   "lines": [
+    13179,
+    13219
+   ],
+   "anchor": {
+    "line": 13191,
+    "words": "Three things a man needs to know"
+   },
+   "speaker": "Luther, in the preface",
+   "questions": [
+    "C4.S1",
+    "C5.S6a"
+   ],
+   "establishes": "Luther sets out the Commandments, Creed and Lord's Prayer as diagnosis, remedy and the way to ask for it, for people who cannot read Scripture.",
+   "limit": "His 1520 summary for simple instruction; it does not show how widely ordinary people learned it."
+  },
+  {
+   "id": "p2",
+   "label": "Superstition, charms and misfortune as sins",
+   "ref": "Transgression of the Commandments, First and Second",
+   "lines": [
+    13339,
+    13412
+   ],
+   "anchor": {
+    "line": 13354,
+    "words": "and the advice of the fortune-tellers."
+   },
+   "speaker": "Luther, listing sins",
+   "questions": [
+    "C13.S6",
+    "C14.S1"
+   ],
+   "establishes": "He counts sorcery, charms, divining and lucky days as sins, and blaming misfortune on the devil rather than accepting it from God.",
+   "limit": "A confession checklist: it shows what Luther condemned, and suggests such practices were known, not how common they were."
+  },
+  {
+   "id": "p3",
+   "label": "The commandments ask nothing but love",
+   "ref": "Summary and fulfilment of the Commandments",
+   "lines": [
+    13602,
+    13735
+   ],
+   "anchor": {
+    "line": 13608,
+    "words": "love and forbid nothing but love"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Love alone fulfils the commandments; no one by human strength leads a good life, so the power to keep them must be sought next.",
+   "limit": "One step in an argument that goes on to the Creed; read alone it can sound like despair or like works-teaching."
+  },
+  {
+   "id": "p4",
+   "label": "Believing about God and believing in God",
+   "ref": "The Creed, two ways of believing",
+   "lines": [
+    13746,
+    13779
+   ],
+   "anchor": {
+    "line": 13748,
+    "words": "We should note that there are two ways of believing."
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1",
+    "C2.S3"
+   ],
+   "establishes": "He separates knowing things about God from trusting oneself to God, and says faith in Father, Son and Spirit confesses one God.",
+   "limit": "Luther's definition of faith in 1520."
+  },
+  {
+   "id": "p5",
+   "label": "Trust in the Father through hardship and sin",
+   "ref": "The Creed, first article",
+   "lines": [
+    13777,
+    13832
+   ],
+   "anchor": {
+    "line": 13805,
+    "words": "I believe, even though I am a sinner."
+   },
+   "speaker": "A first-person confession Luther words for the believer",
+   "questions": [
+    "C2.S2",
+    "C4.S4"
+   ],
+   "establishes": "The believer trusts God when forsaken, poor or sinful, sets no terms or time for God, and is sure of being God's child.",
+   "limit": "Model words to be prayed or learned, not a report of anyone's experience."
+  },
+  {
+   "id": "p6",
+   "label": "One church, and no salvation outside it",
+   "ref": "The Creed, third article",
+   "lines": [
+    13907,
+    13968
+   ],
+   "anchor": {
+    "line": 13933,
+    "words": "I believe that no one can be saved who is not found"
+   },
+   "speaker": "A first-person confession Luther words for the believer",
+   "questions": [
+    "C6.S4",
+    "C3.S7",
+    "C11.S5",
+    "C3.S6"
+   ],
+   "establishes": "The church is the assembly of believers worldwide; Jews, heretics, heathen and sinners cannot be saved unless reconciled to it; all flesh will rise.",
+   "limit": "Luther's 1520 wording. It describes the church as an assembly of believers gathered by the Spirit, with Peter as representative of that one church."
+  },
+  {
+   "id": "p7",
+   "label": "Bearing suffering as God's will",
+   "ref": "Lord's Prayer, third petition",
+   "lines": [
+    14117,
+    14160
+   ],
+   "anchor": {
+    "line": 14136,
+    "words": "Give us grace willingly to bear illness"
+   },
+   "speaker": "A prayer Luther words for the believer",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The prayer asks for willing endurance of illness, poverty, shame and injustice as God's will, without revenge, and not blaming the devil or others.",
+   "limit": "Devotional counsel to the sufferer; it is not advice about protecting anyone from ongoing harm and should not be offered as such."
+  },
+  {
+   "id": "p8",
+   "label": "Forgiving others, and prayer for the dying and dead",
+   "ref": "Lord's Prayer, fifth petition",
+   "lines": [
+    14222,
+    14264
+   ],
+   "anchor": {
+    "line": 14225,
+    "words": "To this petition a condition is attached"
+   },
+   "speaker": "Luther's explanation and prayer",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Forgiving debtors comes first; one rests on mercy, not merits, and prays for the despairing and for souls in purgatory.",
+   "limit": "Shows Luther still praying for souls in purgatory in this work; it gives no teaching about what purgatory is."
+  }
+ ]
+}

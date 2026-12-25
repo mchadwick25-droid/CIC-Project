@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-code-of-canons-of-the-african-church-council-of-carthage",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Code of Canons of the African Church (Carthage, 419)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-code-of-canons-of-the-african-church-council-of-carthage",
+  "npnf214_seven-ecumenical-councils--the-code-of-canons-of-the-african-church-council-of-carthage-2"
+ ],
+ "work_lines": [
+  32147,
+  37489
+ ],
+ "in_brief": "The collected church law of Roman Africa, confirmed at Carthage in 419 under Aurelius. It covers clergy, scripture, the Donatists, grace and appeals to Rome. Percival translated it from a damaged Latin text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The acts present a council of 217 bishops at Carthage under Aurelius, with legates of the Roman Church present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32333,
+     "words": "Secretarium of the basilica of Faustus, when Pope Aurelius had sat"
+    },
+    {
+     "line": 32341,
+     "words": "in all two hundred and seventeen, also with"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor dates the council at which the earlier canons were reviewed to 25 May 419.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32237,
+     "words": "on May 25, in the year of our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a collection of church law: canons of earlier African councils, read and confirmed again in 419, together with minutes, speeches and letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32238,
+     "words": "another Council was held in the same city at which all the canons"
+    },
+    {
+     "line": 32240,
+     "words": "again confirmed by the authority of the synod"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The editor, following Hefele, assigns the canons to earlier councils, mostly at Carthage, with Hippo and Milevis, from 345-348 onward.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32271,
+     "words": "In the notes on each canon I shall give the source"
+    },
+    {
+     "line": 32276,
+     "words": "Carthage (under Gratus)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A Roman legate brought instructions on bishops' appeals, citing them as Nicene canons. The Africans could not find the words in their copies and sought authenticated texts from eastern churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32420,
+     "words": "I remember that when we examined the Greek copies of this Nicene Synod"
+    },
+    {
+     "line": 32531,
+     "words": "that they would send"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The canon quoted to the council as Nicene on bishops' appeals is, the edition notes, Canon V of Sardica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32410,
+     "words": "Here follows verbatim Canon v. of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Besides its own members, the record addresses Roman bishops: it includes letters from the African council to Boniface and to Celestine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37152,
+     "words": "Here beginneth the letter directed from the whole"
+    },
+    {
+     "line": 37381,
+     "words": "Here beginneth the epistle of the African synod to Pope"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the Catholic African bishops' side. It calls the Donatists cut off from the unity of the Lord's body and in error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34905,
+     "words": "although they were cut off from the unity of the Lord"
+    },
+    {
+     "line": 34909,
+     "words": "overcome by miserable error"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The editor says the canons were first adopted and confirmed in Latin, and had been put into Greek before the Council in Trullo, at an uncertain date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32243,
+     "words": "canons were not at first adopted in Greek but in Latin"
+    },
+    {
+     "line": 32246,
+     "words": "It is uncertain when"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Percival translates from what he calls very corrupt Latin, correcting at times by the Greek, and adds the ancient epitome and John Johnson's notes of 1714.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32173,
+     "words": "as good a translation as I have been able to make of the"
+    },
+    {
+     "line": 32175,
+     "words": "added the Ancient Epitome and the quaint notes in full of John Johnson"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Johnson, quoted by the editor, says the numbering seems to come from an unlearned hand, and that poor copying has obscured the sense of some canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32199,
+     "words": "yet seem to have been divided or numbered by some private"
+    },
+    {
+     "line": 32201,
+     "words": "by which means some of them are much confounded and"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Who compiled the collection is disputed: Hefele calls it put together by Dionysius Exiguus, while Van Espen argues it was the council's official work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32214,
+     "words": "the collection of those African Canons put together in"
+    },
+    {
+     "line": 32263,
+     "words": "Code owes its origin to this"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Canon II of the Council in Trullo sets its seal on the canons of Carthage, and the editor says they entered the Greek church's law.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26739,
+     "words": "In like manner those of Sardica, and those"
+    },
+    {
+     "line": 32249,
+     "words": "by which, in its Second Canon, they were received"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The closing letter to Celestine calls Boniface his predecessor and reports a later case against the presbyter Apiarius, so it follows the 419 sessions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37466,
+     "words": "the Bishop, your predecessor of venerable memory"
+    },
+    {
+     "line": 37399,
+     "words": "cleared of the very great crimes charged against him"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rome's claim about appeals, checked against Nicaea",
+   "ref": "Opening acts",
+   "lines": [
+    32356,
+    32546
+   ],
+   "anchor": {
+    "line": 32420,
+    "words": "I remember that when we examined the Greek copies"
+   },
+   "speaker": "Aurelius, Faustinus of Rome, Alypius, Augustine and others, as recorded",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "African bishops agree to observe the quoted rules for a time, say they cannot find them in their Nicene copies, and send for authentic texts.",
+   "limit": "The African record of a dispute with Rome. The edition identifies the quoted canons as Sardica's; the speakers were still checking."
+  },
+  {
+   "id": "p2",
+   "label": "Continence for bishops, presbyters and deacons",
+   "ref": "Canons III-IV",
+   "lines": [
+    32598,
+    32641
+   ],
+   "anchor": {
+    "line": 32628,
+    "words": "and should abstain from their wives"
+   },
+   "speaker": "Aurelius, Faustinus and all the bishops",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The bishops require those who serve the altar to be continent, and Faustinus's wording says they should abstain from their wives.",
+   "limit": "An African rule, traced to a council of 387 or 390. Johnson reads it as limited to times around the Eucharist."
+  },
+  {
+   "id": "p3",
+   "label": "The books to be read in church as Scripture",
+   "ref": "Canon XXIV",
+   "lines": [
+    33256,
+    33318
+   ],
+   "anchor": {
+    "line": 33261,
+    "words": "Scriptures nothing be read in church"
+   },
+   "speaker": "The council, with the edition's notes",
+   "questions": [
+    "C5.S1a",
+    "C5.S1b"
+   ],
+   "establishes": "Nothing but canonical Scripture is to be read in church as divine; the books are listed, and Boniface of Rome is to be asked to confirm.",
+   "limit": "The African list. The editor traces it to Hippo in 393 and notes that the Maccabees appear only in one copy."
+  },
+  {
+   "id": "p4",
+   "label": "Ordaining those baptized as children by Donatists",
+   "ref": "Canon LVII",
+   "lines": [
+    34588,
+    34653
+   ],
+   "anchor": {
+    "line": 34593,
+    "words": "was decreed, as your unanimity remembers"
+   },
+   "speaker": "A speaker at an earlier African council, proposing a decree",
+   "questions": [
+    "C6.S5",
+    "C7.S1"
+   ],
+   "establishes": "Those baptized as children by Donatists may, after anathematizing the error, be received by laying on of hands and ordained; baptism is not repeated.",
+   "limit": "The Catholic side's view of Donatist baptism, urged amid a shortage of clergy. It does not give the Donatists' own case."
+  },
+  {
+   "id": "p5",
+   "label": "Idols, pagan feasts and shows on holy days",
+   "ref": "Canons LVIII-LXI",
+   "lines": [
+    34658,
+    34760
+   ],
+   "anchor": {
+    "line": 34716,
+    "words": "This also must be sought, that"
+   },
+   "speaker": "The council's petitions to the Emperors",
+   "questions": [
+    "C9.S5",
+    "C11.S2",
+    "C12.S1"
+   ],
+   "establishes": "The bishops ask the Emperors to remove remaining idols and temples, ban pagan feasts, and move theatrical shows off Sundays and holy days.",
+   "limit": "Requests to the state by one side. Their account of pagan feasts is hostile, and the passage does not show what was granted."
+  },
+  {
+   "id": "p6",
+   "label": "Asking leave to free slaves in church",
+   "ref": "Canon LXIV",
+   "lines": [
+    34818,
+    34846
+   ],
+   "anchor": {
+    "line": 34822,
+    "words": "Concerning the publishing of"
+   },
+   "speaker": "A speaker at an African council, with all the bishops agreeing",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The bishops approve seeking the Emperor's permission for publishing the freeing of slaves in church.",
+   "limit": "It concerns a church ceremony for manumission, not a judgment on slavery. That the custom was new in Africa is Johnson's inference."
+  },
+  {
+   "id": "p7",
+   "label": "Adam, infant baptism and the need for grace",
+   "ref": "Canons CIX-CXIV",
+   "lines": [
+    36431,
+    36598
+   ],
+   "anchor": {
+    "line": 36453,
+    "words": "Likewise it seemed good that"
+   },
+   "speaker": "The African bishops",
+   "questions": [
+    "C4.S2",
+    "C4.S1",
+    "C3.S7"
+   ],
+   "establishes": "They condemn denial of original sin in infants and teach that grace helps people to do good; all must truly confess sin.",
+   "limit": "African doctrine stated as anathemas. The paragraph on unbaptized infants is missing from the Greek and Dionysius."
+  },
+  {
+   "id": "p8",
+   "label": "Africa tells Rome not to receive its excommunicated",
+   "ref": "Canon CXXXVIII, letter to Celestine",
+   "lines": [
+    37379,
+    37478
+   ],
+   "anchor": {
+    "line": 37431,
+    "words": "that for the future you do not readily admit"
+   },
+   "speaker": "The African general council, writing to Celestine of Rome",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "After the Apiarius case the bishops ask Rome not to hear appeals from Africa, arguing from Nicaea that cases be settled where they arise.",
+   "limit": "One side's letter in a live dispute, with harsh charges against Apiarius. It does not record Rome's answer."
+  }
+ ]
+}

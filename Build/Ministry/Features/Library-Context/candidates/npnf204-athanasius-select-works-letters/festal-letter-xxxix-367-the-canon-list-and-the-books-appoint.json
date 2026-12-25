@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is a Festal Letter, one of the circulars the bishop of Alexandria sent to announce Easter. Only the passage on the books is given here.",
+   "statement": "It is a Festal Letter, one of the circulars the bishop of Alexandria sent to announce Easter. The edition gives only an extract, concerning the books.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -203,7 +203,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The editor notes that the New Testament list has all the books received in his day, and that the 22-book Old Testament agrees largely with Melito's earlier list.",
+   "statement": "The 1892 editor notes that the New Testament list has all the books received in his own day, and that the Old Testament list matches Melito's earlier one except in order.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -220,7 +220,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The editor reports that Athanasius elsewhere quotes several of the second group as Scripture, Wisdom repeatedly. The list alone does not show how he used them.",
+   "statement": "The editor reports that Athanasius elsewhere quotes several of the second group as Scripture, Wisdom repeatedly. So the grouping is not a full guide to his own practice.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -256,7 +256,7 @@
     "C5.S1c"
    ],
    "establishes": "He writes against mixing apocryphal books with inspired Scripture, and presents his list as what was handed down to the fathers, urged by brethren.",
-   "limit": "His own account of the ground of the list. These lines describe no council or vote; they appeal to what was handed down."
+   "limit": "His own account of the ground of the list: what was handed down, as he understands it. It is not a record of a decision."
   },
   {
    "id": "p2",
@@ -295,7 +295,7 @@
     "C5.S1d"
    ],
    "establishes": "He says the listed books alone proclaim godly doctrine, and names a second group, including Esther, the Teaching of the Apostles and the Shepherd, appointed for newcomers to read.",
-   "limit": "His classification, addressed to his own readers. The apocryphal books he condemns are not named in these lines."
+   "limit": "His classification, addressed to his own readers. He condemns apocryphal books here as a class."
   }
  ]
 }

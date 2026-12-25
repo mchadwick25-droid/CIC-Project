@@ -1,0 +1,297 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/three-homilies-on-our-lord-on-admonition-and-repentance-on-t",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Three homilies given to Ephraim: On Our Lord, On Admonition and Repentance, On the Sinful Woman",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--three-homilies-on-our-lord-on-admonition-and-repentance-on"
+ ],
+ "work_lines": [
+  22278,
+  24524
+ ],
+ "in_brief": "Three Syriac homilies that the editor presents as Ephraim's: a long teaching on Christ's birth and victory over Death, moral counsel to a hearer, and a dramatic retelling of the sinful woman forgiven in Simon's house.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents these homilies as Ephraim's and as part of the selection from that author's writings.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10496,
+     "words": "of Ephraim, which follow"
+    },
+    {
+     "line": 12845,
+     "words": "i., On our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The editor's dissertation speaks in one place of two homilies, On Our Lord and on the sinful woman, and elsewhere lists three, adding one on repentance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12621,
+     "words": "one expository, of the"
+    },
+    {
+     "line": 12856,
+     "words": "first printed (4) the three"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor says that of the homilies the former, which appears to mean On Our Lord, was written for the Feast of the Epiphany.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12863,
+     "words": "Of the two Homilies, the former was written"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The editor describes Ephraim's homilies as usually metrical, in lines of even length, and calls On Our Lord doctrinal and the sinful woman expository.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12622,
+     "words": "to be noted"
+    },
+    {
+     "line": 12620,
+     "words": "Of the Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "On Admonition and Repentance speaks to a single hearer called my son, and asks him to pray for the speaker who may die first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24122,
+     "words": "punishment. Be of good cheer, my son"
+    },
+    {
+     "line": 24215,
+     "words": "And if I depart before thee"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The speaker of the admonition says what he has written comes from other men's teaching, and asks that their words not be despised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24213,
+     "words": "From that which is other men"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "On Our Lord teaches that the Son is begotten of the Father and born of Mary, and that his Godhead is before all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22352,
+     "words": "whoso denies His birth may be"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The editor says the homilies are translated from Syriac texts that had come to light in recent decades, from the British Museum's collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10444,
+     "words": "and the Homilies, which I have selected"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "A. E. Johnston translated these from Lamy's text of 1889. The editor, John Gwynn, says he made few changes but revised them throughout.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10496,
+     "words": "of Ephraim, which follow"
+    },
+    {
+     "line": 10503,
+     "words": "The versions of the Homilies and of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says the three homilies were first printed in Lamy's edition, from manuscripts that include British Museum copies from the Nitrian collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12856,
+     "words": "were first printed (4) the three Homilies"
+    },
+    {
+     "line": 12857,
+     "words": "From mss. 14570"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The homilies speak sharply against Israel and the Pharisee, and the admonition calls womankind weak; these need care when repeated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23446,
+     "words": "Now observe this son of Israel, how he was like"
+    },
+    {
+     "line": 24044,
+     "words": "For weak is womankind"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editor's sections on the selections and on dates, lines 12838-12969, and the homilies' title page and openings"
+  },
+  {
+   "field": "place",
+   "looked_in": "editor's dissertation, lines 12608-12632 and 12838-12969"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Born twice, and Death overcome",
+   "ref": "On Our Lord, sections 1-3",
+   "lines": [
+    22301,
+    22410
+   ],
+   "anchor": {
+    "line": 22366,
+    "words": "But our Lord was trampled on by Death"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "The Son is begotten of the Father and born of Mary; through the body taken from her he enters Sheol, overcomes Death and brings many of the dead out.",
+   "limit": "A preacher's poetic teaching; its images of Death and Sheol are not a plain account of the afterlife."
+  },
+  {
+   "id": "p2",
+   "label": "Anger and prayer",
+   "ref": "On Admonition and Repentance, sections 3-4",
+   "lines": [
+    23853,
+    23884
+   ],
+   "anchor": {
+    "line": 23872,
+    "words": "before God while thou art wroth"
+   },
+   "speaker": "The homilist",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Anger at a neighbour is anger at God, and prayer offered while angry profits nothing; rage must be left before praying.",
+   "limit": "Moral counsel to a hearer; it is one teacher's advice."
+  },
+  {
+   "id": "p3",
+   "label": "Lending, the sick, the dead and private prayer",
+   "ref": "On Admonition and Repentance, sections 13-14",
+   "lines": [
+    24063,
+    24090
+   ],
+   "anchor": {
+    "line": 24081,
+    "words": "charity follow the deceased, with sorrow and with offerings"
+   },
+   "speaker": "The homilist",
+   "questions": [
+    "C3.S5",
+    "C13.S6",
+    "C7.S3"
+   ],
+   "establishes": "He warns against spells and divinations, asks care for the sick and repentant, offerings and prayer for the dead's rest, and prayer for enemies.",
+   "limit": "A brief list of duties; it does not explain what the offerings were or how prayer helps the dead."
+  },
+  {
+   "id": "p4",
+   "label": "The poor at the door and the sign of the cross",
+   "ref": "On Admonition and Repentance, sections 16-17",
+   "lines": [
+    24102,
+    24133
+   ],
+   "anchor": {
+    "line": 24107,
+    "words": "into thy house? God has entered into thy house"
+   },
+   "speaker": "The homilist",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "To receive a poor man is to receive God and feed Christ; every act is to begin with prayer and the sign of the cross.",
+   "limit": "An exhortation to one hearer; it shows what was urged, not what households did."
+  },
+  {
+   "id": "p5",
+   "label": "The sinful woman at Simon's door",
+   "ref": "On the Sinful Woman, sections 13-15",
+   "lines": [
+    24417,
+    24522
+   ],
+   "anchor": {
+    "line": 24456,
+    "words": "sinners to look upon Me, for their sakes have I abased"
+   },
+   "speaker": "A narrator with the woman, Simon and Jesus speaking",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The woman begs entry, Simon bars the door, Jesus bids him open, and her tears are answered with forgiveness.",
+   "limit": "A dramatic retelling; speeches go well beyond the Gospel story and are the homily's own."
+  }
+ ]
+}

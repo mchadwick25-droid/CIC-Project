@@ -1,0 +1,389 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/letters-of-the-blessed-theodoret",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Letters of Theodoret, bishop of Cyrus",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--letters-of-the-blessed-theodoret"
+ ],
+ "work_lines": [
+  28735,
+  38385
+ ],
+ "in_brief": "A collection of letters around Theodoret, bishop of Cyrus: comfort, feast greetings, pleas for his district, and defence in the quarrel over Christ. Some pieces are by other people or by groups, and at least one is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor says the collection has 181 letters, including several by other writers; most are Theodoret's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4466,
+     "words": "the collection, including several by other writers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Check each heading before quoting: the numbering also covers Pope Leo's reply and reports sent by the Eastern bishops as a body. A letter of Cyril appears as a heading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38158,
+     "words": "Letter of Cyril to John, Bishop of Antioch, against"
+    },
+    {
+     "line": 33241,
+     "words": "From Pope Leo to Theodoret"
+    },
+    {
+     "line": 36836,
+     "words": "CLII. Report"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The letter rejoicing at Cyril's death is disputed. The volume quotes scholars who reject it and one inclined to accept it; the introduction's own view leans towards Theodoret's authorship.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38165,
+     "words": "Letter of Theodoretus, as some suppose"
+    },
+    {
+     "line": 38207,
+     "words": "is inclined to accept the"
+    },
+    {
+     "line": 2878,
+     "words": "really written by Theodoret, to which opinion my own view inclines"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The letters are not printed in order of date. The translation keeps the published order, and notes suggest dates where the signs are fairly clear.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4470,
+     "words": "The order in which they are published is preserved"
+    },
+    {
+     "line": 4473,
+     "words": "indications of time are fairly plain the probable date"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The editor sorts the letters into doctrinal, consoling, feast-day, commending and congratulating letters, and comments on passing events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4474,
+     "words": "The letters are divided into (a) dogmatic"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Recipients named in the headings include widows and other women, officials, the empress Pulcheria, bishops including Leo of Rome, monks and soldiers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29141,
+     "words": "XIV. To Alexandra"
+    },
+    {
+     "line": 30213,
+     "words": "XLIII. To the Augusta"
+    },
+    {
+     "line": 33033,
+     "words": "CXIII. To Leo"
+    },
+    {
+     "line": 34775,
+     "words": "To the Soldiers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Several letters answer the charge that Theodoret divided the one Christ into two sons, which he denies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31650,
+     "words": "have accused me of"
+    },
+    {
+     "line": 31547,
+     "words": "by calling me a heretic"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Writing to Leo, Theodoret says the bishop of Alexandria, Dioscorus, condemned him without summons or trial, and he asks for Rome's decision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33137,
+     "words": "For the very righteous bishop of Alexandria was"
+    },
+    {
+     "line": 33141,
+     "words": "but me too in my absence he stabbed with a pen"
+    },
+    {
+     "line": 33190,
+     "words": "me whether I ought to put up with this unrighteous deposition"
+    },
+    {
+     "line": 33129,
+     "words": "Dioscorus presided, and next him sat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "These are Theodoret's own accounts of his conduct and his accusers; where he reports what others said or did, it is his side of a quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31676,
+     "words": "All this I say not for the sake"
+    },
+    {
+     "line": 31552,
+     "words": "certain other charges no less unfounded"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor denies that the letter to Leo is an \"appeal\" to Rome in the later technical sense. The letter itself speaks of \"my appeal to your fair and righteous tribunal\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3085,
+     "words": "the unwarranted attempt to represent"
+    },
+    {
+     "line": 33175,
+     "words": "succour me in my appeal to your fair and righteous tribunal"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Theodoret tells Dioscorus that Cyril often wrote to him and once praised his exactness in a reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31766,
+     "words": "well aware that Cyril of blessed memory often wrote to me"
+    },
+    {
+     "line": 31771,
+     "words": "admiration, and I wrote to Cyril"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "One letter says an imperial dispatch, if genuine, confines him to Cyrus, and that he has accepted it and stays.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31402,
+     "words": "have been forbidden to quit the"
+    },
+    {
+     "line": 31408,
+     "words": "sentence, and remain still"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The letters were mostly composed in Greek, as the notes' comments on his Greek words suggest; at least one is also known in Latin versions.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29195,
+     "words": "The more classical Greek"
+    },
+    {
+     "line": 38133,
+     "words": "The complete letter is given in another Latin version"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Blomfield Jackson translated from Migne's edition and believed the letters had not been published in English before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 758,
+     "words": "The following translation has been made from the edition"
+    },
+    {
+     "line": 763,
+     "words": "translator is aware, have never been published in English"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor reports that Nicephorus Callistus knew five hundred of Theodoret's letters, far more than the collection now holds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4463,
+     "words": "(g) To Nicephorus Callistus in"
+    },
+    {
+     "line": 4467,
+     "words": "comprises only one"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A widow consoled",
+   "ref": "Letter XIV, to Alexandra",
+   "lines": [
+    29141,
+    29249
+   ],
+   "anchor": {
+    "line": 29220,
+    "words": "look at the end as a long journey"
+   },
+   "speaker": "Theodoret, to Alexandra",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He lets her grieve but not wail as over a corpse, points to resurrection and God's care for widows and orphans, and names her bishop's help.",
+   "limit": "Written advice to one bereaved woman. It does not show how mourners in general behaved."
+  },
+  {
+   "id": "p2",
+   "label": "Pleading for overtaxed landholders",
+   "ref": "Letter XLII, to the Prefect Constantius",
+   "lines": [
+    30140,
+    30210
+   ],
+   "anchor": {
+    "line": 30169,
+    "words": "the thrice wretched decurions"
+   },
+   "speaker": "Theodoret, to a prefect",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "A bishop asks an official to uphold a tax assessment, describing heavy land taxes, deserted farms and flight in his district.",
+   "limit": "An advocate's letter for his own district, against an accuser. Its figures and picture are his case."
+  },
+  {
+   "id": "p3",
+   "label": "How to treat those who fell away",
+   "ref": "Letter LXXVII, to Eulalius of Persian Armenia",
+   "lines": [
+    31079,
+    31222
+   ],
+   "anchor": {
+    "line": 31185,
+    "words": "from participating in the holy mysteries"
+   },
+   "speaker": "Theodoret, to a bishop in Persian Armenia",
+   "questions": [
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "He urges a bishop not to abandon his flock and to bar the fallen from the sacraments for a time, not until death, while letting them hear teaching.",
+   "limit": "One bishop's advice from outside the region. It shows what he urged, not what was done."
+  },
+  {
+   "id": "p4",
+   "label": "Defending his teaching about Christ",
+   "ref": "Letter LXXXIII, to Dioscorus",
+   "lines": [
+    31627,
+    31803
+   ],
+   "anchor": {
+    "line": 31706,
+    "words": "we also call the holy Virgin"
+   },
+   "speaker": "Theodoret, to the archbishop of Alexandria",
+   "questions": [
+    "C1.S2",
+    "C6.S5"
+   ],
+   "establishes": "He calls Mary Theotokos, confesses one Son both God and man, rejects dividing Christ into two, and asks Dioscorus not to believe his accusers.",
+   "limit": "A self-defence under charge of heresy, worded to satisfy an Alexandrian reader."
+  },
+  {
+   "id": "p5",
+   "label": "Asking Rome to judge his case",
+   "ref": "Letter CXIII, to Leo of Rome",
+   "lines": [
+    33033,
+    33225
+   ],
+   "anchor": {
+    "line": 33174,
+    "words": "But I await the sentence of your"
+   },
+   "speaker": "Theodoret, to Leo of Rome",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "He praises Rome's standing and the tombs of Peter and Paul, says he was condemned unheard, and asks whether he must accept the deposition.",
+   "limit": "A deposed bishop seeking help, in courteous terms. The editor warns against reading later claims for Rome into it.",
+   "read_with": "Read the editor's note on the date and on Rome at the head of the letter."
+  }
+ ]
+}

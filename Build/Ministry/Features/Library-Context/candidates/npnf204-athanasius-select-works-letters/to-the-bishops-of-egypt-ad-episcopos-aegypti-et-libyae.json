@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/to-the-bishops-of-egypt-ad-episcopos-aegypti-et-libyae",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Athanasius's circular letter to the bishops of Egypt and Libya",
+ "row_ids": [
+  "npnf204_athanasius--to-the-bishops-of-egypt-ad-episcopos-aegypti-et-libyae",
+  "npnf204_athanasius--to-the-bishops-of-egypt-ad-episcopos-aegypti-et-libyae-2"
+ ],
+ "work_lines": [
+  33601,
+  34752
+ ],
+ "in_brief": "Athanasius, driven from Alexandria, warns the bishops of Egypt and Libya against signing a new confession he says his opponents mean to force on them. He urges them to hold to Nicaea, argues from Scripture against Arius, and describes Arius's death. It is one side's voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents this as Athanasius's letter to the bishops of his province. The writer speaks in the first person of being persecuted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33614,
+     "words": "addressed by St. Athanasius to the bishops of his Province"
+    },
+    {
+     "line": 34567,
+     "words": "they have caused us and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 editor dates it about Easter 356. He reports that Baronius and others inferred 361 from section 22, and rejects that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33618,
+     "words": "Athanasius when he wrote, in fact he mentions it as only beginning"
+    },
+    {
+     "line": 33621,
+     "words": "It has indeed been"
+    },
+    {
+     "line": 33624,
+     "words": "was certainly written before the arrival of George"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The editor calls the place quite uncertain, most probably the Libyan desert or Cyrenaica.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33658,
+     "words": "The place where this Encyclical was written is"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to the bishops of Egypt and Libya, Athanasius's province, after Syrianus had driven him out of Alexandria in February 356.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33614,
+     "words": "to the bishops of his Province after his"
+    },
+    {
+     "line": 33615,
+     "words": "expulsion by Syrianus (Feb. 8, 356)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Athanasius says he has heard that Arian sympathisers drew up a confession of faith, which the bishops must sign or face banishment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33875,
+     "words": "I heard during my sojourn in these parts"
+    },
+    {
+     "line": 33879,
+     "words": "they intend to send word to you, that you must either subscribe"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The editor says the creed in question cannot now be identified, though it was very possibly the Sirmian creed of 351.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33629,
+     "words": "The creed in question"
+    },
+    {
+     "line": 33630,
+     "words": "possibly the Sirmian"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A circular letter: first a warning and a call to hold to Nicaea, then doctrinal argument from Scripture, an account of Arius's death, and exhortation to stand firm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33627,
+     "words": "primary purpose of the letter is to warn the bishops"
+    },
+    {
+     "line": 33637,
+     "words": "In the Second Part of"
+    },
+    {
+     "line": 33645,
+     "words": "he describes the death of Arius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer is a party to the fight. He calls his opponents' teaching the Arian madness and says they are seeking to kill him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34549,
+     "words": "the Arian madness was rejected"
+    },
+    {
+     "line": 34729,
+     "words": "for persecuting and for seeking to kill"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The charge that George of Cappadocia, whom the opponents want to impose on the bishops, worships idols is passed on as a report, not as something the writer saw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33998,
+     "words": "hired one George of Cappadocia"
+    },
+    {
+     "line": 34000,
+     "words": "for there is a report in these parts that he is not even a"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The list of Arius's opinions in section 12 is given by his opponent, as the reasons Bishop Alexander expelled him. Read it as that side's statement of them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 34187,
+     "words": "Now the Bishop Alexander of blessed memory cast"
+    },
+    {
+     "line": 34247,
+     "words": "For maintaining these and the like opinions Arius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor says the closing section looks ahead to the Apology to Constantius, which Athanasius was probably preparing at the same time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33652,
+     "words": "The last section is an anticipation of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor says many manuscripts, and editions before 1698, counted this tract as the first of the Orations against the Arians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33664,
+     "words": "It may be added that in many mss."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "It was written in Greek. This is an English translation, and the editor's notes give Greek words lying behind it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33773,
+     "words": "sacred writers, ἁγίων"
+    },
+    {
+     "line": 34684,
+     "words": "This ἀποδείξις or declaration"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the text in Archibald Robertson's Nicene and Post-Nicene volume of Athanasius. His preface says much of the volume revises the older Oxford Library translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    },
+    {
+     "line": 907,
+     "words": "A great part of the volume, including the bulk of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "who translated this tract: its introduction, lines 33603-33668, and the volume prefaces, lines 816-1067"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Heresies quote Scripture but take away its meaning",
+   "ref": "Chapter I, sect. 4",
+   "lines": [
+    33799,
+    33870
+   ],
+   "anchor": {
+    "line": 33866,
+    "words": "Scripture is of all things most sufficient"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Athanasius says heretics quote Scripture to deceive the simple, and calls Scripture most sufficient for those who want to know more.",
+   "limit": "A polemical remark inside a warning letter. Elsewhere in the same letter he also urges holding to the Nicene confession."
+  },
+  {
+   "id": "p2",
+   "label": "Hold to Nicaea, whatever words opponents use",
+   "ref": "Chapter I, sects. 8-9",
+   "lines": [
+    34009,
+    34097
+   ],
+   "anchor": {
+    "line": 34018,
+    "words": "hold fast, every one, the faith we have"
+   },
+   "speaker": "Athanasius, to the bishops",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The bishops are to keep the faith received from the Fathers and written at Nicaea, and to distrust even scriptural or orthodox-sounding words from opponents.",
+   "limit": "One side's counsel in a live conflict. It also calls the opponents' error a sort of judaical impiety, a hostile use of Jewishness."
+  },
+  {
+   "id": "p3",
+   "label": "Arius's opinions and the answer from Scripture",
+   "ref": "Chapter II, sects. 12-13",
+   "lines": [
+    34185,
+    34300
+   ],
+   "anchor": {
+    "line": 34202,
+    "words": "that Christ is not truly"
+   },
+   "speaker": "Athanasius, reporting Arius's views and answering them",
+   "questions": [
+    "C1.S2",
+    "C2.S5"
+   ],
+   "establishes": "The dispute as Athanasius states it: whether the Son is a creature who once was not, or truly God; he answers with biblical texts and Nicaea.",
+   "limit": "Arius's position comes through his opponent's summary. The claim that the bishops at Nicaea were unforced and of one voice is Athanasius's."
+  },
+  {
+   "id": "p4",
+   "label": "Reading 'The Lord created me' of the incarnation",
+   "ref": "Chapter II, sect. 17",
+   "lines": [
+    34432,
+    34482
+   ],
+   "anchor": {
+    "line": 34437,
+    "words": "Lord created me in the beginning"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Athanasius explains Proverbs 8:22 and the lowly words used of Christ as said of him because he became man, not of his Godhead.",
+   "limit": "His side's reading of a disputed verse. The passage attacks opponents in harsh terms, including comparisons with Jews and pagans."
+  },
+  {
+   "id": "p5",
+   "label": "The death of Arius told as God's judgment",
+   "ref": "Chapter II, sects. 18-19",
+   "lines": [
+    34484,
+    34573
+   ],
+   "anchor": {
+    "line": 34535,
+    "words": "But the end of Arius was not after an ordinary manner"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Athanasius says Arius swore falsely before Constantine and died suddenly, and reads the death as Christ's own rejection of the heresy.",
+   "limit": "A hostile account used as argument. The death is told to prove a point against living opponents, not as a neutral report."
+  },
+  {
+   "id": "p6",
+   "label": "Refusing to deny the faith is a martyr's witness",
+   "ref": "Chapter II, sect. 21",
+   "lines": [
+    34619,
+    34658
+   ],
+   "anchor": {
+    "line": 34630,
+    "words": "refusing to burn incense to idols"
+   },
+   "speaker": "Athanasius, to the bishops",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Athanasius tells the bishops that refusing to deny the faith, not only refusing to offer incense to idols, is a testimony like martyrdom.",
+   "limit": "Exhortation for a particular crisis between Christians, from the leader of one side."
+  },
+  {
+   "id": "p7",
+   "label": "Churches seized, bishops banished, hope in the emperor",
+   "ref": "Chapter II, sects. 22-23",
+   "lines": [
+    34660,
+    34749
+   ],
+   "anchor": {
+    "line": 34697,
+    "words": "they have banished as they"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5",
+    "C9.S3"
+   ],
+   "establishes": "He says that through this Arian and Meletian alliance churches were seized and clergy banished, and expects the Emperor Constantius to stop it once he hears.",
+   "limit": "His account of opponents' conduct. The hope in Constantius is what he says at this date; the editor notes he later attacks him bitterly."
+  }
+ ]
+}

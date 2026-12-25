@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/a-treatise-on-faith-and-the-creed",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "Augustine, A Treatise on Faith and the Creed",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--a-treatise-on-faith-and-the-creed"
+ ],
+ "work_lines": [
+  26842,
+  28131
+ ],
+ "in_brief": "Augustine's exposition of the Creed, first given when he was a presbyter before the African bishops at Hippo, then made into a book. It takes the clauses one by one and answers heretical readings, with most room for the Trinity and the resurrection of the body.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor quotes Augustine's Retractations: as a presbyter he delivered a discussion on faith and the Creed before bishops who had ordered him to do so.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26898,
+     "words": "Retractations is as follows: About the same period, in presence"
+    },
+    {
+     "line": 26901,
+     "words": "delivered, as presbyter, a discussion on the subject of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor of this volume and Hefele's 1876 history of the councils both date the discourse to 393, the year of the council at Hippo Regius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26877,
+     "words": "what is now Bona, in the modern territory of Algiers, took place in"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 24043,
+     "words": "Synod which took place in 393 at Hippo Regius"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 24093,
+     "words": "Augustine, then still a priest at Hippo, delivered before the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It was delivered at Hippo Regius, to a plenary council of the whole of Africa, as the editor quotes Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26900,
+     "words": "holding a plenary Council of the whole of Africa at Hippo-Regius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says, as quoted, that close friends pressed him to turn the discussion into a book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26902,
+     "words": "This disputation, at the very pressing request"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first hearers were the assembled bishops. The book does not use the exact wording of the Creed that candidates for baptism were given to memorize.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26873,
+     "words": "was requested to deliver in public by the bishops"
+    },
+    {
+     "line": 26906,
+     "words": "in a method involving the adoption of the particular connection of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exposition of the separate clauses of the Creed; the editor says the relations of the three Persons get the fullest treatment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26886,
+     "words": "The work constitutes an exposition"
+    },
+    {
+     "line": 26887,
+     "words": "of the several clauses of the so-called Apostles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine writes as a defender of the catholic faith, to guard the Creed against the readings of those he calls heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27030,
+     "words": "to provide against the"
+    },
+    {
+     "line": 27061,
+     "words": "matters which are retained in the Creed against the insidious"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Latin in origin: it carries a Latin title, and the author remarks on how the Latin tongue uses the word for create.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 26847,
+     "words": "[De Fide Et Symbolo.]"
+    },
+    {
+     "line": 27266,
+     "words": "mean one and the same thing; although in the usage of the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is S. D. F. Salmond's English translation in volume III of the Nicene and Post-Nicene Fathers, edited by Philip Schaff.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26851,
+     "words": "Translated by"
+    },
+    {
+     "line": 26853,
+     "words": "Rev. S. D. F. Salmond,"
+    },
+    {
+     "line": 417,
+     "words": "EDITED BY PHILIP SCHAFF"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The footnotes report that manuscripts and printed editions differ in places; on one sentence about the Word they speak of great variety of reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27185,
+     "words": "There is, however, great variety of reading here."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The numbered list of creed articles in the preliminaries is an added note by the American editor, gathered from the book; Augustine's text is not set out that way.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26948,
+     "words": "[Additional Note by the American"
+    },
+    {
+     "line": 26956,
+     "words": "The following text of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In the Retractations, as quoted, Augustine guards his own wording here on the risen body: he did not mean that the substance of the flesh ceases to exist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26921,
+     "words": "declarations in a sense leading him to suppose that the earthly"
+    },
+    {
+     "line": 26932,
+     "words": "is certain that the apostle did not deny that the substance of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Augustine says scholars have not yet discussed the Holy Spirit's distinct character fully, and he reports one view of the Spirit as others' opinion without ruling on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27795,
+     "words": "there has not been as yet, on the part of learned and distinguished"
+    },
+    {
+     "line": 27926,
+     "words": "For which reason, whether the opinion in question be true"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the Creed is for and why it needs explaining",
+   "ref": "Chapter 1",
+   "lines": [
+    27012,
+    27063
+   ],
+   "anchor": {
+    "line": 27037,
+    "words": "contained in a form of expression as concise as has been"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S1e",
+    "C7.S1"
+   ],
+   "establishes": "The Creed is memorized by the faithful as a short summary for beginners; fuller explanation guards it against heretics but does not replace it.",
+   "limit": "One presbyter's account, given before bishops in North Africa, of how a creed was used."
+  },
+  {
+   "id": "p2",
+   "label": "The Trinity explained with fountain, river and draught",
+   "ref": "Chapter 9, sections 16-17",
+   "lines": [
+    27609,
+    27721
+   ],
+   "anchor": {
+    "line": 27658,
+    "words": "Neither is it strange that these things are said"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Father, Son and Spirit are each God, yet not three Gods; water and tree comparisons show how three can bear one name.",
+   "limit": "Augustine says the comparisons are not given for any likeness to the divine nature, only to show how oneness can hold."
+  },
+  {
+   "id": "p3",
+   "label": "Sayings that seem to make the Son less",
+   "ref": "Chapter 9, section 18",
+   "lines": [
+    27723,
+    27793
+   ],
+   "anchor": {
+    "line": 27760,
+    "words": "so that they have supposed Him to be neither equal with the Father"
+   },
+   "speaker": "Augustine, answering those he calls heretics",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Texts such as 'the Father is greater than I' are read of the Son's taking human nature, or of his owing his being to the Father, not of inequality.",
+   "limit": "Augustine's reading; the opponents and their use of these texts appear only as he describes them."
+  },
+  {
+   "id": "p4",
+   "label": "Is the Holy Spirit the love of Father and Son?",
+   "ref": "Chapter 9, sections 19-20",
+   "lines": [
+    27795,
+    27945
+   ],
+   "anchor": {
+    "line": 27815,
+    "words": "Some, however, have gone so far as to believe that the"
+   },
+   "speaker": "Augustine, reporting others' view",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "He sets out the view that the Spirit is the shared love or Godhead, with its scriptural grounds, notes objections, and holds the faith firm either way.",
+   "limit": "The love theory is reported as other people's; these lines do not show him adopting it here."
+  },
+  {
+   "id": "p5",
+   "label": "The whole human nature taken from a woman",
+   "ref": "Chapter 4, sections 8-10",
+   "lines": [
+    27367,
+    27469
+   ],
+   "anchor": {
+    "line": 27403,
+    "words": "are to be abhorred who deny that our Lord Jesus Christ had in Mary"
+   },
+   "speaker": "Augustine, against those the footnotes identify as Manichaeans",
+   "questions": [
+    "C1.S2",
+    "C11.S7"
+   ],
+   "establishes": "The Word took body, soul and spirit from the Virgin; both sexes are honoured; birth from a woman could not defile him.",
+   "limit": "Polemic. The naming of the Manichaeans comes from the footnotes, not from the body of the text."
+  },
+  {
+   "id": "p6",
+   "label": "Which Church, and whose sins are forgiven",
+   "ref": "Chapter 10, sections 21-22",
+   "lines": [
+    27946,
+    27985
+   ],
+   "anchor": {
+    "line": 27965,
+    "words": "For both heretics and schismatics style their congregations churches."
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The Church is the catholic one; he excludes heretics for false teaching about God and schismatics for breaking charity, and ties forgiveness to forgiving others.",
+   "limit": "One presbyter's statement of the catholic side; the excluded groups do not speak here."
+  },
+  {
+   "id": "p7",
+   "label": "The rising of this visible flesh",
+   "ref": "Chapter 10, sections 23-24",
+   "lines": [
+    28028,
+    28121
+   ],
+   "anchor": {
+    "line": 28063,
+    "words": "deceiving. And if this appears incredible to any one"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The visible flesh will rise and be changed; 'flesh and blood' not inheriting the kingdom does not deny this; he argues from changes between elements.",
+   "limit": "His physics of elements belongs to his argument. The Retractations passage in the introduction guards how this is to be read.",
+   "read_with": "the editor's introduction, lines 26897-26946"
+  }
+ ]
+}

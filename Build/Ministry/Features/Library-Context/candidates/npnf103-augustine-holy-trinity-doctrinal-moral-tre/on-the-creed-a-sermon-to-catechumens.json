@@ -1,0 +1,270 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-creed-a-sermon-to-catechumens",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On the Creed: A Sermon to Catechumens (Augustine)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-creed-a-sermon-to-catechumens"
+ ],
+ "work_lines": [
+  30450,
+  31035
+ ],
+ "in_brief": "A sermon that gives candidates for baptism the Creed to learn by heart and explains it clause by clause. It defends the Son's equality with the Father against Arians, teaches patience without hope of earthly reward, and says how sins are forgiven in the Church.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The NPNF volume prints this sermon among Augustine's doctrinal treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "On the Creed: A Sermon to"
+    },
+    {
+     "line": 579,
+     "words": "Doctrinal Treatises of St. Augustin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The hearers are catechumens, addressed as \"my children\", who are to receive the Creed, learn it by heart and recite it back, and who await baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30467,
+     "words": "my children, the Rule of Faith"
+    },
+    {
+     "line": 30474,
+     "words": "and what ye shall have believed"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preacher is handing over the Creed: hearers are to write it in their hearts, not on paper, and say it daily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30469,
+     "words": "write it in your heart, and be daily saying"
+    },
+    {
+     "line": 30471,
+     "words": "Creed no man writes so as it may be able to be read"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a sermon that expounds the Creed article by article, from God the Father to the resurrection of the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30489,
+     "words": "Of this, then, ye have now"
+    },
+    {
+     "line": 31020,
+     "words": "We believe also"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The preacher speaks for the catholic Church, which he calls the one true church, against heresies; he rejects Arian teaching that the Son lacks anything the Father has.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30624,
+     "words": "This Arian heretic"
+    },
+    {
+     "line": 30957,
+     "words": "This same is the holy Church, the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says the Creed's words are scattered through the divine scriptures and gathered into one so that slow memories can hold them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30478,
+     "words": "These words which ye have"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The sermon speaks of \"the Jews\" as those who seized, insulted and killed Christ, and adds that many of them afterwards believed and were forgiven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30848,
+     "words": "The Jews hold Him, the Jews insult"
+    },
+    {
+     "line": 30977,
+     "words": "What a dreadful thing is it to kill Christ!"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "A footnote in the edition observes that the descent into hell appears not to have been part of the Creed expounded here.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30855,
+     "words": "The Article of the descent into Hell"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermon is in Latin, under the title De Symbolo ad Catechumenos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30459,
+     "words": "De Symbolo Ad"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text's own heading names C. L. Cornish as translator, while the volume's contents page names H. Brown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30462,
+     "words": "Translated by the Rev. C. L."
+    },
+    {
+     "line": 618,
+     "words": "Translated by the Rev. H. Brown,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the sermon and its footnotes, lines 30450-31035, and the volume preface and contents, lines 477-680"
+  },
+  {
+   "field": "place",
+   "looked_in": "the sermon and its footnotes, lines 30450-31035, and the volume preface and contents, lines 477-680"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Receiving the Creed, and why infants are exorcised",
+   "ref": "Secs. 1-2",
+   "lines": [
+    30466,
+    30529
+   ],
+   "anchor": {
+    "line": 30519,
+    "words": "This is the reason why, as ye have"
+   },
+   "speaker": "The preacher to catechumens",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C13.S1"
+   ],
+   "establishes": "The Creed is to be memorised and said daily; all are born with sin's guilt, so even infants are breathed on and exorcised to drive off the devil.",
+   "limit": "One preacher's explanation of a rite he says the hearers saw that day."
+  },
+  {
+   "id": "p2",
+   "label": "The Son is equal to the Father",
+   "ref": "Secs. 3-5",
+   "lines": [
+    30534,
+    30630
+   ],
+   "anchor": {
+    "line": 30565,
+    "words": "We do not bring in two Gods"
+   },
+   "speaker": "The preacher to catechumens",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "Father and Son are one God with one will; a greater and a lesser God, and the Arian claim that the Son lacks something, are refused.",
+   "limit": "A catholic preacher's case; the Arian view is given only in his words."
+  },
+  {
+   "id": "p3",
+   "label": "Patience like Job's, not for a double reward",
+   "ref": "Sec. 10",
+   "lines": [
+    30753,
+    30855
+   ],
+   "anchor": {
+    "line": 30806,
+    "words": "only with the mind to receive twice as much again"
+   },
+   "speaker": "The preacher to catechumens",
+   "questions": [
+    "C10.S1",
+    "C14.S1"
+   ],
+   "establishes": "Do not endure loss expecting to be repaid as Job was; that is greed. Christ on the cross shows that the hoped-for end is resurrection, not present gain.",
+   "limit": "A sermon's moral reading of Job; it does not try to explain why suffering happens."
+  },
+  {
+   "id": "p4",
+   "label": "One church and three ways sins are forgiven",
+   "ref": "Secs. 14-16",
+   "lines": [
+    30954,
+    31015
+   ],
+   "anchor": {
+    "line": 31000,
+    "words": "In three ways then are"
+   },
+   "speaker": "The preacher to catechumens",
+   "questions": [
+    "C4.S8",
+    "C4.S5",
+    "C7.S5",
+    "C6.S4"
+   ],
+   "establishes": "Baptism forgives any sin; daily prayer washes light sins; grave sins such as adultery need public penance. Sins are forgiven only to the baptised, and heretics' baptism is not repeated.",
+   "limit": "Church teaching as this preacher gave it to beginners; it does not show how penance was carried out."
+  }
+ ]
+}

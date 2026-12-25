@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-encyclical-letter-of-gennadius-of-constantinople-and-his",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Gennadius of Constantinople and his synod: an encyclical letter against ordaining for money",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-encyclical-letter-of-gennadius-of-constantinople-and-his"
+ ],
+ "work_lines": [
+  44356,
+  44372
+ ],
+ "in_brief": "A very short letter from Patriarch Gennadius and a synod at Constantinople to the metropolitans and the Pope. It says clergy must be ordained without money, appealing to the Gospel and to a canon of Chalcedon. Percival translated it and prints it among later received rulings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is sent in the names of Gennadius and the holy synod assembled in the royal city, New Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44361,
+     "words": "To the most beloved of God, fellow-minister, Gennadius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The synod describes itself as assembled in the royal city which is New Rome, that is Constantinople, whose patriarch the heading names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44362,
+     "words": "and the most holy synod assembled in the royal city which is New Rome,"
+    },
+    {
+     "line": 44356,
+     "words": "The Encyclical Letter of Gennadius,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The heading addresses it to all the holy metropolitans and to the Pope of the city of Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44357,
+     "words": "Patriarch of Constantinople and of the Holy Synod Met with Him to All"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is an encyclical, a circular letter from a synod. The text printed here is only a greeting and one short paragraph.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44356,
+     "words": "The Encyclical Letter of Gennadius,"
+    },
+    {
+     "line": 44364,
+     "words": "As our Lord without money and without price ordained his"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letter was written to insist that clergy be ordained without payment, and to rule out clever arguments for avoiding that duty.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44364,
+     "words": "As our Lord without money and without price ordained his"
+    },
+    {
+     "line": 44369,
+     "words": "Nor should we use any ingenious sophisms to avoid this plain duty,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The senders write as bishops whom the Lord has placed in the apostles' rank and stead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44365,
+     "words": "Apostles, so should we ordain the clergy, for the Lord has placed us in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The letter rests the duty on the words of the Gospel and on a canon of the Council of Chalcedon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44371,
+     "words": "not only by the words of the Gospel but also by a canon of the great"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The letter does not number the canon it means. Canon II of Chalcedon, in this volume, forbids ordaining for money and penalises both sides.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20649,
+     "words": "If any Bishop should ordain for money, and put to sale a grace"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "An editor in the companion volume on Theodoret dates the patriarchate of Gennadius of Constantinople to 458-471.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34630,
+     "words": "patriarch Gennadius of Constantinople. (458–71.)",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The Council in Trullo names Gennadius last among the fathers whose canons it confirmed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26750,
+     "words": "Archbishop of the same Alexandria; of Gennadius, Patriarch of this"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Percival did not use Johnson's epitome here but translated the letter himself from Beveridge's Synodicon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44358,
+     "words": "In this I have not followed Johnson, but translated from Beveridge"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Percival's appendix is headed as rulings not of conciliar origin, yet this letter names a synod as joint sender.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42292,
+     "words": "Appendix containing Canons and Rulings not having Conciliar Origin"
+    },
+    {
+     "line": 44357,
+     "words": "Patriarch of Constantinople and of the Holy Synod Met with Him to All"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Greek words Percival quotes beside his English suggest he was translating a Greek text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44366,
+     "words": "their grade and in their stead"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "The letter and its footnotes, lines 44350-44376, give no year for it."
+  },
+  {
+   "field": "language",
+   "looked_in": "Lines 44350-44376 do not state the original language."
+  },
+  {
+   "field": "transmission",
+   "looked_in": "Lines 42288-42350 and 44350-44376 do not say whether this is the whole letter."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ordination must be given without money",
+   "ref": "Encyclical letter",
+   "lines": [
+    44356,
+    44372
+   ],
+   "anchor": {
+    "line": 44364,
+    "words": "As our Lord without money and without price ordained his"
+   },
+   "speaker": "Gennadius and his synod",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "A Constantinople synod taught that bishops, standing in the apostles' place, must ordain without payment, as the Gospel and Chalcedon require.",
+   "limit": "A rule, not a report: the lines name no offender and do not say how common payment was."
+  }
+ ]
+}

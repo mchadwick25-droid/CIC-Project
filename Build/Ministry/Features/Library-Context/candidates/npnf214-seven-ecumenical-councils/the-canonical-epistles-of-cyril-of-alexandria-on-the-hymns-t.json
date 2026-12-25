@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-cyril-of-alexandria-on-the-hymns-t",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Two canonical letters of Cyril of Alexandria (Johnson's summaries)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-epistles-of-cyril-of-alexandria-on-the-hymns"
+ ],
+ "work_lines": [
+  44312,
+  44349
+ ],
+ "in_brief": "Short third-person summaries of two letters by Cyril of Alexandria. One asks Domnus to give a deposed bishop named Peter a hearing. The other tells the bishops of Libya and Pentapolis to stop irregular ordinations and to baptize lapsed catechumens who are dying.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition attributes both letters to Cyril, Archbishop of Alexandria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44315,
+     "words": "Cyril, Archbishop of Alexandria, on the"
+    },
+    {
+     "line": 44336,
+     "words": "Of the Same to the Bishops of Libya"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "What is printed is a summary of each letter in the third person, not a translation of Cyril's own wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44319,
+     "words": "This letter contains a complaint of one, Peter"
+    },
+    {
+     "line": 44338,
+     "words": "There is another Epistle of the same father, complaining"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The first letter is addressed to Domnus, whom the summary calls a Metropolitan; the second to the bishops of Libya and Pentapolis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44323,
+     "words": "He desires Domnus, who was a Metropolitan"
+    },
+    {
+     "line": 44339,
+     "words": "to the bishops of Libya and Pentapolis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The first concerns Peter, deposed from his see, who complains that he was not given time or opportunity to defend himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44321,
+     "words": "he had not time and opportunity given"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The second responds to men refused or expelled elsewhere being ordained suddenly by another bishop and then officiating in the monasteries that had ejected them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44341,
+     "words": "were ordained by a surprise upon some other"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The edition reports that Johnson dates the first letter to about the year 412.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44316,
+     "words": "Johnson gives the date"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The first letter is headed \"on the Hymns\", but the summary printed under that heading concerns a deposed bishop's case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44315,
+     "words": "Among the Saints, Cyril, Archbishop of Alexandria, on the"
+    },
+    {
+     "line": 44319,
+     "words": "This letter contains a complaint of one, Peter"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The summary gives Cyril's own judgement that Peter signed his resignation out of fear and that it should not stand unless he deserved deposition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44331,
+     "words": "terrified into it; and that he would have no such resignation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Percival says he reprinted Johnson's epitome of these decrees, supplying a few omissions and adding a few notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson’s epitome of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Canon II of the Council in Trullo, printed earlier in the volume, sets its seal on the canons of Cyril, Archbishop of Alexandria.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26750,
+     "words": "Archbishop of the same Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "The second summary also reports an order that catechumens set apart for lapsing be baptized at the hour of death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44348,
+     "words": "separated for lapsing, be baptized at the hour of death."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the two summaries at lines 44312-44349 and their endnotes; no statement of the original language found there"
+  },
+  {
+   "field": "relationship",
+   "looked_in": "lines 44312-44349; no further identification of Peter or Domnus found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A deposed bishop asks for a fair hearing",
+   "ref": "Letter to Domnus",
+   "lines": [
+    44312,
+    44333
+   ],
+   "anchor": {
+    "line": 44321,
+    "words": "cause good, but complains that he had not time"
+   },
+   "speaker": "Johnson's summary of Cyril",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Cyril asks for a synod to hear a deposed bishop, without judges Peter suspects, and rejects a resignation forced by fear.",
+   "limit": "One case, seen through a short summary; it does not say in these lines how the case ended."
+  },
+  {
+   "id": "p2",
+   "label": "Irregular ordinations and dying catechumens",
+   "ref": "Letter to Libya and Pentapolis",
+   "lines": [
+    44335,
+    44349
+   ],
+   "anchor": {
+    "line": 44346,
+    "words": "enquire into their lives, and whether they are"
+   },
+   "speaker": "Johnson's summary of Cyril",
+   "questions": [
+    "C6.S1",
+    "C4.S5"
+   ],
+   "establishes": "Cyril tells the bishops to examine candidates' lives and marriages before ordaining, and orders that lapsed catechumens be baptized when dying.",
+   "limit": "A brief summary of instructions from Alexandria to one region; it does not show how far they were followed."
+  }
+ ]
+}

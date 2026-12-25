@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-spirit-and-the-letter-de-spiritu-et-littera",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Spirit and the Letter",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-spirit-and-the-letter-de-spiritu-et-littera"
+ ],
+ "work_lines": [
+  4995,
+  6810
+ ],
+ "in_brief": "Augustine's Latin treatise to Marcellinus, dated by its editors to 412. A puzzle about whether anyone can be sinless leads him to argue that law alone condemns, and that the Holy Spirit's gift of love enables a good life without removing free will.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says he wrote the treatise; the volume names him as Aurelius Augustine, bishop of Hippo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5021,
+     "words": "I wrote the treatise entitled"
+    },
+    {
+     "line": 5035,
+     "words": "by aurelius augustin, bishop of hippo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to Marcellinus, whom Augustine calls his beloved son. An editor's note calls him the Tribune Marcellinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5051,
+     "words": "my beloved son Marcellinus, about the baptism"
+    },
+    {
+     "line": 5017,
+     "words": "The Tribune Marcellinus with whose name are connected"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Augustine also has in mind others, for whose sake Marcellinus wished him to write and who held views against his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6619,
+     "words": "for whose sake you wished me to write"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Marcellinus was puzzled that Augustine called a sinless life possible with God's help, although no one in this life had lived, or would live, one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5055,
+     "words": "that it was possible for a man to be without sin, if he wanted not the will"
+    },
+    {
+     "line": 5058,
+     "words": "It appeared to you absurd to say that anything was possible"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editors date it to late 412. One note reasons from its place in Augustine's Retractations and from Marcellinus's death in 413.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5018,
+     "words": "written, no doubt, about the end of the same year"
+    },
+    {
+     "line": 1986,
+     "words": "scriptus sub finem anni 412"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A single book that Augustine calls a letter. It argues from Paul's words, \"the letter killeth,\" rather than expounding the whole Epistle to the Romans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5446,
+     "words": "For in this letter of mine we have not undertaken to expound this epistle"
+    },
+    {
+     "line": 5037,
+     "words": "In One Book,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine argues one side: against those who hold that the will can reach righteousness without God's help, he says the Holy Spirit must give love of the good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5097,
+     "words": "without God’s help, the mere power of the human will in itself"
+    },
+    {
+     "line": 5105,
+     "words": "We, however, on our side affirm that the human will is so divinely aided"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His opponents speak here through Augustine's report and reply, as in the \"say they\" passages; read these as his account of their case.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5283,
+     "words": "we do praise God as the Author of our righteousness"
+    },
+    {
+     "line": 5098,
+     "words": "they allege that such attainments are not made without God’s help"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The American editor says he added to the chapter headings. Do not quote a heading, such as one naming the Pelagians, as Augustine's own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 685,
+     "words": "The headings to the chapters have been added to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The argument rests chiefly on Paul, above all 2 Corinthians 3 and Romans, and also on Jeremiah's promise of a new covenant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5145,
+     "words": "We will, however, consider, if you please, the whole of this passage of the apostle"
+    },
+    {
+     "line": 5734,
+     "words": "that testimony which was given by the prophet on this subject"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "It follows the books on sin and infant baptism that Augustine had written for Marcellinus, and it quotes from them when returning to his question.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5020,
+     "words": "to whom I had addressed the three books entitled"
+    },
+    {
+     "line": 6629,
+     "words": "in the books which I formerly addressed to you, I set forth"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Augustine wrote it in Latin; the English is a translation checked against the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1986,
+     "words": "De Spiritu et littera ad eumdem"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "NPNF volume 5 reprints the Edinburgh translation, corrected by the American editor. The Edinburgh preface signed by Peter Holmes lists this treatise among those he translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 681,
+     "words": "The translation here printed is that of the English version"
+    },
+    {
+     "line": 1982,
+     "words": "The reader has in this volume, translated for the first time in English"
+    },
+    {
+     "line": 1986,
+     "words": "De Spiritu et littera ad eumdem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The extract from the Retractations is garbled in this copy at \"justifies the servances of the Jews\"; words seem to be missing. Check another copy before quoting it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5024,
+     "words": "which justifies the servances of the Jews"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Why one person yields to God's call and another does not, Augustine calls a profound mystery, answering only with two sayings of Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6606,
+     "words": "examine into this profound mystery"
+    },
+    {
+     "line": 6607,
+     "words": "there are only two things occurring to me"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "The work, lines 4995-6810, the introductory essay, lines 1040-1075, and the Edinburgh preface, lines 1971-2097."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Grace as the Spirit's gift, and the letter that kills",
+   "ref": "chs. 4-6",
+   "lines": [
+    5093,
+    5140
+   ],
+   "anchor": {
+    "line": 5125,
+    "words": "is not to be confined to the limited application"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C5.S2b"
+   ],
+   "establishes": "Law without the Spirit kills. Augustine reads Paul's saying as more than a warning against taking figures of speech literally, though that sense stands.",
+   "limit": "Augustine's own reading, argued against opponents. It is not evidence of how all Christians then read the verse."
+  },
+  {
+   "id": "p2",
+   "label": "Law of works and law of faith",
+   "ref": "ch. 22",
+   "lines": [
+    5490,
+    5521
+   ],
+   "anchor": {
+    "line": 5506,
+    "words": "Give me what Thou commandest"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A person is justified by faith in Christ and free grace, not by the precepts of a holy life; faith asks God for what the law commands.",
+   "limit": "One bishop's theological conclusion from Paul, written in controversy."
+  },
+  {
+   "id": "p3",
+   "label": "The Ten Commandments, the Sabbath and the killing letter",
+   "ref": "chs. 23-24",
+   "lines": [
+    5522,
+    5562
+   ],
+   "anchor": {
+    "line": 5528,
+    "words": "which ought not to be kept by a Christian"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C11.S1"
+   ],
+   "establishes": "For Augustine the killing letter includes the Ten Commandments, which Christians should keep, except that the Sabbath is not to be observed literally.",
+   "limit": "His argument about what Christians ought to do; it does not show what every Christian or Jewish believer actually did."
+  },
+  {
+   "id": "p4",
+   "label": "Old covenant on tablets, new covenant on hearts",
+   "ref": "ch. 42",
+   "lines": [
+    5967,
+    6004
+   ],
+   "anchor": {
+    "line": 5991,
+    "words": "in the former the law is written on tables"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "The new covenant differs because God writes the law on hearts, the reward is God himself rather than a land, and sins are forgiven.",
+   "limit": "Augustine's interpretation of Jeremiah and Paul; it speaks of the old covenant from a Christian standpoint."
+  },
+  {
+   "id": "p5",
+   "label": "Good deeds of those outside the faith",
+   "ref": "chs. 47-48",
+   "lines": [
+    6123,
+    6185
+   ],
+   "anchor": {
+    "line": 6174,
+    "words": "there are some good works which are of no avail"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S6",
+    "C3.S7"
+   ],
+   "establishes": "God's image is not wholly erased in unbelievers, yet their good works do not win eternal life, though they may perhaps lessen punishment.",
+   "limit": "Augustine weighs more than one reading of Romans 2; the milder punishment is put as a 'perhaps'."
+  },
+  {
+   "id": "p6",
+   "label": "Grace establishes free will",
+   "ref": "ch. 52",
+   "lines": [
+    6303,
+    6342
+   ],
+   "anchor": {
+    "line": 6307,
+    "words": "Do we then by grace make void free will"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Grace does not cancel free will; it heals the will so that it freely loves righteousness.",
+   "limit": "A compact statement of Augustine's position at this date, not a survey of other views."
+  },
+  {
+   "id": "p7",
+   "label": "Where the will to believe comes from",
+   "ref": "chs. 57-60",
+   "lines": [
+    6491,
+    6614
+   ],
+   "anchor": {
+    "line": 6513,
+    "words": "is such a neutral"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "God works the willing to believe through outward and inward persuasion, while consent or refusal belongs to the person's own will.",
+   "limit": "His position in 412. He leaves open why one is persuaded and another is not."
+  },
+  {
+   "id": "p8",
+   "label": "Can anyone live without sin now?",
+   "ref": "ch. 65",
+   "lines": [
+    6717,
+    6780
+   ],
+   "anchor": {
+    "line": 6761,
+    "words": "there is not a man living in it who is absolutely free from all sin"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "An incomplete righteousness is possible in this life, but no one living is wholly free from sin, and all need forgiveness.",
+   "limit": "Augustine says \"to my mind\"; the chapter rests on his reading of the Scripture texts he cites."
+  }
+ ]
+}

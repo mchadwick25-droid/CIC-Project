@@ -1,0 +1,349 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-catechising-of-the-uninstructed",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On the Catechising of the Uninstructed (Augustine)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-catechising-of-the-uninstructed"
+ ],
+ "work_lines": [
+  23938,
+  26841
+ ],
+ "in_brief": "Augustine's handbook for Deogratias, a deacon in Carthage, on teaching people who want to become Christians. It advises on where to begin, how to fit the hearer and how to overcome weariness, then gives a longer and a shorter sample address.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. The introductory notice quotes his Retractations naming this book and its opening words to Deogratias.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23959,
+     "words": "Augustin makes the following statement"
+    },
+    {
+     "line": 23970,
+     "words": "This book commences in these terms"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introductory notice places it about the year 400, because Augustine reviews it in his Retractations alongside other works he had in hand then.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23973,
+     "words": "The composition so described in the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Deogratias, a deacon in Carthage, to whom people are often brought to be taught the Christian faith from its first elements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24020,
+     "words": "You have requested me, brother"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The notice reports a conjecture that this Deogratias may be the presbyter of that name to whom Augustine wrote about 406, in Letter 102.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23976,
+     "words": "It has been conjectured that the person to whom"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Deogratias had asked for help: where to begin and stop, whether to end with exhortation, and because long, languid addresses left him distasteful to himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24020,
+     "words": "You have requested me, brother"
+    },
+    {
+     "line": 24046,
+     "words": "address you have become profitless"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a treatise in one book: instructions on method and cheerfulness, then two sample addresses, one longer and one very brief, as the Benedictine editors summarise it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23983,
+     "words": "The Benedictine editors introduce"
+    },
+    {
+     "line": 23991,
+     "words": "by delivering two set discourses"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author speaks from his own practice as a catechist. He says his speech almost always displeases him, and that different hearers move him differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24089,
+     "words": "Indeed with me, too,"
+    },
+    {
+     "line": 25458,
+     "words": "that I find myself variously"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He holds that love is the aim of the whole teaching: each event narrated should be explained so that it points to that end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24548,
+     "words": "This should be done in such a manner as to give"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The two addresses are models for an imagined inquirer. The author warns that dictating for readers differs from speaking to someone present, and says listening to him would teach more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25498,
+     "words": "Nevertheless, however that may"
+    },
+    {
+     "line": 25421,
+     "words": "wish you to keep in mind the fact"
+    },
+    {
+     "line": 25487,
+     "words": "acquire a more thorough understanding"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin, under the title De Catechizandis Rudibus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23962,
+     "words": "or, for Instructing the Unlearned, De Catechizandis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The translation's footnotes record places where the manuscripts and printed editions of the Latin read differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24028,
+     "words": "Reading et doctrina fidei et"
+    },
+    {
+     "line": 24554,
+     "words": "Reading ad voluptatem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is S. D. F. Salmond's English translation. The notice mentions an earlier and closer version by C. L. Cornish in the Oxford Library of the Fathers (1847).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23947,
+     "words": "Translated by"
+    },
+    {
+     "line": 24002,
+     "words": "An earlier and closer English Version"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the translator's notice and chapter 1 (lines 23956-24071): they place Deogratias in Carthage; where the author wrote was not found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A deacon's trouble and a teacher's own dissatisfaction",
+   "ref": "Chs. 1-2",
+   "lines": [
+    24017,
+    24201
+   ],
+   "anchor": {
+    "line": 24089,
+    "words": "Indeed with me, too,"
+   },
+   "speaker": "The author to Deogratias",
+   "questions": [],
+   "establishes": "A Carthage deacon asks how to catechise without becoming dull; the author answers that his own speech usually displeases him because words lag behind what the mind grasps.",
+   "limit": "One teacher's account of his experience and advice to one deacon."
+  },
+  {
+   "id": "p2",
+   "label": "Examining the inquirer's motives and beginning the story",
+   "ref": "Chs. 5-6",
+   "lines": [
+    24444,
+    24579
+   ],
+   "anchor": {
+    "line": 24531,
+    "words": "His thoughts, however, ought certainly to be"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S1",
+    "C13.S3"
+   ],
+   "establishes": "Find out why the person comes; answer even false motives gently; turn talk of dreams and miracles to scripture; then narrate from creation to the present church, with love as its aim.",
+   "limit": "Prescribed practice for catechists, not a record of how it was carried out."
+  },
+  {
+   "id": "p3",
+   "label": "Teaching the well read and the trained speakers",
+   "ref": "Chs. 8-9",
+   "lines": [
+    24659,
+    24840
+   ],
+   "anchor": {
+    "line": 24809,
+    "words": "detailed working out of an allegorical sense"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "The educated are taught briefly and tactfully; trained speakers need humility, to read beneath the letter of scripture, and to bear with clergy who speak incorrectly.",
+   "limit": "One teacher's counsel on two kinds of inquirer."
+  },
+  {
+   "id": "p4",
+   "label": "Holding the attention of a tired hearer",
+   "ref": "Ch. 13",
+   "lines": [
+    25159,
+    25290
+   ],
+   "anchor": {
+    "line": 25226,
+    "words": "And indeed in certain of the churches beyond the sea,"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Refresh a flagging listener, offer a seat, shorten what remains; some churches overseas let people sit, and a countryman once taught the author this danger.",
+   "limit": "Advice on instruction, with a report about other churches; it does not show how widespread standing or sitting was."
+  },
+  {
+   "id": "p5",
+   "label": "A sample address on true rest and false motives",
+   "ref": "Chs. 16-17",
+   "lines": [
+    25495,
+    25712
+   ],
+   "anchor": {
+    "line": 25505,
+    "words": "leading him to desire to be a Christian"
+   },
+   "speaker": "The author, as a model catechist addressing an imagined city inquirer",
+   "questions": [
+    "C12.S1",
+    "C12.S7",
+    "C7.S1"
+   ],
+   "establishes": "The inquirer is told that riches, honours, shows and baths give no rest, and that becoming Christian for worldly advantage is a false aim.",
+   "limit": "A moral exhortation in a model speech; its picture of crowds and spectacles is a preacher's, not a neutral description."
+  },
+  {
+   "id": "p6",
+   "label": "Resurrection, judgement and bad company in the church",
+   "ref": "Ch. 25",
+   "lines": [
+    26414,
+    26598
+   ],
+   "anchor": {
+    "line": 26534,
+    "words": "to observe how those very crowds which fill the theatres"
+   },
+   "speaker": "The author, in the model address",
+   "questions": [
+    "C3.S6",
+    "C3.S1",
+    "C14.S5"
+   ],
+   "establishes": "The hearer is told bodies will be raised for judgement, warned that many called Christians do evil, and urged to join the good without resting hope on any human.",
+   "limit": "Part of a model address; a teaching to beginners, not a full treatment of the last things."
+  },
+  {
+   "id": "p7",
+   "label": "Admitting the catechumen: the signs and how to read them",
+   "ref": "Ch. 26, sec. 50",
+   "lines": [
+    26603,
+    26658
+   ],
+   "anchor": {
+    "line": 26609,
+    "words": "and earnestly desires to observe them"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S1",
+    "C5.S2b"
+   ],
+   "establishes": "An inquirer who believes is signed and receives a sacrament, explained as a visible sign; he is to take hard scripture passages figuratively toward love of God and neighbour.",
+   "limit": "The text speaks of \"the sacrament\"; an edition footnote, following others, takes it to be blessed salt."
+  }
+ ]
+}

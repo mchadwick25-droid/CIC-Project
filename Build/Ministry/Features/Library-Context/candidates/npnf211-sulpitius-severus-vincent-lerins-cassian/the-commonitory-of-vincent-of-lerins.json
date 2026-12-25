@@ -10,7 +10,7 @@
   11742,
   14909
  ],
- "in_brief": "A writer calling himself Peregrinus, identified as Vincent of Lérins, sets out how to tell Catholic faith from heresy: Scripture read with the Church's tradition, held everywhere, always, by all. Much of the second book is lost, and the translator sees an unnamed attack on Augustine.",
+ "in_brief": "A writer calling himself Peregrinus, identified as Vincent of Lérins, sets out how to tell Catholic faith from heresy: Scripture read with the Church's tradition, held everywhere, always, by all. The second book survives only as a summary, and the translator sees an unnamed attack on Augustine.",
  "claims": [
   {
    "id": "c1",
@@ -38,7 +38,7 @@
    "field": "authorship",
    "statement": "Gennadius ascribes a work entitled Peregrinus against heretics to Vincentius the Gaul, presbyter of the monastery on the island of Lérins.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
@@ -62,7 +62,7 @@
    "field": "date",
    "statement": "The author says the Council of Ephesus was held some three years earlier; the translator's introduction accordingly dates the work to 434.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 14399,
@@ -130,7 +130,7 @@
    "field": "transmission",
    "statement": "Gennadius says most of the second book was stolen and the author then made a brief restatement of the original work.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
@@ -366,7 +366,7 @@
   {
    "id": "p5",
    "label": "How to judge between interpretations",
-   "ref": "Chapters 27-28",
+   "ref": "Chapter 27 and the opening of 28",
    "lines": [
     14190,
     14278

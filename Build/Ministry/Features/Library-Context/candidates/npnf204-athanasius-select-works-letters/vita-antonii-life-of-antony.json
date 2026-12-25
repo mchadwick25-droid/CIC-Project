@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/vita-antonii-life-of-antony",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "The Life of Antony",
+ "row_ids": [
+  "npnf204_athanasius--vita-antonii-life-of-antony"
+ ],
+ "work_lines": [
+  30411,
+  33600
+ ],
+ "in_brief": "A life of the Egyptian ascetic Antony, written as a letter to monks abroad who wished to imitate him. It tells of his giving up property, fights with demons, teaching and death. The editor accepts Athanasius as author, though that was disputed, and says not every detail need be true.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Athanasius. The editor reports the authorship still disputed, the balance of qualified opinion favouring Athanasius, and judges the external evidence too strong to call it spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30432,
+     "words": "the question being still in dispute"
+    },
+    {
+     "line": 30448,
+     "words": "evidence for the"
+    },
+    {
+     "line": 31150,
+     "words": "written and sent to the monks"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor's heading dates it between 356 and 362. He reports that the historian Gwatkin puts it in the generation after Athanasius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30421,
+     "words": "Written between 356"
+    },
+    {
+     "line": 30528,
+     "words": "by Mr. Gwatkin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to monks in foreign parts who had set out to equal or surpass the monks of Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31170,
+     "words": "You have entered upon a noble rivalry with the"
+    },
+    {
+     "line": 31167,
+     "words": "the bishop to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says these monks asked about Antony's way of life and whether the things told of him were true, so that they might imitate him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31175,
+     "words": "Now since you asked me to give you an account of the"
+    },
+    {
+     "line": 31179,
+     "words": "whether the things told of him are"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A life written as a letter, offering Antony as a pattern for monks. It runs from youth to death: giving up property, fights with demons, teaching and burial.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31184,
+     "words": "for monks the life of Antony is a sufficient"
+    },
+    {
+     "line": 31190,
+     "words": "shall send as much as I can tell in a letter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer speaks as an admirer who says he saw Antony many times, learned from him, and was long his attendant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31198,
+     "words": "having seen him many times"
+    },
+    {
+     "line": 31199,
+     "words": "I was his attendant for a long time"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The editor says the claim to have been Antony's attendant rests on an uncertain text: some Greek and Latin manuscripts read it differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31201,
+     "words": "The text is uncertain, as some"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The editor calls it the most serious objection to Athanasian authorship that Athanasius names Antony nowhere else, apart from one disputed passage of the Arian History.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30756,
+     "words": "the most serious objection to the Athanasian authorship of the"
+    },
+    {
+     "line": 30759,
+     "words": "Antony by name"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor says that even if Athanasius wrote it, not all its details need be true, nor its portrait free of the writer's own view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30909,
+     "words": "But if Athanasius wrote the"
+    },
+    {
+     "line": 30910,
+     "words": "not follow that all its less edifying details are true"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that a biographer of that age, even Athanasius, would mix something of his own into his hero's speeches.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30749,
+     "words": "And even an Athanasius would not"
+    },
+    {
+     "line": 30751,
+     "words": "nothing of his own with the speeches of his hero"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Evagrius of Antioch turned it into Latin early; the editor dates this to before 374 and says Evagrius sometimes shortens and sometimes embellishes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30510,
+     "words": "The Version of Evagrius"
+    },
+    {
+     "line": 30515,
+     "words": "this Innocent, the friend of Jerome and"
+    },
+    {
+     "line": 30534,
+     "words": "Evagrius avowedly abridges at times"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The editor treats Greek as the original language of the work. In the story Antony speaks Egyptian and answers Greek visitors through an interpreter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30533,
+     "words": "entirely excludes the hypothesis that the Greek text"
+    },
+    {
+     "line": 31645,
+     "words": "he spoke to them in the Egyptian tongue"
+    },
+    {
+     "line": 32987,
+     "words": "said to them by means of an"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English here is H. Ellershaw's translation, printed in Robertson's Nicene and Post-Nicene volume of Athanasius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31137,
+     "words": "For the translation of the text I am indebted to"
+    },
+    {
+     "line": 1055,
+     "words": "Rev. H. Ellershaw and Miss Payne Smith"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor says it strongly shaped later writing and lives: Jerome modelled two saints' tales on it, and it stirred Augustine's resolve to renounce the world.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30942,
+     "words": "Upon it Jerome modelled his highly"
+    },
+    {
+     "line": 30944,
+     "words": "it awoke in Augustine"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Antony hears the Gospel and gives away his land",
+   "ref": "Sections 2-4",
+   "lines": [
+    31234,
+    31317
+   ],
+   "anchor": {
+    "line": 31244,
+    "words": "If thou wouldest be perfect, go and"
+   },
+   "speaker": "The writer, narrating",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Hearing the word to the rich man read in church, Antony gives away land and goods, then learns ascetic practice from others near his village.",
+   "limit": "A model life told for imitation. It shows one man's response to the text, not a rule the writer states for all."
+  },
+  {
+   "id": "p2",
+   "label": "Antony attacked by demons in the tombs",
+   "ref": "Sections 8-10",
+   "lines": [
+    31454,
+    31523
+   ],
+   "anchor": {
+    "line": 31461,
+    "words": "with a multitude of demons"
+   },
+   "speaker": "The writer, narrating, with Antony's words reported",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "The story of demons beating Antony and taking beast shapes, his mocking answer, and a light and voice from above that relieve him.",
+   "limit": "Hagiographic narrative. It shows how the writer presents demonic attack; it is not independent evidence of events."
+  },
+  {
+   "id": "p3",
+   "label": "Antony goes to Alexandria hoping for martyrdom",
+   "ref": "Section 46",
+   "lines": [
+    32366,
+    32391
+   ],
+   "anchor": {
+    "line": 32371,
+    "words": "but not being willing to give himself up"
+   },
+   "speaker": "The writer, narrating",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "In Maximinus's persecution Antony longs for martyrdom but will not hand himself over; he serves confessors and stands openly before the governor.",
+   "limit": "One admired figure as this writer portrays him, told after the persecution."
+  },
+  {
+   "id": "p4",
+   "label": "Daily self-examination, and healing left to the Lord",
+   "ref": "Sections 55-56",
+   "lines": [
+    32574,
+    32633
+   ],
+   "anchor": {
+    "line": 32608,
+    "words": "write down our actions and the impulses"
+   },
+   "speaker": "Antony, as reported by the writer; then the writer",
+   "questions": [
+    "C7.S5",
+    "C14.S1",
+    "C2.S6"
+   ],
+   "establishes": "Antony tells monks to examine and record their deeds and thoughts; he prays for the sick, does not complain when unheard, and gives God the credit for healing.",
+   "limit": "Counsel to monks and visitors as this life reports it; the words are not a transcript."
+  },
+  {
+   "id": "p5",
+   "label": "Antony denounces the Arians at Alexandria",
+   "ref": "Sections 68-69",
+   "lines": [
+    32908,
+    32945
+   ],
+   "anchor": {
+    "line": 32931,
+    "words": "And he taught the people that the Son"
+   },
+   "speaker": "The writer, reporting Antony",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The writer has Antony teach that the Son is not a created being but the eternal Word of the Father, and refuse fellowship with Arians.",
+   "limit": "Antony's words come through a writer who, if Athanasius, was a leading opponent of the Arians."
+  },
+  {
+   "id": "p6",
+   "label": "Antony answers Greek philosophers",
+   "ref": "Sections 72-80",
+   "lines": [
+    32982,
+    33182
+   ],
+   "anchor": {
+    "line": 33004,
+    "words": "hath not need of"
+   },
+   "speaker": "Antony in speeches, through the writer; Greek visitors",
+   "questions": [
+    "C11.S3",
+    "C11.S2"
+   ],
+   "establishes": "Set speeches defend the cross and faith against philosophical argument and the old gods, with the unlettered Antony confounding learned visitors.",
+   "limit": "The editor warns that a biographer mixes his own thought into such speeches. The opponents' views are given only as the story frames them."
+  },
+  {
+   "id": "p7",
+   "label": "Antony receives letters from Constantine and his sons",
+   "ref": "Section 81",
+   "lines": [
+    33187,
+    33207
+   ],
+   "anchor": {
+    "line": 33193,
+    "words": "astonished if an emperor writes to us"
+   },
+   "speaker": "The writer, with Antony's words reported",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Antony makes little of imperial letters; urged by the monks, he answers, asking the emperors to remember the judgment, show mercy and care for justice and the poor.",
+   "limit": "The letters themselves are not given here. It is the writer's picture of how a holy man should meet rulers."
+  },
+  {
+   "id": "p8",
+   "label": "Antony's death and secret burial",
+   "ref": "Sections 89-92",
+   "lines": [
+    33439,
+    33548
+   ],
+   "anchor": {
+    "line": 33467,
+    "words": "not to bury them underground"
+   },
+   "speaker": "Antony's words as reported, and the writer",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Antony opposes keeping the dead, even martyrs, unburied in houses and asks for a secret grave; those given his sheepskins and garment treasure them.",
+   "limit": "The writer's account of one man's wishes and of an Egyptian custom he opposed."
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-epistulae-lat-hartel1871-csel3-tei/epistulae-hartel-s-81-letters-csel-3-pars-ii-csel-3-latin-te",
+ "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+ "title": "The letters of Cyprian and his correspondents (Hartel's 81 letters)",
+ "row_ids": [
+  "cyprian_epistulae-lat_hartel1871-csel3-tei--epistulae-hartel-s-81-letters-csel-3-pars-ii-csel-3-latin-2",
+  "cyprian_epistulae-lat_hartel1871-csel3-tei--epistulae-hartel-s-81-letters-csel-3-pars-ii-csel-3-latin"
+ ],
+ "work_lines": [
+  105,
+  17437
+ ],
+ "in_brief": "Eighty-one Latin letters by Cyprian, with colleagues and correspondents, in Hartel's numbering. They deal with persecution, the fallen, rival bishops, baptism, worship and aid. They are undated, mostly give Cyprian's side, and older scholarship says the collection grew gradually.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Many letters are Cyprian's alone, to clergy, people, confessors and fellow bishops; others go out in his name together with colleagues, including councils of bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2148,
+     "words": "CVPRIANVS PESBVTERIS ET DIACONIS FRATRIBVS"
+    },
+    {
+     "line": 8630,
+     "words": "CVPRIANVS LIBERALIS CALDONIVS NICOMEDES"
+    },
+    {
+     "line": 11682,
+     "words": "CVPRIANVS ET CETERI COLLEGAE QVI IN CONCILIO ADFVERVNT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It is not only his writing: it includes letters to him from Roman clergy, Cornelius, confessors and Firmilian, and letters passing between other people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3987,
+     "words": "CVPRIANO PAPAE PRESBVTERI ET DIACONI ROMAE CONSISTENTES"
+    },
+    {
+     "line": 6704,
+     "words": "COHNELIVS CYPRIANO FRATBI"
+    },
+    {
+     "line": 15929,
+     "words": "FIRMILIANVS CVPRIANO FRATRI IN DOMINO"
+    },
+    {
+     "line": 3066,
+     "words": "CELERINVS LVCIANO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Von Soden notes that the surviving letters carry no dates, so their time order has to be worked out from their contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1899,
+     "words": "uns erhaltenen Briefe nicht datiert sind",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Benson puts the start of Cyprian's office between mid-248 and April 249. Letter 80 reports the death of Xystus of Rome, which Benson dates 6 August 258.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4288,
+     "words": "248,  the  latest  possible  April",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 17322,
+     "words": "Xistum autem in cimiterio"
+    },
+    {
+     "line": 27886,
+     "words": "day  of  his  death,  Aug.  6",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Letters were written from different places: Cyprian explains that he withdrew when the trouble first broke out, and later writes while confined by sentence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2974,
+     "words": "publicam cogitans interim secessi"
+    },
+    {
+     "line": 16730,
+     "words": "ipse deberem, nisi me quoque ob confessionem nominis relegatum"
+    },
+    {
+     "line": 17383,
+     "words": "hic in secessu abdito constituti aduentum proconsulis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Readers range widely: clergy and people at home, the clergy and bishops of Rome, confessors in prison and the mines, and bishops and congregations elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2965,
+     "words": "CVPRIANVS PRESBVTERIS ET DIACONIBVS ROMAE CONSISTENTIBVS"
+    },
+    {
+     "line": 16726,
+     "words": "IN METALLO CONSTITVTIS MARTVRIBVS"
+    },
+    {
+     "line": 12497,
+     "words": "PLEBIBVS CONSISTENTIBVS AD LEGIONEM ET ASTVRICAE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Many letters meet pressing matters: persecution, what to do with those who fell, Novatian's rival claim against Cornelius, and whether heretics' converts need baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7437,
+     "words": "cum Nouatiano te non communicare"
+    },
+    {
+     "line": 7531,
+     "words": "causam lapsorum distuli, ut cum quies"
+    },
+    {
+     "line": 13909,
+     "words": "de his qui apud haereticos et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are working letters of different kinds, among them reports and defences of conduct, joint rulings by councils and personal pleas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2970,
+     "words": "actus nostri et disciplinae et diligentiae ratio redderetur"
+    },
+    {
+     "line": 11854,
+     "words": "haec fuit in concilio nostra sententia"
+    },
+    {
+     "line": 3068,
+     "words": "Haec cum tibi scriberem, Domine frater, gaudens et tristis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Cyprian's side dominates. In Letter 20 he defends his own withdrawal and handling of the fallen to Rome, where he had learned things were being reported unfairly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2967,
+     "words": "Quoniam conperi, fratres carissimi, minus simpliciter"
+    },
+    {
+     "line": 2970,
+     "words": "actus nostri et disciplinae et diligentiae ratio redderetur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Latin. At least Firmilian's letter (75) is judged by von Soden to show signs of translation from Greek in its genuine parts.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12938,
+     "words": "aber interpolierte und redigierte",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 12940,
+     "words": "der Übersetzung aus dem Griechischen",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Hartel's 1871 critical Latin text in a machine-corrected transcription; variant readings survive only as notes not tied to lines, so quotations need checking against the printed pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned"
+    },
+    {
+     "line": 3,
+     "words": "printed edition: Vienna, Gerold, 1871, CSEL vol. 3"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The letter numbers are not ancient: von Soden says Hartel took over unchanged the order of the Oxford edition, which Pearson had worked out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1925,
+     "words": "Hartel hat dieselbe unverändert von der Oxforder",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 1926,
+     "words": "Ausgabe übernommen",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Von Soden reports that almost no manuscript holds all the letters and their selection and order differ, so the collection grew gradually rather than being issued by Cyprian.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 699,
+     "words": "zeigt das Problem",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 701,
+     "words": "jede eine andere Auswahl und Reihenfolge",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 703,
+     "words": "selbst oder sehr bald nach seinem Tode herausgegeben sein kann",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Letters are missing. Von Soden, following Harnack, lists lost letters and documents that can be traced from the surviving ones, some by Cyprian himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1743,
+     "words": "Verlorene Briefe und Aktenstücke, die sich aus der",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 1751,
+     "words": "13 Stücke, die Cjprian selbst zum Verfasser",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Cyprian refers to his own earlier letters: writing to Rome, he says he is sending thirteen of them to show what he had done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2983,
+     "words": "Et quid egerim locuntur uobis epistulae"
+    },
+    {
+     "line": 2984,
+     "words": "emissae numero tredecim, quas ad uos transmisi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two confessors on pardon for fallen sisters",
+   "ref": "Ep. 21-22",
+   "lines": [
+    3066,
+    3342
+   ],
+   "anchor": {
+    "line": 3122,
+    "words": "doleas in morte sororis meae quae cecidit"
+   },
+   "speaker": "Celerinus to Lucian, and Lucian's reply from prison",
+   "questions": [
+    "C9.S2",
+    "C7.S5",
+    "C13.S5",
+    "C9.S1"
+   ],
+   "establishes": "Celerinus mourns fallen sisters and asks confessors to forgive them; Lucian tells of hunger in prison and of grants of peace, to follow a hearing before the bishop and confession.",
+   "limit": "Two private letters between confessors. Their view of martyrs' power to grant peace was contested; the Latin is rough in places."
+  },
+  {
+   "id": "p2",
+   "label": "Certificate holders and sacrificers are not alike",
+   "ref": "Ep. 55.13-18",
+   "lines": [
+    7839,
+    7996
+   ],
+   "anchor": {
+    "line": 7979,
+    "words": "examinatis causis singulorum libellaticos interim admitti"
+   },
+   "speaker": "Cyprian to Antonianus, a bishop",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C7.S5",
+    "C14.S7"
+   ],
+   "establishes": "Cases differ: some bought certificates without sacrificing. After examining each, certificate holders are admitted for now; those who sacrificed are helped at death.",
+   "limit": "Cyprian's defence of a middle policy, and of his own change, to a colleague who had wavered toward Novatian."
+  },
+  {
+   "id": "p3",
+   "label": "Money raised to ransom captured Christians",
+   "ref": "Ep. 62",
+   "lines": [
+    10802,
+    10896
+   ],
+   "anchor": {
+    "line": 10893,
+    "words": "misimus autem sestertia centum"
+   },
+   "speaker": "Cyprian to eight Numidian bishops",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Members held by barbarians are Christ captive and must be redeemed; clergy and people gave a hundred thousand sesterces for this.",
+   "limit": "One appeal and one collection, told by the sender; it does not say how many were freed."
+  },
+  {
+   "id": "p4",
+   "label": "Wine and water together in the Lord's cup",
+   "ref": "Ep. 63.13",
+   "lines": [
+    11405,
+    11449
+   ],
+   "anchor": {
+    "line": 11420,
+    "words": "tantum quis offerat, sanguis Christi incipit esse sine nobis"
+   },
+   "speaker": "Cyprian to Caecilius, a bishop",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He explains the water as the people and the wine as Christ's blood, so neither alone may be offered; the cup shows their union.",
+   "limit": "Argument against some who offered water alone; it shows that the practice was disputed."
+  },
+  {
+   "id": "p5",
+   "label": "A newborn need not wait eight days for baptism",
+   "ref": "Ep. 64.2-6",
+   "lines": [
+    11715,
+    11861
+   ],
+   "anchor": {
+    "line": 11721,
+    "words": "sed uniuersi potius iudicauimus nulli"
+   },
+   "speaker": "Cyprian and colleagues, sixty-six in council, to Fidus",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "The council unanimously rejects waiting until the eighth day: grace is denied to no one born, and infants have only contracted Adam's ancient death.",
+   "limit": "One African council's answer to one bishop's question; it shows infant baptism assumed there and its timing debated."
+  },
+  {
+   "id": "p6",
+   "label": "A congregation must separate from a sinful bishop",
+   "ref": "Ep. 67.3-5",
+   "lines": [
+    12577,
+    12683
+   ],
+   "anchor": {
+    "line": 12592,
+    "words": "propter quod plebs"
+   },
+   "speaker": "Cyprian and many bishops to Spanish congregations",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "The people must separate from a sinful bishop, having power to choose worthy bishops or refuse unworthy ones; bishops are chosen with neighbouring bishops, in the people's presence.",
+   "limit": "An African council's ruling on a Spanish case in which one deposed bishop had appealed to Stephen of Rome."
+  },
+  {
+   "id": "p7",
+   "label": "No baptism outside the church",
+   "ref": "Ep. 70",
+   "lines": [
+    13909,
+    14093
+   ],
+   "anchor": {
+    "line": 13942,
+    "words": "neminem baptizari foris extra ecclesiam posse"
+   },
+   "speaker": "A council of African bishops to Numidian bishops",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "They hold that no one can be baptised outside the church, so those coming from heretics must be baptised; heretics can neither sanctify water nor oil.",
+   "limit": "One side of a live dispute, which Rome under Stephen opposed; the bishops call their view long established."
+  },
+  {
+   "id": "p8",
+   "label": "News of Valerian's orders against clergy",
+   "ref": "Ep. 80",
+   "lines": [
+    17281,
+    17336
+   ],
+   "anchor": {
+    "line": 17288,
+    "words": "rescripsisse Valerianum ad senatum"
+   },
+   "speaker": "Cyprian to Successus, a colleague",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Messengers from Rome report penalties graded by rank for clergy, senators, knights, women and imperial staff, and that Xystus was put to death.",
+   "limit": "A summary of reports before the governors' copy had arrived; it is news as it reached Carthage."
+  }
+ ]
+}

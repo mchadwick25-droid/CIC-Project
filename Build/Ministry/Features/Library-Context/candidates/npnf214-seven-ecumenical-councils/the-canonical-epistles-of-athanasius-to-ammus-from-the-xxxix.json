@@ -1,0 +1,303 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-athanasius-to-ammus-from-the-xxxix",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Three canonical texts of Athanasius: to Amun, on the books of Scripture, to Rufinianus",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-epistles-of-athanasius-to-ammus-from-the-xxxix"
+ ],
+ "work_lines": [
+  43302,
+  43408
+ ],
+ "in_brief": "Three short texts of Athanasius received as canons: a letter to the monk Amun on bodily discharges, marriage and virginity; part of the 39th Festal Letter listing the books of Scripture; and a letter to Rufinianus on readmitting those who fell under Arian pressure. Fuller translations are held elsewhere.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "All three pieces are headed as letters of Athanasius, and the Council in Trullo names his canons among those it confirms.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43304,
+     "words": "The Epistle of St. Athanasius to the"
+    },
+    {
+     "line": 43388,
+     "words": "The Epistle of St. Athanasius to Ruffinian."
+    },
+    {
+     "line": 26746,
+     "words": "Archbishop of Alexandria; of Basil, Archbishop of Cæsarea in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The fuller edition's editor dates the letter to Amun before 354, the Festal Letter to 367, and the letter to Rufinianus soon after 362.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 69224,
+     "words": "Written before 354"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 68717,
+     "words": "(For 367.) Of the particular books and their"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 70165,
+     "words": "occupied the council of 362"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The heading calls Amun a monk; the fuller edition's editor thinks him probably the monk of Nitria.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43304,
+     "words": "The Epistle of St. Athanasius to the Monk Ammus."
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 69216,
+     "words": "Amun, probably"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "In the fuller text Athanasius calls Rufinianus son and fellow-minister and asks him to read the decision to the clergy and laity under him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 70163,
+     "words": "To our lord, son, and most desired"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 70235,
+     "words": "be good enough to read it to the clergy"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Festal extract answers heretics who quote apocryphal writings, by setting out the books received through tradition and believed divine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43357,
+     "words": "As the heretics are quoting apocryphal writings"
+    },
+    {
+     "line": 43359,
+     "words": "therefore I have thought good to set forth clearly what books have been"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are two letters and an extract from an Easter letter; here each is given only in part or in summary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43313,
+     "words": "Involuntary nocturnal pollutions are not sinful"
+    },
+    {
+     "line": 43329,
+     "words": "The Epistle of the Same"
+    },
+    {
+     "line": 43394,
+     "words": "Found translated as"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The fuller edition says the Festal passage survives in the original Greek, and a Greek text of the letter to Amun is held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 68745,
+     "words": "having been preserved, with the heading of the Letter, in the original"
+    },
+    {
+     "file": "athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+     "line": 93450,
+     "words": "Πάντα μὲν καλὰ χαὶ χαθαρὰ τὰ τοῦ Θεοῦ ποιήματα"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The editor added Athanasius's own words to Johnson's summary of the Amun letter and replaced Johnson's Festal summary with his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43313,
+     "words": "I add to Johnson the exact words of the Saint."
+    },
+    {
+     "line": 43334,
+     "words": "epitome is so unsatisfactory that I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Athanasius writes as one handing on what the church received: the list of books rests on tradition, the readmission terms on synods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43360,
+     "words": "received by us through tradition as belonging to the Canon"
+    },
+    {
+     "line": 43397,
+     "words": "It has been determined by synods in Greece, Spain,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Rufinianus summary names synods in Greece, Spain and France; the fuller letter first names a synod with bishops from foreign parts, which its editor places at Alexandria.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43397,
+     "words": "It has been determined by synods in Greece, Spain,"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 70203,
+     "words": "bishops from foreign parts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Amun entry is a short summary; the full letter argues at length, using as one comparison that killing enemies in war is lawful.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 69292,
+     "words": "circumstances. For example, it is not right to kill, yet in war it is"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Festal extract here abridges the New Testament list in the editor's brackets; the full list stands in the fuller edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43370,
+     "words": "Of the New Testament these are the books"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 68797,
+     "words": "of the New Testament. These are, the four Gospels"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bodily discharges, marriage and virginity",
+   "ref": "Letter to Amun",
+   "lines": [
+    43302,
+    43326
+   ],
+   "anchor": {
+    "line": 43323,
+    "words": "nor is matrimony unclean, though virginity"
+   },
+   "speaker": "Athanasius, as summarised and quoted by the editors",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Involuntary discharges are not sinful and marriage is not unclean, though virginity is ranked higher.",
+   "limit": "A short summary with quoted sentences, written to a monk; read the full letter for the argument."
+  },
+  {
+   "id": "p2",
+   "label": "Which books are Scripture, and which may be read",
+   "ref": "From the 39th Festal Letter",
+   "lines": [
+    43329,
+    43384
+   ],
+   "anchor": {
+    "line": 43361,
+    "words": "For there are in all twenty-two books of"
+   },
+   "speaker": "Athanasius; the bracketed words are the editor's",
+   "questions": [
+    "C5.S1a",
+    "C5.S1b",
+    "C5.S1d"
+   ],
+   "establishes": "Athanasius lists the canonical books, sets apart others for newcomers to read, and rejects heretics' apocrypha; Esther is outside the canon.",
+   "limit": "One Alexandrian bishop's list for his time, abridged here; it does not show that all churches agreed."
+  },
+  {
+   "id": "p3",
+   "label": "Readmitting those who gave way to Arian pressure",
+   "ref": "Letter to Rufinianus",
+   "lines": [
+    43388,
+    43408
+   ],
+   "anchor": {
+    "line": 43398,
+    "words": "that they who have fallen, or been leaders of impiety"
+   },
+   "speaker": "Athanasius, reporting what synods decided, as summarised",
+   "questions": [
+    "C4.S4",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Those who fell or led in Arianism may be pardoned without clerical rank; those forced may keep rank; repentance and the Nicene faith are asked.",
+   "limit": "A summary of one side's account of the settlement; the fuller letter gives the excuses offered and more detail."
+  }
+ ]
+}

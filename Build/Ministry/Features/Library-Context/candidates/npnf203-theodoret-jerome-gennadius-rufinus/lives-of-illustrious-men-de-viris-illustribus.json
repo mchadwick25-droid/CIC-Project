@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/lives-of-illustrious-men-de-viris-illustribus",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Jerome's Lives of Illustrious Men",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--lives-of-illustrious-men-de-viris-illustribus",
+  "npnf203_theodoret-jerome-gennadius-rufinus--lives-of-illustrious-men-de-viris-illustribus-2"
+ ],
+ "work_lines": [
+  38759,
+  41822
+ ],
+ "in_brief": "Jerome's catalogue of 135 writers, from Simon Peter to himself, made for Dexter to show that the church had learned authors. Entries are short. Jerome leans heavily on Eusebius, especially at the start.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself in the last chapter: Jerome, son of Eusebius, of Strido, who lists his own works there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41786,
+     "words": "son of Eusebius, of the city of"
+    },
+    {
+     "line": 41789,
+     "words": "have written the following"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The catalogue runs to the fourteenth year of the Emperor Theodosius, the year Jerome gives in both the preface and the last chapter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38785,
+     "words": "fourteenth year of the Emperor Theodosius"
+    },
+    {
+     "line": 41789,
+     "words": "fourteenth of the Emperor Theodosius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The introduction here says Jerome wrote at Bethlehem in \"492\". That does not fit Jerome's own fourteenth year of Theodosius; do not cite the figure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38430,
+     "words": "The work of Jerome was"
+    },
+    {
+     "line": 41789,
+     "words": "fourteenth of the Emperor Theodosius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The translator says the work was written at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38431,
+     "words": "written at Bethlehem in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Jerome addresses Dexter, who had urged him to give an account of church writers as Tranquillus had done for pagan men of letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38773,
+     "words": "You have urged me, Dexter,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Jerome wants critics such as Celsus, Porphyry and Julian, who think the church has had no philosophers or learned men, to see their ignorance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38830,
+     "words": "surely when they are distinguished"
+    },
+    {
+     "line": 38833,
+     "words": "they who think the church has had no philosophers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A catalogue of short lives of 135 writers; the translator says Jerome's first model was Suetonius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38431,
+     "words": "It contains 135 writers from Peter up to"
+    },
+    {
+     "line": 38444,
+     "words": "and his models were"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Jerome says Eusebius's Church History helped him greatly; the translator says the first part is taken almost entirely from it, much of it word for word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38814,
+     "words": "acknowledge that Eusebius Pamphilus"
+    },
+    {
+     "line": 38451,
+     "words": "The first part of the work is taken almost"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jerome announces writers on Scripture, but the translator notes he takes in theologians of every kind, including those counted heretics, and some Jews and pagans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38433,
+     "words": "who have written on Holy Scriptures"
+    },
+    {
+     "line": 38434,
+     "words": "includes all who have written on theological topics"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator finds signs of haste, such as works not listed or only partly listed, though he thinks critics have made too much of this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38454,
+     "words": "The whole work gives evidence of"
+    },
+    {
+     "line": 38457,
+     "words": "but too much has been made of this"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translator notes that Jerome has been accused of credulity, as in taking letters between Paul and Seneca as genuine, yet is often cautious and critical.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38462,
+     "words": "accused of too great credulity"
+    },
+    {
+     "line": 38463,
+     "words": "on the other hand he often shows himself both"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work was not first written in Greek: the translator reports an early Greek translation of it by Sophronius.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38638,
+     "words": "Jerome’s work into Greek was made by Sophronius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Ernest Cushing Richardson translated from Herding's text, corrected from manuscripts where the evidence was clearly against that edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38400,
+     "words": "Ernest Cushing Richardson,"
+    },
+    {
+     "line": 38684,
+     "words": "The following translation has"
+    },
+    {
+     "line": 38686,
+     "words": "manuscripts in all places where the evidence"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The translator reckons that more than 150 manuscripts of Jerome's work survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38549,
+     "words": "certainly within bounds to say that there are more than 150"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The Greek version under Sophronius's name is disputed. The translator inclines to reject it as largely Erasmus's own, while calling the question open.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38640,
+     "words": "has been a good deal of controversy over this"
+    },
+    {
+     "line": 38644,
+     "words": "or other evidence, inclines"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Gennadius of Marseilles wrote a continuation, printed after Jerome's catalogue in this volume; the translator treats the two as one combined work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38421,
+     "words": "This combined work of Jerome and Gennadius"
+    },
+    {
+     "line": 38473,
+     "words": "2. The work of Gennadius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Jerome made the catalogue",
+   "ref": "Preface",
+   "lines": [
+    38771,
+    38839
+   ],
+   "anchor": {
+    "line": 38830,
+    "words": "surely when they are distinguished"
+   },
+   "speaker": "Jerome, to Dexter",
+   "questions": [],
+   "establishes": "He says he had no predecessor but owes much to Eusebius, and aims to answer those who call the church's faith rustic and unlearned.",
+   "limit": "His own statement of aim, with an apologist's purpose."
+  },
+  {
+   "id": "p2",
+   "label": "Peter and James, and writings under their names",
+   "ref": "Chapters I-II",
+   "lines": [
+    39235,
+    39345
+   ],
+   "anchor": {
+    "line": 39249,
+    "words": "and held the sacerdotal chair there for"
+   },
+   "speaker": "Jerome, with quotations from Hegesippus and a Hebrew gospel",
+   "questions": [
+    "C5.S1",
+    "C6.S2"
+   ],
+   "establishes": "He gives Peter twenty-five years at Rome, reports doubts about Second Peter, rejects other books under Peter's name, and tells James's death.",
+   "limit": "A late fourth-century account of first-century figures, drawing on earlier writers. It shows what Jerome reported, not independent evidence."
+  },
+  {
+   "id": "p3",
+   "label": "Matthew, Jude and Paul, and disputed letters",
+   "ref": "Chapters III-V",
+   "lines": [
+    39350,
+    39463
+   ],
+   "anchor": {
+    "line": 39447,
+    "words": "epistle which is called the Epistle to the Hebrews"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S1",
+    "C5.S3"
+   ],
+   "establishes": "He reports Matthew composing first in Hebrew, doubts over Jude for quoting Enoch, and differing views on who wrote Hebrews.",
+   "limit": "Jerome's summary of opinion as he knew it, including his own report about a Hebrew Matthew."
+  },
+  {
+   "id": "p4",
+   "label": "How Mark and John came to write",
+   "ref": "Chapters VIII-IX",
+   "lines": [
+    39531,
+    39607
+   ],
+   "anchor": {
+    "line": 39534,
+    "words": "and interpreter of Peter wrote a short gospel"
+   },
+   "speaker": "Jerome, citing Clement and Papias for Mark",
+   "questions": [
+    "C1.S7",
+    "C5.S3"
+   ],
+   "establishes": "Mark writes what he heard from Peter; John writes last, against Cerinthus and the Ebionites; two shorter letters are said to be another John's.",
+   "limit": "Traditions as Jerome received them, some marked by him as reports. They are not firsthand."
+  },
+  {
+   "id": "p5",
+   "label": "Ignatius on the way to the beasts",
+   "ref": "Chapter XVI",
+   "lines": [
+    39785,
+    39831
+   ],
+   "anchor": {
+    "line": 39809,
+    "words": "Syria even unto Rome I fight with wild beasts"
+   },
+   "speaker": "Jerome, quoting Ignatius's letter to the Romans",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Ignatius writes that he hopes the beasts will be ready for him and that he may attain Christ.",
+   "limit": "A quotation chosen by Jerome from one bishop's letter. It shows one man's desire, not a general rule."
+  },
+  {
+   "id": "p6",
+   "label": "Tertullian and Origen",
+   "ref": "Chapters LIII-LIV",
+   "lines": [
+    40491,
+    40591
+   ],
+   "anchor": {
+    "line": 40507,
+    "words": "the envy and abuse of the clergy of the Roman church"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "He says Tertullian fell to Montanus after abuse from Roman clergy, and praises Origen's learning, telling of Demetrius's rage against him.",
+   "limit": "Jerome's view when he wrote, on two disputed men; the causes he gives are his report."
+  },
+  {
+   "id": "p7",
+   "label": "Jerome's list of his own works",
+   "ref": "Chapter CXXXV",
+   "lines": [
+    41784,
+    41822
+   ],
+   "anchor": {
+    "line": 41812,
+    "words": "how many Letters I have written"
+   },
+   "speaker": "Jerome, about himself",
+   "questions": [],
+   "establishes": "He lists what he had written and translated up to the fourteenth year of Theodosius, including work on the prophets still unfinished.",
+   "limit": "A self-report at one date. The manuscripts differ by some additions, as the translator's notes show."
+  }
+ ]
+}

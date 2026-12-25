@@ -1,0 +1,275 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/from-the-iambics-of-amphilochius-to-seleucus-on-the-canon-of",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Amphilochius to Seleucus: verses on the books of Scripture",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--from-the-iambics-of-amphilochius-to-seleucus-on-the-canon-of"
+ ],
+ "work_lines": [
+  44075,
+  44102
+ ],
+ "in_brief": "An editor's shortened English version of a list of Scripture books from Greek verses to Seleucus, under Amphilochius's name. It reports disagreement over Esther and Revelation. The held Greek shows more dispute, over Hebrews and the catholic letters. Some editors gave the poem to Gregory.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these verses to Amphilochius. Cosmas Indicopleustes also speaks of iambic verses that Amphilochius of Iconium addressed to Seleucus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44077,
+     "words": "From the Iambics of St. Amphilochius"
+    },
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15333,
+     "words": "Alexandria,3 and to Amphilochius who became Bishop"
+    },
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15335,
+     "words": "with,4 the blessed Basil, and who in the iambic verses"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "A Migne editor's note, badly scanned, reports disagreement: editors of Gregory gave the poem to him, while Combefis and many manuscripts give it to Amphilochius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 133518,
+     "words": "ἡ μά Οτεσοτὶο αὐΐπιιπί"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 133521,
+     "words": "σοπβγπιαὶ ρίωτὶπιονιπι εοάϊοιια"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The verses are addressed to Seleucus. The editor of Cosmas identifies him as a nephew of Saint Olympias.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15399,
+     "words": "The Seleucus to whom it was addressed"
+    },
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15400,
+     "words": "was the nephew of St. Olympias"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor of Cosmas says the whole poem, of 333 lines, aimed to teach Seleucus godly living and warn him against vices, and closes with the list of Scriptures.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15398,
+     "words": "The iambic poem here attributed to"
+    },
+    {
+     "file": "cosmas-indicopleustes_christian-topography_mccrindle1897.txt",
+     "line": 15403,
+     "words": "object was to instruct Seleucus in a godly life"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The section is a list of the books of Scripture drawn from verses in iambic metre, given in English as a shortened summary with bracketed comments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44079,
+     "words": "I have substituted my own Epitome"
+    },
+    {
+     "line": 44090,
+     "words": "must now show what are the books"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer says not every book called Scripture is a safe guide, and offers the list as the truest canon of the divinely given Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44084,
+     "words": "We should know that not every book"
+    },
+    {
+     "line": 44094,
+     "words": "This is the most true canon"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The English reports that some add Esther, and some add the Revelation of John, though by far the majority call Revelation spurious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44090,
+     "words": "to these some add Esther"
+    },
+    {
+     "line": 44093,
+     "words": "But some add to these the Revelation of John"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The summary says all other New Testament books follow. The held Greek adds that some call Hebrews spurious, which the writer says is wrong.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44092,
+     "words": "follow all the books of the New Testament except"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 135218,
+     "words": "Τοῖς δέ φασι τὴν πρὸς Ἑδραίους νόθον"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The held Greek also reports that some accept seven catholic letters, while others say only three should be received: James, one of Peter and one of John.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 135222,
+     "words": "Τινὲς μὲν ἑπτά φασιν, οἱ δὲ τρεῖς μόνας"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The verses are in Greek; the English is the volume editor's own summary translation from Beveridge's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44079,
+     "words": "I have substituted my own Epitome"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 134879,
+     "words": "Τούτων χάριν σοι τῶν θεοπνεύστων ἐρῶ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Percival's volume replaces Johnson's summary with the editor's own, translated from Beveridge's Synodicon, volume II; the piece is also in Aristenus's Epitome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "Henry R. Percival, M.A.,"
+    },
+    {
+     "line": 44081,
+     "words": "Synodicon</i>, Tom. II., p. 179"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Canon 2 of the Council in Trullo, printed in this volume, names Amphilochius of Iconium among the fathers whose canons it approves.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26731,
+     "words": "we set our seal likewise upon all"
+    },
+    {
+     "line": 26748,
+     "words": "Amphilochius of Iconium; of Timothy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor compares four canon lists, or five with Laodicea's, all approved by Trullo and the Seventh Council, and concludes the approval was general, not specific.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44097,
+     "words": "We have thus four [five if we accept"
+    },
+    {
+     "line": 44100,
+     "words": "there seems but one conclusion possible"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the section and its note, lines 44075-44102; Cosmas book VII and its footnotes, lines 15330-15406, where the scanned year of Amphilochius's consecration is damaged; the Migne note, lines 133514-133530"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which books are Scripture, and which are disputed",
+   "ref": "Appendix, VIII",
+   "lines": [
+    44075,
+    44102
+   ],
+   "anchor": {
+    "line": 44084,
+    "words": "We should know that not every book"
+   },
+   "speaker": "Amphilochius in the editor's summary; the closing Note is the editor's",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "Books called Scripture must be sorted. Some add Esther; some add Revelation, which most call spurious. The list is offered as the truest canon.",
+   "limit": "An editor's summary, not the full verses. It leaves out the disputes over Hebrews and the catholic letters. The book titles are not given."
+  }
+ ]
+}

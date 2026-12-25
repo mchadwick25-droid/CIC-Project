@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf102-augustine-city-of-god-christian-doctrine/on-christian-doctrine",
+ "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+ "title": "On Christian Doctrine",
+ "row_ids": [
+  "npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine"
+ ],
+ "work_lines": [
+  48139,
+  55780
+ ],
+ "in_brief": "Augustine's four books on how to discover the meaning of Scripture and how to make it known. The editor dates the first three to 397 and the fourth to 426. Books I to III deal with interpretation; Book IV with the Christian teacher's speech. This English translation is by J. F. Shaw.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote the four books; the editor's introduction quotes Augustine's own account of them from his Retractations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48164,
+     "words": "books of St. Augustin On Christian Doctrine"
+    },
+    {
+     "line": 48171,
+     "words": "He speaks of it in his"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says the first three books were written in 397 and the fourth added in 426.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48168,
+     "words": "three books were written a.d. 397"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Augustine's quoted account says the work lay unfinished partway through Book III; later he completed that book and added the fourth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48177,
+     "words": "I completed the third book, which had been written as"
+    },
+    {
+     "line": 48180,
+     "words": "I added also the last book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says he means to teach rules for interpreting Scripture, so that earnest students can also open its secrets to others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48351,
+     "words": "are certain rules for the interpretation of Scripture which I think"
+    },
+    {
+     "line": 48354,
+     "words": "others who have laid open the secrets of the sacred writings"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He answers in advance those who say such rules are needless because God's grace alone can clear up Scripture's obscurities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48381,
+     "words": "will cry out that such rules are not necessary for any one"
+    },
+    {
+     "line": 48404,
+     "words": "But now as to those who talk"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a manual in two parts: how to find Scripture's meaning, filling three books, and how to make it known, filling the fourth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53618,
+     "words": "interpretation of Scripture depends"
+    },
+    {
+     "line": 53623,
+     "words": "have given three books to this one"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Augustine says those he has undertaken to instruct speak Latin, and need Hebrew and Greek to check the differing Latin translations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50266,
+     "words": "speak the Latin tongue, of whom"
+    },
+    {
+     "line": 50272,
+     "words": "need two other languages for the knowledge of Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He reads Scripture as enjoining nothing except charity, condemning nothing except lust, and asserting nothing but the catholic faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52312,
+     "words": "Now Scripture enjoins nothing except"
+    },
+    {
+     "line": 52316,
+     "words": "asserts nothing but the catholic faith"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He commends the book of seven interpretive rules by Tichonius, a Donatist, but says its author claims too much for them and it needs caution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53019,
+     "words": "One Tichonius, who, although"
+    },
+    {
+     "line": 53077,
+     "words": "it must be read with caution"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He says he once learnt and taught rhetoric in secular schools. Book IV does not lay out its rules, but draws on Cicero.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53636,
+     "words": "such as I have learnt, and taught too, in the secular schools"
+    },
+    {
+     "line": 54699,
+     "words": "himself seems to have intended that the following three directions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "In Book IV he draws examples of speaking styles from Scripture and from Church teachers, especially Cyprian and Ambrose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55093,
+     "words": "Chapter 21.—Examples of the"
+    },
+    {
+     "line": 55094,
+     "words": "Drawn from the Teachers of the Church, Especially"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He also speaks from his own preaching: at Caesarea in Mauritania he dissuaded the people from a yearly deadly fight with stones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55415,
+     "words": "when at Cæsarea in"
+    },
+    {
+     "line": 55417,
+     "words": "than civil, war which they called Caterva"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the quoted Retractations Augustine corrects himself on who wrote Wisdom, on the name Old Testament, and on what Ambrose said about Plato and Jeremiah.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48184,
+     "words": "I made a mistake as to the"
+    },
+    {
+     "line": 48197,
+     "words": "as to St. Ambrose having"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is in Latin in the original; the editor cites it as De Doctrina Christiana and names Latin editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "De Doctrina Christiana libri quatuor"
+    },
+    {
+     "line": 724,
+     "words": "Car. Herm. Bruder"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is J. F. Shaw's English translation in the series edited by Schaff, who says he enlarged the introductory note and added a table of contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 736,
+     "words": "The translation was prepared by the"
+    },
+    {
+     "line": 738,
+     "words": "I have enlarged the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The summaries headed Argument speak of 'the author' in the third person, so they should not be quoted as Augustine's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53578,
+     "words": "Argument—Passing to the second"
+    },
+    {
+     "line": 48560,
+     "words": "author divides his"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface, lines 719-745; introductory note, lines 48156-48203; Augustine's preface, lines 48341-48546"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "editor's preface, lines 719-739; introductory note, lines 48156-48203"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why learn rules: human teachers and divine help",
+   "ref": "Preface, sections 4-6",
+   "lines": [
+    48404,
+    48479
+   ],
+   "anchor": {
+    "line": 48413,
+    "words": "by the Egyptian monk Antony"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S6a"
+   ],
+   "establishes": "Augustine defends learning from people, while mentioning that Antony, unable to read, is said to have memorised Scripture by hearing it.",
+   "limit": "The Antony story is reported hearsay, and Augustine says he does not insist on it against doubters."
+  },
+  {
+   "id": "p2",
+   "label": "Love of God and neighbour as Scripture's end",
+   "ref": "Book I, chs. 35-37",
+   "lines": [
+    49620,
+    49711
+   ],
+   "anchor": {
+    "line": 49629,
+    "words": "the fulfillment and"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "A reading that builds up love is not deceptive even if it misses the writer's meaning, but the reader should still be corrected.",
+   "limit": "Augustine's own principle of interpretation; he also warns that rash readings can shake faith."
+  },
+  {
+   "id": "p3",
+   "label": "The canonical books and how to study them",
+   "ref": "Book II, chs. 8-9",
+   "lines": [
+    50128,
+    50236
+   ],
+   "anchor": {
+    "line": 50143,
+    "words": "he must follow the judgment of the"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S1a",
+    "C5.S1b"
+   ],
+   "establishes": "Augustine lists the canon, weighs books by the number and authority of catholic churches receiving them, and advises using plain passages to light obscure ones.",
+   "limit": "One writer's list and rule; it shows churches differing over some books. He later corrected two points made here."
+  },
+  {
+   "id": "p4",
+   "label": "Latin translations, the Septuagint and the Itala",
+   "ref": "Book II, chs. 11-15",
+   "lines": [
+    50261,
+    50575
+   ],
+   "anchor": {
+    "line": 50525,
+    "words": "Now among translations"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Augustine describes very many Latin translations, shows errors in some, prefers the Itala, and corrects the Latin from the Greek.",
+   "limit": "His judgment as a Latin teacher; the story of the seventy translators working apart he gives as a report."
+  },
+  {
+   "id": "p5",
+   "label": "Taking what is true from pagan learning",
+   "ref": "Book II, ch. 40",
+   "lines": [
+    51681,
+    51744
+   ],
+   "anchor": {
+    "line": 51686,
+    "words": "philosophers, and especially the Platonists"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Christians should claim true teaching from philosophers, especially Platonists, as Israel took Egyptian gold, while shunning superstition.",
+   "limit": "Augustine's argument by figure; he says the reading of the exodus does not exclude other interpretations."
+  },
+  {
+   "id": "p6",
+   "label": "Telling figurative from literal, including hard deeds",
+   "ref": "Book III, chs. 10-15",
+   "lines": [
+    52279,
+    52521
+   ],
+   "anchor": {
+    "line": 52289,
+    "words": "that cannot, when taken literally"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C5.S2b",
+    "C5.S7a"
+   ],
+   "establishes": "What cannot be referred to purity of life or sound doctrine is figurative; this shapes his reading of severity and seemingly wicked deeds.",
+   "limit": "Augustine's rule; he also says clear statements of severity are not to be taken figuratively."
+  },
+  {
+   "id": "p7",
+   "label": "Preaching so that hearers understand",
+   "ref": "Book IV, ch. 10",
+   "lines": [
+    54316,
+    54399
+   ],
+   "anchor": {
+    "line": 54343,
+    "words": "seeing that African ears have no quick perception"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "A teacher should prefer being understood to fine Latin, watch whether the crowd follows, and rephrase until it does.",
+   "limit": "Advice on how preaching ought to be done, by one teacher; it is not a record of any one service."
+  },
+  {
+   "id": "p8",
+   "label": "The preacher's life and his hearers",
+   "ref": "Book IV, ch. 27",
+   "lines": [
+    55582,
+    55634
+   ],
+   "anchor": {
+    "line": 55586,
+    "words": "But whatever may be the"
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A preacher who lives badly may still be heard with profit, but his conduct leads some to despise the word preached.",
+   "limit": "Augustine's view, about teachers in general whose lives do not match their words."
+  }
+ ]
+}

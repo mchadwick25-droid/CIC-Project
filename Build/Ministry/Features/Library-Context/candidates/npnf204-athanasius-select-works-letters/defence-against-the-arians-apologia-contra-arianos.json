@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/defence-against-the-arians-apologia-contra-arianos",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Defence against the Arians (Apologia contra Arianos)",
+ "row_ids": [
+  "npnf204_athanasius--defence-against-the-arians-apologia-contra-arianos"
+ ],
+ "work_lines": [
+  21583,
+  26383
+ ],
+ "in_brief": "A dossier of council letters, imperial letters, petitions and statements, joined by Athanasius's own narrative, to prove him innocent of charges brought by his opponents. It shows acquittals first, then the earlier evidence. Its many documents speak in other voices; the selection and framing are his.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Athanasius writes the framing narrative in the first person. The editor says he drew up a collection of documents in proof of his innocence and connected them by explanation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21616,
+     "words": "Athanasius drew up a collection of documents"
+    },
+    {
+     "line": 21893,
+     "words": "I supposed that, after so many proofs of my"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Much of the work is by other hands: Egyptian bishops, Julius of Rome, the council of Sardica, emperors and others. Check whose voice any line is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21993,
+     "words": "The holy Council assembled at Alexandria out of"
+    },
+    {
+     "line": 23616,
+     "words": "Thus wrote the Council of Rome by Julius"
+    },
+    {
+     "line": 24865,
+     "words": "Constantine, Maximus, Augustus, to the people of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor places the collection after Athanasius's return in 346 and before Valens and Ursacius relapsed; the last two sections he dates about 358.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 21614,
+     "words": "After this latter date, and before the relapse"
+    },
+    {
+     "line": 21862,
+     "words": "The two concluding sections"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He offers his defence to people of sincere minds, asking them to stop listening to the accusers and denounce them; the contentious, he says, he can answer with proofs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21901,
+     "words": "I therefore thought it necessary to"
+    },
+    {
+     "line": 21904,
+     "words": "only to you, who are men of sincere minds"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "His enemies, though convicted, kept up their reports and wanted the whole matter tried again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21896,
+     "words": "as they are not yet abashed"
+    },
+    {
+     "line": 21899,
+     "words": "matter ought to be tried over again"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A personal defence made of documents with linking narrative. The editor says it does not directly concern matters of doctrine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21600,
+     "words": "is a personal defence by"
+    },
+    {
+     "line": 21602,
+     "words": "and does not directly concern matters of doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is the accused man's case. The charges and his opponents' doings reach the reader through documents and accounts he chose and arranged.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21630,
+     "words": "The method of defence now adopted by Athanasius"
+    },
+    {
+     "line": 21902,
+     "words": "make my defence unto you"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The order is not by date: the first part shows his acquittal, and the second goes back to earlier evidence from Constantine's time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21634,
+     "words": "to the composition of the Apology"
+    },
+    {
+     "line": 21639,
+     "words": "Hence the inversion of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "It preserves texts such as Julius's letter to Eusebius's party, the Sardican letters, Constantine's letters and the retraction by Ischyras.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22900,
+     "words": "I have read your letter"
+    },
+    {
+     "line": 24978,
+     "words": "To the Blessed pope"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The opening counts over three hundred bishops behind the Sardican verdict. The editor reports over 280 signatures, most added later while the letter circulated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21922,
+     "words": "favour received the suffrages of more than three hundred Bishops"
+    },
+    {
+     "line": 21700,
+     "words": "The signatures follow of over 280 bishops"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The edition's notes report that Gibbon doubted the recantation of Ursacius and Valens, from the differing tone of their two letters; he also gives Newman's answer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24704,
+     "words": "doubts the fact of this recantation on"
+    },
+    {
+     "line": 24706,
+     "words": "Newman explains that they treat Julius as"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He relies on earlier council proceedings and the Mareotic inquiry's reports, which he says his opponents tried to conceal and which Julius passed to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25908,
+     "words": "Therefore also they concealed the minutes of their proceedings"
+    },
+    {
+     "line": 25915,
+     "words": "sent them to Rome by the hands of their own friends"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Athanasius wrote in Greek; the volume's editor says he is fully sensitive to the fine points of Greek grammar. Some documents are labelled as translated from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "nothing in patristic Greek has been steadily resisted"
+    },
+    {
+     "line": 928,
+     "words": "seems to fade away; but generally speaking, Athanasius is fully"
+    },
+    {
+     "line": 24703,
+     "words": "A Translation from the Latin of a Letter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "English from Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson; the introduction lists the documents with probable dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Edited, with Prolegomena"
+    },
+    {
+     "line": 21647,
+     "words": "noted that while in the first part the documents follow"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction, lines 21585-21876, and the work's opening and close, lines 21893-21965 and 26198-26246"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Athanasius was chosen bishop",
+   "ref": "§6",
+   "lines": [
+    22141,
+    22212
+   ],
+   "anchor": {
+    "line": 22193,
+    "words": "Now that the whole multitude and all the people of the"
+   },
+   "speaker": "The bishops of Egypt, in their council letter",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Answering a charge of a secret election, they say the people clamoured for Athanasius for days and nights, and that a majority of bishops elected him publicly.",
+   "limit": "His electors defending their own act against a rival account, which they quote."
+  },
+  {
+   "id": "p2",
+   "label": "Catechumens and the mysteries in the inquiry",
+   "ref": "§83",
+   "lines": [
+    25877,
+    25917
+   ],
+   "anchor": {
+    "line": 25887,
+    "words": "Where were you,"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He argues the inquiry's own witnesses disprove the charge: catechumens said they were inside, but no offering could be made with catechumens present.",
+   "limit": "An argument in his own defence, assuming the practice as known. It also alleges threats and prompting of witnesses."
+  },
+  {
+   "id": "p3",
+   "label": "Julius: Rome should have been written to",
+   "ref": "§§34-35",
+   "lines": [
+    23471,
+    23614
+   ],
+   "anchor": {
+    "line": 23550,
+    "words": "Are you ignorant that the"
+   },
+   "speaker": "Julius, bishop of Rome, writing for a Roman council",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Julius says the bishops were proceeded against irregularly, that all should have been written to, and that custom required word to Rome first about Alexandria, appealing to Peter and Paul.",
+   "limit": "A Roman bishop's claim in a dispute with Eastern bishops, quoted by the man it favoured. It does not show the East accepted it."
+  },
+  {
+   "id": "p4",
+   "label": "Sardica deposes and excludes its opponents",
+   "ref": "§49",
+   "lines": [
+    24239,
+    24295
+   ],
+   "anchor": {
+    "line": 24262,
+    "words": "the holy Council has unanimously deposed them from the"
+   },
+   "speaker": "The council of Sardica, in its letter",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "The council declares Athanasius, Marcellus and Asclepas innocent, deposes named opponents, calls them anathema and forbids communion or letters with them.",
+   "limit": "One side's gathering; the letter itself says the Eastern bishops did not attend the trial.",
+   "read_with": "§48, on the Easterners' withdrawal"
+  },
+  {
+   "id": "p5",
+   "label": "Ursacius and Valens take it back",
+   "ref": "§58",
+   "lines": [
+    24695,
+    24762
+   ],
+   "anchor": {
+    "line": 24722,
+    "words": "Goodness, and in the presence of all the Presbyters our brethren"
+   },
+   "speaker": "Ursacius and Valens, in letters Athanasius quotes",
+   "questions": [],
+   "establishes": "They call the reports against Athanasius falsehoods, seek communion with him and anathematise Arius. Athanasius insists they were not compelled.",
+   "limit": "The editor's note records an old doubt about this retraction, and his introduction says Valens and Ursacius later relapsed."
+  },
+  {
+   "id": "p6",
+   "label": "Constantine threatens to remove him",
+   "ref": "§§59-60",
+   "lines": [
+    24808,
+    24853
+   ],
+   "anchor": {
+    "line": 24831,
+    "words": "you have hindered or excluded any who claim to be admitted into"
+   },
+   "speaker": "Athanasius, quoting part of Constantine's letter",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "After Athanasius refused to admit Arius, the emperor wrote ordering free admission and threatening to depose and remove him if he barred anyone.",
+   "limit": "Only a part of the letter is given. The account of how Eusebius procured it is Athanasius's."
+  },
+  {
+   "id": "p7",
+   "label": "Ischyras says he was forced to accuse",
+   "ref": "§§63-64",
+   "lines": [
+    24947,
+    25004
+   ],
+   "anchor": {
+    "line": 24990,
+    "words": "breaking of a cup or overturning of the Holy Table ever took place"
+   },
+   "speaker": "Athanasius, then Ischyras in a signed statement",
+   "questions": [],
+   "establishes": "Ischyras declares that no cup was broken or table overturned, that blows forced him to say so, and asks to be received; clergy witnessed the statement.",
+   "limit": "A document produced by the accused. The text next says the charges were nevertheless repeated."
+  },
+  {
+   "id": "p8",
+   "label": "Exiled bishops as witnesses to his case",
+   "ref": "§§89-90",
+   "lines": [
+    26198,
+    26246
+   ],
+   "anchor": {
+    "line": 26214,
+    "words": "he remained in his exile for two years"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He points to bishops who chose exile rather than reverse the verdict, allows that Liberius did not endure to the end, and puts Hosius's yielding down to threats, violence and old age.",
+   "limit": "A later addition about 358 by the editor's dating. It puts the best reading on two allies' giving way."
+  }
+ ]
+}

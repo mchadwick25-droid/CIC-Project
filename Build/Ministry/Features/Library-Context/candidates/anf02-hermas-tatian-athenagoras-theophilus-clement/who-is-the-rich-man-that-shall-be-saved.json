@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Who is the Rich Man that shall be saved?, by Clement of Alexandria",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--who-is-the-rich-man-that-shall-be-saved"
+ ],
+ "work_lines": [
+  56126,
+  57356
+ ],
+ "in_brief": "Clement of Alexandria explains the Gospel story of the rich man to rich people who despair of salvation. He argues that Christ asks them to cast out the soul's passions, use wealth for others and repent. Near the end comes a story about the apostle John.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as a work of Clement of Alexandria on the salvation of the rich man.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56130,
+     "words": "Clemens Alexandrinus on the Salvation"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "An editor's appended note links the tract to the calm for the churches under Commodus (180-192), when wealthy people were joining. This is his suggestion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 57372,
+     "words": "Under Commodus"
+    },
+    {
+     "line": 57390,
+     "words": "detected the great evil that began to threaten"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Clement says some rich people, hearing the saying about the camel carelessly, despair of salvation and give themselves wholly to the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56193,
+     "words": "despair of themselves as not destined to live"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He is concerned with rich people who have learned of the Saviour, and with how others should free them from groundless despair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56201,
+     "words": "things of the rich who have learned both the Saviour"
+    },
+    {
+     "line": 56208,
+     "words": "must first by the word relieve them of their groundless"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an extended explanation of the Gospel story of the rich man, quoted at length from Mark and then worked through.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56282,
+     "words": "These things are written in the Gospel according"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The volume's note says Clement quotes Mark 10:17-31 but does not always give Mark's exact words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56278,
+     "words": "Clement does not give always Mark"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Clement holds that Christ's words must not be heard \"carnally\": their hidden meaning has to be searched out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56289,
+     "words": "we must not listen to His utterances carnally"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He argues that wealth is an instrument, good or bad by its use, and that the command to sell concerns the passions of the soul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56506,
+     "words": "Such an instrument is wealth"
+    },
+    {
+     "line": 56517,
+     "words": "The renunciation, then, and selling of all possessions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He leaves a loftier meaning of the camel to be learned in an \"Exposition of first Principles and of Theology\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56870,
+     "words": "to be learned in the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Near the end he tells a story of the apostle John and a young robber, calling it no mere tale but a narrative handed down in memory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57248,
+     "words": "which is not a tale but a narrative"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The editors give the work a Greek title, and their notes discuss Greek readings; this volume prints it in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15027,
+     "words": "title of a practical treatise"
+    },
+    {
+     "line": 56133,
+     "words": "Translated by Rev. William Wilson"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "William Wilson translated it for the Ante-Nicene Fathers; a note says the translator drew largely on Charles Segaar's edition of 1816.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56133,
+     "words": "Translated by Rev. William Wilson"
+    },
+    {
+     "line": 56445,
+     "words": "has largely availed himself of the valuable edition"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A note on Segaar reports that only one manuscript, in the Vatican, carries the work, and that an edition of 1623 wrongly credited it to Origen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57445,
+     "words": "error in crediting it to Origen"
+    },
+    {
+     "line": 57447,
+     "words": "from which it is derived"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The notes show places where the manuscript is defective or corrupt and the translation rests on editors' corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56161,
+     "words": "This clause is defective in the"
+    },
+    {
+     "line": 56396,
+     "words": "which is corrupt. We have changed it"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Chapter 39 here says one carried away by sin after baptism \"is entirely rejected by God\", then says doors are open to the truly repentant. Read both together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57171,
+     "words": "is entirely rejected by God"
+    },
+    {
+     "line": 57173,
+     "words": "the doors are open, and the thrice-glad"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introductory note, lines 14713-15089; the work, lines 56126-57356; elucidations, lines 57361-57485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What \"sell what you have\" means",
+   "ref": "ch. 11-15",
+   "lines": [
+    56414,
+    56540
+   ],
+   "anchor": {
+    "line": 56416,
+    "words": "Sell thy possessions"
+   },
+   "speaker": "Clement, in his own voice",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Christ does not order property thrown away but passions about wealth removed. Without property no one could feed or clothe the needy. Wealth is an instrument for good or ill.",
+   "limit": "One teacher's reading of the command, argued against those who take it as an order to abandon property."
+  },
+  {
+   "id": "p2",
+   "label": "God helps willing souls",
+   "ref": "ch. 21",
+   "lines": [
+    56691,
+    56706
+   ],
+   "anchor": {
+    "line": 56696,
+    "words": "For God conspires with willing souls"
+   },
+   "speaker": "Clement, in his own voice",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "No one frees himself from passion alone; God's power is added to those who earnestly desire it, and God does not save the unwilling.",
+   "limit": "A short statement within this one argument. It is not a full account of grace and the will."
+  },
+  {
+   "id": "p3",
+   "label": "Leaving family for Christ",
+   "ref": "ch. 22-23",
+   "lines": [
+    56728,
+    56783
+   ],
+   "anchor": {
+    "line": 56733,
+    "words": "the still harder saying"
+   },
+   "speaker": "Clement, with imagined speeches by a father and by Christ",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The saying about hating family does not teach hatred; if a relative hinders faith, the believer should not agree with him but break the bond.",
+   "limit": "The speeches of a father and of the Saviour are Clement's imagined court case, not reports of real words."
+  },
+  {
+   "id": "p4",
+   "label": "Give without testing who deserves it",
+   "ref": "ch. 31-35",
+   "lines": [
+    56995,
+    57095
+   ],
+   "anchor": {
+    "line": 57039,
+    "words": "For it is possible you may be mistaken"
+   },
+   "speaker": "Clement, in his own voice",
+   "questions": [
+    "C10.S2",
+    "C4.S7",
+    "C10.S4"
+   ],
+   "establishes": "The rich should seek out those to help without judging worthiness; such giving buys an eternal dwelling, and those helped pray and care for the giver.",
+   "limit": "Counsel to the rich about giving to God's disciples. The trade language is the author's own and sits within his appeal to love."
+  },
+  {
+   "id": "p5",
+   "label": "God as Father and Mother; Christ's ransom",
+   "ref": "ch. 37",
+   "lines": [
+    57114,
+    57146
+   ],
+   "anchor": {
+    "line": 57122,
+    "words": "in His compassion to us He became"
+   },
+   "speaker": "Clement, in his own voice",
+   "questions": [
+    "C2.S2",
+    "C1.S3"
+   ],
+   "establishes": "God is love; in compassion he became Mother. The Son came down and gave himself as a ransom, so believers should not hoard goods from one another.",
+   "limit": "A brief, figurative passage in one author. Notes here report uncertain readings of the Greek."
+  },
+  {
+   "id": "p6",
+   "label": "Forgiveness and repentance after baptism",
+   "ref": "ch. 39-40",
+   "lines": [
+    57167,
+    57220
+   ],
+   "anchor": {
+    "line": 57173,
+    "words": "the doors are open, and the thrice-glad"
+   },
+   "speaker": "Clement, in his own voice",
+   "questions": [
+    "C4.S4",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "After baptism a sinner may return through true repentance, which means ceasing the sins; past sins God forgives, and passions are healed gradually with others' help.",
+   "limit": "The opening sentence on rejection is hard to square with what follows. One Alexandrian teacher's view, not a church's rule."
+  },
+  {
+   "id": "p7",
+   "label": "Set a man of God over yourself",
+   "ref": "ch. 41",
+   "lines": [
+    57222,
+    57244
+   ],
+   "anchor": {
+    "line": 57223,
+    "words": "who art pompous, and powerful, and rich"
+   },
+   "speaker": "Clement, in his own voice",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He urges the rich to choose a man of God as trainer, to hear his plain rebukes and have him pray for them.",
+   "limit": "Advice to the rich in this tract. It does not name an office or describe a fixed rite."
+  },
+  {
+   "id": "p8",
+   "label": "John and the young robber",
+   "ref": "ch. 42",
+   "lines": [
+    57246,
+    57335
+   ],
+   "anchor": {
+    "line": 57250,
+    "words": "tyrant's death, he returned to Ephesus"
+   },
+   "speaker": "Clement narrating, with words given to John and others",
+   "questions": [
+    "C4.S4",
+    "C14.S7"
+   ],
+   "establishes": "A baptised youth turns bandit captain; the aged apostle pursues him, offers his own life, and restores him to the church through repentance, prayer and fasting.",
+   "limit": "A story handed down and retold here as an example, with speeches. Clement gives it as true; it is not an eyewitness account."
+  }
+ ]
+}

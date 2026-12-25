@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/the-apology-of-rufinus-against-jerome-to-apronianus",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Rufinus's Apology against Jerome, addressed to Apronianus",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--the-apology-of-rufinus-against-jerome-to-apronianus"
+ ],
+ "work_lines": [
+  46229,
+  50867
+ ],
+ "in_brief": "Rufinus answers Jerome in two books during their quarrel over Origen. He states his faith, defends his translation of Origen, and argues that Jerome once held what he now condemns. It is one side of a bitter dispute.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Rufinus's answer in two books to Jerome's letter to Pammachius. The editor heads it as addressed to Apronianus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46233,
+     "words": "The Apology of Rufinus. Addressed to Apronianus, in Reply to Jerome"
+    },
+    {
+     "line": 46241,
+     "words": "In Two Books."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The nineteenth-century edition heads the work as written at Aquileia in AD 400.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46237,
+     "words": "Written at Aquileia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Rufinus says Apronianus had copied and forwarded to him the document sent from the East to Pammachius, and this answer arises from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46470,
+     "words": "I have read the document sent from the East"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says he had meant to keep silent but must reply, because many may be upset and silence would seem to admit the accusation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46503,
+     "words": "Nevertheless, a necessity, as it were, is laid upon me to reply"
+    },
+    {
+     "line": 46507,
+     "words": "lest by keeping silence I should seem to acknowledge the accusation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The editor says Jerome also wrote Rufinus a friendly letter, but Jerome's friends held it back and it never reached him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46337,
+     "words": "Had this letter reached Rufinus, the ensuing controversy would have been avoided."
+    },
+    {
+     "line": 46339,
+     "words": "him. It was sent through Pammachius, and he and Jerome’s other friends kept it back"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The editor says the two had been close friends in youth, fell out over disputes about Origen in Palestine, and were reconciled before Rufinus left in 397.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46247,
+     "words": "They had been close friends in early youth"
+    },
+    {
+     "line": 46255,
+     "words": "In the disputes about Origenism"
+    },
+    {
+     "line": 46258,
+     "words": "They were reconciled before Rufinus left Palestine in 397"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Rufinus calls Apronianus his son, asks him to take the case to Pammachius, and asks every reader to decide between the two writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50725,
+     "words": "It remains that every reader of this book should give his suffrage"
+    },
+    {
+     "line": 50729,
+     "words": "Also, my beloved son Apronianus, go to Pammachius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The editor says the work was sent only to a few friends of Rufinus, but parts reached Jerome's friends and were carried to Bethlehem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44312,
+     "words": "This Apology was only sent to a few friends of Rufinus"
+    },
+    {
+     "line": 44314,
+     "words": "Jerome’s friends and his brother Paulinian (493) carried them to Bethlehem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a defence that counter-attacks. The first book turns charges of doctrinal error back on Jerome; the second answers his other accusations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48887,
+     "words": "In the first book of my Apology I have dealt with the accusations of dogmatic error"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "This is one party's case. The editor judges Jerome's defence mainly valid, yet finds Rufinus's charge about the Ephesians commentary substantially made out, though pressed too far.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46292,
+     "words": "In the main Jerome’s defence was valid."
+    },
+    {
+     "line": 46300,
+     "words": "appealed (Ep. lxxxiv, 2) the views which he now denounced; and the charge, though urged too far, is substantially made out."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Rufinus at times writes speeches in Jerome's voice, saying what he takes Jerome's position to mean. These are not Jerome's own words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 48645,
+     "words": "Then you speak thus to us: “O multitude of the faithful"
+    },
+    {
+     "line": 50386,
+     "words": "Now you are yourself saying: “Every one has been under a mistake"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Rufinus builds much of his case on quotations, from his own prefaces and from Jerome's writings, especially the commentary on Ephesians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46896,
+     "words": "superfluous to insert these passages from my Prefaces"
+    },
+    {
+     "line": 50650,
+     "words": "I shewed from those very Commentaries of his"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor says Jerome answered in two books addressed to Pammachius and Marcella in 402, then added a third after receiving Rufinus's full text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44318,
+     "words": "was addressed to Pammachius and Marcella a.d. 402."
+    },
+    {
+     "line": 54323,
+     "words": "The two first books formed a complete whole"
+    },
+    {
+     "line": 44354,
+     "words": "Jerome in his answer written"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Rufinus wrote in Latin, in a dispute about turning Greek writings into Latin; he says his Latin writing had grown dull through long neglect.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46858,
+     "words": "of writing Latin had grown dull through the neglect of nearly thirty"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This English text is by William Henry Fremantle, with notes, in a volume of the Nicene and Post-Nicene Fathers whose preface is dated 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43991,
+     "words": "Translated with Prolegomena and Notes,"
+    },
+    {
+     "line": 691,
+     "words": "Apology against Jerome,"
+    },
+    {
+     "line": 725,
+     "words": "July 12, 1892."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The closing sections were added later: Rufinus says a brother from Rome, helping him revise, noticed a point the defence had passed over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50787,
+     "words": "After this Apology had been written, one of the brethren"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "editor's opening note (lines 46245-46345) and Life and Works of Rufinus (lines 44003-44823), for manuscripts of the Apology"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Rufinus breaks his silence",
+   "ref": "Book I, ch. 1-3",
+   "lines": [
+    46470,
+    46553
+   ],
+   "anchor": {
+    "line": 46503,
+    "words": "Nevertheless, a necessity, as it were, is laid upon me"
+   },
+   "speaker": "Rufinus, writing to Apronianus",
+   "questions": [],
+   "establishes": "How Rufinus presents his reply: a reluctant answer to an attack on a man who had praised Jerome.",
+   "limit": "His own account of his motives, written in the heat of the quarrel."
+  },
+  {
+   "id": "p2",
+   "label": "Rufinus's creed and the resurrection of this flesh",
+   "ref": "Book I, ch. 4-9",
+   "lines": [
+    46558,
+    46790
+   ],
+   "anchor": {
+    "line": 46618,
+    "words": "particular pronoun at the place where it delivers the resurrection"
+   },
+   "speaker": "Rufinus, stating his own faith and quoting Jerome once",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Rufinus professes the Trinity and a bodily resurrection, and reports that Aquileia's creed says 'this flesh', with a sign of the cross on the forehead.",
+   "limit": "A defence against a charge of heresy by the accused. The creed custom is his report of one church."
+  },
+  {
+   "id": "p3",
+   "label": "How and why he translated Origen",
+   "ref": "Book I, ch. 11-16",
+   "lines": [
+    46834,
+    47128
+   ],
+   "anchor": {
+    "line": 46857,
+    "words": "that I had no practice in this style of composition"
+   },
+   "speaker": "Rufinus, quoting his own earlier prefaces",
+   "questions": [],
+   "establishes": "Macarius pressed him to translate. He says he dropped or changed passages he judged falsified, and added only Origen's own words from elsewhere.",
+   "limit": "His defence of his method. The claim that heretics had altered Origen's books is his, and was disputed."
+  },
+  {
+   "id": "p4",
+   "label": "Jerome's own words on the restoration of all",
+   "ref": "Book I, ch. 41-44",
+   "lines": [
+    48498,
+    48727
+   ],
+   "anchor": {
+    "line": 48537,
+    "words": "I have given you one instance in which he has expressed his own opinion"
+   },
+   "speaker": "Rufinus, quoting Jerome's Ephesians commentary and then speaking in Jerome's voice",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "Rufinus argues from quoted passages that Jerome had taught that all, even the fallen angel, would be restored.",
+   "limit": "An opponent's selection. The long speech near the end is Rufinus's invention, not Jerome's words.",
+   "read_with": "Jerome's Apology, Book I, in the same volume"
+  },
+  {
+   "id": "p5",
+   "label": "Rufinus weighs belief in a final restoration",
+   "ref": "Book II, ch. 9 (second numbering)",
+   "lines": [
+    49315,
+    49344
+   ],
+   "anchor": {
+    "line": 49328,
+    "words": "that God’s providence which governs all things is just"
+   },
+   "speaker": "Rufinus, addressing Jerome",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "Rufinus says a view of final restoration after long punishment, held to defend God's justice, seems to him to contain little impiety.",
+   "limit": "He speaks of views he attributes to Jerome and leaves their truth to God. It is not a profession of them."
+  },
+  {
+   "id": "p6",
+   "label": "Jerome's dream, his oath and pagan books",
+   "ref": "Book II, ch. 6-8 (second numbering)",
+   "lines": [
+    49076,
+    49313
+   ],
+   "anchor": {
+    "line": 49113,
+    "words": "Accordingly I made oath and called upon His name"
+   },
+   "speaker": "Rufinus, quoting Jerome's letter on virginity",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Rufinus charges that Jerome swore in a dream never to read pagan books, yet went on quoting them, having them copied and teaching them.",
+   "limit": "A hostile witness on a rival. The teaching and copying are Rufinus's allegations.",
+   "read_with": "Jerome's Apology in the same volume"
+  },
+  {
+   "id": "p7",
+   "label": "Against Jerome's new translation from the Hebrew",
+   "ref": "Book II, ch. 32-35",
+   "lines": [
+    50260,
+    50406
+   ],
+   "anchor": {
+    "line": 50300,
+    "words": "the history of Susanna, which gave a lesson of chastity"
+   },
+   "speaker": "Rufinus, addressing Jerome",
+   "questions": [
+    "C5.S1a",
+    "C5.S3b"
+   ],
+   "establishes": "Rufinus defends the Greek version of the Seventy as apostolic and objects that Jerome removed Susanna and the hymn of the three children.",
+   "limit": "One side of the dispute. His account of the apostles handing down the books is argument, not independent evidence."
+  }
+ ]
+}

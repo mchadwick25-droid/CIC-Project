@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/select-demonstrations-of-aphrahat",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Aphrahat, Select Demonstrations (eight of the Persian Sage's treatises)",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--select-demonstrations-of-aphrahat"
+ ],
+ "work_lines": [
+  24525,
+  28630
+ ],
+ "in_brief": "Eight of the treatises of the Persian Sage, known as Aphrahat, written in Syriac and dated by himself to what the editor reads as 337 and 344. They teach faith, the single life, resurrection, pastoral duty and endurance under persecution, and include sharp argument against Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor says early manuscripts call the author the Persian Sage, or Mar Jacob the Persian Sage. The name Aphrahat does not emerge until the tenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12983,
+     "words": "are described as composed by"
+    },
+    {
+     "line": 12994,
+     "words": "the true name of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says the works were long ascribed to Jacob, Bishop of Nisibis, and argues that Jacob lived too early to be their author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12991,
+     "words": "ascribed for many hundred years"
+    },
+    {
+     "line": 13165,
+     "words": "Nisibis is thus too early to be the author of them"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editor holds that the author was a cleric and very probably a bishop, of the monastery of Mar Mathai. The latter rests on a late manuscript, and one key reading is disputed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13306,
+     "words": "have been written by one of lower rank than that of Bishop"
+    },
+    {
+     "line": 13343,
+     "words": "accept the late, but internally probable"
+    },
+    {
+     "line": 13309,
+     "words": "is disputed; for"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The author says he wrote the first ten discourses in the year 648 of Alexander's era and the other twelve in 655. The editor reads these as 337 and 344.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28556,
+     "words": "The first ten I wrote in the six hundred and"
+    },
+    {
+     "line": 28561,
+     "words": "in the years 337 and 344"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The inquirer's letter and the first discourse form an exchange with a single correspondent. The author later expects brethren, monks and the faithful to read the first ten as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24589,
+     "words": "I have received thy letter, my beloved"
+    },
+    {
+     "line": 27081,
+     "words": "learn thou and the brethren, the monks, and the faithful"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first discourse answers a correspondent who asks what the Christian faith is, what it rests on and what works it requires.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24565,
+     "words": "namely, concerning our faith; how it is"
+    },
+    {
+     "line": 24589,
+     "words": "I have received thy letter, my beloved"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The set is an alphabetical series of treatises in letter form, each beginning with the next letter of the Syriac alphabet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13001,
+     "words": "after the number of the letters of the Syriac alphabet"
+    },
+    {
+     "line": 28554,
+     "words": "These twenty-two"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author says he wrote according to the thought of all the Church, while allowing that other sages may put some things differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28565,
+     "words": "not written according to the thought of one man"
+    },
+    {
+     "line": 28575,
+     "words": "those sages have spoken well"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In the discourse on wars he holds that the kingdom of the children of Esau, which the editor's note reads as Rome, will not be conquered by the gathering forces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25581,
+     "words": "that the Kingdom of the children of Esau"
+    },
+    {
+     "line": 25414,
+     "words": "according to Rabinical doctrine, as descendants of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The author wrote in Syriac, and the editor describes him as a Persian by nation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12978,
+     "words": "Persian, in an age when Zoroastrianism was the religion of Persia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This volume gives eight of the discourses, translated by A. E. Johnston from Parisot's Syriac text of 1894 and revised by the editor, John Gwynn (1898).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10499,
+     "words": "The selections from the Demonstrations of"
+    },
+    {
+     "line": 10506,
+     "words": "I have, however, revised them throughout"
+    },
+    {
+     "line": 13681,
+     "words": "eight have been selected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor reports three early Syriac manuscripts, of the fifth and sixth centuries, and an Armenian version containing nineteen of the discourses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13071,
+     "words": "of which it comprises"
+    },
+    {
+     "line": 13078,
+     "words": "The oldest extant"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The opening of the inquirer's letter is lost in Syriac. The editor supplies it from the Armenian translation by way of a Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24553,
+     "words": "to this point is lost in the Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Parts of this selection argue sharply against Jews. The discourse on Christ is framed as a reply to Jewish objections to calling Jesus God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27100,
+     "words": "a reply against the Jews, who blaspheme"
+    },
+    {
+     "line": 27539,
+     "words": "because the Jews pride themselves"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's dissertation on Aphrahat, lines 12970-13546: the place rests on the editor's argument about Mar Mathai near Nineveh, given in c3"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith as a building and the works it asks for",
+   "ref": "Demonstration I, sections 3-4",
+   "lines": [
+    24619,
+    24668
+   ],
+   "anchor": {
+    "line": 24620,
+    "words": "For first a man believes, and when he believes"
+   },
+   "speaker": "Aphrahat",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith rests on Christ the Stone and grows through love and hope to justification; fasting, prayer, love, alms and other virtues are required with it.",
+   "limit": "One teacher's answer to one inquirer, in an extended building image."
+  },
+  {
+   "id": "p2",
+   "label": "Daniel's kingdoms and the coming war",
+   "ref": "Demonstration V, sections 24-25",
+   "lines": [
+    25569,
+    25631
+   ],
+   "anchor": {
+    "line": 25578,
+    "words": "be delivered up into the hand of the hosts that are gathered together"
+   },
+   "speaker": "Aphrahat",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He expects the kingdom of the children of Esau to be kept safe for Christ, and asks his reader to pray for peace for God's people.",
+   "limit": "His reading of Daniel in one crisis; he says nothing was revealed to him. Identifying Esau with Rome follows the editor's note.",
+   "read_with": "Sections 1-6, lines 25019-25162"
+  },
+  {
+   "id": "p3",
+   "label": "Single life for monks and virgins",
+   "ref": "Demonstration VI, sections 4-7",
+   "lines": [
+    25835,
+    25961
+   ],
+   "anchor": {
+    "line": 25840,
+    "words": "Woman then ought to dwell with woman, and man"
+   },
+   "speaker": "Aphrahat",
+   "questions": [
+    "C8.S5",
+    "C8.S2"
+   ],
+   "establishes": "He tells solitary men and women not to share a house, praises virginity, calls woman the weapon of Satan, and gives virgins words of refusal.",
+   "limit": "One author's counsel to the unmarried, with harsh generalisations about women. The virgin's reply is words he puts in her mouth."
+  },
+  {
+   "id": "p4",
+   "label": "With what body the dead will rise",
+   "ref": "Demonstration VIII, sections 1-4",
+   "lines": [
+    26377,
+    26457
+   ],
+   "anchor": {
+    "line": 26408,
+    "words": "also the body that was laid in the earth is that which shall rise"
+   },
+   "speaker": "Aphrahat, quoting objectors in order to answer them",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Against those who say the risen receive only a heavenly body, he argues from Paul's seed that the buried body rises and is changed.",
+   "limit": "His argument in a dispute he reports; the objectors' words are given only as he states them."
+  },
+  {
+   "id": "p5",
+   "label": "Bad shepherds and good",
+   "ref": "Demonstration X, sections 3-6",
+   "lines": [
+    26910,
+    27010
+   ],
+   "anchor": {
+    "line": 26915,
+    "words": "O foolish pastors, with the wool of the sheep"
+   },
+   "speaker": "Aphrahat, largely in the words of the prophets and Gospels",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He warns pastors against feeding themselves and taking bribes, and asks them not to set covetous or foolish leaders over the flock.",
+   "limit": "An exhortation to leaders; it shows the ideal and the warning, not how often either was met."
+  },
+  {
+   "id": "p6",
+   "label": "Why call Jesus God",
+   "ref": "Demonstration XVII, sections 1-6",
+   "lines": [
+    27097,
+    27200
+   ],
+   "anchor": {
+    "line": 27112,
+    "words": "that while we grant to them that He is man"
+   },
+   "speaker": "Aphrahat; the opening quotes the Jewish objection in order to answer it",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He answers that scripture gives the names God and Son to people, and says Christians are sure Jesus is God and the Son of God.",
+   "limit": "A defence written for Christian use against Jewish objections; it is not a Jewish account of the dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Comfort for the persecuted",
+   "ref": "Demonstration XXI, sections 21-23",
+   "lines": [
+    27920,
+    27992
+   ],
+   "anchor": {
+    "line": 27986,
+    "words": "The Churches were overthrown and uprooted"
+   },
+   "speaker": "Aphrahat",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He offers Jesus and the persecuted righteous as comfort to those persecuted now, recalls Diocletian's persecution in the West, and says many are slain in his own days.",
+   "limit": "A contemporary's brief notice within a consoling discourse; it gives no numbers or places for his own region."
+  },
+  {
+   "id": "p8",
+   "label": "Judgment, reward and penalty by degrees",
+   "ref": "Demonstration XXII, sections 17-23",
+   "lines": [
+    28354,
+    28465
+   ],
+   "anchor": {
+    "line": 28435,
+    "words": "Also in respect of penalty, I say that all men are not equal"
+   },
+   "speaker": "Aphrahat",
+   "questions": [
+    "C3.S1",
+    "C3.S7"
+   ],
+   "establishes": "He teaches that the perfected righteous and the gravest wicked do not come to judgment, that others are judged, and that rewards and penalties differ by works.",
+   "limit": "One author's scheme, built from scripture. He places nations that do not know God among those returned to Sheol without judgment."
+  }
+ ]
+}

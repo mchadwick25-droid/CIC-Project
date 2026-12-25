@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-good-of-marriage",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On the Good of Marriage (Augustine)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-good-of-marriage"
+ ],
+ "work_lines": [
+  32353,
+  33783
+ ],
+ "in_brief": "Augustine's treatise holding that marriage is a real good, though continence is a better one. It names offspring, faithfulness and the sacrament as marriage's goods, rules out remarriage while a spouse lives, and defends the married holy men and women of the Old Testament.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. The headnote says his Retractations and his work on Genesis refer to this book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32385,
+     "words": "This work we learn to have been"
+    },
+    {
+     "line": 32403,
+     "words": "This very work is referred to"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The headnote says it was finished about 401; a list in the NPNF's first volume gives it 400.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32385,
+     "words": "This work we learn to have been"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2591,
+     "words": "De bono conjugali adv. Jovinianum (400)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The headnote says it answered what remained of Jovinian's teaching, and aimed to praise virginity without seeming to condemn marriage, a charge said to touch Jerome's reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32366,
+     "words": "treatise, and the following, were written"
+    },
+    {
+     "line": 32379,
+     "words": "Jovinian, but was said to have attempted"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a moral treatise arguing a question about marriage, paired by the headnote with the treatise on virginity that follows it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32382,
+     "words": "speaking of the superiority of Virginity, he"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Its closing sections speak to Christians: advice to those who have wives, to the widowed and others who have vowed continence, and to young virgins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33727,
+     "words": "But those of ours who"
+    },
+    {
+     "line": 33755,
+     "words": "Boys also and virgins"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author holds that marriage and continence are both good and continence the better; marriage is not merely a lesser evil than fornication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32784,
+     "words": "but marriage and continence are two"
+    },
+    {
+     "line": 33593,
+     "words": "The right question"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He sums up marriage's goods as offspring, faithfulness and sacrament; among God's people the sacrament forbids remarriage while the other spouse lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33658,
+     "words": "Therefore the good of"
+    },
+    {
+     "line": 33686,
+     "words": "are goods, on account of which marriage"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It answers Manichees and others who accused the Old Testament fathers of lust because they had several wives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33709,
+     "words": "And, the case being thus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Edition footnotes quote Augustine's later Retractations qualifying this work, including what he said about lawful intercourse and lust, and about Abraham's readiness to lose his son.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33161,
+     "words": "it was meant that the good and"
+    },
+    {
+     "line": 33625,
+     "words": "I do not quite approve this"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "To explain why a man might once have several wives but not a woman several husbands, he argues from the ruling and the subject, likening it to masters and slaves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33236,
+     "words": "For by a secret law of nature"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The author leaves open whether, without sin, the first humans would have had children by intercourse or in some other way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32485,
+     "words": "intercourse, in some other way, had they not sinned"
+    },
+    {
+     "line": 32526,
+     "words": "quality. Of these opinions which be true"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin, under the title De Bono Conjugali.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32359,
+     "words": "De Bono Conjugali."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is C. L. Cornish's English translation, with a notice by the Oxford Library editors asking readers to keep in view the age it was written in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32361,
+     "words": "Translated by Rev. C. L. Cornish"
+    },
+    {
+     "line": 32433,
+     "words": "In estimating the work and the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The argument works through scripture, above all Paul's counsel on marriage and the unmarried.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32974,
+     "words": "What therefore he says"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the headnote, notice and treatise, lines 32353-33783"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why marriage is good: children and companionship",
+   "ref": "Secs. 1-3",
+   "lines": [
+    32452,
+    32571
+   ],
+   "anchor": {
+    "line": 32546,
+    "words": "not to me to be merely on account of"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Husband and wife are the first bond of human society; marriage is good for children and also for companionship, which lasts in the old and childless.",
+   "limit": "One author's theology of marriage; it describes an ideal, not how couples lived."
+  },
+  {
+   "id": "p2",
+   "label": "Faithfulness, sex and divorce",
+   "ref": "Secs. 4-7",
+   "lines": [
+    32576,
+    32766
+   ],
+   "anchor": {
+    "line": 32697,
+    "words": "temptation of Satan, by reason of incontinence"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Spouses owe each other sex and fidelity; intercourse beyond procreation is a pardonable fault, a union that works to prevent births is not marriage, and even an injured husband seemingly may not remarry.",
+   "limit": "He questions some points rather than settling them, and notes that Roman and other peoples' divorce laws differ from the church's rule."
+  },
+  {
+   "id": "p3",
+   "label": "Two goods: marriage and continence",
+   "ref": "Secs. 8-11",
+   "lines": [
+    32771,
+    32938
+   ],
+   "anchor": {
+    "line": 32871,
+    "words": "aware of some that murmur"
+   },
+   "speaker": "The author, answering an objection",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Continence is better, yet marriage is no sin; asked who would continue the race if all abstained, he answers that God's city would fill sooner.",
+   "limit": "An argument for a ranking; the objectors are quoted only briefly."
+  },
+  {
+   "id": "p4",
+   "label": "Many wives then, one wife now",
+   "ref": "Secs. 20-21",
+   "lines": [
+    33232,
+    33310
+   ],
+   "anchor": {
+    "line": 33261,
+    "words": "on this account the Sacrament of marriage"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S6",
+    "C8.S2",
+    "C8.S4"
+   ],
+   "establishes": "The patriarchs' many wives and today's single marriage are read as signs; a twice-married man is not ordained, though second marriage was no sin.",
+   "limit": "A symbolic explanation; the rule on ordination is reported with a reference to some who apply it more strictly."
+  },
+  {
+   "id": "p5",
+   "label": "An obedient wife above a disobedient virgin",
+   "ref": "Secs. 29-30",
+   "lines": [
+    33569,
+    33618
+   ],
+   "anchor": {
+    "line": 33613,
+    "words": "even as we have known"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Virginity is a greater good than marriage, but obedience is greater than either; he says he has known many consecrated virgins who were talkative, drunken or proud.",
+   "limit": "A comparison of virtues with a warning to virgins; the complaint about them is a general one by one writer."
+  },
+  {
+   "id": "p6",
+   "label": "The summary: offspring, faith, sacrament",
+   "ref": "Sec. 32",
+   "lines": [
+    33658,
+    33704
+   ],
+   "anchor": {
+    "line": 33674,
+    "words": "Therefore that marriage takes place for the sake"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Childlessness does not loose a Christian marriage, any more than a cleric's ordination is lost when no congregation follows; continence is still better now.",
+   "limit": "A compact statement of this author's position, supported from Paul."
+  }
+ ]
+}

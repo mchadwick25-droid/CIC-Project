@@ -1,0 +1,374 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf101-augustine-confessions-letters/letters-of-st-augustin-the-general-correspondence",
+ "file": "npnf101_augustine-confessions-letters.xml",
+ "title": "Augustine's general letters",
+ "row_ids": [
+  "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-general-correspondence"
+ ],
+ "work_lines": [
+  21892,
+  57638
+ ],
+ "in_brief": "A large selection of Augustine's letters outside the Jerome, Donatist and Pelagian groups, in Cunningham's English. Some are written to him by others. They answer questions on custom, baptism, prayer, war and church order. The translation is a selection, and the editor lists kinds of letters he left out.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote most of these letters; some are addressed to him by others, such as those from Nebridius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22318,
+     "words": "To Augustin Nebridius Sends"
+    },
+    {
+     "line": 21903,
+     "words": "Augustin Sends Greeting"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Schaff's introduction says the Benedictine editors give 270 letters, including letters to Augustine, in order from 386 to 429.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2058,
+     "words": "second volume, give two hundred and seventy"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The edition keeps the Benedictine order but says whether each assigned date can be accepted as accurate matters less, since that order is the usual way to cite.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21813,
+     "words": "the date assigned by the Benedictine editors can be accepted as"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The editor's preface says many letters are ecclesiastical and theological, and would in his day have appeared as pamphlets or lectures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21779,
+     "words": "Letters of Augustin. A large number of them are ecclesiastical and"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The recipients vary widely. They include a questioner named Januarius, the widow Proba, Celestine of Rome and a fellow bishop asking about danger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29868,
+     "words": "To His Beloved Son Januarius"
+    },
+    {
+     "line": 44919,
+     "words": "a Devoted Handmaid of God, Bishop Augustin"
+    },
+    {
+     "line": 54431,
+     "words": "Due Affection, Augustin Sends Greeting"
+    },
+    {
+     "line": 56046,
+     "words": "To His Holy Brother and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Many letters answer requests. Here Januarius has sent questions, Proba has asked about prayer, and Honoratus has asked what to do amid present dangers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29873,
+     "words": "1. In regard to the questions which you have"
+    },
+    {
+     "line": 44925,
+     "words": "1. Recollecting your request and my promise"
+    },
+    {
+     "line": 56053,
+     "words": "earned exemption from the burden which you have imposed upon me"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The letters give Augustine's side. Where he reports a question or an objection, the words may be another's, as with arguments of Porphyry relayed to him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40820,
+     "words": "moreover, some other things, which they might call a selection of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "A translator's note on Letter XCI says a play on words lies in the Latin original and is necessarily lost in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37326,
+     "words": "Here culminates in the original a play upon words"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is J.G. Cunningham's translation. The second volume's note says 160 of 272 letters were translated in the selection, following the Benedictine edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21712,
+     "words": "Translated by the Rev. J. G. Cunningham"
+    },
+    {
+     "line": 21842,
+     "words": "Of the two hundred and"
+    },
+    {
+     "line": 21844,
+     "words": "works, one hundred and sixty are translated in this"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "In the later volume the selection omits almost all letters on Donatism, Pelagianism and the Trinity, long treatise-like letters, and many smaller ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21853,
+     "words": "I. Almost all the letters referring to the Donatist"
+    },
+    {
+     "line": 21871,
+     "words": "IV. Almost all those which in design, style,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Letter CCXIII is a record of proceedings, with the congregation's shouts counted; Augustine says the church's notaries were writing down what was said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55329,
+     "words": "“The notaries of the church are, as you observe,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A note to Letter CCIX says arguments can be made on both sides about its genuineness, and that it is found in only one manuscript.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 54427,
+     "words": "used on both sides in regard to the genuineness of this letter,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface (lines 21716-21886) and the headings of the letters; Hippo appears in some letters but not for all"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ambrose's rule on local customs, and daily communion",
+   "ref": "Letter LIV, chs. 1-3",
+   "lines": [
+    29871,
+    30011
+   ],
+   "anchor": {
+    "line": 29933,
+    "words": "visit Rome, I fast on Saturday; when I am here, I do not"
+   },
+   "speaker": "Augustine, quoting Ambrose and two imagined disputants",
+   "questions": [
+    "C7.S6",
+    "C7.S2",
+    "C7.S8"
+   ],
+   "establishes": "Augustine separates what Scripture or the whole church holds from customs that vary, reports Ambrose's advice to follow the local church, and weighs daily reception of the Eucharist.",
+   "limit": "His advice to one inquirer; Ambrose's words are as Augustine recalls them. The apostolic or conciliar origin of unwritten practices is his argument."
+  },
+  {
+   "id": "p2",
+   "label": "Infant baptism, sponsors and inherited guilt",
+   "ref": "Letter XCVIII",
+   "lines": [
+    39939,
+    40151
+   ],
+   "anchor": {
+    "line": 40110,
+    "words": "by all who take pleasure in their baptism, and through whose holy"
+   },
+   "speaker": "Augustine, quoting Boniface's questions",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "Augustine answers Boniface: the Spirit, not the sponsor's faith alone, gives new birth; baptism cancels guilt from Adam; later heathen rites by parents do not restore it.",
+   "limit": "His theological answer to one bishop's questions; the practice of others presenting orphans and slaves' children is what he says sometimes happens."
+  },
+  {
+   "id": "p3",
+   "label": "What became of those who lived before Christ?",
+   "ref": "Letter CII, Question II",
+   "lines": [
+    40818,
+    41040
+   ],
+   "anchor": {
+    "line": 40923,
+    "words": "saved by Him, in whatever time and place he may have lived"
+   },
+   "speaker": "Augustine, quoting an objector's questions",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "Augustine answers an objection drawn from Porphyry: whoever believed in Christ and lived piously, in any age or place, was saved by him.",
+   "limit": "The note here says he later explained one sentence on foreknowledge after Semipelagians used it; read the passage with that correction."
+  },
+  {
+   "id": "p4",
+   "label": "Why pray when God already knows?",
+   "ref": "Letter CXXX, chs. 8-9",
+   "lines": [
+    45293,
+    45425
+   ],
+   "anchor": {
+    "line": 45375,
+    "words": "requires us to ask not that thereby our wish may be intimated to"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Augustine tells Proba that prayer is not to inform God but to exercise and enlarge desire, and that set hours revive it amid other cares.",
+   "limit": "Spiritual advice to one widow at her request; it includes symbolic readings of fish, egg and bread that he offers tentatively."
+  },
+  {
+   "id": "p5",
+   "label": "A soldier can please God",
+   "ref": "Letter CLXXXIX",
+   "lines": [
+    53745,
+    53808
+   ],
+   "anchor": {
+    "line": 53794,
+    "words": "your desire; war should be waged only as a necessity"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Augustine tells Boniface, a military man, that one can please God as a soldier, that war should be waged to obtain peace, and that mercy is due the captive.",
+   "limit": "Counsel written in haste to one man fighting barbarians; it is not a full treatise on war."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop he chose oppresses his people",
+   "ref": "Letter CCIX",
+   "lines": [
+    54443,
+    54646
+   ],
+   "anchor": {
+    "line": 54514,
+    "words": "did not leave altogether unpunished offences which behoved"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Augustine admits he imprudently put forward young Antonius for Fussala, describes charges of extortion and oppression and a partial sentence, and asks Celestine's help.",
+   "limit": "Augustine's account in an appeal; Antonius's words reach us only as Augustine reports them, and the letter's genuineness is noted as debatable."
+  },
+  {
+   "id": "p7",
+   "label": "Choosing Eraclius as successor",
+   "ref": "Letter CCXIII",
+   "lines": [
+    55254,
+    55449
+   ],
+   "anchor": {
+    "line": 55301,
+    "words": "now intimate to all here my desire, which I believe to be also the"
+   },
+   "speaker": "Augustine and the congregation, as recorded",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Augustine names a successor before the congregation to prevent disputes, the people acclaim him, and he asks to pass people's business to Eraclius so he can study Scripture.",
+   "limit": "A record of one church on one day; it shows Augustine's proposal and recorded assent, not a general rule of election."
+  },
+  {
+   "id": "p8",
+   "label": "Should clergy flee the invaders?",
+   "ref": "Letter CCXXVIII",
+   "lines": [
+    56050,
+    56443
+   ],
+   "anchor": {
+    "line": 56097,
+    "words": "clergy, and laity, is alike, let not those who depend upon the aid"
+   },
+   "speaker": "Augustine, quoting Honoratus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Augustine says ministers should not leave people who need them: flee only if singled out while others can serve, or if no congregation remains.",
+   "limit": "His advice to Honoratus, who had argued otherwise; he says Honoratus need not follow it if he finds better."
+  }
+ ]
+}

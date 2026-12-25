@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/from-the-metrical-poems-of-gregory-theologus-on-the-canon-of",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Gregory Theologus: a poem on which books of Scripture to read",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--from-the-metrical-poems-of-gregory-theologus-on-the-canon-of"
+ ],
+ "work_lines": [
+  44052,
+  44073
+ ],
+ "in_brief": "A short list of the books of Scripture, taken from a Greek poem under Gregory's name and printed in English prose. The English cuts the Old Testament names and gives an editorial summary in brackets. Revelation is not named. The Greek poem is held separately.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this under Gregory Theologus. The held Migne volume of Gregory of Nazianzus, whose title calls him Gregorius Theologus, carries the matching Greek poem.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44054,
+     "words": "From the Metre Poems of St. Gregory"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 1,
+     "words": "S. P. N. Gregorii Theologi, archiepiscopi Constantinopolitani"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 37722,
+     "words": "Περὶ τῶν γνησίων βιδλίων τῆς θεοπνεύστου"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It comes from a verse list of the books of Scripture. The English is prose, and replaces the Old Testament names with a bracketed editorial summary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44054,
+     "words": "From the Metre Poems of St. Gregory"
+    },
+    {
+     "line": 44062,
+     "words": "then follow the names of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The passage gives its reason at the start: many harmful writings have been spread about, so the reader should not let other books lead the mind astray.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44060,
+     "words": "Let not other books seduce your mind"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "In the Greek poem the speaker offers the approved number of books to someone addressed as friend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 37768,
+     "words": "ὦ φίλ᾽, ἀριθμόνε"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "This is a statement of which books are genuine. It closes by telling the reader not to count any book outside the list as genuine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44071,
+     "words": "If there is any beside"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The poem is in Greek. The English here is a translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 37927,
+     "words": "δύω χαὶ εἴχοσι βίθλους"
+    },
+    {
+     "line": 44056,
+     "words": "I have supplied a translation from Beveridge"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Percival's Nicene and Post-Nicene Fathers volume. The footnote says the translator set aside Johnson's version and translated from Beveridge; the piece is also in Aristenus's Epitome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "Henry R. Percival, M.A.,"
+    },
+    {
+     "line": 44056,
+     "words": "Not being satisfied with"
+    },
+    {
+     "line": 44058,
+     "words": "found in Aristenus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Canon 2 of the Council in Trullo, printed in this volume, approves canons of several fathers by name, Gregory Theologus among them. The editor calls such rulings non-conciliar in origin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26731,
+     "words": "we set our seal likewise upon all"
+    },
+    {
+     "line": 26747,
+     "words": "of Gregory Theologus; of"
+    },
+    {
+     "line": 42335,
+     "words": "are expressly approved by name"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor says the Old Testament list omits Esther and the deutero-canonical books. Twenty-two books are counted, matching the Hebrew letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44063,
+     "words": "Esther is omitted, one Esdras"
+    },
+    {
+     "line": 44064,
+     "words": "Thus there are twenty-two books"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Revelation is not named. The editor thinks calling John the one who entered heaven seems to imply that the writer knew it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44068,
+     "words": "This seems to imply a"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor notes that the volume's canon lists differ, though all had approval from Trullo and the Seventh Council, and concludes the approval was general, not specific.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44097,
+     "words": "different canons of Holy Scripture"
+    },
+    {
+     "line": 44100,
+     "words": "there seems but one conclusion possible"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the section and its footnotes, lines 44052-44073; the appendix title page and prefatory note, lines 42290-42350; the Greek poem in the Migne volume, lines 37715-38050"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory's list of the books to be read",
+   "ref": "Appendix, VII",
+   "lines": [
+    44052,
+    44073
+   ],
+   "anchor": {
+    "line": 44060,
+    "words": "Let not other books seduce your mind"
+   },
+   "speaker": "Gregory Theologus, in the editor's prose translation with bracketed summaries",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "A count of twenty-two Old Testament books and a New Testament of four Gospels, Acts, fourteen letters of Paul and seven catholic letters; anything else is not genuine.",
+   "limit": "One father's list in verse, shortened in English. Old Testament titles are not given here, and it does not name Revelation."
+  }
+ ]
+}

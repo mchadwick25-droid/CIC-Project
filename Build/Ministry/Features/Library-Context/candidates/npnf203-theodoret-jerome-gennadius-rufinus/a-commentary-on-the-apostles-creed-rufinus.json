@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/a-commentary-on-the-apostles-creed-rufinus",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Rufinus' Commentary on the Apostles' Creed",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--a-commentary-on-the-apostles-creed-rufinus"
+ ],
+ "work_lines": [
+  56448,
+  58570
+ ],
+ "in_brief": "Rufinus explains his church's creed clause by clause, at the request of a bishop, Laurentius. He follows the wording used at baptism in Aquileia and notes where Rome and the Eastern churches differ. He also lists the books of scripture and answers pagan and heretical objections.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents this as Rufinus' own work. Its translation was supplied by Dr. Heurtley, a professor of theology at Oxford.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44817,
+     "words": "have also included his best known work, his Commentary on the Creed, a"
+    },
+    {
+     "line": 44818,
+     "words": "translation of which has kindly been placed at our service by Dr."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introductory note says the exact date cannot be fixed, and places the work late in Rufinus' time at Aquileia, judging by its easy Latin style.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56462,
+     "words": "Its exact date cannot be fixed;"
+    },
+    {
+     "line": 56466,
+     "words": "that it was written in the later years of his sojourn at Aquileia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The note prints the date as \"about 307-309\". This clashes with the same note's \"beginning of the 5th century\", so the figure appears to be a misprint.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56467,
+     "words": "is, about 307–309."
+    },
+    {
+     "line": 56470,
+     "words": "bearing witness to the state of the Creed in local churches at the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Rufinus says Bishop Laurentius asked him by letter to write something on the faith, following the traditional and natural meaning of the Creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56618,
+     "words": "for I well know that it is a matter of no little peril"
+    },
+    {
+     "line": 56620,
+     "words": "require me, by Christ’s sacraments"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Addressing Laurentius, Rufinus says his writing will suit children and beginners in Christ better than readers of mature understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56629,
+     "words": "than by presumptuous confidence in my ability. What I write, however,"
+    },
+    {
+     "line": 56631,
+     "words": "understanding, but suited rather to the capacity of children and young"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exposition of the Creed, taken phrase by phrase, which aims to restore the Apostles' words in their simplicity and supply what earlier expositors omitted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56646,
+     "words": "It shall be our"
+    },
+    {
+     "line": 56649,
+     "words": "things as seem to have been omitted by former expositors."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Rufinus speaks from inside the church of Aquileia and follows the order of the Creed he received at his own baptism there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56739,
+     "words": "follow that order which we received when we were baptized in the Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He knows of earlier short treatises on the Creed by eminent writers, and one by Photinus, whom he calls a heretic who twisted the words to support his own teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56635,
+     "words": "eminent writers have published treatises on these matters piously and"
+    },
+    {
+     "line": 56636,
+     "words": "briefly written. Moreover, I know that the heretic Photinus has written"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Rufinus wrote in Latin. The edition prints the Latin of the Aquileian Creed beside an English version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56464,
+     "words": "Latin after being so long in the East"
+    },
+    {
+     "line": 56486,
+     "words": "It seems desirable to give the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is an English translation in the Nicene and Post-Nicene Fathers volume, with introductory note and endnotes. Words peculiar to the Aquileian Creed are italicised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56487,
+     "words": "original Latin, as well as the English version of the Creed of"
+    },
+    {
+     "line": 56488,
+     "words": "Aquileia. The words or letters which are peculiar to this creed are put"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Rufinus reports an inherited account that the Apostles composed the Creed together before parting, and that it is kept in believers' hearts, not written down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56657,
+     "words": "forefathers have handed down to us the tradition, that, after the"
+    },
+    {
+     "line": 56696,
+     "words": "tradition continues, the Creed is not written on paper or parchment"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "On the Holy Spirit the translation reads \"proceeding from both\". An endnote records another reading, \"from the mouth of God\", so the line is uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 58057,
+     "words": "born of the Father, and the third the Holy Ghost, as proceeding from"
+    },
+    {
+     "line": 58058,
+     "words": "Or, according to another reading"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "To defend the virgin birth Rufinus appeals to the phoenix and to bees. The introductory note singles out the phoenix argument as an exception to the work's usefulness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56479,
+     "words": "reasonable; and, with the exception of a very few passages, such as the"
+    },
+    {
+     "line": 57149,
+     "words": "virgin to conceive, when it is well known that the Eastern bird"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory note and preface, lines 56457-56652, and the Prolegomena, lines 44440-44465"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Creed began and why it is called a Symbol",
+   "ref": "Sections 2 (the origin of the Creed)",
+   "lines": [
+    56657,
+    56715
+   ],
+   "anchor": {
+    "line": 56669,
+    "words": "together, and being filled with the Holy Ghost, they composed"
+   },
+   "speaker": "Rufinus, reporting tradition",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Rufinus passes on that the Apostles each contributed a sentence, meant it as a token of true preaching, and left it unwritten, held in believers' hearts.",
+   "limit": "This is the tradition as Rufinus received and tells it. It shows what he taught, not independent evidence of how the Creed arose."
+  },
+  {
+   "id": "p2",
+   "label": "Why Aquileia's words differ from Rome's",
+   "ref": "Section 3 and the opening of the article on God",
+   "lines": [
+    56725,
+    56740
+   ],
+   "anchor": {
+    "line": 56728,
+    "words": "the meaning of the words, I think it well to mention that in different"
+   },
+   "speaker": "Rufinus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Churches worded this article differently. Rufinus says Rome added nothing, and suggests why, including its public recitation of the Creed before baptism.",
+   "limit": "The reasons for Rome are his own supposition (\"as I suppose\"); what he says of other places is what he understands.",
+   "read_with": "Lines 56909-56930 on the added words \"Invisible and Impassible\"."
+  },
+  {
+   "id": "p3",
+   "label": "Answering pagan mockery of the virgin birth",
+   "ref": "Sections 11-13",
+   "lines": [
+    57137,
+    57247
+   ],
+   "anchor": {
+    "line": 57140,
+    "words": "But the Pagans are wont to ridicule us when they hear us speak of a"
+   },
+   "speaker": "Rufinus, answering pagan objectors he quotes",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He argues from nature, from pagans' own birth myths, and from the sun and fire that the virgin birth is possible and does not defile God.",
+   "limit": "One teacher's apologetic. The pagan objections are his report of them, and his natural history (phoenix, bees) is of his time."
+  },
+  {
+   "id": "p4",
+   "label": "The cross as triumph and as a baited hook",
+   "ref": "Sections 14-16",
+   "lines": [
+    57252,
+    57373
+   ],
+   "anchor": {
+    "line": 57349,
+    "words": "the Son of God, as though it were a hook concealed beneath the form and"
+   },
+   "speaker": "Rufinus",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ's death wins victory over hostile powers, strips them of authority, teaches obedience, and catches the prince of this world like a fish on a hook.",
+   "limit": "Rufinus' own explanation in a catechetical work. It is one account of what the death did, not a ruling of his church."
+  },
+  {
+   "id": "p5",
+   "label": "The books of the Old and New Testament",
+   "ref": "Sections 36-38",
+   "lines": [
+    58096,
+    58153
+   ],
+   "anchor": {
+    "line": 58106,
+    "words": "Testament, therefore, first of all there have been handed down"
+   },
+   "speaker": "Rufinus",
+   "questions": [
+    "C5.S1",
+    "C5.S1a"
+   ],
+   "establishes": "He lists the canonical books, then books called \"Ecclesiastical\", read in churches but not used to confirm doctrine, then \"Apocrypha\", not read in church.",
+   "limit": "The list is what Rufinus says he learned from the Fathers' tradition. It is one church teacher's witness, not proof that all churches agreed."
+  },
+  {
+   "id": "p6",
+   "label": "One holy Church against other assemblies",
+   "ref": "Section 39",
+   "lines": [
+    58157,
+    58240
+   ],
+   "anchor": {
+    "line": 58165,
+    "words": "This is that holy Church which is without spot or"
+   },
+   "speaker": "Rufinus",
+   "questions": [
+    "C6.S4",
+    "C11.S7"
+   ],
+   "establishes": "He sets the one Church holding the faith against the gatherings of Marcion, Ebion, Manichaeus, Arius, Donatus and others, giving his reason against several.",
+   "limit": "A hostile summary of opponents by a churchman. It is not their own account of what they taught."
+  },
+  {
+   "id": "p7",
+   "label": "Can words really take away a crime?",
+   "ref": "Section 40",
+   "lines": [
+    58245,
+    58275
+   ],
+   "anchor": {
+    "line": 58250,
+    "words": "God’s largess? For the Pagans are wont to ridicule us, saying"
+   },
+   "speaker": "Rufinus, answering a pagan objection",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Forgiveness rests first on the promise of God. Rufinus adds that guilt lies in the will, so a will changed by God to good restores innocence.",
+   "limit": "His reply to an objection, within the creed's article on forgiveness. It is not a full account of penance or baptism."
+  },
+  {
+   "id": "p8",
+   "label": "How scattered flesh can rise, and why \"this flesh\"",
+   "ref": "Sections 42-43",
+   "lines": [
+    58318,
+    58379
+   ],
+   "anchor": {
+    "line": 58369,
+    "words": "in teaching the faith instead of"
+   },
+   "speaker": "Rufinus, answering unbelievers",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Seeds and metal ores show God can regather each person's own body. Aquileia adds \"this\", and the speaker signs the forehead while saying it.",
+   "limit": "Rufinus' defence and his church's custom as he describes it. It does not show what was done elsewhere."
+  }
+ ]
+}

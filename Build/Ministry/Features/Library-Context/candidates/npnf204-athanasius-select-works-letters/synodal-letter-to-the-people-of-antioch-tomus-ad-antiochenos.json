@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/synodal-letter-to-the-people-of-antioch-tomus-ad-antiochenos",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "The Tome to the Antiochenes: terms of peace from Alexandria, 362",
+ "row_ids": [
+  "npnf204_athanasius--synodal-letter-to-the-people-of-antioch-tomus-ad-antiochenos"
+ ],
+ "work_lines": [
+  59728,
+  60401
+ ],
+ "in_brief": "Athanasius and bishops meeting at Alexandria set terms for reuniting divided Christians at Antioch: accept Nicaea, deny that the Spirit is a creature, and stop quarrelling over words. The 1892 edition dates it to 362.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is sent in the name of Athanasius and the bishops present in Alexandria from Italy, Arabia, Egypt and Libya, who say Eusebius, Asterius and they drew it up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59926,
+     "words": "Athanasius and the bishops present in"
+    },
+    {
+     "line": 59938,
+     "words": "we think it well to write to your courtesy what ourselves"
+    },
+    {
+     "line": 60183,
+     "words": "Senders: the Pope Athanasius, and those present"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 editor places the council in the summer of 362, after Julian recalled the exiled bishops and Athanasius returned to Alexandria that February.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59746,
+     "words": "Constantius collapsed. A few weeks after his accession"
+    },
+    {
+     "line": 59753,
+     "words": "sober Christian party spirit, and to promise success to the council"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to five bishops, Eusebius, Lucifer, Asterius, Kymatius and Anatolius, who are asked to settle matters and have it read in public at Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59902,
+     "words": "To our beloved and"
+    },
+    {
+     "line": 60160,
+     "words": "read this in public where you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The senders have heard that many once separated by jealousy now wish for peace, and that many who have left the Arians want communion with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59935,
+     "words": "since it has come to us, that many who were formerly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor explains that the church at Antioch was divided between the main body under Meletius and a small group under the presbyter Paulinus, and that the council urged reunion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59793,
+     "words": "Antioch was the most practical problem"
+    },
+    {
+     "line": 59802,
+     "words": "Clearly the right course was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a synodal letter, a \"tome\" or concise statement, giving terms of communion, a report of the council's questions and answers, and signatures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59738,
+     "words": "means either a section"
+    },
+    {
+     "line": 59739,
+     "words": "or, in the case of such a document as that before us, a concise"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for the party of Nicaea and Athanasius, asking for condemnation of Arianism, Sabellius, Paul of Samosata, Valentinus, Basilides and the Manichees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59989,
+     "words": "anathematise the Arian"
+    },
+    {
+     "line": 59998,
+     "words": "But let the impiety of Sabellius and of Paul of Samosata also be"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It was evidently written in Greek: its dispute turns on the Greek word hypostasis, and one bishop's added signature is marked as written in Latin and translated.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 59810,
+     "words": "ὑπόστασις had been"
+    },
+    {
+     "line": 60207,
+     "words": "Eusebius also signs the following in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English of Nicene and Post-Nicene Fathers, series 2, volume 4, made independently of Dr. Bright's translation but collated with it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    },
+    {
+     "line": 59885,
+     "words": "N.B. The translation of the present tract as well"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Present at the signing were deacons sent by Lucifer and by Paulinus, and some monks sent by the bishop Apolinarius. Paulinus afterwards signed at Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60168,
+     "words": "the other bishops assembled, sign, and"
+    },
+    {
+     "line": 60171,
+     "words": "And there were present certain monks of Apolinarius"
+    },
+    {
+     "line": 60231,
+     "words": "I Paulinus hold thus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says five bishops carried the Tome to Antioch, where Paulinus and Karterius signed it; how Meletius's friends received it is known only by inference.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59877,
+     "words": "The Tome was carried to Antioch by the five"
+    },
+    {
+     "line": 59879,
+     "words": "As to its effect among the friends"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor holds that the council plainly required a condemnation of calling the Spirit a creature, against Gwatkin's view that it made no formal requirement.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59771,
+     "words": "Holy Spirit. The language of"
+    },
+    {
+     "line": 59772,
+     "words": "hypothesis (Gwatkin, Studies, 233), that no formal requirement"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An appendix printed with it is a different document: a bishop Ammon's later recollection of a story Athanasius told. The editor calls it second-hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60266,
+     "words": "Exile of Athanasius under"
+    },
+    {
+     "line": 60321,
+     "words": "The story itself is given at second-hand"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter, lines 59896-60259, and introduction, lines 59732-59891; the senders say they are in Alexandria, which claim c1 covers, but no further place of writing was noted"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Terms for receiving those who want peace",
+   "ref": "§§3-4",
+   "lines": [
+    59971,
+    60016
+   ],
+   "anchor": {
+    "line": 59989,
+    "words": "without requiring more from them than to anathematise the Arian"
+   },
+   "speaker": "Athanasius and the council at Alexandria",
+   "questions": [
+    "C6.S5",
+    "C2.S5"
+   ],
+   "establishes": "Those coming from the Arians are to be welcomed if they condemn Arianism, confess the Nicene faith and deny that the Spirit is a creature, with no further conditions.",
+   "limit": "Terms proposed by one council for one divided city; the lines do not show whether they were carried out."
+  },
+  {
+   "id": "p2",
+   "label": "One hypostasis or three: both sides heard",
+   "ref": "§§5-6",
+   "lines": [
+    60037,
+    60091
+   ],
+   "anchor": {
+    "line": 60058,
+    "words": "that they acknowledged a Holy Trinity but One Godhead"
+   },
+   "speaker": "The council, reporting each group's answers",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "The council questioned both groups, found that neither held what the other feared, and reports agreement that Nicaea's wording is better than either phrase.",
+   "limit": "The answers are reported by the council that wanted agreement, in its own summary."
+  },
+  {
+   "id": "p3",
+   "label": "The Word truly became a whole human being",
+   "ref": "§7",
+   "lines": [
+    60096,
+    60125
+   ],
+   "anchor": {
+    "line": 60105,
+    "words": "that the Saviour had"
+   },
+   "speaker": "The council, reporting what both parties confessed",
+   "questions": [
+    "C1.S6",
+    "C1.S2"
+   ],
+   "establishes": "Both parties agreed the Word did not merely dwell in a holy man but became man, that the Saviour had soul and mind, and that one Son asked where Lazarus lay and raised him.",
+   "limit": "A short agreed statement among disputants in 362, not a full treatment of the question."
+  },
+  {
+   "id": "p4",
+   "label": "Do not fight over words that divide friends",
+   "ref": "§8",
+   "lines": [
+    60130,
+    60148
+   ],
+   "anchor": {
+    "line": 60137,
+    "words": "nor to fight about words to no useful"
+   },
+   "speaker": "The council, urging the five bishops",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The council asks the recipients to accept those who explain their language soundly, to stop disputing phrases, and to put peace with sound faith first.",
+   "limit": "Peace is offered only to those who confess and explain as asked; those who refuse are still to be rebuked."
+  },
+  {
+   "id": "p5",
+   "label": "Read it aloud, then worship together",
+   "ref": "§9",
+   "lines": [
+    60153,
+    60173
+   ],
+   "anchor": {
+    "line": 60164,
+    "words": "in the spot where all the laity think best"
+   },
+   "speaker": "Athanasius and the bishops left in Alexandria",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The letter is to be read where the people assemble, those seeking peace reunited there, and worship then held where all the laity think best.",
+   "limit": "An instruction for one occasion at Antioch; it shows a stated role for the laity in choosing the place only."
+  },
+  {
+   "id": "p6",
+   "label": "Ammon's story: monks tell Athanasius Julian is dead",
+   "ref": "Appendix",
+   "lines": [
+    60351,
+    60399
+   ],
+   "anchor": {
+    "line": 60384,
+    "words": "in this very hour Julian has"
+   },
+   "speaker": "Ammon, repeating what Athanasius told others, with monks quoted inside the story",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Ammon recalls Athanasius saying that, while he fled from Julian, the monk Theodore told him that Julian had that very hour been killed in Persia.",
+   "limit": "Not part of the Tome. Written for Theophilus years later from memory; the editor treats the details about Jovian as likely later growth."
+  }
+ ]
+}

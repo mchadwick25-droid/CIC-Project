@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-theophilus-of-alexandria-prosphonesus-commonit",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Rulings of Theophilus of Alexandria",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-theophilus-of-alexandria-prosphonesus"
+ ],
+ "work_lines": [
+  44202,
+  44311
+ ],
+ "in_brief": "Short rulings under the name of Theophilus, archbishop of Alexandria: on a fast day, on clergy tied to the Arians, on church goods, penance and converts. This volume prints Johnson's abridged epitome, not a full translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The headings present these pieces as coming from Theophilus, Archbishop of Alexandria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44204,
+     "words": "The Prosphonesus of Theophilus,"
+    },
+    {
+     "line": 44305,
+     "words": "the Same concerning Those Called Cathari"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Five pieces are printed: a ruling on an Epiphany fast, a commonitory received by Ammon, notes to bishops Agatho and Menas, and a narrative on the Cathari.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44219,
+     "words": "The Commonitory of"
+    },
+    {
+     "line": 44285,
+     "words": "Of the Same to Agatho the"
+    },
+    {
+     "line": 44304,
+     "words": "The Narrative of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The editor says he reprinted Johnson's epitome of these non-conciliar canons, supplying some omissions and adding notes. Read them as summaries, not a full translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson"
+    },
+    {
+     "line": 42343,
+     "words": "supplying a few omissions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A note reports that Johnson dates the ruling on the Epiphany fast to about AD 385.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44206,
+     "words": "Johnson gives the date"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first ruling answers a case where the Epiphany fast fell on a Sunday, the Lord's day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44210,
+     "words": "Because the fast of Epiphany chances to fall on a"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The commonitory was received by Ammon on account of Lycus, and two further pieces are addressed to the bishops Agatho and Menas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44219,
+     "words": "The Commonitory of"
+    },
+    {
+     "line": 44220,
+     "words": "which Ammon Received on Account of Lycus"
+    },
+    {
+     "line": 44294,
+     "words": "Of the Same to Menas the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The rulings give orders on particular cases and named people, sometimes leaving a matter to local custom or further hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44222,
+     "words": "Let [the priests] who have communicated with the Arians,"
+    },
+    {
+     "line": 44237,
+     "words": "Let Bishop Apollo"
+    },
+    {
+     "line": 44272,
+     "words": "One, Hierax, had delated a clergyman"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "On Novatian clergy who join the church, he appeals to the decree of the great synod at Nicaea and orders upright ones to be ordained.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44306,
+     "words": "Because the great synod held at Nice has decreed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Canon II of the Council in Trullo, printed in this volume, includes the canons of Theophilus of Alexandria among those it confirms.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26749,
+     "words": "Theophilus, Archbishop of the same great city"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "headings, rulings and notes, lines 44202-44311, and the prefatory note, lines 42328-42348"
+  },
+  {
+   "field": "place",
+   "looked_in": "lines 44202-44311"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fasting when Epiphany falls on a Sunday",
+   "ref": "Prosphonesus, Canon I",
+   "lines": [
+    44202,
+    44215
+   ],
+   "anchor": {
+    "line": 44210,
+    "words": "Because the fast of Epiphany chances to fall on a"
+   },
+   "speaker": "Theophilus, in Johnson's epitome",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "He has people break the fast with a few dates to honour the Lord's day, then eat no more until the three o'clock evening assembly.",
+   "limit": "One archbishop's ruling on one calendar clash, in an abridged form."
+  },
+  {
+   "id": "p2",
+   "label": "Clergy tied to Arians, and choosing those to be ordained",
+   "ref": "Commonitory, Canons II-VI",
+   "lines": [
+    44219,
+    44262
+   ],
+   "anchor": {
+    "line": 44252,
+    "words": "That all in holy orders unanimously choose"
+   },
+   "speaker": "Theophilus, in Johnson's epitome",
+   "questions": [
+    "C6.S5",
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "He rules on priests who communicated with Arians and on individual clergy, and wants ordinations made openly, with the people asked for their testimony.",
+   "limit": "Orders for particular local cases. The text is compressed, and Canon VI is hard to follow in places."
+  },
+  {
+   "id": "p3",
+   "label": "Offerings, the steward, widows and the poor",
+   "ref": "Commonitory, Canons VII-X",
+   "lines": [
+    44263,
+    44281
+   ],
+   "anchor": {
+    "line": 44264,
+    "words": "Let the clergymen distribute all that is offered"
+   },
+   "speaker": "Theophilus, in Johnson's epitome",
+   "questions": [
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Leftover offerings go to clergy and communicants, not catechumens; a steward is to be appointed; widows, poor and travellers are not to be troubled.",
+   "limit": "Directions for a particular church situation. They show what was ordered, not what was done."
+  },
+  {
+   "id": "p4",
+   "label": "Penance, restoration and Novatian clergy",
+   "ref": "To Agatho, to Menas, and on the Cathari",
+   "lines": [
+    44284,
+    44309
+   ],
+   "anchor": {
+    "line": 44296,
+    "words": "Theophilus was informed, that the priest"
+   },
+   "speaker": "Theophilus, in Johnson's epitome",
+   "questions": [
+    "C7.S5",
+    "C8.S4"
+   ],
+   "establishes": "A man in an unlawful marriage is set among catechumens; an excluded woman is readmitted on repentance; upright Novatian clergy may be ordained.",
+   "limit": "Three brief decisions on particular cases, known here only in summary."
+  }
+ ]
+}

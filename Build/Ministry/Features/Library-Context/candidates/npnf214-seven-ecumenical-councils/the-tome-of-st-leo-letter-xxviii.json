@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-tome-of-st-leo-letter-xxviii",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Leo's Tome: Letter XXVIII to Flavian",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-tome-of-st-leo-letter-xxviii"
+ ],
+ "work_lines": [
+  19633,
+  19987
+ ],
+ "in_brief": "Leo's letter of June 449 to Flavian of Constantinople argues against Eutyches that Christ is one person in two natures, truly God and truly human. It is printed here within the Acts of Chalcedon, in Bright's translation; the bishops acclaimed it, and the council's Definition received it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is headed as Leo's to Flavian; the council record calls it the letter of Leo to Flavian, Archbishop of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19642,
+     "words": "Leo [the bishop] to his [most] dear brother Flavian"
+    },
+    {
+     "line": 19628,
+     "words": "the encyclical or synodical letter of the most holy Leo, the Archbishop, written to Flavian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It is dated the Ides of June in the consulship of Asterius and Protogenes; the other held translation gives 13 June 449.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19981,
+     "words": "Given on the Ides of June, in the Consulate of the illustrious men"
+    },
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 5666,
+     "words": "The 13 June, 449, in the consulship"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Leo writes to Flavian, calling him brother and urging him to see that Eutyches is also cleansed of his error if the case ends well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19950,
+     "words": "we exhort your earnest solicitude, dearly beloved brother, to see that"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Leo says he writes after reading Flavian's letter, which arrived late, and the record of the bishops' proceedings about the scandal Eutyches had raised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19643,
+     "words": "Having read your Affection’s letter, the late arrival of which is matter of surprise"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The NPNF editor of Leo's letters recounts that a local synod under Flavian at Constantinople, meeting from November 448, condemned and deposed Eutyches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 577,
+     "words": "under the presidency of the gentle Flavian, in November, 448"
+    },
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 594,
+     "words": "condemned and thrust out of the priesthood"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a letter on doctrine; the council record calls it an \"encyclical or synodical letter\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19628,
+     "words": "the encyclical or synodical letter of the most holy Leo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Leo's case against Eutyches; Eutyches speaks here through Leo's quotation and summary of him, not in a defence of his own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19937,
+     "words": "But when Eutyches, on being questioned in your examination of him, answered"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The notes to the other held translation quote the letter's original wording in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 5107,
+     "words": "The original word (<i>imperitia</i>) implies"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English here is William Bright's, from his 1886 book of Leo's sermons on the Incarnation with the Tome, reused in this NPNF volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19638,
+     "words": "The translation here given is that of Rev. Wm. Bright"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The library also holds it as Letter XXVIII among Leo's letters, in another translation divided into headed chapters, with notes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 5101,
+     "words": "XXVIII.</span></p>"
+    },
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 5106,
+     "words": "Eutyches has been driven into his"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "In this volume it stands inside the Acts of Chalcedon (451), where a clerk read it at Session II from a book handed him by Archdeacon Aëtius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19626,
+     "words": "Beronician, the most devout clerk of the sacred consistory, read from a book"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "After the reading the bishops at Chalcedon cried out that this was the faith of the fathers and apostles, and that Peter had spoken through Leo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19996,
+     "words": "After the reading of the foregoing epistle"
+    },
+    {
+     "line": 20000,
+     "words": "Peter has spoken thus through Leo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The council's Definition of Faith received the letter, alongside Cyril's synodal letters, to confirm orthodox teaching against Eutyches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20263,
+     "words": "for the confirmation of the orthodox doctrines, it has rightly added"
+    },
+    {
+     "line": 20266,
+     "words": "of the false doctrines of Eutyches, judging them"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The NPNF editor of Leo notes that wording in his third Christmas sermon (Sermon XXIII) occurs again in chapter 3 of the Tome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 14979,
+     "words": "From here to end of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Bossuet, quoted by the editor, reports that some bishops at Chalcedon said a few words seemed to divide the person of Christ, before being satisfied.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19053,
+     "words": "some few words stood in their way, which seemed to point at"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The NPNF editor of Leo says Leo later wrote to Palestine to clear up misconceptions that an inaccurate Greek version of the Tome may possibly have caused.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 832,
+     "words": "inaccuracy of the Greek version of the Tome may possibly have"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter itself, lines 19633-19987, and the council record around it, lines 19606-20014"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eutyches should have learned from Scripture and the Creed",
+   "ref": "Opening, p. 254",
+   "lines": [
+    19642,
+    19693
+   ],
+   "anchor": {
+    "line": 19672,
+    "words": "By which three clauses the engines of almost all heretics"
+   },
+   "speaker": "Leo, writing to Flavian",
+   "questions": [
+    "C5.S1e",
+    "C1.S2"
+   ],
+   "establishes": "Leo faults Eutyches for trusting himself over Scripture and the baptismal confession, whose clauses on Father, Son and virgin birth Leo turns against heresy.",
+   "limit": "Leo's polemic against one opponent; the bracketed words and the footnote belong to the modern translator or editor."
+  },
+  {
+   "id": "p2",
+   "label": "A real body taken from Mary, argued from Scripture",
+   "ref": "pp. 254-255",
+   "lines": [
+    19693,
+    19741
+   ],
+   "anchor": {
+    "line": 19725,
+    "words": "Mother’s body. Possibly his reason for thinking"
+   },
+   "speaker": "Leo, answering a view he attributes to Eutyches",
+   "questions": [
+    "C1.S6",
+    "C5.S2c",
+    "C1.S2"
+   ],
+   "establishes": "Leo argues from Matthew, Paul, the promise to Abraham and Isaiah that Christ's flesh was truly drawn from his mother, though conceived by the Holy Spirit.",
+   "limit": "The account of Eutyches' view and his likely reason is his opponent's; Leo says \"possibly\" about the reason."
+  },
+  {
+   "id": "p3",
+   "label": "Two natures meeting in one Person",
+   "ref": "pp. 255-257",
+   "lines": [
+    19742,
+    19855
+   ],
+   "anchor": {
+    "line": 19797,
+    "words": "does the acts which belong to it, in communion with"
+   },
+   "speaker": "Leo, writing to Flavian",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Each nature keeps its character and acts in communion with the other; hunger belongs to the human, miracles to the divine, explaining \"the Father is greater than I\".",
+   "limit": "Leo's Latin teaching in Bright's English; the council later adopted its own Definition alongside it.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Peter's confession and the risen body",
+   "ref": "p. 257",
+   "lines": [
+    19856,
+    19890
+   ],
+   "anchor": {
+    "line": 19865,
+    "words": "derived from the original Rock that solidity"
+   },
+   "speaker": "Leo, writing to Flavian",
+   "questions": [
+    "C1.S4",
+    "C6.S2"
+   ],
+   "establishes": "Peter confessed one who is both Son of God and Christ, drawing solidity from the original Rock; the handled, wounded risen body shows both natures remain.",
+   "limit": "One bishop's reading of the Gospel scenes; these lines speak of Peter, and applying them to Rome's bishop is a further step."
+  },
+  {
+   "id": "p5",
+   "label": "The blood and water show true flesh",
+   "ref": "pp. 257-258",
+   "lines": [
+    19890,
+    19936
+   ],
+   "anchor": {
+    "line": 19915,
+    "words": "Laver and with a Cup"
+   },
+   "speaker": "Leo, writing to Flavian",
+   "questions": [
+    "C1.S6",
+    "C1.S3"
+   ],
+   "establishes": "To deny Christ's true flesh is to deny his suffering; blood and water from his side refresh the Church with a washing and a cup.",
+   "limit": "Argument aimed at Eutyches; its scripture quotations follow the wording of this translation, not necessarily any modern Bible.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Judgment on Eutyches, and mercy if he recants",
+   "ref": "Ending, p. 258",
+   "lines": [
+    19937,
+    19983
+   ],
+   "anchor": {
+    "line": 19975,
+    "words": "we have appointed our brethren, Julius, Bishop, and Reatus"
+   },
+   "speaker": "Leo, quoting Eutyches' answer in order to condemn it",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Leo rejects Eutyches' formula, upholds his condemnation, asks that mercy meet a full written and spoken retraction, and names his representatives.",
+   "limit": "Written while Leo still hoped for Eutyches' recantation; it shows one Roman bishop's instruction, not what was then carried out."
+  }
+ ]
+}

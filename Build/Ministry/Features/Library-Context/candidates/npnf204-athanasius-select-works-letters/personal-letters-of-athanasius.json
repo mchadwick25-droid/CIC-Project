@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/personal-letters-of-athanasius",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Personal Letters of Athanasius (Letters 46 to 64)",
+ "row_ids": [
+  "npnf204_athanasius--personal-letters-of-athanasius"
+ ],
+ "work_lines": [
+  68961,
+  71634
+ ],
+ "in_brief": "Athanasius's surviving personal letters to churches, monks, clergy and an emperor, spanning the 340s to about 371. They show a bishop advising, pleading and attacking. Some items in the group are not by him, two come through a poor Latin version, and his language against opponents and Jews is harsh.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gathers these as Athanasius's own surviving personal letters, numbers 46 to 64, saying they must be what remains of a large correspondence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60992,
+     "words": "Personal Letters. From the latter class we exclude"
+    },
+    {
+     "line": 60996,
+     "words": "a number of highly interesting letters"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Not every word here is his: the group also holds bishops' signatures, a letter from the Emperor Jovian, petitions against Athanasius, and narrative lines introducing two letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69024,
+     "words": "I, Protogenes"
+    },
+    {
+     "line": 70254,
+     "words": "Copy of a letter of the"
+    },
+    {
+     "line": 70398,
+     "words": "Petition made at Antioch to Jovian"
+    },
+    {
+     "line": 70539,
+     "words": "But the most holy"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor orders them by time as nearly as he can, noting some doubt. They include a letter of 343-4 and one of about 371.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60999,
+     "words": "arranged as nearly as possible in strict chronological order"
+    },
+    {
+     "line": 71315,
+     "words": "Written about 371"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Recipients include the churches of Alexandria and the Mareotis, monks, individual bishops and presbyters, a philosopher, and the Emperor Jovian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68986,
+     "words": "Athanasius to the"
+    },
+    {
+     "line": 69967,
+     "words": "to those who practise a solitary life"
+    },
+    {
+     "line": 71317,
+     "words": "To our beloved and most truly longed-for son"
+    },
+    {
+     "line": 70297,
+     "words": "suitable to a religious Emperor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The occasions differ: a council's news, a bishop-elect in hiding, scruples among ascetics, a question about Arius's death, readmitting those who gave way, and disputes about Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69355,
+     "words": "I am at a loss how to"
+    },
+    {
+     "line": 70054,
+     "words": "disputation which has taken place amongst you"
+    },
+    {
+     "line": 70199,
+     "words": "who were drawn away by necessity"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are letters proper. The edition leaves out synodal and encyclical documents and treatises merely addressed to a friend.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60993,
+     "words": "synodical or encyclical documents, or treatises merely inscribed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Athanasius writes as a defender of the Nicene faith, in harsh terms about Arians and, in several places, about Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69985,
+     "words": "be pleased, beloved, to shun those who hold"
+    },
+    {
+     "line": 70310,
+     "words": "we would not comply with the"
+    },
+    {
+     "line": 69722,
+     "words": "Hence the Jews who denied the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Letters 46 and 47 are given from a very poor Latin version of a Greek original, the editor says, sometimes without sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68981,
+     "words": "The Latin is very bad"
+    },
+    {
+     "line": 68983,
+     "words": "rendering by an unskilful hand from Greek"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Robertson says Hefele doubts that letters 46 and 47 are genuine; he rejects the doubt, pointing to the list of signatures.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 68976,
+     "words": "Hefele doubts their genuineness"
+    },
+    {
+     "line": 68977,
+     "words": "The list of signatures"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The second letter to monks was first printed in Latin; its Greek original was found later by Montfaucon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69928,
+     "words": "This short letter, like those to Lucifer"
+    },
+    {
+     "line": 69928,
+     "words": "The latter was discovered by Montfaucon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "In the letter on Arius's death and the first to monks, Athanasius asks that what he sends not be copied, but returned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69908,
+     "words": "immediately send it back to me"
+    },
+    {
+     "line": 70139,
+     "words": "consent to give a copy of these"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "His account of how Arius died is not eyewitness: he says he was not in Constantinople and had it from the presbyter Macarius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70065,
+     "words": "I was not at Constantinople when he died"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The editor says that all but six of these letters appeared in English for the first time in this volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60997,
+     "words": "all of which, excepting six"
+    },
+    {
+     "line": 60998,
+     "words": "now appear in English for the first time"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A closing note says a few fragments are left out, and calls certain other letters ascribed to Athanasius spurious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71596,
+     "words": "The above Collection of Letters is complete"
+    },
+    {
+     "line": 71630,
+     "words": "Spurious letters"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the headings and openings of the letters (68961-71591) and the editor's introduction (60988-61023)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To Amun: the body, marriage and virginity",
+   "ref": "Letter 48",
+   "lines": [
+    69212,
+    69335
+   ],
+   "anchor": {
+    "line": 69304,
+    "words": "For there are two ways in life"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C8.S5",
+    "C9.S4"
+   ],
+   "establishes": "Says natural bodily discharges are not sin; marriage is blameless but virginity is higher. In passing he calls killing enemies in war lawful and praiseworthy.",
+   "limit": "One bishop's counsel to a monastic leader about ascetics' scruples. The remark on war is only a comparison."
+  },
+  {
+   "id": "p2",
+   "label": "To Dracontius: do not flee from being bishop",
+   "ref": "Letter 49",
+   "lines": [
+    69338,
+    69618
+   ],
+   "anchor": {
+    "line": 69397,
+    "words": "lived to yourself, after it, you live for your flock"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Urges an elected monk to leave hiding and serve: a bishop owes his people teaching, and monks have served as bishops before him.",
+   "limit": "One side of an urgent appeal to one man; Dracontius's own reasons are reported only by Athanasius."
+  },
+  {
+   "id": "p3",
+   "label": "To monks: how little God can be grasped",
+   "ref": "Letter 52",
+   "lines": [
+    69810,
+    69922
+   ],
+   "anchor": {
+    "line": 69869,
+    "words": "impossible to comprehend what God is"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Says the more he tried to understand the Word's divinity the less he could, yet one can say what God is not and refute error.",
+   "limit": "The editor says it introduced a longer work, and doubts that its opening address is genuine."
+  },
+  {
+   "id": "p4",
+   "label": "To Serapion: the death of Arius",
+   "ref": "Letter 54",
+   "lines": [
+    70006,
+    70155
+   ],
+   "anchor": {
+    "line": 70101,
+    "words": "While Eusebius and his fellows"
+   },
+   "speaker": "Athanasius, reporting what Macarius told him",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Tells how Bishop Alexander prayed and Arius died suddenly before being received to communion, and reads this as the Lord's condemnation of the heresy.",
+   "limit": "A second-hand story told by an opponent to settle a dispute; its theological verdict is his."
+  },
+  {
+   "id": "p5",
+   "label": "To Rufinianus: taking back those who gave way",
+   "ref": "Letter 55",
+   "lines": [
+    70158,
+    70246
+   ],
+   "anchor": {
+    "line": 70209,
+    "words": "and the same decision was come to here"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C4.S4",
+    "C6.S5"
+   ],
+   "establishes": "Reports synod decisions: leaders of the impiety who repent are pardoned but not ranked as clergy; those forced by violence keep their office.",
+   "limit": "Concerns clergy who fell in with Arianism under pressure, not those who lapsed under pagan persecution."
+  },
+  {
+   "id": "p6",
+   "label": "To Jovian: the faith of Nicaea",
+   "ref": "Letter 56",
+   "lines": [
+    70276,
+    70393
+   ],
+   "anchor": {
+    "line": 70306,
+    "words": "to learn from us the faith of the"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S5",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Tells the emperor to hold the Nicene faith, says churches in many lands assent to it, and insists the Spirit is not a creature.",
+   "limit": "A partisan appeal to a new emperor. The list of agreeing churches is Athanasius's claim."
+  },
+  {
+   "id": "p7",
+   "label": "To the monks: consolation for Theodorus",
+   "ref": "Letter 58",
+   "lines": [
+    70536,
+    70608
+   ],
+   "anchor": {
+    "line": 70592,
+    "words": "brethren beloved and most longed-for, weep not"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Tells the community not to weep for their dead leader but to imitate his life, and asks Orsisius to take up the whole charge.",
+   "limit": "One letter of comfort for a monastic leader; it is not evidence of how most mourners behaved."
+  },
+  {
+   "id": "p8",
+   "label": "To Adelphius: worshipping the Word in the flesh",
+   "ref": "Letter 60",
+   "lines": [
+    71029,
+    71173
+   ],
+   "anchor": {
+    "line": 71110,
+    "words": "We do not worship a creature"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Argues that worshipping Christ in his body is not creature worship, and that the Word became man to make human beings share the divine nature.",
+   "limit": "Written against opponents whose view reaches us here through Athanasius and Adelphius."
+  }
+ ]
+}

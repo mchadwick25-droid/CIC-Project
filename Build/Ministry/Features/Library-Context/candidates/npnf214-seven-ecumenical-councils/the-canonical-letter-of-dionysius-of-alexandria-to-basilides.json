@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-letter-of-dionysius-of-alexandria-to-basilides",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Dionysius of Alexandria's letter to Basilides (Johnson's summary)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-letter-of-dionysius-of-alexandria-to-basilides"
+ ],
+ "work_lines": [
+  43097,
+  43157
+ ],
+ "in_brief": "Dionysius of Alexandria answers Basilides's questions on when to end the pre-Easter fast, menstruating women and communion, marital abstinence, and night emissions. This is a condensed summary with notes. A fuller translation is held elsewhere and differs in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is headed as from Dionysius, Archbishop of Alexandria, to Basilides the bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43099,
+     "words": "The Letter of the Blessed Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Dionysius greets Basilides as beloved son, brother and fellow minister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43105,
+     "words": "Dionysius to my beloved son, and brother"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The heading says Basilides made enquiries on various subjects, and these answers were received as canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43102,
+     "words": "which Answers have been received as Canons."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The edition presents the answers as four canons, mostly in condensed form, with explanatory notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43110,
+     "words": "I have here placed"
+    },
+    {
+     "line": 43142,
+     "words": "In this epitome Johnson has set forth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The edition reports that Johnson puts the letter at about the year 247.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43109,
+     "words": "wrote in about"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Dionysius says he gave his opinion simply and not as a teacher, and invites Basilides to say whether he agrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43151,
+     "words": "consulted me, not as a doctor, but in all simplicity"
+    },
+    {
+     "line": 43154,
+     "words": "to you better or whether you agree with my opinions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Percival prints Johnson's epitome here, noting that the Ancient Epitome is lacking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43111,
+     "words": "Johnson’s epitome of these canons; the Ancient Epitome is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A fuller translation of the letter to Basilides is held in volume six of the Ante-Nicene Fathers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9505,
+     "words": "Dionysius to Basilides, my beloved son, and my brother"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Canon II differs: the summary bars menstruating women from churches; the fuller translation speaks of the holy table and holy of holies and calls prayer blameless.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43125,
+     "words": "churches, but pray elsewhere."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9731,
+     "words": "are exercises altogether blameless."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The note on Canon III says Johnson gave the meaning as Greek commentators understood it instead of translating or summarising the canon itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43143,
+     "words": "canon, as understood by the Greek scholiasts, rather than translated"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Canon II of the Council in Trullo names the canons, or decretal letters, of Dionysius among those it seals.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26743,
+     "words": "decretal letters] of Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The answers concern ending the fast before Easter, menstruation and communion, marital abstinence, and involuntary night emissions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43113,
+     "words": "When the Paschal fast is to be broken depends on the"
+    },
+    {
+     "line": 43122,
+     "words": "Menstruous women ought not to come to the Holy Table"
+    },
+    {
+     "line": 43146,
+     "words": "They who have had involuntary nocturnal pollutions"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the letter and notes at lines 43097-43157; no statement of the original language found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "When to end the fast before Easter",
+   "ref": "Canon I",
+   "lines": [
+    43097,
+    43120
+   ],
+   "anchor": {
+    "line": 43113,
+    "words": "When the Paschal fast is to be broken depends on the"
+   },
+   "speaker": "Dionysius, as summarised by Johnson",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "The hour of the Resurrection is not certain from the Gospels, so fasting practice before Easter varies and those who fasted six days may stop after midnight.",
+   "limit": "A condensed summary of one bishop's opinion; the fuller translation gives his reasoning."
+  },
+  {
+   "id": "p2",
+   "label": "Menstruating women and the Holy Table",
+   "ref": "Canon II",
+   "lines": [
+    43121,
+    43135
+   ],
+   "anchor": {
+    "line": 43122,
+    "words": "Menstruous women ought not to come to the Holy Table"
+   },
+   "speaker": "Dionysius, as summarised by Johnson, with Balsamon's comment",
+   "questions": [
+    "C7.S2",
+    "C8.S2"
+   ],
+   "establishes": "The canon keeps menstruating women from the Holy Table and the churches; the note gives the commentator Balsamon's explanation.",
+   "limit": "The summary's ban on entering churches differs from the fuller translation; the note is Balsamon's, not Dionysius's."
+  },
+  {
+   "id": "p3",
+   "label": "Conscience, marital abstinence and communion",
+   "ref": "Canons III-IV",
+   "lines": [
+    43136,
+    43157
+   ],
+   "anchor": {
+    "line": 43150,
+    "words": "I have given opinion on the points about which you have"
+   },
+   "speaker": "Dionysius, as summarised and quoted in a note",
+   "questions": [
+    "C7.S2",
+    "C8.S5"
+   ],
+   "establishes": "Those who are aged and able to contain judge abstinence for themselves, and those with night emissions use their own discretion about communion.",
+   "limit": "The closing quotation shows Dionysius offering opinion for Basilides to weigh, not a command."
+  }
+ ]
+}

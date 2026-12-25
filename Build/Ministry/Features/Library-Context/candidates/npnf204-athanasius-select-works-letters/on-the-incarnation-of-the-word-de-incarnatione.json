@@ -10,7 +10,7 @@
   15145,
   18895
  ],
- "in_brief": "Athanasius explains to one Macarius why the Word of God became man, died and rose, and argues against Jewish and Greek unbelief. The edition's translator dates it to about 318 at latest. The chapter headings are his, not ancient, and the case against Jews is hostile polemic.",
+ "in_brief": "Athanasius explains to one Macarius why the Word of God became man, died and rose, and argues against Jewish and Greek unbelief. The edition's translator dates it to 318 or shortly before. The chapter headings are his, not ancient, and the case against Jews is hostile polemic.",
  "claims": [
   {
    "id": "c1",
@@ -24,8 +24,8 @@
      "words": "This treatise and that"
     },
     {
-     "line": 12090,
-     "words": "Hence the date usually adopted"
+     "line": 12081,
+     "words": "The two books belong to the earlier years"
     }
    ]
   },
@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "It argues from Scripture and at one point quotes the Shepherd, calling it a most edifying book.",
+   "statement": "It argues from Scripture, and cites the Shepherd alongside Moses and Paul, calling it a most edifying book.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -291,7 +291,7 @@
    "ref": "sections 11 to 13",
    "lines": [
     16556,
-    16700
+    16706
    ],
    "anchor": {
     "line": 16626,
@@ -302,7 +302,7 @@
     "C2.S6"
    ],
    "establishes": "God gave knowledge of himself through his image, the works of creation, the law and prophets; when people still turned to idols, the Word came.",
-   "limit": "A Christian argument that pagan worship is error; it does not let pagans speak for themselves."
+   "limit": "A Christian account of pagan worship as error, argued from one side."
   },
   {
    "id": "p4",
@@ -318,8 +318,7 @@
    },
    "speaker": "Athanasius, answering an imagined objection",
    "questions": [
-    "C1.S3",
-    "C1.S4"
+    "C1.S3"
    ],
    "establishes": "Christ died in the place of all to pay the debt of death; believers now die only for a time and will rise. A private death would not have served.",
    "limit": "The objection is one the writer raises to answer it. These lines give only part of his reply about the cross."
@@ -380,7 +379,7 @@
     "C9.S4"
    ],
    "establishes": "Claims that warring peoples who come to Christ's school give up fighting for farming and prayer, and fight demons instead.",
-   "limit": "A sweeping apologetic claim about converts. It does not address Christians serving as soldiers in these lines."
+   "limit": "A sweeping apologetic claim about converts from warring peoples, not a ruling on military service."
   },
   {
    "id": "p8",

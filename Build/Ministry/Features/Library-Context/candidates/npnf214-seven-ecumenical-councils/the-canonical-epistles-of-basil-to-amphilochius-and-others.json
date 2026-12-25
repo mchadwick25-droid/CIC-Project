@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-epistles-of-basil-to-amphilochius-and-others",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Basil's canonical letters to Amphilochius and others (Johnson's summary)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-epistles-of-basil-to-amphilochius-and-others"
+ ],
+ "work_lines": [
+  43410,
+  43989
+ ],
+ "in_brief": "Numbered church rules drawn from Basil of Caesarea's letters, mostly to Amphilochius of Iconium. They cover baptism, marriage, killing, vows, penance, ordination and unwritten tradition. This is Johnson's condensed summary, reprinted by Percival, so fuller translations should be checked for exact wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition heads the collection as Basil's canonical epistle to Amphilochius, Bishop of Iconium, with later pieces marked as by the same author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43412,
+     "words": "The First Canonical Epistle of Our Holy"
+    },
+    {
+     "line": 43865,
+     "words": "From an Epistle of the Same to"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The pieces are numbered as ninety-three canons, followed by an unnumbered summary of a letter to the Nicopolitans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43970,
+     "words": "Canon XCIII."
+    },
+    {
+     "line": 43982,
+     "words": "inserted an epistle of St. Basil the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Besides Amphilochius, pieces are addressed to Diodorus of Tarsus, the presbyter Gregory, chorepiscopi, bishops under Basil and the Nicopolitans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43875,
+     "words": "Of the Same to Diodorus"
+    },
+    {
+     "line": 43891,
+     "words": "Of the Same to Gregory a Presbyter"
+    },
+    {
+     "line": 43907,
+     "words": "Of the Same to the Chorepiscopi"
+    },
+    {
+     "line": 43932,
+     "words": "Of the Same to His Suffragans"
+    },
+    {
+     "line": 43982,
+     "words": "inserted an epistle of St. Basil the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A fuller held translation says the first letter replies to several questions of Amphilochius about the canons and some passages of Scripture.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 34741,
+     "words": "Basil replies to several questions of Amphilochius concerning the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The edition reports that Johnson dates these canons later than the year 370.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43417,
+     "words": "Johnson gives the date of these"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editor of Basil's letters in the same series dates the first letter to the end of 374, following Maran, and the third to 375.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 34743,
+     "words": "Maran dates it at the end of 374."
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 38161,
+     "words": "canonical letter, written on Basil’s return from Pontus, in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Percival says he reprinted Johnson's epitome of these decrees, supplying a few omissions and adding notes, chiefly from the Greek commentators Zonaras and Balsamon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson’s epitome of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Many canons are condensed reports in the third person, such as \"St. Basil advises\", rather than Basil's own sentences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43518,
+     "words": "St. Basil advises Amphilochius to lay"
+    },
+    {
+     "line": 43881,
+     "words": "Contains the preface of his letter to Diodorus Bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The edition points readers to full translations of the three main letters in volume eight of the same series, which is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43420,
+     "words": "translated in Volume VIII. of the Second Series"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 36142,
+     "words": "To Amphilochius, concerning the Canons"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 38160,
+     "words": "To Amphilochius, the Canons"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Check Canon I against the full letter. The summary's \"because they allow ours\" corresponds there to not being bound to return the favour if Encratites accept the church's baptism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43448,
+     "words": "to allow their baptism, because they allow ours"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 34957,
+     "words": "We are by no means bound to return"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Basil's rulings often weigh local custom and inherited practice, and sometimes say that custom differs from the rule or has no evident reason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43503,
+     "words": "but custom requires women to"
+    },
+    {
+     "line": 43581,
+     "words": "such is the custom, but the reason of"
+    },
+    {
+     "line": 43468,
+     "words": "not by canon, but tradition."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Not everything numbered is a disciplinary ruling: the edition says Canons XV and XVI are explanations of Scripture that the commentators do not count as canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43540,
+     "words": "Not properly canons, but explications of Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Canons XCII and XCIII are drawn from the book on the Holy Spirit that Basil wrote to Amphilochius, not from the canonical letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43948,
+     "words": "St. Basil Wrote to Blessed Amphilochius on the Holy Ghost."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Subjects include baptism, marriage, killing, vows of virginity, graded penance, ordination and unwritten apostolic tradition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43454,
+     "words": "procures abortion undergo ten years"
+    },
+    {
+     "line": 43749,
+     "words": "five years he shall be admitted among the hearers"
+    },
+    {
+     "line": 43938,
+     "words": "prohibits to take money for orders"
+    },
+    {
+     "line": 43953,
+     "words": "says, that both have the same efficacy"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "headings, endnotes and the pieces at lines 43410-43989; no statement of Basil's original language found there"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "endnotes at lines 43410-43989 and the prefatory note at 42328-42350; manuscript history not traced"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Heresy, schism and whose baptism counts",
+   "ref": "Canon I",
+   "lines": [
+    43422,
+    43452
+   ],
+   "anchor": {
+    "line": 43427,
+    "words": "The ancients speak of heresies, which entirely"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C6.S5",
+    "C7.S1"
+   ],
+   "establishes": "Basil distinguishes heresy from schism and weighs when baptism from outside the church is accepted, with custom differing by region.",
+   "limit": "One bishop's ruling in a condensed summary; the full letter in volume eight should be read for exact wording."
+  },
+  {
+   "id": "p2",
+   "label": "Abortion, repeated marriage, killing and divorce",
+   "ref": "Canons II-IX",
+   "lines": [
+    43453,
+    43509
+   ],
+   "anchor": {
+    "line": 43454,
+    "words": "procures abortion undergo ten years"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Basil assigns penance for abortion and repeated marriage, sorts wilful from unintended killing, and notes that custom treats husbands and wives unequally.",
+   "limit": "One bishop's penalties, summarised; they show a rule, not how often it was broken or enforced."
+  },
+  {
+   "id": "p3",
+   "label": "Killing in war and involuntary homicide",
+   "ref": "Canons XI-XIII",
+   "lines": [
+    43524,
+    43535
+   ],
+   "anchor": {
+    "line": 43533,
+    "words": "Our fathers did not think that killing in war was"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Basil reports that the fathers did not count killing in war as murder, yet advises three years without communion.",
+   "limit": "Advice from one bishop; the full letter words it more tentatively, and it does not show army or church practice."
+  },
+  {
+   "id": "p4",
+   "label": "Professed virgins and monks",
+   "ref": "Canons XVIII-XX",
+   "lines": [
+    43556,
+    43575
+   ],
+   "anchor": {
+    "line": 43557,
+    "words": "That the ancients received a professed virgin that had"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Basil wants professed virgins treated severely if they marry, admitted only after about sixteen or seventeen, and monks asked for an explicit profession.",
+   "limit": "One bishop's rules on vows; the women's own views are not given in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Slaves and children marrying without consent",
+   "ref": "Canons XL-XLII",
+   "lines": [
+    43665,
+    43675
+   ],
+   "anchor": {
+    "line": 43668,
+    "words": "pacts of those who are under the power of others are null"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C8.S3",
+    "C8.S4"
+   ],
+   "establishes": "Basil rules that unions by slaves without masters' consent, or children without fathers', are fornication until consented to.",
+   "limit": "A legal ruling from one bishop; it gives no voice to the enslaved people or children concerned."
+  },
+  {
+   "id": "p6",
+   "label": "Graded years of penance",
+   "ref": "Canons LVI-LIX",
+   "lines": [
+    43744,
+    43763
+   ],
+   "anchor": {
+    "line": 43749,
+    "words": "five years he shall be admitted among the hearers"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Basil sets staged penance, as mourner, hearer, prostrator and co-stander, for wilful and involuntary killing, adultery and fornication.",
+   "limit": "Prescribed penalties in one bishop's letter, not a record of how penitents actually fared."
+  },
+  {
+   "id": "p7",
+   "label": "Unfit clergy and ordination for money",
+   "ref": "Canons XC-XCI",
+   "lines": [
+    43906,
+    43944
+   ],
+   "anchor": {
+    "line": 43938,
+    "words": "prohibits to take money for orders"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Basil complains of unexamined ordinations in villages, demands lists and re-examination, and forbids bishops under him to take money for orders.",
+   "limit": "Johnson's summary of two disciplinary letters; it shows the abuses as Basil complained of them."
+  },
+  {
+   "id": "p8",
+   "label": "Unwritten apostolic traditions",
+   "ref": "Canons XCII-XCIII",
+   "lines": [
+    43946,
+    43975
+   ],
+   "anchor": {
+    "line": 43953,
+    "words": "says, that both have the same efficacy"
+   },
+   "speaker": "Basil, as summarised by Johnson",
+   "questions": [
+    "C6.S4",
+    "C7.S8",
+    "C5.S1d"
+   ],
+   "establishes": "Basil holds written teaching and unwritten apostolic tradition equally forceful, naming the sign of the cross, eastward prayer and triple immersion.",
+   "limit": "Basil's claim that these go back to the apostles is his argument, not proof of it; the text is summarised."
+  }
+ ]
+}

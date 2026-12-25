@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-first-council-of-nicaea-325-creed-canons-synodal-letter",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The First Council of Nicaea (325): creed, canons and synodal letter",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-first-council-of-nicaea-325-creed-canons-synodal-letter",
+  "npnf214_seven-ecumenical-councils--the-first-council-of-nicaea-325-creed-canons-synodal-letter-2"
+ ],
+ "work_lines": [
+  2280,
+  6607
+ ],
+ "in_brief": "Percival's 1900 volume gathers the creed of Nicaea, twenty canons, the synod's letter to Egypt and part of an imperial letter on Easter. Percival says no Acts of the council have come down. His notes and essays surround the texts and are not the council's words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section holds a creed, twenty canons, a synodal letter and a ruling on Easter, with Percival's introductions, notes and essays around them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2299,
+     "words": "The XX. Canons, with the Ancient Epitome"
+    },
+    {
+     "line": 2326,
+     "words": "The Synodal Letter with the Decree on"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The synodal letter speaks in the name of the holy and great synod, the bishops assembled at Nicaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6327,
+     "words": "the holy and great synod, the bishops assembled at Nicea"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The text on Easter is not the synod's own wording. It comes from the Emperor's letter to those absent from the council, preserved by Eusebius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6422,
+     "words": "From the Letter of the Emperor to all those not present"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Percival's heading dates the council to 325, under the emperor Constantine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2285,
+     "words": "a.d. 325. Emperor .— Constantine."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The heading of the canons places the assembly in the city of Nice, in Bithynia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2813,
+     "words": "The Canons of the 318 Holy Fathers Assembled in the City of Nice, in Bithynia."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The synodal letter is addressed to the church of Alexandria and to the orthodox clergy and laity of Egypt, Pentapolis, Libya and every nation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6324,
+     "words": "To the Church of Alexandria, by the grace of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The letter reports two main matters for Egypt: the teaching of Arius and his adherents, and the conduct of Meletius and those he ordained.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6340,
+     "words": "concerning the impiety and transgression of Arius and his adherents"
+    },
+    {
+     "line": 6358,
+     "words": "there remained the matter of the insolence of Meletius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "What these pages say about Arius and Meletius comes from the assembly that condemned the one and restricted the other. It is not their own account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6341,
+     "words": "it was unanimously decreed that he and his impious opinion should be anathematized"
+    },
+    {
+     "line": 6364,
+     "words": "he should remain in his own city, but have no authority"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Percival says no Acts of the first two ecumenical councils have been handed down.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2376,
+     "words": "No Acts of either of the first two Ecumenical Councils"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The creed is printed as found in later council Acts, letters of Eusebius and Athanasius, and the histories of Theodoret and Socrates, among other places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2397,
+     "words": "(Found in the Acts of the Ecumenical Councils of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Percival says the canon translation rests on Fulton's Index Canonum, a book that also prints a Greek text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 472,
+     "words": "translation of the canons of the first four synods"
+    },
+    {
+     "line": 474,
+     "words": "in which united to a good translation is a Greek text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Percival, writing in 1899, says the translation of the texts is generally not his own but that of established scholars, which he compared and sometimes amended.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "even the translation of the text (as distinguished from the notes) is not mine"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Each canon is followed by an Ancient Epitome, an old summary and gloss, and then by notes. Neither is the canon itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "to each synodal canon there has been added the Ancient"
+    },
+    {
+     "line": 635,
+     "words": "To this Epitome have been added Notes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Percival calls the Arabic canons attributed to Nicaea spurious. They are printed here as well and should not be quoted as the council's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2322,
+     "words": "Excursus on the Number of the Nicene Canons, with the Contents of the spurious Arabic Canons."
+    },
+    {
+     "line": 5755,
+     "words": "The Captions of the Arabic Canons Attributed to the Council of Nice."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The story that Paphnutius stopped a celibacy law comes from later historians. Some historians have judged it apocryphal; Hefele, quoted here, defends it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6174,
+     "words": "Socrates, Sozomen, and Gelasius affirm that the Synod of"
+    },
+    {
+     "line": 6255,
+     "words": "have considered the account of the part taken by Paphnutius to be"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Percival declares that he accepts the doctrinal decrees of all seven ecumenical synods as infallible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 581,
+     "words": "that I accept all the doctrinal decrees of the Seven Ecumenical Synods"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Creed of Nicaea with its anathemas",
+   "ref": "Nicene Creed",
+   "lines": [
+    2395,
+    2429
+   ],
+   "anchor": {
+    "line": 2408,
+    "words": "We believe in one God, the Father Almighty, maker of all"
+   },
+   "speaker": "The council's creed, as Percival prints it",
+   "questions": [
+    "C1.S2",
+    "C2.S5"
+   ],
+   "establishes": "The creed calls the Son of one substance with the Father and anathematizes those who say there was a time when he was not, or that he is a creature.",
+   "limit": "A confession and a condemnation, not an argument. Bracketed words are editorial insertions in this translation. It is the creed of 325, with only a brief clause on the Holy Ghost."
+  },
+  {
+   "id": "p2",
+   "label": "The synod writes to Egypt about Arius and Meletius",
+   "ref": "Synodal Letter",
+   "lines": [
+    6317,
+    6416
+   ],
+   "anchor": {
+    "line": 6338,
+    "words": "First of all, then, in the presence of our most"
+   },
+   "speaker": "The bishops assembled at Nicaea",
+   "questions": [
+    "C2.S5",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "The synod reports Arius anathematized in Constantine's presence, sets terms for Meletius and those he ordained, and announces agreement on the date of Easter.",
+   "limit": "The victors' own report. Arius's teaching appears as the synod states it in order to condemn it."
+  },
+  {
+   "id": "p3",
+   "label": "The Emperor on keeping Easter apart from the Jews",
+   "ref": "On the Keeping of Easter",
+   "lines": [
+    6420,
+    6494
+   ],
+   "anchor": {
+    "line": 6426,
+    "words": "When the question relative to the sacred festival of"
+   },
+   "speaker": "The Emperor, writing to those not present at the council",
+   "questions": [
+    "C7.S6",
+    "C11.S1",
+    "C6.S7"
+   ],
+   "establishes": "The letter reports a unanimous decision that all keep Easter on one day, and argues for it with bitter hostility toward Jews.",
+   "limit": "The Emperor's letter, preserved by Eusebius, not a canon. It shows how this ruling was explained and contains anti-Jewish abuse; it is not evidence of what Jews did or believed."
+  },
+  {
+   "id": "p4",
+   "label": "Canon VI: the rights of Alexandria, Rome and Antioch",
+   "ref": "Canon VI",
+   "lines": [
+    3403,
+    3415
+   ],
+   "anchor": {
+    "line": 3405,
+    "words": "Let the ancient customs in"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Alexandria keeps jurisdiction over Egypt, Libya and Pentapolis, as is customary for Rome also; Antioch and other provinces keep their privileges; bishops need the metropolitan's consent.",
+   "limit": "A rule on jurisdiction and election. These lines compare Alexandria with Rome and do not define any wider authority for either. Percival's notes on it are not part of the canon."
+  },
+  {
+   "id": "p5",
+   "label": "Canon XI: penance for those who gave way under Licinius",
+   "ref": "Canon XI",
+   "lines": [
+    4122,
+    4131
+   ],
+   "anchor": {
+    "line": 4124,
+    "words": "Concerning those who have fallen"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "Those who fell without compulsion in Licinius's tyranny are to be treated mercifully: repentant communicants pass through graded years of penance before full communion.",
+   "limit": "A rule for one group after one persecution. It gives what was to be required, not how it was carried out."
+  },
+  {
+   "id": "p6",
+   "label": "Canon XVII: clergy who lend at interest",
+   "ref": "Canon XVII",
+   "lines": [
+    4994,
+    5006
+   ],
+   "anchor": {
+    "line": 4997,
+    "words": "Forasmuch as many enrolled among"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "A cleric found taking usury after this decree, openly or by contrivance, is to be deposed and struck from the list.",
+   "limit": "The canon speaks of those enrolled among the clergy. It does not legislate here for lay lenders."
+  },
+  {
+   "id": "p7",
+   "label": "Canon XIX: followers of Paul of Samosata and their deaconesses",
+   "ref": "Canon XIX",
+   "lines": [
+    5293,
+    5306
+   ],
+   "anchor": {
+    "line": 5296,
+    "words": "Concerning the Paulianists who"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "Paulianists joining the Catholic Church must be rebaptized; fit clergy may then be ordained. Their deaconesses without imposition of hands are counted among the laity.",
+   "limit": "Said about deaconesses of one dissenting group being received. It should not be stretched into a ruling on all deaconesses everywhere."
+  },
+  {
+   "id": "p8",
+   "label": "Canon XX: stand to pray on Sundays and in Pentecost",
+   "ref": "Canon XX",
+   "lines": [
+    5497,
+    5503
+   ],
+   "anchor": {
+    "line": 5499,
+    "words": "Forasmuch as there are certain"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Because some knelt on the Lord's Day and in the days of Pentecost, the synod ruled that prayer then be made standing, for uniformity.",
+   "limit": "Shows both a ruling and that practice differed. It concerns those days only."
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-holy-virginity",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "Augustine, Of Holy Virginity",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--of-holy-virginity"
+ ],
+ "work_lines": [
+  33784,
+  35763
+ ],
+ "in_brief": "Augustine's book for those vowed to virginity, written as a sequel to his book on marriage. He ranks dedicated virginity above marriage while insisting marriage is no sin, then spends much of the book warning virgins against pride and urging the humility of Christ.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading quotes Augustine's Retractations: after writing On the Good of Marriage he was expected to write on holy virginity, and did so in one book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33796,
+     "words": "After I had written"
+    },
+    {
+     "line": 33797,
+     "words": "it was expected that I should write on Holy Virginity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The book opens by recalling one lately published, Of the Good of Marriage, and takes up the matter from the side of the virgins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33806,
+     "words": "lately put forth a book"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface to On the Good of Marriage puts that work about 401; this book was written after it. The preface gives the year for the earlier work only.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32385,
+     "words": "This work we learn to have been finished about the year 401"
+    },
+    {
+     "line": 33806,
+     "words": "lately put forth a book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "That preface says both treatises answered what remained of Jovinian's heresy, and quotes Augustine: Jovinian faulted Catholics for preferring holy virginity to marriage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32365,
+     "words": "This treatise, and the following, were written against somewhat"
+    },
+    {
+     "line": 32371,
+     "words": "to him they preferred holy Virginity to Marriage"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It speaks to men and women who follow perpetual continence and holy virginity, and also exhorts those able to vow it who have not yet done so.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34290,
+     "words": "Wherefore I admonish both men and women who follow"
+    },
+    {
+     "line": 34766,
+     "words": "Ye also who have not yet made this vow"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an argument from scripture joined to direct exhortation, first praising virginity and then guarding it with a long call to humility.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34793,
+     "words": "the more excellent and divine it is, the more doth it warn"
+    },
+    {
+     "line": 35606,
+     "words": "This is now not to write of virginity, but of humility"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine holds a middle position against two errors: making marriage equal to holy virginity, and condemning marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34349,
+     "words": "For whereas both are errors, either to equal marriage"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It is a Latin work, headed with the Latin title De Virginitate over the translator's English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33790,
+     "words": "[De Virginitate.]"
+    },
+    {
+     "line": 33792,
+     "words": "Translated by"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the Rev. Cornish's English translation; the volume preface says the moral treatises were first translated for the Oxford Library of the Fathers, 1847.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33792,
+     "words": "Cornish, M.A., of Exeter College, Oxford"
+    },
+    {
+     "line": 512,
+     "words": "first translated for the Oxford Library of the Fathers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The people who equate or condemn are known here through Augustine's answers to them; their sayings are quoted or voiced in order to be refuted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34128,
+     "words": "Whence they are marvellously void of wisdom"
+    },
+    {
+     "line": 34263,
+     "words": "the reader ought to be set on his guard against those"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "He leaves open what the hundredfold, sixtyfold and thirtyfold fruits stand for, giving several readings and saying which seems to him more probable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35417,
+     "words": "the meaning is of that difference of fruitfulness"
+    },
+    {
+     "line": 35425,
+     "words": "what seems to me more probable"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "His ranking of states is general: he says an obedient virgin should still not set herself above a particular obedient married woman, since God's gifts to each are hidden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35379,
+     "words": "yet let not this or that virgin, obeying and fearing God"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the heading with its Retractations extract, the opening and the close, lines 33784-33830 and 35721-35763"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Church, Mary, and virgins as mothers",
+   "ref": "Sections 2-6",
+   "lines": [
+    33832,
+    33975
+   ],
+   "anchor": {
+    "line": 33868,
+    "words": "Therefore Mary is more blessed in receiving the faith of Christ"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The whole Church is virgin and mother; Mary, whom he holds to have vowed virginity before the angel came, is a pattern; virgins who do God's will are mothers of Christ.",
+   "limit": "His theological reading, including the vow he infers from Mary's question to the angel."
+  },
+  {
+   "id": "p2",
+   "label": "What makes virginity holy",
+   "ref": "Sections 8-12",
+   "lines": [
+    34008,
+    34127
+   ],
+   "anchor": {
+    "line": 34011,
+    "words": "Therefore no fruitfulness of the flesh can be compared to holy virginity"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Virginity is honoured for being dedicated to God, not for the bodily state; marriage has real goods, but continence is likened to the life of angels.",
+   "limit": "A bishop's ideal and ranking; it does not show how married or vowed people saw themselves."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage is no sin, yet not equal",
+   "ref": "Sections 18-19",
+   "lines": [
+    34287,
+    34364
+   ],
+   "anchor": {
+    "line": 34290,
+    "words": "Wherefore I admonish both men and women who follow"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Vowed virgins must not think marriage evil; scripture calls it good; yet virginity and even widowed continence are better, with greater reward.",
+   "limit": "One side of a live quarrel, set out as the mean between opponents he does not let speak at length.",
+   "read_with": "sections 13-17 before it, for the reading of Paul"
+  },
+  {
+   "id": "p4",
+   "label": "One penny, many mansions",
+   "ref": "Section 26",
+   "lines": [
+    34617,
+    34648
+   ],
+   "anchor": {
+    "line": 34641,
+    "words": "an equal penny was assigned to all"
+   },
+   "speaker": "Augustine, answering an objection from the vineyard parable",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Eternal life is the same for all the saved, but glory differs, as star from star.",
+   "limit": "Used here to support a special reward for virgins; the objectors' question opens the section."
+  },
+  {
+   "id": "p5",
+   "label": "Regretted vows, showy dress, and pride",
+   "ref": "Section 34",
+   "lines": [
+    34929,
+    34982
+   ],
+   "anchor": {
+    "line": 34964,
+    "words": "in whom there is a certain aim of pleasing"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He censures the professed who long to marry but fear shame, and sets aside those who dress to please as needing lessons in chastity before humility.",
+   "limit": "Complaints of a moral writer; they show that such cases concerned him, not how common they were."
+  },
+  {
+   "id": "p6",
+   "label": "A virgin may not yet be ready for martyrdom",
+   "ref": "Sections 45-47",
+   "lines": [
+    35365,
+    35504
+   ],
+   "anchor": {
+    "line": 35392,
+    "words": "that she herself be not as yet Thecla"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5",
+    "C9.S2"
+   ],
+   "establishes": "A married woman may already be able to die for Christ when a virgin is not; martyrdom ranks above virginity; only trial shows who has that gift.",
+   "limit": "An argument for humility; it mentions that the faithful know where martyrs and departed nuns are named at the altar."
+  },
+  {
+   "id": "p7",
+   "label": "Even virgins pray to be forgiven",
+   "ref": "Sections 48-50",
+   "lines": [
+    35505,
+    35600
+   ],
+   "anchor": {
+    "line": 35529,
+    "words": "hath He charged us to pray, saying"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "The baptised, rulers and people alike, pray daily for forgiveness; none may boast of being without sin, nor sin carelessly because confession is open.",
+   "limit": "His argument from the Lord's Prayer and First John; section 51 declines to dispute claims of sinlessness."
+  }
+ ]
+}

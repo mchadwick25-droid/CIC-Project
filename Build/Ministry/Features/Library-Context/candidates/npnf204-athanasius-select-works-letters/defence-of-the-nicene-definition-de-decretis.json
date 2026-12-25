@@ -1,0 +1,349 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/defence-of-the-nicene-definition-de-decretis",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Defence of the Nicene Definition (De Decretis)",
+ "row_ids": [
+  "npnf204_athanasius--defence-of-the-nicene-definition-de-decretis",
+  "npnf204_athanasius--defence-of-the-nicene-definition-de-decretis-2"
+ ],
+ "work_lines": [
+  26384,
+  29163
+ ],
+ "in_brief": "Athanasius answers a correspondent who asked what the Council of Nicaea had done, after opponents objected to words not found in scripture. He tells how those words came in, argues they carry scripture's sense, and cites earlier teachers. The editor probably places it between 351 and 355.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this work to Athanasius. It is written in the first person to someone who had asked about the council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26411,
+     "words": "Athanasius begins his answer by stigmatising"
+    },
+    {
+     "line": 26406,
+     "words": "It is written in answer to a friend"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor reasons from the text that it was probably written under Constantius's sole rule, between 351 and the end of 355.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26403,
+     "words": "probably place the tract under the sole reign"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The writer addresses one man who had reported a debate with Arian advocates. He asks him to read it alone, then, if he approves, to the brothers present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26493,
+     "words": "in signifying to me the discussion thou"
+    },
+    {
+     "line": 29152,
+     "words": "read it also to the brethren who happen to be present"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Opponents had asked why the fathers at Nicaea used terms not in scripture, and the correspondent asked to know what the council had done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26520,
+     "words": "Why did the Fathers at Nicæa use terms not in"
+    },
+    {
+     "line": 26678,
+     "words": "has asked to know the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A letter of defence: an account of the council, argument about the meaning of the Son, proofs from earlier writers, and an appended letter of Eusebius of Caesarea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26411,
+     "words": "Athanasius begins his answer by stigmatising"
+    },
+    {
+     "line": 26426,
+     "words": "Lastly he appends, in proof"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues wholly for the council. Its opponents appear as irreligious, fickle and evasive, and their positions come through the writer's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26680,
+     "words": "how destitute Arianism is"
+    },
+    {
+     "line": 26534,
+     "words": "as variable and fickle in their"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The volume's longer introduction says Athanasius went to Nicaea as a deacon with his bishop. The editor counts this work among the few primary sources for the council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1921,
+     "words": "who had accompanied his bishop"
+    },
+    {
+     "line": 26433,
+     "words": "one of the few primary sources of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The held text is English. The editor discusses its Greek terms, especially one he finds impossible to render exactly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26442,
+     "words": "the term ἀγένητος demands"
+    },
+    {
+     "line": 26443,
+     "words": "It is impossible to give its exact force in idiomatic"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The translation and notes revise the Oxford Library of the Fathers, largely Newman's work, edited by Archibald Robertson for this volume in 1891.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 909,
+     "words": "of a revision of translations and notes comprised"
+    },
+    {
+     "line": 911,
+     "words": "for that series by Mr. (since Cardinal) Newman."
+    },
+    {
+     "line": 918,
+     "words": "applies also to the de Decretis"
+    },
+    {
+     "line": 875,
+     "words": "Edited, with Prolegomena,"
+    },
+    {
+     "line": 1065,
+     "words": "The University, Durham,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The present editor warns that Newman's notes often press views on Church and papal authority and on persecution that seem foreign to Athanasius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "many opinions are expressed by Cardinal Newman"
+    },
+    {
+     "line": 940,
+     "words": "views of Church authority, especially of papal authority"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "To show the council's words were not new, the writer quotes Theognostus, Dionysius of Alexandria, Dionysius of Rome and Origen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28366,
+     "words": "but spoke what they had received"
+    },
+    {
+     "line": 28677,
+     "words": "straightway he introduces his personal"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "An editor's note says the present opponents are the party of Acacius, of which Athanasius does not seem to have had much distinct knowledge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26797,
+     "words": "party he is writing against is the Acacian"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The writer says he had already argued at length against these opponents in a former letter to the same correspondent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26898,
+     "words": "though in my former letter written to thee,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "introduction, lines 26388-26475, and the preface, lines 890-1063"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 26388-26475, and the opening and closing of the letter, lines 26492-26682 and 29116-29160"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What happened to the objectors at Nicaea",
+   "ref": "Chapter II, section 3",
+   "lines": [
+    26749,
+    26806
+   ],
+   "anchor": {
+    "line": 26763,
+    "words": "who were three hundred more or less"
+   },
+   "speaker": "Athanasius narrating",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "He says the bishops asked Eusebius's party to explain themselves, that they could not agree among themselves, and that all then subscribed the faith.",
+   "limit": "A participating side's account, written decades later in a quarrel. The opponents' own account is not given here."
+  },
+  {
+   "id": "p2",
+   "label": "Teachers agree with their fathers",
+   "ref": "Chapter II, sections 4-5",
+   "lines": [
+    26808,
+    26882
+   ],
+   "anchor": {
+    "line": 26827,
+    "words": "For, what our Fathers have"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S4",
+    "C6.S3"
+   ],
+   "establishes": "He argues that true doctrine is what the fathers handed down, that true teachers agree with each other, and that a great council should not be attacked.",
+   "limit": "An argument in a dispute, about what makes teaching trustworthy. It claims agreement and does not survey it."
+  },
+  {
+   "id": "p3",
+   "label": "Two senses of the word son",
+   "ref": "Chapter III, sections 6-7",
+   "lines": [
+    26917,
+    26997
+   ],
+   "anchor": {
+    "line": 26965,
+    "words": "double sense of this word"
+   },
+   "speaker": "Athanasius, quoting the opposing position first",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He states the other side's claim that the Son was made and not always, then asks whether Son means sonship by grace or by nature.",
+   "limit": "The opponents' formulas are reported by their critic. The argument continues well past these lines."
+  },
+  {
+   "id": "p4",
+   "label": "Why the council wrote words not in scripture",
+   "ref": "Chapter V, sections 19-20",
+   "lines": [
+    27874,
+    28094
+   ],
+   "anchor": {
+    "line": 27888,
+    "words": "were forced to express more"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "He says the council first wished to use scriptural words, but the objectors gave each their own sense, so it wrote 'from the essence' and 'one in essence'.",
+   "limit": "One participant side's explanation of the wording and of the other side's conduct."
+  },
+  {
+   "id": "p5",
+   "label": "Earlier teachers used to support the council",
+   "ref": "Chapter VI, sections 25-26",
+   "lines": [
+    28363,
+    28645
+   ],
+   "anchor": {
+    "line": 28379,
+    "words": "the phrase ‘of the essence,’ for in the second book"
+   },
+   "speaker": "Athanasius, quoting Theognostus, Dionysius of Alexandria and Dionysius of Rome",
+   "questions": [
+    "C6.S4",
+    "C2.S5"
+   ],
+   "establishes": "Athanasius quotes three earlier writers to show the Son is not a creature and that the council's language had precedents.",
+   "limit": "Extracts chosen to support one case. The quoted words belong to their authors, the reading of them to Athanasius."
+  }
+ ]
+}

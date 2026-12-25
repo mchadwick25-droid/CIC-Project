@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/the-ecclesiastical-history-of-theodoret",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Theodoret's Church History",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--the-ecclesiastical-history-of-theodoret",
+  "npnf203_theodoret-jerome-gennadius-rufinus--the-ecclesiastical-history-of-theodoret-2",
+  "npnf203_theodoret-jerome-gennadius-rufinus--the-ecclesiastical-history-of-theodoret-3"
+ ],
+ "work_lines": [
+  5188,
+  18508
+ ],
+ "in_brief": "Theodoret, bishop of Cyrus, continues Eusebius's church history into the fifth century. He writes as a firm defender of the Nicene faith and copies in many letters. The editor faults his dating but trusts his aim.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is the church history of Theodoret, bishop of Cyrus in Syria, consecrated, according to the editor, in AD 423.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5194,
+     "words": "The ECCLESIASTICAL HistorY of Theodoret."
+    },
+    {
+     "line": 2603,
+     "words": "Such was the diocese to which Theodoret"
+    },
+    {
+     "line": 2605,
+     "words": "was consecrated at about the age of thirty, a.d. 423."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says the last event the History refers to seems to be the accession of the Persian king Isdigirdes II in 440.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18281,
+     "words": "The last event referred to by Theodoretus seems to be the accession of Isdigirdes II. in 440."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Theodoret says he writes to record events in church history not yet told, so that noble deeds are not forgotten, and that friends often urged him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5208,
+     "words": "For this reason I too shall attempt to record in writing"
+    },
+    {
+     "line": 5213,
+     "words": "For this cause too I have been frequently urged by friends"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a church history that begins where the history by Eusebius ends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5219,
+     "words": "Eusebius of Palestine"
+    },
+    {
+     "line": 5223,
+     "words": "I shall begin my history from the period at which his"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Theodoret says the narrative covers 105 years, from the start of the Arian conflict to the deaths of Theodore of Mopsuestia and Theodotus of Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18272,
+     "words": "The narrative now embraces a period of 105 years,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He addresses readers generally, asking those who come upon the history to repay his labour with their prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18270,
+     "words": "I shall now make an end of my history, and shall entreat those who meet with it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a committed defender of the Nicene side: he presents Arius as an instrument of the enemy of truth, opposing apostolic teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5288,
+     "words": "In him the enemy of the truth found an instrument"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He copies letters and other documents into the narrative, such as letters of Alexander of Alexandria and of Arius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5358,
+     "words": "shall now insert in my narrative the letter which he wrote"
+    },
+    {
+     "line": 5360,
+     "words": "I shall also subjoin the letter of Arius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor says the accounts of the conversion of the Indians (here meaning Abyssinians) and Iberians follow or vary a version found in Rufinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7714,
+     "words": "version adopted by Rufinus, the earliest extant authority for this story"
+    },
+    {
+     "line": 7779,
+     "words": "This story, like the preceding, is copied or varied by Sozomen, Socrates, and our author"
+    },
+    {
+     "line": 7703,
+     "words": "Here the Indians are Abyssinians."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Theodoret refers readers to his own Religious History for the miracles of Jacob of Nisibis, which he does not repeat here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11073,
+     "words": "extraordinary and memorable miracles, which I have fully related in my religious history"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor finds the chief fault is weak chronological order, with errors in dates, but judges the author's aim truthful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4021,
+     "words": "The chief fault of the work is its want of chronological arrangement."
+    },
+    {
+     "line": 4069,
+     "words": "Fallible he was, and exhibits failure in accuracy, especially in chronology, but his truthfulness of aim is plain."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor records an older charge that Theodoret confused the siege of Nisibis in 350 with that of 359.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4022,
+     "words": "Ceillier (x. 42) repeats the charge of distinct errors"
+    },
+    {
+     "line": 4027,
+     "words": "the siege of Nisibis in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Theodoret wrote in Greek: the editor quotes him, from another work, calling the Greek language in a sense his own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2504,
+     "words": "the Greek language which is in a sense mine,"
+    },
+    {
+     "line": 4040,
+     "words": "opening words about supplying things omitted"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The English translation was made entirely fresh from the text in Migne's Patrologia, and its translator's preface is dated London, July 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 758,
+     "words": "The following translation has been made from the edition published in Migne’s Patrologia."
+    },
+    {
+     "line": 771,
+     "words": "London , July, 1892."
+    },
+    {
+     "line": 762,
+     "words": "been made entirely fresh."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "transmission",
+   "statement": "The editor calls the manuscript support for Theodoret's works strong, and says the named printed editions rest on manuscripts in Augsburg, Florence, Rome and Naples.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4588,
+     "words": "authority for the works of Theodoret is strong."
+    },
+    {
+     "line": 4589,
+     "words": "afore-named editions are based on"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editor names Theodore of Mopsuestia as Theodoret's chief instructor in theology; near its end the History praises him warmly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2517,
+     "words": "Theodoret’s chief instructor in Theology"
+    },
+    {
+     "line": 18254,
+     "words": "When the divine Theodorus was ruling the church of Antioch"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Purpose of the History and the start of Arianism",
+   "ref": "Book I, prologue and ch. 1",
+   "lines": [
+    5201,
+    5307
+   ],
+   "anchor": {
+    "line": 5290,
+    "words": "While the Patriarch, in obedience to the Holy Scriptures, taught"
+   },
+   "speaker": "Theodoret",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Theodoret states his aim and tells how Arius came to teach that the Son is a creature, against bishop Alexander.",
+   "limit": "A hostile account of Arius, written long after; it gives jealousy as his motive."
+  },
+  {
+   "id": "p2",
+   "label": "The Council of Nicaea",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    6228,
+    6357
+   ],
+   "anchor": {
+    "line": 6277,
+    "words": "When they were all assembled"
+   },
+   "speaker": "Theodoret, reporting a speech of the emperor Constantine",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "His picture of the council: the emperor summons it, urges unity from scripture, a rival formula is torn up, and a confession is drawn up.",
+   "limit": "A fifth-century retelling by a supporter of the council, not minutes. Speeches and numbers are as he reports them."
+  },
+  {
+   "id": "p3",
+   "label": "Ambrose bars Theodosius after Thessalonica",
+   "ref": "Book V, ch. 17",
+   "lines": [
+    16501,
+    16712
+   ],
+   "anchor": {
+    "line": 16529,
+    "words": "News of this lamentable calamity reached Ambrosius."
+   },
+   "speaker": "Theodoret; Ambrose, Theodosius and Rufinus speak in his telling",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Ambrose keeps the emperor from the church and communion after a massacre until he repents and issues a delaying edict.",
+   "limit": "An admiring account written decades later. The dialogue is Theodoret's telling, not a record of words spoken."
+  },
+  {
+   "id": "p4",
+   "label": "Edessa resists an emperor's bishop",
+   "ref": "Book IV, ch. 15",
+   "lines": [
+    13943,
+    14069
+   ],
+   "anchor": {
+    "line": 13993,
+    "words": "With pleasant irony Eulogius continued"
+   },
+   "speaker": "Theodoret; Eulogius and a woman speak in his telling",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Townspeople and clergy refuse communion with Valens's appointee; Eulogius asks whether the emperor has received priesthood, and is exiled.",
+   "limit": "One side's story of the resisters, told to honour them."
+  },
+  {
+   "id": "p5",
+   "label": "Persecution of Christians in Persia",
+   "ref": "Book V, ch. 38",
+   "lines": [
+    18055,
+    18237
+   ],
+   "anchor": {
+    "line": 18060,
+    "words": "King of the Persians, began to wage war against the churches"
+   },
+   "speaker": "Theodoret; the king and the martyrs speak in his telling",
+   "questions": [
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "A bishop's destroying a fire temple sets off persecution; Theodoret faults the act, honours the refusal to rebuild, and tells of martyrs.",
+   "limit": "A report from across the frontier in a Roman bishop's telling, with an open religious purpose."
+  },
+  {
+   "id": "p6",
+   "label": "The siege of Nisibis and Bishop Jacobus",
+   "ref": "Book II, ch. 26",
+   "lines": [
+    11051,
+    11185
+   ],
+   "anchor": {
+    "line": 11156,
+    "words": "For that holy man, through prayer"
+   },
+   "speaker": "Theodoret",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Theodoret credits Jacobus's prayer with rebuilding the walls, a royal vision and a plague of gnats that drove off the Persians.",
+   "limit": "A miracle story written long afterwards. The editor records a charge that it confuses two sieges."
+  },
+  {
+   "id": "p7",
+   "label": "A trader's nephew and a captive woman spread the faith",
+   "ref": "Book I, ch. 22-23",
+   "lines": [
+    7698,
+    7856
+   ],
+   "anchor": {
+    "line": 7785,
+    "words": "Frumentius thus led the Indians"
+   },
+   "speaker": "Theodoret",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Frumentius is made bishop by Athanasius; in Iberia a captive woman heals by prayer, explains doctrine to the queen and plans a church.",
+   "limit": "Stories received from earlier writers, which the editor traces to Rufinus. 'Indians' here means Abyssinians, per the editor."
+  },
+  {
+   "id": "p8",
+   "label": "Temples destroyed under Theodosius",
+   "ref": "Book V, ch. 20-22",
+   "lines": [
+    16846,
+    17034
+   ],
+   "anchor": {
+    "line": 16850,
+    "words": "right faithful emperor diverted his energies to resisting paganism"
+   },
+   "speaker": "Theodoret",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Imperial edicts order shrines destroyed; bishops Marcellus and Theophilus carry it out at Apamea and Alexandria.",
+   "limit": "Told in approval by a Christian bishop; it does not give the pagan side's own account."
+  }
+ ]
+}

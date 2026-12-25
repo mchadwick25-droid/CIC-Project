@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-synod-of-laodicea",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The canons of the Synod of Laodicea",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-synod-of-laodicea"
+ ],
+ "work_lines": [
+  10467,
+  13200
+ ],
+ "in_brief": "Short church rules from a synod at Laodicea in Phrygia, on clergy, worship, baptism, Lent and dealings with heretics and Jews. Its date is debated between 343 and 381. The closing list of Bible books is of doubtful genuineness.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "place",
+   "statement": "The editor places the synod at Laodicea in Phrygia Pacatiana, also called Laodicea ad Lycum, and distinguishes it from Laodicea in Syria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10489,
+     "words": "The Laodicea at which the Synod met is Laodicea in"
+    },
+    {
+     "line": 10490,
+     "words": "also called Laodicea ad Lycum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A brief preface, which the editor assigns to an ancient collector, says the holy synod at Laodicea, gathered from various regions of Asia, set forth these definitions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10543,
+     "words": "The holy synod which assembled at Laodicea in Phrygia"
+    },
+    {
+     "line": 10547,
+     "words": "This brief preface, by some ancient collector"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The date is debated. The editor cites de Marca for 365, Pagi as agreeing with Gothofred on about 363, and Hefele for some time between 343 and 381.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10492,
+     "words": "as to the exact date of the Synod there is much discussion"
+    },
+    {
+     "line": 10501,
+     "words": "Gothofred in placing it circa 363"
+    },
+    {
+     "line": 10512,
+     "words": "it is best, with Remi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work is a series of short numbered rules, presented as church definitions, on matters such as communion, ordination, worship, baptism, fasting and conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10543,
+     "words": "The holy synod which assembled at Laodicea in Phrygia"
+    },
+    {
+     "line": 10554,
+     "words": "It is right, according to the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The rules govern clergy, ascetics and lay Christians. Some name all of these together, and others concern only one order, such as subdeacons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12358,
+     "words": "None of the priesthood, nor"
+    },
+    {
+     "line": 12191,
+     "words": "A subdeacon must not give the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "These are prescriptions by church leaders. They show what the synod wished to be done or stopped, and do not by themselves show how far Christians obeyed.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10544,
+     "words": "from divers regions of Asia; set forth the ecclesiastical"
+    },
+    {
+     "line": 12334,
+     "words": "Christians must not judaize by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The printed canons are English. The editor's notes cite the Greek wording behind them, for example the word translated as multitude in Canon XIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11042,
+     "words": "The word in the Greek to which"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This volume prints each canon with an ancient epitome and notes drawn from commentators such as Hefele, Van Espen, Balsamon, Zonaras and Aristenus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10474,
+     "words": "The Canons, with the Ancient Epitome and"
+    },
+    {
+     "line": 10635,
+     "words": "Balsamon also compares Apostolic Canon"
+    },
+    {
+     "line": 10634,
+     "words": "This rule is laid down in the Second Nicene canon"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Canon II of the Council in Trullo, printed later in this volume, sets its seal on the canons of those who met at Laodicea in Phrygia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26731,
+     "words": "set our seal likewise upon all"
+    },
+    {
+     "line": 26735,
+     "words": "those too at Laodicea in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor places these canons after Antioch and before First Constantinople, the position Hefele reports in very many old collections of councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10518,
+     "words": "But since the traditional position of the canons of this"
+    },
+    {
+     "line": 10521,
+     "words": "very many old collections of the Councils"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Canon LX, listing the biblical books, is marked of most questionable genuineness. Spittler and others reject it, while Ffoulkes defends it. The editor finds his defence hard to accept.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13128,
+     "words": "This Canon is of most questionable"
+    },
+    {
+     "line": 13168,
+     "words": "In 1777 Spittler published a special treatise"
+    },
+    {
+     "line": 13192,
+     "words": "at length attempts to refute all objections"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Canon VII names Photinians among heretics. The editor keeps the word but says it is by no means certain that it is not a later insertion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10728,
+     "words": "I have allowed the word"
+    },
+    {
+     "line": 10729,
+     "words": "whether it is not an interpolation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "historical introduction and preface, lines 10487-10549"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Receiving converts from heresies",
+   "ref": "Canons VII-VIII",
+   "lines": [
+    10712,
+    10820
+   ],
+   "anchor": {
+    "line": 10713,
+    "words": "Persons converted from heresies"
+   },
+   "speaker": "The synod's canons, with later commentators' notes",
+   "questions": [
+    "C6.S5",
+    "C7.S1"
+   ],
+   "establishes": "Novatians, Photinians and Quartodecimans must anathematize heresy and be anointed; converts from the Phrygians are to be instructed and baptized.",
+   "limit": "These are the synod's rules. The word Photinians is doubtful, and the reasons given for treating Montanists differently are later scholars'."
+  },
+  {
+   "id": "p2",
+   "label": "Women presidents and the choosing of clergy",
+   "ref": "Canons XI-XIII",
+   "lines": [
+    10899,
+    11072
+   ],
+   "anchor": {
+    "line": 10901,
+    "words": "female presidents, are not to be appointed"
+   },
+   "speaker": "The synod's canons, with later commentators' notes",
+   "questions": [
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "Women called presbytides are not to be appointed; bishops are judged by metropolitans and neighbouring bishops; election to the priesthood is not left to the multitude.",
+   "limit": "The meaning of presbytides is disputed in the notes, as is how far Canon XIII shut the people out of elections."
+  },
+  {
+   "id": "p3",
+   "label": "The order of prayers and the offering",
+   "ref": "Canon XIX",
+   "lines": [
+    11378,
+    11398
+   ],
+   "anchor": {
+    "line": 11380,
+    "words": "After the sermons of the"
+   },
+   "speaker": "The synod's canon",
+   "questions": [
+    "C7.S4",
+    "C7.S2"
+   ],
+   "establishes": "Sermons, then prayers for catechumens and penitents, who leave, then the faithful's prayers, peace and offering; only the priesthood communicates at the altar.",
+   "limit": "A rule for the order of service under this synod's authority. It does not show that every church worshipped this way."
+  },
+  {
+   "id": "p4",
+   "label": "Work on the Sabbath, honour the Lord's Day",
+   "ref": "Canon XXIX",
+   "lines": [
+    12333,
+    12356
+   ],
+   "anchor": {
+    "line": 12334,
+    "words": "Christians must not judaize by"
+   },
+   "speaker": "The synod's canon, with an epitome and Balsamon's note",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Christians must work on the Sabbath and honour the Lord's Day, resting then if they can; those found judaizing are anathema.",
+   "limit": "A hostile ruling against Jewish practice. The ban implies some Christians rested on Saturday, but not how many."
+  },
+  {
+   "id": "p5",
+   "label": "Heretics' prayers and martyrs, angels, magic and amulets",
+   "ref": "Canons XXXIII-XXXVI",
+   "lines": [
+    12413,
+    12538
+   ],
+   "anchor": {
+    "line": 12456,
+    "words": "Christians must not forsake the"
+   },
+   "speaker": "The synod's canons, with later commentators' notes",
+   "questions": [
+    "C13.S4",
+    "C13.S6"
+   ],
+   "establishes": "Prayer with heretics and going after their martyrs are barred; invoking angels in assemblies is called idolatry; clergy may not practise magic or make amulets.",
+   "limit": "The canons condemn these practices without describing them fully. The notes dispute what the angel rule meant, including a variant Latin reading."
+  },
+  {
+   "id": "p6",
+   "label": "Preparing for baptism and anointing",
+   "ref": "Canons XLV-XLVIII",
+   "lines": [
+    12696,
+    12798
+   ],
+   "anchor": {
+    "line": 12697,
+    "words": "for baptism are not"
+   },
+   "speaker": "The synod's canons, with later commentators' notes",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "No new candidates after the second week of Lent; candidates recite the Creed; the sick who recover learn it; the baptized are anointed with chrism.",
+   "limit": "Rules of this synod. Identifying the anointing with confirmation is the view of later commentators, not the canon's wording."
+  },
+  {
+   "id": "p7",
+   "label": "Fasting in Lent, weddings and dancing",
+   "ref": "Canons L-LIV",
+   "lines": [
+    12833,
+    12994
+   ],
+   "anchor": {
+    "line": 12834,
+    "words": "The fast must not be broken on"
+   },
+   "speaker": "The synod's canons, with later commentators' notes",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C12.S1"
+   ],
+   "establishes": "Lent is kept on dry food; no marriages or birthday feasts then; Christians at weddings must not dance wantonly; clergy leave before the plays.",
+   "limit": "Prescriptions that show what the synod disapproved. The long note defending fasting communion is the editor's argument, not the canon."
+  },
+  {
+   "id": "p8",
+   "label": "Which psalms and books may be read in church",
+   "ref": "Canons LIX-LX",
+   "lines": [
+    13096,
+    13197
+   ],
+   "anchor": {
+    "line": 13097,
+    "words": "No psalms composed by private"
+   },
+   "speaker": "The synod's canons, with the editor's and others' notes",
+   "questions": [
+    "C5.S1a",
+    "C7.S4"
+   ],
+   "establishes": "Privately composed psalms and uncanonical books are barred from reading in church; Canon LX lists Old and New Testament books, without Revelation.",
+   "limit": "Canon LX is of doubtful genuineness, so its list should not be quoted as the synod's without saying so."
+  }
+ ]
+}

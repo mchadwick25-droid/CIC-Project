@@ -151,7 +151,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "ANF volume 1 prints Roberts and Donaldson's translation in chapters I–LIX, with bracketed additions. It leaves out the newly recovered portions.",
+   "statement": "ANF volume 1 prints Roberts and Donaldson's translation in chapters I–LIX. It leaves out the newly recovered portions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -312,7 +312,7 @@
     "C9.S1"
    ],
    "establishes": "Peter and Paul are named as having suffered through envy, with a great multitude of the elect, including women, who endured torture.",
-   "limit": "Told as examples against envy. It gives no numbers or dates, and does not say where Peter died."
+   "limit": "Told as examples of what envy does, inside an appeal for peace; not a history of the persecutions."
   },
   {
    "id": "p3",

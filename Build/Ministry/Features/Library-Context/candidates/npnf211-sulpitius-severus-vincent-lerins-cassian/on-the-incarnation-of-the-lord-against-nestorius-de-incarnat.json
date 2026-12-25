@@ -60,7 +60,7 @@
    "field": "date",
    "statement": "The editor and translator Gibson dates publication to 430, before the Council of Ephesus, since Nestorius is treated throughout as still bishop of Constantinople.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 15599,
@@ -192,7 +192,7 @@
    "field": "transmission",
    "statement": "Gibson reports that the work seems never to have been especially popular and that, so far as was then known, only seven manuscripts survive.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 16170,
@@ -277,21 +277,29 @@
    "field": "relationship",
    "statement": "Gennadius, as quoted in Gibson's note, says Cassian wrote these seven books at Leo's request and that they ended his literary work and life.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 48491,
      "words": "request of Leo, then archdeacon of Rome and afterwards Bishop, he wrote"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c16",
    "field": "place",
-   "looked_in": "the preface and Book I, lines 48469-48990, for where Cassian wrote; the Gennadius statement about Marseilles is in the note at lines 48489-48496"
+   "statement": "Gennadius, as quoted in Gibson's note, links the writing of these books with Marseilles, where Cassian ended his work and his life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48493,
+     "words": "brought to a close his literary labours at Marseilles, as well as his"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",

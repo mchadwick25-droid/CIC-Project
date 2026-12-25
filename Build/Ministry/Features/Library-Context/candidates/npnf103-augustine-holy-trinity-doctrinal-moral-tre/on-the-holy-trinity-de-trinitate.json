@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-holy-trinity-de-trinitate",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On the Trinity",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-holy-trinity-de-trinitate"
+ ],
+ "work_lines": [
+  681,
+  19981
+ ],
+ "in_brief": "Augustine's long Latin study of the Trinity in fifteen books. He first argues from Scripture that Father, Son and Spirit are one God, then searches the human mind for likenesses. He says copies were taken before it was finished, and asks readers to correct him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine presents the books as his own, saying in a prefatory letter to Bishop Aurelius of Carthage that he began them very young and published them in old age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1508,
+     "words": "I began as a very young man, and"
+    },
+    {
+     "line": 1509,
+     "words": "have published in my old age"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator's preface puts the writing between 400 and 428 at the latest, and says it was probably published ten or twelve years before 428.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "it was written by him between A.D. 400"
+    },
+    {
+     "line": 1401,
+     "words": "probably it was published ten or twelve years before this date"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Augustine says unfinished, uncorrected copies were taken from him before he meant to publish; he then stopped, and later completed the work at the urging of others, above all Aurelius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1512,
+     "words": "surreptitiously, stolen from me before I had completed it"
+    },
+    {
+     "line": 1524,
+     "words": "the eager demands of many of my brethren"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "He warns that some people have the first four or five books without their prefaces, and the twelfth with much of its later chapters left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1536,
+     "words": "persons, however, who have the first four, or rather five, Books"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He sent the finished books to Aurelius and allowed anyone who wished to hear, copy and read them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1530,
+     "words": "have allowed them to be heard, copied, and read by every one that"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The opening says the work guards against the sophistries of those who scorn to begin with faith and are led astray by a misused love of reason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1579,
+     "words": "sophistries of those who disdain to begin with faith"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Augustine says his brethren press him to write; Latin writings on the subject are lacking or hard to find, and his Greek is too weak to read the Greek ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4987,
+     "words": "are not so familiar with the Greek tongue"
+    },
+    {
+     "line": 5004,
+     "words": "brethren when they exact of me"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a long theological inquiry in fifteen books that first tests the faith by Scripture and then tries to help objectors who want reasons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1748,
+     "words": "according to the authority of the Holy Scriptures, whether the"
+    },
+    {
+     "line": 1750,
+     "words": "serve these talkative arguers"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine says he holds the Catholic faith as taught by the earlier expounders he has read: Father, Son and Holy Spirit are one God in indivisible equality, yet distinct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1874,
+     "words": "All those Catholic expounders of"
+    },
+    {
+     "line": 1930,
+     "words": "This is also my faith, since it is the Catholic faith."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He asks readers to correct him, and not to yield to his writings as they would to the canonical Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5033,
+     "words": "Do not be willing to yield to my writings as to the canonical"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The translator's preface says the work was not aimed at any single opponent or prompted by a particular controversy, though controversies often interrupted it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1412,
+     "words": "directed against any individual antagonist"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The translator says the Greek writers on the subject were unfamiliar to Augustine, if not wholly unknown, and that he quotes directly only the Latin work of Hilary of Poitiers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1460,
+     "words": "if not wholly unknown, yet unfamiliar to"
+    },
+    {
+     "line": 1461,
+     "words": "directly only the Latin work of Hilary"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translator warns that much of Augustine's exegesis rests on close reading of the old Latin Bible and often is not borne out by the original text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1445,
+     "words": "founded upon a close verbal exposition of the old Latin version"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work was written in Latin; the volume's preface says the Latin original stands in the eighth volume of the Benedictine edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "The Latin original"
+    },
+    {
+     "line": 492,
+     "words": "in the 8th volume of the Benedictine edition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The title page credits Arthur West Haddan with the translation, though his preface says a friend made it and he revised it; William G. T. Shedd further revised and annotated it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 694,
+     "words": "Rev. Arthur West Haddan"
+    },
+    {
+     "line": 1465,
+     "words": "translation here printed was made about four years since by a"
+    },
+    {
+     "line": 700,
+     "words": "Revised and Annotated, with an"
+    },
+    {
+     "line": 705,
+     "words": "William G. T. Shedd"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The translator's preface sets the writing within Augustine's years as bishop of Hippo, so the work, or much of it, belongs to Hippo.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1399,
+     "words": "had been Bishop of Hippo about"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Catholic faith in the Trinity, stated at the outset",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    1870,
+    1933
+   ],
+   "anchor": {
+    "line": 1895,
+    "words": "they are not three Gods, but one God"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He sets out the faith: one substance in three, not three Gods; only the Son was born, crucified and raised, yet the three work indivisibly.",
+   "limit": "His summary of what Catholic expounders before him taught, as he received it; ch. 5 turns to the difficulties it raises."
+  },
+  {
+   "id": "p2",
+   "label": "'The Father is greater': the rules for reading texts about the Son",
+   "ref": "Book II, ch. 1",
+   "lines": [
+    3470,
+    3573
+   ],
+   "anchor": {
+    "line": 3480,
+    "words": "less than the Father according to the form"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The Son is equal to the Father in the form of God and less in the form of a servant; other texts show only that the Son is from the Father.",
+   "limit": "One theologian's rule for reading Scripture, worked out against readings that make the Son unequal."
+  },
+  {
+   "id": "p3",
+   "label": "One essence, three persons, and the poverty of words",
+   "ref": "Book V, chs. 8-9",
+   "lines": [
+    8117,
+    8231
+   ],
+   "anchor": {
+    "line": 8226,
+    "words": "that it might be [completely] spoken, but that"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "What is said of God in himself is said in the singular; Latin says three persons for want of a better word, so as not to stay silent.",
+   "limit": "His account of Latin and Greek usage; in Book III Augustine says his Greek was limited. Square brackets in the quoted answer are the edition's.",
+   "read_with": "c12"
+  },
+  {
+   "id": "p4",
+   "label": "Why say 'three persons' at all?",
+   "ref": "Book VII, ch. 4",
+   "lines": [
+    9680,
+    9862
+   ],
+   "anchor": {
+    "line": 9818,
+    "words": "these terms sprang from the necessity of"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Scripture does not use the word persons for the three; he says the terms arose from the need to speak against the errors of heretics.",
+   "limit": "A philosophical argument about language, hard going; it shows how one Latin bishop weighed the terms."
+  },
+  {
+   "id": "p5",
+   "label": "Loving a brother and seeing God",
+   "ref": "Book VIII, ch. 8",
+   "lines": [
+    10822,
+    10901
+   ],
+   "anchor": {
+    "line": 10827,
+    "words": "Let him love his brother, and he will love the same"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He argues that whoever loves a brother knows the love he loves with, that this love is God, and so God can be known inwardly.",
+   "limit": "A theological argument from 1 John, not a report of anyone's experience."
+  },
+  {
+   "id": "p6",
+   "label": "Are women made in the image of God?",
+   "ref": "Book XII, ch. 7",
+   "lines": [
+    13979,
+    14111
+   ],
+   "anchor": {
+    "line": 14090,
+    "words": "who will hold women to be alien"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He holds that women, renewed in mind, share the image of God; he reads Paul's head covering as a figure of the mind turned to temporal things.",
+   "limit": "He also says woman taken separately as helper is not the image, while man alone is. Read both halves together."
+  },
+  {
+   "id": "p7",
+   "label": "Christ's blood, the Father's love and the defeat of the devil",
+   "ref": "Book XIII, chs. 11-14",
+   "lines": [
+    15374,
+    15604
+   ],
+   "anchor": {
+    "line": 15474,
+    "words": "the devil was to be"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S3",
+    "C13.S1"
+   ],
+   "establishes": "The Father loved before the Son died; fallen humanity was left to the devil, who was overcome by justice, not force, when he killed the sinless Christ.",
+   "limit": "One account of the atonement by one writer; chapter 12 rests it on inherited sin from the first man."
+  },
+  {
+   "id": "p8",
+   "label": "The Spirit proceeds from Father and Son",
+   "ref": "Book XV, ch. 26",
+   "lines": [
+    19579,
+    19737
+   ],
+   "anchor": {
+    "line": 19728,
+    "words": "Holy Spirit proceeds from the"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He argues the Spirit is the Spirit of both and proceeds from both without time, from the Father principally, and is not the Son of both.",
+   "limit": "Augustine's own theological argument; it is not a ruling of a council."
+  }
+ ]
+}

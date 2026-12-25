@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/epistles-of-ignatius-seven-epistles-shorter-longer-and-syria",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Seven letters of Ignatius (shorter, longer and Syriac forms)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--epistles-of-ignatius-seven-epistles-shorter-longer-and"
+ ],
+ "work_lines": [
+  4658,
+  9508
+ ],
+ "in_brief": "Letters under the name of Ignatius, written as he was taken bound to Rome, to six churches and to Polycarp. They urge unity around bishop, presbyters and deacons. They survive in shorter, longer and partial Syriac forms, and have been much disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters speak in the name of Ignatius, also called Theophorus, who calls himself a condemned man, led bound toward Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4668,
+     "words": "Ignatius, who is also"
+    },
+    {
+     "line": 5227,
+     "words": "I know both who I am, and to whom I write. I am a condemned man"
+    },
+    {
+     "line": 5585,
+     "words": "whence I am led bound to Rome"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The original editors call these the most controverted early church documents: some denied all authenticity, others suspected additions to the seven.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4477,
+     "words": "epistles ascribed to Ignatius have given rise to more controversy than"
+    },
+    {
+     "line": 4561,
+     "words": "some going so far as to deny"
+    },
+    {
+     "line": 4546,
+     "words": "there was still"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Greek survives in a shorter and a longer form; scholars the editors report mostly took the shorter as genuine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4509,
+     "words": "Greek recensions, a shorter and a longer"
+    },
+    {
+     "line": 4515,
+     "words": "scholars have for the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Here each chapter prints the shorter form as its first paragraph and the longer as its second, apart from added or separate sections.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4388,
+     "words": "a great thing to present them in a single volume with the shorter and"
+    },
+    {
+     "line": 4688,
+     "words": "Some read, as in the shorter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The two Greek forms differ in wording even in the greetings. Say which form a quotation comes from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4676,
+     "words": "Christ, our God: Abundant happiness"
+    },
+    {
+     "line": 4687,
+     "words": "by the will of God the Father, and of our Lord Jesus Christ our Saviour"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "A Syriac version of three letters (Polycarp, Ephesians, Romans) came from Egyptian manuscripts; Cureton published it in 1845.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4571,
+     "words": "question by the discovery of a Syriac version of three of these Epistles"
+    },
+    {
+     "line": 4586,
+     "words": "As the result of this discovery, Cureton published in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Whether the Syriac is original was disputed: Cureton argued so, others saw an abridgement. The American editor calls it fragmentary and abridged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4614,
+     "words": "against these Syriac Epistles. They regard the latter as an epitome of"
+    },
+    {
+     "line": 4589,
+     "words": "he argued that these Epistles represented more accurately"
+    },
+    {
+     "line": 8922,
+     "words": "and the result is decisive as to the Curetonian"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The series prints eight other letters under Ignatius's name, which the original editors call spurious by critics' universal opinion. They are outside these seven.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4499,
+     "words": "It is now the universal opinion of critics, that the"
+    },
+    {
+     "line": 4492,
+     "words": "one to Mary of Cassobelæ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "If the letters and martyrdom account are authentic, the editors date his death to 107 under Trajan, while noting others put it in 116.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4639,
+     "words": "Supposing the letters"
+    },
+    {
+     "line": 4651,
+     "words": "he perished on the 20th of December 107"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The letter to the Romans dates itself to 23 August, without naming a year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7314,
+     "words": "on the day before the ninth of the Kalends of September"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "place",
+   "statement": "The editors place four letters at Smyrna (Ephesians, Magnesians, Trallians, Romans) and three at Troas (Philadelphians, Smyrnaeans, Polycarp).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4645,
+     "words": "thence wrote his four Epistles to the Ephesians"
+    },
+    {
+     "line": 4648,
+     "words": "a few days, he wrote to the Philadelphians"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "He writes while being taken from Syria to Rome to face wild beasts, and asks the Romans not to prevent it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7036,
+     "words": "I write to the Churches, and impress on them all"
+    },
+    {
+     "line": 7083,
+     "words": "From Syria even unto Rome I fight with beasts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "One man's urgent appeal for unity under bishop and presbyters against teaching he rejects; his opponents are heard only through him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5895,
+     "words": "As therefore the Lord did nothing without the Father"
+    },
+    {
+     "line": 8098,
+     "words": "from those beasts in the shape of men"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The editors speak of Greek letters in two forms, with a Syriac version of three; the eight other letters include some only in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4525,
+     "words": "the seven Greek Epistles, of"
+    },
+    {
+     "line": 4496,
+     "words": "The first three exist only in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The addressees are churches at Ephesus, Magnesia, Tralles, Rome, Philadelphia and Smyrna, and Polycarp himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4494,
+     "words": "one to the Ephesians, one to the Magnesians"
+    },
+    {
+     "line": 4495,
+     "words": "the Romans, one to the Philadelphians"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Letters of thanks and exhortation: six to churches, one to Polycarp, bishop of Smyrna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4669,
+     "words": "called Theophorus, to the Church which is at Ephesus"
+    },
+    {
+     "line": 8972,
+     "words": "is [also called] Theophorus, to Polycarp, bishop of Smyrna"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ truly born, suffered and raised in the flesh",
+   "ref": "Smyrnaeans 1–4",
+   "lines": [
+    7950,
+    8125
+   ],
+   "anchor": {
+    "line": 8040,
+    "words": "For I know that after His resurrection also He was still possessed"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C1.S4",
+    "C1.S6",
+    "C11.S7"
+   ],
+   "establishes": "Against those who say Christ only seemed to suffer, he insists on real birth, death and a risen body that ate and drank.",
+   "limit": "His polemic; we hear the opponents only through him. Read the first paragraph of each chapter for the shorter form."
+  },
+  {
+   "id": "p2",
+   "label": "Eucharist, bishop and the whole church",
+   "ref": "Smyrnaeans 7–8",
+   "lines": [
+    8215,
+    8312
+   ],
+   "anchor": {
+    "line": 8274,
+    "words": "that ye all follow the bishop"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "Opponents abstain from the Eucharist, denying it is Christ's flesh; a proper eucharist is the bishop's or his delegate's, with no baptism or love-feast without him.",
+   "limit": "His demand to one church amid a split, not a report that all churches were ordered this way."
+  },
+  {
+   "id": "p3",
+   "label": "Mary's child, the star and the medicine of immortality",
+   "ref": "Ephesians 18–20",
+   "lines": [
+    5441,
+    5553
+   ],
+   "anchor": {
+    "line": 5460,
+    "words": "womb by Mary, of the seed of David"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C1.S2",
+    "C7.S2"
+   ],
+   "establishes": "Calls Jesus Christ our God, conceived by Mary of David's seed, and calls the one broken bread the medicine of immortality.",
+   "limit": "Dense, poetic language; the second paragraphs are the longer form and word the points differently."
+  },
+  {
+   "id": "p4",
+   "label": "Sabbath, Lord's Day and living as Jews",
+   "ref": "Magnesians 8–10",
+   "lines": [
+    5922,
+    6074
+   ],
+   "anchor": {
+    "line": 5969,
+    "words": "also our life has sprung up again by Him"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Urges living by the Lord's Day rather than the Sabbath, and calls it absurd to profess Christ and to Judaize.",
+   "limit": "One side of a dispute, sharply put. It does not let those he opposes explain their practice."
+  },
+  {
+   "id": "p5",
+   "label": "Do not rescue me",
+   "ref": "Romans 4–7",
+   "lines": [
+    7031,
+    7235
+   ],
+   "anchor": {
+    "line": 7040,
+    "words": "I am the wheat of God"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He begs the Romans not to intervene, wishing to be ground by the beasts and so attain to God.",
+   "limit": "A condemned prisoner's own plea about his own death; not teaching that others should seek martyrdom."
+  },
+  {
+   "id": "p6",
+   "label": "Bishop, presbyters and deacons in God's likeness",
+   "ref": "Magnesians 6–7",
+   "lines": [
+    5849,
+    5921
+   ],
+   "anchor": {
+    "line": 5853,
+    "words": "while your bishop presides in the place of God"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The bishop presides in the place of God, presbyters as the assembly of apostles, deacons with Christ's ministry; nothing without bishop and presbyters.",
+   "limit": "An exhortation to harmony; it describes how he wanted the church ordered."
+  },
+  {
+   "id": "p7",
+   "label": "Ancient Scriptures and the gospel",
+   "ref": "Philadelphians 8",
+   "lines": [
+    7750,
+    7798
+   ],
+   "anchor": {
+    "line": 7762,
+    "words": "If I do not find it in the"
+   },
+   "speaker": "Ignatius, quoting opponents",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Some would not believe the gospel unless found in the ancient Scriptures; he answers that Christ, his cross and resurrection, stand in their place.",
+   "limit": "Brief, compressed report of an argument; the opponents' words come through him, and the exchange is hard to follow."
+  },
+  {
+   "id": "p8",
+   "label": "Widows, slaves and marriage",
+   "ref": "Polycarp 4–5",
+   "lines": [
+    8677,
+    8757
+   ],
+   "anchor": {
+    "line": 8690,
+    "words": "Do not despise either male or female slaves"
+   },
+   "speaker": "Ignatius, to Polycarp",
+   "questions": [
+    "C8.S3",
+    "C8.S4",
+    "C10.S4"
+   ],
+   "establishes": "Care for widows; do not despise slaves, who should not long to be freed at common expense; marry with the bishop's approval.",
+   "limit": "Advice to one bishop. On slaves it urges submission as well as respect; read both halves."
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/the-anathemas-of-cyril-with-the-counter-statements-of-theodo",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Cyril's twelve anathemas against Nestorius and Theodoret's replies",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--the-anathemas-of-cyril-with-the-counter-statements-of"
+ ],
+ "work_lines": [
+  4605,
+  5185
+ ],
+ "in_brief": "Twelve condemnations by Cyril against Nestorius's teaching, followed by twelve replies from Theodoret. The dispute is how God and man are one in Christ. Cyril's words and Theodoret's reading of them should be kept apart.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition heads the first part as Cyril's anathemas against Nestorius and the second as Theodoret's counter-statements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4607,
+     "words": "of Cyril in Opposition to Nestorius"
+    },
+    {
+     "line": 4700,
+     "words": "Counter-statements of Theodoret"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "In his covering letter Theodoret leaves open whether Cyril really wrote the anathemas or an enemy composed them in his name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36111,
+     "words": "if he is really the author of these productions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Theodoret tells John of Antioch that John sent him the anathemas and asked him to refute them in writing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36089,
+     "words": "the anathematisms which you have sent to request me to refute"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Theodoret appended his replies to a letter to John of Antioch, so that John could judge whether the refutation succeeded.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36078,
+     "words": "Letter of Theodoretus, Bishop of Cyrus, to Joannes"
+    },
+    {
+     "line": 36141,
+     "words": "To this letter I have appended"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says Theodoret answered the anathemas in 431, and suggests the covering letter to John may be dated February 431.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4409,
+     "words": "twelve anathemas to complete his own vindication. These were answered"
+    },
+    {
+     "line": 36079,
+     "words": "This letter may be dated in February 431"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Twelve numbered anathemas, each condemning anyone who holds a stated view, are followed by twelve replies headed \"Against I\" to \"Against XII\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4616,
+     "words": "If any one refuses to confess"
+    },
+    {
+     "line": 4707,
+     "words": "But all we who follow the words"
+    },
+    {
+     "line": 5162,
+     "words": "Passion is proper to the passible"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The replies are hostile: Theodoret charges the author with Apollinarius's teaching and with bringing in a mixture of flesh and Godhead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5143,
+     "words": "he has nowhere made mention of"
+    },
+    {
+     "line": 5146,
+     "words": "after introducing the conception of the mixture"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor holds that Theodoret misunderstood Cyril and that the two were substantially at one. Theodoret's replies themselves treat Cyril's teaching as heresy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2756,
+     "words": "Yet he and Theodoret were substantially at one"
+    },
+    {
+     "line": 4798,
+     "words": "if he knows, he blasphemes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Blomfield Jackson's English translation, made from Migne's edition. The replies cite Schulze and Migne, the anathemas Mansi and Migne.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 744,
+     "words": "The rev. Blomfield Jackson"
+    },
+    {
+     "line": 758,
+     "words": "The following translation has been made from the edition"
+    },
+    {
+     "line": 4612,
+     "words": "(Mansi T. IV. p."
+    },
+    {
+     "line": 4704,
+     "words": "(Opp. Ed. Schulze. V. I. seq."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The originals were very likely Greek: the translation gives key terms of the argument in Greek, and Theodoret's collected works were printed in Greek and Latin.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4747,
+     "words": "we call the Virgin"
+    },
+    {
+     "line": 4574,
+     "words": "Greek and Latin, Paris 1642"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Writing to John after the reconciliation, Theodoret welcomes an Egyptian letter as entirely opposed to the Twelve Chapters, against which he says they had still been waging war.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37943,
+     "words": "we have carefully examined its purport"
+    },
+    {
+     "line": 37945,
+     "words": "entirely opposed to the Twelve Chapters"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Theodoret says he set each anathema down with its reply. This edition prints all twelve anathemas first and the twelve replies after them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36143,
+     "words": "Setting down each of"
+    },
+    {
+     "line": 4692,
+     "words": "XII. If any one confesses not"
+    },
+    {
+     "line": 4707,
+     "words": "But all we who follow the words"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the headings and source notes, lines 4605-4706, the editions list, lines 4554-4602, and Letter CL, lines 36078-36150, for how the text reached the printed editions"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyril's twelve anathemas",
+   "ref": "The Anathemas, I-XII",
+   "lines": [
+    4607,
+    4695
+   ],
+   "anchor": {
+    "line": 4616,
+    "words": "If any one refuses to confess"
+   },
+   "speaker": "Cyril, as the edition prints his anathemas",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Cyril condemns anyone who denies that Mary is Mother of God, divides the one Christ, or will not confess that the Word of God suffered in flesh.",
+   "limit": "One side's demands in one quarrel, in English translation. They say what is condemned, with little argument."
+  },
+  {
+   "id": "p2",
+   "label": "Theodoret on Mary, the two natures and the union",
+   "ref": "Against I to III",
+   "lines": [
+    4707,
+    4843
+   ],
+   "anchor": {
+    "line": 4745,
+    "words": "For this cause the child who"
+   },
+   "speaker": "Theodoret, replying to Cyril",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "God the Word was not changed into flesh but took it. Theodoret keeps the title Mother of God because of the union, and confesses one Christ, both God and man.",
+   "limit": "His own case against Cyril, whose meaning he reports as an opponent. One printed sentence about the titles of Mary reads awkwardly; check it before quoting."
+  },
+  {
+   "id": "p3",
+   "label": "Whose are the words of weakness and ignorance?",
+   "ref": "Against IV",
+   "lines": [
+    4845,
+    4939
+   ],
+   "anchor": {
+    "line": 4916,
+    "words": "Therefore these words"
+   },
+   "speaker": "Theodoret, replying to Cyril's fourth anathema",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "He assigns Christ's fear, ignorance and prayer for the cup to pass to the form of the servant, not to God the Word, to avoid Arius's conclusion.",
+   "limit": "One Antiochene theologian's solution in controversy. It answers the fourth anathema and is not a settlement."
+  },
+  {
+   "id": "p4",
+   "label": "Who offered himself and who suffered",
+   "ref": "Against X to XII",
+   "lines": [
+    5078,
+    5185
+   ],
+   "anchor": {
+    "line": 5162,
+    "words": "Passion is proper to the passible"
+   },
+   "speaker": "Theodoret, replying to Cyril",
+   "questions": [
+    "C1.S3",
+    "C1.S6"
+   ],
+   "establishes": "He holds that the assumed human nature was made high priest and suffered, while the divine Word, which cannot suffer, dwelt with it and made the sufferings its own.",
+   "limit": "Theodoret's view against Cyril, argued from Scripture. The reply to XI also makes charges about Cyril's hidden meaning."
+  }
+ ]
+}

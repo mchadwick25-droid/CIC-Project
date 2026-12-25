@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf101-augustine-confessions-letters/letters-of-st-augustin-the-augustine-jerome-correspondence",
+ "file": "npnf101_augustine-confessions-letters.xml",
+ "title": "Letters between Augustine and Jerome",
+ "row_ids": [
+  "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-augustine-jerome-correspondence"
+ ],
+ "work_lines": [
+  25083,
+  54204
+ ],
+ "in_brief": "Letters between Augustine and Jerome, dated by the edition from 394 or 395 to 419, in Cunningham's English. They argue over Paul's rebuke of Peter, Bible translation from Hebrew or Greek, and later the origin of the soul. Each side is its writer's own, and they quote each other.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters between Augustine and Jerome, written by each in his own name. Jerome's last one here greets Alypius and Augustine together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32444,
+     "words": "To My Venerable Lord Jerome, My"
+    },
+    {
+     "line": 33146,
+     "words": "To Augustin, My Lord Truly Holy,"
+    },
+    {
+     "line": 54143,
+     "words": "To the Bishops Alypius and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates these letters from 394 or 395 (Letter XXVIII) to 419 (Letter CCII).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25087,
+     "words": "394 OR 395.)"
+    },
+    {
+     "line": 54141,
+     "words": "419.) To the Bishops Alypius and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The edition follows the Benedictine editors' chronological order, but its preface leaves open whether their date for each letter can be accepted as accurate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21813,
+     "words": "the date assigned by the Benedictine editors can be accepted as"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine's first letter here commends Profuturus, asks Jerome to translate Greek commentators, asks that any new Latin version of Scripture carry notes on the Septuagint, and objects to a reading of Galatians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25129,
+     "words": "one wholly unknown to you) to recommend to your brotherly esteem"
+    },
+    {
+     "line": 25147,
+     "words": "to devote care and labour to the translation of the books of those"
+    },
+    {
+     "line": 25181,
+     "words": "exposition of the Epistle to the Galatians, that passage came to my"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Augustine says his first letter was not delivered by Profuturus, who was made bishop and soon died. He later sent copies of unanswered letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32475,
+     "words": "afterwards became my colleague in the episcopate, and has since"
+    },
+    {
+     "line": 32465,
+     "words": "2. As I have sent you two letters already to which I"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Jerome complains that Augustine's letter was reportedly held by most Christians in Rome and Italy, while he had only an unsigned copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32613,
+     "words": "You are sending me letter upon letter, and often"
+    },
+    {
+     "line": 32624,
+     "words": "in the possession of most of the Christians in Rome, and throughout"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Each writes to the other, but the letters travelled by messengers and could be read by others. Augustine says one spread against his will.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 35640,
+     "words": "wholly against my will that my letter came into the hands of many"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Several are very long arguments. Jerome calls three he received together \"rather three little books\", and the edition heads Letter CLXVI a treatise on the soul's origin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33153,
+     "words": "letters, or rather three little books, at the same time, from your"
+    },
+    {
+     "line": 50884,
+     "words": "A Treatise on the Origin of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The exchange holds two sides of a dispute. Each man restates and quotes the other, so a sentence inside one man's letter may be the other's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33693,
+     "words": "15. It is further said in your letter: “The"
+    },
+    {
+     "line": 33943,
+     "words": "together the following story:—“A certain bishop, one of our"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The quarrel touches how Paul's rebuke of Peter in Galatians should be read, and Jerome's translating from the Hebrew instead of the Greek Septuagint.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33251,
+     "words": "saying, in my commentary on the Epistle to the Galatians, that Paul"
+    },
+    {
+     "line": 35736,
+     "words": "my only reason for objecting to the public reading of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "An editor's note, signed P.S., says Augustine was Jerome's inferior in learning but superior in temper, and calls Jerome's reading of the Antioch dispute false. That is the editor's judgment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25098,
+     "words": "75, 81, 82, 172, 195, 202. Augustin was inferior to Jerome in"
+    },
+    {
+     "line": 25100,
+     "words": "temper and humility. Jerome’s false interpretation of the dispute"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Jerome speaks of translating into Latin for those who share his language; with the Latin Bible versions under debate, we conclude the letters were written in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33907,
+     "words": "in my attempt to translate into Latin, for"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is J.G. Cunningham's English. The editor's preface of 1872 says some letters addressed to Augustine, and some repetitive ones of his own, were left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21712,
+     "words": "Translated by the Rev. J. G. Cunningham"
+    },
+    {
+     "line": 21817,
+     "words": "have omitted a few which were neither important in themselves nor"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "headings and openings of the letters named in the corpus map (lines 25083-54204)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Augustine: no untruth may be admitted into Scripture",
+   "ref": "Letter XXVIII, ch. 3",
+   "lines": [
+    25180,
+    25273
+   ],
+   "anchor": {
+    "line": 25197,
+    "words": "For if you once admit"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Augustine argues that if Paul wrote something untrue about Peter out of duty, any hard passage could be explained away, and Scripture's authority would be unsettled.",
+   "limit": "His argument to Jerome about one passage, Galatians 2; Jerome's answer is in Letter LXXV."
+  },
+  {
+   "id": "p2",
+   "label": "A new Jonah reading causes uproar in Oea",
+   "ref": "Letter LXXI, chs. 2-4",
+   "lines": [
+    32489,
+    32588
+   ],
+   "anchor": {
+    "line": 32547,
+    "words": "arose such a tumult in the congregation"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Augustine prefers a Latin version made from the Septuagint. He reports that a bishop using Jerome's version faced uproar over one word and nearly lost his congregation.",
+   "limit": "Augustine tells of another bishop's church and does not say he was there; Jerome disputes what follows from it."
+  },
+  {
+   "id": "p3",
+   "label": "Jerome's wounded reply",
+   "ref": "Letter LXXII",
+   "lines": [
+    32611,
+    32758
+   ],
+   "anchor": {
+    "line": 32660,
+    "words": "3. Wherefore, as I have already written,"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Jerome asks for a signed copy of the disputed letter, reports friends who thought Augustine sought fame at his expense, and warns that friendship is being wounded.",
+   "limit": "Jerome's side only, written before his full answer; the suspicion of seeking fame is one that others put to him."
+  },
+  {
+   "id": "p4",
+   "label": "Jerome on Jewish ceremonies after Christ",
+   "ref": "Letter LXXV, ch. 4, sections 13-17",
+   "lines": [
+    33590,
+    33813
+   ],
+   "anchor": {
+    "line": 33641,
+    "words": "may boldly declare that the Jewish ceremonies are to Christians"
+   },
+   "speaker": "Jerome, quoting Augustine's words to answer them",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jerome likens Augustine's view to the heresy of Cerinthus and Ebion, and declares Jewish ceremonies harmful to Christians of Jewish or Gentile birth alike.",
+   "limit": "Jerome's polemical account, including of Augustine's position, which Augustine answers in Letter LXXXII."
+  },
+  {
+   "id": "p5",
+   "label": "Jerome defends translating from the Hebrew, and \"ivy\"",
+   "ref": "Letter LXXV, chs. 5-7",
+   "lines": [
+    33837,
+    34003
+   ],
+   "anchor": {
+    "line": 33995,
+    "words": "had put the word “ciceia,” no one would know what it meant"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Jerome explains his asterisks and obelisks, defends translating from the Hebrew, and says he put \"ivy\" in Jonah, as other translators had, since the Hebrew plant name would mean nothing.",
+   "limit": "His own defence; he retells Augustine's Oea story in order to answer it, and suggests those Jews erred or mocked."
+  },
+  {
+   "id": "p6",
+   "label": "Only the canonical books are wholly free from error",
+   "ref": "Letter LXXXII, ch. 1, section 3",
+   "lines": [
+    34761,
+    34785
+   ],
+   "anchor": {
+    "line": 34764,
+    "words": "confess to your Charity that I have learned to yield this respect"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S1d",
+    "C5.S3a"
+   ],
+   "establishes": "Augustine holds that only the canonical writers were completely free from error; other authors he accepts only when Scripture or reason persuades him.",
+   "limit": "One writer's stated rule, offered to a friend; he says he believes Jerome shares it."
+  },
+  {
+   "id": "p7",
+   "label": "Augustine concedes the value of Jerome's Hebrew work",
+   "ref": "Letter LXXXII, ch. 5",
+   "lines": [
+    35700,
+    35751
+   ],
+   "anchor": {
+    "line": 35701,
+    "words": "convinced me of the benefits to be secured by your proposal to"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Augustine says he is now convinced of the benefit of translating from the Hebrew, but objected to reading it in church lest hearers used to the Septuagint be troubled.",
+   "limit": "He still asks which Jews altered texts, and prefers \"gourd\" for Jonah in Latin versions."
+  },
+  {
+   "id": "p8",
+   "label": "Where does an infant's guilt come from?",
+   "ref": "Letter CLXVI, chs. 2-3",
+   "lines": [
+    51076,
+    51128
+   ],
+   "anchor": {
+    "line": 51104,
+    "words": "I ask where can the soul, even of an infant"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "Augustine states that every soul needs Christ's grace and that infant baptism removes guilt from Adam, then asks Jerome how a soul contracts that guilt.",
+   "limit": "He puts the origin of the soul as an open question; the certainties around it are his own confession of them."
+  }
+ ]
+}

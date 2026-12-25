@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf101-augustine-confessions-letters/the-confessions",
+ "file": "npnf101_augustine-confessions-letters.xml",
+ "title": "Augustine, Confessions",
+ "row_ids": [
+  "npnf101_augustine-confessions-letters--the-confessions",
+  "npnf101_augustine-confessions-letters--the-confessions-2",
+  "npnf101_augustine-confessions-letters--the-confessions-3",
+  "npnf101_augustine-confessions-letters--the-confessions-4"
+ ],
+ "work_lines": [
+  3322,
+  21704
+ ],
+ "in_brief": "Augustine's thirteen books of prayer to God, in Pilkington's translation. The first ten are about himself; the last three open the creation story in Genesis. An editor here dates it about 397. It looks back on his life rather than recording it as it happened.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote the Confessions. In a later review of his works, printed here, he calls them the thirteen books of \"my Confessions\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3789,
+     "words": "Books of my Confessions whether they refer to my evil or"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Schaff's introduction says Augustine composed the Confessions about the year 397, ten years after his conversion.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2008,
+     "words": "Augustin composed the Confessions about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is written as a prayer addressed to God, with others invited to listen. Augustine asks fellow believers to pray for him when they read what he is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14760,
+     "words": "masters, whom Thou hast commanded me to serve"
+    },
+    {
+     "line": 14722,
+     "words": "kept back by my own weight? To such will I declare myself"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The translator says the book is \"emphatically not an autobiography\": it outlines Augustine's life only up to his mother's death, with such detail as serves his main purpose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3392,
+     "words": "emphatically not an autobiography"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Augustine later wrote that the thirteen books praise God and stir the heart and mind to approach him, whether they speak of his evil or his good.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3790,
+     "words": "good, praise the just and good God"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "By Augustine's own division, Books I to X are about himself and the last three are about the Scriptures, from the creation to the sabbath rest.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3795,
+     "words": "From the First to the Tenth they have been"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine says he is confessing what he now is as well as what he was. The narrative is his later view of his earlier life.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14752,
+     "words": "This is the fruit of my confessions, not of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He writes for believers who will read it, \"my brethren\", as well as before God. He wants a \"fraternal\" reader who loves him whether approving or not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14725,
+     "words": "entreated for us. Let the fraternal soul love that in me"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator worked from the Benedictine text and cites Latin editions, so we conclude that this English renders a work Augustine wrote in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3726,
+     "words": "made. The text of the Benedictine edition has been followed"
+    },
+    {
+     "line": 1933,
+     "words": "separate editions of the Confessions in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "J.G. Pilkington translated and annotated this text; his preface is dated 1876. He followed the Benedictine text, took chapter headings from Bruder, and compared Watts and Pusey.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3335,
+     "words": "J.G. Pilkington, M.A.,"
+    },
+    {
+     "line": 3727,
+     "words": "the head-lines of the chapters are taken from the edition of"
+    },
+    {
+     "line": 3769,
+     "words": "Hackney, 1876."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The notes are not Augustine's. Most are the translator's; some, marked by initials, come from Pusey and Watts. Scripture is usually quoted in Authorized Version wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3749,
+     "words": "four hundred notes, some forty are taken from the annotations in"
+    },
+    {
+     "line": 3737,
+     "words": "to Scripture are in the words of the Authorized Version wherever"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator thinks some of Augustine's self-accusations may carry \"a little of that pious exaggeration\" common in deep penitence.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3502,
+     "words": "there may be a little of that pious exaggeration of his sinfulness"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In a later work, quoted by the editor, Augustine says he published these books before the Pelagian heresy, and that Pelagius could not bear their words \"Give what Thou commandest\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3832,
+     "words": "published them before the Pelagian heresy had come into existence"
+    },
+    {
+     "line": 3835,
+     "words": "Pelagius at Rome, when they were"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Augustine reviewed this work late in life and faulted two things in it, one in Book IV on his friend's death and one in Book XIII on the firmament.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3801,
+     "words": "“In the Fourth Book, when I acknowledged the"
+    },
+    {
+     "line": 3808,
+     "words": "And in the Thirteenth Book"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Schaff's prolegomena near line 2008, the translator's preface (lines 3355-3770) and the Retractations extract (lines 3776-3842)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A sick boy asks for baptism, and it is put off",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    4418,
+    4487
+   ],
+   "anchor": {
+    "line": 4448,
+    "words": "So my cleansing was deferred"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Augustine recalls asking for baptism when near death; after he recovered it was deferred, because sin after baptism was thought graver. He questions whether that was good.",
+   "limit": "One household's choice and Augustine's later judgment of it; the saying \"he is not yet baptized\" is what he reports hearing."
+  },
+  {
+   "id": "p2",
+   "label": "Cicero stirs him, Scripture repels him, the Manichees win him",
+   "ref": "Book III, chs. 4-6",
+   "lines": [
+    5628,
+    5866
+   ],
+   "anchor": {
+    "line": 5749,
+    "words": "Therefore I fell among men proudly raving"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C11.S3",
+    "C11.S7"
+   ],
+   "establishes": "A book by Cicero turned him toward wisdom; he found Scripture's style unworthy, and then joined the Manichees, who spoke much of truth and of Christ's name.",
+   "limit": "A former member's hostile account of the Manichees, written after he had rejected them; it is not their own statement of belief."
+  },
+  {
+   "id": "p3",
+   "label": "Hearing Ambrose preach in Milan",
+   "ref": "Book V, chs. 13-14",
+   "lines": [
+    8508,
+    8606
+   ],
+   "anchor": {
+    "line": 8566,
+    "words": "after I had heard one or two parts of the"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Augustine came to hear Ambrose's style, but the matter reached him too. Figurative explanation of Old Testament passages showed him the Catholic faith could be defended.",
+   "limit": "Augustine says that at this stage he did not yet hold the Catholic way to be true; he decided only to remain a catechumen."
+  },
+  {
+   "id": "p4",
+   "label": "The garden: \"Take up and read\"",
+   "ref": "Book VIII, ch. 12",
+   "lines": [
+    13075,
+    13158
+   ],
+   "anchor": {
+    "line": 13109,
+    "words": "and oft repeating, “Take up and read; take up"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "In tears, he hears a child's voice chanting \"Take up and read\", reads Romans 13:13-14, and his doubt leaves him. Alypius joins him, and they tell Monica.",
+   "limit": "One man's conversion as he later told it to God; it is not presented here as a pattern every believer must follow."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism, hymn singing and the martyrs' bodies at Milan",
+   "ref": "Book IX, chs. 6-7",
+   "lines": [
+    13674,
+    13817
+   ],
+   "anchor": {
+    "line": 13771,
+    "words": "after the manner of the Eastern Church, hymns and psalms should be"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Augustine is baptized with Alypius and Adeodatus. He recalls singing begun while the people guarded Ambrose against Justina, and healings when two martyrs' bodies were moved.",
+   "limit": "Augustine's account from the Catholic side; he names Justina's motive as heresy. He writes that he had passed these events over until now."
+  },
+  {
+   "id": "p6",
+   "label": "Monica's death and prayer for her",
+   "ref": "Book IX, chs. 11-13",
+   "lines": [
+    14174,
+    14548
+   ],
+   "anchor": {
+    "line": 14194,
+    "words": "ask, that you will remember me at the Lord’s altar"
+   },
+   "speaker": "Augustine, narrating; Monica's words as he reports them",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Monica asks to be remembered at the Lord's altar wherever her sons are. Augustine later prays for forgiveness of her sins and asks readers to remember her there.",
+   "limit": "A son's account and prayer for one devout woman; it shows what he and she did, not the practice of every church."
+  },
+  {
+   "id": "p7",
+   "label": "Pleasure and use in church singing",
+   "ref": "Book X, ch. 33",
+   "lines": [
+    16103,
+    16158
+   ],
+   "anchor": {
+    "line": 16147,
+    "words": "to approve of the use of singing in the church"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Augustine weighs the pleasure of chant against its power to stir devotion, recalls what he had heard of Athanasius's near-spoken psalms, and leans toward approving singing.",
+   "limit": "His self-examination; he says he pronounces no irrevocable opinion. The Athanasius detail is something he had heard from others."
+  },
+  {
+   "id": "p8",
+   "label": "Many true readings of Moses, held in charity",
+   "ref": "Book XII, chs. 25-32",
+   "lines": [
+    19303,
+    19685
+   ],
+   "anchor": {
+    "line": 19625,
+    "words": "speaking more religiously when I say, “Why not rather as both"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Augustine argues that interpreters should not quarrel over which true meaning Moses intended; one text may bear several true senses, held with love of God and neighbour.",
+   "limit": "His argument about obscure places in Genesis, against those who claim theirs is the only meaning; it does not say every reading is true."
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-acts-of-the-council-of-carthage-under-cyprian-256-on-bap",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Council of Carthage under Cyprian on baptism",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-acts-of-the-council-of-carthage-under-cyprian-256-on"
+ ],
+ "work_lines": [
+  37619,
+  37852
+ ],
+ "in_brief": "African bishops meet under Cyprian and judge that people coming from heresy must be baptised. This volume gives only Cyprian's two statements and a bracketed summary of the rest, then an earlier letter of Cyprian and others on the same question, with later notes. Held texts disagree on the year.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The text is a record of a church council: a short report of who met and what was read, followed by speeches, with the editor's bracketed summary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37672,
+     "words": "very many bishops were met"
+    },
+    {
+     "line": 37705,
+     "words": "The bishops then one by one declared"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The record gives the spoken words of Cyprian, who opens and closes it. The volume also prints notes by later commentators and by its editor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37679,
+     "words": "Ye have heard, my dearly beloved"
+    },
+    {
+     "line": 37712,
+     "words": "Cyprian, the Confessor and Martyr of Carthage"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The council met on the first of September. This volume dates it 257, an ANF editorial heading 258, and a note on Augustine 256.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37673,
+     "words": "on the Calends of September"
+    },
+    {
+     "line": 37667,
+     "words": "Bishop of Carthage. a.d. 257."
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 56838,
+     "words": "258, This Third"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 11253,
+     "words": "The Council of Carthage, <span class=\"c11\" id=\"v.iv.iv.i-p4.1\"> A.D.</span> 256"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It was spoken at Carthage before bishops of Africa, Numidia and Mauritania, with presbyters and deacons, and the greater part of the people also present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37672,
+     "words": "very many bishops were met"
+    },
+    {
+     "line": 37674,
+     "words": "with the presbyters and deacons"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Letters between Jubaianus and Cyprian about baptism given by heretics were read, and Cyprian asked each bishop to say what he thought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37675,
+     "words": "and when the holy"
+    },
+    {
+     "line": 37689,
+     "words": "say what our mind is in this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Cyprian holds that heretics coming to the Church should be baptised, yet says no one is to be condemned or cut off from communion for disagreeing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37683,
+     "words": "that heretics coming to the Church"
+    },
+    {
+     "line": 37690,
+     "words": "without condemning any one or removing any one"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Binius, quoted here, takes Cyprian's words against setting oneself up as bishop of bishops to point at Stephen of Rome, who had threatened excommunication.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37740,
+     "words": "The allusion here is to the decree of Stephen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The bishops' separate judgements are not printed here. The editor says he did not think them worth placing, and points to full translations elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37733,
+     "words": "I have not thought it worth while to place"
+    },
+    {
+     "line": 37707,
+     "words": "translated in full in the Oxford"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The volume takes the text from Beveridge's Synodicon and Labbe and Cossart. Its footnotes say Zonaras's Greek lacks the words behind \"of us\" and \"of bishops\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37669,
+     "words": "Found in Beveridge"
+    },
+    {
+     "line": 37692,
+     "words": "For no one [of us"
+    },
+    {
+     "line": 37696,
+     "words": "in Zonaras’s Greek!"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "A Latin text of the bishops' judgements is held in Hartel's edition of Cyprian; the passage printed here is in English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+     "line": 105,
+     "words": "SENTENTIAE EPISCOPORVM NVMERO LXXXVII DE HAERETICIS"
+    },
+    {
+     "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+     "line": 107,
+     "words": "Cum in unum Cartaginem conuenissent kalendis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Counts differ: Zonaras, quoted here, says above eighty-four bishops; the editor speaks of eighty-six sets of remarks; the Latin heading and ANF give eighty-seven.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37658,
+     "words": "above eighty-four bishops"
+    },
+    {
+     "line": 37734,
+     "words": "the remarks of the eighty-six bishops"
+    },
+    {
+     "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+     "line": 105,
+     "words": "NVMERO LXXXVII"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 56831,
+     "words": "The Judgment of Eighty-Seven Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Commentators commonly take this to be the Canon of St. Cyprian named by the Council in Trullo; Johnson instead finds that canon in Apostolic Canon 39.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37636,
+     "words": "It is commonly supposed by the commentators"
+    },
+    {
+     "line": 37638,
+     "words": "Second canon of the Synod in Trullo."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Zonaras, quoted here, says Cyprian died under Decius. The ANF life of Cyprian instead has him banished later, by the Emperor Valerian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37653,
+     "words": "For the great Cyprian finished his martyr course"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 27603,
+     "words": "was banished to Curubis by the Emperor Valerian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The letter printed after the council is a different document: from Cyprian and others to Januarius and others. ANF numbers it 69, with the Oxford date 255.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37757,
+     "words": "Cyprian, Liberalis, Caldonius"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 37990,
+     "words": "Oxford ed.: Ep. lxx."
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 37992,
+     "words": "To Januarius and Other Numidian"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine quotes Donatists appealing to Cyprian's council, and his Books VI and VII on baptism answer the bishops' opinions one by one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 11250,
+     "words": "\"Cyprian,\" say they, \"whose great merits"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 11253,
+     "words": "quoted and answered by Augustin, one by one"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyprian opens the council",
+   "ref": "The Synod held at Carthage",
+   "lines": [
+    37672,
+    37704
+   ],
+   "anchor": {
+    "line": 37689,
+    "words": "say what our mind is in this"
+   },
+   "speaker": "The record, then Cyprian addressing the bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "Bishops meet with clergy and many lay people; each is to speak. None claims to be bishop of bishops, none is to be cut off for differing, and Christ alone judges them.",
+   "limit": "Cyprian's statement of how this council should decide. It does not name Rome here, and says nothing of laypeople voting."
+  },
+  {
+   "id": "p2",
+   "label": "The verdict on baptism given by heretics",
+   "ref": "The Synod held at Carthage",
+   "lines": [
+    37705,
+    37719
+   ],
+   "anchor": {
+    "line": 37716,
+    "words": "when they come to the Church, should"
+   },
+   "speaker": "Editor's bracketed summary, then Cyprian",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The editor reports that the bishops one by one declared against heretical baptism; Cyprian says heretics coming to the Church should be baptised with its one baptism.",
+   "limit": "The other bishops' own words are left out. This is one African council; the notes that follow report that a later council accepted some heretics without baptism.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Why baptism outside the Church does not count",
+   "ref": "Epistle LXX",
+   "lines": [
+    37757,
+    37849
+   ],
+   "anchor": {
+    "line": 37768,
+    "words": "that no one can be baptized"
+   },
+   "speaker": "Cyprian, Liberalis, Caldonius and others, writing to Januarius and others",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C6.S4"
+   ],
+   "establishes": "The writers hold that no one can be baptised outside the Church: those there cannot cleanse water, give the Spirit or forgive sins, so converts must be baptised.",
+   "limit": "A letter separate from the September council, answering a question from other bishops. It argues one side of a disputed question."
+  }
+ ]
+}

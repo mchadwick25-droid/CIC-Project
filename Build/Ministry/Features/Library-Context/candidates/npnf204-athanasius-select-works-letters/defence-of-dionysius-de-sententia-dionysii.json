@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/defence-of-dionysius-de-sententia-dionysii",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Defence of Dionysius (De Sententia Dionysii)",
+ "row_ids": [
+  "npnf204_athanasius--defence-of-dionysius-de-sententia-dionysii",
+  "npnf204_athanasius-select-works-letters--de-sententia-dionysii"
+ ],
+ "work_lines": [
+  29164,
+  30410
+ ],
+ "in_brief": "Athanasius answers a claim by Arians that Dionysius, a third-century bishop of Alexandria, agreed with them. He explains why Dionysius wrote against Sabellius and quotes his later defence at length. The editor thinks the appeal to Dionysius had good ground at first sight.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents this as a letter of Athanasius about Dionysius, written in the first person to someone who had reported an argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29429,
+     "words": "concerning Dionysius, Bishop of Alexandria, shewing that"
+    },
+    {
+     "line": 29436,
+     "words": "You have been tardy in informing"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor places it at about the same time as De Decretis, early in Constantius's sole reign, and says the tract gives no more decisive sign of date.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29184,
+     "words": "the tract furnishes no more decisive"
+    },
+    {
+     "line": 29208,
+     "words": "Accordingly we find Athanasius at about the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The editor calls it a letter to a person engaged in discussion with Arians who were openly faulting the Nicene definition, especially the word co-essential.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29174,
+     "words": "like the last, is a letter to a person"
+    },
+    {
+     "line": 29175,
+     "words": "who were openly finding fault"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Arians were quoting a letter of Dionysius that called the Son a creature and made, and alien in essence from the Father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29544,
+     "words": "that the Son of God is a creature and made"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A letter of defence. After explaining the disputed passages it makes copious extracts from Dionysius's Refutation and Defence, then claims a verdict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29409,
+     "words": "he turns to the Refutation and Defence"
+    },
+    {
+     "line": 29414,
+     "words": "by claiming a verdict"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Athanasius argues throughout that Dionysius agreed with Nicaea and not with Arius, and speaks of the other side in hostile terms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29517,
+     "words": "Dionysius did not hold with Arius"
+    },
+    {
+     "line": 29442,
+     "words": "Arian madmen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Athanasius says he leaves out most of Dionysius's argument because of its length, giving only what answers the charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29932,
+     "words": "because of the length of his discourses"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The editor finds Athanasius's defence, that Dionysius's disputed words referred to Christ's human nature, scarcely tenable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29269,
+     "words": "Dionysius referred to the Human Nature of Christ, is scarcely"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The editor holds that Athanasius could rightly claim Dionysius, yet that the Arians had good ground at first sight, since Dionysius had used some of their formulas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29286,
+     "words": "Athanasius, not the Arians, had the right"
+    },
+    {
+     "line": 29291,
+     "words": "see that the Arians had good"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Dionysius, bishop of Alexandria from 233 to 265 on the editor's dates, was a pupil of Origen. The dispute came a century before this tract.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29189,
+     "words": "was a pupil of Origen"
+    },
+    {
+     "line": 29196,
+     "words": "a century later, gave rise to the tract"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says this tract, with extracts in De Decretis and De Synodis, tells us all that is known of the controversy between the two Dionysii.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29389,
+     "words": "tell us all that we know"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The held text is English. The editor's introduction quotes the Greek wording of the disputed phrases.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29245,
+     "words": "He had been charged with maintaining that the"
+    },
+    {
+     "line": 29260,
+     "words": "admits the propriety of the ὁμοούσιον"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Printed in Robertson's 1891 volume, whose preface says most of the anti-Arian works revise translations from the Oxford Library of the Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "the bulk of the historical and anti-Arian"
+    },
+    {
+     "line": 909,
+     "words": "of a revision of translations and notes comprised"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor notes that Dionysius accepts the word 'of one essence' but does not use it as his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30101,
+     "words": "Dionysius while assenting to this word"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 29173-29417, and the letter's opening and close, lines 29420-29455 and 30379-30408"
+  },
+  {
+   "field": "edition",
+   "looked_in": "who translated this tract in particular: introduction, lines 29173-29417, and preface, lines 890-1063"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Dionysius wrote against Sabellius",
+   "ref": "Sections 5-6",
+   "lines": [
+    29574,
+    29655
+   ],
+   "anchor": {
+    "line": 29578,
+    "words": "held with Sabellius"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S3",
+    "C6.S5"
+   ],
+   "establishes": "He says some Libyan bishops followed Sabellius, that Dionysius wrote of the Saviour's human nature to show it was the Son who became man, and that he wrote with that aim.",
+   "limit": "A defender's reading, a century later. The editor disputes that the human nature explains all the wording."
+  },
+  {
+   "id": "p2",
+   "label": "The apostles also spoke of Christ as man",
+   "ref": "Sections 7-8",
+   "lines": [
+    29657,
+    29721
+   ],
+   "anchor": {
+    "line": 29685,
+    "words": "apostles held with Arius"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He cites Acts to show the apostles called Christ a man from Nazareth, then argues they also taught his godhead.",
+   "limit": "Used as a comparison to defend Dionysius. It is Athanasius's argument about these passages."
+  },
+  {
+   "id": "p3",
+   "label": "The complaint taken to Rome",
+   "ref": "Section 13",
+   "lines": [
+    29867,
+    29893
+   ],
+   "anchor": {
+    "line": 29876,
+    "words": "went up to Rome; and they spoke against him"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Some church members went to Rome without asking Dionysius. The bishop of Rome wrote against both errors and told him what was said, and he wrote back.",
+   "limit": "A brief account by one side. It does not settle what authority Rome claimed; the editor says the documents show no positive evidence of jurisdiction."
+  },
+  {
+   "id": "p4",
+   "label": "Dionysius on Father, Son and Spirit",
+   "ref": "Section 17, quoting Dionysius",
+   "lines": [
+    29999,
+    30037
+   ],
+   "anchor": {
+    "line": 30027,
+    "words": "we extend the Monad"
+   },
+   "speaker": "Dionysius of Alexandria, quoted by Athanasius",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Dionysius says the names Father, Son and Spirit cannot be parted, and that the Monad is extended into the Triad and gathered back without loss.",
+   "limit": "An extract chosen by Athanasius. The editor notes Dionysius elsewhere maintained three hypostases."
+  },
+  {
+   "id": "p5",
+   "label": "Dionysius on 'of one essence'",
+   "ref": "Section 18, quoting Dionysius",
+   "lines": [
+    30039,
+    30079
+   ],
+   "anchor": {
+    "line": 30056,
+    "words": "nor read it anywhere in the Holy"
+   },
+   "speaker": "Dionysius of Alexandria, quoted by Athanasius",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He says he did not find the word in scripture but that his reasoning, with images of parents, plant and stream, agrees with its sense.",
+   "limit": "A third-century writer's self-defence as excerpted, well before Nicaea."
+  }
+ ]
+}

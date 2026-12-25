@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-sardica",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The canons of the Council of Sardica",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-of-sardica"
+ ],
+ "work_lines": [
+  30409,
+  32146
+ ],
+ "in_brief": "Canons from the council of Sardica, 343 or 344, mostly proposed by Hosius of Cordova and approved by the bishops. They limit bishops moving sees or going to court, and allow an appeal to the bishop of Rome. Greek and Latin texts differ.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The editor's heading gives 343 or 344. Hefele, quoted here, rejects the 347 of the historians Socrates and Sozomen, using Athanasius's Festal Letters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30414,
+     "words": "a.d. 343 or 344."
+    },
+    {
+     "line": 30437,
+     "words": "Socrates and Sozomen place it expressly in the year 347"
+    },
+    {
+     "line": 30474,
+     "words": "by Athanasius’ own testimony"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Most canons are proposals by Hosius of Cordova that the bishops approve. Others come from Gaudentius and Aëtius, or are made at Olympius's suggestion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30585,
+     "words": "Hosius , bishop of the city of"
+    },
+    {
+     "line": 30836,
+     "words": "Bishop Gaudentius said: If it seems good to you"
+    },
+    {
+     "line": 31704,
+     "words": "Bishop Aëtius said: Ye are not ignorant"
+    },
+    {
+     "line": 31738,
+     "words": "At the suggestion moreover of our brother Olympius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "They are disciplinary canons recorded as motions and assent, mainly on bishops: their moves, appeals, visits to court, absences and appointment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30594,
+     "words": "Is it then the pleasure of all"
+    },
+    {
+     "line": 31090,
+     "words": "If, then, beloved brethren, this seems good to all"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says Western insistence that Athanasius have a seat split the council, and the Eastern bishops met apart at Philippopolis and confirmed his deposition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32031,
+     "words": "that the Westerns by insisting that St."
+    },
+    {
+     "line": 32033,
+     "words": "Easterns met at Philippopolis and confirmed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "These are the acts of the party that stayed at Sardica. The editor counts fewer than a hundred bishops, with the Eastern church poorly represented.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32052,
+     "words": "themselves and formed a cabal of their own at Philippopolis"
+    },
+    {
+     "line": 32058,
+     "words": "Eastern Church was far more poorly represented at Sardica"
+    },
+    {
+     "line": 32059,
+     "words": "entire number of bishops present did not even amount"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The editor says the decrees were sent for acceptance and signature to all Christendom, and that no more than about two hundred absent bishops signed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32064,
+     "words": "doubt at once sent for acceptance and signature"
+    },
+    {
+     "line": 32066,
+     "words": "not more than about two hundred of those bishops"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Hefele reports that scholars then agreed the canons were drawn up in both Greek and Latin, though earlier writers had held that one language alone was original.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30552,
+     "words": "The Canons of Sardica have come down to us both in Greek"
+    },
+    {
+     "line": 30559,
+     "words": "of scholars—so says Hefele—is that the canons"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Percival's English volume gives separate translations of the Greek and Latin texts, followed by the Ancient Epitome, notes, and excursuses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30568,
+     "words": "I have provided the reader with a very accurate"
+    },
+    {
+     "line": 30569,
+     "words": "translation of each text."
+    },
+    {
+     "line": 410,
+     "words": "Henry R. Percival, M.A.,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says many Western collections run these canons straight on from Nicaea, and that the Council in Trullo received them as of ecumenical authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30561,
+     "words": "I may perhaps remind the reader that in many"
+    },
+    {
+     "line": 30565,
+     "words": "received by the Greeks as of Ecumenical authority"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Greek and Latin do not always agree. In Canon VI the Greek treats one bishop absent from an election, the Latin one bishop left in a province.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31026,
+     "words": "The first part in the Greek and Latin have different"
+    },
+    {
+     "line": 31029,
+     "words": "case of there being only one bishop left in a province"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor, following Hefele, concludes that the council's ecumenical standing cannot be proved, although the emperors and Julius meant to call a general council.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32040,
+     "words": "The ecumenical character of this Synod certainly cannot"
+    },
+    {
+     "line": 32044,
+     "words": "it was the design of Pope Julius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Readers differ on Canons III to V: whether Rome is a third court of appeal or a second, and whether the appeal right was new or temporary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30858,
+     "words": "There are two distinct understandings of this"
+    },
+    {
+     "line": 30782,
+     "words": "the right here bestowed upon the Roman Pontiff was"
+    },
+    {
+     "line": 30794,
+     "words": "It is said that these Sardican decisions were simply"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bishops must not move to greater sees",
+   "ref": "Canons I-II",
+   "lines": [
+    30583,
+    30708
+   ],
+   "anchor": {
+    "line": 30587,
+    "words": "corruption must be done away with from its very foundations"
+   },
+   "speaker": "Hosius proposing, the bishops assenting; commentators' notes follow",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The council punishes moving from one see to another as ambition, even where a bishop claims letters from the people, whose support may have been bought.",
+   "limit": "The motive is the council's charge. The link to Arian manoeuvres is Hefele's note."
+  },
+  {
+   "id": "p2",
+   "label": "Appeal to the bishop of Rome",
+   "ref": "Canons III-V",
+   "lines": [
+    30712,
+    30955
+   ],
+   "anchor": {
+    "line": 30724,
+    "words": "honour the memory of Peter the Apostle"
+   },
+   "speaker": "Hosius and Gaudentius proposing, the bishops assenting; commentators' notes follow",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "A deposed or condemned bishop's case may be sent to Julius of Rome, who may order a new hearing by nearby bishops and send presbyters of his own.",
+   "limit": "Canons of one, largely Western, gathering. Their reach and novelty are disputed in the notes; they describe review of cases against bishops."
+  },
+  {
+   "id": "p3",
+   "label": "Electing a bishop, and where one may be set",
+   "ref": "Canon VI",
+   "lines": [
+    30959,
+    31066
+   ],
+   "anchor": {
+    "line": 30966,
+    "words": "ordination of the bishop desired by them"
+   },
+   "speaker": "Hosius proposing, the bishops assenting; commentators' notes follow",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The people's request for a bishop should be met in certain cases even without an absent colleague, and villages and petty towns are not to have bishops.",
+   "limit": "Greek and Latin differ on the case meant, and the commentators read it in more than one way."
+  },
+  {
+   "id": "p4",
+   "label": "Testing a candidate through the lower orders",
+   "ref": "Canon X",
+   "lines": [
+    31309,
+    31371
+   ],
+   "anchor": {
+    "line": 31315,
+    "words": "thoroughness and care, that if some rich man"
+   },
+   "speaker": "Hosius proposing, the bishops assenting; commentators' notes follow",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A rich man or advocate sought as bishop must first serve as reader, deacon and presbyter for no short time, so that faith and character are tested.",
+   "limit": "It speaks of such candidates in particular."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops at court and help for the oppressed",
+   "ref": "Canons VII-IX",
+   "lines": [
+    31070,
+    31257
+   ],
+   "anchor": {
+    "line": 31091,
+    "words": "no bishop shall go to the imperial Court except"
+   },
+   "speaker": "Hosius proposing, Alypius adding a remark; the bishops assenting",
+   "questions": [
+    "C10.S4",
+    "C6.S8"
+   ],
+   "establishes": "Bishops are not to go to court unless the emperor summons them, but should still help widows, orphans and the condemned, sending petitions by a deacon.",
+   "limit": "The complaint against African bishops is Hosius's report, citing Gratus. It does not show how widespread the practice was."
+  },
+  {
+   "id": "p6",
+   "label": "Protecting clergy from an angry bishop",
+   "ref": "Canons XIII-XIV",
+   "lines": [
+    31500,
+    31618
+   ],
+   "anchor": {
+    "line": 31542,
+    "words": "bishop be found quick to anger"
+   },
+   "speaker": "Hosius proposing, the bishops assenting; commentators' notes follow",
+   "questions": [
+    "C14.S6"
+   ],
+   "establishes": "An excommunicated clergyman is not to be received elsewhere, but one cast out may have his case heard by other bishops.",
+   "limit": "The Greek names the metropolitan, the Latin the neighbouring bishops. It concerns clergy, not lay people."
+  }
+ ]
+}

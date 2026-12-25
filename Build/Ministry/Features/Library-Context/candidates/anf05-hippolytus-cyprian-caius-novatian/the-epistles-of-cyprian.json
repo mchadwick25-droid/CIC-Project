@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/the-epistles-of-cyprian",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "The Letters of Cyprian",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--the-epistles-of-cyprian",
+  "anf05_hippolytus-cyprian-caius-novatian--the-epistles-of-cyprian-2"
+ ],
+ "work_lines": [
+  28306,
+  41276
+ ],
+ "in_brief": "A large collection of letters printed as Cyprian's, some written to him or by others. Many arise from persecution, the treatment of those who lapsed, and the splits that followed. Most give Cyprian's side of each quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The collection is printed as Cyprian's, but includes letters by others, among them Roman clergy, confessors, Cornelius of Rome and Firmilian of Cappadocia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28787,
+     "words": "From the Roman Clergy to the"
+    },
+    {
+     "line": 32948,
+     "words": "Cornelius to Cyprian, on the Return of"
+    },
+    {
+     "line": 39429,
+     "words": "Firmilian, Bishop of Cæsarea in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's introduction thinks the first thirty-nine letters, except the one to Donatus, were probably written during Cyprian's retirement, before June 251.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27570,
+     "words": "The first 39 of the epistles, excepting the one to"
+    },
+    {
+     "line": 27572,
+     "words": "retirement. He appears to have returned to his public duties"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introduction finds some letters hard to date: several rest on probability, and the date of Epistle 80 is doubted.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27589,
+     "words": "There seems nothing to suggest the date of"
+    },
+    {
+     "line": 27606,
+     "words": "Doubts are entertained as to the date of Epistle 80"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letters go to many readers, including Carthage's clergy and people, confessors in prison, other bishops and the bishops of Rome.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29954,
+     "words": "To the People."
+    },
+    {
+     "line": 29538,
+     "words": "To the Martyrs and Confessors."
+    },
+    {
+     "line": 35754,
+     "words": "The Bishop of Rome, Returned from"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Many letters arise from the Decian persecution: Cyprian's withdrawal, the treatment of those who lapsed, and the splits that followed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27559,
+     "words": "The breaking out of the Decian persecution"
+    },
+    {
+     "line": 27574,
+     "words": "Cornelius bishop of Rome, and others, on subjects connected with the"
+    },
+    {
+     "line": 33460,
+     "words": "minds of the lapsed had to be"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "A late letter reports Valerian's order to punish bishops, presbyters and deacons, and the martyrdom of Xistus at Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41167,
+     "words": "But the truth concerning them is as follows, that Valerian"
+    },
+    {
+     "line": 41184,
+     "words": "Xistus was martyred in the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are working letters: counsel, rulings, appeals and news; some, like the one on infant baptism, are sent in the name of a council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35871,
+     "words": "Cyprian, and others his colleagues who"
+    },
+    {
+     "line": 36009,
+     "words": "greeting. With excessive grief of mind"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Most letters give Cyprian's side. Opponents are often heard only through replies, as when Stephen's words are quoted in order to be answered.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 39082,
+     "words": "since you have desired that what Stephen"
+    },
+    {
+     "line": 39094,
+     "words": "saying: “If any one, therefore, come to you from any heresy"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A note says the letters of Celerinus and Lucian are very imperfect, probably by writers little practised, and unclear in many places.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30745,
+     "words": "This epistle, as well as the preceding, seems to be very imperfect"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The edition's summary says Firmilian's letter against Stephen is written with more vehemence and sharpness than befits a bishop. Weigh its attacks as partisan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39433,
+     "words": "the Previous One, But Written with a Little More Vehemence and Acerbity"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The collection survives in Latin, printed by Hartel; what is read here is an English translation.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 458,
+     "words": "Legimus litteras tuas, frater carissime"
+    },
+    {
+     "line": 27634,
+     "words": "to give exact expression in another language"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English, translated by Ernest Wallis in Migne's order and generally his text, with Oxford edition numbers in notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 27618,
+     "words": "adhere to the arrangement of Migne, in the order of the Epistles"
+    },
+    {
+     "line": 27620,
+     "words": "however, the number of each Epistle in the Oxford edition is appended"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The translator warns that in places the text is corrupt or obscure, and that he has given various readings where meaning differs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27625,
+     "words": "Moreover, such various readings as might suggest different shades of"
+    },
+    {
+     "line": 27629,
+     "words": "corruption or obscurity of the text seems insurmountable"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The edition quotes Augustine saying no schism arose between Cyprian and Stephen, but an edition note says Stephen had broken communion with Cyprian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39072,
+     "words": "and at length the peace of Christ conquered in their hearts"
+    },
+    {
+     "line": 41267,
+     "words": "Stephen had broken communion with him"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "What the letters say of Peter and Rome is disputed. The American editor argues that even words about Peter's throne give Rome no authority over other bishops.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34991,
+     "words": "Apostolic See of the West was necessarily all this"
+    },
+    {
+     "line": 34993,
+     "words": "that it was not the See of one who had any authority over"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Bracketed footnotes add the American editor's arguments, often against Roman claims. They are not part of the letters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 37578,
+     "words": "[“Our colleague Stephen,” placed at a distance"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction, lines 27511-27640, and Epistles LXXXI-LXXXII, lines 41143-41276, for where Cyprian wrote during his retirement"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two confessors on forgiving fallen sisters",
+   "ref": "Epistles XX-XXI",
+   "lines": [
+    30529,
+    30750
+   ],
+   "anchor": {
+    "line": 30697,
+    "words": "the blessed martyr Paulus was still in the"
+   },
+   "speaker": "Celerinus and Lucian, two confessors",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Celerinus, at Rome, asks Lucian for peace for sisters who fell; Lucian, shut up under sentence, says the martyr Paulus charged him to grant it.",
+   "limit": "Two sufferers' own letters, imperfect in places. They show the confessors' claim to grant peace, not what bishops decided."
+  },
+  {
+   "id": "p2",
+   "label": "What to do with those who lapsed",
+   "ref": "Epistle LI",
+   "lines": [
+    33396,
+    33970
+   ],
+   "anchor": {
+    "line": 33506,
+    "words": "According, however, to what had been"
+   },
+   "speaker": "Cyprian, to Antonianus",
+   "questions": [
+    "C4.S4",
+    "C9.S2",
+    "C14.S7",
+    "C7.S5"
+   ],
+   "establishes": "Cyprian explains the bishops' decision: neither refuse the lapsed all hope nor readmit them rashly; judge each case, after long repentance.",
+   "limit": "Cyprian defending his own change of position against Novatian. The rules are those of African bishops and Rome as he reports them."
+  },
+  {
+   "id": "p3",
+   "label": "Baptizing newborn infants",
+   "ref": "Epistle LVIII",
+   "lines": [
+    35849,
+    35992
+   ],
+   "anchor": {
+    "line": 35895,
+    "words": "we all thought very"
+   },
+   "speaker": "Cyprian and sixty-six bishops",
+   "questions": [
+    "C7.S1",
+    "C4.S2"
+   ],
+   "establishes": "The council rejects waiting until the eighth day: no one born should be refused grace, and infants carry the contagion of Adam's death.",
+   "limit": "One African council's answer to Fidus. It shows some held otherwise, and does not show how common infant baptism was."
+  },
+  {
+   "id": "p4",
+   "label": "Wine mixed with water in the Lord's cup",
+   "ref": "Epistle LXII",
+   "lines": [
+    36367,
+    36600
+   ],
+   "anchor": {
+    "line": 36413,
+    "words": "what the Lord first did on our behalf"
+   },
+   "speaker": "Cyprian, to Caecilius",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Cyprian insists the cup be wine mixed with water, as the Lord did, against some who used water alone, and reads Old Testament figures as foretelling it.",
+   "limit": "His argument from scripture and tradition. That some used water alone is known here from his complaint."
+  },
+  {
+   "id": "p5",
+   "label": "The people's part in choosing and rejecting bishops",
+   "ref": "Epistle LXVII",
+   "lines": [
+    37408,
+    37594
+   ],
+   "anchor": {
+    "line": 37511,
+    "words": "since they themselves have the power either of choosing"
+   },
+   "speaker": "Cyprian and fellow bishops",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "The bishops tell Spanish churches that people should separate from a sinful bishop and that bishops should be chosen with the people present.",
+   "limit": "A ruling on two Spanish bishops, defended from scripture. One had gone to Rome for restoration, so it was contested."
+  },
+  {
+   "id": "p6",
+   "label": "Money to ransom captured Christians",
+   "ref": "Epistle LIX",
+   "lines": [
+    35995,
+    36115
+   ],
+   "anchor": {
+    "line": 36081,
+    "words": "have then sent you a sum of one"
+   },
+   "speaker": "Cyprian, to Numidian bishops",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Cyprian reports that clergy and people gave a hundred thousand sesterces to redeem captives, and asks prayers for the givers.",
+   "limit": "One collection for one emergency, described by the bishop who sent it."
+  },
+  {
+   "id": "p7",
+   "label": "Is Stephen's tradition from scripture?",
+   "ref": "Epistle LXXIII",
+   "lines": [
+    39050,
+    39194
+   ],
+   "anchor": {
+    "line": 39114,
+    "words": "Whence is that tradition?"
+   },
+   "speaker": "Cyprian, to Pompey",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Cyprian rejects Stephen's appeal to what was handed down about heretics unless it is found in the Gospel or apostolic writings.",
+   "limit": "Written against Stephen in a live quarrel; Stephen's position appears through Cyprian's quotation."
+  },
+  {
+   "id": "p8",
+   "label": "An eastern bishop answers Rome's claim to Peter",
+   "ref": "Epistle LXXIV",
+   "lines": [
+    39829,
+    39892
+   ],
+   "anchor": {
+    "line": 39861,
+    "words": "indignant at this so open and manifest folly of Stephen"
+   },
+   "speaker": "Firmilian, bishop of Caesarea in Cappadocia",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Firmilian attacks Stephen for claiming Peter's succession while accepting heretics' baptism, which he says builds many rocks and deserts unity.",
+   "limit": "A hostile letter from an ally of Cyprian. It shows one eastern bishop's view, not the whole East's."
+  }
+ ]
+}

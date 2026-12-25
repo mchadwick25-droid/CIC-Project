@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-epistulae-lat-hartel1871-csel3-tei/epistle-lxxv-hartel-numbering-firmilian-bishop-of-caesarea-i",
+ "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+ "title": "Firmilian's letter to Cyprian against Stephen of Rome (Letter 75)",
+ "row_ids": [
+  "cyprian_epistulae-lat_hartel1871-csel3-tei--epistle-lxxv-hartel-numbering-firmilian-bishop-of-caesarea"
+ ],
+ "work_lines": [
+  15922,
+  16718
+ ],
+ "in_brief": "A long Latin letter in which Firmilian of Cappadocia backs Cyprian against Stephen of Rome over baptising people who come from heretical groups. It is a sharp, one-sided reply, which older scholars judge to carry marks of translation from Greek.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Firmilian as writer to his brother Cyprian; the closing greeting, in the plural, wishes Cyprian and Africa's bishops, clergy and people well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15929,
+     "words": "FIRMILIANVS CVPRIANO FRATRI IN DOMINO"
+    },
+    {
+     "line": 16712,
+     "words": "bene te ualere omnibus nobis cum uniuersis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The English edition's heading calls Firmilian bishop of Caesarea in Cappadocia; Benson calls him the foremost church ruler of the East.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 39424,
+     "words": "Firmilian, Bishop of Cæsarea in Cappadocia, to Cyprian",
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+     "line": 22403,
+     "words": "This  was  the  man  to  whom  Cyprian  wrote",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It answers a letter Cyprian sent by the deacon Rogatian, in a quarrel with Stephen of Rome over whether those coming from heretical groups must be baptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15931,
+     "words": "Accepimus per Rogatianum carissimum nostrum diaconum"
+    },
+    {
+     "line": 16062,
+     "words": "scripta uestra rescripsimus. et quidem quantum ad id pertineat"
+    },
+    {
+     "line": 16063,
+     "words": "quod Stephanus dixit, quasi apostoli eos qui ab haeresi ueniunt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Benson dates it to the winter of 256. The letter itself says the reply was made while the messenger was eager to return and winter was pressing.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22172,
+     "words": "the  winter  of  a.d.  256",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 16051,
+     "words": "Quoniam uero legatus iste a uobis missus regredi ad uos"
+    },
+    {
+     "line": 16052,
+     "words": "festinabat et hibernum tempus urguebat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Firmilian places a persecution in his province about twenty-two years earlier, after the emperor Alexander; Benson notes a strict count would give early 257.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16216,
+     "words": "ad hoc ipsum pertinente. ante uiginti enim et duos fere"
+    },
+    {
+     "line": 16217,
+     "words": "annos temporibus post Alexandrum imperatorem"
+    },
+    {
+     "line": 22188,
+     "words": "letter  at  the  beginning  of  A.D.  257",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is addressed to Cyprian, but its closing wish takes in the bishops in Africa, all the clergy and the whole brotherhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16712,
+     "words": "bene te ualere omnibus nobis cum uniuersis"
+    },
+    {
+     "line": 16713,
+     "words": "qui in Africa sunt episcopis et cunctis clericis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A long letter of support and argument. Benson calls it largely an approving digest, with illustrations, of two of Cyprian's letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16032,
+     "words": "confirmandam ueritatem aut et quaedam addere"
+    },
+    {
+     "line": 22435,
+     "words": "two  of  whose  letters  this  is  to  a  great  extent  an  approving",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is strongly partisan against Stephen and compares him with Judas; Stephen's words and acts appear here only as this opponent reports them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15976,
+     "words": "gratia digna commisit. neque enim et ludas perfidia sua"
+    },
+    {
+     "line": 15985,
+     "words": "ne dum audaciae et insolentiae eius meminimus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The held text is Latin. Benson and von Soden find in it marks of translation from Greek; Benson calls the version contemporary.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22408,
+     "words": "His  Letter,  extant  in  a  contemporary  Latin  version  of  his",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 12939,
+     "words": "schreiben Firmilians trl^ in seinen echten Teilen die Zeichen",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 12940,
+     "words": "der Übersetzung aus dem Griechischen",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Von Soden (1904) holds the surviving letter interpolated and reworked; Benson (1897) holds that the parts suspected as insertions belong to it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12938,
+     "words": "aber interpolierte und redigierte",
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
+    },
+    {
+     "line": 22972,
+     "words": "as  insertions  either  cannot  be  detached  from  the  context",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Benson reports it was missing from the first printed editions of Cyprian, left out of a Rome edition of 1563, and first printed by Morel in 1564.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22470,
+     "words": "The  Epistle  did  not  appear  in  the  Editio  Princeps",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 22481,
+     "words": "Rome  in  1563",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 22492,
+     "words": "Morel  first  printed  it",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Hartel's 1871 Latin text as letter 75, in a machine-corrected transcription; the English ANF volume numbers it 74.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt (the vendored scan"
+    },
+    {
+     "line": 3,
+     "words": "printed edition: Vienna, Gerold, 1871, CSEL vol. 3"
+    },
+    {
+     "line": 39425,
+     "words": "Epistle LXXIV. Oxford",
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Firmilian says his side confirmed long before, at a gathering at Iconium from Galatia, Cilicia and neighbouring regions, that heretics have no power to baptise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16152,
+     "words": "quod totum nos iam pridem in"
+    },
+    {
+     "line": 16153,
+     "words": "Iconio qui Phrygiae locus est collecti"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "What the letter says about Rome's practice and Stephen's words is an opponent's account, including the report that Stephen called Cyprian a false Christ and false apostle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16709,
+     "words": "scindere, insuper et Cyprianum pseudochristum"
+    },
+    {
+     "line": 16084,
+     "words": "Eos autem qui Romae sunt non ea in omnibus obseruare"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter, lines 15922-16718, for the town it was written from"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Yearly gathering of leaders and care for the fallen",
+   "ref": "Ep. 75.4",
+   "lines": [
+    16029,
+    16047
+   ],
+   "anchor": {
+    "line": 16040,
+    "words": "ut per singulos annos seniores et praepositi"
+   },
+   "speaker": "Firmilian, speaking of his own circle",
+   "questions": [
+    "C6.S3",
+    "C7.S5"
+   ],
+   "establishes": "Elders and leaders meet yearly to settle weightier matters. The fallen are offered healing through penance, not as receiving forgiveness from the leaders but to bring them to make satisfaction to the Lord.",
+   "limit": "A brief remark about the writer's own region, made in passing inside a letter about baptism."
+  },
+  {
+   "id": "p2",
+   "label": "Different customs, without breaking peace",
+   "ref": "Ep. 75.6",
+   "lines": [
+    16084,
+    16108
+   ],
+   "anchor": {
+    "line": 16086,
+    "words": "scire quis etiam inde potest, quod circa celebrandos dies"
+   },
+   "speaker": "Firmilian against Stephen",
+   "questions": [
+    "C6.S2",
+    "C7.S6",
+    "C6.S4"
+   ],
+   "establishes": "He argues that Rome does not keep everything as first handed down, since Easter days and other practices differ from Jerusalem's, yet such differences never broke the church's peace.",
+   "limit": "A polemical argument against Rome's appeal to the apostles; it does not describe the practices in detail."
+  },
+  {
+   "id": "p3",
+   "label": "The woman who prophesied and baptised in Cappadocia",
+   "ref": "Ep. 75.10",
+   "lines": [
+    16215,
+    16291
+   ],
+   "anchor": {
+    "line": 16242,
+    "words": "sed localis fuisset), emersit istic subito quaedam mulier"
+   },
+   "speaker": "Firmilian, telling a local story",
+   "questions": [
+    "C9.S1",
+    "C2.S4",
+    "C13.S3",
+    "C13.S2",
+    "C8.S2"
+   ],
+   "establishes": "After earthquakes and a local persecution, a woman claimed to prophesy and led many; an exorcist opposed the spirit in her; she had also offered eucharist and baptised in the usual words.",
+   "limit": "Told some twenty-two years later, by a hostile witness, to argue about baptism; he ascribes her acts to a demon. Her own account is absent here."
+  },
+  {
+   "id": "p4",
+   "label": "The one bride who alone bears children to God",
+   "ref": "Ep. 75.13-15",
+   "lines": [
+    16334,
+    16407
+   ],
+   "anchor": {
+    "line": 16351,
+    "words": "baptismo filios Dei generat. si autem sponsa Christi una est"
+   },
+   "speaker": "Firmilian",
+   "questions": [
+    "C4.S5",
+    "C6.S4",
+    "C5.S2a"
+   ],
+   "establishes": "He argues that second birth comes through the one church, Christ's only bride, pictured as an enclosed garden and Noah's ark; heretics' water is only a bodily washing.",
+   "limit": "One side of a disputed question; the other side held that such baptism should be accepted."
+  },
+  {
+   "id": "p5",
+   "label": "Stephen's claim to Peter's chair",
+   "ref": "Ep. 75.16-17",
+   "lines": [
+    16411,
+    16465
+   ],
+   "anchor": {
+    "line": 16447,
+    "words": "et manifestam Stephani stultitiam, quod qui sic de episcopatus"
+   },
+   "speaker": "Firmilian against Stephen",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He says Stephen glories in holding Peter's succession, and argues that power to forgive was given to the apostles, the churches they founded and the bishops who succeeded them.",
+   "limit": "Stephen's claim is known here only through a sharp opponent; the passage does not give Rome's case in its own words."
+  },
+  {
+   "id": "p6",
+   "label": "Truth set against custom",
+   "ref": "Ep. 75.19",
+   "lines": [
+    16497,
+    16524
+   ],
+   "anchor": {
+    "line": 16505,
+    "words": "iungimus et consuetudini Romanorum consuetudinem sed ueritatis"
+   },
+   "speaker": "Firmilian",
+   "questions": [
+    "C7.S8",
+    "C6.S4"
+   ],
+   "establishes": "He claims his churches join truth with custom, holding from Christ and the apostles that baptism belongs to the one church, and recalls the Iconium decision made when some doubted.",
+   "limit": "His own claim of apostolic origin for the custom; the letter itself admits some had doubted."
+  },
+  {
+   "id": "p7",
+   "label": "Those already received without the church's baptism",
+   "ref": "Ep. 75.21",
+   "lines": [
+    16541,
+    16569
+   ],
+   "anchor": {
+    "line": 16541,
+    "words": "Quid ergo, inquiunt, fiet de his qui ab haereticis uenientes"
+   },
+   "speaker": "Firmilian, answering an objection",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Those who died are counted like learners who died before baptism; the living should be baptised, and should not touch the Lord's body and blood unwashed.",
+   "limit": "One party's ruling for a disputed case; it does not show how often this was carried out."
+  },
+  {
+   "id": "p8",
+   "label": "Stephen's treatment of African envoys",
+   "ref": "Ep. 75.25",
+   "lines": [
+    16663,
+    16715
+   ],
+   "anchor": {
+    "line": 16669,
+    "words": "a quibus legatos episcopos patienter satis et leniter suscepit"
+   },
+   "speaker": "Firmilian, with sarcasm",
+   "questions": [
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "He says Stephen would not admit the African bishop-envoys even to conversation, told the community not to receive them into their homes, and called Cyprian a false apostle.",
+   "limit": "An opponent's heated report at second hand. The praise of Stephen's gentleness is irony."
+  }
+ ]
+}

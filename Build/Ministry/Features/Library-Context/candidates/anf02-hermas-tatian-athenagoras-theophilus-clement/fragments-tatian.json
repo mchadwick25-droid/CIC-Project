@@ -1,0 +1,253 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/fragments-tatian",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Tatian, Fragments",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--fragments-tatian"
+ ],
+ "work_lines": [
+  7484,
+  7604
+ ],
+ "in_brief": "Twelve short pieces from later writers: some quote Tatian, many attack him. They touch marriage, abstinence, scripture and creation. Read them as other people's selection and judgment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are twelve numbered excerpts and reports about Tatian, gathered from later writers, not a continuous work of his.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7486,
+     "words": "the lost works of Tatian. Ed."
+    },
+    {
+     "line": 7544,
+     "words": "Against Tatian, who says that the words"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Some items quote Tatian's words, as Clement does from 'Concerning Perfection according to the Saviour'; others report or attack his views.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7491,
+     "words": "his treatise, Concerning Perfection according to the Saviour"
+    },
+    {
+     "line": 7544,
+     "words": "Against Tatian, who says that the words"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Many witnesses here write against Tatian, calling him a heresiarch or impious; their reports of his views are hostile.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7518,
+     "words": "very violent heresiarch of the Encratites"
+    },
+    {
+     "line": 7560,
+     "words": "imperative, most impiously imagined concerning God"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The items are labelled as coming from Clement of Alexandria, Jerome, Irenaeus, Origen and Routh's collection of remains.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7498,
+     "words": "devil.”— Clem. Alex. : Strom."
+    },
+    {
+     "line": 7523,
+     "words": "Com. in Ep. ad Gal."
+    },
+    {
+     "line": 7533,
+     "words": "Irenæus : Adv. Hœr., i."
+    },
+    {
+     "line": 7562,
+     "words": "Origen : De Orat."
+    },
+    {
+     "line": 7603,
+     "words": "Routh : Reliquiæ , tom. v."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Irenaeus, as excerpted, says Tatian left the Church, imagined invisible Aeons, denounced marriage as fornication and denied Adam's salvation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7527,
+     "words": "Seceding from the Church, and being elated and puffed"
+    },
+    {
+     "line": 7531,
+     "words": "denouncing marriage as defilement"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "In the passage Clement quotes, Tatian argues that Paul's permission for couples to come together again really forbids it, though delicately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7494,
+     "words": "certainly, though delicately, forbids"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "An editorial footnote identifies the teacher in Irenaeus's report as Justin Martyr.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7529,
+     "words": "i.e., Justin Martyr."
+    },
+    {
+     "line": 7527,
+     "words": "Seceding from the Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Item II and the second paragraph of item VI do not plainly name whose words are reported; do not assume they are Tatian's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7549,
+     "words": "He said that there are punishments for blasphemies"
+    },
+    {
+     "line": 7503,
+     "words": "A certain person inveighs against generation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The volume prints these from Otto's edition of the fragments; the last item is an editorial bracket about Archelaus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7486,
+     "words": "the lost works of Tatian. Ed."
+    },
+    {
+     "line": 7600,
+     "words": "a.d. 280), Bishop of Carrha"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the Fragments section, lines 7484-7604, and Tatian's introductory note, lines 5527-5670, for when each lost work was written"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the Fragments section, lines 7484-7604"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the Fragments section, lines 7484-7604"
+  },
+  {
+   "field": "language",
+   "looked_in": "the Fragments section, lines 7484-7604, and its footnote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Tatian on prayer and marital relations",
+   "ref": "Fragment I",
+   "lines": [
+    7488,
+    7499
+   ],
+   "anchor": {
+    "line": 7492,
+    "words": "Consent indeed fits for prayer"
+   },
+   "speaker": "Tatian, as quoted by Clement of Alexandria",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Tatian argues from 1 Corinthians 7 that agreeing to abstain suits prayer and that returning to intercourse means trying to serve two masters.",
+   "limit": "A short quotation chosen by another writer from a lost treatise; it shows one strict reading, not the church's rule."
+  },
+  {
+   "id": "p2",
+   "label": "Irenaeus's report of Tatian's break",
+   "ref": "Fragment IV",
+   "lines": [
+    7525,
+    7533
+   ],
+   "anchor": {
+    "line": 7528,
+    "words": "up by a conceit of his teacher"
+   },
+   "speaker": "Irenaeus, against Tatian",
+   "questions": [],
+   "establishes": "Irenaeus says Tatian seceded from the Church and taught Aeons, the defilement of marriage and the denial of Adam's salvation.",
+   "limit": "An opponent's summary, not Tatian's words; use it as evidence of how he was judged.",
+   "read_with": "Irenaeus, Against Heresies, Book I, for the report in its own setting."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage, meats and wine rejected, as reported",
+   "ref": "Fragments IX-X",
+   "lines": [
+    7573,
+    7587
+   ],
+   "anchor": {
+    "line": 7575,
+    "words": "Tatian condemns and rejects not only marriage"
+   },
+   "speaker": "Jerome, about Tatian",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Jerome says Tatian rejected marriage and also meats God created, and that perhaps he built on Amos to forbid wine.",
+   "limit": "A later opponent's report; the link between Amos and Tatian's ban on wine is offered with 'perhaps'."
+  }
+ ]
+}

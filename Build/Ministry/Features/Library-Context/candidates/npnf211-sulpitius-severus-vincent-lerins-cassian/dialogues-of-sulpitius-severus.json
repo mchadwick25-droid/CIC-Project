@@ -11,7 +11,7 @@
   2527,
   5445
  ],
- "in_brief": "Sulpitius Severus reports conversations with two friends: a traveller's account of monks in the East, then stories of Martin of Tours told by one of his disciples. The work openly champions Martin, mixes eyewitness claims with reports, and looks back on his life.",
+ "in_brief": "Sulpitius Severus reports conversations with two friends: a traveller's account of monks in the East, then stories of Martin of Tours told by one of his disciples. The work openly champions Martin, mixes eyewitness claims with reports, and speaks of Martin's life as over.",
  "claims": [
   {
    "id": "c1",
@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "It is a set of dialogues. The first tells mainly of monks in the East; the second and third, continued on a following day, tell of Martin of Tours.",
+   "statement": "It is a set of dialogues. The first tells mainly of monks in the East; the second and third tell of Martin of Tours, the third taking place on the following day.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -205,7 +205,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The speakers admire Jerome and recall his attack on the faults of monks and clergy, which the Gaul says angered some in their own region.",
+   "statement": "The speakers admire Jerome and recall his attack on the faults of monks and clergy, which, the speakers say, angered some people they know.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -357,7 +357,7 @@
    },
    "speaker": "Postumianus, with interruptions from the Gaul and Sulpitius",
    "questions": [],
-   "establishes": "Postumianus stayed six months with Jerome, praises his learning and sound doctrine, and says heretics and clerics hate him; the Gaul defends Gauls against Jerome's charge of gluttony.",
+   "establishes": "Postumianus stayed six months with Jerome, praises his learning and sound doctrine, and says heretics and clerics hate him; the Gaul suggests Jerome's charge of gluttony was meant for Eastern monks.",
    "limit": "An admirer's testimony about Jerome. It shows that Jerome was opposed, not who was right."
   },
   {

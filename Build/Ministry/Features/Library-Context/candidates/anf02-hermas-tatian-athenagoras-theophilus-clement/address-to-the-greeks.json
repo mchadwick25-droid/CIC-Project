@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Tatian, Address to the Greeks",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--address-to-the-greeks"
+ ],
+ "work_lines": [
+  5673,
+  7482
+ ],
+ "in_brief": "A fierce speech to Greeks by Tatian, a convert born in the land of the Assyrians. He mocks Greek philosophy, religion and shows, sets out Christian teaching, defends the poor and women who learn it, and argues that Moses is older than Homer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work names itself as Tatian's: he calls himself a disciple of the barbarian philosophy, born in the land of the Assyrians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7457,
+     "words": "These things, O Greeks, I Tatian, a disciple of"
+    },
+    {
+     "line": 7460,
+     "words": "I was born in the land of the Assyrians"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Tatian writes as a convert: first instructed in Greek teaching, he had travelled, followed rhetoric and been admitted to mysteries before embracing what he calls barbaric philosophy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7460,
+     "words": "having been first instructed"
+    },
+    {
+     "line": 6962,
+     "words": "Wherefore, having seen these things"
+    },
+    {
+     "line": 7250,
+     "words": "I have visited many lands; I have followed"
+    },
+    {
+     "line": 7259,
+     "words": "ill-connected opinions, I embraced"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The speech addresses Greeks, attacking their claim to have invented the arts and arguing against their philosophy and religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5684,
+     "words": "Greeks, so very hostilely disposed towards the Barbarians"
+    },
+    {
+     "line": 5685,
+     "words": "For which of your institutions has not been"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Tatian complains that Christians are hated and abused without examination, and says their women are slandered; the speech answers this.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6913,
+     "words": "yet we are to be assailed"
+    },
+    {
+     "line": 7229,
+     "words": "are not ashamed to slander"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It mixes ridicule of Greek philosophy, spectacles and statues with statements of Christian teaching and a long argument that Moses is older than Homer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6731,
+     "words": "And of what sort are your teachings?"
+    },
+    {
+     "line": 7027,
+     "words": "that our philosophy is older than the systems of the Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The American editor gives Tatian's dates as A.D. 110-172; the older introductory notice says he flourished about the middle of the second century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5527,
+     "words": "a.d. 110–172.] It was my first intention"
+    },
+    {
+     "line": 5635,
+     "words": "that he flourished about the middle of the second"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Tatian speaks admiringly of Justin and says the philosopher Crescens tried to have both Justin and Tatian put to death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6526,
+     "words": "And the most admirable Justin"
+    },
+    {
+     "line": 6554,
+     "words": "to inflict on Justin, and indeed on me, the punishment of death"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The notes quote Greek words from Tatian's text, which points to a Greek original behind this English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6462,
+     "words": "A diseased affection ("
+    },
+    {
+     "line": 5626,
+     "words": "that Tatian deserves critical editing, in the original"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "To show that Moses is older than the Greek writers, Tatian cites Chaldean, Phoenician and Egyptian histories, including Berosus and Apion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7290,
+     "words": "I will call in as witnesses the Chaldeans"
+    },
+    {
+     "line": 7293,
+     "words": "Berosus, a Babylonian, a priest of their god Belus"
+    },
+    {
+     "line": 7335,
+     "words": "After him, Apion the grammarian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The older notice calls this Tatian's only surviving work; the American editor says his many other works have perished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5660,
+     "words": "The only extant work of Tatian is his"
+    },
+    {
+     "line": 5554,
+     "words": "His works, which were very numerous, have perished"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is J. E. Ryland's English translation, in the American reprint of the Ante-Nicene Fathers with a preface and bracketed notes by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5525,
+     "words": "[Translated by J. E. Ryland.]"
+    },
+    {
+     "line": 185,
+     "words": "AMERICAN REPRINT"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The older notice says Tatian fell into Gnostic ideas after Justin's death and founded the Encratites. That is later report about him, so read the speech's own words first.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5649,
+     "words": "the death of Justin, Tatian unfortunately fell under the influence of"
+    },
+    {
+     "line": 5650,
+     "words": "the Gnostic heresy, and founded an ascetic sect"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The notes carry the editor's own church arguments, for instance against Latin teaching on the Eucharist; they are not Tatian's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6851,
+     "words": "of the modern doctrine of the Latin churches"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "introductory note, lines 5527-5670, and chapters XXIX-XXXV for when the speech itself was written"
+  },
+  {
+   "field": "place",
+   "looked_in": "introductory note, lines 5527-5670, and chapters XXXV and XLII for where it was composed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God alone is feared; the emperor is paid but not obeyed against God",
+   "ref": "Ch. IV",
+   "lines": [
+    5814,
+    5854
+   ],
+   "anchor": {
+    "line": 5822,
+    "words": "Does the sovereign order the payment"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C11.S2"
+   ],
+   "establishes": "Tatian says he will pay tribute and serve a master, honour people as fellow humans, fear God alone, die rather than deny God, and not worship created things.",
+   "limit": "One Christian apologist's stated stance toward rulers and worship, argued to outsiders; it does not show what other Christians did."
+  },
+  {
+   "id": "p2",
+   "label": "The Word begotten, the world made, the body raised",
+   "ref": "Chs. V-VI",
+   "lines": [
+    5861,
+    5951
+   ],
+   "anchor": {
+    "line": 5921,
+    "words": "And on this account we believe that there will be"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C2.S3",
+    "C3.S6",
+    "C5.S4"
+   ],
+   "establishes": "Tatian explains the Logos coming from the Father like fire from a torch, matter as made by God, and a once-for-all resurrection of bodies with God as judge.",
+   "limit": "One second-century writer's account, in his own terms, long before later creeds; do not read later Trinity wording into it."
+  },
+  {
+   "id": "p3",
+   "label": "Against fate: free will, rich and poor alike die",
+   "ref": "Ch. XI",
+   "lines": [
+    6160,
+    6192
+   ],
+   "anchor": {
+    "line": 6186,
+    "words": "We were not created to die, but we die by our own"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Tatian rejects fate, says God created nothing evil, that humans became slaves through their own free will, and can reject wickedness again.",
+   "limit": "Argued against Greek and astrological fate; it is not a treatment of grace or of predestination as later disputed."
+  },
+  {
+   "id": "p4",
+   "label": "The soul is not immortal in itself",
+   "ref": "Ch. XIII",
+   "lines": [
+    6274,
+    6316
+   ],
+   "anchor": {
+    "line": 6276,
+    "words": "The soul is not in itself immortal, O Greeks, but"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C3.S4"
+   ],
+   "establishes": "Tatian says the ignorant soul dies with the body, then rises to 'death by punishment in immortality'; the soul that knows God does not die.",
+   "limit": "Tatian's own theory; the wording combines death and unending punishment, so it should not be read simply as annihilation."
+  },
+  {
+   "id": "p5",
+   "label": "Demons, amulets, drugs and healing",
+   "ref": "Chs. XVII-XVIII",
+   "lines": [
+    6445,
+    6537
+   ],
+   "anchor": {
+    "line": 6465,
+    "words": "There are visitations of demons; and he who is sick"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C13.S2",
+    "C13.S6"
+   ],
+   "establishes": "Tatian rejects amulets, says demons use roots and remedies to make people trust them, and urges trusting God's power over matter.",
+   "limit": "One author's polemic about healing; other Christians may have judged medicine differently, and the passage does not describe church practice.",
+   "read_with": "Ch. XX opening, where he grants healing by drugs but says to give God the credit."
+  },
+  {
+   "id": "p6",
+   "label": "Theatre and gladiators condemned",
+   "ref": "Chs. XXII-XXIV",
+   "lines": [
+    6729,
+    6809
+   ],
+   "anchor": {
+    "line": 6766,
+    "words": "I have seen men weighed down by bodily exercise"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Tatian rejects actors, stage shows and gladiatorial killing, noting that the poor sell themselves and the rich pay to have them killed.",
+   "limit": "A critic's picture of public entertainments, written to shame outsiders; it shows his judgment, not how all Christians lived."
+  },
+  {
+   "id": "p7",
+   "label": "Tatian's account of his conversion",
+   "ref": "Chs. XXIX-XXX",
+   "lines": [
+    6960,
+    7013
+   ],
+   "anchor": {
+    "line": 6972,
+    "words": "I happened to meet with certain barbaric writings"
+   },
+   "speaker": "Tatian, of himself",
+   "questions": [
+    "C11.S2",
+    "C5.S3"
+   ],
+   "establishes": "Tatian says that after examining pagan rites he met ancient 'barbaric writings' and believed because of their plain style, foretelling, precepts and one God.",
+   "limit": "His own retrospective story, shaped for Greek hearers; it is one convert's reasons."
+  },
+  {
+   "id": "p8",
+   "label": "Poor, old women and youths learn; Christian women defended",
+   "ref": "Chs. XXXII-XXXIII",
+   "lines": [
+    7070,
+    7204
+   ],
+   "anchor": {
+    "line": 7076,
+    "words": "Not only do the rich among us pursue our philosophy"
+   },
+   "speaker": "Tatian, to Greeks",
+   "questions": [
+    "C8.S1",
+    "C8.S2",
+    "C10.S7"
+   ],
+   "establishes": "Tatian says rich and poor, old women and youths are taught freely, and that the women who pursue this philosophy are chaste and wise.",
+   "limit": "A man's defence of Christian women against mockery; no woman speaks, and it says nothing here about women holding office.",
+   "read_with": "Ignore the long bracketed editorial note, which is not Tatian."
+  }
+ ]
+}
