@@ -6,7 +6,7 @@ Proposed work for Mark's review. No live text was changed. The ten blocking find
 
 **The short "documented stories" are the weak point.** Of 511, 463 carry the note "primary text not yet read". That pattern was known. What is new is how often the primary text, now in the Library, contradicts them. The errors sit mostly in eras 1 to 7, in vivid details: who did it, why, and how it ended. The people profiles are much better. In three cases the tree's own profile is right and its story is wrong (Apollinaris, Victor of Tunnuna, Ulfila).
 
-## Most serious (all recorded, all with replacement wording)
+## Most serious (all with replacement wording; Dunstan’s recording is already hidden, the rest are live)
 
 1. **Jean Migault** (era 7). The story says he refused to sign away his faith. His journal confesses that he signed. It also invents a miscarriage as the cause of his wife's death.
 2. **Charlotte Arbaleste** (era 7). Her escape from Paris is largely invented, down to a rosary she never showed.
@@ -20,7 +20,7 @@ Proposed work for Mark's review. No live text was changed. The ten blocking find
 
 ## Counts
 
-47 findings in 36 texts: 10 blocking, 21 major, 16 minor. 42 have a source or the text itself behind the correction or need only arithmetic; five rest on general knowledge and are marked `examined`. 18 editorial items are kept apart. 28 texts or scenes were checked and found right, most of them only in part.
+47 findings in 36 texts: 10 blocking, 21 major, 16 minor. 42 have a source or the text itself behind the correction or need only arithmetic; five rest on general knowledge and are marked `examined`. 18 editorial items are kept apart. 32 texts or scenes were checked and found right, most of them only in part.
 
 | Era | Texts | Read or checked | Findings |
 |---|---|---|---|
