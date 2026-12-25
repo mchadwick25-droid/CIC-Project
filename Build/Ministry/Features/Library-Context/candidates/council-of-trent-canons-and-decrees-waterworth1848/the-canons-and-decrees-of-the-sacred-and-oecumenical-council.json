@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "council-of-trent-canons-and-decrees-waterworth1848/the-canons-and-decrees-of-the-sacred-and-oecumenical-council",
+ "file": "council-of-trent_canons-and-decrees_waterworth1848.txt",
+ "title": "The Canons and Decrees of the Council of Trent (translated by J. Waterworth)",
+ "row_ids": [
+  "council-of-trent_canons-and-decrees_waterworth1848--the-canons-and-decrees-of-the-sacred-and-oecumenical-council-3",
+  "council-of-trent_canons-and-decrees_waterworth1848--the-canons-and-decrees-of-the-sacred-and-oecumenical-council",
+  "council-of-trent_canons-and-decrees_waterworth1848--the-canons-and-decrees-of-the-sacred-and-oecumenical-council-2",
+  "council-of-trent_canons-and-decrees_waterworth1848--canons-and-decrees-borromean-milan"
+ ],
+ "work_lines": [
+  60,
+  27699
+ ],
+ "in_brief": "The doctrinal and reform decrees of the Council of Trent, opened in 1545 and confirmed by the pope in 1564, in James Waterworth's English translation. They define Catholic teaching against positions called heresy. The volume begins with the translator's own long historical essays, which are not the council's words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are the council's own decrees and canons. At the close they are attested as subscribed by 255 fathers and proctors, and certified by the council's secretary and notaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24112,
+     "words": "and they were in number CCLV.;"
+    },
+    {
+     "line": 24123,
+     "words": "I, Angelus MASSARELLI, bishop of Telesia,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The council's first session opened on 13 December 1545, and Pope Pius IV's confirmation of its decrees was petitioned and given on 26 January 1564.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12159,
+     "words": "thirteenth day of the month of December, in"
+    },
+    {
+     "line": 24142,
+     "words": "twenty-sixth of January, MDLXIV, in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The opening decree gives as aims the increase of faith, the removal of heresies, peace and union of the Church, and reform of clergy and people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12162,
+     "words": "DECREE TOUCHING THE OPENING OF THE"
+    },
+    {
+     "line": 12167,
+     "words": "for the extirpation of heresies ;"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The sessions set out doctrine in chapters, add canons that pronounce anathema on rejected positions, and issue separate decrees on reform.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13624,
+     "words": "CANON I. — If anyone saith that man"
+    },
+    {
+     "line": 13867,
+     "words": "DECREE ON REFORMATION. CHAPTER"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The papal confirmation commands that the decrees be received and inviolably observed by all the faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24186,
+     "words": "command that the same be received"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The council speaks as an ecumenical synod under papal legates, defining Catholic doctrine against positions it calls heresies and errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12578,
+     "words": "but even old, dissensions touching original"
+    },
+    {
+     "line": 12965,
+     "words": "a certain erroneous doctrine disseminated"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text here is English. Waterworth aimed at a literal, nearly word-for-word translation, putting some alternative renderings in the margin; his footnotes quote Latin wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "translation as faithful a transcript as"
+    },
+    {
+     "line": 12445,
+     "words": "Tamquam fontem omnis, et salutaris veritatis, et morum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Waterworth, whose preface is dated 1848, says he used Le Plat's copy, printed at Antwerp in 1779, of the authentic Rome edition of 1564.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "1. The edition of the Council"
+    },
+    {
+     "line": 24416,
+     "words": "(From Le Plat's edition of the Council of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "He says he left out almost all his explanatory notes, for fear of breaking the ban on glosses in the Bull of Confirmation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "sive prohibition, issued in the Bull of Confirmation,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Two long historical essays stand before the decrees. They are the translator's work, drawing mainly on Pallavicino's history, and are not the council's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "4. To the canons and decrees are prefixed"
+    },
+    {
+     "line": 181,
+     "words": "work of Pallavicino ;* and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The translator writes as a Catholic: his preface calls the assembled prelates secured from error in matters of faith by the Holy Spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "secured from error, in matters of faith, by"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The decrees appeal to Scripture, the Fathers, approved councils and the judgment of the Church; the original sin decree says so expressly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12583,
+     "words": "of the wavering, — following the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The digital text keeps uncorrected scan errors, as the garbled title page shows, so wording should be checked before quotation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "CANONS AND DKCREHS SACRED"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The council met at Trent, but a decree of one session moved it for a time to Bologna because of disease.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14710,
+     "words": "to the city of Bologna, as being"
+    },
+    {
+     "line": 12171,
+     "words": "of Trent do begin,"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture, unwritten traditions, the canon and the Vulgate",
+   "ref": "Session IV",
+   "lines": [
+    12398,
+    12560
+   ],
+   "anchor": {
+    "line": 12398,
+    "words": "DECREE CONCERNING THE CANONICAL SCRIPTURES. The"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C5.S1a",
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Gospel truth is in written books and unwritten traditions, received with equal reverence; it lists the books, holds the Vulgate authentic, and reserves interpretation to the Church.",
+   "limit": "The council's own definition, as Waterworth translates it. It states what is to be held, not how Catholics actually read."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin and the baptism of infants",
+   "ref": "Session V",
+   "lines": [
+    12565,
+    12705
+   ],
+   "anchor": {
+    "line": 12569,
+    "words": "DECREE CONCERNING ORIGINAL SIN."
+   },
+   "speaker": "The council",
+   "questions": [
+    "C4.S2",
+    "C7.S1"
+   ],
+   "establishes": "Adam's sin passed to all by propagation; only Christ's merit, applied by baptism, removes it, and newborn infants are to be baptised.",
+   "limit": "A doctrinal definition with anathemas, aimed at positions the council rejects without naming their holders here."
+  },
+  {
+   "id": "p3",
+   "label": "What justification is, and why assurance is not certain",
+   "ref": "Session VI, chapters VII-IX",
+   "lines": [
+    13146,
+    13288
+   ],
+   "anchor": {
+    "line": 13152,
+    "words": "This disposition, or preparation, is followed by Justification"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Justification renews the inner person and is not remission alone; faith begins it, nothing before it merits it, and no one knows with certainty of faith that he has grace.",
+   "limit": "Catholic teaching as defined against opponents; the decree's account of those opponents' view is the council's, not theirs.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p4",
+   "label": "The real presence and transubstantiation",
+   "ref": "Session XIII, chapters I-IV",
+   "lines": [
+    15002,
+    15178
+   ],
+   "anchor": {
+    "line": 15162,
+    "words": "And because that Christ, our Redeemer, declared that"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ is truly, really and substantially present after consecration; the whole substance of bread and wine is converted into his body and blood.",
+   "limit": "A dogmatic statement; it does not describe how the laity received or understood the sacrament."
+  },
+  {
+   "id": "p5",
+   "label": "Penance for sins after baptism",
+   "ref": "Session XIV, doctrine on penance, opening",
+   "lines": [
+    15759,
+    15892
+   ],
+   "anchor": {
+    "line": 15792,
+    "words": "tism by His bounty"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Penance was instituted for those who fall after baptism, and the power to forgive and retain sins passed to the apostles and their successors.",
+   "limit": "The excerpt gives the start of the doctrine only; later chapters and canons of the session add detail."
+  },
+  {
+   "id": "p6",
+   "label": "Purgatory, saints, relics and images",
+   "ref": "Session XXV",
+   "lines": [
+    21861,
+    22048
+   ],
+   "anchor": {
+    "line": 21867,
+    "words": "DECREE CONCERNING PURGATORY. Whereas"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C3.S5",
+    "C13.S5",
+    "C2.S8",
+    "C7.S7"
+   ],
+   "establishes": "Purgatory is to be taught and curiosity avoided; saints may be invoked, relics venerated and images kept, with no divinity believed in them, and abuses removed.",
+   "limit": "A decree of what bishops must teach and correct; the abuses it names show concern, not how widespread they were."
+  },
+  {
+   "id": "p7",
+   "label": "Indulgences kept, evil gain abolished",
+   "ref": "Session XXV, decree on indulgences",
+   "lines": [
+    23843,
+    23883
+   ],
+   "anchor": {
+    "line": 23843,
+    "words": "DECREE CONCERNING INDULGENCES."
+   },
+   "speaker": "The council",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "The Church's power to grant indulgences is affirmed and deniers anathematised; moderation is urged, evil gains for obtaining them abolished, and other abuses referred upward.",
+   "limit": "A brief closing decree; it does not explain the theology of indulgences at length."
+  },
+  {
+   "id": "p8",
+   "label": "Canons on marriage, celibacy and virginity",
+   "ref": "Session XXIV, canons on matrimony",
+   "lines": [
+    20185,
+    20283
+   ],
+   "anchor": {
+    "line": 20199,
+    "words": "CANON I. — If anyone saith"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C8.S5",
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "Marriage is a sacrament and indissoluble for adultery; clerics in sacred orders cannot marry validly; virginity or celibacy is called better than marriage.",
+   "limit": "Canons condemn contrary statements briefly; they are rulings, not a full account of marriage in Catholic life."
+  }
+ ]
+}

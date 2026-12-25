@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Both pieces are by Balthasar Hubmaier; an old bibliography lists each under his name, printed at Nikolsburg in 1527.",
+   "statement": "Both pieces are by Balthasar Hubmaier. Vedder's 1905 bibliography lists each under his name for 1527, and names Nikolsburg as the place of printing for the first.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -48,7 +48,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "The first piece is a treatise whose listed title says Scripture shows God gives people power to become his children and choice to will and do good.",
+   "statement": "The first piece is a treatise. Its listed title says God, through his word, gives all people power to become his children and free choice to do good, and that opposing texts are answered.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -60,6 +60,11 @@
     {
      "line": 527,
      "words": "wort  alien  menschen  gwalt  geve  seine  Kinder",
+     "file": "vedder_balthasar-hubmaier_1905.txt"
+    },
+    {
+     "line": 529,
+     "words": "die  gegenschrifften  des  Widertayls",
      "file": "vedder_balthasar-hubmaier_1905.txt"
     }
    ]
@@ -123,30 +128,30 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "In its arguments On the Sword speaks directly to fellow believers as dear brethren.",
+   "statement": "In its arguments On the Sword speaks directly to the fellow believers it is answering, as dear brothers.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 10307,
+     "words": "See  now,  dear  brothers,  that  these  two",
+     "file": "vedder_balthasar-hubmaier_1905.txt"
+    },
+    {
+     "line": 10850,
+     "words": "This  passage  alone,  dear  brothers,  is  enough",
+     "file": "vedder_balthasar-hubmaier_1905.txt"
+    },
+    {
      "line": 4795,
      "words": "sagent erlich Brijeder"
-    },
-    {
-     "line": 9856,
-     "words": "THE   FIRST    PASSAGE",
-     "file": "vedder_balthasar-hubmaier_1905.txt"
-    },
-    {
-     "line": 10800,
-     "words": "THE    THIRTEENTH    PASSAGE",
-     "file": "vedder_balthasar-hubmaier_1905.txt"
     }
    ]
   },
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "Vedder, writing in 1905, holds that On the Sword was composed to counter seditious ideas linked with Hans Hut among Moravian Anabaptists and to reassure the nobles.",
+   "statement": "Vedder, writing in 1905, holds that On the Sword was written to clear Moravian Anabaptists of the charge of sedition raised by Hans Hut's ideas, and to win back those in error.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -184,7 +189,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The pieces are in early New High German; the English of On the Sword is Vedder's translation.",
+   "statement": "The pieces are in early New High German. Vedder's volume gives On the Sword in full in English, against which the German can be checked.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -193,8 +198,8 @@
      "words": "the text is early New High German"
     },
     {
-     "line": 9756,
-     "words": "A  Christian  exposition  of",
+     "line": 6469,
+     "words": "entire  document  is  given  in  the  Appendix",
      "file": "vedder_balthasar-hubmaier_1905.txt"
     }
    ]
@@ -219,13 +224,62 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Vedder's volume prints an English translation of On the Sword in an appendix, against which the German can be checked.",
+   "statement": "Near the end the two witnesses run in different orders. The lines on the sword ruling bodies, not souls, stand under the thirteenth passage in the English, but after the fourteenth heading in the scan.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9756,
-     "words": "A  Christian  exposition  of",
+     "line": 10800,
+     "words": "THE    THIRTEENTH    PASSAGE",
+     "file": "vedder_balthasar-hubmaier_1905.txt"
+    },
+    {
+     "line": 10822,
+     "words": "body  and  over  temporal  things,  but  not  over  the  soul",
+     "file": "vedder_balthasar-hubmaier_1905.txt"
+    },
+    {
+     "line": 6641,
+     "words": "Se vierichenc s<riffe."
+    },
+    {
+     "line": 6669,
+     "words": "0:dnung das Schwerk beuolhen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The preface to the first treatise addresses a lord as your princely Grace, in abbreviated form, and closes with a date in May 1527, as far as the damaged scan can be read.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 610,
+     "words": "E,F+G:wille di von pol"
+    },
+    {
+     "line": 616,
+     "words": "tag Maj. l5a7"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "In the preface to On the Sword he complains that Christian preachers are accused of rejecting government, and says he wrote the book so that the lord could learn his real opinion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9786,
+     "words": "since  they  repudiate  magistracy",
+     "file": "vedder_balthasar-hubmaier_1905.txt"
+    },
+    {
+     "line": 9813,
+     "words": "in  which  your  Grace  may  learn",
      "file": "vedder_balthasar-hubmaier_1905.txt"
     }
    ]
@@ -234,7 +288,7 @@
  "gaps": [
   {
    "field": "audience",
-   "looked_in": "the first treatise's preface, lines 363-620; the scan is too damaged there to read to whom it is addressed"
+   "looked_in": "the name of the prince addressed in the first treatise's preface, lines 363-620; the scan is too damaged there to read it"
   },
   {
    "field": "occasion",
@@ -244,11 +298,30 @@
  "passages": [
   {
    "id": "p1",
+   "label": "Life and death set before you",
+   "ref": "First treatise",
+   "lines": [
+    1093,
+    1272
+   ],
+   "anchor": {
+    "line": 1236,
+    "words": "segens vnd fliichss tes lebens"
+   },
+   "speaker": "Hubmaier, quoting Moses, Jeremiah and Isaiah",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "From Moses' words setting life and death before the people, he argues that God has given people free choice anew even after the fall, so that they, not God, are guilty of their sins.",
+   "limit": "His own argument from the texts he quotes, in a badly damaged scan. Check the page images before quoting."
+  },
+  {
+   "id": "p2",
    "label": "God's revealed will and his secret will",
    "ref": "First treatise",
    "lines": [
-    3070,
-    3200
+    3055,
+    3185
    ],
    "anchor": {
     "line": 3075,
@@ -262,12 +335,12 @@
    "limit": "His own argument, read from a badly damaged scan; only the main line of thought is given here. Check the page images before quoting."
   },
   {
-   "id": "p2",
+   "id": "p3",
    "label": "Why God hardened Pharaoh",
    "ref": "First treatise",
    "lines": [
-    3190,
-    3260
+    3192,
+    3345
    ],
    "anchor": {
     "line": 3206,
@@ -277,11 +350,11 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "Faced with the hardening of Pharaoh, he answers that Pharaoh was rightly left in his sins for his own cruelty, since God punishes sin with sin.",
+   "establishes": "Faced with the hardening of Pharaoh, he answers that Pharaoh had wronged Israel against nature and his own conscience, so God justly left him in his sins, punishing sin with sin.",
    "limit": "One reply to one text, from a scan with garbled words."
   },
   {
-   "id": "p3",
+   "id": "p4",
    "label": "Jacob I loved, Esau I hated",
    "ref": "First treatise",
    "lines": [
@@ -300,7 +373,7 @@
    "limit": "The scan is very broken here; the finer steps of the argument cannot be followed from it."
   },
   {
-   "id": "p4",
+   "id": "p5",
    "label": "My kingdom is not of this world",
    "ref": "On the Sword, first passage",
    "lines": [
@@ -319,7 +392,7 @@
    "limit": "Sense confirmed by the 1905 English; the German scan is rough."
   },
   {
-   "id": "p5",
+   "id": "p6",
    "label": "Church ban and government sword",
    "ref": "On the Sword, seventh passage",
    "lines": [
@@ -338,12 +411,12 @@
    "limit": "His reply to one objection. Read with the 1905 English, since the German is badly garbled."
   },
   {
-   "id": "p6",
+   "id": "p7",
    "label": "The sword rules bodies and goods, not the soul",
    "ref": "On the Sword, thirteenth passage",
    "lines": [
-    6640,
-    6700
+    6660,
+    6705
    ],
    "anchor": {
     "line": 6669,
@@ -351,19 +424,18 @@
    },
    "speaker": "Hubmaier",
    "questions": [
-    "C9.S4",
-    "C9.S3"
+    "C9.S4"
    ],
-   "establishes": "He says secular authority is over body and temporal things, not the soul, and the sword is given to protect the weak, not to make war or tyrannise.",
-   "limit": "His account of what magistrates ought to do, not of what they did."
+   "establishes": "He says secular authority is over body and temporal things, not the soul. The sword is given to protect the weak, not to make war or tyrannise, though this cannot be done without bloodshed.",
+   "limit": "His account of what magistrates ought to do, not of what they did. The lines stand after the fourteenth heading in the scan; the 1905 English puts them under the thirteenth."
   },
   {
-   "id": "p7",
+   "id": "p8",
    "label": "Subjects must help, and also test their ruler",
    "ref": "On the Sword, last passage",
    "lines": [
-    6700,
-    6780
+    6709,
+    6798
    ],
    "anchor": {
     "line": 6741,

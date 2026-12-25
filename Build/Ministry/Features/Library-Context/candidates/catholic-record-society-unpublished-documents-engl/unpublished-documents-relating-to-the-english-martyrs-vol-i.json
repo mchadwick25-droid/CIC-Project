@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The Catholic pieces have many writers, among them a student writing home, a widowed mother petitioning, a condemned priest, a Welsh carol-writer and unnamed narrators.",
+   "statement": "The Catholic pieces have many writers, among them a student writing home, a widowed mother petitioning, a priest awaiting trial, a Welsh carol-writer and unnamed narrators.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -61,8 +61,8 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Although the title says 1584 to 1603, Catholic pieces run from Dibdale's letter of June 1580 to Benjamin Norton's letter of May 1626.",
-   "basis": "text",
+   "statement": "The title says 1584 to 1603, but Catholic pieces reach further: White's carols are headed 1577 to 1584, and Pollen dates Norton's letter to 1626, taking its written year, 1616, for a slip.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -70,8 +70,8 @@
      "words": "Vol. I, 1584-1603"
     },
     {
-     "line": 7563,
-     "words": "4  June, [1580]"
+     "line": 12283,
+     "words": "1577  to  1584"
     },
     {
      "line": 33185,
@@ -187,13 +187,17 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "Most Catholic pieces quoted here are in English with old spelling. Haydock's 1581 letter is in Latin, and White's carols are Welsh with J. Hobson Matthews's English translation.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The Catholic pieces are in several languages: English in old spelling, Latin such as Haydock's 1581 letter, a Spanish account of Boste's death, and White's Welsh carols with J. Hobson Matthews's English translation.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 7791,
      "words": "Jam  tandem  non"
+    },
+    {
+     "line": 26432,
+     "words": "Relacion  de  algunas  particularidades"
     },
     {
      "line": 12356,
@@ -204,10 +208,14 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Several texts survive as copies. The account of Haydock's death comes through a collection copy of one sent to Southwell in Rome, by a friend it does not name.",
+   "statement": "Several texts survive as copies. The account of Haydock's death comes through a copy in Father Grene's collection, taken from one sent to Southwell in Rome by a friend it does not name.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 10133,
+     "words": "Collectanea  M."
+    },
     {
      "line": 10140,
      "words": "The  following  relation  is  copyed  verbatim"
@@ -273,6 +281,23 @@
      "words": "field  of  spy  information."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "White's Carols I to V are printed from a Welsh manuscript dated 1670, copied by William Pugh, a Catholic priest and monk. That is long after the 1577 to 1584 of the heading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12358,
+     "words": "Carols  I  to  V  are  from  the  Llanover  MSS.,  dated  1670"
+    },
+    {
+     "line": 12283,
+     "words": "1577  to  1584"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -294,7 +319,7 @@
     "C12.S6"
    ],
    "establishes": "A student abroad asks his parents' blessing, commends his friend Cottam, and sends a crucifix, medal, beads and coins to named family members.",
-   "limit": "One young man's family letter; it says nothing of danger. Pollen infers it was intercepted by the government."
+   "limit": "One young man's family letter. Pollen thinks it evident that the bearer's packet, this letter with it, fell into the government's hands."
   },
   {
    "id": "p2",
@@ -352,7 +377,7 @@
     "C9.S4"
    ],
    "establishes": "The writer reports the trial, scaffold exchanges and deaths. Priests deny treason and several affirm Elizabeth as queen; Hemerford would side with the Pope against her for restoring Catholicism.",
-   "limit": "A sympathiser's eyewitness account; speeches are as he recalled them; he says Hemerford's is partly given only in substance. It names the officials unfavourably."
+   "limit": "A sympathiser's eyewitness account; speeches are as he recalled them, and he says Hemerford's is partly given only in substance. Not all officials appear alike: one sheriff protests at the cruelty."
   },
   {
    "id": "p5",
@@ -374,7 +399,7 @@
     "C9.S2"
    ],
    "establishes": "After some twenty years ministering in the English service, Bell is reconciled through a gentlewoman and a priest, does penance, teaches Catholics, affirms the Pope's authority, and dies.",
-   "limit": "A martyr narrative shaped to edify; courtroom words are as Catholics reported them. Pollen says the versions descend from an older Latin text."
+   "limit": "A martyr narrative shaped to edify; courtroom words are as Catholics reported them. The text joins two manuscripts, and Pollen thinks all versions descend from an older Latin one."
   },
   {
    "id": "p6",
@@ -395,11 +420,11 @@
     "C13.S5"
    ],
    "establishes": "White sings of one Church and one faith placed by Christ on Saint Peter, praises relics and miracles, and attacks Luther's new doctrine.",
-   "limit": "Read in Matthews's literal English beside the Welsh, in a damaged two-column scan. Polemical verse by one layman."
+   "limit": "Read in Matthews's literal English beside the Welsh, in a damaged two-column scan. The Welsh comes from a copy dated 1670. Polemical verse by one layman."
   },
   {
    "id": "p7",
-   "label": "A condemned priest encourages Catholic prisoners",
+   "label": "A priest awaiting trial encourages Catholic prisoners",
    "ref": "No. LXXXIX, Ingram to fellow prisoners, July 1594",
    "lines": [
     26249,
@@ -433,8 +458,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Freeman travels on foot to comfort poorer people, takes service in a household, is caught after a search, admits being Catholic but denies being a priest.",
-   "limit": "A sympathiser's account, with providential readings and dreams. It also alleges a neighbour wanted the widow's land, a charge made from one side."
+   "establishes": "Freeman travels on foot to comfort poorer people, takes service with a gentlewoman, is caught during a house search, admits being Catholic but denies being a priest.",
+   "limit": "A sympathiser's account, with providential readings and dreams. It also alleges that Combes, the justice, wanted the imprisoned widow's land, a charge made from one side."
   }
  ]
 }

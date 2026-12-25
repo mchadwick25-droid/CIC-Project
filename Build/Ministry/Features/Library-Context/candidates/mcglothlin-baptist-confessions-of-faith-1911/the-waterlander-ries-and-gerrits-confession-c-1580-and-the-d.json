@@ -66,7 +66,7 @@
    "field": "occasion",
    "statement": "McGlothlin says disputes over discipline and the person of Christ split the Mennonites, and the parties then began stating their views in confessions.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1439,
@@ -115,7 +115,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "This English is a translation of a Latin text printed by Schyn in his history of the Mennonites.",
+   "statement": "McGlothlin says this English is a translation of the Latin text in Schyn's \"Historia\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -218,13 +218,42 @@
      "words": "[do  not  agree  with]"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Hoop Scheffer says the English refugees asked Ries for this confession after their own articles were found too short and incomplete for their union with the Mennonites.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8077,
+     "words": "of  faith,  delivered  by  the  English,  were  points  of  objection",
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt"
+    },
+    {
+     "line": 8084,
+     "words": "short  confession  of  faith,  I  first  wrote  on  entreaty",
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Hoop Scheffer says the confession never had binding authority among the Mennonites, though many of them approved it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8089,
+     "words": "never  had  any  binding",
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "audience",
-   "looked_in": "McGlothlin's introduction and the confession's heading, lines 1400-1487"
-  },
   {
    "field": "place",
    "looked_in": "McGlothlin's introduction and the confession's heading, lines 1400-1487"
@@ -351,8 +380,9 @@
     "C9.S3",
     "C8.S4"
    ],
-   "establishes": "Government is God's ordinance, to be obeyed and prayed for, yet members stay out of its offices; all oaths are forbidden; marriage is within the church, dissolved only for adultery.",
-   "limit": "What this party held members should do. Article XVIII, outside this passage, also speaks of not bearing the sword."
+   "establishes": "Government is God's ordinance, obeyed within God's word, yet members stay out of its offices, partly because these involve war. All oaths are forbidden; marriage is within the church, dissolved only for adultery.",
+   "limit": "What this party held members should do, not a record of what they did.",
+   "read_with": "Article XVIII, lines 1944-1966, on not bearing the sword"
   },
   {
    "id": "p7",
@@ -360,7 +390,7 @@
    "ref": "Article XL",
    "lines": [
     2530,
-    2590
+    2586
    ],
    "anchor": {
     "line": 2540,

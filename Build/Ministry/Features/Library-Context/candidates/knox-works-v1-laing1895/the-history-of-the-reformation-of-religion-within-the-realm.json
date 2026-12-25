@@ -92,8 +92,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1308,
-     "words": "what was thought by thame"
+     "line": 1280,
+     "words": "It is not unknowen, Christeane Reader"
+    },
+    {
+     "line": 1309,
+     "words": "to edifie this present"
     },
     {
      "line": 8170,
@@ -109,8 +113,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1321,
-     "words": "have authoritie ower the saules of men"
+     "line": 1322,
+     "words": "we to meddill no further then it hath Religioun mixed with it"
     },
     {
      "line": 8484,
@@ -138,13 +142,17 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "In 1572 George Buchanan wrote that Knox's friends were considering softening some bitter words and taunts in the History; Laing quotes the letter.",
+   "statement": "In 1572 George Buchanan wrote that Knox's friends were considering softening some bitter words in the History. Laing says his manuscript shows they made no such changes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 840,
      "words": "and thai ar in consultation to mitigat sum part the acerbite"
+    },
+    {
+     "line": 835,
+     "words": "It also serves to shew that no suppressions"
     }
    ]
   },
@@ -219,7 +227,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Laing says Knox claimed care with facts but not with times and seasons, so the editor checked and corrected dates from contemporary documents.",
+   "statement": "Laing says Knox claimed care with facts but not with times and seasons, so the editor set out to confirm or correct his dates from contemporary documents.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -243,6 +251,19 @@
     {
      "line": 13081,
      "words": "INTERPOLATIONS AND VARIOUS READINGS IN THE EDITIONS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The preface to Book Second speaks as \"we\", the Protestants of Scotland, and says this means a great part of the nobility and barons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8164,
+     "words": "us, we say, are great parte of the Nobilitie and"
     }
    ]
   }
@@ -297,7 +318,7 @@
   {
    "id": "p3",
    "label": "Secret congregations before public reform",
-   "ref": "Book Second, preface and opening",
+   "ref": "Book Second, opening",
    "lines": [
     8184,
     8262
@@ -335,11 +356,11 @@
   },
   {
    "id": "p5",
-   "label": "Images broken and friaries pulled down at Perth",
+   "label": "Images broken and religious houses pulled down at Perth",
    "ref": "Book Second, May 1559",
    "lines": [
     8767,
-    8848
+    8833
    ],
    "anchor": {
     "line": 8796,
@@ -349,13 +370,13 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "After a sermon against idolatry, a clash at an altar leads to images being smashed; a crowd the narrators call rascal wrecks the friaries, and spoil is left to the poor.",
+   "establishes": "After a sermon against idolatry, a clash at an altar leads to smashed images. A crowd the narrators call rascal attacks the friaries; these and the Charterhouse are wrecked, and spoil goes to the poor.",
    "limit": "The reformers' own version: it puts the attack on the friaries on a crowd apart from earnest members, yet praises the restraint over spoil."
   },
   {
    "id": "p6",
    "label": "What the preachers taught about obeying rulers",
-   "ref": "Book Second, a letter to the Queen Regent",
+   "ref": "Book Second, answer to the Regent's proclamation of August 1559",
    "lines": [
     11261,
     11333
@@ -378,7 +399,7 @@
    "ref": "Book Second, October 1559",
    "lines": [
     12184,
-    12268
+    12264
    ],
    "anchor": {
     "line": 12204,

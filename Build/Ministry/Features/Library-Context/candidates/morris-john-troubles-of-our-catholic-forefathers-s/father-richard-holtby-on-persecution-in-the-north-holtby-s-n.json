@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Morris says the long narrative is printed from the original in Holtby's handwriting, which Holtby sent to Father Henry Garnet.",
+   "statement": "Morris says the long narrative is printed from the original in Holtby's handwriting, sent by Holtby to Father Henry Garnet.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -110,6 +110,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 5684,
+     "words": "to speak in general, such is our present estate"
+    },
+    {
      "line": 5988,
      "words": "But to descend unto particulars. Let us consider"
     }
@@ -118,7 +122,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Holtby writes as a committed Catholic about his own people's persecution. He calls officials persecutors and prays that God will stop their rage.",
+   "statement": "Holtby writes as a committed Catholic about his own people's persecution. He calls officials persecutors and fears ruin unless God stops their rage.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -151,24 +155,15 @@
   },
   {
    "id": "c10",
-   "field": "relationship",
-   "statement": "The extracts from the Ecclesiastical Commission of the North are Morris's own selection from its original Acts, added to illustrate Holtby's narrative.",
+   "field": "caution",
+   "statement": "The extracts from the Ecclesiastical Commission's Acts are Morris's own few chosen examples. He offers them as proof of Holtby's accuracy, and says extracts cannot show how persistent the persecution was.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 9866,
      "words": "We content ourselves with a very few extracts to illustrate Father"
-    }
-   ]
-  },
-  {
-   "id": "c11",
-   "field": "caution",
-   "statement": "Morris offers the extracts as proof of Holtby's accuracy. They are his chosen examples, and he says extracts cannot show how persistent the persecution was.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 7890,
      "words": "as specimens, showing the proof that exists of Father Holtby’s"
@@ -176,6 +171,23 @@
     {
      "line": 10140,
      "words": "Extracts cannot"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Morris notes that Bishop Challoner's accounts differ in places: on Swallowell's death, which Challoner tells more fully, and on the date of Lampton's, where Morris calls Challoner's year plainly wrong.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9893,
+     "words": "martyrdom given by Bishop Challoner does"
+    },
+    {
+     "line": 10372,
+     "words": "The year is plainly erroneous"
     }
    ]
   },
@@ -208,7 +220,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The account of three martyrs comes from a separate Stonyhurst autograph. Morris calls it one of the letters that escaped interception.",
+   "statement": "The account of three martyrs is from a separate Stonyhurst manuscript, one letter that escaped interception. Morris calls it Holtby's autograph; Father Grene noted that Holtby seems to have written it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -219,6 +231,10 @@
     {
      "line": 10186,
      "words": "which is preserved at Stonyhurst"
+    },
+    {
+     "line": 10231,
+     "words": "Waterson, priests, 1592.” Scripsisse"
     }
    ]
   },
@@ -242,7 +258,7 @@
   {
    "id": "c16",
    "field": "edition",
-   "statement": "This is the text in Morris's Troubles of Our Catholic Forefathers, Third Series, dated London 1877. The held copy is a scan with some misread letters.",
+   "statement": "This is the text in Morris's Troubles, Third Series, London 1877. He prints one epigram from two pages of Latin verse and leaves out the rest. The held scan misreads some letters.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -253,6 +269,10 @@
     {
      "line": 5059,
      "words": "Father Richai'd Holtby"
+    },
+    {
+     "line": 9194,
+     "words": "Father Holtby then gives two close"
     }
    ]
   }
@@ -279,10 +299,11 @@
    "speaker": "Richard Holtby",
    "questions": [
     "C12.S6",
-    "C9.S1"
+    "C9.S1",
+    "C9.S2"
    ],
-   "establishes": "Holtby describes being watched by officers and spies, searched and stripped of goods, barred from travel beyond five miles, and shunned by frightened kin.",
-   "limit": "One missioner's partisan summary of the North in the early 1590s, not a measured survey."
+   "establishes": "Holtby describes Catholics watched by officers and spies, betrayed by some of their own priests, searched and stripped of goods, barred from travel beyond five miles, and shunned by frightened kin.",
+   "limit": "One missioner's partisan summary of the North in the 1590s, not a measured survey."
   },
   {
    "id": "p2",
@@ -300,7 +321,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Searches by very large bands, and the case of Mrs Foulthroppe, searched while giving birth, who he says never recovered and died not long after.",
+   "establishes": "Searches by very large bands. Searchers kept helpers from Mrs Foulthroppe while she was in labour; after her twins were born they thrust swords into her bed. Holtby says she never recovered and soon died.",
    "limit": "Holtby's report of others' experience. The link between the search and her death is his judgement."
   },
   {
@@ -338,7 +359,7 @@
    },
    "speaker": "Richard Holtby",
    "questions": [
-    "C8.S4",
+    "C12.S6",
     "C9.S1"
    ],
    "establishes": "The President made conforming husbands bring in Catholic wives, who were held apart in prison; some husbands turned against them, and release came with strict religious conditions.",
@@ -382,27 +403,28 @@
     "C9.S3"
    ],
    "establishes": "Ingram declares he dies for the Catholic faith and prays for the Queen's long reign and Catholic death; Swallowell, once a minister, dies confessing the faith.",
-   "limit": "A hagiographic-style report of the scaffold by a fellow Catholic; speeches are as he received them."
+   "limit": "An admiring report of the scaffold by a fellow Catholic; the speeches are as he received them. Morris notes that Challoner's account of Swallowell differs in part."
   },
   {
    "id": "p7",
-   "label": "Joseph Lampton's death at Newcastle",
+   "label": "Edward Waterson answers a minister at the gallows",
    "ref": "Account of Three Martyrs",
    "lines": [
-    10404,
-    10492
+    10580,
+    10648
    ],
    "anchor": {
-    "line": 10453,
-    "words": "unto it Then desiring all Catholics, our Blessed Lady,"
+    "line": 10631,
+    "words": "and to cast off good works and all intercession"
    },
-   "speaker": "Holtby narrating, with Lampton's words at the gallows",
+   "speaker": "Holtby narrating, with words he gives to Waterson and the minister Bamforthe",
    "questions": [
-    "C9.S2",
-    "C13.S5"
+    "C4.S1",
+    "C13.S5",
+    "C9.S2"
    ],
-   "establishes": "Lampton says he came only to save souls, asks the saints to pray for him and is executed; Waterson then kisses his fellow's quarter.",
-   "limit": "Holtby's account, with a vision that he reports from the hangman. It shows how the death was remembered among Catholics."
+   "establishes": "Urged to drop good works and intercession, Waterson says good works are necessary to salvation, yet casts his own at Christ's feet, hopes to be saved wholly by Christ's Passion, and asks the saints' prayers.",
+   "limit": "One priest's last words as an admiring Catholic tells them; Holtby does not say here who reported them to him. The minister is quoted by his opponent."
   },
   {
    "id": "p8",
@@ -418,7 +440,6 @@
    },
    "speaker": "John Morris, quoting the Commission's official Acts",
    "questions": [
-    "C16.S4",
     "C9.S1"
    ],
    "establishes": "Official entries binding men to hold Prayer Book worship at home, committing wives and others to custody, and recording answers about church attendance.",

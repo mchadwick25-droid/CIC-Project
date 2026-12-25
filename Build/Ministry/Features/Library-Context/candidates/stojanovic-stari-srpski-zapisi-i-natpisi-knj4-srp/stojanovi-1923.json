@@ -36,13 +36,21 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The title page reads 1923. The records inside carry their own, much earlier years.",
+   "statement": "The title page reads 1923. The records inside are much older: the first stands under the year 996 and the last under 1700 and 1701.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 81,
      "words": "1923. I Записи и натписи"
+    },
+    {
+     "line": 99,
+     "words": "5984 Их ,\\'кто"
+    },
+    {
+     "line": 13971,
+     "words": "1700.,  1701."
     }
    ]
   },
@@ -203,6 +211,31 @@
      "words": "7277 Прих«>дн зде"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The title pages place the book in the Serbian Royal Academy's series on the history, language and literature of the Serbian people, as book X, printed at the Serbian monastery press in Sremski Karlovci.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "књижевност  српског  народа"
+    },
+    {
+     "line": 45,
+     "words": "СИОМЕНИЦИ НА СРПСКОМ ЈЕЗИКУ КЊИГА X"
+    },
+    {
+     "line": 53,
+     "words": "МАНАСТИРСКОЈ"
+    },
+    {
+     "line": 59,
+     "words": "СРПСКА RPA/bEBCKA АКАДЕМИЈА"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -277,22 +310,22 @@
   },
   {
    "id": "p4",
-   "label": "Deaths in a priest's family and the taking of Belgrade",
-   "ref": "nos. 6222-6228, about 1521-1522",
+   "label": "Births, deaths and the taking of Belgrade",
+   "ref": "nos. 6222-6228, under 1520-1522 and a later year",
    "lines": [
-    2866,
+    2864,
     2884
    ],
    "anchor": {
     "line": 2877,
     "words": "Ооулелмнк Еешгрлд"
    },
-   "speaker": "Unsigned short notes; a priest Kostadin is named in two death notes",
+   "speaker": "Unsigned short notes; a priest Kostadin's mother and wife are named in two death notes",
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Brief dated notes record deaths with a prayer that God forgive, and one records the Turkish emperor Suleiman taking Belgrade.",
-   "limit": "Very short notes, partly garbled. They show one manner of noting deaths, not the whole burial or memorial practice."
+   "establishes": "Brief dated notes record births and deaths, two of the deaths with a prayer that God forgive the dead. One note records the Turkish emperor Suleiman taking Belgrade.",
+   "limit": "Very short notes, partly garbled; the compiler himself queries a later year in the heading. They show one manner of noting deaths, not the whole burial or memorial practice."
   },
   {
    "id": "p5",
@@ -325,12 +358,12 @@
    },
    "speaker": "Theodore of Zadar, the copyist, after a book-gift note by others",
    "questions": [],
-   "establishes": "The writer reports great famine, war reaching to Malta and Zadar, and Turks who fought three years, gained nothing and lost many men.",
-   "limit": "One copyist's account of events, not a checked history. The scan is damaged and the editor marks two words with (!)."
+   "establishes": "The writer reports great famine and war reaching to Malta and Zadar. Turks fought three years, gained nothing and lost many men; many Serbian young men were seized and taken to Constantinople.",
+   "limit": "One copyist's account of events, not a checked history. The scan is damaged, above all in the number of captives, and the editor marks two words with (!)."
   },
   {
    "id": "p7",
-   "label": "Famine and winter under Sultan Murad",
+   "label": "Famine and food prices under Sultan Murad",
    "ref": "no. 6751, under 1635, with the editor's footnote",
    "lines": [
     8637,
@@ -342,7 +375,7 @@
    },
    "speaker": "A priest signing the note; then the compiler's footnote",
    "questions": [],
-   "establishes": "A priest's note tells of great famine and a hard winter for Christians, with grain and food prices; the compiler questions its year.",
+   "establishes": "A priest's note tells of great famine and hardship among Christians, with grain and food prices; the compiler questions its year.",
    "limit": "One place and one season as one writer saw it. Figures and the signer's name are unclear in the scan."
   },
   {

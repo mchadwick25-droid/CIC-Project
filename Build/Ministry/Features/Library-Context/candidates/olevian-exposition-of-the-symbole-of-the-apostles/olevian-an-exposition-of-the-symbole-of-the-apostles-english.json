@@ -215,12 +215,42 @@
      "words": "I feared leaſt this ſimplicitie of teaching"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The printed year of this English version cannot be read in the scan. The year 1581 comes from the archive's catalogue record, as this file's notes say.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1581 (the host record's year; no year is readable in the OCR)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Olevian presents the articles of the Creed as the heads of a covenant between God and believers, free and undeserved, and received only by faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2626,
+     "words": "knowe that the articles of our faith , containe"
+    },
+    {
+     "line": 2643,
+     "words": "is free and vadelerned"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a readable year for the English printing: title page, lines 10-60, and Fielde's dedication, lines 105-1545"
+   "looked_in": "a readable year for the English printing: title page, lines 10-60, and Fielde's dedication, lines 105-1545; the closing page, lines 12940-12960"
   }
  ],
  "passages": [
@@ -239,10 +269,10 @@
    "speaker": "Olevian",
    "questions": [
     "C11.S5",
-    "C7.S1"
+    "C3.S7"
    ],
-   "establishes": "Everyone lives in the kingdom of Christ or of darkness. Christ's includes repentant believers and their children; Turks, Jews and baptised unbelievers stand in the other until they believe.",
-   "limit": "One preacher's teaching, stated sharply. It says nothing about how he treated anyone. The scan is rough."
+   "establishes": "Everyone lives in the kingdom of Christ or of darkness. Christ's holds baptised, repentant believers and their children, unless these later reject it; Turks, Jews and baptised unbelievers stand in the other.",
+   "limit": "One preacher's teaching, stated sharply: a doctrine about who belongs to Christ, not a report of dealings with anyone. The scan is rough."
   },
   {
    "id": "p2",
@@ -338,15 +368,15 @@
     "C6.S4",
     "C14.S7"
    ],
-   "establishes": "The truth of prophetic and apostolic teaching marks the visible church. Those professing it share word, prayer and sacraments; believers must join a visible assembly and not separate from it.",
+   "establishes": "The truth of prophetic and apostolic teaching marks the visible church. Those professing it share word, prayer and sacraments, and must join a visible assembly, not separate from it. An inward union joins the elect.",
    "limit": "One preacher's view of the church's marks. Fielde's dedication separately attacks Rome; this passage states only the marks."
   },
   {
    "id": "p7",
-   "label": "Hope of eternal life and perseverance",
+   "label": "Everlasting life, and what the hope of it does",
    "ref": "Article on the life everlasting",
    "lines": [
-    12822,
+    12684,
     12955
    ],
    "anchor": {
@@ -358,7 +388,7 @@
     "C4.S4",
     "C3.S6"
    ],
-   "establishes": "Belief in everlasting life teaches detachment from earth, patience in suffering, and certainty that God will not let believers fall from grace.",
+   "establishes": "Everlasting life is happiness of soul and body, beyond present understanding, full after the resurrection. Believing in it loosens the heart from earth, gives patience, and assures believers that God will keep them from falling.",
    "limit": "The closing article of the exposition: doctrine, not any believer's experience. A word is lost where the text speaks of falling from grace."
   }
  ]

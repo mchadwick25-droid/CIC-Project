@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "reina-biblia-del-oso-with-amonestacion-spa-1569/reina-la-biblia-1569-with-the-amonestaci-n-del-int-rprete",
+ "file": "reina_biblia-del-oso-with-amonestacion-spa_1569.txt",
+ "title": "The Spanish Bible of 1569 (the Bible of the Bear), with the translator's admonition",
+ "row_ids": [
+  "reina_biblia-del-oso-with-amonestacion-spa_1569--reina-la-biblia-1569-with-the-amonestacion-del-interprete"
+ ],
+ "work_lines": [
+  24,
+  239202
+ ],
+ "in_brief": "A whole Spanish Bible of 1569; Casiodoro de Reina claimed the translation. Its admonition defends Scripture in the common tongue, explains his sources and choices, and asks that he be counted Catholic. A hostile nineteenth-century historian found open heresy in it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Menéndez Pelayo (1880) quotes a handwritten Latin dedication in a Basel copy, where Casiodoro de Reina calls himself the author of this Spanish translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24929,
+     "words": "«Casiodoro  de  Reina,  español,  sevillano"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The print heads the Latin preface as the Spanish translator's and signs it only C. R. Menéndez Pelayo, citing Reina's letters, says Johann Sturm wrote it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "rum Interpreté, inqua exprima"
+    },
+    {
+     "line": 734,
+     "words": "obfcmwtifí, C R"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24884,
+     "words": "Juan  Sturm  debía  escribir"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24916,
+     "words": "Que  el  prólogo  es  de  Sturm  consta  de  las  cartas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "On Reina's origin the witnesses differ: Menéndez Pelayo calls him a morisco from Granada, while the dedication he quotes has Reina calling himself Sevillian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24778,
+     "words": "era  un  morisco  granadino"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24930,
+     "words": "español,  sevillano,  alumno  de  esta  ínclita"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page is dated 1569, and the closing line adds September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "M* D LXIX"
+    },
+    {
+     "line": 239201,
+     "words": "Anno del Señor M. D LXIX-en"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The admonition says the work took twelve years, nine of them steady writing once illness, travel and other business are set aside. The dedication Menéndez Pelayo quotes says ten full years.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "La obra nos ha durado éntrelas manos"
+    },
+    {
+     "line": 1383,
+     "words": "que han fido bien los nueue"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24932,
+     "words": "en  la  cual  trabajó  por  diez  años  cumplidos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Menéndez Pelayo says the print gives no place. From Reina's dedication he reports that Thomas Guerin printed it at Basel.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24938,
+     "words": "Tiene  año  (1569),  pero  no  lugar"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24934,
+     "words": "Tomás  Guerino,  ciudadano  de  Basilea"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Menéndez Pelayo reports copies with a false title page dated 1622, showing a winged horse in place of the bear, though their last page still gives September 1569.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24973,
+     "words": "Hay  ejemplares  que  llevan  la  portada  falsa"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 24975,
+     "words": "Esta  portada"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Spanish admonition is addressed to the reader and the whole Church; the Latin preface to kings, electors, princes and magistrates of Europe, above all the Empire.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "alLettoryatoda lalglefía del Señor"
+    },
+    {
+     "line": 87,
+     "words": "tes; Reges,Eleclorcs,Príncípes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The work is a whole Bible with a translator's admonition, which argues for Scripture in the common tongue and accounts for his translating choices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "CROS    LIBROS  DEL"
+    },
+    {
+     "line": 742,
+     "words": "en que da razón de fu"
+    },
+    {
+     "line": 804,
+     "words": "prohibir la diuina Efcriptura en lengua vulgar"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "He says none of the learned who could have done it better dared take on so needed a work, so pain at the Church's lack moved him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1367,
+     "words": "vifto que ninguno deciros"
+    },
+    {
+     "line": 1369,
+     "words": "el dolor déla falta que la"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He did not follow the old Latin version throughout. He aimed at the Hebrew, commonly following Santes Pagnini, and drew much on the Spanish Ferrara Old Testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 970,
+     "words": "loqual hezimos íiguiendo comunmente la translació"
+    },
+    {
+     "line": 983,
+     "words": "De la viejaTranslacion Efpañola"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He says Trent's decree should remove any scruple about reading this Bible. The rule he prints at the front lets bishop or inquisitor permit such reading, with the permission held in writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 930,
+     "words": "quité del todo el efcrupulo de leerlo"
+    },
+    {
+     "line": 62,
+     "words": "obiípo o del Inquiíidor"
+    },
+    {
+     "line": 65,
+     "words": "la qual facultad tengan en efcripto"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He asks to be counted Catholic, by Scripture, councils and creeds. Menéndez Pelayo, a hostile Catholic historian, says neither he nor the preface writer hides his heresy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "Quáto aloque toca al autor"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 25071,
+     "words": "Ni  el  traductor  ni  el  prologuista"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Menéndez Pelayo says Cipriano de Valera's 1602 Bible reprints Reina's with limited changes, under Valera's own name, leaving Reina's off the title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 26587,
+     "words": "confiesa  que  siguió  palabra  por  palabra"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 26593,
+     "words": "su  nombre,  y  calla  el  de  Casiodoro"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The admonition speaks harshly of rabbis: it charges the Ferrara version with some errors made out of hatred of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 992,
+     "words": "affe&ados en odio de Chriftorcomo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The Bible is in Spanish. The admonition says he brought in less common words, such as Pacto and Aliança, to make them familiar to Spaniards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Trasladada  en  EJj>añol."
+    },
+    {
+     "line": 1222,
+     "words": "para coméc,ar a introduzirlos"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Index rule on Bibles in the common tongue",
+   "ref": "Front matter, Decreto del Concilio de Trento, rule 4",
+   "lines": [
+    56,
+    67
+   ],
+   "anchor": {
+    "line": 65,
+    "words": "la qual facultad tengan en efcripto"
+   },
+   "speaker": "The Index rule of the Council of Trent, printed in Spanish by the translator",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "The rule says free reading of common-tongue Bibles does more harm than good. Bishop or inquisitor may allow it to suitable readers, in writing; others who keep one get no absolution until they surrender it.",
+   "limit": "A rule as reprinted here by a translator who wanted readers to feel free. It shows what was ordered, not how far it was enforced.",
+   "read_with": "The translator's use of it in the Amonestación, lines 926-937"
+  },
+  {
+   "id": "p2",
+   "label": "Why Scripture belongs in the common tongue",
+   "ref": "Amonestación",
+   "lines": [
+    746,
+    925
+   ],
+   "anchor": {
+    "line": 804,
+    "words": "prohibir la diuina Efcriptura en lengua vulgar"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "He argues that forbidding Scripture in the common language wrongs God and harms people, answers the fears of error and irreverence, and says no force can stop it.",
+   "limit": "A polemical defence by a translator with a stake in the question. It is not evidence of how many could read."
+  },
+  {
+   "id": "p3",
+   "label": "Trent's decree and being Catholic",
+   "ref": "Amonestación",
+   "lines": [
+    926,
+    947
+   ],
+   "anchor": {
+    "line": 937,
+    "words": "Quáto aloque toca al autor"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [],
+   "establishes": "He appeals to the Council of Trent's decree on vernacular Bibles, and asks to be counted Catholic as one who holds Scripture and the creeds.",
+   "limit": "His own reading of the decree and of himself. The rule he prints at the front requires written permission. Menéndez Pelayo finds his wording evasive, perhaps meant to deceive Spanish readers.",
+   "read_with": "The Index rule printed at the front, lines 56-67"
+  },
+  {
+   "id": "p4",
+   "label": "Sources and method of translation",
+   "ref": "Amonestación",
+   "lines": [
+    949,
+    1092
+   ],
+   "anchor": {
+    "line": 970,
+    "words": "loqual hezimos íiguiendo comunmente la translació"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [
+    "C5.S3b",
+    "C11.S1"
+   ],
+   "establishes": "He explains his use of the old Latin version, Pagnini and the Ferrara Bible, faults the old Latin and Ferrara for errors, and says added words are marked in different type.",
+   "limit": "The translator's own account. Its charge that rabbinic malice bent the Ferrara text is polemic."
+  },
+  {
+   "id": "p5",
+   "label": "Keeping the name Jehovah",
+   "ref": "Amonestación",
+   "lines": [
+    1094,
+    1196
+   ],
+   "anchor": {
+    "line": 1094,
+    "words": "Auemos retenido el nóbre(Iehoua)"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [
+    "C11.S1",
+    "C5.S3b"
+   ],
+   "establishes": "He keeps the divine name in his text, calls the refusal to say it a superstition begun by rabbis after the prophets, but forces no reader to pronounce it.",
+   "limit": "His reading of Jewish practice and of the Septuagint, argued against them; it is not a Jewish account."
+  },
+  {
+   "id": "p6",
+   "label": "Covenant words, and mockery of Jews",
+   "ref": "Amonestación",
+   "lines": [
+    1197,
+    1236
+   ],
+   "anchor": {
+    "line": 1231,
+    "words": "Delta manera ha fido caufa la ignorada"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [
+    "C5.S3b",
+    "C11.S1"
+   ],
+   "establishes": "He explains choosing Concierto for the Hebrew berith. He says ignorant Spanish Christians twisted the Jewish words for Law and covenant into slanders, mocking Jews for what they should have imitated.",
+   "limit": "A translator's report of popular abuse, told to explain a word choice. Elsewhere the same admonition speaks harshly of rabbis."
+  },
+  {
+   "id": "p7",
+   "label": "Twelve years' work and open correction",
+   "ref": "Amonestación",
+   "lines": [
+    1342,
+    1451
+   ],
+   "anchor": {
+    "line": 1375,
+    "words": "La obra nos ha durado éntrelas manos"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [],
+   "establishes": "He tells of the long labour in exile, admits there will be faults, denies claiming final authority, and leaves the Church to judge.",
+   "limit": "A preface's modesty as well as a report of the work. The length of the labour is his own statement, and the dedication quoted by Menéndez Pelayo gives ten years."
+  },
+  {
+   "id": "p8",
+   "label": "A plea for an authorised version",
+   "ref": "Amonestación",
+   "lines": [
+    1453,
+    1486
+   ],
+   "anchor": {
+    "line": 1457,
+    "words": "mádar hazervna"
+   },
+   "speaker": "The translator, in the Amonestación",
+   "questions": [],
+   "establishes": "He proposes that rulers have ten or twelve chosen scholars make one Latin and one common-tongue version, given sole authority by a council, printed by one approved printer, with faults corrected only through a council.",
+   "limit": "A proposal only, and one man's view. Menéndez Pelayo calls the wish hardly liberal or tolerant."
+  }
+ ]
+}

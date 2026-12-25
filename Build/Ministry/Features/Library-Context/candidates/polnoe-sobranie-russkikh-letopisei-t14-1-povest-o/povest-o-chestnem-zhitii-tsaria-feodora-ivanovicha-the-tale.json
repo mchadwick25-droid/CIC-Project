@@ -10,7 +10,7 @@
   136,
   1307
  ],
- "in_brief": "A praising life of Tsar Feodor Ivanovich, whose heading names Patriarch Job as its writer. It tells of the tsar's piety, the founding of the Moscow patriarchate, victories over Germans and Crimeans, his death and his burial. Feodor is shown as holy and Boris Godunov as an excellent ruler.",
+ "in_brief": "A praising life of Tsar Feodor Ivanovich, whose heading names Patriarch Job as its writer. It tells of the tsar's piety, the founding of the Moscow patriarchate, wars with enemies it calls Germans and with the Crimean khan, his death and his burial. It shows Boris Godunov as an excellent ruler.",
  "claims": [
   {
    "id": "c1",
@@ -220,6 +220,60 @@
      "words": "readable Cyrillic with the yat letter misread"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The Tale moves from Feodor's accession to the founding of the Moscow patriarchate, wars with those it calls Germans, the Crimean khan's attack on Moscow, and the tsar's death and burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 215,
+     "words": "пр1емникъ бываетъ"
+    },
+    {
+     "line": 371,
+     "words": "нарицая его быти четвертому"
+    },
+    {
+     "line": 490,
+     "words": "поиде на нечестивые"
+    },
+    {
+     "line": 809,
+     "words": "БЪ жеубо тогда фто 7099-го"
+    },
+    {
+     "line": 1051,
+     "words": "И вЪ девятый часъ"
+    },
+    {
+     "line": 1259,
+     "words": "и погребше ^ честно царьское"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Tale names its western enemies loosely: it calls them Latins and Germans, yet makes the Swedish king the khan's ally and the foe whom Russian troops at Novgorod faced.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "отъ нечестивыхь Латынъ, иже нарицаютца Германе"
+    },
+    {
+     "line": 660,
+     "words": "имфя Свейскимъ королемъ"
+    },
+    {
+     "line": 703,
+     "words": "въ то время много воинство послано бысть"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -261,11 +315,10 @@
     "line": 371,
     "words": "Иова въ лёто ‘7097-го, нарицая его быти"
    },
-   "speaker": "The writer of the Tale, quoting prayers and a letter of the Eastern patriarchs",
+   "speaker": "The writer of the Tale, giving prayers and a letter from Patriarch Jeremiah of Constantinople",
    "questions": [
     "C6.S1",
     "C6.S2",
-    "C6.S7",
     "C10.S2"
    ],
    "establishes": "Tells how the tsar proposed a patriarch; Jeremiah, holding that Rome had fallen from the faith, installed Job as fourth patriarch; the other patriarchs agreed in writing.",
@@ -273,7 +326,7 @@
   },
   {
    "id": "p3",
-   "label": "War against the Germans and the praise of conquest",
+   "label": "War against the 'Germans' and the praise of conquest",
    "ref": "seventh year of the reign",
    "lines": [
     473,
@@ -285,10 +338,8 @@
    },
    "speaker": "The writer of the Tale, with prayers of the tsar and a speech of Patriarch Job",
    "questions": [
-    "C9.S3",
     "C9.S4",
-    "C9.S5",
-    "C6.S7"
+    "C9.S5"
    ],
    "establishes": "The tsar fights to win back towns, prays for victory without blood, and Job likens him to Constantine for putting churches where pagan shrines stood.",
    "limit": "Court praise of a war; the religious meaning and the speeches are the writer's presentation, not a neutral account of the campaign."
@@ -298,7 +349,7 @@
    "label": "The Don icon and the Crimean attack",
    "ref": "year 7099, July 4",
    "lines": [
-    739,
+    714,
     936
    ],
    "anchor": {

@@ -11,22 +11,22 @@
   457,
   21614
  ],
- "in_brief": "The second half of Giussano's admiring Life of Charles Borromeo, in an English version of 1884. It carries his story from 1578 to his death in 1584, then describes his virtues and reports miracles. Giussano had served him and writes to honour him.",
+ "in_brief": "The second half of Giussano's admiring Life of Charles Borromeo, in an English version of 1884. It carries his story from the aftermath of the Milan plague to his death in 1584, then describes his virtues and reports miracles. Giussano had served him and writes so that his deeds will be remembered.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "This volume continues the Life: narrative through Borromeo's death in 1584, then a book on his virtues and a book of miracles attributed to him.",
+   "statement": "This volume continues the Life from the aftermath of the Milan plague to Borromeo's death in 1584. A book on his virtues and a book of miracles attributed to him follow.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 460,
-     "words": "ST. CHARLES AGAIN MEETS WITH OPPOSITION"
+     "line": 464,
+     "words": "The fame of the saint's charity and labours during the"
     },
     {
-     "line": 9470,
-     "words": "charles' happy death"
+     "line": 9717,
+     "words": "St Charles died on the night of Saturday"
     },
     {
      "line": 11094,
@@ -58,17 +58,23 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Giussano writes as one who knew Borromeo. He says he was present at a cathedral incident and calls Borromeo his pastor and loving father.",
-   "basis": "text",
+   "statement": "Giussano says in the Italian original that he received holy orders from Borromeo and served him until his death. Here he recalls being present at a cathedral incident.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4466,
-     "words": "I was present at the time"
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 183,
+     "words": "ebbi grazia di"
     },
     {
-     "line": 21178,
-     "words": "Pastor and loving Father upon earth"
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 185,
+     "words": "di servirlo poi in vari ministeri"
+    },
+    {
+     "line": 4466,
+     "words": "I was present at the time"
     }
    ]
   },
@@ -92,7 +98,7 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "He draws on testimony from the canonisation process, quoting witnesses such as the Jesuit Achille Gagliardi, and cites the Acts of the Church of Milan.",
+   "statement": "He draws on testimony from the canonisation process, quoting witnesses such as the Jesuit Achille Gagliardi, and refers readers to the Acts of the Church of Milan.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -101,8 +107,8 @@
      "words": "attested and registered documents of the process of"
     },
     {
-     "line": 12628,
-     "words": "Vid. Acta Mediolancnsia Ecclesiae"
+     "line": 12441,
+     "words": "minute points. These rules are to be found in the"
     },
     {
      "line": 17960,
@@ -167,7 +173,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "Protestant preachers appear only as opponents: Giussano calls them apostates and says Luther, Calvin, Zwingli and others taught liberty to sin. That is his charge, not their teaching.",
+   "statement": "Giussano calls the Protestant preachers of the Grisons apostates, and says Luther, Calvin, Zwingli and others taught freedom to sin. That is an opponent's charge.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +190,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Book IX presents miracles drawn from sworn canonisation testimony as proof of holiness. It is a case for sanctity, not a neutral inquiry.",
+   "statement": "Book IX gathers miracles from sworn canonisation testimony and offers them as beyond reckoning. It is a case for sanctity, not a neutral inquiry.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -211,8 +217,8 @@
      "words": "a scrivere in lingua italiana"
     },
     {
-     "line": 103,
-     "words": "JOHN PETEK GIUSSANOx"
+     "line": 2,
+     "words": "English version issued by the Oblates of St. Charles"
     }
    ]
   },
@@ -250,6 +256,44 @@
     {
      "line": 2,
      "words": "John Peter Giussano, 1548-1623"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "In the Italian original Giussano says he carried over the substance of Bascapè's Latin Life of Borromeo, and read the depositions of more than six hundred witnesses.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 240,
+     "words": "la cui storia posso dire"
+    },
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 242,
+     "words": "ho letto i processi predetti"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "In the Italian original he says the Oblates of St. Ambrose and several prelates urged him to write, and that Cardinal Baronius pressed for it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 147,
+     "words": "sospinto non solamente dalla veneranda congregazione degli Oblati"
+    },
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 200,
+     "words": "l'istanza che ne faceva"
     }
    ]
   }
@@ -366,7 +410,7 @@
    "questions": [
     "C13.S5"
    ],
-   "establishes": "People pray for his intercession, multiply his pictures, give children his name and keep his death day as a feast before formal canonisation.",
+   "establishes": "People pray for his intercession, multiply his pictures, give children his name and keep his death day as a feast before formal canonisation. His cousin the Cardinal tries to restrain them; Rome lets them continue.",
    "limit": "Told by a supporter of the cause. It reports popular devotion in Milan and elsewhere, seen from one side."
   },
   {

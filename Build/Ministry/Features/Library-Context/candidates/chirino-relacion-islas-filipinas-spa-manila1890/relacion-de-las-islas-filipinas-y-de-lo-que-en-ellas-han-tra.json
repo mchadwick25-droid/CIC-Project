@@ -11,7 +11,7 @@
   134,
   12326
  ],
- "in_brief": "Pedro Chirino, a Jesuit sent home as the mission's procurator, reports to his Superior General on the islands, their peoples and the Jesuits' work up to 1602. It is a missionary's view, first printed at Rome in 1604. This Spanish scan breaks off before the end.",
+ "in_brief": "Pedro Chirino, a Jesuit sent from the islands as the mission's procurator, reports to his Superior General on the islands, their peoples and the Jesuits' work up to 1602. It is a missionary's view, first printed at Rome in 1604. This Spanish scan breaks off before the end.",
  "claims": [
   {
    "id": "c1",
@@ -35,7 +35,7 @@
    "field": "authorship",
    "statement": "The 1904 translators' note says Chirino was born at Osuna in 1557, studied law at Seville, joined the Jesuits and died in 1635.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 8192,
@@ -52,23 +52,22 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "The 1904 editors disagree with themselves on his arrival: their preface gives 1595, their biographical note 1590, with Governor Dasmariñas.",
-   "basis": "editor",
+   "statement": "Chirino says he reached the islands at the end of May 1590. The 1904 editors' biographical note agrees, but their preface says 1595.",
+   "basis": "text",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 121,
-     "words": "by the Jesuits, begun in 1581; Chirino himself arrived there in 1595",
-     "file": "blair-robertson_philippine-islands-v12_1904.txt"
-    },
-    {
-     "line": 8192,
-     "words": "Pedro Chirino was born in 1557",
-     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+     "line": 3086,
+     "words": "llegué á las Filipinas (que fué en fin de Mayo de 1590)"
     },
     {
      "line": 8196,
      "words": "in 1590 with the new governor, Gomez Perez Dasmariñas",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    },
+    {
+     "line": 121,
+     "words": "by the Jesuits, begun in 1581; Chirino himself arrived there in 1595",
      "file": "blair-robertson_philippine-islands-v12_1904.txt"
     }
    ]
@@ -111,6 +110,11 @@
     {
      "line": 318,
      "words": "Wabiendo de dar cuenta á V. P. del estado y punto"
+    },
+    {
+     "file": "blair-robertson_philippine-islands-v12_1904.txt",
+     "line": 8203,
+     "words": "General Claudius Aquaviva"
     }
    ]
   },
@@ -122,8 +126,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 319,
-     "words": "que está nuestra mínima Compañía en las Filipinas"
+     "line": 320,
+     "words": "obligación de mi oficio de Procurador, enviado para esto"
     },
     {
      "line": 321,
@@ -219,7 +223,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is a second edition printed at Manila by Esteban Balbas, in the library of the Revista Católica de Filipinas; the first was Rome 1604.",
+   "statement": "This is a second edition printed at Manila by Esteban Balbás in the series Biblioteca de la Revista Católica de Filipinas; the first was Rome 1604.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -284,14 +288,23 @@
      "words": "Capítulo II."
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "place",
-   "looked_in": "title page and dedication, lines 134-365, and the last pages of this scan, lines 12090-12228"
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1904 editors note that Chirino writes somewhat inaccurately about the routes of the early Spanish voyages to the islands.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "blair-robertson_philippine-islands-v12_1904.txt",
+     "line": 8231,
+     "words": "Chirino writes here somewhat inaccurately"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -348,7 +361,7 @@
     "C9.S5",
     "C11.S2"
    ],
-   "establishes": "Tells how a Jesuit, under church commission, searched out women priests' images and burned them, after which the women were reconciled and placed under Christians' care.",
+   "establishes": "Tells how a Jesuit, under church commission, searched out women priests' images and burned them, after which the women were reconciled and placed in the charge of devout Christians.",
    "limit": "The winners' account; the women do not speak except as he reports them. It shows pressure used after baptism in one town, told with approval."
   },
   {
@@ -407,7 +420,7 @@
     "C8.S4"
    ],
    "establishes": "Says most marry one wife, though some places allow more; husbands pay the dowry; divorce is easy; children are divided between the parents.",
-   "limit": "Observed customs before or outside church marriage, partly from other friars; his link of polygamy to Muslim influence is his own view."
+   "limit": "One missionary's account, partly learned from Augustinians, one of whom performed a wedding he describes. His link of polygamy to Muslim influence is his own view."
   },
   {
    "id": "p7",

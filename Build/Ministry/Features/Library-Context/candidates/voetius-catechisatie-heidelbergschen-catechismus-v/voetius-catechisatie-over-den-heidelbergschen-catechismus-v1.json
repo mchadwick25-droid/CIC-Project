@@ -49,9 +49,9 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Kuyper judges the work to be Voetius's: questions published by Voetius, answers from what Poudroyen heard and read, then twice corrected by Voetius.",
+   "statement": "Kuyper judges the work Voetius's and says Voetius wrote and published the questions. Poudroyen says he himself noted them down from Voetius's lessons, published them and added more.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 295,
@@ -60,6 +60,10 @@
     {
      "line": 307,
      "words": "moeite van het schrijven op zich nam; maar het"
+    },
+    {
+     "line": 1123,
+     "words": "voor desen by ons uyt de Catechisatien"
     }
    ]
   },
@@ -125,7 +129,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Poudroyen says he now answers Voetius's questions, earlier printed without answers, so that others can catechise and strengthen people against heretics.",
+   "statement": "Poudroyen says he now answers the questions he had earlier taken from Voetius's lessons and published unanswered, so that others can catechise and strengthen people against heretics.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -178,6 +182,10 @@
     {
      "line": 28750,
      "words": "V. Wie stellen de verkiesinge met conditie ?"
+    },
+    {
+     "line": 2742,
+     "words": "A. De Papisten , welverstaende van het meerendeel"
     }
    ]
   },
@@ -252,6 +260,23 @@
      "words": "Hij zegt toch in zijn Politica Ecclesiastica I"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Voetius says some appendices and digressions were inserted by 'the author', for the ablest pupils, and sends readers to other writers for their grounds. Not every page need be his own teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "ende leerlingen, hier ende daer by den Autheur ingevoeght"
+    },
+    {
+     "line": 839,
+     "words": "met hare gronden ende"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -266,7 +291,7 @@
    "label": "The Apocrypha and why they are not Scripture",
    "ref": "Preliminary lessons: on Holy Scripture",
    "lines": [
-    2742,
+    2735,
     2845
    ],
    "anchor": {
@@ -303,7 +328,7 @@
   {
    "id": "p3",
    "label": "Original sin, imputed and indwelling",
-   "ref": "Catechism question 7 and follow-ups",
+   "ref": "Lord's Day 2, follow-ups to Catechism question 3",
    "lines": [
     5627,
     5924
@@ -347,15 +372,15 @@
     28968
    ],
    "anchor": {
-    "line": 28614,
-    "words": "Van de Verkiesinge. 545"
+    "line": 28607,
+    "words": "A. Het besluyt Godes, daer mede hy van alle"
    },
    "speaker": "Questions and answers, against the Remonstrants",
    "questions": [
     "C4.S3"
    ],
    "establishes": "God chose certain people from eternity by his will alone, not for foreseen faith; faith is its fruit, and one may be assured of one's own election.",
-   "limit": "The Reformed side of a sharp dispute; the Remonstrant view appears only as the lessons state it."
+   "limit": "The Reformed side of a sharp dispute; the Remonstrant view appears only as the lessons state it. Questions on reprobation follow directly after these lines."
   },
   {
    "id": "p6",
@@ -381,7 +406,7 @@
    "label": "The true church, Rome and earlier believers",
    "ref": "On the church: separation and continuity",
    "lines": [
-    28363,
+    28355,
     28545
    ],
    "anchor": {
@@ -393,16 +418,16 @@
     "C6.S4",
     "C15.S4"
    ],
-   "establishes": "Ancestors under the papacy who repented and trusted Christ were saved; one must leave Rome; earlier Waldensians, Hussites, martyrs and eastern churches are counted as witnesses.",
+   "establishes": "Denies salvation outside 'our faith and religion', yet says ancestors under the papacy who repented and trusted Christ were saved. One must leave Rome. Waldensians, Hussites, martyrs and eastern churches are claimed as forerunners.",
    "limit": "The Reformed church claims itself the true church; its reading of earlier and eastern Christians serves that claim."
   },
   {
    "id": "p8",
    "label": "Good works, merit and careless living",
-   "ref": "Catechism questions 62-64",
+   "ref": "End of question 62, and questions 63-64",
    "lines": [
-    31769,
-    31968
+    31721,
+    31967
    ],
    "anchor": {
     "line": 31875,

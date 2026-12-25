@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "golubev-petr-mogila-i-ego-spodvizhniki-t1-rus-1883/materialy-dlia-istorii-zapadno-russkoi-tserkvi-documentary-a",
+ "file": "golubev_petr-mogila-i-ego-spodvizhniki-t1-rus_1883.txt",
+ "title": "Materials for the History of the Western Russian Church (documents appended to Golubev, volume 1)",
+ "row_ids": [
+  "golubev_petr-mogila-i-ego-spodvizhniki-t1-rus_1883--materialy-dlia-istorii-zapadno-russkoi-tserkvi-documentary"
+ ],
+ "work_lines": [
+  22710,
+  49829
+ ],
+ "in_brief": "A collection of numbered documents, 1540 to 1640, printed with Golubev's study of Peter Mogila: royal charters, church leaders' letters, brotherhood records, legal complaints and more. Their writers include Orthodox, Uniate and Catholic parties. The scan is damaged, especially in Polish text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These documents were printed as a supplement to the first volume of Golubev's study of Metropolitan Peter Mogila and his associates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22719,
+     "words": "Приложене къ 1-му тому сочинешя"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The documents have many writers, among them a king of Poland, a patriarch of Alexandria and a metropolitan of Kyiv.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23715,
+     "words": "Королевская грамота"
+    },
+    {
+     "line": 32915,
+     "words": "ласки: Божей“ папа‘ и патр!арха великого"
+    },
+    {
+     "line": 35514,
+     "words": "Товъ Борецей, милостно Болею."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The appendix runs from a royal charter of January 1540 to a decree of the Polish diet of November 1640.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23718,
+     "words": "1540`%. янв. 25."
+    },
+    {
+     "line": 23708,
+     "words": "жалобы. 1640 1. ноября 10"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Each document has its own addressee. Examples are a metropolitan, the Lviv brotherhood, and Orthodox nobles, clergy and laity together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23715,
+     "words": "митрополиту Макарю"
+    },
+    {
+     "line": 32904,
+     "words": "Письмо, Аленсандринаго"
+    },
+    {
+     "line": 35515,
+     "words": "Ясне освфцонымьъ кнаджатомъ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Golubev's preface says his first volume follows Mogila up to his accession as metropolitan of Kyiv. The documents accompany that study.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "Настояций, первый томъ"
+    },
+    {
+     "line": 22719,
+     "words": "Приложене къ 1-му тому сочинешя"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a documentary appendix of numbered, dated items: royal charters and decrees, inventories, letters, a brotherhood statute, a will, and court records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23972,
+     "words": "скарбу’ церкви"
+    },
+    {
+     "line": 34328,
+     "words": "Уставъ вилонскаго братства"
+    },
+    {
+     "line": 41476,
+     "words": "Духовное завъщане"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The documents keep their own old languages under Russian headings. They include western Russian chancery writing and, in badly garbled stretches, what appears to be Polish.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 35515,
+     "words": "Ясне освфцонымьъ кнаджатомъ"
+    },
+    {
+     "line": 49793,
+     "words": "Кто]езёу пазевусв Ро]зесо"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Golubev writes from the Orthodox side: his chapter list calls Meletius Smotrytsky's final move to the Uniates a betrayal of Orthodoxy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "измЪна, православю"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Not every document is Orthodox testimony. The collection includes a protest in the name of the Uniate metropolitan Rutsky and a letter from a Bernardine monk urging the Orthodox metropolitan to accept union.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23578,
+     "words": "имени ушатскаго"
+    },
+    {
+     "line": 23358,
+     "words": "Письмо монаха Бернардинскаго"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Golubev notes where documents came from; Boretsky's 1621 appeal is printed from an original in the Lviv Stauropegian Institute's archive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35625,
+     "words": "С лодлинника, нажодящеюся, в» Архивь"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The volume was printed in Kyiv by G. T. Korchak-Novitsky's press, with the permission of the Kyiv Theological Academy. The file's header takes the year 1883 from the host library.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "Типография Г. Т. Корчакъ-Новицкаго"
+    },
+    {
+     "line": 30,
+     "words": "Печатать дозволяется."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1883 (host record date"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is unreliable: Polish passages are badly garbled, and Boretsky's will of 1631 is headed \"1681\". Check dates and quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41477,
+     "words": "1681 %. марта 1."
+    },
+    {
+     "line": 41641,
+     "words": "марта ‘1-го дия 1631, року."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Golubev argues that the Vilnius brotherhood statute is the one printed in 1588 and thought lost. He took it from a collection copied in 1657, and only infers that Patriarch Theophanes was shown it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35154,
+     "words": "митрополита киевскаго напечаташа“"
+    },
+    {
+     "line": 35162,
+     "words": "1657 г. зь виленскихь"
+    },
+    {
+     "line": 35210,
+     "words": "на представаевы бызи ему"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Golubev disputes Koyalovich's view that King Sigismund III verbally allowed Theophanes to consecrate Orthodox bishops. He reads the 1620 charter as showing that the patriarch expected the Polish government to forbid it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35435,
+     "words": "на словажь даль разрьшеше"
+    },
+    {
+     "line": 35445,
+     "words": "для польскаго правительства"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch counsels the Lviv brotherhood",
+   "ref": "Patriarch Cyril of Alexandria to the Lviv brotherhood, May 1614",
+   "lines": [
+    32904,
+    33029
+   ],
+   "anchor": {
+    "line": 32997,
+    "words": "то есть кого хочете межи собою и"
+   },
+   "speaker": "Cyril, Patriarch of Alexandria, writing to the Lviv brotherhood",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Cyril warns of coming division in households, urges good clergy and watchfulness over the printing monks, and tells the brotherhood it may dismiss a monk or member who will not mend.",
+   "limit": "One patriarch's counsel to one chartered brotherhood with its own privileges; not a rule for all parishes."
+  },
+  {
+   "id": "p2",
+   "label": "A brotherhood statute argues for brotherly love",
+   "ref": "Statute of the Vilnius brotherhood, preface",
+   "lines": [
+    34328,
+    34488
+   ],
+   "anchor": {
+    "line": 34394,
+    "words": "ше что’ оть имфня своего глаголаше свое быти"
+   },
+   "speaker": "The unnamed voice of the statute's preface",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "The preface holds up the Acts church that had all things in common, answers someone who says brotherhoods are unnecessary, and calls members to love, humility and unity.",
+   "limit": "An ideal set out in a statute; it does not show that members shared goods. Golubev's note says it belongs under 1588; the link with Patriarch Theophanes is his inference."
+  },
+  {
+   "id": "p3",
+   "label": "Jerusalem's patriarch: keep the faith, choose a bishop",
+   "ref": "Fragment of Patriarch Theophanes's charter, August 1620",
+   "lines": [
+    35248,
+    35350
+   ],
+   "anchor": {
+    "line": 35256,
+    "words": "церковъ истинно есть едина, свлтал"
+   },
+   "speaker": "Theophanes, Patriarch of Jerusalem",
+   "questions": [
+    "C6.S4",
+    "C6.S1",
+    "C13.S3"
+   ],
+   "establishes": "Theophanes calls theirs the one true Church of the seven councils, cites the yearly holy light at the Lord's tomb, and urges them to choose a bishop despite rulers' bans and to school their young.",
+   "limit": "A fragment of one charter; the printed heading and closing give different days in August."
+  },
+  {
+   "id": "p4",
+   "label": "A metropolitan urges his people to refuse union",
+   "ref": "Boretsky to the Orthodox, 15 December 1621",
+   "lines": [
+    35506,
+    35628
+   ],
+   "anchor": {
+    "line": 35585,
+    "words": "одержавши въ кождой епископскои столицы"
+   },
+   "speaker": "Job Boretsky, Orthodox Metropolitan of Kyiv",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Boretsky calls the union a ruinous new heresy, tells people not to obey Uniate claimants, and says bishops have now been consecrated from the East for each see.",
+   "limit": "A party's polemic from one side of a bitter dispute. It is not a neutral account of Uniates."
+  },
+  {
+   "id": "p5",
+   "label": "An archbishop writes to an abbess and her nuns",
+   "ref": "Meletius Smotrytsky to Abbess Alexandra and sisters, 29 August 1626",
+   "lines": [
+    36580,
+    36665
+   ],
+   "anchor": {
+    "line": 36617,
+    "words": "‘пожу игумению яко матерь вашту чтЪте"
+   },
+   "speaker": "Meletius Smotrytsky, signing as Archbishop of Polotsk",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "He asks the abbess to guide her sisters, tells them to honour and obey her, love one another, treat the monastery as their grave, and work and pray.",
+   "limit": "A bishop's advice to women, not the women's own voice. Golubev judges that Smotrytsky later betrayed Orthodoxy."
+  },
+  {
+   "id": "p6",
+   "label": "A metropolitan's will: faith, burial, schools, daughter",
+   "ref": "Testament of Job Boretsky, 1 March 1631",
+   "lines": [
+    41476,
+    41664
+   ],
+   "anchor": {
+    "line": 41548,
+    "words": "абы школы въ братстве киевскомъ"
+   },
+   "speaker": "Job Boretsky, ill, making his will",
+   "questions": [
+    "C12.S5",
+    "C12.S3"
+   ],
+   "establishes": "Boretsky declares his faith and hope in God's mercy, directs his burial, orders schools kept in the Kyiv brotherhood, provides for books, daughter and servants, and names Peter Mogila a chief guardian.",
+   "limit": "One hierarch's will; the scan's heading misreads the year, and the closing gives 1631."
+  },
+  {
+   "id": "p7",
+   "label": "An invitation to the Dormition feast at the Lavra",
+   "ref": "Peter Mogila to the Przemysl brotherhood, 17 June 1628",
+   "lines": [
+    37300,
+    37350
+   ],
+   "anchor": {
+    "line": 37336,
+    "words": "но двохъ албо трехъ особъ"
+   },
+   "speaker": "Peter Mogila, archimandrite of the Kyiv Caves Monastery",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Mogila says the monastery is glorified by saints' relics and miracles, and asks for two or three delegates, clergy and lay, to share the feast and confer.",
+   "limit": "A short invitation from the monastery's own head; it asserts the relics' glory and does not describe the rites."
+  }
+ ]
+}

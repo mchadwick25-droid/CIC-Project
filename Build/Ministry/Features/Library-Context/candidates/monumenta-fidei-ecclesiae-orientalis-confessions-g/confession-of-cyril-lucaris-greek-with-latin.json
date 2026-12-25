@@ -12,7 +12,7 @@
   5636,
   7838
  ],
- "in_brief": "A short confession of faith in the name of Cyril, Patriarch of Constantinople, printed in Greek and Latin, with four questions and answers. It teaches predestination, justification by faith and two sacraments. The Synod of Jerusalem of 1672 denied that the Eastern Church held it.",
+ "in_brief": "A short confession of faith in the name of Cyril, Patriarch of Constantinople, printed in Greek and Latin, with four questions and answers. It teaches predestination, justification by faith and two sacraments. The Synod of Jerusalem of 1672 denied that it was the Eastern Church's faith, and whether Cyril wrote it was disputed.",
  "claims": [
   {
    "id": "c1",
@@ -72,9 +72,9 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Kimmel says Cyril published it in 1629 and it appeared in Latin at Geneva that year; the text printed here is signed at Constantinople, January 1631.",
+   "statement": "Kimmel says Cyril published it in 1629 and it appeared in Latin at Geneva that year; Thomas Smith's 1680 book says Geneva, about the end of 1630. The text here is signed January 1631.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2494,
@@ -83,6 +83,11 @@
     {
      "line": 2496,
      "words": "confirmata latine prodiit Genevae 1629"
+    },
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14091,
+     "words": "was firſt printed at Geneva"
     },
     {
      "line": 7782,
@@ -166,17 +171,25 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Kimmel reports that a Constantinople synod of 1638 pronounced anathemas against Cyril over these teachings, and a later synod condemned the articles without anathematizing him by name.",
+   "statement": "Kimmel says a 1638 Constantinople synod anathematized Cyril, while a later one condemned the articles, except the seventh, but spared him personally. The 1672 synod says two synods anathematized Cyril.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 3881,
      "words": "ciant, decretum prioris in Cyrillum synodi interserunt"
     },
     {
+     "line": 3936,
+     "words": "Haec igitur synodus"
+    },
+    {
      "line": 3937,
      "words": "lk enim Cyrillum anathema"
+    },
+    {
+     "line": 43661,
+     "words": "sa duplici anathemate syno"
     }
    ]
   },
@@ -196,7 +209,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The scan is badly damaged: the Greek is garbled, the two columns run together and chapter numbers are misread. Check any wording against page images.",
+   "statement": "The scan is badly damaged: Greek is garbled, columns run together and some Latin chapter numbers are wrong. The 1645 printing, also held, gives the Latin more legibly. Check wording against page images.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -205,8 +218,70 @@
      "words": "In nomine Patris"
     },
     {
+     "line": 6522,
+     "words": "Caput XII. Credimus hominem"
+    },
+    {
      "line": 7019,
      "words": "Caput XVII. Credimus"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 1691,
+     "words": "Redimus defunctorum animas effe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The 1672 synod says Cyril swore the work was not his and preached the contrary. The Geneva printers of the Greek text say he owned it before the French ambassador.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43640,
+     "words": "lus supervixerit, quinet suum"
+    },
+    {
+     "line": 43643,
+     "words": "adhibito etiam jurejurando, asseruerit"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 165,
+     "words": "Stetit ille immotus"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 168,
+     "words": "rem Gallicum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The confession teaches election without regard to works, justification by faith rather than works, and two sacraments only. Kimmel says its articles on faith, free will and sacraments fit Protestant teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5855,
+     "words": "praedestinasse sine respectu"
+    },
+    {
+     "line": 6524,
+     "words": "Credimus hominem justifi"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 1386,
+     "words": "ta effe in Ecclefia que Domi"
+    },
+    {
+     "line": 2549,
+     "words": "Ad. Protesiantium dogmata accommodata"
     }
    ]
   }
@@ -218,8 +293,8 @@
    "label": "Scripture above the church",
    "ref": "Chapter II",
    "lines": [
-    5748,
-    5850
+    5752,
+    5805
    ],
    "anchor": {
     "line": 5772,
@@ -238,7 +313,7 @@
    "label": "Predestination",
    "ref": "Chapter III",
    "lines": [
-    5841,
+    5808,
     5918
    ],
    "anchor": {
@@ -249,7 +324,7 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "God chose the elect to glory before the world without regard to their works, and rejected others.",
+   "establishes": "Before the world began, God chose the elect for glory without regard to their works, and rejected others. The text refers this to God's will and also to his justice.",
    "limit": "This confession's teaching; it does not show what Greek believers generally held."
   },
   {
@@ -258,7 +333,7 @@
    "ref": "Chapter XIII",
    "lines": [
     6482,
-    6642
+    6602
    ],
    "anchor": {
     "line": 6525,
@@ -268,16 +343,16 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "A person is justified by faith, not works; faith lays hold of Christ's righteousness, yet works are not to be neglected.",
-   "limit": "The position of this text only; the 1672 synod taught justification by faith and works."
+   "establishes": "A person is justified by faith, not works. Faith lays hold of Christ's righteousness. Works must not be neglected and witness to faith, but cannot save by themselves.",
+   "limit": "The position of this text only; the 1672 synod answered that a person is justified by faith and works, not by faith alone. The scan heads the Latin of this chapter XII."
   },
   {
    "id": "p4",
    "label": "The Lord's Supper",
    "ref": "Chapter XVII",
    "lines": [
-    6825,
-    7018
+    6822,
+    7016
    ],
    "anchor": {
     "line": 6907,
@@ -295,8 +370,8 @@
    "label": "After death",
    "ref": "Chapter XVIII",
    "lines": [
-    7019,
-    7105
+    6978,
+    7103
    ],
    "anchor": {
     "line": 7021,
@@ -314,8 +389,8 @@
    "label": "Who should read Scripture",
    "ref": "Questions I and II",
    "lines": [
-    7279,
-    7529
+    7232,
+    7465
    ],
    "anchor": {
     "line": 7288,
@@ -325,16 +400,16 @@
    "questions": [
     "C5.S6b"
    ],
-   "establishes": "All faithful Christians may read and hear Scripture; some places are hard, but the believer enlightened by the Spirit can understand.",
-   "limit": "A rule argued in one confession; it is not evidence of how many could read or owned a Bible."
+   "establishes": "All faithful Christians must know what is necessary in Scripture, and none may be kept from reading or hearing it. Some places are hard, but the reader enlightened by the Spirit can understand.",
+   "limit": "A rule argued in one confession; it is not evidence of how many could read or owned a Bible. The Latin of the second question is badly broken in this scan."
   },
   {
    "id": "p7",
    "label": "Which books are Scripture",
    "ref": "Question III",
    "lines": [
-    7530,
-    7675
+    7469,
+    7629
    ],
    "anchor": {
     "line": 7550,
@@ -344,7 +419,7 @@
    "questions": [
     "C5.S1a"
    ],
-   "establishes": "The canon is that of the council of Laodicea; the books called apocrypha do not have the same authority.",
+   "establishes": "The text says it follows the number of canonical books set at Laodicea, twenty-two in the Old Testament. Its New Testament lists Gospels, Acts and letters; \"we also add\" Revelation. Apocrypha lack equal authority.",
    "limit": "The list this text gives in the seventeenth century, not proof of a settled Eastern canon."
   },
   {
@@ -352,8 +427,8 @@
    "label": "Images",
    "ref": "Question IV",
    "lines": [
-    7676,
-    7790
+    7632,
+    7787
    ],
    "anchor": {
     "line": 7697,

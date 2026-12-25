@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "carmelite-general-chapters-acta-capitulorum-genera/acta-capitulorum-generalium-o-carm-vol-i-the-chapters-of-152",
+ "file": "carmelite-general-chapters_acta-capitulorum-generalium-v1-1318-1593-lat_wessels1912.txt",
+ "title": "Acts of the Carmelite general chapters, volume I, the chapters of 1524 to 1593",
+ "row_ids": [
+  "carmelite-general-chapters_acta-capitulorum-generalium-v1-1318-1593-lat_wessels1912--acta-capitulorum-generalium-o-carm-vol-i-the-chapters-of-1524-to-1593"
+ ],
+ "work_lines": [
+  18371,
+  30505
+ ],
+ "in_brief": "Latin acts of the Carmelite friars' general chapters from 1524 to 1593, edited by Gabriel Wessels in 1912. They record reform programmes, elections, studies, worship, discipline and the quarrel with the Discalced. Decrees show what was ordered, not always what was done.",
+ "claims": [
+  {
+   "field": "authorship",
+   "statement": "These are the acts of the order's general chapters, recording elections, decrees and judgments of the gathered prior general, provincials, delegates and definitors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18373,
+     "words": "Acta Capituli Generalis celebrati in Conventu Venetia"
+    },
+    {
+     "line": 29227,
+     "words": "Patres, Provinciales, Socii, et Definitores"
+    }
+   ],
+   "id": "c1"
+  },
+  {
+   "field": "date",
+   "statement": "This part covers the chapters of 1524, 1532, 1539, 1548, 1564, 1575, 1580 and 1593, with a ruling of 1594 copied after them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18374,
+     "words": "anno Domini 1524"
+    },
+    {
+     "line": 29209,
+     "words": "quae fuit sexta Junii"
+    },
+    {
+     "line": 30494,
+     "words": "Datum Madritii die 26. Junii MDLXXXXIIII"
+    }
+   ],
+   "id": "c2"
+  },
+  {
+   "field": "place",
+   "statement": "The chapters met at Venice in 1524 and 1548, Padua in 1532, Vicenza in 1539, Rome in 1564 and 1580, Piacenza in 1575 and Cremona in 1593.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19567,
+     "words": "Haec sunt ordinata et Acta Capituli Generalis"
+    },
+    {
+     "line": 20477,
+     "words": "Haec sunt Acta et Ordinata Capituli Generalis in nostro"
+    },
+    {
+     "line": 22580,
+     "words": "Haec autem fuerunt acta et ordinata in Comitiis"
+    },
+    {
+     "line": 24649,
+     "words": "habitorum in praeclarissima ac munificentissima Civitate Placen"
+    },
+    {
+     "line": 28047,
+     "words": "STATUTA ORDINATA per Diffinitormm"
+    },
+    {
+     "line": 29208,
+     "words": "Cremonae, in die Sacratissimo Pentecostes"
+    }
+   ],
+   "id": "c3"
+  },
+  {
+   "field": "language",
+   "statement": "The acts are in Latin, printed with the editor's Latin footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19061,
+     "words": "In primis autem et ante omnia, Dei cultum"
+    }
+   ],
+   "id": "c4"
+  },
+  {
+   "field": "genre",
+   "statement": "Working records of a religious order: elections, study assignments, statutes, condemnations of named friars, decisions on disputes and college rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19461,
+     "words": "Quo ad Condemnationes."
+    },
+    {
+     "line": 20861,
+     "words": "In Studio Patavino"
+    },
+    {
+     "line": 29888,
+     "words": "DECRETA De Studio et Collegiis"
+    }
+   ],
+   "id": "c5"
+  },
+  {
+   "field": "occasion",
+   "statement": "The 1524 chapter says Clement VII urged it by brief to bring a general reform into the order, and it decreed that the friars' life be reformed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19048,
+     "words": "Cum Sanctitas D.ni Nostri D. divina clementia"
+    },
+    {
+     "line": 19054,
+     "words": "universalem Reformationem in Ordinem reducamus"
+    }
+   ],
+   "id": "c6"
+  },
+  {
+   "field": "audience",
+   "statement": "The acts bind the order's own members: the 1539 chapter ordered provincials to take home its statutes and send them to every house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21153,
+     "words": "Item praecipimus et mandamus omnibus Prioribus"
+    },
+    {
+     "line": 21156,
+     "words": "spatium sex mensium post reditum"
+    }
+   ],
+   "id": "c7"
+  },
+  {
+   "field": "perspective",
+   "statement": "This is the governing body's view: what it ordered and condemned. It does not by itself show how friars or nuns actually lived.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "saepissime Decreta in Capitulis facta non denotare"
+    }
+   ],
+   "id": "c8"
+  },
+  {
+   "field": "caution",
+   "statement": "The editor warns that decrees often do not show the order's general state, being frequently proposed by an influential member for one particular case.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "saepissime Decreta in Capitulis facta non denotare"
+    },
+    {
+     "line": 118,
+     "words": "ex propositione alicujus"
+    }
+   ],
+   "id": "c9"
+  },
+  {
+   "field": "caution",
+   "statement": "The editor warns that money and friars' personal goods must be judged by older rules of law, not by the principles of the Council of Trent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "Caveat etiam lector"
+    },
+    {
+     "line": 125,
+     "words": "ex principiis juris Concilii Tridentini"
+    }
+   ],
+   "id": "c10"
+  },
+  {
+   "field": "edition",
+   "statement": "Gabriel Wessels edited the volume from the order's official book, printed at Rome in 1912, with notes chiefly from Benedict Zimmerman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "EDIDIT EX LIBRO ORDINIS OFFICIALI"
+    },
+    {
+     "line": 30,
+     "words": "CUM NOTIS PRAEciPUE A R. p. BENEDICTO ZIMMERMAN"
+    }
+   ],
+   "id": "c11"
+  },
+  {
+   "field": "transmission",
+   "statement": "A note says Petrus Vareriis faithfully copied the 1524 acts from a sealed book presented to the definitory of the Padua chapter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19554,
+     "words": "Petrus Vareriis"
+    },
+    {
+     "line": 19556,
+     "words": "praescripta omnia Acta Capituli praedicti Generalis"
+    }
+   ],
+   "id": "c12"
+  },
+  {
+   "field": "relationship",
+   "statement": "The 1593 chapter still included a vicar general and three provincials of the Discalced Carmelites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29261,
+     "words": "R. Vicarius GeneraHs Congrega"
+    },
+    {
+     "line": 29266,
+     "words": "tres Prov.ales sunt ex Congregatione"
+    }
+   ],
+   "id": "c13"
+  },
+  {
+   "field": "relationship",
+   "statement": "The 1575 chapter called Discalced friars living outside Old Castile disobedient and ordered them out of those places within three days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25967,
+     "words": "Et quia nonnuUi (i) inobedientes"
+    },
+    {
+     "line": 26114,
+     "words": "ut infra tres dies inde omnino abscedant"
+    }
+   ],
+   "id": "c14"
+  },
+  {
+   "field": "relationship",
+   "statement": "The order tied its statutes to the Council of Trent: in 1580 it decreed that its Constitutions be quickly brought into agreement with Trent's rulings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28052,
+     "words": "In primis, et ante omnia decreverunt quamprimum nostras"
+    }
+   ],
+   "id": "c15"
+  },
+  {
+   "field": "caution",
+   "statement": "The scan is uneven, and long footnotes break into the decrees on the page; readings, names and numbers should be checked against the printed book.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 26064,
+     "words": "tergiversationibus, mandata eiusdem Prioris Generalis"
+    },
+    {
+     "line": 25972,
+     "words": "Et quia uonnulli, etc."
+    }
+   ],
+   "id": "c16"
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "label": "The 1524 reform: worship and life in common",
+   "ref": "Chapter of 1524, mode of reformation",
+   "lines": [
+    19045,
+    19147
+   ],
+   "anchor": {
+    "line": 19111,
+    "words": "Item. quia fundamentum Reformationis est communis vita"
+   },
+   "speaker": "The chapter of Venice, 1524",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Puts the Divine Office first, says friars had nearly forgotten ceremonies, and calls common life the base of reform, with fully reformed houses and transitional ones.",
+   "limit": "A programme of reform and the chapter's own complaint; it does not show how far houses obeyed. Transitional houses could let some friars keep certain incomes.",
+   "id": "p1"
+  },
+  {
+   "label": "Dress, beards and enclosure",
+   "ref": "Chapter of 1524",
+   "lines": [
+    19164,
+    19295
+   ],
+   "anchor": {
+    "line": 19279,
+    "words": "Item ordinamus, quod amodo tam equitantes"
+   },
+   "speaker": "The chapter of Venice, 1524",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Sets one habit of modest cloth and colour, forbids purses and silver knives, requires white hats and cloaks, shaving, and closed houses for all.",
+   "limit": "Rules with penalties. The general is excepted from some, for reasons the text gives.",
+   "id": "p2"
+  },
+  {
+   "label": "Reforming houses, ordination age and studies",
+   "ref": "Statutes of 1539",
+   "lines": [
+    20932,
+    21126
+   ],
+   "anchor": {
+    "line": 20942,
+    "words": "Item ordinamus, et praecipimus singulis R.dis Magistris Pro"
+   },
+   "speaker": "The chapter of Vicenza, 1539",
+   "questions": [],
+   "establishes": "Each provincial must reform a house within a year or lose office; no friar is ordained priest before 22; provinces set up grammar schools; studies in Germany are added against Lutheran heresy.",
+   "limit": "Legislation of one chapter. It does not report how many houses were reformed.",
+   "id": "p3"
+  },
+  {
+   "label": "Watching for heresy among the friars",
+   "ref": "Statutes of 1548",
+   "lines": [
+    21874,
+    21903
+   ],
+   "anchor": {
+    "line": 21885,
+    "words": "Dolentes consideramus labem pestiferae haeresis"
+   },
+   "speaker": "The chapter of Venice, 1548",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Priors must watch friars' conduct and words for heresy and may jail them; superiors or masters preaching against Catholic faith lose office.",
+   "limit": "A rule for the order's own members, with worship rules before it; it does not say how often it was applied.",
+   "id": "p4"
+  },
+  {
+   "label": "Electing a general by secret ballot",
+   "ref": "Chapter of 1564",
+   "lines": [
+    22626,
+    22686
+   ],
+   "anchor": {
+    "line": 22637,
+    "words": "Statuit item Sacrosancta Synodus Tridentina"
+   },
+   "speaker": "The acts of the Rome chapter, 1564",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Following Trent, the chapter ends votes for absent members and votes by folded slips; John Baptist Rubeus is chosen with no dissent.",
+   "limit": "The order's own record of its procedure, not evidence for how other churches chose leaders.",
+   "id": "p5"
+  },
+  {
+   "label": "Ordering Discalced friars out of three places",
+   "ref": "Statutes of 1575",
+   "lines": [
+    25957,
+    26118
+   ],
+   "anchor": {
+    "line": 25967,
+    "words": "Et quia nonnuUi (i) inobedientes, rebellcs"
+   },
+   "speaker": "The chapter of Piacenza, 1575, with the editor's footnote",
+   "questions": [],
+   "establishes": "The chapter calls the Discalced at Granada, Seville and La Peñuela disobedient and orders them out within three days, invoking the secular arm if needed.",
+   "limit": "One side of a dispute. The editor's footnote says only the Andalusian friars' complaints were heard.",
+   "id": "p6"
+  },
+  {
+   "label": "Refusing the habit by ancestry: Moors and \"confessos\"",
+   "ref": "Statutes of 1575",
+   "lines": [
+    26555,
+    26593
+   ],
+   "anchor": {
+    "line": 26567,
+    "words": "In nulla Provincia, recipiatur aliquis ad habitum nostrum"
+   },
+   "speaker": "The chapter of Piacenza, 1575",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "No one born of Moorish descent or of those commonly called confessos is to be received, and such friars are barred from future governing office, with exceptions.",
+   "limit": "One chapter's rule; who the \"confessos\" were should be checked. Exceptions cover those already holding theology degrees or offices.",
+   "id": "p7"
+  },
+  {
+   "label": "Discipline: secular courts, property, absence, children",
+   "ref": "Chapter of 1580, on morals",
+   "lines": [
+    28248,
+    28298
+   ],
+   "anchor": {
+    "line": 28275,
+    "words": "Qui ex Regularibus more saecularium negotia"
+   },
+   "speaker": "The chapter of Rome, 1580",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Punishes friars who seek outside patrons or secular courts, slander the general, trade, sleep away, or acknowledge a child.",
+   "limit": "Penalties show what was forbidden, not how often these faults happened.",
+   "id": "p8"
+  }
+ ]
+}

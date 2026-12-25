@@ -8,14 +8,14 @@
  ],
  "work_lines": [
   16196,
-  33125
+  33106
  ],
  "in_brief": "Letters and reports by Jesuits of the English mission, among them Southwell, Garnet and Walpole, scattered through Pollen's 1908 collection. They tell of hiding, arrests and executions from the writers' own side. Some are only in Latin, and some are deliberately veiled.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The Jesuit pieces include writings by Robert Southwell, Henry Walpole, Henry Garnet, John Cornelius and Father Blount, and a letter to Southwell from their General, Aquaviva.",
+   "statement": "The set includes writings by the Jesuits Southwell, Henry Walpole, Garnet and Blount, a letter to Southwell from their General, Aquaviva, and one from John Cornelius, who asks to become a Jesuit.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -42,19 +42,27 @@
     {
      "line": 33037,
      "words": "Father  Blount  to  Father  Persons"
+    },
+    {
+     "line": 25246,
+     "words": "de  repente  Jesuita  evadam"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Pollen attributes a catalogue of martyrs of 1587 to 1594 to Father John Gerard, by comparing its handwriting with Gerard's signed letters.",
+   "statement": "Pollen attributes a catalogue of martyrs of 1587 to 1594 to Father John Gerard, from its handwriting, its dates and relics it describes. He admits that one proposed date for Gerard's arrest does not fit.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 26633,
      "words": "identified  with  that  of  Father  John  Gerard"
+    },
+    {
+     "line": 26638,
+     "words": "other  hand,  the  month  of  April  conjecturally"
     }
    ]
   },
@@ -66,8 +74,8 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 27017,
-     "words": "To  Father  John  Deckers"
+     "line": 27019,
+     "words": "October,  1580"
     },
     {
      "line": 33055,
@@ -161,6 +169,10 @@
     {
      "line": 196,
      "words": "with  the  office  of  'postulator'"
+    },
+    {
+     "line": 197,
+     "words": "Having  succeeded  him  in  that  office"
     }
    ]
   },
@@ -252,12 +264,25 @@
      "words": "OCR quality sampled at five points"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Pollen names Southwell as writer of the letter of 31 August 1588 by inference: only he and Garnet were then free, and the letter mentions Henry as someone else.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29059,
+     "words": "must  be  Southwell  and  Garnet"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "not settled for the set as a whole: the Contents and the headings and datelines of the Jesuit pieces read, lines 366-975 and 19649-33125"
+   "looked_in": "not settled for the set as a whole: the Contents and the headings and datelines of the Jesuit pieces read, lines 366-975 and 19649-33106"
   },
   {
    "field": "uncertainty",
@@ -300,7 +325,6 @@
    "speaker": "Robert Southwell, Latin with Pollen's translation",
    "questions": [
     "C9.S1",
-    "C7.S2",
     "C12.S6"
    ],
    "establishes": "He describes being searched for, house raids after a conspiracy he condemns, and Catholics hungry for the sacraments, whose souls he counts worth his danger.",
@@ -337,13 +361,13 @@
     "line": 29021,
     "words": "As  I  began  to  write  about  the  cruel  slaughter"
    },
-   "speaker": "Robert Southwell, Latin with Pollen's translation",
+   "speaker": "Robert Southwell, as Pollen infers; Latin with Pollen's translation",
    "questions": [
     "C9.S1",
     "C9.S2"
    ],
    "establishes": "He reports prisoners questioned on future conduct, thirteen and then two sentenced, priests, lay people and a woman, and bystanders jailed for praying or signing the cross.",
-   "limit": "An advocate's account written soon after, to be told abroad. It was weighed for readers abroad and is not a court record."
+   "limit": "An advocate's account sent to his superior soon after the events, by a writer weighing how it would sound abroad. It is not a court record."
   },
   {
    "id": "p5",
@@ -363,7 +387,7 @@
     "C9.S2"
    ],
    "establishes": "He tells of James Bird, executed at Winchester as reconciled to Rome, and of another man who promised to go to church, repented and was later executed.",
-   "limit": "A yearly report gathered partly from others' letters and written to edify superiors; the speeches are as reported."
+   "limit": "A yearly report to a superior, gathered partly from others' letters; the speeches are as reported."
   },
   {
    "id": "p6",
@@ -409,7 +433,7 @@
    "ref": "Blount to Persons, 5 May 1602",
    "lines": [
     33037,
-    33125
+    33106
    ],
    "anchor": {
     "line": 33078,
@@ -420,7 +444,7 @@
     "C9.S1"
    ],
    "establishes": "He reports six executed, one layman for spreading a book by Southwell, and a priest who declared himself a Jesuit; he writes sharply of a discontented Catholic party.",
-   "limit": "An extract copied by Grene with parts left out. Blount takes a side in a quarrel among Catholics."
+   "limit": "An extract copied by Grene with parts left out. Blount takes a side in a quarrel among Catholics, and Pollen himself notes a tinge of acrimony."
   }
  ]
 }

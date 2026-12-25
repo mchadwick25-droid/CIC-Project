@@ -10,7 +10,7 @@
   9567,
   16345
  ],
- "in_brief": "Katharina Zell, a preacher's widow in Strasbourg, publishes her quarrel with Ludwig Rabus to clear her name. It gives her own account of her church work, her marriage, and her plea not to drive out those who believe differently. Printed here in a 1753 German collection.",
+ "in_brief": "Katharina Zell, widow of the Strasbourg preacher Matthew Zell, publishes her quarrel with Ludwig Rabus to clear her name. She defends Schwenckfeld and Zwingli. Rabus's own reply is printed too, so check who is speaking. Printed here in a 1753 German collection.",
  "claims": [
   {
    "id": "c1",
@@ -133,7 +133,7 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "The dates do not sit easily together. Her March 1557 letter speaks of writing a year before, and the copy's title, as the scan reads, was finished on 30 December 1556.",
+   "statement": "The dates do not sit easily together. Her letter of spring 1557 says she wrote to Rabus a year before, and the copy's title, as the scan reads, gives 1556 and completion on 30 December.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -265,6 +265,23 @@
      "words": "OCR quality: the German black letter is fair to poor"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Zell says Rabus sent her first letter back closed and would not read it. The bishop of Strasbourg, she adds, had kept and read the sharper letters she sent him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11496,
+     "words": "denfelbigen babet ihr mir unfreundlich und"
+    },
+    {
+     "line": 11515,
+     "words": "Biſchof von Straßburg , dem ich"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -325,9 +342,10 @@
    "speaker": "Katharina Zell, answering Rabus",
    "questions": [
     "C10.S4",
-    "C8.S1"
+    "C8.S1",
+    "C8.S2"
    ],
-   "establishes": "She describes tending plague victims, visiting prisoners, taking in exiles from Baden and Kenzingen, and helping organise relief for people who fled to Strasbourg after the Peasants' War.",
+   "establishes": "She tells of tending plague victims, prisoners, exiles from Baden and Kenzingen, and refugees after the Peasants' War. Her husband called her his assistant, she says, though she was not in the pulpit.",
    "limit": "Her memory of events some thirty years earlier, given in her own defence. The numbers are hers."
   },
   {
@@ -344,8 +362,8 @@
    },
    "speaker": "Katharina Zell, answering Rabus",
    "questions": [
-    "C8.S4",
-    "C8.S2"
+    "C6.S6",
+    "C8.S1"
    ],
    "establishes": "She says they agreed in faith, their marriage terms spoke of fire and water for confessing Christ, not of money, and she cooked for visiting reformers.",
    "limit": "Her side only, answering the charge that she troubled her own husband. One couple, not marriage in general."

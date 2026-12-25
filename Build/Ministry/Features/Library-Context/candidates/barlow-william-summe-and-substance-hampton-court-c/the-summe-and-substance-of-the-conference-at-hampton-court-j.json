@@ -11,12 +11,12 @@
   88,
   3623
  ],
- "in_brief": "William Barlow, Dean of Chester, reports three days of talks in January 1604 between King James, bishops and deans, and four Puritan spokesmen. It is a shortened account that favours the King and bishops. An 1804 reprint adds a preface defending it.",
+ "in_brief": "William Barlow, Dean of Chester, reports three days of talks in January 1604 between King James, his bishops and deans, and four spokesmen for the petitioning ministers. It is a shortened account that favours the King and bishops. Puritan writers called it false or partial; the editors of this 1804 reprint defend it.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "It is a condensed report of a conference at Hampton Court, told day by day, followed by three other copies of reports that Barlow prints for comparison.",
+   "statement": "It is a condensed report of a conference at Hampton Court, told in three days, followed by three copies of other reports. The title page calls these added copies unsavoury and untrue.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -29,8 +29,16 @@
      "words": "SECOND DAYES"
     },
     {
+     "line": 2923,
+     "words": "THIRD DAYES CONFERENCE"
+    },
+    {
      "line": 3433,
      "words": "I give no Cenfure, neither know I the difper"
+    },
+    {
+     "line": 110,
+     "words": "Whereunto are added fome Copies"
     }
    ]
   },
@@ -72,8 +80,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 545,
-     "words": "of the divulging, were many"
+     "line": 546,
+     "words": "one, his * untimely deaths"
     },
     {
      "line": 560,
@@ -88,7 +96,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The conference met in January 1603 by the old reckoning, which the library header gives as 1604. The held text is an 1804 reprint.",
+   "statement": "The conference met in January 1603 by the old reckoning, 1604 by the modern one. The library header says the account was first printed in 1604. The held text is an 1804 reprint.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -99,6 +107,10 @@
     {
      "line": 1,
      "words": "that is, 1604 by the modern calendar"
+    },
+    {
+     "line": 2,
+     "words": "first printed 1604"
     },
     {
      "line": 533,
@@ -224,6 +236,44 @@
      "words": "Which it pleafed his Excellent Majeftie to have with the"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Four men spoke for the petitioning ministers: Reynolds, Sparks, Knewstubs and Chaderton. They were kept out on the first day, when the King met only privy councillors, bishops and five deans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 744,
+     "words": "there we found fitting upon a form"
+    },
+    {
+     "line": 746,
+     "words": "Agents for the Millenary"
+    },
+    {
+     "line": 749,
+     "words": "that none of any fort"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Peirce and Neal repeat a story that Barlow repented on his deathbed of wronging Reynolds. The 1804 editors reject it, quoting Heylin, who calls it a late and unsupported tale.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "and afferts, that the Biihop repented"
+    },
+    {
+     "line": 371,
+     "words": "the ftory of Dr. Barlow's repent"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -233,7 +283,7 @@
    "label": "Confirmation, absolution and private baptism",
    "ref": "First day",
    "lines": [
-    849,
+    851,
     1148
    ],
    "anchor": {
@@ -246,7 +296,7 @@
     "C7.S5"
    ],
    "establishes": "The King questions confirmation, absolution and baptism by lay people or women; bishops defend practice, and they agree to consider limiting private baptism to a lawful minister.",
-   "limit": "Only King, bishops and deans are present. Barlow gives a summary from the bishops' side."
+   "limit": "The petitioners' spokesmen were not admitted that day; only the King, privy councillors, bishops and five deans were. Barlow summarises from his own help alone."
   },
   {
    "id": "p2",
@@ -265,7 +315,7 @@
     "C4.S4",
     "C4.S3"
    ],
-   "establishes": "Reynolds asks to add that the elect fall neither totally nor finally; London warns against presuming on predestination; the King wants the doctrine handled tenderly.",
+   "establishes": "Reynolds asks that the article on departing from grace add 'neither totally nor finally'. London warns against presuming on predestination. The King wants the doctrine handled tenderly and suggests adding 'often'.",
    "limit": "Reported by an opponent of the Puritans, who may not give Reynolds his full case."
   },
   {
@@ -284,8 +334,8 @@
    "questions": [
     "C5.S3b"
    ],
-   "establishes": "Reynolds asks for a new translation; the King wishes one made by the universities, reviewed by bishops, passed by council, without marginal notes, and calls the Geneva the worst.",
-   "limit": "Barlow's report of an opening decision. It does not describe the translation as later made."
+   "establishes": "Reynolds asks for a new translation. The King wishes one made by the universities, reviewed by bishops, presented to the Council and ratified by himself, without marginal notes. He calls the Geneva the worst.",
+   "limit": "Barlow's report of what the King wished that day. It does not describe the translation as later made."
   },
   {
    "id": "p4",
@@ -322,7 +372,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "Puritans object to the cross in baptism and the surplice; the King and bishops defend them as ancient, lawful ceremonies, and the King refuses to argue Christian liberty.",
+   "establishes": "Puritans object to the cross in baptism and the surplice. The King and bishops defend them as ancient, lawful ceremonies, and the King refuses to argue Christian liberty. Reynolds accepts the wedding ring.",
    "limit": "The replies are reported at much greater length than the objections."
   },
   {
@@ -357,7 +407,7 @@
     "line": 3255,
     "words": "to both fides for Unity"
    },
-   "speaker": "Barlow, reporting the King, Chaderton and Knewstubs",
+   "speaker": "Barlow, reporting the King, Chaderton, Knewstubs and the Bishop of London",
    "questions": [
     "C9.S5"
    ],
@@ -378,8 +428,8 @@
    },
    "speaker": "Three unsigned copies that Barlow reprints",
    "questions": [],
-   "establishes": "They give other reports: one calls the Bishop of London insolent, another lists claims put about on Reynolds's return to Oxford.",
-   "limit": "Barlow says some copies sent him were shamelessly untrue, that he chose the best, and gives no verdict. The third lists rumours."
+   "establishes": "They give other reports: two call the Bishop of London insolent and say the King found the bishops' arguments popish; the third lists claims put about on Reynolds's return to Oxford.",
+   "limit": "The title page calls these copies untrue. Barlow's note says he chose the best of those sent him and leaves the reader to judge. The third lists rumours."
   }
  ]
 }

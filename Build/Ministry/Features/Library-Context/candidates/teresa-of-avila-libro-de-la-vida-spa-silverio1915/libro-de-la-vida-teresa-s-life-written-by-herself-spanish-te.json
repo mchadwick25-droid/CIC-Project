@@ -10,7 +10,7 @@
   6520,
   22242
  ],
- "in_brief": "Teresa's own Spanish account of her life and prayer, written because her confessors told her to. It runs from childhood through her teaching on prayer and her visions to the founding of Saint Joseph's convent. This printing has a 1915 editor's introduction and notes, which are not her words.",
+ "in_brief": "Teresa's own Spanish account of her life and prayer, written because her confessors told her to. It moves from childhood through teaching on prayer to visions, later favours and the founding of Saint Joseph's convent. This printing has a 1915 editor's introduction and notes, which are not her words.",
  "claims": [
   {
    "id": "c1",
@@ -143,17 +143,21 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "She says she was not allowed to tell her sins in detail, and she speaks of her own wickedness in strong terms throughout her opening.",
+   "statement": "She says she was not allowed to tell her sins in detail, yet calls her life wicked. The editor warns that such words are humble exaggeration and holds that she never sinned gravely.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6530,
-     "words": "me la dieran para que muy por menudo"
-    },
-    {
      "line": 6532,
      "words": "mas no han querido, antes atádome mucho"
+    },
+    {
+     "line": 6873,
+     "words": "que esta ponde"
+    },
+    {
+     "line": 6876,
+     "words": "es necesario leerlas con precaución"
     }
    ]
   },
@@ -190,7 +194,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editor reports that the autograph is kept at the Escorial, with Báñez's signed approval of 1575 at its end.",
+   "statement": "The editor reports that the autograph is at the Escorial, with Báñez's signed approval of 1575 at its end. It has about fourteen corrections, some by Báñez; whether John of Avila made any is disputed.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -201,6 +205,14 @@
     {
      "line": 6315,
      "words": "Báñcz su confesor"
+    },
+    {
+     "line": 6362,
+     "words": "Todas estas enmiendas no"
+    },
+    {
+     "line": 6383,
+     "words": "Maestro Avila no puso nota alguna"
     }
    ]
   },
@@ -245,6 +257,27 @@
      "line": 1,
      "words": "The Life of St. Teresa",
      "file": "teresa-of-avila_life_lewis1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The editor outlines the book: chapters 1 to 10 on her early life, 11 to 27 on four degrees of prayer, and 27 to 40 on later favours and the founding of Saint Joseph's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5687,
+     "words": "(capítulos I-X)"
+    },
+    {
+     "line": 5698,
+     "words": "elocuentes y persuasivas (capítulos XI-XXVII)"
+    },
+    {
+     "line": 5709,
+     "words": "(capítulos XXVII-XL)"
     }
    ]
   }
@@ -301,7 +334,7 @@
    "ref": "Chapter 9",
    "lines": [
     8986,
-    9120
+    9137
    ],
    "anchor": {
     "line": 8997,
@@ -339,7 +372,7 @@
    "ref": "Chapter 11",
    "lines": [
     9523,
-    9620
+    9629
    ],
    "anchor": {
     "line": 9567,
@@ -350,7 +383,7 @@
     "C7.S3"
    ],
    "establishes": "She pictures the soul as a garden watered four ways, from hauling water at a well to God's rain, standing for four degrees of prayer.",
-   "limit": "The opening of a long teaching; the degrees are explained in the chapters that follow. Offered as her own comparison."
+   "limit": "The opening of a long teaching; the degrees are explained in the chapters that follow. She thinks she has read or heard the comparison somewhere, so it is not claimed as her invention."
   },
   {
    "id": "p6",
@@ -365,9 +398,7 @@
     "words": "Cuando se quitaron muchos libros de ro"
    },
    "speaker": "Teresa; she reports words she heard in prayer",
-   "questions": [
-    "C5.S6b"
-   ],
+   "questions": [],
    "establishes": "She was grieved when many books in Spanish were forbidden, since she could not read them in Latin, and heard the Lord promise her a living book.",
    "limit": "She does not say here which books were removed. The date and the Index of 1559 come from the editor's footnote."
   },
@@ -377,7 +408,7 @@
    "ref": "Chapter 32",
    "lines": [
     17337,
-    17510
+    17505
    ],
    "anchor": {
     "line": 17349,
@@ -396,8 +427,8 @@
    "label": "How the plan for Saint Joseph's began",
    "ref": "Chapter 32",
    "lines": [
-    17511,
-    17640
+    17507,
+    17644
    ],
    "anchor": {
     "line": 17533,

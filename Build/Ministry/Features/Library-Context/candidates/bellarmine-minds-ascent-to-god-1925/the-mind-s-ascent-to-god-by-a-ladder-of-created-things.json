@@ -1,0 +1,370 @@
+{
+ "schema_version": 1,
+ "work_key": "bellarmine-minds-ascent-to-god-1925/the-mind-s-ascent-to-god-by-a-ladder-of-created-things",
+ "file": "bellarmine_minds-ascent-to-god_1925.txt",
+ "title": "The Mind's Ascent to God by a Ladder of Created Things",
+ "row_ids": [
+  "bellarmine_minds-ascent-to-god_1925--the-mind-s-ascent-to-god-by-a-ladder-of-created-things"
+ ],
+ "work_lines": [
+  1221,
+  11725
+ ],
+ "in_brief": "Cardinal Bellarmine's retreat book of fifteen steps, rising from the human self and the created world to God's own greatness, mercy and justice. He mostly addresses his own soul. This 1925 English version was made from the Latin by a translator using the name Monialis.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the book to Robert Bellarmine, cardinal, done into English from the Latin by \"Monialis\", with a preface by P. N. Waggett.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "Done into English from the Latin by Monialis"
+    },
+    {
+     "line": 179,
+     "words": "WITH A PREFACE BY"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator's note says Bellarmine wrote the treatise in 1615. His own dedication says he wrote it the September before, in his old age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 541,
+     "words": "Mentis, written in 1615, was a favourite book"
+    },
+    {
+     "line": 1228,
+     "words": "September I wrote, by the help of God,"
+    },
+    {
+     "line": 1271,
+     "words": "I wrote it in my old"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Bellarmine says he wrote it during a September retreat, set aside for the things of God, for his private use, and published it because friends urged him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1231,
+     "words": "I kept that month for a retreat, setting"
+    },
+    {
+     "line": 1234,
+     "words": "during the retreat for my own private use, friends"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is dedicated to Cardinal Peter Aldobrandini. Bellarmine says it will be of use particularly to people in public affairs, such as rulers of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1224,
+     "words": "To the most illustrious Cardinal Peter Aldobrandini"
+    },
+    {
+     "line": 1239,
+     "words": "use particularly to those who are occupied in public"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a book of meditation: a ladder of fifteen steps from created things to God, patterned on the steps of Solomon's temple and the Gradual Psalms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1471,
+     "words": "contemplation of creatures to make a ladder"
+    },
+    {
+     "line": 1474,
+     "words": "divided it into fifteen steps after the pattern of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Bellarmine says Saint Bonaventure's book, The Pilgrimage of the Mind to God, written in a time of leisure, was an example that moved him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1469,
+     "words": "admonished by the example of Saint Bonaventura"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Bellarmine writes as a Catholic churchman: he holds that the universal Church has two high priests under Christ, one a man and one the archangel Michael.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7394,
+     "words": "in the Catholic Church universal there are two high"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Waggett's preface presents the book as coming from a Religious of the English Church, and commends this famous papal controversialist's spiritual writing to readers put off by his controversy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "from the hand of a Religious of the English Church"
+    },
+    {
+     "line": 218,
+     "words": "may be used with great"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Bellarmine's work is in Latin in origin; this file gives an English translation made from the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "Done into English from the Latin by Monialis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the first impression of 1925, published by Mowbray and Morehouse. The translator says Hall's, Dalton's and a 1616 Douay version helped.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "First impression, 1925"
+    },
+    {
+     "line": 555,
+     "words": "The versions by Hall (1705) and by Dalton (1841),"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The translator says it was a favourite devotional book in France, Flanders, Spain, Germany and Italy, and that older English translations had become little known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 541,
+     "words": "was a favourite book of"
+    },
+    {
+     "line": 546,
+     "words": "In the seventeenth and eighteenth centuries"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preface, the life of Bellarmine and the translator's note are later additions, not his words. The life is drawn partly from a French biography and his autobiography.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 560,
+     "words": "The outline of Bellarmin’s life which is prefixed"
+    },
+    {
+     "line": 536,
+     "words": "TRANSLATOR’S NOTE"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What a human being is for",
+   "ref": "First Step, ch. 6",
+   "lines": [
+    2047,
+    2146
+   ],
+   "anchor": {
+    "line": 2057,
+    "words": "the end of a man is only the Lord his God"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "God made humanity for himself; the commandments benefit those who keep them; wealth, health and their opposites are good or bad as they help or hinder that end.",
+   "limit": "A meditative argument by one cardinal for readers able to reflect at leisure; not a catechism's formal definition."
+  },
+  {
+   "id": "p2",
+   "label": "Lay up treasure by giving to the poor",
+   "ref": "Third Step, ch. 4",
+   "lines": [
+    3219,
+    3372
+   ],
+   "anchor": {
+    "line": 3278,
+    "words": "But if by the hands of the poor thou wilt lay up in"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Gold given to the poor becomes lasting treasure in heaven; superfluous riches kept back from the poor will witness against their owners at judgement.",
+   "limit": "Devotional exhortation resting on quoted scripture. It shows what Bellarmine urges, not how Catholics actually gave."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer is the soul's breathing",
+   "ref": "Fifth Step, ch. 1",
+   "lines": [
+    4090,
+    4249
+   ],
+   "anchor": {
+    "line": 4142,
+    "words": "art in need of constant respiration"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer is like breathing: the soul needs it constantly; God knows our needs but chooses to give through prayer, above all the Holy Spirit.",
+   "limit": "One writer's image for prayer. It does not prescribe set forms or times in these lines."
+  },
+  {
+   "id": "p4",
+   "label": "Angels who guard people and churches",
+   "ref": "Ninth Step, ch. 6",
+   "lines": [
+    7350,
+    7446
+   ],
+   "anchor": {
+    "line": 7350,
+    "words": "The fourth office of the angels is to protect men"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "Angels protect individuals, kingdoms and churches; Bellarmine names Michael protector of the Christian Church and says angels will also punish the wicked.",
+   "limit": "A theologian's reading of scripture texts, part of a longer chapter on five angelic offices."
+  },
+  {
+   "id": "p5",
+   "label": "Predestination: a secret, and what to do",
+   "ref": "Thirteenth Step, ch. 5",
+   "lines": [
+    10153,
+    10292
+   ],
+   "anchor": {
+    "line": 10164,
+    "words": "predestination and of eternal reprobation is without"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "God's choice is unsearchable, does not rest on foreseen works, yet is without injustice. No one should despair or presume, but show love in works, pray and persevere to make election sure.",
+   "limit": "Bellarmine's devotional treatment, not his controversial argument. He speaks of likely signs of election, not certainty."
+  },
+  {
+   "id": "p6",
+   "label": "Why punishment lasts for ever",
+   "ref": "Fifteenth Step, ch. 5",
+   "lines": [
+    11578,
+    11722
+   ],
+   "anchor": {
+    "line": 11631,
+    "words": "be eternal; but when the obstinacy of the condemned"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C3.S2",
+    "C3.S1"
+   ],
+   "establishes": "Bellarmine argues eternal punishment is just: sin defies the Creator despite clear warnings, and the condemned stay obstinate. He urges fear of torment and hope of reward.",
+   "limit": "A defence addressed to a doubting reader, citing Augustine and Anselm; one side of the question."
+  },
+  {
+   "id": "p7",
+   "label": "God alone washes away sin",
+   "ref": "Fourth Step, ch. 1",
+   "lines": [
+    3380,
+    3495
+   ],
+   "anchor": {
+    "line": 3405,
+    "words": "from stain, and sacraments, priests, almsgiving"
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Contrition, sacraments, priests and alms cleanse only as instruments or dispositions; God alone is the author, and grace softens resisting hearts.",
+   "limit": "A meditation on water as a symbol. It states the point briefly, without setting out a doctrine of justification."
+  },
+  {
+   "id": "p8",
+   "label": "God crowns his own gifts in our works",
+   "ref": "Sixth Step, ch. 2",
+   "lines": [
+    4755,
+    4890
+   ],
+   "anchor": {
+    "line": 4774,
+    "words": "Augustine, he crowns his own gifts."
+   },
+   "speaker": "Robert Bellarmine, addressing his own soul",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Works done in charity are God's gifts and are rewarded; martyrs, doctors and virgins receive special crowns, and works without charity burn like stubble.",
+   "limit": "Bellarmine's devotional use of 1 Corinthians 3, citing Augustine. He gives the special crowns as the united opinion of the doctors, with scripture for each."
+  }
+ ]
+}

@@ -12,7 +12,7 @@
   1593,
   18556
  ],
- "in_brief": "The English church's official service books from the start of Elizabeth I's reign, reprinted by William Clay in 1847: two forms of the Litany, the 1559 Prayer Book with its Act of Uniformity, some private prayers, and the rites for ordaining bishops, priests and deacons. The book says it is the 1552 book with stated changes.",
+ "in_brief": "English service books from the start of Elizabeth I's reign, reprinted by William Clay in 1847: two forms of the Litany, the 1559 Prayer Book with its Act of Uniformity, the Godly Prayers, and the 1559 Ordinal. The Act describes the book as that of 1552 with stated changes. Clay thinks the first Litany was unauthorised.",
  "claims": [
   {
    "id": "c1",
@@ -204,7 +204,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Clay calls the first Litany apparently an unauthorised Protestant publication; it asks deliverance from the bishop of Rome's tyranny, a clause absent from the queen's chapel Litany's sedition petition.",
+   "statement": "Clay calls the first Litany apparently an unauthorised Protestant publication. It asks deliverance from the bishop of Rome's tyranny; a second copy lacks this petition, and so does the queen's chapel Litany printed here.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -215,6 +215,10 @@
     {
      "line": 259,
      "words": "from  the  tyranny  of  the  bishop  of  Koine"
+    },
+    {
+     "line": 291,
+     "words": "another  copy  of  this  Litany,  resembling"
     },
     {
      "line": 2030,
@@ -249,6 +253,40 @@
     {
      "line": 1607,
      "words": "have  merry  upon  u>"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Clay knows of no surviving copy that matches the Act's description in all points. He finds the printings dated 1559 differ among themselves, and says the text was altered again later in the reign.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "we  know  of  no  copy"
+    },
+    {
+     "line": 540,
+     "words": "length  apparently  settled,  was  not  so  in  reality"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Clay reports a dispute of 1563: an opponent argued that the Act had not named the Ordinal, so a bishop made by it was not lawfully consecrated. Parliament later declared such consecrations good.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "act  of  uniformity  not  having  noticed  her"
+    },
+    {
+     "line": 848,
+     "words": "parliament  by  means  of"
     }
    ]
   }
@@ -312,10 +350,11 @@
    },
    "speaker": "The Litany as said by minister and people",
    "questions": [
-    "C7.S3"
+    "C7.S3",
+    "C6.S2"
    ],
    "establishes": "Shows set responsive prayer, with petitions for deliverance, including from the bishop of Rome, and for the queen, clergy, magistrates, the needy and enemies.",
-   "limit": "Clay calls this first form apparently unauthorised; the petition against Rome is not in the queen's chapel form's matching line. Scan is damaged.",
+   "limit": "Clay calls this first form apparently unauthorised, and a second copy lacks the petition against Rome, as does the queen's chapel form. The scan is damaged.",
    "read_with": "c12"
   },
   {
@@ -383,7 +422,7 @@
    "ref": "The Order for the Burial of the Dead",
    "lines": [
     15197,
-    15278
+    15270
    ],
    "anchor": {
     "line": 15261,
@@ -395,7 +434,7 @@
     "C3.S6"
    ],
    "establishes": "The dead are committed to the ground in sure and certain hope of resurrection, the body to be made like Christ's glorious body.",
-   "limit": "A liturgy said over the dead in general; it gives no individual judgment or detail of heaven. A lesson from 1 Corinthians 15 follows."
+   "limit": "Set words said over every departed 'brother', not a finding about one person. They state the hope of resurrection and that God has taken the soul; they do not argue for either."
   },
   {
    "id": "p8",

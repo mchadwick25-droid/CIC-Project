@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "voetius-catechisatie-heidelbergschen-catechismus-v/voetius-catechisatie-over-den-heidelbergschen-catechismus-v2",
+ "file": "voetius_catechisatie-heidelbergschen-catechismus-v2-nld_kuyper1891.txt",
+ "title": "Voetius's Catechising on the Heidelberg Catechism, volume 2 (question 69 to the end)",
+ "row_ids": [
+  "voetius_catechisatie-heidelbergschen-catechismus-v2-nld_kuyper1891--voetius-catechisatie-over-den-heidelbergschen-catechismus-v2"
+ ],
+ "work_lines": [
+  44,
+  31998
+ ],
+ "in_brief": "Dutch question-and-answer lessons on the sacraments, church discipline, the Ten Commandments and prayer, drawn from Gisbertus Voetius's teaching, written down by Cornelis Poudroyen and checked by Voetius. They argue a Reformed case against named opponents. This is Kuyper's reissue.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Poudroyen's dedication says the matter of the lessons was chiefly taken and noted down from Voetius's mouth and writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1175,
+     "words": "van dese onse Catechisatie ten principale uyt U E. E.",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Kuyper judges the work Voetius's: Poudroyen wrote down answers from what he had heard and read, and Voetius corrected the whole.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "De zaak staat dus zoo, dat",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    },
+    {
+     "line": 307,
+     "words": "moeite van het schrijven op zich nam; maar het",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "In a closing note Kuyper reports the bare questions first appeared in 1640, and concludes Voetius went over the questions six times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31970,
+     "words": "de eerste maal het licht zagen in 1640"
+    },
+    {
+     "line": 31984,
+     "words": "zesmalen door Voetius zijn nagezien"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Poudroyen's dedication is dated January 1659; Kuyper says four editions appeared from 1653 to 1662, the last the fullest.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "Actuin Crevecoeur, desen",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    },
+    {
+     "line": 188,
+     "words": "minder dan vier drukken^ waarvan de laatste en",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is volume two of Kuyper's reissue of Poudroyen's 1662 edition, published at Rotterdam by the Huge brothers and dated 1891; Kuyper's closing note is dated January 1892.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Rotterdam: Gebroeders Huge"
+    },
+    {
+     "line": 9,
+     "words": "Volume 2 of 2"
+    },
+    {
+     "line": 31993,
+     "words": "Amsterdam, 15 Januari 1892"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The volume continues the first. After the end of a lesson on the sacraments it runs from Catechism question 69 through the Law and the Lord's Prayer, with appendices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Volume 2 of 2"
+    },
+    {
+     "line": 213,
+     "words": "SONDAGH XX VI. Vrage 69, 70, 71."
+    },
+    {
+     "line": 30891,
+     "words": "Van de practijcke des Nachtmaels"
+    },
+    {
+     "line": 31724,
+     "words": "Van de Vastelavont."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The printed Catechism answer is followed by a chain of short questions and answers that divide, prove and defend it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1507,
+     "words": "Sal men oock de jonge kinderen doopen?"
+    },
+    {
+     "line": 1525,
+     "words": "d V. Wat voor dwalingen hebben de Mennoniten on"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It was meant for catechism pupils, with questions marked by letters for beginners to advanced; Poudroyen addresses the Christian youth of the Netherlands.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1208,
+     "words": "Aen de Christelicke Jeught deser Nederlanden",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    },
+    {
+     "line": 1137,
+     "words": "letteren A, B, C, D. hebben gestelt",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Poudroyen says he answered Voetius's printed questions so others could teach and strengthen people against false teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1122,
+     "words": "hebben te beantwoorden de Vragen over den Catechismum",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    },
+    {
+     "line": 1134,
+     "words": "onderrechten , ende alsoo tegen de valsheden ende",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks for the Dutch Reformed church against Roman Catholics, Mennonites, Remonstrants and others; their positions appear only as the lessons report them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3677,
+     "words": "en een vervloeckte afgoderije."
+    },
+    {
+     "line": 1525,
+     "words": "d V. Wat voor dwalingen hebben de Mennoniten on"
+    },
+    {
+     "line": 5080,
+     "words": "Zijn de Remonstrantsche Predikanten uyt hare"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The lessons are in seventeenth-century Dutch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "in the seventeenth-century Dutch"
+    },
+    {
+     "line": 1507,
+     "words": "Sal men oock de jonge kinderen doopen?"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Kuyper warns against treating Voetius's answers as infallible; Scripture alone has divine authority.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 660,
+     "words": "Slechts wake men daarbij tegen misbruik van",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    },
+    {
+     "line": 662,
+     "words": "aan de uitspraak van Voetius een onfeilbaar karak",
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is a scan with misread letters and running heads inside sentences; check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8528,
+     "words": "SONDAGK XXXV. Vrage 96"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Poudroyen signed his dedication at Crèvecoeur, where he was a minister at the fort. Voetius signed his approvals of the text at Utrecht in 1659 and 1661.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt",
+     "line": 1204,
+     "words": "Actuin Crevecoeur, desen"
+    },
+    {
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt",
+     "line": 844,
+     "words": "Actum tot Utrecht desen"
+    },
+    {
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt",
+     "line": 876,
+     "words": "tot Utrecht desen 4."
+    },
+    {
+     "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt",
+     "line": 796,
+     "words": "op 't Fort Crevecceur"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Should infants of believers be baptised?",
+   "ref": "Catechism question 74",
+   "lines": [
+    1505,
+    1867
+   ],
+   "anchor": {
+    "line": 1548,
+    "words": "A. Of men de jonge kinderen der geloovigen magh"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Believers' infants, not others, are to be baptised: they are in the covenant, baptism replaces circumcision, and four Mennonite objections are answered.",
+   "limit": "The Reformed side of a quarrel with Mennonites; their reasons appear only in brief form to be answered."
+  },
+  {
+   "id": "p2",
+   "label": "The Lord's Supper and the Mass",
+   "ref": "Catechism question 80",
+   "lines": [
+    3651,
+    4285
+   ],
+   "anchor": {
+    "line": 3654,
+    "words": "des Heeren, ende de Paepsche Misse?"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C7.S2",
+    "C9.S5"
+   ],
+   "establishes": "Calls the Mass a denial of Christ's one sacrifice and idolatry, forbids attending or bowing, and says magistrates should remove it where they can.",
+   "limit": "Harsh anti-Catholic polemic, not Rome's own account; the lessons also deny that removing the Mass forces anyone's conscience."
+  },
+  {
+   "id": "p3",
+   "label": "Who may be shut out, and by whom",
+   "ref": "Catechism question 85",
+   "lines": [
+    4989,
+    5381
+   ],
+   "anchor": {
+    "line": 5163,
+    "words": "Heeft dan de Magistraet geen kerckelicke macht"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Excommunication follows warnings, for scandalous teaching or life, is exercised by the consistory not the magistrate, aims at repentance and leaves ordinary duties in place.",
+   "limit": "A rule as taught, not a record of cases; its remarks on the Remonstrant preachers give only their opponents' side."
+  },
+  {
+   "id": "p4",
+   "label": "Images of God and images in church",
+   "ref": "Catechism questions 96-98",
+   "lines": [
+    8530,
+    9262
+   ],
+   "anchor": {
+    "line": 9112,
+    "words": "Magh men de beelden wel in de kercke hou"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "God may not be pictured; images are to be removed from churches by magistrates, not private people, and are refused as books for the unlearned.",
+   "limit": "A Reformed reading of the second commandment against Catholic use; private householders are told to act only within their own houses."
+  },
+  {
+   "id": "p5",
+   "label": "Keeping the first day as Sabbath",
+   "ref": "Catechism question 103",
+   "lines": [
+    12871,
+    13449
+   ],
+   "anchor": {
+    "line": 13210,
+    "words": "Soude men op den Sondagh wel mogen gaen"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The fourth commandment still binds, now on Sunday; travel, pleasure, trade, secular study, dinner parties and weddings are refused, with exceptions for worship, mercy and urgent need.",
+   "limit": "Kuyper says this list gave offence, and that Voetius meant it as his own practice, not church law. It does not show how people kept Sunday."
+  },
+  {
+   "id": "p6",
+   "label": "When is interest usury?",
+   "ref": "Catechism question 110",
+   "lines": [
+    22647,
+    22784
+   ],
+   "anchor": {
+    "line": 22658,
+    "words": "Is alle winste van geleent geit absolutelick"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Not all gain on a loan is wrong, but taking it from the poor, excessively or on needed pledges is; pawnbankers are barred from the Supper.",
+   "limit": "Applied to conditions the lessons name, including pawnbank rates; it is teaching, not evidence of how widely it was enforced."
+  },
+  {
+   "id": "p7",
+   "label": "Why pray if God has already decided?",
+   "ref": "Catechism question 116",
+   "lines": [
+    24896,
+    25140
+   ],
+   "anchor": {
+    "line": 24932,
+    "words": "Is het noodigh om Godt te bewegen, om te"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C7.S3",
+    "C4.S3"
+   ],
+   "establishes": "Prayer is chief thanksgiving and the means God has appointed for giving grace; his decree includes means, so it is still needed.",
+   "limit": "A doctrinal answer in catechism form; the conditions of prayer and the Lord's Prayer are taken up in later questions."
+  }
+ ]
+}

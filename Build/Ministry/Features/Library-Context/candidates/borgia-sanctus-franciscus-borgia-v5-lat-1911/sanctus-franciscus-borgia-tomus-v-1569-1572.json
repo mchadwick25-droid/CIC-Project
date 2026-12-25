@@ -10,7 +10,7 @@
   24,
   57178
  ],
- "in_brief": "Letters by and to Francis Borgia from his last three years as head of the Society of Jesus, with his private prayer diary from 1564, printed by Jesuit editors at Madrid in 1911. The editors selected and often shortened the letters, and write as admirers.",
+ "in_brief": "Letters by and to Francis Borgia from his last three years as head of the Society of Jesus, with his private prayer diary from 1564 to 1570, printed by Jesuit editors at Madrid in 1911. The editors selected the letters, shortened a number of them, and write as admirers.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The editors count more than 340 letters, 219 written by Borgia or in his name and 123 written to him.",
+   "statement": "The editors count more than 340 letters: 219 written by Borgia or in his name, and 123 written to him. Polanco signed 36 of the originals on Borgia's commission.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 104,
      "words": "quarum  ducentum  decem  et  novem"
+    },
+    {
+     "line": 112,
+     "words": "sex  a  Polanco  ex  illius  commissione"
     }
    ]
   },
@@ -62,7 +66,7 @@
   {
    "id": "c4",
    "field": "edition",
-   "statement": "The selection is edited: most trivial register items are left out, and many letters are printed in part, with matter judged useless removed.",
+   "statement": "The selection is edited: register letters the editors thought of little weight are left out, and a number of letters are printed only in part, with matter judged useless removed.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -92,7 +96,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The letters belong mainly to 1569-1572, with some after Borgia's death. The diary printed here begins in 1564.",
+   "statement": "The letters belong mainly to 1569-1572, with some after Borgia's death. The diary printed here runs from February 1564 to February 1570.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -107,13 +111,17 @@
     {
      "line": 37486,
      "words": "Primero  de  Hebrero  de  1564"
+    },
+    {
+     "line": 45851,
+     "words": "7  de  Hebrero  1570"
     }
    ]
   },
   {
    "id": "c7",
    "field": "language",
-   "statement": "Borgia's letters here are largely in Spanish, some in Italian; the preface and notes of the Jesuit editors are in Latin, and the diary is in Spanish.",
+   "statement": "Borgia's letters here are mainly in Spanish or Italian, and his diary is in Spanish with Latin phrases. The preface and notes of the Jesuit editors are in Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -207,6 +215,27 @@
      "words": "Provenance note: Body unaltered, including its own OCR errors"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The diary is incomplete and hard to read. The editors say a separate notebook for 1569 is lost, and that they do not know what several of Borgia's daily signs mean.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37520,
+     "words": "ejusdem  interpretatio  difficilis"
+    },
+    {
+     "line": 37550,
+     "words": "Eorum  significationem  ignoramus"
+    },
+    {
+     "line": 45869,
+     "words": "Hic  novus  liber  non  exstat"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -217,7 +246,7 @@
    "ref": "Letter 717, April 1569",
    "lines": [
     4837,
-    5580
+    5590
    ],
    "anchor": {
     "line": 4949,
@@ -240,7 +269,7 @@
     "line": 4104,
     "words": "confessar,  ensenar  la  dottrina  christiana"
    },
-   "speaker": "Borgia, instructing the Jesuits sent with the fleet",
+   "speaker": "Borgia, instructing Rodriguez, superior of the Jesuits sent with the galleys",
    "questions": [],
    "establishes": "The chief work aboard is confessing, teaching Christian doctrine, preaching when fitting and talking with charity; they should avoid both too much freedom and needless scruples.",
    "limit": "Orders for one naval mission, not a report of what happened. The date is the editors' inference."
@@ -260,7 +289,7 @@
    "speaker": "Borgia, to the Jesuit visitor of India",
    "questions": [],
    "establishes": "He would have the Portuguese king weigh sending a bishop and non-Jesuit workers to Japan, not wishing to keep others out, and he grieves two Jesuits feared lost at sea.",
-   "limit": "A register copy of one business letter; it reflects what Borgia had heard in Rome, months behind events in Asia."
+   "limit": "A register copy of one business letter; it reflects what Borgia had heard in Rome, before news of the visitor's arrival. The exact day is the editors' inference."
   },
   {
    "id": "p4",
@@ -278,8 +307,8 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "On the pope's order Jesuits are to join his army marching into France; the pope pays their needs, and Borgia expects a good chance to serve God.",
-   "limit": "A letter about travel and supplies. It does not set out a teaching on war, or what the chaplains did there."
+   "establishes": "On the pope's order Jesuits are to join his army marching into France; the pope provides for their needs, and the writer expects a very good chance to serve God.",
+   "limit": "A letter about travel and supplies. The editors' note, not the letter, names the Huguenots as the enemy. It does not set out a teaching on war, or what the priests did there."
   },
   {
    "id": "p5",
@@ -315,7 +344,7 @@
     "C7.S3"
    ],
    "establishes": "Brief daily notes on prayer: petitions to God, to Christ and his mother, a desire to die for Christ, self-reproach for lukewarmness, and renewed hours of prayer.",
-   "limit": "One man's terse private shorthand, with many abbreviations; the editors call its interpretation difficult.",
+   "limit": "One man's terse private shorthand, with many abbreviations; the editors call its interpretation difficult. The 1569 notes were in a separate notebook, now lost, so the entries jump from September 1568 to February 1570.",
    "read_with": "The editors' note on the diary (file lines 37497-37520)"
   },
   {

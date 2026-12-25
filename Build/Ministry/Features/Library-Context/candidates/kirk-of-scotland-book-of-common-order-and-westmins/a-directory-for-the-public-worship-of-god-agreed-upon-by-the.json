@@ -10,12 +10,12 @@
   17816,
   19586
  ],
- "in_brief": "A 1645 guide for public worship, approved by the Scottish General Assembly to bring the three kingdoms closer together. It lays aside the English Prayer Book and gives ministers general heads for prayer, preaching, sacraments, marriage, sickness, burial and fasts, rather than a fixed liturgy.",
+ "in_brief": "A guide for public worship prepared by the Westminster Assembly and approved by the Scottish General Assembly in 1645, to bring the three kingdoms closer together. It lays aside the English Prayer Book and gives ministers general heads for worship rather than a fixed liturgy.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1868 editor says a small sub-committee chaired by Marshall, with the Scots Commissioners, prepared the rough draft, and that the sections on prayer, preaching and sacraments were left to Henderson and his friends.",
+   "statement": "The 1868 editor says a small sub-committee of the Westminster Assembly, with the Scots Commissioners, prepared the rough draft. The sections on prayer, preaching and sacraments were left ultimately to Henderson and his friends.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The General Assembly of the Kirk of Scotland approved it at Edinburgh on 3 February 1645.",
+   "statement": "The Scottish General Assembly approved it at Edinburgh on 3 February 1645. The editor says the Westminster Assembly completed it at the end of December, and the English Parliament sanctioned it immediately after.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 17867,
      "words": "Doth unanimously, and without a contrary voice"
+    },
+    {
+     "line": 17083,
+     "words": "was completed in the end of December"
     }
    ]
   },
@@ -177,7 +181,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The editor reports that the 1645 parliamentary recognition was annulled at the Restoration, yet the Church of Scotland never treated it as an obsolete statute.",
+   "statement": "The editor reports that Parliament's 1645 recognition was annulled at the Restoration. The Church of Scotland, though not rigidly conforming to it, never treated it as an obsolete statute.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -205,6 +209,23 @@
     {
      "line": 17330,
      "words": "sectaries who held that"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor warns that the Directory sometimes handles disputed questions with ambiguous or compromise wording, so in places the divines meant things its letter would not suggest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17601,
+     "words": "of disputed questions by using ambiguous language"
+    },
+    {
+     "line": 17605,
+     "words": "letter of it would never have suggested"
     }
    ]
   }
@@ -256,7 +277,7 @@
    "ref": "Of the Preaching of the Word",
    "lines": [
     18411,
-    18600
+    18610
    ],
    "anchor": {
     "line": 18568,
@@ -266,7 +287,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "The preacher is to draw doctrine from a text, apply it to the hearers, and preach painfully, plainly, faithfully, wisely, gravely and with love; the method is recommended, not imposed.",
+   "establishes": "The preacher is to draw doctrine from a text, apply it to the hearers, and preach with diligence, plainly, faithfully, wisely, gravely and with love; the method is recommended, not imposed.",
    "limit": "An ideal for ministers; not evidence of how sermons were in fact preached."
   },
   {
@@ -348,7 +369,7 @@
     "C3.S5"
    ],
    "establishes": "The body is to be buried without ceremony; praying, reading and singing at the grave are laid aside as not beneficial to the dead, though friends may meditate and confer suitably.",
-   "limit": "A prohibition aimed at older customs; its issue does not show that the customs stopped."
+   "limit": "A prohibition aimed at older customs; its issue does not show that the customs stopped. Civil honours suited to the dead person's rank may continue."
   },
   {
    "id": "p8",

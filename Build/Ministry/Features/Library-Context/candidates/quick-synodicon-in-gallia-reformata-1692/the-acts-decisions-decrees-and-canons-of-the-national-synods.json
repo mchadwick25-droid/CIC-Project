@@ -10,7 +10,7 @@
   13432,
   99981
  ],
- "in_brief": "The records of the French Reformed national synods from 1559 to 1659, gathered from manuscripts and put into English by John Quick in 1692. They show the church ruling on ministers, doctrine, sacraments, conduct and its dealings with the crown. The scan is rough, so check quotations against the page.",
+ "in_brief": "The records of the French Reformed national synods from 1559 to 1659, compiled from manuscripts and published in English by John Quick in 1692. They hold church rules, rulings on particular cases, appeals, letters and accounts. Quick admires the synods. The scan is rough, so check quotations against the page.",
  "claims": [
   {
    "id": "c1",
@@ -34,13 +34,17 @@
     {
      "line": 72008,
      "words": "Lord of Candall's Accompts"
+    },
+    {
+     "line": 18377,
+     "words": "Alterations, Additions, and Annotations upon the Church-Discipline"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "John Quick, a minister in London, says he collected and composed the Synodicon from original manuscript acts of the synods.",
+   "statement": "John Quick, a minister in London, is named as compiler. The title page says he composed the Synodicon from original manuscript acts of the synods.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -57,7 +61,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Quick says his main copy came from a newly arrived minister, was damaged by wet, and in places took hours to make out.",
+   "statement": "Quick says his main copy came from a newly arrived minister and was damaged by wet. He filled its gaps from five manuscript volumes held by the French church in London.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -68,6 +72,10 @@
     {
      "line": 13226,
      "words": "it had suffered by the wet in some places"
+    },
+    {
+     "line": 13246,
+     "words": "giveth me the fight of five Folios"
     }
    ]
   },
@@ -189,7 +197,7 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The acts are in English, compiled from manuscripts that Quick had from ministers and a French church in London; the wording is best treated as his English version.",
+   "statement": "The acts are in English. Quick says the work was new in any language, and mentions his own translation of the church Discipline; that he also translated the acts is our inference.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -198,8 +206,8 @@
      "words": "A Work never before Extant in any Language"
     },
     {
-     "line": 13245,
-     "words": "me they had in their Consistory a Manuscript Copy"
+     "line": 2413,
+     "words": "Translation I made of it"
     }
    ]
   },
@@ -215,6 +223,27 @@
      "words": "every quotation needs checking against the page image"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Despite the title page, Quick worked mostly from copies. He reckoned his main one as good as an original, and says he borrowed two originals, for the synods of 1631 and 1637.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "Composed out of Origunal Manuscript Atts of"
+    },
+    {
+     "line": 13237,
+     "words": "that I reckon it is as good as an Original"
+    },
+    {
+     "line": 13283,
+     "words": "lends me two Originals"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -225,7 +254,7 @@
    "ref": "First National Synod, canons I onward",
    "lines": [
     13504,
-    13645
+    13647
    ],
    "anchor": {
     "line": 13535,
@@ -294,7 +323,7 @@
     "C7.S2",
     "C6.S4"
    ],
-   "establishes": "Asked about marriages and baptisms too, the synod admits Lutherans to the Table and as baptismal sureties without renouncing their views, on a promise not to draw others from Reformed doctrine.",
+   "establishes": "Asked about marriages and baptisms, the synod admits peaceable Lutherans to the Table without renouncing their views. They may also present children for baptism, promising not to draw them from Reformed doctrine.",
    "limit": "An act about Lutherans of the Augsburg Confession joining French Reformed worship; it does not settle the differences between the two."
   },
   {
@@ -333,8 +362,8 @@
     "C6.S7"
    ],
    "establishes": "The commissioner promises protection, forbids letters from abroad, says no national synod shall be held again unless the King thinks fit, and is ordered to shorten this one.",
-   "limit": "A royal official's speech, not the church's view. The moderator's reply follows.",
-   "read_with": "The moderator Daille's answer (file lines 91478-91700)"
+   "limit": "A royal official's speech, not the church's view. One page of it is too garbled in the scan to follow. The moderator's reply comes next.",
+   "read_with": "The moderator Daille's answer (file lines 91478-92025)"
   }
  ]
 }

@@ -33,13 +33,23 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "This printing is Rome, Varesius, dated 1666 on the title page. The scan garbles the Roman numeral.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The title page's numeral, garbled in the scan, is read as 1666, and Likowski (1907) also gives 1666. Martinov, the 1864 editor, dates the Rome printing to 1665.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 50,
      "words": "Ex Typ ogr aphia Varefi j . MDCLXVL"
+    },
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 9615,
+     "words": "Pierwsze wydanie wyszło w Rzymie r. 1666"
+    },
+    {
+     "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+     "line": 190,
+     "words": "cujus eccemplaria anno"
     }
    ]
   },
@@ -80,7 +90,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a life in two parts, Smotrytsky as Saul, persecutor of the union, and then as Paul, following a pattern Susza credits to the Jesuit Kortycki and witnesses.",
+   "statement": "It is a life in two parts, Smotrytsky as Saul, persecutor of the union, and then as Paul. Susza takes the pattern from the Jesuit Kortycki and witnesses at the Polotsk inquiry.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -101,13 +111,13 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "This is advocacy from the Uniate side: it calls the Orthodox position schism and tells Smotrytsky's turn to Rome as God's work.",
+   "statement": "This is advocacy from the Uniate side. Its headings call Smotrytsky's Orthodox life schism and persecution of the union, and it tells his turn to Rome as wolf made lamb.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 828,
-     "words": "matur . Hic grauirer lamentabile lamentum"
+     "line": 817,
+     "words": "Melctius Religiofus in Schifmate perfcquirut"
     },
     {
      "line": 3082,
@@ -118,13 +128,17 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "Susza says he drew on weighty testimonies. Chapters name their sources: Smotrytsky's Apology, Metropolitan Rutsky's letters and the Jesuit Kortycki's sermon.",
+   "statement": "Susza says he drew on weighty testimonies, Smotrytsky's writings, Rutsky's letters, the Jesuit Kortycki's sermon and living memory. Some chapters are headed as taken from the Apology, or from those letters and sermon.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 390,
      "words": "fed e grauifsimis"
+    },
+    {
+     "line": 439,
+     "words": "e memorem 'tot etiamnum vi"
     },
     {
      "line": 4021,
@@ -138,7 +152,7 @@
   },
   {
    "id": "c8",
-   "field": "uncertainty",
+   "field": "caution",
    "statement": "Susza claims more than human certainty for his sequence of events, above all for the wonder of the papal brief held in Smotrytsky's dead hand.",
    "basis": "text",
    "confidence": "Documented",
@@ -165,8 +179,8 @@
      "words": "infigni Polonic* lingna? cultu"
     },
     {
-     "line": 829,
-     "words": "quod dudum conceperat"
+     "line": 835,
+     "words": "condita, ed magis noxia"
     }
    ]
   },
@@ -213,12 +227,33 @@
      "words": "Schifmads pallio"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Susza tells of the Lament after dating Smotrytsky's coming to Vilnius to 1617. A letter he quotes later says Smotrytsky published it in 1610, so his order here is not safe.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "obeflet Vnioni,anno fupra mille"
+    },
+    {
+     "line": 2439,
+     "words": "Dominatio 1610. cuulgamt anno"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "title page, dedication and preface, lines 16-600, for where Susza wrote; only the Rome printing is shown there"
+  },
+  {
+   "field": "date",
+   "looked_in": "when Susza composed the life, as distinct from its printing: title page, dedication and preface, lines 16-576"
   }
  ],
  "passages": [
@@ -236,8 +271,8 @@
    },
    "speaker": "Susza, narrating",
    "questions": [],
-   "establishes": "Susza tells how Smotrytsky became a monk and issued the Lament, read eagerly by Orthodox and heretics, and how Catholic replies began to weaken his zeal.",
-   "limit": "A Uniate opponent's account of the book and its reception. The book itself is not quoted here at length; the scan is rough."
+   "establishes": "Susza tells how Smotrytsky, now a monk, brought out the long-planned Lament, read eagerly by Orthodox and heretics, and how Catholic replies began to weaken his zeal.",
+   "limit": "A Uniate account of the book and its reception. Susza places the Lament after 1617, though a letter he quotes later dates it to 1610. The scan is rough."
   },
   {
    "id": "p2",
@@ -255,7 +290,7 @@
    "questions": [
     "C14.S4"
    ],
-   "establishes": "After Josaphat Kuntsevych's killing, Smotrytsky left Vilnius for Kyiv, long troubled about faith, and resolved to travel east to learn what he had believed.",
+   "establishes": "After Josaphat Kuntsevych's killing, Smotrytsky trembled and fled from Vilnius toward Kyiv, long troubled about faith, and resolved to travel east to learn what he had believed.",
    "limit": "Susza reads the inner doubts as God calling Smotrytsky, like Saul. This is the biographer's interpretation of another man's mind."
   },
   {
@@ -272,12 +307,12 @@
    },
    "speaker": "Susza, narrating",
    "questions": [],
-   "establishes": "Susza describes Smotrytsky's profession of the Catholic faith before Metropolitan Rutsky at Dubno in 1627, and Rutsky's leave to hide it for a time.",
-   "limit": "A Uniate narrator's account. The letters that follow in the text give the participants' own words."
+   "establishes": "Susza describes Smotrytsky's profession of the Catholic faith before Metropolitan Rutsky at Dubno on 6 July 1627, and Rutsky's leave to hide it for a time, for the good of souls.",
+   "limit": "A Uniate narrator's account, which approves the secrecy. The letter to Urban VIII that follows, dated from Dubno, supplies the year."
   },
   {
    "id": "p4",
-   "label": "Forced abdication at the Kyiv synod",
+   "label": "Forced signature at the Kyiv synod",
    "ref": "Part II, ch. 5",
    "lines": [
     5064,
@@ -291,8 +326,8 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Susza says that at the 1628 Kyiv synod Smotrytsky, in fear, signed away his Apology, which was torn up and anathematised, and later published a retraction at Lviv.",
-   "limit": "The Uniate side's telling of an Orthodox synod. The Orthodox leaders' own account is not given here."
+   "establishes": "Susza says that at Kyiv in 1628 Smotrytsky, in fear, signed away his Apology, which was torn and anathematised. At Lviv he then published a protest, disowning the signature and confessing it as sin.",
+   "limit": "The Uniate side's telling of an Orthodox synod, which Smotrytsky's protest calls a synod of robbers. It should not be taken as the synod members' own account."
   },
   {
    "id": "p5",
@@ -310,7 +345,7 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "Susza relates Smotrytsky's illness of 1633, talk of poison, his confessions, his burning of writings that smelled of heresy or schism, and death on 27 December.",
+   "establishes": "Susza relates Smotrytsky's illness of 1633, talk of poison, plain coffin and grave clothes readied, frequent confession, writings burned as smelling of heresy or schism, and death on 27 December, as Susza reckons.",
    "limit": "The poison talk is reported, not proved. The account is written to show a holy Catholic death."
   },
   {
@@ -319,7 +354,7 @@
    "ref": "Part II, ch. 9",
    "lines": [
     6672,
-    6945
+    6975
    ],
    "anchor": {
     "line": 6683,
@@ -329,7 +364,7 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "Susza tells that the dead man's fingers gripped a papal brief and would release it only to Metropolitan Rutsky, with witnesses sworn and crowds coming to see.",
+   "establishes": "Susza tells that the dead hand gripped a papal brief, released it first to Metropolitan Rutsky, gripped it again, and days later let anyone take it. Witnesses swore; some Orthodox suspected stitching or glue.",
    "limit": "A miracle story told as proof of papal authority by a partisan writer about thirty years later. It shows what was claimed."
   }
  ]

@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "The preface says an earlier Slovene catechism in German letters was faulty in printing: the printer did not understand Slovene, and the writer was not at the press.",
+   "statement": "The preface says two earlier Slovene catechisms in German letters came out with misplaced letters and words: the printer did not understand Slovene, and their writer was not at the press.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -101,7 +101,7 @@
   {
    "id": "c7",
    "field": "authorship",
-   "statement": "Elze, editing Trubar's letters in 1897, lists this Catechismus under \"N., Vergerius und Trüber\", as printed at Tübingen in 1555 in 16mo.",
+   "statement": "Elze, editing Trubar's letters in 1897, lists this Catechismus among Trubar's writings, under \"N., Vergerius und Trüber\", as printed at Tübingen in 1555 in 16mo.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -150,8 +150,8 @@
   },
   {
    "id": "c10",
-   "field": "perspective",
-   "statement": "Elze says these 1555 prints came at Vergerius's urging; Vergerius, who knew almost no Slovene, wanted credit as a collaborator, and Trubar broke with him.",
+   "field": "relationship",
+   "statement": "Elze says the 1555 books were all in Latin letters, evidently at Vergerius's urging. Vergerius, who knew almost no Slovene, wanted credit for the work, and Trubar broke with him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -242,6 +242,19 @@
      "words": "odpuszhane tih gre* kou iszhe"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "This file's notes say the title page names no author; it is the library's catalogue record that names Trubar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "The title page image names no author"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -260,11 +273,10 @@
    },
    "speaker": "The writers of the preface, signing as N.V.T.",
    "questions": [
-    "C5.S6b",
     "C8.S7"
    ],
    "establishes": "Few in the Slovene land, they say, rightly know the faith. They print an ABC and catechism in Latin letters for children and adults, and urge teaching at school, church and home.",
-   "limit": "The publishers' own account of their aims. The scan is badly damaged, so details of the earlier printing need the page image."
+   "limit": "The publishers' own account of their aims. The scan is badly damaged, so details of the earlier printings need the page image."
   },
   {
    "id": "p2",
@@ -306,7 +318,7 @@
     "C2.S3",
     "C11.S5"
    ],
-   "establishes": "One cannot come to Christ by one's own reason or strength; the Spirit calls through the gospel. Turks, present-day Jews and pagans who reject this God are called unbelievers.",
+   "establishes": "One comes to Christ through the Spirit's call, not one's own reason. God is one in three persons, a loving Father rather than a strict judge; Turks, present-day Jews and pagans are called unbelievers.",
    "limit": "A Protestant catechism's confessional claim about others, not evidence of how they believed or were treated."
   },
   {
@@ -346,7 +358,7 @@
     "C14.S4",
     "C7.S3"
    ],
-   "establishes": "A believer who fears God is angry and deaf reads the Gospels and Paul, hears sermons, prays the Lord's Prayer and psalms, and goes to the Supper.",
+   "establishes": "A believer who feels that God is angry, does not care and has no promises for him reads the Gospels and Paul, hears sermons, prays the Lord's Prayer and psalms, and goes to the Supper.",
    "limit": "Pastoral counsel in model form, and damaged; it does not show what any person actually did."
   },
   {
@@ -365,7 +377,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Jesus set the meal without altar or priestly dress and gave no command to carry the sacrament about; all should drink the cup, as Christians did for over a thousand years.",
+   "establishes": "Jesus truly gives his body. He used no altar or priestly dress and gave no command to carry the sacrament about; all should drink the cup, as Christians did for over a thousand years.",
    "limit": "A Protestant reading of the institution and of church history, stated as argument. The text is damaged."
   },
   {
@@ -402,8 +414,7 @@
    },
    "speaker": "Scripture quotations arranged by the catechism",
    "questions": [
-    "C8.S2",
-    "C8.S4"
+    "C8.S2"
    ],
    "establishes": "Husbands are told to love their wives and honour them as the weaker vessel and fellow heirs; wives to submit, winning unbelieving husbands by conduct rather than adornment.",
    "limit": "Biblical household rules repeated for this audience; not evidence of how marriages went."

@@ -36,13 +36,17 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The letters are signed by Philip Neri. In the first he speaks of a secretary; for the extra letter a note says only the signature is in the saint's hand.",
+   "statement": "All the letters but the one to Tiberio end with Philip Neri's name. The first speaks of scribes; for the extra letter a note says only the signature is in the saint's hand.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 18719,
      "words": "ho  per  mia  disgrazia  un  cancelliere"
+    },
+    {
+     "line": 18737,
+     "words": "Simone  e  Lodovico  cancellieri"
     },
     {
      "line": 20064,
@@ -227,7 +231,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Citing Manni, Capecelatro concludes that the name Fiora Ragni is a copyist's error for Fiora Tregui, perhaps a relative of Philip.",
+   "statement": "Citing Manni, Capecelatro says the name Fiora Ragni is a copyist's error for Fiora Tregui, and concludes that she must have been related to Philip by marriage ties.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -253,6 +257,29 @@
      "words": "ed  a'  quali  bisogna  che  nelle  sue"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Letter XIV, to Carlo Borromeo, is dated 5 November 1585 here, a year after his death on 3 November 1584. The 1902 English edition dates it 3 November 1583.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19424,
+     "words": "Di  Roma,  li  5  di  novembre  1585."
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v2_1884.txt",
+     "line": 9717,
+     "words": "St  Charles  died  on  the  night  of  Saturday,  the  3rd"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt",
+     "line": 15044,
+     "words": "Rome, November 3, 1583."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -276,9 +303,9 @@
    },
    "speaker": "Philip Neri",
    "questions": [
-    "C14.S1"
+    "C9.S2"
    ],
-   "establishes": "Philip urges a man kept away by fear of war to see that sinners fear death, that many want Tabor but few Calvary, and to carry the cross.",
+   "establishes": "Philip urges a man kept away by fear of war to return, even to face martyrdom. Many want Tabor, few Calvary; a true Christian is known in trouble; he should carry the cross.",
    "limit": "Advice to one follower about returning to Rome; he also leaves the choice to him and says there is no danger from war there."
   },
   {
@@ -318,7 +345,7 @@
     "C12.S5",
     "C14.S1"
    ],
-   "establishes": "Condolence and prayer for her dead father; trust the confessor and see Christ in him; for a sick sister, patience in illness is safer than asking cure.",
+   "establishes": "Condolence and prayer for her dead father; trust the confessor and see Christ in him; for a sick nun, asking patience in illness is safer than asking for a cure.",
    "limit": "Counsel to a nun under vows about her own house's confessors and superiors."
   },
   {
@@ -340,7 +367,7 @@
     "C13.S1"
    ],
    "establishes": "Self-love and avarice must be cut away with grace and others' prayers; obedience comes before felt devotion in prayer and communion; unity is what the devil most fears.",
-   "limit": "Written to a nun who had worn the habit fifteen years about convent life; it should not be read as advice to lay people."
+   "limit": "Written to a nun of fifteen years about convent life, not to lay people. In passing it calls women greedy by nature."
   },
   {
    "id": "p5",
@@ -376,7 +403,7 @@
    },
    "speaker": "Philip Neri",
    "questions": [],
-   "establishes": "He declines to open an Oratory outside Rome judging their strength too small, and proposes that two priests come to Rome to learn its exercises.",
+   "establishes": "He declines new Oratories outside Rome, judging their strength too small, and suggests sending two priests to learn there. If the bishop still wishes, he will try to send one man to begin.",
    "limit": "A single reply of January 1580 to one bishop's request."
   },
   {
@@ -416,7 +443,7 @@
     "C4.S7"
    ],
    "establishes": "Philip arranges to seek a plenary indulgence she asked for, and says the truest, shortest road to love of God is detachment from things and self.",
-   "limit": "The indulgence part is practical business for one convent; it gives no teaching on how indulgences work."
+   "limit": "The indulgence part is practical business for one convent, about which day it should cover, not teaching on indulgences."
   }
  ]
 }

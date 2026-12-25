@@ -127,7 +127,7 @@
    "field": "perspective",
    "statement": "These are commands and questions from those in authority. They show what was required or suspected, not how far parishes complied.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 711,
@@ -240,6 +240,23 @@
      "words": "It  is  not  quite  certain  how  long  this  regulation  continued"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors say the 1559 rule on clergy marriage rested on Edward VI's Acts, which Mary's reign had repealed and Elizabeth's first Parliament had not restored.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1292,
+     "words": "Elizabeth's first Parliament omitted any legislation with regard"
+    },
+    {
+     "line": 1294,
+     "words": "Acts, which had been repealed in Mary's reign, and not restored"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -254,7 +271,7 @@
    "label": "Asking about books burned and people who died",
    "ref": "Royal Articles of 1559, items 45 to 56",
    "lines": [
-    596,
+    599,
     672
    ],
    "anchor": {
@@ -266,8 +283,8 @@
     "C9.S1",
     "C9.S5"
    ],
-   "establishes": "The visitors ask about hidden images, Bibles burned, bribes taken from people held for religion, goods seized under Mary, and how many died or were imprisoned for religion.",
-   "limit": "Questions, not answers: they show what the new government set out to learn about Mary's reign, from its own side."
+   "establishes": "The visitors ask about hidden images, Bibles burned, bribes taken from people held for religion, goods seized under Mary, how many died or were imprisoned for religion, and who now attends secret Masses.",
+   "limit": "Questions, not answers: they show what the new government set out to learn, about Mary's reign and about its own subjects, from its own side."
   },
   {
    "id": "p2",
@@ -335,7 +352,7 @@
    "ref": "Orders appended to the Royal Injunctions of 1559, for tables in the church",
    "lines": [
     1714,
-    1777
+    1778
    ],
    "anchor": {
     "line": 1730,
@@ -367,9 +384,10 @@
     "C4.S1",
     "C7.S1",
     "C3.S5",
-    "C13.S5"
+    "C13.S5",
+    "C9.S4"
    ],
-   "establishes": "In Latin they uphold infant baptism, true communion of Christ's body and blood for the faithful, and justification by faith alone; Scripture neither proves transubstantiation nor supports scholastic teaching on purgatory and invoking saints.",
+   "establishes": "In Latin they uphold infant baptism, true communion of Christ's body and blood, and justification by faith alone; find no scriptural ground for transubstantiation, purgatory or invoking saints; and allow war and capital punishment.",
    "limit": "A manuscript draft of bishops' policy, with a heading the editors supply. The editors say it is based on the Edwardine Articles of Religion.",
    "read_with": "The editors' introduction to the Interpretations, lines 3263-3303."
   },
@@ -379,7 +397,7 @@
    "ref": "Grindal's Injunctions for the Province of York, 1571, items 3 to 10",
    "lines": [
     14151,
-    14308
+    14309
    ],
    "anchor": {
     "line": 14234,
@@ -388,8 +406,7 @@
    "speaker": "Edmund Grindal, Archbishop of York",
    "questions": [
     "C7.S2",
-    "C8.S7",
-    "C7.S1"
+    "C8.S7"
    ],
    "establishes": "Monthly communion, catechising of young people and servants, exclusion of open sinners and the unreconciled, and recitation from memory before communion, marriage or serving as godparent.",
    "limit": "One archbishop's orders for one province in 1571. The editors quote his 1570 complaint that the north kept much old practice.",

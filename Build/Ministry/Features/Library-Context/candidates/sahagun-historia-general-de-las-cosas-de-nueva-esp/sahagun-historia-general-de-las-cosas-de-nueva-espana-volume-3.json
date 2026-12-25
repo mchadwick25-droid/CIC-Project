@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "sahagun-historia-general-de-las-cosas-de-nueva-esp/sahagun-historia-general-de-las-cosas-de-nueva-espana-volume-3",
+ "file": "sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt",
+ "title": "General History of the Things of New Spain, volume 3 (Books X and XI), Sahagún",
+ "row_ids": [
+  "sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830--sahagun-historia-general-de-las-cosas-de-nueva-espana-volume-3-bustamante"
+ ],
+ "work_lines": [
+  13,
+  16336
+ ],
+ "in_brief": "A Franciscan missionary's Spanish account of central Mexican people, virtues, vices, medicine, origins and natural things, with his judgements on the mission itself. This 1830 edition holds Books X and XI with its editor's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Friar Bernardino de Sahagún of the Franciscan Observance, one of the first preachers of the gospel in those regions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "QUE EN DOCE LIBROS Y DOS"
+    },
+    {
+     "line": 35,
+     "words": "DE LA OBSERVANCIA DE SAN FRANCISCO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Passages here were written in 1576, during a great epidemic, when the author says he had preached around Mexico for more than forty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15167,
+     "words": "ra en este año de 1576"
+    },
+    {
+     "line": 15365,
+     "words": "porque yo há mas de cuarenta años que predico"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "This third volume holds Book X, on kinds of people, their virtues, vices, work, illnesses and origins, and Book XI, on animals, plants, metals, stones and colours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "DE LOS VICIOS Y VIRTUDES"
+    },
+    {
+     "line": 6856,
+     "words": "DE LAS PROPIEDADES DE LOS ANIMALES"
+    },
+    {
+     "line": 4956,
+     "words": "Que trata de todas las generaciones"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His prologue says he treated moral virtues as the people themselves understood and spoke of them, to help the preachers of this new Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "y para dar mayor oportunidad"
+    },
+    {
+     "line": 97,
+     "words": "morales, según la inteligencia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses the work to the needs of preachers of the gospel among the native people of New Spain.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "á los predicadores de esta nueva Iglesia"
+    },
+    {
+     "line": 84,
+     "words": "persuadiendo lo uno"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a missionary who judges native rites idolatrous and says it was necessary to destroy idolatrous things, buildings and even customs mixed with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14851,
+     "words": "invención satánica para paliar la idolatría"
+    },
+    {
+     "line": 3333,
+     "words": "destruir todas las cosas idolátricas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Yet he praises the old strict public upbringing and says that, cleansed of all idolatry and made wholly Christian, it would be a great good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3443,
+     "words": "criaban sus hijos é"
+    },
+    {
+     "line": 3448,
+     "words": "sí limpiada de todo lo idolátrico"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "A relation on medicinal herbs was given by old, experienced physicians of Tlatelolco, whose names a scribe wrote for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13231,
+     "words": "Esta relación arriba puesta de las yerbas"
+    },
+    {
+     "line": 13233,
+     "words": "médicos del Tlaltilulco"
+    },
+    {
+     "line": 13237,
+     "words": "rogaron al escribano"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This edition is in Spanish. A note at one chapter says the author translated none of it into Castilian, putting an account of his own in its place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3240,
+     "words": "De este capítulo no tradujo"
+    },
+    {
+     "line": 3242,
+     "words": "puso el dicho Autor la relación"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is volume 3 of Carlos María de Bustamante's Mexico City edition of 1830, with his notes; he says he printed Book XII separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "CARLOS MARÍA DE BUSTAMANTE"
+    },
+    {
+     "line": 15492,
+     "words": "Aquí pongo término"
+    },
+    {
+     "line": 15493,
+     "words": "libro doceno que habla de la Conquista"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Bustamante says the historian Muñoz had taken Sahagún's then unpublished work, by royal order, from a Franciscan library at Tolosa in Guipúzcoa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15020,
+     "words": "cuya obra estaba"
+    },
+    {
+     "line": 15022,
+     "words": "Franciscanos de Tolosa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Bustamante's footnotes and notes stand among the friar's text and give the editor's own views, such as calling Spanish rule in America barbarous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3605,
+     "words": "Por tal motivo no se presentan"
+    },
+    {
+     "line": 3607,
+     "words": "su bárbara dominación"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Bustamante says he printed, with reluctance and unchanged, Sahagún's passage that contradicts belief in the apparition at Guadalupe, and that he did not wish to uproot Mexicans' devotion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15002,
+     "words": "aunque con repugnancia"
+    },
+    {
+     "line": 15037,
+     "words": "soy yo el que pretenda desarraigar"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Bustamante says a copy of the manuscript had been sold for printing in London. An omission from his own text would have been exposed by comparison with that edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14986,
+     "words": "darla á luz en Londres"
+    },
+    {
+     "line": 14998,
+     "words": "una superchería mia"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Books X and XI were put into Spanish: title page, Book X prologue and chapter 27, lines 25-130 and 3235-3970"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Old upbringing, conquest and the spread of drunkenness",
+   "ref": "Book X, ch. 27, the author's account",
+   "lines": [
+    3263,
+    3455
+   ],
+   "anchor": {
+    "line": 3325,
+    "words": "cesó por la venida de los españoles"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He lists skills learned since the conquest, then says the strict old upbringing ended with it and drunkenness and vice grew.",
+   "limit": "A friar's judgement of native character and customs, with sweeping generalisations. An editor's note traces the ills chiefly to indulgent upbringing."
+  },
+  {
+   "id": "p2",
+   "label": "Native men and women tried for religious life",
+   "ref": "Book X, ch. 27, the author's account",
+   "lines": [
+    3376,
+    3525
+   ],
+   "anchor": {
+    "line": 3397,
+    "words": "hallóse por esperiencia que no"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C6.S1",
+    "C8.S1"
+   ],
+   "establishes": "Two young men received the Franciscan habit and lost it; native preaching was withdrawn; convents for women were tried and given up.",
+   "limit": "The friars' decision told by one of them. The people excluded do not speak."
+  },
+  {
+   "id": "p3",
+   "label": "Friars' pupils tear down temples and police neighbours",
+   "ref": "Book X, ch. 27, the author's account",
+   "lines": [
+    3575,
+    3719
+   ],
+   "anchor": {
+    "line": 3585,
+    "words": "y derrocábanlo en pocos dias"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Boys raised by friars demolished temples and seized people at night feasts, who were held and punished at the monastery; some boys were killed by their fathers.",
+   "limit": "A participant order's own account, approving the work; a later ban on punishments and native fear are reported through the friars."
+  },
+  {
+   "id": "p4",
+   "label": "The college at Tlatelolco",
+   "ref": "Book X, ch. 27, the author's account",
+   "lines": [
+    3757,
+    3964
+   ],
+   "anchor": {
+    "line": 3774,
+    "words": "se mucho y hacian burla"
+   },
+   "speaker": "Sahagún, who says he taught there",
+   "questions": [
+    "C5.S6",
+    "C12.S4"
+   ],
+   "establishes": "Native boys learned Latin; opponents feared they would read scripture and turn heretic; the friars answered; later neglect and epidemics nearly emptied the college.",
+   "limit": "A founder-teacher's defence of his own college; objectors' words are reported in order to be answered."
+  },
+  {
+   "id": "p5",
+   "label": "Old shrines and new saints",
+   "ref": "Book XI, the author's continuation",
+   "lines": [
+    14811,
+    14958
+   ],
+   "anchor": {
+    "line": 14828,
+    "words": "bién la llaman Tonantzin"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He suspects that crowds at Guadalupe, Santa Ana and Saint John still honour older deities, though he blames greed and show for the arrangement. He advises teaching them their error, not forbidding their coming.",
+   "limit": "One friar's suspicion about others' inner devotion. It is not the worshippers' account of what they meant."
+  },
+  {
+   "id": "p6",
+   "label": "Epidemic and care of the sick in 1576",
+   "ref": "Book XI, the author's continuation",
+   "lines": [
+    15136,
+    15233
+   ],
+   "anchor": {
+    "line": 15160,
+    "words": "co, y enterré mas de diez mil cuerpos"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "He reports three great epidemics, friars going house to house to confess and console, help ordered by the viceroy, and help fading as helpers sickened.",
+   "limit": "An eyewitness amid an outbreak; numbers are his and the scan is rough. The second epidemic is printed as 1555 here but as 1545 later in the same book."
+  },
+  {
+   "id": "p7",
+   "label": "Doubt that the faith had taken root",
+   "ref": "Book XI, end",
+   "lines": [
+    15364,
+    15462
+   ],
+   "anchor": {
+    "line": 15378,
+    "words": "manera que podemos tener bien entendido"
+   },
+   "speaker": "Sahagún",
+   "questions": [],
+   "establishes": "He fears that without the Spanish the preaching would leave no trace within fifty years, and foresees native decline amid epidemic without believing a prophecy of extinction.",
+   "limit": "A discouraged missionary's opinion in 1576, not a measure of what native Christians believed."
+  }
+ ]
+}

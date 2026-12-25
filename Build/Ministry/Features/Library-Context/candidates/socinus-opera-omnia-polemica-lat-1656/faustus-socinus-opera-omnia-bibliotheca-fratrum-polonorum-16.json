@@ -15,13 +15,17 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A collection of controversial writings: replies, disputations and theses with answers, against Palaeologus, Covet, Pucci, Volanus, Wujek, Francken and others.",
+   "statement": "A collection of controversial writings: replies and disputations against Palaeologus (on war), Covet (how Christ saves), Pucci (the first man), Volanus, Wujek (the Son's divinity), Francken (Christ's honour) and others.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 217,
      "words": "pro  R A C O V I E N S I E U S."
+    },
+    {
+     "line": 11274,
+     "words": "cum dicimus, bellum"
     },
     {
      "line": 17624,
@@ -69,7 +73,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Prefaces date some pieces: a disputation of 1578, a dedication of June 1588 and a preface of October 1594. The collected volume is later.",
+   "statement": "Headings and prefaces date some pieces: a disputation of 1578, a dedication of June 1588 and a preface of October 1594. The collected volume is later.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -238,7 +242,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Socinus published some replies without his name; in the Volanus exchange the answers are headed 'Anonymus' and are his own.",
+   "statement": "Socinus issued some replies without his name, and one work as Prosper Dysidaeus. In the Volanus exchange the answers headed 'Anonymus' are his own.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -253,13 +257,17 @@
     {
      "line": 57497,
      "words": "* ANONTMUS  AT>  LECTORECM."
+    },
+    {
+     "line": 17560,
+     "words": "typis  mandata  efl"
     }
    ]
   },
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The preface to the theses on the Trinity speaks in the name of brethren in Poland, so that piece may present a group's answer rather than one man's.",
+   "statement": "The preface to the answers on the Trinity is signed, as far as the damaged scan shows, by the man of Siena in the name of his brethren in Poland. It speaks for a group.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -281,6 +289,23 @@
      "words": "long-s is systematically read as f, so quote only after checking the page image"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Socinus says he answered Palaeologus unasked, for the Raków congregation, which he thinks gone or much changed, and for Gregorius Paulus, author of its paper, now too old and ill to reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "five Racovienfis coctus, quem tu petis"
+    },
+    {
+     "line": 42,
+     "words": "Etfi enim vivit adhuc Grcgorius Paulus"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -290,7 +315,7 @@
    "label": "Why a Christian should not take up arms",
    "ref": "Reply to Palaeologus, Part III",
    "lines": [
-    12040,
+    12017,
     12160
    ],
    "anchor": {
@@ -303,7 +328,7 @@
    ],
    "establishes": "Christians have no earthly land of their own to defend. One should let oneself and others be killed rather than kill, leaving the prevention of evil to God.",
    "limit": "Socinus's argument in a polemic. Elsewhere in this reply he says he speaks of private persons, not of kings or magistrates.",
-   "read_with": "lines 11255-11300"
+   "read_with": "lines 11255-11310"
   },
   {
    "id": "p2",
@@ -334,12 +359,11 @@
     "line": 17681,
     "words": "r Ego  vero  cenfeo,  & orthodoxam  lententi  am  ette"
    },
-   "speaker": "Socinus's written statement to Covet, then Covet's challenge",
+   "speaker": "Socinus's written statement, then Covet's challenge and the start of Socinus's answer",
    "questions": [
-    "C1.S3",
-    "C4.S1"
+    "C1.S3"
    ],
-   "establishes": "Christ saves because he announced and confirmed the way to eternal life, showed it by example and rising, and will give it; he did not satisfy divine justice for sins.",
+   "establishes": "Christ saves because he announced and confirmed the way to eternal life, showed it by example and rising, and will give it to those who trust him; he did not satisfy divine justice for sins.",
    "limit": "Socinus's position, which Covet and others rejected. It does not speak for other Christians of his time."
   },
   {
@@ -347,8 +371,8 @@
    "label": "Defending his view of Christ's death and nature",
    "ref": "Dedication of the reply to Volanus",
    "lines": [
-    56052,
-    56120
+    56050,
+    56122
    ],
    "anchor": {
     "line": 56077,
@@ -373,7 +397,7 @@
     "line": 63644,
     "words": "DE  TRINO  ET  UNO  DEO,"
    },
-   "speaker": "Opposing theses, each followed by the brethren's animadversions",
+   "speaker": "Theses from the college at Poznań, each followed by the Polish brethren's animadversions",
    "questions": [
     "C2.S3",
     "C1.S2"
@@ -395,7 +419,7 @@
    },
    "speaker": "Francesco Pucci's argument, then Socinus's reply",
    "questions": [
-    "C4.S2"
+    "C5.S4"
    ],
    "establishes": "Socinus denies that Adam was created immortal by nature: he was naturally subject to death, yet could have been kept from it for ever by a divine grace not given at creation.",
    "limit": "Part of a private exchange of 1577 and 1578, printed later. It concerns Adam's first state and does not set out every view on sin."

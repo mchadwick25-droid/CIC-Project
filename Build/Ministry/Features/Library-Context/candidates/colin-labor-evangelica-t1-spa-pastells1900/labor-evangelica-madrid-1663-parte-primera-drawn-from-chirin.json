@@ -1,0 +1,360 @@
+{
+ "schema_version": 1,
+ "work_key": "colin-labor-evangelica-t1-spa-pastells1900/labor-evangelica-madrid-1663-parte-primera-drawn-from-chirin",
+ "file": "colin_labor-evangelica-t1-spa_pastells1900.txt",
+ "title": "Colin, Evangelical Labour of the Jesuits in the Philippines, Part One, volume 1 (Pastells edition)",
+ "row_ids": [
+  "colin_labor-evangelica-t1-spa_pastells1900--colin-labor-evangelica-tomo-1",
+  "colin_labor-evangelica-t1-spa_pastells1900--colin-labor-evangelica-tomo-1-2"
+ ],
+ "work_lines": [
+  46,
+  100479
+ ],
+ "in_brief": "A Jesuit provincial's history of the Philippines and his order's first years there, condensed from Pedro Chirino's manuscripts and printed in 1663. In Spanish, with Pastells's many notes. It is a religious history told from the missionaries' side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title names Francisco Colin, Jesuit provincial, and says the work is drawn from the manuscripts of Pedro Chirino, the first Jesuit to cross from Spain to these islands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "PROVINCIAL DE LA MISMA COMPAÑIA"
+    },
+    {
+     "line": 73,
+     "words": "SACADA DE LOS MANUSCRITOS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The preface says Chirino left a manuscript history of the first twenty-five years. This work condenses it, as somewhat diffuse, and adds what time had since made clearer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "dexó escrita de mano"
+    },
+    {
+     "line": 357,
+     "words": "Pedro Chirino, que era algo difusa"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface gives the reason: repeated royal orders asked for a full account of the Society's entry, progress and present state in the islands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "Obligónos aora a recorrerla, el repetido mandato"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface addresses religious readers and says the history is written to teach, encourage, humble, console and edify members of religious orders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "que no se haze para curiosidad"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It calls itself an ecclesiastical and religious history, not annals nor a general history of the islands, though it opens by describing the land and earlier events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "pu s no hazemos Anales"
+    },
+    {
+     "line": 392,
+     "words": "No hazemos Historia general de las Islas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The preface reads the Spanish arrival as God's design, with Spain chosen as His instrument and the Society of Jesus as a spiritual army.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "como instrumento escogido de Dios"
+    },
+    {
+     "line": 252,
+     "words": "vna Milicia, y Compañía Espiritual"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The Library's file header gives the first printing as Madrid 1663. A presentation to the King, signed by Magino Sola, is dated Madrid, 12 February 1660.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Parte primera, sacada de los manuscritos del Padre Pedro Chirino (Madrid, 1663)"
+    },
+    {
+     "line": 209,
+     "words": "M agino Sola."
+    },
+    {
+     "line": 206,
+     "words": "Febrero 12. de 1660"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Pastells says Colin died on 6 May 1660. With a first printing of 1663, the book would have appeared after his death.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 55883,
+     "words": "muerte el día 6 de Mayo de 1660"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A declaration says the author does not mean to prejudge the Church's verdict on anyone's holiness, revelations or miracles when he relates them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 434,
+     "words": "Protesto desde luego, que no es"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Pablo Pastells's Barcelona edition, titled 1900, with added notes and documents. His introduction is signed 29 May 1904.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "NUEVA EDICIÓN"
+    },
+    {
+     "line": 93,
+     "words": "Imprenta y Litografía de Henrich"
+    },
+    {
+     "line": 56455,
+     "words": "29 de Mayo de 1904"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Pastells says he received Chirino's original manuscript and used it to check many passages of Colin that could not otherwise be verified.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56385,
+     "words": "del Padre Chirino, que se dignó"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The whole work has four books. This volume holds the first two: the islands, and the Jesuit mission from 1581 to 1594.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56086,
+     "words": "En el Libro II, se ocupa del estado"
+    },
+    {
+     "line": 9,
+     "words": "Tomo I of three."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text is in seventeenth-century Spanish. The held copy is uncorrected scanned text, so quotations need checking against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "all readable with scattered letter-level misreads"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Pastells's long footnotes, often quoting archive documents in other hands, share the pages with Colin's text. Check whose words a line is before citing it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 84603,
+     "words": "El texto del Memorial dice"
+    },
+    {
+     "line": 82161,
+     "words": "El primer párrafo de este razonamiento"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, dedication, presentation to the King and preface, lines 46-500; Pastells's account of Colin's last years and his introduction's end, lines 55870-56460"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gods, spirits and sacrifices before Christianity",
+   "ref": "Book I, ch. 15",
+   "lines": [
+    60572,
+    60940
+   ],
+   "anchor": {
+    "line": 60585,
+    "words": "Bathala Meycapal"
+   },
+   "speaker": "Colin, a Jesuit writer, describing Filipino religion, with Pastells's notes below",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Colin describes a chief god, ancestor and nature spirits, household images, priests and priestesses, healing sacrifices, omens, oaths and burial customs, saying this knowledge came from songs and tradition.",
+   "limit": "A missionary's hostile account of a religion he calls false, written for Christians. It is not Filipinos speaking for themselves."
+  },
+  {
+   "id": "p2",
+   "label": "Chiefs, law, classes and marriage",
+   "ref": "Book I, ch. 16",
+   "lines": [
+    60941,
+    61371
+   ],
+   "anchor": {
+    "line": 60943,
+    "words": "Del gouienio, y costumbres políticas"
+   },
+   "speaker": "Colin, with Pastells's notes below",
+   "questions": [],
+   "establishes": "Colin describes small chiefdoms, custom law settled by a chief with elders, three ranks including slaves, trade and work, and marriage with dowry and easy divorce.",
+   "limit": "An outsider's account of past customs, with moral judgements mixed in. Pastells's notes add what earlier observers reported."
+  },
+  {
+   "id": "p3",
+   "label": "Sanchez argues the King may keep armed force",
+   "ref": "Book II, ch. 11",
+   "lines": [
+    82101,
+    82515
+   ],
+   "anchor": {
+    "line": 82101,
+    "words": "Alonso Sánchez a la Iunta"
+   },
+   "speaker": "Alonso Sanchez, a Jesuit, addressing a royal committee, as Colin gives it",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Sanchez argues the Crown may and must keep forces in the islands: among other reasons, to protect new converts and to compel them to persevere and hinder other rites.",
+   "limit": "One Jesuit's political case to the Crown. Pastells says the first paragraph is far from the words actually spoken."
+  },
+  {
+   "id": "p4",
+   "label": "Petition and ruling on Indian slaves",
+   "ref": "Book II, ch. 17",
+   "lines": [
+    85893,
+    85953
+   ],
+   "anchor": {
+    "line": 85893,
+    "words": "como todavía ay algunos Españoles"
+   },
+   "speaker": "Colin's summary of the islands' petition, the committee's advice and the King's answer",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Some Spaniards still held Indian slaves, ordered freed. Indians also enslaved one another, and ministers hesitated to baptise or confess holders; the committee proposed no new slaves and staged freedom.",
+   "limit": "Policy proposed and ordered on paper; it does not show what was carried out. Pastells prints the petition's fuller wording in notes."
+  },
+  {
+   "id": "p5",
+   "label": "The poor cathedral, hospitals and missionaries",
+   "ref": "Book II, ch. 17",
+   "lines": [
+    84559,
+    84715
+   ],
+   "anchor": {
+    "line": 84567,
+    "words": "República a su Magestad las necessidades espirituales"
+   },
+   "speaker": "Colin's summary of the petition, the committee and the King, with Pastells's notes",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The petition describes a poor cathedral without tithes, needy hospitals and too few ministers; the King granted money and friars and set tributes partly to support church ministers.",
+   "limit": "An official record of requests and grants in the late sixteenth century, not a report of how Indians received them."
+  },
+  {
+   "id": "p6",
+   "label": "Chirino among the Tagalogs at Balayan and Taytay",
+   "ref": "Book II, ch. 22",
+   "lines": [
+    91227,
+    91493
+   ],
+   "anchor": {
+    "line": 91347,
+    "words": "Entró en el pueblo de Taytay"
+   },
+   "speaker": "Colin, following Chirino, with Pastells's notes",
+   "questions": [
+    "C8.S7",
+    "C12.S4"
+   ],
+   "establishes": "Jesuits learned Tagalog; Chirino catechised children daily, heard confessions and baptised during a smallpox outbreak, and took charge of villages earlier taught by Franciscans.",
+   "limit": "A Jesuit account praising its own mission. The warm welcome and devotion of the Indians are reported by the missionaries' side."
+  }
+ ]
+}

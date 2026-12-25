@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The writing is by a Catholic side. It calls Catholics' Protestant opponents heretics or persecutors and tells executed priests and helpers as martyrs.",
+   "statement": "The compiler writes as a Catholic. The text calls Protestants heretics, calls those who hunt Catholics persecutors, and records executed priests and their helpers as martyrs.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -197,7 +197,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Dates in the text need checking. Morris says the 1589 date for the young man executed at Winchester is a mistake; he identifies him as Laurence Humphreys, who suffered in 1591.",
+   "statement": "Dates need checking. Morris calls the 1589 date for the young man executed at Winchester a mistake for 1591, and notes that Challoner gives other days for several York martyrs.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -208,6 +208,10 @@
     {
      "line": 2488,
      "words": "1589.^  In  Hampshire,  a young  man  of  eighteen  years"
+    },
+    {
+     "line": 2340,
+     "words": "Bishop  Challoner  gives  August  22  as"
     }
    ]
   },
@@ -253,14 +257,10 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Morris calls the maker only an ancient editor. The compiler gives some stories at second hand, with 'by report' or 'as it is said'.",
+   "statement": "The compiler gives some stories at second hand, marked 'by report', 'as it is said' or 'It was said'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
-    {
-     "line": 741,
-     "words": "“An  Ancient  Editor’s  Note  Book”  is  a"
-    },
     {
      "line": 3114,
      "words": "One  Browne,  by  report  a married  bishop  of  Ireland"
@@ -291,7 +291,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Reports of house searches, arrests of households, deaths after rough handling, seized goods, raids by night and on feast days and a farmer's hidden hut for priests.",
+   "establishes": "House searches, arrested households, a woman's death after rough handling and an old man's after hiding, seized goods, night and feast-day raids, and a farmer's hidden hut for priests.",
    "limit": "One Catholic compiler's collection of cases, as he gives them; it does not show how often each happened."
   },
   {
@@ -331,7 +331,7 @@
     "C9.S1",
     "C12.S6"
    ],
-   "establishes": "Refusal to attend church answered with irons; William Brestock's arrest and death; flight under false names; many poor prisoners in Hampshire, who pray to be worthy to die.",
+   "establishes": "Refusal to attend church answered with irons; William Brestock's arrest and death; some Catholics fled the realm, others hid under false names; many poor prisoners in Hampshire, who pray to be worthy to die.",
    "limit": "Selected cases and numbers as one side reported them; the prisoners' prayers are the compiler's report."
   },
   {
@@ -379,7 +379,7 @@
    "ref": "Chapter XIV",
    "lines": [
     2488,
-    2545
+    2558
    ],
    "anchor": {
     "line": 2488,
@@ -390,8 +390,8 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "A convert who said in sickness that the Queen was a heretic is indicted for treason, answers the judge about his crucifix, and dies steadfast.",
-   "limit": "A martyr account with reported dialogue. Morris says the year given is wrong and that the narrative otherwise agrees with Stanney's."
+   "establishes": "A convert is indicted for treason for calling the Queen a heretic while sick. He says he never spoke the words, to his knowledge or memory, but does not contest the witnesses. He dies steadfast.",
+   "limit": "A martyr account with reported dialogue. Morris corrects the year and age, and says the narrative otherwise agrees with that of Thomas Stanney, who converted him."
   },
   {
    "id": "p7",

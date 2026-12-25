@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "menno-simons-complete-works-funk1871/the-complete-works-of-menno-simon-s",
  "file": "menno-simons_complete-works_funk1871.txt",
- "title": "The Complete Works of Menno Simons (Funk's 1871 English translation)",
+ "title": "The Complete Works of Menno Simons (Funk's 1871 English edition)",
  "row_ids": [
   "menno-simons_complete-works_funk1871--the-complete-works-of-menno-simon-s"
  ],
@@ -49,28 +49,28 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Dates printed in the volume include 1554 for the conversion account, 1556 for two revised treatises, and a reply to Gellius Faber's book of 1552.",
+   "statement": "Dates printed with individual pieces include 1544 on a writing to John a Lasco, 1554 on the conversion account, and January 1559 on the reply to Zylis and Lemmekes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 67838,
+     "words": "Alasco  and  his  Fellow-laborers  at  Emden"
+    },
+    {
+     "line": 64677,
+     "words": "January/  23rd,  1559"
+    },
+    {
      "line": 359,
      "words": "A.   D.  1554."
-    },
-    {
-     "line": 12054,
-     "words": "PRESENTED,  IN  THE  YEAR  1556"
-    },
-    {
-     "line": 32302,
-     "words": "WHICH  HE  PUBLISHED  IN  THE  YEAR  1552"
     }
    ]
   },
   {
    "id": "c4",
    "field": "audience",
-   "statement": "Different pieces address different readers, among them magistrates, church elders, brethren in Amsterdam, and named opponents.",
+   "statement": "Different pieces address different readers, among them magistrates, elders and fellow believers, brethren in Amsterdam, and named opponents.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -123,6 +123,10 @@
     {
      "line": 370,
      "words": "never  in  my  life"
+    },
+    {
+     "line": 895,
+     "words": "we  have  to  hear  that  we"
     }
    ]
   },
@@ -163,7 +167,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "Funk's 1871 translation follows Van Veen's Amsterdam edition of 1681. Part uses Rupp's earlier English, made from German, which was compared with the Dutch.",
+   "statement": "The 1871 translation, published by John F. Funk and Brother, follows Van Veen's Amsterdam edition of 1681. Part uses Rupp's earlier English, made from German, which was compared with the Dutch.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -221,6 +225,27 @@
    ]
   },
   {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Menno's teaching on the ban changed. He says that about eighteen years earlier he required three admonitions for every sin; now he would exclude open, gross sinners without prior admonition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28191,
+     "words": "about  eighteen  years  ago"
+    },
+    {
+     "line": 28194,
+     "words": "directed  them  without  discrimination"
+    },
+    {
+     "line": 28233,
+     "words": "with  their  ungodly  works"
+    }
+   ]
+  },
+  {
    "id": "c13",
    "field": "uncertainty",
    "statement": "That account gives his death as 13 January 1561. A note to it says the Martyrs' Mirror and others give 1559, and argues for 1561.",
@@ -264,7 +289,7 @@
    "ref": "Conversion and Renunciation",
    "lines": [
     378,
-    935
+    929
    ],
    "anchor": {
     "line": 391,
@@ -273,8 +298,7 @@
    "speaker": "Menno Simons",
    "questions": [
     "C6.S9",
-    "C7.S1",
-    "C7.S2"
+    "C7.S1"
    ],
    "establishes": "He tells of doubts over the mass and infant baptism, grief at Münster's dead, leaving Rome, and accepting a call from a small group.",
    "limit": "His own retrospective account, written to answer slander. It is one leader's story, told partly to clear himself of Münster."
@@ -284,8 +308,8 @@
    "label": "Baptism follows faith, so not infants",
    "ref": "Concerning Baptism",
    "lines": [
-    2528,
-    2660
+    2503,
+    2676
    ],
    "anchor": {
     "line": 2538,
@@ -293,8 +317,7 @@
    },
    "speaker": "Menno Simons",
    "questions": [
-    "C7.S1",
-    "C4.S5"
+    "C7.S1"
    ],
    "establishes": "He argues that Christ commands preaching, then baptism of believers; infants cannot be taught, and believing parents do not change this; Abraham's circumcising gives no warrant.",
    "limit": "His argument against infant baptism, printed in the Foundation. The section continues beyond these lines."
@@ -305,7 +328,7 @@
    "ref": "The Lord's Holy Supper",
    "lines": [
     4429,
-    4640
+    4645
    ],
    "anchor": {
     "line": 4432,
@@ -324,7 +347,7 @@
    "ref": "Excommunication",
    "lines": [
     27588,
-    27900
+    27930
    ],
    "anchor": {
     "line": 27590,
@@ -343,8 +366,8 @@
    "label": "Marks of the true church and the false",
    "ref": "Reply to Gellius Faber",
    "lines": [
-    42020,
-    42170
+    42001,
+    42179
    ],
    "anchor": {
     "line": 42081,
@@ -354,7 +377,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "He lists six signs of Christ's church, including pure doctrine, obedience, love and suffering, and six of the opposing church, including infant baptism and persecution.",
+   "establishes": "He lists six signs of Christ's church, including pure doctrine, obedience, love and suffering, and six of the church of anti-christ, including infant baptism and persecution.",
    "limit": "Written against one opponent, Gellius Faber. The signs are arranged to favour his own side."
   },
   {
@@ -362,8 +385,8 @@
    "label": "Many churches claim Christ; only one is true",
    "ref": "Exhortation to All in Authority",
    "lines": [
-    8786,
-    8960
+    8779,
+    8963
    ],
    "anchor": {
     "line": 8799,
@@ -382,7 +405,7 @@
    "ref": "A Very Humble Supplication",
    "lines": [
     44924,
-    45070
+    45055
    ],
    "anchor": {
     "line": 44929,
@@ -393,7 +416,7 @@
     "C9.S1"
    ],
    "establishes": "He says laws made because of crimes are applied to his people for baptism alone, rejects Münster, and describes stake, wheel and exile.",
-   "limit": "An appeal for protection, so it stresses innocence and suffering. It gives no count of the dead."
+   "limit": "An appeal for protection, so it stresses innocence and suffering. It describes the persecution in general terms, from the side that suffered it."
   },
   {
    "id": "p8",
@@ -401,18 +424,18 @@
    "ref": "The Education of Children",
    "lines": [
     30445,
-    30650
+    30678
    ],
    "anchor": {
     "line": 30448,
     "words": "Unto  all  eldees  and  joint-heirs"
    },
-   "speaker": "Menno Simons, to elders",
+   "speaker": "Menno Simons, to elders and fellow believers",
    "questions": [
     "C8.S7"
    ],
-   "establishes": "He says children share Adam's sinful nature; parents must correct, teach and set an example, or answer for their children's souls.",
-   "limit": "Prescribed duty, including correction and chastising. It does not show how families actually behaved."
+   "establishes": "He says children share Adam's sinful nature; parents must teach, set an example and correct with moderation, not sparing the rod where needed, or answer for their children's souls.",
+   "limit": "Prescribed duty, including physical punishment. It does not show how families actually behaved."
   }
  ]
 }

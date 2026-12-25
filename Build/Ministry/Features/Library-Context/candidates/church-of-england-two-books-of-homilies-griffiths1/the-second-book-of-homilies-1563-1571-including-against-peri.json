@@ -11,18 +11,22 @@
   14380,
   44172
  ],
- "in_brief": "Set sermons issued by royal authority to be read in English parish churches under Elizabeth I, on church buildings, images, prayer, sacraments, giving, marriage and more, with a homily against rebellion added after 1569. They state the official position of the Church of England.",
+ "in_brief": "Set sermons issued by royal authority to be read in English parish churches under Elizabeth I, on church buildings, images, prayer, sacraments, giving, marriage and more, with a homily against rebellion added in 1571. They speak for the established Church of England.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Griffiths, the 1859 editor, says very little is known about who wrote the individual homilies, and outside evidence is very scanty.",
+   "statement": "Griffiths, the 1859 editor, says very little is known about who wrote the individual homilies. Outside evidence is scanty, though recent study had settled a few.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1478,
      "words": "Very little is known on this question"
+    },
+    {
+     "line": 1487,
+     "words": "of the sixteenth century has furnished us with positive informa"
     }
    ]
   },
@@ -46,7 +50,7 @@
   {
    "id": "c3",
    "field": "dependency",
-   "statement": "Some homilies rework others' writing: Griffiths says the matrimony homily is half translated from Veit Dietrich of Nuremberg and half from Chrysostom.",
+   "statement": "Some homilies rework others' writing. Griffiths traces matrimony to Veit Dietrich and Chrysostom, the first Good Friday sermon and the Easter one to Taverner, and part of repentance to Gualther.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -57,6 +61,14 @@
     {
      "line": 2106,
      "words": "a Hortatory Address of Veit Dietrich of Nuremberg"
+    },
+    {
+     "line": 1990,
+     "words": "Of the Ucsurrection. From Taverner"
+    },
+    {
+     "line": 2158,
+     "words": "Homily are translated from Rodolph Gualther"
     }
    ]
   },
@@ -178,7 +190,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Griffiths argues from a British Museum copy that the text approved by Convocation was further revised, by the Queen's authority, before general issue.",
+   "statement": "Griffiths argues from a British Museum copy that the text approved by Convocation was further revised, by the Queen or her counsellors, before general issue.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -236,6 +248,36 @@
     {
      "line": 8,
      "words": "readable running text with scattered single-letter errors"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Griffiths says a long political passage was inserted in the fasting homily after Convocation approved it, on the direction of the Queen's counsellors or the Queen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1243,
+     "words": "counsellors at least, if not the Queen herself, directed that ad"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Griffiths mostly prints the Second Book from its first edition, and the rebellion homily from its second, correcting errors from later editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2359,
+     "words": "The bulk of the Second Book"
+    },
+    {
+     "line": 2364,
+     "words": "Bebellion the second edition has been followed"
     }
    ]
   }
@@ -300,7 +342,7 @@
     "C10.S4"
    ],
    "establishes": "Condemns kissing images, candles and asking saints for what only God gives, calls for removing images, and urges giving instead to poor neighbours.",
-   "limit": "Sweeping condemnation from the official Reformed side; it does not show how Catholics of the time explained their own practice."
+   "limit": "Sweeping condemnation from the English church's official side. It reports the practices it attacks in hostile terms, not as those who used them would."
   },
   {
    "id": "p4",
@@ -317,11 +359,10 @@
    "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
    "questions": [
     "C12.S2",
-    "C5.S6",
     "C7.S3"
    ],
    "establishes": "Argues from Paul, early writers and Justinian that public prayer, sacraments and even private prayer must be understood by those who pray.",
-   "limit": "A polemical argument against Latin worship; its readings of early writers are the homilist's own."
+   "limit": "A polemical argument against worship in an unknown tongue. Its readings of early writers are the homilist's own, and Griffiths's notes assign some quotations to other authors."
   },
   {
    "id": "p5",
@@ -360,8 +401,8 @@
     "C8.S8",
     "C8.S2"
    ],
-   "establishes": "Forbids wife-beating, noting that pagan laws freed a beaten wife, yet tells wives to obey and to bear a harsh husband, expecting reward.",
-   "limit": "Much of it is translated from Dietrich and Chrysostom. It reflects its age's view of women as weaker, and is no present safety counsel."
+   "establishes": "Forbids wife-beating and tells husbands to be gentle, noting that pagan laws freed a beaten wife; yet tells wives to obey and to bear a harsh husband, expecting reward.",
+   "limit": "Griffiths says half is translated from Dietrich and half, including the lines on beating, from Chrysostom. It treats women as weaker, and is no present safety counsel."
   },
   {
    "id": "p7",
@@ -397,6 +438,7 @@
    },
    "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
    "questions": [
+    "C9.S6",
     "C9.S4",
     "C9.S3"
    ],

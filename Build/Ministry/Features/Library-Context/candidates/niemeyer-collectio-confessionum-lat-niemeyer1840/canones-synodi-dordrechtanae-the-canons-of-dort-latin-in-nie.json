@@ -101,7 +101,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It gives teaching under five heads, each with rejected errors, then a conclusion, a sentence on the Remonstrants and the States General's approval.",
+   "statement": "It gives teaching under five heads, the third and fourth treated together, with rejections of errors, then a conclusion, a sentence on the Remonstrants and the States General's approval.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -114,6 +114,11 @@
      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
      "line": 51743,
      "words": "REIECTIO ERRORUM"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 52541,
+     "words": "TERTIUM ET QUARTUM DOCTRINAE CAPUT"
     },
     {
      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
@@ -154,7 +159,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "It is the winning side's verdict: the preface says the cited Remonstrants refused the synod's judgement, so it examined their teaching from their writings, confessions and declarations.",
+   "statement": "It gives the synod's side: the preface says the cited Remonstrants refused the synod's judgement, so it examined their teaching from their writings, confessions and declarations.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -281,7 +286,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The main scan breaks off in First Head article 16, losing articles 17 and 18, and also lacks Second Head article 1 and the end of article 8 and article 9.",
+   "statement": "The main scan drops four stretches: First Head article 16 (end) to 18; Second Head article 1; its article 8 (end) and 9; and Fifth Head article 11 (end) to 15.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -310,6 +315,19 @@
      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
      "line": 52359,
      "words": "libiliter perducendos : hoe est, voluit Deus"
+    },
+    {
+     "line": 45386,
+     "words": "nterim lestatur Scriptura fideles"
+    },
+    {
+     "line": 45391,
+     "words": "REIEGTIO ERRORUM"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 53240,
+     "words": "Tantum autem abest, ut haee perseverantiae"
     }
    ]
   },
@@ -329,6 +347,20 @@
      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
      "line": 52164,
      "words": "Godefridus. Udemannus, Pastor Ecclesiae Ziericzeanae"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "For the synod's history Niemeyer sends readers also to the writings the Remonstrant theologians published against it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3979,
+     "words": "De historia synodi praeter celeberrima"
     }
    ]
   }
@@ -394,7 +426,7 @@
     "C1.S3",
     "C4.S3"
    ],
-   "establishes": "Christ's death is enough to atone for the whole world's sins and the gospel is to be offered to all, yet God willed its saving effect for the elect.",
+   "establishes": "Christ's death is enough to atone for the whole world's sins, and the gospel is to be offered to everyone God sends it to, yet God willed its saving effect for the elect.",
    "limit": "One side's statement on the reach of the atonement. Article 8 breaks off mid-sentence here; finish it in the clearer scan.",
    "read_with": "Clearer scan of the same book: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt, lines 52299-52367."
   },
@@ -443,10 +475,10 @@
   {
    "id": "p6",
    "label": "Believers fall, are kept, and may be assured",
-   "ref": "Fifth Head, arts. 1-15",
+   "ref": "Fifth Head, arts. 1-11",
    "lines": [
     45264,
-    45389
+    45387
    ],
    "anchor": {
     "line": 45314,
@@ -457,7 +489,7 @@
     "C4.S4"
    ],
    "establishes": "The reborn still sin, even gravely like David and Peter, but God keeps and restores them, and they can be sure of this from his promises, not private revelation.",
-   "limit": "The synod's teaching on perseverance; opposing views come in the rejections that follow.",
+   "limit": "The synod's teaching on perseverance. The main scan breaks off within article 11; the rest, to article 15, is in the clearer scan.",
    "read_with": "Clearer scan of the same book: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt, lines 53078-53284."
   },
   {

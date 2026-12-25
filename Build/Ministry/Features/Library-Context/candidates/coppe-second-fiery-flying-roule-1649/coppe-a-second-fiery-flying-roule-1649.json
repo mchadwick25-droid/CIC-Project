@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "coppe-second-fiery-flying-roule-1649/coppe-a-second-fiery-flying-roule-1649",
+ "file": "coppe_second-fiery-flying-roule_1649.txt",
+ "title": "A Second Fiery Flying Roll (1649)",
+ "row_ids": [
+  "coppe_second-fiery-flying-roule_1649--coppe-a-second-fiery-flying-roule-1649"
+ ],
+ "work_lines": [
+  12,
+  1356
+ ],
+ "in_brief": "A 1649 prophetic tract in English, signed 'Auxilium Patris' and catalogued as Abiezer Coppe's. It speaks in God's name against the rich and against church forms, tells of the writer's strange acts among the poor, and calls for all things in common.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The print signs itself 'Auxilium Patris'. The name Abiezer Coppe comes from the archive's catalogue record; the file header says the title page prints no author's name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Per AUXILIUM PATRIS"
+    },
+    {
+     "line": 2,
+     "words": "the title page prints no author's name"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The writer says the Lord's word came to him, telling him to write. Much of the tract then speaks as God in the first person, threatening judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "Word of the Lord came expreſlely to me"
+    },
+    {
+     "line": 108,
+     "words": "charge thee burn it not, tear it not"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page is dated 1649. One story in it is dated Sunday 30 September 1649, and the writer calls this the later end of that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Printed in the Yeer 1649"
+    },
+    {
+     "line": 433,
+     "words": "This was done on the laſt Lox Ds Da y, Septem, 30."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The title page addresses all the inhabitants of the earth, especially the rich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "All the Inhabitants of the earth; ſpecially to the rich ones."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says God has come to recover his corn, wool and flax, which the rich have held back from him in the poor and needy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "come to recover my corn, my wooll, and my flax"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer rejects church forms of many kinds: elderships, pastorships, churches, ordinances and prayers, and 'Spiritualists' who scorn outward ordinances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "Ile overturne, overcurne, overturne"
+    },
+    {
+     "line": 610,
+     "words": "Holinefles, Righteouſacles, Religions of all ſorts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He expects equality and community of goods through 'universal love', which he calls God, and says no material sword or human power can end tyranny and oppression.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 874,
+     "words": "equality, community ,"
+    },
+    {
+     "line": 878,
+     "words": "cut off by marteriall ſword"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "The writer says he has been proclaiming the day of the Lord throughout London and Southwark, and tells of acts done there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 560,
+     "words": "loud voice proclaiming the day of the Lord throughout London"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The tract argues from the Bible throughout, leaning on James 5, Hosea 2, Acts on holding goods in common, and the prophet Ezekiel's strange acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 968,
+     "words": "James 5. 1. to 7."
+    },
+    {
+     "line": 462,
+     "words": "Ezekze! ſeems to be"
+    },
+    {
+     "line": 863,
+     "words": "not ſay that ought that you poſleſle is your 0own"
+    },
+    {
+     "line": 117,
+     "words": "to Gilcover thy lewdneſle"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The first Fiery Flying Roll, held separately in the Library, announces on its title page another flying roll to all the inhabitants of the earth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "With another Flying Roll enfuing",
+     "file": "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The tract is in English, the writer's own prose, with scripture phrases and a Latin signature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "Word of the Lord came expreſlely to me"
+    },
+    {
+     "line": 48,
+     "words": "Per AUXILIUM PATRIS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is machine-read from an Early English Books microfilm scan of the 1649 print, which names no printer. The reading is damaged in many places.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Source: archive.org item bim_early-english-books-1641-1700"
+    },
+    {
+     "line": 8,
+     "words": "written in the autumn of 1649. OCR fair."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The writer says a story reaching between Oxfordshire and Coventry stood in his original copy, but that he chose not to print it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1162,
+     "words": "as between Oxonſhire and Coventrey"
+    },
+    {
+     "line": 1164,
+     "words": "though it be in the original copy"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some speeches belong to the 'well-favoured Harlot' and other figures the writer sets up to answer. Do not quote them as his own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1015,
+     "words": "thou haſt ſpoken of the Wiſdome"
+    },
+    {
+     "line": 1283,
+     "words": "Ay,ſaith the wel-favour'd Harlot"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and imprint, lines 12-83, for where it was printed"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "other held texts, searched for Coppe, Abiezer and Fiery Flying, for any contemporary naming of the author"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God demands the rich man's money for the poor",
+   "ref": "Chap. II",
+   "lines": [
+    158,
+    280
+   ],
+   "anchor": {
+    "line": 181,
+    "words": "Deliver M y money to ſuch as"
+   },
+   "speaker": "The writer, speaking as God",
+   "questions": [
+    "C10.S1",
+    "C10.S3",
+    "C10.S4"
+   ],
+   "establishes": "God is made to demand money for the poor, prisoners, thieves and others, to threaten plagues on those who keep it, and to bid them hold all things common.",
+   "limit": "One prophetic writer of 1649 speaking in God's name; it is a warning and demand, not a record of anyone sharing goods."
+  },
+  {
+   "id": "p2",
+   "label": "The poor man on the road",
+   "ref": "Chap. III",
+   "lines": [
+    281,
+    449
+   ],
+   "anchor": {
+    "line": 290,
+    "words": "who, laſt Lords day Septem"
+   },
+   "speaker": "The writer, narrating; the 'well-favoured Harlot' is a voice within him",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He tells of meeting a ragged, deformed man, hearing prudence argue for a small gift, and at last giving him all his money.",
+   "limit": "His own account, told also as a 'mystery' with a further meaning; no other witness to it is offered here.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Strange acts among beggars and Gypsies",
+   "ref": "Chap. V",
+   "lines": [
+    531,
+    820
+   ],
+   "anchor": {
+    "line": 664,
+    "words": "and drank around on the ground with Gypſeys"
+   },
+   "speaker": "The writer",
+   "questions": [],
+   "establishes": "He recalls confronting the great in the streets, embracing beggars and Gypsies, and claims these 'base things' confound the respectable and their religion.",
+   "limit": "His own report and defence of conduct he knows others find shameful, including kissing and swearing; it shows one man, not a movement's practice.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "The great must bow; community of goods",
+   "ref": "Chap. VI",
+   "lines": [
+    821,
+    976
+   ],
+   "anchor": {
+    "line": 874,
+    "words": "equality, community ,"
+   },
+   "speaker": "The writer, speaking as God and for himself",
+   "questions": [
+    "C10.S1",
+    "C10.S3"
+   ],
+   "establishes": "Rich must bow to poor and no one may call silver, ox or ass their own; crop pests, sheep rot and fires are read as God's judgment.",
+   "limit": "A prophet's reading of events of that year, with a threat; the change is to come by the spirit of love, he says, not by the sword."
+  },
+  {
+   "id": "p5",
+   "label": "Spirit and letter, mystery and history",
+   "ref": "Chap. VII",
+   "lines": [
+    977,
+    1112
+   ],
+   "anchor": {
+    "line": 1048,
+    "words": "The myſtery is mine,"
+   },
+   "speaker": "The writer, answering a figure whose words he quotes first",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "An opposing voice urges keeping to the Bible's mystery and leaving its history; he answers that the mystery is the jewel and the history the cabinet, both his.",
+   "limit": "The advice at lines 1015-1030 is the opponent's, set up to be answered. This is one writer's figure of reading, not a full method.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "What true communion and breaking of bread are",
+   "ref": "Chap. VIII",
+   "lines": [
+    1114,
+    1281
+   ],
+   "anchor": {
+    "line": 1192,
+    "words": "5. The true Communion amongſt mer"
+   },
+   "speaker": "The writer, addressing the 'well-favoured Harlot', whose replies he voices",
+   "questions": [
+    "C7.S2",
+    "C10.S3"
+   ],
+   "establishes": "He says true communion is to hold all things common and to break bread to the hungry, and rejects the bread and wine of parish, Presbyterian and Independent churches.",
+   "limit": "A hostile picture of other churches' practice from one writer; the scan is badly damaged in places, so check the page before quoting."
+  },
+  {
+   "id": "p7",
+   "label": "Lay all down: true levelling",
+   "ref": "Chap. VIII, sections 11-13",
+   "lines": [
+    1283,
+    1356
+   ],
+   "anchor": {
+    "line": 1303,
+    "words": "the true and pure levelling"
+   },
+   "speaker": "The writer, addressing the Harlot and her young man",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "He calls for everything to be cast into a treasury and held in common, and ranks God's 'blood-life-spirit' levelling within people above a weak 'water' levelling, which will still confound the hypocrite.",
+   "limit": "His own terms in a damaged text; the lines do not by themselves show what he thought of any political party or group.",
+   "read_with": "p6"
+  }
+ ]
+}

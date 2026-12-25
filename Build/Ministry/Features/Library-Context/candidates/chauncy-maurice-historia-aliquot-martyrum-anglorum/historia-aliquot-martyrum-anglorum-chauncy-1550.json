@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "chauncy-maurice-historia-aliquot-martyrum-anglorum/historia-aliquot-martyrum-anglorum-chauncy-1550",
+ "file": "chauncy-maurice_historia-aliquot-martyrum-anglorum-lat_1888.txt",
+ "title": "A History of Some English Martyrs, chiefly eighteen Carthusians",
+ "row_ids": [
+  "chauncy-maurice_historia-aliquot-martyrum-anglorum-lat_1888--historia-aliquot-martyrum-anglorum-chauncy-1550"
+ ],
+ "work_lines": [
+  1743,
+  5487
+ ],
+ "in_brief": "A Latin history printed at Mainz in 1550, mainly a London Carthusian's account of how his brothers resisted Henry VIII's supremacy and died, written by one who admits he did not stand with them to the end. The 1888 editor names him Maurice Chauncy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Latin history of English martyrs printed at Mainz: short accounts of Fisher, More, Reynolds and others, then a narrative of eighteen London Carthusians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5921,
+     "words": "HISTORIA ALIQUOT NOSTRI SiECULI MARTYRUM"
+    },
+    {
+     "line": 5949,
+     "words": "PASSIO OCTODECIM CARTUSIANORUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1888 title page says the work was written by a professed monk of the London Charterhouse. The editor names him Maurice Chauncy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 551,
+     "words": "LOKDINIBNSIS CARTDSI£ PROFESSO"
+    },
+    {
+     "line": 1181,
+     "words": "constat D. Mauritium hoc opus brevi tempore confecisse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Some have held that the Mainz Carthusians wrote the short accounts before the Carthusian narrative. The 1888 editor rejects this and assigns them to Chauncy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1232,
+     "words": "assignantur ^ :"
+    },
+    {
+     "line": 1256,
+     "words": "mus Moguntiae fuisse composita, non adverterunt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page of the first edition gives Mainz, printed by Franciscus Behem, 1550.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1777,
+     "words": "MOGUNTIiE FRANCISCUS BEHEM EXCUDEBAT"
+    },
+    {
+     "line": 5486,
+     "words": "Moguntiae apud S. Victorem excudebat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1888 editor reasons that Chauncy wrote the narrative in 1539 and added a few later events, such as Cromwell's execution, afterwards.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1160,
+     "words": "cst ut anno 1539 libellum composuerit"
+    },
+    {
+     "line": 1192,
+     "words": "Domnum sciHcet Mauritium narrationi celeriter expeditte"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Carthusian narrative is addressed to a 'Reverend Father' of the Order, reporting on his sons in London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4684,
+     "words": "usque ad mortem, Reverende Pater"
+    },
+    {
+     "line": 5338,
+     "words": "summa legationis meae, Reverende Pater"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The writer says no one had dared to send news of the deaths while they were watched; now, escaped from danger, he thought it necessary to report them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2623,
+     "words": "nullus ex cognatione nostra"
+    },
+    {
+     "line": 2628,
+     "words": "quoniam eripuit me Deus de laqueo venantium"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer confesses that he went out from among them and 'was not of them', and calls himself unworthy to be counted or praised with the martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2699,
+     "words": "ego vero prodii ex istis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "His epilogue says he did not receive these things from others but was present and found them himself, and was a large part of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5429,
+     "words": "aliis accepi sed prsesens comperi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The account reads events as God's doing: heavenly signs, visions, a miracle at Mass, and early deaths or ruin for those who plotted against the house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4436,
+     "words": "sibilus quidam aurae tenuis"
+    },
+    {
+     "line": 5434,
+     "words": "Quod nemo eorum qui nobis perniciem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin. The 1888 editor calls its style unpolished, and says Havens' 1608 revision removed what Chauncy wrote about himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1360,
+     "words": "in ejus libello reperit, velut abs re alienum"
+    },
+    {
+     "line": 1215,
+     "words": "plificatum certo scimus. Imo ultimam operi manum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1888 Montreuil edition reprints the 1550 first edition, noting any change of weight, and adds its own preface and an appendix on the beatification.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1472,
+     "words": "Nos autem primam Editionem praelo denuo mandavimus"
+    },
+    {
+     "line": 5550,
+     "words": "Placuit Sanctissimo Domino Nostro totius negotii cognitionem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The opening printer's notice and dedicatory letter come from the Mainz publishers, not from the London monk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1786,
+     "words": "TyPOG^iC/iTHUS LECTO^BJ"
+    },
+    {
+     "line": 1814,
+     "words": "EPISTOLA NUNCUPATORIA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor says Chauncy himself at last took the King's oath, later went to Belgium, and died in 1581.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 928,
+     "words": "quam juraverant fratres sui, et ipse in verba Regis juravit"
+    },
+    {
+     "line": 1075,
+     "words": "die 12 Juli! anni i58i"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held scan appears to lack printed pages 29 to 33: page 28 is followed by page 34, so the opening of the Carthusian preface is missing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2610,
+     "words": "esse affixos, quam cum auro gemmisque sepultos"
+    },
+    {
+     "line": 2618,
+     "words": "somno Paternitatem vestram oertiorem reddere"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "1888 editor's preface, lines 883-1470, and the narrative's preface and epilogue, lines 2612-2759 and 5425-5487, for where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a fallen brother writes",
+   "ref": "Carthusian narrative, preface (from page 34)",
+   "lines": [
+    2612,
+    2759
+   ],
+   "anchor": {
+    "line": 2699,
+    "words": "ego vero prodii ex istis"
+   },
+   "speaker": "The writer of the Carthusian narrative",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He explains why no news had been sent, and places himself with Judas and others who began well and did not persevere.",
+   "limit": "A penitent's self-judgment in a devotional style; it is not a neutral account of what he did."
+  },
+  {
+   "id": "p2",
+   "label": "Consent to save the young, or die",
+   "ref": "Chapter IX",
+   "lines": [
+    4240,
+    4339
+   ],
+   "anchor": {
+    "line": 4246,
+    "words": "In principio enim anni Domini 1535"
+   },
+   "speaker": "The writer; the Prior and monks speak as he reports them",
+   "questions": [
+    "C9.S2",
+    "C9.S3"
+   ],
+   "establishes": "When the oath of royal supremacy was ordered, the Prior weighed consenting to spare the younger monks, while the community said they would die.",
+   "limit": "Speeches recalled and shaped by one witness some years later, in praise of the Prior.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Confession, reconciliation and a Mass",
+   "ref": "Chapter IX",
+   "lines": [
+    4340,
+    4478
+   ],
+   "anchor": {
+    "line": 4367,
+    "words": "Melius est nos hic pro culpa"
+   },
+   "speaker": "The writer; the Prior speaks within",
+   "questions": [
+    "C7.S5",
+    "C2.S6"
+   ],
+   "establishes": "The community prepares for death: general confession, each asking pardon of each, then a Mass at which they perceive a gentle sound and sweetness.",
+   "limit": "One community's practice at one crisis; the experience at Mass is the writer's report, read by him as God's work."
+  },
+  {
+   "id": "p4",
+   "label": "Trial and death of the Prior",
+   "ref": "Chapter X",
+   "lines": [
+    4478,
+    4804
+   ],
+   "anchor": {
+    "line": 4624,
+    "words": "Testem invoco omnipotentem"
+   },
+   "speaker": "The writer; the Prior and officials speak as he reports them",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "Refusing to acknowledge the King as supreme head of the Church, the Prior and others are condemned and executed at Tyburn, May 1535.",
+   "limit": "A Carthusian's account honouring his Prior; the officials' words reach us only through it. The passage describes the execution in graphic detail.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p5",
+   "label": "Pressure on the house",
+   "ref": "Chapter XI",
+   "lines": [
+    4870,
+    5018
+   ],
+   "anchor": {
+    "line": 4938,
+    "words": "libros quos habuimus in ceUis"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "He describes years of trouble: secular overseers, hunger, mockery and blows, books taken from the cells, and repeated visits to win consent.",
+   "limit": "A resident's account of one house; the motives he gives the King's men are his own reading of them."
+  },
+  {
+   "id": "p6",
+   "label": "Taking the oath with a secret reservation",
+   "ref": "Chapter XII",
+   "lines": [
+    5019,
+    5254
+   ],
+   "anchor": {
+    "line": 5192,
+    "words": "qualiscumque, licet frivola, excusatio"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The house divides: some swear while telling God privately that they do not consent; ten refuse and are sent to Newgate.",
+   "limit": "The writer offers the excuse and calls it frivolous and no justification. Keep both together.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p7",
+   "label": "Two hanged at York, the house expelled",
+   "ref": "Chapter XIII",
+   "lines": [
+    5255,
+    5345
+   ],
+   "anchor": {
+    "line": 5304,
+    "words": "Infra annum enim, postquam nos consenseramus"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Two monks are hanged in chains at York in 1537, and within a year of consenting the rest are expelled and the house put to other uses.",
+   "limit": "A member of the expelled house with a grievance over a broken promise; the lines do not say how he learned of the York deaths."
+  },
+  {
+   "id": "p8",
+   "label": "Thomas More on the king as head",
+   "ref": "Account of More's captivity and death",
+   "lines": [
+    2172,
+    2403
+   ],
+   "anchor": {
+    "line": 2318,
+    "words": "rum ab Ecclesia probatorum reperi scriptum quod laicus"
+   },
+   "speaker": "Thomas More as the account reports him; officials and More speak in turn",
+   "questions": [
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "More is reported saying a layman cannot be head of the spiritual order, and that general councils and Christendom stand against one realm's statute.",
+   "limit": "A report of a trial printed by Catholics on the Continent; its authorship is disputed and the writer of it need not have heard the words."
+  }
+ ]
+}

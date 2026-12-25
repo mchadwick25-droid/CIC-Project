@@ -11,7 +11,7 @@
   34,
   11800
  ],
- "in_brief": "Smotrycki defends his journey to the East in 1623-24, says false brethren slandered it, and argues to the Ruthenian nation for unity with the Western Church. Considerations on six differences between East and West follow. The held scan is badly garbled, so check wording against page images.",
+ "in_brief": "Smotrycki defends his journey to the East in 1623-24, says false brethren slandered it, and argues to the Ruthenian nation for unity with the Western Church. Considerations on six differences between East and West follow. Later writers say a Kyiv synod made him renounce it. The held scan is badly garbled, so check wording against page images.",
  "claims": [
   {
    "id": "c1",
@@ -67,7 +67,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "It is addressed to the Ruthenian nation, clergy and lay, and dedicated to Tomasz Zamoyski; a preface speaks to the reader.",
+   "statement": "It is addressed to the Ruthenian nation, clergy and lay, and dedicated to Zamoyski, the Polish Crown's vice-chancellor; a preface speaks to the reader.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -80,6 +80,10 @@
      "words": "e lafnie Wielmoznemu Panu,"
     },
     {
+     "line": 111,
+     "words": "Podcanclerzemu Koronne"
+    },
+    {
      "line": 276,
      "words": "Czytelnikowi łafkawemu."
     }
@@ -88,7 +92,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The title presents it as a defence of his eastern journey of 1623-24, which false brethren had slandered in speech and writing.",
+   "statement": "The title presents it as a defence of his eastern journey of 1623-24, slandered by false brethren. Inside he says the errors of recent Ruthenian writers drove him to make the journey.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -99,6 +103,10 @@
     {
      "line": 61,
      "words": "flownie y ná pifmie [potwaroney"
+    },
+    {
+     "line": 5748,
+     "words": "TE BLEDY PRZYMYVSILYMIE NA"
     }
    ]
   },
@@ -143,7 +151,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He writes for unity with Rome, saying the Western Church, which calls the Eastern and especially the Ruthenian Church to union, is not in heresy.",
+   "statement": "He writes for unity with Rome. He asks Ruthenians to weigh the differences and see that the Western Church, which has long called them to union, is not in heresy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -160,7 +168,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The differences listed include the Spirit's procession from the Son, unleavened bread, the state of the just after death and the Roman bishop's primacy.",
+   "statement": "The six differences are the Spirit's procession from the Son, purgatory, unleavened bread, the blessedness of the just after death, the Roman bishop's primacy, and communion in one kind.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -171,6 +179,11 @@
     {
      "line": 7946,
      "words": "wyznania fiórfeńfiwa Zufłua"
+    },
+    {
+     "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+     "line": 3405,
+     "words": "nione sub una specie, demum"
     }
    ]
   },
@@ -224,8 +237,8 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The book is in Polish, with scripture and church writers often quoted in Latin.",
-   "basis": "text",
+   "statement": "The book is in Polish, with scripture and church writers often quoted in Latin. Susza, his Uniate biographer, says he first wrote it in Ruthenian and then had it put into Polish.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -235,6 +248,11 @@
     {
      "line": 1103,
      "words": "Bażem głuchy ná owe"
+    },
+    {
+     "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+     "line": 3513,
+     "words": "eumdem laborem, e ruthenico stylo polonice ver"
     }
    ]
   },
@@ -254,12 +272,54 @@
      "words": "fetched directly by the library/source-research thread"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Among the writers he condemns is Theophil Ortholog, author of the 1610 Lament. Susza says this was Smotrycki's own pen name, so here he attacks his own earlier book.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1754,
+     "words": "olog Theophil Drebolog"
+    },
+    {
+     "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+     "line": 3274,
+     "words": "assumptum Theophili"
+    },
+    {
+     "file": "smotrycki_threnos-pol_1610.txt",
+     "line": 1,
+     "words": "Threnos To iest Lament"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Susza, a Uniate, says a Kyiv synod made him renounce this book under threats in August 1628. Mouravieff, a Russian Orthodox historian, says he did public penance there, then returned to the union.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+     "line": 4066,
+     "words": "tremebundo graphio subscripsit"
+    },
+    {
+     "file": "mouravieff_history-of-the-church-of-russia_blackmore1842.txt",
+     "line": 8197,
+     "words": "public  penance  in  the  church"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "relationship",
-   "looked_in": "how his opponents answered this book: title page, preface and the closing pages, lines 34-420 and 11600-11800"
+   "looked_in": "the opponents' own printed replies to this book: the list of held files, and Likowski's bibliography, which names Muzylowski's Antidotum of 1629"
   }
  ],
  "passages": [
@@ -294,8 +354,7 @@
    },
    "speaker": "Smotrycki, first voicing a reader's objection",
    "questions": [
-    "C14.S4",
-    "C6.S1"
+    "C14.S4"
    ],
    "establishes": "Answering the charge that he had no cause to go, he says that as bishop he did not know what he believed, and that a bishop must teach others.",
    "limit": "A retrospective self-defence, shaped to justify the journey; the damaged OCR makes single phrases unreliable."
@@ -314,11 +373,11 @@
    },
    "speaker": "Smotrycki, reporting and page-citing his opponents' books",
    "questions": [
+    "C6.S2",
     "C3.S5",
-    "C7.S2",
-    "C6.S5"
+    "C7.S2"
    ],
-   "establishes": "He lists what he takes from Stefan Zyzani on the souls after death and from Philalet against transubstantiation and priestly authority, as errors.",
+   "establishes": "He lists as errors what he takes from Stefan Zyzani on where souls go after death, and from Philalet against transubstantiation, priestly authority, and the primacy of Peter and Rome.",
    "limit": "Hostile summaries by their critic. Do not use them as the opponents' own words without checking those books."
   },
   {
@@ -378,12 +437,12 @@
     "C6.S2"
    ],
    "establishes": "He argues that Christ is the invisible head of the Church and Peter a visible second head, and that Christ's charge to Peter passes to his successors.",
-   "limit": "One side's argument in 1628; the text gives no reply from the other side here."
+   "limit": "One side's argument in 1628, on a point that divided the churches; the opposing case must be read elsewhere."
   },
   {
    "id": "p7",
    "label": "Patriarch Cyril's letter used for union",
-   "ref": "Considerations, end",
+   "ref": "Considerations on the fifth difference, near its end",
    "lines": [
     10773,
     10935
@@ -398,7 +457,7 @@
     "C6.S4"
    ],
    "establishes": "Smotrycki quotes Cyril as honouring the See of Peter and saying East and West share one faith, and urges the Ruthenians to hear their own patriarch.",
-   "limit": "An older letter chosen and framed by Smotrycki; the quotation does not show how Cyril stood in 1628."
+   "limit": "An older letter, chosen, framed and interrupted by Smotrycki's own comments; the quotation does not show how Cyril stood in 1628."
   },
   {
    "id": "p8",
@@ -417,7 +476,7 @@
     "C13.S5",
     "C7.S5"
    ],
-   "establishes": "He lists shared beliefs and practices, such as the Trinity, seven sacraments, saints, images, monastic vows, confession and prayer hours, against Protestants.",
+   "establishes": "He lists beliefs and practices that he says Ruthenians and Romans share, such as the Trinity, seven sacraments, saints, relics, images, monastic vows, confession and prayer hours, against those he calls heretics.",
    "limit": "A polemical comparison that stresses agreement; it describes what he says both sides hold, not every believer's practice."
   }
  ]
