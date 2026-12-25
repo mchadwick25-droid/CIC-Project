@@ -8,6 +8,26 @@ H=json.load(open(O/'scripts/held.json'))   # key -> [status, [files], note]
 fi={}; 
 for x in rows('findings.jsonl'): fi.setdefault(x['item'],[]).append(x['severity'])
 ok={x['item']:x for x in rows('examined-correct.jsonl')}
+# Stories checked against something other than the primary text they name (a later history, or another witness)
+LATER={'plymouth-brethren-and-dispensational-formation#1','the-sunday-school-and-bible-institute-movement#0','japanese-christianity-hidden-emergence-meiji#0','church-of-the-east-chaldean-consolidation#0','catholic-church-long-nineteenth-century#2','orthodoxy-under-the-ottomans-1650-1821#1','coptic-revival-under-cyril-iv#1','haitian-church-rupture-to-concordat#0','the-optina-elders-and-russian-ascetic-renewal#0','the-moravian-church-at-herrnhut#0','philippine-catholicism-era-8#0','philippine-catholicism-era-8#1','russian-church-nikon-to-holy-synod#0','early-american-unitarians-universalists#0','restoration-georgian-church-of-england#1','nineteenth-century-quakerism-separations#0','taiping-heavenly-kingdom#0'}
+AUTO='Checked. The named text, or a full printing of it, was opened.'
+used={}
+for x in rows('findings.jsonl')+rows('examined-correct.jsonl'):
+    if x.get('source_file'): used.setdefault(x['item'],[]).append(x['source_file'].split('/')[-1])
+for k,fs in used.items():
+    if k not in H or H[k][0]=='not_held':
+        H[k]=['uncertain' if k in LATER else 'held',sorted(set(fs)),'The named text is not held. Checked against another account, named here.' if k in LATER else AUTO]
+import glob
+for l in open(O/'scripts/held_more.txt'):
+    if '|' not in l: continue
+    k,st,fs,note=l.rstrip('\n').split('|')
+    if k in used: continue
+    fl=[]
+    for g in fs.split(';'):
+        if g: 
+            hit=[Path(p).name for p in glob.glob(str(R/'cic/texts'/g))]; assert hit,(k,g); fl+=hit
+    assert k in S,k
+    H[k]=[st,fl,note or 'No file found by title, author and names in the story.']
 out=[]
 for k,(era,s) in S.items():
     if era<6: continue

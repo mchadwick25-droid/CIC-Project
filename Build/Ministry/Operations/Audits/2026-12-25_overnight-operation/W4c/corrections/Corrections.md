@@ -387,3 +387,613 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Source: `cic/texts/unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890.txt`, lines 7424-7434: “Trvala ta poprava od páté hodiny ranní až do hodiny desáté”
 - Also: In the text, “worked for four hours with four swords” should be “worked from five to ten in the morning; twenty-four were beheaded and three hanged”.
 - Confidence: Documented
+
+## Era 8
+
+### The Bill of Sale John Woolman Wrote, and the One He Refused
+`the-quakers-religious-society-of-friends#2`
+
+**W4c-044, major** (text). Two or three events are run together. The young man asked for a deed for a slave given to his wife. Woolman refused, the man said keeping slaves did not sit easily with him, and they parted; no freeing is mentioned. The wills came years later, with other men, and it was those men who agreed to free people.
+
+- Now: “Not long afterwards a young man of the meeting asked him to write a will conveying a slave to his children, and Woolman declined, told him why, and the young man went away and, Woolman says, later freed her.”
+- Replace with: “Some time afterwards a young man of the meeting asked him to write a deed for a slave, and Woolman declined and told him why. The young man said that he was not easy about it himself, but that she had been given to his wife. Years later, when a neighbor asked him to put a young woman into his will as property, Woolman refused that part, and the man agreed to set her free.”
+- Source: `cic/texts/woolman_journal-and-essays_gummere1922.txt`, lines 10108-10124; 10748-10760; 11038-11072: “I told him I was not easie to write it … but that the slave being a gift made to his wife, he had accepted of her”
+- Confidence: Documented
+
+**W4c-045, major** (text). Woolman gives other reasons. He came to think that dyes were harmful and helped to hide dirt, and he gave them up as a custom he judged wrong. Slave-made sugar was a separate refusal.
+
+- Now: “He wore undyed clothes because dyes were made by slaves”
+- Replace with: “In his last ten years he wore undyed clothes, because he thought dyes harmful and wasteful, and he refused sugar because it was made by slaves”
+- Source: `cic/texts/woolman_journal-and-essays_gummere1922.txt`, lines 14148-14192; 4956-4990; 7954-7960: “Though I was thus Setled in my mind in relation to hurtfull dies”
+- Also: The editor adds the labor of dyeing and cleanliness as his reasons.
+- Confidence: Documented
+
+**W4c-046, minor** (text). The travels begin in 1746, but the editor dates the walking journeys to the 1760s, first in Maryland.
+
+- Now: “journeys on foot through the slaveholding meetings of Maryland, Virginia and North Carolina from 1746”
+- Replace with: “journeys from 1746 through the slaveholding meetings of Maryland, Virginia and North Carolina, some of the later ones on foot”
+- Source: `cic/texts/woolman_journal-and-essays_gummere1922.txt`, lines 6345-6360: “The following summer he took the Western Shore in the same manner on foot”
+- Confidence: Documented
+
+### The Count on St Thomas, 1739
+`the-moravian-church-at-herrnhut#0`
+
+**W4c-047, major** (text). Spangenberg says they were in prison because they refused to swear an oath in a case of theft. The marriage was a second complaint, raised while Zinzendorf was there. The Reformed minister objected to the baptisms.
+
+- Now: “were in jail on a charge concerning the legality of that marriage and of Martin's ordination”
+- Replace with: “had been in jail for three months, because they would not swear an oath in a case of theft. The authorities also refused to accept Freundlich’s marriage, which Martin had performed”
+- Source: `cic/texts/spangenberg_life-of-zinzendorf_jackson1838.txt`, lines 13363-13385; 13440-13450: “The brethren were required, in consequence, to take an oath, but on their declining it … they were imprisoned from week to week”
+- Still uncertain: Spangenberg was read in a shortened English version of 1838. Oldendorp’s own chapters on the mission are not in the Library: the held volume covers the islands and their people.
+- Confidence: Widely Accepted
+
+**W4c-048, minor** (text). The English Spangenberg says a house and small plantation were bought during this visit, in February 1739. It does not mention people bought with it.
+
+- Now: “The mission itself had bought a plantation, with the people on it, the year before”
+- Replace with: “The mission had also bought a small plantation at about this time”
+- Source: `cic/texts/spangenberg_life-of-zinzendorf_jackson1838.txt`, lines 13478-13490: “Before his departure, a house and a small plantation were purchased for the use of the mission”
+- Still uncertain: The purchase of people is documented in other works. The date and the sale should be checked in Oldendorp’s mission volume before any change.
+- Confidence: Contested
+
+### White Gutters on Black Cheeks
+`the-methodist-revival#0`
+
+**W4c-049, major** (text). The famous “white gutters” passage is not in the Journals as Whitefield printed them. The entries for February and March 1739 were read; they speak of silence, attention and tears, but not of this. It reached print later, in John Gillies’s memoir of him.
+
+- Now: “and wrote in his journal of the effect on men who had never been preached to”
+- Replace with: “and later described the effect on men who had never been preached to”
+- Source: `cic/texts/whitefield_two-first-parts-of-his-life-with-journals_1756.txt`, lines 5780-5800; 5970-6035; 6301-6345; 6440-6500: “I went upon a Mount and spake to as many as came to hear ; I believe there were upwards of two hundred.”
+- Still uncertain: That Gillies is the source rests on general knowledge; his memoir is not in the Library. The teaser’s “he writes that he could see” can stay.
+- Confidence: Documented
+
+**W4c-050, minor** (text). The Journal says “upon a Mount” at Kingswood. Hanham Mount is named only for a later sermon, in March, when he stood on a table.
+
+- Now: “stood on a mound at Hanham Mount and preached to about two hundred of them”
+- Replace with: “stood on a mount and preached to about two hundred of them”
+- Source: `cic/texts/whitefield_two-first-parts-of-his-life-with-journals_1756.txt`, lines 5785-5790; 6322-6326: “Then hasted to Hannam Mount, three Miles from the City, where the Colliers live altogether”
+- Confidence: Documented
+
+### The Printer Marched to Valley Forge
+`radical-pietism-and-the-brethren-dunkers-ephrata#1`
+
+**W4c-052, major** (text). He was taken before the British left. His own account puts the arrest in May 1778, and his release on 30 May forbade him to go home “during the stay of the enemy in this State”. The British left Philadelphia in June.
+
+- Now: “On the night of 24 May 1778, after the British withdrawal, a party of Continental soldiers took him from his bed”
+- Replace with: “On a night late in May 1778, while the British still held Philadelphia, a party of Continental soldiers took him from his bed”
+- Source: `cic/texts/brumbaugh_history-german-baptist-brethren_1899.txt`, lines 14996-15002; 15044-15050: “not to return to Germantown during the stay of the enemy in this State”
+- Also: He adds that he had moved to Philadelphia in October 1777 and had come home only the day before.
+- Still uncertain: The printed account says “the second day of May” for his return, probably a slip for the twenty-second or twenty-third, since he reached the camp on the 26th.
+- Confidence: Documented
+
+**W4c-053, major** (text). It was seized after his release. Officers came on 27 July 1778 and put him out of the house on the 30th.
+
+- Now: “His property had already been seized under the treason laws”
+- Replace with: “Two months later his property was seized under the treason laws”
+- Source: `cic/texts/brumbaugh_history-german-baptist-brethren_1899.txt`, lines 15053-15105: “there lived quietly until the 27th of July, when Colonel Smith and Colonel Thompson came to my house”
+- Confidence: Documented
+
+### Ephrata Nurses the Army
+`radical-pietism-and-the-brethren-dunkers-ephrata#2`
+
+**W4c-055, major** (caveat). The Chronicon gives only one line: a large prayer-house became a hospital in the war and was never restored. The fever, the deaths and the burials rest on the later historians.
+
+- Now: “The Chronicon Ephratense (1786) and the community's later historians supply the account”
+- Replace with: “The Chronicon Ephratense (1786) says only that a prayer-house was turned into a hospital and never restored. The rest comes from the community’s later historians”
+- Source: `cic/texts/lamech-agrippa_chronicon-ephratense_hark1889.txt`, lines 5650-5655: “being converted into a hospital during the war of the Americans, after which it was never restored again”
+- Also: The whole English text was searched for hospital, soldier, fever, sick and wounded.
+- Confidence: Documented
+
+### Mother Ann in the Albany Jail
+`shakers#0`
+
+**W4c-060, major** (text). The Testimonies say she was sent down in the middle of August. They say Clinton told the elders he had not known there was such a woman in prison, and freed her at once. They do not say he looked for evidence.
+
+- Now: “In the autumn she was moved to Poughkeepsie, out of the way, and held there until December, when Governor George Clinton, who had found no evidence of treason, ordered her released.”
+- Replace with: “In the middle of August she was sent down the Hudson to Poughkeepsie, and held there until December. The Shakers say that when the elders went to Governor George Clinton, he told them he had not known that she was in prison, and freed her at once.”
+- Source: `cic/texts/shakers_testimonies-of-mother-ann-lee-and-the-elders_bishop-wells1888.txt`, lines 3068-3073; 3228-3245: “he did not know there was such a woman in prison; that if he had known it she should have been released before”
+- Still uncertain: The Commissioners’ minutes are not in the Library.
+- Confidence: Documented
+
+### The Synod in the Quarry
+`church-of-the-desert-huguenots#1`
+
+**W4c-062, major** (teaser). Court was the young man there. The company included Bonbonnoux, a survivor of the Camisard bands, whose war had ended ten years before. He was past forty.
+
+- Now: “none of them ordained, the oldest twenty-five”
+- Replace with: “none of them ordained, led by a man of about twenty”
+- Source: `cic/texts/french-reformed-synods_synodes-du-desert-t1-fra_hugues1885.txt`, lines 985-1000: “derniers débris comme Bonbonnoux des bandes Camisardes”
+- Still uncertain: Bonbonnoux’s age rests on general knowledge (born 1673); the source shows only that he had fought in the war.
+- Confidence: Documented
+
+### The Sabbath Morning Joseph Hawley Cut His Throat
+`the-evangelical-awakening-in-new-england#0`
+
+**W4c-051, minor** (text). Both sentences are Edwards’s, but the story joins them in the wrong order. Satan “more let loose” comes before the death, which was “the first instance” of it. The words about the Spirit withdrawing from all parts of the country come later, after the other cases.
+
+- Now: “and did not hide it: after this, he wrote, ‘the Spirit of God not long after this time appeared very sensibly withdrawing’, and ‘Satan seemed to be more let loose, and raged in a dreadful manner’”
+- Replace with: “and did not hide it. In the latter part of May, he wrote, the Spirit began to withdraw, and ‘Satan seemed to be more let loose, and raged in a dreadful manner’. Hawley’s death was the first sign of it”
+- Source: `cic/texts/edwards_faithful-narrative-of-the-surprising-work-of-god_1737.txt`, lines 8199-8214; 8425-8450: “In the latter part of May, it began to be very sensible that the Spirit of God was gradually withdrawing from us, and after this Time Satan seemed to be more let loose, and raged in a dreadful manner. The first Instance wherein it appeared, was a Person’s putting an end to his own Life”
+- Still uncertain: The scan of the 1737 printing is poor. Edwards does not name Hawley.
+- Confidence: Documented
+
+### Eight in the Eder, and the Name Never Told
+`radical-pietism-and-the-brethren-dunkers-ephrata#0`
+
+**W4c-054, minor** (text). The account by Mack’s son says they left no record of the month, the day or the week. “Early in August” is a later estimate.
+
+- Now: “Early in August 1708 eight of them”
+- Replace with: “In 1708, probably in August, eight of them”
+- Source: `cic/texts/mack-alexander_writings-bilingual_columbiana1860.txt`, lines 1922-1930: “But of the month of the year, or the day of the month or week, they have left no record.”
+- Also: The “when” line and the caveat need the same change.
+- Confidence: Dominant Modern Reconstruction
+
+### The Manuscripts at the Skete of St Basil
+`the-hesychast-revival-paisius-and-the-philokalia#0`
+
+**W4c-056, minor** (text). Paisius does not name Vatopedi here. The monk said they had heard of the books at home in Caesarea, had learned the old Greek at much cost, and had found the texts “in some monasteries”.
+
+- Now: “the monk who kept it told him the skete had copied the fathers from the library of Vatopedi, where the old books lay unread”
+- Replace with: “the monk who kept it told him that they had learned the old Greek at much cost, had found such books in some of the monasteries, and were copying them”
+- Source: `cic/texts/paisius-velichkovsky_zhitie-i-pisaniia-chu_optina1847.txt`, lines 10215-10242: “въ нѣкоторыхъ обителехъ обрѣтше таковыя книги, преписуютъ”
+- Also: The reason given for the neglect is that few Greeks could still read the learned language.
+- Confidence: Documented
+
+### Agnes Beaumont Rides behind Mr Bunyan
+`the-baptists#1`
+
+**W4c-057, minor** (text). The barn was on Friday night. She held out all Saturday and gave way on Sunday night. Her father died late on Tuesday.
+
+- Now: “she spent the night in the barn, praying, and the next day gave way, promised not to go without his leave, and was let in”
+- Replace with: “she spent the night in the barn, praying. She refused all the next day. On Sunday night she gave way, promised not to go without his leave, and was let in”
+- Source: `cic/texts/james-samuel_abstract-of-the-gracious-dealings-of-god_1760.txt`, lines 5916; 6012-6035; 6060-6062; 6458-6463: “This was Lord’s day night, and a black night it was to me.”
+- Confidence: Documented
+
+**W4c-058, minor** (text). The surgeon looked at the body but would not open it, though she asked him to. He said there was no need.
+
+- Now: “the men who examined the body found nothing”
+- Replace with: “the surgeon saw no reason to suspect her, and would not open the body, though she asked him to”
+- Source: `cic/texts/james-samuel_abstract-of-the-gracious-dealings-of-god_1760.txt`, lines 6566-6592: “therefore pray be pleased to open my father. This he declined, saying, there was no need for it”
+- Confidence: Documented
+
+### George Liele Indentures Himself to Reach Jamaica
+`the-baptists#2`
+
+**W4c-059, minor** (text). Liele says he came “partly obliged … as an indented servant, for money I owed him”, and that Kirkland had earlier helped to free him from jail. He does not say the debt was for the passage.
+
+- Now: “indentured himself to a British officer, Colonel Moses Kirkland, to pay their passage to Jamaica”
+- Replace with: “went to Jamaica as an indentured servant to a British officer, Colonel Kirkland, to whom he owed money and who had once helped to get him out of jail”
+- Source: `cic/texts/rippon_baptist-annual-register-1790-1793_1793.txt`, lines 26806-26820: “I was partly obliged to come to Jamaica, as an indented servant, for money I owed him”
+- Confidence: Documented
+
+### The Night at Pont-de-Montvert
+`camisard-prophetism#0`
+
+**W4c-061, minor** (text). Court gives 12 August as the day he was executed, after a trial at Florac.
+
+- Now: “Esprit Séguier, a prophet who had led the party, was taken on 12 August”
+- Replace with: “Esprit Séguier, a prophet who had led the party, was caught, tried, and executed on 12 August”
+- Source: `cic/texts/court-antoine_histoire-des-troubles-des-cevennes-t1-fra_1819.txt`, lines 3766-3790: “qui fut exécuté le samedi 12 août”
+- Also: Move “asked at his trial” so that it still follows.
+- Confidence: Documented
+
+### ‘Pure as Angels, Proud as Devils’
+`port-royal-jansenism#1`
+
+**W4c-063, minor** (text). The nuns’ own printed Relations record the words more than once, and the proud one is Lucifer. The devils belong to a second phrase, about stubbornness. The title carries the same slip.
+
+- Now: “‘as pure as angels and as proud as devils’”
+- Replace with: “‘as pure as angels and as proud as Lucifer’ (and in the title: ‘Pure as Angels, Proud as Lucifer’)”
+- Source: `cic/texts/port-royal_divers-actes-lettres-relations-fra_1724.txt`, lines 16700-16704; 16863-16867: “vous êtes pures comme des Anges & orgueilleuses comme Lucifer … superbes comme Lucifer & opiniâtres comme des démons”
+- Still uncertain: The shorter form with “devils” is common in later histories; the record printed from the community has “Lucifer”.
+- Confidence: Documented
+
+### Seventy-Seven Signatures at Great East Cheap
+`swedenborgian-new-church#1`
+
+**W4c-064, minor** (caveat). The printed minutes in the Library carry about a dozen signatures. The roll of about seventy-seven, with the Blakes, is a separate record. A reader who opens the printed minutes will not find them.
+
+- Now: “The Conference minutes with the signatures survive”
+- Replace with: “The Conference’s printed minutes survive, with a short list of signatures; the longer roll that carries the Blakes’ names is a separate manuscript”
+- Source: `cic/texts/new-jerusalem-church_minutes-of-the-first-general-conference_hindmarsh1789.txt`, lines 2385-2425: “The printed list of signers, about a dozen names including Peckitt, Beatson, Nordenskiold and Wadström”
+- Still uncertain: The manuscript roll was not seen. Its location should be cited before this wording is used.
+- Confidence: Documented
+
+## Era 9
+
+### New Lebanon, 1827: The Old Revivalists Try to Stop the New
+`the-second-great-awakening-and-camp-meeting-worl#1`
+
+**W4c-065, blocking** (text). The evidence is the other way round. Beecher is the one who told the story, in his own biography. Finney says that he does not remember it.
+
+- Now: “and Beecher, according to Finney's later memory, told him that if he came to Connecticut Beecher would meet him at the state line and call out the artillery. Beecher denied it.”
+- Replace with: “and Beecher, by his own later account, told Finney that if he came to Connecticut he would meet him at the state line and call out all the artillerymen. Finney wrote that he did not remember it.”
+- Source: `cic/texts/finney_memoirs-of-rev-charles-g-finney_1876.txt`, lines 9728-9736: “I do not remember this; but, as Dr. Beecher does, let it illustrate the spirit of his opposition.”
+- Also: Finney quotes the words from Beecher’s biography.
+- Confidence: Documented
+
+**W4c-066, major** (caveat). The remark comes from Beecher’s autobiography, as quoted by Finney. Finney does not deny it; he says he does not remember it.
+
+- Now: “Beecher's own autobiography gives a different account of his part. The artillery remark is contested and is reported as such.”
+- Replace with: “The artillery remark comes from Beecher’s own autobiography; Finney quotes it and says he does not remember hearing it.”
+- Source: `cic/texts/finney_memoirs-of-rev-charles-g-finney_1876.txt`, lines 9728-9736: “as Dr. Beecher does”
+- Confidence: Documented
+
+### The Morning at Bagumbayan
+`philippine-catholicism-gomburza-to-aglipay#0`
+
+**W4c-092, blocking** (text). The named Spanish source prints the archbishop’s pastoral letter, dated two days after the execution. It calls the priests accomplices and hidden instigators who had betrayed God and their country. The story must tell the reader this, because it says the reverse of what the refusal suggests.
+
+- Now: “The archbishop, asked to degrade them from the priesthood, refused, saying he saw no proof of their guilt”
+- Replace with: “The archbishop is said to have refused to degrade them from the priesthood; yet two days after they died he issued a pastoral letter that condemned native priests as accomplices in the revolt”
+- Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24838-24905: “algunos extraviados sacerdotes del clero indígena, haciendo traición á Dios, á su conciencia y á su patria, aparecían como cómplices de esta jornada sangrienta é instigadores escondidos de tan execrable rebelión”
+- Still uncertain: The refusal is reported in Filipino accounts that are not held. It is not in Montero y Vidal.
+- Confidence: Contested
+
+**W4c-093, major** (text). The accounts do not agree. The named Spanish source says that Zamora was in great distress and wept bitterly, with Burgos, when the sentence was read. It says nothing of madness. The teaser repeats the claim.
+
+- Now: “The accounts agree on the three men. Gómez went to the garrotte calmly; Zamora, who had lost his mind in prison, sat down without seeming to know where he was”
+- Replace with: “The accounts differ. All say that Gómez was calm. The Filipino tradition says that Zamora had lost his mind in prison; the Spanish historian Montero y Vidal says that he wept bitterly”
+- Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24805-24822: “El P. Burgos iba densamente pálido; el P. Zamora afligidísimo … Burgos y Zamora lloraban amargamente”
+- Confidence: Contested
+
+### ‘Do You Love God?’
+`alaskan-mission-herman-veniaminov#0`
+
+**W4c-096, blocking** (teaser). The question was not put to Yanovsky. Herman asked it of the captain and some twenty-five officers of a visiting frigate, who had invited him to dinner. Yanovsky says that the captain told him about it.
+
+- Now: “The monk asks him whether he loves God, and the governor, forty-six years later, is still answering.”
+- Replace with: “The monk wins him over in long evening talks. The governor also writes down what Herman asked a table of naval officers: did they love God?”
+- Source: `cic/texts/valaam_ocherk-iz-istorii-amerikanskoi-pravoslavnoi-missii-rus_1894.txt`, lines 2395-2445: “Один раз пригласили его обедать на фрегат, пришедший из С.-Петербурга, с капитаном Г. … Мне сам капитан Г. это рассказывал”
+- Confidence: Documented
+
+**W4c-097, blocking** (text). This joins two separate scenes. In Yanovsky’s letter Herman came to him, every evening, through storm and snow, and walked home alone after midnight. The dinner with the officers took place on a frigate and reached Yanovsky from its captain.
+
+- Now: “and he went to Spruce Island to see the old man the Aleuts spoke of. He wrote down what happened in 1865, at the end of his life. Herman asked the officers at table whether they loved God”
+- Replace with: “and he wrote down in 1865, at the end of his life, how the old monk changed him. Herman came to him every evening and talked until midnight, then walked home alone in any weather. Yanovsky also recorded a story he had from the captain of a visiting frigate. Herman, invited to dinner, asked the officers whether they loved God”
+- Source: `cic/texts/valaam_ocherk-iz-istorii-amerikanskoi-pravoslavnoi-missii-rus_1894.txt`, lines 2318-2375; 2395-2445: “то он каждый день приходил ко мне к вечернему чаю, и мы до полночи, а иногда и за полночь, с ним беседовали”
+- Confidence: Documented
+
+**W4c-098, major** (text). It was Herman who came to Yanovsky’s house.
+
+- Now: “Yanovsky stayed for weeks of evening conversations”
+- Replace with: “After many such evenings Yanovsky”
+- Source: `cic/texts/valaam_ocherk-iz-istorii-amerikanskoi-pravoslavnoi-missii-rus_1894.txt`, lines 2340-2352: “Ночевать он никогда не оставался”
+- Confidence: Documented
+
+### Roberts Leaves Nanjing
+`taiping-heavenly-kingdom#1`
+
+**W4c-101, blocking** (caveat). The caveat leaves out the main point. Roberts himself drew back within three months: he wrote that the boy had since been seen to show signs of life. A pamphlet of the time reported that he now said the boy was beaten, “as I thought, to death”. Another writer said the boy was seen alive.
+
+- Now: “the incident with the servant is his account alone, and Hong Rengan's confession of 1864 does not mention it”
+- Replace with: “the killing of the servant is his account alone, and he partly withdrew it: in April 1862 he wrote that he had been told the boy showed signs of life afterwards, and others said that the boy was alive”
+- Source: `cic/texts/lindley_ti-ping-tien-kwoh-v2_1866.txt`, lines 6920-7000: “But as to that boy, I have since been told that he evinced indications of life after he was dragged out, by one who saw him.”
+- Still uncertain: Lindley was a partisan of the Taiping, but he quotes Roberts’s letter from the British Blue Book.
+- Confidence: Documented
+
+**W4c-102, major** (text). This accuses a named man of murder on a report that the accuser later weakened. The text needs the doubt, not only the caveat.
+
+- Now: “Hong Rengan in a rage killed one of his servants before his eyes”
+- Replace with: “Hong Rengan in a rage struck down one of his servants before his eyes, and Roberts took him for dead; later he admitted that the boy might have lived”
+- Source: `cic/texts/lindley_ti-ping-tien-kwoh-v2_1866.txt`, lines 6920-7000: “I have since been told that he evinced indications of life”
+- Confidence: Documented
+
+### The Exercises at Cane Ridge
+`the-second-great-awakening-and-camp-meeting-worl#0`
+
+**W4c-067, major** (text). The story says that Stone set this down. He did not. He says the head jerked so fast that the features of the face could not be made out. The whip-like hair belongs to other writers.
+
+- Now: “in which the head snapped back and forth so violently that a woman's hair cracked like a whip”
+- Replace with: “in which the head jerked backward and forward so quickly that the features of the face could not be made out”
+- Source: `cic/texts/stone_biography-of-elder-barton-warren-stone_rogers1847.txt`, lines 2189-2330: “Stone on the jerks: the head moved so quickly that the features of the face could not be distinguished”
+- Still uncertain: The image of hair cracking like a whip is found in later recollections of the frontier; no source for it was opened.
+- Confidence: Documented
+
+**W4c-068, major** (caveat). Stone died in November 1844. The book was published in 1847 by John Rogers, who finished it.
+
+- Now: “Stone's account was written in 1847 from memory”
+- Replace with: “Stone’s account was written from memory near the end of his life, and published in 1847, three years after his death,”
+- Source: `cic/texts/stone_biography-of-elder-barton-warren-stone_rogers1847.txt`, lines title page; 2129-2330: “The Biography of Eld. Barton Warren Stone, written by himself: with additions and reflections by Elder John Rogers (1847)”
+- Confidence: Documented
+
+### The Voice in the Church at Annan
+`catholic-apostolic-church-irvingites#0`
+
+**W4c-079, major** (text). The named source says that Dow was a minister of the Church of Scotland, lately of Irongray, near by. That makes the scene sharper: one of the presbytery’s own kind spoke. It does not call the voice unearthly; it says that in the dark nobody could tell where it came from.
+
+- Now: “David Dow, an elder from Irving's London congregation, cried out in a voice the witnesses called unearthly”
+- Replace with: “David Dow, who had been minister of Irongray in the Church of Scotland and now shared Irving’s belief in the gifts, cried out from beside him in the dark”
+- Source: `cic/texts/oliphant_life-of-edward-irving-v2_1862.txt`, lines 14284-14286; 14505-14520: “the Rev. David Dow, formerly of Irongray, a minister of the Church of Scotland, who had some time before received the “gift of tongues and prophecy””
+- Confidence: Documented
+
+**W4c-080, major** (text). The newspaper report that Oliphant prints gives other words, spoken to the crowd that blocked his way. No hat is mentioned.
+
+- Now: “took his hat, said he would obey the voice of God, and walked out”
+- Replace with: “called to the crowd in his way, ‘Will ye not obey the voice of the Holy Ghost? As many as will obey the voice of the Holy Ghost, let them depart,’ and walked out”
+- Source: `cic/texts/oliphant_life-of-edward-irving-v2_1862.txt`, lines 14522-14532: “Stand forth! stand forth! What! will ye not obey the voice of the Holy Ghost? As many as will obey the voice of the Holy Ghost let them depart.”
+- Confidence: Documented
+
+**W4c-081, minor** (text). Annan ordained him in 1822. The presbytery of Kirkcaldy had licensed him to preach in June 1815.
+
+- Now: “the presbytery of Annan, which had licensed him as a young man”
+- Replace with: “the presbytery of Annan, which had ordained him”
+- Source: `cic/texts/oliphant_life-of-edward-irving-v1_1862.txt`, lines 2903: “fully licensed to preach the Gospel by the Presbytery of Kirkcaldy in the June of that year”
+- Confidence: Documented
+
+**W4c-082, minor** (text). The hearing was called for twelve. Irving also writes that they met “at noon”. By the end one candle was burning.
+
+- Now: “from eleven in the morning until after dark by candlelight”
+- Replace with: “from noon until after dark, when one candle lit the church”
+- Source: `cic/texts/oliphant_life-of-edward-irving-v2_1862.txt`, lines 14276-14280; 14513; 14598: “Twelve o’clock was the hour appointed … there was only one candle in the church”
+- Confidence: Documented
+
+### The Vote in the Storm
+`catholic-church-long-nineteenth-century#1`
+
+**W4c-083, major** (text). The printed acts give the scene to the other bishop. Riccio of Cajazzo knelt before the pope and said “Credo”. Of Fitzgerald the acts say only that he professed his faith before the pope in the session.
+
+- Now: “Fitzgerald went to the throne, knelt, and said, 'Modo credo, sancte Pater': now I believe.”
+- Replace with: “Riccio knelt before the pope and said, ‘Credo’: I believe. Fitzgerald also professed his faith before the pope in the same session.”
+- Source: `cic/texts/collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt`, lines 89247; 89349: “Ep. Caiacensis … statim post definitionem coram SS. D. genuflexus dixit Credo … Ep. Petriculanus … in Sessione coram SS. Pont. fidem protestatus est”
+- Still uncertain: Later English accounts give the longer sentence to Fitzgerald. It may rest on a witness who was not read.
+- Confidence: Documented
+
+**W4c-084, minor** (caveat). The votes and the departures are in the printed acts. No mention of the storm or of candles was found there. It must rest on the diaries and newspapers.
+
+- Now: “The votes, the departures and the storm are all in the council's acts and the diaries of participants”
+- Replace with: “The votes and the departures are in the council’s acts; the storm is in the diaries of participants and the newspapers”
+- Source: `cic/texts/collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt`, lines 155975-155986: “Sessio solemnis habita est d. 18. Iulii … dixerunt Patres 533 “Placet”, duo autem “Non placet””
+- Still uncertain: A volume of this size was searched, not read through.
+- Confidence: Documented
+
+### Bernadette and the Commissioner
+`catholic-church-long-nineteenth-century#2`
+
+**W4c-085, major** (text). A second official, Estrade, sat in the room all through and is Lasserre’s witness for the scene. The teaser (“brings her to his house alone”) has the same fault.
+
+- Now: “the police commissioner Dominique Jacomet questioned her alone for over an hour”
+- Replace with: “the police commissioner Dominique Jacomet questioned her for an hour, with one other official, Estrade, looking on”
+- Source: `cic/texts/lasserre_our-lady-of-lourdes_1870.txt`, lines 3542-3560; 3655: “M. Estrade, who had been a silent and impartial witness of the scene”
+- Confidence: Documented
+
+**W4c-086, minor** (text). On Monday 22 February her parents sent her to school in the morning. She went to the grotto after the midday bell, against their order.
+
+- Now: “She went back to the grotto the next morning.”
+- Replace with: “Her father forbade her to go back, but the next day, on her way home from school at noon, she turned aside and went to the grotto.”
+- Source: `cic/texts/lasserre_our-lady-of-lourdes_1870.txt`, lines 3985-3990; 4062-4100: “The next morning … the crowd waiting for the youthful Seer … saw no signs of her coming … the mid-day Angelus had just sounded”
+- Confidence: Documented
+
+### 'As a Christian, as a Theologian, as a Historian, as a Citizen'
+`old-catholic-churches-union-of-utrecht#0`
+
+**W4c-089, major** (caveat). They are not consistent. In 1874 he wrote that he belonged “by conviction to the Old Catholic Community”. In 1887 he wrote that he would not be a member of a schismatic society and was isolated. The story should tell the reader both.
+
+- Now: “his reasons for not joining are his own and are consistent”
+- Replace with: “his own words changed: in 1874 he wrote that he belonged ‘by conviction to the Old Catholic Community’, and in 1887 that he did not wish to belong to ‘a schismatic society’ and was isolated”
+- Source: `cic/texts/dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891.txt`, lines 4115-4140; 5717-5722: “As for myself, I consider that I belong by conviction to the Old Catholic Community (1874). Nor do I wish to be a member of a schismatic society: I am isolated (1887).”
+- Confidence: Documented
+
+### The Clerk’s Table
+`nineteenth-century-quakerism-separations#0`
+
+**W4c-090, major** (text). Hicks says the opposite. After both sides had carried on with separate clerks, the Orthodox adjourned and left the house to his friends, who stayed and finished. They kept it the next day as well.
+
+- Now: “shouted and shoved until the Hicksites withdrew”
+- Replace with: “shouted and shoved. Each side then said the other had left: Hicks wrote that the Orthodox adjourned and that his friends kept the house”
+- Source: `cic/texts/hicks_journal-of-the-life-and-religious-labours_1832.txt`, lines 17886-17912: “the Orthodox adjourned their meeting to ten o’clock the next day, and left the house in the possession of Friends”
+- Still uncertain: Hicks was not in the room at that sitting; he says he was told.
+- Confidence: Contested
+
+### ‘God Does Not Die’
+`nineteenth-century-latin-american-catholicism#1`
+
+**W4c-094, major** (text). The attack came after one o’clock in the afternoon. He had heard Mass at six in the Dominican church, gone home and worked. On his way to the palace he stopped in the cathedral to pray, and was called out by a message from the killers.
+
+- Now: “On the morning of 6 August 1875, having heard Mass in the cathedral of Quito as he did daily, he walked across the plaza to the government palace, and on its steps”
+- Replace with: “On 6 August 1875 he heard Mass at six in the Dominican church and worked at home. Soon after one he set out for the government palace and stopped to pray in the cathedral. A false message called him out, and at the palace steps”
+- Source: `cic/texts/berthe_garcia-moreno-president-of-ecuador_herbert1889.txt`, lines 11493-11560: “At six o’clock in the morning he went as usual to the Dominican Church to hear Mass … Towards one o’clock, with his manuscript in his hand, he went with his aide-de-camp towards the Palace”
+- Confidence: Documented
+
+### The Missionaries Who Cast the Emperor's Mortar
+`ethiopian-christianity-tewodros-to-menelik#0`
+
+**W4c-099, major** (text). In Stern’s account the beating came first. The emperor had drunk heavily and was angry with the French and British envoys. The two men were killed after a sharp exchange with one of them, and Stern was struck down when he put his hand to his mouth. The book was brought up against him later, in prison. One of the dead men was in Consul Cameron’s service.
+
+- Now: “a misunderstanding with an interpreter, and the emperor's knowledge that Stern's book described his mother as a seller of a purgative, ended with Stern's two servants beaten to death before him and Stern flogged and imprisoned”
+- Replace with: “ended with two men, one of them a servant of the British consul, beaten to death before him, and Stern himself beaten almost to death when he put his hand to his mouth, which the emperor took for defiance. Afterwards the passage in Stern’s book about the emperor’s mother was used against him”
+- Source: `cic/texts/stern_captive-missionary_1868.txt`, lines 2290-2362; 3905-3912; 5069-5075: “I might, unconsciously, have put my hand or finger to my lips. This the cruel tyrant construed into an act of defiance”
+- Still uncertain: The teaser should also say that the charge about the book came later.
+- Confidence: Documented
+
+### The Battle of Mengo
+`east-african-christianity-uganda-martyrs#0`
+
+**W4c-100, major** (text). The held Protestant account is fairer to the Catholic side than the story. The quarrel began when a Catholic’s gun was stolen and a Protestant chief put off his case. The king judged the killing lawful, because the dead man had forced his way into another man’s enclosure. Lugard would not accept the ruling.
+
+- Now: “In January 1892 a Protestant was killed by a Catholic over a stolen gun”
+- Replace with: “In January 1892 a Catholic whose gun had been stolen, and whose case a Protestant chief had put off, had another gun seized in return; a Protestant who chased the man into a Catholic’s enclosure was shot dead. The king ruled the killing lawful. The Protestants and Lugard did not accept it”
+- Source: `cic/texts/ashe_chronicles-of-uganda_1895.txt`, lines 7310-7345; 7440-7462: “a case was brought … by a French adherent, who accused one of the English party of having stolen his gun … The king … saying that the homicide was justifiable”
+- Confidence: Documented
+
+### The Mission House at Asheetha
+`church-of-the-east-chaldean-consolidation#0`
+
+**W4c-104, major** (text). Grant told Badger that he had asked Nurullah Beg for leave to build, and had received it. Badger thought the emir hoped to use the house as a castle himself. The false report of a fortress was drawn up for the governor of Mosul.
+
+- Now: “Nurullah Beg, the Kurdish emir of Hakkari, and Bedr Khan Beg of Bohtan, the most powerful Kurdish lord of the region, saw a fortress”
+- Replace with: “Nurullah Beg, the Kurdish emir of Hakkari, gave Grant leave to build, perhaps hoping to use the house himself. Reports soon reached the governor of Mosul that a huge fortress was rising”
+- Source: `cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt`, lines 9908-9950; 9995-10005: “Noorallah Beg gave the necessary permission”
+- Still uncertain: Badger was a rival Anglican missionary and defends his own part. Grant’s letters and Layard were not read for this.
+- Confidence: Documented
+
+### Patriarch Audo at the Council
+`church-of-the-east-chaldean-consolidation#1`
+
+**W4c-105, major** (text). The acts record his speech on 25 January 1870 in the debate on the drafts about bishops and church discipline. The primacy was not debated until later in the year. The speech was written in Chaldean and read for him in Latin by the archbishop of Sens.
+
+- Now: “in the debate on the primacy in January 1870, Audo spoke against a definition that would make the pope the ordinary bishop of every diocese and reduce the patriarchates of the East to titles”
+- Replace with: “on 25 January 1870, in the debate on bishops and church discipline, a speech by Audo was read out in Latin, asking that the rights and customs of the Eastern churches be left alone”
+- Source: `cic/texts/collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt`, lines 63555-63598: “losephus Audu, Patr. Babylonensis Chaldaeorum, qui observationes suas chaldaice scriptas et in latinam linguam versas … legendas dedit Archiepiscopo Senonensi”
+- Still uncertain: The acts held do not print the speech, so its content is taken from later histories. The teaser (“He speaks against the definition”) needs the same change.
+- Confidence: Documented
+
+### The Nurses of 1793
+`the-black-church-in-america#0`
+
+**W4c-107, major** (text). These words are not in the Narrative as printed here. Allen and Jones say that they sought “not fee nor reward” and set no price.
+
+- Now: “and, in Allen's words, ‘hiring ourselves out’ at whatever the desperate would pay or at nothing”
+- Replace with: “and, in the words of Jones and Allen, seeking ‘not fee nor reward’ at first; they set no price and took what families chose to give”
+- Source: `cic/texts/allen-richard_life-experience-and-gospel-labors_1880.txt`, lines 1406-1420; 1455-1462: “we sought not fee nor reward, until the increase of the disorder rendered our labor so arduous”
+- Confidence: Documented
+
+### New Year's Day at Hill Street
+`the-stone-campbell-restoration-movement#0`
+
+**W4c-069, minor** (text). In the named source Stone first spoke for some time, and then gave his hand.
+
+- Now: “Stone replied briefly that he had nothing to add and gave Smith his hand”
+- Replace with: “Stone spoke in answer for some time, said that he accepted this ground of union, and gave Smith his hand”
+- Source: `cic/texts/williams-j-a_life-of-elder-john-smith_1870.txt`, lines 18074-18330: “Stone’s reply, which follows Smith’s speech and precedes the handshake”
+- Confidence: Documented
+
+**W4c-070, minor** (teaser). Smith was forty-seven, born in October 1784. Stone was fifty-nine. Only one of them could be called old.
+
+- Now: “the two old men give each other their hands”
+- Replace with: “the two men give each other their hands”
+- Source: `cic/texts/williams-j-a_life-of-elder-john-smith_1870.txt`, lines 18074-18330: “The handshake between Smith and Stone”
+- Confidence: Documented
+
+### Hamilton, October 1857
+`the-holiness-movement#0`
+
+**W4c-071, minor** (text). The order differs in Palmer’s own letter. The delay came from their baggage. The challenge to bring others was made at the first meeting, and the twenty-one were counted on the next evening.
+
+- Now: “they missed their boat at Hamilton, Canada West, and stayed over; Methodists there asked her to speak at a prayer meeting, and she agreed on condition that those present go out and bring in the unconverted. Twenty-one professed conversion the first evening.”
+- Replace with: “they were held up at Hamilton, Canada West, by a delay with their baggage; Methodists there drew them into a prayer meeting, and she urged those present to go out and bring in the unconverted. Twenty-one professed conversion the next evening.”
+- Source: `cic/texts/wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt`, lines 14895-14965; 15024: “Palmer’s letter from Hamilton, October 1857”
+- Still uncertain: The teaser (“missed steamer”, “the first day”) needs the same change.
+- Confidence: Documented
+
+### The Passionist Comes to Littlemore in the Rain
+`the-oxford-movement-and-anglo-catholic-revival#0`
+
+**W4c-072, minor** (caveat). The Apologia does not tell the scene. It prints a letter that Newman wrote on 8 October, before Barberi came.
+
+- Now: “and Newman retold it in the Apologia”
+- Replace with: “and the Apologia prints the letter Newman wrote that day while he was waiting for Barberi”
+- Source: `cic/texts/newman_apologia-pro-vita-sua_1864.txt`, lines 16165-16220: “expecting Father Dominic, the Passionist, who, from his youth, has been led”
+- Confidence: Documented
+
+### The Burned Icons and the Sudden Death
+`coptic-revival-under-cyril-iv#1`
+
+**W4c-073, minor** (text). Butcher, the nearest account held, says that the pictures came from the old cathedral itself, which Cyril was rebuilding. She does not say they were gathered from other churches.
+
+- Now: “he ordered a quantity of icons collected from the churches of Cairo and burned in the courtyard of the patriarchal cathedral”
+- Replace with: “he collected the icons that had hung in the old patriarchal cathedral and burned them before a great crowd”
+- Source: `cic/texts/butcher_story-of-the-church-of-egypt-v2_1897.txt`, lines 16070-16110: “collecting all those which had furnished the old building, he burnt them solemnly in the presence of an immense crowd”
+- Still uncertain: Butcher wrote about forty years later. Coptic accounts may say that icons were gathered more widely; none was opened.
+- Confidence: Contested
+
+**W4c-074, minor** (caveat). Butcher states the poisoning as fact in 1897 and gives a reason for it: Cyril had appealed to English friends against the conscription of Copts. The story leaves that out.
+
+- Now: “the poisoning is a community tradition supported by circumstance and by nothing else”
+- Replace with: “the poisoning is a community tradition. Butcher, writing in 1897, repeats it as fact and links it to Cyril’s appeal to the English over the conscription of Copts; no direct evidence is known”
+- Source: `cic/texts/butcher_story-of-the-church-of-egypt-v2_1897.txt`, lines 15353-15377: “for this and other attempts to help his people he was poisoned by order of the Government”
+- Confidence: Contested
+
+### Sooty Alley
+`the-sunday-school-and-bible-institute-movement#0`
+
+**W4c-075, minor** (text). There are two traditions. The held biography names another first teacher and another place, with a date and the wages.
+
+- Now: “The first, tradition says, was Mrs Meredith in Sooty Alley”
+- Replace with: “The first, one tradition says, was Mrs Meredith in Sooty Alley (another names Mrs King, in St Catherine Street, in July 1780)”
+- Source: `cic/texts/gregory-alfred_robert-raikes-journalist-and-philanthropist_1877.txt`, lines 2133-2165: “It was at the house of a Mr. King, in St Catherine-street, that the first Gloucester Sunday-school was started, in the month of July, 1780.”
+- Confidence: Contested
+
+### The Mount Hermon Hundred
+`the-student-volunteer-movement-and-edinburgh-191#0`
+
+**W4c-076, minor** (text). Mott lists the ten. Three were sons of American missionaries, one was an American and one an American Indian. Five came from other countries. So they did not all speak for “their own people”.
+
+- Now: “in which ten students from foreign countries spoke for three minutes each about the need of their own people”
+- Replace with: “in which ten students, among them missionaries’ sons, an American Indian, a Japanese and a Siamese, spoke for three minutes each about the needs of ten nations”
+- Source: `cic/texts/mott_history-of-the-student-volunteer-movement_1892.txt`, lines 224-260: “The speakers listed for the meeting of 23 July”
+- Still uncertain: The teaser (“ten foreign students”) needs the same change.
+- Confidence: Documented
+
+**W4c-077, minor** (text). Mott, who was there, gives eighty-seven colleges.
+
+- Now: “251 came from 89 colleges”
+- Replace with: “251 came from 87 colleges”
+- Source: `cic/texts/mott_history-of-the-student-volunteer-movement_1892.txt`, lines 166-190: “two hundred and fifty-one students from eighty-seven colleges”
+- Still uncertain: Later histories may give 89; the held early history does not.
+- Confidence: Documented
+
+**W4c-078, minor** (text). Mott gives 176 institutions. The story’s number looks like the same digits in another order.
+
+- Now: “toured 167 colleges”
+- Replace with: “toured 176 colleges and seminaries”
+- Source: `cic/texts/mott_history-of-the-student-volunteer-movement_1892.txt`, lines 330-365: “Messrs. Wilder and Forman visited 176 institutions”
+- Still uncertain: Some later histories print 162 or 167.
+- Confidence: Documented
+
+### William Ngidi’s Question
+`victorian-church-of-england#0`
+
+**W4c-087, minor** (text). The preface does not name the man. It calls him “a simple-minded, but intelligent, native”. His question was about the animals and the food for them. The waters over the whole earth are Colenso’s own next point.
+
+- Now: “In the preface to The Pentateuch and Book of Joshua Critically Examined (1862) he told how it began: William Ngidi, a convert with whom he was translating the Flood narrative, asked him whether he really believed that every animal had come into the ark and that the waters had covered the earth.”
+- Replace with: “In the preface to The Pentateuch and Book of Joshua Critically Examined (1862) he told how it began. A Zulu helper, whom he does not name there and who is known to be William Ngidi, was translating the Flood narrative with him, and asked whether he really believed that all the animals had come into the ark in pairs, and that Noah had gathered food for them all.”
+- Source: `cic/texts/colenso_pentateuch-and-book-of-joshua-pt1_1862.txt`, lines 194-215: “Is all that true? Do you really believe that all this happened thus … And did Noah gather food for them all”
+- Confidence: Documented
+
+**W4c-088, minor** (text). Colenso’s words are stronger and can be quoted.
+
+- Now: “Colenso wrote that he could not lie to a man who trusted him”
+- Replace with: “Colenso wrote that his heart answered in the words of the prophet, ‘Shall a man speak lies in the name of the Lord?’ and that he dared not do so”
+- Source: `cic/texts/colenso_pentateuch-and-book-of-joshua-pt1_1862.txt`, lines 202-206: “My heart answered in the words of the Prophet, “Shall a man speak lies in the Name of the Lord?” I dared not do so.”
+- Confidence: Documented
+
+### A Bible and a Knife
+`american-unitarianism-universalism-consolidations#1`
+
+**W4c-091, minor** (text). Parker calls it a sword and says it was “a Californian knife”. He told Craft to use it only at the last extremity, and said that if he hated the man he struck, “your action will not be without sin”.
+
+- Now: “and then a bowie knife for the defense of his wife's liberty, to be used, if it came to it, as a Christian might”
+- Replace with: “and then a large knife, which he calls a sword, to save his wife’s liberty if nothing else could, telling him that to strike with hatred would be a sin”
+- Source: `cic/texts/weiss_life-and-correspondence-of-theodore-parker-v2_1864.txt`, lines 6474-6500: “I then took the sword (it was a “Californian knife”) … if you cannot use the sword in defence of your wife’s liberty without hating the man you strike, then your action will not be without sin”
+- Confidence: Documented
+
+### The Fourth Fall of Urakami
+`japanese-christianity-hidden-emergence-meiji#0`
+
+**W4c-095, minor** (text). Marnas tells Yasutarō’s death in detail, from the man in the next cell. He was shut up alone in a prison beside the guardroom, ill with dysentery, after three nights of questioning in the snow. There is no cage in this account.
+
+- Now: “officials built a cage three feet square in which those who would not recant were kept through the winter, and a young man named Yasutarō died there after twenty days”
+- Replace with: “those who would not recant were starved, stripped in the snow and plunged into icy water. A man named Yasutarō was shut up alone and died there; survivors’ later accounts speak of a cage three feet square”
+- Source: `cic/texts/marnas_religion-de-jesus-ressuscitee-au-japon-t2-fra_1897.txt`, lines 12868-12915: “Les officiers l’enfermèrent seul dans une prison voisine de leur corps de garde”
+- Still uncertain: The cage is in later accounts by survivors, which are not held. The teaser rests on it too.
+- Confidence: Contested
+
+### The Tianjing Incident
+`taiping-heavenly-kingdom#0`
+
+**W4c-103, minor** (text). The Taiping’s own record, which Brine translates, adds the end of the scene: when Hong lay down to be beaten, the voice let him off.
+
+- Now: “in 1853 the Father had, through Yang, ordered Hong beaten for mistreating his concubines, and Hong had knelt to receive it”
+- Replace with: “in December 1853 the Father had, through Yang, ordered Hong beaten with forty blows, and only when Hong lay down to receive them did the voice let him off”
+- Source: `cic/texts/brine_taeping-rebellion-in-china_1862.txt`, lines 8851-8886: “Since you have obeyed the requisition I shall not inflict the blows.”
+- Confidence: Documented
+
+### What the Silk Letter Asked For
+`korean-catholic-origins#1`
+
+**W4c-106, minor** (text). The letter is dated the end of October 1801, so its courier cannot have been caught in September. Dallet gives 2 November.
+
+- Now: “The courier was caught in September.”
+- Replace with: “The courier was caught within days of its writing, about the start of November.”
+- Source: `cic/texts/dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt`, lines 24355-24378: “Elle était datée du 27 octobre; le 2 novembre, Thomas Hoang fut arrêté.”
+- Still uncertain: The source gives 27 and 29 October for the letter. September may be a slip for the ninth lunar month. The “when” line also needs the change.
+- Confidence: Documented
