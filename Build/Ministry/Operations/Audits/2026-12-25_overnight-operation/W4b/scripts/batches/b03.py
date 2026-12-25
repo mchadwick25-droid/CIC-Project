@@ -88,7 +88,7 @@ C(Q, 'Letters from Movses and then Abraham; Kyrion’s appeal to the faith of Je
 Q = 'byzantine-imperial-church-justinianic#1'
 F(Q, 'minor', 'detail not in the entry', 'On the eve of the Nativity, humiliated in the service, he fell asleep in the church',
   'The Synaxarion entry has no humiliation. In the edition held, a footnote takes it from a later writer, Nikephoros Kallistos Xanthopoulos, who says Romanos had no ear for music and was mocked for it.',
-  'nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt', '13996-14050', 'επάνω εις τόν',
+  'nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt', '13996-14050', 'επάνω εις τόν άμβωνα',
   'On the night of the Nativity he fell asleep in the church. A later writer adds that he had no ear for music and that many mocked him for it. He', unc='Only Nikodemos’s modern retelling of the Synaxarion is held. The kontakia were not reread.')
 C(Q, 'Emesa, Beirut, Anastasius, the Kyros church, the scroll, the ambo, the hymn', 'nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt', '13990-14055', 'Apart from the finding.')
 M('church-of-caucasian-albania#0', 'uncertain', 'cic/texts/movses-daskhurantsi_beitraege-zur-albanischen-geschichte-deu_manandian1897.txt', 'Manandian’s study of the History, in German',

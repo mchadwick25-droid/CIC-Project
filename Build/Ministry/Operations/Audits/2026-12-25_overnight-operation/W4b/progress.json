@@ -1,6 +1,6 @@
 {
  "workstream": "W4b",
- "updated_utc": "2026-12-25T06:26Z",
+ "updated_utc": "2026-12-25T06:33Z",
  "done": {
   "1": {
    "held/correct": 18,
@@ -23,29 +23,32 @@
    "uncertain": 1
   },
   "4": {
-   "open": 39
+   "held/faulty": 15,
+   "held/correct": 16,
+   "not_held": 4,
+   "open": 4
   },
   "5": {
    "open": 39
   }
  },
  "in_progress": [
-  "era 4"
+  "era 5"
  ],
  "remaining": [
-  "eras 4 and 5",
+  "era 5",
   "sentences W4 did not check in its partly verified stories"
  ],
  "blockers": [],
  "counts": {
-  "source_verified": 35,
-  "not_examined": 111,
-  "candidate_prepared": 25
+  "source_verified": 51,
+  "not_examined": 80,
+  "candidate_prepared": 40
  },
  "findings": {
-  "minor": 18,
-  "major": 17,
-  "blocking": 4
+  "minor": 29,
+  "major": 26,
+  "blocking": 6
  },
  "paths": {
   "match": "primary-text-match.csv",

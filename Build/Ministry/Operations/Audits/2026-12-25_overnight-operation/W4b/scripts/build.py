@@ -15,12 +15,12 @@ for m in d['movements']:
     for i, s in enumerate(m.get('documentedStories') or []):
         S['%s#%d' % (m['id'], i)] = (m['era'], s)
 def norm(t):
-    t = re.sub(r'<note\b.*?</note>', ' ', t, flags=re.S); t = re.sub(r'<[^>]+>', ' ', t)
+    t = re.sub(r'<note\b.*?</note>', ' ', t, flags=re.S); t = re.sub(r'</?[A-Za-z][^<>]*>', ' ', t)
     t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c))
     return re.sub(r'[\W\d_]+', '', t.replace('-\n', ''))
 bad = 0
 def src(f, lines):
-    L = open(f, errors='replace').read().split('\n'); out = ''
+    out = ''; L = open(f, errors='replace', newline='\n').read().split('\n')
     for a, b in re.findall(r'(\d+)(?:-(\d+))?', lines): out += '\n'.join(L[int(a) - 6 if int(a) > 6 else 0:int(b or a) + 5]) + '\n'
     return out
 for f in common.FIND:

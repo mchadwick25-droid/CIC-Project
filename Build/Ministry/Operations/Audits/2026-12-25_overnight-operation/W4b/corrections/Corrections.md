@@ -294,7 +294,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 
 - **Now:** On the eve of the Nativity, humiliated in the service, he fell asleep in the church
 - **Proposed:** On the night of the Nativity he fell asleep in the church. A later writer adds that he had no ear for music and that many mocked him for it. He
-- **Source:** `cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt`, lines 13996-14050. “επάνω εις τόν”
+- **Source:** `cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt`, lines 13996-14050. “επάνω εις τόν άμβωνα”
 - **Limit:** Only Nikodemos’s modern retelling of the Synaxarion is held. The kontakia were not reread.
 
 ### W4b-036, major: Hermenegild: Rebel to One Gregory, Martyr to the Other
@@ -328,3 +328,182 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** and had left it again, ‘like a dog returning to its vomit’, to seize the throne
 - **Proposed:** and had left it again, ‘like a sick dog’ going back to its vomit, for his old life as king
 - **Source:** `cic/texts/gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt`, lines 4868-4915. “When the dream of thy oppressive reign turned out according 5 to thy wish”
+
+## Era 4
+
+### W4b-040, minor: Which Religion Does God Approve?
+
+`the-church-of-the-east-on-the-silk-road#0`. A visitor cannot use this sentence. It reports the state of the Library, not the past.
+
+- **Now:** ‘Abdisho of Nisibis lists among his works a disputation with the caliph al-Mahdi, but its text is not among the sources used here.
+- **Proposed:** ‘Abdisho of Nisibis lists among his works a disputation with the caliph al-Mahdi.
+- **Source:** `cic/texts/mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899.txt`, lines 12982-12990. “vixit itaque dominantibus Mahdi, Hadi, Rasid, Amin”
+
+### W4b-041, blocking: Twenty Monks in the Cistern
+
+`melkite-arabic-christianity#0`. Stephen tells both deaths, and neither is this. Sergius was slipping away so that torture could not make him give up the church’s hidden vessels. He was caught, refused to go back, bent his neck and was killed with a sword. Patricius was hiding in a cave with six others. He went out alone and gave himself up so that they would not be found, and he died in the smoke.
+
+- **Now:** They shot the deacon Sergius as he ran for help; they cut open old Patricius;
+- **Proposed:** Sergius knew where the church’s vessels were hidden. He slipped away so that he could not be made to tell, was caught, refused to go back, bent his neck and was killed with a sword. Patricius was hiding in a cave with six others. He walked out alone, so that they would not be found;
+- **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 51690-51760; 51790-51860; 51880-51925. “Haud equidem revertor … cervicem ultro inclinat … beatique viri cervicem percussit … ego pro vobis periculum hodie mortemque subeo”
+
+### W4b-042, blocking: Twenty Monks in the Cistern
+
+`melkite-arabic-christianity#0`. They did the opposite. They offered their clothes and whatever was in their cells, refused to say where the church’s vessels were, and would not point out their leaders or the abbot Thomas. The raiders asked four thousand gold pieces.
+
+- **Now:** They beat the monks to make them show the treasure; the monks, who had none, offered the church plate.
+- **Proposed:** They demanded four thousand gold pieces and the church’s hidden vessels. The monks offered their clothes and all that was in their cells. They would not say where the vessels were, or point out their leaders;
+- **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 51965-52050; 52125-52145. “ecce quibus induimur vestimenta … abdita, inquiunt, ecclesie ex auro argentoque vasa”
+
+### W4b-043, major: Twenty Monks in the Cistern
+
+`melkite-arabic-christianity#0`. The cave was the monastery’s church. A narrow, blocked passage ran off from its sacristy, and the monks were forced into that. Twice they were called out through the flames, questioned and driven back. Eighteen died in the smoke. The nineteenth buried with them was Sergius, killed by the sword.
+
+- **Now:** finally they drove some twenty monks into the cave that served as the monastery’s cistern, lit a fire of brushwood at the mouth, and let the smoke do the rest. Eighteen died there; two more died of their injuries.
+- **Proposed:** finally they forced the monks into a narrow, blocked passage behind the cave that was their church, lit a smoky fire of damp reeds at the mouth, called them out through the flames, questioned them and drove them in again. Eighteen died in the smoke. Sergius was buried with them, and the calendar counts twenty in all.
+- **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 52165-52260; 52330-52350. “numero decem et octo reperti … adjunxerunt ad ipsos decimum nonum Abbatem Ser- gium”
+- **Limit:** The twentieth death was not found in the pages read; two leaves of the manuscript are missing.
+
+### W4b-044, major: Twenty Monks in the Cistern
+
+`melkite-arabic-christianity#0`. Stephen gives other reasons, and no tower. The monks said they had left the world for Christ and would not run back to it, and they knew that if they left, their neighbors would burn the church and wreck the cells.
+
+- **Now:** they did not flee to the fortified tower, he says, because the fathers would not leave the sick and old, and they did not resist
+- **Proposed:** they did not flee to the towns, he says, because they had left the world for Christ and would not run back to it, and because their neighbors would burn the church and wreck the cells if they went
+- **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 50935-51020. “Non habemus muratas turritasque urbes … certum erat adfuturos cum omni diligentia ut ecclesiam comburerent”
+
+### W4b-045, minor: Twenty Monks in the Cistern
+
+`melkite-arabic-christianity#0`. They were not paid. They shot some thirty monks with arrows, broke into the cells, set fires, and left when they saw people coming and took them for help.
+
+- **Now:** had already attacked the laura once that month and been bought off
+- **Proposed:** had already attacked the laura once that month, wounded about thirty monks with arrows, burned cells and fled when they thought help was coming
+- **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 51245-51330. “triginta circiter sauciati sunt”
+
+### W4b-046, minor: Leoba Asks to Be Remembered
+
+`anglo-saxon-christianity#1`. She asks for his words as a model to learn from, not as a keepsake. That is the point the story ends on: she wants to write better.
+
+- **Now:** She asks for his prayers and for a letter in return: ‘I beg you not to disdain to send me a few words, so that I may keep them as a pledge of your affection.’
+- **Proposed:** She asks for his prayers. She asks him too to correct the plain style of her letter and to send her, as a model, some words of his own, which she longs to hear.
+- **Source:** `cic/texts/boniface_english-correspondence_kylie1911.txt`, lines 4536-4550. “deign to correct the homely style of this letter, and to send me for a model some words of thine, which I crave eagerly to hear”
+
+### W4b-047, minor: Verden, the Saxon Law, and Alcuin’s Doubts
+
+`carolingian-reform-christianity#0`. A visitor cannot use this sentence. The summary before it is right.
+
+- **Now:** The letters’ own words are not in the Library’s copy.
+- **Proposed:** (cut)
+- **Source:** `cic/texts/alcuin_opera-omnia-letters_migne-pl100-101_1863.txt`, lines 117541-117546. “conversioni Saxo- nuin impedimento fuisse censetur”
+
+### W4b-048, major: Stephen the Younger Dragged Through the Mese
+
+`iconophile-byzantine-monasticism#0`. Stephen drew the coin from his own hood. He asked whether he would be punished for stamping on it, was told yes, and then threw it down and stamped on it. That is why the emperor sent him to prison: for insulting the imperial image. The choice between “metal” and “the emperor” is not in the Life.
+
+- **Now:** He asked for a coin. Whose image was on it? The emperor’s. And if he threw it down and stamped on it, would he be punished for insulting metal or for insulting the emperor?
+- **Proposed:** He drew a coin from his hood. Whose image was on it? The emperor’s. If he threw it down and stamped on it, would he be punished? He would, they said. What punishment, then, waits for those who stamp on the image of Christ? And he threw the coin down and stamped on it.
+- **Source:** `cic/texts/nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860.txt`, lines 95694-95748. “nummum extulit … conculcabo, paenas luam … Postea nummum projecit et cal- cavit”
+
+### W4b-049, major: Stephen the Younger Dragged Through the Mese
+
+`iconophile-byzantine-monasticism#0`. He died just outside the prison, when one man struck him on the head with a beam from a fire pump. The mob then dragged the body through the streets.
+
+- **Now:** They tied a rope to his foot and hauled him along the Mese, the city’s ceremonial avenue, beating him until he died.
+- **Proposed:** They tied ropes to the chains on his feet and hauled him into the street, beating him. Outside the prison gate a man struck him on the head with a beam and killed him. The mob dragged the body on through the city.
+- **Source:** `cic/texts/nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860.txt`, lines 96960-96985. “per caput lanquam canem percutiens, subito interſecit”
+
+### W4b-050, minor: Theodore Writes from the Prison at Bonita
+
+`iconophile-byzantine-monasticism#1`. The Life says neighbors saw it, talk spread through the city and it reached the emperor.
+
+- **Now:** carrying icons in full view of the palace
+- **Proposed:** holding icons high. Neighbors saw it, and word reached the emperor
+- **Source:** `cic/texts/theodore-studite_opera-omnia-pg99-grc-lat_migne1860.txt`, lines 23380-23392. “media in urbe ſamigerata, ad tyranni quoque aures pervenit”
+
+### W4b-051, major: Methodius in the Bavarian Prison
+
+`cyrillo-methodian-slavic-christianity#1`. The king said it, about Methodius. Methodius answered with a joke: a philosopher was once asked why he was sweating, and said he had been arguing with fools.
+
+- **Now:** When the bishops became heated, he told them they were sweating like men arguing round a stove.
+- **Proposed:** The king told the bishops to leave him alone: he was sweating as if he stood by a stove. Methodius answered that a philosopher was once asked why he was sweating. ‘I have been arguing with fools,’ he said.
+- **Source:** `cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt`, lines 12352-12360. “Ne fatigetis Methodium ineum, jam enim sudare coepit, ac si esset prope fornacem … Cum idiotis, inquit, disceptavi”
+
+### W4b-052, minor: Methodius in the Bavarian Prison
+
+`cyrillo-methodian-slavic-christianity#1`. The Life says six months in this version, from March to 26 October, which makes about eight. It says all the books except Maccabees.
+
+- **Now:** most of the Old Testament with two shorthand priests in eight months
+- **Proposed:** all the Bible except the books of Maccabees, with two priests who wrote fast, between March and October
+- **Source:** `cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt`, lines 12471-12482. “exceptis Maccabaeis, ex Graeca lingua in Slo- venicam , intra sex menses”
+
+### W4b-053, major: Flora and Maria in the Prison at Córdoba
+
+`mozarabic-christianity#0`. Both denounced Islam. Eulogius has Flora call Muhammad a false prophet, an adulterer and a sorcerer before Maria speaks. The closing line, that she “chose to say in court who she was”, leaves this out too. It bears on the Christians’ quarrel over these deaths, which the story tells well.
+
+- **Now:** Flora went to confess her Christianity, and Maria to denounce Islam as her brother had.
+- **Proposed:** Flora confessed Christ and went on to call Muhammad a false prophet, and Maria denounced Islam as her brother had.
+- **Source:** `cic/texts/eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt`, lines 67640-67664. “scelerosumque dogmatistam vestrum pseudoprophelam , adulterum , maguin et maleficum esse proteslor”
+
+### W4b-054, minor: Flora and Maria in the Prison at Córdoba
+
+`mozarabic-christianity#0`. The scars were on her head. The judge’s men had beaten her until the scalp was torn from the bone.
+
+- **Now:** Flora showed him the scars on her neck from the flogging.
+- **Proposed:** Flora let him touch the scars on her head from the flogging.
+- **Source:** `cic/texts/eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt`, lines 67386-67396; 67468-67474. “delicati illius verticis attrectavi”
+
+### W4b-055, minor: The Bishop Who Jailed the Priest, and the Girl in the Priest’s House
+
+`mozarabic-christianity#1`. The arrests came first, in 851. Eulogius was already in Reccafred’s prison when Flora and Maria were there that autumn, as the companion story says, and was freed five days after their deaths. The council came the next year.
+
+- **Now:** He pressed the church of Córdoba to stop them, and Bishop Reccafred of Seville obliged. He had Eulogius and other clergy arrested.
+- **Proposed:** The year before, Bishop Reccafred of Seville had already had Eulogius and other clergy arrested. Now the emir pressed the church of Córdoba to stop them.
+- **Source:** `cic/texts/eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt`, lines 67014-67018; 67738-67746. “Quo tempore ab Reccafredo episcopo missus est”
+
+### W4b-056, major: The Count Who Fought with the Flat of His Sword
+
+`cluniac-reform-monasticism#0`. Odo expects doubt and answers it. He says it is certain that Gerald never wounded anyone and was never wounded, and that the men who laughed at the order came to admire it.
+
+- **Now:** Odo does not seem to expect this to be believed literally; he wants a picture of a fighting man restrained by conscience.
+- **Proposed:** Odo knows it sounds absurd, and says that Gerald’s own men thought so. But he insists that it is certain: Gerald never wounded anyone, and no one wounded him.
+- **Source:** `cic/texts/odo-cluny_opera-with-john-of-salerno-vita-odonis-pl133-lat_migne1853.txt`, lines 50246-50285. “hoc certum conslat, quod nec ipse quemlibet unquam vulnerayerit”
+
+### W4b-057, minor: The Hermit Who Heard the Demons Complain
+
+`cluniac-reform-monasticism#1`. Jotsald names no island. He says a rock in the sea between Sicily and Thessalonica, near places that throw out fire.
+
+- **Now:** Jotsald means the volcanic Lipari, whose craters medieval people took for mouths of hell.
+- **Proposed:** Jotsald does not name it, but says that places nearby threw out great fires, where souls were punished. Later readers thought of Lipari.
+- **Source:** `cic/texts/odilo-cluny_opera-with-jotsald-vita-odilonis-pl142-lat_migne1853.txt`, lines 82286-82318. “gravissima eructantia ignis incendia”
+
+### W4b-058, minor: A Hundred and Six Questions from Bulgaria
+
+`byzantine-imperial-church-macedonian#0`. The replies record no reaction from his clergy.
+
+- **Now:** with a patience that surprised his own clergy
+- **Proposed:** patiently
+- **Source:** `cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-15-lat_welter-facsimile1902.txt`, lines 45769-45778. “quam rem nec divina lex , nec humana prorfus admittit”
+
+### W4b-059, minor: The Emperor Turned Away at the Door on Christmas Day
+
+`byzantine-imperial-church-macedonian#1`. Nicholas writes that Leo put the crown on her himself, with no priest: bridegroom and priest in one. A priest did bless the marriage, by the other account.
+
+- **Now:** Instead Leo married her, and had a palace priest crown her empress.
+- **Proposed:** Within three days Leo brought her back with imperial honors, married her and, Nicholas says, put the crown on her head himself.
+- **Source:** `cic/texts/nicholas-mystikos_epistolae-with-eutychius-alexandrinus-pg111-grc-lat_migne1863.txt`, lines 14000-14014. “lpse enim conjugi coronam imposuit, neque nobis, neque ullo de sacerdotibus”
+
+### W4b-060, major: King Kyriakos Marches North for the Patriarch
+
+`makurian-nubian-christianity#0`. The accounts say they killed as well as plundered, and the story ends “without a battle”. Renaudot has “a great slaughter of the Muslims”. Abu Salih has them plunder, kill, take many prisoners and lay waste the towns.
+
+- **Now:** The Nubians plundered the Muslims of Upper Egypt and came on toward Misr
+- **Proposed:** The Nubians plundered and killed Muslims in Upper Egypt, took many prisoners, laid waste towns and came on toward Misr
+- **Source:** `cic/texts/abu-salih_churches-and-monasteries-of-egypt_evetts1895.txt`, lines 13476-13486. “they plundered and slew, and took many prisoners, and laid waste many inhabited places in Upper Egypt”
+
+### W4b-061, major: The Monk Who Went Back to War to Build a Monastery
+
+`georgian-revival-tao-klarjeti#1`. The Life says they were afraid. They told him that if they did not obey the emperors, great anger would fall on them and on the monastery. They argued for a week, and took the blame for it on themselves.
+
+- **Now:** Athanasius and John the Iberian told Tornike he must go, for the sake of the empire and of the church.
+- **Proposed:** Athanasius and John the Iberian fell at Tornike’s feet and begged him to go. If they did not obey the emperors now, they said, great anger would fall on them and on the monastery. They argued for a week.
+- **Source:** `cic/texts/peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919.txt`, lines 1121-1132. “gravem indignationem in nos et in monasterium contrahemus”
