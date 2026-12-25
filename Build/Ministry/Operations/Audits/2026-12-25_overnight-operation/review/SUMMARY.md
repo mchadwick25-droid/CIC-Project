@@ -2,14 +2,14 @@
 
 Reviewed at W1a `0843163a`, W1b `94c8e949`, W1c `1e136645`, W4 `607f76f1`. W3 is not covered. A second reviewer now has W1c and W2; the W1c verdicts here were written before that and are kept. Nothing here is approved.
 
-**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I opened the source for all 59 blocking findings and 38 of the major ones. One is a false alarm as argued (W1a-044). One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
+**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 172 findings: all 59 blocking ones, and every major one in W1a, W1b and W4 (W1c majors were sampled). Each was checked against its source passage where one is cited. One is a false alarm as argued (W1a-044). One could not be settled, and one (W1c-015) corrects an unsupported claim that nobody has shown to be false.
 
 | Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled | Not a defect |
 |---|---|---|---|---|---|---|
-| W1a (syr, alx, desert, cappadocian) | 31 | 22 | 6 | 2 | 0 | 1 |
-| W1b (lpc, don, gallic) | 16 | 11 | 4 | 1 | 0 | 0 |
+| W1a (syr, alx, desert, cappadocian) | 75 | 58 | 14 | 2 | 0 | 1 |
+| W1b (lpc, don, gallic) | 32 | 25 | 6 | 1 | 0 | 0 |
 | W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 | 0 |
-| W4 (Church Family Tree) | 16 | 13 | 1 | 1 | 1 | 0 |
+| W4 (Church Family Tree) | 31 | 27 | 2 | 1 | 1 | 0 |
 
 W1c-041 needed both a lower grade and a text change; it is counted once, under text.
 
@@ -38,6 +38,9 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 
 - **Four must not be used as they stand.** W1a-044, below. W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
 - **New untested claims of absence**, the same fault being repaired: W1b-002 ("Of pagans we can show you no answer"), W1a-053 ("Most of us left it there").
+- **Undated source used**: the Teaching of the Apostles, in W1a-018 and W1a-071 (and W1a-072, a minor I did not review). Settle its date first.
+- **An elder's words given without Cassian**: W1a-043, W1a-068.
+- **Wrong years**: W1a-051 puts an event of about 415 into a record dated 330 to 360.
 - **Good lines cut without need**: W1a-024, W1a-039, W1c-020.
 - **A neighbor's text voiced as ours**: W1a-044 ("One of our homilies"). It also leaves out that "every man is inexcusable".
 - W1c's files also reformat whole records, so the real changes are hard to see in a comparison.
@@ -49,15 +52,16 @@ Eight blocking findings are major on the brief's own scale, because they are omi
 ## Decisions for Mark
 
 1. Adeodatus: accept the new reading (W1b-001).
-2. What the voices say about the Jews (W1c-058, 063, 065). W1c-058 touches an existing ruling.
+2. What the voices say about the Jews (W1a-033, W1c-058, 063, 065). W1c-058 touches an existing ruling.
 3. New records on Servetus (W1c-041) and on the end of punishment (W1a-064).
 4. Moses the Ethiopian (W1a-066, 067): sensitive wording on race.
-5. Read aloud before use, because they speak to grief: W1a-045, W1a-052, W1c-016, W1c-035.
+5. Basil's canon telling a beaten wife to endure (W1a-063). It touches people in danger today, so no voice should say it until the Facilitator's part is settled.
+6. Read aloud before use, because they speak to grief: W1a-005, W1a-045, W1a-052, W1c-016, W1c-035.
 
 ## Limits
 
 - Twelve of the workers' "correct" items: eleven hold, one is only partly right (`don.limit.no-ordinary-day-survives`, already open as W1b-032).
 - Of nine unflagged W1 records, one was checked at source and eight were only read. No fault was seen.
-- Majors outside the sample and all minor findings are unreviewed. I did not rerun the gates.
+- W1c majors outside the sample and all minor findings are unreviewed. I did not rerun the gates.
 - Key "not in the source" results were searched again allowing for spacing, line breaks and hyphens. None changed.
 - Latin, French and German readings are mine, some from poor scans. Sabas rests on a later Latin retelling.

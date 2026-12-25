@@ -1,17 +1,19 @@
 {
  "workstream": "review",
- "updated_utc": "2026-12-25T06:19Z",
+ "updated_utc": "2026-12-25T06:25Z",
  "done": [
   "all 59 blocking findings in W1a, W1b, W1c and W4",
-  "38 sampled major findings",
+  "all major findings in W1a, W1b and W4",
+  "sampled W1c majors",
   "12 worker controls",
   "9 unflagged W1 records",
   "8 unflagged W4 stories",
-  "W4 broad claim"
+  "W4 broad claim",
+  "source-ownership test on W1a and W1b blocking findings"
  ],
  "in_progress": [],
  "remaining": [
-  "W1a, W1b and W4 only: new blocking findings and a one-in-four sample of new majors, if workers push more before 16:30 UTC"
+  "16:32 UTC pass: new blocking findings (W1a, W1b, W4, W4b, W4c) and the corrected texts of W1c-007, W1c-017 and W1c-041"
  ],
  "blockers": [],
  "reviewed_commits": {
@@ -21,7 +23,7 @@
   "W4": "607f76f1"
  },
  "counts": {
-  "independently_checked": 96,
+  "independently_checked": 171,
   "unresolved": 1,
   "controls": 29
  },
