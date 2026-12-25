@@ -1,23 +1,23 @@
 # W4c, documented stories of eras 6 to 10: summary
 
-Proposed work for Mark’s review. No live text was changed. An independent reviewer has checked every story called serious here, except one that rests on a W4 finding, and this version includes the corrections (`claude/overnight-review2`, `e584230c`). Most minor findings have not been reviewed.
+Proposed work for Mark’s review. No live text was changed. An independent reviewer has checked every story called serious here, except one that rests on a W4 finding, and this version includes the corrections (`claude/overnight-review2`, `ba08cd93`). Most minor findings have not been reviewed.
 
 ## The main result
 
-**About two in three of the stories checked have a fault, and more than one in three have a serious one.** The Library holds the named primary text for 110 of the 340 stories. I checked 128 stories, including every held one that W4 had not already dealt with. 87 have at least one fault, and 47 of those are blocking or major. Most scenes really happened. What fails is the detail that makes a scene vivid: a famous sentence, who said it, how it ended.
+**Where I opened the text a story names, about two in five have a serious fault: 43 of 106, confirmed by the independent reviewer.** Another 22 stories were checked only against a different account, where 2 are confirmed. That can miss an error, so the low count does not mean they are sounder. The Library holds the named primary text for 110 of the 340 stories. I checked 128 stories, including every held one that W4 had not already dealt with. 87 (68%) have at least one fault of any size. Most scenes really happened. What fails is the detail that makes a scene vivid: a famous sentence, who said it, how it ended.
 
-| Era | Stories | Text held | Uncertain | Not held | Checked | With a fault | Serious: mine | Serious: reviewer confirms | No fault found |
-|---|---|---|---|---|---|---|---|---|---|
-| 6 | 29 | 17 | 4 | 8 | 19 | 17 | 12 | 11 | 2 |
-| 7 | 55 | 32 | 4 | 19 | 30 | 20 | 14 | 14 | 10 |
-| 8 | 68 | 25 | 21 | 22 | 30 | 16 | 4 | 4 | 14 |
-| 9 | 103 | 26 | 23 | 54 | 38 | 28 | 15 | 15 | 10 |
-| 10 | 85 | 10 | 5 | 70 | 11 | 6 | 2 | 2 | 5 |
-| **All** | **340** | **110** | **57** | **173** | **128** | **87 (68%)** | **47 (37%)** | **46 (36%)** | **41** |
+| Era | Stories | Text held | Uncertain | Not held | Checked | With a fault | Serious: mine | Serious: confirmed | Named text opened | Another account | No fault found |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 | 29 | 17 | 4 | 8 | 19 | 17 | 12 | 10 | 10 of 17 | 0 of 2 | 2 |
+| 7 | 55 | 32 | 4 | 19 | 30 | 20 | 14 | 14 | 14 of 29 | 0 of 1 | 10 |
+| 8 | 68 | 25 | 21 | 22 | 30 | 16 | 4 | 4 | 4 of 24 | 0 of 6 | 14 |
+| 9 | 103 | 26 | 23 | 54 | 38 | 28 | 15 | 15 | 13 of 26 | 2 of 12 | 10 |
+| 10 | 85 | 10 | 5 | 70 | 11 | 6 | 2 | 2 | 2 of 10 | 0 of 1 | 5 |
+| **All** | **340** | **110** | **57** | **173** | **128** | **87 (68%)** | **47** | **45** | **43 of 106** | **2 of 22** | **41** |
 
-The one difference, in era 6, is the story that rests on W4’s finding, which the other reviewer has.
+The last three columns before “No fault found” are the reviewer’s confirmed counts. Two era 6 stories make the difference from mine. Metsopetsi is not settled, because his own notices are not held. The other rests on W4’s finding, which the other reviewer has.
 
-**Is the rate driven by the sensitive stories? Partly.** 65 stories tell of killing, persecution, slavery or an accusation: 48 have a fault (74%), 28 a serious one (43%). The other 63: 39 have a fault (62%), 19 a serious one (30%).
+**Is the rate driven by the sensitive stories? Partly.** 65 stories tell of killing, persecution, slavery or an accusation: 48 have a fault (74%), 28 a serious one by my count (43%). The other 63: 39 have a fault (62%), 19 a serious one (30%).
 
 147 findings stand: 11 blocking, 57 major, 79 minor. Each has replacement wording that was read back inside its own sentence.
 
