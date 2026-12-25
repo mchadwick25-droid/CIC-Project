@@ -53,7 +53,7 @@
      "words": "EX EDITIONE TWEODERICI RUINART"
     },
     {
-     "line": 1182,
+     "line": 1183,
      "words": "ab aliquo Donatista"
     }
    ]
@@ -128,7 +128,7 @@
      "words": "Retnansere tamen integra ac"
     },
     {
-     "line": 2384,
+     "line": 2385,
      "words": "detractis Donatistarum"
     }
    ]
@@ -141,7 +141,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 857,
+     "line": 858,
      "words": "id est, in Nola, decollatus est"
     },
     {
@@ -507,7 +507,7 @@
     4846
    ],
    "anchor": {
-    "line": 4642,
+    "line": 4643,
     "words": "Scripturas lectores habent"
    },
    "speaker": "A city record of the official Munatius Felix questioning bishop Paul, his subdeacons and the readers",

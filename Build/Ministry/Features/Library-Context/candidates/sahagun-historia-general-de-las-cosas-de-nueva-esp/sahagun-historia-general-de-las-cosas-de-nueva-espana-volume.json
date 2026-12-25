@@ -24,7 +24,7 @@
      "words": "cial de  esta  provincia  del  santo  Evangelio"
     },
     {
-     "line": 728,
+     "line": 730,
      "words": "libros de  las  cosas  divinas"
     }
    ]
@@ -37,7 +37,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 251,
+     "line": 253,
      "words": "que escribiese  en  lengua  mexicana"
     },
     {
@@ -54,11 +54,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 686,
+     "line": 687,
      "words": "cadores y  confesores,  médicos  son  de  las  almas"
     },
     {
-     "line": 714,
+     "line": 719,
      "words": "ministros del  evangelio"
     }
    ]
@@ -118,7 +118,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 761,
+     "line": 763,
      "words": "baron de  sacar  en  blanco  este  año  de  1569"
     },
     {
@@ -152,7 +152,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 714,
+     "line": 719,
      "words": "ministros del  evangelio  que"
     },
     {
@@ -173,7 +173,7 @@
      "words": "cho algunas   ligeras    variantes    accidentales"
     },
     {
-     "line": 224,
+     "line": 225,
      "words": "y  es  la  de  presentar  ahora  el  prólogo"
     }
    ]
@@ -224,11 +224,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 364,
+     "line": 366,
      "words": "despidiese á  los   escribanos"
     },
     {
-     "line": 383,
+     "line": 384,
      "words": "se   esparcieron  por  toda"
     },
     {
@@ -253,7 +253,7 @@
      "words": "ADVERTENCIA   DEL   EDITOR"
     },
     {
-     "line": 240,
+     "line": 241,
      "words": "escrituras lo   mejor    que"
     }
    ]
@@ -357,7 +357,7 @@
     736
    ],
    "anchor": {
-    "line": 686,
+    "line": 687,
     "words": "cadores y  confesores,  médicos  son  de  las  almas"
    },
    "speaker": "Sahagún",
@@ -374,7 +374,7 @@
     957
    ],
    "anchor": {
-    "line": 800,
+    "line": 802,
     "words": "pues fueron  tan  atropellados  y  destruidos"
    },
    "speaker": "Sahagún",
@@ -465,7 +465,7 @@
     19408
    ],
    "anchor": {
-    "line": 19232,
+    "line": 19234,
     "words": "El  celo  de  la  verdad"
    },
    "speaker": "Sahagún, quoting another religious's treatise in order to refute it",

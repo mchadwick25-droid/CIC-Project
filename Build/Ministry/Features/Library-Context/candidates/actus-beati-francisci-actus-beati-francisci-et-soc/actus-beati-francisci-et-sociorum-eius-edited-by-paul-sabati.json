@@ -245,11 +245,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 407,
+     "line": 411,
      "words": "Notre édition a d'ailleurs aussi quelques"
     },
     {
-     "line": 1158,
+     "line": 1159,
      "words": "ception est le vestige de la soudure maladroite faite"
     }
    ]
@@ -263,12 +263,12 @@
    "anchors": [
     {
      "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
-     "line": 1209,
+     "line": 1212,
      "words": "strong  antipathy  displayed  towards  Brother  Elias."
     },
     {
      "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
-     "line": 1215,
+     "line": 1218,
      "words": "door  in  the  face  of  an  angel,  is  manifestly  fabulous"
     }
    ]

@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4716,
+     "line": 4717,
      "words": "τοῦ Πελοποννησιαχοῦ κυρῷ Μαρτίνῳ τῷ Koovoíg"
     }
    ]
@@ -33,7 +33,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 4716,
+     "line": 4717,
      "words": "MAAAROT. τοῦ Πελοποννησιαχοῦ"
     }
    ]
@@ -63,7 +63,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4712,
+     "line": 4714,
      "words": "πρῶτον αὐτῷ δέδωχε, xai τίς τὴν αὔξησιν"
     },
     {
@@ -80,7 +80,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4716,
+     "line": 4717,
      "words": "κυρῷ Μαρτίνῳ τῷ Koovoíg"
     }
    ]
@@ -97,7 +97,7 @@
      "words": "E VULGARI LINGUA GRAECA IN LATINAM"
     },
     {
-     "line": 4715,
+     "line": 4716,
      "words": "ἐμειεγλωττίσϑησαν εἰς χοιγὴν"
     }
    ]
@@ -413,7 +413,7 @@
     11712
    ],
    "anchor": {
-    "line": 11570,
+    "line": 11571,
     "words": "metropolitam Larissae, D. Hieremiam"
    },
    "speaker": "The chronicler",

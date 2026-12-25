@@ -215,7 +215,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 33650,
+     "line": 33656,
      "words": "Springing from Saturninus and Marcion",
      "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
     },
@@ -225,7 +225,7 @@
      "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
     },
     {
-     "line": 7581,
+     "line": 7582,
      "words": "Tatian the chief of the Encratites"
     }
    ]
@@ -252,7 +252,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7591,
+     "line": 7592,
      "words": "rejected some of Paul"
     }
    ]

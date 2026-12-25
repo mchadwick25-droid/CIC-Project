@@ -159,7 +159,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 22327,
+     "line": 22328,
      "words": "corrupted in numerous places by heretics"
     },
     {
@@ -254,7 +254,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 22484,
+     "line": 22485,
      "words": "words which Rufinus has rendered"
     },
     {
@@ -331,7 +331,7 @@
     22811
    ],
    "anchor": {
-    "line": 22765,
+    "line": 22766,
     "words": "God is incomprehensible, and incapable of being"
    },
    "speaker": "Origen, answering those who think God a body",
@@ -372,7 +372,7 @@
     28000
    ],
    "anchor": {
-    "line": 27995,
+    "line": 27996,
     "words": "those things which happen to us from without"
    },
    "speaker": "Origen",
@@ -433,7 +433,7 @@
     27154
    ],
    "anchor": {
-    "line": 27037,
+    "line": 27038,
     "words": "cause of the diversity among rational"
    },
    "speaker": "Origen, answering followers of Marcion, Valentinus and Basilides",

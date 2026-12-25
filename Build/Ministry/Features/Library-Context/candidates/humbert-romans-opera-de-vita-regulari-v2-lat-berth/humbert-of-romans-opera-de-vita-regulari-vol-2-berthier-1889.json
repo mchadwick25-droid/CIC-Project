@@ -83,7 +83,7 @@
      "words": "secundum quae vivere voverunt, et circa haec quaerunt"
     },
     {
-     "line": 28877,
+     "line": 28878,
      "words": "mutandis singulae provinciae missa videtur"
     }
    ]
@@ -100,7 +100,7 @@
      "words": "sunt auctoritatis tantae quod aliquem obligent"
     },
     {
-     "line": 188,
+     "line": 194,
      "words": "Proinde qui legere noluerit"
     }
    ]
@@ -194,7 +194,7 @@
     },
     {
      "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
-     "line": 1275,
+     "line": 1276,
      "words": "alterum opus esse quasi"
     }
    ]
@@ -207,11 +207,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2285,
+     "line": 2291,
      "words": "Ordo noster specialiter ob praedicationem et animarum"
     },
     {
-     "line": 28866,
+     "line": 28869,
      "words": "posuerunt me custodem"
     }
    ]
@@ -224,7 +224,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2285,
+     "line": 2291,
      "words": "Ordo noster specialiter ob praedicationem"
     }
    ]
@@ -271,7 +271,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 28874,
+     "line": 28875,
      "words": "aic subjicimus, quales invenire Lcuit. Quia variis ex monumentis"
     }
    ]
@@ -293,7 +293,7 @@
     2345
    ],
    "anchor": {
-    "line": 2285,
+    "line": 2291,
     "words": "Ordo noster specialiter ob praedicationem et animarum"
    },
    "speaker": "Humbert, explaining the constitutions",

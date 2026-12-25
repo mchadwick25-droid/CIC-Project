@@ -25,11 +25,11 @@
      "words": "Gregory, servant of the servants of God"
     },
     {
-     "line": 37913,
+     "line": 37916,
      "words": "From John, Bishop of Ravenna to Pope Gregory"
     },
     {
-     "line": 35949,
+     "line": 35952,
      "words": "Here follows the Epistle of Saint Licinianus"
     }
    ]
@@ -42,7 +42,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 22986,
+     "line": 22987,
      "words": "called the 1st, 2nd, 3rd year of the Indiction"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
      "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
-     "line": 9698,
+     "line": 9699,
      "words": "XIV. Epistle II."
     }
    ]
@@ -124,11 +124,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 22710,
+     "line": 22711,
      "words": "him, as it did, entirely unacquainted"
     },
     {
-     "line": 22425,
+     "line": 22427,
      "words": "he himself, being wholly ignorant of Greek"
     }
    ]
@@ -157,7 +157,7 @@
      "words": "To Peter, Subdeacon of Sicily."
     },
     {
-     "line": 43004,
+     "line": 43008,
      "words": "To Queen Brunichild."
     },
     {
@@ -195,7 +195,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 22216,
+     "line": 22217,
      "words": "virtually, as bishop, the ruler of Rome"
     },
     {
@@ -203,7 +203,7 @@
      "words": "a large portion of it being already occupied by the"
     },
     {
-     "line": 22249,
+     "line": 22250,
      "words": "exercised personal superintendence by letters"
     }
    ]
@@ -352,7 +352,7 @@
     32347
    ],
    "anchor": {
-    "line": 32337,
+    "line": 32338,
     "words": "dissent from the Christian religion must needs be gathered"
    },
    "speaker": "Gregory, to Bishop Peter of Terracina",

@@ -56,12 +56,12 @@
    "anchors": [
     {
      "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
-     "line": 1524,
+     "line": 1528,
      "words": "Porro de aliis articulis extractis ex sermonibus qui michi"
     },
     {
      "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
-     "line": 1528,
+     "line": 1529,
      "words": "ascribuntur respondere non haberem cum passim"
     }
    ]
@@ -97,7 +97,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 355,
+     "line": 358,
      "words": "in grössere abschnitte: predigten, tractate, Sprüche"
     },
     {
@@ -192,7 +192,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 148,
+     "line": 149,
      "words": "den text enthaltende abtheilung auszugeben"
     },
     {
@@ -243,7 +243,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 22219,
+     "line": 22220,
      "words": "Her umbe sd hhn ich willen an disem buoche ze"
     }
    ]

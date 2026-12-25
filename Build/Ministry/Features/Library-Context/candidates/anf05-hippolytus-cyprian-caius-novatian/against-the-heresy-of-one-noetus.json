@@ -108,7 +108,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 23137,
+     "line": 23138,
      "words": "in the year 375, that would make the date of Noetus about 245"
     },
     {
@@ -147,7 +147,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 23531,
+     "line": 23532,
      "words": "knowledge of whom we gain from the Holy Scriptures, and from no other"
     },
     {
@@ -245,7 +245,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 23527,
+     "line": 23528,
      "words": "it is apparent also that this treatise"
     }
    ]
@@ -279,7 +279,7 @@
      "words": "yet perfect Son, although He was"
     },
     {
-     "line": 23758,
+     "line": 23759,
      "words": "Christian doctrine, Maranus remarks, could not be set forth more"
     }
    ]
@@ -321,7 +321,7 @@
     23262
    ],
    "anchor": {
-    "line": 23186,
+    "line": 23187,
     "words": "therefore I acknowledge Christ to be God, He is the Father"
    },
    "speaker": "Hippolytus, quoting his opponents before answering",
@@ -398,7 +398,7 @@
     24035
    ],
    "anchor": {
-    "line": 23961,
+    "line": 23962,
     "words": "and toils and thirsts in weariness"
    },
    "speaker": "Hippolytus",

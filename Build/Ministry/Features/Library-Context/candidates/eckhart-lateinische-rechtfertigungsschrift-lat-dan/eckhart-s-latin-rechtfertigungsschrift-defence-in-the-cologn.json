@@ -114,7 +114,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 901,
+     "line": 902,
      "words": "scripsi qui incipit ,Benedictus deus"
     },
     {
@@ -139,11 +139,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1512,
+     "line": 1515,
      "words": "autem quod de hiis et de omnibus que scripsi in diuersis expo"
     },
     {
-     "line": 1520,
+     "line": 1521,
      "words": "ista notare et offerre, ne viderer fugere ea que michi perpe"
     }
    ]
@@ -383,7 +383,7 @@
     1336
    ],
    "anchor": {
-    "line": 1330,
+    "line": 1331,
     "words": "parabolice exponendam ete, dicendum quod verum est sicut"
    },
    "speaker": "Eckhart",

@@ -210,12 +210,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 2945,
+     "line": 2946,
      "words": "questionable whether the Council of Constantinople adopted a new creed",
      "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
     },
     {
-     "line": 2954,
+     "line": 2955,
      "words": "not generally received till 451",
      "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
     }
@@ -229,12 +229,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 13304,
+     "line": 13305,
      "words": "the First Council of Constantinople never set forth",
      "file": "npnf214_seven-ecumenical-councils.xml"
     },
     {
-     "line": 13330,
+     "line": 13331,
      "words": "the Council of 381 did not accept this creed",
      "file": "npnf214_seven-ecumenical-councils.xml"
     }

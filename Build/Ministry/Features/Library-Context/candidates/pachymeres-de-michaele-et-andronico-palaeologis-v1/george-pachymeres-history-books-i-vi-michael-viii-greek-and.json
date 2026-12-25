@@ -24,7 +24,7 @@
      "words": "Γ εώργιος Κωνσταντινουπολίτης μὲν τὸ ἀνέκαϑεν"
     },
     {
-     "line": 1111,
+     "line": 1112,
      "words": "ὅτε ϑεοῦ νεύματι ὑπὸ Ῥωμαίων ἐγένετο"
     },
     {
@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1139,
+     "line": 1140,
      "words": "ὡς ἂν μὴ ὃ ξύμπας χρόνος"
     },
     {
@@ -203,11 +203,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 23542,
+     "line": 23544,
      "words": "402 ᾿ GEORGI PACAVMERIS"
     },
     {
-     "line": 23656,
+     "line": 23658,
      "words": "402 GEORGI ΡΑΓΒΥΜΈΕΒΙΒ"
     }
    ]
@@ -335,7 +335,7 @@
     22548
    ],
    "anchor": {
-    "line": 22541,
+    "line": 22542,
     "words": "ὑπεκλίνετο πρὸς εἰρήνην"
    },
    "speaker": "Pachymeres reporting Bekkos's reading",

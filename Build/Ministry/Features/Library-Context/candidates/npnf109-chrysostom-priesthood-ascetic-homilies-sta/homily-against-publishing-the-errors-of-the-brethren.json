@@ -62,7 +62,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17006,
+     "line": 17007,
      "words": "This has to-day been read to you; yesterday the"
     },
     {
@@ -79,7 +79,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 16737,
+     "line": 16738,
      "words": "school of the Church is an admirable surgery"
     },
     {
@@ -100,7 +100,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16848,
+     "line": 16849,
      "words": "expose those who come to this surgery."
     },
     {
@@ -155,7 +155,7 @@
      "words": "In Chrysostom equivalent to the"
     },
     {
-     "line": 17194,
+     "line": 17195,
      "words": "waiting; as it were, like a beggar at the door"
     }
    ]
@@ -279,7 +279,7 @@
     17060
    ],
    "anchor": {
-    "line": 17031,
+    "line": 17032,
     "words": "do not suppose that"
    },
    "speaker": "Chrysostom",
@@ -298,7 +298,7 @@
     17215
    ],
    "anchor": {
-    "line": 17188,
+    "line": 17189,
     "words": "that his wife had remained barren for twenty years"
    },
    "speaker": "Chrysostom",

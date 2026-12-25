@@ -20,11 +20,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 24224,
+     "line": 24225,
      "words": "CLAUDIUS Rex a£thinpiz"
     },
     {
-     "line": 24225,
+     "line": 24226,
      "words": "nomen regni meiAtenaf-Saghed"
     }
    ]
@@ -41,7 +41,7 @@
      "words": "MD-LF.tnnod notivitote Domini"
     },
     {
-     "line": 24608,
+     "line": 24609,
      "words": "die X XIII. lunii"
     }
    ]
@@ -92,11 +92,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 27571,
+     "line": 27573,
      "words": "tamcnnemonominaretur"
     },
     {
-     "line": 27612,
+     "line": 27613,
      "words": "Finitis igitur difecptationibus"
     }
    ]
@@ -194,7 +194,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 24224,
+     "line": 24225,
      "words": "ego CLAUDIUS Rex"
     }
    ]
@@ -254,7 +254,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 27615,
+     "line": 27616,
      "words": "in Lufitaniam delatus"
     },
     {

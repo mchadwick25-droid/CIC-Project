@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 819,
+     "line": 820,
      "words": "EPISTOLAE M JOANNIS HUS,"
     },
     {
@@ -70,7 +70,7 @@
      "words": "Joannes de Chlum et"
     },
     {
-     "line": 395,
+     "line": 396,
      "words": "familiaris ejusque supplicii testis fuisset"
     }
    ]
@@ -193,7 +193,7 @@
      "words": "qui anno 1417 scriptus esse videtur"
     },
     {
-     "line": 469,
+     "line": 470,
      "words": "prorsus integrum ad nostram aetatem pervenit"
     },
     {
@@ -265,7 +265,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 399,
+     "line": 400,
      "words": "in ecclesiis eorum ad memoriam sancti Joannis"
     }
    ]
@@ -344,7 +344,7 @@
     2558
    ],
    "anchor": {
-    "line": 2552,
+    "line": 2557,
     "words": "ejurare esse rei, cui credatur, renunciare"
    },
    "speaker": "Hus, writing from exile to people of Prague (Czech with Latin translation)",

@@ -24,7 +24,7 @@
      "words": "CHARLOTTE  ARBALESTE."
     },
     {
-     "line": 3745,
+     "line": 3746,
      "words": "my  highly  honoured  lord  and  husband"
     }
    ]
@@ -54,7 +54,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 12482,
+     "line": 12489,
      "words": "Now  when  I  behold  you  ready  to  set  out  to"
     },
     {
@@ -106,7 +106,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 3745,
+     "line": 3746,
      "words": "my  highly  honoured  lord  and  husband"
     },
     {
@@ -123,7 +123,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3678,
+     "line": 3679,
      "words": "eyes  opened  to  the  errors  of  the  Papacy"
     },
     {
@@ -157,7 +157,7 @@
      "words": "a  new  and  carefully-revised  text  of  the  memoir"
     },
     {
-     "line": 207,
+     "line": 208,
      "words": "my  translation  has  been  made  from  this"
     }
    ]
@@ -221,7 +221,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4567,
+     "line": 4568,
      "words": "I  have  often  heard  him  say"
     }
    ]
@@ -278,7 +278,7 @@
     3716
    ],
    "anchor": {
-    "line": 3678,
+    "line": 3679,
     "words": "Now  for  the  past  six  or  seven  years"
    },
    "speaker": "Charlotte de Mornay, about her mother-in-law",
@@ -319,7 +319,7 @@
     9073
    ],
    "anchor": {
-    "line": 8689,
+    "line": 8691,
     "words": "Sacrament  Sunday  drawing  nigh"
    },
    "speaker": "Charlotte de Mornay, speaking of herself in the third person",

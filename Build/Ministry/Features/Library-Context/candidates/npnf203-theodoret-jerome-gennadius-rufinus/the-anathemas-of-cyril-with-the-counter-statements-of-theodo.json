@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4607,
+     "line": 4608,
      "words": "of Cyril in Opposition to Nestorius"
     },
     {
@@ -249,7 +249,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 4585,
+     "line": 4588,
      "words": "authority for the works of Theodoret is strong"
     }
    ]
@@ -285,7 +285,7 @@
     4843
    ],
    "anchor": {
-    "line": 4745,
+    "line": 4749,
     "words": "For this cause the child who"
    },
    "speaker": "Theodoret, replying to Cyril",

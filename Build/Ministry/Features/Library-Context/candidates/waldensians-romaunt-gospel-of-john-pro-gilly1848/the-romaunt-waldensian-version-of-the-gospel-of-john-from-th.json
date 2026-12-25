@@ -63,11 +63,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 308,
+     "line": 309,
      "words": "that one man should have produced two translations"
     },
     {
-     "line": 5567,
+     "line": 5568,
      "words": "preserved at Dublin, Paris, Grenoble, Zurich, and Lyons"
     },
     {
@@ -207,7 +207,7 @@
      "words": "Lo Filh pro Verbum This reading is found in"
     },
     {
-     "line": 12833,
+     "line": 12834,
      "words": "Lo filh de la vergena. This reading for filius hominis"
     }
    ]
@@ -241,7 +241,7 @@
      "words": "It is more likely that those secluded mountaineers only"
     },
     {
-     "line": 5910,
+     "line": 5911,
      "words": "oldest treatises, prose and metrical"
     }
    ]
@@ -477,7 +477,7 @@
     5926
    ],
    "anchor": {
-    "line": 5883,
+    "line": 5884,
     "words": "their Church. But my more matured judgment"
    },
    "speaker": "Gilly",

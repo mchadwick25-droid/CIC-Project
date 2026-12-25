@@ -54,7 +54,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 359,
+     "line": 360,
      "words": "non spectant ad ubrarium, utramque historiam"
     },
     {
@@ -71,7 +71,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 10571,
+     "line": 10573,
      "words": "Le matin du vendredi, les dignitaires"
     },
     {
@@ -118,7 +118,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 12751,
+     "line": 12753,
      "words": "C'est ce dagazmat"
     },
     {
@@ -152,7 +152,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 348,
+     "line": 349,
      "words": "Si bostremum exceperis, omnes hos"
     },
     {
@@ -306,7 +306,7 @@
     10862
    ],
    "anchor": {
-    "line": 10775,
+    "line": 10777,
     "words": "Le metropolite abuna Yohannes dit"
    },
    "speaker": "The chronicler, quoting the metropolitan and others",
@@ -346,7 +346,7 @@
     12842
    ],
    "anchor": {
-    "line": 12751,
+    "line": 12753,
     "words": "C'est ce dagazmat"
    },
    "speaker": "The chronicler, quoting the royal message and Mikael",

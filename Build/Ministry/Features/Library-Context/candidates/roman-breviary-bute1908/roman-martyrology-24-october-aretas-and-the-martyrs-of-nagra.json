@@ -46,7 +46,7 @@
      "words": "VOL. IV.— AUTUMN"
     },
     {
-     "line": 68,
+     "line": 69,
      "words": "EDINBURGH AND LONDON MCMVIII"
     }
    ]
@@ -106,7 +106,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 68,
+     "line": 69,
      "words": "EDINBURGH AND LONDON MCMVIII"
     },
     {
@@ -196,7 +196,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 82260,
+     "line": 82261,
      "words": "[in the sixth century,]"
     }
    ]
@@ -209,11 +209,11 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 82260,
+     "line": 82261,
      "words": "under the Jewish"
     },
     {
-     "line": 83728,
+     "line": 83730,
      "words": "the enemies of Christ in"
     }
    ]
@@ -226,7 +226,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 60,
+     "line": 61,
      "words": "FOR USE IN ENGLAND"
     }
    ]

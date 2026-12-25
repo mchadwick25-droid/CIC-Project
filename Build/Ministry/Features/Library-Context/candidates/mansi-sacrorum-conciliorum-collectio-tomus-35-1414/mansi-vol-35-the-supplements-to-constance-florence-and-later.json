@@ -125,7 +125,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1012,
+     "line": 1016,
      "words": "Ctorum Flerentint oecumentcé concilit partes"
     }
    ]
@@ -181,7 +181,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1016,
+     "line": 1019,
      "words": "yetundendam Bafileenfis conciliabuli audaciam"
     },
     {
@@ -202,7 +202,7 @@
      "words": "AD CONCILIUM LATERANENSE V.,"
     },
     {
-     "line": 147813,
+     "line": 147814,
      "words": "in Conflantienfs Concsiio"
     }
    ]

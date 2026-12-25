@@ -21,7 +21,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1879,
+     "line": 1880,
      "words": "пустыннина ученикомъ своимъ"
     },
     {
@@ -59,7 +59,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1879,
+     "line": 1880,
      "words": "ученикомъ своимъ и воъмъ"
     }
    ]
@@ -302,7 +302,7 @@
     2075
    ],
    "anchor": {
-    "line": 1968,
+    "line": 1971,
     "words": "ныхь же учителеи"
    },
    "speaker": "Nil, to his disciples",
@@ -342,7 +342,7 @@
     2276
    ],
    "anchor": {
-    "line": 2216,
+    "line": 2220,
     "words": "украшенно быти не хотяше"
    },
    "speaker": "Nil, citing earlier saints",

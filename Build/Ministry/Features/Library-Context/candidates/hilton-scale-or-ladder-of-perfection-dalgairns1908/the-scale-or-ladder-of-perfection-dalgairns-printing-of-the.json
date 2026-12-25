@@ -103,7 +103,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3217,
+     "line": 3218,
      "words": "valuable as a specimen of the old traditional"
     },
     {
@@ -120,7 +120,7 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 10350,
+     "line": 10352,
      "words": "for lack of English or lack of reason"
     },
     {
@@ -193,7 +193,7 @@
      "words": "THE THIRD BOOK"
     },
     {
-     "line": 1846,
+     "line": 1847,
      "words": "rearranged  in  three  instead  of  two  books",
      "file": "hilton_scale-of-perfection_underhill1923.txt"
     }
@@ -334,7 +334,7 @@
     5829
    ],
    "anchor": {
-    "line": 5587,
+    "line": 5589,
     "words": "tain rule can be set"
    },
    "speaker": "Hilton, with Bernard cited",
@@ -373,7 +373,7 @@
     10995
    ],
    "anchor": {
-    "line": 10957,
+    "line": 10958,
     "words": "of a child that is born, as is not christened"
    },
    "speaker": "Hilton",

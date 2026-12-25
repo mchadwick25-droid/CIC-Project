@@ -59,7 +59,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 742,
+     "line": 743,
      "words": "writes the \"De Spiritu Sancto.\""
     },
     {
@@ -275,7 +275,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13927,
+     "line": 13928,
      "words": "have the same force"
     },
     {
@@ -360,7 +360,7 @@
     10850
    ],
    "anchor": {
-    "line": 10842,
+    "line": 10843,
     "words": "baptism are two kindred and inseparable ways of salvation"
    },
    "speaker": "Basil, against those he calls pneumatomachi",
@@ -461,7 +461,7 @@
     15069
    ],
    "anchor": {
-    "line": 14892,
+    "line": 14893,
     "words": "storm at sea was ever so fierce and wild"
    },
    "speaker": "Basil",

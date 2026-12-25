@@ -42,7 +42,7 @@
      "words": "made from the manuscripts Oriental"
     },
     {
-     "line": 122,
+     "line": 123,
      "words": "AT THE UNIVERSITY PRESS"
     }
    ]
@@ -55,7 +55,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6477,
+     "line": 6480,
      "words": "honourable father Abba MICHAEL, Bishop of the city of",
      "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
     }
@@ -131,7 +131,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 550,
+     "line": 551,
      "words": "in some of the great monasteries possessed copies",
      "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
     }
@@ -162,7 +162,7 @@
      "words": "in the churches of the Egyptians"
     },
     {
-     "line": 8653,
+     "line": 8654,
      "words": "transgress the command of the holy fathers"
     }
    ]
@@ -189,7 +189,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 320,
+     "line": 321,
      "words": "has been made as literal as possible",
      "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
     }
@@ -334,7 +334,7 @@
     8745
    ],
    "anchor": {
-    "line": 8708,
+    "line": 8710,
     "words": "On this day our Lord Jesus Christ was baptized"
    },
    "speaker": "The narrator",

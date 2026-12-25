@@ -24,7 +24,7 @@
      "words": "Testamenat gosta Radina."
     },
     {
-     "line": 674,
+     "line": 675,
      "words": "Donoseći na kraju tekst i faksimile ovog"
     }
    ]
@@ -113,7 +113,7 @@
      "words": "Tekst testainent<a Radina gosta."
     },
     {
-     "line": 1099,
+     "line": 1101,
      "words": "ГОСГПЛ рЛДИМЛ"
     }
    ]
@@ -126,7 +126,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1099,
+     "line": 1101,
      "words": "ГОСГПЛ рЛДИМЛ"
     },
     {
@@ -227,7 +227,7 @@
      "words": "do sada se općenito mislilo, da su patareni"
     },
     {
-     "line": 1048,
+     "line": 1051,
      "words": "nego pataren skog porijekla"
     }
    ]
@@ -321,7 +321,7 @@
     600
    ],
    "anchor": {
-    "line": 588,
+    "line": 589,
     "words": "da ne bude usilovan od nikogar iziti iz vjere"
    },
    "speaker": "Truhelka, the 1911 editor",

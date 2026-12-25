@@ -35,7 +35,7 @@
    "anchors": [
     {
      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
-     "line": 212,
+     "line": 213,
      "words": "maximeque ob stili differentiam censeo abiudicandos"
     }
    ]
@@ -132,7 +132,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 26062,
+     "line": 26063,
      "words": "our first prophet and lawgiver, Moses"
     },
     {
@@ -153,15 +153,15 @@
      "words": "And he in the first book, having said"
     },
     {
-     "line": 26341,
+     "line": 26342,
      "words": "remind you what Orpheus"
     },
     {
-     "line": 26456,
+     "line": 26457,
      "words": "mention what the ancient and exceedingly remote Sibyl"
     },
     {
-     "line": 26542,
+     "line": 26543,
      "words": "hear even Sophocles"
     }
    ]
@@ -178,7 +178,7 @@
      "words": "we ourselves having been in Alexandria, saw the remains"
     },
     {
-     "line": 27475,
+     "line": 27476,
      "words": "And being in that city, we saw also a certain place"
     }
    ]
@@ -263,12 +263,12 @@
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 8904,
+     "line": 8905,
      "words": "in  der  Zeit  vor  221  verfaßt  worden  ist"
     },
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 9065,
+     "line": 9066,
      "words": "hat  zweifellos  den  Africanus  ausgeschrieben"
     },
     {
@@ -297,7 +297,7 @@
     },
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 9142,
+     "line": 9143,
      "words": "Ägypten  durch  c.  13,  Rom  und  Italien  durch  c.  37  ausgeschlossen"
     },
     {
@@ -379,7 +379,7 @@
     26448
    ],
    "anchor": {
-    "line": 26341,
+    "line": 26342,
     "words": "remind you what Orpheus"
    },
    "speaker": "The writer, quoting verses under Orpheus's name",

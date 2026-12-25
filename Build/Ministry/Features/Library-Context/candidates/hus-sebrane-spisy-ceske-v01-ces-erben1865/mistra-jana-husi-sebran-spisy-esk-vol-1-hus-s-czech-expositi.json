@@ -20,15 +20,15 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 135,
+     "line": 138,
      "words": "Mezi  prameny  dána  starším"
     },
     {
-     "line": 145,
+     "line": 149,
      "words": "Zjevné  chyby  starého"
     },
     {
-     "line": 150,
+     "line": 152,
      "words": "dolov^iti,  učinili  sme  to  v  závorkách"
     }
    ]
@@ -41,7 +41,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 135,
+     "line": 137,
      "words": "sbírky  Iclo  jeu  veci  takové"
     },
     {
@@ -166,7 +166,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17164,
+     "line": 17165,
      "words": "Ktož  budeš  čísti  v  tčchto  knihách"
     },
     {
@@ -187,7 +187,7 @@
      "words": "psal  sem  na  meziech"
     },
     {
-     "line": 330,
+     "line": 331,
      "words": "A  tak  řkú  svatý  Augustin  a"
     }
    ]
@@ -328,7 +328,7 @@
     3511
    ],
    "anchor": {
-    "line": 3383,
+    "line": 3385,
     "words": "lidé  obrazóm  modliti"
    },
    "speaker": "Jan Hus",

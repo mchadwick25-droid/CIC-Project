@@ -50,7 +50,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 498,
+     "line": 499,
      "words": "text is a careful edition of the autograph MS."
     }
    ]
@@ -72,7 +72,7 @@
     },
     {
      "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt",
-     "line": 18067,
+     "line": 18068,
      "words": "Quibus verbis ipsis Thomam scribam"
     }
    ]
@@ -157,7 +157,7 @@
      "words": "a fragment in Low German,"
     },
     {
-     "line": 529,
+     "line": 530,
      "words": "fragment, of which Dr. Pohl gives a Latin version,"
     }
    ]

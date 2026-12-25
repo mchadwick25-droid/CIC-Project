@@ -75,7 +75,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9222,
+     "line": 9223,
      "words": "typis  vulgare  ex  codice  vaticano  CIX"
     },
     {
@@ -168,12 +168,12 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 583,
+     "line": 584,
      "words": "composé par Mari Bar Soleiman, auteur nestorien du xn e siècle",
      "file": "scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907.txt"
     },
     {
-     "line": 8282,
+     "line": 8283,
      "words": "un auteur nestorien du XII",
      "file": "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt"
     },

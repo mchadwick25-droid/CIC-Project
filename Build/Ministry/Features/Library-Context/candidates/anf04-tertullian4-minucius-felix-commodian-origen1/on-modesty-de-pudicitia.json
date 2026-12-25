@@ -67,7 +67,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 7180,
+     "line": 7181,
      "words": "applied to Victor (or his successor)"
     },
     {
@@ -105,7 +105,7 @@
      "words": "is ‘good,’ and ‘most good,’"
     },
     {
-     "line": 8992,
+     "line": 8993,
      "words": "will pertain to the interdiction of all immodesty"
     }
    ]
@@ -144,7 +144,7 @@
      "words": "some will be remissible, some irremissible"
     },
     {
-     "line": 9278,
+     "line": 9279,
      "words": "graver and destructive ones, such as are incapable of pardon"
     },
     {
@@ -245,12 +245,12 @@
     },
     {
      "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
-     "line": 294,
+     "line": 295,
      "words": "Tertulliani  editio  ab  Ioanne  Gangneio"
     },
     {
      "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
-     "line": 314,
+     "line": 318,
      "words": "alterum  praeterea  librum"
     }
    ]
@@ -263,11 +263,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 9667,
+     "line": 9668,
      "words": "rabid utterances against the Shepherd may be balanced"
     },
     {
-     "line": 9669,
+     "line": 9670,
      "words": "where he speaks respectfully"
     }
    ]
@@ -286,7 +286,7 @@
     },
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
-     "line": 40507,
+     "line": 40508,
      "words": "doctrine of Montanus, and mentions the new prophecy"
     }
    ]

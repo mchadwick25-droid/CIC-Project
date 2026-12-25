@@ -41,7 +41,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 31262,
+     "line": 31263,
      "words": "clen sålunda af Melanchton i"
     },
     {
@@ -49,7 +49,7 @@
      "words": "Affattandet af ett dylikt uppdrogs åt Melanchton"
     },
     {
-     "line": 31473,
+     "line": 31474,
      "words": "kurfursten af Sachsen åt Luther att utarbeta"
     },
     {
@@ -226,7 +226,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 31316,
+     "line": 31317,
      "words": "De båda till kejsaren öfverlämnade exemplaren"
     },
     {
@@ -260,7 +260,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 123,
+     "line": 129,
      "words": "Vår kyrkas bekännelseskrifter bedömas fullständigt felaktigt"
     },
     {
@@ -281,7 +281,7 @@
      "words": "AUGSBURGSKA BEKÄNNELSEN."
     },
     {
-     "line": 31262,
+     "line": 31263,
      "words": "clen sålunda af Melanchton i"
     },
     {
@@ -438,7 +438,7 @@
     16196
    ],
    "anchor": {
-    "line": 15869,
+    "line": 15873,
     "words": "Dopet är icke blott och bart vatten"
    },
    "speaker": "Luther's catechism, in question and answer",

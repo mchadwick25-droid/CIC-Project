@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3077,
+     "line": 3078,
      "words": "plenitudinem rerum in uouissima paiie istorum libellorum"
     },
     {
@@ -83,7 +83,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3077,
+     "line": 3078,
      "words": "plenitudinem rerum in uouissima paiie istorum libellorum"
     },
     {
@@ -132,7 +132,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 637,
+     "line": 638,
      "words": "sed altera insuper causa commotns decem illa"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
      "file": "optatus_appendix-decem-monumentorum-lat_ziwsa1893-csel26-tei.txt",
-     "line": 1,
+     "line": 8,
      "words": "machine-corrected transcription"
     }
    ]
@@ -175,7 +175,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 633,
+     "line": 634,
      "words": "a Seeekio perealsam et doeumentorum quomndam integritatem"
     }
    ]
@@ -282,7 +282,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3075,
+     "line": 3077,
      "words": "quas dubitantibus profetTe poterimus"
     },
     {
@@ -515,7 +515,7 @@
     15285
    ],
    "anchor": {
-    "line": 15238,
+    "line": 15239,
     "words": "nos tamen imitatores patienttae dei snmmi"
    },
    "speaker": "Constantine, writing to named bishops of Numidia",

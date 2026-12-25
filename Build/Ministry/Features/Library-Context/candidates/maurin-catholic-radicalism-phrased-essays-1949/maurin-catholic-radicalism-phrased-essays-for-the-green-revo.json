@@ -104,7 +104,7 @@
      "words": "I first met Peter in December, 1932"
     },
     {
-     "line": 196,
+     "line": 197,
      "words": "worker, which he urged me to start in 1933."
     }
    ]
@@ -185,7 +185,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 128,
+     "line": 129,
      "words": "and father could not speak French"
     }
    ]
@@ -219,7 +219,7 @@
      "words": "ETHICS AND ECONOMICS"
     },
     {
-     "line": 795,
+     "line": 796,
      "words": "Lincoln Steffens says:"
     }
    ]
@@ -249,11 +249,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7734,
+     "line": 7737,
      "words": "To feed the hungry"
     },
     {
-     "line": 1230,
+     "line": 1236,
      "words": "We need Houses of Hospitality"
     },
     {
@@ -265,7 +265,7 @@
      "words": "and the Fathers of the Church"
     },
     {
-     "line": 1913,
+     "line": 1915,
      "words": "to produce for profits"
     }
    ]
@@ -307,7 +307,7 @@
     1392
    ],
    "anchor": {
-    "line": 1092,
+    "line": 1094,
     "words": "The Duty of Hospitality"
    },
    "speaker": "Peter Maurin",
@@ -345,7 +345,7 @@
     7826
    ],
    "anchor": {
-    "line": 7734,
+    "line": 7737,
     "words": "To feed the hungry"
    },
    "speaker": "Peter Maurin",
@@ -422,7 +422,7 @@
     24204
    ],
    "anchor": {
-    "line": 24083,
+    "line": 24085,
     "words": "all wealth belongs to God"
    },
    "speaker": "Peter Maurin, answering radio questions",

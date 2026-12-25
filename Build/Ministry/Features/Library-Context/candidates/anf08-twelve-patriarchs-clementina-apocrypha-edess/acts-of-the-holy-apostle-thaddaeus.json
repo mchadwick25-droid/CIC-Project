@@ -41,7 +41,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 36404,
+     "line": 36405,
      "words": "seems, from allusions to the synagogue, the hours of"
     },
     {
@@ -81,7 +81,7 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 9511,
+     "line": 9513,
      "words": "character of these letters is no longer a matter of dispute"
     }
    ]
@@ -112,16 +112,16 @@
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 9573,
+     "line": 9575,
      "words": "The answer of Jesus to the ruler Abgarus by the courier"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 9482,
+     "line": 9484,
      "words": "apostles, under divine impulse sent Thaddeus"
     },
     {
-     "line": 53740,
+     "line": 53741,
      "words": "saying:  Give this, and take back this message"
     },
     {
@@ -228,7 +228,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 53694,
+     "line": 53695,
      "words": "enough, the Vienna ms."
     },
     {

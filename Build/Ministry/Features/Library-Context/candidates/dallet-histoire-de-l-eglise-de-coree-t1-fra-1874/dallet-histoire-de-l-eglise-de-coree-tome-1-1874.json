@@ -41,7 +41,7 @@
      "words": "Publication Date: 1874"
     },
     {
-     "line": 190,
+     "line": 194,
      "words": "son Église, depuis quatre-vingts ans"
     }
    ]
@@ -92,7 +92,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 320,
+     "line": 326,
      "words": "est faite avec les lettres des"
     },
     {
@@ -113,7 +113,7 @@
      "words": "originaux chinois et coréens recueillis"
     },
     {
-     "line": 380,
+     "line": 386,
      "words": "les traductions envoyées en"
     }
    ]
@@ -130,7 +130,7 @@
      "words": "Quant à l'exactitude de ces renseignements"
     },
     {
-     "line": 308,
+     "line": 313,
      "words": "de vérifier par"
     }
    ]
@@ -177,11 +177,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 199,
+     "line": 204,
      "words": "les angoisses de cette lutte"
     },
     {
-     "line": 16198,
+     "line": 16204,
      "words": "le culte superstitieux rendu aux parents"
     }
    ]
@@ -245,7 +245,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 455,
+     "line": 460,
      "words": "en deux volumes"
     }
    ]
@@ -267,7 +267,7 @@
     425
    ],
    "anchor": {
-    "line": 320,
+    "line": 326,
     "words": "est faite avec les lettres des"
    },
    "speaker": "Charles Dallet",
@@ -287,7 +287,7 @@
     15560
    ],
    "anchor": {
-    "line": 15460,
+    "line": 15463,
     "words": "Au printemps de l'année kap-tsin"
    },
    "speaker": "Dallet, quoting Korean accounts and a Beijing missionary's letter",
@@ -306,7 +306,7 @@
     16150
    ],
    "anchor": {
-    "line": 15977,
+    "line": 15980,
     "words": "la hiérarchie"
    },
    "speaker": "Dallet, reporting the Korean converts and the bishop of Beijing's answer",
@@ -366,7 +366,7 @@
     23912
    ],
    "anchor": {
-    "line": 23402,
+    "line": 23409,
     "words": "A mes deux"
    },
    "speaker": "Lutgarde Ni, in a letter given by Dallet in French",

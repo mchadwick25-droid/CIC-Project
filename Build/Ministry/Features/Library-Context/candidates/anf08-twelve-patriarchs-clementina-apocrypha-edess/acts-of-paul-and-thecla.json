@@ -206,7 +206,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 47808,
+     "line": 47809,
      "words": "Ermogenes said to him:  Who this is, indeed, we do not know"
     },
     {
@@ -224,7 +224,7 @@
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 23066,
+     "line": 23067,
      "words": "was a different work from the"
     }
    ]
@@ -238,7 +238,7 @@
    "anchors": [
     {
      "file": "acta-martyrum-selecta_gebhardt1902.txt",
-     "line": 9890,
+     "line": 9893,
      "words": "Πράξεις Παύλου"
     },
     {
@@ -248,7 +248,7 @@
     },
     {
      "file": "acta-martyrum-selecta_gebhardt1902.txt",
-     "line": 404,
+     "line": 409,
      "words": "alten lateinischen Uebersetzungen"
     }
    ]
@@ -405,7 +405,7 @@
     48148
    ],
    "anchor": {
-    "line": 48139,
+    "line": 48140,
     "words": "women, having learned about the virgin Thecla"
    },
    "speaker": "the narrator of the variant ending",

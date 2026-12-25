@@ -148,7 +148,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 60182,
+     "line": 60183,
      "words": "residuum includes (1) The documents"
     },
     {
@@ -182,11 +182,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 60109,
+     "line": 60110,
      "words": "1888) calls it an historical novel"
     },
     {
-     "line": 60162,
+     "line": 60163,
      "words": "without intentional falsification"
     }
    ]
@@ -199,7 +199,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 60072,
+     "line": 60073,
      "words": "headings of the chapters are by another"
     }
    ]
@@ -363,7 +363,7 @@
     65770
    ],
    "anchor": {
-    "line": 65639,
+    "line": 65641,
     "words": "emperor’s next care was to kindle"
    },
    "speaker": "Eusebius",

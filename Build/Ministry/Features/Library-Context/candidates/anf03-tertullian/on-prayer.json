@@ -41,7 +41,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 58044,
+     "line": 58045,
      "words": "We may date it <i>circa</i>"
     }
    ]
@@ -92,7 +92,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 58070,
+     "line": 58071,
      "words": "composed by Christ has been composed of three parts"
     },
     {
@@ -130,7 +130,7 @@
      "words": "that point which is promiscuously observed"
     },
     {
-     "line": 58907,
+     "line": 58908,
      "words": "subject to diversity of observance"
     }
    ]
@@ -177,7 +177,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 58390,
+     "line": 58391,
      "words": "Codex Ambrosianus, with the title"
     },
     {
@@ -393,7 +393,7 @@
     59003
    ],
    "anchor": {
-    "line": 58966,
+    "line": 58967,
     "words": "certain hours will not be unprofitable"
    },
    "speaker": "Tertullian",
@@ -414,7 +414,7 @@
     59144
    ],
    "anchor": {
-    "line": 59095,
+    "line": 59097,
     "words": "but it supplies the suffering"
    },
    "speaker": "Tertullian",

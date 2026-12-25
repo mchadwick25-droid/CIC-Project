@@ -33,7 +33,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 87,
+     "line": 88,
      "words": "ДРЖАВНОЈ ШТАМПАРИЈИ 1902."
     },
     {
@@ -139,7 +139,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 184,
+     "line": 185,
      "words": "Ниже је наштампан списак издања која су употребљена"
     },
     {
@@ -314,7 +314,7 @@
     9322
    ],
    "anchor": {
-    "line": 9304,
+    "line": 9305,
     "words": "храмь светаго славнаго предтече"
    },
    "speaker": "An inscription, followed by the compiler's report of a second one",

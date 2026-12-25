@@ -20,7 +20,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 328,
+     "line": 329,
      "words": "believe 1 need not fear that any important item"
     },
     {
@@ -96,11 +96,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2371,
+     "line": 2375,
      "words": "ing here of clerks and those enlightened souls"
     },
     {
-     "line": 2374,
+     "line": 2376,
      "words": "what about the poor profane"
     }
    ]

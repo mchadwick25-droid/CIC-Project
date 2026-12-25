@@ -101,7 +101,7 @@
      "words": "nequaquam lotam vitam Viri Dei"
     },
     {
-     "line": 15585,
+     "line": 15586,
      "words": "sed saltem in unum congerenda ct reponenda"
     }
    ]
@@ -165,7 +165,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15370,
+     "line": 15371,
      "words": "secundo libro Ernafdns seu Amolitus"
     },
     {
@@ -182,11 +182,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 17187,
+     "line": 17188,
      "words": "De miracvlis per ruin patratis"
     },
     {
-     "line": 17180,
+     "line": 17182,
      "words": "qua flde a fidelibus mihi viris assignata sunt"
     }
    ]

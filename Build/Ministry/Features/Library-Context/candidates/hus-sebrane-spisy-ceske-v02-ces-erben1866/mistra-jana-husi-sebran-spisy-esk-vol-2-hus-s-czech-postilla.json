@@ -24,7 +24,7 @@
      "words": "V  PRAZE,  1866."
     },
     {
-     "line": 64,
+     "line": 65,
      "words": "Z  rukopisu  ua  papíře  ve  fol.  z  roku  1414"
     }
    ]
@@ -232,7 +232,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2110,
+     "line": 2112,
      "words": "potupil  jest  nevěřície  židy  nevděčné"
     },
     {
@@ -400,7 +400,7 @@
     7700
    ],
    "anchor": {
-    "line": 7663,
+    "line": 7664,
     "words": "opět  sem  ustúpil"
    },
    "speaker": "Jan Hus",

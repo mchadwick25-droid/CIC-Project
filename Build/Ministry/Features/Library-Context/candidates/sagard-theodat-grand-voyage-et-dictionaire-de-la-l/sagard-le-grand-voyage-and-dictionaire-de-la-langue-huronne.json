@@ -58,12 +58,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 1033,
+     "line": 1034,
      "words": "le dix huiftiefme de Mars"
     },
     {
      "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
-     "line": 11083,
+     "line": 11084,
      "words": "There is some confusion among historians in regard to the dates"
     },
     {
@@ -282,12 +282,12 @@
    "anchors": [
     {
      "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
-     "line": 11063,
+     "line": 11069,
      "words": "Gabriel Sagard Theodat, a lay brother"
     },
     {
      "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
-     "line": 11069,
+     "line": 11075,
      "words": "with whom he remained nearly one year"
     },
     {

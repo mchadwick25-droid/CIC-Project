@@ -84,7 +84,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 549,
+     "line": 550,
      "words": "I.  De  eo,  quod  Constantinus  et  Haerena"
     },
     {
@@ -101,7 +101,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 531,
+     "line": 533,
      "words": "imagines  in  ornamentis  ecclesiarum"
     },
     {
@@ -139,7 +139,7 @@
      "words": "Anastasius  bibliothecarius  Romanus"
     },
     {
-     "line": 512,
+     "line": 513,
      "words": "Anastasius  et  auctor  huius  Capitularis"
     }
    ]
@@ -156,7 +156,7 @@
      "words": "eiusdem  Carolo  data"
     },
     {
-     "line": 5783,
+     "line": 5785,
      "words": "Responsio  Hadriani  MG"
     }
    ]
@@ -190,11 +190,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 153,
+     "line": 157,
      "words": "editio  textus  cum  aliis  difficultatibus"
     },
     {
-     "line": 158,
+     "line": 160,
      "words": "animum  induxi,  editione  indicis"
     }
    ]
@@ -253,7 +253,7 @@
      "words": "XVII.  Q,  uod  infauste"
     },
     {
-     "line": 549,
+     "line": 550,
      "words": "I.  De  eo,  quod  Constantinus  et  Haerena"
     }
    ]
@@ -289,7 +289,7 @@
     },
     {
      "file": "npnf214_seven-ecumenical-councils.xml",
-     "line": 38975,
+     "line": 38976,
      "words": "worship of adoration I reserve alone to the supersubstantial"
     },
     {

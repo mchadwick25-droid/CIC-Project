@@ -157,12 +157,12 @@
     },
     {
      "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
-     "line": 771,
+     "line": 774,
      "words": "Ad Populum CP."
     },
     {
      "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
-     "line": 772,
+     "line": 775,
      "words": "Relatio ad Reginas"
     }
    ]
@@ -243,7 +243,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 46737,
+     "line": 46741,
      "words": "s Concilisbulsm. Yn hoc conciliabulo3"
     }
    ]
@@ -274,7 +274,7 @@
    "anchors": [
     {
      "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
-     "line": 111000,
+     "line": 111002,
      "words": "Im pudenciffime"
     },
     {

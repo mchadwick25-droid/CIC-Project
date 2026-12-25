@@ -37,7 +37,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 39424,
+     "line": 39429,
      "words": "Firmilian, Bishop of Cæsarea in Cappadocia, to Cyprian",
      "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
     },
@@ -92,7 +92,7 @@
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     },
     {
-     "line": 39424,
+     "line": 39430,
      "words": "Against the Letter of Stephen. A.D. 256",
      "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
     },
@@ -245,12 +245,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 22470,
+     "line": 22476,
      "words": "The  Epistle  did  not  appear  in  the  Editio  Princeps",
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     },
     {
-     "line": 22481,
+     "line": 22483,
      "words": "Rome  in  1563",
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     },
@@ -341,7 +341,7 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 1801,
+     "line": 1802,
      "words": "Fehlen des in ep. 75 beantworteten Schreibens Cyprians",
      "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt"
     },

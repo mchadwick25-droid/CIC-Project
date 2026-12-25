@@ -37,7 +37,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 50421,
+     "line": 50422,
      "words": "Addressed to Quirinus, and dated a.d."
     },
     {
@@ -97,7 +97,7 @@
      "words": "Cyprian to his son Quirinus"
     },
     {
-     "line": 50437,
+     "line": 50438,
      "words": "have afforded material for others to"
     }
    ]
@@ -139,7 +139,7 @@
      "words": "treatise has been ordered in an abridged compendium"
     },
     {
-     "line": 50441,
+     "line": 50442,
      "words": "tenacious memory keeps that which is read"
     }
    ]
@@ -238,11 +238,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 53815,
+     "line": 53816,
      "words": "passages are wanting in the Oxford text"
     },
     {
-     "line": 56237,
+     "line": 56238,
      "words": "one codex, from this point all the rest is wanting"
     }
    ]
@@ -272,7 +272,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 50702,
+     "line": 50703,
      "words": "singular confusion in the reading of this quotation"
     },
     {
@@ -301,7 +301,7 @@
     },
     {
      "file": "npnf206_jerome-principal-works.xml",
-     "line": 44006,
+     "line": 44007,
      "words": "he professes to imitate, or rather complete the work of the blessed"
     },
     {
@@ -370,7 +370,7 @@
     51732
    ],
    "anchor": {
-    "line": 51715,
+    "line": 51716,
     "words": "they who have been righteous, and have obeyed the divine precepts"
    },
    "speaker": "Cyprian, quoting scripture under his own heading",

@@ -50,7 +50,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1328,
+     "line": 1329,
      "words": "lihros anno 575. compositos fuisse"
     },
     {
@@ -79,7 +79,7 @@
      "words": "Ohiisse Gregorium anno 594"
     },
     {
-     "line": 35392,
+     "line": 35395,
      "words": "Cum liber quartus clausula solemni"
     },
     {
@@ -176,7 +176,7 @@
      "words": "Gregorins ipse auctor est"
     },
     {
-     "line": 35268,
+     "line": 35269,
      "words": "vero libellos de virtutibus sancti Martini"
     }
    ]
@@ -290,11 +290,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 1420,
+     "line": 1422,
      "words": "ut Gregorii textum interpolationihus repletum"
     },
     {
-     "line": 1449,
+     "line": 1454,
      "words": "Omnes Historiae Francorum codices lacunis"
     },
     {

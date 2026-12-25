@@ -129,12 +129,12 @@
    "anchors": [
     {
      "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
-     "line": 5500,
+     "line": 5501,
      "words": "Auch wir halten die Acta St. Thomae für ein unzweifelhaft"
     },
     {
      "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
-     "line": 5495,
+     "line": 5496,
      "words": "Gundaphorus ein wirklicher indiſch"
     }
    ]
@@ -183,7 +183,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 51943,
+     "line": 51944,
      "words": "either omit the prayer altogether,"
     },
     {
@@ -204,7 +204,7 @@
      "words": "which it contained was that the Apostle Thomas baptized"
     },
     {
-     "line": 52311,
+     "line": 52313,
      "words": "The practice of baptizing with oil instead"
     }
    ]
@@ -421,7 +421,7 @@
     52976
    ],
    "anchor": {
-    "line": 52894,
+    "line": 52895,
     "words": "A certain man received me"
    },
    "speaker": "the raised woman, a character, then Thomas",

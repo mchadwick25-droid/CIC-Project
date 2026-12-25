@@ -20,11 +20,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 45888,
+     "line": 45889,
      "words": "Apology in Defence of Himself"
     },
     {
-     "line": 46050,
+     "line": 46051,
      "words": "at the request of some of my brethren, I translated"
     }
    ]
@@ -54,7 +54,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 45936,
+     "line": 45937,
      "words": "year in which the Apology was written was 400"
     }
    ]
@@ -75,7 +75,7 @@
      "words": "On the election of Anastasius"
     },
     {
-     "line": 45936,
+     "line": 45937,
      "words": "year in which the Apology was written was 400"
     }
    ]
@@ -241,7 +241,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 45966,
+     "line": 45968,
      "words": "sojourning in the church of Alexandria"
     },
     {
@@ -267,7 +267,7 @@
     46015
    ],
    "anchor": {
-    "line": 45970,
+    "line": 45971,
     "words": "I believe that the Trinity is of one nature"
    },
    "speaker": "Rufinus, writing to Anastasius",

@@ -46,7 +46,7 @@
      "words": "Errabam ignarus spatians"
     },
     {
-     "line": 8651,
+     "line": 8655,
      "words": "Paene fui factus herbas incantando malignas"
     },
     {
@@ -114,7 +114,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 147,
+     "line": 148,
      "words": "ubi natus sit uel uitam degerit"
     },
     {
@@ -311,7 +311,7 @@
      "words": "Machine-corrected TEI transcriptions"
     },
     {
-     "line": 19616,
+     "line": 19617,
      "words": "in the Edinburgh series",
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
     }
@@ -325,7 +325,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 24480,
+     "line": 24482,
      "words": "Halbverse und ganze Verse",
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     },

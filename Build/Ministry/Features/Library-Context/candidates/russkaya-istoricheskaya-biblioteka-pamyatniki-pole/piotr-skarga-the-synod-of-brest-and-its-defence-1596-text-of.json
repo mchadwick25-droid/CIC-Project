@@ -115,7 +115,7 @@
      "words": "ОБОРОНА ЕГО."
     },
     {
-     "line": 55413,
+     "line": 55414,
      "words": "Рогла@ме у мее Воса"
     }
    ]
@@ -166,7 +166,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 200,
+     "line": 201,
      "words": "сочинеше вызвало:"
     },
     {
@@ -253,12 +253,12 @@
     },
     {
      "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
-     "line": 312,
+     "line": 314,
      "words": "SYNOD BRZESKI."
     },
     {
      "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
-     "line": 1327,
+     "line": 1329,
      "words": "OBRONA SYNODU BRZESKIEGO."
     }
    ]
@@ -342,7 +342,7 @@
     55549
    ],
    "anchor": {
-    "line": 55411,
+    "line": 55414,
     "words": "Рогла@ме у мее Воса у ргах"
    },
    "speaker": "Skarga, as the editors name him",

@@ -20,11 +20,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4187,
+     "line": 4191,
      "words": "THE PRINCIPAL ACTS OF THE SOLEMNE GENERAL ASSEMBLY OF"
     },
     {
-     "line": 4188,
+     "line": 4192,
      "words": "INDICTED BY THE KING’S MAJESTIE"
     }
    ]
@@ -37,11 +37,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 309,
+     "line": 315,
      "words": "THOMAS PITCAIRN,"
     },
     {
-     "line": 236,
+     "line": 242,
      "words": "THE CHurcH Law Society have ventured to undertake the"
     }
    ]
@@ -199,7 +199,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19612,
+     "line": 19613,
      "words": "detest that horrid fact of the sectaries against the life of your royall father"
     }
    ]
@@ -357,7 +357,7 @@
     19755
    ],
    "anchor": {
-    "line": 19612,
+    "line": 19613,
     "words": "detest that horrid fact of the sectaries against the life of your royall father"
    },
    "speaker": "The ministers and elders of the National Assembly",

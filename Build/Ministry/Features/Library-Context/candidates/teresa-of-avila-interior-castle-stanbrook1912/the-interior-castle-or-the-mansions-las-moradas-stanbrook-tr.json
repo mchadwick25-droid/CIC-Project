@@ -79,7 +79,7 @@
      "words": "Rarely has obedience laid upon me so difficult a task"
     },
     {
-     "line": 1708,
+     "line": 1709,
      "words": "He who bids me write this, tells me that the nuns"
     }
    ]
@@ -222,7 +222,7 @@
      "words": "Having compared word"
     },
     {
-     "line": 1510,
+     "line": 1514,
      "words": "a photo-lithographic edition of"
     }
    ]
@@ -248,11 +248,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1500,
+     "line": 1502,
      "words": "contained the headings of the chapters"
     },
     {
-     "line": 1508,
+     "line": 1509,
      "words": "otherwise than the genuine work of the author"
     }
    ]
@@ -265,7 +265,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1544,
+     "line": 1545,
      "words": "she’ is a classic in her"
     },
     {
@@ -324,7 +324,7 @@
     1730
    ],
    "anchor": {
-    "line": 1710,
+    "line": 1711,
     "words": "he thinks that"
    },
    "speaker": "Teresa, to her nuns",

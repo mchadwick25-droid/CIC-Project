@@ -138,7 +138,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 275,
+     "line": 276,
      "words": "recufo anno MDCCLXIII."
     },
     {
@@ -314,7 +314,7 @@
     1612
    ],
    "anchor": {
-    "line": 1579,
+    "line": 1580,
     "words": "rum, alios falvari eterna falute"
    },
    "speaker": "Bishops at the Council of Valence",
@@ -334,7 +334,7 @@
     42734
    ],
    "anchor": {
-    "line": 42732,
+    "line": 42733,
     "words": "gno dogore teftante, qui ait: Matrimonium noa"
    },
    "speaker": "Pope Nicholas I, answering Bulgarian questions",

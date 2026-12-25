@@ -81,7 +81,7 @@
    "anchors": [
     {
      "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
-     "line": 3560,
+     "line": 3561,
      "words": "Suum esse, interrogatus agnovit"
     },
     {
@@ -121,7 +121,7 @@
     },
     {
      "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
-     "line": 3524,
+     "line": 3525,
      "words": "Edita erat A. C. 1629"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
      "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
-     "line": 8101,
+     "line": 8105,
      "words": "Given at Constantinople"
     },
     {
@@ -268,7 +268,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 150,
+     "line": 151,
      "words": "zine ab eodem con[criptam"
     },
     {

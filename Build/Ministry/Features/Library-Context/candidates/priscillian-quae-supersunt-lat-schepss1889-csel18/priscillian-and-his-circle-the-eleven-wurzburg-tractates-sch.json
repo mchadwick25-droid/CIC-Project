@@ -130,7 +130,7 @@
     },
     {
      "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
-     "line": 11505,
+     "line": 11506,
      "words": "sentence, however, was passed against them in"
     }
    ]
@@ -298,7 +298,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10144,
+     "line": 10148,
      "words": "DE  ERRORE  TRISCILLIANISTARVM"
     },
     {
@@ -431,7 +431,7 @@
     4965
    ],
    "anchor": {
-    "line": 4893,
+    "line": 4894,
     "words": "(quae)  profetis  uel  euangeliis  non  inueniuntur"
    },
    "speaker": "The tractate writer, speaking as \"we\"",

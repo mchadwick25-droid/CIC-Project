@@ -39,7 +39,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1031,
+     "line": 1032,
      "words": "Platonic dialogue between Chrysostom and Basil"
     },
     {
@@ -56,7 +56,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2638,
+     "line": 2639,
      "words": "us disturbed by a report suddenly reaching us"
     },
     {
@@ -136,11 +136,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3901,
+     "line": 3902,
      "words": "own soul, how feeble and puny it is"
     },
     {
-     "line": 4788,
+     "line": 4789,
      "words": "I did not make this escape under the influence of pride"
     }
    ]
@@ -244,7 +244,7 @@
      "words": "but afterwards ordained"
     },
     {
-     "line": 2482,
+     "line": 2483,
      "words": "friend Basil has been confused by some"
     }
    ]
@@ -283,7 +283,7 @@
     3836
    ],
    "anchor": {
-    "line": 3703,
+    "line": 3704,
     "words": "priest, not bringing down fire from Heaven"
    },
    "speaker": "Chrysostom in the dialogue, explaining why the office is so great",
@@ -324,7 +324,7 @@
     3986
    ],
    "anchor": {
-    "line": 3935,
+    "line": 3936,
     "words": "excluded women from the ministry"
    },
    "speaker": "Chrysostom in the dialogue",
@@ -383,7 +383,7 @@
     5353
    ],
    "anchor": {
-    "line": 5347,
+    "line": 5348,
     "words": "is all one, while we add thereunto a Trinity"
    },
    "speaker": "Chrysostom in the dialogue",

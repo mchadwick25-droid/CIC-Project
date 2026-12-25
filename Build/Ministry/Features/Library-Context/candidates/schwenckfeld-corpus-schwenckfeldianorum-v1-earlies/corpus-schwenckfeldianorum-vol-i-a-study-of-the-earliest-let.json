@@ -20,11 +20,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19505,
+     "line": 19506,
      "words": "By  the  noble  and  honorable  Hans  Magnus"
     },
     {
-     "line": 19508,
+     "line": 19509,
      "words": "Unto  the  right  reverend  Father  in  God"
     }
    ]
@@ -354,7 +354,7 @@
     19645
    ],
    "anchor": {
-    "line": 19505,
+    "line": 19506,
     "words": "By  the  noble  and  honorable  Hans  Magnus"
    },
    "speaker": "Langenwaldau and Schwenckfeld jointly",

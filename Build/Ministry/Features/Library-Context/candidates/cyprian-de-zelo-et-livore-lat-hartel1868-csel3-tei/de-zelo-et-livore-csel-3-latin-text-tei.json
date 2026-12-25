@@ -80,7 +80,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 48785,
+     "line": 48786,
      "words": "[This is numbered xii. in Oxford trans., and is assigned to",
      "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
     },
@@ -123,7 +123,7 @@
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
     },
     {
-     "line": 7313,
+     "line": 7314,
      "words": "von de zelo et livore hat nur die",
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
     }
@@ -246,7 +246,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13120,
+     "line": 13126,
      "words": "epistula populis nota quam uera quam fortia recognoscimus",
      "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt"
     }

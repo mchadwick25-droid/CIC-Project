@@ -163,7 +163,7 @@
     },
     {
      "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
-     "line": 5803,
+     "line": 5805,
      "words": "DE FALSA RELIGIONE"
     },
     {
@@ -173,7 +173,7 @@
     },
     {
      "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
-     "line": 17378,
+     "line": 17380,
      "words": "DE FALSA SAPIENTIA"
     },
     {
@@ -220,11 +220,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16236,
+     "line": 16238,
      "words": "seripturae testimoniis, quam ille utique uanam fictam"
     },
     {
-     "line": 16238,
+     "line": 16239,
      "words": "argumentis et ratione fuerat refellendus"
     },
     {
@@ -243,7 +243,7 @@
    "anchors": [
     {
      "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
-     "line": 6968,
+     "line": 6970,
      "words": "libros et quidem multos ad cognitionem"
     },
     {
@@ -316,7 +316,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 2940,
+     "line": 2941,
      "words": "post sopiamus im RSg locus hic"
     },
     {
@@ -344,12 +344,12 @@
     },
     {
      "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
-     "line": 3208,
+     "line": 3213,
      "words": "non Lactantii, sed falsarii esse"
     },
     {
      "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
-     "line": 3209,
+     "line": 3214,
      "words": "atque utrosque unius, qui rhetor Gallicus"
     }
    ]

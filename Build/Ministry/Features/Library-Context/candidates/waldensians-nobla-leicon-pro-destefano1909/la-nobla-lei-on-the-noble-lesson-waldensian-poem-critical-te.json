@@ -21,7 +21,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 240,
+     "line": 242,
      "words": "La Noble Leçon étant l’œuvre d’un poète vaudois"
     },
     {
@@ -97,7 +97,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 734,
+     "line": 736,
      "words": "le texte complet de la Noble Leçon sont au nombre de quatre"
     },
     {

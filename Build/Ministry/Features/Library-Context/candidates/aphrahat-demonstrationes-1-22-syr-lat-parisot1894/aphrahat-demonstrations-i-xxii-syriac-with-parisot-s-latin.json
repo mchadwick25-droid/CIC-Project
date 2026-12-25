@@ -226,11 +226,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 59322,
+     "line": 59323,
      "words": "consignata, non secundum unius"
     },
     {
-     "line": 59455,
+     "line": 59457,
      "words": "a nobis relatas aliter ab alio"
     }
    ]
@@ -243,7 +243,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 29956,
+     "line": 29957,
      "words": "est adversum vos libellus repudii"
     },
     {
@@ -260,7 +260,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 762,
+     "line": 763,
      "words": "syriaco, et quidem pure et culte"
     }
    ]
@@ -451,7 +451,7 @@
     46123
    ],
    "anchor": {
-    "line": 45259,
+    "line": 45260,
     "words": "daeos [instituimus] , qui contra populum"
    },
    "speaker": "Aphrahat (in Parisot's Latin)",

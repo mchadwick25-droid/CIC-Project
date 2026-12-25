@@ -304,7 +304,7 @@
      "words": "The text of the Libri Sancti Patricii here presented is a"
     },
     {
-     "line": 164,
+     "line": 165,
      "words": "used very sparingly in this edition"
     },
     {
@@ -312,7 +312,7 @@
      "words": "Sections: the Confession and the Letter by the same section numbers"
     },
     {
-     "line": 1612,
+     "line": 1615,
      "words": "the revised critical text, published in 1918",
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
     }
@@ -355,7 +355,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 259,
+     "line": 260,
      "words": "fifth century. The text of the Latin Bible used is",
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
     },
@@ -453,7 +453,7 @@
     716
    ],
    "anchor": {
-    "line": 660,
+    "line": 662,
     "words": "uisu noctis uirum uenientem"
    },
    "speaker": "Patrick",

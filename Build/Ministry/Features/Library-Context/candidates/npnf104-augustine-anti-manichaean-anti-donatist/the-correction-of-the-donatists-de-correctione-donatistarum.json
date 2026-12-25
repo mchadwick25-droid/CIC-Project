@@ -59,7 +59,7 @@
      "words": "Tribune, and afterwards Count in Africa"
     },
     {
-     "line": 19317,
+     "line": 19320,
      "words": "amid all the cares of wars and arms"
     }
    ]
@@ -72,11 +72,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19317,
+     "line": 19320,
      "words": "eagerly anxious to know concerning the things that are of God"
     },
     {
-     "line": 19317,
+     "line": 19320,
      "words": "between the errors of the Arians and the Donatists"
     }
    ]
@@ -174,7 +174,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 19629,
+     "line": 19631,
      "words": "That of Carthage, held June 26"
     },
     {
@@ -193,7 +193,7 @@
     },
     {
      "file": "npnf214_seven-ecumenical-councils.xml",
-     "line": 35829,
+     "line": 35830,
      "words": "received a legation against the Donatists"
     }
    ]
@@ -303,7 +303,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19305,
+     "line": 19306,
      "words": "old editions was No. 50"
     },
     {
@@ -348,7 +348,7 @@
     19450
    ],
    "anchor": {
-    "line": 19440,
+    "line": 19443,
     "words": "there is a righteous persecution"
    },
    "speaker": "Augustine",
@@ -387,7 +387,7 @@
     19623
    ],
    "anchor": {
-    "line": 19606,
+    "line": 19609,
     "words": "compel them to come in"
    },
    "speaker": "Augustine",
@@ -447,7 +447,7 @@
     19859
    ],
    "anchor": {
-    "line": 19824,
+    "line": 19830,
     "words": "after doing penance for any mortal sin"
    },
    "speaker": "Augustine",
@@ -466,7 +466,7 @@
     19899
    ],
    "anchor": {
-    "line": 19871,
+    "line": 19874,
     "words": "shall not receive the remission of that sin"
    },
    "speaker": "Augustine",

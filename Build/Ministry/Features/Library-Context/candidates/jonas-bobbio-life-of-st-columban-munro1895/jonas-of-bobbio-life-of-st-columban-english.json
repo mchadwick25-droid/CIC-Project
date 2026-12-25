@@ -54,7 +54,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 708,
+     "line": 709,
      "words": "sil himself told us of this and showed his finger"
     },
     {
@@ -308,7 +308,7 @@
    "anchors": [
     {
      "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
-     "line": 10701,
+     "line": 10702,
      "words": "In both these extracts Jonas has the very words of Gildas"
     }
    ]
@@ -376,7 +376,7 @@
     710
    ],
    "anchor": {
-    "line": 708,
+    "line": 709,
     "words": "sil himself told us of this and showed his finger"
    },
    "speaker": "Jonas, the narrator",
@@ -396,7 +396,7 @@
     861
    ],
    "anchor": {
-    "line": 858,
+    "line": 859,
     "words": "Chriit as a viaticum, and after the last kiss began the death-song"
    },
    "speaker": "Jonas, the narrator, with the dying monk's words",

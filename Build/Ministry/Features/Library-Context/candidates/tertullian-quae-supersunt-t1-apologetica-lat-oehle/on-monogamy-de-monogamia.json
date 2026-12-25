@@ -54,7 +54,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 69964,
+     "line": 69966,
      "words": "tamen vel hoc curas)"
     },
     {
@@ -224,11 +224,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 69512,
+     "line": 69516,
      "words": "Certe sacerdotes sumus a"
     },
     {
-     "line": 69632,
+     "line": 69635,
      "words": "Certe sacerdotes sumus a"
     }
    ]

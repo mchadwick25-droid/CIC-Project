@@ -41,7 +41,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 31112,
+     "line": 31114,
      "words": "et verbis et compositione"
     },
     {
@@ -194,7 +194,7 @@
      "words": "Opera hujus Alvari nobis"
     },
     {
-     "line": 31323,
+     "line": 31324,
      "words": "Ulus certe Indiculus ad nos pervenit"
     }
    ]
@@ -207,7 +207,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 30997,
+     "line": 30999,
      "words": "Plura ex eodem Vitz Eulogii exordio"
     }
    ]
@@ -409,7 +409,7 @@
     39299
    ],
    "anchor": {
-    "line": 39172,
+    "line": 39174,
     "words": "non nos gentes dicimus"
    },
    "speaker": "Alvarus to Eleazar, a convert to Judaism",

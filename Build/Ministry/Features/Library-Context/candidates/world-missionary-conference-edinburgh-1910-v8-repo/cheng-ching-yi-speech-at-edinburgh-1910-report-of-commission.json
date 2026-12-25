@@ -38,7 +38,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10076,
+     "line": 10078,
      "words": "At  the  Meeting  of  the  Conference,"
     },
     {
@@ -55,11 +55,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10092,
+     "line": 10095,
      "words": "PRESENTATION  AND  DISCUSSION  OF"
     },
     {
-     "line": 10097,
+     "line": 10098,
      "words": "I  rise  to  present  the"
     }
    ]
@@ -91,11 +91,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10081,
+     "line": 10082,
      "words": "Considerations  of  space  have  made  it  necessary"
     },
     {
-     "line": 10085,
+     "line": 10086,
      "words": "some  instances  the  speeches  have  not  been  well  reported"
     },
     {
@@ -112,7 +112,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10573,
+     "line": 10576,
      "words": "representative  of  the  Chinese  Church  I  speak  entirely"
     }
    ]
@@ -228,7 +228,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 10575,
+     "line": 10577,
      "words": "but  I \nfeel  it  my  duty  to  present  before  you  the  mind"
     }
    ]

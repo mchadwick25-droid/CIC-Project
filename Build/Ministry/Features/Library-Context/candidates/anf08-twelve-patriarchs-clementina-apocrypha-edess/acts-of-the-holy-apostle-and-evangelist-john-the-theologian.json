@@ -72,12 +72,12 @@
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 18294,
+     "line": 18301,
      "words": "They are also of Gnostic origin"
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 18298,
+     "line": 18303,
      "words": "A Catholic extract very much abridged"
     }
    ]
@@ -90,7 +90,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 36422,
+     "line": 36423,
      "words": "Latin document published by Fabricius, Pseudo-Melitonis"
     },
     {
@@ -107,7 +107,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 36409,
+     "line": 36410,
      "words": "under this title is mentioned by Eusebius"
     },
     {
@@ -158,7 +158,7 @@
      "words": "Translated by Alexander Walker, Esq.,"
     },
     {
-     "line": 53969,
+     "line": 53970,
      "words": "conjectures this clause, as the original is illegible"
     }
    ]

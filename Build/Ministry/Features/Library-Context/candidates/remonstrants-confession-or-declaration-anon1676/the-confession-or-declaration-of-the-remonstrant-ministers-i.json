@@ -260,12 +260,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 16614,
+     "line": 16616,
      "words": "ministers  objected  to  it,  and  that  on  the",
      "file": "calder_memoirs-of-simon-episcopius_1838.txt"
     },
     {
-     "line": 16618,
+     "line": 16619,
      "words": "as  they  had  left  the  Remonstrants,  or  had  refused",
      "file": "calder_memoirs-of-simon-episcopius_1838.txt"
     },
@@ -307,12 +307,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 8579,
+     "line": 8581,
      "words": "dagen  de  Belijdenis  met",
      "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
     },
     {
-     "line": 8587,
+     "line": 8588,
      "words": "Latijnsche  tekst",
      "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
     }

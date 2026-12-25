@@ -66,7 +66,7 @@
      "words": "Sanctus Stephanus, in cujus gratiam hsec scribo"
     },
     {
-     "line": 119686,
+     "line": 119687,
      "words": "inveniamur, Deum tuum interpellare"
     }
    ]
@@ -79,7 +79,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 110963,
+     "line": 110964,
      "words": "ea retulit mihi, quae jam vobis"
     },
     {
@@ -96,7 +96,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 105352,
+     "line": 105354,
      "words": "Quo determinate anno scripserit, nescitur"
     },
     {
@@ -104,7 +104,7 @@
      "words": "Leontium scripsisse quidem post martyrium Sabaitarum"
     },
     {
-     "line": 105399,
+     "line": 105400,
      "words": "quod contigerit sub initium"
     }
    ]
@@ -121,7 +121,7 @@
      "words": "VITA ACEPHALA"
     },
     {
-     "line": 105163,
+     "line": 105164,
      "words": "descripsimus anno mdclxii ex probatissimo annorum plus quam sexcentorum codice"
     }
    ]
@@ -172,7 +172,7 @@
      "words": "Vitam e Grxca Latinam fecit"
     },
     {
-     "line": 105544,
+     "line": 105546,
      "words": "Annotata ad hanc Vitam nobis reliquit Papebrochius"
     },
     {
@@ -321,7 +321,7 @@
     106133
    ],
    "anchor": {
-    "line": 106105,
+    "line": 106106,
     "words": "sed cohibe fluctus gratiae super hominem tuae"
    },
    "speaker": "Leontius narrating, with Stephen's prayer",
@@ -459,7 +459,7 @@
     119186
    ],
    "anchor": {
-    "line": 119136,
+    "line": 119137,
     "words": "ad Dominum, fili, proficiscor"
    },
    "speaker": "Leontius narrating, with other disciples' reports",

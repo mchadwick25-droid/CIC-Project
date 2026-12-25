@@ -41,11 +41,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 60986,
+     "line": 60987,
      "words": "Church. By Eusebius"
     },
     {
-     "line": 60989,
+     "line": 60990,
      "words": "taken is numbered 14,639"
     }
    ]
@@ -130,7 +130,7 @@
      "words": "neither wholly genuine nor in details"
     },
     {
-     "line": 60799,
+     "line": 60800,
      "words": "of Thaddæus seems a historical fact"
     }
    ]
@@ -151,7 +151,7 @@
      "words": "Lardner and Neander, that it is inconceivable"
     },
     {
-     "line": 60808,
+     "line": 60812,
      "words": "epistle of our Saviour to be apocryphal"
     }
    ]
@@ -164,7 +164,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 61186,
+     "line": 61187,
      "words": "piece, The Teaching of Addæus"
     },
     {
@@ -203,12 +203,12 @@
      "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
     },
     {
-     "line": 3464,
+     "line": 3468,
      "words": "holding the open letter in his uplifted hands",
      "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
     },
     {
-     "line": 3519,
+     "line": 3520,
      "words": "made a prayer and read us the letters",
      "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
     }
@@ -244,7 +244,7 @@
      "words": "desired to take an army and extirpate those Jews"
     },
     {
-     "line": 61500,
+     "line": 61501,
      "words": "wishing to go up against Jerusalem"
     }
    ]
@@ -304,12 +304,12 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
-     "line": 9459,
+     "line": 9460,
      "words": "second century there was a Christian Abgar",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
-     "line": 9508,
+     "line": 9511,
      "words": "probably long before his day",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
@@ -356,7 +356,7 @@
     61270
    ],
    "anchor": {
-    "line": 61227,
+    "line": 61228,
     "words": "been sent to preach the word of God"
    },
    "speaker": "The narrator, quoting Thaddaeus and Abgar",

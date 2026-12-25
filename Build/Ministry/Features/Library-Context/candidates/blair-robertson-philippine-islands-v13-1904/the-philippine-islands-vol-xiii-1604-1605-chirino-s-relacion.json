@@ -75,7 +75,7 @@
      "words": "those islands--which, as I said in the beginning, was in the month of"
     },
     {
-     "line": 5561,
+     "line": 5565,
      "words": "Roma, March 5, 1604."
     },
     {
@@ -92,7 +92,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5559,
+     "line": 5560,
      "words": "May your Paternity and all"
     }
    ]
@@ -168,7 +168,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7885,
+     "line": 7887,
      "words": "All the rest of the matter contained in this volume is obtained"
     }
    ]
@@ -199,7 +199,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 85,
+     "line": 90,
      "words": "of the Jesuit Chirino, begun in _Vol_. XII, and here concluded."
     },
     {
@@ -347,7 +347,7 @@
     6890
    ],
    "anchor": {
-    "line": 6747,
+    "line": 6748,
     "words": "the said Parian and town has been"
    },
    "speaker": "Miguel de Benavides, archbishop of Manila",

@@ -41,7 +41,7 @@
      "words": "Diem obiisse videtur non ante"
     },
     {
-     "line": 400,
+     "line": 403,
      "words": "NOTITIA EX BIBLIOTHECA"
     }
    ]
@@ -75,7 +75,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 103750,
+     "line": 103751,
      "words": "opusculum istud a Joanne nostro scriptum fuisse"
     },
     {
@@ -118,11 +118,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 88192,
+     "line": 88193,
      "words": "grave calamitosumque existimavi, Ecclesiam"
     },
     {
-     "line": 88200,
+     "line": 88203,
      "words": "veterem Kcelesiz discipli"
     }
    ]
@@ -358,7 +358,7 @@
     81700
    ],
    "anchor": {
-    "line": 81564,
+    "line": 81566,
     "words": "per Spiritus sancti invocationem"
    },
    "speaker": "John of Damascus",

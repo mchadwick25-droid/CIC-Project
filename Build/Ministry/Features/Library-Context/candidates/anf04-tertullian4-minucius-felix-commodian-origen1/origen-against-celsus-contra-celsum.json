@@ -41,7 +41,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 63131,
+     "line": 63132,
      "words": "In eight books we have embraced all"
     },
     {
@@ -71,7 +71,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 36047,
+     "line": 36048,
      "words": "composed not for those who are thorough believers"
     }
    ]
@@ -84,7 +84,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 35993,
+     "line": 35994,
      "words": "considered believers some such persons might be found"
     },
     {
@@ -159,11 +159,11 @@
      "words": "other treatises of his it is ascertained that he was an Epicurean"
     },
     {
-     "line": 22150,
+     "line": 22151,
      "words": "According to Origen, he was a follower of Epicures, but others"
     },
     {
-     "line": 37112,
+     "line": 37113,
      "words": "was clearly the work, not of an Epicurean, but of a Platonist",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
@@ -393,7 +393,7 @@
     61191
    ],
    "anchor": {
-    "line": 61124,
+    "line": 61125,
     "words": "If it be objected to us on this subject that we"
    },
    "speaker": "Origen, quoting Celsus in order to answer him",

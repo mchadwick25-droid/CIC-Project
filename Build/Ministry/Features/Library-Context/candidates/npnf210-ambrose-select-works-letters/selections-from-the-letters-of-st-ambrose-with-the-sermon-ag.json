@@ -95,7 +95,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 40425,
+     "line": 40426,
      "words": "blessed Prince and most Christian Emperor Valentinian"
     },
     {
@@ -144,7 +144,7 @@
      "words": "Written a.d. 386."
     },
     {
-     "line": 1474,
+     "line": 1475,
      "words": "the two letters is"
     },
     {
@@ -160,7 +160,7 @@
      "words": "Written a.d. 394."
     },
     {
-     "line": 44564,
+     "line": 44565,
      "words": "written a.d. 396"
     }
    ]
@@ -177,7 +177,7 @@
      "words": "385. Priscillian and his companions"
     },
     {
-     "line": 705,
+     "line": 706,
      "words": "[Sermon against Auxentius and"
     },
     {
@@ -219,11 +219,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 41437,
+     "line": 41438,
      "words": "Milan connected with the demand of the Arians"
     },
     {
-     "line": 41462,
+     "line": 41463,
      "words": "temple of God could not be surrendered"
     }
    ]
@@ -563,7 +563,7 @@
     44613
    ],
    "anchor": {
-    "line": 44608,
+    "line": 44610,
     "words": "Where the demand of all is unanimous"
    },
    "speaker": "Ambrose, writing to the church at Vercellae",

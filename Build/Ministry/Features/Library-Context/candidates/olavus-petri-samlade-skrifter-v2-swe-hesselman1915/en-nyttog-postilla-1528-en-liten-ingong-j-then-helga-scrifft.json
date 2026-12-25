@@ -62,7 +62,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 138,
+     "line": 139,
      "words": "Så utgaf Olavus 1528 denna postilla"
     },
     {
@@ -142,7 +142,7 @@
      "words": "trachteras här korteliga noghor aff the stycke"
     },
     {
-     "line": 24783,
+     "line": 24784,
      "words": "man thet nw summera j korta reglor"
     }
    ]
@@ -205,7 +205,7 @@
      "words": "Een handbock påå Swensko 1529"
     },
     {
-     "line": 108,
+     "line": 110,
      "words": "Swenske songer eller wisor 1536"
     }
    ]
@@ -429,7 +429,7 @@
     25046
    ],
    "anchor": {
-    "line": 24783,
+    "line": 24784,
     "words": "man thet nw summera j korta reglor"
    },
    "speaker": "Olavus Petri, in his own summary",

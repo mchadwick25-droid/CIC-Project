@@ -83,7 +83,7 @@
      "words": "incerti auctoris; tametsi"
     },
     {
-     "line": 28019,
+     "line": 28020,
      "words": "ex August ni sermone 57"
     },
     {
@@ -176,7 +176,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 65698,
+     "line": 65703,
      "words": "Missx fiunt, nullus de ecclesia discedat"
     }
    ]
@@ -189,7 +189,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 64840,
+     "line": 64842,
      "words": "Christo, fraires ciiarissiitii, jam (irope sunt dies"
     },
     {
@@ -218,7 +218,7 @@
      "words": "Superstitio calendarum januariarum"
     },
     {
-     "line": 64840,
+     "line": 64842,
      "words": "jam (irope sunt dies iu"
     }
    ]
@@ -427,7 +427,7 @@
     65036
    ],
    "anchor": {
-    "line": 64840,
+    "line": 64842,
     "words": "Christo, fraires ciiarissiitii, jam (irope sunt dies"
    },
    "speaker": "The preacher; the editors think it more like Caesarius than Augustine.",

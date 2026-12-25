@@ -41,11 +41,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 6526,
+     "line": 6527,
      "words": "of Dr. Neander that this treatise proceeded from our author before his"
     },
     {
-     "line": 6534,
+     "line": 6536,
      "words": "dates this treatise"
     },
     {
@@ -66,7 +66,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 6535,
+     "line": 6537,
      "words": "was written at Carthage is the conviction of Kaye and Dr. Allix"
     }
    ]
@@ -129,7 +129,7 @@
      "words": "Having done enough, then, as we have said, in"
     },
     {
-     "line": 7600,
+     "line": 7601,
      "words": "But what a spectacle is that fast-approaching"
     }
    ]
@@ -184,7 +184,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7989,
+     "line": 7990,
      "words": "we have, for the sake of our own play-lovers, sufficiently dealt"
     },
     {
@@ -228,7 +228,7 @@
      "words": "[Translated by the Rev. S."
     },
     {
-     "line": 6526,
+     "line": 6527,
      "words": "of Dr. Neander that this treatise"
     }
    ]
@@ -245,7 +245,7 @@
      "words": "persecuted the Christian name, in fires more fierce"
     },
     {
-     "line": 7652,
+     "line": 7653,
      "words": "This concluding chapter, which Gibbon delights to censure"
     }
    ]
@@ -311,7 +311,7 @@
      "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
     },
     {
-     "line": 388,
+     "line": 389,
      "words": "unus  nominandus  est  codex",
      "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
     }
@@ -409,7 +409,7 @@
     7293
    ],
    "anchor": {
-    "line": 7275,
+    "line": 7276,
     "words": "guarantee that it is always the guilty who are adjudged"
    },
    "speaker": "The writer, on the athletics and the amphitheatre",

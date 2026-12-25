@@ -28,7 +28,7 @@
      "words": "à copier l’histoire du père vertueux, grand parmi les saints"
     },
     {
-     "line": 38637,
+     "line": 38638,
      "words": "de l’histoire de ses disciples"
     }
    ]
@@ -75,7 +75,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 2523,
+     "line": 2524,
      "words": "nous n’avons pas une seule donnée précise"
     },
     {
@@ -134,7 +134,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 3007,
+     "line": 3008,
      "words": "considérer le document arabe comme le plus important"
     }
    ]
@@ -185,7 +185,7 @@
      "words": "Notre père haïssait Origène"
     },
     {
-     "line": 33315,
+     "line": 33316,
      "words": "aux frères de son monastère de ne pas lire"
     }
    ]
@@ -282,7 +282,7 @@
      "words": "La somme des jours"
     },
     {
-     "line": 3346,
+     "line": 3347,
      "words": "données du problème sont contradictoires"
     },
     {
@@ -379,7 +379,7 @@
     33272
    ],
    "anchor": {
-    "line": 33213,
+    "line": 33214,
     "words": "Vous savez quelles"
    },
    "speaker": "Pachomius, as the narrator reports him",
@@ -398,7 +398,7 @@
     33940
    ],
    "anchor": {
-    "line": 33899,
+    "line": 33900,
     "words": "est-ce que vous n’êtes point de ceux qui lisent Origène"
    },
    "speaker": "Narrator and Pachomius",

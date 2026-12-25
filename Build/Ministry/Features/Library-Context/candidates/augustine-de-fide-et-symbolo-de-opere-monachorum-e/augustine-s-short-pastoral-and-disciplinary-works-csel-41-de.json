@@ -1,525 +1,525 @@
 {
-  "schema_version": 1,
-  "work_key": "augustine-de-fide-et-symbolo-de-opere-monachorum-e/augustine-s-short-pastoral-and-disciplinary-works-csel-41-de",
-  "file": "augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
-  "title": "Fourteen shorter works of Augustine on faith, conduct and church discipline (Zycha's Latin edition)",
-  "row_ids": [
-    "augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41--augustine-s-short-pastoral-and-disciplinary-works-csel-41-de"
-  ],
-  "work_lines": [
-    2452,
-    37830
-  ],
-  "in_brief": "Fourteen shorter Latin works printed as Augustine's, on the creed, baptism, marriage and celibacy, lying, monks' work, demons, the dead and patience. Several answer particular people or disputes. Erasmus rejected two of them, and Augustine later corrected or qualified others. The held copy is an uncorrected scan.",
-  "claims": [
+ "schema_version": 1,
+ "work_key": "augustine-de-fide-et-symbolo-de-opere-monachorum-e/augustine-s-short-pastoral-and-disciplinary-works-csel-41-de",
+ "file": "augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+ "title": "Fourteen shorter works of Augustine on faith, conduct and church discipline (Zycha's Latin edition)",
+ "row_ids": [
+  "augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41--augustine-s-short-pastoral-and-disciplinary-works-csel-41-de"
+ ],
+ "work_lines": [
+  2452,
+  37830
+ ],
+ "in_brief": "Fourteen shorter Latin works printed as Augustine's, on the creed, baptism, marriage and celibacy, lying, monks' work, demons, the dead and patience. Several answer particular people or disputes. Erasmus rejected two of them, and Augustine later corrected or qualified others. The held copy is an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints fourteen shorter works, from De fide et symbolo to De patientia, on creed, baptism, conduct, marriage, lying, monks, demons, the dead and patience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
     {
-      "id": "c1",
-      "field": "genre",
-      "statement": "The volume prints fourteen shorter works, from De fide et symbolo to De patientia, on creed, baptism, conduct, marriage, lying, monks, demons, the dead and patience.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 102,
-          "words": "De  fide  et  symbolo 1"
-        },
-        {
-          "line": 130,
-          "words": "De  patientia 661"
-        }
-      ]
+     "line": 102,
+     "words": "De  fide  et  symbolo 1"
     },
     {
-      "id": "c2",
-      "field": "authorship",
-      "statement": "This volume prints all fourteen as Augustine's. The book on widowhood opens as a greeting from Augustine the bishop to Juliana.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 17941,
-          "words": "Augustinus  episcopus,  senius  Christi"
-        },
-        {
-          "line": 184,
-          "words": "s.  Aureli  Augustini  operum"
-        }
-      ]
-    },
-    {
-      "id": "c3",
-      "field": "occasion",
-      "statement": "Several answer a particular person: Aurelius asked for the book on monks' work, Paulinus asked about burial, and others reply to Pollentius and Consentius.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 29544,
-          "words": "Iussioni  tuae,  sancte  frater  Aureli"
-        },
-        {
-          "line": 34149,
-          "words": "rescriptorum  debitor  fui"
-        },
-        {
-          "line": 20038,
-          "words": "frater  dilectissime  Pollenti"
-        },
-        {
-          "line": 26286,
-          "words": "Consenti  frater  carissime"
-        }
-      ]
-    },
-    {
-      "id": "c4",
-      "field": "occasion",
-      "statement": "Augustine later wrote that he gave the discourse on faith and creed at the order of bishops holding a council of all Africa at Hippo Regius, then made it a book.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 6129,
-          "words": "plenarium totius Africae concilium Hippone"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 6130,
-          "words": "de fide ac symbolo disputaui"
-        }
-      ]
-    },
-    {
-      "id": "c5",
-      "field": "date",
-      "statement": "The held English volume dates some works: faith and creed 393, lying about 395, marriage about 401, widowhood 413, Against Lying 420. It conjectures about 421 or later for care of the dead.",
-      "basis": "editor",
-      "confidence": "Inferential-Thin",
-      "anchors": [
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 26877,
-          "words": "took place in"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 36995,
-          "words": "to have been written about a.d. 395"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 32386,
-          "words": "finished about the year 401"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 35781,
-          "words": "consecration of Demetrias, which was in 413"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 38856,
-          "words": "A.D. 420, the work mentioned"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 43514,
-          "words": "The date may be conjectured from"
-        }
-      ]
-    },
-    {
-      "id": "c6",
-      "field": "authorship",
-      "statement": "Erasmus judged from their style that the works on continence and patience were not Augustine's. The Benedictine editors kept both as his, because he names them in a letter to Darius.",
-      "basis": "editor",
-      "confidence": "Contested",
-      "anchors": [
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 31052,
-          "words": "Erasmus is therefore wrong in ascribing it to Hugo"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 42642,
-          "words": "Erasmus infers from the style"
-        },
-        {
-          "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
-          "line": 42651,
-          "words": "they feel themselves bound to retain it"
-        }
-      ]
-    },
-    {
-      "id": "c7",
-      "field": "audience",
-      "statement": "Augustine says he wrote the book on the Christian struggle in plain speech for brothers not learned in Latin, giving a rule of faith and precepts for living.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 9196,
-          "words": "fratribus in eloquio latino ineruditis"
-        }
-      ]
-    },
-    {
-      "id": "c8",
-      "field": "occasion",
-      "statement": "Augustine says the book on monks arose at Carthage: some monks lived by their own work, others on believers' offerings, and lay people quarrelled over it.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 10546,
-          "words": "Vt de opere monachorum librum scriberem"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 10592,
-          "words": "uenerabilis senex Aurelius"
-        }
-      ]
-    },
-    {
-      "id": "c9",
-      "field": "perspective",
-      "statement": "Augustine writes to argue a side, against monks who refuse manual work and against Catholics who would lie to uncover Priscillianists.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 29548,
-          "words": "filiis  et  fratribus  nostris  monachis"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 13382,
-          "words": "ad Priscilianistas hereticos uestigandos"
-        }
-      ]
-    },
-    {
-      "id": "c10",
-      "field": "relationship",
-      "statement": "The book on holy virginity follows the one on the good of marriage. Augustine links the latter to Jovinian's teaching, which equated consecrated virginity with married chastity.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 14238,
-          "words": "Librum  de  Bono  Coniugali  nuper  edidimus"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 10607,
-          "words": "louiniani heresis sacrarum uirginum meritum aequando"
-        }
-      ]
-    },
-    {
-      "id": "c11",
-      "field": "caution",
-      "statement": "The volume's appendix quotes Augustine's later corrections or clarifications of passages in four works: faith and creed, the Christian struggle, the good of marriage, and demons.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 37831,
-          "words": "Retract.  I 17."
-        },
-        {
-          "line": 37865,
-          "words": "Retract.  II  3."
-        },
-        {
-          "line": 37884,
-          "words": "Retract.  II  22."
-        },
-        {
-          "line": 37909,
-          "words": "Retract.  II  30."
-        }
-      ]
-    },
-    {
-      "id": "c12",
-      "field": "uncertainty",
-      "statement": "Zycha thought nine texts could be fully restored. For continence, adulterous marriages, both works on lying and care for the dead, he says the available evidence gave no single witness firm enough to rest on.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 170,
-          "words": "textum  integrum  restitui  posse,  in  scriptis  autem"
-        },
-        {
-          "line": 181,
-          "words": "fieri  non  posse  ut  textum  unius"
-        }
-      ]
-    },
-    {
-      "id": "c13",
-      "field": "edition",
-      "statement": "This is Zycha's Latin edition of 1900 (CSEL 41), held as uncorrected scan text with the editor's apparatus. Seven works are also held as corrected transcriptions, and ten in English translation.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 3,
-          "words": "Corpus Scriptorum Ecclesiasticorum Latinorum"
-        },
-        {
-          "line": 8,
-          "words": "scan notices, library stamps and OCR errors remain"
-        },
-        {
-          "file": "augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt",
-          "line": 1,
-          "words": "Title: De Opere Monachorum"
-        },
-        {
-          "line": 9,
-          "words": "npnf103_ carries ten of these fourteen works"
-        }
-      ]
-    },
-    {
-      "id": "c14",
-      "field": "caution",
-      "statement": "Augustine later called his book on lying obscure and troublesome, and had ordered it removed. Finding it still in existence, he let it stand, chiefly because it held some necessary things missing from Against Lying.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 8940,
-          "words": "hunc quoque auferre statueram de opusculis meis"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 8944,
-          "words": "non esse decreueram et iusseram"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 8947,
-          "words": "quia in eo nonnulla sunt necessaria"
-        }
-      ]
-    },
-    {
-      "id": "c15",
-      "field": "language",
-      "statement": "The works are in Latin.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 6,
-          "words": "Language: lat"
-        },
-        {
-          "line": 2455,
-          "words": "Quoniam  scriptum  est  et  apostolicae"
-        }
-      ]
-    },
-    {
-      "id": "c16",
-      "field": "caution",
-      "statement": "Augustine later wrote that his two books on adulterous marriages tackled a very hard question, and that he did not feel he had fully resolved it.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 13183,
-          "words": "secundum scripturas cupiens soluere difficillimam quaestionem"
-        },
-        {
-          "file": "augustine_retractationes-lat_knoll-csel36.txt",
-          "line": 13185,
-          "words": "peruenisse ad huius rei perfectionem sentio"
-        }
-      ]
+     "line": 130,
+     "words": "De  patientia 661"
     }
-  ],
-  "gaps": [
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "This volume prints all fourteen as Augustine's. The book on widowhood opens as a greeting from Augustine the bishop to Juliana.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
     {
-      "field": "place",
-      "looked_in": "where each work was written: Retractationes chapters on these works, the English translators' introductions in npnf103, and the works' openings"
+     "line": 17941,
+     "words": "Augustinus  episcopus,  senius  Christi"
     },
     {
-      "field": "date",
-      "looked_in": "a firm date for continence, patience, De fide et operibus, De agone, virginity, adulterous marriages, monks and demons: npnf103 introductions (which only place the monks book next after the marriage book of 401) and the Retractationes chapters on them"
+     "line": 184,
+     "words": "s.  Aureli  Augustini  operum"
     }
-  ],
-  "passages": [
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Several answer a particular person: Aurelius asked for the book on monks' work, Paulinus asked about burial, and others reply to Pollentius and Consentius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
     {
-      "id": "p1",
-      "label": "The risen body and the creed's short words",
-      "ref": "De fide et symbolo 23-25",
-      "lines": [
-        3804,
-        4031
-      ],
-      "anchor": {
-        "line": 3922,
-        "words": "Resurget  igitur  corpus  secundum  Christianam  fidem"
-      },
-      "speaker": "Augustine",
-      "questions": [
-        "C3.S6"
-      ],
-      "establishes": "The body will rise, visibly the same flesh; at the angelic change it is no longer flesh and blood but body. The creed gives new Christians this faith in few words.",
-      "limit": "His early account. He later said anyone who reads it as denying limbs and fleshly substance in the risen body must be corrected.",
-      "read_with": "Retractations I.17, quoted at the end of the volume"
+     "line": 29544,
+     "words": "Iussioni  tuae,  sancte  frater  Aureli"
     },
     {
-      "id": "p2",
-      "label": "Should people be baptized without changing their lives?",
-      "ref": "De fide et operibus 1-3",
-      "lines": [
-        4105,
-        4310
-      ],
-      "anchor": {
-        "line": 4105,
-        "words": "Quibusdam  uidetur  indiscrete  omnes  admittendos"
-      },
-      "speaker": "Augustine, first reporting the view he opposes",
-      "questions": [
-        "C7.S1",
-        "C4.S1"
-      ],
-      "establishes": "Some would baptize people who openly keep a sinful life and teach morals afterwards. Augustine answers that mixture of good and bad in the church does not cancel discipline, including excommunication.",
-      "limit": "The opening view belongs to his opponents. These pages begin a long argument and give one bishop's case."
+     "line": 34149,
+     "words": "rescriptorum  debitor  fui"
     },
     {
-      "id": "p3",
-      "label": "The three goods of marriage",
-      "ref": "De bono coniugali 32-33",
-      "lines": [
-        13921,
-        14056
-      ],
-      "anchor": {
-        "line": 13956,
-        "words": "per  quam  nefas  est  etiam  repudio  discedentem"
-      },
-      "speaker": "Augustine",
-      "questions": [
-        "C8.S4",
-        "C8.S5"
-      ],
-      "establishes": "Marriage is good in offspring and fidelity among all peoples, and for God's people also a sacred bond that only death ends. He calls continence better now.",
-      "limit": "One bishop's teaching on how marriage ought to be. It does not show what married people did."
+     "line": 20038,
+     "words": "frater  dilectissime  Pollenti"
     },
     {
-      "id": "p4",
-      "label": "Slaves, freedmen and labourers who became monks",
-      "ref": "De opere monachorum 25-26",
-      "lines": [
-        31596,
-        31722
-      ],
-      "anchor": {
-        "line": 31615,
-        "words": "propter  hoc  a dominis  liberati  siue  liberandi"
-      },
-      "speaker": "Augustine",
-      "questions": [
-        "C10.S7",
-        "C8.S3"
-      ],
-      "establishes": "Many monks, he says, come from slavery, including some freed for this, or from farm and craft labour. Refusing them would be a grave sin, though their motives are not always clear.",
-      "limit": "His view in a polemic against monks who would not work. It speaks of monasteries, not of church members generally."
-    },
-    {
-      "id": "p5",
-      "label": "A bishop who would rather work with his hands",
-      "ref": "De opere monachorum 37",
-      "lines": [
-        32472,
-        32630
-      ],
-      "anchor": {
-        "line": 32519,
-        "words": "adtinet  commodum,  multo  mallem  per  singulos  dies  certis"
-      },
-      "speaker": "Augustine, speaking of himself to monks",
-      "questions": [
-        "C6.S1"
-      ],
-      "establishes": "He would rather do set hours of manual work and keep the rest for reading and prayer than handle other people's disputes over worldly business, a duty he says he cannot refuse.",
-      "limit": "His own account of a bishop's burdens, given while urging monks to work. It is not a timetable of his day."
-    },
-    {
-      "id": "p6",
-      "label": "What the living can do for the dead",
-      "ref": "De cura pro mortuis gerenda 22-23",
-      "lines": [
-        36122,
-        36205
-      ],
-      "anchor": {
-        "line": 36181,
-        "words": "apud  memorias  martyrum  sepelitur,  hoc  tantum  mihi  uidetur"
-      },
-      "speaker": "Augustine, to Paulinus",
-      "questions": [
-        "C3.S5",
-        "C13.S5",
-        "C12.S5"
-      ],
-      "establishes": "Altar offerings, prayers and alms are made for all the baptized dead, though they do not help all. Burial near martyrs helps only by stirring prayer that commends the dead to the martyrs' care.",
-      "limit": "Augustine's answer to one question. It shows his judgment and a practice he takes for granted, not every Christian's belief."
-    },
-    {
-      "id": "p7",
-      "label": "Do the dead visit us in dreams?",
-      "ref": "De cura pro mortuis gerenda 16",
-      "lines": [
-        35542,
-        35650
-      ],
-      "anchor": {
-        "line": 35556,
-        "words": "ut  de  aliis  taceam,  me  ipsum  pia  mater"
-      },
-      "speaker": "Augustine",
-      "questions": [
-        "C13.S7"
-      ],
-      "establishes": "If the dead shared in the affairs of the living, he says, his devoted mother would not miss a night in comforting him. From scripture he argues the dead do not see what happens here.",
-      "limit": "He goes on to allow that the dead may learn some things from those who die after them, and treats angels as a source of dream appearances."
-    },
-    {
-      "id": "p8",
-      "label": "Against taking one's own life, even to seem a martyr",
-      "ref": "De patientia 10",
-      "lines": [
-        36842,
-        36991
-      ],
-      "anchor": {
-        "line": 36842,
-        "words": "Hunc  intueantur,  qui  sibi  ingerunt  mortem"
-      },
-      "speaker": "Augustine",
-      "questions": [
-        "C3.S7",
-        "C9.S2"
-      ],
-      "establishes": "Job did not kill himself to escape suffering. Augustine judges self-killing worse than the murder of kin, and denies that it can win a martyr's crown, even under persecution.",
-      "limit": "A severe ancient judgment, aimed partly at people who sought a martyr's glory this way. Erasmus doubted the work was Augustine's. It is not guidance for anyone at risk today."
+     "line": 26286,
+     "words": "Consenti  frater  carissime"
     }
-  ]
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine later wrote that he gave the discourse on faith and creed at the order of bishops holding a council of all Africa at Hippo Regius, then made it a book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6129,
+     "words": "plenarium totius Africae concilium Hippone"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6130,
+     "words": "de fide ac symbolo disputaui"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The held English volume dates some works: faith and creed 393, lying about 395, marriage about 401, widowhood 413, Against Lying 420. It conjectures about 421 or later for care of the dead.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 26877,
+     "words": "took place in"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 36996,
+     "words": "to have been written about a.d. 395"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 32386,
+     "words": "finished about the year 401"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35781,
+     "words": "consecration of Demetrias, which was in 413"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 38856,
+     "words": "A.D. 420, the work mentioned"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 43514,
+     "words": "The date may be conjectured from"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Erasmus judged from their style that the works on continence and patience were not Augustine's. The Benedictine editors kept both as his, because he names them in a letter to Darius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31052,
+     "words": "Erasmus is therefore wrong in ascribing it to Hugo"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 42642,
+     "words": "Erasmus infers from the style"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 42651,
+     "words": "they feel themselves bound to retain it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Augustine says he wrote the book on the Christian struggle in plain speech for brothers not learned in Latin, giving a rule of faith and precepts for living.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9196,
+     "words": "fratribus in eloquio latino ineruditis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Augustine says the book on monks arose at Carthage: some monks lived by their own work, others on believers' offerings, and lay people quarrelled over it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10546,
+     "words": "Vt de opere monachorum librum scriberem"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10592,
+     "words": "uenerabilis senex Aurelius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine writes to argue a side, against monks who refuse manual work and against Catholics who would lie to uncover Priscillianists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29548,
+     "words": "filiis  et  fratribus  nostris  monachis"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13382,
+     "words": "ad Priscilianistas hereticos uestigandos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The book on holy virginity follows the one on the good of marriage. Augustine links the latter to Jovinian's teaching, which equated consecrated virginity with married chastity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14238,
+     "words": "Librum  de  Bono  Coniugali  nuper  edidimus"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10607,
+     "words": "louiniani heresis sacrarum uirginum meritum aequando"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The volume's appendix quotes Augustine's later corrections or clarifications of passages in four works: faith and creed, the Christian struggle, the good of marriage, and demons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37831,
+     "words": "Retract.  I 17."
+    },
+    {
+     "line": 37865,
+     "words": "Retract.  II  3."
+    },
+    {
+     "line": 37884,
+     "words": "Retract.  II  22."
+    },
+    {
+     "line": 37909,
+     "words": "Retract.  II  30."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Zycha thought nine texts could be fully restored. For continence, adulterous marriages, both works on lying and care for the dead, he says the available evidence gave no single witness firm enough to rest on.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "textum  integrum  restitui  posse,  in  scriptis  autem"
+    },
+    {
+     "line": 181,
+     "words": "fieri  non  posse  ut  textum  unius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Zycha's Latin edition of 1900 (CSEL 41), held as uncorrected scan text with the editor's apparatus. Seven works are also held as corrected transcriptions, and ten in English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Corpus Scriptorum Ecclesiasticorum Latinorum"
+    },
+    {
+     "line": 8,
+     "words": "scan notices, library stamps and OCR errors remain"
+    },
+    {
+     "file": "augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt",
+     "line": 1,
+     "words": "Title: De Opere Monachorum"
+    },
+    {
+     "line": 9,
+     "words": "npnf103_ carries ten of these fourteen works"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Augustine later called his book on lying obscure and troublesome, and had ordered it removed. Finding it still in existence, he let it stand, chiefly because it held some necessary things missing from Against Lying.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8940,
+     "words": "hunc quoque auferre statueram de opusculis meis"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8944,
+     "words": "non esse decreueram et iusseram"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8947,
+     "words": "quia in eo nonnulla sunt necessaria"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 2455,
+     "words": "Quoniam  scriptum  est  et  apostolicae"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Augustine later wrote that his two books on adulterous marriages tackled a very hard question, and that he did not feel he had fully resolved it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13183,
+     "words": "secundum scripturas cupiens soluere difficillimam quaestionem"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13185,
+     "words": "peruenisse ad huius rei perfectionem sentio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each work was written: Retractationes chapters on these works, the English translators' introductions in npnf103, and the works' openings"
+  },
+  {
+   "field": "date",
+   "looked_in": "a firm date for continence, patience, De fide et operibus, De agone, virginity, adulterous marriages, monks and demons: npnf103 introductions (which only place the monks book next after the marriage book of 401) and the Retractationes chapters on them"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The risen body and the creed's short words",
+   "ref": "De fide et symbolo 23-25",
+   "lines": [
+    3804,
+    4031
+   ],
+   "anchor": {
+    "line": 3922,
+    "words": "Resurget  igitur  corpus  secundum  Christianam  fidem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The body will rise, visibly the same flesh; at the angelic change it is no longer flesh and blood but body. The creed gives new Christians this faith in few words.",
+   "limit": "His early account. He later said anyone who reads it as denying limbs and fleshly substance in the risen body must be corrected.",
+   "read_with": "Retractations I.17, quoted at the end of the volume"
+  },
+  {
+   "id": "p2",
+   "label": "Should people be baptized without changing their lives?",
+   "ref": "De fide et operibus 1-3",
+   "lines": [
+    4105,
+    4310
+   ],
+   "anchor": {
+    "line": 4105,
+    "words": "Quibusdam  uidetur  indiscrete  omnes  admittendos"
+   },
+   "speaker": "Augustine, first reporting the view he opposes",
+   "questions": [
+    "C7.S1",
+    "C4.S1"
+   ],
+   "establishes": "Some would baptize people who openly keep a sinful life and teach morals afterwards. Augustine answers that mixture of good and bad in the church does not cancel discipline, including excommunication.",
+   "limit": "The opening view belongs to his opponents. These pages begin a long argument and give one bishop's case."
+  },
+  {
+   "id": "p3",
+   "label": "The three goods of marriage",
+   "ref": "De bono coniugali 32-33",
+   "lines": [
+    13921,
+    14056
+   ],
+   "anchor": {
+    "line": 13956,
+    "words": "per  quam  nefas  est  etiam  repudio  discedentem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Marriage is good in offspring and fidelity among all peoples, and for God's people also a sacred bond that only death ends. He calls continence better now.",
+   "limit": "One bishop's teaching on how marriage ought to be. It does not show what married people did."
+  },
+  {
+   "id": "p4",
+   "label": "Slaves, freedmen and labourers who became monks",
+   "ref": "De opere monachorum 25-26",
+   "lines": [
+    31596,
+    31722
+   ],
+   "anchor": {
+    "line": 31615,
+    "words": "propter  hoc  a dominis  liberati  siue  liberandi"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S7",
+    "C8.S3"
+   ],
+   "establishes": "Many monks, he says, come from slavery, including some freed for this, or from farm and craft labour. Refusing them would be a grave sin, though their motives are not always clear.",
+   "limit": "His view in a polemic against monks who would not work. It speaks of monasteries, not of church members generally."
+  },
+  {
+   "id": "p5",
+   "label": "A bishop who would rather work with his hands",
+   "ref": "De opere monachorum 37",
+   "lines": [
+    32472,
+    32630
+   ],
+   "anchor": {
+    "line": 32519,
+    "words": "adtinet  commodum,  multo  mallem  per  singulos  dies  certis"
+   },
+   "speaker": "Augustine, speaking of himself to monks",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He would rather do set hours of manual work and keep the rest for reading and prayer than handle other people's disputes over worldly business, a duty he says he cannot refuse.",
+   "limit": "His own account of a bishop's burdens, given while urging monks to work. It is not a timetable of his day."
+  },
+  {
+   "id": "p6",
+   "label": "What the living can do for the dead",
+   "ref": "De cura pro mortuis gerenda 22-23",
+   "lines": [
+    36122,
+    36205
+   ],
+   "anchor": {
+    "line": 36181,
+    "words": "apud  memorias  martyrum  sepelitur,  hoc  tantum  mihi  uidetur"
+   },
+   "speaker": "Augustine, to Paulinus",
+   "questions": [
+    "C3.S5",
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Altar offerings, prayers and alms are made for all the baptized dead, though they do not help all. Burial near martyrs helps only by stirring prayer that commends the dead to the martyrs' care.",
+   "limit": "Augustine's answer to one question. It shows his judgment and a practice he takes for granted, not every Christian's belief."
+  },
+  {
+   "id": "p7",
+   "label": "Do the dead visit us in dreams?",
+   "ref": "De cura pro mortuis gerenda 16",
+   "lines": [
+    35542,
+    35650
+   ],
+   "anchor": {
+    "line": 35556,
+    "words": "ut  de  aliis  taceam,  me  ipsum  pia  mater"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "If the dead shared in the affairs of the living, he says, his devoted mother would not miss a night in comforting him. From scripture he argues the dead do not see what happens here.",
+   "limit": "He goes on to allow that the dead may learn some things from those who die after them, and treats angels as a source of dream appearances."
+  },
+  {
+   "id": "p8",
+   "label": "Against taking one's own life, even to seem a martyr",
+   "ref": "De patientia 10",
+   "lines": [
+    36842,
+    36991
+   ],
+   "anchor": {
+    "line": 36842,
+    "words": "Hunc  intueantur,  qui  sibi  ingerunt  mortem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S7",
+    "C9.S2"
+   ],
+   "establishes": "Job did not kill himself to escape suffering. Augustine judges self-killing worse than the murder of kin, and denies that it can win a martyr's crown, even under persecution.",
+   "limit": "A severe ancient judgment, aimed partly at people who sought a martyr's glory this way. Erasmus doubted the work was Augustine's. It is not guidance for anyone at risk today."
+  }
+ ]
 }

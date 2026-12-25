@@ -61,7 +61,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 74107,
+     "line": 74108,
      "words": "AUCTORE MABILLONIO"
     }
    ]
@@ -91,7 +91,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 79857,
+     "line": 79859,
      "words": "AD STEPHA NUN PONTIFICEM"
     },
     {
@@ -142,11 +142,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 74145,
+     "line": 74148,
      "words": "seu potius ejus"
     },
     {
-     "line": 74151,
+     "line": 74152,
      "words": "hie exhibemus integram ex codice ms. bibliothecæ"
     }
    ]
@@ -163,7 +163,7 @@
      "words": "nutritus magni Odilonis"
     },
     {
-     "line": 83012,
+     "line": 83013,
      "words": "Itaque de his quz dum viveret gessit"
     },
     {
@@ -209,7 +209,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 87742,
+     "line": 87743,
      "words": "oportet nos, dilectissimi fratres"
     }
    ]
@@ -222,7 +222,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 90745,
+     "line": 90746,
      "words": "(Deest init.) partum"
     },
     {
@@ -286,7 +286,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 81349,
+     "line": 81350,
      "words": "de moribus patris Odilonis"
     },
     {
@@ -298,7 +298,7 @@
      "words": "Decessit vero vir sanetus nocte Circumcisionis"
     },
     {
-     "line": 83012,
+     "line": 83013,
      "words": "Itaque de his quz dum viveret gessit"
     }
    ]
@@ -419,7 +419,7 @@
     82508
    ],
    "anchor": {
-    "line": 82395,
+    "line": 82396,
     "words": "quantam apud Deum is de quo sermo est"
    },
    "speaker": "Jotsald",

@@ -24,7 +24,7 @@
      "words": "of  1576  was  mainly  the  work  of  King  John"
     },
     {
-     "line": 4649,
+     "line": 4650,
      "words": "the  work  of  John  and  Fecht  in  collaboration"
     }
    ]
@@ -37,11 +37,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 4555,
+     "line": 4556,
      "words": "view  initiated  by  Abraham  Angermannus"
     },
     {
-     "line": 4561,
+     "line": 4562,
      "words": "this  can  scarcely  have  been  the  case"
     }
    ]
@@ -54,7 +54,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8411,
+     "line": 8412,
      "words": "lain,  Theodoricus  Micronius,  a  thorough  Calvinist"
     },
     {
@@ -96,7 +96,7 @@
      "words": "John  endeavoured  to  mediate  between"
     },
     {
-     "line": 4576,
+     "line": 4577,
      "words": "when  traditional  practice  was  lightly  set  aside"
     }
    ]
@@ -113,11 +113,11 @@
      "words": "after  rejecting  the  liturgy  of  the"
     },
     {
-     "line": 8389,
+     "line": 8390,
      "words": "was  anxious  to  revise  the  existing  offices"
     },
     {
-     "line": 8407,
+     "line": 8408,
      "words": "met  with  no  success"
     }
    ]
@@ -130,11 +130,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4914,
+     "line": 4915,
      "words": "Red  Book  was  rejected  on  the  ground"
     },
     {
-     "line": 4915,
+     "line": 4916,
      "words": "was  superstitious  and  very  similar  to  the  popish  mass"
     },
     {
@@ -151,7 +151,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8526,
+     "line": 8527,
      "words": "of  his  own  accord  he"
     }
    ]
@@ -164,7 +164,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4650,
+     "line": 4651,
      "words": "Latin  and  Swedish^  in  parallel  columns"
     },
     {
@@ -198,11 +198,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4916,
+     "line": 4917,
      "words": "a  liturgical  masterpiece"
     },
     {
-     "line": 8420,
+     "line": 8421,
      "words": "is  a  glaring  examplf"
     },
     {
@@ -214,7 +214,7 @@
      "words": "mass  as  \"  unlutheran  \""
     },
     {
-     "line": 4583,
+     "line": 4584,
      "words": "a  strong  Lutheran  undercurrent"
     }
    ]
@@ -227,11 +227,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 4812,
+     "line": 4813,
      "words": "to  exclude  all  reference  to  a  eucharistic  sacrifice"
     },
     {
-     "line": 4580,
+     "line": 4581,
      "words": "such  as  the  propitiatory"
     }
    ]
@@ -248,7 +248,7 @@
      "words": "Swedish  version  is  not  always  an  exact"
     },
     {
-     "line": 187,
+     "line": 188,
      "words": "give  a  close  translation"
     }
    ]
@@ -261,7 +261,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 122,
+     "line": 123,
      "words": "Latin  text  is  here  reprinted  for  the  first  time"
     },
     {
@@ -269,7 +269,7 @@
      "words": "commentary  has  been  omitted  in  the  present  edition"
     },
     {
-     "line": 4799,
+     "line": 4800,
      "words": "which  shows  the  Easter  Preface  only."
     }
    ]
@@ -282,15 +282,15 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4860,
+     "line": 4861,
      "words": "attempt  to  preserve  the"
     },
     {
-     "line": 4830,
+     "line": 4831,
      "words": "Exhortation,  a  slightly  altered  version  of  Olavus"
     },
     {
-     "line": 4709,
+     "line": 4710,
      "words": "prepared  by  Olavus  Petri  in  his  153  1  mass"
     }
    ]
@@ -364,7 +364,7 @@
     7779
    ],
    "anchor": {
-    "line": 7695,
+    "line": 7696,
     "words": "examine  ourselves,  and"
    },
    "speaker": "The celebrant, to the people",
@@ -383,7 +383,7 @@
     8957
    ],
    "anchor": {
-    "line": 8896,
+    "line": 8897,
     "words": "confess  before  thee,  almighty"
    },
    "speaker": "The preacher and the confessing sinner",
@@ -422,7 +422,7 @@
     10308
    ],
    "anchor": {
-    "line": 10274,
+    "line": 10275,
     "words": "and  preserve  your  soul  and  body"
    },
    "speaker": "The preacher",

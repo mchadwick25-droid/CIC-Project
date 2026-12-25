@@ -142,7 +142,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7875,
+     "line": 7876,
      "words": "urgent wish, and I have set down all the creeds which have been"
     },
     {
@@ -232,7 +232,7 @@
      "words": "Sirmium by Osius and Polamius"
     },
     {
-     "line": 7812,
+     "line": 7813,
      "words": "bishop of Cordova in Spain, had been sent by Constantine to Alexandria"
     }
    ]
@@ -275,11 +275,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 461,
+     "line": 466,
      "words": "It has been an unfortunate necessity that use has had to"
     },
     {
-     "line": 468,
+     "line": 472,
      "words": "of Hilary are rather exceptionally early"
     }
    ]
@@ -296,7 +296,7 @@
     7909
    ],
    "anchor": {
-    "line": 7875,
+    "line": 7876,
     "words": "urgent wish, and I have set down all the creeds"
    },
    "speaker": "Hilary",
@@ -371,7 +371,7 @@
     9532
    ],
    "anchor": {
-    "line": 9522,
+    "line": 9523,
     "words": "They drove me also to wish for"
    },
    "speaker": "Hilary, to the Eastern bishops",

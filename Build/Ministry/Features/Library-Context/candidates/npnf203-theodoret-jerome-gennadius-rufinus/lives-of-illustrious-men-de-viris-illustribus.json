@@ -59,11 +59,11 @@
      "words": "The work of Jerome was"
     },
     {
-     "line": 38784,
+     "line": 38785,
      "words": "Fourteenth year of the Emperor Theodosius."
     },
     {
-     "line": 41785,
+     "line": 41786,
      "words": "Born 331, died 420"
     }
    ]
@@ -204,7 +204,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 39806,
+     "line": 39808,
      "words": "the Latin of Jerome"
     },
     {
@@ -330,7 +330,7 @@
     39463
    ],
    "anchor": {
-    "line": 39447,
+    "line": 39448,
     "words": "epistle which is called the Epistle to the Hebrews"
    },
    "speaker": "Jerome",

@@ -127,7 +127,7 @@
      "words": "HYMNUS S. HILARII DE CHRISTO."
     },
     {
-     "line": 8204,
+     "line": 8205,
      "words": "earliest authority for attributing its composition to St."
     },
     {
@@ -148,7 +148,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 696,
+     "line": 702,
      "words": "We believe that it is a companion volume to the Psalterium and Lectionarium"
     },
     {
@@ -301,12 +301,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 43397,
+     "line": 43398,
      "words": "Cronanum tunc etiam temporis in vivis fuisse",
      "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
     },
     {
-     "line": 43399,
+     "line": 43400,
      "words": "vebemens oborta mihi dubitatio est",
      "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
     },

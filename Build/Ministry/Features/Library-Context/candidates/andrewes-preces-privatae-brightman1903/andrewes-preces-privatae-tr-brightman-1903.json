@@ -138,7 +138,7 @@
      "words": "Oxford  edition  of  1675,  corrected  and  supplemented  by  the"
     },
     {
-     "line": 63,
+     "line": 68,
      "words": "language  of  the  Authorised  Version  and  of  the  Psalter  of  the"
     }
    ]
@@ -168,7 +168,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 557,
+     "line": 558,
      "words": "the petitions for the departed. In many or most cases"
     },
     {
@@ -206,11 +206,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2863,
+     "line": 2865,
      "words": "edition to shew how close this relation is."
     },
     {
-     "line": 2865,
+     "line": 2866,
      "words": "in fact an abstract of the sermons"
     }
    ]

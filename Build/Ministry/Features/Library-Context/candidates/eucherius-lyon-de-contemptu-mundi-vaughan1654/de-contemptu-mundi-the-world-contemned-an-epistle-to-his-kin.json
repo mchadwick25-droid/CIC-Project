@@ -30,7 +30,7 @@
     },
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
-     "line": 43290,
+     "line": 43291,
      "words": "church at Lyons, wrote to his relative"
     }
    ]
@@ -120,11 +120,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 250,
+     "line": 251,
      "words": "hath enforced me to enlarge myself in this Epistle"
     },
     {
-     "line": 252,
+     "line": 253,
      "words": "the cause of your own soul"
     }
    ]
@@ -171,7 +171,7 @@
      "words": "assert the work of our profession"
     },
     {
-     "line": 274,
+     "line": 275,
      "words": "considered more what I wish to see practised in you"
     }
    ]
@@ -367,7 +367,7 @@
     331
    ],
    "anchor": {
-    "line": 289,
+    "line": 291,
     "words": "vinely apprehends the purpose of God in making man"
    },
    "speaker": "The letter writer, Eucherius, addressing Valerian",

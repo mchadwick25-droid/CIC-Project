@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 30074,
+     "line": 30075,
      "words": "remember Jerome the sinner"
     }
    ]
@@ -106,7 +106,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 29761,
+     "line": 29762,
      "words": "What his middle life was like"
     },
     {
@@ -170,7 +170,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 30115,
+     "line": 30116,
      "words": "disparaged my hero Paulus"
     },
     {
@@ -188,7 +188,7 @@
    "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
-     "line": 41789,
+     "line": 41790,
      "words": "Life of Paul the monk,"
     }
    ]
@@ -201,7 +201,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 523,
+     "line": 524,
      "words": "the great Latin church-writer"
     },
     {
@@ -281,7 +281,7 @@
     29837
    ],
    "anchor": {
-    "line": 29810,
+    "line": 29811,
     "words": "fled to the mountain wilds to"
    },
    "speaker": "Jerome",

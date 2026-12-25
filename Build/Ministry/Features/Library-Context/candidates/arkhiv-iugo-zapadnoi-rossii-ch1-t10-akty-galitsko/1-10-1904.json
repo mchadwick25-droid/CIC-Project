@@ -28,7 +28,7 @@
      "words": "Грамота Польскаго короля Ягайла"
     },
     {
-     "line": 18498,
+     "line": 18499,
      "words": "ДОоПоЛнНЕНТЯ."
     },
     {
@@ -129,7 +129,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 256,
+     "line": 257,
      "words": "борьба между элементами"
     },
     {
@@ -370,7 +370,7 @@
     4735
    ],
    "anchor": {
-    "line": 4716,
+    "line": 4717,
     "words": "школу греческого и словенского"
    },
    "speaker": "Michael Rahoza, metropolitan of Kyiv",

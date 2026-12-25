@@ -28,7 +28,7 @@
      "words": "Giovanni de Sekpos"
     },
     {
-     "line": 83,
+     "line": 84,
      "words": "infelice mia Ha^Jone"
     }
    ]
@@ -83,7 +83,7 @@
      "words": "SACIL4 CONGREGAZIONE"
     },
     {
-     "line": 10960,
+     "line": 10962,
      "words": "per mezzo della S. Congregazione di"
     }
    ]
@@ -96,15 +96,15 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 82,
+     "line": 83,
      "words": "no in un funesto incendio"
     },
     {
-     "line": 174,
+     "line": 181,
      "words": "non solo mi permise di poter far ciò"
     },
     {
-     "line": 178,
+     "line": 183,
      "words": "mi comandò , e mi sollecitò"
     }
    ]
@@ -159,7 +159,7 @@
      "words": "quando anT^ eglino"
     },
     {
-     "line": 10812,
+     "line": 10814,
      "words": "essendo troppo notorie le loro eccessive rigidezze"
     }
    ]
@@ -176,7 +176,7 @@
      "words": "Language: ita"
     },
     {
-     "line": 465,
+     "line": 467,
      "words": "La comunicazione in Divinis cogli Eretici e cogli Scismatici é proibita"
     },
     {
@@ -275,7 +275,7 @@
     300
    ],
    "anchor": {
-    "line": 82,
+    "line": 83,
     "words": "no in un funesto incendio"
    },
    "speaker": "Serpos",

@@ -127,7 +127,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 19744,
+     "line": 19751,
      "words": "who observed not that decree"
     },
     {
@@ -220,7 +220,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15018,
+     "line": 15019,
      "words": "an universal synod had been assembled"
     },
     {
@@ -407,7 +407,7 @@
     17662
    ],
    "anchor": {
-    "line": 17552,
+    "line": 17553,
     "words": "Maelgon the Great was king of the Britons"
    },
    "speaker": "The narrator, with Maelgon's and Cadoc's pledges",

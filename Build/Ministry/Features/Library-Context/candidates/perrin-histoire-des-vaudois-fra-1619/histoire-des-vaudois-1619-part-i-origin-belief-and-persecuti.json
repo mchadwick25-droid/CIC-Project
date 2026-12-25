@@ -177,7 +177,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6555,
+     "line": 6556,
      "words": "George Maurel&Pierre Mafçô;qui en l’annee"
     }
    ]
@@ -190,7 +190,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 6394,
+     "line": 6395,
      "words": "les peuples lefquels de fon nom"
     },
     {
@@ -271,7 +271,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 6023,
+     "line": 6026,
      "words": "Item vn liure intitulé l’'Antechrift"
     },
     {
@@ -279,17 +279,17 @@
      "words": "dafte de l’animillecent & vingt"
     },
     {
-     "line": 6396,
+     "line": 6397,
      "words": "nce de noftre Seigneur Jefus"
     },
     {
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
-     "line": 9402,
+     "line": 9403,
      "words": "il n'hésite pas à déclarer que le traité"
     },
     {
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
-     "line": 8788,
+     "line": 8790,
      "words": "d'origine hussite"
     }
    ]

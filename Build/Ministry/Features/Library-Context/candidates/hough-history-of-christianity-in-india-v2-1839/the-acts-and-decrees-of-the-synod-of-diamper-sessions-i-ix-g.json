@@ -41,7 +41,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 29903,
+     "line": 29904,
      "words": "the  20th  day  of  July,  in  the  year  of  our  Lord  1599"
     },
     {
@@ -67,7 +67,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 30026,
+     "line": 30027,
      "words": "he  told  them,  That  he  celebrated  this"
     },
     {
@@ -220,7 +220,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 31992,
+     "line": 31993,
      "words": "the  chief  errors  contained  in  the  books  that  it  condemns"
     },
     {
@@ -254,15 +254,15 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 2704,
+     "line": 2705,
      "words": "invalidate  his  testimony"
     },
     {
-     "line": 2753,
+     "line": 2754,
      "words": "published  by  M.  Gouvea"
     },
     {
-     "line": 2824,
+     "line": 2825,
      "words": "found  faithful,  and  perfectly  to  agree  with  a  Latin  translation"
     }
    ]

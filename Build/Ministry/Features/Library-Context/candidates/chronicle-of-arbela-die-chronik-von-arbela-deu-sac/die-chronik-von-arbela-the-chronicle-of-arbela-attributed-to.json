@@ -24,7 +24,7 @@
      "words": "nicht kennen, wenn nicht zufällig auf dem Rande derselben"
     },
     {
-     "line": 131,
+     "line": 132,
      "words": "Wir dürfen vms den Verfasser als einen in Arbela oder Umgegend"
     },
     {
@@ -97,7 +97,7 @@
      "words": "hater 1907 eine sorgfältige Ausgabe"
     },
     {
-     "line": 113,
+     "line": 114,
      "words": "Da die einzige vorhandene Handschrift der Chronik"
     }
    ]
@@ -148,7 +148,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1774,
+     "line": 1775,
      "words": "und viele Male hast Du mich gebeten, o geliebter Pinehas"
     },
     {
@@ -165,7 +165,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 135,
+     "line": 136,
      "words": "unbekannten Person namens Pinehas"
     },
     {
@@ -203,7 +203,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 127,
+     "line": 128,
      "words": "die Geschichte von den Bischöfen und Märtyrern unserer Hyparchic"
     },
     {
@@ -375,7 +375,7 @@
     1960
    ],
    "anchor": {
-    "line": 1877,
+    "line": 1878,
     "words": "erzählten ihm, daß sie seit sechs Jahren ohne"
    },
    "speaker": "the chronicler, quoting Abel on a festival",
@@ -395,7 +395,7 @@
     2780
    ],
    "anchor": {
-    "line": 2692,
+    "line": 2693,
     "words": "Es gab mehr als zwanzig Bischöfe"
    },
    "speaker": "the chronicler",
@@ -454,7 +454,7 @@
     3429
    ],
    "anchor": {
-    "line": 3351,
+    "line": 3352,
     "words": "Juden und Manichäer, die Feinde"
    },
    "speaker": "the chronicler",

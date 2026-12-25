@@ -199,7 +199,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 44555,
+     "line": 44556,
      "words": "attempt to give more than the chief events",
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
     },
@@ -308,7 +308,7 @@
    "anchors": [
     {
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
-     "line": 5644,
+     "line": 5645,
      "words": "translated into Greek by Gelasius"
     },
     {
@@ -350,7 +350,7 @@
     26736
    ],
    "anchor": {
-    "line": 26653,
+    "line": 26654,
     "words": "Christum lesum et hune crucifixum"
    },
    "speaker": "Rufinus narrating; an unnamed confessor and a philosopher speak",

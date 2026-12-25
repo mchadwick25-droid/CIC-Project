@@ -144,7 +144,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2114,
+     "line": 2118,
      "words": "feryng  t'hour  of  deth"
     },
     {
@@ -204,7 +204,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 98,
+     "line": 99,
      "words": "BLACKWOOD  &  SONS,  EDINBURGH. 1881."
     },
     {
@@ -312,7 +312,7 @@
     2239
    ],
    "anchor": {
-    "line": 2114,
+    "line": 2118,
     "words": "feryng  t'hour  of  deth"
    },
    "speaker": "Jayne Harper, widow of a York alderman",

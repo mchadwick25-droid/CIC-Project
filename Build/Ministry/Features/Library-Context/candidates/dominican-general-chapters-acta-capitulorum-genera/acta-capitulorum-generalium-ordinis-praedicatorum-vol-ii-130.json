@@ -142,7 +142,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 9766,
+     "line": 9767,
      "words": "Item. Cum ad nos gravis et notabilis querimonia pervenerit"
     },
     {
@@ -193,7 +193,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 156,
+     "line": 158,
      "words": "eo quod eorum maxima pars ad hanc usque diem"
     },
     {
@@ -240,11 +240,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 27064,
+     "line": 27070,
      "words": "Tomus quinius: Liiierae Encyclicae magisirorum ge?teralium"
     },
     {
-     "line": 27052,
+     "line": 27053,
      "words": "Tomus ieriius : Acia capiiulorum ge^ieralium Ord. Praed. ab"
     }
    ]
@@ -261,7 +261,7 @@
      "words": "fratres quosdam in predicacione vulgaii"
     },
     {
-     "line": 9772,
+     "line": 9775,
      "words": "item — Kanekc om. A2."
     }
    ]

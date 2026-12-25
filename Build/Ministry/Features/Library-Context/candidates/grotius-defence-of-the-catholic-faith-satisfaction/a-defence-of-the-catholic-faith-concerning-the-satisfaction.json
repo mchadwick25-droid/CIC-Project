@@ -1,472 +1,472 @@
 {
-  "schema_version": 1,
-  "work_key": "grotius-defence-of-the-catholic-faith-satisfaction/a-defence-of-the-catholic-faith-concerning-the-satisfaction",
-  "file": "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889.txt",
-  "title": "Grotius, A Defence of the Catholic Faith concerning the Satisfaction of Christ, against Faustus Socinus",
-  "row_ids": [
-    "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889--a-defence-of-the-catholic-faith-concerning-the-satisfaction-2",
-    "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889--a-defence-of-the-catholic-faith-concerning-the-satisfaction"
-  ],
-  "work_lines": [
-    2471,
-    12480
-  ],
-  "in_brief": "Hugo Grotius argues against Faustus Socinus that Christ bore the penalty for human sins, with God acting as ruler rather than injured creditor. This is Foster's 1889 English from the Latin, with Foster's own introduction and notes, which speak for him and not for Grotius.",
-  "claims": [
+ "schema_version": 1,
+ "work_key": "grotius-defence-of-the-catholic-faith-satisfaction/a-defence-of-the-catholic-faith-concerning-the-satisfaction",
+ "file": "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889.txt",
+ "title": "Grotius, A Defence of the Catholic Faith concerning the Satisfaction of Christ, against Faustus Socinus",
+ "row_ids": [
+  "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889--a-defence-of-the-catholic-faith-concerning-the-satisfaction-2",
+  "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889--a-defence-of-the-catholic-faith-concerning-the-satisfaction"
+ ],
+ "work_lines": [
+  2471,
+  12480
+ ],
+ "in_brief": "Hugo Grotius argues against Faustus Socinus that Christ bore the penalty for human sins, with God acting as ruler rather than injured creditor. This is Foster's 1889 English from the Latin, with Foster's own introduction and notes, which speak for him and not for Grotius.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Hugo Grotius wrote the Defence; Frank Hugh Foster, a professor at Oberlin's seminary, translated it and added notes and a historical introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
     {
-      "id": "c1",
-      "field": "authorship",
-      "statement": "Hugo Grotius wrote the Defence; Frank Hugh Foster, a professor at Oberlin's seminary, translated it and added notes and a historical introduction.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 199,
-          "words": "HUGO GROTIUS."
-        },
-        {
-          "line": 206,
-          "words": "FRANK HUGH FOSTER"
-        }
-      ]
+     "line": 199,
+     "words": "HUGO GROTIUS."
     },
     {
-      "id": "c2",
-      "field": "date",
-      "statement": "Foster says he used two editions printed at Leyden in 1617, one of them probably the first.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 364,
-          "words": "probably the first edition, Leyden, 1617,"
-        }
-      ]
-    },
-    {
-      "id": "c3",
-      "field": "genre",
-      "statement": "A theological argument in chapters against Faustus Socinus, weighing his objections one by one, followed by a collection of testimonies from early Christian writers.",
-      "basis": "inference",
-      "confidence": "Widely Accepted",
-      "anchors": [
-        {
-          "line": 7076,
-          "words": "Socinus makes many objections at this point"
-        },
-        {
-          "line": 11275,
-          "words": "THE TESTIMONIES OF THE ANCIENTS."
-        }
-      ]
-    },
-    {
-      "id": "c4",
-      "field": "occasion",
-      "statement": "Grotius sets out to show how the church's doctrine of Christ's death differs from Socinus's view, and to defend the scripture texts he says Socinus had twisted.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 2492,
-          "words": "the difference between it and the view of Socinus"
-        },
-        {
-          "line": 2496,
-          "words": "has wrested them to another sense"
-        }
-      ]
-    },
-    {
-      "id": "c5",
-      "field": "perspective",
-      "statement": "He calls the doctrine he defends Catholic, and presents it as what the church of Christ has always defended, drawn from the sacred Scriptures.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 2489,
-          "words": "will first state that doctrine which the church of"
-        },
-        {
-          "line": 2499,
-          "words": "Tus Caruoic Docrrins"
-        }
-      ]
-    },
-    {
-      "id": "c6",
-      "field": "perspective",
-      "statement": "Socinus's positions reach the reader here as Grotius reports them in order to refute them.",
-      "basis": "inference",
-      "confidence": "Widely Accepted",
-      "anchors": [
-        {
-          "line": 5740,
-          "words": "The arguments with which Socinus attempts to"
-        },
-        {
-          "line": 7048,
-          "words": "Socinus denies this both in many other places"
-        }
-      ]
-    },
-    {
-      "id": "c7",
-      "field": "dependency",
-      "statement": "He argues from scripture and its Greek wording, and also from Roman law, classical writers and church fathers.",
-      "basis": "inference",
-      "confidence": "Widely Accepted",
-      "anchors": [
-        {
-          "line": 2547,
-          "words": "the accusative, which in sacred"
-        },
-        {
-          "line": 6121,
-          "words": "that in pecuniary punishments the surety is"
-        },
-        {
-          "line": 4575,
-          "words": "Accordingly Seneca has defined clemency"
-        },
-        {
-          "line": 6603,
-          "words": "Athanasius had said"
-        }
-      ]
-    },
-    {
-      "id": "c8",
-      "field": "language",
-      "statement": "The work was written in Latin. Foster translated from the Amsterdam folio of 1679, also using two 1617 printings.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 336,
-          "words": "Latin language to accomplish this"
-        },
-        {
-          "line": 361,
-          "words": "The translation is made from the Amsterdam edition of"
-        }
-      ]
-    },
-    {
-      "id": "c9",
-      "field": "transmission",
-      "statement": "Foster says the 1679 folio was printed from the author's own copy, where additions, chiefly citations of authorities, had been written in the margin.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 366,
-          "words": "the folio was printed from"
-        },
-        {
-          "line": 368,
-          "words": "additions had been made, chiefly citations of authorities"
-        }
-      ]
-    },
-    {
-      "id": "c10",
-      "field": "edition",
-      "statement": "Andover, 1889. The translation first appeared in 1879; Foster left out Vossius's preface and bracketed his own additions to the footnotes.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 214,
-          "words": "WARREN F. DRAPER."
-        },
-        {
-          "line": 394,
-          "words": "This translation was first printed in the Bibliotheca"
-        },
-        {
-          "line": 355,
-          "words": "The preface of Vossius has been omitted."
-        }
-      ]
-    },
-    {
-      "id": "c11",
-      "field": "caution",
-      "statement": "Foster's introduction is an 1889 argument of its own: he hopes the book will win recognition for what he calls the governmental theory of the atonement.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 408,
-          "words": "the merits of the governmental"
-        },
-        {
-          "line": 412,
-          "words": "serve to secure a recognition of its"
-        }
-      ]
-    },
-    {
-      "id": "c12",
-      "field": "relationship",
-      "statement": "Foster reports that Grotius suffered under the ban on his fellow Arminians. Ravensperg criticised the book and Vossius answered him; later Crell replied to Grotius, and Essenius answered Crell.",
-      "basis": "editor",
-      "confidence": "Inferential-Thin",
-      "anchors": [
-        {
-          "line": 756,
-          "words": "Grotius suffered under the"
-        },
-        {
-          "line": 765,
-          "words": "cisms of Hermann Ravensperg"
-        },
-        {
-          "line": 774,
-          "words": "sufficient importance to devote a small treatise"
-        },
-        {
-          "line": 12771,
-          "words": "After Grotius had written, the controversy was"
-        }
-      ]
-    },
-    {
-      "id": "c13",
-      "field": "uncertainty",
-      "statement": "Foster reads Grotius as silently conceding Socinus's objections about imputation while still defending satisfaction. This is Foster's interpretation, not Grotius's statement.",
-      "basis": "editor",
-      "confidence": "Inferential-Thin",
-      "anchors": [
-        {
-          "line": 674,
-          "words": "He silently concedes all that Socinus"
-        }
-      ]
-    },
-    {
-      "id": "c14",
-      "field": "caution",
-      "statement": "The scan loses or garbles some chapter headings and much Greek and Hebrew, and footnotes break into sentences. Check quotations against the page.",
-      "basis": "inference",
-      "confidence": "Inferential-Thin",
-      "anchors": [
-        {
-          "line": 5372,
-          "words": "CHAPTER. 111."
-        },
-        {
-          "line": 5732,
-          "words": "CH A P'DER: TV."
-        }
-      ]
-    },
-    {
-      "id": "c15",
-      "field": "occasion",
-      "statement": "Foster passes on a suggestion that Grotius wrote to clear himself of the Socinianism charged against Arminians. He thinks the chief reason, following Vossius, was fear of Socinus's teaching spreading in Grotius's country.",
-      "basis": "editor",
-      "confidence": "Inferential-Thin",
-      "anchors": [
-        {
-          "line": 12560,
-          "words": "enced by the charge of Socinianism, which was made"
-        },
-        {
-          "line": 12563,
-          "words": "But his chief reason was the"
-        },
-        {
-          "line": 12571,
-          "words": "would spread and work their injurious work"
-        }
-      ]
-    },
-    {
-      "id": "c16",
-      "field": "uncertainty",
-      "statement": "Foster reports Baur's judgment that Grotius meant to defend the church's satisfaction theory but ended with something different. Foster partly agrees, but holds that Grotius knew this and meant his own theory from the first.",
-      "basis": "editor",
-      "confidence": "Contested",
-      "anchors": [
-        {
-          "line": 12591,
-          "words": "Baur says (Die christliche Lehre"
-        },
-        {
-          "line": 12628,
-          "words": "purpose from the first to present and"
-        },
-        {
-          "line": 12608,
-          "words": "but it seems gratuitous to imply that Grotius did not"
-        }
-      ]
+     "line": 206,
+     "words": "FRANK HUGH FOSTER"
     }
-  ],
-  "gaps": [
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Foster says he used two editions printed at Leyden in 1617, one of them probably the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
     {
-      "field": "audience",
-      "looked_in": "title leaves, translator's preface, lines 316-430, historical introduction searched by keyword, and the opening of Chapter I"
+     "line": 364,
+     "words": "probably the first edition, Leyden, 1617,"
     }
-  ],
-  "passages": [
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A theological argument in chapters against Faustus Socinus, weighing his objections one by one, followed by a collection of testimonies from early Christian writers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
     {
-      "id": "p1",
-      "label": "The doctrine he defends, stated",
-      "ref": "Chapter I, opening",
-      "lines": [
-        2480,
-        2610
-      ],
-      "anchor": {
-        "line": 2500,
-        "words": "God was moved by his own goodness"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3"
-      ],
-      "establishes": "God, moved by goodness, willed that the willing Christ pay the penalty for sins by suffering and death, so that believers are freed from eternal death.",
-      "limit": "Grotius's summary of what he holds the church has taught. It is the thesis he goes on to argue; the scripture texts that follow only begin his case."
+     "line": 7076,
+     "words": "Socinus makes many objections at this point"
     },
     {
-      "id": "p2",
-      "label": "God acts as ruler, not as offended creditor",
-      "ref": "Chapter II, first part",
-      "lines": [
-        4536,
-        4830
-      ],
-      "anchor": {
-        "line": 4557,
-        "words": "Ruler. For to inflict punishment"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3",
-        "C2.S2"
-      ],
-      "establishes": "To punish or pardon belongs to a ruler as ruler; Socinus's fundamental error, Grotius says, is treating God as an injured party owed a debt.",
-      "limit": "The central move of this book's argument. Its picture of God draws heavily on law and political rule."
-    },
-    {
-      "id": "p3",
-      "label": "God relaxed the law, for weighty reasons",
-      "ref": "Chapter III",
-      "lines": [
-        5372,
-        5731
-      ],
-      "anchor": {
-        "line": 5694,
-        "words": "sole all-wise Lawgiver"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3"
-      ],
-      "establishes": "God's act relaxes the penal law, neither abolishing nor merely interpreting it. He had grave reasons: had all sinners been lost, religion toward God and his special favour toward people would have perished.",
-      "limit": "A legal analysis. It explains why the law could be relaxed, leaving the manner of it to later chapters."
-    },
-    {
-      "id": "p4",
-      "label": "Is it unjust to punish the innocent Christ?",
-      "ref": "Chapter IV",
-      "lines": [
-        5735,
-        6533
-      ],
-      "anchor": {
-        "line": 5797,
-        "words": "is not unjust simply"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3"
-      ],
-      "establishes": "Grotius argues that punishing one for another's sins is not unjust in itself, citing Old Testament cases, and answering Socinus's use of Ezekiel.",
-      "limit": "An argument about what God may justly do. The objections are given as Grotius arranges them."
-    },
-    {
-      "id": "p5",
-      "label": "Why punish Christ rather than simply forgive",
-      "ref": "Chapter V",
-      "lines": [
-        6534,
-        7037
-      ],
-      "anchor": {
-        "line": 6706,
-        "words": "without a distinguished example"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3",
-        "C2.S2"
-      ],
-      "establishes": "God could justly have punished all sin, but spared believers while setting a weighty example, showing both mercy and hatred of sin and keeping his law's authority.",
-      "limit": "Grotius denies this was the only way open to God; he argues it was a fitting and sufficient one."
-    },
-    {
-      "id": "p6",
-      "label": "Satisfaction and forgiveness do not cancel each other",
-      "ref": "Chapter VI",
-      "lines": [
-        7295,
-        7770
-      ],
-      "anchor": {
-        "line": 7489,
-        "words": "a remission with an antecedent satisfaction"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3",
-        "C4.S1"
-      ],
-      "establishes": "Christ's payment was not the exact debt, so God still truly forgives; pardon follows when a person turns to God in faith and asks.",
-      "limit": "Technical argument in the terms of Roman law. It answers Socinus's claim that payment excludes pardon."
-    },
-    {
-      "id": "p7",
-      "label": "What 'Christ died for us' means",
-      "ref": "Chapter IX",
-      "lines": [
-        9511,
-        9778
-      ],
-      "anchor": {
-        "line": 9522,
-        "words": "tasted death for all"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3"
-      ],
-      "establishes": "Grotius argues from ordinary usage and Greek prepositions that Christ suffered in our place, not only for our benefit as Socinus holds.",
-      "limit": "An argument from words; the Greek is damaged in the scan and should be checked."
-    },
-    {
-      "id": "p8",
-      "label": "Christ's death as a sacrifice that acts toward God",
-      "ref": "Chapter X",
-      "lines": [
-        9779,
-        9960
-      ],
-      "anchor": {
-        "line": 9826,
-        "words": "expiation is properly concerned with past sins"
-      },
-      "speaker": "Grotius, answering Socinus, in Foster's English",
-      "questions": [
-        "C1.S3"
-      ],
-      "establishes": "Against Socinus's view that the sacrifice changes people, Grotius holds that it deals first with past sins and first with God.",
-      "limit": "Only the opening of a long chapter, which goes on to argue from the Old Testament sacrifices and Hebrews. Socinus's view is given as Grotius reports it."
+     "line": 11275,
+     "words": "THE TESTIMONIES OF THE ANCIENTS."
     }
-  ]
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Grotius sets out to show how the church's doctrine of Christ's death differs from Socinus's view, and to defend the scripture texts he says Socinus had twisted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2492,
+     "words": "the difference between it and the view of Socinus"
+    },
+    {
+     "line": 2496,
+     "words": "has wrested them to another sense"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He calls the doctrine he defends Catholic, and presents it as what the church of Christ has always defended, drawn from the sacred Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2489,
+     "words": "will first state that doctrine which the church of"
+    },
+    {
+     "line": 2499,
+     "words": "Tus Caruoic Docrrins"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Socinus's positions reach the reader here as Grotius reports them in order to refute them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5740,
+     "words": "The arguments with which Socinus attempts to"
+    },
+    {
+     "line": 7048,
+     "words": "Socinus denies this both in many other places"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He argues from scripture and its Greek wording, and also from Roman law, classical writers and church fathers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2547,
+     "words": "the accusative, which in sacred"
+    },
+    {
+     "line": 6121,
+     "words": "that in pecuniary punishments the surety is"
+    },
+    {
+     "line": 4575,
+     "words": "Accordingly Seneca has defined clemency"
+    },
+    {
+     "line": 6603,
+     "words": "Athanasius had said"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was written in Latin. Foster translated from the Amsterdam folio of 1679, also using two 1617 printings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "Latin language to accomplish this"
+    },
+    {
+     "line": 361,
+     "words": "The translation is made from the Amsterdam edition of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Foster says the 1679 folio was printed from the author's own copy, where additions, chiefly citations of authorities, had been written in the margin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "the folio was printed from"
+    },
+    {
+     "line": 368,
+     "words": "additions had been made, chiefly citations of authorities"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Andover, 1889. The translation first appeared in 1879; Foster left out Vossius's preface and bracketed his own additions to the footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "WARREN F. DRAPER."
+    },
+    {
+     "line": 394,
+     "words": "This translation was first printed in the Bibliotheca"
+    },
+    {
+     "line": 355,
+     "words": "The preface of Vossius has been omitted."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Foster's introduction is an 1889 argument of its own: he hopes the book will win recognition for what he calls the governmental theory of the atonement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "the merits of the governmental"
+    },
+    {
+     "line": 412,
+     "words": "serve to secure a recognition of its"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Foster reports that Grotius suffered under the ban on his fellow Arminians. Ravensperg criticised the book and Vossius answered him; later Crell replied to Grotius, and Essenius answered Crell.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 756,
+     "words": "Grotius suffered under the"
+    },
+    {
+     "line": 765,
+     "words": "cisms of Hermann Ravensperg"
+    },
+    {
+     "line": 774,
+     "words": "sufficient importance to devote a small treatise"
+    },
+    {
+     "line": 12772,
+     "words": "After Grotius had written, the controversy was"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Foster reads Grotius as silently conceding Socinus's objections about imputation while still defending satisfaction. This is Foster's interpretation, not Grotius's statement.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "He silently concedes all that Socinus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan loses or garbles some chapter headings and much Greek and Hebrew, and footnotes break into sentences. Check quotations against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5372,
+     "words": "CHAPTER. 111."
+    },
+    {
+     "line": 5732,
+     "words": "CH A P'DER: TV."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Foster passes on a suggestion that Grotius wrote to clear himself of the Socinianism charged against Arminians. He thinks the chief reason, following Vossius, was fear of Socinus's teaching spreading in Grotius's country.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12560,
+     "words": "enced by the charge of Socinianism, which was made"
+    },
+    {
+     "line": 12563,
+     "words": "But his chief reason was the"
+    },
+    {
+     "line": 12571,
+     "words": "would spread and work their injurious work"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Foster reports Baur's judgment that Grotius meant to defend the church's satisfaction theory but ended with something different. Foster partly agrees, but holds that Grotius knew this and meant his own theory from the first.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12592,
+     "words": "Baur says (Die christliche Lehre"
+    },
+    {
+     "line": 12628,
+     "words": "purpose from the first to present and"
+    },
+    {
+     "line": 12608,
+     "words": "but it seems gratuitous to imply that Grotius did not"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title leaves, translator's preface, lines 316-430, historical introduction searched by keyword, and the opening of Chapter I"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The doctrine he defends, stated",
+   "ref": "Chapter I, opening",
+   "lines": [
+    2480,
+    2610
+   ],
+   "anchor": {
+    "line": 2500,
+    "words": "God was moved by his own goodness"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "God, moved by goodness, willed that the willing Christ pay the penalty for sins by suffering and death, so that believers are freed from eternal death.",
+   "limit": "Grotius's summary of what he holds the church has taught. It is the thesis he goes on to argue; the scripture texts that follow only begin his case."
+  },
+  {
+   "id": "p2",
+   "label": "God acts as ruler, not as offended creditor",
+   "ref": "Chapter II, first part",
+   "lines": [
+    4536,
+    4830
+   ],
+   "anchor": {
+    "line": 4557,
+    "words": "Ruler. For to inflict punishment"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3",
+    "C2.S2"
+   ],
+   "establishes": "To punish or pardon belongs to a ruler as ruler; Socinus's fundamental error, Grotius says, is treating God as an injured party owed a debt.",
+   "limit": "The central move of this book's argument. Its picture of God draws heavily on law and political rule."
+  },
+  {
+   "id": "p3",
+   "label": "God relaxed the law, for weighty reasons",
+   "ref": "Chapter III",
+   "lines": [
+    5372,
+    5731
+   ],
+   "anchor": {
+    "line": 5694,
+    "words": "sole all-wise Lawgiver"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "God's act relaxes the penal law, neither abolishing nor merely interpreting it. He had grave reasons: had all sinners been lost, religion toward God and his special favour toward people would have perished.",
+   "limit": "A legal analysis. It explains why the law could be relaxed, leaving the manner of it to later chapters."
+  },
+  {
+   "id": "p4",
+   "label": "Is it unjust to punish the innocent Christ?",
+   "ref": "Chapter IV",
+   "lines": [
+    5735,
+    6533
+   ],
+   "anchor": {
+    "line": 5797,
+    "words": "is not unjust simply"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Grotius argues that punishing one for another's sins is not unjust in itself, citing Old Testament cases, and answering Socinus's use of Ezekiel.",
+   "limit": "An argument about what God may justly do. The objections are given as Grotius arranges them."
+  },
+  {
+   "id": "p5",
+   "label": "Why punish Christ rather than simply forgive",
+   "ref": "Chapter V",
+   "lines": [
+    6534,
+    7037
+   ],
+   "anchor": {
+    "line": 6706,
+    "words": "without a distinguished example"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3",
+    "C2.S2"
+   ],
+   "establishes": "God could justly have punished all sin, but spared believers while setting a weighty example, showing both mercy and hatred of sin and keeping his law's authority.",
+   "limit": "Grotius denies this was the only way open to God; he argues it was a fitting and sufficient one."
+  },
+  {
+   "id": "p6",
+   "label": "Satisfaction and forgiveness do not cancel each other",
+   "ref": "Chapter VI",
+   "lines": [
+    7295,
+    7770
+   ],
+   "anchor": {
+    "line": 7489,
+    "words": "a remission with an antecedent satisfaction"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3",
+    "C4.S1"
+   ],
+   "establishes": "Christ's payment was not the exact debt, so God still truly forgives; pardon follows when a person turns to God in faith and asks.",
+   "limit": "Technical argument in the terms of Roman law. It answers Socinus's claim that payment excludes pardon."
+  },
+  {
+   "id": "p7",
+   "label": "What 'Christ died for us' means",
+   "ref": "Chapter IX",
+   "lines": [
+    9511,
+    9778
+   ],
+   "anchor": {
+    "line": 9522,
+    "words": "tasted death for all"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Grotius argues from ordinary usage and Greek prepositions that Christ suffered in our place, not only for our benefit as Socinus holds.",
+   "limit": "An argument from words; the Greek is damaged in the scan and should be checked."
+  },
+  {
+   "id": "p8",
+   "label": "Christ's death as a sacrifice that acts toward God",
+   "ref": "Chapter X",
+   "lines": [
+    9779,
+    9960
+   ],
+   "anchor": {
+    "line": 9826,
+    "words": "expiation is properly concerned with past sins"
+   },
+   "speaker": "Grotius, answering Socinus, in Foster's English",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Against Socinus's view that the sacrifice changes people, Grotius holds that it deals first with past sins and first with God.",
+   "limit": "Only the opening of a long chapter, which goes on to argue from the Old Testament sacrifices and Hebrews. Socinus's view is given as Grotius reports it."
+  }
+ ]
 }

@@ -203,7 +203,7 @@
     },
     {
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
-     "line": 9413,
+     "line": 9414,
      "words": "assigne cette dernière date à la confession de foi"
     }
    ]
@@ -260,12 +260,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 5264,
+     "line": 5265,
      "words": "September 12, in the year 1535"
     },
     {
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
-     "line": 9125,
+     "line": 9126,
      "words": "synode d'Angrogne décidait"
     },
     {
@@ -374,7 +374,7 @@
     13074
    ],
    "anchor": {
-    "line": 12961,
+    "line": 12962,
     "words": "four httndred yean before the time of Luther"
    },
    "speaker": "The confession",
@@ -396,7 +396,7 @@
     13438
    ],
    "anchor": {
-    "line": 13080,
+    "line": 13082,
     "words": "Minister. Si tu fosses demcmda que si es tu"
    },
    "speaker": "Catechism, minister and child",
@@ -439,7 +439,7 @@
     16638
    ],
    "anchor": {
-    "line": 16096,
+    "line": 16097,
     "words": "We should desire little, for we are now at the remnant"
    },
    "speaker": "The poem",

@@ -71,7 +71,7 @@
      "words": "Gentlemen \nand  ladies,  I  blush"
     },
     {
-     "line": 2008,
+     "line": 2009,
      "words": "And  ye  fathers,  I  will  appeal  to  you  that"
     }
    ]
@@ -84,11 +84,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 87,
+     "line": 94,
      "words": "me  to  vindicate  the  character  of  him"
     },
     {
-     "line": 90,
+     "line": 96,
      "words": "exists  in  the  hearts  of  those"
     }
    ]
@@ -307,7 +307,7 @@
     133
    ],
    "anchor": {
-    "line": 87,
+    "line": 94,
     "words": "me  to  vindicate  the  character  of  him"
    },
    "speaker": "William Apess",
@@ -418,7 +418,7 @@
     2093
    ],
    "anchor": {
-    "line": 2051,
+    "line": 2052,
     "words": "which,  they  informed  the  white  savages  that  they"
    },
    "speaker": "William Apess, citing an unnamed historian",

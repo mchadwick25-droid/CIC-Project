@@ -24,7 +24,7 @@
      "words": "I, William of Thorpe, being"
     },
     {
-     "line": 6360,
+     "line": 6361,
      "words": "both that were spoken to me, and that I spake"
     }
    ]
@@ -67,7 +67,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6570,
+     "line": 6571,
      "words": "seventh year, I, William of Thorpe, being"
     },
     {
@@ -92,7 +92,7 @@
      "words": "in the year of our Lord a thousand four hundred and sixty"
     },
     {
-     "line": 10113,
+     "line": 10114,
      "words": "the Day that this was written three and fifty years"
     },
     {
@@ -175,7 +175,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 1019,
+     "line": 1020,
      "words": "The examination  of  Thorpe  was  put  forth",
      "file": "tyndale_doctrinal-treatises_walter1848.txt"
     },
@@ -255,7 +255,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1043,
+     "line": 1046,
      "words": "gift as a reporter, and to have exercised it"
     }
    ]
@@ -306,7 +306,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7314,
+     "line": 7315,
      "words": "WiLLiAM Thorpe came unto the"
     },
     {

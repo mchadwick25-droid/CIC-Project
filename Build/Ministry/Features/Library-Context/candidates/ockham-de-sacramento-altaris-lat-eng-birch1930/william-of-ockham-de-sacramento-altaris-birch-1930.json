@@ -105,7 +105,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2644,
+     "line": 2646,
      "words": "Therefore, I ask, first, whether a point"
     },
     {
@@ -143,7 +143,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2675,
+     "line": 2676,
      "words": "say,’ “It must be said,” and the like"
     }
    ]
@@ -224,7 +224,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 924,
+     "line": 925,
      "words": "states that this tract influenced Luther very greatly"
     }
    ]
@@ -262,11 +262,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 595,
+     "line": 597,
      "words": "two different titles: De Coena Domini and De Corpore"
     },
     {
-     "line": 565,
+     "line": 567,
      "words": "The Merton College MS. 137 is incomplete"
     }
    ]
@@ -414,7 +414,7 @@
     23120
    ],
    "anchor": {
-    "line": 23092,
+    "line": 23093,
     "words": "tian faith, it must be referred to the Supreme Pontiff"
    },
    "speaker": "Ockham, defending an opinion about quantity",

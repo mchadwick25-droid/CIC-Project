@@ -24,7 +24,7 @@
      "words": "conscriptam ab Henrico Pomerio"
     },
     {
-     "line": 15535,
+     "line": 15539,
      "words": "Et ego, minimus frater Viridis Vallis"
     }
    ]
@@ -127,7 +127,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15595,
+     "line": 15598,
      "words": "Deinceps ad vitam et mores laudabiles"
     }
    ]
@@ -144,7 +144,7 @@
      "words": "cujus amore et reverentia principaliter coepi"
     },
     {
-     "line": 17824,
+     "line": 17828,
      "words": "tantae tamen integritatis fuere reperta"
     }
    ]
@@ -221,11 +221,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 15266,
+     "line": 15272,
      "words": "nemo fortassis majorem"
     },
     {
-     "line": 15401,
+     "line": 15404,
      "words": "apud Sanctam Sedem ut cultus publicus"
     }
    ]
@@ -247,7 +247,7 @@
     16352
    ],
    "anchor": {
-    "line": 16251,
+    "line": 16254,
     "words": "coepit zizania in agrum Dominicum"
    },
    "speaker": "Pomerius",
@@ -266,7 +266,7 @@
     16676
    ],
    "anchor": {
-    "line": 16660,
+    "line": 16665,
     "words": "quanto crebrius sibi taliter occurrebat"
    },
    "speaker": "Pomerius",
@@ -323,7 +323,7 @@
     17006
    ],
    "anchor": {
-    "line": 16955,
+    "line": 16959,
     "words": "adhuc nullo timore sollicitor"
    },
    "speaker": "Pomerius",
@@ -361,7 +361,7 @@
     17665
    ],
    "anchor": {
-    "line": 17624,
+    "line": 17625,
     "words": "propter talia prohibeatis missas celebrare"
    },
    "speaker": "Pomerius",

@@ -124,7 +124,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1403,
+     "line": 1404,
      "words": "immunditiae suae in Christianos vertunt"
     },
     {
@@ -132,7 +132,7 @@
      "words": "ab illis verberentur, tolerant"
     },
     {
-     "line": 1415,
+     "line": 1417,
      "words": "Nunc linguae obmutescant"
     }
    ]
@@ -166,7 +166,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1372,
+     "line": 1373,
      "words": "a me ipso haec exposuisse aut tamquam causidicum"
     },
     {
@@ -306,7 +306,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1217,
+     "line": 1218,
      "words": "quo, si legetis, potestatem"
     },
     {
@@ -424,7 +424,7 @@
     1341
    ],
    "anchor": {
-    "line": 1316,
+    "line": 1317,
     "words": "duo aut. tres dies ieiunant"
    },
    "speaker": "Aristides, describing Christians",
@@ -446,7 +446,7 @@
     1382
    ],
    "anchor": {
-    "line": 1377,
+    "line": 1378,
     "words": "rum propter precationem mundus consistat"
    },
    "speaker": "Aristides, addressing the king",
@@ -466,7 +466,7 @@
     1436
    ],
    "anchor": {
-    "line": 1403,
+    "line": 1404,
     "words": "immunditiae suae in Christianos vertunt"
    },
    "speaker": "Aristides, addressing the king",

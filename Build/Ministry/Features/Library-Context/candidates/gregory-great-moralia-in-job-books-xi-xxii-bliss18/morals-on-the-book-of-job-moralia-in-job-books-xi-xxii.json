@@ -120,12 +120,12 @@
     },
     {
      "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
-     "line": 730,
+     "line": 733,
      "words": "The  work  was  begun  while"
     },
     {
      "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
-     "line": 726,
+     "line": 729,
      "words": "completed  in  the  first"
     }
    ]
@@ -138,11 +138,11 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 8487,
+     "line": 8489,
      "words": "of  religious  memory"
     },
     {
-     "line": 8495,
+     "line": 8496,
      "words": "Eutychius  sickness  and  death  shortly  followed"
     }
    ]
@@ -270,7 +270,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 24,
+     "line": 25,
      "words": "own OCR errors"
     },
     {
@@ -324,7 +324,7 @@
     8507
    ],
    "anchor": {
-    "line": 8389,
+    "line": 8390,
     "words": "Eutychius  the  Bishop  of  Constantinople  wrote"
    },
    "speaker": "Gregory, recounting his exchange with Bishop Eutychius",

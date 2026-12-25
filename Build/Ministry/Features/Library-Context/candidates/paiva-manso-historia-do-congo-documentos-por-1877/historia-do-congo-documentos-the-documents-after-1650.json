@@ -95,7 +95,7 @@
      "words": "Extracto de Cadornega sobre o cabido de Congo em 1643"
     },
     {
-     "line": 13051,
+     "line": 13057,
      "words": "com os hollandezes em 1647"
     }
    ]
@@ -133,7 +133,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16212,
+     "line": 16219,
      "words": "A carta em portuguez existe"
     },
     {
@@ -192,15 +192,15 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17198,
+     "line": 17203,
      "words": "para Sua Magestade"
     },
     {
-     "line": 11250,
+     "line": 11257,
      "words": "a D. Garcia, rei do Gongo"
     },
     {
-     "line": 16146,
+     "line": 16153,
      "words": "o padre geral dos Capuchinhos"
     },
     {
@@ -217,7 +217,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17124,
+     "line": 17131,
      "words": "o seu emprego é negociar"
     },
     {
@@ -271,7 +271,7 @@
      "words": "publicada pela Academia Real das Sciencias de Lisboa"
     },
     {
-     "line": 2,
+     "line": 8,
      "words": "the OCR text follows unchanged"
     }
    ]
@@ -389,7 +389,7 @@
     14485
    ],
    "anchor": {
-    "line": 14467,
+    "line": 14472,
     "words": "No que toca ao negocio dos escravos"
    },
    "speaker": "Treaty set out by the governor of Angola with the Count of Soyo's envoy",
@@ -446,7 +446,7 @@
     17200
    ],
    "anchor": {
-    "line": 17124,
+    "line": 17131,
     "words": "o seu emprego é negociar"
    },
    "speaker": "Fr. José de Modena, Capuchin prefect in Angola",

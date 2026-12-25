@@ -106,7 +106,7 @@
     },
     {
      "file": "anf03_tertullian.xml",
-     "line": 987,
+     "line": 989,
      "words": "that 250, and then"
     }
    ]
@@ -143,7 +143,7 @@
    "anchors": [
     {
      "file": "anf03_tertullian.xml",
-     "line": 970,
+     "line": 971,
      "words": "favour the idea of those who date"
     },
     {
@@ -246,7 +246,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 251,
+     "line": 252,
      "words": "ubique in singulis uer"
     },
     {

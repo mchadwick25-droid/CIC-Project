@@ -166,7 +166,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8379,
+     "line": 8380,
      "words": "ва первое бышие возрашаяся"
     },
     {
@@ -268,11 +268,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9581,
+     "line": 9583,
      "words": "СЕГО ЛТОПИСЦА ошЪ ТипографовЪ"
     },
     {
-     "line": 9602,
+     "line": 9603,
      "words": "А любовю трбхи"
     },
     {
@@ -334,7 +334,7 @@
     3147
    ],
    "anchor": {
-    "line": 3067,
+    "line": 3068,
     "words": "на рВцЬ Почайной"
    },
    "speaker": "The unnamed compiler",

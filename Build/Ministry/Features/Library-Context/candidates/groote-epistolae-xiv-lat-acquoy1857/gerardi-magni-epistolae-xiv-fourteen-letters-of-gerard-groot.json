@@ -109,7 +109,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 14,
+     "line": 15,
      "words": "body unaltered including its own OCR errors"
     },
     {
@@ -223,7 +223,7 @@
      "words": "Sed an recte, jare in dabiam poteat vocari duplicem ob cansam"
     },
     {
-     "line": 2863,
+     "line": 2864,
      "words": "tolam scripsit ad fratres Campenses"
     }
    ]
@@ -236,7 +236,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 3866,
+     "line": 3867,
      "words": "ad annum 1383 referri debent"
     },
     {

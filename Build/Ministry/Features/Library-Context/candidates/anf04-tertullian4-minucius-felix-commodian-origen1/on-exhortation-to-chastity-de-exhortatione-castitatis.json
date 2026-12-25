@@ -30,7 +30,7 @@
     },
     {
      "file": "anf03_tertullian.xml",
-     "line": 1135,
+     "line": 1137,
      "words": "22. De Exhortatione Castitatis."
     }
    ]
@@ -186,7 +186,7 @@
    "anchors": [
     {
      "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
-     "line": 294,
+     "line": 297,
      "words": "superstes nobis liber"
     },
     {
@@ -320,7 +320,7 @@
     5194
    ],
    "anchor": {
-    "line": 5138,
+    "line": 5139,
     "words": "a wide difference between a precept of God"
    },
    "speaker": "The author",
@@ -400,7 +400,7 @@
     5603
    ],
    "anchor": {
-    "line": 5588,
+    "line": 5589,
     "words": "I think to us it is no more lawful to hurt"
    },
    "speaker": "The author, answering excuses",

@@ -75,7 +75,7 @@
      "words": "out  of  the  furthest  coasts  of  West"
     },
     {
-     "line": 2500,
+     "line": 2501,
      "words": "two  monasteries  with  everything  in  them"
     },
     {
@@ -92,7 +92,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1108,
+     "line": 1109,
      "words": "rather  return  to  that  which  first  prompted  me  to  this  task"
     }
    ]
@@ -332,7 +332,7 @@
     2705
    ],
    "anchor": {
-    "line": 2621,
+    "line": 2622,
     "words": "quotation  out  of  a  certain  book"
    },
    "speaker": "Asser, reporting a talk with Alfred",

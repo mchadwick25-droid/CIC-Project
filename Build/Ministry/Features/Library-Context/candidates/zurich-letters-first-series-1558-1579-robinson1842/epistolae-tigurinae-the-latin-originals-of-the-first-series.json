@@ -20,35 +20,35 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 20882,
+     "line": 20885,
      "words": "EDWINUS SANDUS AD HENRICUM BULLINGERUM."
     },
     {
-     "line": 20811,
+     "line": 20814,
      "words": "THOMAS SAMPSON AD PETRUM MARTYREM."
     },
     {
-     "line": 21570,
+     "line": 21573,
      "words": "COXUS AD WOLFGANGUM WEIDNERUM."
     },
     {
-     "line": 21652,
+     "line": 21655,
      "words": "PARKHURSTUS AD HENRICUM BULLINGERUM."
     },
     {
-     "line": 25479,
+     "line": 25482,
      "words": "LAURENTIUS HUMFREDUS AD HENRICUM"
     },
     {
-     "line": 20955,
+     "line": 20958,
      "words": "JOHANNES JUELLUS AD PETRUM"
     },
     {
-     "line": 26237,
+     "line": 26240,
      "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
     },
     {
-     "line": 31037,
+     "line": 31040,
      "words": "ELIZABETHA REGINA AD TRESDECIM CANTONES"
     },
     {
@@ -69,23 +69,23 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 20811,
+     "line": 20814,
      "words": "THOMAS SAMPSON AD PETRUM MARTYREM."
     },
     {
-     "line": 20882,
+     "line": 20885,
      "words": "SANDUS AD HENRICUM BULLINGERUM."
     },
     {
-     "line": 22187,
+     "line": 22190,
      "words": "AD RODOLPHUM GUALTE"
     },
     {
-     "line": 22274,
+     "line": 22277,
      "words": "JOHANNES JUELLUS AD JOSIAM SIMLERUM."
     },
     {
-     "line": 31037,
+     "line": 31040,
      "words": "ELIZABETHA REGINA AD TRESDECIM CANTONES"
     }
    ]
@@ -102,7 +102,7 @@
      "words": "about twenty-one years from the accession of queen Elizabeth."
     },
     {
-     "line": 871,
+     "line": 872,
      "words": "Dated at STRASBURGH, December 17"
     },
     {
@@ -136,11 +136,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 25669,
+     "line": 25672,
      "words": "LAURENTIUS HUMFREDUS ET THOMAS SAMPSON"
     },
     {
-     "line": 26237,
+     "line": 26240,
      "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
     },
     {
@@ -211,7 +211,7 @@
      "words": "That of queen Elizabeth is only a copy"
     },
     {
-     "line": 215,
+     "line": 216,
      "words": "including those written before the accession of Queen Elizabeth"
     }
    ]
@@ -250,7 +250,7 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 20817,
+     "line": 20818,
      "words": "EGO tc per Christum rogo"
     }
    ]
@@ -305,7 +305,7 @@
     20881
    ],
    "anchor": {
-    "line": 20817,
+    "line": 20818,
     "words": "EGO tc per Christum rogo"
    },
    "speaker": "Thomas Sampson, writing to Peter Martyr",
@@ -364,7 +364,7 @@
     25928
    ],
    "anchor": {
-    "line": 25669,
+    "line": 25672,
     "words": "LAURENTIUS HUMFREDUS ET THOMAS SAMPSON"
    },
    "speaker": "Laurence Humphrey and Thomas Sampson to Bullinger",
@@ -384,7 +384,7 @@
     26440
    ],
    "anchor": {
-    "line": 26237,
+    "line": 26240,
     "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
    },
    "speaker": "Bishops Grindal and Horne to Bullinger and Gualter",
@@ -404,7 +404,7 @@
     29719
    ],
    "anchor": {
-    "line": 29648,
+    "line": 29651,
     "words": "EDMUNDUS GKINDALLUS AD HENRICUM BULLINGERUM."
    },
    "speaker": "Edmund Grindal, archbishop of York, to Bullinger",

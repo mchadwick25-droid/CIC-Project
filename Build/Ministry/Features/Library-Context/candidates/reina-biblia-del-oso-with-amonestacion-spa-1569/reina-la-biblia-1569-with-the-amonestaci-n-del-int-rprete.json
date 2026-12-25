@@ -21,7 +21,7 @@
    "anchors": [
     {
      "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
-     "line": 24929,
+     "line": 24930,
      "words": "«Casiodoro  de  Reina,  español,  sevillano"
     }
    ]
@@ -120,12 +120,12 @@
    "anchors": [
     {
      "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
-     "line": 24938,
+     "line": 24939,
      "words": "Tiene  año  (1569),  pero  no  lugar"
     },
     {
      "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
-     "line": 24934,
+     "line": 24935,
      "words": "Tomás  Guerino,  ciudadano  de  Basilea"
     }
    ]
@@ -174,7 +174,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 26,
+     "line": 28,
      "words": "CROS    LIBROS  DEL"
     },
     {
@@ -274,7 +274,7 @@
     },
     {
      "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
-     "line": 26593,
+     "line": 26594,
      "words": "su  nombre,  y  calla  el  de  Casiodoro"
     }
    ]

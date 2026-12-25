@@ -50,7 +50,7 @@
      "words": "no longer extant"
     },
     {
-     "line": 71804,
+     "line": 71805,
      "words": "gives us the fragment from his work"
     }
    ]
@@ -73,7 +73,7 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 29210,
+     "line": 29211,
      "words": "this Callistio we know nothing"
     }
    ]
@@ -152,7 +152,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 71800,
+     "line": 71801,
      "words": "by St. Jerome to have been the author"
     },
     {
@@ -226,7 +226,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 71819,
+     "line": 71820,
      "words": "subjoins to the Greek text"
     }
    ]
@@ -306,7 +306,7 @@
     71843
    ],
    "anchor": {
-    "line": 71824,
+    "line": 71825,
     "words": "as they do an opinion which has no consistency"
    },
    "speaker": "Rhodon, as quoted by Eusebius",

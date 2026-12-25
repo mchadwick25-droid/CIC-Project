@@ -67,12 +67,12 @@
    "anchors": [
     {
      "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
-     "line": 1590,
+     "line": 1597,
      "words": "hand, at times dictating word by word"
     },
     {
      "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
-     "line": 1592,
+     "line": 1599,
      "words": "contents of the letter should be"
     }
    ]
@@ -110,19 +110,19 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14184,
+     "line": 14190,
      "words": "NiEcE,—who art to me as a very dear daughter"
     },
     {
-     "line": 14113,
+     "line": 14114,
      "words": "like my first-born"
     },
     {
-     "line": 14437,
+     "line": 14438,
      "words": "TO ST. CHARLES BORROMEO, MILAN"
     },
     {
-     "line": 15662,
+     "line": 15663,
      "words": "TO CARDINAL FEDERIGO BORROMEO, ARONA"
     },
     {
@@ -139,7 +139,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14186,
+     "line": 14191,
      "words": "hundred and thirty"
     },
     {
@@ -147,7 +147,7 @@
      "words": "Isabella Cioni, my sister"
     },
     {
-     "line": 15022,
+     "line": 15025,
      "words": "Paolo Emilio San Marco"
     }
    ]
@@ -199,7 +199,7 @@
    "anchors": [
     {
      "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
-     "line": 406,
+     "line": 408,
      "words": "after his death, and the Letters were omitted"
     },
     {
@@ -242,7 +242,7 @@
    "anchors": [
     {
      "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
-     "line": 1581,
+     "line": 1583,
      "words": "erasures made by the Saint himself"
     },
     {
@@ -304,7 +304,7 @@
     14106
    ],
    "anchor": {
-    "line": 14041,
+    "line": 14044,
     "words": "There is no"
    },
    "speaker": "Philip Neri",

@@ -145,11 +145,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 277,
+     "line": 279,
      "words": "cannot be received at second hand"
     },
     {
-     "line": 280,
+     "line": 281,
      "words": "What he announces, I"
     }
    ]
@@ -227,7 +227,7 @@
      "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
     },
     {
-     "line": 10682,
+     "line": 10684,
      "words": "to revise with greater care the address",
      "file": "cabot_memoir-of-ralph-waldo-emerson-v2_8th-ed1895.txt"
     }
@@ -320,7 +320,7 @@
     310
    ],
    "anchor": {
-    "line": 277,
+    "line": 279,
     "words": "cannot be received at second hand"
    },
    "speaker": "Emerson",
@@ -449,7 +449,7 @@
     1019
    ],
    "anchor": {
-    "line": 981,
+    "line": 982,
     "words": "estimable advantages Christianity has given us"
    },
    "speaker": "Emerson",

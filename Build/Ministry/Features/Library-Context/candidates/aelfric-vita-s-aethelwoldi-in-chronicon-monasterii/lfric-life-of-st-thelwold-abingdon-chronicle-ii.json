@@ -98,11 +98,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19902,
+     "line": 19903,
      "words": "Explicit  prologus;  incipit  vita."
     },
     {
-     "line": 20399,
+     "line": 20400,
      "words": "fieri  audivimus"
     }
    ]
@@ -132,7 +132,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19897,
+     "line": 19898,
      "words": "quoe  apud  vos  vel  alios  a  fidelibus  didici"
     },
     {
@@ -157,7 +157,7 @@
      "words": "Although  the  biography  by  Wolstan"
     },
     {
-     "line": 5814,
+     "line": 5815,
      "words": "breviter mandavit",
      "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
     },
@@ -180,7 +180,7 @@
      "words": "from  the  unique  mnuscript"
     },
     {
-     "line": 5815,
+     "line": 5816,
      "words": "ms. codice Fiscamnensi",
      "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
     }
@@ -211,7 +211,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19896,
+     "line": 19897,
      "words": "brevi  quidem  narratione  niea"
     }
    ]
@@ -237,11 +237,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19864,
+     "line": 19865,
      "words": "own  personal"
     },
     {
-     "line": 19875,
+     "line": 19877,
      "words": "but  the  same  statement"
     }
    ]
@@ -322,7 +322,7 @@
     20292
    ],
    "anchor": {
-    "line": 20262,
+    "line": 20263,
     "words": "mores  instituens,  obedientes  admonendo"
    },
    "speaker": "Ælfric, narrating",

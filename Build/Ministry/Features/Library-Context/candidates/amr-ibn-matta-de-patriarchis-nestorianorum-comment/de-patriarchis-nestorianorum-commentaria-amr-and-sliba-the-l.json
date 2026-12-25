@@ -83,7 +83,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 9170,
+     "line": 9171,
      "words": "non uno enim Maris opere illum usum esse",
      "file": "mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899.txt"
     },
@@ -214,7 +214,7 @@
      "words": "chae unius fuerunl sententiae"
     },
     {
-     "line": 11165,
+     "line": 11166,
      "words": "traverit apud eos nec arianus"
     },
     {
@@ -339,7 +339,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10849,
+     "line": 10850,
      "words": "subiiciuntur oslendcnt in suppulationibus paschalibus"
     },
     {
@@ -486,7 +486,7 @@
     13912
    ],
    "anchor": {
-    "line": 13889,
+    "line": 13890,
     "words": "sanxit, ut ecclesiae ministri univer.si nuberent"
    },
    "speaker": "The compiler; Babai answering the Persian king",

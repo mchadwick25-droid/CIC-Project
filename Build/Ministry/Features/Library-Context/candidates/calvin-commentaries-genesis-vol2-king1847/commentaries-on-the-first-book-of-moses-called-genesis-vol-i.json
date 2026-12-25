@@ -45,7 +45,7 @@
      "words": "VOLUME SECOND"
     },
     {
-     "line": 293,
+     "line": 294,
      "words": "TRANSLATION SOCIETY. M.DCCC.L."
     },
     {
@@ -179,7 +179,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 35325,
+     "line": 35328,
      "words": "the Papists, who would prove hence that the dead are to be"
     },
     {
@@ -214,7 +214,7 @@
    "anchors": [
     {
      "file": "calvin_commentaries-genesis-vol1_king1847.txt",
-     "line": 682,
+     "line": 686,
      "words": "justly offend against delicacy are left untranslated"
     },
     {
@@ -427,7 +427,7 @@
     35342
    ],
    "anchor": {
-    "line": 35325,
+    "line": 35328,
     "words": "the Papists, who would prove hence that the dead are to be"
    },
    "speaker": "Calvin",

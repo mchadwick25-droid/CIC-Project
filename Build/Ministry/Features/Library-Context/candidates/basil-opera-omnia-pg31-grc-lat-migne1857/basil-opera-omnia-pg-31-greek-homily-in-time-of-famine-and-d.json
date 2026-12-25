@@ -128,7 +128,7 @@
     },
     {
      "file": "npnf208_basil-letters-select-works.xml",
-     "line": 686,
+     "line": 688,
      "words": "Election and consecration of Basil to the see of"
     }
    ]
@@ -197,7 +197,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 20278,
+     "line": 20279,
      "words": "ἔστιν ὁ ἄρτος, ὃν σὺ χατέχεις"
     }
    ]
@@ -424,7 +424,7 @@
     20285
    ],
    "anchor": {
-    "line": 20278,
+    "line": 20279,
     "words": "ἔστιν ὁ ἄρτος, ὃν σὺ χατέχεις"
    },
    "speaker": "The preacher, answering a hoarder's objection",

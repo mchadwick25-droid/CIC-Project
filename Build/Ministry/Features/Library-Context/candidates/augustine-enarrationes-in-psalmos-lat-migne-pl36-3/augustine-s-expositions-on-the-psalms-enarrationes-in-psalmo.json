@@ -165,7 +165,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 127106,
+     "line": 127107,
      "words": "Psalmum nobis brevem paraveramus"
     },
     {
@@ -228,7 +228,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 62,
+     "line": 63,
      "words": "ACCURANTE J.-F. MIGNE"
     },
     {
@@ -286,11 +286,11 @@
      "words": "quemadmodum et alia quadam du"
     },
     {
-     "line": 139930,
+     "line": 139931,
      "words": "sub nomine Hieronymi in"
     },
     {
-     "line": 140107,
+     "line": 140109,
      "words": "Expiicit tractatui Aurelii Augustini episcopi"
     }
    ]
@@ -322,7 +322,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 232,
+     "line": 233,
      "words": "quos Cratci o,uu(x; vocant"
     },
     {
@@ -368,7 +368,7 @@
     21315
    ],
    "anchor": {
-    "line": 21301,
+    "line": 21303,
     "words": "In jubilatione cane"
    },
    "speaker": "Augustine, preaching",

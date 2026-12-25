@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 160,
+     "line": 161,
      "words": "gab  S.  G.  F.  Pekry  nochmals",
      "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
     },
@@ -90,7 +90,7 @@
      "words": "At this the Second Session"
     },
     {
-     "line": 237,
+     "line": 241,
      "words": "das  des  zweiten  Tages  sein  kann",
      "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
     }
@@ -154,7 +154,7 @@
      "words": "Das  Protokoll  des  letzten  Verhandlungstages"
     },
     {
-     "line": 1238,
+     "line": 1242,
      "words": "from the Syrian Monastery of St. Mary Deipara"
     }
    ]
@@ -171,7 +171,7 @@
      "words": "in the Holy Monastery of"
     },
     {
-     "line": 21739,
+     "line": 21741,
      "words": "acquired this book"
     }
    ]
@@ -214,7 +214,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 21700,
+     "line": 21703,
      "words": "LOVING DIOSCORUS, BISHOP OF ALEX"
     }
    ]
@@ -248,11 +248,11 @@
      "words": "Records of Transactions at Edessa in April last"
     },
     {
-     "line": 6990,
+     "line": 6994,
      "words": "these Documents are read, and discussed"
     },
     {
-     "line": 9067,
+     "line": 9070,
      "words": "NOW, AFTER THESE DOCUMENTS HAD BEEN READ AT"
     }
    ]

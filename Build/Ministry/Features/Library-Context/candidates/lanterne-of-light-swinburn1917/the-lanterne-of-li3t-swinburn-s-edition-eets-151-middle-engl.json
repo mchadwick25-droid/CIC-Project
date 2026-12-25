@@ -51,7 +51,7 @@
    "anchors": [
     {
      "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
-     "line": 42226,
+     "line": 42227,
      "words": "one thousand four hundred and fifteen"
     },
     {
@@ -120,7 +120,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 727,
+     "line": 728,
      "words": "What is anticrist in general"
     },
     {
@@ -158,11 +158,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 137,
+     "line": 139,
      "words": "Ture Lanterne of Lizt is a Lollard tract"
     },
     {
-     "line": 140,
+     "line": 142,
      "words": "of the principal tenets of the followers of"
     }
    ]
@@ -229,7 +229,7 @@
     },
     {
      "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
-     "line": 42406,
+     "line": 42407,
      "words": "first condemned the books"
     }
    ]
@@ -362,7 +362,7 @@
     4760
    ],
    "anchor": {
-    "line": 4652,
+    "line": 4653,
     "words": "haue here pis money"
    },
    "speaker": "The writer",

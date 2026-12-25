@@ -136,7 +136,7 @@
      "words": "sancto fratri nostro filio tuo Piniano"
     },
     {
-     "line": 1617,
+     "line": 1619,
      "words": "tempore ipsius conlationis"
     },
     {
@@ -262,7 +262,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 39951,
+     "line": 39952,
      "words": "Haec epistula ex codice Gottuicensi primum edita est"
     }
    ]
@@ -289,12 +289,12 @@
    "anchors": [
     {
      "file": "npnf101_augustine-confessions-letters.xml",
-     "line": 45906,
+     "line": 45907,
      "words": "fell at length a victim to their revenge"
     },
     {
      "file": "npnf101_augustine-confessions-letters.xml",
-     "line": 45911,
+     "line": 45912,
      "words": "worth given in Letter CLI."
     }
    ]
@@ -467,7 +467,7 @@
     26408
    ],
    "anchor": {
-    "line": 25637,
+    "line": 25638,
     "words": "inquirendum, hoc enim posuisti illos dicere, diuitem manentem"
    },
    "speaker": "Augustine, answering a view Hilarius reported from Syracuse",

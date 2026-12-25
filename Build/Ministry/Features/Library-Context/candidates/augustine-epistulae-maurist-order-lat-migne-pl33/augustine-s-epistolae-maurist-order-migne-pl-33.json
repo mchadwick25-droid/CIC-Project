@@ -96,7 +96,7 @@
      "words": "EDITIO notissima, EMENDATA et AUCTIOR,"
     },
     {
-     "line": 96,
+     "line": 99,
      "words": "MOENIA PARISINA. 1861"
     }
    ]
@@ -168,12 +168,12 @@
     },
     {
      "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
-     "line": 4796,
+     "line": 4799,
      "words": "Iam rescripseram caritati tuae"
     },
     {
      "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
-     "line": 18026,
+     "line": 18029,
      "words": "Caritati tuae misso"
     }
    ]
@@ -195,7 +195,7 @@
     },
     {
      "file": "npnf101_augustine-confessions-letters.xml",
-     "line": 21813,
+     "line": 21814,
      "words": "the date assigned by the Benedictine editors can be accepted as"
     }
    ]
@@ -445,7 +445,7 @@
     70949
    ],
    "anchor": {
-    "line": 70832,
+    "line": 70833,
     "words": "elium mihi successorem volo"
    },
    "speaker": "Augustine and the people, taken down by church notaries",

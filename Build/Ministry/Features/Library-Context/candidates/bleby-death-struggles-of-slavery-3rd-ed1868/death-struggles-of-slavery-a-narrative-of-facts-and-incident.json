@@ -66,7 +66,7 @@
      "words": "that this is a true narrative, and not a mere fiction"
     },
     {
-     "line": 14737,
+     "line": 14738,
      "words": "simple, unadorned statement of facts"
     }
    ]
@@ -130,7 +130,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 14737,
+     "line": 14738,
      "words": "simple, unadorned statement of facts"
     },
     {
@@ -181,7 +181,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5466,
+     "line": 5469,
      "words": "requested Messrs. Murray, Knibb, and myself"
     },
     {
@@ -232,7 +232,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5815,
+     "line": 5816,
      "words": "excitable character of the negroes whom he sought to bene"
     }
    ]

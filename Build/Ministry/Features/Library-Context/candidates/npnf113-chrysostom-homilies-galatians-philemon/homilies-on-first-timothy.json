@@ -37,7 +37,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 39374,
+     "line": 39376,
      "words": "1. Timothy too"
     },
     {
@@ -58,7 +58,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 39294,
+     "line": 39295,
      "words": "Tillemont appears to have been misled by it"
     },
     {
@@ -96,7 +96,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 750,
+     "line": 751,
      "words": "as priest and preacher at Antioch, 381–398.",
      "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
     }
@@ -333,7 +333,7 @@
     43248
    ],
    "anchor": {
-    "line": 43169,
+    "line": 43170,
     "words": "The root and origin of it must have been injustice."
    },
    "speaker": "Chrysostom, arguing with an imagined objector",

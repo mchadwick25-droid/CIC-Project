@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1246,
+     "line": 1247,
      "words": "QVIBVS   FRETVS  B.   EDMVNDVS  CAMPIANVS"
     },
     {
@@ -101,7 +101,7 @@
      "words": "Collegi  me,  ut  potui"
     },
     {
-     "line": 1475,
+     "line": 1476,
      "words": "exemplum  eius  apud  amicum  deposui"
     },
     {
@@ -135,7 +135,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1315,
+     "line": 1316,
      "words": "severe  prohibitum  mihi"
     }
    ]
@@ -148,7 +148,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1603,
+     "line": 1604,
      "words": "flagitiosus  apostata  nominaret"
     },
     {
@@ -195,7 +195,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 43,
+     "line": 44,
      "words": "\"  DECEM  RATIONES,\"  NOW  AT  STONYHURST."
     },
     {
@@ -254,7 +254,7 @@
     1452
    ],
    "anchor": {
-    "line": 1286,
+    "line": 1287,
     "words": "1.  Profiteer   me"
    },
    "speaker": "Edmund Campion, in a Latin version by another",

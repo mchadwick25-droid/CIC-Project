@@ -45,7 +45,7 @@
      "words": "It was delivered in the year 336"
     },
     {
-     "line": 4399,
+     "line": 4400,
      "words": "was delivered in Constantinople in 335"
     }
    ]
@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 67403,
+     "line": 67404,
      "words": "having traveled to the city which bears his name"
     },
     {
@@ -75,11 +75,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 71908,
+     "line": 71909,
      "words": "victorious and mighty Constantine, in this discourse"
     },
     {
-     "line": 71915,
+     "line": 71916,
      "words": "hope of leading the unlearned to the light"
     }
    ]
@@ -96,7 +96,7 @@
      "words": "is the festival of our great emperor"
     },
     {
-     "line": 70701,
+     "line": 70702,
      "words": "thanksgiving to him by whom he has thus been honored"
     }
    ]
@@ -113,7 +113,7 @@
      "words": "and his pious actions, to his merely human"
     },
     {
-     "line": 70465,
+     "line": 70466,
      "words": "celebrate our emperor"
     }
    ]
@@ -177,7 +177,7 @@
      "words": "In full persuasion, then, of"
     },
     {
-     "line": 67406,
+     "line": 67407,
      "words": "and on this occasion my pious hearer evinced the greatest joy"
     }
    ]
@@ -190,7 +190,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 71517,
+     "line": 71518,
      "words": "as soon as he understood that the ignorant multitudes"
     },
     {
@@ -198,7 +198,7 @@
      "words": "For as soon as he understood that the ignorant multitudes"
     },
     {
-     "line": 4404,
+     "line": 4405,
      "words": "Large portions of it"
     }
    ]
@@ -275,7 +275,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 70445,
+     "line": 70446,
      "words": "The translation of this oration shows"
     }
    ]
@@ -312,7 +312,7 @@
     71825
    ],
    "anchor": {
-    "line": 71708,
+    "line": 71709,
     "words": "He commanded too, that"
    },
    "speaker": "Eusebius",
@@ -333,7 +333,7 @@
     72010
    ],
    "anchor": {
-    "line": 71942,
+    "line": 71943,
     "words": "better,” such a one might say"
    },
    "speaker": "Eusebius, voicing an imagined objector",

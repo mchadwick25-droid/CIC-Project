@@ -92,10 +92,10 @@ def stale() -> list[str]:
     return [k for k, w in held["works"].items() if w.get("file") in changed]
 
 
-def spots(name: str, words: str) -> list[int]:
-    """The lines where the words begin."""
+def spots(name: str, words: str, within: range | None = None) -> list[int]:
+    """The lines where the words begin, in the whole text or in a stretch of it."""
     lines, wanted = sheets.lines_of(name), sheets.norm(words)
-    near = [n for n in range(1, len(lines) + 1)
+    near = [n for n in within or range(1, len(lines) + 1)
             if wanted[:12] in sheets.norm("\n".join(lines[n - 1:n + 1]))
             and wanted in sheets.norm("\n".join(lines[n - 1:n - 1 + sheets.ANCHOR_REACH]))]
     return [n for n in near if n + 1 not in near]
@@ -105,7 +105,7 @@ def seat(record: dict) -> dict:
     """Every anchor set to the exact line its words begin on, so that a later move can be measured."""
     for item in [a for c in record["claims"] for a in c["anchors"]] + [p["anchor"] for p in record["passages"]]:
         reach = range(item["line"], item["line"] + sheets.ANCHOR_REACH)
-        found = [n for n in spots(item.get("file", record["file"]), item["words"]) if n in reach]
+        found = spots(item.get("file", record["file"]), item["words"], reach)
         if found:
             item["line"] = found[0]
     return record

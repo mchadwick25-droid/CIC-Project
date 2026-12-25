@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2373,
+     "line": 2374,
      "words": "Ceste Confession de fogr des Eglises Reformees da Royanme"
     },
     {
@@ -283,12 +283,12 @@
    "anchors": [
     {
      "file": "schaff_gallican-confession-fra-eng_1877.txt",
-     "line": 24,
+     "line": 26,
      "words": "The  shorter  French  recension,  which  has  only  thirty-five"
     },
     {
      "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
-     "line": 1794,
+     "line": 1796,
      "words": "beschlossenen   Text   für   authentisch"
     }
    ]

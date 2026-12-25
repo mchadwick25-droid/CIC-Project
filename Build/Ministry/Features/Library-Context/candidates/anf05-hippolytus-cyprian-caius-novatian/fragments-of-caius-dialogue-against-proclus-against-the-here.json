@@ -63,7 +63,7 @@
      "words": "there is no clue whatever to the authorship"
     },
     {
-     "line": 14006,
+     "line": 14007,
      "words": "wrongly ascribed to Caius by its discoverer",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
@@ -81,7 +81,7 @@
      "words": "Caius, Presbyter of Rome."
     },
     {
-     "line": 13976,
+     "line": 13977,
      "words": "slender foundation, as Photius lived some six hundred years after",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
@@ -95,7 +95,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 59740,
+     "line": 59741,
      "words": "180–217.] During the episcopate of Zephyrinus"
     },
     {
@@ -185,7 +185,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 59894,
+     "line": 59895,
      "words": "This extract is taken from the Disputation of Caius, but the words are"
     }
    ]
@@ -295,7 +295,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 59760,
+     "line": 59761,
      "words": "supposed rejection of the Apocalypse"
     },
     {
@@ -366,7 +366,7 @@
     59933
    ],
    "anchor": {
-    "line": 59915,
+    "line": 59916,
     "words": "and Miltiades, and Tatian and Clement, and many others, in all which"
    },
    "speaker": "An anonymous writer, answering followers of Artemon",
@@ -427,7 +427,7 @@
     60189
    ],
    "anchor": {
-    "line": 60175,
+    "line": 60176,
     "words": "We receive also the Apocalypse of John and that of"
    },
    "speaker": "Unknown author of the Muratorian fragment",

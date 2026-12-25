@@ -115,7 +115,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10605,
+     "line": 10607,
      "words": "to John, Bishop of Jerusalem",
      "file": "npnf206_jerome-principal-works.xml"
     },
@@ -159,7 +159,7 @@
    "anchors": [
     {
      "file": "npnf206_jerome-principal-works.xml",
-     "line": 10612,
+     "line": 10613,
      "words": "uncanonically conferred priests"
     },
     {
@@ -221,7 +221,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19895,
+     "line": 19897,
      "words": "Berolinensis lat. 17 s. IX."
     },
     {
@@ -244,7 +244,7 @@
     },
     {
      "file": "npnf206_jerome-principal-works.xml",
-     "line": 42384,
+     "line": 42385,
      "words": "that we have not had communion with you is the question of faith"
     },
     {
@@ -282,7 +282,7 @@
      "words": "inueni ibi uelum pendens in foribus"
     },
     {
-     "line": 20637,
+     "line": 20638,
      "words": "scripturarum hominis pendere imaginem, scidi illud"
     }
    ]

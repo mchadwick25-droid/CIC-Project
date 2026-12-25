@@ -105,12 +105,12 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 24222,
+     "line": 24225,
      "words": "places the date of its composition as 141",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
-     "line": 24224,
+     "line": 24226,
      "words": "critics are now agreed in putting it ten or more years later",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
@@ -248,7 +248,7 @@
      "words": "Addressed to Minucius Fundanus. [Generally credited as genuine.]"
     },
     {
-     "line": 21975,
+     "line": 21976,
      "words": "reasons presented by Keim and Overbeck",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
@@ -423,7 +423,7 @@
     15637
    ],
    "anchor": {
-    "line": 15553,
+    "line": 15554,
     "words": "it is by free choice they both walk uprightly"
    },
    "speaker": "Justin, explaining prophecy",

@@ -24,7 +24,7 @@
      "words": "VITA S. NORBERTI"
     },
     {
-     "line": 93298,
+     "line": 93299,
      "words": "hoc ipsum, quoad diligenter potero, distinete et per capitula"
     }
    ]
@@ -58,11 +58,11 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 92456,
+     "line": 92460,
      "words": "persuadere, veram esse"
     },
     {
-     "line": 92459,
+     "line": 92463,
      "words": "Vila alia, « annis xxx ab excessu"
     }
    ]
@@ -160,7 +160,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 100174,
+     "line": 100175,
      "words": "veritate scriptor adhibet. Quia aut vidit"
     },
     {
@@ -168,7 +168,7 @@
      "words": "et edhue videbant quando premissum opus"
     },
     {
-     "line": 100178,
+     "line": 100179,
      "words": "quaedam qua ab ipso, didicit"
     }
    ]
@@ -241,11 +241,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 97765,
+     "line": 97766,
      "words": "Domino suo et venerabili Patri"
     },
     {
-     "line": 97686,
+     "line": 97689,
      "words": "Trajectensium epistolam mox integram"
     }
    ]
@@ -262,7 +262,7 @@
      "words": "Satan ille in modum horribilis ursi"
     },
     {
-     "line": 98309,
+     "line": 98315,
      "words": "Illa, inqait, fera est qus pulsat"
     }
    ]
@@ -275,7 +275,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 93229,
+     "line": 93232,
      "words": "dubio quisque fidelis piusque"
     },
     {

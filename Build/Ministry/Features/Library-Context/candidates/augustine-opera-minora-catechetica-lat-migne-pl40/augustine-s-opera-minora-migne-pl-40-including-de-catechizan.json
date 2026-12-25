@@ -24,11 +24,11 @@
      "words": "Dl DIVERSIS QU/E8TIONlBtJS OCTOGINTA TRIBUS LIBER UNUS"
     },
     {
-     "line": 294,
+     "line": 298,
      "words": "Enchiridion de Fide. Spe et Charitate liber urbs"
     },
     {
-     "line": 323,
+     "line": 326,
      "words": "De Symbolo ad Catechumenos tractatus IV"
     }
    ]
@@ -66,7 +66,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 42329,
+     "line": 42330,
      "words": "Augustinum omnino refert : non ita vero tres alii"
     },
     {
@@ -376,7 +376,7 @@
     19528
    ],
    "anchor": {
-    "line": 19372,
+    "line": 19373,
     "words": "negandum est defunctorum animas pietate suorum"
    },
    "speaker": "Augustine, writing to Laurentius",

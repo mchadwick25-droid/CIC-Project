@@ -154,7 +154,7 @@
     },
     {
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
-     "line": 4999,
+     "line": 5002,
      "words": "nach  Ausweis   des   Textes"
     }
    ]
@@ -167,7 +167,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 10526,
+     "line": 10527,
      "words": "potestas regahs insequitur"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
      "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
-     "line": 45012,
+     "line": 45015,
      "words": "antea ineditum cum primum anno MCMXVII"
     },
     {
@@ -343,7 +343,7 @@
     10680
    ],
    "anchor": {
-    "line": 10526,
+    "line": 10527,
     "words": "potestas regahs insequitur"
    },
    "speaker": "A preacher on the feast of the slain infants",

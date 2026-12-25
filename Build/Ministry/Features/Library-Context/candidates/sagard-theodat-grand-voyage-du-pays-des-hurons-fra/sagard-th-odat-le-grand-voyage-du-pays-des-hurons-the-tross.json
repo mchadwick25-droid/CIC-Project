@@ -63,7 +63,7 @@
     },
     {
      "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
-     "line": 11083,
+     "line": 11084,
      "words": "There is some confusion among historians in regard to the dates"
     },
     {
@@ -132,11 +132,11 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 6600,
+     "line": 6601,
      "words": "le  Diable  les  amuse"
     },
     {
-     "line": 8183,
+     "line": 8186,
      "words": "Chrestiens,  r'entrons"
     },
     {
@@ -201,7 +201,7 @@
    "anchors": [
     {
      "file": "sagard-theodat_histoire-du-canada-fra_sonnius1636.txt",
-     "line": 305,
+     "line": 306,
      "words": "mon  voyage  des  Murons  dédié  au"
     },
     {
@@ -297,7 +297,7 @@
     6856
    ],
    "anchor": {
-    "line": 6780,
+    "line": 6781,
     "words": "assez  d'cstrc  baptizc"
    },
    "speaker": "Sagard",
@@ -356,7 +356,7 @@
     8232
    ],
    "anchor": {
-    "line": 8187,
+    "line": 8188,
     "words": "nos  parens  détenues"
    },
    "speaker": "Sagard",

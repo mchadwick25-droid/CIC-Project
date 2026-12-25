@@ -62,7 +62,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 43,
+     "line": 45,
      "words": "LITTERARISCHEN VEREINS"
     },
     {
@@ -70,7 +70,7 @@
      "words": "Da meine biographie Trubers"
     },
     {
-     "line": 262,
+     "line": 263,
      "words": "noch nicht vollendet ist"
     }
    ]
@@ -87,7 +87,7 @@
      "words": "Trubers eigenhändige briefe"
     },
     {
-     "line": 238,
+     "line": 239,
      "words": "die jetzt übliche Orthographie"
     }
    ]
@@ -343,7 +343,7 @@
     1666
    ],
    "anchor": {
-    "line": 1569,
+    "line": 1570,
     "words": "mit mir gehandelt, damit mich"
    },
    "speaker": "Truber, writing to Heinrich Bullinger",
@@ -381,7 +381,7 @@
     3219
    ],
    "anchor": {
-    "line": 3124,
+    "line": 3125,
     "words": "buecher verrer zu truckhen verpotten"
    },
    "speaker": "Truber, writing to the governor and deputies of Carniola",
@@ -400,7 +400,7 @@
     6167
    ],
    "anchor": {
-    "line": 6032,
+    "line": 6033,
     "words": "haben ihn mit weinen und freuden empfangen"
    },
    "speaker": "A third-person account whose first half Elze assigns to Truber",

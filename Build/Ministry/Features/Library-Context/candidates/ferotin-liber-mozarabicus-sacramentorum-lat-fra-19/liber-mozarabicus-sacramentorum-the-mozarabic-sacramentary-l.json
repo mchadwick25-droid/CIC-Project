@@ -75,7 +75,7 @@
      "words": "MISSAE DE ADYEfSTV DOMINI"
     },
     {
-     "line": 10180,
+     "line": 10185,
      "words": "MISSA IN DIE SANCTE CECILIE"
     },
     {
@@ -121,7 +121,7 @@
      "words": "Il ne nous en donne nulle part"
     },
     {
-     "line": 1207,
+     "line": 1209,
      "words": "Le seul passage fixe du Canon mozarabe est la Missa"
     },
     {
@@ -163,7 +163,7 @@
      "words": "neuvième siècle"
     },
     {
-     "line": 9061,
+     "line": 9063,
      "words": "un cahier tout entier"
     }
    ]
@@ -273,7 +273,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 1535,
+     "line": 1541,
      "words": "est-elle pure de toute hérésie"
     },
     {
@@ -447,7 +447,7 @@
     46803
    ],
    "anchor": {
-    "line": 46510,
+    "line": 46511,
     "words": "ieiunium diuina nobis"
    },
    "speaker": "The celebrant, calling the assembled clergy and people to repent",

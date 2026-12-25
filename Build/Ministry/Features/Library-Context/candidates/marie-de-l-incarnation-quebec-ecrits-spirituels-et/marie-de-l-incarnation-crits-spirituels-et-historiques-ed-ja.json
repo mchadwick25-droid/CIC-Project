@@ -58,7 +58,7 @@
      "words": "Language: fra"
     },
     {
-     "line": 7880,
+     "line": 7881,
      "words": "divine Majesté. On eût jugé à me voir"
     }
    ]
@@ -71,7 +71,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4864,
+     "line": 4865,
      "words": "lieu, ils se partagent tout naturellement"
     },
     {
@@ -88,7 +88,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5841,
+     "line": 5842,
      "words": "encore qu elle mît par écrit toutes les grâces"
     },
     {
@@ -194,7 +194,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13838,
+     "line": 13839,
      "words": "lui refuse toute valeur"
     },
     {
@@ -236,7 +236,7 @@
      "words": "Ce directeur était alors Dom Raymond"
     },
     {
-     "line": 17459,
+     "line": 17460,
      "words": "Il est possible que"
     }
    ]

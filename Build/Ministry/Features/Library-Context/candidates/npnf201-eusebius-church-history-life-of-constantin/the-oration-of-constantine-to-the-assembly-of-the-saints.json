@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 66971,
+     "line": 66972,
      "words": "translated I intend to annex, by way of specimen"
     },
     {
@@ -118,7 +118,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 68250,
+     "line": 68251,
      "words": "who is ever above all existence"
     },
     {
@@ -165,7 +165,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 69461,
+     "line": 69462,
      "words": "occasion, however, having rushed into the sanctuary"
     },
     {
@@ -182,7 +182,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 69729,
+     "line": 69730,
      "words": "however, who admit that the Erythr"
     },
     {
@@ -199,7 +199,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 60202,
+     "line": 60203,
      "words": "some learning, though learning taken at second hand"
     }
    ]
@@ -216,7 +216,7 @@
      "words": "The Editions and"
     },
     {
-     "line": 60200,
+     "line": 60201,
      "words": "appended by Eusebius to his Life of Constantine"
     }
    ]
@@ -242,7 +242,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 60044,
+     "line": 60045,
      "words": "Herod, as, e.g. in the oration of Constantine"
     },
     {
@@ -268,7 +268,7 @@
     68326
    ],
    "anchor": {
-    "line": 68276,
+    "line": 68277,
     "words": "argument? To prove that there is One"
    },
    "speaker": "The speaker of the oration, presented as Constantine",

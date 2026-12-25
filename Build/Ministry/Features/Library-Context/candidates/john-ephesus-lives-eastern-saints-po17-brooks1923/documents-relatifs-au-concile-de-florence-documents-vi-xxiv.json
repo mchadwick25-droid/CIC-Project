@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17452,
+     "line": 17453,
      "words": "ANTICONCILIAIRES DE MARC"
     },
     {
@@ -277,7 +277,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17609,
+     "line": 17612,
      "words": "Sile nom de Marc ne figure pas"
     },
     {
@@ -454,7 +454,7 @@
     40672
    ],
    "anchor": {
-    "line": 40240,
+    "line": 40241,
     "words": "eiusmodi mediis res ecclesiasticae"
    },
    "speaker": "Mark of Ephesus, to George Scholarios",

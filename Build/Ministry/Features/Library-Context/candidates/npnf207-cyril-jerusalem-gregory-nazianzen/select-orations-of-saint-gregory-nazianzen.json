@@ -83,7 +83,7 @@
      "words": "Delivered at Constantinople about the middle of the year"
     },
     {
-     "line": 43347,
+     "line": 43348,
      "words": "The Second was delivered in the Church of Arianzus"
     }
    ]
@@ -96,7 +96,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 40116,
+     "line": 40117,
      "words": "Bishops of the Eastern Church who took part in the Council"
     },
     {
@@ -210,7 +210,7 @@
      "words": "Against The Arians, and Concerning"
     },
     {
-     "line": 34882,
+     "line": 34883,
      "words": "who reproach us with our poverty"
     },
     {
@@ -262,7 +262,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 23332,
+     "line": 23333,
      "words": "Priesthood, and was made use of by S. Chrysostom"
     }
    ]
@@ -275,7 +275,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 43358,
+     "line": 43359,
      "words": "Two passages are"
     },
     {
@@ -296,7 +296,7 @@
     23845
    ],
    "anchor": {
-    "line": 23796,
+    "line": 23798,
     "words": "they push and"
    },
    "speaker": "Gregory, defending himself after fleeing ordination",
@@ -315,7 +315,7 @@
     26691
    ],
    "anchor": {
-    "line": 26652,
+    "line": 26653,
     "words": "himself, no longer in exile"
    },
    "speaker": "Gregory, at his brother Caesarius's funeral",

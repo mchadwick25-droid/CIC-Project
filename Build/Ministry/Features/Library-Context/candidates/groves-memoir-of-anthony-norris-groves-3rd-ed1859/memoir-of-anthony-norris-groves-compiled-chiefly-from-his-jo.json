@@ -238,7 +238,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 124,
+     "line": 125,
      "words": "JAMES NISBET & CO"
     },
     {
@@ -261,7 +261,7 @@
     },
     {
      "file": "neatby_history-of-the-plymouth-brethren_1901.txt",
-     "line": 3003,
+     "line": 3004,
      "words": "can,  with  strict  propriety,  be  spoken  of  as  the  founder"
     }
    ]
@@ -275,7 +275,7 @@
    "anchors": [
     {
      "file": "neatby_history-of-the-plymouth-brethren_1901.txt",
-     "line": 527,
+     "line": 528,
      "words": "certainly  very  badly  arranged"
     }
    ]

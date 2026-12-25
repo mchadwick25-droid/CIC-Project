@@ -79,7 +79,7 @@
      "words": "ex arabico sermone latine utcunque"
     },
     {
-     "line": 65472,
+     "line": 65473,
      "words": "La traduzione letterale di questo sinodo"
     },
     {
@@ -117,11 +117,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 44390,
+     "line": 44392,
      "words": "multas Syriae partes litteris diu quaesivi"
     },
     {
-     "line": 44393,
+     "line": 44394,
      "words": "spes acta ipsa evulgandi"
     }
    ]
@@ -155,7 +155,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 65372,
+     "line": 65373,
      "words": "praecipui iansenistarum seu gallicanorum errores"
     },
     {
@@ -240,7 +240,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2408,
+     "line": 2409,
      "words": "eum post diligentem longamque tabularii sacri"
     },
     {

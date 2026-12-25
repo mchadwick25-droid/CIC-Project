@@ -75,11 +75,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 319,
+     "line": 320,
      "words": "Epistola S. Cyrilli Alexandrini contra Nestorium"
     },
     {
-     "line": 325,
+     "line": 327,
      "words": "Codex canonum ecclesiasticorum, sive Codex canonum vetus"
     }
    ]
@@ -151,7 +151,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 554,
+     "line": 555,
      "words": "quium transtuli, per veneratorem vestrum fratrem"
     },
     {
@@ -398,7 +398,7 @@
     32372
    ],
    "anchor": {
-    "line": 32289,
+    "line": 32290,
     "words": "filios procul dubio pr:dicaremt"
    },
    "speaker": "Dionysius, to Felician",

@@ -72,11 +72,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19042,
+     "line": 19043,
      "words": "Замьъчашя о жителях"
     },
     {
-     "line": 19056,
+     "line": 19058,
      "words": "родолжене замъчашй о жителях"
     },
     {
@@ -93,7 +93,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 144,
+     "line": 145,
      "words": "вторая /7нографическая",
      "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt"
     }

@@ -2805,6 +2805,44 @@
   }
  },
  "anf04-tertullian4-minucius-felix-commodian-origen1/on-monogamy-de-monogamia": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "anf03_tertullian.xml line 597: 'brackets are tokens in this edition of the contributions of American' editors. In the anf04 file, the note at line 5721 is bracketed, '[Written against orthodoxy ...]'. The note at line 6229, 'but the two mss. extant of this treatise', is not.",
+     "fix": "Statement: 'The English is by S. Thelwall in volume 4 of the Ante-Nicene Fathers, edited by A. Cleveland Coxe, whose edition adds bracketed notes and two elucidations.' Add the anchor anf03_tertullian.xml line 597, 'brackets are tokens in this edition'.",
+     "item": "c13",
+     "kind": "misattributed notes",
+     "severity": "minor",
+     "what": "The claim says the notes as well as the two elucidations were added under Coxe's editing. Only the bracketed notes are American additions. The ordinary footnotes to this work are unbracketed and belong to the translation. The record itself calls one of them 'Thelwall's note' in c14."
+    },
+    {
+     "evidence": "anf04 file, lines 7049-7053: 'Bishop Kaye, however, instances capp. 7 and 9 in the Ad Nationes as proving his disposition to give his numbers in loose rhetoric'. This is in Coxe's Elucidation I.",
+     "fix": "Change the second sentence to: 'The translator thinks he meant a round number, and the American editor reports that Kaye also thought him loose with figures.'",
+     "item": "c3",
+     "kind": "reported view given as direct",
+     "severity": "minor",
+     "what": "Kaye's doubt is stated flatly, as if his own words were anchored. The anchored line is Coxe reporting Kaye, and the evidence he cites is two chapters of another work, Ad Nationes."
+    },
+    {
+     "evidence": "anf04 file, line 6229: 'the two mss. extant of this treatise'. Oehler's 1853 preface lists De Monogamia in more than two codices, at lines 312, 339, 354-355, 396 and 414.",
+     "fix": "Change confidence to 'Contested'. The statement can stay as it is.",
+     "item": "c14",
+     "kind": "confidence label",
+     "severity": "minor",
+     "what": "The claim sets two held texts against each other on how many manuscripts survive, yet it is labelled Documented. The brief says a point on which the held texts disagree is Contested."
+    },
+    {
+     "evidence": "anf04 file, chapter 11, just after the anchor at line 6540: 'And they, plainly, will give husbands and wives as they would morsels of bread' and 'And they will join you together in a virgin church'.",
+     "fix": "Limit: 'Sarcasm aimed at his opponents. It implies that ministers were asked to give and join couples in marriage, but it is mockery, not a description of how a wedding was held.'",
+     "item": "p4",
+     "kind": "absence claim in limit",
+     "severity": "minor",
+     "what": "The limit says the passage 'does not describe any rite'. That is the kind of absence statement the brief forbids, and it hides what the lines do say: the ministers 'give' husbands and wives and 'join' the couple in a church."
+    }
+   ],
+   "items_read": 23,
+   "useful": "Yes. I found no serious error in the 15 claims and 8 passages. Speakers, line ranges and question links hold, and p8 correctly marks chapter 14 as argued for the sake of the case. The four faults are small wording or label repairs."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 20,
@@ -2862,6 +2900,28 @@
   }
  },
  "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-veiling-of-virgins-de-virginibus-velandis": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Harnack, harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt line 14785: 'Also sind diese Traktate vor d. J. 207/8 verfaßt' (De virg. vel. and De exhort. cast.; the sentence starts within a few lines of that number). Monceaux, monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt, from line 27724: 'Cet opuscule a été composé un peu plus tard, entre 208 et 211'. Monceaux near line 17410 also reports and rejects Nöldechen's dating of it 'entre 213 et 217'.",
+     "fix": "Set confidence to Contested. Statement: 'The date is disputed: this edition's note says possibly as early as A.D. 204, Harnack puts it before 207/8, and Monceaux between 208 and 211.' Keep the present anchor. Add an other-file anchor in Harnack ('vor  d.  J.  207/8  verfaßt', copied with the file's own spacing) and one in Monceaux ('entre 208 et 211', just after line 27724).",
+     "item": "c2",
+     "kind": "disputed date given from one witness only; wrong confidence tag",
+     "severity": "minor",
+     "what": "The date rests on the 1885 note alone and is tagged Inferential-Thin. Other held texts date the work and disagree with each other, so under the brief it is Contested and the claim should say who says what. It is minor, not serious, because the statement is attributed and hedged ('possibly')."
+    },
+    {
+     "evidence": "anf03_tertullian.xml lines 1318-1325: 'There were, moreover, three treatises at least written by Tertullian in Greek. They are: ... 3. A Book on the Veiling of Virgins. See de V. V. c. 1.' Monceaux, tome 1, shortly after line 27724, agrees: 'il y consacra deux traités : l'un en grec, qui est perdu; l'autre en latin, que nous possédons'. Schanz, line 30968: 'Die griechische Bearbeitung dieses Gegenstandes ist der lateinischen vorausgegangen.'",
+     "fix": "Statement: 'Tertullian says he will show his case \"in Latin also\"; the introduction in volume 3 of this series takes this to mean he had also written a book on it in Greek.' Set basis to other_source and confidence to Widely Accepted. Add the anchor anf03_tertullian.xml line 1324, words '3. A Book on the Veiling of Virgins.'",
+     "item": "c9",
+     "kind": "held evidence missed; language left unnamed",
+     "severity": "minor",
+     "what": "The claim infers only 'an earlier treatment in another language' and tags it Inferential-Thin. The held texts name the language: Greek. One of them is volume 3 of the same series, which c3 already cites."
+    }
+   ],
+   "items_read": 20,
+   "useful": "I opened all 13 claims and 7 passages with the text around them and found no serious error. Speakers are right, including the opponent quoted in c6, the offended women in c13 and the address to virgins in p6. The translator's bracketed 'African' is correctly attributed in c10. The Elucidations are correctly separated from Tertullian in c12. No damaged or displaced scan was found in the cited lines. Optional addition, not an error: c3 could note that Harnack (from line 14780) and Monceaux (near line 17400) both hold that Tertullian had not yet broken with the church when he wrote this. That fits his own 'we are one Church' at lines 2774-2775."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 19,
@@ -4835,6 +4895,52 @@
   }
  },
  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "anf08 line 72926 note 3819 gives the Greek 'Οἱ περὶ Πάνταινον'. In apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt, lines 21610-21616, the old Latin 'qui sint circa Pantaenum' carries the correction '(verte, et Pantaenus (is magister fuit Clementis magni Stromatei, Gale)', that is, 'translate: and Pantaenus, who was teacher of Clement'. The scan there reads 'Pan-tzenus (à magister'.",
+     "fix": "Statement: \"Pratten's English gives the second fragment's reply to 'the followers of Pantaenus'. Gale, quoted in Routh, translates the same Greek as Pantaenus himself.\" Set basis to other_source and confidence to Contested. Keep the anchor at 72926 and add Routh line 21613, 'magister Stromatei (verte, et Pan-'.",
+     "item": "c3",
+     "kind": "disputed point given as settled",
+     "severity": "serious",
+     "what": "The claim says the second fragment is a reply 'not by Pantaenus himself' and marks it text / Documented. The Greek phrase behind 'followers of Pantaenus' is read differently in another held text. Routh prints Gale's correction, which takes it as Pantaenus himself. The first half of the claim follows Pratten's English. The denial goes beyond it, on a point where the held texts disagree. This is at the low end of serious: the claim errs toward caution, but it closes an open question."
+    },
+    {
+     "evidence": "anf08 lines 72937-72944: 'Neither does He gain acquaintance with sensible things by the senses, nor with things within the sphere of the understanding by the understanding: for it is not possible that He who is above all existing things should apprehend them by means of existing things.'",
+     "fix": "Establishes: \"In this English, his followers answered that God knows existing things as products of his own will, not by the senses or the understanding.\" Limit: \"A later writer's report of an answer. Pratten gives it to the followers; Gale, in Routh, to Pantaenus himself.\"",
+     "item": "p2",
+     "kind": "small addition",
+     "severity": "minor",
+     "what": "'establishes' ends 'not through senses or understanding as we do'. The words 'as we do' are not in the passage. The reply never compares God's knowing with ours. Its reason is that God is above all existing things and so cannot apprehend them by means of existing things. The limit also treats 'followers' as beyond question (see c3)."
+    },
+    {
+     "evidence": "anf08 lines 72909-72916: 'Some affirm that the reference is to the Lord's body ... Hermogenes, for instance ... some say it is His tent, others the Church'. anf08 line 4508 onward: 'Our Pantaenus used to say, that prophecy utters its expressions indefinitely'. Routh lines 21513-21515 have ἔλεγεν with an infinitive (ἐκφέρειν). Routh lines 21665-21669 report that Cave and Halloix thought it came from his books, but not word for word.",
+     "fix": "Statement: \"In the first fragment only the remark on tenses is credited to Pantaenus. The readings of the psalm before it are views the collector reports from others, Hermogenes among them.\"",
+     "item": "c2",
+     "kind": "loose attribution and missed nuance",
+     "severity": "minor",
+     "what": "First, the claim says the surrounding comment is 'the collector's', but its own anchor is a view the collector only reports, held by 'some', with Hermogenes named. Second, 'given as his own words' rests on this translation's quotation marks. The Greek and the fuller translation in the same volume report the saying indirectly."
+    },
+    {
+     "evidence": "anf08 line 72918: 'for the most part indefinite'. anf08 lines 3824-3828: 'these excerpts ... are alike corrupt or forged documents, for which Clement's name has been borrowed'. anf08 line 4508, note 277: '[No doubt he may have said this.]'",
+     "fix": "Establishes: \"Pantaenus is reported as saying that prophetic language is for the most part indefinite, using the present for the future and for the past.\" Add to the limit: \"The American editor calls the collection that preserves it corrupt or forged, but allows that he may have said this.\"",
+     "item": "p1",
+     "kind": "weakened wording and missing limit",
+     "severity": "minor",
+     "what": "'Often indefinite' understates 'for the most part indefinite'. The limit also leaves out that the volume's American editor thinks the collection that preserves this saying is corrupt or forged, though he allows that Pantaenus may have said it. Without this, 'Pantaenus held' reads as more secure than the edition makes it."
+    },
+    {
+     "evidence": "anf08 lines 73691-73693: 'All the introductions in these \"Remains\" are mine, save the prefatory paragraphs of the translator on pp. 747, 748.'",
+     "fix": "End the statement: \"The American editor says the introductions and their bracketed dates are his own, except the translator's opening notice.\"",
+     "item": "c10",
+     "kind": "dropped exception",
+     "severity": "minor",
+     "what": "The claim says the American editor calls the introductions his own. It drops his stated exception, the translator's prefatory paragraphs. That exception matters here because c6 cites one of those paragraphs as the translator's."
+    }
+   ],
+   "items_read": 13,
+   "useful": "I opened every anchor and both passages; all the copied words are present. c1, c4, c5, c6, c7, c8, c9 and c11 held, and the C5.S2a link on p1 is fair. I found no damaged scan read as sense. Two optional additions, neither an error: for c6, the note at npnf203 line 40209 gives another death date, 'died about 216'. For c11, Routh (about lines 21460-21475) argues against Fabricius that Jerome's report of written commentaries is sound, citing Maximus."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 12,
@@ -7146,6 +7252,20 @@
   }
  },
  "augustine-enarrationes-in-psalmos-lat-migne-pl36-3/augustine-s-expositions-on-the-psalms-enarrationes-in-psalmo": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "cic/texts/bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt, lines 2730-2733: the Enarrationes 'zu den Psalmen 1-32 indes sind keine Predigten, sondern kurze und trockene Glossen, welche Augustinus zu Beginn seiner bischöflichen Amtsführung, um 396, diktiert hat'. The footnote after line 2750 says these dates are secured by Augustine's own testimony. The Maurist view is at lines 400-402 of the main file ('diu ante annum 411 ... imo etiam fortassis ante 404').",
+     "fix": "Change the c7 statement to: 'The Maurist editors hold that short expositions of the first thirty-two psalms were written well before 411, perhaps before 404. Bardenhewer (1924) says they were dictated about 396.' Add a Bardenhewer anchor with that file name, at the line in 2730-2733 that reads 'um 396'. Add 'Bardenhewer 1924, lines 2727-2751' to the date gap's looked_in.",
+     "item": "c7",
+     "kind": "missed nuance (another held text gives a fuller date)",
+     "severity": "minor",
+     "what": "The claim is correct and is given as the editors' own view. It rests on the Maurist preface alone, though another held text gives a firmer and more exact date for the same short expositions. The date gap's looked_in names only the Maurist preface and the passage headings and notes. The two texts are compatible, so nothing false is stated."
+    }
+   ],
+   "items_read": 24,
+   "useful": "All 16 claims and 8 passages were opened in the text with their surroundings. No serious error was found. On the three faults: (1) Reported views are kept apart from the editors' own. In c3, Jerome's remark (main file 402-403) and the editors' answer (424-425) are each given to the right party, and the held English of Jerome's letter agrees (npnf101, lines 32748-32753). In c6 and c10, Augustine's letters to Evodius and Audax are given as reported by the editors. The held English of the Evodius letter agrees with c6 (npnf101, lines 52395-52397, with Hebrew psalm numbers 68, 72 and 78). (2) No disputed point is given as settled. In c14 the record states both the closing line naming Augustine (140107) and the finding under Jerome's name (139929-139931). It also avoids the file header's overstatement that the note calls this exposition certainly not Augustine's: the note at 140060-140066 says that of other pieces in the manuscript. Bardenhewer agrees with c2 that the pieces on Psalm 118 were dictated in the form of sermons. (3) No damaged scan was read as sense. 'Ulicx' in the c8 anchor is Utica, confirmed by clean readings at lines 133161 and 133910. Speakers, limits, line ranges and question links of p1 to p8 hold against the text. One observation, not counted as an error: two of the c12 anchors (lines 1 and 4) are the repository's own file header. The printed title pages also carry the date 1861."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 24,
@@ -10087,6 +10207,20 @@
   }
  },
  "booth-catherine-godliness-1883/godliness-being-reports-of-a-series-of-addresses-delivered-a": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "cic/texts/booth-catherine_godliness_1883.txt line 147: 'I am well aware that, in such imperfect reports of, for the most part, extemporaneous utterances, often most hurriedly corrected'",
+     "fix": "Change the c4 statement to: 'These are reports of revival addresses. She calls the reports imperfect, the words mostly unscripted, and the corrections often made in great haste.' Add an anchor to c4 at line 147, 'in such imperfect reports of' (match the file's double spacing). Leave in_brief as it is.",
+     "item": "in_brief",
+     "kind": "summary goes past the claims",
+     "severity": "minor",
+     "what": "The brief says the reports of her spoken words are 'imperfect'. No claim says this; c4 says only that they were mostly unscripted and hurriedly corrected. The Brief requires the summary to say nothing the claims do not. The fact itself is true to the text."
+    }
+   ],
+   "items_read": 23,
+   "useful": "All 15 claims and 8 passages were opened at their anchors with surrounding text, and no serious error was found. The three named faults do not appear. Steele's comparisons (c9) and the publishers' praise (c8) are given as theirs. The dispute over holiness (c15) is tagged Contested and says who holds what. The scan damage is stated (c13), and no damaged reading is passed off as sense. Exeter Hall is headed only over chapters X and XII, as c3 says. The preface to the held Aggressive Christianity puts that earlier volume's addresses in 1880, so it does not conflict with 1881 here. The held Life of Catherine Booth, volume I, ends at 1870, so it has no bearing on the date. The question links hold against the sub-question labels. sheets.py check passes."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 23,
@@ -11487,6 +11621,44 @@
   }
  },
  "calvin-zurich-pastors-consensus-tigurinus-mutual-c/mutual-consent-in-regard-to-the-sacraments-the-consensus-tig": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt lines 1543-1545: 'eine Reihe von Artikeln, welche Calvin ihm vorgelegt. Diese letzteren, von Bullinger damals in 24 Punkte abgeteilt, bilden die inhaltliche Grundlage des Consensus'; lines 1549-1552: 'in 20 Artikeln vorgelegt ... Es ist aber die naechste Vorlage fuer die Vereinbarung'. Niemeyer line 2156: 'illi prima quasi consensus Tigurini lineamenta continent'.",
+     "fix": "Statement: 'Niemeyer (1840) prints twenty articles Calvin sent to Bern in 1549 as the agreement's first outline. Mueller (1903) finds its basis in earlier articles, divided by Bullinger into 24 points, and calls the twenty its nearest draft.' Set confidence to Contested. Add Mueller anchors at line 1544 ('von  Bullinger  damals  in  24  Punkte  abgeteilt') and line 1552 ('Es  ist  aber  die  nächste  Vorlage').",
+     "item": "c12",
+     "kind": "held text disagrees, not shown",
+     "severity": "minor",
+     "what": "The claim gives only Niemeyer's view that Calvin's twenty articles for Bern were the first outline of the agreement. Mueller (1903), also held, puts an earlier set first: articles Calvin sent Bullinger, which Bullinger divided into 24 points, are the basis of the content. Mueller treats the twenty for Bern as the nearest draft. The view is correctly credited to Niemeyer, so nothing stated is false. But the brief asks for Contested, with who says what, when held texts differ. Inferential-Thin is also too low for the sending of the twenty articles, which Mueller confirms."
+    },
+    {
+     "evidence": "mueller-ef-karl_...deichert1903.txt lines 1576-1578: 'Spaetere Drucke fuegten eine private theologische Abhandlung Calvins hinzu: Consensionis capitum expositio'. Main file lines 627-632: 'I am confident of having here written down what each of you would write ... but rather refer the whole to your discretion'.",
+     "fix": "Statement: 'Calvin says in 1554 that he composed a fuller account of the shared confession. We take this to be the Exposition. It opens as \"we, the Pastors\" of Zurich and Geneva; Mueller (1903) calls it Calvin's private treatise.' Set confidence to Contested. Add a Mueller anchor at line 1576 ('eine  private  theologische  Abhandlung').",
+     "item": "c3",
+     "kind": "held text disagrees, not shown",
+     "severity": "minor",
+     "what": "The claim says the Exposition 'speaks for the Zurich and Geneva pastors' and rates this Widely Accepted. The Exposition does open 'we, the Pastors'. But Mueller (1903) calls it a private theological treatise by Calvin, added in later printings. In the 1554 letter Calvin himself says he wrote what he is confident each pastor would write, and leaves the whole to their discretion. The joint voice is the work's own claim, not an accepted point."
+    },
+    {
+     "evidence": "Main file line 1740: 'I come now to the question out of which such violent and bitter conflicts have arisen'; then 'I will now begin with that third article', 'I say, first, that he has some fiction of his own brain', 'I wonder how these men dare'. Lines 627-632: Calvin composed the treatise and refers it to the pastors' discretion.",
+     "fix": "Speaker for p6, p7 and p8: 'Calvin, writing the Exposition in the name of the pastors of Zurich and Geneva'. p8 limit: 'Calvin's defence, offered for the agreeing pastors, against critics who call it empty show; the opposing views appear only as he reports them.' In the p7 limit, replace 'it is the agreeing pastors' defence' with 'it is Calvin's defence, offered in the pastors' name'.",
+     "item": "p8",
+     "kind": "speaker",
+     "severity": "minor",
+     "what": "The speaker is given as 'The Exposition, in the name of the agreeing pastors' and the limit calls it 'The signers' defence'. The passage is argued by Calvin, largely in the first person singular, in a text he wrote and submitted to the other pastors. The lines do not show that they signed the Exposition; what was agreed was the Heads. The same speaker label on p6 and p7 also leaves Calvin out; p7 has 'My meaning is' and 'I have no intention'."
+    },
+    {
+     "evidence": "mueller-ef-karl_...deichert1903.txt lines 1570-1572: 'erst 1551 (nicht 1549, wie fruehere Angaben lauteten) gedruckt wurde, darf als festgestellt gelten'. erdos-karoly_bullinger-henrik-es-fejertoy-janos-levelezese-hun-lat_debreczen1913.txt lines 154-155: 'Az eredeti latin szoveg es Bullinger nemet forditasa megjelent 1551-ben Zurichben'.",
+     "fix": "Statement: 'Held texts disagree on the first printing. Niemeyer (1840) cites reports of 1549 and 1551; Bonnet (1858) and Mueller (1903) reject 1549 for 1551. In 1554 Calvin says four years earlier.' Add a Mueller anchor at line 1572 ('gedruckt  wurde,  darf  als  festgestellt  gelten').",
+     "item": "c6",
+     "kind": "missed later witness",
+     "severity": "minor",
+     "what": "The claim leaves the first printing evenly open between 1549 and 1551, with Niemeyer (1840) and Bonnet (1858) as the only editors. A later held editor, Mueller (1903), says it may be taken as established that the Zurich edition was first printed in 1551 and not 1549, and cites Bullinger's letter of 4 February 1551. Erdos (1913) also gives 1551. The claim is true as far as it goes, but the reader is not told that the later held editors agree on 1551."
+    }
+   ],
+   "items_read": 24,
+   "useful": "No serious error found. All 16 claims and 8 passages were opened at their anchors. Checks that held: the 13 Kalends of December date in Niemeyer; Bern alone refusing to sign, given as Niemeyer's report; the Augsburg Confession proviso; the mad-dog and blockhead lines; and the question links. The record's main weakness is that it does not use a held introduction, mueller-ef-karl_...deichert1903.txt lines 1523-1578. That introduction covers the articles behind the agreement, the 1551 printing, the end-of-May 1549 meeting in Zurich and the private character of the Exposition. Kidd (1911, line 35871) and Erdos (1913, lines 131-133) also date the agreement to May 1549, which the record's date claims leave out. Erdos line 154 calls the Latin text the original, which bears on the language gap."
+  },
   "check": {
    "deleted": 2,
    "items_opened": 24,
@@ -12476,6 +12648,36 @@
   }
  },
  "christian-east-v7-no1-april-1926/evlogios-metropolitan-two-letters-from-paris-1926-in-the-chr": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "christian-east_v7-no1-april-1926.txt lines 2920-2925: 'We shall never forget your love and care for us during those memorable days, and I am glad to give you a proof of my deep gratitude ... I beg you to accept the accompanying pectoral cross'. Contrast lines 2997-2999: 'in token of the help which the Appeal provided and still continues to provide'.",
+     "fix": "Statement: 'Each letter goes with a pectoral cross like those worn by Russian priests: Buxton's in gratitude for his love and care in 1925, Whittingham's in token of the help the Appeal provided.' Add an anchor at line 2920, words 'We shall never forget your love and care for us'.",
+     "item": "c5",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "One reason is given for both gifts: gratitude for help to the Russian Church. Only the Whittingham letter says that of its cross. The Buxton letter gives the cross as proof of gratitude for love and care shown to Orthodox representatives at the 1925 meeting, after thanking him for help with youth education."
+    },
+    {
+     "evidence": "Lines 2985-2991: 'Your Committee has given great help to Russian Orthodox Bishops, priests and laymen languishing in prison and in exile ... At the present time your gifts form the chief source of support of the Theological School in Paris.'",
+     "fix": "Replace 'made while thanking donors whose gifts, he says, chiefly support his school' with 'made while thanking donors whose gifts, he says, are his Paris school's chief source of support'.",
+     "item": "c13",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "'Donors whose gifts, he says, chiefly support his school' can be read as saying that most of the gifts go to the school. The letter says the gifts are the school's chief source of support. It also says the Committee gave great help to clergy and laity in prison and exile. Only the Whittingham letter says this."
+    },
+    {
+     "evidence": "Lines 2979-2981: 'took measures for the organisation of Orthodox theological education abroad and opened a theological school ir Paris'. Lines 2989-2991: 'At the present time your gifts form the chief source of support of the Theological School in Paris.'",
+     "fix": "In establishes, replace 'and the school he has opened in Paris with help from an English appeal' with 'and the school he has opened in Paris, now supported chiefly by gifts from the appeal's donors'.",
+     "item": "p2",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "'The school he has opened in Paris with help from an English appeal' ties the opening to the appeal. The letter says he took measures and opened the school, and separately that the gifts are its chief support 'at the present time'."
+    }
+   ],
+   "items_read": 16,
+   "useful": "No serious error found. All 14 claims and both passages were opened in the text. Dates, addressees, letter numbers, signatures, the 3 March presentation, Canon Douglas's remark and Tikhon's appointment (given as the writer's own statement) all match. The scan damage at lines 2958-2975 is disclosed and not repaired silently. The questions C8.S7 and C9.S1 are fairly borne on by the passages."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 16,
@@ -13187,6 +13389,28 @@
   }
  },
  "clark-corner-in-india-1907/a-corner-in-india": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "cic/texts/clark_corner-in-india_1907.txt line 4596: 'IN 1885 the English government assumed suzerainty'; lines 4836-4839: 'In the following April, 1889, the Ao tribe was formally annexed to British territory ... and revenue collected'; lines 4843-4850: 'comparative safety when in 1885 ... yet until this final act of incorporation into the Indian empire there was great unrest'.",
+     "fix": "Statement: 'She says the English government assumed suzerainty over the Ao Nagas in 1885, by a strong military force, and formally annexed them in April 1889. She welcomes the officers' coming as preparing the way for the gospel.' Add anchor line 4837, words '1889,  the  Ao  tribe  was  formally  annexed  to  Brit-'.",
+     "item": "c14",
+     "kind": "missed nuance: two-stage date flattened",
+     "severity": "minor",
+     "what": "The claim puts British rule reaching the Ao Nagas at 1885. The book says 'suzerainty' was assumed in 1885, and that formal annexation, with revenue collection, came in April 1889. She calls 1889 the 'final act of incorporation'. A reader would take 1885 as the whole story."
+    },
+    {
+     "evidence": "cic/texts/clark_corner-in-india_1907.txt lines 509-512: 'A man from Merangkong, a village in the Ao Naga tribe, while living in Sibsagor was baptized in 1851 by Rev. S. M. Whiting'. Confirmed in cic/texts/assam-mission_papers-and-discussions-of-the-jubilee-conference-1886_1887.txt lines 5255-5258.",
+     "fix": "Label: 'Godhula's first mission and the nine baptisms that followed'. Add to limit: 'She reports one earlier Ao baptism, in 1851 (line 510).'",
+     "item": "p1",
+     "kind": "loose label",
+     "severity": "minor",
+     "what": "The label 'the first nine baptisms' reads as the first Naga baptisms. The same chapter reports an earlier one: an Ao Naga of Merangkong baptized in 1851. The nine were the first converts of Godhula's mission only."
+    }
+   ],
+   "items_read": 21,
+   "useful": "All 14 claims and 7 passages were opened with their surrounding text. No serious error found. Speakers, dates and question links hold, and no damaged scan was read as sense. Two observations, not counted as errors. (1) p6: the letter-writer is rightly called unnamed, but the letter says 'my schoolboys' and 'our woman's early prayer meeting' (lines 5265-5285), and it dates from when the Clarks stayed on at Molung after the Perrines and Haggards had left (lines 5227-5232). The writer may be Mrs. Clark herself, so 'possibly her own' could be added. (2) Another held text, Rivenburg's sketch in the 1886 Assam Jubilee Conference papers (lines 5252-5423), gives an independent check on c7, c13, p1 and p2. It agrees on the nine baptisms and on 24 October 1876. It also reports that Godhula left the work in April 1885 and 'left walking in the Gospel' (lines 5359-5363). It would make a good read_with for p1."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 19,
@@ -13464,6 +13688,44 @@
   }
  },
  "collectio-canonum-ecclesiae-hispanae-toledo-iii-la/the-other-councils-of-the-hispana-collection-toledo-iv-xvii": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Main file 40291-40294, the text as printed here: 'Judaeorum filios vel filias, ne parentum ultrà involvantur errore, ab eorum consortio separari decernimus', with no note of a variant on the point. Against it, hefele_history-of-the-councils-v4-451-680_clark1895.txt line 22387: '60. The (baptized) sons and daughters of Jews'; lines 22401-22403: 'Several MSS. read filios vel filias baptizatos ; and this is certainly correct. Only the already baptized Jewish children are to be separated from their parents.' The same note reports that Richard and Roisselet de Sauclieres supplied 'apostatarum'.",
+     "fix": "In establishes, replace 'children are to be removed from Jewish parents' with 'canon LX, as printed here, removes the sons and daughters of Jews from their parents'. Add to limit: 'Which children canon LX means is disputed: Hefele, citing several manuscripts, says only those already baptized.' Set read_with to Hefele, vol. 4, on canon 60 (hefele_history-of-the-councils-v4-451-680_clark1895.txt, lines 22387-22408). A Contested claim on the point would also be sound.",
+     "item": "p6",
+     "kind": "disputed point given as settled",
+     "severity": "serious",
+     "what": "The establishes line says flatly that children are to be removed from Jewish parents. Whose children canon LX means is disputed in another held text, and the record does not say so. Hefele holds that only already baptized children were meant, and reports others who read it as the children of apostate Jews."
+    },
+    {
+     "evidence": "First Zaragoza, headings at 34109-34115, gives only 'DUODECIM EPISCOPORUM. IV. NONAS OCTOBRIS', with no ruler and no era. Elvira (32421-32423) has no era in the printed heading; footnote 2 there gives an era only from other codices. The era lines for the two councils named are 38628 'ERA! DCLXXI.' and 55438 'ERA DCCXXXII.'",
+     "fix": "Begin 'Many of the Spanish acts date themselves by ...' and add an anchor at line 38628 ('DCLXXI.') or 55438 ('ERA DCCXXXII.').",
+     "item": "c4",
+     "kind": "overgeneral statement",
+     "severity": "minor",
+     "what": "'The Spanish acts date themselves by rulers' reigns and the Spanish era' is stated of all the Spanish acts, but some do not. Both anchors also copy only the reign, not the era."
+    },
+    {
+     "evidence": "Main file, canon LIX (from 33237): 'ad idolum Capitolii causa sacrificandi ascendat et videat; quod si fecerit, pari crimine teneatur'. Hefele vol. 1, on Can. 59 (from line 10609): any Christian 'who should be present at the sacrifices, should be considered as having offered sacrifice himself'.",
+     "fix": "Change to: 'Christians may not go up to the idol of the Capitol to sacrifice and watch; one who does is held guilty of the same crime, and a baptized one does ten years' penance.' Keep the martyr clause as it is.",
+     "item": "p3",
+     "kind": "dropped clause",
+     "severity": "minor",
+     "what": "The canon forbids going up to the Capitol 'and seeing'. The record gives only going up 'to sacrifice', which loses the point that attending counts as the same crime. Hefele reads the canon as aimed at those merely present."
+    },
+    {
+     "evidence": "Main file, canon XXXII (from 39749): 'priüs eos sacerdotali admonitione redarguant; et si contempserint emendari, eorum insolentias regiis auribus intiment'.",
+     "fix": "Change to: 'Bishops must first rebuke judges and powerful men who oppress the poor, and report them to the king if they will not mend'.",
+     "item": "p5",
+     "kind": "dropped condition",
+     "severity": "minor",
+     "what": "The record says bishops must rebuke oppressive judges and powerful men and report them to the king. The canon has them reported only if they scorn the rebuke."
+    }
+   ],
+   "items_read": 24,
+   "useful": "I opened all 16 claims and 8 passages; the remaining 20 items held. The edition and authorship views (c3, c11, c13, c15) are correctly given as the preface's or a footnote's own. The damaged words in Elvira canon V ('ita UL. tertium diem') agree with the clean text in Hefele vol. 1, line 9160 onward, and the record reads them rightly. On c9, not an error because the record says only 'attached to First Toledo': Hefele vol. 2, about lines 25703-25708, says the creed against the Priscillianists certainly belongs to a later synod at Toledo, which could be added as a nuance."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 22,
@@ -16753,6 +17015,20 @@
   }
  },
  "fosdick-shall-the-fundamentalists-win-in-christian/fosdick-shall-the-fundamentalists-win-the-christian-century": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "p2: lines 1492-1502 read 'the fundamentals of / This is a free country ... The question is: Has anybody a right / Christianity. / convinced of them. / to deny the Christian name'. p3: lines 1577-1583 put 'follows:' after 'this adoration', and lines 1588-1595 put 'cannot use.' after 'the divine'. p5: lines 1788-1796 put 'at all.' before 'I never heard that teaching in my youth'. p4: clipped line starts at 1689-1739, e.g. 1727 't yet compass all of it' and 1735 'hanical and static theory'.",
+     "fix": "Replace the c10 statement with: 'The scan is uncorrected: letters are misread, some line beginnings are cut off, and some lines are out of order, including the opening sentence and parts of the passages on doctrine, the virgin birth and the second coming.' Add an anchor at line 1595, words 'cannot use.', and one at line 1735, words 'hanical and static theory of inspiration'.",
+     "item": "c10",
+     "kind": "damaged or displaced scan under-described",
+     "severity": "minor",
+     "what": "The claim names only one displaced sentence (the opening). Line ends are also displaced inside passages p2, p3 and p5, and line beginnings are cut off in p4. Only p7's limit warns of damage, so a reader quoting p2 to p5 straight through would get scrambled or clipped sentences. Nothing in the record misreads these lines."
+    }
+   ],
+   "items_read": 21,
+   "useful": "All 14 claims and 7 passages were opened against the sermon (lines 1322-2106) and Machen (lines 6735-6825). No serious error was found. The two-sided passages (p3, p4, p5) are correctly given as Fosdick's own account of both views. The Machen quotation and its Renton footnote match. The question links hold."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 19,
@@ -20136,6 +20412,28 @@
   }
  },
  "john-chrysostom-opera-pg47-palladius-dialogus-grc/dialogue-on-the-life-of-john-chrysostom-dialogus-historicus": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Greek file, line 11075: 'Τῇ ἐπαύριον γοῦν ἐξελθὼν ὁ βασιλεὺς' ('on the next day the emperor went out'); line 11079: 'ἦσαν γὰρ ἀμφὶ τοὺς τρισχιλίους'. The passage's own range is 10958-11095.",
+     "fix": "Change the limit to: 'A supporter's vivid account of one night and the following day; figures such as about three thousand newly baptised, seen by the emperor the next day, are his.'",
+     "item": "p4",
+     "kind": "scope of limit",
+     "severity": "minor",
+     "what": "The limit calls the passage a supporter's account of 'one night' and gives the figure of about three thousand newly baptised as part of it. The passage also covers the next day. The three thousand are those the emperor sees in white near the Pempton on that next day, when soldiers are sent out a second time to scatter the hearers and seize the teachers."
+    },
+    {
+     "evidence": "Greek file, lines 7490-7492: 'οὐ γὰρ εἷς ἢ δύο ... ἡμῖν ἀφηγήσαντο περὶ τῶν ἐν Κωνσταντινουπόλει συμθάντων, ἀλλὰ χαὶ πλείους'; line 7499: 'ἀναγνώστης ᾿Αλεξανδρεὺς μετὰ τῶν γραμμάτων θΘεοφίλου'.",
+     "fix": "Change 'has heard many reports from Constantinople' to 'has heard many reports about events in Constantinople'.",
+     "item": "c7",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "The claim says Theodore 'has heard many reports from Constantinople'. The Greek says many people have told him about what happened in Constantinople, not that the reports came from there. The first informant he names is a reader from Alexandria carrying Theophilus's letter."
+    }
+   ],
+   "items_read": 23,
+   "useful": "No serious error found in the 15 claims and 8 passages. The three faults named in the task: (1) Editor's report given as his own view: c3, c4, c10 and c15 keep Moore's own judgements apart from those he reports (Butler, Bardenhewer, AEngenvoort, Theodore of Trimithus). (2) Disputed point given as settled: authorship is marked Contested. Duchesne, also held (duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt, lines 2832-2850), agrees with Butler on authorship, calls the dialogue fictional and says it is supposed to take place about 408. That fits c3, c4 and c5. He could be added as a second witness, but his absence is not an error. (3) Damaged scan read as sense: the Greek behind every passage is legible and says what the record reports. Moore's English was also compared for parts of p5 and p8 and agrees there. Blocks of garbled Latin interrupt p7 (lines 11595-11963); c12 gives the general warning, but p7's own limit does not repeat it."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 22,
@@ -21790,6 +22088,44 @@
   }
  },
  "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/fragments-of-lactantius": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Main file line 11139: 'mwar^, lactantius de motibus animi iwscrip...', a damaged 'in marg., lactantius de motibus animi inscriptum'. Schanz (schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt), just after line 39946 in the section on De motibus animi, confirms it: 'Am Rande die Bemerkung: Laclantius de ...'. For the Greek lines, main file 11164-11165: 'utrum ut 9ua an ut Laetantiana anonymnu dederü'.",
+     "fix": "Statement: 'Most pieces are given as Lactantius's by those who preserve them: Jerome and Rufinus name him, and a note in the manuscript's margin names him beside the excerpt on the emotions.'",
+     "item": "c2",
+     "kind": "damaged scan read as sense; overbroad wording",
+     "severity": "minor",
+     "what": "The claim says the excerpt on the emotions 'is headed with his name'. The name is a note in the manuscript's margin, not a heading. The opening, 'The pieces are given as Lactantius's by those who preserve them', also covers every piece, while c15 reports that Brandt is unsure of this for the Greek lines on page 160."
+    },
+    {
+     "evidence": "Main file line 11139, 'mwar^' (in marg.), and Schanz's 'Am Rande die Bemerkung: Laclantius de ...' in his section on De motibus animi.",
+     "fix": "Speaker: 'An unsigned excerpt; a note in the manuscript's margin names Lactantius'.",
+     "item": "p2",
+     "kind": "damaged scan read as sense",
+     "severity": "minor",
+     "what": "The speaker field says 'An excerpt headed with Lactantius's name'. The name stands in the margin, so the reader is given a slightly stronger attribution than the manuscript offers."
+    },
+    {
+     "evidence": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt, note at about lines 59099-59108: 'octavum ad Demetrianum librum laudari ... collectionem omnium Firmiani Epistolarum octo libris distributam, quorum postremi duo Demetriano inscriberentur' (scan spelling damaged). monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt, main text above the footnote at line 25525: 'un grand recueil d'Epistulae, en huit livres, auquel fait allusion saint Jérome'. Main file 11110-11111: 'octthio] altero cani, Vallarsius ... cf. tarnen'.",
+     "fix": "Statement: 'Jerome cites an eighth book to Demetrianus, though his list gives two. Brandt records Vallarsi's suggestion to read \"second\"; Monceaux (1905) and a note in Migne's Jerome count all the letters as eight books.' Add anchors in the Monceaux and Migne files.",
+     "item": "c9",
+     "kind": "disputed point told from one side",
+     "severity": "minor",
+     "what": "The claim gives only Vallarsi's suggestion to read 'second' for 'eighth'. Two other held texts keep 'eighth' and explain it: the letters formed one collection of eight books (four to Probus, two to Severus, two to Demetrianus), so the last two were Demetrianus's. Brandt's own note also adds a reservation ('cf. tamen'). The claim is marked Contested but does not say who holds the other view."
+    },
+    {
+     "evidence": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt, p. 298, between about lines 25450 and 25475: 'Selon toute apparence, c'est aussi à Nicomédie, avant sa conversion, qu'il composa la plupart de ses ouvrages d'érudition ... les Epistulae ad Probum'; 'Lactance était déjà chrétien, quand il écrivit les deux livres de ses Epistulae ad Demetrianum' (this second sentence stands just above line 25470).",
+     "fix": "Replace the two gaps with one claim, field date, basis other_source, confidence Inferential-Thin: 'Monceaux (1905) thinks the letters to Probus were probably written at Nicomedia before Lactantius became a Christian, and those to Demetrianus after.' Anchor it to the Monceaux lines.",
+     "item": "gaps: date and place",
+     "kind": "missed held evidence",
+     "severity": "minor",
+     "what": "The date gap for the other pieces, and the place gap, were left after looking only in Brandt and Schanz (place: Brandt alone). Monceaux, also held, gives a view on both. He thinks the letters to Probus were probably written at Nicomedia before Lactantius's conversion, and says he was already a Christian when he wrote to Demetrianus."
+    }
+   ],
+   "items_read": 18,
+   "useful": "All 16 claims and 2 passages were opened. No serious error found. The page jump from 157 to 160, Jerome's report on the Spirit (Fragments III-IV), Damasus's remarks, the four ANF fragments, Harnack's dating remark and the C2.S4 link all hold up against the texts."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 16,
@@ -23606,6 +23942,28 @@
   }
  },
  "luther-works-v6-selected-various1932/exhortation-to-the-christians-in-livonia-concerning-public-w": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Line 7616: \"Audmrity has\"; line 7617: \"but for imiffovement\"; lines 7620-7623: \"as St. Paul aayts in II Ccninthians 1:24. 'We are not hvds of yocr faith, but your for the eake of Jesus Gasist.'\" The brief, error 7, says: \"Say the scan is damaged\".",
+     "fix": "Add to p4 limit: \"The scan is damaged in the closing Pauline quotations (lines 7616-7623); do not quote them from this file.\"",
+     "item": "p4",
+     "kind": "damaged scan not flagged",
+     "severity": "minor",
+     "what": "The passage range ends in lines where the scan is badly damaged, in the quotations from Paul on authority and servanthood. The record does not warn the reader. The 'establishes' text does not rely on these lines, so no false sense results."
+    },
+    {
+     "evidence": "Lines 7611-7613: \"Therefore make and hold mass, sing and read uniformly, according to a common use, the same in one place as in another\". The rest of 7589-7623 is about necessity, conscience and edification. The record's own limit says it does not show what the preachers did.",
+     "fix": "Set p4 questions to [].",
+     "item": "p4",
+     "kind": "weak question link",
+     "severity": "minor",
+     "what": "C7.S4 asks about worship in the room: what happened, singing and instruments, buildings, images, posture, preaching. The passage only tells preachers to keep one common use and to teach that it is not necessary. It names mass, singing and reading but describes none of them."
+    }
+   ],
+   "items_read": 19,
+   "useful": "No serious error found in 14 claims and 5 passages. The three named faults were checked. (1) Reported views: c1, c6, c8, c9 and c10 match Strodach's own statements (lines 7241-7294, 7322-7325, and the general introduction at 1408-1475), and he reports no one else's view there. (2) Disputed point: the 1525/1529 conflict is real in the file (7409 against 7701) and c3 flags it. The dates at 7402 and 7409 and the editor's June 1525 at 7271-7272 support 1525. June 17 was the Saturday after Trinity Sunday in 1525, not in 1529. A pattern search of cic/texts for Livonia near Luther or Hoffmann turned up no held text that disputes the date or the occasion. (3) Damaged scan: only the p4 lines above matter. Not counted as errors: c2 rests partly on the edition's date heading, while the letter's own sign-off gives the day and prints 1529, which c3 covers. The Contents credit the translation to P. Z. Strodach (page 144 entry), which c12 could add."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 19,
@@ -23636,6 +23994,44 @@
   }
  },
  "luther-works-v6-selected-various1932/the-canon-of-the-mass-from-concerning-the-abomination-of-the": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Line 6428 'with John, Stephen,'; line 6497 'S&ruciti&S}'; line 6499 'Alexander, Marcellinus, Peter'. The Latin, lines 6488 and 6560, has 'Ste- / phano Mathia Bamaba Ignatxo'. Lines 6435-6488 are Latin, mostly of the earlier prayers.",
+     "fix": "Add to p3 limit: 'The scan is damaged at line 6497, where the English loses some of the saints' names, and the Latin interrupts the prayer at lines 6433-6491.'",
+     "item": "p3",
+     "kind": "damaged scan not flagged",
+     "severity": "minor",
+     "what": "The English of the prayer for sinners breaks off after 'John, Stephen' and resumes 70 lines later. The names of Matthias, Barnabas and Ignatius are lost in a garbled line. The passage gives no warning, and c12 says only that the Latin 'in particular' is damaged."
+    },
+    {
+     "evidence": "Lines 6157-6174: 'ever-virgin Mary... and all Thy saints, through whose merit and intercession do Thou grant that we may be guarded'. The request that the offering become body and blood is at lines 6195-6202, inside p2.",
+     "fix": "In p1 questions, replace C7.S2 with C7.S7 and keep C13.S5.",
+     "item": "p1",
+     "kind": "question link",
+     "severity": "minor",
+     "what": "The passage names Mary and the saints and asks help through their merit and intercession, yet C7.S7 (Mary and the saints in prayer) is not linked. C7.S2 (what happened at the meal, how often, presence or symbol, who was refused) is only weakly touched: the lines hold the opening offering and intercessions. The words on body and blood come in p2."
+    },
+    {
+     "evidence": "Line 6530 'Our Father in heaven'; lines 6782-6788, the priest's communion; lines 6892-6893 'When the Mass is completed, and the Blessing is given'; lines 4686-4687 'The Canon itself is invariable but certain elements within it however are variable'.",
+     "fix": "Statement: 'This is the Canon of the Mass, the consecration prayer the editor calls invariable, with its directions. The text runs on through the priest's communion to a prayer after the blessing.' Add an anchor at line 6892, 'When the Mass is completed'.",
+     "item": "c1",
+     "kind": "missed nuance",
+     "severity": "minor",
+     "what": "The claim calls the whole text 'the fixed consecration prayer'. The printed text runs on through the Lord's Prayer, the priest's communion and a prayer after the blessing. The same editor also says elsewhere in the volume that some elements within the Canon vary."
+    },
+    {
+     "evidence": "Lines 6023-6025: 'The Canon missae of the first printed Missal, Milan 1474, is printed in a parallel column in order to facilitate comparison' (scan: 'comiari- son'); lines 6008-6010: the translation is made from Luther's translation of the Latin.",
+     "fix": "Replace the first sentence with: 'The Roman Canon of the Mass, which Luther put into German in a 1525 pamphlet attacking it. Here his German is put into English, and the editor prints a 1474 Latin missal text beside it.'",
+     "item": "in_brief",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "'which Luther put into German in 1525 in a pamphlet attacking it, with a Latin missal text beside it' can be read as Luther printing the Latin. It was the 1932 editor who set the Milan 1474 Latin beside it. The brief also does not say that the text held here is English made from Luther's German."
+    }
+   ],
+   "items_read": 17,
+   "useful": "No serious error found in 14 claims and 3 passages. I opened every anchor with its surroundings. Views of the editor, Strodach, are given as his: the occasion and the 'generally supposed' sermon of 27 November 1524 (c4), the honest rendering (c10), and the match with Milan (c9). The hostile remark in the direction at lines 6150-6153 is correctly given to Luther on the editor's note at line 7003. I searched the held Luther volumes and Kidd's Reformation documents for the pamphlet, its date and the sermon, and found nothing that contradicts the record. The volume's general introduction (lines 1903-1911) also lists the pamphlet under 1525."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 15,
@@ -24132,6 +24528,60 @@
   }
  },
  "mansi-sacrorum-conciliorum-collectio-tomus-17-18-l/mansi-xvii-councils-from-871-constantinople-879-880": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 25022-25025: '*CCCXX. JOANNIS PAP VIII. NOMINE SCRIPTA AD PHOTIUM.' The Judas sentence is at 24996-24999. Lines 25093-25098 (Nota Severini Bini): 'Photius ... finxit hanc epistolam sub nomine Joannis pape VIII. ... quam vel ab ipso Photio, vel alio quodam efictam esse oportet'. Lines 38098-38104: 'prodiit epistola ... sub nomine Joannis conficta'.",
+     "fix": "Speaker: 'Nilus, metropolitan of Rhodes, quoted by the editors; he quotes a letter under Pope John's name'. Establishes: '... and quotes a letter, given as Pope John's, that sets those who first dared to add to the creed with Judas.' Add to limit: 'Binius says the letter was forged by Photius or another (lines 25090-25116; 38098-38104).' Set read_with to 'The letter and Binius's note, lines 24914-25116'.",
+     "item": "p5",
+     "kind": "disputed point given as settled when another held text disagrees",
+     "severity": "serious",
+     "what": "The speaker line ('he quotes Pope John's letter') and 'establishes' ('quotes a letter of Pope John comparing those who add to it with Judas') present the letter as John's own. The same volume prints this letter as no. CCCXX, 'written in the name of' John VIII, and Binius's note there says it was forged by Photius or someone else. He repeats the charge in his notes on this synod. The limit speaks only of Nilus's account being called schismatic falsehood. It never says the letter's authorship is disputed."
+    },
+    {
+     "evidence": "Lines 38446-38449 open the note: 'septem actiones continentibus, summatim describit Baronius his verbis.' The quoted summary then runs session by session from 38451 ('In prima enim actione') to 38740 ('Sicque absoluta est Photiana synodus'). The next note, f, begins at 38742. The canon passage is at 38689-38711, inside that run.",
+     "fix": "Limit: 'One synod's rule, quoted at second hand. Baronius, quoted by Binius just before it, calls the canon a device of Photius to cut off appeals to Rome.' read_with: 'Baronius's objection, quoted by Binius, lines 38689-38711'.",
+     "item": "p7",
+     "kind": "a view the editor only reports given as the editor's own (wrong speaker)",
+     "severity": "serious",
+     "what": "The limit says 'Binius, just before it, calls the canon a device of Photius to cut off appeals to Rome', and read_with calls lines 38689-38711 'Binius's objection'. Those lines fall inside Binius's extended quotation of Baronius's summary of the seven sessions. The words are Baronius's."
+    },
+    {
+     "evidence": "Line 38449 'describit Baronius his verbis' governs 38451-38740, which includes the anchor at 38724-38726.",
+     "fix": "'Baronius, quoted by Binius, says this synod cursed the councils held against Photius under Pope Hadrian. Binius denies that Pope John called it for that: John meant only to restore Photius.'",
+     "item": "c12",
+     "kind": "attribution loosened",
+     "severity": "minor",
+     "what": "'Binius reports that this synod cursed the councils held against Photius under Hadrian' does not say that the sentence at 38725 is Baronius's, quoted by Binius. Only the second half (38057-38066, John's purpose) is Binius in his own voice."
+    },
+    {
+     "evidence": "Lines 38742-38748: 'testantur Joannis papae VIII. epistolae ... quae de rebus ad hanc synodum pertinentibus scriptae sunt indictione duodecima anno ... 879'. Lines 38677-38679: the fifth session 'ponitur anno sequenti, die vigesimasexta mensis Januarii'. Lines 38734-38736: the seventh session was held on 13 March.",
+     "fix": "'... for the church's union. The editors' heading dates it to 879; Baronius, quoted there, puts its last sessions in January to March of the next year.' Anchor to 38170 and 38677 in place of 38742.",
+     "item": "c9",
+     "kind": "incomplete date and weak anchor",
+     "severity": "minor",
+     "what": "The claim gives only 879. The same notes say the later sessions ran into the next year, ending in March. The anchored sentence cites papal letters as evidence for the time, and the year 879 there belongs to those letters."
+    },
+    {
+     "evidence": "Lines 4065-4068: 'labores atque decertes, homines paganorum disrumpere pacta procurent.' Compare line 4023, in the letter to Docibilis and John: 'ut Christiani nominis viri paganorum foedera'.",
+     "fix": "Label: 'Pulchar of Amalfi urged to get pacts with Saracens broken'. Establishes: 'He urges Pulchar to work so that people break their pacts with pagans, promising support if they do; ...'",
+     "item": "p2",
+     "kind": "small addition",
+     "severity": "minor",
+     "what": "The label 'Christians urged to break pacts' and 'break Christian pacts with pagans' add a word. This letter asks Pulchar to work so that 'men' ('homines') break pacts with pagans. 'Christiani nominis viri' is the wording of the previous letter, XXXVIII."
+    },
+    {
+     "evidence": "The left column breaks off at 'quia que dicta' and runs into a page number and the end of the previous letter: 're valeamus. Is vero qui valida infirmitate vel'. The sentence resumes many lines later at 'sunt, rerum non sunt effectibus consummata'. The Lamentations quotation and 'dies calamitatis & miseriae' are printed after the letter's date line.",
+     "fix": "Add to limit: 'The scan mixes the two columns, so the letter's sentences are out of order.'",
+     "item": "p1",
+     "kind": "displaced scan not flagged",
+     "severity": "minor",
+     "what": "The two printed columns are interleaved in this range, so the letter cannot be read straight through. The limit does not say so, though p3, p4 and p5 carry such a warning."
+    }
+   ],
+   "items_read": 20,
+   "useful": "The other items held when their anchors and surrounding text were opened. The two serious faults both come from Binius's notes: one long quotation of Baronius (38451-38740) read as Binius, and a letter this volume itself marks as written in John's name and forged."
+  },
   "check": {
    "deleted": 1,
    "items_opened": 17,
@@ -28355,6 +28805,20 @@
   }
  },
  "npnf109-chrysostom-priesthood-ascetic-homilies-sta/letter-to-a-young-widow": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Lines 9464-9465: \"of those who have reigned in our own generation, nine in all\". Line 9471 note: \"Gallus Cæsar (who never became Augustus)\". Lines 9472-9473: \"and of their wives some\". Lines 9481-9482: \"And of the wives of the present rulers\". Line 9485 note: \"Constantia, wife of Gratian.\" Line 9490 note: \"Flacilla, wife of Theodosius.\"",
+     "fix": "Replace the statement with: \"In the survey of nine rulers of the writer's own generation and their wives, the names come from the translator's footnotes; one identification he marks as doubtful.\" Keep both anchors.",
+     "item": "c11",
+     "kind": "loose wording, wrong term",
+     "severity": "minor",
+     "what": "The claim describes a \"survey of nine reigning emperors and their widows\". The nine are men who had reigned in the writer's generation, most of them dead. The translator's note says one of them, Gallus Caesar, never became Augustus. The women include two wives of living rulers, Gratian and Theodosius, and one the translator tentatively takes to be a divorced wife, so they are not all widows."
+    }
+   ],
+   "items_read": 20,
+   "useful": "All 13 claims and 7 passages were opened against the text, and no serious error was found. Views held only by the translator (date, Libanius, the names of the emperors) or the volume's editor (second marriage, Antioch) are credited to them. No damaged scan was read as sense in any cited letter passage. The only damage noticed is one garbled character in the Greek of the note at line 785, which the record does not quote. Optional nuance, not counted as an error: the translator's 378-382 (c5) and the volume editor's Antioch period of 381-398 (c12) overlap only in 381-382, and the record does not point this out. Searches of the held texts for the letter's title found no other discussion of its date."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 18,
@@ -32219,6 +32683,68 @@
   }
  },
  "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-iii-the-symbolical-homily-on-the": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "cic/texts/ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt lines 14744-14754: 'cette troisième règle, loin d'être, comme l'ont cru Weingarten (i) et Mangold, la plus ancienne règle, est au contraire la plus récente ... Nous n'aurons donc point à nous servir de ce troisième document'; also 14701-14703 'origine récente de ce document'. Main file line 162: 'shows that at the time of its composition the institution had already commenced to degenerate'.",
+     "fix": "Change 'suggests' to 'shows, he says,'. Add a separate claim: field date, basis other_source, confidence Contested: 'Ladeuze (1898), quoting Basset, rejects Mangold's view and calls this the most recent of the three Ethiopic rules; he sets it aside as evidence for Pachomian institutions.' Anchor it to the Ladeuze file: line 14749 'Weingarten (i) et Mangold, la plus ancienne règle' and line 14752 'Nous n'aurons donc point à nous servir de ce troisième'.",
+     "item": "c4",
+     "kind": "held evidence missed on a contested date",
+     "severity": "minor",
+     "what": "The claim correctly separates Schodde, Dillmann and Mangold and is rightly tagged Contested. But it stops at 1885. A held 1898 study answers Mangold directly: Ladeuze, quoting Basset, calls this third rule the most recent of the three. He sets it aside as evidence for Pachomian institutions. The claim also softens Schodde, who says the talk of false members 'shows' (not suggests) that the institution had begun to degenerate."
+    },
+    {
+     "evidence": "cic/texts/ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt lines 14744-14752: 'on trouve employé le mot exclusivement éthiopien mamhër ... et même qu'elle a été composée en Ethiopie (3) et ajoutée à la traduction faite sur un original grec comprenant les deux premières règles'; note 3 at line 14779 names Bardenhewer for the same view.",
+     "fix": "Delete the place gap and add a claim: field place, basis other_source, confidence Contested or Inferential-Thin: 'Basset, quoted by Ladeuze in 1898, concluded that this part was composed in Ethiopia and added to a translation of the first two rules from the Greek.' Anchor: Ladeuze file, line 14750, 'qu'elle a été composée en Ethiopie'.",
+     "item": "gap: place",
+     "kind": "gap that a held text fills",
+     "severity": "minor",
+     "what": "Place is left as a gap after looking only in Schodde. A held text gives a dated scholarly view on where the part was composed: Basset, quoted by Ladeuze, concludes it was composed in Ethiopia and added to a translation of the first two rules from the Greek. The gap note is truthful about where it looked, so this is an omission and not a false absence."
+    },
+    {
+     "evidence": "cic/texts/ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt lines 14703-14740: 'De plus, cette troisième règle n'est point formellement attri-' / 'buée, comme les deux autres, à Pakhôme, dans le texte éthiopien.' The main file agrees: line 206 opens 'the second word of the holy Pachomius', while line 210 has only 'And again a third ordinance'.",
+     "fix": "Add a claim: field authorship, basis other_source: 'Ladeuze (1898) notes that, unlike the other two rules, this third one is not formally attributed to Pachomius in the Ethiopic text.' Anchor: Ladeuze file, line 14703, 'cette troisième règle n'est point formellement'.",
+     "item": "c3",
+     "kind": "missed nuance on authorship",
+     "severity": "minor",
+     "what": "The authorship claim leaves the reader to infer whether Pachomius is the author. A held text says it directly: unlike the other two parts, this third rule is not formally attributed to Pachomius in the Ethiopic text."
+    },
+    {
+     "evidence": "Main file: the deer are explained at line 246. Line 250 then turns to the hearers: 'May it be very well with you, O brethren ... Blessed are ye, my children ... ye will find my voice on that day'.",
+     "fix": "Set p4 lines to [240, 246]. Or keep [240, 250] and make the speaker 'The one who appeared, answering the first-person voice; the closing address at line 250 is the homily's closing voice'.",
+     "item": "p4",
+     "kind": "passage range and speaker",
+     "severity": "minor",
+     "what": "The passage runs to line 250 but names only 'The one who appeared' as speaker and describes only the five good companies. Line 250 is the closing address and blessing to the brethren, which p5 already covers and gives to 'the homily's closing voice'. The two passages therefore name different speakers for the same line."
+    },
+    {
+     "evidence": "Main file line 240: 'But sheep have also another habit: when they see a panther seizing one of them, they scatter each for himself ... when they see one monk of their companions either in fornication or in boasting or in haughtiness or in slander, they are on their guard'.",
+     "fix": "In establishes, change 'monks who keep together' to 'monks who keep together but stay on guard when a companion falls into sin'.",
+     "item": "p4",
+     "kind": "missed nuance in establishes",
+     "severity": "minor",
+     "what": "'Sheep ... stand for monks who keep together' gives half of the comparison. The same paragraph also praises the sheep for scattering when one is seized: good monks are on guard when a companion falls into sin. This bears on the linked question C14.S5 (hypocrisy, belonging, a judgmental community)."
+    },
+    {
+     "evidence": "Main file line 210 ends 'quarreling and clamor and crying aloud; and'; line 212 is 'if'; line 214 begins 'any one does this, let his penance be'.",
+     "fix": "Reword: 'The scan breaks one sentence across three paragraphs, leaving \"if\" on a line by itself, and a stray stop falls in the line on praying for the dead.'",
+     "item": "c9",
+     "kind": "loose description of the scan",
+     "severity": "minor",
+     "what": "The claim says 'and', 'if' and 'any one does this' are split into separate paragraphs. Only 'if' stands alone; 'and' is still attached to the end of the paragraph before it."
+    },
+    {
+     "evidence": "Main file line 242: 'gentle as a dove'; line 246: 'constantly serve with running like the deer without fatigue'.",
+     "fix": "Add two anchors: line 242 'gentle as a dove' and line 246 'running like the deer without fatigue'.",
+     "item": "c6",
+     "kind": "incomplete anchors",
+     "severity": "minor",
+     "what": "The statement says others are praised as 'united, gentle and tireless', but the anchors support only 'united' (line 240). The other two words are true to the text but unanchored."
+    }
+   ],
+   "items_read": 15,
+   "useful": "No serious error found in the 10 claims and 5 passages. Every anchor and passage was opened. Mangold's view is given as reported, not as Schodde's own; the age is tagged Contested; the scan damage is flagged and not silently repaired. The main weakness is that the held Ladeuze 1898 study (lines 14693-14785), which discusses this very part and quotes Basset on its date, place and lack of attribution, is absent from the evidence pack and the record. The sibling records for the whole Ethiopic version and Parts I and II should be checked against the same Ladeuze pages: 14343-14462 on Part I and 14864-14965 on Part II."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 14,
@@ -32838,6 +33364,36 @@
   }
  },
  "patrick-libri-sancti-patricii-lat-white1918/patrick-confessio-and-epistola-ad-milites-corotici-latin": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt: just before the page 619 heading, 'une famille établie dans la Bretagne centrale, en une localité appelée'; just after it, 'Bannatenta Berniae', with the footnote 'Deventry, à l'ouest de Northampton'. patrick_writings-and-life-with-muirchu-eng_white1920.txt lines 5746-5748: 'This seems fatal to the claims for Daventry, in Northamptonshire.'",
+     "fix": "Change the statement to: 'Patrick ties his family to the village Banavem Taberniae and later mentions kin in Britain. Bury placed it perhaps near the lower Severn, Duchesne at Daventry; White thought the case against Dumbarton not proven.' Add an anchor to Duchesne's footnote ('ouest de Northampton').",
+     "item": "c5",
+     "kind": "held disagreement left out",
+     "severity": "minor",
+     "what": "The claim is marked Contested and gives two views of where Banavem Taberniae was. A third held view, already in a file this record cites, is missing: Duchesne put it in central Britain, at Daventry. White answers that view directly."
+    },
+    {
+     "evidence": "patrick_libri-sancti-patricii-lat_white1918.txt lines 757-770: 'emendatua sum a Domino; el aptauitme ut bodie essem', 'widi m wiou Metis. Scriptun', 'Qui mm hniijii quasi '/ui* tangti pupilUm octdi met'.",
+     "fix": "Add to the p4 limit: 'Sections 28-30 are badly scanned; read them with the English.'",
+     "item": "p4",
+     "kind": "damaged scan not flagged",
+     "severity": "minor",
+     "what": "The passage covers Confession 26-32. Sections 28-30 are badly garbled in the scan, including the vision that answers the accusers. The limit does not say so, though the limits of p5 to p8 give this warning."
+    },
+    {
+     "evidence": "patrick_libri-sancti-patricii-lat_white1918.txt lines 1474-1496: 'Idoiroo naaoio quid magi* lugeam' (printed '[doiroo naaoio'), 'Quapropter n nuns homo timeni Denmqood', 'aaoardotaa ipaiufl quoe elegit, ft indulait iltii rammam'.",
+     "fix": "In the p7 limit, change 'Section 3 is badly scanned; read it with the English.' to 'Sections 3-6 are badly scanned; read them with the English.'",
+     "item": "p7",
+     "kind": "scan damage understated",
+     "severity": "minor",
+     "what": "The limit says only that section 3 is badly scanned. Sections 4, 5 and 6, also inside the passage, are garbled too, so a reader would wrongly trust them."
+    }
+   ],
+   "items_read": 24,
+   "useful": "I opened every anchor and passage in the Latin and checked them against White's 1920 English, his introductions and notes, and Duchesne. I found no serious error. Views White only reports are given to their owners (Bury on the raid of 459 and the Severn). The Spirit/bishop variant in Confession 25 and White's hedge about Germanus are stated correctly. I also checked two other held witnesses. The Bollandists (acta-sanctorum_martii-tomus-2, from line 196734) likewise put the Confession after 454, and the Letter in similar old age. The 1890 English Historical Review article on Patrick's earlier life treats both works as Patrick's. Neither contradicts the record."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 24,
@@ -34469,6 +35025,28 @@
   }
  },
  "reyes-la-sensacional-memoria-spa-1899/la-sensacional-memoria-de-isabelo-de-los-reyes-sobre-la-revo": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Part one closes with the author's signature at line 2120 ('LSAHELO DE LOS RevIíS.'). Line 2125 heads the second part ('SEGüNO.-^ P\\RTE'). The initiation stands at line 4786 ('Las iníciacíoHes.'), under the section headed at line 4293 ('Origen y organización del Katipunan.'). The second part is not signed off until lines 6194-6195.",
+     "fix": "Change ref to \"Part two, 'Origen y organización del Katipunan', 'Las iniciaciones'\".",
+     "item": "p3",
+     "kind": "wrong fact (wrong division of the work in ref)",
+     "severity": "serious",
+     "what": "The ref places the Katipunan initiation in 'Part one'. It is in Part two. The line numbers are right, but the citation is false and contradicts the record's own c2, so a reader would date the passage to the April 1897 memorial instead of the part signed 31 May 1897."
+    },
+    {
+     "evidence": "The note marker '(1)' is at line 1201, inside the passage. The note itself is at lines 1220-1222, outside it: '(1) Así me lo eontnvnn dos do los fl' / nos. antcsdoperfiisilildo, y el hoy goi'. The scan is damaged there.",
+     "fix": "Set lines to [1159, 1222] and add to the limit: 'The footnote naming his informants (lines 1220-1222) is damaged in the scan.'",
+     "item": "p2",
+     "kind": "passage cut short of its evidence",
+     "severity": "minor",
+     "what": "The limit rests on a footnote (people told him this), but the passage ends at line 1215 and leaves that footnote out. The reader cannot see the basis for the limit, or that the informants included men later shot."
+    }
+   ],
+   "items_read": 21,
+   "useful": "All 16 claims held against their anchors and surrounding text. The three target faults were not found in the claims: the friar accusations, the Aguinaldo manifesto and the retraction are all given as Reyes's own statements, and Morayta's prologue is kept separate. The only slip in the passages' substance is the p3 division. Two optional tidyings, not errors: p1 would start cleanly at line 638 and end at 783, and p4 at line 7242, since the present ranges take in the tail or head of neighbouring sections. One lead, not an error: LeRoy's notes in blair-robertson_philippine-islands-v52_1907.txt, lines 7594-7600, call statements in Reyes's other writings of 1899-1901 on Aguinaldo and the revolutionary movement 'commonly unreliable'. They do not name this pamphlet, but could support a caution beside c10."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 17,
@@ -35049,6 +35627,68 @@
   }
  },
  "russell-millennial-dawn-v1-plan-of-the-ages-1886/millennial-dawn-the-path-of-the-just-is-as-the-shining-light": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "In the lines between 5450 and 5600 of cic/texts/russell_millennial-dawn-v1-plan-of-the-ages_1886.txt (printed p. 145): 'the latter being composed of the faithful overcomers who preceded the Christian dispensation ... Those who successfully pass the trial for either of these special classes will not come into judgment with the world'.",
+     "fix": "Statement: 'He argues that Christ's ransom secures for everyone a trial for everlasting life, not that life itself. The church is tried now, the faithful before Christ were tried earlier, and the world, its dead included, in the Millennium.' Add an anchor on 'preceded the Christian dispensation'.",
+     "item": "c8",
+     "kind": "dropped exception",
+     "severity": "minor",
+     "what": "The claim says the church is tried now and 'the rest, the dead included, in the Millennium'. Russell expressly takes a second class out of the Millennial trial: the faithful who lived before the Christian age, already tried in their own judgment day."
+    },
+    {
+     "evidence": "Line 272: 'COPYRIGHT t^B6,'. The clear dates are line 207 '1886.' (title page) and line 353 'NcvembeTy 1886,'.",
+     "fix": "Statement: 'The title page is dated 1886 and the preface November 1886. The scan damages the month in the preface and the year in the copyright notice.' Add the anchor line 272, 'COPYRIGHT  t^B6,' (copy the spacing from the file).",
+     "item": "c2",
+     "kind": "damaged scan repaired silently",
+     "severity": "minor",
+     "what": "The claim says the copyright is dated 1886 and that the scan damages only the month in the preface. The copyright year is damaged too, and no anchor is given for it."
+    },
+    {
+     "evidence": "Lines 4005-4009: 'It is estimated^ that about one hundred and forty-three billions of human beings have lived on the earth ... the very broadest estimate that could be made with reason would be that less than one billion were saints of God.'",
+     "fix": "Replace the last sentence of the limit with: 'The total of the dead is an estimate he reports without naming its source.'",
+     "item": "p2",
+     "kind": "reported figure given as the author's own",
+     "severity": "minor",
+     "what": "The limit says 'The numbers of the dead are his estimate'. Russell reports the total impersonally and names no source for it. Only the figure of under one billion saints is put forward as a reasoned estimate in his own argument."
+    },
+    {
+     "evidence": "The sentence opens at line 5733 ('the outline of God's revealed plan'), but the range starts at 5736. It ends at line 5830, 'will be different, more favorable,'. The sentence goes on at 5831-5832: 'the terms or conditions of their individual trial for life will be the same as in the Adamic trial'.",
+     "fix": "Set lines to [5733, 5844].",
+     "item": "p3",
+     "kind": "passage range cut mid-sentence",
+     "severity": "minor",
+     "what": "The range starts inside the chapter's opening sentence and stops inside the sentence on the terms of the second trial, so the passage cannot be read alone."
+    },
+    {
+     "evidence": "Line 5440 ends 'God's gracious plan in Christ \"have'. The sentence runs on through 5441 and 5447-5450 and closes with 'as sons' a few lines later.",
+     "fix": "Set lines to [5296, 5439]'s last full sentence, that is [5296, 5439], or better extend to the end of the paragraph, 'called to the divine nature', just before 'But God has appointed a day'.",
+     "item": "p5",
+     "kind": "passage range cut mid-sentence",
+     "severity": "minor",
+     "what": "The range ends in the middle of a sentence."
+    },
+    {
+     "evidence": "Lines 3919-3925: 'We have only forcibly stated the views and teachings of some of the leading sects - Bap- / tists, Presbyterians and others ... while we find the Scriptures teaching a further step in the divine plan - a restitution for the world'. The range ends at 3920.",
+     "fix": "Set lines to [3749, 3929].",
+     "item": "p6",
+     "kind": "passage range cut mid-sentence",
+     "severity": "minor",
+     "what": "The range stops inside the sentence where Russell says whose view he is restating, and before the step he adds to it. That step supports the 'establishes' line."
+    },
+    {
+     "evidence": "Lines 10080-10085: 'neither Jesus nor the apostles interfered with earthly rulers in any way ... They taught the Church to obey the / laws'. The range starts at 10085 with 'laws, and to respect those'. It ends at 10190, 'And thus the Reformers fell into the same', which goes on at 10191 'error, and exercised the authority of monarchs'.",
+     "fix": "Set lines to [10080, 10193].",
+     "item": "p7",
+     "kind": "passage range cut mid-sentence",
+     "severity": "minor",
+     "what": "The range starts after the words that give the counsel to obey, and ends inside a sentence about the Reformers."
+    }
+   ],
+   "items_read": 22,
+   "useful": "Yes. No serious error found in 14 claims and 8 passages. All anchors support their claims, the speaker is right throughout, and the later-printing inference (c3), the non-Universalist claim (c14) and the passage limits are sound. The faults are one dropped exception, one silent repair of a damaged scan, one reported figure given as Russell's own, and four passages cut mid-sentence."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 21,
@@ -37015,6 +37655,28 @@
   }
  },
  "suso-deutsche-schriften-gmh-bihlmeyer1907/heinrich-seuse-suso-german-works-bihlmeyer-s-critical-editio": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt lines 6431-6434: 'Zwar hat Preger aus dem Prolog desselben gefolgert, dass Seuse es erst nach vollendetem 40. Jahre (also nach 1335) verfasst haben könne'. Bihlmeyer rejects this at 6434-6435: 'die Beweisführung ist nicht stichhaltig' (scan errors tidied here).",
+     "fix": "Statement: \"Bihlmeyer dates the Little Book of Truth to 1326-27, before the Little Book of Eternal Wisdom (about 1327-28). He rejects Preger's view that it was written only after 1335.\" Add an anchor at line 6433, words 'endetem 40. Jahre', copied with the file's own spacing. Drop the anchor at 7132, or move Preger's 1327-1335 date for Eternal Wisdom to a claim of its own.",
+     "item": "c6",
+     "kind": "dispute incompletely reported",
+     "severity": "minor",
+     "what": "The claim's main point is that the Little Book of Truth came before the Little Book of Eternal Wisdom. The only disagreement it reports is over the date of Eternal Wisdom. Bihlmeyer also reports that Preger put the Book of Truth itself after Suso's fortieth year, so after 1335, which contests the order. The claim leaves this out, though its tag of Contested is right."
+    },
+    {
+     "evidence": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt lines 8797-8799: 'noch herausschälen \\ aber in den / Fällen sind Seuses Zusätze und Änderungen con Elsbeths / nicht mehr zu unterscheiden'. Lines 8793-8795 state the general point in full: the extent of the revision can no longer be determined in detail.",
+     "fix": "Replace the last sentence with: \"Suso later revised and enlarged it, and Bihlmeyer says the extent of his changes can no longer be fixed in detail.\" Or keep \"in most cases\" and add that the scan has lost the word before 'Fällen'.",
+     "item": "c3",
+     "kind": "damaged scan silently repaired",
+     "severity": "minor",
+     "what": "\"In most cases\" rests on a word the scan has lost. The held text reads only 'aber in den / Fällen sind', with the word between missing at the line break. \"Most\" is a likely guess, but the record gives it as Bihlmeyer's wording without saying so."
+    }
+   ],
+   "items_read": 23,
+   "useful": "I opened all 16 claims and 7 passages at their anchors and with the text around them, and found no serious error. Where the editor reports other scholars (Preger, Murer, and the 1295 versus 1300 birth dates), the views are credited to the right people, apart from the omission in c6. The speakers, limits and question links on the passages hold up against the text."
+  },
   "check": {
    "deleted": 1,
    "items_opened": 23,
@@ -37999,6 +38661,28 @@
   }
  },
  "tertullian-quae-supersunt-t1-apologetica-lat-oehle/to-his-wife-ad-uxorem": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 3813-3817: 'Written circa a.d. 207. Tertullian survived his wife; and we cannot date these books earlier than about the time of his writing the De Pallio, in the opinion of some.' anf03_tertullian.xml lines 1059-1064 (Neander, I. Pre-Montanist: 4-5 Ad Uxorem i, ii), lines 1075 and 1086 (Neander, II. Montanist: 31. De Pallio), lines 1095-1101 (Kaye, Pre-Montanist, probably).",
+     "fix": "Set confidence to Contested. Statement: \"An Ante-Nicene editor gives about A.D. 207 and reports that some date the books no earlier than De Pallio. Another volume reports that Neander counts them pre-Montanist, and Kaye probably so.\" Keep the three anchors and add anf04 line 3816, words 'De Pallio'.",
+     "item": "c3",
+     "kind": "disputed point: confidence and a missed reported view",
+     "severity": "minor",
+     "what": "The held sources do not agree on the date, but the claim is marked Inferential-Thin rather than Contested. It also leaves out the second half of the note it cites, where the editor reports that some would not date the books before about the time of De Pallio. Neander's list puts De Pallio among the Montanist works, so that reported view pulls against the pre-Montanist placing of these books. The 207 date itself is correctly given as the Ante-Nicene editor's own."
+    },
+    {
+     "evidence": "anf03_tertullian.xml lines 638-647, giving Kaye's notes: 'Doubts have been entertained whether Tertullian was a presbyter' and 'Another question has been raised respecting the place where Tertullian officiated as a presbyter, whether at Carthage or at Rome.' Rigault's note is at lines 61891-61896 of the main file.",
+     "fix": "Set confidence to Contested. Statement: \"A note Oehler prints from Rigault says Tertullian, an ageing presbyter of Carthage, wrote these books to his wife as a kind of will. Kaye reports doubts about whether, and where, he was a presbyter.\" Add an anchor: anf03_tertullian.xml line 638, words 'whether Tertullian was a presbyter' (the phrase begins on the line after 'Doubts have been entertained').",
+     "item": "c2",
+     "kind": "disputed point: confidence label",
+     "severity": "minor",
+     "what": "The claim correctly gives Rigault's note as Rigault's, but marks it Documented with no sign that one part of it, that Tertullian was a presbyter of the church of Carthage, is questioned in another held text. The brief asks for Contested, with who says what, where held texts disagree."
+    }
+   ],
+   "items_read": 19,
+   "useful": "No serious error found in 12 claims and 7 passages. Every anchor was opened and falls where stated. All seven passage ranges match the chapter breaks in the Latin (I.1; I.4-5; I.7-8; II.1-3; II.4; II.5; II.8). The speaker of the 'very small sin' remark in II.3 is rightly kept apart from Tertullian. The scan is damaged throughout, but the summaries of the passages follow the legible Latin, and c11 warns of the damage. The question links all hold."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 18,
@@ -39399,6 +40083,28 @@
   }
  },
  "vvedensky-tserkov-i-gosudarstvo-rus-1923/patriarch-tikhon-epistle-of-19-january-1918-as-printed-in-vv": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "vvedensky_tserkov-i-gosudarstvo-rus_1923.txt line 10563: 'есть лица, которых, по их вере и национальности, анафематствование не может касаться'; line 10591: 'отношение к этим нехристианским лицам'.",
+     "fix": "Replace the last clause with: 'though it could not touch the non-Christians in the government.' Add an anchor at line 10591, 'отношение к этим нехристианским лицам'.",
+     "item": "c11",
+     "kind": "loose wording",
+     "severity": "minor",
+     "what": "The claim says the anathema 'could not touch government members of another faith or nationality', which makes nationality alone an exemption. Tsvetkov joins faith and nationality, and then calls these people non-Christians."
+    },
+    {
+     "evidence": "emhardt_religion-in-soviet-russia-anarchy_1929.txt line 1532: 'on January 23, 1918, the whole structure of the State', against line 1624: 'In response to this decree, the Patriarch'. spinka_church-and-the-russian-revolution_1927.txt line 4688: 'On January 23, 1918, the most important piece of legislation was published in the decree of separation'; lines 5260-5261: 'its opposition broke out even before the January decree was issued'.",
+     "fix": "Reword to: 'Later writers differ on what prompted it. Spinka (1927) names attempts to seize church property; Emhardt (1929) names the decree separating church and state, though he dates that decree 23 January, after the epistle.' Add an Emhardt anchor at line 1532, 'on January 23, 1918, the whole structure of the State'.",
+     "item": "c13",
+     "kind": "missed nuance on a disputed point",
+     "severity": "minor",
+     "what": "The claim sets the two explanations side by side as equals. It leaves out that Emhardt himself dates the separation decree 23 January 1918, four days after the epistle's printed date, and that Spinka gives the same date for the decree. The reader is not told that Emhardt's account conflicts with his own dates."
+    }
+   ],
+   "items_read": 19,
+   "useful": "No serious error found in 16 claims and 3 passages. All anchors were opened, and the sheet check passes. On the three faults to look for: Vvedensky's, Krasnitsky's, Tsvetkov's, Spinka's and Emhardt's views are each given as theirs; the disputed scope and occasion are marked as disputed; and the scan garbage at lines 8234-8248 and 8309 falls between complete sentences, so no sense has been read into it. The preface sentence behind c7 has lost its opening (lines 319-329), but nearby lines (315, 'бросают нам'; 16905-16907, 'наша группа ... возлагает на патриарха') support the claim. Optional addition, not an error: fedotoff_russian-church-since-the-revolution_1928.txt, about lines 550-590, says the epistle does not name the Bolsheviks, that the excommunication was indefinite and could have no strict canonical effect, and that no priest refused the sacraments to Communists on account of it. This bears directly on c11, c14 and p1. Fedotoff also prints the epistle's date as 'January 19, 1919', which looks like a slip, since he puts the anathema in 1918 at line 1511."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 14,
@@ -40446,6 +41152,28 @@
   }
  },
  "zwingli-latin-works-correspondence-vol3-heller1929/the-latin-works-of-huldreich-zwingli-vol-iii-de-vera-et-fals": {
+  "audit": {
+   "errors": [
+    {
+     "evidence": "Around line 18668: 'the word of God was once treated in a manner far different from that of today.' Lines 18687-18691: 'But gradually it has come to such a pass that any twaddle uttered by the most perverse babbler from the pulpit, i. e., in the prophet's place, is regarded as an oracle; and whoever does not so regard it, but mutters even a syllable against it, is given a most cruel cudgelling.'",
+     "fix": "Replace the limit with: 'His reading of Paul's letters and Acts, used in controversy. His remarks on his own day, that preachers are treated as oracles and objectors beaten, are hostile complaint, not a neutral report.'",
+     "item": "p2",
+     "kind": "false absence (in the limit)",
+     "severity": "serious",
+     "what": "The limit says the passage 'does not describe how any church of his own day in fact ran.' Inside the cited lines (18632-18744) Zwingli contrasts Paul's churches with 'today' and gives a hostile description of preaching in his own time: whatever the preacher says is treated as an oracle, and objectors are beaten. It is polemical, but it is a description of churches of his day, so the flat denial is false. It is rated serious because the brief lists a false absence as serious. The establishes line is sound."
+    },
+    {
+     "evidence": "Line 16559: '[II.] Second, that it is not permissible to have images, even if they are not worshipped, is plain from the fact that ...'. Next page (p. 334): 'it will be more evident that no images at all can be kept ... Not that my feeling is different from what I said in the beginning, namely, that they ought to be done away with when they are worshipped.'",
+     "fix": "Replace the establishes with: 'Zwingli admires art and would leave decorative windows. He argues against images of God or Christ, at one point even if not worshipped, but his stated rule is to remove images wherever they risk being worshipped, after teaching and without disorder.'",
+     "item": "p6",
+     "kind": "missed nuance",
+     "severity": "minor",
+     "what": "The establishes line gives only his case against images that are worshipped or risk worship. It leaves out his separate second argument, in the cited lines, that images are not permissible even when not worshipped. He then says his feeling is still that they should go when they are worshipped. A reader would miss both the stronger argument and the tension with his opening."
+    }
+   ],
+   "items_read": 24,
+   "useful": "I opened all 16 claims and 8 passages with their surrounding text, and the checker passes. None of the three faults named for this group was found: the 1929 introduction's views are given as Richards's, the Eucharist passage is marked as one side of a dispute, and the damaged Greek is flagged in c14 rather than read as sense."
+  },
   "check": {
    "deleted": 0,
    "items_opened": 22,

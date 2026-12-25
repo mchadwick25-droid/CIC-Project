@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 68,
+     "line": 69,
      "words": "does not aim at the character"
     },
     {
@@ -41,7 +41,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 16,
+     "line": 19,
      "words": "RICHARD HURRELL FROUDE"
     },
     {
@@ -75,11 +75,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 84,
+     "line": 85,
      "words": "The first few letters have appeared already in"
     },
     {
-     "line": 86,
+     "line": 87,
      "words": "supply the principal part of the second Chapter"
     }
    ]
@@ -96,7 +96,7 @@
      "words": "has not professed to translate with verbal"
     },
     {
-     "line": 99,
+     "line": 100,
      "words": "omitted in translating"
     }
    ]
@@ -231,7 +231,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 73,
+     "line": 74,
      "words": "means of forming his own judgment"
     }
    ]
@@ -244,11 +244,11 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 73,
+     "line": 74,
      "words": "means of forming his own judgment"
     },
     {
-     "line": 217,
+     "line": 218,
      "words": "the reader may have observed the frequent"
     }
    ]

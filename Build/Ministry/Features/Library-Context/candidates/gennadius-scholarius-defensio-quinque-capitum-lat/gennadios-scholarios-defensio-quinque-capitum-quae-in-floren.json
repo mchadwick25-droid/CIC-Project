@@ -126,7 +126,7 @@
     },
     {
      "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
-     "line": 66839,
+     "line": 66840,
      "words": "videlicot, De processione Spiritus"
     }
    ]
@@ -156,11 +156,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1425,
+     "line": 1428,
      "words": "perditos damnat"
     },
     {
-     "line": 1429,
+     "line": 1430,
      "words": "fcribimus, vt nos inculpatos"
     }
    ]
@@ -207,7 +207,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1209,
+     "line": 1210,
      "words": "muneribus , & pollicitationibus fuafi"
     },
     {

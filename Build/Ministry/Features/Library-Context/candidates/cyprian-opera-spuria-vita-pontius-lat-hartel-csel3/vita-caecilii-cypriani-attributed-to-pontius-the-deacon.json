@@ -140,7 +140,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 40330,
+     "line": 40331,
      "words": "tamen illa praetereo"
     },
     {
@@ -220,7 +220,7 @@
    "anchors": [
     {
      "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
-     "line": 5288,
+     "line": 5289,
      "words": "der Bibel hat Pontius nachweisbar nur die Acten"
     },
     {
@@ -230,7 +230,7 @@
     },
     {
      "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
-     "line": 4251,
+     "line": 4252,
      "words": "semble plus probable qu'il les a connus"
     }
    ]
@@ -336,7 +336,7 @@
     40614
    ],
    "anchor": {
-    "line": 40550,
+    "line": 40552,
     "words": "satis esse, quod iudicio Dei et plebis fauore"
    },
    "speaker": "The writer",

@@ -62,11 +62,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5684,
+     "line": 5685,
      "words": "Greeks, so very hostilely disposed towards the Barbarians"
     },
     {
-     "line": 5685,
+     "line": 5686,
      "words": "For which of your institutions has not been"
     }
    ]
@@ -123,7 +123,7 @@
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 5635,
+     "line": 5636,
      "words": "that he flourished about the middle of the second"
     },
     {
@@ -268,7 +268,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 6851,
+     "line": 6852,
      "words": "of the modern doctrine of the Latin churches"
     }
    ]
@@ -300,12 +300,12 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 23888,
+     "line": 23890,
      "words": "The difference between the two texts consists",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
-     "line": 24004,
+     "line": 24005,
      "words": "undoubtedly nearer the original form at this point",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
@@ -363,7 +363,7 @@
     5951
    ],
    "anchor": {
-    "line": 5921,
+    "line": 5922,
     "words": "And on this account we believe that there will be"
    },
    "speaker": "Tatian, to Greeks",

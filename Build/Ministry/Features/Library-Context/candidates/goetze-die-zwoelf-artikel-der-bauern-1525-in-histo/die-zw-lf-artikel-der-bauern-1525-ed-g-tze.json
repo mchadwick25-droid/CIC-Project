@@ -73,7 +73,7 @@
     },
     {
      "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
-     "line": 5554,
+     "line": 5555,
      "words": "bie  l^iemmingcr  tiingabc"
     },
     {
@@ -175,7 +175,7 @@
      "words": "Vin ersten ist unser diemuttig bytt"
     },
     {
-     "line": 1425,
+     "line": 1430,
      "words": "vns mit grundt der schrifft erxlert"
     }
    ]
@@ -205,12 +205,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 558,
+     "line": 560,
      "words": "dreiundzwanzig Drucke erschienen"
     },
     {
      "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
-     "line": 184,
+     "line": 185,
      "words": "mindestens  25"
     }
    ]
@@ -223,7 +223,7 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 568,
+     "line": 571,
      "words": "stammt dieser Druck von Renatus Beck"
     },
     {
@@ -254,7 +254,7 @@
      "words": "welche  der  beiden  fassungen"
     },
     {
-     "line": 867,
+     "line": 868,
      "words": "eine Bearbeitung von M"
     },
     {
@@ -307,7 +307,7 @@
     640
    ],
    "anchor": {
-    "line": 558,
+    "line": 560,
     "words": "dreiundzwanzig Drucke erschienen"
    },
    "speaker": "Alfred Götze, the editor",

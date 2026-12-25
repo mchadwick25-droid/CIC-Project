@@ -29,7 +29,7 @@
     },
     {
      "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
-     "line": 387,
+     "line": 388,
      "words": "et disceptantes duos medius segregarem"
     }
    ]
@@ -42,7 +42,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4924,
+     "line": 4925,
      "words": "ignobilis inter causidicoa loci fuit"
     },
     {
@@ -223,7 +223,7 @@
      "words": "solet, manum ori admouene osculum labiia inpressit"
     },
     {
-     "line": 1860,
+     "line": 1861,
      "words": "liac farioaa opinione contenti"
     },
     {
@@ -258,7 +258,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3714,
+     "line": 3715,
      "words": "CkriHtiam raonstra colerent, infantes uorarent"
     },
     {
@@ -301,7 +301,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3825,
+     "line": 3826,
      "words": "nam quod religioni nostrae bo-"
     },
     {
@@ -319,7 +319,7 @@
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-     "line": 18998,
+     "line": 19000,
      "words": "and this suggests that the"
     },
     {

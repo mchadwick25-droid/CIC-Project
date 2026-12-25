@@ -20,7 +20,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 213,
+     "line": 214,
      "words": "is a recognition ofindebtedness"
     },
     {
@@ -41,7 +41,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 839,
+     "line": 840,
      "words": "Jacob van Tethrode, notary public"
     },
     {
@@ -53,7 +53,7 @@
      "words": "Jacob Franssz. van"
     },
     {
-     "line": 876,
+     "line": 878,
      "words": "THO. BREWER JOHN ROBINSON WILLIAM JEPSON"
     },
     {
@@ -95,7 +95,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 470,
+     "line": 471,
      "words": "The second document is dated 24 July 1620"
     },
     {
@@ -116,7 +116,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 112,
+     "line": 113,
      "words": "The three documents presented herewith"
     },
     {
@@ -162,7 +162,7 @@
      "words": "Op huyden den"
     },
     {
-     "line": 246,
+     "line": 248,
      "words": "Robinson; and Willem Jepsen for William Jepson"
     }
    ]
@@ -196,7 +196,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 845,
+     "line": 848,
      "words": "behoof of Sr. Jehan de Lalaing, or the bearer hereof"
     },
     {
@@ -213,11 +213,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 848,
+     "line": 849,
      "words": "the sum of seven hundred and forty-four Carolus"
     },
     {
-     "line": 850,
+     "line": 851,
      "words": "on account of several years"
     },
     {
@@ -234,7 +234,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 228,
+     "line": 231,
      "words": "On 14 January 1621"
     },
     {
@@ -242,7 +242,7 @@
      "words": "the 14th of June 1621"
     },
     {
-     "line": 820,
+     "line": 821,
      "words": "den den XIIIe» Junii 1621."
     }
    ]
@@ -255,7 +255,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 172,
+     "line": 173,
      "words": "It was drawn up in the"
     },
     {
@@ -276,7 +276,7 @@
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1113,
+     "line": 1114,
      "words": "meerder van haer comparante ende testante off van haer"
     },
     {
@@ -322,7 +322,7 @@
      "words": "the only certain and officially authenticated signature"
     },
     {
-     "line": 462,
+     "line": 467,
      "words": "a second signature, from"
     }
    ]
@@ -335,11 +335,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 544,
+     "line": 545,
      "words": "and schism arose in his congregation"
     },
     {
-     "line": 548,
+     "line": 549,
      "words": "were accepted into the communion of the Netherlands"
     }
    ]
@@ -356,7 +356,7 @@
     905
    ],
    "anchor": {
-    "line": 839,
+    "line": 840,
     "words": "Jacob van Tethrode, notary public"
    },
    "speaker": "Notary Jacob van Tethrode, recording Brewer, Robinson and Jepson",
@@ -394,7 +394,7 @@
     1399
    ],
    "anchor": {
-    "line": 1215,
+    "line": 1216,
     "words": "this present public instrument"
    },
    "speaker": "Notary J. F. van Merwen, recording Bridget Robinson, widow",
@@ -416,7 +416,7 @@
     617
    ],
    "anchor": {
-    "line": 548,
+    "line": 549,
     "words": "were accepted into the communion"
    },
    "speaker": "Eekhof, quoting Hoornbeek, Walaeus and Leyden consistory minutes",

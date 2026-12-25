@@ -54,11 +54,11 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 313,
+     "line": 314,
      "words": "goram antirrhetici libri XII"
     },
     {
-     "line": 24871,
+     "line": 24872,
      "words": "τοῦ ᾿Αχινδύνου ὧν ὁ μὲν πρῶτός ἐστι περὶ ῥήσεώς"
     }
    ]
@@ -75,7 +75,7 @@
      "words": "τῶν παλαιῶν ἐχείνων αἱρέσεων"
     },
     {
-     "line": 15958,
+     "line": 15961,
      "words": "καὶ ὑμεῖς τὴν ἐχείνων χαχῶς διαδεξάμενοι καχοδοξίαν"
     }
    ]
@@ -92,7 +92,7 @@
      "words": "συνήχθημεν ὅλως ἐν βασιλείοις"
     },
     {
-     "line": 16826,
+     "line": 16830,
      "words": "διαστρέψας) καχῶς προήνεγχε"
     }
    ]
@@ -140,7 +140,7 @@
    "anchors": [
     {
      "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
-     "line": 517,
+     "line": 523,
      "words": "πρὸς τὴν ἱερὰν ἔλεξε σύνοδον"
     },
     {
@@ -402,7 +402,7 @@
     16900
    ],
    "anchor": {
-    "line": 16826,
+    "line": 16830,
     "words": "διαστρέψας) καχῶς προήνεγχε"
    },
    "speaker": "Philotheos answering Gregoras",

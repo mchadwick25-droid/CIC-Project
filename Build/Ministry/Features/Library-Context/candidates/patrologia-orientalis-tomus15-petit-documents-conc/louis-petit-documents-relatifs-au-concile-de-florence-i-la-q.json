@@ -58,7 +58,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1189,
+     "line": 1191,
      "words": "accompagne de la traduetion greeque faite au moment"
     },
     {
@@ -75,7 +75,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 347,
+     "line": 349,
      "words": "A la-einquieme röunion, qui eut lieu le 5 juin"
     },
     {
@@ -96,7 +96,7 @@
      "words": "demande des Grecs, la premiere de ces questions fut remise"
     },
     {
-     "line": 343,
+     "line": 345,
      "words": "du consentement des deux parties"
     }
    ]
@@ -160,7 +160,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 136,
+     "line": 138,
      "words": "ARCHEVEQUE LATIN D’ATHENES"
     },
     {
@@ -292,7 +292,7 @@
     370
    ],
    "anchor": {
-    "line": 347,
+    "line": 349,
     "words": "A la-einquieme röunion, qui eut lieu le 5 juin"
    },
    "speaker": "Louis Petit, the modern editor",
@@ -331,7 +331,7 @@
     3359
    ],
    "anchor": {
-    "line": 2946,
+    "line": 2947,
     "words": "plane purgari credimus, non per ignem"
    },
    "speaker": "Mark of Ephesus",

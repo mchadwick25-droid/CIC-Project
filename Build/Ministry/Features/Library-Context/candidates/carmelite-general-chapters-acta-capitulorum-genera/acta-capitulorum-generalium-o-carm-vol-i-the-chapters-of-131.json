@@ -45,7 +45,7 @@
      "words": "Anno Domini 15 17."
     },
     {
-     "line": 18371,
+     "line": 18373,
      "words": "Acta Capituli Generalis celebrati in Conventu Venetia"
     }
    ]
@@ -66,7 +66,7 @@
      "words": "Sequuntur Acta Capituli Generalis Parisiis celebrati"
     },
     {
-     "line": 12033,
+     "line": 12035,
      "words": "CELEBRATI BRUXELLAE"
     },
     {
@@ -96,7 +96,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 652,
+     "line": 655,
      "words": "Taxacio ordinis"
     },
     {
@@ -392,7 +392,7 @@
     12420
    ],
    "anchor": {
-    "line": 12405,
+    "line": 12407,
     "words": "nuUus Conventus in Ordine com"
    },
    "speaker": "The Brussels chapter of 1462, with the editor's notes",
@@ -409,7 +409,7 @@
     12665
    ],
    "anchor": {
-    "line": 12597,
+    "line": 12600,
     "words": "ad corrigendos, puniendos, et iuxta Ordinis instituta plectendos"
    },
    "speaker": "The chapter of 1469",
@@ -426,7 +426,7 @@
     6200
    ],
    "anchor": {
-    "line": 6170,
+    "line": 6171,
     "words": "D.no N.ro Papae pro Canonizatione"
    },
    "speaker": "The chapter of 1399",
