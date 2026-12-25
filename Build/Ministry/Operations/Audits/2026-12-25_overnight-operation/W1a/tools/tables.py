@@ -3,7 +3,7 @@ import collections, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import coverage as c
 W = ['alx', 'cappadocian', 'desert', 'syr']; F = [x for x in c.F if x['status'] != 'withdrawn']; tot = collections.Counter()
-first = {f['record_id'] for f in F[:77]} | {x['item'].split(' ')[0] for x in c.C}
+first = {f['record_id'] for f in c.F if int(f['id'][4:]) <= 77} | {x['item'].split(' ')[0] for x in c.C}
 print('| World | Claim records | Source opened | Correct | Faulty | Not checkable here | Root faults | Fault rate, second pass |\n|---|---|---|---|---|---|---|---|')
 for w in W + ['all']:
     rs = [r for r in c.rows if w in (c.rows[r]['world'], 'all')]; n = collections.Counter(c.st[r] for r in rs)

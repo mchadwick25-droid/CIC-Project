@@ -263,4 +263,11 @@ SPECS = {
   'edit': {'dates': [("338 vs 350 - the Martyrologium Hieronymianum implies 338 (the first siege), the Chronicon Paschale has him defending Nisibis in 350; a genuine primary-source conflict, held open and never resolved either way", "about 338. The Chronicle of Edessa gives the year, and Ephrem, who knew him, sings of him as buried in Nisibis while later bishops led it. A later chronicle that has him defending the city in 350 is weaker evidence")],
      'names': [("died 338 or 350 - a genuine primary-source conflict", "died about 338")]},
   'add_sources': [S('chronicle-of-edessa', 'entry 17'), S('ephrem-nisibene-hymns', 'XIII.16-21 (npnf213 lines 14770-14778)')]},
+
+'syr.dw.outsiders-empire': {
+  'edit': {'positions': [("an outsider would have found strangest, perhaps, the covenant: vowed celibates living at home among their kin", "perhaps an outsider would have found the covenant strangest. Its people never married, and yet they lived in the town")]},
+  'add_sources': [S(APH, "VI.4 (npnf213 lines 25833-25852: 'Woman then ought to dwell with woman, and man to dwell with man')")]},
+
+'syr.force.qyama-commitment': {
+  'edit': {'manifestations': [("vowed celibacy entered for life, lived among kin, serving the congregation", "vowed celibacy entered for life, lived in the town, serving the congregation")]}},
 }

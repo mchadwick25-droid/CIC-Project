@@ -1,7 +1,7 @@
 {
- "candidates": 36,
+ "candidates": 37,
  "baseline_findings": 195,
- "overlay_findings": 225,
+ "overlay_findings": 226,
  "diff": {
   "readability": {
    "new": [],
@@ -35,6 +35,7 @@
     "cappadocian.dw.was-jesus-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.where-record-thinnest: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.who-was-jesus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.figure.eustathius: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.figure.forty-of-sebaste: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.force.network-strains: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.gravity.precision-reserve: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

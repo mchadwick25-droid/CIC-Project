@@ -13,19 +13,19 @@ python3 Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/W1a/tool
 
 These checks show that the files are well formed and the quotations real. They do not show that the interpretation is right. That needs the independent reviewer.
 
-## Result, 2026-12-25T06:41Z
+## Result, 2026-12-25T06:47Z
 
 ```
-144 candidates built
+146 candidates built (2 of them to on-hold/)
 alx 37 candidates; baseline 7 overlay 40
   NEW status-ready | 33 expected status-draft findings
-cappadocian 36 candidates; baseline 195 overlay 225
-  NEW status-ready | 35 expected status-draft findings
-desert 35 candidates; baseline 77 overlay 101
-  NEW status-ready | 31 expected status-draft findings
-syr 36 candidates; baseline 72 overlay 95
+cappadocian 37 candidates; baseline 195 overlay 226
+  NEW status-ready | 36 expected status-draft findings
+desert 34 candidates; baseline 77 overlay 100
+  NEW status-ready | 30 expected status-draft findings
+syr 36 candidates; baseline 72 overlay 93
   NEW status-ready | 33 expected status-draft findings
-143 findings 27 correct; check failures: []
+146 findings 27 correct; check failures: []
 ```
 
 The only new gate findings are the expected draft-status ones. New source records do not appear among them, because source records do not ship.

@@ -1,6 +1,6 @@
 # W1a summary: alx, cappadocian, desert, syr
 
-Proposed work for Mark's review. Nothing here is approved, and nobody else has checked it yet.
+Proposed work for Mark's review. Nothing here is approved. An independent reviewer checked 75 of the findings (`claude/overnight-review`); one correction pass followed. The rest, and all the corrected texts, have not been re-checked.
 
 **Main result.** Every claim record in the four worlds now has a verdict. In the 366 records nobody had singled out as risky, about one in five of those that could be checked has a fault. The quotations are sound; the sentences around them often are not. The commonest fault is a false silence: the voice says "we have nothing on this" when a work in the Library speaks to it.
 
@@ -9,12 +9,12 @@ Proposed work for Mark's review. Nothing here is approved, and nobody else has c
 | World | Claim records | Source opened | Correct | Faulty | Not checkable here | Root faults | Fault rate, second pass |
 |---|---|---|---|---|---|---|---|
 | alx | 126 | 110 | 77 | 33 | 16 | 26 | 17 of 85 (20%) |
-| cappadocian | 144 | 123 | 88 | 35 | 21 | 25 | 22 of 109 (20%) |
-| desert | 93 | 88 | 56 | 32 | 5 | 25 | 15 of 67 (22%) |
-| syr | 92 | 82 | 50 | 32 | 10 | 22 | 9 of 53 (17%) |
-| all | 455 | 403 | 271 | 132 | 52 | 98 | 63 of 314 (20%) |
+| cappadocian | 144 | 123 | 87 | 36 | 21 | 26 | 23 of 109 (21%) |
+| desert | 93 | 88 | 57 | 31 | 5 | 24 | 15 of 67 (22%) |
+| syr | 92 | 80 | 48 | 32 | 10 | 22 | 10 of 53 (19%) |
+| all | 455 | 401 | 269 | 132 | 52 | 98 | 65 of 314 (21%) |
 
-**Use the last column as the honest rate.** The first pass picked the riskiest records on purpose, so its faults push up the overall figure (132 of 403).
+**Use the last column as the honest rate.** The first pass picked the riskiest records on purpose, so its faults push up the overall figure (132 of 401). Two Syriac records on hold are left out.
 
 How to read the words:
 
@@ -23,15 +23,38 @@ How to read the words:
 - **Not checkable here** means the record rests on books in copyright, cites no passage, or is a modern classification.
 - **Root fault** means one mistake counted once, however many records repeat it.
 
-There are 143 findings: 18 blocking, 89 major, 36 minor. They come from 98 root faults. Forty-three are false or overstated silences.
+There are 145 standing findings: 14 blocking, 92 major, 39 minor. They come from 98 root faults. Forty-two are false or overstated silences. One finding (W1a-044) is withdrawn.
 
-## Most serious findings (18 blocking)
+### Random sample
 
-1. **The Spirit in Cappadocia (new).** Two records say Basil never said outright that the Spirit is God. His closest friend says he often preached it. The passage is in Oration 43, which this world cites for much else.
+"Correct" rests on the main claim, so I tested how much that misses. I drew 12 records per world at random from those marked correct (seed 20261225, list in `tools/sample_2026-12-25.txt`) and checked every statement that names a fact in a text. Interpretive glosses, and dates from modern studies, were not judged.
+
+| World | Sampled | Fault missed |
+|---|---|---|
+| alx | 12 | 0 |
+| cappadocian | 12 | 1 |
+| desert | 12 | 0 |
+| syr | 12 | 2 |
+
+That is 3 of 48, about 6%, all minor. The sample is small: the true figure could be anywhere from about 1% to 17%. Those three are now counted in the table above. So one in five is a floor, and one in four is a fair guess. (No record was left unopened to sample from, except those that cannot be checked here.)
+
+## After the independent review
+
+The reviewer agreed with 74 of the 75 findings it checked. Each reply is in the `review_response` field.
+
+- **Withdrawn: W1a-044** (Desert, outsiders condemned). It rested only on the Macarian homilies, which this world's own source record gives to a neighboring milieu. Half of W1a-039 and half of W1a-040 fell for the same reason. The old draft is in `withdrawn/`.
+- **On hold: W1a-018, 071 and 072**, until the date of the Teaching of the Apostles is checked. The drafts for 071 and 072 are in `on-hold/`. The draft for 018 no longer uses that text.
+- **Lowered to major:** W1a-041, 057, and 137 (the last by me, on the same reasoning).
+- **Two views kept: W1a-051.** The event is about 415 and the record covered 330 to 360. I widened the years; the other choice is a new record.
+- **Source fit:** where a silence is disproved by a work the world's records do not already cite, the `source_fit` field says why it belongs. One needs a decision: Palladius's *Dialogue* (W1a-118) is mapped to other worlds, not to Desert.
+
+## Most serious findings (14 blocking, with the major ones closest to them)
+
+1. **The Spirit in Cappadocia (new, not yet reviewed).** Two records say Basil never said outright that the Spirit is God. His closest friend says he often preached it. The passage is in Oration 43, which this world cites for much else.
 2. **Divorce.** Syriac and Alexandrian answers say no text speaks to it. The Syriac harmony, Clement, Bishop Timothy and Origen all do.
 3. **Hell and outsiders.** The Syriac record says the fate of outsiders is "not mapped"; Aphrahat maps it. The Alexandrian answer gives Origen's hope as what "we held", and leaves out the "eternal fire" he calls apostolic teaching.
 4. **Suffering.** The Desert and Cappadocian answers say they have no reasons to give. Cassian's Abbot Theodore, Gregory of Nazianzus and Gregory of Nyssa all gave some.
-5. **Desert limits.** Six honest limits (tithe, doubt, Adam and the Eucharist, communal wrong, hard Scripture, outsiders) and one answer on coming to belief are contradicted by the Sayings, Palladius, Cassian or Macarius.
+5. **Desert limits.** Five honest limits (tithe, doubt, the Eucharist, communal wrong, hard Scripture) and one answer on coming to belief are contradicted by the Sayings, Palladius or Cassian.
 6. **Slavery.** Syriac hymns address enslaved believers; the limit says there is nothing.
 7. **Cappadocian power and Eucharist.** Gregory of Nazianzus asked officials to punish rival Christians; the record says little is known. Gregory of Nyssa explained the change of the bread; the record says no one did.
 
@@ -58,16 +81,16 @@ Codes are in the `root_fault` field of `findings.jsonl`. Numbers are finding num
 | Debt left out of salvation (Q4) | 029, 030, 077 |
 | Death of Jacob of Nisibis (P9) | 014, 074, 087 |
 
-Twenty-two more root faults appear in two findings each. `tools/tables.py list`, run from the repo root, prints them all.
+Other repeated root faults appear in two or three findings each. `tools/tables.py list`, run from the repo root, prints them all.
 
 ## Coverage
 
 | World | Construction status | Records total | Screened | Examined | Source-verified | Defects | Blocking | Major | Minor | Candidates |
 |---|---|---|---|---|---|---|---|---|---|---|
 | alx | admitted | 182 | 126 | 126 | 110 | 36 | 2 | 21 | 13 | 37 |
-| cappadocian | admitted | 279 | 144 | 144 | 123 | 37 | 5 | 23 | 9 | 36 |
-| desert | admitted | 186 | 93 | 93 | 88 | 33 | 8 | 19 | 6 | 35 |
-| syr | admitted | 169 | 92 | 92 | 82 | 37 | 3 | 26 | 8 | 36 |
+| cappadocian | admitted | 279 | 144 | 144 | 123 | 38 | 3 | 25 | 10 | 37 |
+| desert | admitted | 186 | 93 | 93 | 88 | 32 | 6 | 20 | 6 | 34 |
+| syr | admitted | 169 | 92 | 92 | 82 | 39 | 3 | 26 | 10 | 36 |
 
 Verdicts with source lines for the second pass are in `tools/checks_<world>.tsv`. Candidates include eleven new source records and one new witness.
 
@@ -76,7 +99,8 @@ Verdicts with source lines for the second pass are in `tools/checks_<world>.tsv`
 - **W1a-063:** Basil's canon tells a beaten wife to endure. No wording is proposed, because it touches people in danger today.
 - **Suffering answers:** the reasons these teachers gave are hard to hear. The candidates state them and refuse to apply them. They need a careful human eye.
 - **Hard sayings now included:** "the weapon of Satan", Clement on men being better at everything, and Gordius seeking death. Each is true to its source. Whether the voice should say them unprompted is your call.
-- **The Teaching of the Apostles** (Syriac church laws) is used in three candidates. Its date is uncertain and should be checked first.
+- **The Teaching of the Apostles** (Syriac church laws): its date must be settled before W1a-071 and 072 can be used.
+- **Words about the Jews (W1a-033):** what the voice says here is your decision, as the reviewer notes.
 
 ## Limits
 
@@ -85,7 +109,7 @@ Verdicts with source lines for the second pass are in `tools/checks_<world>.tsv`
 - Checks compare records with the Library. Recent scholarship was not consulted. The Paschal Chronicle was not read.
 - The remaining "we have nothing" sentences were listed with `tools/silences.py` and read. Doubtful ones were searched, and two more faults came from that. A silence phrased in other words could still be missed.
 - World fronts and registry cards were searched by keyword, not read in full. Fixes for them are proposed in `findings.jsonl` only.
-- Three records under blind review were not opened. Three findings touch on them and say so.
+- Three records under blind review were not opened. Findings that touch on them say so.
 - All searches allow for spacing, line breaks and hyphens (`tools/flex_search.py`), after an earlier correction.
 
 Start with `findings.jsonl`, then `candidates/`. First-pass controls are in `examined-correct.jsonl` (27). Gate results are in `validation.md`.

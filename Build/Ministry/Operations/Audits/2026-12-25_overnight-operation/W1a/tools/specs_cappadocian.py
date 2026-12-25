@@ -222,4 +222,8 @@ SPECS = {
 'cappadocian.figure.forty-of-sebaste': {
   'edit': {'bridge_line': [("The tradition does not name them one by one; they were honored as one company.", "Our preachers honor the company more than the single names; they were honored as one company.")]},
   'add_sources': [S('basil-letters-general-corpus', "npnf208 Prolegomena, Homily XIX (lines 7755-7800; the editor gives the youngest one's name as Melito)")]},
+
+'cappadocian.figure.eustathius': {
+  'edit': {'dates': [("condemned as Pneumatomachian at Constantinople 381, after this world's own effective break with him", "died before the council of Constantinople in 381, which condemned the Pneumatomachians as a group; canon I does not name him")]},
+  'add_sources': [S('constantinople-381-and-its-creed', "canon I (npnf214 line 13974: 'the Semi-Arians or Pneumatomachi')")]},
 }

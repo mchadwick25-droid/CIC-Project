@@ -12,13 +12,16 @@
   "second pass: recurrence in sibling records, registry cards and world fronts",
   "follow-on pass: all 366 records not yet checked now have a verdict (tools/checks_<world>.tsv)",
   "root faults grouped (tools/roots.py)",
-  "remaining silence sentences listed and read (tools/silences.py)"
+  "remaining silence sentences listed and read (tools/silences.py)",
+  "one correction pass after the independent review",
+  "random sample of 48 records, seed 20261225"
  ],
  "in_progress": [],
  "remaining": [
   "52 records that cannot be checked from the Library (listed as uncheckable in tools/checks_<world>.tsv)",
   "candidate edits for world fronts and registry cards: wording proposed in findings only",
-  "independent review"
+  "independent check of findings W1a-082 onward and of the corrected texts",
+  "date of the Teaching of the Apostles (W1a-018, 071, 072)"
  ],
  "blockers": []
 }
