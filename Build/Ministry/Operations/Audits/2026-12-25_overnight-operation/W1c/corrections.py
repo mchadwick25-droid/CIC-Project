@@ -9,6 +9,7 @@ def src(sid, locus):
 
 WITHDRAWN = {
     "ijc.dw.baptism-threshold": "W1c-005: Confessions IX.6 is outside this world's licence.",
+    "ijc.limit.later-questions": "W1c-012: the one new line is from Chrysostom's Homily VII on Romans, which is not licensed. Held for Mark.",
 }
 EXTRA = ["ijc.dw.room-for-hesitation", "rzg.witness.triple-refusal"]
 MEANS, NOT, GUARD = "use_note.means", "use_note.not_for", "claim_guards"
@@ -68,9 +69,9 @@ EDITS = {
     ],
     "ijc.story.altar-of-victory": [
         ("text", "Years later a usurper, Eugenius, granted it. Paulinus says he forgot his faith in doing so. Theodosius defeated him in 394.",
-         "Years later a usurper, Eugenius, gave way to a second request. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life, says that Eugenius granted the altar. Theodosius defeated him in 394."),
+         "Years later a usurper, Eugenius, refused two sets of envoys who asked him to restore what the temples had lost. Then he made the grant to the men who had asked. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life, says that Eugenius granted the altar. Theodosius defeated him in 394."),
         ("telling", "Years later a usurper, Eugenius, granted it. Paulinus says he forgot his faith in doing so. Theodosius defeated him in 394.",
-         "Years later a usurper, Eugenius, gave way to a second request. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life, says that Eugenius granted the altar. Theodosius defeated him in 394."),
+         "Years later a usurper, Eugenius, refused two sets of envoys who asked him to restore what the temples had lost. Then he made the grant to the men who had asked. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life, says that Eugenius granted the altar. Theodosius defeated him in 394."),
         (MEANS, "the altar stayed removed;", "the emperor refused, though Paulinus says a usurper later granted it;"),
         ("use_note.years.to", "=", 394),
         ("sources", "+", src("ijc.source.ambrose-epistles", "Ep. LVII, to Eugenius (npnf210 lines 44256-44340)")),
@@ -90,6 +91,7 @@ EDITS = {
          "Rufinus, about twelve years later, says that Theodosius confessed his fault with tears and did penance before the whole church. Augustine says that the people wept to see an emperor lying prostrate. Two church historians tell it more fully, decades later. Sozomen says he put off his imperial dress while the penance lasted. Theodoret says he lay on the ground, weeping and praying for pardon."),
         ("modern_contrast", "and Augustine's short notice that the emperor did penance before the people.",
          "and the short notices of Rufinus and Augustine that the emperor did penance before the people."),
+        ("narrative_tier_justification", "within a decade of the events", "about twelve years after the events"),
         (MEANS, "and Augustine, then Sozomen and Theodoret, say", "and Rufinus and Augustine, then Sozomen and Theodoret, say"),
         ("narrative_tier_justification", "is also attested in the scholarship but is not vendorable in this build (see ijc.search.rufinus-he-english) and is not quoted here.",
          "is in the Library in Latin (XI.18) and is the source here for the circus and for the emperor's tears."),
@@ -146,8 +148,8 @@ EDITS = {
         (NOT, "+", "a claim that Jerome's instructions show how enslaved women were in fact treated"),
     ],
     "hal.story.attack-416": [
-        ("modern_contrast", "arising from the Pelagian controversy, not an outside faith's assault",
-         "not an outside faith's assault. Augustine's report ties it to followers of Pelagius, and the pope's letters do not"),
+        ("modern_contrast", "Christian-on-Christian violence arising from the Pelagian controversy, not an outside faith's assault",
+         "Christian-on-Christian violence, not an outside faith's assault. Augustine's report ties it to followers of Pelagius, and the pope's letters do not"),
         ("use_note.not_for.0", "naming the attackers or giving casualty numbers",
          "a statement as fact of who the attackers were, or casualty numbers"),
     ],

@@ -25,7 +25,7 @@ WITHDRAWN = {
 HELD = {
     5: "Whether to widen the Confessions licence to IX.6.",
     6: "Whether to license Chrysostom's Homily X on Romans. The candidate uses Leo alone. With the licence, his different reading of the verse could be added.",
-    12: "Whether to license Chrysostom's Homily VII on Romans. The candidate depends on it. Do not use it before then.",
+    12: "Whether to license Chrysostom's Homily VII on Romans. The candidate is taken out until then.",
     13: "Whether to map Augustine's Letter 93 to this world. The sentence on confiscation depends on it. The Donatists' own appeal is also in the Correction of the Donatists, which is mapped.",
     23: "Whether to map Augustine's On the Proceedings of Pelagius as an outside witness. The candidate depends on it.",
     24: "Whether to map Augustine's On the Proceedings of Pelagius as an outside witness. The candidate depends on it.",
@@ -43,7 +43,7 @@ NOTE = {
     3: "use_note.means no longer says that neither woman left words.",
     4: "Augustine is now an outside witness, 'not one of our teachers'. Reviewer 2 is right that he struggled to act on what he saw, not to believe it, and the text says so.",
     6: "Chrysostom taken out. The text gives the teaching to Leo and does not claim that every teacher shared it.",
-    7: "use_note.means corrected. Ambrose's Letter LVII to Eugenius added. It speaks of what he granted for the temples; the altar itself rests on Paulinus, and the text says so.",
+    7: "use_note.means corrected. Ambrose's Letter LVII to Eugenius added. It says that he refused two sets of envoys and then granted it to the men who had asked; the altar itself rests on Paulinus, and the text says so.",
     9: "Rufinus, about 402, is now the earliest named witness of the public penance and of the tears. The circus is kept.",
     10: "use_note corrected. 'Some mothers refused to' is gone: Chrysostom praises a type of mother, and he does so for letting a child die. A guard bars passing that on.",
     11: "use_note.means corrected.",
@@ -89,6 +89,7 @@ NOTE = {
     109: "The text says that these glimpses come through the editors.",
 }
 PROPOSED = {
+    12: "If the homily is licensed: Being made righteous, he said, is not of works, but of faith. He also said it is not right to trust in faith only.",
     15: "We tell of no bishop after Ambrose who used the refusal of the sacrament against an emperor.",
 }
 
@@ -133,6 +134,7 @@ def main():
             r["proposed_wording"] = "See candidate."
         if r["record_id"] in C.WITHDRAWN:
             r["candidate_file"] = ""
+            r["status"] = "source_verified" if i not in WITHDRAWN else r["status"]
         if i == 41:
             r["source_lines"] += "; 19944-19946"
         rows.append(r)

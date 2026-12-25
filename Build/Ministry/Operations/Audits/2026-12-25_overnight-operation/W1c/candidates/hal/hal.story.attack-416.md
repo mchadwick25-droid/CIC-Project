@@ -52,7 +52,7 @@ absent_detail: 'Nearly everything: the attackers'' identity and number (the comm
   the date beyond the year.
   The women''s own letter was the fullest account of it. This telling gives it only as Innocent reports it, in his letter to the bishop of Jerusalem.
   Augustine''s report is hearsay, and he says so. This telling adds nothing beyond these three.'
-modern_contrast: 'A modern reader often hears an attack on a monastery by "heretics" as persecution by an outside religion. This world''s own record frames it differently: this was Christian-on-Christian violence not an outside faith''s assault. Augustine''s report ties it to followers of Pelagius, and the pope''s letters do not - and the community itself never named the attackers at all, a restraint the record preserves as part of the story rather than filling the gap with a faction label.'
+modern_contrast: 'A modern reader often hears an attack on a monastery by "heretics" as persecution by an outside religion. This world''s own record frames it differently: this was Christian-on-Christian violence, not an outside faith''s assault. Augustine''s report ties it to followers of Pelagius, and the pope''s letters do not - and the community itself never named the attackers at all, a restraint the record preserves as part of the story rather than filling the gap with a faction label.'
 use_note:
   means: "An attack on the Bethlehem monasteries in 416, told in outline through a pope's letters, while the attackers went unnamed and the women's own report is told only through the pope's."
   not_for:

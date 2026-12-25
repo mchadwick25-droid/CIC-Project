@@ -29,7 +29,7 @@ Proposed work for Mark's review. Nothing here is approved. This is the second pa
 - **Two findings withdrawn:** W1c-005 (the baptism chapter is outside the licence) and W1c-008 (the circus is in Rufinus, about 402).
 - **Two missed faults added, with candidates:** `ijc.dw.room-for-hesitation` (110) and `rzg.witness.triple-refusal` (111). The random sample adds 23 more (112 to 134), with wording but no candidates.
 - **Every text change the reviewers asked for is made.** The commonest was a use note or position that kept the old claim after the text had changed.
-- **Candidates are now the smallest edit to each original**, so a comparison shows only the real changes. There are 120.
+- **Candidates are now the smallest edit to each original**, so a comparison shows only the real changes. There are 119.
 - **Severity:** I took the reviewers' lower grade on 13 findings. They differ on eight, and both grades are recorded: 004, 007, 015, 033, 034, 040, 054, 055.
 
 Findings now: 134, two withdrawn. Of the rest, 21 are blocking, 77 major and 34 minor.
@@ -74,7 +74,7 @@ Two stories came out of spoken text for safety: a woman at Edessa hurrying to he
 ## Held for Mark
 
 Do not use these until he decides. The finding says what the question is.
-- **Licence or mapping:** 005, 006 (usable now without Chrysostom), 012, 013, 023, 024, 036.
+- **Licence or mapping:** 005, 006 (usable now without Chrysostom), 012, 013, 023, 024, 036. For 012 there is no candidate until then.
 - **New records:** 041 (Servetus), 063 and 065 (the Jews).
 - **Wording or a standing rule:** 043, 054 to 056, 058.
 - `pahc.gravity.martyrdom-meaning` and `boundary-drawing` rest on "only two witnesses", which is wrong (086, 087). No draft.
@@ -83,7 +83,7 @@ Do not use these until he decides. The finding says what the question is.
 
 | World | Records | Screened | Findings | Candidates |
 |---|---|---|---|---|
-| ijc | 158 | 88 | 26 | 22 |
+| ijc | 158 | 88 | 26 | 21 |
 | hal | 163 | 101 | 26 | 26 |
 | pahc | 151 | 102 | 32 | 27 |
 | rzg | 122 | 84 | 28 | 25 |

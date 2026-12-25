@@ -52,12 +52,13 @@ text: >-
   survive beside the plea. The emperor is a Christian, he argued. The state
   may not fund what the faith knows to be false. And what Symmachus called
   reverence for the past was the past's own long error. The young emperor refused the petition. Years later a
-  usurper, Eugenius, gave way to a second request. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's
-  life, says that Eugenius granted the altar. Theodosius defeated him in 394. The exchange is our
-  establishment speaking at its most
+  usurper, Eugenius, refused two sets of envoys who asked him to restore what the temples had lost. Then he
+  made the grant to the men who had asked. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life,
+  says that Eugenius granted the altar. Theodosius defeated him in 394. The exchange is our establishment
+  speaking at its most
   confident. It is also the rare place in our record where the defeated side
   is heard making its own case, in its own words, at full strength.
-telling: "The altar of Victory stood in the Senate house in Rome. Constantius had it removed and Julian put it back, and then Gratian removed it again.\n\nIn the year 384, Symmachus petitioned the young emperor to bring the altar back. He was prefect of Rome and the old religion's most eloquent voice. Rome's ancient worship, he said, had guarded Rome's ancient greatness, and so great a secret could not be reached by one road alone.\n\nAmbrose answered him twice in writing. A Christian emperor's state, Ambrose argued, may not fund what the faith knows to be false. What Symmachus called reverence for the past was, to Ambrose, the past's own long error.\n\nThe young emperor refused the petition. Years later a usurper, Eugenius, gave way to a second request. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life, says that Eugenius granted the altar. Theodosius defeated him in 394."
+telling: "The altar of Victory stood in the Senate house in Rome. Constantius had it removed and Julian put it back, and then Gratian removed it again.\n\nIn the year 384, Symmachus petitioned the young emperor to bring the altar back. He was prefect of Rome and the old religion's most eloquent voice. Rome's ancient worship, he said, had guarded Rome's ancient greatness, and so great a secret could not be reached by one road alone.\n\nAmbrose answered him twice in writing. A Christian emperor's state, Ambrose argued, may not fund what the faith knows to be false. What Symmachus called reverence for the past was, to Ambrose, the past's own long error.\n\nThe young emperor refused the petition. Years later a usurper, Eugenius, refused two sets of envoys who asked him to restore what the temples had lost. Then he made the grant to the men who had asked. Ambrose wrote to reprove him. Paulinus, who wrote Ambrose's life, says that Eugenius granted the altar. Theodosius defeated him in 394."
 absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial speaks of; and we know the emperor's own deliberation only as its outcome. The wider legal suppression of the old cults is carried only as far as we wrote of it (we know the laws existed; Theodoret tells of Marcellus, bishop of Apamea, pulling down the temples of the idols, and Socrates and Sozomen tell of the destruction of the Serapeum)."
 modern_contrast: >-
   A modern reader may hear this as a free-speech or minority-religious-rights dispute - a lone

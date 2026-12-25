@@ -48,8 +48,8 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative) for the 
   within a single generation of the events and neither drawing solely on the other.
   Sozomen''s account (roughly contemporaneous with Theodoret''s, both mid-5th-century) independently
   gives the same confrontation at the church door; a still-earlier Latin telling by Rufinus (c. 402,
-  within a decade of the events) is in the Library in Latin (XI.18) and is the source here for the circus
-  and for the emperor''s tears. The FAMOUS SCENE - the emperor
+  about twelve years after the events) is in the Library in Latin (XI.18) and is the source here for the
+  circus and for the emperor''s tears. The FAMOUS SCENE - the emperor
   stripped of purple, weeping in the church - is these later historians'' telling, written to edify; the
   tiers are held apart inside the telling itself, which is why this remains Tier 1 and not Tier 3: what
   is told as documented rests on the documents.'

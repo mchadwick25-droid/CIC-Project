@@ -20,9 +20,9 @@
   "withdrawn": 2,
   "held_for_mark": 15,
   "findings_by_status": {
-   "candidate_prepared": 100,
+   "candidate_prepared": 99,
    "examined": 3,
-   "source_verified": 30,
+   "source_verified": 31,
    "unresolved": 1
   },
   "findings_by_severity": {
@@ -30,7 +30,7 @@
    "major": 77,
    "minor": 34
   },
-  "candidate_files": 120,
+  "candidate_files": 119,
   "examined_correct": 154
  },
  "paths": [

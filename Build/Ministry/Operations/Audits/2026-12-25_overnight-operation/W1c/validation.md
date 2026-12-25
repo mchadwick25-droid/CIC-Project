@@ -8,7 +8,7 @@
 
 | World | Candidates | Findings before | Findings after | Expected, for draft status | New |
 |---|---|---|---|---|---|
-| ijc | 22 | 51 | 66 | 19 | 0 |
+| ijc | 21 | 51 | 65 | 18 | 0 |
 | hal | 26 | 45 | 60 | 19 | 0 |
 | pahc | 27 | 44 | 66 | 22 | 0 |
 | rzg | 25 | 31 | 47 | 23 | 0 |
