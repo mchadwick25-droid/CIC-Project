@@ -46,6 +46,8 @@ def collect(paths: list[Path]) -> dict:
             for work in result.get("works", []):
                 if "items_opened" in work:
                     out.setdefault(work["key"], {})["check"] = {k: v for k, v in work.items() if k != "key"}
+                elif "added_opened" in work:
+                    out.setdefault(work["key"], {})["second_reading"] = {k: v for k, v in work.items() if k != "key"}
                 elif "items_read" in work:
                     out.setdefault(work["key"], {})["audit"] = {k: v for k, v in work.items() if k != "key"}
     LEDGER.parent.mkdir(parents=True, exist_ok=True)

@@ -39,6 +39,7 @@ REQUIRED = ("authorship", "date", "audience", "occasion", "genre", "perspective"
 BASES = {"text": "the work itself", "editor": "the edition's editor or translator",
          "other_source": "another held text", "inference": "our inference"}
 CONFIDENCE = ("Documented", "Widely Accepted", "Dominant Modern Reconstruction", "Contested", "Inferential-Thin")
+FACILITATOR_ONLY = frozenset({"C14.S9"})
 MAX_WORDS = 35
 ANCHOR_REACH = 8
 TOP_KEYS = {"schema_version", "work_key", "file", "title", "row_ids", "work_lines", "in_brief", "claims",
@@ -60,7 +61,7 @@ def lines_of(name: str) -> tuple[str, ...]:
 @functools.lru_cache(maxsize=1)
 def question_ids() -> frozenset[str]:
     text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(QUESTIONS.glob("0[78]-*.yaml")))
-    return frozenset(re.findall(r"\bC\d+\.S\d+[a-z]?\b", text))
+    return frozenset(re.findall(r"\bC\d+\.S\d+[a-z]?\b", text)) - FACILITATOR_ONLY
 
 
 def anchor_problem(anchor: dict, default_file: str, bounds: tuple[int, int] | None = None) -> str | None:

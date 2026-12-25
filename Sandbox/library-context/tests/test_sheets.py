@@ -51,3 +51,8 @@ def test_a_faulty_record_is_named(record, change, word):
 def test_the_sheet_carries_every_claim_and_passage(record):
     text = sheets.sheet(record)
     assert "The editor dates it to 250." in text and "a.txt:2" in text and "Why he writes" in text
+
+
+def test_crisis_statements_are_never_linked_to_a_passage():
+    sheets.question_ids.cache_clear()
+    assert "C14.S1" in sheets.question_ids() and not sheets.FACILITATOR_ONLY & sheets.question_ids()
